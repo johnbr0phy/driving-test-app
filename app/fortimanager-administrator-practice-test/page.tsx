@@ -1,3 +1,4 @@
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
 import "@/lib/v2/banks/fmgadmin";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -15,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free FortiManager Administrator Practice Test 2026";
+const title = "Free FortiManager Administrator Practice Test 2027";
 const metaDescription = "Prepare for Fortinet NSE 6 FortiManager Administrator with 200 original questions, six drills and two 40-question tests in 70 minutes. Free to start.";
 const description = "Fortinet NSE 6 FortiManager 7.6 Administrator practice across the current outline. Two original 40-question tests in 70 minutes, with single-choice and tap-based matching items. Practice percentages are not official passing scores.";
 
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     "q": "What is the FortiManager Administrator passing score?",
-    "a": "Fortinet reports pass or fail and does not publish a numeric passing cutoff. Tigertest reports percent correct, with all-or-nothing credit for each item. The default 70% goal is an editorial study target, not an official pass rule or prediction."
+    "a": "Fortinet reports pass or fail and does not publish a numeric passing cutoff. Tigertest reports percent correct, with all-or-nothing credit for each item."
   },
   {
     "q": "What topics does FortiManager Administrator cover?",
@@ -50,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FortiManager Administrator practice test, Fortinet NSE 6 FortiManager 7.6, FortiManager exam questions, FortiManager certification 2026",
+    "FortiManager Administrator practice test, Fortinet NSE 6 FortiManager 7.6, FortiManager exam questions, FortiManager certification 2027",
   alternates: {
     canonical: `${siteUrl}/fortimanager-administrator-practice-test`,
   },
@@ -138,9 +139,10 @@ export default function FortiManagerLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="fmgadmin" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FortiManager Administrator Practice Test 2026
+            Free FortiManager Administrator Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fortimanager-administrator/dashboard"
@@ -263,7 +265,7 @@ export default function FortiManagerLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Review each domain, then try Test 2</h3>
               <p>
-                Use the drills to revisit missed concepts, then try the separate questions in Test 2. Compare your practice percentages over time. The default 70% goal is an editorial study target and does not predict a certification outcome.
+                Use the drills to revisit missed concepts, then try the separate questions in Test 2. Compare your practice percentages over time.
               </p>
             </div>
           </div>

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NMLS Practice Test 2026 - Free SAFE MLO Questions with Explanations";
+const title = "NMLS Practice Test 2027 - Free SAFE MLO Questions with Explanations";
 const metaDescription =
   "Free NMLS SAFE MLO practice: 200 original questions on the national test with Uniform State Content, four 50-question mock tests weighted like the real exam with its 75% pass line, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nmls practice test, safe mlo test, nmls exam practice questions, mortgage loan originator test, uniform state test, nmls national test, mlo license exam, nmls practice test 2026",
+    "nmls practice test, safe mlo test, nmls exam practice questions, mortgage loan originator test, uniform state test, nmls national test, mlo license exam, nmls practice test 2027",
   alternates: {
     canonical: `${siteUrl}/nmls-safe-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NMLS SAFE MLO Practice Test",
+      name: "Tigertest - Free NMLS SAFE MLO Practice Test 2027",
       description,
       url: `${siteUrl}/nmls-safe-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -118,7 +118,7 @@ export default function NmlsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NMLS SAFE Practice Test 2026
+            Free NMLS SAFE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nmls/dashboard"

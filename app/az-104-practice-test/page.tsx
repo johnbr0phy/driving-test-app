@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Microsoft AZ-104 Practice Test 2026";
+const title = "Free Microsoft AZ-104 Practice Test 2027";
 const metaDescription =
   "Free AZ-104 practice tests: 210 original questions on Entra ID, RBAC, Azure Policy, storage, VMs, App Service, networking, Azure Monitor and Backup, all explained.";
 const description =
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AZ-104 practice test, Microsoft AZ-104 practice exam, free AZ-104 questions, Azure Administrator practice test, AZ-104 exam prep 2026, Azure Administrator Associate practice questions, Azure admin exam questions",
+    "AZ-104 practice test, Microsoft AZ-104 practice exam, free AZ-104 questions, Azure Administrator practice test, AZ-104 exam prep 2027, Azure Administrator Associate practice questions, Azure admin exam questions",
   alternates: {
     languages: v2LandingAlternates("az104"),
     canonical: `${siteUrl}/az-104-practice-test`,
@@ -131,7 +131,7 @@ export default function Az104LandingPage() {
         <LandingLanguageLink examId="az104" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Microsoft AZ-104 Practice Test 2026
+            Free Microsoft AZ-104 Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

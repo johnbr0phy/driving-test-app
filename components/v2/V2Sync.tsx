@@ -5,10 +5,8 @@ import { getAccountDoc } from "@/lib/accountLoad";
 import { useAuth } from "@/contexts/AuthContext";
 import { useV2Store, EMPTY_V2, V2Data } from "@/store/useV2Store";
 import { loadV2, mergeV2, registerV2Flush, saveV2 } from "@/lib/v2/sync";
-import { replayFirstAnswers, withLocalChanges } from "@/lib/v2/merge";
+import { pickV2Data, replayFirstAnswers, withLocalChanges } from "@/lib/v2/merge";
 import { mcpProgressRevisionChanged, rebaseMcpProgress, shouldPreferRemoteMcpProgress } from "@/lib/mcpProgressGuard";
-
-const pick = (s: V2Data): V2Data => ({ sessions: s.sessions, results: s.results, drills: s.drills, basics: s.basics, goals: s.goals, questionStats: s.questionStats ?? {}, firstQuestions: s.firstQuestions ?? {} });
 
 /**
  * Keeps the v2 store in step with the signed-in account so the phone drills
@@ -58,7 +56,7 @@ export function V2Sync() {
     const initialLoad = (async () => {
       try {
         // Another account's copy on this browser is not ours to merge.
-        const before = pick(useV2Store.getState());
+        const before = pickV2Data(useV2Store.getState());
         const local = state.syncedUid && state.syncedUid !== uid ? EMPTY_V2 : before;
         const remote = await loadV2(uid);
         if (cancelled) return;
@@ -68,8 +66,8 @@ export function V2Sync() {
           ? replayFirstAnswers(remote ?? EMPTY_V2, state.pendingFirstAnswers, uid)
           : remote ? mergeV2(local, remote) : local;
         // Anything done here while the account was loading (a test started
-        // with Start module, a drill answer, a goal) is newer than either copy.
-        const synced = withLocalChanges(merged, before, pick(useV2Store.getState()));
+        // with Start module or a drill answer) is newer than either copy.
+        const synced = withLocalChanges(merged, before, pickV2Data(useV2Store.getState()));
         useV2Store.getState().replaceData(synced, uid);
         ready.current = uid;
         unsubscribe = useV2Store.subscribe((next, prev) => {
@@ -82,12 +80,12 @@ export function V2Sync() {
             timer = undefined;
             return;
           }
-          if (next.sessions === prev.sessions && next.results === prev.results && next.drills === prev.drills && next.basics === prev.basics && next.goals === prev.goals && next.questionStats === prev.questionStats && next.firstQuestions === prev.firstQuestions) return;
+          if (next.sessions === prev.sessions && next.results === prev.results && next.drills === prev.drills && next.basics === prev.basics && next.questionStats === prev.questionStats && next.firstQuestions === prev.firstQuestions) return;
           clearTimeout(timer);
           timer = setTimeout(() => {
             // Cleared so a later tab-hide or unmount does not save again with nothing changed.
             timer = undefined;
-            save(pick(useV2Store.getState())).catch((e) => console.error("v2 sync failed", e));
+            save(pickV2Data(useV2Store.getState())).catch((e) => console.error("v2 sync failed", e));
           }, 1500);
         });
         await save(synced);
@@ -102,7 +100,7 @@ export function V2Sync() {
       if (timer || failed) {
         clearTimeout(timer);
         timer = undefined;
-        await save(pick(useV2Store.getState())).catch(() => {});
+        await save(pickV2Data(useV2Store.getState())).catch(() => {});
       }
       await writes;
     });
@@ -112,7 +110,7 @@ export function V2Sync() {
       if (document.visibilityState === "hidden" && ready.current === uid && timer) {
         clearTimeout(timer);
         timer = undefined;
-        save(pick(useV2Store.getState())).catch(() => {});
+        save(pickV2Data(useV2Store.getState())).catch(() => {});
       }
     };
     document.addEventListener("visibilitychange", flush);
@@ -140,7 +138,7 @@ export function V2Sync() {
       cancelled = true;
       unregisterFlush();
       // Leaving the page (or a re-run) must not drop a save still waiting out its debounce.
-      if (ready.current === uid && timer) save(pick(useV2Store.getState())).catch(() => {});
+      if (ready.current === uid && timer) save(pickV2Data(useV2Store.getState())).catch(() => {});
       ready.current = null;
       unsubscribe?.();
       clearTimeout(timer);

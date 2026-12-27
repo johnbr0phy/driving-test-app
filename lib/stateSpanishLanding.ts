@@ -71,11 +71,11 @@ export function stateSpanishLanding(variant: ExamConfig): TranslatedLandingConte
   const focus = exam.categoryLabels[largest];
   const first = exam.trainingSets[0].name;
   return {
-    metaTitle: `${exam.shortName} en español 2026 - Examen de práctica gratis`,
+    metaTitle: `${exam.shortName} en español 2027 - Examen de práctica gratis`,
     metaDescription: `${exam.name} en español. Repasa ${total} preguntas con explicaciones. Consulta el formato oficial y empieza gratis.`,
     keywords: `${exam.examLabel} en español, ${exam.shortName}, simulacro de ${state}`,
     breadcrumb: { home: "Inicio", allTests: "Todos los exámenes", current: exam.shortName },
-    h1: `${exam.name} en español`,
+    h1: `${exam.name} en español 2027`,
     subtitle: `${total} preguntas con explicaciones para preparar el examen de ${state}. Empieza gratis, sin necesidad de crear una cuenta.`,
     facts: {
       h2: `Cómo es el examen oficial en ${state}`,

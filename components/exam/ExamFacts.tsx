@@ -1,6 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { practiceLabel } from "@/lib/practiceLabel";
-import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "@/lib/examFacts";
+import { examCostsChecked, EXAM_FACTS, examCostRows } from "@/lib/examFacts";
 import { landingUpdatedAt } from "@/lib/landingDates";
 import { getCatalogEntry } from "@/lib/testCatalog";
 import { examFreeCounts, freeCountsSentence } from "@/lib/examFreeCounts";
@@ -94,7 +94,7 @@ export function ExamFacts({ examId }: { examId: string }) {
             ))}
           </dl>
         )}
-        {costRows.length > 0 && <p className="pt-2 text-xs text-gray-500 dark:text-gray-400">Fee and retake rules checked on {EXAM_COSTS_CHECKED}.</p>}
+        {costRows.length > 0 && <p className="pt-2 text-xs text-gray-500 dark:text-gray-400">Booking rules checked on {examCostsChecked(examId)}.</p>}
         <p className="mt-5 text-sm text-gray-500 dark:text-gray-400">
           Updated <time dateTime={landingUpdatedAt(examId)}>{monthYear(landingUpdatedAt(examId), locale)}</time> by the
           Tigertest team. Practice questions follow {facts.basedOn}. Exam rules change, so confirm current details

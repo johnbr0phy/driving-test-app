@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Greece Motorcycle Theory Test 2026 in English - Free A1, A2 and A Practice";
+const title = "Greece Motorcycle Theory Test 2027 in English - Free A1, A2 and A Practice";
 const metaDescription =
   "Free Greek motorcycle theory test practice in English: 200 original questions for categories A1, A2 and A, six 30-question mock tests and every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "greece motorcycle theory test, greek motorcycle licence test in english, motorcycle licence greece, category a theory test greece, a1 licence greece, a2 licence greece, greek motorbike licence, diploma michanis, motorcycle test athens, motorcycle test thessaloniki, theory test practice 2026",
+    "greece motorcycle theory test, greek motorcycle licence test in english, motorcycle licence greece, category a theory test greece, a1 licence greece, a2 licence greece, greek motorbike licence, diploma michanis, motorcycle test athens, motorcycle test thessaloniki, theory test practice 2027",
   alternates: {
     canonical: `${siteUrl}/greece-motorcycle-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Greece Motorcycle Theory Practice Test",
+      name: "Tigertest - Free Greece Motorcycle Theory Practice Test 2027",
       description,
       url: `${siteUrl}/greece-motorcycle-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function GreeceMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Greece Motorcycle Theory Test Practice 2026
+            Free Greece Motorcycle Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/greece-motorcycle-theory/dashboard"

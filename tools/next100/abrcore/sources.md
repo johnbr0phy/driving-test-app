@@ -1,0 +1,184 @@
+# ABR Qualifying (Core) Exam
+All 200 questions are original. No recalled exam material, practice items, sample exams or prep banks were used.
+
+## Exam owner and format
+- ABR, Get Certified in Diagnostic Radiology, https://www.theabr.org/get-certified/diagnostic-radiology/ (fetched 2026-12-25). Eligibility, domains, integrated physics, remote delivery over three days, approximate daily time, overall result and image interaction.
+- ABR, Qualifying (Core) Exam Domains v3, https://www.theabr.org/wp-content/uploads/2025/07/Qualifying-Core-Exam-All-Domains-v3.pdf (fetched 2026-12-25). Clinical domain blueprints and RISC scope.
+- ABR, Noninterpretive Skills Study Guide 2026, https://www.theabr.org/nis-study-guide (fetched 2026-12-25). Professionalism, patient safety, quality, MRI and contrast, regulatory and legal topics.
+- ABR, Qualifying (Core) Exam Physics Study Guide, revision 2023-11-27, https://www.theabr.org/wp-content/uploads/2025/07/Qualifying-Core-Exam-Physics-Study-Guide-11.27.2023.pdf (fetched 2026-12-25). Scope for modalities, safety, artifacts and image quality. Examples excluded.
+- ABR, Remote Qualifying (Core) Exam Guide v43, https://www.theabr.org/dr-irdr-remote-qualifying-core-exam-guide (fetched 2026-12-25). Remote setting and readiness check.
+- ABR, Exam Scoring and Results, https://www.theabr.org/exam-dates-and-information/exam-scoring-and-results/ (fetched 2026-12-25). Criterion-referenced standard. No fixed percentage to reproduce.
+- ABR, December 2026 announcements, https://www.theabr.org/beam/announcements-2-december-2026/ (fetched 2026-12-25). Future dates concern scheduling. The new oral exam is a separate stage.
+
+Tigertest uses four short mixed forms, with three or four questions per clinical or RISC topic, six physics and four noninterpretive questions per form. These are practice allocations. CT, radiography, fluoroscopy and MRI are covered across domains. There is no attempt to reproduce the ABR viewer, point selection, exam timing, form length or scaled score. Images supplement the written case findings. The case narratives are original educational scenarios, not histories of the people pictured.
+
+## Physics references
+- IAEA, Diagnostic Radiology Physics: A Handbook for Teachers and Students, chapters 4-6. Sampling, subtraction, tube output, geometry and grids. https://pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf (fetched 2026-12-25)
+- AAPM Report 246, chapter 2. Dose indices, helical scan length, pitch. https://www.aapm.org/pubs/reports/RPT_246.pdf (fetched 2026-12-25)
+- Dose management in CT facility. Tube current and angular modulation. https://pmc.ncbi.nlm.nih.gov/articles/PMC3097661/ (fetched 2026-12-25)
+- Standardization and Optimization of Computed Tomography Protocols to Achieve Low-Dose. Noise and reconstruction. https://pmc.ncbi.nlm.nih.gov/articles/PMC3969855/ (fetched 2026-12-25)
+- Technical aspects of CT imaging of the spine. Section thickness and kernels. https://pmc.ncbi.nlm.nih.gov/articles/PMC3259341/ (fetched 2026-12-25)
+- Ring artefact in multidetector CT. Detector calibration. https://pmc.ncbi.nlm.nih.gov/articles/PMC3888531/ (fetched 2026-12-25)
+- Magnetic Resonance Imaging: Principles and Techniques. Relaxation, signal and Larmor frequency. https://pmc.ncbi.nlm.nih.gov/articles/PMC4632105/ (fetched 2026-12-25)
+- Primer on Commonly Occurring MRI Artifacts and How to Overcome Them. https://pmc.ncbi.nlm.nih.gov/articles/PMC9081950/ (fetched 2026-12-25)
+
+## Clinical references and standards
+Each fact and question maps to an entry below or to the named guides above through facts.py and keysources.json. The labels in brackets identify the corresponding facts. All references below checked 2026-12-25.
+
+- [F001] Simple Cyst, Clustered Microcysts, Complicated Cyst (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/cases/case-simple-cyst-clustered-microcysts-complicated-cyst
+- [F002] Imaging findings of mammary and systemic silicone deposition secondary to breast implants https://pmc.ncbi.nlm.nih.gov/articles/PMC6223170/
+- [F003] Evaluating imaging-pathology concordance and discordance after ultrasound-guided breast biopsy https://pmc.ncbi.nlm.nih.gov/articles/PMC5885481/
+- [F004] Pathology and clinical relevance of radial scars - a review https://pmc.ncbi.nlm.nih.gov/articles/PMC1770086/
+- [F005] Mammography - Calcifications (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/birads/mammography-calcifications
+- [F006] Breast Asymmetry (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/birads/breast-asymmetry
+- [F007] Mammography - Male Mammography (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/birads/mammography-male-mammography
+- [F008] Axillary Lymphadenopathy (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/cases/axillary-lymphadenopathy
+- [F009] Case - Fat Necrosis of the Breast (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/cases/case-fat-necrosis-breast
+- [F010] Breast Ductal Anatomy and Function (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/cases/breast-ductal-anatomy-and-function
+- [F011] ACR Appropriateness Criteria - Palpable Breast Masses https://acsearch.acr.org/list/TopicNarrativePdf?topicId=153#page=13
+- [F012] Breast MRI Findings - Non Mass Enhancement (NME) (UCLA Health) https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/birads/breast-mri-findings-non-mass-enhancement-nme
+- [F013] Cardiac magnetic resonance in patients with acute cardiac injury and unobstructed coronary arteries https://pmc.ncbi.nlm.nih.gov/articles/PMC5491655/
+- [F014] The chest x-ray in delayed presentation of coarctation of the aorta https://pmc.ncbi.nlm.nih.gov/articles/PMC4521329/
+- [F015] Superior sinus venosus atrial septal defect with anomalous pulmonary venous drainage https://pmc.ncbi.nlm.nih.gov/articles/PMC6303581/
+- [F016] Diagnosis of left atrial appendage thrombus in patients with atrial fibrillation - delayed contrast-enhanced cardiac CT https://pmc.ncbi.nlm.nih.gov/articles/PMC7880950/
+- [F017] Clinical applications of cardiac CT angiography https://pmc.ncbi.nlm.nih.gov/articles/PMC3259381/
+- [F018] Magnetic Resonance Imaging of Non-ischemic Cardiomyopathies - A Pictorial Essay https://pmc.ncbi.nlm.nih.gov/articles/PMC4498316/
+- [F019] Cardiac MR assessment of cardiac myxomas https://pmc.ncbi.nlm.nih.gov/articles/PMC4277385/
+- [F020] Significant incidental cardiac disease on thoracic CT - what the general radiologist needs to know https://pmc.ncbi.nlm.nih.gov/articles/PMC6365314/
+- [F021] Coronary artery anomalies detected by MSCT-coronary angiography in the adult https://pmc.ncbi.nlm.nih.gov/articles/PMC2584765/
+- [F022] CT and MRI in the Evaluation of Thoracic Aortic Diseases https://pmc.ncbi.nlm.nih.gov/articles/PMC3874367/
+- [F023] Aortic Regurgitation in Bicuspid Aortic Valve - The Role of Multimodality Imaging https://pmc.ncbi.nlm.nih.gov/articles/PMC11242072/
+- [F024] Computed tomography and magnetic resonance imaging evaluation of pericardial disease https://pmc.ncbi.nlm.nih.gov/articles/PMC4929280/
+- [F025] CT appearances in pulmonary hypertension https://pmc.ncbi.nlm.nih.gov/articles/PMC7774692/
+- [F026, F039] ACR Lung-RADS v2026 assessment categories https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/Lung-RADS/Lung-RADS-2026-Assessment-Categories.pdf
+- [F027, F034] Interstitial lung diseases https://pmc.ncbi.nlm.nih.gov/articles/PMC7121385/
+- [F028] Imaging the prevascular mediastinum https://pmc.ncbi.nlm.nih.gov/articles/PMC8794420/
+- [F029] Imaging the Chest https://pmc.ncbi.nlm.nih.gov/articles/PMC8139021/
+- [F032, F035, F036, F037, F040] Classical signs in thoracic radiology https://pmc.ncbi.nlm.nih.gov/articles/PMC4541161/
+- [F030] Congenital lung diseases in adults https://pmc.ncbi.nlm.nih.gov/articles/PMC8557233/pdf/
+- [F031] Chest Roentgenography for Pulmonary Evaluation https://www.ncbi.nlm.nih.gov/books/NBK370/
+- [F033] ATS/ERS/JRS/ALAT pulmonary fibrosis guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/
+- [F038] MRI of locally advanced lung cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC13019103/
+- [F041] Liver Imaging Reporting and Data System (LI-RADS) Version 2018 - Imaging of Hepatocellular Carcinoma in At-Risk Patients https://pmc.ncbi.nlm.nih.gov/articles/PMC6677371/
+- [F042] Radiological Workup of Cystic Neoplasms of the Pancreas https://pmc.ncbi.nlm.nih.gov/articles/PMC6103340/
+- [F043] Imaging Modalities for Evaluation of Intestinal Obstruction https://pmc.ncbi.nlm.nih.gov/articles/PMC8292005/
+- [F044] British Society of Gastroenterology and UK-PSC guidelines for the diagnosis and management of primary sclerosing cholangitis https://pmc.ncbi.nlm.nih.gov/articles/PMC6691863/
+- [F045] An update on pharyngeal assessment by the modified barium swallow https://pmc.ncbi.nlm.nih.gov/articles/PMC12069153/
+- [F046] CT of Gastric Volvulus - Interobserver Reliability, Radiologists' Accuracy, and Imaging Findings https://pmc.ncbi.nlm.nih.gov/articles/pmid/30403524/
+- [F047] CT enterography - review of technique and practical tips https://pmc.ncbi.nlm.nih.gov/articles/PMC3474054/
+- [F048] Primary Epiploic Appendagitis - A Mimicker of Abdominal Pain https://pmc.ncbi.nlm.nih.gov/articles/PMC10659129/
+- [F049] CT imaging review of uncommon peritoneal-based neoplasms - beyond carcinomatosis https://pmc.ncbi.nlm.nih.gov/articles/PMC8011261/
+- [F050] Minimally Invasive Necrosectomy Techniques in Severe Acute Pancreatitis - Role of Percutaneous Necrosectomy and Video-Assisted Retroperitoneal Debridement https://pmc.ncbi.nlm.nih.gov/articles/PMC4637484/
+- [F051] Patterns of enhancement in the hepatobiliary phase of gadoxetic acid-enhanced MRI https://pmc.ncbi.nlm.nih.gov/articles/PMC7446010/
+- [F052] Budd-Chiari syndrome - imaging review https://pmc.ncbi.nlm.nih.gov/articles/PMC6319835/
+- [F053] Intrapancreatic Accessory Spleen - Findings on MR Imaging, CT, US and Scintigraphy, and the Pathologic Analysis https://pmc.ncbi.nlm.nih.gov/articles/PMC2627219/
+- [F054] Gallbladder polyps and adenomyomatosis https://pmc.ncbi.nlm.nih.gov/articles/PMC9975534/
+- [F055] Findings beyond Crohn's disease encountered on magnetic resonance enterography - a pictorial review of diseases inside and outside the bowel https://pmc.ncbi.nlm.nih.gov/articles/PMC8801825/
+- [F056] Colonic Volvulus https://pmc.ncbi.nlm.nih.gov/articles/PMC11466517/
+- [F057] Bosniak Classification of Cystic Renal Masses, Version 2019 - An Update Proposal and Needs Assessment https://pmc.ncbi.nlm.nih.gov/articles/PMC6677285/
+- [F058] PI-RADS - Where Next? https://pmc.ncbi.nlm.nih.gov/articles/PMC10315529/
+- [F059] O-RADS MRI risk stratification system - pearls and pitfalls https://pmc.ncbi.nlm.nih.gov/articles/PMC10866854/
+- [F060] CT Urography Findings of Upper Urinary Tract Carcinoma and Its Mimickers - A Pictorial Review https://pmc.ncbi.nlm.nih.gov/articles/PMC7766367/
+- [F061] Review of Diagnostic Modalities for Adrenal Incidentaloma https://pmc.ncbi.nlm.nih.gov/articles/PMC10254053/
+- [F062] MRI Evaluation of Mullerian Duct Anomalies - Practical Classification by the New ASRM System https://pmc.ncbi.nlm.nih.gov/articles/PMC9659481/
+- [F063] Sex cord-stromal tumors of the ovary - a comprehensive review and update for radiologists https://pmc.ncbi.nlm.nih.gov/articles/PMC4498422/
+- [F064] Testicular Germ Cell Tumours-The Role of Conventional Ultrasound https://pmc.ncbi.nlm.nih.gov/articles/PMC9405778/
+- [F065] The different faces of renal angiomyolipomas on radiologic imaging - a pictorial review https://pmc.ncbi.nlm.nih.gov/articles/PMC5965995/
+- [F066] The management of an extraperitoneal bladder injury associated with a pelvic fracture https://pmc.ncbi.nlm.nih.gov/articles/PMC6565401/
+- [F067] Evaluation of hysterosalpingographic findings among patients presenting with infertility https://pmc.ncbi.nlm.nih.gov/articles/PMC7569106/
+- [F068] Ultrasonographic Features of Kidney Transplants and Their Complications - An Imaging Review https://pmc.ncbi.nlm.nih.gov/articles/PMC4045518/
+- [F069] Doppler patterns of pseudoaneurysms https://pmc.ncbi.nlm.nih.gov/articles/PMC10716566/
+- [F070] Imaging congestive hepatopathy https://pmc.ncbi.nlm.nih.gov/articles/PMC7664751/
+- [F071] ACR TI-RADS ultrasound template https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/TI-RADS/TI-RADS-Assessment-Categories-Alternative-chart.pdf
+- [F072, F080] Intensive care ultrasound physics https://pmc.ncbi.nlm.nih.gov/articles/PMC5475422/
+- [F073] Imaging gallbladder adenomyomatosis https://pmc.ncbi.nlm.nih.gov/articles/PMC13817892/
+- [F074] Imaging transplant complications https://pmc.ncbi.nlm.nih.gov/articles/PMC4447884/
+- [F075] European Society of Emergency Radiology pelvic pain recommendations https://pmc.ncbi.nlm.nih.gov/articles/PMC12559156/
+- [F076] ISUOG twin ultrasound guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC11788470/
+- [F077] Ultrasound of DVT mimics https://pmc.ncbi.nlm.nih.gov/articles/PMC12081133/
+- [F078] Doppler assessment of fetal anemia https://pmc.ncbi.nlm.nih.gov/articles/PMC5024878/
+- [F079] Testicular torsion with preserved flow https://pmc.ncbi.nlm.nih.gov/articles/PMC5895684/
+- [F081] Is color-Doppler US a reliable method in the follow-up of transjugular intrahepatic portosystemic shunt (TIPS)? https://pmc.ncbi.nlm.nih.gov/articles/PMC3478715/
+- [F082] Renal transplant vascular complications: the role of Doppler ultrasound https://pmc.ncbi.nlm.nih.gov/articles/PMC4504861/
+- [F083] CIRSE Standards of Practice on Management of Endoleaks Following Endovascular Aneurysm Repair https://pmc.ncbi.nlm.nih.gov/articles/PMC10844414/
+- [F084] Preoperative Portal Venous and Hepatic Arterial Embolization of Tumor https://pmc.ncbi.nlm.nih.gov/articles/PMC3036443/
+- [F085] Sedation and Analgesia for the Interventional Radiologist https://pmc.ncbi.nlm.nih.gov/articles/PMC10275663/
+- [F086] Femoral Large Bore Sheath Management: How to Prevent Vascular Complications From Vessel Puncture to Sheath Removal https://pmc.ncbi.nlm.nih.gov/articles/PMC11404769/
+- [F087] Venous compression syndromes: clinical features, imaging findings and management https://pmc.ncbi.nlm.nih.gov/articles/PMC3798333/
+- [F088] Anterior Spinal Cord Infarction following Bronchial Artery Embolization https://pmc.ncbi.nlm.nih.gov/articles/PMC3577587/
+- [F089] Role of Transarterial Embolization in the Treatment of Life-Threatening Hemorrhage in Patients With Maxillofacial Injury https://pmc.ncbi.nlm.nih.gov/articles/PMC9634291/
+- [F090] Renal cryoablation - a practical guide for interventional radiologists https://pmc.ncbi.nlm.nih.gov/articles/PMC7934314/
+- [F091] Nephrostolithotomy https://pmc.ncbi.nlm.nih.gov/articles/PMC3312176/
+- [F092] Radiographic and Endoscopic Diagnosis and Treatment of Enterocutaneous Fistulas https://pmc.ncbi.nlm.nih.gov/articles/PMC2967314/
+- [F093, F108] Magnetic resonance imaging of the knee https://pmc.ncbi.nlm.nih.gov/articles/PMC7571514/
+- [F094] Open Surgical Decompression for Large Multiloculated Spinoglenoid Notch Ganglion Cyst With Suprascapular Nerve Neuropathy https://pmc.ncbi.nlm.nih.gov/articles/PMC7958802/
+- [F095] Benign bone and soft tissue tumors of the foot https://pmc.ncbi.nlm.nih.gov/articles/PMC11619725/
+- [F096] Multimodality Imaging in Wrist Fractures and Dislocations https://pmc.ncbi.nlm.nih.gov/articles/PMC12169939/
+- [F097] Magnetic Resonance Imaging of Anterior Cruciate Ligament Injury https://pmc.ncbi.nlm.nih.gov/articles/PMC11463185/
+- [F098] The Diagnosis, Treatment, and Aftercare of Ankle Fractures https://pmc.ncbi.nlm.nih.gov/articles/PMC13472181/
+- [F099] The imaging of osteomyelitis https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/
+- [F100] Magnetic resonance imaging of diabetic foot complications https://pmc.ncbi.nlm.nih.gov/articles/PMC4325563/
+- [F101] MRI of diffuse-type tenosynovial giant cell tumour in the knee: a guide for diagnosis and treatment response assessment https://pmc.ncbi.nlm.nih.gov/articles/PMC9892412/
+- [F102] Back to the future - conventional radiography in rheumatology https://pmc.ncbi.nlm.nih.gov/articles/PMC5269529/
+- [F103] Radiographic Findings of Inflammatory Arthritis and Mimics in the Hands https://pmc.ncbi.nlm.nih.gov/articles/PMC9498090/
+- [F104] Diagnostic imaging of psoriatic arthritis. Part I: etiopathogenesis, classifications and radiographic features https://pmc.ncbi.nlm.nih.gov/articles/PMC4834372/
+- [F105] Osseous Manifestations of Primary Hyperparathyroidism: Imaging Findings https://pmc.ncbi.nlm.nih.gov/articles/PMC7054819/
+- [F106] Guideline for Diagnostic and Treatment of Osteonecrosis of the Femoral Head https://pmc.ncbi.nlm.nih.gov/articles/PMC6583727/
+- [F107] Management of Humeral Defects in Anterior Shoulder Instability https://pmc.ncbi.nlm.nih.gov/articles/PMC5611701/
+- [F109] Neonatal neurosonography: A pictorial essay https://pmc.ncbi.nlm.nih.gov/articles/PMC4247508/
+- [F110] MR Imaging of Pediatric Brain Tumors https://pmc.ncbi.nlm.nih.gov/articles/PMC9029699/
+- [F111] Congenital pulmonary vascular anomalies https://pmc.ncbi.nlm.nih.gov/articles/PMC6039796/
+- [F112] Recent Advances in Pathophysiology and Management of Transient Tachypnea of Newborn https://pmc.ncbi.nlm.nih.gov/articles/PMC11867197/
+- [F113] Diagnosis of Intra-Abdominal Extralobar Pulmonary Sequestration by means of Ultrasound in a Neonate https://pmc.ncbi.nlm.nih.gov/articles/PMC3671666/
+- [F114] Current and future state of the management of Hirschsprung disease https://pmc.ncbi.nlm.nih.gov/articles/PMC11962771/
+- [F115] Intestinal malrotation and midgut volvulus https://pmc.ncbi.nlm.nih.gov/articles/PMC4996931/
+- [F116] Necrotizing Enterocolitis https://pmc.ncbi.nlm.nih.gov/articles/PMC3628622/
+- [F117] Clinical Outcome of Children With Antenatally Diagnosed Hydronephrosis https://pmc.ncbi.nlm.nih.gov/articles/PMC6449796/
+- [F118] Pictorial essay: Congenital anomalies of male urethra in children https://pmc.ncbi.nlm.nih.gov/articles/PMC3056369/
+- [F119] Radiographic Evaluation of Common Pediatric Elbow Injuries https://pmc.ncbi.nlm.nih.gov/articles/PMC5337779/
+- [F120] Review for the generalist: evaluation of pediatric hip pain https://pmc.ncbi.nlm.nih.gov/articles/PMC2686695/
+- [F121] Imaging of sensorineural hearing loss: a pattern-based approach to diseases of the inner ear and cerebellopontine angle https://pmc.ncbi.nlm.nih.gov/articles/PMC3314739/
+- [F122] Magnetic Resonance-Guided Diagnosis of Spontaneous Intracranial Hypotension in a Middle-Aged Woman https://pmc.ncbi.nlm.nih.gov/articles/PMC8885260/
+- [F123] Intracranial Dural Arteriovenous Fistulas: Classification, Imaging Findings, and Treatment https://pmc.ncbi.nlm.nih.gov/articles/PMC8013238/
+- [F124] Cross Sectional Imaging of the Ear and Temporal Bone https://pmc.ncbi.nlm.nih.gov/articles/PMC6081284/
+- [F125] MRI of cerebral oedema in ischaemic stroke and its current use in routine clinical practice https://pmc.ncbi.nlm.nih.gov/articles/PMC10859334/
+- [F126] Thrombosis of the Internal Cerebral Vein Associated with Transient Unilateral Thalamic Edema: A Case Report and Review of the Literature https://pmc.ncbi.nlm.nih.gov/articles/PMC7975461/
+- [F127] Assessment of lesions on magnetic resonance imaging in multiple sclerosis: practical guidelines https://pmc.ncbi.nlm.nih.gov/articles/PMC6598631/
+- [F128] Role of Positron Emission Tomography in Primary Central Nervous System Lymphoma https://pmc.ncbi.nlm.nih.gov/articles/PMC9454946/
+- [F129] MDCT imaging of traumatic brain injury https://pmc.ncbi.nlm.nih.gov/articles/PMC4985461/
+- [F130] Review article: Diagnosis and management of enlarged extraocular muscles https://pmc.ncbi.nlm.nih.gov/articles/PMC11254004/
+- [F131] Pathology of the carotid space https://pmc.ncbi.nlm.nih.gov/articles/PMC6377693/
+- [F132] The Patient with Sore Throat https://pmc.ncbi.nlm.nih.gov/articles/PMC7094485/
+- [F133] Nursing review section of surgical neurology international: Part 1 lumbar disc disease https://pmc.ncbi.nlm.nih.gov/articles/PMC5523470/
+- [F134] Spinal Dural Arteriovenous Fistula: Imaging Features and Its Mimics https://pmc.ncbi.nlm.nih.gov/articles/PMC4559784/
+- [F135] Spinal disorders mimicking infection https://pmc.ncbi.nlm.nih.gov/articles/PMC8643376/
+- [F136] MDCT and MRI evaluation of cervical spine trauma https://pmc.ncbi.nlm.nih.gov/articles/PMC3948906/
+- [F137] SNM hepatobiliary scintigraphy guideline https://tech.snmjournals.org/content/jnmt/38/4/210.full-text.pdf
+- [F138] SNMMI/EANM diuretic renography guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/
+- [F139] Prone myocardial perfusion SPECT study https://pmc.ncbi.nlm.nih.gov/articles/PMC4632998/
+- [F140] Meckel diverticulum imaging https://tech.snmjournals.org/content/jnmt/48/3/210.full-text.pdf
+- [F141] EANM brain FDG PET guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC8803744/
+- [F142] EANM ventilation/perfusion SPECT guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/
+- [F143] SNMMI/EANM bone therapy guideline https://tech.snmjournals.org/content/jnmt/51/3/176.full.pdf
+- [F144] PET of neuroendocrine neoplasms https://pmc.ncbi.nlm.nih.gov/articles/PMC12994855/
+- [F145] EANM FDG PET myeloma guidelines https://pmc.ncbi.nlm.nih.gov/articles/PMC11599630/pdf/
+- [F146] PET/CT in lymphoma https://pmc.ncbi.nlm.nih.gov/articles/PMC8553204/
+- [F147] DailyMed Lutathera prescribing information https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55
+- [F148] European Thyroid Association contrast guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC8314764/
+- [F149] 10 CFR 35.40 https://www.law.cornell.edu/cfr/text/10/35.40
+- [F150] 10 CFR 35.75 https://www.law.cornell.edu/cfr/text/10/35.75
+- [F151] 10 CFR 35.92 https://www.law.cornell.edu/cfr/text/10/35.92
+- [F152] IAEA radiation protection module https://gnssn.iaea.org/main/bptc/BPTC%20Module%20Documents/Module02%20Radiation%20protection%20in%20nuclear%20facilities.pdf
+- [F153] 10 CFR 35.67 https://www.law.cornell.edu/cfr/text/10/35.67
+- [F154] 10 CFR 35.3045 https://www.law.cornell.edu/cfr/text/10/35.3045
+- [F155] 10 CFR 20.1208 https://www.law.cornell.edu/cfr/text/10/20.1208
+- [F156, F160] 10 CFR 20.1003 https://www.law.cornell.edu/cfr/text/10/20.1003
+- [F157] 10 CFR 20.1906 https://www.law.cornell.edu/cfr/text/10/20.1906
+- [F158] 10 CFR 35.204 https://www.law.cornell.edu/cfr/text/10/35.204
+- [F159] 10 CFR 35.63 https://www.law.cornell.edu/cfr/text/10/35.63
+
+## Image archive
+
+All 22 images ship with the site under `public/figures/abrcore`. No build or browser request to an external host is needed. `figures.json` lists each question, file, SHA-256 digest, source page, attribution, rights and size. The 20 WebP files are lossless display copies of pinned public-domain and CC0 images archived in LayeredHuman and Sports Medicine X-Ray Academy. They retain the image content without EXIF or other source metadata. For the two CC0 MRI slices see `mri-sources.txt`.
+
+The cases are fictional. A scan illustrates a finding or anatomy. A normal comparison is a separate example, and the supplemental hip view is a lateral view of the condition described in the question. The patient's history, technical settings and procedural details are supplied by the question.

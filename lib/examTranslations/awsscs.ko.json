@@ -1,0 +1,56 @@
+{
+  "landingPath": "/ko/moui-gosa/scs-c03",
+  "locale": "ko-KR",
+  "name": "AWS SCS-C03 한국어 모의고사",
+  "shortName": "AWS SCS-C03",
+  "examLabel": "SCS-C03 시험",
+  "fullName": "AWS SCS-C03 보안 전문 분야",
+  "trainingSets": {
+    "1": {
+      "name": "탐지",
+      "weightLabel": "50문항 중 8문항"
+    },
+    "2": {
+      "name": "인시던트 대응",
+      "weightLabel": "50문항 중 7문항"
+    },
+    "3": {
+      "name": "인프라 보안",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "4": {
+      "name": "자격 증명과 액세스 관리",
+      "weightLabel": "50문항 중 10문항"
+    },
+    "5": {
+      "name": "데이터 보호",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "6": {
+      "name": "보안 기초와 거버넌스",
+      "weightLabel": "50문항 중 7문항"
+    }
+  },
+  "categoryLabels": {
+    "awsscsDetection": "탐지",
+    "awsscsResponse": "인시던트 대응",
+    "awsscsInfrastructure": "인프라 보안",
+    "awsscsIdentity": "자격 증명과 액세스 관리",
+    "awsscsData": "데이터 보호",
+    "awsscsGovernance": "보안 기초와 거버넌스"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "어떤 계정과 리전에서 이벤트가 발생했는지 확인하세요.",
+      "작업에 필요한 최소 권한을 파악하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "저장 중인 데이터와 전송 중인 데이터의 보호 요건을 구분하세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 SCS-C03 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

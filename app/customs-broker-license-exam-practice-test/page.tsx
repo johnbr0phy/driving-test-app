@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/customs-broker-license-exam-practice-test";
 
-const title = "Free Customs Broker License Exam Practice Test 2026 - CBLE Prep";
+const title = "Free Customs Broker License Exam Practice Test 2027 - CBLE Prep";
 const metaDescription =
   "Customs broker exam practice: 200 original CBLE questions on entry, classification, valuation, drawback, FTZs, marking and broker compliance. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "customs broker license exam practice test, CBLE practice exam, customs broker exam questions, CBLE prep 2026, customs broker exam study guide, 19 CFR practice questions, HTSUS classification practice",
+    "customs broker license exam practice test, CBLE practice exam, customs broker exam questions, CBLE prep 2027, customs broker exam study guide, 19 CFR practice questions, HTSUS classification practice",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -145,7 +145,7 @@ export default function CbleLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Customs Broker License Exam Practice Test 2026
+            Free Customs Broker License Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/customs-broker/dashboard"

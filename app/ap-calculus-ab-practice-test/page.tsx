@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "How is the AP Calculus AB Exam scored?",
-    a: "AP scores run from 1 to 5. The College Board combines the multiple-choice and free-response sections into a composite and converts it to a score of 1 to 5 each year; it does not publish a fixed percentage for each score. No points are taken off for wrong answers, so answer every question. Tigertest reports the percent you got right on a full multiple-choice section, and its goals are its own targets, not official cutoffs.",
+    a: "AP scores run from 1 to 5. The College Board combines the multiple-choice and free-response sections into a composite and converts it to a score of 1 to 5 each year; it does not publish a fixed percentage for each score. No points are taken off for wrong answers, so answer every question. Tigertest reports the percent you got right on a full multiple-choice section.",
   },
   {
     q: "Does the Tigertest AP Calculus AB practice test include the free-response questions?",

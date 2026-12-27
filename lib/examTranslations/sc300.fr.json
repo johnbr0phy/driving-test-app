@@ -1,0 +1,45 @@
+{
+  "landingPath": "/fr/examen-blanc/sc-300",
+  "name": "Examen blanc Microsoft SC-300 en français",
+  "shortName": "Microsoft SC-300",
+  "examLabel": "Examen SC-300",
+  "fullName": "Microsoft SC-300 · La gestion des identités et des accès",
+  "trainingSets": {
+    "1": {
+      "name": "Gestion des identités utilisateur",
+      "weightLabel": "12 questions sur 50"
+    },
+    "2": {
+      "name": "Authentification et accès",
+      "weightLabel": "14 questions sur 50"
+    },
+    "3": {
+      "name": "Identités de charge de travail",
+      "weightLabel": "12 questions sur 50"
+    },
+    "4": {
+      "name": "Gouvernance des identités",
+      "weightLabel": "12 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "sc300Usr": "Gestion des identités utilisateur",
+    "sc300Aut": "Authentification et accès",
+    "sc300App": "Identités de charge de travail",
+    "sc300Gov": "Gouvernance des identités"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par les identités utilisateur, puis essayez un examen blanc.",
+      "Identifiez qui demande l’accès avant de choisir un contrôle.",
+      "Comparez les droits de l’application et ceux de l’utilisateur.",
+      "Relisez les scénarios manqués et expliquez pourquoi votre premier choix ne convient pas.",
+      "Vous avez terminé les quatre thèmes et les examens. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur la gestion des identités et des accès. Le résultat indique le nombre de bonnes réponses."
+  }
+}

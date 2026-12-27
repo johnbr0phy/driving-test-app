@@ -67,6 +67,11 @@ Tell John the picks in one short list before building, then carry on without wai
 
 ## 2. Build each pick
 
+Require [current official sources](../../../docs/current-exam-sources.md) on every build.
+Before drafting, check the latest owner notices and the effective version for each changing
+topic. Have the independent source reader repeat the search, including for inherited questions.
+Keep that work separate from the blind and options-only reads.
+
 For each pick, follow the `exam-bank` skill in full (`.claude/skills/exam-bank/SKILL.md` and
 `references/wiring.md`): step 0 research with `sources.md`, the bank, the validator, the config,
 routes, landing, facts, catalog entry, theme, search aliases, `docs/exams/<id>.md` notes file.
@@ -128,7 +133,7 @@ Record it in `tools/queue/reviews.json`:
 bash scripts/automerge-checks.sh
 ```
 
-Plus, per test: `tools/check_sources.py`, `validate_bank.py` (v1) or `validate_v2_bank.py` (v2).
+Plus, per new test: `python3 -I tools/check_sources.py <id> --new`, `validate_bank.py` (v1) or `validate_v2_bank.py` (v2).
 Then `EXAMS=<id>,<id> npm run verify:exams` for the new ids: each landing, dashboard, practice
 set 1 and test 1 must load with no console error and reach results. The `Exam pages` PR job runs
 it too and keeps screenshots as a download.

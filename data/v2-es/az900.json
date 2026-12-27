@@ -1,417 +1,417 @@
 {
  "questions": {
   "AZ900-T1-001": {
-   "stem": "Una startup quiere pagar sólo por el compute que utiliza realmente cada mes, sin compra de hardware frontal. ¿Qué característica de la nube describe esto?",
+   "stem": "Una empresa emergente quiere pagar solo por los recursos de cómputo que utiliza cada mes, sin comprar hardware por adelantado. ¿Qué característica de la nube describe esto?",
    "options": [
     "Nube privada de capacidad fija",
     "Modelo basado en el consumo",
-    "Términos de arrendamiento del hardware pagado",
+    "Arrendamiento de hardware prepagado",
     "Gastos de capital en servidores"
    ],
-   "explanation": "En el modelo basado en el consumo pagas por los recursos que utilizas, cuando los usas, sin costo inicial. Una nube privada con capacidad fija todavía necesita hardware tamaño y pago por adelantado, por lo que no coincide con una factura de pago por uso."
+   "explanation": "En el modelo basado en el consumo se paga por los recursos cuando se utilizan, sin costos iniciales. Una nube privada de capacidad fija requiere dimensionar y pagar el hardware por adelantado, por lo que no corresponde a una facturación por uso."
   },
   "AZ900-T1-002": {
-   "stem": "Antes de implementar algo, una empresa quiere una estimación del costo mensual de dos máquinas virtuales y una cuenta de almacenamiento. ¿Qué herramienta debe utilizar?",
+   "stem": "Antes de implementar nada, una empresa quiere estimar el costo mensual de dos máquinas virtuales y una cuenta de almacenamiento. ¿Qué herramienta debe usar?",
    "options": [
     "Azure Service Health",
     "Microsoft Cost Management",
     "Azure Advisor",
-    "Calculadora de precios Azure"
+    "Calculadora de precios de Azure"
    ],
-   "explanation": "La calculadora de precios calcula el costo de los servicios de Azure que planea utilizar, antes de implementarlos. Microsoft Cost Management informa y pronostica qué es lo que realmente está gastando en recursos que ya existen."
+   "explanation": "La calculadora de precios estima el costo de los servicios de Azure que se planea utilizar antes de implementarlos. Microsoft Cost Management informa sobre el gasto real en los recursos existentes y realiza previsiones."
   },
   "AZ900-T1-003": {
-   "stem": "Un administrador quiere ejecutar comandos Azure CLI de un navegador web sin instalar nada en el ordenador. ¿Qué deben usar?",
+   "stem": "Un administrador quiere ejecutar comandos de la CLI de Azure desde un navegador sin instalar nada en el equipo. ¿Qué debe usar?",
    "options": [
     "Azure Storage Explorer",
     "Azure Arc",
     "Azure Cloud Shell",
-    "Plantilla de ARM"
+    "Plantilla ARM"
    ],
-   "explanation": "Azure Cloud Shell es una cáscara basada en el navegador, ya autenticada con su cuenta Azure, con Azure CLI y Azure PowerShell preinstalado. Storage Explorer es una aplicación de escritorio que debe instalarse."
+   "explanation": "Azure Cloud Shell es un entorno de línea de comandos basado en el navegador, ya autenticado con tu cuenta de Azure, con la CLI de Azure y Azure PowerShell preinstalados. Storage Explorer es una aplicación de escritorio que requiere instalación."
   },
   "AZ900-T1-004": {
-   "stem": "Una empresa necesita un grupo de máquinas virtuales idénticas y equilibradas con carga que aumentan automáticamente el número a medida que crece la demanda. ¿Qué servicio debería utilizar?",
+   "stem": "Una empresa necesita un grupo de máquinas virtuales idénticas con equilibrio de carga cuyo número aumente automáticamente al crecer la demanda. ¿Qué servicio debe usar?",
    "options": [
-    "Sets de disponibilidad de Azure",
+    "Conjuntos de disponibilidad de Azure",
     "Azure Dedicated Host",
-    "Azure Virtual Desktop sesión hosts",
+    "Hosts de sesión de Azure Virtual Desktop",
     "Azure Virtual Machine Scale Sets"
    ],
-   "explanation": "Los conjuntos de escala de máquinas virtuales crean y administran un grupo de VM idénticos y equilibrados por carga y pueden agregar o eliminar instancias automáticamente con demanda o en un horario. Disponibilidad establece VMs repartidos a través de hardware para la resistencia pero no escalan el número de VMs."
+   "explanation": "Los conjuntos de escalado de máquinas virtuales crean y administran un grupo de máquinas virtuales idénticas con equilibrio de carga y pueden agregar o quitar instancias según la demanda o una programación. Los conjuntos de disponibilidad distribuyen las máquinas virtuales entre distintos componentes físicos para mejorar la resiliencia, pero no escalan su número."
   },
   "AZ900-T1-005": {
-   "stem": "Una empresa quiere mover una aplicación a Azure con los pocos cambios posibles y mantener el control completo del sistema operativo. ¿Qué tipo de servicio se ajusta?",
+   "stem": "Una empresa quiere trasladar una aplicación a Azure con el mínimo de cambios y conservar el control total del sistema operativo. ¿Qué tipo de servicio le conviene?",
    "options": [
     "Infraestructura como servicio (IaaS)",
     "Software como servicio (SaaS)",
     "Plataforma como servicio (PaaS)",
-    "Funciones sin servidor con escalas gestionadas"
+    "Funciones sin servidor con escalado administrado"
    ],
-   "explanation": "IaaS da el mayor control: el cliente maneja el sistema operativo y todo lo que está por encima, lo que lo hace el ajuste natural para una migración de ascensor y turno. PaaS quita el sistema operativo de sus manos, por lo que a menudo necesita cambios en cómo se implementa la aplicación."
+   "explanation": "IaaS ofrece el mayor control: el cliente administra el sistema operativo y todo lo que se ejecuta sobre él, por lo que encaja en una migración sin modificaciones. PaaS se encarga del sistema operativo y suele exigir cambios en la forma de implementar la aplicación."
   },
   "AZ900-T1-006": {
    "stem": "¿Qué es una zona de disponibilidad de Azure?",
    "options": [
     "Contenedor lógico que agrupa recursos para una solución",
     "Centros de datos físicamente separados dentro de una región",
-    "Caso separado de Azure construido para el cumplimiento del gobierno",
-    "Dos regiones de la misma geografía emparejada para la recuperación en casos de desastre"
+    "Instancia independiente de Azure para cumplir normas gubernamentales",
+    "Dos regiones de la misma zona geográfica emparejadas para recuperación ante desastres"
    ],
-   "explanation": "Una zona de disponibilidad es uno o más centros de datos en una región con potencia independiente, refrigeración y redes de contactos, por lo que un fracaso en una zona no derriba a los demás. Dos regiones emparejadas para la recuperación de desastres son un par de región, no una zona."
+   "explanation": "Una zona de disponibilidad consta de uno o más centros de datos de una región con alimentación eléctrica, refrigeración y redes independientes. Así, un fallo en una zona no afecta a las demás. Dos regiones emparejadas para recuperación ante desastres forman un par de regiones, no una zona."
   },
   "AZ900-T1-007": {
-   "stem": "Una empresa debe mantener registros de auditoría durante siete años y rara vez los lee. Esperar varias horas para recuperar un registro es aceptable. ¿Qué nivel de acceso de bloque tiene el menor costo de almacenamiento para ellos?",
+   "stem": "Una empresa debe conservar registros de auditoría durante siete años y rara vez los consulta. Puede esperar varias horas para recuperar un registro. ¿Qué nivel de acceso a blobs tiene el menor costo de almacenamiento?",
    "options": [
-    "Archive",
-    "Cold",
-    "Cool",
-    "Hot"
+    "Archive (archivo)",
+    "Cold (frío)",
+    "Cool (acceso esporádico)",
+    "Hot (acceso frecuente)"
    ],
-   "explanation": "El nivel de Archivo tiene el menor costo de almacenamiento y se adapta a los datos guardados por lo menos 180 días que tolera horas de tiempo de recuperación, porque los bloques archivados están fuera de línea y deben ser rehidratados antes de que puedan ser leídos. Cool y Cold son los niveles en línea con precios de almacenamiento más altos."
+   "explanation": "El nivel Archive ofrece el costo de almacenamiento más bajo y es adecuado para datos conservados al menos 180 días que toleran tiempos de recuperación de horas. Los blobs archivados están sin conexión y deben rehidratarse antes de leerlos. Cool y Cold son niveles en línea con costos de almacenamiento mayores."
   },
   "AZ900-T1-008": {
-   "stem": "¿Qué servicio de Microsoft proporciona la gestión de identidad y acceso basado en la nube, incluyendo el registro a Microsoft 365 y el portal Azure?",
+   "stem": "¿Qué servicio de Microsoft ofrece administración de identidades y acceso en la nube, incluido el inicio de sesión en Microsoft 365 y el portal de Azure?",
    "options": [
     "Microsoft Entra Domain Services",
     "Microsoft Entra ID",
     "Azure Policy",
     "Microsoft Defender for Cloud"
    ],
-   "explanation": "Microsoft Entra ID (antes Azure Active Directory) es el servicio de gestión de la identidad de la nube de Microsoft: autentica usuarios y controla el acceso a Microsoft 365, Azure y miles de otras aplicaciones. Entra Domain Services añade características de dominio gestionadas como unión de dominio y Kerberos para aplicaciones heredadas."
+   "explanation": "Microsoft Entra ID (anteriormente Azure Active Directory) es el servicio de Microsoft para administrar identidades y acceso en la nube: autentica usuarios y controla el acceso a Microsoft 365, Azure y miles de aplicaciones. Entra Domain Services agrega funciones de dominio administradas, como la unión a un dominio y Kerberos para aplicaciones heredadas."
   },
   "AZ900-T1-009": {
-   "stem": "Una empresa recibe una factura mensual de Azure para máquinas virtuales que cambia con cuánto las utiliza. ¿Qué tipo de gasto es este?",
+   "stem": "Una empresa recibe una factura mensual de Azure por máquinas virtuales que varía según su uso. ¿Qué tipo de gasto es?",
    "options": [
-    "Depreciación de la compra de activos de capital",
-    "Costo de licencias de hardware frontal",
-    "Gastos de capital (CapEx)",
-    "Gastos operacionales (OpEx)"
+    "Compra de un activo de capital sujeto a depreciación",
+    "Costo inicial de licencias de hardware",
+    "Gasto de capital (CapEx)",
+    "Gasto operativo (OpEx)"
    ],
-   "explanation": "Los servicios de nube facturados como los utiliza son gastos operativos: gasto en servicios ahora, sin activos para comprar. El gasto de capital es una compra directa de infraestructura física, como servidores, que luego se deprecia con el tiempo."
+   "explanation": "Los servicios en la nube que se facturan según el uso son gastos operativos: se paga por los servicios sin comprar un activo. El gasto de capital implica comprar infraestructura física por adelantado, como servidores, que se deprecia con el tiempo."
   },
   "AZ900-T1-010": {
-   "stem": "Un equipo quiere un email cuando el gasto de su suscripción alcanza el 80 por ciento de un límite mensual. ¿Qué debe configurar?",
+   "stem": "Un equipo quiere recibir un correo cuando el gasto de su suscripción alcance el 80 % del límite mensual. ¿Qué debe configurar?",
    "options": [
-    "ReadOnly bloqueo en la suscripción",
+    "Bloqueo ReadOnly en la suscripción",
     "Presupuesto con alerta en Cost Management",
-    "Servicio de alerta de salud para la región de la empresa",
-    "Regla de Azure Policy con el efecto de negar"
+    "Alerta de Service Health para la región de la empresa",
+    "Regla de Azure Policy con el efecto Deny"
    ],
-   "explanation": "Los presupuestos de Cost Management establecen un umbral de gasto para un alcance y envían alertas cuando el gasto alcanza los porcentajes que elija. Un bloqueo o una negación controla cambios en los recursos, no el gasto, y los informes de salud de servicio Azure incidentes."
+   "explanation": "Los presupuestos de Cost Management establecen un umbral de gasto para un ámbito y envían alertas cuando el gasto alcanza los porcentajes elegidos. Un bloqueo o una directiva con efecto Deny controla los cambios en recursos, no el gasto. Service Health informa sobre incidentes de Azure."
   },
   "AZ900-T1-011": {
-   "stem": "Una empresa quiere gestionar sus servidores locales y sus servidores en otra nube con Azure Policy desde el portal Azure. ¿Qué servicio hace posible esto?",
+   "stem": "Una empresa quiere administrar sus servidores locales y los de otra nube mediante Azure Policy desde el portal de Azure. ¿Qué servicio lo permite?",
    "options": [
     "Azure Data Box",
     "Azure Migrate",
     "Azure Arc",
     "Azure ExpressRoute"
    ],
-   "explanation": "Azure Arc proyecta recursos fuera de Azure, como servidores, clusters Kubernetes y instancias SQL Server, en Azure Resource Manager para que puedas gestionarlos con herramientas Azure como Política, RBAC y etiquetas. Azure Migrate mueve cargas de trabajo en Azure en lugar de gestionarlas donde están."
+   "explanation": "Azure Arc proyecta recursos externos a Azure, como servidores, clústeres de Kubernetes e instancias de SQL Server, en Azure Resource Manager para administrarlos con herramientas de Azure como Policy, RBAC y etiquetas. Azure Migrate traslada cargas de trabajo a Azure en lugar de administrarlas donde están."
   },
   "AZ900-T1-012": {
-   "stem": "¿Qué proporcionan los conjuntos de disponibilidad para máquinas virtuales?",
+   "stem": "¿Qué aportan los conjuntos de disponibilidad a las máquinas virtuales?",
    "options": [
-    "Difundiendo VMs a través de los dominios de falla y actualización",
-    "Escalada automática basada en el uso de CPU",
-    "Colocando cada VM en su propia región Azure separada",
-    "Cursos de escritorio para trabajadores remotos"
+    "Distribución entre dominios de error y de actualización",
+    "Escalado automático según el uso de CPU",
+    "Cada máquina virtual en una región de Azure distinta",
+    "Sesiones de escritorio para trabajadores remotos"
    ],
-   "explanation": "Un conjunto de disponibilidad difunde VMs en los dominios de fallas (informática separada y hardware de red) y actualizar los dominios (grupos que se reinician en diferentes momentos para el mantenimiento), por lo que un fallo o actualización no los detiene a todos. No escala el número de VMs o regiones de extensión."
+   "explanation": "Un conjunto de disponibilidad distribuye las máquinas virtuales entre dominios de error (componentes de alimentación y de red separados) y dominios de actualización (grupos que se reinician en distintos momentos por mantenimiento). Así, un error o actualización no los detiene a todos. No escala su número ni abarca varias regiones."
   },
   "AZ900-T1-013": {
-   "stem": "Para cada declaración sobre el modelo de responsabilidad compartida, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre el modelo de responsabilidad compartida, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "En cada tipo de servicio de nube, el cliente es responsable de sus propios datos e información.",
-    "Con IaaS, Microsoft remplaza el sistema operativo invitado en sus máquinas virtuales.",
-    "Microsoft es responsable de la seguridad física de sus centros de datos en cada tipo de servicio.",
-    "Con SaaS, el cliente gestiona el tiempo de ejecución de la aplicación."
+    "En todos los tipos de servicio en la nube, el cliente es responsable de sus datos e información.",
+    "Con IaaS, Microsoft aplica parches al sistema operativo invitado de tus máquinas virtuales.",
+    "Microsoft se encarga de la seguridad física de sus centros de datos en todos los tipos de servicio.",
+    "Con SaaS, el cliente administra el entorno de ejecución de la aplicación."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El cliente siempre mantiene la responsabilidad de sus datos, dispositivos, cuentas e identidades, y Microsoft siempre posee el centro de datos físico, la red y los hosts. Con IaaS el sistema operativo es el trabajo del cliente, así que Microsoft no lo remplaza. Con SaaS el proveedor ejecuta toda la aplicación, incluyendo su tiempo de ejecución."
+   "explanation": "El cliente siempre conserva la responsabilidad de sus datos, dispositivos, cuentas e identidades. Microsoft siempre se encarga del centro de datos físico, la red y los hosts. Con IaaS, el cliente administra el sistema operativo y Microsoft no aplica sus parches. Con SaaS, el proveedor ejecuta toda la aplicación, incluido su entorno de ejecución."
   },
   "AZ900-T1-014": {
-   "stem": "Un equipo financiero quiere informar sobre los costos de Azure por departamento en muchos grupos de recursos y suscripciones. ¿Qué se debe aplicar a los recursos?",
+   "stem": "Un equipo financiero quiere generar informes de costos de Azure por departamento en numerosos grupos de recursos y suscripciones. ¿Qué debe aplicar a los recursos?",
    "options": [
-    "Región separada para cada departamento",
-    "Cierre de recursos en cada recurso",
-    "Tags tales como Departamento: Finanzas",
-    "Sets de disponibilidad para cada departamento"
+    "Región distinta para cada departamento",
+    "Bloqueos en todos los recursos",
+    "Etiquetas como Departamento: Finanzas",
+    "Conjuntos de disponibilidad por departamento"
    ],
-   "explanation": "Las etiquetas son el nombre y los pares de valor agregados a los recursos, y Cost Management puede agrupar y filtrar costos por etiqueta, a través de grupos de recursos y suscripciones. Las cerradoras y los conjuntos de disponibilidad no hacen nada para reportar costos."
+   "explanation": "Las etiquetas son pares de nombre y valor que se agregan a los recursos. Cost Management permite agrupar y filtrar costos por etiqueta en distintos grupos de recursos y suscripciones. Los bloqueos y conjuntos de disponibilidad no sirven para generar informes de costos."
   },
   "AZ900-T1-015": {
-   "stem": "¿Qué es un ejemplo de software como un servicio (SaaS)?",
+   "stem": "¿Cuál es un ejemplo de software como servicio (SaaS)?",
    "options": [
     "Azure Virtual Network con subredes",
-    "Microsoft 365 correo electrónico y documentos",
+    "Correo y documentos de Microsoft 365",
     "Azure Virtual Machines",
     "Aplicaciones web de Azure App Service"
    ],
-   "explanation": "SaaS es una aplicación completa que los usuarios simplemente utilizan, como correo electrónico, aplicaciones de oficina o CRM. Azure Virtual Machines y Virtual Network son infraestructura (IaaS), y App Service es una plataforma para su propio código (PaaS)."
+   "explanation": "SaaS es una aplicación completa que los usuarios simplemente utilizan, como correo, aplicaciones ofimáticas o CRM. Azure Virtual Machines y Virtual Network son infraestructura (IaaS); App Service es una plataforma para ejecutar tu propio código (PaaS)."
   },
   "AZ900-T1-016": {
-   "stem": "Para cada declaración sobre grupos de recursos, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre los grupos de recursos, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
     "Un recurso puede pertenecer a un solo grupo de recursos a la vez.",
-    "Los grupos de recursos pueden ser anidados dentro de otros grupos de recursos.",
-    "Eliminar un grupo de recursos elimina todos los recursos dentro de él.",
-    "Cada recurso en un grupo de recursos debe estar en la misma región que el grupo."
+    "Los grupos de recursos pueden anidarse en otros grupos de recursos.",
+    "Eliminar un grupo de recursos elimina todos los recursos que contiene.",
+    "Todos los recursos de un grupo deben estar en la misma región que el grupo."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Cada recurso vive en exactamente un grupo de recursos, y no se pueden anidar grupos de recursos. Eliminar un grupo elimina todo en él, que es útil para entornos de corta duración. La región de un grupo sólo dice dónde se almacenan sus metadatos; sus recursos pueden estar en otras regiones."
+   "explanation": "Cada recurso pertenece exactamente a un grupo de recursos y los grupos no pueden anidarse. Eliminar el grupo elimina todo su contenido, algo útil para entornos temporales. La región del grupo solo indica dónde se almacenan sus metadatos; los recursos pueden estar en otras regiones."
   },
   "AZ900-T1-017": {
-   "stem": "Un equipo quiere desplegar el mismo conjunto de recursos de nuevo y de nuevo, consistentemente, de un archivo declarativo JSON. ¿Qué debe utilizar?",
+   "stem": "Un equipo quiere implementar el mismo conjunto de recursos de forma repetida y coherente desde un archivo JSON declarativo. ¿Qué debe usar?",
    "options": [
-    "Serie de pasos manuales en el portal Azure",
-    "Azure Resource Manager (ARM) plantilla",
+    "Serie de pasos manuales en el portal de Azure",
+    "Plantilla de Azure Resource Manager (ARM)",
     "Mapa de datos de Microsoft Purview",
-    "Recomendación dAzure Advisor"
+    "Recomendación de Azure Advisor"
    ],
-   "explanation": "Las plantillas ARM son archivos JSON que declaran los recursos que desea, y Resource Manager los despliega de la misma manera cada vez. Pasos del portal manual son el proceso de error-prone que la infraestructura como código reemplaza."
+   "explanation": "Las plantillas ARM son archivos JSON que declaran los recursos deseados. Resource Manager los implementa de la misma forma cada vez. La infraestructura como código reemplaza el proceso manual en el portal, propenso a errores."
   },
   "AZ900-T1-018": {
-   "stem": "¿Qué opción de redundancia copia datos en tres zonas de disponibilidad de la región primaria y también lo reproduce a una región secundaria?",
+   "stem": "¿Qué opción de redundancia copia los datos en tres zonas de disponibilidad de la región principal y también los replica en una región secundaria?",
    "options": [
-    "Almacenamiento de zonas geográficas (GZRS)",
-    "Almacenamiento geo-redundante (GRS)",
-    "Almacenamiento localmente redundante (LRS)",
-    "Almacenamiento de zonas desplegadas (ZRS)"
+    "Almacenamiento con redundancia de zona geográfica (GZRS)",
+    "Almacenamiento con redundancia geográfica (GRS)",
+    "Almacenamiento con redundancia local (LRS)",
+    "Almacenamiento con redundancia de zona (ZRS)"
    ],
-   "explanation": "GZRS combina almacenamiento de zona-rojones en la región primaria con replicación a una región secundaria. El GRS también se replica a una región secundaria, pero mantiene sus tres copias primarias en un solo centro de datos (LRS) en lugar de en zonas."
+   "explanation": "GZRS combina el almacenamiento con redundancia de zona en la región principal con la replicación en una región secundaria. GRS también replica a una región secundaria, pero conserva las tres copias principales en un solo centro de datos (LRS), en lugar de distribuirlas entre zonas."
   },
   "AZ900-T1-019": {
-   "stem": "Una empresa quiere exigir autenticación multifactorial sólo cuando los usuarios se inscriben desde fuera de la red corporativa. ¿Qué debe utilizar?",
+   "stem": "Una empresa quiere exigir autenticación multifactor solo cuando los usuarios inicien sesión fuera de la red corporativa. ¿Qué debe usar?",
    "options": [
-    "Microsoft Entra Conditional Access",
-    "Cierre de recursos de Azure",
+    "Acceso condicional de Microsoft Entra",
+    "Bloqueo de recursos de Azure",
     "Microsoft Entra Domain Services",
-    "Control de acceso basado en el papel de Azure (RBAC)"
+    "Control de acceso basado en roles de Azure (RBAC)"
    ],
-   "explanation": "Conditional Access utiliza señales como la ubicación, dispositivo y aplicación del usuario para decidir si permite el acceso, requiere MFA o bloque. Azure RBAC controla lo que un usuario registrado puede hacer con recursos, no cómo debe firmar."
+   "explanation": "El acceso condicional utiliza señales como la ubicación, el dispositivo y la aplicación del usuario para decidir si permite el acceso, exige MFA o lo bloquea. RBAC de Azure controla lo que un usuario ya autenticado puede hacer con los recursos, no cómo inicia sesión."
   },
   "AZ900-T1-020": {
-   "stem": "Un banco debe mantener su base de datos de clientes en su propio centro de datos por razones regulatorias, pero quiere ejecutar su sitio web público en Azure. ¿Qué modelo de nube encaja?",
+   "stem": "Por motivos normativos, un banco debe mantener la base de datos de clientes en hardware de su propio centro de datos, pero quiere alojar su sitio web público en Azure. ¿Qué modelo de nube encaja?",
    "options": [
     "Nube híbrida",
     "Nube pública",
     "Nube privada",
-    "Multicloud"
+    "Multinube"
    ],
-   "explanation": "Una nube híbrida combina un entorno privado (en locales) con una nube pública, por lo que la base de datos puede permanecer en el sitio mientras que el sitio web se ejecuta en Azure. Multicloud significa utilizar dos o más proveedores de nube pública, que no describe mantener datos en el propio centro de datos del banco."
+   "explanation": "Una nube híbrida combina un entorno privado (local) con una nube pública. Así, la base de datos puede permanecer en las instalaciones mientras el sitio web se ejecuta en Azure. Multinube significa utilizar dos o más proveedores de nube pública; no describe la conservación de datos en el propio centro de datos del banco."
   },
   "AZ900-T1-021": {
-   "stem": "Para cada declaración sobre los costos de Azure, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre los costos de Azure, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "El mismo recurso puede costar una cantidad diferente en diferentes regiones de Azure.",
-    "La transferencia de datos a los centros de datos Azure es generalmente gratuita.",
-    "La transferencia de datos fuera de rango es gratuita entre cada par de regiones de Azure.",
-    "La asignación de una VM detiene los cargos de computación, pero sus discos todavía están facturados."
+    "Un mismo recurso puede tener distintos precios en diferentes regiones de Azure.",
+    "La transferencia de datos entrantes a los centros de datos de Azure suele ser gratuita.",
+    "La transferencia de datos salientes es gratuita entre cualquier par de regiones de Azure.",
+    "Desasignar una máquina virtual detiene los cargos de cómputo, pero los discos se siguen facturando."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los precios varían por región, y el ancho de banda se factura principalmente en tráfico fuera de límites: los datos de entrada son generalmente gratuitos, mientras que los datos que salen de una región o Azure se cobra, incluyendo el tráfico entre regiones. Una VM desalentado detiene los cargos de computación, pero sus discos gestionados siguen costando dinero."
+   "explanation": "Los precios varían por región y el ancho de banda se factura principalmente por el tráfico saliente: la entrada suele ser gratuita, pero los datos que salen de una región o de Azure generan cargos, incluido el tráfico entre regiones. Una máquina virtual desasignada deja de generar cargos de cómputo, pero sus discos administrados se siguen facturando."
   },
   "AZ900-T1-022": {
-   "stem": "Una empresa quiere que los empleados lleguen a un escritorio de Windows y sus aplicaciones, hospedadas en Azure, desde cualquier dispositivo. ¿Qué servicio es adecuado?",
+   "stem": "Una empresa quiere que sus empleados accedan desde cualquier dispositivo a un escritorio Windows y sus aplicaciones alojados en Azure. ¿Qué servicio encaja?",
    "options": [
     "Azure Container Instances",
     "Azure Virtual Machine Scale Sets",
     "Azure Virtual Desktop",
     "Azure App Service"
    ],
-   "explanation": "Azure Virtual Desktop es virtualización de aplicaciones y escritorio en la nube: los usuarios se conectan a una experiencia completa de Windows desde casi cualquier dispositivo, y los datos se quedan en Azure en lugar de en el dispositivo. Scale Sets ejecuta grupos de servidores VMs, no escritorios de usuario."
+   "explanation": "Azure Virtual Desktop virtualiza escritorios y aplicaciones en la nube: permite acceder a un entorno Windows completo desde casi cualquier dispositivo y mantiene los datos en Azure en lugar del dispositivo. Scale Sets ejecuta grupos de máquinas virtuales de servidor, no escritorios de usuario."
   },
   "AZ900-T1-023": {
-   "stem": "¿Qué servicio ofrece recomendaciones personalizadas para mejorar la fiabilidad, seguridad, rendimiento, coste y excelencia operativa de sus recursos?",
+   "stem": "¿Qué servicio ofrece recomendaciones personalizadas para mejorar la confiabilidad, seguridad, rendimiento, costo y excelencia operativa de tus recursos?",
    "options": [
     "Azure Advisor",
     "Azure Service Health",
     "Azure Monitor",
     "Azure Arc"
    ],
-   "explanation": "Azure Advisor evalúa sus recursos y hace recomendaciones en cinco categorías: fiabilidad, seguridad, rendimiento, excelencia operativa y coste. Azure Monitor recopila y analiza la telemetría, pero las recomendaciones son el trabajo de Advisor."
+   "explanation": "Azure Advisor evalúa los recursos y formula recomendaciones en cinco categorías: confiabilidad, seguridad, rendimiento, excelencia operativa y costo. Azure Monitor recopila y analiza telemetría, pero las recomendaciones corresponden a Advisor."
   },
   "AZ900-T1-024": {
-   "stem": "¿Qué declaración describe una nube privada?",
+   "stem": "¿Qué afirmación describe una nube privada?",
    "options": [
-    "Una mezcla de recursos en locales y de nube pública que están conectados juntos",
-    "Recursos en la nube utilizados por una sola organización, a menudo en su propio centro de datos",
-    "Recursos de propiedad de un proveedor y compartido por muchos clientes en Internet",
-    "Servicios de dos o más proveedores públicos de nube que se utilizan lado a lado"
+    "Combinación de recursos locales y de nube pública conectados entre sí",
+    "Recursos utilizados por una sola organización, a menudo en su propio centro de datos",
+    "Recursos de un proveedor compartidos por numerosos clientes por Internet",
+    "Servicios de dos o más proveedores de nube pública usados en paralelo"
    ],
-   "explanation": "Una nube privada es utilizada por una sola organización. Puede funcionar en el propio centro de datos de la organización o ser hospedado por un tercero. Los recursos compartidos por muchos clientes en Internet describen la nube pública, y una mezcla conectada de los dos es una nube híbrida."
+   "explanation": "Una nube privada es de uso exclusivo de una organización. Puede ejecutarse en su propio centro de datos o alojarse con un tercero. Los recursos compartidos por numerosos clientes por Internet describen la nube pública; una combinación conectada de ambas es una nube híbrida."
   },
   "AZ900-T1-025": {
-   "stem": "Coincide cada escenario con el tipo de servicio de la nube que mejor se adapte.",
+   "stem": "Relaciona cada situación con el tipo de servicio en la nube más adecuado.",
    "rows": [
-    "Mueva un servidor en el local a la nube sin cambios",
-    "Desarrolladores implementan código de aplicación web sin gestionar servidores",
-    "El personal utiliza un correo electrónico y servicio de calendario listo",
-    "Prueba software en una versión del sistema operativo que se instala"
+    "Trasladar un servidor local a la nube sin cambios",
+    "Implementar código web sin administrar servidores",
+    "Usar un servicio de correo y calendario ya preparado",
+    "Probar software en una versión del sistema operativo que instalas tú mismo"
    ],
    "columns": [
     "IaaS",
     "PaaS",
     "SaaS"
    ],
-   "explanation": "Levantarse y cambiarse y cualquier cosa que necesite el control del sistema operativo llama para IaaS. Despliegando su propio código en una plataforma gestionada es PaaS. Usando una aplicación terminada que otra persona ejecuta, como el correo electrónico y el calendario, es SaaS."
+   "explanation": "Las migraciones sin modificaciones y las tareas que requieren controlar el sistema operativo necesitan IaaS. Implementar código propio en una plataforma administrada corresponde a PaaS. Utilizar una aplicación terminada que administra otro, como correo y calendario, corresponde a SaaS."
   },
   "AZ900-T1-026": {
-   "stem": "¿Qué orden enumera la estructura organizativa Azure del mayor alcance al más pequeño?",
+   "stem": "¿Qué orden representa la estructura de organización de Azure, del ámbito más grande al más pequeño?",
    "options": [
-    "Grupos de gestión, grupos de recursos, suscripciones, recursos",
-    "Grupos de gestión, suscripciones, grupos de recursos, recursos",
-    "Grupos de recursos, suscripciones, grupos de gestión, recursos",
-    "Suscripciones, grupos de gestión, grupos de recursos, recursos"
+    "Grupos de administración, grupos de recursos, suscripciones, recursos",
+    "Grupos de administración, suscripciones, grupos de recursos, recursos",
+    "Grupos de recursos, suscripciones, grupos de administración, recursos",
+    "Suscripciones, grupos de administración, grupos de recursos, recursos"
    ],
-   "explanation": "Los recursos se encuentran en grupos de recursos, grupos de recursos se inscriben en suscripciones y las suscripciones pueden organizarse en grupos de gestión. Las opciones como políticas y acceso aplicados a un nivel superior son heredadas por todo lo que está por debajo."
+   "explanation": "Los recursos están dentro de grupos de recursos, los grupos dentro de suscripciones y las suscripciones pueden organizarse en grupos de administración. Las configuraciones como las directivas y el acceso aplicados a un nivel superior se heredan en los niveles inferiores."
   },
   "AZ900-T1-027": {
-   "stem": "Una empresa debe asegurarse de que los recursos se pueden crear sólo en las regiones aprobadas de Azure. ¿Qué debe utilizar?",
+   "stem": "Una empresa debe garantizar que solo se puedan crear recursos en regiones de Azure aprobadas. ¿Qué debe usar?",
    "options": [
-    "Cierre de recursos",
+    "Bloqueos de recursos",
     "Azure Advisor",
     "Azure Policy",
     "Microsoft Purview"
    ],
-   "explanation": "Azure Policy aplica reglas sobre propiedades de recursos, como ubicaciones permitidas o tamaños VM, y puede negarse a desplegarse sin cumplir. Los bloqueos de recursos detienen la eliminación o cambios en los recursos existentes pero no pueden limitarse a crear nuevos."
+   "explanation": "Azure Policy aplica reglas sobre propiedades de recursos, como las ubicaciones permitidas o los tamaños de máquinas virtuales, y puede denegar implementaciones que no las cumplan. Los bloqueos impiden eliminar o modificar recursos existentes, pero no limitan dónde pueden crearse otros nuevos."
   },
   "AZ900-T1-028": {
-   "stem": "Un administrador quiere saber si un incidente de Azure está afectando los servicios y regiones que la empresa utiliza realmente. ¿Qué herramienta deben comprobar?",
+   "stem": "Un administrador quiere saber si un incidente de Azure afecta a los servicios y regiones que realmente usa su empresa. ¿Qué herramienta debe consultar?",
    "options": [
-    "Página de estado de Azure Público",
+    "Página pública de estado de Azure",
     "Microsoft Cost Management",
     "Azure Service Health",
     "Azure Advisor"
    ],
-   "explanation": "Service Health ofrece una visión personalizada de los incidentes, mantenimiento planificado y asesorías sanitarias para los servicios y regiones que utiliza. La página de estado Azure muestra la imagen global para todos, no sólo lo que afecta sus recursos."
+   "explanation": "Service Health ofrece una vista personalizada de incidentes, mantenimiento programado y avisos de estado de los servicios y regiones que utilizas. La página de estado de Azure ofrece una visión global para todos, no solo de lo que afecta a tus recursos."
   },
   "AZ900-T1-029": {
-   "stem": "Una empresa necesita una conexión privada desde su centro de datos a Azure que no viaja por Internet público. ¿Qué debe utilizar?",
+   "stem": "Una empresa necesita una conexión privada entre su centro de datos y Azure que no pase por Internet público. ¿Qué debe usar?",
    "options": [
     "Azure ExpressRoute",
-    "Intereses de red virtual",
-    "VPN de sitio a sitio a través de Azure VPN Gateway",
-    "Zona privada Azure DNS"
+    "Emparejamiento de redes virtuales",
+    "VPN de sitio a sitio con Azure VPN Gateway",
+    "Zona privada de Azure DNS"
    ],
-   "explanation": "ExpressRoute extiende una red local en la nube de Microsoft sobre una conexión privada a través de un proveedor de conectividad, por lo que el tráfico no cruza el Internet público. Un sitio a sitio VPN está encriptado, pero viaja por Internet."
+   "explanation": "ExpressRoute extiende una red local a la nube de Microsoft mediante una conexión privada a través de un proveedor de conectividad, sin pasar por Internet público. Una VPN de sitio a sitio está cifrada, pero sí pasa por Internet."
   },
   "AZ900-T1-030": {
-   "stem": "Un desarrollador quiere que el código funcione sólo cuando un archivo llega al almacenamiento, sin gestionar ningún servidor, y que pague sólo mientras el código se ejecuta. ¿Qué enfoque se ajusta?",
+   "stem": "Un desarrollador quiere que su código se ejecute solo cuando llega un archivo al almacenamiento, sin administrar servidores, y pagar solo mientras se ejecuta. ¿Qué enfoque encaja?",
    "options": [
-    "Una máquina virtual que se mantiene en ejecución las veinticuatro horas",
-    "Caso de máquina virtual reservada",
+    "Máquina virtual en ejecución permanente",
+    "Instancia de máquina virtual reservada",
     "Host dedicado en una nube privada",
-    "Computación sin servidor, como Azure Functions"
+    "Cómputo sin servidor, como Azure Functions"
    ],
-   "explanation": "El compute sin servidor ejecuta código en respuesta a eventos y facturas sólo para ejecución, mientras que el proveedor administra los servidores y escalar. Una máquina virtual reservada reduce el precio de un servidor siempre en, pero todavía administra ese servidor y paga por él si el código funciona o no."
+   "explanation": "El cómputo sin servidor ejecuta código en respuesta a eventos y factura solo la ejecución, mientras el proveedor administra los servidores y el escalado. Una máquina virtual reservada reduce el precio de un servidor permanente, pero debes administrarlo y pagarlo tanto si el código se ejecuta como si no."
   },
   "AZ900-T1-031": {
-   "stem": "Un administrador quiere detener a cualquiera, incluyendo a los propietarios de suscripción, de borrar una base de datos de producción por error, mientras que todavía permite cambios en ella. ¿Qué debe ser aplicado?",
+   "stem": "Un administrador quiere impedir que cualquiera, incluso los propietarios de una suscripción, elimine accidentalmente una base de datos de producción, pero permitir que se modifique. ¿Qué debe aplicar?",
    "options": [
-    "Función de lectura para todos los usuarios",
-    "ReadOnly cierra la puerta",
-    "Presupuesto Cost Management",
-    "Borrar (CanNotDelete) bloqueo"
+    "Rol Reader para todos los usuarios",
+    "Bloqueo ReadOnly",
+    "Presupuesto de Cost Management",
+    "Bloqueo de eliminación (CanNotDelete)"
    ],
-   "explanation": "Un bloqueo Eliminar significa que los usuarios autorizados pueden leer y modificar un recurso pero no puede eliminarlo, y se aplican bloqueos a cada usuario y papel, incluidos los propietarios. Un bloqueo de ReadOnly también bloquearía los cambios que el equipo todavía necesita hacer."
+   "explanation": "Un bloqueo de eliminación permite a los usuarios autorizados leer y modificar un recurso, pero no eliminarlo. Los bloqueos son aplicables a todos los usuarios y roles, incluidos los propietarios. Un bloqueo ReadOnly también impediría las modificaciones que el equipo necesita hacer."
   },
   "AZ900-T1-032": {
-   "stem": "Coincide cada tarea con la herramienta que se adapte.",
+   "stem": "Relaciona cada tarea con la herramienta adecuada.",
    "rows": [
-    "Copiar bloques entre las cuentas de almacenamiento de la línea de comandos",
-    "Explore y administre el almacenamiento en una aplicación de escritorio gráfico",
-    "Mantenga un servidor de archivos Windows en sincronía con Azure Files",
-    "Script una carga de archivos de una terminal"
+    "Copiar blobs entre cuentas de almacenamiento desde la línea de comandos",
+    "Explorar y administrar almacenamiento en una aplicación gráfica de escritorio",
+    "Mantener un servidor de archivos Windows sincronizado con Azure Files",
+    "Automatizar una carga masiva de archivos desde una terminal"
    ],
    "columns": [
     "AzCopy",
     "Azure Storage Explorer",
     "Azure File Sync"
    ],
-   "explanation": "AzCopy es una herramienta de línea de comandos para copiar bloques y archivos a, desde y entre cuentas de almacenamiento, por lo que es el que script. Storage Explorer es una aplicación gráfica que utiliza AzCopy debajo. Azure File Sync mantiene servidores de archivos de Windows en sincronía con las acciones de archivo Azure y puede marcar archivos fríos en la nube."
+   "explanation": "AzCopy es una herramienta de línea de comandos para copiar blobs y archivos hacia, desde y entre cuentas de almacenamiento; permite automatizar la tarea mediante scripts. Storage Explorer es una aplicación gráfica que utiliza AzCopy internamente. Azure File Sync mantiene servidores de archivos Windows sincronizados con recursos compartidos de Azure Files y puede mover archivos de acceso poco frecuente a la nube."
   },
   "AZ900-T1-033": {
-   "stem": "Para cada declaración sobre Zero Trust, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre Confianza cero, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Zero Trust supone que una brecha podría haber sucedido.",
-    "Zero Trust confía en cualquier dispositivo que esté dentro de la red corporativa.",
-    "Zero Trust proporciona a los usuarios sólo el acceso que necesitan.",
-    "Zero Trust verifica un usuario una vez y luego confía en todas las solicitudes posteriores."
+    "Confianza cero supone que ya pudo haber ocurrido una intrusión.",
+    "Confianza cero confía en todos los dispositivos dentro de la red corporativa.",
+    "Confianza cero concede a los usuarios solo el acceso que necesitan.",
+    "Confianza cero verifica al usuario una vez y confía en todas sus solicitudes posteriores."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Zero Trust se basa en tres principios: verificar explícitamente, utilizar menos acceso a privilegios y asumir incumplimiento. No confía en una solicitud porque viene de dentro de la red, y verifica cada solicitud basada en todas las señales disponibles en lugar de confiar en una sesión para siempre."
+   "explanation": "Confianza cero se basa en tres principios: verificar explícitamente, usar acceso con privilegios mínimos y suponer que hay una intrusión. No confía en una solicitud por proceder de la red interna y verifica cada solicitud según todas las señales disponibles, en lugar de confiar indefinidamente en una sesión."
   },
   "AZ900-T1-034": {
-   "stem": "Un desarrollador quiere monitorear las tarifas de solicitud de una aplicación web, los tiempos de respuesta y las tasas de fracaso. ¿Qué característica deben usar?",
+   "stem": "Un desarrollador quiere supervisar las tasas de solicitudes, los tiempos de respuesta y las tasas de errores de una aplicación web. ¿Qué característica debe usar?",
    "options": [
     "Azure Service Health",
     "Azure Advisor",
-    "Microsoft Defender for Cloud alertas",
-    "Azure Monitor Application Insights"
+    "Alertas de Microsoft Defender for Cloud",
+    "Application Insights de Azure Monitor"
    ],
-   "explanation": "Application Insights es la función de monitoreo de la aplicación de Azure Monitor. Realiza seguimientos de tarifas de solicitud, tiempos de respuesta, tasas de fracaso, dependencias y vistas de página, y puede realizar pruebas de disponibilidad. Service Health reporta sobre Azure en sí, no en su aplicación."
+   "explanation": "Application Insights es la característica de supervisión del rendimiento de aplicaciones de Azure Monitor. Registra tasas de solicitudes, tiempos de respuesta, tasas de errores, dependencias y vistas de página, y puede ejecutar pruebas de disponibilidad. Service Health informa sobre Azure, no sobre tu aplicación."
   },
   "AZ900-T1-035": {
-   "stem": "En PaaS, ¿cuál de estos es el cliente que maneja?",
+   "stem": "En PaaS, ¿qué administra el cliente?",
    "options": [
-    "Medios y actualizaciones de tiempo de ejecución",
+    "Actualizaciones del middleware y del entorno de ejecución",
     "Sistema operativo y sus parches",
-    "Aplicaciones y datos que implementan",
+    "Aplicaciones y datos que implementa",
     "Servidores físicos, almacenamiento y red"
    ],
-   "explanation": "Con PaaS el proveedor gestiona la infraestructura física, el sistema operativo, el middleware y el tiempo de ejecución. El cliente gestiona las aplicaciones que construye y implementa y los datos que utiliza, junto con sus cuentas e identidades."
+   "explanation": "Con PaaS, el proveedor administra la infraestructura física, el sistema operativo, el middleware y el entorno de ejecución. El cliente administra las aplicaciones que desarrolla e implementa, los datos que utilizan, sus cuentas y sus identidades."
   },
   "AZ900-T1-036": {
-   "stem": "Una agencia federal estadounidense necesita servicios Azure en una instancia físicamente aislada de Azure que se construye para requisitos gubernamentales. ¿Qué debe utilizar?",
+   "stem": "Una agencia federal de EE. UU. necesita servicios de Azure en una instancia físicamente aislada, diseñada para los requisitos gubernamentales. ¿Qué debe usar?",
    "options": [
-    "Pares de región",
+    "Par de regiones",
     "Azure Government",
-    "Grupo de gestión",
+    "Grupo de administración",
     "Zona de disponibilidad"
    ],
-   "explanation": "Azure Government es una región soberana: un caso separado de Azure, aislado de la nube pública, para las agencias gubernamentales y sus socios. Zonas de disponibilidad y pares de región existen dentro de Azure público y no proporcionan ese aislamiento."
+   "explanation": "Azure Government es una región soberana: una instancia independiente de Azure, aislada de la nube pública, para agencias gubernamentales estadounidenses y sus socios. Las zonas de disponibilidad y los pares de regiones existen dentro de Azure público y no ofrecen ese aislamiento."
   },
   "AZ900-T1-037": {
-   "stem": "El tier web de una tienda online añade casos automáticamente durante una venta de vacaciones y los elimina después. ¿Qué tipo de escalado es este?",
+   "stem": "La capa web de una tienda en línea agrega instancias automáticamente durante una oferta de temporada y las elimina después. ¿Qué tipo de escalado es?",
    "options": [
-    "Escalada horizontal (salida y en)",
-    "Escalada vertical (calor arriba y abajo)",
-    "Capacidad fija prevista para la demanda máxima",
-    "Fallo geográfico a un par de región"
+    "Escalado horizontal (agregar o quitar instancias)",
+    "Escalado vertical (aumentar o reducir capacidad)",
+    "Capacidad fija prevista para picos de demanda",
+    "Conmutación por error geográfica a un par de regiones"
    ],
-   "explanation": "Añadiendo o eliminando instancias de un recurso es escalado horizontal, y haciéndolo automáticamente con demanda es lo que hace que la nube sea elástica. El escalado vertical cambia el tamaño de un solo recurso, como dar una máquina virtual más CPUs, en lugar de cambiar cuántos hay."
+   "explanation": "Agregar o quitar instancias de un recurso es escalado horizontal. Hacerlo automáticamente según la demanda proporciona elasticidad a la nube. El escalado vertical modifica el tamaño de un recurso individual, por ejemplo, asignar más CPU a una máquina virtual, sin cambiar el número de recursos."
   },
   "AZ900-T1-038": {
-   "stem": "¿Qué servicio ayuda a una empresa a descubrir, clasificar y gobernar sus datos a través de Azure, en locales y fuentes multicloud?",
+   "stem": "¿Qué servicio ayuda a una empresa a descubrir, clasificar y gobernar sus datos en Azure, en instalaciones locales y en fuentes de varias nubes?",
    "options": [
     "Azure Policy",
     "Microsoft Defender for Cloud",
     "Azure Monitor",
     "Microsoft Purview"
    ],
-   "explanation": "Microsoft Purview es una familia de soluciones de gobernanza, riesgo y cumplimiento de datos que le da una visión de los datos donde vive: mapea datos, clasifica información sensible y lineage de pistas. Azure Policy rige la configuración de recursos Azure, no los datos dentro de ellos."
+   "explanation": "Microsoft Purview es una familia de soluciones de gobernanza, riesgo y cumplimiento de datos que ofrece una visión unificada de los datos dondequiera que estén. Crea mapas de datos, clasifica información confidencial y rastrea su linaje. Azure Policy regula las configuraciones de recursos de Azure, no sus datos internos."
   },
   "AZ900-T1-039": {
-   "stem": "Coincide cada requisito para el tipo de computación que se ajuste mejor.",
+   "stem": "Relaciona cada requisito con el tipo de cómputo más adecuado.",
    "rows": [
-    "Código de ejecución en respuesta a un evento y pago por ejecución",
-    "Control completo del sistema operativo para el software legado",
-    "Envasar una aplicación con sus dependencias para ejecutar en un kernel OS compartido",
+    "Ejecutar código en respuesta a un evento y pagar por ejecución",
+    "Control total del sistema operativo para software heredado",
+    "Empaquetar una aplicación con sus dependencias para ejecutarla sobre un kernel compartido",
     "Instalar un agente personalizado en el sistema operativo de cada servidor"
    ],
    "columns": [
@@ -419,902 +419,902 @@
     "Contenedores",
     "Funciones"
    ],
-   "explanation": "Las máquinas virtuales controlan el sistema operativo, por lo que se adaptan al software y a los agentes de nivel OS. Los contenedores envasan una aplicación con sus dependencias y comparten el núcleo host, por lo que son ligeros y comienzan rápidamente. Las funciones ejecutan código impulsado por eventos y pueden facturar por ejecución."
+   "explanation": "Las máquinas virtuales ofrecen control total del sistema operativo, por lo que sirven para software heredado y agentes a ese nivel. Los contenedores empaquetan aplicaciones con sus dependencias y comparten el kernel del host, por lo que son ligeros y arrancan rápidamente. Las funciones ejecutan código en respuesta a eventos y pueden facturarse por ejecución."
   },
   "AZ900-T1-040": {
-   "stem": "Para cada declaración sobre Azure Resource Manager e infraestructura como código, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre Azure Resource Manager e infraestructura como código, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Pide crear o cambiar los recursos de Azure todos pasan por Azure Resource Manager.",
-    "Las plantillas de ARM son scripts imperativos que enumeran cada paso para ejecutar en orden.",
-    "Implementar la misma plantilla ARM dos veces da el mismo estado final.",
-    "Los archivos Bicep están escritos en la sintaxis PowerShell."
+    "Todas las solicitudes para crear o modificar recursos de Azure pasan por Azure Resource Manager.",
+    "Las plantillas ARM son scripts imperativos que enumeran cada paso en el orden de ejecución.",
+    "Implementar dos veces la misma plantilla ARM produce el mismo estado final.",
+    "Los archivos Bicep se escriben con sintaxis de PowerShell."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Cada solicitud del portal, CLI, PowerShell o SDKs pasa por Resource Manager. Las plantillas ARM son declarativas: describen el estado final, no los pasos, y desplegándolas de nuevo da el mismo resultado. Bicep es su propio lenguaje declarativo que compila a ARM JSON."
+   "explanation": "Todas las solicitudes desde el portal, la CLI, PowerShell o los SDK pasan por Resource Manager. Las plantillas ARM son declarativas: describen el estado final, no los pasos, y volver a implementarlas produce el mismo resultado. Bicep es un lenguaje declarativo propio que se compila a JSON de ARM."
   },
   "AZ900-T1-041": {
-   "stem": "Microsoft describe dos tipos de previsibilidad como beneficios de la nube. ¿Cuáles son ellos? (Elija dos.)",
+   "stem": "Microsoft describe dos tipos de previsibilidad como beneficios de la nube. ¿Cuáles son? (Elige dos).",
    "options": [
-    "Precios que son los mismos en cada región de Azure",
-    "Garantizado cero tiempo de inactividad para cada servicio Azure en cada región",
-    "Hardware que nunca necesita ser reemplazado",
-    "Previsibilidad de costos mediante la previsión y herramientas de coste",
-    "Previsibilidad de rendimiento mediante autoescalamiento y balance de carga"
+    "Mismos precios en todas las regiones de Azure",
+    "Garantía de disponibilidad absoluta de todos los servicios en cada región",
+    "Hardware que nunca necesita reemplazarse",
+    "Previsibilidad de costos mediante previsiones y herramientas de costos",
+    "Previsibilidad de rendimiento mediante escalado automático y equilibrio de carga"
    ],
-   "explanation": "Predecibilidad en la nube significa previsibilidad de rendimiento, desde características como autoescalamiento y balance de carga, y previsibilidad de costes, desde el uso de seguimiento y el gasto de pronóstico. Ningún servicio tiene tiempo de inactividad cero: SLAs promete un porcentaje de tiempo de inactividad."
+   "explanation": "La previsibilidad en la nube incluye el rendimiento, mediante características como el escalado automático y el equilibrio de carga, y los costos, mediante el seguimiento del uso y la previsión del gasto. Ningún servicio tiene garantizada una disponibilidad absoluta: los SLA prometen un porcentaje de disponibilidad. Los precios también varían según la región."
   },
   "AZ900-T1-042": {
-   "stem": "¿Qué dos acciones reducen los costos de Azure? (Elija dos.)",
+   "stem": "¿Qué dos acciones reducen los costos de Azure? (Elige dos).",
    "options": [
-    "Aplicar etiquetas a cada recurso",
-    "Utilice Azure Hybrid Benefit con licencias existentes",
-    "Traicionar VMs que no se utilizan",
-    "Cambiar todas las cuentas de almacenamiento a almacenamiento geo-redundant",
-    "Añadir un bloqueo de ReadOnly a cada VM"
+    "Aplicar etiquetas a todos los recursos",
+    "Usar Azure Hybrid Benefit con licencias existentes",
+    "Desasignar las máquinas virtuales que no se usan",
+    "Cambiar todas las cuentas de almacenamiento a redundancia geográfica",
+    "Agregar un bloqueo ReadOnly a cada máquina virtual"
    ],
-   "explanation": "Deallocating idle VMs detiene sus cargos de computación, y Azure Hybrid Benefit le permite traer licencias de Windows Server y SQL Server elegibles para pagar una tarifa más baja. Tags le ayudará a ver costos pero no los reduce, y los costos de almacenamiento geo-redundante más que la redundancia local."
+   "explanation": "Desasignar máquinas virtuales inactivas detiene sus cargos de cómputo. Azure Hybrid Benefit permite aportar licencias aptas de Windows Server y SQL Server para pagar una tarifa menor. Las etiquetas ayudan a visualizar costos, pero no los reducen. El almacenamiento con redundancia geográfica cuesta más que el de redundancia local."
   },
   "AZ900-T1-043": {
-   "stem": "Una empresa quiere un disco compartido que tanto ordenadores locales como VMs en la nube pueden montar sobre SMB. ¿Qué servicio de almacenamiento encaja?",
+   "stem": "Una empresa quiere una unidad compartida que tanto los equipos locales como las máquinas virtuales en la nube puedan montar por SMB. ¿Qué servicio de almacenamiento encaja?",
    "options": [
     "Azure Files",
     "Azure Blob Storage",
     "Azure Queue Storage",
     "Azure Table Storage"
    ],
-   "explanation": "Azure Files ofrece acciones de archivos totalmente gestionadas que pueden ser montadas al mismo tiempo por máquinas de nube y locales usando SMB o NFS. Blob Storage tiene objetos accedidos sobre HTTP o HTTPS, no montados cartas de transmisión."
+   "explanation": "Azure Files ofrece recursos compartidos de archivos totalmente administrados que los equipos en la nube y locales pueden montar simultáneamente mediante SMB o NFS. Blob Storage guarda objetos accesibles por HTTP o HTTPS, no unidades montadas con una letra de unidad."
   },
   "AZ900-T1-044": {
-   "stem": "Un desarrollador debe poder ver los recursos en un grupo de recursos pero no cambiarlos. ¿Cuál asignación sigue el principio de menos privilegio?",
+   "stem": "Un desarrollador debe poder ver los recursos de un grupo de recursos, pero no modificarlos. ¿Qué asignación respeta el principio de privilegio mínimo?",
    "options": [
-    "Función del lector en el grupo de gestión",
-    "Función del contributor en la suscripción",
-    "Función de propietario en ese grupo de recursos",
-    "Función del lector en ese grupo de recursos"
+    "Rol Reader en el grupo de administración",
+    "Rol Contributor en la suscripción",
+    "Rol Owner en ese grupo de recursos",
+    "Rol Reader en ese grupo de recursos"
    ],
-   "explanation": "El lector permite ver pero no cambiar, y asignarlo en el grupo de recursos mantiene acceso a lo que el desarrollador necesita. El lector en el grupo de gestión también mostrará cada suscripción debajo de él, que es más acceso de lo necesario."
+   "explanation": "Reader permite ver recursos, pero no modificarlos. Asignarlo en el grupo de recursos limita el acceso a lo que el desarrollador necesita. Reader en el grupo de administración también mostraría todas sus suscripciones inferiores, lo que excede el acceso necesario."
   },
   "AZ900-T1-045": {
-   "stem": "¿Qué dos declaraciones describen la infraestructura como un servicio (IaaS)? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones describen la infraestructura como servicio (IaaS)? (Elige dos).",
    "options": [
-    "Le da al cliente el mayor control de cualquier tipo de servicio",
-    "El proveedor administra y remplaza el código de aplicación del cliente",
-    "Es el menos flexible de los tipos de servicio de la nube",
-    "El cliente solo gestiona la lista de usuarios de la aplicación",
-    "El cliente instala y remplaza el sistema operativo"
+    "Concede al cliente el mayor control de todos los tipos de servicio",
+    "El proveedor administra el código de la aplicación del cliente y aplica sus parches",
+    "Es el tipo de servicio en la nube menos flexible",
+    "El cliente solo administra la lista de usuarios de la aplicación",
+    "El cliente instala el sistema operativo y aplica sus parches"
    ],
-   "explanation": "IaaS es el tipo de servicio más flexible: el proveedor ejecuta el hardware y la red físicos, y el cliente es responsable del sistema operativo, sus parches y todo lo instalado en él. Gestionar sólo los usuarios de una aplicación terminada describe SaaS."
+   "explanation": "IaaS es el tipo de servicio más flexible: el proveedor opera el hardware físico y la red, y el cliente se encarga del sistema operativo, de sus parches y de todo lo que se instale en él. Administrar solo los usuarios de una aplicación terminada describe SaaS."
   },
   "AZ900-T1-046": {
-   "stem": "Una empresa quiere billetes separados para su uso de Azure de departamentos de marketing e ingeniería. ¿Cuál es la manera más simple de hacer esto?",
+   "stem": "Una empresa quiere recibir facturas separadas por el uso de Azure de los departamentos de marketing e ingeniería. ¿Cuál es la forma más sencilla?",
    "options": [
-    "Crear una zona de disponibilidad separada para cada departamento",
-    "Dar a cada departamento su propio par de región",
-    "Poner ambos departamentos en un grupo de recursos único",
-    "Crear una suscripción separada para cada departamento"
+    "Crear una zona de disponibilidad distinta por departamento",
+    "Asignar un par de regiones a cada departamento",
+    "Colocar ambos departamentos en un único grupo de recursos",
+    "Crear una suscripción distinta por departamento"
    ],
-   "explanation": "Una suscripción es un límite de facturación: cada suscripción recibe su propia factura y factura. Zonas de disponibilidad y pares de región son sobre dónde funcionan los recursos, no cómo se facturan, y un grupo de recursos compartido mezclaría los costos de ambos departamentos."
+   "explanation": "Una suscripción es un límite de facturación: cada suscripción tiene su propia factura. Las zonas de disponibilidad y los pares de regiones se refieren a dónde se ejecutan los recursos, no a cómo se facturan. Un grupo de recursos compartido mezclaría los costos de ambos departamentos."
   },
   "AZ900-T1-047": {
-   "stem": "Un administrador crea una máquina virtual Azure. ¿Qué dos recursos necesita el VM? (Elija dos.)",
+   "stem": "Un administrador crea una máquina virtual de Azure. ¿Qué dos recursos necesita la máquina virtual? (Elige dos).",
    "options": [
-    "Grupo de gestión",
-    "Disco gestionado para el sistema operativo",
-    "Espacio de trabajo Log Analytics para monitorear datos",
+    "Grupo de administración",
+    "Disco administrado para el sistema operativo",
+    "Área de trabajo de Log Analytics para supervisión",
     "Red virtual",
-    "Aplicación Azure Functions"
+    "Aplicación de Azure Functions"
    ],
-   "explanation": "Una VM necesita un tamaño, discos de almacenamiento (al menos un disco OS) y redes, lo que significa una red virtual y una interfaz de red, además de una dirección IP pública si debe ser accesible desde Internet. Un espacio de trabajo Log Analytics es un monitoreo opcional, y las funciones y los grupos de gestión no están relacionados."
+   "explanation": "Una máquina virtual necesita un tamaño, discos de almacenamiento (al menos uno para el sistema operativo) y conexión de red: una red virtual y una interfaz de red, además de una dirección IP pública si requiere acceso desde Internet. Log Analytics es opcional para la supervisión; Functions y los grupos de administración no están relacionados."
   },
   "AZ900-T1-048": {
-   "stem": "¿Cuáles son los beneficios de la infraestructura como código? (Elija dos.)",
+   "stem": "¿Cuáles son dos beneficios de la infraestructura como código? (Elige dos).",
    "options": [
-    "Nadie necesita permisos Azure para desplegar",
-    "Medio ambiente puede recrearse constantemente",
-    "Los cambios pueden ser rastreados en el control de fuentes",
-    "Los recursos ya no necesitan ser supervisados",
-    "Los recursos desplegados ya no cuestan dinero para funcionar"
+    "No hacen falta permisos de Azure para implementar recursos",
+    "Los entornos pueden recrearse de forma coherente",
+    "Los cambios pueden registrarse en el control de versiones",
+    "Ya no es necesario supervisar los recursos",
+    "Ejecutar los recursos implementados deja de tener costo"
    ],
-   "explanation": "Infraestructura como código describe los recursos en archivos, por lo que el mismo entorno puede ser desplegado repetidamente sin deriva manual, y los archivos pueden ser revisados, versionados y reenrollados en control de fuentes. Los despliegues todavía necesitan permisos, y los recursos todavía cuestan dinero y necesitan monitoreo."
+   "explanation": "La infraestructura como código describe recursos en archivos y permite implementar el mismo entorno repetidamente sin desviaciones manuales. Los archivos pueden revisarse, versionarse y revertirse mediante un sistema de control de versiones. Las implementaciones siguen requiriendo permisos, y los recursos siguen costando dinero y necesitan supervisión."
   },
   "AZ900-T1-049": {
-   "stem": "Microsoft divide la gestión de la nube en la gestión de la nube y la gestión en la nube. ¿Qué es un ejemplo de gestión de la nube?",
+   "stem": "Microsoft distingue entre administración de la nube y administración en la nube. ¿Cuál es un ejemplo de administración de la nube?",
    "options": [
-    "Recursos fallidos de autoplazo encontrados por monitoreo de salud",
-    "Creación de una máquina virtual a través del portal Azure en un navegador web",
-    "Funcionando Azure CLI comandos desde una ventana terminal en un portátil",
-    "Llamando al Azure REST APIs de un script PowerShell programado"
+    "Reemplazar automáticamente recursos con fallos detectados por supervisión de estado",
+    "Crear una máquina virtual en el portal de Azure mediante un navegador",
+    "Ejecutar comandos de la CLI de Azure desde una terminal de una computadora portátil",
+    "Llamar a las API REST de Azure desde un script programado de PowerShell"
    ],
-   "explanation": "La gestión de la nube es sobre lo que hace la plataforma para sus recursos: escalar automáticamente, desplegarse de plantillas, monitorear la salud y reemplazar los recursos de falla, y enviar alertas. La gestión en la nube es cómo usted las administra: a través del portal, la línea de comandos, APIs o PowerShell."
+   "explanation": "La administración de la nube describe lo que la plataforma hace por tus recursos: escalar automáticamente, implementar desde plantillas, supervisar su estado, reemplazar recursos con fallos y enviar alertas. La administración en la nube se refiere a cómo administras tú los recursos: mediante el portal, la línea de comandos, las API o PowerShell."
   },
   "AZ900-T1-050": {
-   "stem": "Coincide cada requisito a la herramienta que lo cumple.",
+   "stem": "Relaciona cada requisito con la herramienta que lo satisface.",
    "rows": [
-    "Bloqueo de la creación de VMs más grande que un tamaño aprobado",
-    "Evitar la eliminación accidental de un recurso",
-    "Mapa y clasificar datos confidenciales en muchas fuentes",
-    "Recursos de etiqueta con su centro de costes"
+    "Impedir crear máquinas virtuales mayores que un tamaño aprobado",
+    "Impedir eliminar accidentalmente un recurso",
+    "Mapear y clasificar datos confidenciales de diversas fuentes",
+    "Etiquetar recursos con su centro de costos"
    ],
    "columns": [
     "Azure Policy",
-    "Cierre de recursos",
+    "Bloqueos de recursos",
     "Microsoft Purview",
     "Etiquetas"
    ],
-   "explanation": "Azure Policy aplica reglas sobre propiedades de recursos como el tamaño VM. Locks protege los recursos existentes de la eliminación o el cambio. Purview rige los datos, y las etiquetas añaden metadatos como centro de costes que se pueden utilizar para informar."
+   "explanation": "Azure Policy aplica reglas sobre propiedades de recursos, como el tamaño de máquinas virtuales. Los bloqueos protegen los recursos existentes contra eliminaciones o cambios. Purview gobierna los datos, y las etiquetas agregan metadatos como el centro de costos para elaborar informes."
   },
   "AZ900-T2-001": {
-   "stem": "¿Qué declaración define mejor la informática de la nube?",
+   "stem": "¿Qué afirmación define mejor la computación en la nube?",
    "options": [
-    "Entrega de servicios de informática como servidores, almacenamiento y redes en Internet",
-    "Comprando servidores y ejecutando cada aplicación en hardware guardado en el propio edificio de la empresa",
-    "Alquiler de servidores físicos que se envían a la oficina del cliente e instalados allí",
-    "Instalación de software de escritorio por separado en el ordenador personal de cada empleado"
+    "Entrega de servicios informáticos como servidores, almacenamiento y redes por Internet",
+    "Compra de servidores y ejecución de todas las aplicaciones en el edificio de la empresa",
+    "Alquiler de servidores físicos que se envían a la oficina del cliente para instalarlos allí",
+    "Instalación individual de software en la computadora personal de cada empleado"
    ],
-   "explanation": "La informática en la nube es la prestación de servicios de informática, incluyendo servidores, almacenamiento, bases de datos, redes, software y análisis, en Internet, generalmente pagados como los utiliza. Ejecutar todo en hardware que compre y mantenerse es el modelo tradicional en el local."
+   "explanation": "La computación en la nube consiste en ofrecer servicios informáticos, como servidores, almacenamiento, bases de datos, redes, software y análisis, por Internet, generalmente con pago por uso. Ejecutar todo en hardware propio adquirido y alojado en las instalaciones es el modelo local tradicional."
   },
   "AZ900-T2-002": {
-   "stem": "¿Qué herramienta muestra cuánto gasta cada grupo de recursos el mes pasado y prevea el gasto futuro?",
+   "stem": "¿Qué herramienta muestra cuánto gastó cada grupo de recursos el mes pasado y pronostica los gastos futuros?",
    "options": [
     "Microsoft Cost Management",
     "Azure Service Health",
     "Microsoft Purview",
-    "Calculadora de precios Azure"
+    "Calculadora de precios de Azure"
    ],
-   "explanation": "El análisis de costos en Microsoft Cost Management descompone el gasto real por alcance, grupo de recursos, servicio o etiqueta, y pronósticos donde se dirige el gasto. La calculadora de precios sólo estima los servicios que aún no ha desplegado."
+   "explanation": "El análisis de costos de Microsoft Cost Management desglosa el gasto real por ámbito, grupo de recursos, servicio o etiqueta y predice su evolución. La calculadora de precios solo estima el costo de servicios aún no implementados."
   },
   "AZ900-T2-003": {
-   "stem": "Un administrador ejecuta el comando New-AzVM para crear una máquina virtual. ¿Qué herramienta es esta?",
+   "stem": "Un administrador ejecuta el comando New-AzVM para crear una máquina virtual. ¿Qué herramienta utiliza?",
    "options": [
     "Azure Storage Explorer",
-    "Azure CLI",
-    "Plantilla de ARM",
+    "CLI de Azure",
+    "Plantilla ARM",
     "Azure PowerShell"
    ],
-   "explanation": "Azure PowerShell utiliza cmdlets nombrados en forma Verb-Noun con un prefijo Az, como los comandos New-AzVM. Azure CLI comienzan con az en lugar, por ejemplo az vm crear."
+   "explanation": "Azure PowerShell usa cmdlets con nombres de la forma Verbo-Sustantivo y el prefijo Az, como New-AzVM. En cambio, los comandos de la CLI de Azure empiezan por az, por ejemplo, az vm create."
   },
   "AZ900-T2-004": {
-   "stem": "Dos redes virtuales Azure necesitan comunicarse en privado entre sí. ¿Qué debe configurar?",
+   "stem": "Dos redes virtuales de Azure deben comunicarse de forma privada. ¿Qué debes configurar?",
    "options": [
-    "Intereses de red virtual",
-    "Punto final público en cada red",
+    "Emparejamiento de redes virtuales",
+    "Punto de conexión público en cada red",
     "Zona de Azure DNS",
     "Azure ExpressRoute"
    ],
-   "explanation": "Peering conecta dos redes virtuales para que el tráfico entre ellas se desborde en privado sobre la columna vertebral de Microsoft, incluso en distintas regiones. ExpressRoute conecta redes locales a Azure, no una red virtual de Azure con otra."
+   "explanation": "El emparejamiento conecta dos redes virtuales para que el tráfico circule de forma privada por la red troncal de Microsoft, incluso entre regiones. ExpressRoute conecta redes locales a Azure, no una red virtual de Azure a otra."
   },
   "AZ900-T2-005": {
-   "stem": "Un equipo de desarrollo quiere construir y acoger una aplicación web sin mantener servidores, sistemas operativos o actualizaciones de tiempo de ejecución. ¿Qué tipo de servicio se ajusta?",
+   "stem": "Un equipo de desarrollo quiere crear y alojar una aplicación web sin mantener servidores, sistemas operativos ni actualizaciones del entorno de ejecución. ¿Qué tipo de servicio encaja?",
    "options": [
     "Infraestructura como servicio (IaaS)",
     "Plataforma como servicio (PaaS)",
     "Software como servicio (SaaS)",
-    "Alojamiento en locales"
+    "Alojamiento local"
    ],
-   "explanation": "PaaS proporciona un entorno gestionado para la construcción y el despliegue de aplicaciones: el proveedor mantiene los servidores, sistema operativo y tiempo de ejecución hasta la fecha. IaaS dejaría el sistema operativo y correría tiempo con el equipo."
+   "explanation": "PaaS ofrece un entorno administrado para crear e implementar aplicaciones: el proveedor mantiene actualizados los servidores, el sistema operativo y el entorno de ejecución. IaaS dejaría a cargo del equipo el sistema operativo y el entorno de ejecución."
   },
   "AZ900-T2-006": {
-   "stem": "Una empresa tiene 20 suscripciones y quiere un conjunto de Azure Policy y asignaciones de acceso para aplicar a todos ellos. ¿Qué debe utilizar?",
+   "stem": "Una empresa dispone de 20 suscripciones y quiere aplicar a todas el mismo conjunto de directivas de Azure Policy y asignaciones de acceso. ¿Qué debe usar?",
    "options": [
-    "Disponibilidad que contiene las suscripciones",
-    "Pare de región que contiene las suscripciones",
-    "Grupo de recursos que contiene las suscripciones",
-    "Grupo de gestión que contiene las suscripciones"
+    "Conjunto de disponibilidad que contenga las suscripciones",
+    "Par de regiones que contenga las suscripciones",
+    "Grupo de recursos que contenga las suscripciones",
+    "Grupo de administración que contenga las suscripciones"
    ],
-   "explanation": "Los grupos de gestión se sientan por encima de las suscripciones, y las asignaciones de políticas y acceso hechas en un grupo de gestión se heredan por cada suscripción. Un grupo de recursos se sienta dentro de una suscripción, por lo que no puede contener suscripciones."
+   "explanation": "Los grupos de administración están por encima de las suscripciones. Las directivas y asignaciones de acceso de un grupo de administración se heredan en todas las suscripciones que contiene. Un grupo de recursos está dentro de una suscripción, así que no puede contener suscripciones."
   },
   "AZ900-T2-007": {
-   "stem": "Una empresa debe mover 60 TB de datos a Azure, pero su conexión a Internet es lenta y costosa. ¿Qué opción se ajusta mejor?",
+   "stem": "Una empresa debe trasladar 60 TB de datos a Azure, pero su conexión a Internet es lenta y costosa. ¿Qué opción es la más adecuada?",
    "options": [
-    "AzCopy en Internet",
+    "AzCopy por Internet",
     "Azure File Sync",
     "Azure Storage Explorer",
     "Azure Data Box"
    ],
-   "explanation": "Azure Data Box es un dispositivo físico que Microsoft le envía: copia los datos sobre él y envíalo de nuevo para ser cargado en su cuenta de almacenamiento. Se adapta a grandes transferencias donde la red es lenta, costosa o no disponible. AzCopy y Storage Explorer ambos dependen de la red."
+   "explanation": "Azure Data Box es un dispositivo físico que Microsoft envía al cliente: copias los datos en él y lo devuelves para que se carguen en tu cuenta de almacenamiento. Es adecuado para grandes transferencias cuando la red es lenta, costosa o no está disponible. AzCopy y Storage Explorer dependen de la red."
   },
   "AZ900-T2-008": {
-   "stem": "Una empresa está moviendo una aplicación heredada que necesita Kerberos y autenticación LDAP a Azure y no quiere ejecutar sus propios controladores de dominio. ¿Qué debe utilizar?",
+   "stem": "Una empresa migra a Azure una aplicación heredada que necesita autenticación Kerberos y LDAP, y no quiere ejecutar sus propios controladores de dominio. ¿Qué debe usar?",
    "options": [
     "Microsoft Entra Domain Services",
-    "Colaboración de Microsoft Entra B2B",
-    "Microsoft Entra Conditional Access",
-    "Control de acceso basado en el papel de Azure"
+    "Colaboración B2B de Microsoft Entra",
+    "Acceso condicional de Microsoft Entra",
+    "Control de acceso basado en roles de Azure"
    ],
-   "explanation": "Microsoft Entra Domain Services proporciona servicios de dominio gestionados, como unión de dominios, Política de Grupo, LDAP y Kerberos o autenticación NTLM, sin implementar o recortar controladores de dominio. Eso permite que las aplicaciones heredadas funcionen en la nube sin cambios."
+   "explanation": "Microsoft Entra Domain Services ofrece servicios de dominio administrados, como unión al dominio, directivas de grupo, LDAP y autenticación Kerberos o NTLM, sin implementar ni aplicar parches a los controladores de dominio. Así, las aplicaciones heredadas pueden funcionar sin cambios en la nube."
   },
   "AZ900-T2-009": {
-   "stem": "Una empresa tiene una carga de trabajo constante que funcionará todo el día, cada día, durante los próximos tres años y no debe ser interrumpida. ¿Qué opción de precios suele costar lo menos?",
+   "stem": "Una empresa tiene una carga de trabajo constante que se ejecutará las 24 horas del día, todos los días, durante los próximos tres años y no admite interrupciones. ¿Qué opción de precios suele costar menos?",
    "options": [
     "Reserva de tres años",
     "Azure Spot Virtual Machines",
-    "Pagar como-tú-go precios",
-    "Una cuenta gratuita de un mes"
+    "Pago por uso",
+    "Cuenta gratuita de un mes"
    ],
-   "explanation": "La entrega a una reserva de un año o tres años ofrece un gran descuento sobre el pago como usted-go para cargas de trabajo predecibles y siempre en funcionamiento. El precio de la mancha es más barato todavía, pero Azure puede desalojar a las VM Spot cuando necesita la capacidad, por lo que no se adapta a una carga de trabajo que no debe interrumpirse."
+   "explanation": "Comprometerse a una reserva de uno o tres años ofrece un descuento importante frente al pago por uso para cargas de trabajo previsibles y permanentes. Los precios Spot son aún menores, pero Azure puede desalojar las máquinas virtuales Spot cuando necesita capacidad, por lo que no sirven para cargas que no pueden interrumpirse."
   },
   "AZ900-T2-010": {
    "stem": "¿Qué es una iniciativa de Azure Policy?",
    "options": [
-    "Limite de gasto aplicado a un grupo de gestión",
-    "Una cerradura que bloquea los cambios en un grupo de recursos",
-    "Grupo de definiciones de política conexas asignado conjuntamente",
-    "Informe de recomendaciones del Asesor para mejorar la fiabilidad"
+    "Límite de gasto de un grupo de administración",
+    "Bloqueo que impide modificar un grupo de recursos",
+    "Grupo de definiciones de directivas relacionadas que se asignan juntas",
+    "Informe de recomendaciones de Advisor para mejorar la confiabilidad"
    ],
-   "explanation": "Una iniciativa, también llamada un conjunto de políticas, grupos de definiciones de política relacionadas para que pueda asignar y rastrearlos como uno, por ejemplo todo lo necesario para una norma de cumplimiento. Los bloqueos, presupuestos y informes de asesores son herramientas separadas."
+   "explanation": "Una iniciativa, también llamada conjunto de directivas, agrupa definiciones de directivas relacionadas para asignarlas y supervisarlas como una sola unidad, por ejemplo, las necesarias para cumplir una norma. Los bloqueos, presupuestos e informes de Advisor son herramientas distintas."
   },
   "AZ900-T2-011": {
-   "stem": "¿Qué herramienta Azure Monitor le permite escribir y ejecutar consultas contra los datos de registro que recopila?",
+   "stem": "¿Qué herramienta de Azure Monitor permite escribir y ejecutar consultas sobre los datos de registro que recopila?",
    "options": [
     "Calculadora de precios",
     "Azure Advisor",
     "Log Analytics",
     "Azure Service Health"
    ],
-   "explanation": "Log Analytics es la herramienta portal Azure para escribir y ejecutar consultas de registro, en Kusto Query Language (KQL), contra los datos que recopiAzure Monitor. El asesor hace recomendaciones; no consulta registros."
+   "explanation": "Log Analytics es la herramienta del portal de Azure para escribir y ejecutar consultas de registros en Kusto Query Language (KQL) sobre los datos recopilados por Azure Monitor. Advisor formula recomendaciones, no consulta registros."
   },
   "AZ900-T2-012": {
-   "stem": "Una oficina de rama necesita una conexión encriptada a una red virtual de Azure en Internet. ¿Qué servicio debería utilizar?",
+   "stem": "Una sucursal necesita una conexión cifrada a una red virtual de Azure por Internet. ¿Qué servicio debe usar?",
    "options": [
     "Azure DNS",
     "Azure VPN Gateway",
     "Azure ExpressRoute",
-    "Intereses de red virtual"
+    "Emparejamiento de redes virtuales"
    ],
-   "explanation": "Azure VPN Gateway envía tráfico cifrado entre una red virtual de Azure y una ubicación local en el local sobre el Internet público, en una conexión sitio-sitio. ExpressRoute es una conexión privada que no utiliza el Internet, y necesita un proveedor de conectividad."
+   "explanation": "Azure VPN Gateway envía tráfico cifrado entre una red virtual de Azure y una ubicación local a través de Internet público mediante una conexión de sitio a sitio. ExpressRoute es una conexión privada que no usa Internet y requiere un proveedor de conectividad."
   },
   "AZ900-T2-013": {
-   "stem": "¿Cuál es el mejor ajuste para Azure Spot Virtual Machines?",
+   "stem": "¿Qué carga de trabajo es más adecuada para Azure Spot Virtual Machines?",
    "options": [
-    "Servicio de checkout con un objetivo de tiempo de trabajo estricto",
-    "Un trabajo de lote que puede detenerse y reanudar más tarde",
-    "Controlador de dominio para la red de la empresa",
-    "Una base de datos de producción que debe permanecer en línea"
+    "Servicio de pago de compras con requisito estricto de disponibilidad",
+    "Trabajo por lotes que puede detenerse y reanudarse más tarde",
+    "Controlador de dominio de la red de la empresa",
+    "Base de datos de producción que debe seguir en línea"
    ],
-   "explanation": "Los VM Spot usan la capacidad de Azure de repuesto a un descuento profundo, pero pueden ser desalojados a corto plazo. Se adaptan a trabajos interrumpibles como procesamiento por lotes, renderizado y pruebas."
+   "explanation": "Las máquinas virtuales Spot usan capacidad sobrante de Azure con un descuento considerable, pero pueden desalojarse con poco aviso. Sirven para trabajos interrumpibles como procesamiento por lotes, renderizado y pruebas. Las bases de datos, controladores de dominio y servicios de pago necesitan capacidad estable."
   },
   "AZ900-T2-014": {
-   "stem": "¿Qué hace un ReadOnly bloquea un recurso?",
+   "stem": "¿Qué hace un bloqueo ReadOnly en un recurso?",
    "options": [
-    "Los usuarios pueden leerlo pero no pueden cambiarlo o borrarlo",
-    "Los usuarios pueden cambiarlo pero no pueden borrarlo",
-    "Escondiendo el recurso de todos excepto de los Propietarios",
-    "Sólo los propietarios pueden cambiarlo, y nadie puede eliminarlo"
+    "Permite leerlo, pero no modificarlo ni eliminarlo",
+    "Permite modificarlo, pero no eliminarlo",
+    "Oculta el recurso a todos salvo los propietarios",
+    "Solo los propietarios pueden modificarlo y nadie puede eliminarlo"
    ],
-   "explanation": "Un bloqueo de ReadOnly permite a los usuarios autorizados leer un recurso pero no actualizarlo o eliminarlo, sea cual sea su papel. Permitir cambios al bloquear la eliminación describe un bloqueo de Eliminar (CanNotDelete)."
+   "explanation": "Un bloqueo ReadOnly permite a los usuarios autorizados leer un recurso, pero no actualizarlo ni eliminarlo, sea cual sea su rol. Permitir cambios pero impedir la eliminación corresponde a un bloqueo de eliminación (CanNotDelete)."
   },
   "AZ900-T2-015": {
-   "stem": "Con SaaS, ¿para qué es responsable el cliente?",
+   "stem": "Con SaaS, ¿de qué sigue siendo responsable el cliente?",
    "options": [
-    "Administrar la red física",
+    "Operar la red física",
     "Sus datos, dispositivos y cuentas de usuario",
-    "Pasear el código de aplicación",
-    "Mantener el sistema operativo y el tiempo de funcionamiento"
+    "Aplicar parches al código de la aplicación",
+    "Mantener el sistema operativo y el entorno de ejecución"
    ],
-   "explanation": "SaaS pone la mayor responsabilidad en el proveedor, que ejecuta y remplaza la aplicación y todo lo que está debajo de ella. El cliente sigue siendo dueño de sus datos, los dispositivos que conectan, y sus cuentas e identidades, como en cada tipo de servicio."
+   "explanation": "SaaS delega la mayor responsabilidad en el proveedor, que ejecuta y aplica parches a la aplicación y a todo lo que hay debajo. El cliente conserva la responsabilidad sobre sus datos, dispositivos conectados, cuentas e identidades, como en todos los tipos de servicio."
   },
   "AZ900-T2-016": {
-   "stem": "¿Qué declaración sobre los pares de la región de Azure es verdad?",
+   "stem": "¿Qué afirmación sobre los pares de regiones de Azure es verdadera?",
    "options": [
-    "Cada servicio copia sus datos a la región emparejada por defecto",
-    "Las regiones emparejadas siempre están a menos de 50 millas de distancia",
-    "Cada región de Azure tiene una región pareada en otra geografía",
-    "Actualizaciones programadas se muestran a una región de un par a la vez"
+    "Todos los servicios copian sus datos a la región emparejada de forma predeterminada",
+    "Las regiones emparejadas siempre distan menos de 50 millas",
+    "Todas las regiones de Azure tienen una región emparejada en otra zona geográfica",
+    "Las actualizaciones programadas se implementan en una región del par a la vez"
    ],
-   "explanation": "Las actualizaciones de Azure emparejaron regiones una a la vez para limitar el tiempo de inactividad, y en una amplia salida prioriza recuperar una región de cada par. La mayoría de los pares están en la misma geografía y suelen estar a 300 millas de distancia, algunas regiones más nuevas no tienen par, y la replicación al par depende del servicio y de cómo lo configura."
+   "explanation": "Azure actualiza las regiones emparejadas una a la vez para limitar la inactividad; ante una interrupción amplia, prioriza recuperar una región de cada par. La mayoría de los pares pertenecen a la misma zona geográfica y suelen distar al menos 300 millas. Algunas regiones nuevas no tienen par, y la replicación depende del servicio y su configuración."
   },
   "AZ900-T2-017": {
-   "stem": "Un equipo de operaciones quiere un mensaje de texto cuando la CPU de una VM se mantiene por encima del 90 por ciento durante 10 minutos. ¿Qué debe configurar?",
+   "stem": "Un equipo de operaciones quiere recibir un mensaje de texto cuando la CPU de una máquina virtual supere el 90 % durante 10 minutos. ¿Qué debe configurar?",
    "options": [
-    "Servicio de asesoramiento en salud",
-    "Presupuesto Cost Management",
-    "Alerta Azure Monitor",
-    "Recomendación dAzure Advisor"
+    "Aviso de Service Health",
+    "Presupuesto de Cost Management",
+    "Alerta de Azure Monitor",
+    "Recomendación de Azure Advisor"
    ],
-   "explanation": "Azure Monitor alerta métricas o registros de reloj con una condición que establece, como CPU superior al 90 por ciento durante 10 minutos, y utiliza un grupo de acción para enviar correo electrónico o SMS o automatización de ejecución. Las alertas de salud del servicio cubren los incidentes de Azure, no las métricas de su VM."
+   "explanation": "Las alertas de Azure Monitor evalúan métricas o registros según una condición, como CPU superior al 90 % durante 10 minutos, y usan un grupo de acciones para enviar correos, SMS o ejecutar automatizaciones. Las alertas de Service Health abarcan incidentes de Azure, no métricas de tu máquina virtual."
   },
   "AZ900-T2-018": {
-   "stem": "¿Qué servicio proporciona un centro para descubrir servidores locales, evaluarlos y emigrarlos a Azure?",
+   "stem": "¿Qué servicio ofrece un centro unificado para detectar servidores locales, evaluarlos y migrarlos a Azure?",
    "options": [
     "Azure Migrate",
     "Azure File Sync",
     "Azure Arc",
     "Azure Data Box"
    ],
-   "explanation": "Azure Migrate es un centro de migración unificado con herramientas para descubrir, evaluar y migrar servidores, bases de datos, aplicaciones web y datos a Azure. Azure Arc gestiona recursos que permanecen fuera de Azure; no los migra."
+   "explanation": "Azure Migrate es un centro de migración unificado con herramientas para detectar, evaluar y migrar servidores, bases de datos, aplicaciones web y datos a Azure. Azure Arc administra recursos que permanecen fuera de Azure; no los migra."
   },
   "AZ900-T2-019": {
-   "stem": "¿Cuál es el propósito del modelo de defensa en profundidad?",
+   "stem": "¿Cuál es el objetivo del modelo de defensa en profundidad?",
    "options": [
-    "Un único registro que otorga acceso a cada aplicación",
-    "Un fuerte cortafuegos perímetro que protege cada recurso detrás de él",
-    "Una regla que todos los datos deben almacenarse en una región segura",
-    "Capas de protección para que ningún control único defectuoso exponga los datos"
+    "Un inicio de sesión único que concede acceso a todas las aplicaciones",
+    "Un firewall perimetral sólido para todos los recursos internos",
+    "Una regla que obliga a guardar datos en una única región segura",
+    "Capas de protección para que el fallo de un solo control no exponga los datos"
    ],
-   "explanation": "Defensa en profundidad protege los datos con una serie de capas, desde la seguridad física a través de identidad, perímetro, red, computación y aplicación a los datos en sí. Si una capa se rompe, la siguiente sigue en pie. La base en un solo cortafuegos es el enfoque que reemplaza."
+   "explanation": "La defensa en profundidad protege los datos mediante varias capas: seguridad física, identidad, perímetro, red, cómputo, aplicación y los propios datos. Si se vulnera una capa, la siguiente sigue protegiendo. Reemplaza el enfoque que depende de un único firewall."
   },
   "AZ900-T2-020": {
-   "stem": "Para cada declaración sobre modelos de nube, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre modelos de nube, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Una nube pública es propiedad y administrada por un proveedor y compartida por muchos clientes.",
-    "Una nube privada debe ser alojada en el propio centro de datos de la organización.",
-    "Una nube híbrida combina recursos públicos y privados de la nube.",
-    "Multicloud significa utilizar más de una región del mismo proveedor de nube."
+    "Un proveedor posee y opera una nube pública que comparten muchos clientes.",
+    "Una nube privada debe alojarse en el propio centro de datos de la organización.",
+    "Una nube híbrida combina recursos de nube pública y privada.",
+    "Multinube significa usar más de una región del mismo proveedor de nube."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Una nube pública es construida y administrada por un proveedor para muchos clientes, y una nube híbrida conecta entornos públicos y privados. Una nube privada es utilizada por una organización pero puede ser alojada fuera de sitio por un tercero. Multicloud significa utilizar dos o más proveedores de nubes, no dos regiones de un proveedor."
+   "explanation": "Un proveedor crea y opera una nube pública para muchos clientes; una nube híbrida conecta entornos públicos y privados. Una nube privada la usa una sola organización, pero puede alojarse fuera de sus instalaciones con un tercero. Multinube significa usar dos o más proveedores, no dos regiones de uno solo."
   },
   "AZ900-T2-021": {
-   "stem": "¿Cuáles dos factores afectan el costo de los recursos de Azure? (Elija dos.)",
+   "stem": "¿Qué dos factores afectan al costo de los recursos de Azure? (Elige dos).",
    "options": [
-    "Número de grupos de gestión por encima de él",
-    "Cantidad de tráfico de red fuera de la red",
-    "Número de etiquetas en el recurso",
-    "La región el recurso se despliega",
+    "Número de grupos de administración superiores",
+    "Cantidad de tráfico de red saliente",
+    "Número de etiquetas del recurso",
+    "Región donde se implementa el recurso",
     "Nombre del grupo de recursos"
    ],
-   "explanation": "El costo depende factores como el tipo de recurso, cuánto consume, la región, el tráfico de red (transferencia de datos fuera de línea), el tipo de suscripción y las compras de Marketplace. Etiquetas, nombres y la estructura de grupo de gestión son herramientas de organización gratuitas."
+   "explanation": "El costo depende de factores como el tipo de recurso, el consumo, la región, el tráfico de red (transferencia saliente), el tipo de suscripción y las compras en Marketplace. Las etiquetas, nombres y estructura de grupos de administración son herramientas organizativas gratuitas."
   },
   "AZ900-T2-022": {
-   "stem": "¿Qué hace un endpoint privado?",
+   "stem": "¿Qué hace un punto de conexión privado?",
    "options": [
-    "Expone una máquina virtual a Internet en una IP pública",
-    "Enlaces un sitio en el local sobre un circuito privado dedicado",
-    "Trae un servicio Azure en su VNet en una IP privada",
-    "Traduce nombres de dominio a direcciones IP para una zona"
+    "Expone una máquina virtual a Internet con una IP pública",
+    "Conecta una ubicación local por un circuito privado dedicado",
+    "Conecta un servicio de Azure a tu red virtual mediante una IP privada",
+    "Traduce nombres de dominio a direcciones IP de una zona"
    ],
-   "explanation": "Un endpoint privado ofrece un servicio como una cuenta de almacenamiento o una base de datos SQL una dirección IP privada en su red virtual, por lo que el tráfico a ella se mantiene en la red de Microsoft y el endpoint público se puede apagar. Un circuito privado dedicado desde el local es ExpressRoute."
+   "explanation": "Un punto de conexión privado proporciona a un servicio (como una cuenta de almacenamiento o base de datos SQL) una dirección IP privada de tu red virtual. El tráfico permanece en la red de Microsoft y se puede desactivar el punto de conexión público. Un circuito privado dedicado desde instalaciones locales es ExpressRoute."
   },
   "AZ900-T2-023": {
-   "stem": "¿Qué parte de Azure Service Health muestra la salud de un recurso individual, como una VM específico?",
+   "stem": "¿Qué parte de Azure Service Health muestra el estado de un recurso individual, como una máquina virtual específica?",
    "options": [
     "Análisis de costos",
     "Página de estado de Azure",
     "Azure Advisor",
     "Resource Health"
    ],
-   "explanation": "Service Health tiene tres puntos de vista: estado Azure (todo servicio en cada región), Salud de Servicio (los servicios y regiones que utiliza) y Resource Health (sus recursos individuales). Sólo Resource Health se reduce a un VM."
+   "explanation": "Service Health tiene tres vistas: estado de Azure (todos los servicios y regiones), Service Health (los que utilizas) y Resource Health (recursos individuales). Solo Resource Health muestra el estado de una máquina virtual concreta."
   },
   "AZ900-T2-024": {
-   "stem": "Una empresa implementa una aplicación web a Azure App Service, una oferta PaaS. ¿Quién es responsable de remplazar el sistema operativo subyacente?",
+   "stem": "Una empresa implementa una aplicación web en Azure App Service, una oferta PaaS. ¿Quién se encarga de aplicar parches al sistema operativo subyacente?",
    "options": [
     "Microsoft",
     "Cliente",
-    "Usuarios finales de App",
+    "Usuarios finales de la aplicación",
     "Cliente y Microsoft por igual"
    ],
-   "explanation": "En PaaS, Microsoft gestiona el sistema operativo, el middleware y el tiempo de ejecución, incluyendo parches. El cliente sigue siendo responsable de sus aplicaciones, datos, cuentas e identidades. En IaaS el sistema operativo sería el trabajo del cliente."
+   "explanation": "En PaaS, Microsoft administra el sistema operativo, middleware y entorno de ejecución, incluidos sus parches. El cliente sigue siendo responsable de aplicaciones, datos, cuentas e identidades. En IaaS, el cliente se encargaría del sistema operativo."
   },
   "AZ900-T2-025": {
-   "stem": "Para cada declaración sobre los tipos de servicio en la nube, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre tipos de servicio en la nube, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "IaaS le da al cliente el control más alto sobre el entorno informático.",
-    "En PaaS, el cliente remplaza el sistema operativo.",
-    "SaaS es generalmente la forma más rápida de empezar a usar una aplicación.",
+    "IaaS concede al cliente el mayor control del entorno informático.",
+    "En PaaS, el cliente aplica parches al sistema operativo.",
+    "SaaS suele ser la forma más rápida de empezar a usar una aplicación.",
     "Azure Virtual Machines es un ejemplo de PaaS."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "IaaS da el mayor control, y SaaS la menor gestión, lo que lo hace el más rápido para empezar. En PaaS el proveedor remplaza el sistema operativo. Azure Virtual Machines es IaaS, porque usted administra el sistema operativo usted mismo."
+   "explanation": "IaaS concede el mayor control, y SaaS exige la menor administración, por lo que es el más rápido para empezar. En PaaS, el proveedor aplica parches al sistema operativo. Azure Virtual Machines es IaaS, porque el cliente administra el sistema operativo."
   },
   "AZ900-T2-026": {
-   "stem": "¿Qué es un recurso Azure?",
+   "stem": "¿Qué es un recurso de Azure?",
    "options": [
-    "Administrable elemento como VM, cuenta de almacenamiento o red virtual",
-    "Un contenedor que contiene los artículos relacionados para una solución Azure",
-    "Acuerdo de facturación entre una empresa y Microsoft para todo su uso",
-    "Edificio físico que alberga los servidores que ejecutan Azure"
+    "Elemento administrable como máquina virtual, cuenta de almacenamiento o red virtual",
+    "Contenedor de elementos relacionados con una solución de Azure",
+    "Acuerdo de facturación entre una empresa y Microsoft por su uso",
+    "Edificio físico que aloja servidores de Azure"
    ],
-   "explanation": "Un recurso es el bloque básico de construcción de Azure: cualquier cosa que crea, proporcione o despliegue, como una máquina virtual, una cuenta de almacenamiento o una red virtual. Un acuerdo de facturación es una suscripción, un contenedor para recursos relacionados es un grupo de recursos, y un edificio es un centro de datos."
+   "explanation": "Un recurso es la unidad básica de Azure: cualquier elemento que se crea, aprovisiona o implementa, como una máquina virtual, cuenta de almacenamiento o red virtual. Un acuerdo de facturación es una suscripción, el contenedor de recursos relacionados es un grupo de recursos y el edificio es un centro de datos."
   },
   "AZ900-T2-027": {
-   "stem": "Una empresa quiere encontrar los recursos existentes que faltan una etiqueta necesaria, sin bloquear ningún despliegue todavía. ¿Qué debe hacer?",
+   "stem": "Una empresa quiere detectar recursos existentes que carecen de una etiqueta obligatoria, sin bloquear implementaciones todavía. ¿Qué debe hacer?",
    "options": [
-    "Asignar una Azure Policy con el efecto de auditoría",
+    "Asignar una directiva de Azure Policy con el efecto Audit",
     "Crear un presupuesto para cada grupo de recursos",
-    "Asignar una Azure Policy con el efecto de la Deny",
-    "Aplicar un bloqueo Borrar a cada uno de los grupos de recursos"
+    "Asignar una directiva de Azure Policy con el efecto Deny",
+    "Aplicar un bloqueo de eliminación a cada grupo de recursos"
    ],
-   "explanation": "El efecto de la auditoría marca recursos no compatibles en el informe de cumplimiento sin detener nada, lo que se adapta a una primera mirada al problema. La negación bloquearía nuevos despliegues no compatibles, que la empresa no desea todavía."
+   "explanation": "El efecto Audit marca los recursos que no cumplen las reglas en el informe de cumplimiento, sin impedir nada. Sirve para una evaluación inicial. Deny bloquearía las nuevas implementaciones no conformes, algo que la empresa aún no quiere."
   },
   "AZ900-T2-028": {
-   "stem": "¿Qué declaración describe el portal Azure?",
+   "stem": "¿Qué afirmación describe el portal de Azure?",
    "options": [
-    "Consola web para la construcción, gestión y seguimiento de recursos",
+    "Consola web para crear, administrar y supervisar recursos",
     "Dispositivo físico para enviar datos a Azure",
-    "Herramienta de línea de comandos instalada en el ordenador local de cada administrador",
-    "Archivo JSON que declara los recursos para desplegar"
+    "Herramienta de línea de comandos instalada en cada equipo local",
+    "Archivo JSON que declara los recursos a implementar"
    ],
-   "explanation": "El portal Azure es una consola unificada y basada en la web para construir, gestionar y monitorear todo desde aplicaciones web sencillas hasta implementaciones complejas, con paneles personalizables. Una herramienta de línea de comandos es Azure CLI, y un archivo JSON de recursos es una plantilla ARM."
+   "explanation": "El portal de Azure es una consola web unificada para crear, administrar y supervisar desde aplicaciones web sencillas hasta implementaciones complejas, con paneles personalizables. Una herramienta de línea de comandos es la CLI de Azure; un archivo JSON que declara recursos es una plantilla ARM."
   },
   "AZ900-T2-029": {
-   "stem": "¿Qué servicio alberga los dominios DNS en Azure, de modo que la resolución de nombres se ejecuta en la infraestructura de Microsoft?",
+   "stem": "¿Qué servicio aloja dominios DNS en Azure para resolver nombres en la infraestructura de Microsoft?",
    "options": [
     "Azure DNS",
-    "Intereses de red virtual",
+    "Emparejamiento de redes virtuales",
     "Azure ExpressRoute",
     "Azure VPN Gateway"
    ],
-   "explanation": "Azure DNS acoge los dominios DNS y proporciona resolución de nombre en la infraestructura de Microsoft Azure, gestionado con las mismas credenciales, API, herramientas y facturación como otros servicios de Azure. Las otras opciones conectan redes; no resuelven nombres."
+   "explanation": "Azure DNS aloja dominios DNS y proporciona resolución de nombres en infraestructura de Microsoft Azure. Se administra con las mismas credenciales, API, herramientas y facturación que otros servicios de Azure. Las otras opciones conectan redes, no resuelven nombres."
   },
   "AZ900-T2-030": {
-   "stem": "¿Qué describe el acuerdo de servicio (SLA) para un servicio Azure?",
+   "stem": "¿Qué describe el acuerdo de nivel de servicio (SLA) de un servicio de Azure?",
    "options": [
-    "La lista de regiones donde el servicio se lanzará el próximo año",
-    "Cuán rápido los ingenieros de apoyo responden a un ticket de soporte",
-    "El precio mensual más alto Microsoft puede cobrar por el servicio",
-    "Compromiso de conectividad y tiempo de actualización de Microsoft para el servicio"
+    "Regiones donde se lanzará el servicio el próximo año",
+    "Tiempo de respuesta de los ingenieros a solicitudes de soporte",
+    "Precio mensual máximo que Microsoft puede cobrar por el servicio",
+    "Compromiso de Microsoft sobre disponibilidad y conectividad del servicio"
    ],
-   "explanation": "Un SLA indica el tiempo de inactividad y conectividad que Microsoft se compromete a por un servicio, expresado como un porcentaje como el 99.9 por ciento, y los créditos de servicio si se pierde. Los tiempos de respuesta de soporte pertenecen al plan de soporte, no a la SLA de un servicio."
+   "explanation": "Un SLA establece la disponibilidad y conectividad que Microsoft se compromete a ofrecer para un servicio, expresada como porcentaje, por ejemplo 99,9 %, y los créditos de servicio si no cumple. Los tiempos de respuesta de soporte pertenecen al plan de soporte, no al SLA del servicio."
   },
   "AZ900-T2-031": {
-   "stem": "Para cada declaración sobre etiquetas de recursos, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre etiquetas de recursos, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Las etiquetas son nombres y pares de valor.",
+    "Las etiquetas son pares de nombre y valor.",
     "Los recursos heredan automáticamente las etiquetas de su grupo de recursos.",
-    "Las etiquetas se pueden utilizar para agrupar los costos en Cost Management.",
-    "Una etiqueta evita que se suprima un recurso."
+    "Las etiquetas permiten agrupar costos en Cost Management.",
+    "Una etiqueta impide eliminar un recurso."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Una etiqueta es un nombre y un par de valor usado para organizar recursos y reportar costos. Los recursos no heredan etiquetas de su grupo de recursos por defecto, aunque Azure Policy puede agregar o heredar. Prevenir la eliminación es el trabajo de una cerradura de recursos."
+   "explanation": "Una etiqueta es un par de nombre y valor que permite organizar recursos y generar informes de costos. Los recursos no heredan las etiquetas de su grupo de forma predeterminada, aunque Azure Policy puede agregarlas o permitir que se hereden. Impedir eliminaciones corresponde a un bloqueo de recursos."
   },
   "AZ900-T2-032": {
-   "stem": "Para cada declaración sobre la redundancia de Azure Storage, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre la redundancia de Azure Storage, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "LRS mantiene tres copias de datos en un solo centro de datos.",
-    "ZRS copia datos en tres zonas de disponibilidad de la región primaria.",
-    "GRS le permite leer datos de la región secundaria en todo momento.",
-    "La redecuancia está establecida para cada cuenta de almacenamiento."
+    "LRS conserva tres copias de los datos en un único centro de datos.",
+    "ZRS copia datos en tres zonas de disponibilidad de la región principal.",
+    "GRS permite leer los datos de la región secundaria en cualquier momento.",
+    "La redundancia se configura para cada cuenta de almacenamiento."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "LRS mantiene tres copias en un centro de datos, ZRS los distribuye en tres zonas, y la redundancia es un ajuste de cuenta de almacenamiento. Con GRS la copia secundaria sólo se puede leer después de una falla; leerla en cualquier momento necesita almacenamiento geo-redundante de acceso lectura (RA-GRS o RA-GZRS)."
+   "explanation": "LRS conserva tres copias en un centro de datos; ZRS las distribuye en tres zonas, y la redundancia es una configuración de la cuenta de almacenamiento. Con GRS solo se puede leer la copia secundaria después de una conmutación por error. Leerla en cualquier momento requiere almacenamiento con redundancia geográfica y acceso de lectura (RA-GRS o RA-GZRS)."
   },
   "AZ900-T2-033": {
-   "stem": "Una empresa quiere que el personal de las organizaciones asociadas se inscriba en sus aplicaciones con sus propias cuentas de trabajo. ¿Qué capacidad debe utilizar?",
+   "stem": "Una empresa quiere que empleados de organizaciones asociadas inicien sesión en sus aplicaciones con sus propias cuentas profesionales. ¿Qué característica debe usar?",
    "options": [
     "Microsoft Entra Domain Services",
-    "Colaboración de Microsoft Entra B2B",
-    "Control de acceso basado en el papel de Azure",
-    "Microsoft Entra Connect cloud sincronizac"
+    "Colaboración B2B de Microsoft Entra",
+    "Control de acceso basado en roles de Azure",
+    "Sincronización en la nube de Microsoft Entra Connect"
    ],
-   "explanation": "La colaboración B2B, parte de Microsoft Entra External ID, permite a los usuarios invitados de otras organizaciones firmar con sus propias credenciales mientras controla lo que pueden alcanzar. Los socios no necesitan nuevas cuentas en su directorio."
+   "explanation": "La colaboración B2B, parte de Microsoft Entra External ID, permite que invitados de otras organizaciones inicien sesión con sus propias credenciales, mientras tú controlas a qué pueden acceder. Los socios no necesitan cuentas nuevas en tu directorio."
   },
   "AZ900-T2-034": {
-   "stem": "Coincide cada tarea con la herramienta de monitoreo que la realiza.",
+   "stem": "Relaciona cada tarea con la herramienta de supervisión que la realiza.",
    "rows": [
-    "Recomendar el redimensionamiento de una VM que apenas se utiliza",
-    "Mostrar mantenimiento planificado que afecta a sus regiones",
-    "Recoger métricas y registros de sus recursos",
-    "Alerta cuando aumenta el tiempo de respuesta de una aplicación web"
+    "Recomendar cambiar de tamaño una máquina virtual poco utilizada",
+    "Mostrar mantenimiento programado que afecta a tus regiones",
+    "Recopilar métricas y registros de tus recursos",
+    "Alertar cuando aumenta el tiempo de respuesta de una aplicación web"
    ],
    "columns": [
     "Azure Advisor",
     "Azure Service Health",
     "Azure Monitor"
    ],
-   "explanation": "El asesor analiza sus recursos y recomienda cambios, como el redimensionamiento o cierre de VMs subutilizados. Service Health le habla de incidentes de Azure y mantenimiento planificado que le afectan. Azure Monitor recopila métricas y registros y levanta alertas sobre ellos."
+   "explanation": "Advisor analiza tus recursos y recomienda cambios, como cambiar de tamaño o apagar máquinas virtuales infrautilizadas. Service Health informa de incidentes y mantenimiento programado de Azure que te afecten. Azure Monitor recopila métricas y registros y emite alertas sobre ellos."
   },
   "AZ900-T2-035": {
-   "stem": "¿Qué servicio Azure es una oferta de IaaS?",
+   "stem": "¿Qué servicio de Azure es una oferta IaaS?",
    "options": [
     "Azure Functions",
     "Aplicaciones web de Azure App Service",
     "Microsoft 365",
     "Azure Virtual Machines"
    ],
-   "explanation": "Azure Virtual Machines le da un servidor cuyo sistema operativo usted administra, que es IaaS. App Service y Funciones son plataformas para su código (PaaS y sin servidor), y Microsoft 365 es SaaS."
+   "explanation": "Azure Virtual Machines ofrece un servidor cuyo sistema operativo administra el cliente, lo que corresponde a IaaS. App Service y Functions son plataformas para ejecutar tu código (PaaS y sin servidor), y Microsoft 365 es SaaS."
   },
   "AZ900-T2-036": {
-   "stem": "¿Qué dos declaraciones sobre las zonas de disponibilidad de Azure son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre las zonas de disponibilidad de Azure son verdaderas? (Elige dos).",
    "options": [
-    "Cada región de Azure apoya hoy zonas de disponibilidad",
-    "Zonas en una región comparten una fuente de alimentación",
-    "Una zona es un par de regiones en una geografía",
-    "Cada región habilitada para zonas tiene al menos tres zonas",
-    "Zonas en una región están vinculadas por fibra privada rápida"
+    "Todas las regiones de Azure admiten zonas actualmente",
+    "Las zonas de una región comparten una fuente de alimentación",
+    "Una zona es un par de regiones en una zona geográfica",
+    "Cada región que admite zonas tiene al menos tres",
+    "Las zonas de una región se conectan por fibra privada de alta velocidad"
    ],
-   "explanation": "Regiones que apoyan las zonas de disponibilidad tienen un mínimo de tres, conectadas por fibra privada de alta velocidad, cada una con su propio poder, refrigeración y redes. No todas las regiones soportan zonas, y un par de regiones es un par de regiones."
+   "explanation": "Las regiones que admiten zonas de disponibilidad tienen un mínimo de tres, conectadas mediante fibra privada de alta velocidad, cada una con alimentación eléctrica, refrigeración y redes propias. No todas las regiones admiten zonas, y un par de regiones es distinto de una zona."
   },
   "AZ900-T2-037": {
-   "stem": "Un administrador da una máquina virtual existente más CPUs y memoria para que pueda manejar una carga más pesada. ¿Qué tipo de escalado es este?",
+   "stem": "Un administrador asigna a una máquina virtual existente más CPU y memoria para soportar mayor carga. ¿Qué tipo de escalado es?",
    "options": [
-    "Escalada vertical (calor)",
-    "Junta elástica de cuentas de almacenamiento",
-    "Escala geográfica en todas las regiones",
-    "Escalada horizontal (salida)"
+    "Escalado vertical (aumento de capacidad)",
+    "Agrupación elástica de cuentas de almacenamiento",
+    "Escalado geográfico entre regiones",
+    "Escalado horizontal (agregar instancias)"
    ],
-   "explanation": "Hacer un recurso único más grande, con más CPU o memoria, es escalado vertical, también llamado escalar hacia arriba. escalada horizontal añade más instancias del recurso en lugar de hacer uno más grande."
+   "explanation": "Aumentar la capacidad de un solo recurso con más CPU o memoria es escalado vertical. El escalado horizontal agrega instancias del recurso en vez de ampliar una de ellas."
   },
   "AZ900-T2-038": {
-   "stem": "Un administrador aplica una cerradura de borrado a un grupo de recursos. ¿Cuál es el efecto?",
+   "stem": "Un administrador aplica un bloqueo de eliminación a un grupo de recursos. ¿Qué efecto tiene?",
    "options": [
-    "La cerradura expira automáticamente después de 24 horas",
-    "Los propietarios todavía pueden eliminar los recursos dentro",
-    "Sólo el grupo en sí está protegido de la eliminación",
-    "Los recursos del grupo heredan la cerradura"
+    "El bloqueo caduca automáticamente a las 24 horas",
+    "Los propietarios aún pueden eliminar recursos de su interior",
+    "Solo el grupo está protegido contra eliminaciones",
+    "Los recursos del grupo heredan el bloqueo"
    ],
-   "explanation": "Cada recurso de ese alcance hereda una cerradura aplicada en un ámbito de aplicación de los padres, incluyendo los recursos añadidos más tarde. Las cerraduras se aplican a todos los usuarios y roles, y permanecen en su lugar hasta que alguien con permiso los elimina."
+   "explanation": "Un bloqueo aplicado en un ámbito superior se hereda en todos sus recursos, incluidos los agregados después. Los bloqueos se aplican a todos los usuarios y roles y permanecen hasta que alguien con permiso los quita."
   },
   "AZ900-T2-039": {
-   "stem": "Un equipo quiere ejecutar un contenedor rápidamente sin gestionar ninguna máquina virtual o un orquestador de contenedores. ¿Qué servicio es más simple?",
+   "stem": "Un equipo quiere ejecutar un contenedor rápidamente sin administrar máquinas virtuales ni un orquestador de contenedores. ¿Qué servicio es el más sencillo?",
    "options": [
     "Azure Virtual Machine Scale Sets",
     "Azure Container Instances",
     "Azure Kubernetes Service",
     "Azure Virtual Desktop"
    ],
-   "explanation": "Azure Container Instances es la forma más rápida y sencilla de dirigir un contenedor en Azure, una oferta PaaS sin VMs o orquestador para administrar. Azure Kubernetes Service orquesta muchos contenedores, que es más que lo que este equipo necesita."
+   "explanation": "Azure Container Instances es la forma más rápida y sencilla de ejecutar un contenedor en Azure: una oferta PaaS sin máquinas virtuales ni orquestador que administrar. Azure Kubernetes Service orquesta muchos contenedores, algo que este equipo no necesita."
   },
   "AZ900-T2-040": {
    "stem": "¿Qué hace Azure Arc?",
    "options": [
-    "Extienda la gestión de Azure a recursos fuera de Azure",
-    "Conecta redes virtuales en dos regiones de Azure",
-    "Se mueve en los servidores locales en los centros de datos Azure para usted",
-    "Retrocede máquinas virtuales a una región pareada"
+    "Extiende la administración de Azure a recursos externos",
+    "Conecta redes virtuales de dos regiones de Azure",
+    "Migra servidores locales a centros de datos de Azure",
+    "Realiza copias de seguridad de máquinas virtuales en una región emparejada"
    ],
-   "explanation": "Azure Arc extiende la gestión de Azure, la gobernanza y la seguridad a servidores, agrupaciones de Kubernetes y bases de datos que se ejecutan en locales o en otras nubes, mientras que se quedan donde están. Moving servers into Azure es el trabajo de Azure Migrate."
+   "explanation": "Azure Arc amplía la administración, gobernanza y seguridad de Azure a servidores, clústeres de Kubernetes y bases de datos que se ejecutan localmente o en otras nubes, sin trasladarlos. Trasladar servidores a Azure corresponde a Azure Migrate."
   },
   "AZ900-T2-041": {
-   "stem": "¿Cuál es una ventaja de seguridad de elegir PaaS en lugar de IaaS?",
+   "stem": "¿Qué beneficio de seguridad aporta elegir PaaS en lugar de IaaS?",
    "options": [
-    "Seguridad del centro de datos físico se mueve de Microsoft al cliente",
-    "Microsoft aplica parches y mantenimiento del sistema operativo para usted",
-    "El cliente ya no es responsable de proteger ninguno de sus datos",
-    "Gestionar cuentas de usuario y el acceso se convierte en el trabajo de Microsoft"
+    "La seguridad física del centro de datos pasa de Microsoft al cliente",
+    "Microsoft aplica parches y mantiene el sistema operativo",
+    "El cliente deja de ser responsable de proteger sus datos",
+    "Microsoft se encarga completamente de cuentas y acceso de usuarios"
    ],
-   "explanation": "Con PaaS, Microsoft maneja parches y mantenimiento del sistema operativo, que elimina una fuente común de vulnerabilidades. El cliente siempre mantiene la responsabilidad de sus datos y sus cuentas e identidades, cualquiera que sea el tipo de servicio, y la seguridad física es siempre de Microsoft."
+   "explanation": "Con PaaS, Microsoft se ocupa de los parches y mantenimiento del sistema operativo, eliminando una fuente habitual de vulnerabilidades. El cliente conserva siempre la responsabilidad de sus datos, cuentas e identidades, sea cual sea el servicio. La seguridad física siempre corresponde a Microsoft."
   },
   "AZ900-T2-042": {
-   "stem": "¿Cuál es la diferencia principal entre Azure Policy y el control de acceso basado en el papel de Azure (RBAC)?",
+   "stem": "¿Cuál es la diferencia principal entre Azure Policy y el control de acceso basado en roles (RBAC) de Azure?",
    "options": [
-    "Controles de políticas límites de gasto; RBAC controla las opciones de la región",
-    "Policy y RBAC son dos nombres de una misma función de Azure",
-    "La política rige las acciones de los usuarios; RBAC rige las propiedades de recursos",
-    "Política regula las propiedades de recursos; RBAC rige las acciones de los usuarios"
+    "Policy controla límites de gasto; RBAC controla las regiones elegidas",
+    "Policy y RBAC son dos nombres de la misma característica de Azure",
+    "Policy regula acciones de usuarios; RBAC regula propiedades de recursos",
+    "Policy regula propiedades de recursos; RBAC regula acciones de usuarios"
    ],
-   "explanation": "RBAC decide qué acciones puede tomar un usuario, en qué ámbito. Azure Policy decide en qué recursos estatales pueden estar, quién los crea. Trabajan juntos: un Distribuidor puede crear recursos, pero la Política todavía puede negar un tamaño de VM o región que no está permitida."
+   "explanation": "RBAC determina qué acciones puede realizar un usuario y en qué ámbito. Azure Policy determina en qué estado pueden estar los recursos, independientemente de quién los cree. Funcionan juntos: un colaborador puede crear recursos, pero Policy puede denegar un tamaño de máquina virtual o una región que no estén permitidos."
   },
   "AZ900-T2-043": {
-   "stem": "Una aplicación necesita pasar mensajes entre sus componentes para que cada parte pueda funcionar a su propio ritmo. ¿Qué servicio de almacenamiento se ajusta?",
+   "stem": "Una aplicación necesita transmitir mensajes entre componentes para que cada parte pueda trabajar a su propio ritmo. ¿Qué servicio de almacenamiento encaja?",
    "options": [
     "Azure Files",
     "Azure Disk Storage",
     "Azure Table Storage",
     "Azure Queue Storage"
    ],
-   "explanation": "Azure Queue Storage almacena un gran número de mensajes que los componentes pueden agregar y leer de forma asincrónica, que decodifica las partes de una aplicación. Table Storage contiene datos estructurados NoSQL, no una cola de mensaje."
+   "explanation": "Azure Queue Storage almacena grandes cantidades de mensajes que los componentes pueden agregar y leer de forma asincrónica, lo que desacopla las partes de una aplicación. Table Storage guarda datos NoSQL estructurados, no una cola de mensajes."
   },
   "AZ900-T2-044": {
-   "stem": "¿Qué servicio ofrece una puntuación segura y recomendaciones para endurecer las cargas de trabajo en Azure, en locales y en otras nubes?",
+   "stem": "¿Qué servicio proporciona una puntuación de seguridad y recomendaciones para reforzar cargas de trabajo en Azure, instalaciones locales y otras nubes?",
    "options": [
     "Microsoft Defender for Cloud",
     "Microsoft Entra ID",
     "Azure Policy",
-    "Asesores de Salud de Azure Servicio"
+    "Avisos de Azure Service Health"
    ],
-   "explanation": "Microsoft Defender for Cloud es una herramienta de gestión de posturas de seguridad en la nube y protección del volumen de trabajo. Evalua los recursos en Azure, en locales y en otras nubes como AWS y Google Cloud, da una puntuación y recomendaciones seguras, y alertas sobre amenazas."
+   "explanation": "Microsoft Defender for Cloud es una herramienta de administración de la postura de seguridad en la nube y protección de cargas de trabajo. Evalúa recursos en Azure, instalaciones locales y otras nubes como AWS y Google Cloud, proporciona una puntuación de seguridad y recomendaciones, y alerta sobre amenazas."
   },
   "AZ900-T2-045": {
-   "stem": "¿Qué tipo de servicio de nube requiere el menor esfuerzo de gestión del cliente?",
+   "stem": "¿Qué tipo de servicio en la nube requiere menor esfuerzo de administración del cliente?",
    "options": [
     "Plataforma como servicio (PaaS)",
     "Software como servicio (SaaS)",
     "Nube privada",
     "Infraestructura como servicio (IaaS)"
    ],
-   "explanation": "Con SaaS el proveedor ejecuta toda la pila de aplicaciones, por lo que el cliente sólo configura y la utiliza. PaaS todavía deja el código de aplicación al cliente, y IaaS deja el sistema operativo y todo lo que está por encima."
+   "explanation": "Con SaaS, el proveedor ejecuta toda la pila de la aplicación, así que el cliente solo la configura y utiliza. PaaS deja al cliente a cargo del código de la aplicación, e IaaS, del sistema operativo y todo lo que hay por encima."
   },
   "AZ900-T2-046": {
-   "stem": "Los grupos de gestión pueden ser anidados. ¿Cuántos niveles de profundidad puede ir una jerarquía de grupo de gestión, sin contar el nivel de raíces o el nivel de suscripción?",
+   "stem": "Los grupos de administración pueden anidarse. ¿Cuántos niveles de profundidad admite su jerarquía sin contar los niveles raíz y de suscripción?",
    "options": [
-    "No hay límite",
+    "Sin límite",
     "Dos",
     "Diez",
     "Seis"
    ],
-   "explanation": "Un árbol de grupo de gestión soporta hasta seis niveles de profundidad, sin incluir el nivel de raíces o el nivel de suscripción. Un solo directorio puede tener hasta 10.000 grupos de gestión."
+   "explanation": "Un árbol de grupos de administración admite hasta seis niveles de profundidad, sin contar los niveles raíz y de suscripción. Un directorio puede albergar hasta 10 000 grupos de administración."
   },
   "AZ900-T2-047": {
-   "stem": "Para cada declaración sobre el networking virtual de Azure, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación sobre redes virtuales de Azure, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Los subnets dividen el espacio de dirección de una red virtual en segmentos.",
-    "Los recursos en diferentes subredes de la misma red virtual no pueden comunicarse por defecto.",
-    "El tráfico entre redes virtuales entre pares viaja sobre la red de columna vertebral de Microsoft.",
-    "ExpressRoute conexiones viajan por internet público."
+    "Las subredes dividen el espacio de direcciones de una red virtual en segmentos.",
+    "Los recursos de distintas subredes de una misma red virtual no pueden comunicarse de forma predeterminada.",
+    "El tráfico entre redes virtuales emparejadas circula por la red troncal de Microsoft.",
+    "Las conexiones de ExpressRoute pasan por Internet público."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Subnets dividen el espacio de dirección de una red virtual, y por defecto los recursos en cualquier subred de la misma red virtual pueden llegarse a la otra. El tráfico de vehículos se queda en la columna vertebral de Microsoft, y ExpressRoute es una conexión privada que no utiliza el Internet público."
+   "explanation": "Las subredes dividen el espacio de direcciones de una red virtual. De forma predeterminada, los recursos de cualquier subred de una misma red virtual pueden comunicarse. El tráfico entre redes virtuales emparejadas permanece en la red troncal de Microsoft y ExpressRoute es una conexión privada que no usa Internet público."
   },
   "AZ900-T2-048": {
-   "stem": "¿Cuáles son las dos declaraciones sobre Azure CLI y Azure PowerShell? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre la CLI de Azure y Azure PowerShell son verdaderas? (Elige dos).",
    "options": [
-    "Ambos pueden ejecutarse en Windows, Linux y macOS",
-    "Ambos requieren una licencia pagada separada",
-    "Azure PowerShell funciona sólo dentro del portal",
-    "Ambos están disponibles en Azure Cloud Shell",
-    "Sólo Azure CLI puede crear máquinas virtuales"
+    "Ambas pueden ejecutarse en Windows, Linux y macOS",
+    "Ambas requieren una licencia de pago independiente",
+    "Azure PowerShell solo funciona dentro del portal",
+    "Ambas están disponibles en Azure Cloud Shell",
+    "Solo la CLI de Azure puede crear máquinas virtuales"
    ],
-   "explanation": "Azure CLI y Azure PowerShell son herramientas de línea de comandos libres y multiplataforma que pueden hacer las mismas cosas que el portal, y ambos vienen preinstalados en Cloud Shell. Cualquiera puede crear máquinas virtuales; la elección es sobre todo sobre qué sintaxis prefieres."
+   "explanation": "La CLI de Azure y Azure PowerShell son herramientas gratuitas y multiplataforma de línea de comandos con las mismas capacidades que el portal. Ambas vienen preinstaladas en Cloud Shell y pueden crear máquinas virtuales; la elección depende principalmente de la sintaxis que prefieras."
   },
   "AZ900-T2-049": {
-   "stem": "¿Cuáles son las características de la informática sin servidor? (Elija dos.)",
+   "stem": "¿Cuáles son dos características del cómputo sin servidor? (Elige dos).",
    "options": [
-    "El código debe funcionar en un host físico dedicado",
-    "Usted paga por un número fijo de servidores cada mes",
-    "Usted elige y remplaza el sistema operativo",
+    "El código debe ejecutarse en un host físico dedicado",
+    "Pagas por un número fijo de servidores cada mes",
+    "Eliges el sistema operativo y aplicas sus parches",
     "El proveedor administra y escala los servidores",
-    "Sólo se factura mientras su código se ejecuta"
+    "Solo se factura mientras se ejecuta el código"
    ],
-   "explanation": "Serverless significa que el proveedor administra los servidores y los escala automáticamente, y paga el tiempo que su código se ejecuta en realidad. Elegir y remiendo el sistema operativo es lo que hace con las máquinas virtuales IaaS."
+   "explanation": "Sin servidor significa que el proveedor administra y escala los servidores automáticamente, y pagas por el tiempo real de ejecución del código. Elegir el sistema operativo y aplicar sus parches son tareas que corresponden a las máquinas virtuales IaaS."
   },
   "AZ900-T2-050": {
-   "stem": "Una empresa tiene licencias de Windows Server con Garantía de Software. ¿Qué oferta permite que utilice esas licencias para reducir el costo de Azure VMs?",
+   "stem": "Una empresa dispone de licencias de Windows Server con Software Assurance. ¿Qué oferta le permite usar esas licencias para reducir el costo de las máquinas virtuales de Azure?",
    "options": [
     "Azure Spot Virtual Machines",
     "Azure Hybrid Benefit",
     "Cuenta gratuita de Azure",
-    "Plan de ahorro de Azure para computación"
+    "Plan de ahorro de Azure para cómputo"
    ],
-   "explanation": "Azure Hybrid Benefit le permite aplicar licencias de Windows Server y SQL Server elegibles en locales con Garantía de Software a Azure, por lo que paga una tarifa reducida. Los planes de ahorro y las VM Spot reducen los costos de otras maneras y no utilizan licencias existentes."
+   "explanation": "Azure Hybrid Benefit permite aplicar licencias locales aptas de Windows Server y SQL Server con Software Assurance a Azure para pagar una tarifa reducida. Los planes de ahorro y las máquinas virtuales Spot reducen costos de otras maneras, sin usar licencias existentes."
   },
   "AZ900-D-001": {
-   "stem": "¿Qué declaración describe el modelo basado en el consumo?",
+   "stem": "¿Qué afirmación describe el modelo basado en el consumo?",
    "options": [
-    "Usted paga una cuota plana que cubre el uso ilimitado",
+    "Pagas una tarifa fija que cubre el uso ilimitado",
     "Pagas por los recursos que utilizas, sin costo inicial",
-    "Usted compra una cantidad fija de capacidad adicional cada año",
-    "Usted paga por hardware tamaño a su mayor demanda"
+    "Compras una cantidad fija de capacidad adicional cada año",
+    "Pagas por adelantado hardware dimensionado para la demanda máxima"
    ],
-   "explanation": "El modelo basado en el consumo significa que no hay costos iniciales, no hay necesidad de comprar y gestionar infraestructura que no podría utilizar, y pagar sólo por recursos adicionales cuando los necesite. Prepagar para la capacidad máxima es el patrón en el local que reemplaza."
+   "explanation": "El modelo basado en el consumo elimina los costos iniciales y la necesidad de comprar y administrar infraestructura que quizá no utilices. Solo pagas por los recursos adicionales cuando los necesitas. El pago anticipado de capacidad para atender picos de demanda es característico del modelo local al que sustituye."
   },
   "AZ900-D-002": {
-   "stem": "Un equipo quiere acoger una aplicación web y una API con ranuras de autoescalamiento y despliegue incorporados, sin gestionar máquinas virtuales. ¿Qué opción encaja?",
+   "stem": "Un equipo quiere alojar una aplicación web y una API con escalado automático integrado y ranuras de implementación, sin administrar máquinas virtuales. ¿Qué opción se ajusta a sus necesidades?",
    "options": [
     "Azure Virtual Desktop",
     "Azure Dedicated Host",
     "Azure Virtual Machines",
     "Azure App Service"
    ],
-   "explanation": "Azure App Service es un PaaS totalmente gestionado para aplicaciones web, API y terminales móviles, con autoescalamiento, ranuras de implementación y construídas CI/CD. Las máquinas virtuales dejarían al equipo gestionando el sistema operativo y el servidor web."
+   "explanation": "Azure App Service es una PaaS totalmente administrada para aplicaciones web, API y servicios de back-end móviles, con escalado automático, ranuras de implementación e integración y entrega continuas (CI/CD). Virtual Machines dejaría al equipo a cargo del sistema operativo y del servidor web."
   },
   "AZ900-D-003": {
    "stem": "¿Qué hace la calculadora de precios de Azure?",
    "options": [
-    "Bloquea cualquier despliegue que repasara un presupuesto establecido",
-    "Recomienda formas de reducir su gasto actual",
-    "Muestra la cantidad que te pagaron el mes pasado",
-    "Gastos estimados para los servicios antes de desplegarlos"
+    "Bloquea cualquier implementación que supere un presupuesto establecido",
+    "Recomienda formas de reducir el gasto actual",
+    "Muestra el importe facturado el mes pasado",
+    "Estima el costo de los servicios antes de implementarlos"
    ],
-   "explanation": "La calculadora de precios le permite elegir servicios, regiones, niveles y opciones para estimar costos por adelantado. No ve su factura real; el gasto pasado se muestra en Cost Management y las recomendaciones de ahorro vienen de Azure Advisor."
+   "explanation": "La calculadora de precios permite elegir servicios, regiones, niveles y opciones para estimar costos por adelantado. No tiene acceso a tu factura real: Cost Management muestra el gasto histórico y Azure Advisor ofrece recomendaciones de ahorro."
   },
   "AZ900-D-004": {
-   "stem": "¿Cuál es un método de inicio sin contraseña?",
+   "stem": "¿Cuál es un método de inicio de sesión sin contraseña?",
    "options": [
-    "Contraseña compartida guardada en una bóveda",
+    "Contraseña compartida guardada en un almacén seguro",
     "Contraseña más preguntas de seguridad",
-    "La contraseña larga cambia cada 30 días",
-    "clave de seguridad FIDO2"
+    "Contraseña larga que se cambia cada 30 días",
+    "Llave de seguridad FIDO2"
    ],
-   "explanation": "Métodos sin contraseña reemplazan la contraseña con algo que tienes más algo que eres o sabes, como Windows Hello for Business, la aplicación Microsoft Authenticator o una clave de seguridad FIDO2. Toda otra opción todavía depende una contraseña."
+   "explanation": "Los métodos sin contraseña sustituyen la contraseña por algo que tienes junto con algo que eres o sabes. Ejemplos: Windows Hello para empresas, la aplicación Microsoft Authenticator o una llave de seguridad FIDO2. Todas las demás opciones dependen de una contraseña."
   },
   "AZ900-D-005": {
    "stem": "¿Qué es Bicep?",
    "options": [
     "Herramienta de línea de comandos para copiar grandes cantidades de datos a Azure",
-    "Servicio que administra servidores en otras nubes",
-    "Idioma declarado para el despliegue de recursos Azure",
-    "Salario de Azure en sus regiones"
+    "Servicio que administra servidores de otras nubes",
+    "Lenguaje declarativo para implementar recursos de Azure",
+    "Panel de interrupciones de Azure en tus regiones"
    ],
-   "explanation": "Bicep es un lenguaje declarativo para la infraestructura como código en Azure, con una sintaxis más simple que la plantilla ARM JSON, a la que se compila. Datos de copia es AzCopy, los outages son Service Health, y la administración de servidores en otras nubes es Azure Arc."
+   "explanation": "Bicep es un lenguaje declarativo de infraestructura como código para Azure. Su sintaxis es más simple que la de JSON de las plantillas ARM, al que se compila. AzCopy copia datos, Service Health muestra interrupciones y Azure Arc administra servidores en otras nubes."
   },
   "AZ900-D-006": {
-   "stem": "Una empresa contable quiere una aplicación de gestión de relaciones con clientes (CRM) que el personal abra en un navegador, sin software para mantener. ¿Qué tipo de servicio es este?",
+   "stem": "Una firma de contabilidad quiere una aplicación de gestión de relaciones con clientes (CRM) lista para usar en el navegador, sin mantener software. ¿De qué tipo de servicio se trata?",
    "options": [
     "Nube híbrida",
     "Infraestructura como servicio (IaaS)",
     "Software como servicio (SaaS)",
     "Plataforma como servicio (PaaS)"
    ],
-   "explanation": "Una aplicación terminada entregada en Internet y mantenida por el proveedor es SaaS. PaaS daría a la firma una plataforma para construir su propio CRM, que no es lo que quiere."
+   "explanation": "Una aplicación terminada que se ofrece por internet y que mantiene el proveedor es SaaS. PaaS proporcionaría a la firma una plataforma para crear su propio CRM, que no es lo que busca."
   },
   "AZ900-D-007": {
-   "stem": "¿Cuál es la relación entre los centros de datos Azure y las regiones de Azure?",
+   "stem": "¿Qué relación hay entre los centros de datos y las regiones de Azure?",
    "options": [
     "Los centros de datos y las regiones son lo mismo",
-    "Cada región de Azure es exactamente un edificio único de centro de datos",
+    "Cada región de Azure es exactamente un único edificio de centro de datos",
     "Un centro de datos contiene varias regiones de Azure",
-    "Una región contiene uno o más centros de datos juntos"
+    "Una región contiene uno o más centros de datos cercanos"
    ],
-   "explanation": "Los centros de datos Azure son instalaciones llenas de servidores, agrupadas en regiones. Una región es una zona geográfica con al menos uno, y a menudo varios, centros de datos cercanos y conectados por una red de baja latencia."
+   "explanation": "Los centros de datos de Azure son instalaciones llenas de servidores, agrupadas en regiones. Una región es un área geográfica con al menos un centro de datos, y con frecuencia varios, cercanos y conectados mediante una red de baja latencia."
   },
   "AZ900-D-008": {
-   "stem": "Los datos se leen ahora y después, se mantienen durante unos 45 días, y deben estar disponibles inmediatamente cuando se solicite. ¿Qué acceso más alto equilibra el almacenamiento y el costo de acceso?",
+   "stem": "Un conjunto de datos se consulta ocasionalmente, se conserva durante unos 45 días y debe estar disponible de inmediato al solicitarlo. ¿Qué nivel de acceso ofrece un mejor equilibrio entre costo de almacenamiento y acceso?",
    "options": [
-    "Cool",
-    "Hot",
-    "Cold",
-    "Archive"
+    "Esporádico (Cool)",
+    "Frecuente (Hot)",
+    "Frío (Cold)",
+    "Archivo (Archive)"
    ],
-   "explanation": "Trajes frescos accesos sin frecuencia datos mantenidos al menos 30 días, a un costo de almacenamiento menor que Hot. Cold espera al menos 90 días, así que eliminar después de 45 días trae un cargo de eliminación temprana, y Archivo está fuera de línea y necesita horas de rehidratación."
+   "explanation": "El nivel Cool es adecuado para datos de acceso poco frecuente que se conservan al menos 30 días, con menor costo de almacenamiento que Hot. Cold prevé al menos 90 días, por lo que eliminar datos tras 45 días genera un cargo por eliminación anticipada. Archive está fuera de línea y necesita horas para rehidratar los datos."
   },
   "AZ900-D-009": {
-   "stem": "Un pequeño negocio sin personal de TI quiere lanzar un sitio web rápidamente sin comprar ningún hardware. ¿Qué modelo de nube se adapta mejor?",
+   "stem": "Una pequeña empresa sin personal de TI quiere lanzar rápidamente un sitio web sin comprar hardware. ¿Qué modelo de nube es más adecuado?",
    "options": [
     "Nube híbrida",
     "Centro de datos local",
     "Nube privada",
     "Nube pública"
    ],
-   "explanation": "Una nube pública no tiene gasto de capital y le permite proporcionar rápidamente, que se adapta a un pequeño negocio sin hardware o personal. Una nube privada o híbrida necesita infraestructura que el negocio tendría que comprar o ejecutar."
+   "explanation": "La nube pública no requiere inversión de capital y permite aprovisionar recursos rápidamente, lo que conviene a una pequeña empresa sin hardware ni personal de TI. Una nube privada o híbrida requiere infraestructura que la empresa tendría que comprar o administrar."
   },
   "AZ900-D-010": {
-   "stem": "En un conjunto de disponibilidad, ¿qué representa un dominio de falla?",
+   "stem": "En un conjunto de disponibilidad, ¿qué representa un dominio de error?",
    "options": [
-    "Grupo de VM que comparten potencia y hardware de red",
-    "Grupo de MV reanudado para el mantenimiento previsto",
-    "Conjunto de VMs creados a partir de una imagen",
-    "Región separada Azure utilizada para la fracción"
+    "Un grupo de máquinas virtuales que comparten hardware de alimentación y red",
+    "Un grupo de máquinas virtuales que se reinician juntas durante el mantenimiento planificado",
+    "Un conjunto de máquinas virtuales creadas a partir de la misma imagen",
+    "Una región de Azure independiente que se utiliza para la conmutación por error"
    ],
-   "explanation": "Un dominio de falla es un grupo de VMs que comparten una fuente de alimentación común y un interruptor de red, como un rack, por lo que una falla de hardware afecta sólo ese dominio. Un grupo reiniciado juntos para el mantenimiento planificado es un dominio de actualización."
+   "explanation": "Un dominio de error es un grupo de máquinas virtuales que comparten una fuente de alimentación y un conmutador de red, como en un bastidor. Un fallo de hardware solo afecta a ese dominio. El grupo que se reinicia junto durante el mantenimiento planificado es un dominio de actualización."
   },
   "AZ900-D-011": {
-   "stem": "Se alcanza un umbral de presupuesto de Cost Management. ¿Qué sucede por defecto?",
+   "stem": "Se alcanza un umbral de presupuesto de Cost Management. ¿Qué sucede de forma predeterminada?",
    "options": [
-    "Se detiene todo recurso en el ámbito",
+    "Se detienen todos los recursos del ámbito",
     "Se envía una alerta y los recursos siguen funcionando",
-    "Se bloquean nuevos despliegues en el ámbito",
-    "La suscripción está desactivada hasta el mes próximo"
+    "Se bloquean las nuevas implementaciones del ámbito",
+    "Se deshabilita la suscripción hasta el mes siguiente"
    ],
-   "explanation": "Los presupuestos elevan alertas cuando el gasto cruza los umbrales que estableces; por su cuenta no paran ni bloquean nada. Puedes vincular un presupuesto a un grupo de acción para automatizar una respuesta, pero eso es algo que te creas."
+   "explanation": "Los presupuestos generan alertas al superar los umbrales de gasto que estableces. Por sí solos, no detienen ni bloquean nada. Puedes vincular un presupuesto a un grupo de acciones para automatizar una respuesta, pero debes configurarlo."
   },
   "AZ900-D-012": {
-   "stem": "¿Qué combinación de inicio de sesión es la autenticación multifactorial?",
+   "stem": "¿Qué combinación de inicio de sesión constituye autenticación multifactor?",
    "options": [
     "Nombre de usuario y contraseña",
     "Contraseña y respuesta a una pregunta de seguridad",
-    "Contraseña y un código de aplicación Authenticator",
-    "Dos contraseñas diferentes"
+    "Contraseña y código de la aplicación Authenticator",
+    "Dos contraseñas distintas"
    ],
-   "explanation": "MFA necesita dos o más tipos diferentes de evidencia: algo que usted sabe, algo que usted tiene y algo que usted es. Una contraseña y un código de una aplicación de teléfono se combinan sabiendo con tener. Una contraseña y una pregunta de seguridad son las dos cosas que usted sabe."
+   "explanation": "La MFA requiere dos o más tipos distintos de evidencia: algo que sabes, algo que tienes y algo que eres. Una contraseña y un código de una aplicación del teléfono combinan conocimiento y posesión. Una contraseña y una pregunta de seguridad corresponden ambas a algo que sabes."
   },
   "AZ900-D-013": {
-   "stem": "Azure Advisor marca una VM cuya CPU ha estado casi inactivo durante semanas y sugiere cambiar el tamaño o cerrarlo. ¿En qué categoría de Asesor se encuentra esta recomendación?",
+   "stem": "Azure Advisor detecta una máquina virtual cuya CPU ha estado casi inactiva durante semanas y sugiere cambiar su tamaño o apagarla. ¿En qué categoría de Advisor se encuentra esta recomendación?",
    "options": [
     "Costo",
-    "Excelencia operacional",
-    "Fiabilidad",
+    "Excelencia operativa",
+    "Confiabilidad",
     "Seguridad"
    ],
-   "explanation": "Las recomendaciones para el tamaño correcto o la cancelación de los recursos infrautilizados aparecen bajo costo, porque reducen el gasto. Otras categorías del asesor son Confiabilidad, Seguridad, Rendimiento y excelencia operacional."
+   "explanation": "Las recomendaciones para ajustar el tamaño o apagar recursos infrautilizados pertenecen a Costo, pues reducen el gasto. Las demás categorías de Advisor son Confiabilidad, Seguridad, Rendimiento y Excelencia operativa."
   },
   "AZ900-D-014": {
-   "stem": "Para cada declaración, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "El escalado horizontal añade o elimina los casos de un recurso.",
-    "El escalado vertical añade más máquinas virtuales detrás de un balanceador de carga.",
-    "Alta disponibilidad significa que un servicio sigue funcionando incluso cuando algunos componentes fallan.",
+    "El escalado horizontal agrega o elimina instancias de un recurso.",
+    "El escalado vertical agrega más máquinas virtuales detrás de un equilibrador de carga.",
+    "La alta disponibilidad significa que un servicio sigue funcionando aunque fallen algunos componentes.",
     "La escalabilidad significa que el costo de un recurso nunca cambia."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El escalado horizontal cambia el número de instancias; el escalado vertical cambia el tamaño de una instancia. La alta disponibilidad mantiene un servicio hasta a pesar de los fracasos, medidos contra un SLA. Los cambios de escala cuestan, porque pagas los recursos que escalas o se agotan."
+   "explanation": "El escalado horizontal cambia el número de instancias y el vertical cambia el tamaño de una instancia. La alta disponibilidad mantiene un servicio activo pese a las fallas y se mide según un acuerdo de nivel de servicio (SLA). El escalado modifica el costo porque pagas por los recursos que agregas al escalar vertical u horizontalmente."
   },
   "AZ900-D-015": {
-   "stem": "Una empresa debe instalar software de seguridad personalizado en el nivel del sistema operativo de sus servidores. ¿Qué tipo de servicio permite esto?",
+   "stem": "Una empresa debe instalar software de seguridad personalizado a nivel del sistema operativo de sus servidores. ¿Qué tipo de servicio lo permite?",
    "options": [
     "Infraestructura como servicio (IaaS)",
-    "Funciones sin servidor con los desencadenantes del evento",
+    "Funciones sin servidor con desencadenadores de eventos",
     "Plataforma como servicio (PaaS)",
     "Software como servicio (SaaS)"
    ],
-   "explanation": "Sólo IaaS da el control de cliente del sistema operativo, por lo que es el tipo de servicio que permite a los agentes y controladores de nivel OS. En PaaS, SaaS y sin servidor el proveedor administra el sistema operativo."
+   "explanation": "Solo IaaS otorga al cliente control sobre el sistema operativo, permitiendo instalar agentes y controladores a ese nivel. En PaaS, SaaS y los servicios sin servidor, el proveedor administra el sistema operativo."
   },
   "AZ900-D-016": {
-   "stem": "Un equipo crea un VM, un disco y una red virtual para una prueba de dos semanas y quiere eliminarlos todos a la vez después. ¿Qué debe hacer?",
+   "stem": "Un equipo crea una máquina virtual, un disco y una red virtual para una prueba de dos semanas. Después quiere eliminarlos todos a la vez. ¿Qué debe hacer?",
    "options": [
     "Ponerlos en un grupo de recursos y eliminar el grupo",
-    "Ponerlos en un grupo de gestión dedicado y eliminarlo",
-    "Colocarlos en una zona de disponibilidad y deshabilitarlos",
-    "Etiquetalos como temporales y luego eliminar la etiqueta"
+    "Ponerlos en un grupo de administración dedicado y eliminarlo",
+    "Colocarlos en una zona de disponibilidad y deshabilitarla",
+    "Etiquetarlos como temporales y luego eliminar la etiqueta"
    ],
-   "explanation": "Los recursos que comparten un ciclo de vida pertenecen a un grupo de recursos, y eliminar el grupo elimina cada recurso en él. Los grupos de administración tienen suscripciones, no recursos, y eliminar una etiqueta sólo elimina la etiqueta."
+   "explanation": "Los recursos que comparten un ciclo de vida deben estar en el mismo grupo de recursos, pues al eliminar el grupo se eliminan todos sus recursos. Los grupos de administración contienen suscripciones, no recursos, y eliminar una etiqueta solo elimina esa etiqueta."
   },
   "AZ900-D-017": {
-   "stem": "¿Qué servicio de almacenamiento está diseñado para grandes cantidades de datos no estructurados como imágenes, vídeos y copias de seguridad?",
+   "stem": "¿Qué servicio de almacenamiento está diseñado para grandes cantidades de datos no estructurados, como imágenes, video y copias de seguridad?",
    "options": [
     "Azure Files",
     "Azure Queue Storage",
     "Azure Table Storage",
     "Azure Blob Storage"
    ],
-   "explanation": "Blob Storage es almacenamiento de objetos para cantidades masivas de datos no estructurados, como imágenes, vídeo, audio, copias de seguridad y registros, alcanzados en HTTP o HTTPS. Table Storage contiene datos de clave estructurada y de atributos."
+   "explanation": "Blob Storage es almacenamiento de objetos para grandes volúmenes de datos no estructurados, como imágenes, video, audio, copias de seguridad y registros, a los que se accede mediante HTTP o HTTPS. Table Storage contiene datos estructurados de claves y atributos."
   },
   "AZ900-D-018": {
-   "stem": "¿Cuál es la diferencia clave entre las Azure Functions y las Azure Virtual Machines?",
+   "stem": "¿Cuál es una diferencia clave entre Azure Functions y Azure Virtual Machines?",
    "options": [
-    "Las máquinas virtuales no necesitan un sistema operativo parcheando por el cliente",
-    "Las funciones se escalan automáticamente y pueden facturar por ejecución",
-    "Las funciones otorgan el control completo del sistema operativo",
-    "Las máquinas virtuales facturan sólo cuando el código se activa"
+    "El cliente no necesita aplicar parches al sistema operativo de las máquinas virtuales",
+    "Functions se escala automáticamente y puede facturar por ejecución",
+    "Functions otorga control total del sistema operativo",
+    "Las máquinas virtuales solo se facturan cuando se desencadena el código"
    ],
-   "explanation": "Funciones no es compatible: se ejecuta código cuando un evento dispara, escala automáticamente y sólo puede cargar para el tiempo de ejecución. Una máquina virtual funciona y factura continuamente mientras se asigna, y el cliente administra y remplaza su sistema operativo."
+   "explanation": "Functions funciona sin servidor: ejecuta código cuando ocurre un evento, se escala automáticamente y puede cobrar solo por el tiempo de ejecución. Una máquina virtual funciona y genera cargos continuamente mientras está asignada, y el cliente administra su sistema operativo y le aplica parches."
   },
   "AZ900-D-019": {
-   "stem": "¿Qué declaración describe Microsoft Purview?",
+   "stem": "¿Qué afirmación describe Microsoft Purview?",
    "options": [
-    "Salario de Azure que te afecta",
-    "Herramienta que calcula el costo mensual de los servicios previstos de Azure",
-    "Servicio que impone reglas sobre configuración de recursos Azure",
-    "Familia de la gobernanza de los datos, las soluciones de riesgo y cumplimiento"
+    "Panel de interrupciones de Azure que te afectan",
+    "Herramienta que estima el costo mensual de los servicios de Azure planificados",
+    "Servicio que aplica reglas sobre la configuración de recursos de Azure",
+    "Familia de soluciones de gobernanza, riesgo y cumplimiento de datos"
    ],
-   "explanation": "Microsoft Purview reúne la gobernanza, el riesgo y el cumplimiento de los datos: mapea y cataloga datos a través de fuentes y ayuda a proteger información confidencial. Hacer cumplir reglas sobre configuración de recursos es Azure Policy, y los outages se muestran en Service Health."
+   "explanation": "Microsoft Purview reúne soluciones de gobernanza, riesgo y cumplimiento de datos: identifica y cataloga datos de distintas fuentes y ayuda a proteger información confidencial. Azure Policy aplica reglas sobre la configuración de los recursos y Service Health muestra interrupciones."
   },
   "AZ900-D-020": {
-   "stem": "Una empresa se queda sin capacidad local durante el procesamiento de fin de año y quiere enviar el trabajo extra a Azure sólo durante esas semanas. ¿Qué modelo permite esto?",
+   "stem": "Una empresa agota su capacidad local durante el procesamiento de fin de año y quiere enviar el trabajo adicional a Azure solo durante esas semanas. ¿Qué modelo lo permite?",
    "options": [
     "Nube híbrida",
-    "Multicloud",
+    "Multinube",
     "Nube comunitaria",
     "Nube privada"
    ],
-   "explanation": "Utilizar la capacidad de nube pública para cubrir el desbordamiento de un entorno en el local, a veces llamado nube desbordante, es un caso clásico de uso de nubes híbridas. Multicloud significa utilizar varios proveedores de nubes, lo que no es lo que necesita esta empresa."
+   "explanation": "Usar capacidad de la nube pública para absorber los picos de carga de un entorno local, práctica conocida como cloud bursting, es un caso clásico de nube híbrida. Multinube significa utilizar varios proveedores de nube, que no es lo que esta empresa necesita."
   },
   "AZ900-D-021": {
-   "stem": "¿Qué permite un solo signo-on (SSO)?",
+   "stem": "¿Qué permite el inicio de sesión único (SSO)?",
    "options": [
-    "Permitir un solo usuario por suscripción",
-    "Firmando sólo desde un dispositivo de empresa aprobado",
-    "Firmar una vez para llegar a muchas aplicaciones",
-    "Desactivar contraseñas para las cuentas de huéspedes"
+    "Permitir un único usuario por suscripción",
+    "Iniciar sesión solo desde un dispositivo empresarial autorizado",
+    "Iniciar sesión una vez para acceder a muchas aplicaciones",
+    "Deshabilitar las contraseñas de las cuentas de invitados"
    ],
-   "explanation": "SSO permite que un usuario firme en una sola vez y utilice esas credenciales para llegar a muchas aplicaciones y recursos. Menos contraseñas también significa menos para olvidar, reutilizar o haber robado."
+   "explanation": "SSO permite iniciar sesión una sola vez y usar esas credenciales para acceder a muchas aplicaciones y recursos. Tener menos contraseñas también reduce las posibilidades de olvidarlas, reutilizarlas o que las roben."
   },
   "AZ900-D-022": {
-   "stem": "¿Qué herramienta muestra la salud de cada servicio Azure en cada región, para cualquiera, sin firmar?",
+   "stem": "¿Qué herramienta muestra a cualquier persona el estado de todos los servicios de Azure en todas las regiones sin necesidad de iniciar sesión?",
    "options": [
     "Página de estado de Azure",
-    "Resource Health en la salud de los servicios",
+    "Resource Health en Service Health",
     "Log Analytics",
     "Azure Advisor"
    ],
-   "explanation": "La página de estado de Azure es una visión pública y global de la salud de los servicios de Azure en todas las regiones. Resource Health y Advisor necesitan que firmes y muestres información sobre tus propios recursos."
+   "explanation": "La página de estado de Azure ofrece una vista pública y global del estado de los servicios de Azure en todas las regiones. Resource Health y Advisor requieren iniciar sesión y muestran información de tus propios recursos."
   },
   "AZ900-D-023": {
-   "stem": "Bajo el modelo de responsabilidad compartida, que es siempre la responsabilidad del cliente, ¿cuál sea el tipo de servicio en la nube?",
+   "stem": "En el modelo de responsabilidad compartida, ¿qué es siempre responsabilidad del cliente, independientemente del tipo de servicio de nube?",
    "options": [
     "Cuentas e identidades",
     "Red física",
-    "Sistema operativo parcheando",
+    "Aplicación de parches al sistema operativo",
     "Hosts físicos"
    ],
-   "explanation": "El cliente siempre posee su información y datos, los dispositivos que se conectan a la nube, y sus cuentas e identidades. Los hosts físicos y la red física son siempre de Microsoft. El sistema operativo de parche se mueve entre los dos dependiendo de IaaS, PaaS o SaaS."
+   "explanation": "El cliente siempre es responsable de su información y datos, los dispositivos que se conectan a la nube y sus cuentas e identidades. Los hosts y la red físicos son siempre responsabilidad de Microsoft. La responsabilidad sobre los parches del sistema operativo cambia según se trate de IaaS, PaaS o SaaS."
   },
   "AZ900-D-024": {
-   "stem": "Coincide cada servicio Azure o Microsoft con su tipo de servicio en la nube.",
+   "stem": "Relaciona cada servicio de Azure o de Microsoft con su tipo de servicio de nube.",
    "rows": [
     "Azure Virtual Machines",
     "Azure App Service",
-    "Outlook en la web en Microsoft 365",
+    "Outlook en la web de Microsoft 365",
     "Azure SQL Database"
    ],
    "columns": [
@@ -1322,296 +1322,296 @@
     "PaaS",
     "SaaS"
    ],
-   "explanation": "Las máquinas virtuales cuyo sistema operativo gestionas son IaaS. App Service y Azure SQL Database son plataformas gestionadas donde Microsoft ejecuta el sistema operativo y el motor, que es PaaS. Outlook en la web es una aplicación terminada, que es SaaS."
+   "explanation": "Las máquinas virtuales cuyo sistema operativo administras son IaaS. App Service y Azure SQL Database son plataformas administradas en las que Microsoft gestiona el sistema operativo y el motor, por lo que son PaaS. Outlook en la web es una aplicación terminada y constituye SaaS."
   },
   "AZ900-D-025": {
-   "stem": "Para cada declaración sobre la jerarquía Azure, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación acerca de la jerarquía de Azure, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "El acceso concedido a una suscripción es heredado por sus grupos de recursos.",
+    "Los grupos de recursos heredan el acceso concedido a su suscripción.",
     "Un grupo de recursos puede contener recursos de más de una suscripción.",
-    "Un grupo de gestión puede contener otros grupos de gestión.",
-    "Un recurso puede ser trasladado a otro grupo de recursos sólo eliminando y recreando."
+    "Un grupo de administración puede contener otros grupos de administración.",
+    "La única forma de trasladar un recurso a otro grupo de recursos es eliminarlo y volver a crearlo."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El acceso y la política se reducen de una suscripción a sus grupos de recursos y recursos. Un grupo de recursos pertenece a una suscripción única, mientras que los grupos de gestión pueden anidado. La mayoría de los recursos se pueden mover entre grupos de recursos sin ser recreados."
+   "explanation": "El acceso y las directivas se heredan de una suscripción a sus grupos de recursos y recursos. Un grupo de recursos pertenece a una sola suscripción, mientras que los grupos de administración pueden anidarse. La mayoría de los recursos pueden trasladarse entre grupos sin volver a crearlos."
   },
   "AZ900-D-026": {
-   "stem": "Una cuenta de almacenamiento se puede llegar desde Internet en su URL pública. ¿Qué tipo de endpoint es este?",
+   "stem": "Se puede acceder a una cuenta de almacenamiento desde internet mediante su URL pública. ¿Qué tipo de punto de conexión es?",
    "options": [
-    "Punto final público",
+    "Punto de conexión público",
     "Punto de conexión privado",
-    "Punto final de pesquería",
-    "Subnet de la pasarela"
+    "Punto de conexión de emparejamiento",
+    "Subred de puerta de enlace"
    ],
-   "explanation": "Un punto final público es accesible desde Internet en una dirección pública. Un punto de referencia privado le da al servicio una dirección IP dentro de su red virtual para que pueda ser alcanzado en privado."
+   "explanation": "Un punto de conexión público es accesible desde internet mediante una dirección pública. Un punto de conexión privado asigna al servicio una dirección IP dentro de tu red virtual para acceder a él de forma privada."
   },
   "AZ900-D-027": {
-   "stem": "¿Qué tipo de cuenta de almacenamiento se recomienda para la mayoría de los escenarios y soporta blobs, archivos, colas y tablas?",
+   "stem": "¿Qué tipo de cuenta de almacenamiento se recomienda en la mayoría de escenarios y admite blobs, archivos, colas y tablas?",
    "options": [
-    "Compártelos de archivos Premium (FileStorage)",
-    "Blobs de bloques Premium",
-    "Bloques de página Premium",
-    "Propósito general estándar v2"
+    "Recursos compartidos de archivos prémium (FileStorage)",
+    "Blobs en bloques prémium",
+    "Blobs en páginas prémium",
+    "Uso general v2 estándar"
    ],
-   "explanation": "v2 de uso general estándar es la cuenta recomendada para la mayoría de los escenarios y soporta Blob Storage (incluyendo Data Lake Storage), Queue Storage, Table Storage y Azure Files. Los tipos de cuenta premium cada uno sirve un único tipo de almacenamiento."
+   "explanation": "La cuenta de uso general v2 estándar se recomienda en la mayoría de los escenarios y admite Blob Storage (incluido Data Lake Storage), Queue Storage, Table Storage y Azure Files. Cada tipo de cuenta prémium admite un solo tipo de almacenamiento."
   },
   "AZ900-D-028": {
-   "stem": "Para cada declaración sobre Azure Policy, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación acerca de Azure Policy, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Azure Policy puede impedir que se creen recursos no compatibles.",
-    "Una política asignada a un grupo de gestión se aplica a las suscripciones que se le aplican.",
-    "Azure Policy otorga permiso a los usuarios para crear recursos.",
-    "Azure Policy evalúa sólo los recursos creados después de que se le asignara la política."
+    "Azure Policy puede impedir que se creen recursos no conformes.",
+    "Una directiva asignada a un grupo de administración se aplica a las suscripciones que contiene.",
+    "Azure Policy concede a los usuarios permisos para crear recursos.",
+    "Azure Policy solo evalúa los recursos creados después de asignar la directiva."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Las políticas pueden negar despliegues no compatibles y son heredadas por los ámbitos de los niños, evalúan también los recursos existentes y los informan como no compatibles, con la rehabilitación disponible para algunos efectos. Permisos para actuar provienen de RBAC, no de la Política."
+   "explanation": "Las directivas pueden denegar implementaciones no conformes y los ámbitos secundarios las heredan. También evalúan recursos existentes y los identifican como no conformes; para algunos efectos se ofrece corrección. Los permisos para actuar proceden de RBAC, no de Policy."
   },
   "AZ900-D-029": {
-   "stem": "Coincide cada control a la capa profunda de defensa que pertenece.",
+   "stem": "Relaciona cada control con la capa de defensa en profundidad a la que pertenece.",
    "rows": [
-    "Acceso de placa y bloqueos en el centro de datos",
-    "Tráfico limitado entre los recursos con grupos de seguridad de red",
+    "Acceso mediante credencial y cerraduras en el centro de datos",
+    "Limitar el tráfico entre recursos mediante grupos de seguridad de red",
     "Cifrar los datos almacenados en reposo",
-    "Negar el tráfico de entrada por defecto"
+    "Denegar el tráfico entrante de forma predeterminada"
    ],
    "columns": [
     "Seguridad física",
     "Red",
     "Datos"
    ],
-   "explanation": "La capa física protege los edificios y el hardware. La capa de red limita la comunicación entre los recursos, negando por defecto y restringiendo el tráfico de entrada y salida. La capa de datos protege los datos mismos, por ejemplo con el cifrado."
+   "explanation": "La capa física protege los edificios y el hardware. La capa de red limita la comunicación entre recursos, denegando por defecto y restringiendo el tráfico entrante y saliente. La capa de datos protege los propios datos, por ejemplo, mediante cifrado."
   },
   "AZ900-D-030": {
-   "stem": "Para cada declaración sobre Azure Monitor, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Para cada afirmación acerca de Azure Monitor, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Application Insights puede probar si una aplicación web está disponible.",
-    "Alertas de Azure Monitor pueden usar un grupo de acción para enviar un correo electrónico o un mensaje de texto.",
-    "Log Analytics consultas están escritas en Kusto Query Language (KQL).",
-    "Azure Monitor puede recopilar datos sólo de recursos que se ejecutan en Azure."
+    "Application Insights puede comprobar si una aplicación web está disponible.",
+    "Las alertas de Azure Monitor pueden utilizar un grupo de acciones para enviar un correo electrónico o un mensaje de texto.",
+    "Las consultas de Log Analytics se escriben en el lenguaje de consultas Kusto (KQL).",
+    "Azure Monitor solo puede recopilar datos de recursos ejecutados en Azure."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Application Insights realiza pruebas de disponibilidad, alertas notifican a las personas a través de grupos de acción, y Log Analytics utiliza KQL. Azure Monitor también puede recopilar datos de locales y otros recursos de nube, por ejemplo a través de agentes y Azure Arc."
+   "explanation": "Application Insights realiza pruebas de disponibilidad, las alertas notifican a las personas mediante grupos de acciones y Log Analytics utiliza KQL. Azure Monitor también puede recopilar datos de recursos locales o de otras nubes, por ejemplo, mediante agentes y Azure Arc."
   },
   "AZ900-D-031": {
-   "stem": "¿Qué declaración describe la confiabilidad en la nube?",
+   "stem": "¿Qué afirmación describe la confiabilidad en la nube?",
    "options": [
-    "Añadiendo más recursos cuando aumenta la demanda de una aplicación",
-    "Capacidad del sistema para recuperarse de los fracasos y seguir trabajando",
-    "Gestión de cada recurso desde una sola línea de comando",
-    "Saber de antemano exactamente lo que un volumen de trabajo costará cada mes"
+    "Agregar más recursos cuando aumenta la demanda de una aplicación",
+    "Capacidad de un sistema para recuperarse de fallas y seguir funcionando",
+    "Administrar todos los recursos desde una sola línea de comandos",
+    "Saber de antemano exactamente cuánto costará una carga de trabajo cada mes"
    ],
-   "explanation": "La fiabilidad es la capacidad de un sistema para recuperarse de los fracasos y seguir funcionando, ayudado en Azure por una huella global y un diseño descentralizado. Saber los costos por adelantado es la previsibilidad de costos, y añadir recursos para la demanda es escalabilidad."
+   "explanation": "La confiabilidad es la capacidad de un sistema para recuperarse de fallas y seguir funcionando, favorecida en Azure por su presencia global y diseño descentralizado. Conocer los costos por adelantado corresponde a la previsibilidad del costo; agregar recursos según la demanda es escalabilidad."
   },
   "AZ900-D-032": {
-   "stem": "¿Cuáles son los beneficios de Azure ExpressRoute en comparación con una VPN en Internet? (Elija dos.)",
+   "stem": "¿Qué dos ventajas ofrece Azure ExpressRoute frente a una VPN por internet? (Elige dos opciones).",
    "options": [
-    "El tráfico no cruza la Internet pública",
-    "Funciona sin ninguna puerta de red virtual en absoluto",
+    "El tráfico no atraviesa internet público",
+    "Funciona sin ninguna puerta de enlace de red virtual",
     "Elimina la necesidad de una red virtual",
-    "Es gratis en cada nivel de ancho de banda",
-    "Latencia más consistente y mayor fiabilidad"
+    "Es gratuito para todos los anchos de banda",
+    "Latencia más uniforme y mayor confiabilidad"
    ],
-   "explanation": "Debido a que ExpressRoute utiliza una conexión privada, ofrece más fiabilidad, velocidades más rápidas, retrasos constantes y mayor seguridad que las conexiones típicas de Internet. Es un servicio pagado, y todavía conecta a las redes virtuales Azure a través de una puerta de entrada."
+   "explanation": "Como ExpressRoute establece una conexión privada, ofrece mayor confiabilidad, mayor velocidad, latencias más uniformes y mayor seguridad que las conexiones convencionales por internet. Es un servicio de pago que se conecta a las redes virtuales de Azure mediante una puerta de enlace."
   },
   "AZ900-D-033": {
-   "stem": "Un propietario intenta eliminar un recurso que tiene una cerradura de Eliminar. ¿Qué debe suceder primero?",
+   "stem": "Un usuario con el rol Propietario intenta eliminar un recurso protegido por un bloqueo de eliminación (Delete). ¿Qué debe ocurrir primero?",
    "options": [
-    "La cerradura debe ser retirada",
-    "El Propietario debe firmar de nuevo",
-    "El recurso debe ser etiquetado",
-    "Soporte de Microsoft debe aprobarlo"
+    "Se debe quitar el bloqueo",
+    "El propietario debe iniciar sesión de nuevo",
+    "Se debe etiquetar el recurso",
+    "El soporte técnico de Microsoft debe aprobarlo"
    ],
-   "explanation": "Para eliminar un recurso bloqueado, alguien con permiso para gestionar las cerraduras debe primero eliminar la cerradura; este paso adicional es lo que impide la eliminación accidental."
+   "explanation": "Los bloqueos se aplican a todos, incluidos los propietarios. Para eliminar un recurso bloqueado, una persona con permisos para administrar bloqueos debe quitar primero el bloqueo. Ese paso adicional evita la eliminación accidental."
   },
   "AZ900-D-034": {
-   "stem": "¿Qué declaración sobre PaaS es verdad?",
+   "stem": "¿Qué afirmación acerca de PaaS es verdadera?",
    "options": [
-    "El proveedor administra el OS, middleware y el tiempo de funcionamiento",
-    "El cliente remplaza el OS en cada uno de sus propios servidores",
-    "La aplicación está lista y sólo configurada",
-    "El cliente gestiona el hardware de red física"
+    "El proveedor administra el sistema operativo, el middleware y el entorno de ejecución",
+    "El cliente aplica parches al sistema operativo en cada uno de sus propios servidores",
+    "La aplicación está lista para usar y solo se configura",
+    "El cliente administra el hardware físico de red"
    ],
-   "explanation": "PaaS le da un entorno completo de desarrollo y despliegue: el proveedor administra el sistema operativo, el middleware y el tiempo de ejecución, y usted trae la aplicación. Una aplicación lista que sólo configura es SaaS."
+   "explanation": "PaaS ofrece un entorno completo para el desarrollo y la implementación: el proveedor administra el sistema operativo, el middleware y el entorno de ejecución, y tú aportas la aplicación. Una aplicación lista para usar que solo configuras es SaaS."
   },
   "AZ900-D-035": {
-   "stem": "¿Qué es un ejemplo de una región soberana de Azure?",
+   "stem": "¿Cuál es un ejemplo de una región soberana de Azure?",
    "options": [
-    "Cualquier par de región ubicado dentro de Europa",
+    "Cualquier par de regiones que se encuentre dentro de Europa",
     "Azure operado por 21Vianet en China",
-    "Zonas de disponibilidad en East US",
-    "Región que apoya Azure Arc"
+    "Zonas de disponibilidad del este de Estados Unidos (East US)",
+    "Región que admite Azure Arc"
    ],
-   "explanation": "Las regiones soberanas son casos de Azure físicamente aislados de la principal nube pública por el cumplimiento o razones legales: Azure Government en los EE.UU. y Azure operados por 21Vianet en China. Los pares de región y las zonas de disponibilidad son parte de Azure público."
+   "explanation": "Las regiones soberanas son instancias de Azure físicamente aisladas de la nube pública principal por razones legales o de cumplimiento: Azure Government en Estados Unidos y Azure operado por 21Vianet en China. Los pares de regiones y las zonas de disponibilidad forman parte de Azure público."
   },
   "AZ900-D-036": {
-   "stem": "¿Qué opción de almacenamiento proporciona volúmenes de nivel de bloques que se adjuntan a las máquinas virtuales Azure?",
+   "stem": "¿Qué opción de almacenamiento proporciona volúmenes a nivel de bloques que se conectan a las máquinas virtuales de Azure?",
    "options": [
     "Azure Queue Storage",
-    "contenedores Azure Blob",
-    "discos gestionados por Azure",
+    "Contenedores de Azure Blob",
+    "Discos administrados de Azure",
     "Azure Table Storage"
    ],
-   "explanation": "Azure Disk Storage proporciona discos gestionados, volúmenes de almacenamiento de nivel de bloque que Azure maneja y que se adhieren a VMs como discos físicos. Los contenedores Blob mantienen objetos alcanzados sobre HTTP, no volúmenes montados por un VM."
+   "explanation": "Azure Disk Storage proporciona discos administrados, volúmenes de almacenamiento a nivel de bloques que Azure administra y que se conectan a las máquinas virtuales como discos físicos. Los contenedores de blobs contienen objetos accesibles por HTTP, no volúmenes que monta una máquina virtual."
   },
   "AZ900-D-037": {
-   "stem": "Una empresa quiere reducir el costo de las máquinas virtuales que funcionan todo el tiempo. ¿Cuáles dos opciones reducen el precio en comparación con el pago-como-tú-go? (Elija dos.)",
+   "stem": "Una empresa quiere reducir el costo de las máquinas virtuales que funcionan continuamente. ¿Qué dos opciones ofrecen un precio menor que el pago por uso? (Elige dos opciones).",
    "options": [
-    "Azure Reservations",
-    "Plan de ahorro de Azure para computación",
-    "Tamaño de máquina virtual más grande con más memoria",
-    "Alertas métricas de Azure Monitor",
-    "Discos gestionados por SSD Premium"
+    "Reservas de Azure",
+    "Plan de ahorro de Azure para proceso",
+    "Máquina virtual de mayor tamaño con más memoria",
+    "Alertas de métricas de Azure Monitor",
+    "Discos administrados SSD prémium"
    ],
-   "explanation": "Reservas y planes de ahorros intercambian un compromiso de un año o tres años por un precio más bajo en el uso constante. Un tamaño VM más grande o discos premium aumentan la factura, y las alertas le ayudan a ver el gasto sin cambiar la tasa que paga."
+   "explanation": "Las reservas y los planes de ahorro ofrecen un precio menor a cambio de un compromiso de uno o tres años para uso constante. Una máquina virtual más grande o los discos prémium aumentan la factura; las alertas ayudan a vigilar el gasto, pero no modifican la tarifa que pagas."
   },
   "AZ900-D-038": {
-   "stem": "Se asigna un papel a un usuario en el ámbito de suscripción. ¿Dónde se aplica ese acceso?",
+   "stem": "Se asigna un rol a un usuario en el ámbito de una suscripción. ¿Dónde se aplica ese acceso?",
    "options": [
-    "Sólo a los recursos creados después de la asignación de la función",
-    "A cada otra suscripción que confía en el mismo inquilino de Microsoft Entra",
-    "A la suscripción y a todos los grupos de recursos y recursos en ella",
-    "Sólo a la suscripción en sí, no a nada dentro de ella"
+    "Solo a los recursos creados después de asignar el rol",
+    "A todas las demás suscripciones que confían en el mismo inquilino de Microsoft Entra",
+    "A la suscripción y a todos sus grupos de recursos y recursos",
+    "Solo a la suscripción misma, no a su contenido"
    ],
-   "explanation": "Las asignaciones de Azure RBAC se heredan: el acceso otorgado en un ámbito se aplica a cada niño, por lo que una asignación de suscripción cubre sus grupos de recursos y recursos, incluidos los creados más adelante. No alcanza otras suscripciones."
+   "explanation": "Las asignaciones de Azure RBAC se heredan: el acceso concedido a un ámbito se aplica a todos sus ámbitos secundarios. Una asignación a nivel de suscripción cubre sus grupos de recursos y recursos, incluidos los que se creen después. No se extiende a otras suscripciones."
   },
   "AZ900-D-039": {
-   "stem": "¿Qué es un beneficio de Azure Resource Manager?",
+   "stem": "¿Cuál es una ventaja de Azure Resource Manager?",
    "options": [
-    "Código de ejecución sin gestionar ningún servidor",
-    "Envío de grandes cantidades de datos en un dispositivo",
-    "Cifrar el tráfico en Internet público",
-    "Gestión de los recursos de una solución como grupo"
+    "Ejecutar código sin administrar servidores",
+    "Enviar grandes cantidades de datos en un dispositivo",
+    "Cifrar el tráfico a través de internet público",
+    "Administrar los recursos de una solución como grupo"
    ],
-   "explanation": "Resource Manager es la capa de implementación y gestión de Azure y permite implementar, gestionar y monitorizar los recursos de una solución como grupo, definir dependencias, aplicar control de acceso y etiquetas, y redistribuir consistentemente de plantillas."
+   "explanation": "Resource Manager es la capa de implementación y administración de Azure. Permite implementar, administrar y supervisar los recursos de una solución como grupo, definir dependencias, aplicar control de acceso y etiquetas, y volver a implementar de forma coherente mediante plantillas."
   },
   "AZ900-D-040": {
-   "stem": "Coincide cada necesidad al servicio de redes Azure que lo encuentre.",
+   "stem": "Relaciona cada necesidad con el servicio de red de Azure que la satisface.",
    "rows": [
-    "Conectar dos redes virtuales Azure privadamente",
-    "Tunel cifrado sobre Internet a una oficina de rama",
-    "Circuito privado dedicado desde un centro de datos de la empresa",
-    "Nombres de resolución para un dominio hospedado en Azure"
+    "Conectar dos redes virtuales de Azure de forma privada",
+    "Túnel cifrado por internet hasta una sucursal",
+    "Circuito privado dedicado desde el centro de datos de una empresa",
+    "Resolver nombres de un dominio alojado en Azure"
    ],
    "columns": [
-    "Puerta de enlace VPN",
+    "VPN Gateway",
     "ExpressRoute",
-    "VNet pares",
+    "Emparejamiento de redes virtuales",
     "Azure DNS"
    ],
-   "explanation": "VPN Gateway construye túneles cifrados a través de Internet, mientras que ExpressRoute es un circuito privado a través de un proveedor de conectividad. Azure DNS alberga dominios y resuelve sus nombres."
+   "explanation": "El emparejamiento conecta redes virtuales dentro de Azure. VPN Gateway crea túneles cifrados por internet, mientras que ExpressRoute proporciona un circuito privado a través de un proveedor de conectividad. Azure DNS aloja dominios y resuelve sus nombres."
   },
   "AZ900-D-041": {
-   "stem": "¿Cuáles son los dos usos comunes de las etiquetas de recursos? (Elija dos.)",
+   "stem": "¿Cuáles son dos usos habituales de las etiquetas de recursos? (Elige dos opciones).",
    "options": [
-    "Gastos de agrupación por proyecto o departamento",
-    "Acceso de los usuarios a un grupo de recursos",
-    "Evitar la eliminación de un recurso",
+    "Agrupar costos por proyecto o departamento",
+    "Conceder a los usuarios acceso a un grupo de recursos",
+    "Impedir la eliminación de un recurso",
     "Cifrar los datos de un recurso",
-    "Encontrar recursos en un entorno"
+    "Localizar recursos de un mismo entorno"
    ],
-   "explanation": "Tags añadir metadatos para la gestión de recursos, reportajes de costos, operaciones y automatización, como marcar todo en el entorno de prueba o cargar costos de vuelta a un departamento. Encriptación, bloqueos y RBAC hacen los otros trabajos."
+   "explanation": "Las etiquetas agregan metadatos para administrar recursos, generar informes de costos, gestionar operaciones y automatizarlas. Sirven, por ejemplo, para marcar todo lo que pertenece al entorno de pruebas o imputar costos a un departamento. El cifrado, los bloqueos y RBAC cumplen las otras funciones."
   },
   "AZ900-D-042": {
-   "stem": "¿Qué servicio Azure es un ejemplo de computación sin servidor?",
+   "stem": "¿Qué servicio de Azure es un ejemplo de cómputo sin servidor?",
    "options": [
     "Azure Dedicated Host",
     "Azure Virtual Machines",
     "Azure Virtual Desktop",
     "Azure Functions"
    ],
-   "explanation": "Azure Functions ejecuta código impulsado por eventos sin servidores para administrar y puede facturar por ejecución. Máquinas virtuales, Host Dedicado y Virtual Desktop todos implican servidores que se asignan a usted si el código está funcionando o no."
+   "explanation": "Azure Functions ejecuta código en respuesta a eventos sin que tengas que administrar servidores y puede facturar por ejecución. Virtual Machines, Dedicated Host y Virtual Desktop implican servidores asignados a ti, tanto si el código se está ejecutando como si no."
   },
   "AZ900-D-043": {
-   "stem": "Un equipo está eligiendo PaaS en lugar de IaaS para una nueva aplicación web. ¿Qué dos ventajas ofrece PaaS? (Elija dos.)",
+   "stem": "Un equipo elige PaaS en lugar de IaaS para una nueva aplicación web. ¿Qué dos ventajas ofrece PaaS? (Elige dos opciones).",
    "options": [
-    "No hay responsabilidad por los datos propios del equipo",
-    "Control completo sobre el sistema operativo host",
-    "Herramientas de escalado y despliegue integradas",
+    "Ninguna responsabilidad sobre los datos propios del equipo",
+    "Control completo del sistema operativo del host",
+    "Herramientas integradas de escalado e implementación",
     "Libertad para instalar cualquier controlador en el servidor",
-    "No hay sistema operativo parcheando para el equipo"
+    "El equipo no tiene que aplicar parches al sistema operativo"
    ],
-   "explanation": "PaaS elimina la gestión del sistema operativo e incluye funciones de plataforma como autoescalamiento y ranuras de despliegue. El trade-off es control: los controladores y la configuración del host OS están fuera de los límites. Los datos mantienen la responsabilidad del cliente en cada tipo de servicio."
+   "explanation": "PaaS elimina la administración del sistema operativo e incluye funcionalidades de plataforma, como el escalado automático y las ranuras de implementación. A cambio, se pierde control: no se pueden modificar los controladores ni la configuración del sistema operativo del host. Los datos siguen siendo responsabilidad del cliente en todos los tipos de servicio."
   },
   "AZ900-D-044": {
-   "stem": "¿Qué dos límites proporciona una suscripción a Azure?",
+   "stem": "¿Qué dos límites establece una suscripción de Azure?",
    "options": [
-    "Recuperación y replicación de desastres",
-    "Control de facturación y acceso",
-    "Ubicación física y poder",
-    "Latencia de red y ancho de banda"
+    "Recuperación ante desastres y replicación",
+    "Facturación y control de acceso",
+    "Ubicación física y alimentación eléctrica",
+    "Latencia y ancho de banda de red"
    ],
-   "explanation": "Una suscripción es un límite de facturación, con sus propias facturas y facturas, y un límite de control de acceso, donde se pueden aplicar diferentes políticas de acceso. La ubicación física está establecida por regiones y zonas de disponibilidad, no suscripciones."
+   "explanation": "Una suscripción es un límite de facturación, con sus propios cargos y facturas, y de control de acceso, donde puedes aplicar distintas directivas de acceso. La ubicación física la determinan las regiones y las zonas de disponibilidad, no las suscripciones."
   },
   "AZ900-D-045": {
-   "stem": "¿Qué dos declaraciones sobre el nivel de acceso al Archivo son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre el nivel de acceso Archivo (Archive) son verdaderas? (Elige dos opciones).",
    "options": [
-    "Es el nivel de acceso predeterminado para nuevos bloques en una cuenta",
-    "Los bloques deben ser rehidratados antes de que puedan leerse",
-    "Lecturas completas en milisegundos",
-    "No tiene una duración mínima de almacenamiento",
+    "Es el nivel de acceso predeterminado de los blobs nuevos de una cuenta",
+    "Es necesario rehidratar los blobs antes de leerlos",
+    "Las lecturas se completan en milisegundos",
+    "No tiene un período mínimo de almacenamiento",
     "Tiene el menor costo de almacenamiento de los niveles de acceso"
    ],
-   "explanation": "Archive es el lugar más barato para almacenar bloques, pero están fuera de línea: debe rehidratarlos a un nivel en línea, que puede tomar horas, antes de leerlos. Los datos deben permanecer al menos 180 días, y Archivo no puede ser el nivel predeterminado de una cuenta."
+   "explanation": "Archive es el nivel de menor costo para almacenar blobs, pero estos están fuera de línea: debes rehidratarlos a un nivel en línea antes de leerlos, lo cual puede tardar horas. Los datos deben mantenerse al menos 180 días y Archive no puede ser el nivel predeterminado de una cuenta."
   },
   "AZ900-D-046": {
-   "stem": "¿Cuáles son los principios rectores de Zero Trust? (Elija dos.)",
+   "stem": "¿Cuáles son dos principios rectores de Confianza cero (Zero Trust)? (Elige dos opciones).",
    "options": [
-    "Rely en el cortafuegos perímetro",
+    "Depender del firewall perimetral",
     "Verificar explícitamente",
-    "Derechos de administración permanentes",
-    "Uso de acceso mínimo a privilegios",
+    "Conceder derechos de administrador permanentes",
+    "Usar acceso de privilegios mínimos",
     "Confiar en la red interna"
    ],
-   "explanation": "Zero Trust tiene tres principios rectores: verificar explícitamente, utilizar menos acceso a privilegios y asumir incumplimiento. Confiar en la red interna o el perímetro es el modelo más antiguo que Zero Trust reemplaza, y los derechos de administración permanente rompen menos privilegios."
+   "explanation": "Confianza cero tiene tres principios rectores: verificar explícitamente, usar acceso de privilegios mínimos y asumir que ya se ha producido una vulneración. Confiar en la red interna o el perímetro corresponde al modelo antiguo que sustituye Confianza cero. Los derechos de administrador permanentes infringen el principio de privilegios mínimos."
   },
   "AZ900-D-047": {
-   "stem": "¿Qué entornos de concha puedes elegir en Azure Cloud Shell?",
+   "stem": "¿Qué entornos de línea de comandos puedes elegir en Azure Cloud Shell?",
    "options": [
     "Bash y PowerShell",
-    "Bash sólo",
-    "PowerShell sólo",
-    "Comando Prompt sólo"
+    "Solo Bash",
+    "Solo PowerShell",
+    "Solo Símbolo del sistema"
    ],
-   "explanation": "Cloud Shell ofrece una experiencia de Bash y PowerShell en el navegador, y puede cambiar entre ellos. Azure CLI y Azure PowerShell están disponibles en cualquiera de los dos."
+   "explanation": "Cloud Shell ofrece entornos Bash y PowerShell en el navegador, y puedes alternar entre ambos. La CLI de Azure y Azure PowerShell están disponibles en cualquiera de los dos."
   },
   "AZ900-D-048": {
-   "stem": "¿Por qué los contenedores suelen empezar más rápido que las máquinas virtuales?",
+   "stem": "¿Por qué los contenedores suelen iniciarse más rápido que las máquinas virtuales?",
    "options": [
-    "Mantienen un sistema operativo completo de invitados funcionando cuando esté ocioso",
-    "Siempre se almacenan en discos gestionados SSD premium",
-    "Comparten el sistema operativo host en lugar de arrancar su propio",
-    "Cada uno corre por su propio host físico dedicado servidor independiente"
+    "Mantienen un sistema operativo invitado completo en ejecución cuando están inactivos",
+    "Siempre se almacenan en discos administrados SSD prémium",
+    "Comparten el sistema operativo del host en vez de iniciar uno propio",
+    "Cada uno se ejecuta en su propio servidor físico dedicado"
    ],
-   "explanation": "Un contenedor empaqueta una aplicación y sus dependencias, pero comparte el núcleo del sistema operativo del host. Así se evita arrancar un sistema operativo invitado. Una máquina virtual virtualiza el hardware y debe iniciar su propio sistema operativo completo."
+   "explanation": "Un contenedor empaqueta una aplicación y sus dependencias, pero comparte el núcleo del sistema operativo del host, por lo que no tiene que iniciar un sistema operativo invitado. Una máquina virtual virtualiza el hardware y debe iniciar su propio sistema operativo completo."
   },
   "AZ900-D-049": {
-   "stem": "Dos máquinas virtuales son del mismo tamaño y funcionan las mismas horas, pero uno cuesta más cada mes. ¿Cuál es la razón más probable?",
+   "stem": "Dos máquinas virtuales tienen el mismo tamaño y funcionan el mismo número de horas, pero una cuesta más cada mes. ¿Cuál es la razón más probable?",
    "options": [
-    "Tienen diferentes etiquetas",
-    "Están desplegados en diferentes regiones de Azure",
-    "Están en diferentes grupos de gestión",
-    "Están en diferentes grupos de recursos con diferentes nombres"
+    "Tienen distintas etiquetas",
+    "Están implementadas en distintas regiones de Azure",
+    "Están en distintos grupos de administración",
+    "Están en distintos grupos de recursos con nombres diferentes"
    ],
-   "explanation": "Los precios de Azure varían por región debido a los costos locales, por lo que el mismo tamaño de VM puede costar más en una región que otra. Grupos de recursos, etiquetas y grupos de gestión organizan recursos pero no cambian su precio."
+   "explanation": "Los precios de Azure varían según la región debido a los costos locales, por lo que una máquina virtual del mismo tamaño puede costar más en una región que en otra. Los grupos de recursos, las etiquetas y los grupos de administración organizan los recursos, pero no cambian su precio."
   },
   "AZ900-D-050": {
-   "stem": "¿Qué es un ejemplo de gestión en la nube, en lugar de la gestión de la nube?",
+   "stem": "¿Cuál es un ejemplo de administración en la nube, en lugar de administración de la nube?",
    "options": [
     "Recibir alertas automáticas basadas en métricas configuradas",
-    "Reemplazar automáticamente los recursos que fallan los controles de salud",
-    "Cambiar la configuración de un recurso en el portal Azure",
-    "Escalar automáticamente los recursos como cambios de demanda"
+    "Sustituir automáticamente los recursos que no superan las comprobaciones de estado",
+    "Cambiar la configuración de un recurso en el portal de Azure",
+    "Escalar automáticamente los recursos según cambia la demanda"
    ],
-   "explanation": "La gestión en la nube es cómo manejas tu entorno: a través del portal web, una interfaz de línea de comandos, APIs o PowerShell. Escalada automática, sustitución de recursos fallidos y alertas basadas en métricas son la gestión de la nube, que la plataforma hace para ti."
+   "explanation": "La administración en la nube se refiere a cómo administras tu entorno: mediante el portal web, una interfaz de línea de comandos, una API o PowerShell. El escalado automático, la sustitución de recursos que fallan y las alertas basadas en métricas forman parte de la administración de la nube, que la plataforma realiza por ti."
   }
  },
  "stimuli": {}

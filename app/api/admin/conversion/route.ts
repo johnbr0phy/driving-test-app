@@ -13,7 +13,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: 'conversion',
+      key: 'conversion-usd',
       ttlMs: ACCOUNT_REPORT_TTL_MS,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),

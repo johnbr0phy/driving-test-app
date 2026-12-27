@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/licensed-residential-appraiser-practice-test";
 
-const title = "Free Licensed Residential Appraiser Practice Test 2026";
+const title = "Free Licensed Residential Appraiser Practice Test 2027";
 const metaDescription =
   "200 original Licensed Residential Appraiser questions on the April 2026 AQB outline: market analysis, valuation, USPAP and statistics. Free to start.";
 const description =
@@ -58,7 +58,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Licensed Residential Appraiser Practice Test",
+      name: "Tigertest - Free Licensed Residential Appraiser Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -112,7 +112,7 @@ export default function AppraiserLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Licensed Residential Appraiser Practice Test 2026
+            Free Licensed Residential Appraiser Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/appraiser/dashboard"

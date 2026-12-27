@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/pmhnp-practice-test";
 
-const title = "Free PMHNP-BC Practice Test 2026 - ANCC Psychiatric NP Exam Prep";
+const title = "Free PMHNP-BC Practice Test 2027 - ANCC Psychiatric NP Exam Prep";
 const metaDescription =
   "PMHNP-BC practice: 200 original questions on psychopharmacology, clozapine, screening, emergencies, psychotherapy and HIPAA, weighted like ANCC's outline. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PMHNP practice test, PMHNP-BC practice exam, ANCC PMHNP exam questions, psychiatric nurse practitioner board exam, PMHNP boards 2026, psych NP certification practice, psychiatric mental health nurse practitioner exam",
+    "PMHNP practice test, PMHNP-BC practice exam, ANCC PMHNP exam questions, psychiatric nurse practitioner board exam, PMHNP boards 2027, psych NP certification practice, psychiatric mental health nurse practitioner exam",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function PmhnpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PMHNP-BC Practice Test 2026
+            Free PMHNP-BC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/pmhnp/dashboard"

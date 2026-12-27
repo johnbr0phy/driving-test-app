@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Paramedic Practice Test 2026 - NREMT Exam Prep";
+const title = "Free Paramedic Practice Test 2027 - NREMT Exam Prep";
 const metaDescription =
   "Free NREMT Paramedic practice tests: 200 ALS scenario questions on the 2024 test plan, from airway and cardiology to trauma, medical, operations and clinical judgment.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "paramedic practice test, NREMT paramedic practice test, paramedic exam questions, NREMT paramedic cognitive exam prep, paramedic practice exam 2026, free NREMT paramedic practice questions, paramedic test, NRP exam",
+    "paramedic practice test, NREMT paramedic practice test, paramedic exam questions, NREMT paramedic cognitive exam prep, paramedic practice exam 2027, free NREMT paramedic practice questions, paramedic test, NRP exam",
   alternates: {
     canonical: `${siteUrl}/paramedic-practice-test`,
   },
@@ -137,7 +137,7 @@ export default function ParamedicLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Paramedic Practice Test 2026
+            Free Paramedic Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/paramedic/dashboard"

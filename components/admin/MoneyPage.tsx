@@ -6,7 +6,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
-import { API_DAILY_SINCE, COST_SOURCES, COST_SOURCE_LABELS } from "@/lib/costs";
+import { fmtUsd, API_DAILY_SINCE, COST_SOURCES, COST_SOURCE_LABELS } from "@/lib/costs";
 import { estimatedTaxReserve, parseTaxReserveRate, isCovered, missingLabel, monthPeriods, profitRow, weekPeriods, type FixedCost, type MoneyResponse, type ProfitRow } from "@/lib/money";
 
 // The top of the /admin Money page: profit by week (12) and by month (6), and
@@ -14,9 +14,6 @@ import { estimatedTaxReserve, parseTaxReserveRate, isCovered, missingLabel, mont
 // sections sit under it (app/admin/page.tsx). Payload from /api/admin/money
 // (lib/server/moneyAdmin.ts); the math is lib/money.ts, run here so an edited
 // bill shows at once without rebuilding the costs.
-
-const fmtDollars = (cents: number) => `${cents < 0 ? "-" : ""}$${Math.round(Math.abs(cents) / 100).toLocaleString("en-US")}`;
-const fmtUsd = (cents: number) => (cents / 100).toLocaleString("en-US", { style: "currency", currency: "USD" });
 
 // Keep only a planning percentage in this browser; no tax records or API writes.
 const TAX_RATE_KEY = "tigertest.admin.tax-reserve-rate";
@@ -80,21 +77,21 @@ function ProfitTable({ rows, hasFixed, rateBps }: { rows: ProfitRow[]; hasFixed:
                       </p>
                     )}
                   </td>
-                  <td className="py-2 px-2 text-right tabular-nums">{fmtDollars(r.revenue)}</td>
+                  <td className="py-2 px-2 text-right tabular-nums">{fmtUsd(r.revenue)}{r.missingPayments ? <p className="text-xs">Excludes {r.missingPayments} missing USD</p> : null}</td>
                   {COST_SOURCES.map((s) =>
                     isCovered(s) ? (
                       <td key={s} className="py-2 px-2 text-right tabular-nums text-gray-400 dark:text-gray-500" title="Covered by plan credits, not counted in profit">
-                        {fmtDollars(r.costs[s])}
+                        {fmtUsd(r.costs[s])}
                       </td>
                     ) : (
                       <td key={s} className={`py-2 px-2 text-right tabular-nums ${r.missing.includes(s) ? "text-amber-700 dark:text-amber-400" : "text-gray-600 dark:text-gray-300"}`}>
-                        {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtDollars(r.costs[s])}
+                        {r.missing.includes(s) && r.costs[s] === 0 ? "?" : fmtUsd(r.costs[s])}
                       </td>
                     ),
                   )}
-                  <td className="py-2 px-2 text-right tabular-nums text-gray-600 dark:text-gray-300">{hasFixed ? fmtDollars(r.fixed) : <span className="text-gray-400">·</span>}</td>
+                  <td className="py-2 px-2 text-right tabular-nums text-gray-600 dark:text-gray-300">{hasFixed ? fmtUsd(r.fixed) : <span className="text-gray-400">·</span>}</td>
                   <td className={`py-2 px-2 text-right tabular-nums font-semibold ${r.profit < 0 ? "text-red-600 dark:text-red-400" : "text-gray-900 dark:text-gray-50"}`}>
-                    {fmtDollars(r.profit)}
+                    {r.missingPayments ? "Incomplete" : fmtUsd(r.profit)}
                   </td>
                   {rateBps !== null && (
                     <>

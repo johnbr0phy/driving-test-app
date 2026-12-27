@@ -5,7 +5,7 @@ const { applyDrillAnswer, mergeV2, preserveRemoteFirstAnswers, replayFirstAnswer
 const { creditFirstQuestion, dashboardProgress } = require('../lib/firstQuestionCredit.ts');
 const { reconcileCatalog } = require('../lib/reconcileCatalog.ts');
 
-const empty = () => ({ sessions: {}, results: [], drills: {}, basics: {}, goals: {}, questionStats: {}, firstQuestions: {} });
+const empty = () => ({ sessions: {}, results: [], drills: {}, basics: {}, questionStats: {}, firstQuestions: {} });
 const exam = 'wasscemath';
 const key = exam + ':number';
 const q = 'open';
@@ -57,10 +57,11 @@ test('a fresh D answer, not stale pre-reset work, is replayed on an authoritativ
 test('an answer while the account loads keeps its earned step; deleting it clears the step', () => {
   const before = empty();
   const after = credit(before, true);
-  const remote = { ...empty(), goals: { [exam]: 90 } };
+  const remote = { ...empty(), goals: { [exam]: 90 }, basics: { [key]: { done: true } } };
   const synced = withLocalChanges(mergeV2(before, remote), before, after);
   assert.equal(dashboard(synced).first, 1);
-  assert.equal(synced.goals[exam], 90);
+  assert.equal(synced.basics[key].done, true);
+  assert.equal('goals' in synced, false);
   assert.equal(dashboard(withLocalChanges(synced, synced, withoutExamV2(synced, exam))).first, 0);
 });
 

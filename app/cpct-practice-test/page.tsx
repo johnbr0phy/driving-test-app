@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CPCT/A Practice Test 2026 - Free NHA Patient Care Technician Questions";
+const title = "CPCT/A Practice Test 2027 - Free NHA Patient Care Technician Questions";
 const metaDescription =
   "Free-to-start CPCT/A (NHA) practice test: 200 original questions on the NHA CPCT/A test plan, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpct practice test, cpct/a practice test, nha cpct practice test, patient care technician practice test, pct exam practice, certified patient care technician exam, cpct exam questions, cpct/a 2026",
+    "cpct practice test, cpct/a practice test, nha cpct practice test, patient care technician practice test, pct exam practice, certified patient care technician exam, cpct exam questions, cpct/a 2027",
   alternates: {
     canonical: `${siteUrl}/cpct-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CPCT/A (NHA) Practice Test",
+      name: "Tigertest - Free CPCT/A (NHA) Practice Test 2027",
       description,
       url: `${siteUrl}/cpct-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function CpctaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPCT/A (NHA) Practice Test 2026
+            Free CPCT/A (NHA) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpcta/dashboard"

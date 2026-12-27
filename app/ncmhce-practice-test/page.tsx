@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NCMHCE Practice Test 2026 - Free Clinical Counseling Exam Questions";
+const title = "NCMHCE Practice Test 2027 - Free Clinical Counseling Exam Questions";
 const metaDescription =
   "Free NCMHCE practice test: 200 original clinical vignette questions on the NBCC content outline, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ncmhce practice test, ncmhce practice exam, ncmhce questions, nbcc clinical exam, clinical mental health counseling exam, lcmhc exam practice, lmhc exam practice, ncmhce 2026, ncmhce case study practice",
+    "ncmhce practice test, ncmhce practice exam, ncmhce questions, nbcc clinical exam, clinical mental health counseling exam, lcmhc exam practice, lmhc exam practice, ncmhce 2027, ncmhce case study practice",
   alternates: {
     canonical: `${siteUrl}/ncmhce-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NCMHCE Practice Test",
+      name: "Tigertest - Free NCMHCE Practice Test 2027",
       description,
       url: `${siteUrl}/ncmhce-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function NcmhceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCMHCE Practice Test 2026
+            Free NCMHCE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ncmhce/dashboard"

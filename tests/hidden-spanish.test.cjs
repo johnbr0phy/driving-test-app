@@ -85,16 +85,23 @@ test("a hidden v1 exam or state version is offered, served and labelled in its o
   }
 });
 
-test("a hidden v2 exam is offered, served and labelled in its original language only", async () => {
+test("hidden Spanish V2 practice falls back to English without hiding other translations", async () => {
   for (const id of v2) {
     const exam = EXAMS_V2.find(e => e.id === id);
     const entry = getCatalogEntry(id);
-    assert.deepEqual(v2Languages(exam), ["en"], id);
+    const other = require("../lib/v2/translationIds.json")[id] ?? [];
+    assert.ok(!other.includes("es"), id);
+    assert.deepEqual(v2Languages(exam), ["en", ...other], id);
+    for (const lang of other) {
+      assert.equal(v2Language(exam, lang), lang, id);
+      assert.deepEqual(v2BankRequest(id, lang), { kind: "v2", id, language: lang });
+      assert.equal((await getV2BankForAccess(exam, false, lang)).localizedCopy.language, lang, id);
+    }
     assert.equal(v2Language(exam, "es"), "en", id);
     assert.equal(testPageLanguage(exam.slug + "/dashboard", "es", { [id]: "es" }, null), "en", id);
     assert.equal(pageLanguage(exam.landingPath, "es"), "en", id);
     assert.deepEqual(v2BankRequest(id, "es"), { kind: "v2", id });
-    assert.deepEqual(entry.languages, ["en"], id);
+    assert.deepEqual(entry.languages, ["en", ...other], id);
     assert.equal(landingIn(entry, "es"), exam.landingPath, id);
     assert.equal(catalogName(entry, "es"), entry.name, id);
     assert.deepEqual(getShareCard(id, "es"), getShareCard(id, "en"), id);

@@ -1,0 +1,103 @@
+{
+  "metaTitle": "AWS Data Engineer Associate 日本語模擬試験（2027年の練習用）｜DEA-C01 解説付き200問",
+  "metaDescription": "AWS Data Engineer Associate（DEA-C01）の解説付き練習問題200問。Kinesis、AWS Glue、Redshift、Athena、Step Functions、Lake Formation、KMSを分野別練習と各50問の模擬試験で学べます。",
+  "keywords": "AWS Data Engineer Associate, DEA-C01, AWS Glue, Redshift, 模擬試験",
+  "breadcrumb": {
+    "home": "ホーム",
+    "allTests": "試験一覧",
+    "current": "AWS Data Engineer Associate"
+  },
+  "h1": "AWS Data Engineer Associate 日本語模擬試験 2027",
+  "subtitle": "DEA-C01の4分野を網羅した200問を日本語で練習できます。登録不要で無料で始められます。",
+  "facts": {
+    "h2": "DEA-C01の模擬試験では何が出題されますか？",
+    "answer": "KinesisとFirehoseによる取り込み、AWS Glueでの変換、Redshiftの分散キーとソートキー、Athenaのパーティション設計、Step Functionsの実行方式、Lake Formationの権限管理やKMSのキー管理などを扱います。",
+    "tigertest": "Tigertestでは、各50問の模擬試験4回分と分野別の練習問題を用意しています。最初の練習は無料で、続きにはPremiumが必要です。",
+    "rows": [
+      {
+        "label": "データの取り込みと変換",
+        "value": "50問中13問"
+      },
+      {
+        "label": "データストアとカタログ",
+        "value": "50問中13問"
+      },
+      {
+        "label": "オーケストレーションと運用",
+        "value": "50問中15問"
+      },
+      {
+        "label": "セキュリティとガバナンス",
+        "value": "50問中9問"
+      }
+    ],
+    "footnote": "上記はTigertestの模擬試験の出題内訳です。練習の目標正答率は72%です。正答数からAWSの本試験のスコアを算出することはできません。",
+    "source": {
+      "name": "AWS Certified Data Engineer - Associate（DEA-C01）",
+      "url": "https://aws.amazon.com/certification/certified-data-engineer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "練習の進め方",
+    "cards": [
+      {
+        "h3": "分野を選んで練習",
+        "p": "まずはKinesisのシャードごとの上限を確認し、レコード数とデータ量から必要なシャード数を求めてみましょう。"
+      },
+      {
+        "h3": "模擬試験に挑戦",
+        "p": "50問に解答し、どの分野で失点したかを確認しましょう。"
+      },
+      {
+        "h3": "間違えた問題を復習",
+        "p": "解説で判断の根拠を確かめ、苦手な分野を練習してから再挑戦しましょう。"
+      }
+    ]
+  },
+  "topics": {
+    "h2": "練習できる分野",
+    "p": "4つの練習セットから、重点的に学びたい分野を選べます。",
+    "items": [
+      "データの取り込みと変換",
+      "データストアとカタログ",
+      "オーケストレーションと運用",
+      "セキュリティとガバナンス"
+    ]
+  },
+  "howToPass": {
+    "h2": "選択肢を見分けるポイント",
+    "steps": [
+      {
+        "h3": "取り込みの上限を単位ごとに確認する",
+        "p": "Kinesisでは毎秒の件数とバイト数の両方を確認し、Firehoseではバッファのサイズと時間のどちらに先に達するかを考えましょう。"
+      },
+      {
+        "h3": "クエリが読むデータ量を考える",
+        "p": "Athenaで日付によるパーティション分割と列指向形式のParquetが、それぞれどのデータの読み取りを減らすか整理しましょう。"
+      },
+      {
+        "h3": "共有先からアクセス経路をたどる",
+        "p": "別アカウントからの利用では、Lake Formationでの共有、Athenaのリソースリンク、KMSのキーポリシーとIAMポリシーの役割を区別しましょう。"
+      }
+    ]
+  },
+  "faqTitle": "よくある質問",
+  "faqs": [
+    {
+      "q": "本試験の合格スコアは何点ですか？",
+      "a": "100～1,000点の尺度で720点です。分野ごとに合格する必要はなく、総合スコアで判定されます。"
+    },
+    {
+      "q": "AWSの本試験と同じ問題ですか？",
+      "a": "いいえ。Tigertestが公開試験ガイドとAWSドキュメントを基に独自に作成した問題です。TigertestはAmazon Web Servicesと提携していません。"
+    },
+    {
+      "q": "DEA-C01の本試験は日本語で受験できますか？",
+      "a": "はい。AWSはDEA-C01の試験言語に日本語を含めています。Tigertestでは国やサイトの表示言語を変えずに、出題言語を切り替えられます。"
+    }
+  ],
+  "finalCta": {
+    "h2": "日本語の模擬試験に挑戦",
+    "p": "50問に解答して結果を確認しましょう。"
+  }
+}

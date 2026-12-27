@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/uk-amateur-radio-foundation-practice-test";
 
-const title = "Free UK Amateur Radio Foundation Practice Test 2026 - RSGB";
+const title = "Free UK Amateur Radio Foundation Practice Test 2027 - RSGB";
 const metaDescription =
   "Try the UK amateur radio Foundation practice test. Each of four tests has 26 questions, the RSGB pass mark of 19 and an explanation for every answer. Start free.";
 const description =
@@ -148,7 +148,7 @@ export default function UkhamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UK Amateur Radio Foundation Practice Test 2026
+            Free UK Amateur Radio Foundation Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uk-amateur-radio-foundation/dashboard"

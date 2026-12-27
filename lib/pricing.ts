@@ -171,20 +171,26 @@ export function formatPrice(price: PremiumPrice): string {
   }
 }
 
-/**
- * A payment's net revenue in US cents for /admin. Non-dollar payments carry
- * `amountUsdCents` (what Stripe settled in dollars, stored by the webhook);
- * a refund is taken off in the same proportion. A non-dollar payment without
- * it (should not happen) counts at the US list price.
- */
-export function paymentNetUsdCents(
-  p: { amount?: unknown; currency?: unknown; amountUsdCents?: unknown },
-  refundedInCurrency: number,
-): number {
-  const amount = typeof p.amount === "number" ? p.amount : 0;
-  const currency = typeof p.currency === "string" ? p.currency.toLowerCase() : "usd";
-  const net = Math.max(0, amount - refundedInCurrency);
-  if (currency === "usd") return net;
-  const usd = typeof p.amountUsdCents === "number" ? p.amountUsdCents : stripeUnitAmount(USD_PRICE);
-  return amount > 0 ? Math.round((usd * net) / amount) : 0;
+export type ReportPayment = {
+  amount?: unknown; currency?: unknown; amountUsdCents?: unknown; settlementMismatch?: unknown;
+  refundedCents?: unknown; refundedUsdCents?: unknown; status?: unknown;
+};
+
+const valid = (n: unknown): n is number => typeof n === "number" && Number.isSafeInteger(n) && n >= 0;
+
+export function paymentGrossUsdCents(p: ReportPayment): number | null {
+  if (p.settlementMismatch || typeof p.currency !== "string" || !p.currency) return null;
+  const gross = p.currency.toLowerCase() === "usd" ? p.amount : p.amountUsdCents;
+  return valid(gross) ? gross : null;
+}
+
+/** Revenue before fees. A refund can settle at a different FX rate, even on a full refund. */
+export function paymentNetUsdCents(p: ReportPayment): number | null {
+  const gross = paymentGrossUsdCents(p);
+  if (gross === null) return null;
+  const local = p.status === "refunded" ? p.amount : p.refundedCents ?? 0;
+  if (!valid(local) || (p.status === "partially_refunded" && !local)) return null;
+  if (!local) return gross;
+  const refund = String(p.currency).toLowerCase() === "usd" ? local : p.refundedUsdCents;
+  return valid(refund) ? gross - refund : null;
 }

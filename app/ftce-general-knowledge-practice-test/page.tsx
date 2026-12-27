@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ftce-general-knowledge-practice-test";
 
-const title = "Free FTCE General Knowledge Practice Test 2026 - GK Math, Reading & ELS";
+const title = "Free FTCE General Knowledge Practice Test 2027 - GK Math, Reading & ELS";
 const metaDescription =
   "FTCE General Knowledge practice: 200 original questions for the English Language Skills, Reading and Math subtests, with an explanation for each answer. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FTCE General Knowledge practice test, FTCE GK practice test, FTCE GK math practice, FTCE reading subtest practice, FTCE English Language Skills practice, Florida General Knowledge test 2026, FTCE 082 practice questions",
+    "FTCE General Knowledge practice test, FTCE GK practice test, FTCE GK math practice, FTCE reading subtest practice, FTCE English Language Skills practice, Florida General Knowledge test 2027, FTCE 082 practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -142,7 +142,7 @@ export default function FtcegkLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FTCE General Knowledge Practice Test 2026
+            Free FTCE General Knowledge Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ftce-general-knowledge/dashboard"

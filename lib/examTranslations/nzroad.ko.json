@@ -1,0 +1,53 @@
+{
+  "landingPath": "/ko/moui-gosa/nz-learner-licence",
+  "locale": "ko-KR",
+  "name": "뉴질랜드 1종 연습면허 한국어 모의고사",
+  "shortName": "뉴질랜드 1종",
+  "examLabel": "뉴질랜드 1종 연습면허",
+  "fullName": "뉴질랜드 1종 연습면허",
+  "trainingSets": {
+    "1": {
+      "name": "면허, 음주와 운전 환경",
+      "weightLabel": "35문항 중 8문항"
+    },
+    "2": {
+      "name": "교통 표지, 신호와 노면 표시",
+      "weightLabel": "35문항 중 6문항"
+    },
+    "3": {
+      "name": "교차로와 양보",
+      "weightLabel": "35문항 중 7문항"
+    },
+    "4": {
+      "name": "주행 위치, 속도와 주차",
+      "weightLabel": "35문항 중 9문항"
+    },
+    "5": {
+      "name": "도로 공유",
+      "weightLabel": "35문항 중 5문항"
+    }
+  },
+  "categoryLabels": {
+    "nzLicence": "면허, 음주와 약물",
+    "nzSigns": "교통 표지, 신호와 노면 표시",
+    "nzGiveWay": "교차로와 양보",
+    "nzRoad": "주행 위치, 속도와 추월",
+    "nzSharing": "도로 공유",
+    "nzParking": "주차",
+    "nzConditions": "야간, 날씨와 사고"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "5개 영역에서 200문항을 연습하세요. 틀린 문제는 익숙해질 때까지 다시 나옵니다.",
+    "testsHeading": "회당 35문항의 모의고사 5회 · 합격선 32문항",
+    "heroSubs": [
+      "면허, 음주와 운전 환경 영역부터 시작하세요.",
+      "각 영역을 익힌 뒤 실력을 확인하세요.",
+      "모의고사 35문항을 풀어 보세요.",
+      "해설을 읽고 틀린 문제를 다시 풀어 보세요.",
+      "모두 마쳤습니다. NZTA에서 응시 절차를 확인하세요."
+    ],
+    "sourceLine": "뉴질랜드 공식 도로 규칙 안내서를 바탕으로 자체 제작한 문제입니다. 실제 시험처럼 35문항 중 32문항을 맞혀야 합니다."
+  }
+}

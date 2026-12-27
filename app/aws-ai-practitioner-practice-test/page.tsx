@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AWS AI Practitioner Practice Test 2026 (AIF-C01)";
+const title = "Free AWS AI Practitioner Practice Test 2027 (AIF-C01)";
 const metaDescription =
   "Free AWS Certified AI Practitioner practice tests: 201 original AIF-C01 questions on AI and ML basics, generative AI, Amazon Bedrock, RAG, prompting, responsible AI and security, all explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS AI Practitioner practice test, AIF-C01 practice exam, AIF-C01 questions, AWS Certified AI Practitioner practice questions, AWS AI Practitioner exam prep 2026, free AIF-C01 practice test, Amazon Bedrock practice questions",
+    "AWS AI Practitioner practice test, AIF-C01 practice exam, AIF-C01 questions, AWS Certified AI Practitioner practice questions, AWS AI Practitioner exam prep 2027, free AIF-C01 practice test, Amazon Bedrock practice questions",
   alternates: {
     languages: v2LandingAlternates("awsaif"),
     canonical: `${siteUrl}/aws-ai-practitioner-practice-test`,
@@ -123,7 +123,7 @@ export default function AwsAifLandingPage() {
         <LandingLanguageLink examId="awsaif" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS AI Practitioner Practice Test 2026
+            Free AWS AI Practitioner Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

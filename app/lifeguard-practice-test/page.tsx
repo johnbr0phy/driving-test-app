@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Lifeguard Practice Test 2026 - Written Exam Prep";
+const title = "Free Lifeguard Practice Test 2027 - Written Exam Prep";
 const metaDescription =
   "Free lifeguard practice tests: 200 questions on surveillance, recognizing drowning, water rescues, spinal injuries, first aid, CPR and AED. All explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "lifeguard practice test, lifeguard certification test questions, lifeguard written exam practice, lifeguarding test prep 2026, lifeguard CPR AED practice questions, free lifeguard practice test",
+    "lifeguard practice test, lifeguard certification test questions, lifeguard written exam practice, lifeguarding test prep 2027, lifeguard CPR AED practice questions, free lifeguard practice test",
   alternates: {
     canonical: `${siteUrl}/lifeguard-practice-test`,
   },
@@ -134,7 +134,7 @@ export default function LifeguardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Lifeguard Practice Test 2026
+            Free Lifeguard Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/lifeguard/dashboard"

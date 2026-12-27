@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NCE Practice Test 2026 - Free National Counselor Exam Questions";
+const title = "NCE Practice Test 2027 - Free National Counselor Exam Questions";
 const metaDescription =
   "Free NCE practice test: 200 original questions on the NBCC content outline, four 50-question mock exams weighted like the 160 scored items, and four training sets with every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nce practice test, national counselor exam practice, nce exam questions, nbcc nce practice test, nce mock exam, nce exam 2026, lpc exam practice, counselor licensure exam, ncc exam practice, free nce practice test",
+    "nce practice test, national counselor exam practice, nce exam questions, nbcc nce practice test, nce mock exam, nce exam 2027, lpc exam practice, counselor licensure exam, ncc exam practice, free nce practice test",
   alternates: {
     canonical: `${siteUrl}/nce-practice-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NCE Practice Test",
+      name: "Tigertest - Free NCE Practice Test 2027",
       description,
       url: `${siteUrl}/nce-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -136,7 +136,7 @@ export default function NceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCE Practice Test 2026
+            Free NCE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nce/dashboard"

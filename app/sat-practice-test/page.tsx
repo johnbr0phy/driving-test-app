@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SAT Practice Test 2026 - Full-Length, Adaptive";
+const title = "Free SAT Practice Test 2027 - Full-Length, Adaptive";
 const metaDescription =
   "Free full-length digital SAT practice test: Reading and Writing plus Math in timed adaptive modules, a built-in calculator and a 400 to 1600 score estimate.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SAT practice test, free SAT practice test, digital SAT practice test, full length SAT practice test, SAT math practice, SAT reading and writing practice, PSAT practice, SAT score calculator, SAT prep 2026",
+    "SAT practice test, free SAT practice test, digital SAT practice test, full length SAT practice test, SAT math practice, SAT reading and writing practice, PSAT practice, SAT score calculator, SAT prep 2027",
   alternates: {
     canonical: `${siteUrl}/sat-practice-test`,
   },
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "What is a good SAT score?",
-    a: "The national average total is usually a little above 1000. Around 1200 puts you in the top quarter of test takers, 1400 in roughly the top 5 percent. The score that matters is the one your target colleges expect, so check their middle 50 percent range and set that as your goal on the dashboard.",
+    a: "The national average total is usually a little above 1000. Around 1200 puts you in the top quarter of test takers, 1400 in roughly the top 5 percent. Check the middle 50 percent SAT range for each college on your list.",
   },
   {
     q: "Why are there two practice tests?",
@@ -80,7 +80,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SAT Practice Test",
+      name: "Tigertest - Free SAT Practice Test 2027",
       description,
       url: `${siteUrl}/sat-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -132,7 +132,7 @@ export default function SatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SAT Practice Test 2026
+            Free SAT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sat/dashboard"

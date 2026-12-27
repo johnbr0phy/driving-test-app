@@ -1,0 +1,50 @@
+{
+  "landingPath": "/de/ai-200-uebungstest",
+  "name": "Microsoft AI-200 Übungstest auf Deutsch",
+  "shortName": "AI-200",
+  "examLabel": "Microsoft-Prüfung AI-200",
+  "fullName": "Microsoft AI-200 · Entwicklung von KI-Cloudlösungen mit Azure",
+  "trainingSets": {
+    "1": {
+      "name": "Container, ACR, Container Apps und AKS",
+      "weightLabel": "12 von 50 Fragen"
+    },
+    "2": {
+      "name": "Cosmos DB, PostgreSQL und Redis",
+      "weightLabel": "14 von 50 Fragen"
+    },
+    "3": {
+      "name": "Nachrichten und Azure Functions",
+      "weightLabel": "12 von 50 Fragen"
+    },
+    "4": {
+      "name": "Sicherheit, Konfiguration und Überwachung",
+      "weightLabel": "12 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "Containerregistrierung und App Service",
+    "ai200Orchestration": "Container Apps und AKS",
+    "ai200Cosmos": "Cosmos DB für NoSQL",
+    "ai200Postgres": "PostgreSQL und pgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "Service Bus und Event Grid",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key Vault und App Configuration",
+    "ai200Monitor": "OpenTelemetry und KQL"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für AI-200 zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe die vier Themen der Azure-Entwicklung für KI-Anwendungen und wiederhole die Aufgaben, die dir schwerfallen.",
+    "testsHeading": "AI-200 · 50 Fragen pro Übungstest · Übungsziel 70 %",
+    "heroSubs": [
+      "Beginne mit Containerimages und der Bereitstellung in Azure.",
+      "Vergleiche die Anforderungen an Speicher und Datenzugriff.",
+      "Unterscheide zwischen Nachrichten und Ereignissen.",
+      "Prüfe bei deinen Fehlern, welche Anforderung du übersehen hast.",
+      "Alle Themen und Tests abgeschlossen. Schau dir deine Ergebnisse an."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest auf Grundlage des AI-200-Studienleitfadens auf Microsoft Learn. Das Übungsziel gilt für Tigertest."
+  }
+}

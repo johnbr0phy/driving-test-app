@@ -2524,28 +2524,28 @@
     "state": "ALL",
     "questionId": "AI200-MON-005",
     "category": "ai200Monitor",
-    "question": "What is the default sampling_ratio in configure_azure_monitor?",
-    "optionA": "1.0, keeps all",
-    "optionB": "0.5, keeps half",
-    "optionC": "0.1, keeps one in ten",
-    "optionD": "0, keeps none",
+    "question": "With no sampling overrides, what is the default trace sampler in the azure-monitor-opentelemetry Python distro?",
+    "optionA": "Rate limited, 5 traces per second",
+    "optionB": "Fixed percentage, 50%",
+    "optionC": "Fixed percentage, 10%",
+    "optionD": "Always off",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "sampling_ratio takes a value from 0 to 1 and defaults to 1.0, which keeps every trace."
+    "explanation": "The distro defaults to a rate-limited sampler at 5.0 traces per second. An explicitly selected fixed-percentage sampler instead uses a sampling_ratio from 0 to 1."
   },
   {
     "type": "AI200",
     "state": "ALL",
     "questionId": "AI200-MON-006",
     "category": "ai200Monitor",
-    "question": "Which configure_azure_monitor option switches on the rate-limited sampler?",
+    "question": "Which configure_azure_monitor option explicitly sets the maximum number of traces sampled per second?",
     "optionA": "sampling_ratio",
     "optionB": "traces_per_second",
     "optionC": "OTEL_SERVICE_NAME",
     "optionD": "logger_name",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Setting traces_per_second turns on rate-limited sampling. sampling_ratio sets a fixed share instead."
+    "explanation": "traces_per_second sets the rate limit and selects the rate-limited sampler. sampling_ratio selects a fixed proportion instead."
   },
   {
     "type": "AI200",

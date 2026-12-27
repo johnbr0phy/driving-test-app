@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cpp-practice-test";
 
-const title = "Free CPP Practice Test 2026 - Certified Payroll Professional Exam Prep";
+const title = "Free CPP Practice Test 2027 - Certified Payroll Professional Exam Prep";
 const metaDescription =
   "CPP practice test: 200 original Certified Payroll Professional questions on the 2026 PayrollOrg outline, from FLSA and fringe benefits to audits. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CPP practice test, Certified Payroll Professional practice exam, CPP exam questions, PayrollOrg CPP, CPP certification 2026, payroll certification practice test, CPP exam prep",
+    "CPP practice test, Certified Payroll Professional practice exam, CPP exam questions, PayrollOrg CPP, CPP certification 2027, payroll certification practice test, CPP exam prep",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -91,7 +91,7 @@ const jsonLd = {
           name: "What does the CPP exam cover?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams through September 3, 2027 test federal law in effect January 1, 2026.",
+            text: "The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027.",
           },
         },
         {
@@ -147,7 +147,7 @@ export default function CppLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPP Practice Test 2026
+            Free CPP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpp/dashboard"
@@ -253,7 +253,7 @@ export default function CppLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Study the right law year</h3>
               <p>
-                Exams from September 2026 to September 2027 test federal law in effect on January 1, 2026. Learn the 2026 figures, such as the $184,500 social security wage base, and do not mix in changes made later in the year.
+                Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. The $184,500 social security wage base in these exercises is the 2026 figure.
               </p>
             </div>
             <div>
@@ -299,7 +299,7 @@ export default function CppLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What does the CPP exam cover?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams through September 3, 2027 test federal law in effect January 1, 2026.
+              The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027.
             </p>
           </div>
           <div>

@@ -190,6 +190,8 @@ const COUNTRY_NAMES = REGIONS.filter((r) => r.code !== 'US').map((r) => r.name).
 
 const SYSTEM = `You write the morning update for John, who runs Tigertest (tigertest.io), a site of free practice tests: the US DMV permit test plus about ${Math.floor(TEST_CATALOG.length / 10) * 10} other exams, with country pages and local exams for ${COUNTRY_NAMES} too. A $9.99 one-time Premium unlock (a local price outside the US, revenue reported in US dollars) is sold on the DMV and on every exam's stats page in every country (the SAT and ACT went fully free on Oct 31, 2026).
 
+Show dollar amounts to two decimal places. If settlement coverage is incomplete, label revenue as partial.
+
 John does not like reading much text. Write:
 - line 1: one headline sentence, at most 15 words, saying the single most important thing today
 - then 3 to 5 lines starting with "- ", each at most 25 words
@@ -261,12 +263,12 @@ export const RULES_MODEL = 'rules';
 
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
 const whole = (n: number) => Math.round(n).toLocaleString('en-US');
-const usd = (n: number) => `$${whole(n)}`;
+const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
 const count = (n: number, one: string, many = `${one}s`) => `${whole(n)} ${Math.round(n) === 1 ? one : many}`;
 /** "up from $80", "down from 12", "the same as the week before". */
 function versus(cur: number, prev: number | null | undefined, fmt: (n: number) => string, same: string) {
   if (!isNum(prev)) return '';
-  if (Math.round(cur) === Math.round(prev)) return `, ${same}`;
+  if (fmt(cur) === fmt(prev)) return `, ${same}`;
   return `, ${cur > prev ? 'up' : 'down'} from ${fmt(prev)}`;
 }
 
@@ -317,7 +319,7 @@ export function writeRuleBrief(numbers: BriefNumbers, previous: DailyBrief | nul
     bullets.push(line);
     if (!headline) {
       const prev = w.previous7DaysRevenueDollars;
-      headline = isNum(prev) && Math.round(prev) !== Math.round(w.revenueDollars)
+      headline = isNum(prev) && prev !== w.revenueDollars
         ? `Sales ${w.revenueDollars > prev ? 'up' : 'down'} this week: ${usd(w.revenueDollars)}, against ${usd(prev)}`
         : w.revenueDollars > 0 ? `${usd(w.revenueDollars)} in sales this week` : 'A quiet week for sales';
     }

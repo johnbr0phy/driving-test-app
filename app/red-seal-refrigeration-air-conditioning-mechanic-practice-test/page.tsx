@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/red-seal-refrigeration-air-conditioning-mechanic-practice-test";
 
-const title = "Free Red Seal Refrigeration Practice Test 2026 - 313A Exam Prep";
+const title = "Free Red Seal Refrigeration Practice Test 2027 - 313A Exam Prep";
 const metaDescription =
   "Red Seal Refrigeration and Air Conditioning Mechanic practice: 200 original questions on refrigerants, brazing, evacuation, charging, controls and troubleshooting. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal refrigeration practice test, 313A practice exam, refrigeration and air conditioning mechanic exam questions, Red Seal RACM exam, refrigeration mechanic certificate of qualification, Red Seal refrigeration 2026, HVACR exam practice Canada",
+    "Red Seal refrigeration practice test, 313A practice exam, refrigeration and air conditioning mechanic exam questions, Red Seal RACM exam, refrigeration mechanic certificate of qualification, Red Seal refrigeration 2027, HVACR exam practice Canada",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function RedSealRefrigerationLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Refrigeration Practice Test 2026
+            Free Red Seal Refrigeration Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-refrigeration/dashboard"

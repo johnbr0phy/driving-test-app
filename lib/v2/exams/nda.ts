@@ -82,27 +82,18 @@ export const NDA: ExamV2Config = {
     { key: "history", name: "History and Polity", section: "gat", domains: ["ndaHistory"], blurb: "Ancient and medieval India, the freedom movement and the Constitution of India." },
     { key: "geography", name: "Geography", section: "gat", domains: ["ndaGeography"], blurb: "The Earth, atmosphere and oceans, landforms and rocks, and the rivers, climate, soils and borders of India." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 60,
-  goalChoices: [40, 50, 60, 70, 80],
-  goalNotes: {
-    40: "A first target while you learn the syllabus",
-    50: "Building up: keep drilling your weakest topics",
-    60: "A solid target with a margin, once wrong answers cost marks",
-    70: "Strong: aiming well clear of the cut-off",
-    80: "Topper territory",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "2 hr",
   copy: {
     heroSubs: [
       "Drill each topic, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for the NDA written exam.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the NDA and NA syllabus and pattern. Not affiliated with or endorsed by the Union Public Service Commission or the Ministry of Defence.",
     scoreNote:
-      "Percent correct across both papers. Each mock test is about 40 percent of the real length at the real pace (Mathematics 48 questions in 60 minutes, General Ability Test 60 in 60 minutes); the real papers are 120 questions for 300 marks and 150 questions for 600 marks, 2.5 hours each. The real exam deducts a third of a question's marks for each wrong answer, so guess only when you can rule out at least one option. UPSC sets the qualifying marks and cut-off for each sitting, so treat your goal as a readiness line. Current events questions are not included.",
+      "Percent correct across both papers. Each mock test is about 40 percent of the real length at the real pace (Mathematics 48 questions in 60 minutes, General Ability Test 60 in 60 minutes); the real papers are 120 questions for 300 marks and 150 questions for 600 marks, 2.5 hours each. The real exam deducts a third of a question's marks for each wrong answer, so guess only when you can rule out at least one option. UPSC sets the qualifying marks and cut-off for each sitting. Current events questions are not included.",
   },
 };

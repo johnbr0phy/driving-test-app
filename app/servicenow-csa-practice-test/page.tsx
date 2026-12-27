@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ServiceNow CSA Practice Test";
+const title = "Free ServiceNow CSA Practice Test 2027";
 const metaDescription =
   "200 original ServiceNow CSA questions. Six domain drills and two 60-question tests, with single-answer and multiple-select practice. Free to start.";
 const description =
@@ -23,7 +23,7 @@ const description =
 const faqs = [
   { q: "What is the current CSA exam format?", a: "The ServiceNow blueprint updated January 2026 specifies 60 questions in 90 minutes. It includes single-answer questions and multiple-select questions that state how many answers to choose. Multiple-select questions receive no partial credit." },
   { q: "What does this CSA practice cover?", a: "Selected concepts across all six domains: platform navigation, instance configuration, collaboration, self service and automation, database and platform security, and migration and integration. Each test has 4, 6, 12, 12, 18 and 8 questions respectively, rounding the official 7/10/20/20/30/13% weights. The 80 drill questions are separate from both tests. This is not exhaustive feature coverage or a hands-on assessment." },
-  { q: "What percentage is needed to pass the real CSA?", a: "ServiceNow does not publish its exam cut score and warns against assuming it is always 70%. Tigertest reports percentage correct and uses an editorial 80% study goal. That target does not represent or predict the official passing standard." },
+  { q: "What percentage is needed to pass the real CSA?", a: "ServiceNow does not publish its exam cut score and warns against assuming it is always 70%. Tigertest shows the percentage of practice questions you got right. This does not predict your CSA result." },
   { q: "Which ServiceNow release does this follow?", a: "The owner blueprint is dated January 2026 and does not specify an exam release codename. We checked primary product documentation in November 2026; most current pages resolve to Brazil. Product-document release labels are not a claim about the exam release. Follow ServiceNow University for your scheduled exam requirements." },
   { q: "How should I prepare alongside these questions?", a: "Use the official blueprint, authorized learning and hands-on platform administration. The questions focus on interpreting requirements, choosing suitable features and checking results. They do not simulate administering a live instance or establish exam readiness." },
   { q: "Is this CSA practice free?", a: "It is free to start with no account required. Practice Test 1 and the first five drills are free. The Data Migration and Integration drill and Practice Test 2 require Tigertest Premium, one payment with no subscription. ServiceNow does not endorse or sponsor Tigertest." },
@@ -108,7 +108,7 @@ export default function CSALandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ServiceNow CSA Practice Test
+            Free ServiceNow CSA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/servicenow-csa/dashboard"

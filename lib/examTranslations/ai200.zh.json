@@ -1,0 +1,51 @@
+{
+  "landingPath": "/zh/moni-kaoshi/ai-200",
+  "name": "Microsoft AI-200 简体中文模拟考试",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "Microsoft AI-200 考试",
+  "fullName": "Microsoft AI-200 · 在 Azure 上开发 AI 云解决方案",
+  "trainingSets": {
+    "1": {
+      "name": "容器、ACR、Container Apps 和 AKS",
+      "weightLabel": "每套 50 题中占 12 题"
+    },
+    "2": {
+      "name": "Cosmos DB、PostgreSQL 和 Redis",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "3": {
+      "name": "消息传递与 Azure Functions",
+      "weightLabel": "每套 50 题中占 12 题"
+    },
+    "4": {
+      "name": "安全、配置与监视",
+      "weightLabel": "每套 50 题中占 12 题"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "容器注册表与应用服务",
+    "ai200Orchestration": "Container Apps 和 AKS",
+    "ai200Cosmos": "Cosmos DB for NoSQL",
+    "ai200Postgres": "PostgreSQL 和 pgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "服务总线与事件网格",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key Vault 与应用配置",
+    "ai200Monitor": "OpenTelemetry 和 KQL"
+  },
+  "copy": {
+    "guestPrompt": "即可保存 AI-200 学习进度并回顾错题",
+    "trainingHeading": "分主题练习",
+    "trainingSub": "四组练习对应 AI-200 学习指南中的四个技能领域。每次作答后都可以查看解析，错题会再次出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题，答对 70% 即可通过练习",
+    "heroSubs": [
+      "从容器映像和 Azure 部署开始练习。",
+      "区分点读取和跨分区查询。",
+      "确认哪些情况会触发消息重新传递。",
+      "复习错题时，核对题目涉及的服务和相关参数的默认值。",
+      "你已完成四个主题的练习和全部模拟考试。查看你的成绩吧。"
+    ],
+    "sourceLine": "Tigertest 根据 Microsoft AI-200 学习指南和 Microsoft Learn 文档编写原创练习题。成绩按答对的题数计算。Azure 的限制和默认值可能变化，请以最新文档为准。"
+  },
+  "locale": "zh-Hans"
+}

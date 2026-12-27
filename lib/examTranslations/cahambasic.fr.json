@@ -1,0 +1,51 @@
+{
+  "landingPath": "/fr/examen-radioamateur-canada",
+  "name": "Examen blanc de radioamateur au Canada · Compétence de base",
+  "shortName": "Radioamateur · Base",
+  "examLabel": "examen de base de radioamateur",
+  "fullName": "Certificat d’opérateur radioamateur avec compétence de base",
+  "trainingSets": {
+    "1": {
+      "name": "Réglementation et bandes",
+      "weightLabel": "13 questions sur 50"
+    },
+    "2": {
+      "name": "Exploitation et station",
+      "weightLabel": "11 questions sur 50"
+    },
+    "3": {
+      "name": "Sécurité, composants et électronique",
+      "weightLabel": "13 questions sur 50"
+    },
+    "4": {
+      "name": "Antennes, propagation et brouillage",
+      "weightLabel": "13 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "cahamRegs": "Réglementation et certificat",
+    "cahamBands": "Bandes, puissance et règles techniques",
+    "cahamOperating": "Exploitation et procédures",
+    "cahamStation": "Station, émetteurs et récepteurs",
+    "cahamPowerSafety": "Alimentation et sécurité",
+    "cahamComponents": "Composants des circuits",
+    "cahamElectronics": "Électronique de base et théorie",
+    "cahamAntennas": "Lignes de transmission et antennes",
+    "cahamPropagation": "Propagation des ondes radio",
+    "cahamInterference": "Brouillage et suppression"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Quatre examens blancs de 50 questions",
+    "heroSubs": [
+      "Choisissez un thème, puis vérifiez la règle ou le calcul dans l’explication.",
+      "Chaque examen blanc compte 50 questions. Visez au moins 35 bonnes réponses.",
+      "Les quatre examens blancs couvrent les huit sections de la compétence de base.",
+      "Relisez les explications des réponses manquées et refaites les calculs avec les unités.",
+      "Pour vous exercer au seuil de réussite avec distinction, visez 40 bonnes réponses sur 50."
+    ],
+    "sourceLine": "Questions originales fondées sur la CIR-3 et les documents de référence d’ISDE. Tigertest est indépendant d’ISDE."
+  }
+}

@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Alberta Class 7 Practice Test 2026 - Free Learner Test";
+const title = "Alberta Class 7 Practice Test 2027 - Free Learner Test";
 const metaDescription =
   "Free Alberta Class 7 practice test: 200 questions from the Alberta Driver's Guide on signs, right-of-way, demerits and GDL rules, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Alberta Class 7 practice test, Alberta learners test, Alberta learner's licence practice test, Alberta knowledge test 2026, Class 7 knowledge test practice questions, Alberta driver's guide test, free Alberta learners practice test",
+    "Alberta Class 7 practice test, Alberta learners test, Alberta learner's licence practice test, Alberta knowledge test 2027, Class 7 knowledge test practice questions, Alberta driver's guide test, free Alberta learners practice test",
   alternates: {
     canonical: `${siteUrl}/alberta-class-7-practice-test`,
     languages: examLandingAlternates("caab"),
@@ -136,7 +136,7 @@ export default function AlbertaClass7LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alberta Class 7 Practice Test 2026
+            Free Alberta Class 7 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/alberta-class-7/dashboard"

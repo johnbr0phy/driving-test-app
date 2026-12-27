@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Canada Drone Advanced Exam Practice Test 2026 - Advanced Questions";
+const title = "Free Canada Drone Advanced Exam Practice Test 2027 - Advanced Questions";
 const metaDescription =
   "Free-to-start practice for Transport Canada's Advanced Exam: 200 original questions on Division V, Standard 922 declarations, EVLOS, controlled airspace, METARs, TAFs and radio, in four 50-question tests like the real exam.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Canada Drone Advanced Exam Practice Test",
+      name: "Tigertest - Free Canada Drone Advanced Exam Practice Test 2027",
       description,
       url: `${siteUrl}/canada-drone-advanced-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function CanadaDroneAdvancedLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canada Drone Advanced Exam Practice Test 2026
+            Free Canada Drone Advanced Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canada-drone-advanced/dashboard"

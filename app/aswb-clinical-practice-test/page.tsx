@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "ASWB Clinical Practice Test 2026 - Free LCSW Exam Questions";
+const title = "ASWB Clinical Practice Test 2027 - Free LCSW Exam Questions";
 const metaDescription =
   "Free ASWB Clinical practice test: 200 original questions on the 2026 content outline, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "aswb clinical practice test, aswb clinical exam, lcsw practice test, lcsw exam questions, aswb clinical practice questions, clinical social work licensing exam, aswb clinical exam 2026, lcsw exam prep, aswb clinical mock exam",
+    "aswb clinical practice test, aswb clinical exam, lcsw practice test, lcsw exam questions, aswb clinical practice questions, clinical social work licensing exam, aswb clinical exam 2027, lcsw exam prep, aswb clinical mock exam",
   alternates: {
     canonical: `${siteUrl}/aswb-clinical-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ASWB Clinical Practice Test",
+      name: "Tigertest - Free ASWB Clinical Practice Test 2027",
       description,
       url: `${siteUrl}/aswb-clinical-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function AswbClinicalLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ASWB Clinical Practice Test 2026
+            Free ASWB Clinical Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aswb-clinical/dashboard"

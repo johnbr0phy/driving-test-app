@@ -135,13 +135,15 @@ async function stripeFees(sinceDay: string) {
   let otherCurrency = 0;
   const created = Math.floor(Date.parse(`${sinceDay}T00:00:00.000Z`) / 1000);
   for await (const tx of getStripe().balanceTransactions.list({ created: { gte: created }, limit: 100 })) {
-    if (!tx.fee) continue;
+    // Standalone fees debit amount. Charge and refund fees are already in fee.
+    const fee = tx.type === 'stripe_fee' || tx.type === 'stripe_fx_fee' ? -tx.net : tx.fee;
+    if (!fee) continue;
     if (tx.currency !== 'usd') {
       otherCurrency++;
       continue;
     }
     const day = new Date(tx.created * 1000).toISOString().slice(0, 10);
-    byDay[day] = (byDay[day] ?? 0) + tx.fee;
+    byDay[day] = (byDay[day] ?? 0) + fee;
   }
   return {
     status: { state: 'ok', ...(otherCurrency ? { note: `${otherCurrency} fees in another currency left out.` } : {}) } as SourceStatus,

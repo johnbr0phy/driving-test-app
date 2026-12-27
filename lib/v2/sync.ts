@@ -2,7 +2,7 @@ import { doc, runTransaction } from "firebase/firestore";
 import { getAccountDoc } from "@/lib/accountLoad";
 import { db } from "@/lib/firebase";
 import { EMPTY_V2, V2Data, useV2Store } from "@/store/useV2Store";
-import { mergeV2, preserveRemoteFirstAnswers, withoutExamV2 } from "./merge";
+import { mergeV2, pickV2Data, preserveRemoteFirstAnswers, withoutExamV2 } from "./merge";
 import { assertMcpProgressRevision, captureMcpProgressRevision, throwIfMcpProgressConflict } from "@/lib/mcpProgressGuard";
 
 export { mergeV2 } from "./merge";
@@ -42,7 +42,7 @@ export async function loadV2(uid: string): Promise<V2Data | null> {
   captureMcpProgressRevision(uid, 'v2', snap.data());
   const v2 = snap.exists() ? (snap.data().v2 as Partial<V2Data> | undefined) : undefined;
   if (!v2) return null;
-  return { ...EMPTY_V2, ...v2 };
+  return pickV2Data({ ...EMPTY_V2, ...v2 });
 }
 
 export async function saveV2(uid: string, data: V2Data, deletingExam?: string): Promise<void> {

@@ -1,0 +1,1602 @@
+{
+  "AI200-CON-001": {
+    "question": "Quel niveau Azure Container Registry faut-il pour géorépliquer un registre dans une seconde région ?",
+    "optionA": "Premium",
+    "optionB": "Standard",
+    "optionC": "De base",
+    "optionD": "Standard ou Premium",
+    "explanation": "Seul le niveau Premium propose la géoréplication du registre. Standard offre plus de stockage et de débit que le niveau De base, sans réplicas."
+  },
+  "AI200-CON-002": {
+    "question": "Une équipe doit accéder à son registre de conteneurs uniquement par un point de terminaison privé. Quels niveaux ACR le permettent ?",
+    "optionA": "Standard et Premium",
+    "optionB": "Premium seulement",
+    "optionC": "Tout niveau dans un réseau virtuel",
+    "optionD": "De base et Premium",
+    "explanation": "Les points de terminaison privés d’un registre nécessitent le niveau Premium. Les registres Standard et De base ne peuvent pas les utiliser."
+  },
+  "AI200-CON-003": {
+    "question": "Quels niveaux Azure Container Registry permettent d’extraire des images de façon anonyme ?",
+    "optionA": "Premium seulement",
+    "optionB": "De base, Standard et Premium",
+    "optionC": "Standard et Premium",
+    "optionD": "De base et Standard",
+    "explanation": "L’extraction anonyme fonctionne avec les registres Standard et Premium. Elle n’est pas disponible au niveau De base."
+  },
+  "AI200-CON-004": {
+    "question": "Que fait az acr build de votre code source par défaut ?",
+    "optionA": "Génération locale puis envoi au registre",
+    "optionB": "Génération dans Azure sans envoi",
+    "optionC": "Mise en attente de la prochaine mise à jour de l’image de base",
+    "optionD": "Génération dans Azure et envoi au registre",
+    "explanation": "az acr build exécute une tâche rapide. Par défaut, l’image est générée dans Azure sans moteur Docker local, puis envoyée au registre."
+  },
+  "AI200-CON-005": {
+    "question": "Vous créez une tâche ACR sur un dépôt GitHub sans préciser d’options de déclenchement. Quels déclencheurs sont actifs ?",
+    "optionA": "Commit actif, pull request inactive",
+    "optionB": "Commit inactif, pull request active",
+    "optionC": "Commit actif, pull request active",
+    "optionD": "Commit inactif, pull request inactive",
+    "explanation": "Selon la présentation d’ACR Tasks, le déclencheur de commit est actif par défaut et celui des pull requests est inactif. Activez ce dernier avec --pull-request-trigger-enabled true."
+  },
+  "AI200-CON-006": {
+    "question": "Une tâche ACR est déclenchée par mise à jour de l’image de base. Quel changement la déclenche ?",
+    "optionA": "Envoi d’une nouvelle balise de version comme node:9.1",
+    "optionB": "Mise à jour sur place de node:9-alpine",
+    "optionC": "Toute nouvelle balise du même dépôt",
+    "optionD": "Suppression d’un manifeste sans balise",
+    "explanation": "La mise à jour de l’image de base sous une balise stable déclenche la tâche. Une nouvelle balise de version désigne une image différente et ne la déclenche pas."
+  },
+  "AI200-CON-007": {
+    "question": "L’image de base d’une tâche se trouve dans Docker Hub. Dans quel délai ACR Tasks détecte-t-il une mise à jour ?",
+    "optionA": "Immédiatement, dès l’envoi",
+    "optionB": "Sous 24 heures",
+    "optionC": "Dans un délai de 10 à 60 minutes",
+    "optionD": "Uniquement au prochain commit du code source",
+    "explanation": "Pour une image de base Docker Hub ou MCR, ACR Tasks vérifie les mises à jour toutes les 10 à 60 minutes. Seule une image de base dans un registre de conteneurs Azure déclenche immédiatement la tâche."
+  },
+  "AI200-CON-008": {
+    "question": "Vous venez de créer une tâche ACR avec déclencheur sur l’image de base. Pourquoi sa mise à jour ne déclenche-t-elle pas encore la tâche ?",
+    "optionA": "Ces déclencheurs exigent une minuterie",
+    "optionB": "Le déclencheur de pull request reste inactif",
+    "optionC": "L’image de base utilise une balise stable",
+    "optionD": "Aucune génération n’a encore enregistré la dépendance",
+    "explanation": "ACR Tasks ne découvre les dépendances de l’image de base qu’après une première génération de l’image par la tâche. Jusque-là, il n’a rien à surveiller."
+  },
+  "AI200-CON-009": {
+    "question": "Dans un Dockerfile à plusieurs étapes, quelles mises à jour d’images de base ACR Tasks suit-il ?",
+    "optionA": "Celles de l’image d’exécution seule",
+    "optionB": "Celles des images de génération seules",
+    "optionC": "Celles de chaque image FROM",
+    "optionD": "Aucune dans un fichier à plusieurs étapes",
+    "explanation": "ACR Tasks suit l’image de base de l’image d’exécution. Les images utilisées uniquement aux étapes de génération ne sont pas suivies."
+  },
+  "AI200-CON-010": {
+    "question": "Quel type de balise référencer dans un déploiement pour que chaque version pointe vers une image précise ?",
+    "optionA": "Balise stable comme myapp:1",
+    "optionB": "Balise unique comme un ID de génération",
+    "optionC": "Balise latest",
+    "optionD": "Balise d’image de base comme node:9",
+    "explanation": "Microsoft préconise des balises uniques pour les déploiements afin qu’une version ne change pas à votre insu. Les balises stables conviennent aux images de base devant recevoir des correctifs."
+  },
+  "AI200-CON-011": {
+    "question": "Vous envoyez une image avec la balise myapp:1 déjà utilisée par une ancienne image. Que devient l’ancienne image ?",
+    "optionA": "Elle est supprimée au transfert de la balise",
+    "optionB": "Elle est conservée 7 jours puis supprimée",
+    "optionC": "Elle reste dans le registre sans balise",
+    "optionD": "Elle garde aussi la balise myapp:1",
+    "explanation": "La balise passe à la nouvelle image. L’ancienne reste dans le registre sous forme de manifeste sans balise et occupe de l’espace jusqu’à sa purge."
+  },
+  "AI200-CON-012": {
+    "question": "Comment empêcher l’écrasement ou la suppression d’une balise d’image déployée dans ACR ?",
+    "optionA": "Régler read-enabled sur false",
+    "optionB": "Lui donner la balise stable",
+    "optionC": "Activer la géoréplication",
+    "optionD": "Régler write-enabled sur false",
+    "explanation": "Mettre write-enabled à false verrouille l’image contre l’écrasement et la suppression. Mettre read-enabled à false bloquerait les extractions."
+  },
+  "AI200-CON-013": {
+    "question": "Un conteneur personnalisé classique App Service écoute sur le port 8080. Quel paramètre d’application configurer ?",
+    "optionA": "WEBSITES_PORT à 8080",
+    "optionB": "PORT à 8080",
+    "optionC": "WEBSITES_PORT à 80",
+    "optionD": "WEBSITE_PORT à 8080",
+    "explanation": "App Service suppose que ce type de conteneur utilise le port 80. Réglez WEBSITES_PORT sur le port réellement utilisé."
+  },
+  "AI200-CON-014": {
+    "question": "Combien de ports un conteneur personnalisé App Service peut-il exposer pour les requêtes HTTP ?",
+    "optionA": "Deux",
+    "optionB": "Un",
+    "optionC": "Jusqu’à cinq",
+    "optionD": "Sans limite",
+    "explanation": "App Service dirige les requêtes HTTP vers un seul port du conteneur personnalisé. Les autres ports sont inaccessibles de l’extérieur."
+  },
+  "AI200-CON-015": {
+    "question": "App Service utilise son identité système et un registre en mode RBAC uniquement. Quelle configuration lui permet de récupérer les images sans droit d’envoi ?",
+    "optionA": "AcrPush, acrUseManagedIdentityCreds à true",
+    "optionB": "AcrPull, acrUseManagedIdentityCreds à false",
+    "optionC": "AcrPull, acrUseManagedIdentityCreds à true",
+    "optionD": "AcrPush, acrUseManagedIdentityCreds à false",
+    "explanation": "AcrPull permet la lecture et AcrPush autorise aussi les envois. Réglez acrUseManagedIdentityCreds sur true pour qu’App Service utilise l’identité managée."
+  },
+  "AI200-CON-016": {
+    "question": "Les fichiers écrits par un conteneur Linux personnalisé dans /home sont perdus au redémarrage. Quel réglage les conserve ?",
+    "optionA": "WEBSITES_ENABLE_APP_SERVICE_STORAGE à false",
+    "optionB": "acrUseManagedIdentityCreds à true",
+    "optionC": "WEBSITES_PORT à 80",
+    "optionD": "WEBSITES_ENABLE_APP_SERVICE_STORAGE à true",
+    "explanation": "Le stockage persistant est désactivé par défaut pour les conteneurs Linux personnalisés. Mettre WEBSITES_ENABLE_APP_SERVICE_STORAGE à true conserve /home entre les redémarrages."
+  },
+  "AI200-CON-017": {
+    "question": "Une référence Key Vault sans version dans App Service pointe vers un secret renouvelé. Quel est l’intervalle normal d’actualisation du cache ?",
+    "optionA": "24 heures",
+    "optionB": "30 minutes",
+    "optionC": "48 heures",
+    "optionD": "12 heures",
+    "explanation": "App Service met en cache les références Key Vault et les récupère à nouveau toutes les 24 heures. Une référence sans version récupère le dernier secret lors de l’actualisation."
+  },
+  "AI200-CON-018": {
+    "question": "À l’exécution, un paramètre d’application contient le texte littéral @Microsoft.KeyVault(...). Que signifie ce résultat ?",
+    "optionA": "Le secret a été renouvelé ces dernières 24 heures",
+    "optionB": "La référence n’a pas pu être résolue",
+    "optionC": "La valeur du secret est en cache pour 24 heures",
+    "optionD": "L’URI du secret ne contient pas de version",
+    "explanation": "Quand App Service ne résout pas une référence Key Vault, il transmet le texte de la référence à l’application. Vérifiez l’identité, ses accès et l’URI."
+  },
+  "AI200-CON-019": {
+    "question": "Sauf indication contraire, quelle identité App Service utilise-t-il pour résoudre les références Key Vault ?",
+    "optionA": "Toute identité attribuée par l’utilisateur",
+    "optionB": "Utilisateur du déploiement",
+    "optionC": "Identité attribuée par le système",
+    "optionD": "Administrateur du registre",
+    "explanation": "App Service utilise son identité attribuée par le système. Pour sélectionner une identité attribuée par l’utilisateur, indiquez-la dans keyVaultReferenceIdentity."
+  },
+  "AI200-CON-020": {
+    "question": "Vous modifiez un paramètre d’une application App Service qui utilise des références Key Vault. Que se passe-t-il ?",
+    "optionA": "Seul ce paramètre est rechargé",
+    "optionB": "Les secrets attendent le cycle de 24 heures",
+    "optionC": "Rien avant un redémarrage manuel",
+    "optionD": "Redémarrage complet et nouvelle récupération des secrets",
+    "explanation": "Tout changement de configuration redémarre l’application. Au redémarrage, tous les secrets référencés sont immédiatement récupérés de nouveau."
+  },
+  "AI200-ORC-001": {
+    "question": "En mode de révision unique, la nouvelle révision d’une application conteneur ne démarre pas. Où va le trafic ?",
+    "optionA": "Il reste sur l’ancienne révision",
+    "optionB": "Il passe à la révision en échec",
+    "optionC": "Il est réparti à parts égales entre les deux",
+    "optionD": "Il s’arrête jusqu’au retour à la version précédente",
+    "explanation": "En mode de révision unique, actif par défaut, l’ancienne révision reste active jusqu’à ce que la nouvelle soit prête. Si la mise à jour échoue, le trafic reste sur l’ancienne."
+  },
+  "AI200-ORC-002": {
+    "question": "Quelle modification d’une application conteneur crée une nouvelle révision ?",
+    "optionA": "Nouvelle valeur d’un secret",
+    "optionB": "Nouvelle balise d’image de conteneur",
+    "optionC": "Activation de l’entrée externe",
+    "optionD": "Nouveau mot de passe du registre",
+    "explanation": "L’image du conteneur se trouve sous properties.template. La modifier crée donc une révision. Les secrets, les paramètres d’entrée et les identifiants du registre relèvent de properties.configuration."
+  },
+  "AI200-ORC-003": {
+    "question": "Quelle modification d’une application conteneur ne crée PAS de révision ?",
+    "optionA": "Modifier une règle de mise à l’échelle",
+    "optionB": "Changer l’image",
+    "optionC": "Ajouter un secret",
+    "optionD": "Changer le nombre maximal de réplicas",
+    "explanation": "Les secrets relèvent de properties.configuration et s’appliquent à toutes les révisions. Les réglages d’image et de mise à l’échelle relèvent de properties.template et leur modification crée une révision."
+  },
+  "AI200-ORC-004": {
+    "question": "Vous modifiez les paramètres d’entrée d’une application conteneur. Que deviennent les révisions ?",
+    "optionA": "Une nouvelle révision est créée",
+    "optionB": "Seule la dernière révision change",
+    "optionC": "Les anciennes révisions sont désactivées",
+    "optionD": "La modification s’applique à toutes",
+    "explanation": "L’entrée relève de properties.configuration, qui s’applique à toutes les révisions sans en créer de nouvelle."
+  },
+  "AI200-ORC-005": {
+    "question": "Vous changez la valeur d’un secret Container Apps. Que faut-il pour que les conteneurs en tiennent compte ?",
+    "optionA": "Redémarrer ou redéployer la révision",
+    "optionB": "Rien, l’effet est immédiat",
+    "optionC": "Attendre l’actualisation de 24 heures",
+    "optionD": "Changer les paramètres d’entrée",
+    "explanation": "Modifier un secret ne crée pas de révision. Les conteneurs en cours conservent donc l’ancienne valeur. Redémarrez la révision ou déployez-en une nouvelle."
+  },
+  "AI200-ORC-006": {
+    "question": "Pourquoi associer une étiquette à une révision Container Apps ?",
+    "optionA": "Lier une URL à plusieurs révisions simultanément",
+    "optionB": "Disposer d’une URL stable transférable entre révisions",
+    "optionC": "Répartir le trafic selon des pourcentages",
+    "optionD": "Empêcher une révision de descendre à zéro réplica",
+    "explanation": "Une étiquette fournit une URL stable. On peut la déplacer vers une autre révision sans changer l’URL, mais elle ne vise qu’une révision à la fois."
+  },
+  "AI200-ORC-007": {
+    "question": "Que faut-il pour envoyer 80 % du trafic à une révision et 20 % à une autre ?",
+    "optionA": "Mode unique et poids total de 100 %",
+    "optionB": "Mode multiple et poids total quelconque",
+    "optionC": "Mode multiple et poids total de 100 %",
+    "optionD": "Étiquettes sur les deux révisions sans poids",
+    "explanation": "La répartition du trafic exige le mode de révisions multiples avec des poids dont la somme vaut 100 %."
+  },
+  "AI200-ORC-008": {
+    "question": "Combien de révisions inactives Container Apps conserve-t-il par défaut ?",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "1 000",
+    "optionD": "100",
+    "explanation": "Container Apps conserve par défaut 100 révisions inactives. Le plafond de 1 000 concerne les réplicas et non les révisions."
+  },
+  "AI200-ORC-009": {
+    "question": "Une application conteneur n’a aucune règle de mise à l’échelle définie. Quelle mise à l’échelle s’applique ?",
+    "optionA": "Règle HTTP de 0 à 10 réplicas",
+    "optionB": "Règle HTTP de 1 à 100 réplicas",
+    "optionC": "Règle CPU de 0 à 10 réplicas",
+    "optionD": "Un réplica fixe",
+    "explanation": "En l’absence de règle, Container Apps applique une règle HTTP avec un minimum de 0 et un maximum de 10 réplicas."
+  },
+  "AI200-ORC-010": {
+    "question": "Quel seuil concurrentRequests s’applique par défaut à une règle de mise à l’échelle HTTP Container Apps ?",
+    "optionA": "100",
+    "optionB": "10",
+    "optionC": "50",
+    "optionD": "1",
+    "explanation": "Une règle HTTP ajoute un réplica par tranche de 10 requêtes simultanées sauf si vous définissez une autre valeur."
+  },
+  "AI200-ORC-011": {
+    "question": "À quelle fréquence Container Apps interroge-t-il la source d’événements d’une règle KEDA personnalisée ?",
+    "optionA": "Toutes les 10 secondes",
+    "optionB": "Toutes les 300 secondes",
+    "optionC": "Toutes les 30 secondes",
+    "optionD": "Toutes les 60 minutes",
+    "explanation": "Les règles KEDA personnalisées impliquent une interrogation toutes les 30 secondes. Les règles HTTP et TCP n’utilisent pas cet intervalle."
+  },
+  "AI200-ORC-012": {
+    "question": "Quand le délai de stabilisation de 300 secondes s’applique-t-il à la mise à l’échelle de Container Apps ?",
+    "optionA": "À chaque réduction du nombre de réplicas",
+    "optionB": "À chaque ajout de réplicas",
+    "optionC": "À chaque interrogation d’une source KEDA personnalisée",
+    "optionD": "À la dernière étape, de un à zéro réplica",
+    "explanation": "Le délai de 300 secondes ne concerne que la dernière étape, de un à zéro réplica. Les autres étapes de réduction n’attendent pas ce délai."
+  },
+  "AI200-ORC-013": {
+    "question": "Une application a son entrée désactivée, aucune règle personnalisée de mise à l’échelle et minReplicas à 0. Que se passe-t-il ?",
+    "optionA": "Elle descend à zéro réplica et y reste",
+    "optionB": "Elle garde un réplica actif",
+    "optionC": "Elle adapte les réplicas au processeur",
+    "optionD": "Elle redémarre toutes les 300 secondes",
+    "explanation": "Sans entrée ni règle personnalisée, rien ne peut réveiller l’application une fois à zéro réplica. Définissez une règle personnalisée ou un minimum de 1."
+  },
+  "AI200-ORC-014": {
+    "question": "Une règle KEDA de mise à l’échelle Service Bus ne doit contenir aucune chaîne de connexion. Comment peut-elle s’authentifier ?",
+    "optionA": "Clé en clair dans les métadonnées de la règle",
+    "optionB": "Identité managée",
+    "optionC": "Certificat client",
+    "optionD": "Administrateur du registre",
+    "explanation": "Les règles personnalisées de Service Bus, Event Hubs et Stockage File d’attente peuvent utiliser une identité managée. Les autres sources utilisent une référence secretRef."
+  },
+  "AI200-ORC-015": {
+    "question": "Une règle KEDA pour une source sans prise en charge des identités exige un mot de passe. Comment le fournir ?",
+    "optionA": "Valeur en clair dans les métadonnées de la règle",
+    "optionB": "Variable intégrée à l’image",
+    "optionC": "Référence secretRef à un secret d’application",
+    "optionD": "Étiquette de révision sur l’application",
+    "explanation": "Les identifiants de la règle passent par une référence secretRef pointant vers un secret de l’application conteneur."
+  },
+  "AI200-ORC-016": {
+    "question": "Quelle est la plus grande valeur autorisée pour le plafond de réplicas d’une révision Container Apps ?",
+    "optionA": "500",
+    "optionB": "100",
+    "optionC": "10",
+    "optionD": "1 000",
+    "explanation": "Les limites de mise à l’échelle de Container Apps permettent de fixer un maximum de 1 000 réplicas. La valeur 10 est le maximum par défaut en l’absence de réglage."
+  },
+  "AI200-ORC-017": {
+    "question": "Une règle de file d’attente vise 5 messages par réplica. La file en contient 23. Combien de réplicas faut-il ?",
+    "optionA": "5",
+    "optionB": "4",
+    "optionC": "6",
+    "optionD": "23",
+    "explanation": "On divise la mesure par la cible et on arrondit à l’entier supérieur. Comme 23 / 5 = 4,6, il faut 5 réplicas."
+  },
+  "AI200-ORC-018": {
+    "question": "Une règle HTTP vise 10 requêtes simultanées et 41 sont en cours. Combien de réplicas sont souhaités ?",
+    "optionA": "4",
+    "optionB": "5",
+    "optionC": "41",
+    "optionD": "10",
+    "explanation": "41 / 10 = 4,1. Container Apps arrondit à l’entier supérieur, soit 5 réplicas."
+  },
+  "AI200-ORC-019": {
+    "question": "Dans quel journal figurent les erreurs d’extraction d’images d’une application conteneur ?",
+    "optionA": "Journaux de console",
+    "optionB": "Événements Kubernetes",
+    "optionC": "Journaux système",
+    "optionD": "Journaux d’accès",
+    "explanation": "Les journaux système signalent les événements de service, dont les erreurs d’extraction d’image et d’approvisionnement. Les journaux de console contiennent seulement stdout et stderr du conteneur."
+  },
+  "AI200-ORC-020": {
+    "question": "Vous voulez afficher en continu les nouveaux événements de service d’une application conteneur, notamment les erreurs d’extraction d’images. Quelle commande choisir ?",
+    "optionA": "az containerapp logs show --type console --follow",
+    "optionB": "az containerapp logs show --type system --tail 300",
+    "optionC": "az containerapp logs show --type console --tail 300",
+    "optionD": "az containerapp logs show --type system --follow",
+    "explanation": "Les erreurs d’extraction d’image et autres événements de service figurent dans les journaux système. La commande logs show diffuse les journaux de console sauf avec --type system. L’option --follow maintient le flux ouvert."
+  },
+  "AI200-ORC-021": {
+    "question": "Combien de messages de journal az containerapp logs show renvoie-t-il par défaut ?",
+    "optionA": "Les 20 derniers",
+    "optionB": "Les 300 derniers",
+    "optionC": "Les 100 derniers",
+    "optionD": "Les 50 derniers",
+    "explanation": "Par défaut, la commande renvoie les 20 derniers messages. L’option --tail permet de porter ce nombre à 300 au maximum."
+  },
+  "AI200-ORC-022": {
+    "question": "Une révision reste à l’état Provisioning et ses réplicas ne sont jamais prêts. Quelle cause est probable ?",
+    "optionA": "Trop de révisions inactives",
+    "optionB": "Sondes d’intégrité mal configurées",
+    "optionC": "Étiquette de révision manquante",
+    "optionD": "Interrogation trop fréquente par la règle de mise à l’échelle",
+    "explanation": "Une révision bloquée à l’état Provisioning ou à l’état Degraded avec des réplicas non prêts indique que les contrôles des sondes d’intégrité échouent systématiquement."
+  },
+  "AI200-ORC-023": {
+    "question": "Un secret Container Apps référence un secret Key Vault sans préciser sa version. Quand une nouvelle version est-elle récupérée ?",
+    "optionA": "Sous 24 heures",
+    "optionB": "Après un redémarrage manuel uniquement",
+    "optionC": "Sous 30 minutes",
+    "optionD": "Au prochain envoi d’image",
+    "explanation": "Container Apps récupère la nouvelle version sous 30 minutes et redémarre les révisions qui utilisent le secret dans des variables d’environnement. Les 24 heures concernent App Service."
+  },
+  "AI200-ORC-024": {
+    "question": "Un secret Container Apps référence Key Vault. Quel rôle faut-il à l’identité managée de l’application ?",
+    "optionA": "Key Vault Secrets Officer",
+    "optionB": "Key Vault Reader",
+    "optionC": "AcrPull",
+    "optionD": "Key Vault Secrets User",
+    "explanation": "Lire le secret nécessite Key Vault Secrets User. Le rôle Officer ajoute des droits de création et de suppression inutiles à l’application."
+  },
+  "AI200-ORC-025": {
+    "question": "Que fait az aks get-credentials ?",
+    "optionA": "Configure kubectl pour cibler le cluster",
+    "optionB": "Associe un registre au cluster",
+    "optionC": "Crée un principal de service du cluster",
+    "optionD": "Teste l’accès à un registre",
+    "explanation": "La commande télécharge les identifiants du cluster et configure kubectl pour les utiliser."
+  },
+  "AI200-ORC-026": {
+    "question": "Que confère az aks update --attach-acr ?",
+    "optionA": "AcrPush à l’identité kubelet",
+    "optionB": "AcrPull à l’identité kubelet",
+    "optionC": "AcrPull à votre compte utilisateur",
+    "optionD": "Le rôle Propriétaire du registre",
+    "explanation": "L’option --attach-acr attribue le rôle AcrPull sur le registre à l’identité managée kubelet du cluster pour que les nœuds puissent extraire les images."
+  },
+  "AI200-ORC-027": {
+    "question": "Combien de temps AKS conserve-t-il les événements Kubernetes lorsque Container Insights ne les stocke pas ?",
+    "optionA": "24 heures",
+    "optionB": "30 jours",
+    "optionC": "Une heure",
+    "optionD": "7 jours",
+    "explanation": "Les événements Kubernetes ne restent disponibles qu’une heure. Stockez-les avec Container Insights pour consulter un historique plus long."
+  },
+  "AI200-ORC-028": {
+    "question": "Quelle valeur fournir à --acr pour tester l’accès au registre avec az aks check-acr ?",
+    "optionA": "ID de ressource du registre",
+    "optionB": "Nom de ressource du registre seul",
+    "optionC": "Dépôt et balise d’image",
+    "optionD": "Nom d’hôte du registre",
+    "explanation": "La vérification part du cluster AKS. Indiquez le nom d’hôte complet du registre, par exemple demo.azurecr.io."
+  },
+  "AI200-COS-001": {
+    "question": "Combien d’unités de requête coûte une lecture ponctuelle d’un élément de 1 Ko dans Cosmos DB ?",
+    "optionA": "1 RU",
+    "optionB": "2 RU",
+    "optionC": "5 RU",
+    "optionD": "10 RU",
+    "explanation": "La lecture ponctuelle d’un élément de 1 Ko coûte 1 unité de requête. C’est la référence utilisée pour mesurer les autres opérations."
+  },
+  "AI200-COS-002": {
+    "question": "Vous connaissez l’id et la clé de partition d’un élément. Quel moyen de lecture coûte le moins cher ?",
+    "optionA": "Requête SELECT sur id",
+    "optionB": "Lecture ponctuelle",
+    "optionC": "Requête entre partitions",
+    "optionD": "Lecture du flux de changements",
+    "explanation": "Une lecture ponctuelle par id et clé de partition coûte moins de RU que toute requête renvoyant le même élément."
+  },
+  "AI200-COS-003": {
+    "question": "Quel avantage apporte l’exclusion des chemins inutilisés d’une stratégie d’indexation Cosmos DB ?",
+    "optionA": "Réduire le coût des requêtes sur ces chemins",
+    "optionB": "Autoriser ORDER BY sur deux propriétés",
+    "optionC": "Réduire le coût en RU et la latence des écritures",
+    "optionD": "Augmenter le niveau de cohérence en lecture",
+    "explanation": "Moins de chemins indexés signifie moins d’opérations d’indexation par écriture, donc des écritures plus rapides et moins coûteuses en RU. Les requêtes sur les chemins exclus deviennent plus coûteuses."
+  },
+  "AI200-COS-004": {
+    "question": "Une requête trie avec ORDER BY c.name, c.age. Que doit contenir la stratégie d’indexation du conteneur ?",
+    "optionA": "Un index de plage sur chaque propriété",
+    "optionB": "Un index spatial sur age",
+    "optionC": "Un index vectoriel sur name",
+    "optionD": "Un index composite (name, age)",
+    "explanation": "Un ORDER BY sur au moins deux propriétés exige un index composite. Les index de plage sur des propriétés individuelles ne suffisent pas."
+  },
+  "AI200-COS-005": {
+    "question": "Un index composite est défini sur (name ASC, age ASC). Quel ORDER BY peut-il servir ?",
+    "optionA": "name DESC, age DESC",
+    "optionB": "name ASC, age DESC",
+    "optionC": "name DESC, age ASC",
+    "optionD": "age ASC, name ASC",
+    "explanation": "Un index composite prend en charge son ordre de tri ou l’inversion exacte du sens de chaque chemin. Des sens mixtes ou un autre ordre de chemins exigent un autre index."
+  },
+  "AI200-COS-006": {
+    "question": "Une requête Cosmos DB filtre sur age > 18, city = 'y' et name = 'x'. Quel ordre d’index composite convient ?",
+    "optionA": "age, city, name",
+    "optionB": "city, name, age",
+    "optionC": "name, age, city",
+    "optionD": "age, name, city",
+    "explanation": "Chaque index composite optimise un filtre de plage. La propriété correspondante vient en dernier. Le filtre de plage porte sur age, qui vient donc après les filtres d’égalité."
+  },
+  "AI200-COS-007": {
+    "question": "Quel niveau de cohérence Cosmos DB se situe entre l’obsolescence limitée et le préfixe cohérent ?",
+    "optionA": "Éventuelle",
+    "optionB": "Forte",
+    "optionC": "Session",
+    "optionD": "Instantané",
+    "explanation": "Du plus fort au plus faible, les niveaux sont la cohérence forte, l’obsolescence limitée, la session, le préfixe cohérent et la cohérence éventuelle."
+  },
+  "AI200-COS-008": {
+    "question": "À nombre de RU égal, que devient le débit de lecture en cohérence forte par rapport à la cohérence de session ?",
+    "optionA": "Il double",
+    "optionB": "Il reste inchangé",
+    "optionC": "Il baisse d’un quart",
+    "optionD": "Il est divisé par deux",
+    "explanation": "Les lectures en cohérence forte ou à obsolescence limitée utilisent deux réplicas. Pour les mêmes RU, leur débit de lecture est donc moitié moindre que celui des autres niveaux."
+  },
+  "AI200-COS-009": {
+    "question": "Un compte Cosmos DB a plusieurs régions d’écriture. Quel niveau de cohérence ne peut-il PAS utiliser ?",
+    "optionA": "Forte",
+    "optionB": "Session",
+    "optionC": "Éventuelle",
+    "optionD": "Préfixe cohérent",
+    "explanation": "La cohérence forte n’est pas disponible pour les comptes ayant plusieurs régions d’écriture."
+  },
+  "AI200-COS-010": {
+    "question": "Une stratégie d’incorporation vectorielle ne précise ni dimensions ni fonction de distance. Quelles valeurs s’appliquent par défaut ?",
+    "optionA": "1 536 dimensions, distance euclidienne",
+    "optionB": "1 536 dimensions, cosinus",
+    "optionC": "505 dimensions, cosinus",
+    "optionD": "4 096 dimensions, produit scalaire",
+    "explanation": "Une stratégie d’incorporation vectorielle Cosmos DB utilise par défaut 1 536 dimensions et la distance cosinus."
+  },
+  "AI200-COS-011": {
+    "question": "Combien de dimensions au maximum un index vectoriel flat de Cosmos DB prend-il en charge ?",
+    "optionA": "1 536",
+    "optionB": "2 000",
+    "optionC": "505",
+    "optionD": "4 096",
+    "explanation": "Un index flat prend en charge jusqu’à 505 dimensions. Les index quantizedFlat et diskANN vont jusqu’à 4 096."
+  },
+  "AI200-COS-012": {
+    "question": "Un conteneur contient 400 vecteurs et dispose d’un index diskANN. Comment s’exécute une requête vectorielle ?",
+    "optionA": "Via l’index diskANN",
+    "optionB": "Elle échoue avec une erreur",
+    "optionC": "Via un index flat de substitution",
+    "optionD": "Par analyse complète",
+    "explanation": "Les index quantizedFlat et diskANN exigent au moins 1 000 vecteurs. En dessous de ce seuil, la requête effectue une analyse complète."
+  },
+  "AI200-COS-013": {
+    "question": "Comment écrire une recherche vectorielle Cosmos DB pour limiter son coût en RU ?",
+    "optionA": "TOP N avec ORDER BY VectorDistance",
+    "optionB": "SELECT * avec WHERE sur VectorDistance",
+    "optionC": "TOP N sans ORDER BY",
+    "optionD": "ORDER BY VectorDistance sans TOP",
+    "explanation": "Utilisez TOP N et ORDER BY VectorDistance. Sans eux, la requête renvoie plus de résultats et coûte davantage de RU."
+  },
+  "AI200-COS-014": {
+    "question": "Quelle configuration de compte empêche l’indexation et la recherche vectorielles dans Cosmos DB ?",
+    "optionA": "Débit dédié",
+    "optionB": "Débit partagé de base de données",
+    "optionC": "Cohérence de session",
+    "optionD": "Plusieurs régions de lecture",
+    "explanation": "L’indexation et la recherche vectorielles ne sont pas prises en charge sur les comptes à débit partagé."
+  },
+  "AI200-COS-015": {
+    "question": "Vous devez passer l’index vectoriel d’un conteneur de quantizedFlat à diskANN. Comment procéder ?",
+    "optionA": "Modifier le type de l’index sur place",
+    "optionB": "Recréer le compte entier",
+    "optionC": "Supprimer puis ajouter de nouveau l’index",
+    "optionD": "Définir le type par requête dans le SDK",
+    "explanation": "Les paramètres d’index vectoriel et de stratégie d’incorporation ne sont pas modifiables sur place. Retirez l’index et ajoutez-le à nouveau avec le nouveau type."
+  },
+  "AI200-COS-016": {
+    "question": "À quoi sert le conteneur de baux du processeur de flux de changements Cosmos DB ?",
+    "optionA": "Stocker des copies des éléments supprimés",
+    "optionB": "Contenir les éléments surveillés",
+    "optionC": "Mettre en cache les résultats de requêtes récentes",
+    "optionD": "Suivre la progression des différents processus de travail",
+    "explanation": "Le conteneur de baux enregistre la progression de chaque processeur et coordonne le travail des instances de calcul."
+  },
+  "AI200-COS-017": {
+    "question": "Le délégué du processeur de flux de changements lève une exception. Que se passe-t-il ensuite ?",
+    "optionA": "Lot renvoyé depuis le dernier point de contrôle",
+    "optionB": "Lot ignoré et consigné",
+    "optionC": "Processeur arrêté jusqu’au redémarrage",
+    "optionD": "Lot transféré vers un conteneur de lettres mortes",
+    "explanation": "Le processeur repart du dernier point de contrôle enregistré et livre à nouveau le même lot. La livraison étant garantie au moins une fois, les gestionnaires doivent être idempotents."
+  },
+  "AI200-COS-018": {
+    "question": "Le flux de changements en mode dernière version ne consigne pas les suppressions. Comment les capturer ?",
+    "optionA": "Les lire dans le conteneur de baux",
+    "optionB": "Utiliser un indicateur de suppression logique avec TTL",
+    "optionC": "Passer au processeur de flux de changements",
+    "optionD": "Interroger le champ _deleted du conteneur",
+    "explanation": "Placez un indicateur de suppression logique sur l’élément. Le flux y voit une mise à jour. Attribuez-lui une durée de vie (TTL) pour qu’il soit supprimé plus tard."
+  },
+  "AI200-COS-019": {
+    "question": "Un nouveau processeur de flux doit aussi lire les changements antérieurs. Quand WithStartTime prend-il effet ?",
+    "optionA": "À chaque redémarrage du processeur",
+    "optionB": "Après enregistrement du premier point de contrôle",
+    "optionC": "À la création initiale des baux",
+    "optionD": "À chaque exception du délégué",
+    "explanation": "Un nouveau processeur ignore les changements antérieurs si WithStartTime n’est pas défini lors de la première initialisation des baux. Les redémarrages suivants reprennent à partir des baux."
+  },
+  "AI200-COS-020": {
+    "question": "Une requête du client Python synchrone échoue sans clé de partition. Quel argument corrige cela ?",
+    "optionA": "partition_key=None",
+    "optionB": "max_item_count=-1",
+    "optionC": "populate_query_metrics=True",
+    "optionD": "enable_cross_partition_query=True",
+    "explanation": "Avec le client Python synchrone, une requête couvrant plusieurs partitions nécessite enable_cross_partition_query=True."
+  },
+  "AI200-PGS-001": {
+    "question": "Quelle est la première étape pour utiliser pgvector sur un serveur flexible Azure Database pour PostgreSQL ?",
+    "optionA": "Autoriser vector dans azure.extensions",
+    "optionB": "Exécuter CREATE EXTENSION vector",
+    "optionC": "Installer pgvector avec pip",
+    "optionD": "Ajouter vector à shared_preload_libraries",
+    "explanation": "Autorisez d’abord vector dans le paramètre serveur azure.extensions. Exécutez ensuite CREATE EXTENSION vector dans chaque base qui l’utilise."
+  },
+  "AI200-PGS-002": {
+    "question": "Comment déclarer une colonne pgvector pour des plongements à trois dimensions ?",
+    "optionA": "vector[3]",
+    "optionB": "vector(3)",
+    "optionC": "embedding(3)",
+    "optionD": "float4(3)",
+    "explanation": "Les colonnes pgvector prennent le nombre de dimensions entre parenthèses. Pour trois dimensions, on écrit vector(3)."
+  },
+  "AI200-PGS-003": {
+    "question": "Quel index pgvector offre le meilleur compromis entre vitesse et rappel mais se construit plus lentement ?",
+    "optionA": "IVFFlat",
+    "optionB": "Arbre B",
+    "optionC": "HNSW",
+    "optionD": "GIN",
+    "explanation": "IVFFlat se construit plus vite et consomme moins de mémoire, mais HNSW offre un meilleur compromis entre vitesse et rappel."
+  },
+  "AI200-PGS-004": {
+    "question": "Pourquoi créer un index IVFFlat après le chargement des données de la table ?",
+    "optionA": "Il verrouille la table tant qu’elle est vide",
+    "optionB": "HNSW doit déjà exister sur la table",
+    "optionC": "Il ne peut pas indexer les vecteurs NULL",
+    "optionD": "Il a besoin de données pour son apprentissage",
+    "explanation": "IVFFlat apprend à former ses listes à partir des données présentes lors de sa construction. HNSW n’a pas d’étape d’apprentissage et peut donc être créé sur une table vide."
+  },
+  "AI200-PGS-005": {
+    "question": "Une table contient 500 000 lignes. Quelle valeur initiale de lists choisir pour son index IVFFlat ?",
+    "optionA": "500",
+    "optionB": "707",
+    "optionC": "50",
+    "optionD": "5 000",
+    "explanation": "Jusqu’à un million de lignes, lists vaut le nombre de lignes divisé par 1 000, soit 500 000 / 1 000 = 500. La règle de la racine carrée (707) concerne les tables de plus d’un million de lignes."
+  },
+  "AI200-PGS-006": {
+    "question": "Selon les recommandations Azure PostgreSQL, pour une table où lists vaut 500, à quelle valeur initialiser ivfflat.probes ?",
+    "optionA": "1",
+    "optionB": "50",
+    "optionC": "5",
+    "optionD": "500",
+    "explanation": "Pour les tables allant jusqu’à un million de lignes, commencez avec lists divisé par 10, soit 500 / 10 = 50. La valeur par défaut d’une seule sonde donne un mauvais rappel."
+  },
+  "AI200-PGS-007": {
+    "question": "Quelles sont les valeurs par défaut de m et ef_construction pour un index HNSW de pgvector ?",
+    "optionA": "m 64, ef_construction 16",
+    "optionB": "m 16, ef_construction 40",
+    "optionC": "m 16, ef_construction 64",
+    "optionD": "m 32, ef_construction 100",
+    "explanation": "Par défaut, HNSW utilise m à 16 et ef_construction à 64. La valeur 40 est celle par défaut de hnsw.ef_search, un réglage appliqué lors de la requête."
+  },
+  "AI200-PGS-008": {
+    "question": "Le rappel d’un index HNSW est insuffisant. Quel paramètre augmenter au moment de la requête ?",
+    "optionA": "ivfflat.probes",
+    "optionB": "diskann.l_value_is",
+    "optionC": "hnsw.m",
+    "optionD": "hnsw.ef_search",
+    "explanation": "Augmenter hnsw.ef_search améliore le rappel mais ralentit les requêtes. Les paramètres ivfflat.probes et diskann.l_value_is règlent d’autres types d’index."
+  },
+  "AI200-PGS-009": {
+    "question": "Quelle est la valeur par défaut de hnsw.ef_search ?",
+    "optionA": "40",
+    "optionB": "16",
+    "optionC": "64",
+    "optionD": "100",
+    "explanation": "hnsw.ef_search vaut 40 par défaut. Les valeurs 16 et 64 sont les réglages de construction par défaut de HNSW et 100 est la valeur par défaut de l_value_is pour DiskANN."
+  },
+  "AI200-PGS-010": {
+    "question": "Un index HNSW a été construit avec vector_cosine_ops. Quel opérateur de requête permet au planificateur de l’utiliser ?",
+    "optionA": "<->",
+    "optionB": "<=>",
+    "optionC": "<#>",
+    "optionD": "=",
+    "explanation": "Un index n’est utilisé que si l’opérateur de requête correspond à sa classe d’opérateurs. vector_cosine_ops correspond à <=>, l’opérateur de distance cosinus."
+  },
+  "AI200-PGS-011": {
+    "question": "Vos vecteurs sont normalisés à une longueur de 1. Quel opérateur pgvector offre les meilleures performances ?",
+    "optionA": "<=> distance cosinus",
+    "optionB": "<-> distance euclidienne",
+    "optionC": "<#> produit scalaire",
+    "optionD": "<~> distance de Hamming",
+    "explanation": "Pour les vecteurs de longueur 1, le produit scalaire donne le même classement que le cosinus et constitue le choix le plus rapide."
+  },
+  "AI200-PGS-012": {
+    "question": "Combien de dimensions au maximum un index HNSW ou IVFFlat de pgvector peut-il couvrir ?",
+    "optionA": "1 536",
+    "optionB": "4 096",
+    "optionC": "505",
+    "optionD": "2 000",
+    "explanation": "Les index HNSW et IVFFlat de pgvector couvrent des colonnes allant jusqu’à 2 000 dimensions."
+  },
+  "AI200-PGS-013": {
+    "question": "Une requête ignore un index vectoriel partiel de la même table. Quelle cause est probable ?",
+    "optionA": "Condition WHERE écrite sous une autre forme",
+    "optionB": "Trop peu de listes pour l’index",
+    "optionC": "shared_buffers réglé à 25 %",
+    "optionD": "Utilisation de TOP N au lieu de LIMIT",
+    "explanation": "PostgreSQL peut ignorer un index partiel lorsque la condition de la requête est formulée différemment de celle de l’index."
+  },
+  "AI200-PGS-014": {
+    "question": "Quelle commande indique si une requête vectorielle a utilisé un index, exécuté des traitements en parallèle et éliminé des partitions ?",
+    "optionA": "ANALYZE VERBOSE sur la table",
+    "optionB": "EXPLAIN (ANALYZE, VERBOSE, BUFFERS)",
+    "optionC": "SHOW work_mem",
+    "optionD": "VACUUM (VERBOSE, ANALYZE)",
+    "explanation": "EXPLAIN avec ANALYZE, VERBOSE et BUFFERS exécute la requête et montre le plan utilisé, notamment les parcours d’index, les processus parallèles et l’élimination de partitions."
+  },
+  "AI200-PGS-015": {
+    "question": "Comment activer DiskANN sur Azure Database pour PostgreSQL ?",
+    "optionA": "CREATE EXTENSION diskann",
+    "optionB": "SET diskann.enabled = on",
+    "optionC": "CREATE EXTENSION pg_diskann CASCADE",
+    "optionD": "CREATE EXTENSION vector uniquement",
+    "explanation": "On active DiskANN avec CREATE EXTENSION pg_diskann CASCADE puis on crée l’index avec USING diskann."
+  },
+  "AI200-PGS-016": {
+    "question": "Quelle est la valeur par défaut de diskann.l_value_is et quel est l’effet d’une augmentation ?",
+    "optionA": "100, vitesse accrue et rappel moindre",
+    "optionB": "40, meilleur rappel et vitesse réduite",
+    "optionC": "40, vitesse accrue et rappel moindre",
+    "optionD": "100, meilleur rappel et vitesse réduite",
+    "explanation": "diskann.l_value_is vaut 100 par défaut. L’augmenter améliore le rappel mais peut ralentir les requêtes."
+  },
+  "AI200-PGS-017": {
+    "question": "La construction d’un index DiskANN est lente. Quel réglage permet à PostgreSQL d’y affecter des processus parallèles ?",
+    "optionA": "max_parallel_maintenance_workers",
+    "optionB": "max_parallel_workers_per_gather",
+    "optionC": "diskann.l_value_is",
+    "optionD": "work_mem de la session",
+    "explanation": "La construction d’un index relève de la maintenance. Augmenter max_parallel_maintenance_workers permet de paralléliser celle de l’index DiskANN."
+  },
+  "AI200-PGS-018": {
+    "question": "Sur quel port le service PgBouncer intégré à Azure Database pour PostgreSQL écoute-t-il ?",
+    "optionA": "5432",
+    "optionB": "6432",
+    "optionC": "6380",
+    "optionD": "10000",
+    "explanation": "PgBouncer intégré écoute sur le port 6432 du même hôte. Le port 5432 mène directement à PostgreSQL."
+  },
+  "AI200-PGS-019": {
+    "question": "Comment activer PgBouncer intégré sur un serveur Azure PostgreSQL ?",
+    "optionA": "Régler pgbouncer.enabled sur true et redémarrer",
+    "optionB": "Déployer un conteneur PgBouncer à côté du serveur",
+    "optionC": "Régler pgbouncer.enabled sur true sans redémarrer",
+    "optionD": "Ajouter pgbouncer à azure.extensions",
+    "explanation": "Le paramètre serveur pgbouncer.enabled active PgBouncer intégré sans nécessiter de redémarrage du serveur."
+  },
+  "AI200-PGS-020": {
+    "question": "Quel mode de regroupement de connexions PgBouncer intégré utilise-t-il par défaut ?",
+    "optionA": "Session",
+    "optionB": "Instruction",
+    "optionC": "Connexion",
+    "optionD": "Transaction",
+    "explanation": "PgBouncer intégré utilise par défaut le mode transaction avec 50 connexions serveur par couple utilisateur et base de données."
+  },
+  "AI200-PGS-021": {
+    "question": "Quel niveau de calcul ne propose PAS PgBouncer intégré ?",
+    "optionA": "Burstable",
+    "optionB": "Usage général",
+    "optionC": "Optimisé pour la mémoire",
+    "optionD": "Tout niveau avec haute disponibilité",
+    "explanation": "PgBouncer intégré est indisponible au niveau Burstable. Choisissez un autre niveau ou gérez votre propre groupe de connexions."
+  },
+  "AI200-PGS-022": {
+    "question": "Une application Python se connecte à Azure Database pour PostgreSQL avec Microsoft Entra. Que transmet-elle comme mot de passe ?",
+    "optionA": "Un jeton pour postgres.database.azure.com",
+    "optionB": "Un jeton pour ossrdbms-aad.database.windows.net",
+    "optionC": "Un jeton pour management.azure.com",
+    "optionD": "Un jeton pour database.windows.net",
+    "explanation": "L’application obtient un jeton d’accès pour https://ossrdbms-aad.database.windows.net/.default et le transmet comme mot de passe."
+  },
+  "AI200-PGS-023": {
+    "question": "Avec psycopg, comment transmettre une valeur à une requête SQL en toute sécurité ?",
+    "optionA": "Une f-string dans le SQL",
+    "optionB": "Un marqueur @name et une liste",
+    "optionC": "Un marqueur %s et un tuple",
+    "optionD": "Un marqueur ? et un dictionnaire",
+    "explanation": "psycopg utilise des marqueurs %s et reçoit les valeurs sous forme de tuple, ce qui lui permet de gérer les guillemets."
+  },
+  "AI200-PGS-024": {
+    "question": "Un serveur dispose de 64 Go de mémoire pour une charge vectorielle. À quelle valeur initialiser shared_buffers ?",
+    "optionA": "Environ 32 Go",
+    "optionB": "Environ 4 Go",
+    "optionC": "Environ 48 Go",
+    "optionD": "Environ 16 Go",
+    "explanation": "Commencez par environ 25 % de la mémoire pour shared_buffers, soit 16 Go sur 64 Go. Ajustez ensuite sa taille pour contenir les index vectoriels."
+  },
+  "AI200-PGS-025": {
+    "question": "Une charge PostgreSQL très axée sur les vecteurs affiche un taux de succès du cache de 95 %. Qu’est-ce que cela suggère ?",
+    "optionA": "shared_buffers est trop petit",
+    "optionB": "maintenance_work_mem est trop faible",
+    "optionC": "hnsw.ef_search est trop faible",
+    "optionD": "La valeur lists d’IVFFlat est trop élevée",
+    "explanation": "Pour une charge vectorielle, un taux inférieur à 99 % suggère que les index ne tiennent pas dans shared_buffers."
+  },
+  "AI200-PGS-026": {
+    "question": "Pourquoi augmenter work_mem localement pour une grande recherche vectorielle PostgreSQL au lieu de changer la valeur par défaut du serveur ?",
+    "optionA": "Il fixe la taille d’un cache partagé unique",
+    "optionB": "Chaque opération de chaque connexion peut l’utiliser",
+    "optionC": "Il réserve de la mémoire pour chaque vecteur stocké",
+    "optionD": "Il modifie les dimensions de l’index",
+    "explanation": "Chaque tri et chaque jointure par hachage peuvent utiliser work_mem. Une hausse globale permet aux requêtes simultanées de consommer plus de mémoire. Utilisez donc SET pour la session concernée."
+  },
+  "AI200-PGS-027": {
+    "question": "Quel espace faut-il pour un million de vecteurs float4 à 1 536 dimensions ?",
+    "optionA": "Environ 1,5 Go",
+    "optionB": "Environ 12 Go",
+    "optionC": "Environ 6 Go",
+    "optionD": "Environ 600 Mo",
+    "explanation": "Chaque float4 occupe 4 octets. Un vecteur occupe donc 1 536 × 4 = 6 144 octets et un million de vecteurs nécessitent environ 6 Go."
+  },
+  "AI200-PGS-028": {
+    "question": "Quand le partitionnement d’une table de vecteurs accélère-t-il les recherches ?",
+    "optionA": "Quand chaque requête parcourt toutes les partitions",
+    "optionB": "Quand la table contient moins de 1 000 lignes",
+    "optionC": "Quand l’index est HNSW au lieu d’IVFFlat",
+    "optionD": "Quand les requêtes écartent la plupart des partitions",
+    "explanation": "Le partitionnement n’aide que lorsque les filtres des requêtes limitent la recherche à un sous-ensemble de partitions et écartent les autres."
+  },
+  "AI200-RED-001": {
+    "question": "Quel port les clients utilisent-ils pour se connecter à Azure Managed Redis ?",
+    "optionA": "10000",
+    "optionB": "6380",
+    "optionC": "6379",
+    "optionD": "6432",
+    "explanation": "Azure Managed Redis écoute sur le port 10000. Le port 6380 est le port TLS de l’ancien service Azure Cache pour Redis."
+  },
+  "AI200-RED-002": {
+    "question": "Vous avez besoin du module RediSearch sur Azure Managed Redis. Quelles stratégies de clustering sont compatibles ?",
+    "optionA": "OSS uniquement",
+    "optionB": "Enterprise ou Non-clustered",
+    "optionC": "OSS ou Enterprise",
+    "optionD": "Les trois",
+    "explanation": "RediSearch fonctionne avec Enterprise ou Non-clustered. La stratégie de clustering OSS ne le prend pas en charge."
+  },
+  "AI200-RED-003": {
+    "question": "La mémoire se remplit avec la stratégie d’éviction par défaut et aucune clé n’a de TTL. Qu’est-ce qui est évincé ?",
+    "optionA": "Les clés utilisées le moins récemment",
+    "optionB": "Les clés les plus anciennes d’abord",
+    "optionC": "Rien",
+    "optionD": "Des clés au hasard",
+    "explanation": "volatile-lru ne peut évincer que des clés ayant une durée de vie (TTL). Sans TTL, aucune clé n’est admissible et les écritures commencent à échouer."
+  },
+  "AI200-RED-004": {
+    "question": "Avec le client Python Redis, quel appel stocke \"ready\" sous \"status\" pendant 60 secondes en une seule opération ?",
+    "optionA": "r.setex(\"status\", \"ready\", 60)",
+    "optionB": "r.psetex(\"status\", 60, \"ready\")",
+    "optionC": "r.psetex(\"status\", \"ready\", 60)",
+    "optionD": "r.setex(\"status\", 60, \"ready\")",
+    "explanation": "SETEX prend la clé, la durée de vie en secondes et la chaîne à stocker. PSETEX utilise les millisecondes."
+  },
+  "AI200-RED-005": {
+    "question": "La commande Redis TTL renvoie -2 pour une clé. Que signifie ce résultat ?",
+    "optionA": "La clé n’existe pas",
+    "optionB": "La clé n’expire pas",
+    "optionC": "La clé expire dans 2 secondes",
+    "optionD": "La clé réside dans deux fragments",
+    "explanation": "TTL renvoie -2 pour une clé absente et -1 pour une clé sans expiration."
+  },
+  "AI200-RED-006": {
+    "question": "Dans le modèle cache-aside, dans quel ordre intervenir quand les données changent ?",
+    "optionA": "Retirer l’élément du cache puis mettre à jour le stockage",
+    "optionB": "Mettre à jour le stockage puis retirer l’élément du cache",
+    "optionC": "Mettre à jour le cache puis le stockage",
+    "optionD": "Mettre à jour le stockage puis attendre l’expiration du TTL",
+    "explanation": "Mettez d’abord à jour le stockage de données puis retirez l’élément du cache. L’ordre inverse permettrait à un autre lecteur de remettre des données périmées en cache."
+  },
+  "AI200-RED-007": {
+    "question": "Pourquoi utiliser SCAN plutôt que KEYS pour invalider les entrées de cache selon un motif ?",
+    "optionA": "SCAN est atomique",
+    "optionB": "KEYS omet les clés ayant un TTL",
+    "optionC": "KEYS bloque le serveur",
+    "optionD": "SCAN supprime au fur et à mesure",
+    "explanation": "KEYS parcourt tout l’espace de clés en un appel et bloque Redis. SCAN renvoie les clés par petits lots."
+  },
+  "AI200-RED-008": {
+    "question": "Dans une requête vectorielle hybride Redis, où placer le filtre de métadonnées ?",
+    "optionA": "Après la flèche =>",
+    "optionB": "Dans un appel FT.SEARCH distinct",
+    "optionC": "Dans la clause DIALECT",
+    "optionD": "Avant la flèche =>",
+    "explanation": "Le filtre précède => pour que Redis filtre avant la recherche vectorielle. Les requêtes vectorielles exigent aussi le dialecte 2."
+  },
+  "AI200-MSG-001": {
+    "question": "Quel chemin permet de lire la file de lettres mortes d’une file Service Bus nommée orders ?",
+    "optionA": "orders/$deadletterqueue",
+    "optionB": "orders/deadletter",
+    "optionC": "$deadletterqueue/orders",
+    "optionD": "orders-dlq",
+    "explanation": "La file de lettres mortes est une sous-file accessible par le chemin <queue>/$deadletterqueue."
+  },
+  "AI200-MSG-002": {
+    "question": "Par défaut, après combien de tentatives de livraison Service Bus envoie-t-il un message dans la file de lettres mortes ?",
+    "optionA": "5",
+    "optionB": "10",
+    "optionC": "30",
+    "optionD": "100",
+    "explanation": "Le nombre maximal de livraisons vaut 10 par défaut. La limite de 30 tentatives concerne Event Grid."
+  },
+  "AI200-MSG-003": {
+    "question": "Combien de temps les messages restent-ils dans une file de lettres mortes Service Bus ?",
+    "optionA": "Jusqu’à expiration de leur durée de vie",
+    "optionB": "Jusqu’à écoulement de 14 jours",
+    "optionC": "Jusqu’à ce qu’un récepteur finalise leur traitement",
+    "optionD": "Jusqu’à écoulement de 7 jours",
+    "explanation": "Les messages de cette file n’expirent jamais et ne sont pas purgés automatiquement. Un récepteur doit les lire et en confirmer le traitement."
+  },
+  "AI200-MSG-004": {
+    "question": "Le transfert vers la file de lettres mortes (DLQ) à expiration est activé dans Service Bus. Un message actif et un message différé expirent. Lesquels passent dans la DLQ à expiration ?",
+    "optionA": "Les deux messages",
+    "optionB": "Seulement le message différé",
+    "optionC": "Aucun des deux",
+    "optionD": "Seulement le message actif",
+    "explanation": "Quand cette option est active, un message actif expiré passe dans la DLQ. Les messages différés échappent à ce comportement à l’expiration."
+  },
+  "AI200-MSG-005": {
+    "question": "Un message verrouillé en mode PeekLock demande 3 minutes de traitement avec les paramètres de verrouillage par défaut. Que doit faire le récepteur ?",
+    "optionA": "Renouveler le verrou",
+    "optionB": "Rien, le verrou dure 5 minutes",
+    "optionC": "Passer en mode réception et suppression",
+    "optionD": "Abandonner le message et le recevoir à nouveau",
+    "explanation": "Le verrou PeekLock dure 1 minute par défaut et 5 au maximum. Si le traitement dépasse sa durée, il faut le renouveler ou le message retourne dans la file."
+  },
+  "AI200-MSG-006": {
+    "question": "En mode réception et suppression, le récepteur tombe en panne pendant le traitement d’un message. Que devient celui-ci ?",
+    "optionA": "Il est livré à nouveau",
+    "optionB": "Il est perdu",
+    "optionC": "Il rejoint la DLQ",
+    "optionD": "Son verrou expire et il revient",
+    "explanation": "Le mode réception et suppression retire le message dès son envoi. Une panne en cours de traitement entraîne donc sa perte."
+  },
+  "AI200-MSG-007": {
+    "question": "Un verrou PeekLock expire avant que le récepteur confirme le traitement du message. Que se passe-t-il ?",
+    "optionA": "Retour sans changement du compteur",
+    "optionB": "Envoi direct dans la DLQ",
+    "optionC": "Retour avec augmentation du compteur",
+    "optionD": "Suppression du message de la file",
+    "explanation": "Comme un abandon, l’expiration du verrou remet le message en file pour une nouvelle livraison et compte dans le nombre maximal de livraisons."
+  },
+  "AI200-MSG-008": {
+    "question": "Quel filtre d’abonnement Service Bus réduit le moins le débit d’une rubrique ?",
+    "optionA": "Filtre SQL sur sys.Label",
+    "optionB": "Filtre SQL avec action",
+    "optionC": "Filtre SQL sur les propriétés utilisateur",
+    "optionD": "Filtre de corrélation",
+    "explanation": "Les filtres de corrélation sont beaucoup plus efficaces que les filtres SQL et réduisent moins le débit des abonnements."
+  },
+  "AI200-MSG-009": {
+    "question": "Un nouvel abonnement Service Bus reçoit tous les messages envoyés à la rubrique. Pourquoi ?",
+    "optionA": "Sa règle par défaut est un filtre toujours vrai",
+    "optionB": "Sa règle par défaut est un filtre de corrélation",
+    "optionC": "Les rubriques copient toujours vers tous les abonnements",
+    "optionD": "Les sessions sont désactivées sur la rubrique",
+    "explanation": "Un nouvel abonnement reçoit par défaut un filtre toujours vrai qui sélectionne tous les messages. Remplacez cette règle pour filtrer."
+  },
+  "AI200-MSG-010": {
+    "question": "Un filtre SQL Service Bus peut-il rechercher une valeur dans le corps du message ?",
+    "optionA": "Oui, avec le préfixe sys.",
+    "optionB": "Non, seulement dans les propriétés",
+    "optionC": "Oui, au niveau Premium",
+    "optionD": "Seulement si le corps est en JSON",
+    "explanation": "Les filtres SQL lisent les propriétés du message, jamais son corps. Le préfixe sys. désigne les propriétés système comme sys.Label."
+  },
+  "AI200-MSG-011": {
+    "question": "Les messages d’une même commande doivent être traités dans l’ordre. Que faut-il leur attribuer ?",
+    "optionA": "Le même MessageId",
+    "optionB": "Le même filtre de corrélation",
+    "optionC": "Le même ID de session",
+    "optionD": "Le même nombre de livraisons",
+    "explanation": "Service Bus ne préserve l’ordre qu’au sein d’une session. Un récepteur de session verrouille tous les messages portant cet ID de session."
+  },
+  "AI200-MSG-012": {
+    "question": "Quel niveau Service Bus ne prend en charge ni les sessions ni la détection des doublons ?",
+    "optionA": "Standard",
+    "optionB": "Premium",
+    "optionC": "Standard et Premium",
+    "optionD": "De base",
+    "explanation": "Le niveau De base n’offre ni sessions ni détection des doublons. Les niveaux Standard et Premium proposent les deux."
+  },
+  "AI200-MSG-013": {
+    "question": "Que compare la détection des doublons de Service Bus et sur quelle période par défaut ?",
+    "optionA": "MessageId, 10 minutes",
+    "optionB": "MessageId, 7 jours",
+    "optionC": "SessionId, 10 minutes",
+    "optionD": "Hachage du corps, 10 minutes",
+    "explanation": "La détection des doublons compare MessageId sur une fenêtre de 10 minutes par défaut, réglable jusqu’à 7 jours."
+  },
+  "AI200-MSG-014": {
+    "question": "Il faut envoyer un message de 2 Mo via Service Bus. Quel niveau peut l’accepter ?",
+    "optionA": "Standard",
+    "optionB": "Premium",
+    "optionC": "De base",
+    "optionD": "Standard avec traitement par lots",
+    "explanation": "Standard accepte des messages de 256 Ko au maximum. Premium autorise jusqu’à 100 Mo via AMQP."
+  },
+  "AI200-MSG-015": {
+    "question": "Quelles limites Event Grid applique-t-il par défaut aux nouvelles tentatives de livraison ?",
+    "optionA": "10 tentatives en 1 440 minutes",
+    "optionB": "30 tentatives en 60 minutes",
+    "optionC": "30 tentatives en 1 440 minutes",
+    "optionD": "Tentatives illimitées en 7 jours",
+    "explanation": "Event Grid réessaie jusqu’à 30 fois dans une durée de vie de 1 440 minutes et abandonne l’événement dès qu’une de ces limites est atteinte."
+  },
+  "AI200-MSG-016": {
+    "question": "Un abonnement Event Grid nécessite une destination pour les événements non remis. Que faut-il lui fournir ?",
+    "optionA": "File de lettres mortes Service Bus",
+    "optionB": "Espace de noms Event Hubs",
+    "optionC": "Espace de travail Log Analytics",
+    "optionD": "Conteneur d’objets blob dans un compte de stockage",
+    "explanation": "Le transfert des événements non remis d’Event Grid est désactivé par défaut. Il les écrit dans un conteneur d’objets blob d’un compte de stockage."
+  },
+  "AI200-MSG-017": {
+    "question": "Un point de terminaison Event Grid renvoie 400 Bad Request. Que fait Event Grid ?",
+    "optionA": "Aucun nouvel essai, transfert en lettres mortes si configuré",
+    "optionB": "Jusqu’à 30 nouvelles tentatives",
+    "optionC": "Une nouvelle tentative après 30 secondes",
+    "optionD": "Suppression de l’abonnement",
+    "explanation": "Event Grid ne réessaie pas après une réponse 400 ou 413. L’événement est directement transféré en lettres mortes si cette option est configurée."
+  },
+  "AI200-MSG-018": {
+    "question": "Combien de temps Event Grid attend-il une réponse du point de terminaison avant de mettre l’événement en file pour un nouvel essai ?",
+    "optionA": "10 secondes",
+    "optionB": "30 secondes",
+    "optionC": "60 secondes",
+    "optionD": "5 minutes",
+    "explanation": "Event Grid attend une réponse pendant 30 secondes. Ensuite, il considère la livraison comme échouée et met une nouvelle tentative en file."
+  },
+  "AI200-MSG-019": {
+    "question": "Comment un point de terminaison webhook répond-il à SubscriptionValidationEvent d’Event Grid ?",
+    "optionA": "Renvoyer validationCode dans un en-tête de réponse",
+    "optionB": "Envoyer un GET à validationUrl",
+    "optionC": "Renvoyer validationCode dans validationResponse",
+    "optionD": "Renvoyer HTTP 202 avec un corps vide",
+    "explanation": "Le point de terminaison renvoie validationCode dans validationResponse avec HTTP 200 sous 30 secondes. Un GET à validationUrl correspond à la méthode manuelle."
+  },
+  "AI200-MSG-020": {
+    "question": "Vous validez manuellement un webhook Event Grid. De combien de temps disposez-vous pour envoyer un GET à validationUrl ?",
+    "optionA": "30 secondes",
+    "optionB": "24 heures",
+    "optionC": "60 minutes",
+    "optionD": "10 minutes",
+    "explanation": "Il faut appeler validationUrl sous 10 minutes, sinon l’abonnement échoue."
+  },
+  "AI200-MSG-021": {
+    "question": "Quel gestionnaire d’événements Event Grid doit implémenter lui-même le dialogue de validation ?",
+    "optionA": "Fonction à déclencheur HTTP",
+    "optionB": "Déclencheur Event Grid",
+    "optionC": "File d’attente Service Bus",
+    "optionD": "File d’attente de stockage",
+    "explanation": "Un déclencheur Event Grid assure la validation pour vous. Une fonction à déclencheur HTTP reçoit la requête brute et doit y répondre."
+  },
+  "AI200-MSG-022": {
+    "question": "Un filtre avancé contient les valeurs A et B. On ajoute un second filtre. Comment se combinent-ils ?",
+    "optionA": "ET entre valeurs, OU entre filtres",
+    "optionB": "OU entre valeurs, ET entre filtres",
+    "optionC": "ET partout",
+    "optionD": "OU partout",
+    "explanation": "Les valeurs d’un même filtre se combinent par OU. Les filtres distincts se combinent par ET."
+  },
+  "AI200-MSG-023": {
+    "question": "Comment publier dans une rubrique personnalisée Event Grid avec une clé d’accès ?",
+    "optionA": "Objet JSON unique et en-tête aeg-sas-key",
+    "optionB": "Tableau JSON et en-tête x-functions-key",
+    "optionC": "Tableau JSON et en-tête aeg-sas-key",
+    "optionD": "Lot XML et en-tête Authorization",
+    "explanation": "Envoyez les événements dans un tableau JSON et la clé d’accès dans l’en-tête aeg-sas-key."
+  },
+  "AI200-MSG-024": {
+    "question": "Un événement de 150 Ko est publié dans Event Grid. Pour combien d’événements compte-t-il ?",
+    "optionA": "1",
+    "optionB": "2",
+    "optionC": "150",
+    "optionD": "3",
+    "explanation": "Chaque tranche de 64 Ko compte pour un événement. Les 150 Ko forment donc trois tranches (64 + 64 + 22)."
+  },
+  "AI200-FUN-001": {
+    "question": "Combien de déclencheurs une fonction Azure peut-elle avoir ?",
+    "optionA": "Exactement un",
+    "optionB": "Un ou plusieurs",
+    "optionC": "Zéro ou un",
+    "optionD": "Un par liaison",
+    "explanation": "Chaque fonction a exactement un déclencheur. Les liaisons d’entrée et de sortie sont facultatives et peuvent être multiples."
+  },
+  "AI200-FUN-002": {
+    "question": "Dans le modèle de programmation Python v2, comment déclarer les déclencheurs et les liaisons ?",
+    "optionA": "Un fichier function.json par fonction",
+    "optionB": "Des décorateurs dans function_app.py",
+    "optionC": "La section des liaisons de host.json",
+    "optionD": "Des entrées dans local.settings.json",
+    "explanation": "Le modèle v2 utilise des décorateurs sur les fonctions dans function_app.py. Le fichier function.json relève du modèle v1."
+  },
+  "AI200-FUN-003": {
+    "question": "Comment répartir les fonctions Python v2 dans plusieurs fichiers ?",
+    "optionA": "Un fichier function_app.py par dossier",
+    "optionB": "func.Module et app.import_functions",
+    "optionC": "func.Blueprint et register_functions",
+    "optionD": "Un function.json dans chaque fichier",
+    "explanation": "Définissez les fonctions sur un objet func.Blueprint dans un autre fichier puis ajoutez-le à l’application avec app.register_functions."
+  },
+  "AI200-FUN-004": {
+    "question": "Un point de terminaison Azure Functions Python v2 utilise la route products/{id}. Dans products/42?id=7, quelle expression lit 42 ?",
+    "optionA": "req.params.get(\"id\")",
+    "optionB": "req.route_params.get(\"42\")",
+    "optionC": "req.params.get(\"42\")",
+    "optionD": "req.route_params.get(\"id\")",
+    "explanation": "Le segment de chemin fournit la valeur de la clé id dans route_params. La clé correspond au nom du paramètre de route, pas à sa valeur."
+  },
+  "AI200-FUN-005": {
+    "question": "Les paramètres fonctionnent en local mais manquent après la publication d’une application de fonction. Pourquoi ?",
+    "optionA": "local.settings.json reste sur la machine locale",
+    "optionB": "host.json les remplace dans Azure",
+    "optionC": "Leur chargement exige un redémarrage",
+    "optionD": "FUNCTIONS_WORKER_RUNTIME n’est pas défini",
+    "explanation": "Le fichier local.settings.json reste sur votre machine. Ajoutez les mêmes valeurs aux paramètres d’application dans Azure."
+  },
+  "AI200-FUN-006": {
+    "question": "Quel niveau d’autorisation une nouvelle fonction à déclencheur HTTP utilise-t-elle par défaut ?",
+    "optionA": "anonymous",
+    "optionB": "function",
+    "optionC": "admin",
+    "optionD": "system",
+    "explanation": "Le niveau par défaut des déclencheurs HTTP est function, qui exige une clé de fonction. Le niveau anonymous n’exige aucune clé."
+  },
+  "AI200-FUN-007": {
+    "question": "Quel niveau d’autorisation du déclencheur HTTP exige la clé principale ?",
+    "optionA": "function",
+    "optionB": "anonymous",
+    "optionC": "admin",
+    "optionD": "user",
+    "explanation": "Le niveau admin accepte uniquement la clé principale. Le niveau function accepte une clé de fonction."
+  },
+  "AI200-FUN-008": {
+    "question": "Comment un client peut-il transmettre une clé de fonction dans une requête HTTP ?",
+    "optionA": "Uniquement dans l’en-tête Authorization avec Bearer",
+    "optionB": "Dans l’en-tête aeg-sas-key ou le paramètre key",
+    "optionC": "Uniquement dans le paramètre de requête api-key",
+    "optionD": "Dans le paramètre code ou l’en-tête x-functions-key",
+    "explanation": "La clé de fonction se place dans le paramètre code de la chaîne de requête ou dans l’en-tête x-functions-key."
+  },
+  "AI200-FUN-009": {
+    "question": "En local, une fonction dont authLevel vaut function accepte des appels sans clé. Pourquoi ?",
+    "optionA": "L’exécution locale ignore l’autorisation HTTP",
+    "optionB": "Le niveau function n’exige jamais de clé",
+    "optionC": "local.settings.json contient la clé",
+    "optionD": "Sans clé, le niveau devient anonymous",
+    "explanation": "Lors de l’exécution locale, l’autorisation HTTP est désactivée quelle que soit la valeur d’authLevel. Dans Azure, la clé est exigée."
+  },
+  "AI200-FUN-010": {
+    "question": "Comment retirer /api au début de toutes les routes de fonctions HTTP ?",
+    "optionA": "Définir route dans chaque décorateur",
+    "optionB": "Configurer routePrefix dans host.json",
+    "optionC": "L’ajouter à local.settings.json",
+    "optionD": "Mettre WEBSITES_PORT à 80",
+    "explanation": "Les routes commencent par /api par défaut. Le paramètre extensions.http.routePrefix de host.json modifie ce préfixe. Une valeur vide le supprime."
+  },
+  "AI200-FUN-011": {
+    "question": "Une fonction HTTP s’exécute pendant 5 minutes sur un plan dont le délai d’expiration est de 30 minutes. Que reçoit le client ?",
+    "optionA": "HTTP 200 après 300 secondes",
+    "optionB": "HTTP 504 après 120 secondes",
+    "optionC": "HTTP 502 après 230 secondes",
+    "optionD": "HTTP 503 après 1 800 secondes",
+    "explanation": "Une fonction HTTP a 230 secondes pour répondre avant que l’équilibreur de charge renvoie 502, quel que soit le délai de la fonction. Les traitements longs doivent être asynchrones."
+  },
+  "AI200-FUN-012": {
+    "question": "Quels sont les délais d’exécution par défaut et maximal des fonctions du plan Flex Consumption ?",
+    "optionA": "5 minutes, maximum de 10 minutes",
+    "optionB": "30 minutes, maximum de 60 minutes",
+    "optionC": "10 minutes, sans plafond imposé",
+    "optionD": "30 minutes, sans plafond imposé",
+    "explanation": "Flex Consumption prévoit 30 minutes par défaut sans imposer de maximum. Les valeurs 5 et 10 minutes concernent l’ancien plan Consumption."
+  },
+  "AI200-FUN-013": {
+    "question": "Quelle est la durée d’exécution maximale d’une fonction sur l’ancien plan Consumption ?",
+    "optionA": "10 minutes",
+    "optionB": "5 minutes",
+    "optionC": "30 minutes",
+    "optionD": "230 secondes",
+    "explanation": "L’ancien plan Consumption prévoit 5 minutes par défaut et 10 minutes au maximum."
+  },
+  "AI200-FUN-014": {
+    "question": "Une équipe veut des emplacements de déploiement pour une application de fonction Windows. Pourquoi Flex Consumption convient-il mal ?",
+    "optionA": "Windows seulement, sans emplacements",
+    "optionB": "Linux seulement, sans emplacements",
+    "optionC": "Emplacements limités aux instances de 4 096 Mo",
+    "optionD": "Emplacements exigeant des instances toujours prêtes",
+    "explanation": "Flex Consumption fonctionne uniquement sous Linux et ne prend pas en charge les emplacements de déploiement."
+  },
+  "AI200-FUN-015": {
+    "question": "Quelle taille de mémoire d’instance est recommandée par défaut sur Flex Consumption ?",
+    "optionA": "512 Mo",
+    "optionB": "4 096 Mo",
+    "optionC": "2 048 Mo",
+    "optionD": "1 536 Mo",
+    "explanation": "Flex Consumption propose des instances de 512, 2 048 et 4 096 Mo. La valeur recommandée par défaut est de 2 048 Mo."
+  },
+  "AI200-FUN-016": {
+    "question": "Sur Flex Consumption, quels déclencheurs sont mis à l’échelle par groupe plutôt que fonction par fonction ?",
+    "optionA": "Minuteur, File d’attente et Service Bus",
+    "optionB": "Event Hubs, Cosmos DB et Service Bus",
+    "optionC": "Service Bus, HTTP et File d’attente",
+    "optionD": "HTTP, Blob (Event Grid) et Durable",
+    "explanation": "Flex Consumption ajuste séparément chaque fonction, sauf les déclencheurs HTTP, Blob (Event Grid) et Durable dont la mise à l’échelle se fait par groupe."
+  },
+  "AI200-FUN-017": {
+    "question": "Combien d’instances toujours prêtes une application Flex Consumption a-t-elle par défaut ?",
+    "optionA": "0",
+    "optionB": "1",
+    "optionC": "3",
+    "optionD": "10",
+    "explanation": "Par défaut, le nombre d’instances toujours prêtes vaut 0. L’application peut donc descendre à zéro instance. Augmentez ce nombre pour éviter les démarrages à froid."
+  },
+  "AI200-FUN-018": {
+    "question": "Jusqu’à combien d’instances une application Flex Consumption peut-elle s’étendre ?",
+    "optionA": "100",
+    "optionB": "1 000",
+    "optionC": "200",
+    "optionD": "10",
+    "explanation": "Une application Flex Consumption peut atteindre 1 000 instances."
+  },
+  "AI200-FUN-019": {
+    "question": "Une fonction doit joindre une base de données accessible uniquement dans un réseau virtuel. Quel plan ne le permet pas ?",
+    "optionA": "Flex Consumption",
+    "optionB": "Plan dédié",
+    "optionC": "Ancien plan Consumption",
+    "optionD": "Elastic Premium",
+    "explanation": "L’ancien plan Consumption ne propose pas l’intégration au réseau virtuel. Flex Consumption la prend en charge ainsi que les points de terminaison privés."
+  },
+  "AI200-FUN-020": {
+    "question": "Quel paramètre d’application permet au runtime Functions de se connecter à son compte de stockage avec une identité ?",
+    "optionA": "AzureWebJobsStorage",
+    "optionB": "AzureWebJobsStorage:accountName",
+    "optionC": "WEBSITE_STORAGE_IDENTITY",
+    "optionD": "AzureWebJobsStorage__accountName",
+    "explanation": "AzureWebJobsStorage contient une chaîne de connexion. AzureWebJobsStorage__accountName indique au runtime de se connecter au moyen d’une identité."
+  },
+  "AI200-FUN-021": {
+    "question": "Quel séparateur hiérarchique de nom de paramètre d’application Functions fonctionne sous Windows et Linux ?",
+    "optionA": "Double trait de soulignement",
+    "optionB": "Deux-points",
+    "optionC": "Point simple",
+    "optionD": "Trait de soulignement simple",
+    "explanation": "Le double trait de soulignement fonctionne sur les deux systèmes. Les deux-points ne fonctionnent que sous Windows."
+  },
+  "AI200-FUN-022": {
+    "question": "Que définit le paramètre d’application FUNCTIONS_WORKER_RUNTIME ?",
+    "optionA": "Version de l’hôte d’exécution",
+    "optionB": "Langage de l’application",
+    "optionC": "Nom du compte de stockage",
+    "optionD": "Version mineure de Python",
+    "explanation": "FUNCTIONS_WORKER_RUNTIME fixe le langage unique utilisé par l’application de fonction. FUNCTIONS_EXTENSION_VERSION, réglé sur ~4, définit la version de l’hôte."
+  },
+  "AI200-FUN-023": {
+    "question": "Quelle source du déclencheur Stockage Blob est prise en charge sur Flex Consumption ?",
+    "optionA": "Interrogation périodique seule",
+    "optionB": "Interrogation périodique ou Event Grid",
+    "optionC": "Event Grid seul",
+    "optionD": "Notifications de file d’attente",
+    "explanation": "Le déclencheur Blob de Flex Consumption prend uniquement en charge la source Event Grid. La source par interrogation périodique est indisponible."
+  },
+  "AI200-FUN-024": {
+    "question": "Quelles liaisons Functions fonctionnent sans enregistrer d’extension de liaison ?",
+    "optionA": "HTTP et Blob",
+    "optionB": "Minuteur et File d’attente",
+    "optionC": "Service Bus et Event Grid",
+    "optionD": "HTTP et minuteur",
+    "explanation": "Chaque liaison exige l’enregistrement de son extension à l’exception de HTTP et du minuteur."
+  },
+  "AI200-SEC-001": {
+    "question": "Quelle valeur de vault_url attend SecretClient en Python ?",
+    "optionA": "https://<name>.vault.azure.net",
+    "optionB": "https://<name>.azconfig.io",
+    "optionC": "https://vault.azure.net/<name>",
+    "optionD": "https://<name>.keyvault.windows.net",
+    "explanation": "SecretClient reçoit l’URL du coffre https://<vault-name>.vault.azure.net et un moyen d’authentification tel que DefaultAzureCredential."
+  },
+  "AI200-SEC-002": {
+    "question": "Que renvoie SecretClient.begin_delete_secret ?",
+    "optionA": "Le secret supprimé immédiatement",
+    "optionB": "Un objet de suivi dont result() attend la fin",
+    "optionC": "Rien car la suppression est instantanée",
+    "optionD": "Un jeton de purge du secret",
+    "explanation": "begin_delete_secret lance une suppression de longue durée et renvoie un objet de suivi. Appelez sa méthode result pour attendre la fin de la suppression."
+  },
+  "AI200-SEC-003": {
+    "question": "Quelle est la durée de conservation par défaut des objets Key Vault après suppression réversible ?",
+    "optionA": "7 jours",
+    "optionB": "30 jours",
+    "optionC": "90 jours",
+    "optionD": "14 jours",
+    "explanation": "Les objets supprimés restent récupérables pendant une durée configurable de 90 jours par défaut."
+  },
+  "AI200-SEC-004": {
+    "question": "La suppression réversible est active sur un coffre de clés. Peut-on la désactiver par la suite ?",
+    "optionA": "Oui, en tant que propriétaire du coffre",
+    "optionB": "Oui, après 90 jours",
+    "optionC": "Seulement si la protection contre la purge est désactivée",
+    "optionD": "Non, elle reste activée",
+    "explanation": "Une fois activée, la suppression réversible ne peut plus être désactivée."
+  },
+  "AI200-SEC-005": {
+    "question": "La création d’un secret renvoie Conflict car un secret du même nom vient d’être supprimé. Que faire ?",
+    "optionA": "Le récupérer ou le purger",
+    "optionB": "Attendre 24 heures puis réessayer",
+    "optionC": "Le créer avec une nouvelle version",
+    "optionD": "Désactiver d’abord la suppression réversible",
+    "explanation": "Après une suppression réversible, le nom reste réservé. Récupérez ou purgez le secret avant d’en créer un du même nom."
+  },
+  "AI200-SEC-006": {
+    "question": "La protection contre la purge est active sur un coffre. Quand peut-on purger un secret supprimé ?",
+    "optionA": "Immédiatement, par le propriétaire du coffre",
+    "optionB": "À la fin de la durée de conservation",
+    "optionC": "Après 24 heures",
+    "optionD": "Après désactivation de la protection contre la purge",
+    "explanation": "Une fois la protection active, personne ne peut purger le secret avant la fin de la période de conservation. Ce réglage ne peut plus être désactivé."
+  },
+  "AI200-SEC-007": {
+    "question": "Combien de jours avant l’expiration d’un secret Key Vault publie-t-il SecretNearExpiry ?",
+    "optionA": "7",
+    "optionB": "14",
+    "optionC": "30",
+    "optionD": "90",
+    "explanation": "Key Vault envoie SecretNearExpiry à Event Grid 30 jours avant la date d’expiration."
+  },
+  "AI200-SEC-008": {
+    "question": "Une fonction doit renouveler un secret Key Vault avec 30 jours d’avance. Quel abonnement Event Grid doit la déclencher ?",
+    "optionA": "Microsoft.KeyVault.KeyNearExpiry",
+    "optionB": "Microsoft.KeyVault.SecretExpired",
+    "optionC": "Microsoft.KeyVault.SecretNewVersionCreated",
+    "optionD": "Microsoft.KeyVault.SecretNearExpiry",
+    "explanation": "Key Vault publie SecretNearExpiry dans Event Grid 30 jours avant expiration. KeyNearExpiry concerne les clés et non les secrets."
+  },
+  "AI200-SEC-009": {
+    "question": "Une application se limite à lire des secrets dans Key Vault. Quel rôle donner à son identité ?",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Administrator",
+    "optionD": "Key Vault Reader",
+    "explanation": "Key Vault Secrets User permet de lire les valeurs des secrets. Officer ajoute la création et la suppression, des droits superflus pour la lecture."
+  },
+  "AI200-SEC-010": {
+    "question": "Une tâche de rotation crée et supprime des secrets. Quel rôle Key Vault convient ?",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Reader",
+    "optionD": "App Configuration Data Owner",
+    "explanation": "Créer et supprimer des secrets nécessite Key Vault Secrets Officer. Secrets User permet seulement de les lire."
+  },
+  "AI200-SEC-011": {
+    "question": "Dans App Configuration, App:Color et app:color désignent-elles la même clé ?",
+    "optionA": "Oui, les clés ignorent la casse",
+    "optionB": "Oui, si elles ont la même étiquette",
+    "optionC": "Non, la casse compte",
+    "optionD": "Seulement dans le fournisseur Python",
+    "explanation": "Les clés App Configuration sont sensibles à la casse. Il s’agit donc de deux clés différentes."
+  },
+  "AI200-SEC-012": {
+    "question": "Quelle taille maximale peut atteindre une paire clé-valeur dans App Configuration ?",
+    "optionA": "10 Ko pour la valeur seule",
+    "optionB": "1 Mo pour la clé et la valeur",
+    "optionC": "64 Ko pour la valeur seule",
+    "optionD": "10 Ko pour l’ensemble des composants",
+    "explanation": "Chaque paire est limitée à 10 Ko au total pour la clé, la valeur et les attributs."
+  },
+  "AI200-SEC-013": {
+    "question": "Quel filtre d’étiquette App Configuration sélectionne uniquement les clés sans étiquette ?",
+    "optionA": "\\0",
+    "optionB": "*",
+    "optionC": "null",
+    "optionD": "default",
+    "explanation": "Le filtre d’étiquette \\0 sélectionne les clés sans étiquette. L’astérisque * correspond à toutes les étiquettes."
+  },
+  "AI200-SEC-014": {
+    "question": "Comment conserver des valeurs distinctes de développement et de production pour une clé App Configuration ?",
+    "optionA": "Instantanés",
+    "optionB": "Étiquettes de la clé",
+    "optionC": "Indicateurs de fonctionnalité",
+    "optionD": "Clés sentinelles",
+    "explanation": "Les étiquettes créent des versions distinctes d’une même clé, par exemple une par environnement."
+  },
+  "AI200-SEC-015": {
+    "question": "La fonction load() du fournisseur Python est appelée sans selects. Quelles paires clé-valeur sont chargées ?",
+    "optionA": "Toutes les clés et toutes les étiquettes",
+    "optionB": "Clés portant l’étiquette Production",
+    "optionC": "Clés sans étiquette",
+    "optionD": "Indicateurs de fonctionnalité uniquement",
+    "explanation": "load ne lit que les paires sans étiquette sauf si selects demande des étiquettes."
+  },
+  "AI200-SEC-016": {
+    "question": "Deux sélecteurs du fournisseur Python chargent la même clé. Quelle valeur l’emporte ?",
+    "optionA": "Celle du premier sélecteur de la liste",
+    "optionB": "Celle sans étiquette",
+    "optionC": "La plus récemment modifiée",
+    "optionD": "Celle du dernier sélecteur de la liste",
+    "explanation": "Si les sélecteurs se chevauchent, la valeur du dernier sélecteur de la liste l’emporte."
+  },
+  "AI200-SEC-017": {
+    "question": "App Configuration contient une référence Key Vault. Qui récupère la valeur du secret ?",
+    "optionA": "Le fournisseur dans l’application",
+    "optionB": "Le service App Configuration lui-même",
+    "optionC": "Key Vault par envoi à l’application",
+    "optionD": "Event Grid à chaque modification",
+    "explanation": "L’application résout les références. Le fournisseur a besoin de son propre moyen d’authentification Key Vault, par exemple keyvault_credential."
+  },
+  "AI200-SEC-018": {
+    "question": "Par défaut, à quelle fréquence maximale le fournisseur Python App Configuration peut-il actualiser ses données ?",
+    "optionA": "Toutes les 24 heures",
+    "optionB": "Toutes les 30 secondes",
+    "optionC": "Toutes les 30 minutes",
+    "optionD": "Toutes les 100 secondes",
+    "explanation": "L’intervalle d’actualisation par défaut est de 30 secondes. Les 100 secondes correspondent au délai d’expiration au démarrage."
+  },
+  "AI200-SEC-019": {
+    "question": "On appelle refresh() 10 secondes après la dernière actualisation, avec les paramètres par défaut. Que se passe-t-il ?",
+    "optionA": "Tous les paramètres sont rechargés",
+    "optionB": "Seule la clé sentinelle est rechargée",
+    "optionC": "Rien pour l’instant",
+    "optionD": "Le fournisseur signale une erreur",
+    "explanation": "L’actualisation ne fait rien tant que l’intervalle de 30 secondes n’est pas écoulé."
+  },
+  "AI200-SEC-020": {
+    "question": "Pourquoi surveiller une seule clé sentinelle avec refresh_on ?",
+    "optionA": "Recharger chaque clé selon son propre minuteur",
+    "optionB": "Verrouiller les clés pendant un déploiement",
+    "optionC": "Ignorer les clés sans étiquette",
+    "optionD": "Tout recharger uniquement quand cette clé change",
+    "explanation": "Surveiller une seule clé sentinelle réduit les requêtes. Les paramètres ne sont rechargés que lorsque cette clé change."
+  },
+  "AI200-SEC-021": {
+    "question": "Le fournisseur Python Azure App Configuration utilise feature_flag_enabled=True sans sélecteurs d’indicateurs. Quels indicateurs charge-t-il ?",
+    "optionA": "Ceux sans étiquette",
+    "optionB": "Ceux avec ou sans étiquette",
+    "optionC": "Seulement ceux portant l’étiquette Production",
+    "optionD": "Seulement ceux à l’état activé",
+    "explanation": "Par défaut, l’activation des indicateurs de fonctionnalité charge les indicateurs sans étiquette. Utilisez feature_flag_selectors pour cibler une étiquette précise."
+  },
+  "AI200-SEC-022": {
+    "question": "Une modification incorrecte d’App Configuration a été déployée. Comment revenir en arrière avec des instantanés ?",
+    "optionA": "Modifier l’instantané actuel sur place",
+    "optionB": "Redéployer le dernier instantané valide",
+    "optionC": "Supprimer la dernière étiquette",
+    "optionD": "Récupérer les clés en suppression réversible",
+    "explanation": "Les instantanés sont immuables. Pour revenir en arrière, faites pointer l’application vers le dernier instantané connu comme valide."
+  },
+  "AI200-SEC-023": {
+    "question": "Quel délai de chargement au démarrage le fournisseur Python App Configuration prévoit-il par défaut ?",
+    "optionA": "30 secondes",
+    "optionB": "10 secondes",
+    "optionC": "100 secondes",
+    "optionD": "300 secondes",
+    "explanation": "startup_timeout vaut 100 secondes par défaut. Les 30 secondes correspondent à l’intervalle d’actualisation."
+  },
+  "AI200-SEC-024": {
+    "question": "Une clé Azure App Configuration s’appelle MyApp:Db:Host. Quelle valeur de trim_prefixes permet de la lire comme Db:Host en Python ?",
+    "optionA": "[\"MyApp:*\"]",
+    "optionB": "[\"MyApp\"]",
+    "optionC": "[\"MyApp:Db:\"]",
+    "optionD": "[\"MyApp:\"]",
+    "explanation": "Le fournisseur supprime le préfixe indiqué, y compris les deux-points finaux, et conserve le reste de la clé."
+  },
+  "AI200-MON-001": {
+    "question": "Après installation d’azure-monitor-opentelemetry, quelle fonction envoie la télémétrie d’une application Python à Application Insights ?",
+    "optionA": "configure_azure_monitor",
+    "optionB": "setup_application_insights",
+    "optionC": "start_azure_exporter",
+    "optionD": "enable_azure_tracing",
+    "explanation": "La distribution azure-monitor-opentelemetry se configure avec un seul appel à configure_azure_monitor au démarrage."
+  },
+  "AI200-MON-002": {
+    "question": "Quelle variable d’environnement fournit la destination de l’exportateur Python Azure Monitor si configure_azure_monitor() est appelé sans argument ?",
+    "optionA": "APPINSIGHTS_CONNECTION_STRING",
+    "optionB": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+    "optionC": "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "optionD": "APPLICATIONINSIGHTS_INSTRUMENTATIONKEY",
+    "explanation": "La distribution Python utilise APPLICATIONINSIGHTS_CONNECTION_STRING quand l’appel omet connection_string."
+  },
+  "AI200-MON-003": {
+    "question": "Quels attributs de ressource composent le nom de rôle cloud dans Application Insights ?",
+    "optionA": "service.instance.id seul",
+    "optionB": "service.name et service.version",
+    "optionC": "service.namespace et service.name",
+    "optionD": "service.name et service.instance.id",
+    "explanation": "Le nom de rôle cloud provient de service.namespace et service.name. L’attribut service.instance.id définit l’instance du rôle."
+  },
+  "AI200-MON-004": {
+    "question": "OTEL_SERVICE_NAME vaut api et OTEL_RESOURCE_ATTRIBUTES définit service.name=web. Quel nom est utilisé ?",
+    "optionA": "web",
+    "optionB": "web.api",
+    "optionC": "api.web",
+    "optionD": "api",
+    "explanation": "OTEL_SERVICE_NAME prime sur la valeur de service.name définie dans OTEL_RESOURCE_ATTRIBUTES."
+  },
+  "AI200-MON-005": {
+    "question": "Sans réglage d’échantillonnage personnalisé, quel échantillonneur de traces la distribution Python azure-monitor-opentelemetry utilise-t-elle par défaut ?",
+    "optionA": "Débit limité à 5 traces par seconde",
+    "optionB": "Pourcentage fixe de 50 %",
+    "optionC": "Pourcentage fixe de 10 %",
+    "optionD": "Toujours désactivé",
+    "explanation": "La distribution utilise par défaut un échantillonneur limité à 5,0 traces par seconde. Si vous choisissez explicitement un pourcentage fixe, il utilise un sampling_ratio compris entre 0 et 1."
+  },
+  "AI200-MON-006": {
+    "question": "Quelle option de configure_azure_monitor fixe explicitement le nombre maximal de traces échantillonnées par seconde ?",
+    "optionA": "sampling_ratio",
+    "optionB": "traces_per_second",
+    "optionC": "OTEL_SERVICE_NAME",
+    "optionD": "logger_name",
+    "explanation": "traces_per_second fixe la limite de débit et sélectionne l’échantillonneur à débit limité. sampling_ratio sélectionne une proportion fixe."
+  },
+  "AI200-MON-007": {
+    "question": "Un filtre KQL doit correspondre exactement à la valeur Error en respectant la casse. Quel opérateur est le plus rapide ?",
+    "optionA": "=~",
+    "optionB": "in~",
+    "optionC": "==",
+    "optionD": "contains",
+    "explanation": "À opération équivalente, l’opérateur sensible à la casse est plus rapide. == teste l’égalité en respectant la casse. =~ et in~ ignorent la casse et contains recherche une sous-chaîne."
+  },
+  "AI200-MON-008": {
+    "question": "L’échantillonnage des traces est fixé à 0,1. Que deviennent les métriques personnalisées de l’application ?",
+    "optionA": "10 % sont envoyées",
+    "optionB": "Elles sont échantillonnées avec les traces",
+    "optionC": "Aucune n’est envoyée",
+    "optionD": "Toutes sont envoyées sans échantillonnage",
+    "explanation": "L’échantillonnage Azure Monitor concerne uniquement les traces. Les métriques ne sont jamais échantillonnées."
+  },
+  "AI200-MON-009": {
+    "question": "Une application perd sa connexion réseau pendant 6 heures. Que devient sa télémétrie ?",
+    "optionA": "Mise en cache avec nouvelles tentatives pendant 48 heures au plus",
+    "optionB": "Abandon dès l’échec de l’envoi",
+    "optionC": "Nouvelles tentatives pendant une heure au plus",
+    "optionD": "Conservation en mémoire jusqu’au redémarrage",
+    "explanation": "L’exportateur Azure Monitor met la télémétrie en cache hors connexion et réessaie pendant 48 heures au maximum."
+  },
+  "AI200-MON-010": {
+    "question": "Un appel HTTP sortant est enregistré comme segment CLIENT. Où apparaît-il dans Application Insights ?",
+    "optionA": "Requêtes",
+    "optionB": "Dépendances",
+    "optionC": "Traces",
+    "optionD": "Exceptions",
+    "explanation": "Les segments client, producteur et internes deviennent des dépendances. Les segments serveur et consommateur deviennent des requêtes."
+  },
+  "AI200-MON-011": {
+    "question": "Vous ajoutez des attributs personnalisés à un segment. Quel champ les contient dans Application Insights ?",
+    "optionA": "customMetrics",
+    "optionB": "operation_Name",
+    "optionC": "customDimensions",
+    "optionD": "cloud_RoleName",
+    "explanation": "Les attributs des segments sont exportés dans le champ customDimensions des tables Application Insights."
+  },
+  "AI200-MON-012": {
+    "question": "Les journaux du SDK Azure apparaissent dans votre télémétrie. Quel paramètre régler pour éviter cela ?",
+    "optionA": "sampling_ratio",
+    "optionB": "instrumentation_options",
+    "optionC": "OTEL_LOG_LEVEL",
+    "optionD": "logger_name",
+    "explanation": "Donnez à logger_name le nom du journaliseur de votre application pour ne collecter que ses journaux et exclure ceux du SDK."
+  },
+  "AI200-MON-013": {
+    "question": "Quelle valeur d’instrumentation_options désactive le traçage Flask en gardant Django actif dans la distribution Python Azure Monitor ?",
+    "optionA": "{\"flask\": {\"enabled\": False}}",
+    "optionB": "{\"flask\": False}",
+    "optionC": "{\"disabled\": [\"flask\"]}",
+    "optionD": "{\"enabled\": {\"flask\": False}}",
+    "explanation": "Cette option attend un dictionnaire imbriqué dont les clés sont les noms des bibliothèques. Réglez enabled sur False dans l’entrée flask. Django reste activé par défaut."
+  },
+  "AI200-MON-014": {
+    "question": "Azure Monitor indique le minimum, le maximum et la moyenne d’un histogramme OpenTelemetry. Quels agrégats complètent cette liste ?",
+    "optionA": "Somme et médiane",
+    "optionB": "Somme et nombre de valeurs",
+    "optionC": "Nombre de valeurs et variance",
+    "optionD": "Médiane et variance",
+    "explanation": "Azure Monitor résume un histogramme en cinq agrégats. La somme et le nombre de valeurs complètent le minimum, le maximum et la moyenne."
+  },
+  "AI200-MON-015": {
+    "question": "Dans Application Insights basé sur un espace de travail, quelle table contient les appels aux dépendances ?",
+    "optionA": "dependencies",
+    "optionB": "AppRequests",
+    "optionC": "AppDependencies",
+    "optionD": "AppTraces",
+    "explanation": "Les tables de l’espace de travail sont AppRequests, AppDependencies, AppTraces et AppExceptions. Le nom classique est dependencies."
+  },
+  "AI200-MON-016": {
+    "question": "Dans les tables liées à un espace de travail, quelle colonne remplace la colonne classique timestamp ?",
+    "optionA": "Timestamp",
+    "optionB": "EventTime",
+    "optionC": "DurationMs",
+    "optionD": "TimeGenerated",
+    "explanation": "timestamp devient TimeGenerated, operation_Id devient OperationId et duration devient DurationMs."
+  },
+  "AI200-MON-017": {
+    "question": "Une requête classique commençant par requests échoue dans un espace de travail Log Analytics. Comment la corriger ?",
+    "optionA": "Utiliser la table AppRequests",
+    "optionB": "Écrire le nom de table Requests",
+    "optionC": "Ajouter un where sur itemType",
+    "optionD": "L’encapsuler dans union *",
+    "explanation": "KQL respecte la casse des noms de tables et de colonnes. Les tables d’espace de travail ont de nouveaux noms, donc requests devient AppRequests."
+  },
+  "AI200-MON-018": {
+    "question": "Quel opérateur KQL teste l’égalité sans tenir compte de la casse ?",
+    "optionA": "==",
+    "optionB": "=~",
+    "optionC": "!~",
+    "optionD": "has",
+    "explanation": "== teste l’égalité en respectant la casse et =~ ignore la casse."
+  },
+  "AI200-MON-019": {
+    "question": "Quel opérateur de chaîne KQL recherche un terme indexé entier et s’exécute plus vite ?",
+    "optionA": "contains",
+    "optionB": "matches regex",
+    "optionC": "has",
+    "optionD": "endswith",
+    "explanation": "has recherche un terme entier dans l’index. contains recherche une sous-chaîne quelconque et prend plus de temps."
+  },
+  "AI200-MON-020": {
+    "question": "Combien de caractères au minimum faut-il pour que KQL indexe un terme ?",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "5",
+    "optionD": "3",
+    "explanation": "KQL indexe les termes d’au moins trois caractères. Un terme plus court ou une recherche avec contains impose de parcourir la colonne."
+  },
+  "AI200-MON-021": {
+    "question": "Quelle expression KQL compte les lignes par intervalles de 5 minutes ?",
+    "optionA": "summarize count() by bin(TimeGenerated, 5m)",
+    "optionB": "summarize count() by TimeGenerated",
+    "optionC": "extend count() by bin(TimeGenerated, 5m)",
+    "optionD": "project count(), bin(TimeGenerated, 5m)",
+    "explanation": "summarize avec by bin(TimeGenerated, 5m) regroupe les lignes par intervalles de cinq minutes et les compte dans chaque intervalle."
+  },
+  "AI200-MON-022": {
+    "question": "Quel opérateur KQL ajoute une colonne calculée et conserve les autres ?",
+    "optionA": "project",
+    "optionB": "extend",
+    "optionC": "summarize",
+    "optionD": "where",
+    "explanation": "extend ajoute une colonne calculée. project ne garde que les colonnes énumérées."
+  },
+  "AI200-MON-023": {
+    "question": "Quel pipeline KQL trouve les 10 lignes correspondant aux requêtes les plus lentes dans AppRequests ?",
+    "optionA": "top 10 by DurationMs asc",
+    "optionB": "take 10 | sort by DurationMs desc",
+    "optionC": "top 10 by DurationMs",
+    "optionD": "sort by DurationMs asc | take 10",
+    "explanation": "DurationMs mesure la durée de la requête. L’opérateur top utilise par défaut l’ordre décroissant. Prendre dix lignes avant de trier risque d’omettre les requêtes les plus lentes."
+  },
+  "AI200-MON-024": {
+    "question": "Quel filtre KQL renvoie les requêtes en échec dans la table AppRequests ?",
+    "optionA": "where success == 'False'",
+    "optionB": "where Success == 'False'",
+    "optionC": "where success == false",
+    "optionD": "where Success == false",
+    "explanation": "Dans les tables d’espace de travail, Success est un booléen avec un S majuscule. La colonne classique success contenait une chaîne."
+  }
+}

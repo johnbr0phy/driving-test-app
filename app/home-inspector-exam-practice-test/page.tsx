@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Home Inspector Exam Practice Test 2026 - Free NHIE Questions with Explanations";
+const title = "Home Inspector Exam Practice Test 2027 - Free NHIE Questions with Explanations";
 const metaDescription =
   "Free National Home Inspector Examination practice: 200 original questions on the EBPHI content outline, four 50-question mock tests weighted like the real NHIE, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "home inspector exam practice test, national home inspector examination, nhie practice test, nhie practice questions, home inspection exam, home inspector license exam, ebphi exam, home inspector practice test 2026",
+    "home inspector exam practice test, national home inspector examination, nhie practice test, nhie practice questions, home inspection exam, home inspector license exam, ebphi exam, home inspector practice test 2027",
   alternates: {
     canonical: `${siteUrl}/home-inspector-exam-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Home Inspector Exam Practice Test",
+      name: "Tigertest - Free Home Inspector Exam Practice Test 2027",
       description,
       url: `${siteUrl}/home-inspector-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -116,7 +116,7 @@ export default function HomeInspectorLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Home Inspector Exam Practice Test 2026
+            Free Home Inspector Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/home-inspector/dashboard"

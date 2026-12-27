@@ -23,13 +23,11 @@ export const OSSSC: ExamV2Config = {
     { key: "computer", name: "Computer Knowledge", section: "written", domains: ["ossscComputer"], blurb: "Hardware, documents, spreadsheets and digital security concepts." },
     { key: "reasoning", name: "Logical Reasoning", section: "written", domains: ["ossscReasoning"], blurb: "Directions, order, logical conclusions and data sufficiency." },
   ],
-  composite: { name: "Subject practice score (%)", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70, goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: { 50: "Build a foundation", 60: "Review weaker subjects", 70: "A study goal, not an official cutoff", 80: "Consistent subject knowledge", 90: "Strong performance on this subset" },
+  composite: { name: "Subject practice score (%)", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "90 min",
   copy: {
-    heroSubs: ["Start with Mathematics Basics, then work through the five subjects and two tests.", "Practise one subject at a time.", "Try the first subject test.", "Use the second test for a fresh check.", "Study goal reached. Prepare the excluded subjects and practical separately."],
+    heroSubs: ["Start with Mathematics Basics, then work through the five subjects and two tests.", "Practise one subject at a time.", "Try the first subject test.", "Use the second test for a fresh check.", "Prepare the excluded subjects and practical separately."],
     sourceLine: "200 original questions for selected CRE-2025 written subjects. Not affiliated with OSSSC or the Government of Odisha.",
-    scoreNote: "Percentage correct on an 85-question English-language subset. No Odia, current affairs or computer practical. The official full paper has 100 questions and a 0.25-mark wrong-answer penalty; this score applies neither negative marking nor normalization. Study goals are not official qualifying or selection cutoffs. This is OSSSC CRE-2025 practice, not OSSC, Odisha Police or CRE-2025(II).",
+    scoreNote: "Percentage correct on an 85-question English-language subset. No Odia, current affairs or computer practical. The official full paper has 100 questions and a 0.25-mark wrong-answer penalty; this score applies neither negative marking nor normalization. This is OSSSC CRE-2025 practice, not OSSC, Odisha Police or CRE-2025(II).",
   },
 };

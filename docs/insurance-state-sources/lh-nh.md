@@ -1,4 +1,4 @@
-# New Hampshire Producer's Life, Accident & Health Insurance exam (PSI series 12-63): sources (all accessed 2026-12-13)
+# New Hampshire Producer's Life, Accident & Health Insurance exam (PSI series 12-63): sources (original source date 2026-12-13)
 
 Access note: this session's network proxy refused direct downloads (HTTP 403) from proctor2.psionline.com, test-takers.psiexams.com's PDFs, insurance.nh.gov and gc.nh.gov, so the curl and pdftotext check could not be run. Every source below was read instead with the web fetch tool, which returns the text of the page or PDF (some answers came from the tool's stored copy of the same official address, retrieved December 2026). The New Hampshire Insurance Department's own pages (insurance.nh.gov) came back only as stored copies that still name Prometric, the vendor before July 1, 2025, so no fact below rests on them; the current vendor and exam list come from PSI's bulletin.
 
@@ -7,7 +7,7 @@ Access note: this session's network proxy refused direct downloads (HTTP 403) fr
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | New Hampshire Insurance Department, under the Insurance Commissioner | https://www.insurance.nh.gov/ |
-| Vendor | PSI Services, at test centers and by remote proctoring (in-person and remote testing started July 1, 2025) | https://test-takers.psiexams.com/api/content/bulletin/12113 ; https://www.psiexams.com/about-psi/news-press/nhid-announces-psi-as-new-licensing-exam-vendor/ |
+| Vendor | PSI test centers. Remote testing ended July 6, 2026 for Life (12-61) and combined Life, Accident and Health (12-63). | https://test-takers.psiexams.com/api/content/bulletin/12113 (pages 3 and 11, checked 2026-12-26) |
 | Exam | Life, Accident and Health (12-63), 150 items, 2.5 hours. Life (12-61) and Accident and Health (12-62) are also offered alone | https://proctor2.psionline.com/programs/nhins/lifeacchealth.pdf ; bulletin https://test-takers.psiexams.com/api/content/bulletin/12113 |
 | Laws exams | Separate NH Laws & Regulations exams (12-78 to 12-80) serve only applicants who qualify through other routes | https://test-takers.psiexams.com/api/content/bulletin/12113 |
 | Outline | Integrated: Insurance Regulation (New Hampshire law) 7%, Federal Laws 2%, the rest general life and health topics | https://proctor2.psionline.com/programs/nhins/lifeacchealth.pdf |

@@ -1,0 +1,2322 @@
+{
+  "overlay": {
+    "questions": {
+      "SAFE-T1-001": {
+        "stem": "Que finance SAFe à la place des projets ?",
+        "explanation": "Les budgets Lean financent les flux de valeur. Cela réduit les frais de suivi comptable des projets et permet aux ART de piloter le travail dans leur enveloppe.",
+        "options": [
+          "Les postes individuels",
+          "Les flux de valeur",
+          "Les services de l’entreprise",
+          "Les récits utilisateurs individuels"
+        ],
+        "skillLabel": "Budgets Lean"
+      },
+      "SAFE-T1-002": {
+        "stem": "Comment SAFe calcule-t-il le WSJF (Weighted Shortest Job First) ?",
+        "explanation": "Le WSJF divise le coût relatif du retard par la durée relative du travail, généralement estimée à partir de sa taille. Le résultat le plus élevé passe en premier.",
+        "options": [
+          "Taille du travail divisée par la valeur métier",
+          "Réduction du risque moins taille du travail",
+          "Coût du retard divisé par la durée du travail",
+          "Valeur métier multipliée par la criticité"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-T1-003": {
+        "stem": "Combien de temps dure le PI Planning et qui l’anime ?",
+        "explanation": "Le PI Planning réunit tout l’ART pendant deux jours sous la conduite du Release Train Engineer, toutes les 8 à 12 semaines.",
+        "options": [
+          "Une semaine, les Product Owners",
+          "Deux jours, le RTE",
+          "Une demi-journée, les Business Owners",
+          "Un jour, les Scrum Masters"
+        ],
+        "skillLabel": "PI Planning"
+      },
+      "SAFE-T1-004": {
+        "stem": "Quelle liste donne les quatre valeurs fondamentales de SAFe ?",
+        "explanation": "SAFe privilégie l’alignement, la transparence, le respect des personnes et l’amélioration incessante. Attention aux confusions avec les cinq valeurs de Scrum et l’ancienne liste SAFe comprenant la qualité intégrée.",
+        "options": [
+          "Alignement, transparence, respect des personnes, amélioration incessante",
+          "Engagement, concentration, ouverture, respect, courage et confiance",
+          "Rapidité, qualité, maîtrise des coûts, prévisibilité et satisfaction durable des clients",
+          "Alignement, qualité intégrée, transparence, exécution du programme"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-T1-005": {
+        "stem": "Quelles pratiques SAFe rattache-t-il au principe nº 1 ?",
+        "explanation": "Le premier principe associe livraisons précoces et fréquentes et cadre économique pour tenir compte des enjeux financiers dans les décisions à tous les niveaux.",
+        "options": [
+          "Suivre le taux d’utilisation et financer chaque projet séparément chaque année",
+          "Différer l’intégration et revoir le budget chaque année",
+          "Livrer tôt et souvent et utiliser un cadre économique",
+          "Figer le périmètre tôt et récompenser les équipes qui tiennent les délais"
+        ],
+        "skillLabel": "Principe nº 1"
+      },
+      "SAFE-T1-006": {
+        "stem": "Quelle est la taille habituelle d’une équipe Agile dans SAFe ?",
+        "explanation": "Une équipe Agile SAFe réunit généralement dix personnes ou moins aux compétences complémentaires pour définir, construire, tester et livrer de la valeur.",
+        "options": [
+          "Quinze à vingt personnes",
+          "Exactement cinq personnes",
+          "Dix personnes ou moins",
+          "Vingt-cinq personnes ou plus"
+        ],
+        "skillLabel": "Équipes Agiles"
+      },
+      "SAFE-T1-007": {
+        "stem": "Selon SAFe, dans quelle révolution technologique les entreprises se font-elles concurrence aujourd’hui ?",
+        "explanation": "SAFe s’appuie sur les cinq révolutions technologiques de Carlota Perez et situe les entreprises actuelles à l’ère du logiciel et du numérique, où les solutions numériques déterminent la réussite.",
+        "options": [
+          "Ère du pétrole et de la production de masse",
+          "Ère de l’électricité et de l’industrie lourde",
+          "Ère du logiciel et du numérique",
+          "Ère de la vapeur et du chemin de fer"
+        ],
+        "skillLabel": "Ère des bouleversements"
+      },
+      "SAFE-T1-008": {
+        "stem": "Quelle est la première étape de la feuille de route de mise en œuvre de SAFe ?",
+        "explanation": "Après le point de bascule viennent la formation des agents du changement, la création d’un LACE et la formation des dirigeants, avant le lancement du premier ART.",
+        "options": [
+          "Atteindre le point de bascule",
+          "Lancer le premier ART",
+          "Former toutes les équipes en même temps",
+          "Créer le plan de mise en œuvre de tous les flux de valeur"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-T1-009": {
+        "stem": "Quel élément fait partie des quatre garde-fous budgétaires Lean de SAFe ?",
+        "explanation": "Ces garde-fous orientent les investissements par horizon, répartissent la capacité, soumettent les initiatives importantes à approbation et impliquent les Business Owners en continu.",
+        "options": [
+          "Dossiers économiques annuels par projet pour chaque équipe",
+          "Participation continue des Business Owners",
+          "Périmètre fixe pour chaque fonctionnalité du PI",
+          "Approbation de chaque récit par les finances"
+        ],
+        "skillLabel": "Garde-fous"
+      },
+      "SAFE-T1-010": {
+        "stem": "La fonctionnalité X présente un coût de retard de 20 et une taille de 5. Pour Y, ces valeurs sont de 24 et 8. Laquelle passe en premier et pourquoi ?",
+        "explanation": "Le WSJF de X vaut 20 / 5 = 4 et celui de Y vaut 24 / 8 = 3. X passe donc en premier. Ni le coût du retard ni la taille ne suffit à lui seul pour fixer l’ordre.",
+        "options": [
+          "X, car sa taille est moindre",
+          "Y, car son coût de retard est supérieur",
+          "Y, car son WSJF vaut 3 contre 2",
+          "X, car son WSJF vaut 4 contre 3"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-T1-011": {
+        "stem": "Quels types d’objectifs de PI distingue SAFe ?",
+        "explanation": "Les objectifs de PI peuvent faire ou non l’objet d’un engagement. Ils aident l’ART à évaluer sa performance et la valeur métier obtenue.",
+        "options": [
+          "Avec et sans engagement",
+          "Objectifs internes et externes",
+          "Objectifs principaux et secondaires",
+          "Objectifs financés et non financés"
+        ],
+        "skillLabel": "Objectifs de PI"
+      },
+      "SAFE-T1-012": {
+        "stem": "Quels sont les trois éléments nécessaires avant de pouvoir approuver une epic ?",
+        "explanation": "SAFe exige pour chaque epic un produit minimum viable (MVP) défini, un dossier économique Lean, une estimation du coût et l’approbation des responsables du portefeuille.",
+        "options": [
+          "Diagramme de Gantt, contrat et plan de test",
+          "MVP, dossier économique Lean et estimation du coût",
+          "Équipe, sprint et graphique du travail restant",
+          "Devis, charte et comité de pilotage"
+        ],
+        "skillLabel": "Epics"
+      },
+      "SAFE-T1-013": {
+        "stem": "Quels courants de pensée SAFe associe-t-il dans son état d’esprit ?",
+        "explanation": "L’état d’esprit Lean-Agile désigne les convictions et les actions des dirigeants et des praticiens qui adoptent la pensée Lean et le Manifeste Agile.",
+        "options": [
+          "ITIL et le guide PMBOK pour les projets",
+          "Six Sigma et la planification en cascade",
+          "La pensée Lean et le Manifeste Agile",
+          "La théorie X et la gestion autoritaire"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-T1-014": {
+        "stem": "Une équipe garde plusieurs options de conception ouvertes jusqu’à ce que ses découvertes permettent de choisir. Comment appelle-t-on cette approche ?",
+        "explanation": "La conception par ensembles préserve les options jusqu’à disposer des connaissances nécessaires pour choisir. La conception à solution unique tranche tôt, ce que déconseille le principe nº 3.",
+        "options": [
+          "Conception exhaustive en amont",
+          "Conception à solution unique",
+          "Conception par ensembles",
+          "Ajout de fonctionnalités superflues"
+        ],
+        "skillLabel": "Principe nº 3"
+      },
+      "SAFE-T1-015": {
+        "stem": "Quel est l’effectif habituel d’un Agile Release Train ?",
+        "explanation": "Un ART est un collectif durable d’équipes Agiles comptant généralement 50 à 125 personnes et capable de définir, construire, valider, publier et exploiter une solution.",
+        "options": [
+          "50 à 125 personnes",
+          "10 à 20 personnes",
+          "200 à 400 personnes",
+          "500 personnes ou plus"
+        ],
+        "skillLabel": "Agile Release Trains"
+      },
+      "SAFE-T1-016": {
+        "stem": "Quels sont les deux types d’epics dans SAFe ?",
+        "explanation": "Les epics métier apportent directement de la valeur aux clients. Les epics facilitatrices (Enabler) étendent le socle architectural ou les capacités nécessaires aux futurs travaux métier.",
+        "options": [
+          "Métier et facilitatrice",
+          "Interne et externe",
+          "Stratégique et tactique",
+          "Majeure et mineure"
+        ],
+        "skillLabel": "Epics"
+      },
+      "SAFE-T1-017": {
+        "stem": "Dans le double système de fonctionnement de SAFe, que privilégie la structure en réseau ?",
+        "explanation": "Le réseau privilégie rapidité et adaptabilité, la hiérarchie efficience et stabilité. Les deux fonctionnent ensemble et doivent rester agiles.",
+        "options": [
+          "Efficience et stabilité",
+          "Parcours professionnels et comptes rendus",
+          "Maîtrise des coûts et audits",
+          "Rapidité et adaptabilité"
+        ],
+        "skillLabel": "Double système de fonctionnement"
+      },
+      "SAFE-T1-018": {
+        "stem": "Pourquoi SAFe confie-t-il la conduite du changement aux dirigeants plutôt qu’aux équipes ?",
+        "explanation": "Selon SAFe, seuls les dirigeants peuvent modifier les systèmes qui régissent le travail. Ils doivent donc incarner cet état d’esprit et conduire le changement.",
+        "options": [
+          "Les équipes ne peuvent pas proposer de changements",
+          "Les équipes ignorent tout du domaine",
+          "Seuls les dirigeants peuvent modifier le système",
+          "Les dirigeants écrivent la plupart du code"
+        ],
+        "skillLabel": "Montrer l’exemple"
+      },
+      "SAFE-T1-019": {
+        "stem": "Un ART construit une plateforme bancaire en ligne utilisée par l’ART d’une application mobile. Qui est le client de l’ART de la plateforme ?",
+        "explanation": "SAFe reconnaît les clients internes et externes. Dans une chaîne d’ART, celui qui utilise la plateforme est client de celui qui la fournit.",
+        "options": [
+          "L’ART de l’application mobile",
+          "Les testeurs de la plateforme elle-même",
+          "Uniquement les utilisateurs finaux de la banque",
+          "L’équipe de gestion Lean du portefeuille"
+        ],
+        "skillLabel": "Orientation client"
+      },
+      "SAFE-T1-020": {
+        "stem": "Un PI comporte généralement quatre ou cinq itérations de développement et une itération IP. Dans quelle mesure ce schéma s’impose-t-il ?",
+        "explanation": "SAFe présente ces quatre ou cinq itérations de développement et cette itération IP comme une structure typique suggérée. Le nombre d’itérations d’un PI n’est pas imposé.",
+        "options": [
+          "C’est un modèle courant sans caractère obligatoire",
+          "Il est fixe pour tous les ART",
+          "Le contrat de chaque équipe l’impose",
+          "Le portefeuille le fixe une fois pour toutes"
+        ],
+        "skillLabel": "Intervalle de planification"
+      },
+      "SAFE-T1-021": {
+        "stem": "Comment SAFe recommande-t-il de formuler les thèmes stratégiques ?",
+        "explanation": "Les thèmes stratégiques sont des objectifs métier à l’échelle du portefeuille. SAFe recommande vivement de les exprimer en objectifs et résultats clés (OKR) dans le langage courant des métiers.",
+        "options": [
+          "Comme des objectifs annuels d’effectifs",
+          "Comme une liste de projets nommés et datés",
+          "Sous forme d’OKR en langage simple",
+          "Comme des règles de conception technique pour chaque ART"
+        ],
+        "skillLabel": "Thèmes stratégiques"
+      },
+      "SAFE-T1-022": {
+        "stem": "Quel changement Lean-Agile décrit AI-Native SAFe ?",
+        "explanation": "AI-Native SAFe décrit un flux de travail humain orienté vers les résultats, des équipes assistées par l’IA, l’accélération de l’apprentissage et des expériences, et l’innovation à grande échelle.",
+        "options": [
+          "Accélérer l’apprentissage et l’expérimentation",
+          "Centraliser l’approbation de chaque requête à l’IA",
+          "Prolonger la planification avant toute construction",
+          "Réduire les échanges avec les clients"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-T1-023": {
+        "stem": "Un ART termine 10 fonctionnalités par trimestre et 40 sont en attente. D’après la loi de Little, combien de temps une nouvelle fonctionnalité attendra-t-elle environ ?",
+        "explanation": "La loi de Little donne le temps d’attente moyen en divisant la longueur de la file par le rythme de traitement. Avec 40 fonctionnalités et 10 par trimestre, on obtient 4 trimestres.",
+        "options": [
+          "2 trimestres",
+          "4 trimestres",
+          "10 trimestres",
+          "40 trimestres"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-T1-024": {
+        "stem": "Quelle liste présente dans l’ordre les quatre composantes du pipeline de livraison continue ?",
+        "explanation": "Le pipeline va de l’exploration continue à l’intégration continue, puis au déploiement continu et à la mise à disposition à la demande.",
+        "options": [
+          "Exploration, intégration, déploiement, mise à disposition à la demande",
+          "Planification, codage, tests puis livraison annuelle",
+          "Conception, construction, vérification, transfert à l’exploitation",
+          "Intégration, exploration, mise à disposition à la demande, déploiement"
+        ],
+        "skillLabel": "Pipeline de livraison continue"
+      },
+      "SAFE-T1-025": {
+        "stem": "Pourquoi SAFe limite-t-il les travaux en cours dans le Kanban du portefeuille ?",
+        "explanation": "Les limites d’encours évitent de lancer plus d’epics que le portefeuille ne peut en livrer. L’effort et la capacité nécessaires augmentent de gauche à droite du Kanban. Les dirigeants choisissent donc les epics qui avancent.",
+        "options": [
+          "Pour adapter les epics à la capacité réelle",
+          "Pour ralentir délibérément chaque ART",
+          "Pour empêcher toute nouvelle idée",
+          "Pour dépenser le budget plus vite"
+        ],
+        "skillLabel": "Kanban du portefeuille"
+      },
+      "SAFE-T1-026": {
+        "stem": "Que peut achever un seul ART au cours d’un seul PI ?",
+        "explanation": "Une fonctionnalité apporte de la valeur métier et sa taille permet à un ART de la terminer en un PI. Les epics sont plus vastes et mobilisent généralement plusieurs PI et ART.",
+        "options": [
+          "Une fonctionnalité",
+          "Un thème stratégique",
+          "Une vision du portefeuille",
+          "Une epic"
+        ],
+        "skillLabel": "Fonctionnalités"
+      },
+      "SAFE-T1-027": {
+        "stem": "Qui participe à la démonstration du système en plus des équipes de l’ART ?",
+        "explanation": "La démonstration réunit aussi les Business Owners, les principales parties prenantes et souvent des clients. Son public est donc plus large que celui de la revue d’itération d’une équipe.",
+        "options": [
+          "Uniquement le RTE et la System Team",
+          "Personne en dehors des équipes Agiles",
+          "Uniquement les finances et l’audit",
+          "Les Business Owners, les parties prenantes et les clients"
+        ],
+        "skillLabel": "Démonstration du système"
+      },
+      "SAFE-T1-028": {
+        "stem": "Dans une banque, les étapes entre la demande de prêt et le versement des fonds forment quel type de flux de valeur ?",
+        "explanation": "Un flux opérationnel fournit un bien ou un service au client, comme un prêt ou une commande. Les flux de développement construisent les solutions utilisées par les flux opérationnels.",
+        "options": [
+          "De soutien",
+          "Opérationnel",
+          "De portefeuille",
+          "De développement"
+        ],
+        "skillLabel": "Flux de valeur"
+      },
+      "SAFE-T1-029": {
+        "stem": "Quel groupe met-on souvent en place pour coordonner une transformation SAFe ?",
+        "explanation": "Un centre d’excellence Lean-Agile (LACE) coordonne souvent la transformation avec les consultants SAFe (SPC) qui agissent comme agents du changement.",
+        "options": [
+          "Un bureau de projets",
+          "Un comité d’entreprise",
+          "Un prestataire de pilotage",
+          "Un LACE"
+        ],
+        "skillLabel": "Agents du changement"
+      },
+      "SAFE-T1-030": {
+        "stem": "Qui joue généralement le rôle d’Epic Owner pour une epic facilitatrice ?",
+        "explanation": "Les architectes d’entreprise sont généralement responsables des epics facilitatrices qui créent les fondations techniques nécessaires aux epics métier.",
+        "options": [
+          "Un Scrum Master ou Team Coach",
+          "Un Product Owner de l’équipe",
+          "Un analyste financier",
+          "Un architecte d’entreprise"
+        ],
+        "skillLabel": "Epic Owner"
+      },
+      "SAFE-T1-031": {
+        "stem": "Les équipes communiquent tôt et franchement aux dirigeants les progrès, les risques et les mauvaises nouvelles. Quelle valeur fondamentale illustrent-elles ?",
+        "explanation": "La transparence rend visibles le travail et les problèmes, y compris les mauvaises nouvelles. Elle favorise la confiance et les décisions fondées sur des faits.",
+        "options": [
+          "Transparence",
+          "Amélioration incessante",
+          "Alignement",
+          "Respect des personnes"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-T1-032": {
+        "stem": "Quels leviers SAFe cite-t-il pour libérer la motivation intrinsèque ?",
+        "explanation": "Le principe nº 8 s’appuie sur l’autonomie, la maîtrise et le sens pour stimuler la motivation intrinsèque. Les récompenses externes peuvent même nuire à la performance dans les tâches intellectuelles qui exigent de trouver soi-même une solution.",
+        "options": [
+          "Règles, audits et validations",
+          "Heures supplémentaires et échéances",
+          "Autonomie, maîtrise et sens",
+          "Primes, classements et titres"
+        ],
+        "skillLabel": "Principe nº 8"
+      },
+      "SAFE-T1-033": {
+        "stem": "Dans CALMR, que signifie le R ?",
+        "explanation": "CALMR associe culture, automatisation, flux Lean, mesure et rétablissement. Le modèle CALMS de la communauté DevOps inclut le partage. SAFe intègre le partage à la culture et ajoute le rétablissement.",
+        "options": [
+          "Releasing (mise à disposition)",
+          "Readiness (préparation)",
+          "Reporting (production de rapports)",
+          "Recovery (rétablissement)"
+        ],
+        "skillLabel": "DevOps"
+      },
+      "SAFE-T1-034": {
+        "stem": "Quelles qualités le design thinking de SAFe vise-t-il pour un produit ?",
+        "explanation": "Le design thinking vise des solutions désirables pour les clients, rentables pour l’entreprise et durables sur le cycle de vie du produit.",
+        "options": [
+          "Peu coûteux, rapide et de périmètre fixe",
+          "Approuvé, documenté et audité",
+          "Désirable, rentable et durable",
+          "Complexe, unique et breveté"
+        ],
+        "skillLabel": "Design thinking"
+      },
+      "SAFE-T1-035": {
+        "stem": "Quelles sont les trois parties de l’événement Inspect and Adapt ?",
+        "explanation": "Inspect and Adapt comporte une démonstration du système du PI, une revue des mesures quantitatives et qualitatives et un atelier de rétrospective et de résolution de problèmes.",
+        "options": [
+          "Synchronisation du portefeuille, revue budgétaire, approbation et financement des epics",
+          "Revue d’itération, réunion quotidienne, affinage du backlog et estimation",
+          "Lancement, revue de conception, approbation finale",
+          "Démonstration du système du PI, revue des mesures, atelier de résolution de problèmes"
+        ],
+        "skillLabel": "Inspect and Adapt"
+      },
+      "SAFE-T1-036": {
+        "stem": "Comment appelait-on auparavant la planification stratégique des investissements dans SAFe ?",
+        "explanation": "SAFe appelle désormais la budgétisation participative « planification stratégique des investissements ». Les parties prenantes contribuent ainsi à répartir le budget du portefeuille entre les flux de valeur.",
+        "options": [
+          "Budgétisation des incréments de programme",
+          "Budgétisation participative",
+          "Budgétisation annuelle à base zéro",
+          "Répartition de la capacité"
+        ],
+        "skillLabel": "Planification stratégique des investissements"
+      },
+      "SAFE-T1-037": {
+        "stem": "Que décrit la vision du portefeuille dans SAFe ?",
+        "explanation": "La vision décrit l’état futur des flux de valeur et des solutions du portefeuille. Ambitieuse tout en restant réalisable, elle guide l’identification des epics.",
+        "options": [
+          "Les résultats et les coûts du portefeuille l’an dernier",
+          "L’état futur des flux de valeur",
+          "Les liens hiérarchiques prévus l’an prochain",
+          "Le plan d’itération de chaque équipe"
+        ],
+        "skillLabel": "Vision du portefeuille"
+      },
+      "SAFE-T1-038": {
+        "stem": "Que signifie l’agilité d’entreprise selon SAFe ?",
+        "explanation": "L’agilité d’entreprise permet de rester compétitif et de prospérer en répondant vite aux évolutions du marché et aux nouvelles possibilités grâce à des solutions numériques innovantes.",
+        "options": [
+          "Organiser chaque service en équipe Scrum distincte",
+          "Réduire les effectifs à chaque baisse du chiffre d’affaires trimestriel",
+          "Externaliser tout le développement logiciel",
+          "Réagir vite aux changements grâce à des solutions numériques"
+        ],
+        "skillLabel": "Agilité d’entreprise"
+      },
+      "SAFE-T1-039": {
+        "stem": "Un dirigeant souhaite que les équipes utilisent bien l’IA. Que doit-il faire en premier selon SAFe ?",
+        "explanation": "Montrer l’exemple vaut aussi pour l’IA. Les dirigeants apprennent et illustrent une utilisation responsable centrée sur l’humain avant de demander aux équipes de l’adopter.",
+        "options": [
+          "Compter les requêtes rédigées",
+          "Imposer un outil unique pour toutes les tâches",
+          "Interdire l’IA jusqu’à ce qu’elle soit parfaite",
+          "Montrer lui-même un usage responsable"
+        ],
+        "skillLabel": "L’IA au service des dirigeants"
+      },
+      "SAFE-T1-040": {
+        "stem": "Selon AI-Native SAFe, quel rôle joue l’IA dans les équipes Agiles ?",
+        "explanation": "AI-Native SAFe associe l’assistance de l’IA aux équipes à une culture centrée sur l’humain. Les personnes restent responsables des objectifs, des plans et des décisions.",
+        "options": [
+          "Elle supprime le PI Planning",
+          "Elle renforce les capacités des membres de l’équipe",
+          "Elle remplace le Product Owner",
+          "Elle fixe les objectifs de PI de l’équipe"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-T1-041": {
+        "stem": "Selon le principe nº 9, qui détient souvent les informations locales nécessaires aux décisions ?",
+        "explanation": "Le principe nº 9 observe que les décisions sont souvent centralisées alors que les personnes qui font le travail ont les informations locales et les compétences techniques pour en prendre beaucoup elles-mêmes.",
+        "options": [
+          "Un bureau central de planification",
+          "Les auditeurs externes",
+          "Le conseil d’administration",
+          "Les travailleurs du savoir qui exécutent les tâches"
+        ],
+        "skillLabel": "Principe nº 9"
+      },
+      "SAFE-T1-042": {
+        "stem": "Quels rôles retrouve-t-on dans chaque équipe Agile de SAFe ?",
+        "explanation": "Chaque équipe Agile a un Product Owner et un Scrum Master ou Team Coach. Le RTE, l’architecte système et la gestion produit assurent le pilotage au niveau de l’ART.",
+        "options": [
+          "Product Manager et responsable de la System Team",
+          "Product Owner et Scrum Master ou Team Coach",
+          "Business Owner et Epic Owner",
+          "RTE et architecte système"
+        ],
+        "skillLabel": "Rôles de l’équipe"
+      },
+      "SAFE-T1-043": {
+        "stem": "Combien de temps devrait prendre la réalisation d’un récit utilisateur dans SAFe ?",
+        "explanation": "Un récit correspond à une petite partie de fonctionnalité réalisable par une équipe en une itération, généralement en quelques jours ou moins.",
+        "options": [
+          "Environ un trimestre entier",
+          "Un PI complet de 8 à 12 semaines",
+          "Deux ou trois itérations",
+          "Quelques jours au plus"
+        ],
+        "skillLabel": "Récits utilisateurs"
+      },
+      "SAFE-T1-044": {
+        "stem": "Quels travaux affecte-t-on à l’itération IP lors du PI Planning ?",
+        "explanation": "Aucun travail planifié n’est affecté à l’itération IP. Elle fournit une marge pour les estimations et du temps pour l’innovation, l’apprentissage, le PI Planning et Inspect and Adapt.",
+        "options": [
+          "Tous les défauts reportés",
+          "Aucun",
+          "Les plus grandes fonctionnalités",
+          "Tous les éléments facilitateurs"
+        ],
+        "skillLabel": "Itération d’innovation et de planification"
+      },
+      "SAFE-T1-045": {
+        "stem": "Quand tenir la revue stratégique du portefeuille ?",
+        "explanation": "La revue stratégique se tient chaque trimestre, au moins un mois avant le PI Planning suivant, afin que ses décisions orientent à temps les backlogs des ART.",
+        "options": [
+          "Chaque trimestre avant le PI Planning",
+          "Chaque jour avant les réunions quotidiennes",
+          "Tous les deux ans lors de l’audit",
+          "Chaque semaine après chaque ART Sync"
+        ],
+        "skillLabel": "Événements de gestion Lean du portefeuille"
+      },
+      "SAFE-T2-001": {
+        "stem": "Quels domaines couvre la gestion Lean du portefeuille ?",
+        "explanation": "La gestion Lean du portefeuille aligne stratégie et exécution à travers la stratégie et le financement des investissements, les opérations Agiles du portefeuille et la gouvernance Lean.",
+        "options": [
+          "Stratégie et financement, opérations, gouvernance",
+          "Codage, tests, déploiement et mise à disposition",
+          "Recrutement, paie et locaux",
+          "Ventes, marketing, assistance et renouvellements"
+        ],
+        "skillLabel": "Gestion Lean du portefeuille"
+      },
+      "SAFE-T2-002": {
+        "stem": "Quel élément entre dans le coût du retard du WSJF ?",
+        "explanation": "Le coût du retard additionne la valeur pour l’utilisateur et l’entreprise, la criticité temporelle et la réduction du risque ou la création de possibilités. Le WSJF exclut délibérément les coûts irrécupérables.",
+        "options": [
+          "Criticité temporelle",
+          "Nombre de testeurs",
+          "Coût irrécupérable déjà engagé",
+          "Vélocité de l’équipe"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-T2-003": {
+        "stem": "Combien de temps dure habituellement un intervalle de planification (PI) ?",
+        "explanation": "Un PI est une période à cadence régulière de 8 à 12 semaines. Il comprend souvent quatre ou cinq itérations de développement puis une itération d’innovation et de planification.",
+        "options": [
+          "2 à 4 semaines",
+          "8 à 12 semaines",
+          "Un an",
+          "6 à 9 mois"
+        ],
+        "skillLabel": "Intervalle de planification"
+      },
+      "SAFE-T2-004": {
+        "stem": "Chacun dans l’ART comprend la mission et la contribution de son travail à celle-ci. Quelle valeur cela illustre-t-il ?",
+        "explanation": "L’alignement signifie que tous partagent une mission et une orientation communes et comprennent leur contribution. Cela permet de décider localement.",
+        "options": [
+          "Respect des personnes",
+          "Amélioration incessante",
+          "Transparence",
+          "Alignement"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-T2-005": {
+        "stem": "Le principe nº 2 évoque quatre domaines de connaissances dont s’inspire SAFe. Lequel en fait partie ?",
+        "explanation": "Les quatre fondements cités par SAFe sont la pensée systémique, le développement Agile, le développement de produits Lean et DevOps.",
+        "options": [
+          "Théorie X",
+          "Modèle en cascade",
+          "Six Sigma",
+          "DevOps"
+        ],
+        "skillLabel": "Principe nº 2"
+      },
+      "SAFE-T2-006": {
+        "stem": "Quelle affirmation concernant le Scrum Master ou Team Coach dans SAFe est exacte ?",
+        "explanation": "Ce coach au service de l’équipe anime les événements et lève les obstacles. Il n’exerce généralement pas de responsabilité hiérarchique et ne fixe pas les priorités, qui relèvent du Product Owner.",
+        "options": [
+          "Il fixe les priorités de l’équipe",
+          "Il attribue les tâches à chaque membre",
+          "Il n’est généralement pas le supérieur hiérarchique",
+          "Il rédige tous les récits"
+        ],
+        "skillLabel": "Rôles de l’équipe"
+      },
+      "SAFE-T2-007": {
+        "stem": "Autour de quoi SAFe organise-t-il son second système de fonctionnement ?",
+        "explanation": "SAFe ajoute un second système organisé autour des flux de valeur de développement. Il fonctionne aux côtés de la hiérarchie existante sans la remplacer.",
+        "options": [
+          "Des flux de valeur de développement",
+          "Des services fonctionnels",
+          "Des zones de vente géographiques",
+          "Des cycles budgétaires annuels"
+        ],
+        "skillLabel": "Double système de fonctionnement"
+      },
+      "SAFE-T2-008": {
+        "stem": "De quel auteur la feuille de route de mise en œuvre de SAFe reprend-elle en partie le modèle de changement ?",
+        "explanation": "La feuille de route s’inspire des travaux de John Kotter sur la conduite du changement, notamment de ses accélérateurs comme le sentiment d’urgence et la formation d’une coalition directrice.",
+        "options": [
+          "Max Weber",
+          "Henri Fayol",
+          "John Kotter",
+          "Frederick Taylor"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-T2-009": {
+        "stem": "Quels garde-fous sont quantitatifs ?",
+        "explanation": "L’orientation des investissements par horizon et la répartition de la capacité sont quantitatives. L’approbation des initiatives importantes et la participation continue des Business Owners sont qualitatives et reposent sur des processus.",
+        "options": [
+          "Participation des Business Owners et approbation des epics",
+          "Points de récit et objectifs de vélocité",
+          "Dates de livraison et nombre de défauts",
+          "Horizons d’investissement et répartition de la capacité"
+        ],
+        "skillLabel": "Garde-fous"
+      },
+      "SAFE-T2-010": {
+        "stem": "La moitié du budget d’une fonctionnalité est déjà dépensée. Comment le WSJF traite-t-il cette somme ?",
+        "explanation": "Le WSJF considère uniquement la valeur d’une réalisation plus rapide du travail restant et la taille de ce travail. L’argent déjà dépensé est un coût irrécupérable sans effet sur le classement.",
+        "options": [
+          "Il double la valeur de la fonctionnalité",
+          "Il l’ignore",
+          "Il réduit la taille du travail",
+          "Il place la fonctionnalité en tête"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-T2-011": {
+        "stem": "Quand et depuis quel environnement réalise-t-on la démonstration du système ?",
+        "explanation": "À la fin de chaque itération, la démonstration présente les travaux intégrés de toutes les équipes dans un environnement proche de la production pour mesurer les progrès réels.",
+        "options": [
+          "À la fin de chaque PI depuis le portable de chaque développeur",
+          "Au début de chaque PI avec des diapositives de captures d’écran",
+          "Une fois par an depuis la boutique publique en service",
+          "À la fin de chaque itération depuis un environnement proche de la production"
+        ],
+        "skillLabel": "Démonstration du système"
+      },
+      "SAFE-T2-012": {
+        "stem": "Dans les horizons d’investissement SAFe, que signifie l’horizon 0 pour une solution ?",
+        "explanation": "L’horizon 0 correspond aux solutions en voie de retrait. Les horizons aident à équilibrer les dépenses du portefeuille entre nouveautés, solutions en croissance et solutions en déclin.",
+        "options": [
+          "Son budget est illimité",
+          "C’est une idée toute nouvelle",
+          "Elle se dirige vers le retrait",
+          "Elle est prioritaire pour le financement"
+        ],
+        "skillLabel": "Garde-fous"
+      },
+      "SAFE-T2-013": {
+        "stem": "Qu’apporte SAFe CoPilot à chaque évaluation AI-Empowered SAFe ?",
+        "explanation": "Chaque discipline SAFe possède une évaluation AI-Empowered SAFe qui intègre SAFe CoPilot pour suggérer les prochaines étapes concrètes.",
+        "options": [
+          "Un classement des équipes",
+          "Un décompte des licences d’IA",
+          "Une mention de réussite ou d’échec",
+          "Des actions précises à entreprendre"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-T2-014": {
+        "stem": "Selon le principe nº 4, quel est le problème du développement par phases avec points de validation ?",
+        "explanation": "Les investissements s’accumulent longtemps avant qu’on puisse évaluer le résultat. Les retours arrivent donc tard. Multiplier les validations ou les exigences préalables aggrave le problème.",
+        "options": [
+          "Les équipes livrent trop souvent de la valeur",
+          "L’intégration a lieu tous les jours",
+          "Les clients voient bien trop tôt des éléments fonctionnels",
+          "Les coûts s’accumulent avant tout apport de valeur ou retour"
+        ],
+        "skillLabel": "Principe nº 4"
+      },
+      "SAFE-T2-015": {
+        "stem": "Pourquoi SAFe distingue-t-il le déploiement de la mise à disposition ?",
+        "explanation": "Le déploiement continu place les nouveautés en production, prêtes à être proposées. La mise à disposition à la demande laisse ensuite les métiers décider quand et à qui les ouvrir.",
+        "options": [
+          "Pour se passer de tests en production",
+          "Pour permettre à l’exploitation de refuser tout code qui lui déplaît",
+          "Pour que les métiers décident quand les utilisateurs y auront accès",
+          "Pour limiter les livraisons à une par an"
+        ],
+        "skillLabel": "Pipeline de livraison continue"
+      },
+      "SAFE-T2-016": {
+        "stem": "Selon SAFe, en quoi les epics se distinguent-elles des projets ?",
+        "explanation": "Une epic se distingue d’un projet. Les epics passent par le Kanban du portefeuille, sont testées avec un MVP et sont financées par les budgets des flux de valeur sans passer par des plans de projet.",
+        "options": [
+          "Elles n’exigent jamais d’approbation",
+          "Elles progressent dans un Kanban",
+          "Elles n’ont aucune estimation de coût",
+          "Une seule équipe les prend en charge"
+        ],
+        "skillLabel": "Epics"
+      },
+      "SAFE-T2-017": {
+        "stem": "Pourquoi le réseau humain d’origine ralentit-il selon SAFe à mesure que l’entreprise grandit ?",
+        "explanation": "Les entreprises commencent par des réseaux rapides puis créent une hiérarchie pour gagner en efficience. Peu à peu, son entretien accapare les ressources du réseau et ralentit la réaction aux changements.",
+        "options": [
+          "L’entretien de la hiérarchie prend le dessus",
+          "L’automatisation rend les équipes inutiles",
+          "Les équipes deviennent trop petites pour livrer",
+          "Les clients ne demandent plus de nouveaux produits"
+        ],
+        "skillLabel": "Organisation Lean-Agile"
+      },
+      "SAFE-T2-018": {
+        "stem": "Quel groupe de dirigeants influents faut-il réunir tôt dans une transformation selon SAFe ?",
+        "explanation": "Conformément aux accélérateurs de Kotter, SAFe préconise une coalition directrice de dirigeants influents qui soutiennent et conduisent le changement.",
+        "options": [
+          "Une coalition directrice",
+          "Un comité d’examen des changements",
+          "Un comité de pilotage de projet",
+          "Un groupe d’audit"
+        ],
+        "skillLabel": "Conduite du changement"
+      },
+      "SAFE-T2-019": {
+        "stem": "Qui définit les fonctionnalités d’un ART et qui définit ses éléments facilitateurs, respectivement ?",
+        "explanation": "La gestion produit est responsable des fonctionnalités et du backlog de l’ART. L’architecte système définit les éléments facilitateurs qui préservent la qualité de l’architecture.",
+        "options": [
+          "Le RTE et les Business Owners de l’ART",
+          "Chaque Product Owner et chaque équipe Agile",
+          "La gestion produit et l’architecte système",
+          "L’Epic Owner et le bureau de gestion de la valeur"
+        ],
+        "skillLabel": "Fonctionnalités"
+      },
+      "SAFE-T2-020": {
+        "stem": "Quelles réunions l’ART Sync regroupe-t-il ?",
+        "explanation": "Le PO Sync traite du périmètre, des priorités et de l’avancement des fonctionnalités. L’ART Sync y associe le Coach Sync sur les obstacles, les dépendances et les risques.",
+        "options": [
+          "PO Sync et Coach Sync",
+          "Réunion quotidienne et rétrospective",
+          "Portfolio Sync et revue budgétaire",
+          "Démonstration du système et revue d’itération"
+        ],
+        "skillLabel": "ART Sync"
+      },
+      "SAFE-T2-021": {
+        "stem": "Quel cycle SAFe utilise-t-il pour construire et tester le MVP d’une epic ?",
+        "explanation": "SAFe met en œuvre les epics avec son cycle Lean Startup. Chaque epic nécessite un produit minimum viable (MVP) pour tester son hypothèse.",
+        "options": [
+          "Le cycle Lean Startup",
+          "Le cycle budgétaire annuel",
+          "Le cycle en cascade",
+          "Le cycle annuel de recrutement et d’intégration"
+        ],
+        "skillLabel": "Epics"
+      },
+      "SAFE-T2-022": {
+        "stem": "Quelle valeur fondamentale de SAFe consiste à ne jamais se satisfaire de l’état actuel et à résoudre les problèmes dès leur apparition ?",
+        "explanation": "L’amélioration incessante pousse à toujours progresser, sans considérer la situation actuelle comme suffisante, et à résoudre les problèmes dès qu’ils apparaissent.",
+        "options": [
+          "Amélioration incessante",
+          "Alignement",
+          "Transparence",
+          "Respect des personnes et des partenaires"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-T2-023": {
+        "stem": "Quelle pratique figure parmi les huit accélérateurs de flux de SAFe ?",
+        "explanation": "Les petits lots accélèrent le flux. Les autres choix vont à l’encontre des accélérateurs qui consistent notamment à limiter l’encours, les passages de relais et la longueur des files d’attente.",
+        "options": [
+          "Allonger les files d’attente",
+          "Travailler par lots plus petits",
+          "Commencer davantage de travaux",
+          "Multiplier les passages de relais"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-T2-024": {
+        "stem": "Quand SAFe recommande-t-il de choisir SAFe Team Kanban plutôt que SAFe Scrum ?",
+        "explanation": "Team Kanban convient aux équipes dont les demandes sont imprévisibles ou les priorités changeantes, comme les équipes système, exploitation et assistance. Elles planifient toujours avec l’ART.",
+        "options": [
+          "Quand les demandes arrivent irrégulièrement",
+          "Quand l’équipe veut éviter le PI Planning",
+          "Quand l’équipe dépasse quinze personnes",
+          "Quand le travail est fixé pour toute l’année"
+        ],
+        "skillLabel": "Équipes Agiles"
+      },
+      "SAFE-T2-025": {
+        "stem": "Que fait l’Epic Owner après l’approbation d’une epic par la gestion Lean du portefeuille ?",
+        "explanation": "Après approbation, l’Epic Owner coordonne le passage à la mise en œuvre avec les ART concernés, souvent plusieurs.",
+        "options": [
+          "Il coordonne sa mise en œuvre avec les ART",
+          "Il signe les contrats fournisseurs",
+          "Il rédige seul tous les récits",
+          "Il fixe les objectifs d’itération de chaque équipe"
+        ],
+        "skillLabel": "Epic Owner"
+      },
+      "SAFE-T2-026": {
+        "stem": "Qu’est-ce qu’une capacité (Capability) dans SAFe ?",
+        "explanation": "Une capacité est une fonctionnalité d’envergure qui mobilise souvent plusieurs ART et dont la taille permet la livraison en un PI. On la découpe en fonctionnalités pour chaque ART.",
+        "options": [
+          "Un test automatique après chaque récit",
+          "Une fonctionnalité qui mobilise plusieurs ART",
+          "Une ligne budgétaire pour un flux de valeur",
+          "Une compétence inscrite sur le profil d’un équipier"
+        ],
+        "skillLabel": "Capacités"
+      },
+      "SAFE-T2-027": {
+        "stem": "Quelle mesure de l’ART utilise les objectifs de PI ?",
+        "explanation": "Les objectifs de PI aident l’ART à évaluer ses performances et la valeur métier obtenue grâce à sa mesure de prévisibilité.",
+        "options": [
+          "Couverture automatisée du code",
+          "Effectif",
+          "Prévisibilité",
+          "Taux d’utilisation des équipes"
+        ],
+        "skillLabel": "Objectifs de PI"
+      },
+      "SAFE-T2-028": {
+        "stem": "Quel est le lien entre les flux de valeur de développement et les Agile Release Trains ?",
+        "explanation": "Un ou plusieurs ART concrétisent un flux de valeur de développement. L’ART est le collectif d’équipes Agiles qui construit et livre la solution associée au flux.",
+        "options": [
+          "Chaque flux comprend un ou plusieurs ART",
+          "Ils remplacent les ART dans les grandes entreprises",
+          "Chaque ART comprend plusieurs de ces flux",
+          "Ils existent uniquement dans le portefeuille"
+        ],
+        "skillLabel": "Flux de valeur"
+      },
+      "SAFE-T2-029": {
+        "stem": "Comment les dirigeants Lean-Agile diffusent-ils la pensée Lean selon SAFe ?",
+        "explanation": "Les dirigeants incarnent cet état d’esprit et le diffusent par l’accompagnement, la responsabilisation et la participation des personnes, sans resserrer le contrôle.",
+        "options": [
+          "En durcissant les objectifs chaque mois",
+          "En accompagnant, responsabilisant et impliquant les personnes",
+          "En approuvant personnellement chaque décision",
+          "En ajoutant des rapports d’avancement"
+        ],
+        "skillLabel": "Montrer l’exemple"
+      },
+      "SAFE-T2-030": {
+        "stem": "D’où vient souvent le bureau de gestion de la valeur (VMO) ?",
+        "explanation": "Le VMO est souvent issu d’un bureau de gestion de projets lorsque l’organisation passe des projets temporaires à des produits durables et à une logique de flux.",
+        "options": [
+          "D’un train de livraison tout juste lancé",
+          "D’un auditeur externe",
+          "Du service commercial",
+          "D’un PMO existant"
+        ],
+        "skillLabel": "Bureau de gestion de la valeur"
+      },
+      "SAFE-T2-031": {
+        "stem": "Quel état d’esprit SAFe recommande-t-il aux dirigeants face aux aptitudes des personnes ?",
+        "explanation": "SAFe souligne que les aptitudes peuvent se développer par l’effort et l’apprentissage. Cette conviction permet d’adopter de nouvelles façons de travailler.",
+        "options": [
+          "Un état d’esprit de pénurie",
+          "Un état d’esprit fixe",
+          "Un état d’esprit de développement",
+          "Un état d’esprit de contrôle"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-T2-032": {
+        "stem": "Selon le principe nº 7, qu’apporte la cadence à l’organisation ?",
+        "explanation": "La cadence rythme les événements pour rendre le travail récurrent régulier et prévisible. La synchronisation permet ensuite d’intégrer plusieurs points de vue au même moment.",
+        "options": [
+          "Elle régularise les tâches récurrentes",
+          "Elle fixe le périmètre pour un an",
+          "Elle supprime tous les événements de planification",
+          "Elle laisse chaque équipe choisir ses dates"
+        ],
+        "skillLabel": "Principe nº 7"
+      },
+      "SAFE-T2-033": {
+        "stem": "À quel principe SAFe la qualité intégrée se rattache-t-elle le plus directement ?",
+        "explanation": "SAFe associe la qualité intégrée au principe nº 6. Les défauts découverts tard interrompent le flux. Intégrer la qualité à chaque étape permet d’apprendre plus tôt.",
+        "options": [
+          "Appliquer une cadence et synchroniser la planification entre domaines",
+          "Assurer un flux de valeur sans interruption",
+          "Appliquer la pensée systémique",
+          "Libérer la motivation intrinsèque des travailleurs du savoir"
+        ],
+        "skillLabel": "Qualité intégrée"
+      },
+      "SAFE-T2-034": {
+        "stem": "Où réexamine-t-on les exigences non fonctionnelles pendant la livraison dans SAFe ?",
+        "explanation": "La performance, la sécurité et la facilité d’utilisation sont des qualités durables. On les réexamine donc dans la définition de « terminé » à chaque itération, PI ou livraison.",
+        "options": [
+          "Uniquement lors du premier PI",
+          "Dans la définition de « terminé »",
+          "Uniquement lors des audits",
+          "Seulement à la livraison finale"
+        ],
+        "skillLabel": "Exigences non fonctionnelles"
+      },
+      "SAFE-T2-035": {
+        "stem": "Où vont les actions d’amélioration issues de l’atelier Inspect and Adapt ?",
+        "explanation": "Les actions issues de l’atelier de résolution de problèmes entrent dans le backlog de l’ART pour être planifiées au prochain PI Planning. Cela concrétise l’amélioration incessante.",
+        "options": [
+          "Au portefeuille pour approbation",
+          "Dans le backlog de l’ART en vue du PI Planning",
+          "Dans un dossier de leçons pour l’année suivante",
+          "Aux ressources humaines pour les évaluations individuelles"
+        ],
+        "skillLabel": "Inspect and Adapt"
+      },
+      "SAFE-T2-036": {
+        "stem": "Dans un OKR, à quoi correspondent les résultats clés ?",
+        "explanation": "L’objectif exprime le résultat métier recherché. Les résultats clés, généralement deux à cinq par objectif, sont les critères mesurables qui indiquent si on l’atteint.",
+        "options": [
+          "Aux tâches à terminer cette semaine",
+          "Au budget de l’objectif",
+          "Aux noms des personnes concernées",
+          "À des signes mesurables de réussite"
+        ],
+        "skillLabel": "Objectifs et résultats clés"
+      },
+      "SAFE-T2-037": {
+        "stem": "Dans la planification stratégique des investissements, quelles composantes forment le budget d’un flux de valeur ?",
+        "explanation": "Les investissements de base couvrent le fonctionnement des solutions actuelles. Les initiatives proposées correspondent aux epics de création ou d’amélioration des solutions.",
+        "options": [
+          "Les primes fixes et variables de l’ART",
+          "Les licences matérielles et logicielles",
+          "Les salaires et les frais de déplacement de chaque équipe",
+          "Les investissements de base et les initiatives proposées"
+        ],
+        "skillLabel": "Planification stratégique des investissements"
+      },
+      "SAFE-T2-038": {
+        "stem": "Quels domaines mesure l’approche Measure and Grow de SAFe ?",
+        "explanation": "Les résultats indiquent si les solutions répondent aux besoins des clients et de l’entreprise, le flux mesure l’efficience de la livraison de valeur et la compétence reflète le savoir-faire de l’organisation.",
+        "options": [
+          "Résultats, flux et compétence",
+          "Coût, périmètre et calendrier de livraison",
+          "Vélocité, défauts et moral",
+          "Chiffre d’affaires, marge et part de marché"
+        ],
+        "skillLabel": "Mesure et progression"
+      },
+      "SAFE-T2-039": {
+        "stem": "Outre la coordination de la transformation, à quoi contribue un LACE selon SAFe ?",
+        "explanation": "Un LACE est souvent créé pour coordonner les efforts de transformation. Il aide également à diffuser la vision du changement dans toute l’organisation.",
+        "options": [
+          "Auditer les contrats fournisseurs",
+          "Approuver chaque récit",
+          "Fixer les salaires de chaque équipe",
+          "Communiquer la vision du changement"
+        ],
+        "skillLabel": "Apprentissage continu"
+      },
+      "SAFE-T2-040": {
+        "stem": "Une équipe utilise un assistant IA pour rédiger une première version des critères d’acceptation d’un récit. Quelle est la prochaine étape ?",
+        "explanation": "La production de l’IA est une ébauche que les personnes vérifient. L’équipe reste responsable de ses engagements et revoit les critères avant d’accepter le récit.",
+        "options": [
+          "Cacher la proposition aux parties prenantes",
+          "Laisser le RTE seul les valider",
+          "Les ajouter directement au backlog",
+          "Les faire examiner et corriger par l’équipe"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-T2-041": {
+        "stem": "Qu’ajoute le principe nº 10 « S’organiser autour de la valeur » à la hiérarchie existante ?",
+        "explanation": "Ce principe décrit un double système de fonctionnement. Le réseau organisé par flux de valeur apporte rapidité et adaptabilité aux côtés de la hiérarchie qui assure la stabilité.",
+        "options": [
+          "Un réseau structuré par flux de valeur",
+          "Un bureau central de gestion de projets",
+          "Une matrice de services fonctionnels par compétence",
+          "Un deuxième niveau de cadres intermédiaires"
+        ],
+        "skillLabel": "Principe nº 10"
+      },
+      "SAFE-T2-042": {
+        "stem": "Quelle est la mission principale de la System Team au sein d’un ART ?",
+        "explanation": "La System Team crée et entretient l’environnement de développement Agile, dont le pipeline de livraison continue. Les équipes de développement peuvent ainsi avancer plus vite avec une charge cognitive réduite.",
+        "options": [
+          "Rédiger les récits de chaque équipe",
+          "Construire le pipeline de livraison",
+          "Approuver la diffusion des fonctionnalités",
+          "Fixer les priorités métier de l’ART"
+        ],
+        "skillLabel": "System Team"
+      },
+      "SAFE-T2-043": {
+        "stem": "Pourquoi le Lean UX fonctionne-t-il en boucle fermée ?",
+        "explanation": "Le Lean UX s’appuie sur des retours rapides d’utilisateurs réels pour vérifier le résultat métier et adapter ensuite la conception.",
+        "options": [
+          "Les conceptions sont figées avant tout codage",
+          "Des retours rapides permettent de vérifier le résultat",
+          "Les utilisateurs découvrent le produit seulement au lancement",
+          "Un concepteur principal approuve chaque écran"
+        ],
+        "skillLabel": "Lean UX"
+      },
+      "SAFE-T2-044": {
+        "stem": "À quelles questions répond la mise à disposition à la demande ?",
+        "explanation": "La mise à disposition à la demande permet de choisir le moment, le contenu et les utilisateurs visés selon les besoins des clients et de l’entreprise.",
+        "options": [
+          "Quel fournisseur payer et combien ?",
+          "Qui recruter et quand former ces personnes ?",
+          "Combien de testeurs ajouter avant le lancement ?",
+          "Quand proposer quoi et à qui ?"
+        ],
+        "skillLabel": "Mise à disposition à la demande"
+      },
+      "SAFE-T2-045": {
+        "stem": "À quelle fréquence tient-on généralement le Portfolio Sync ?",
+        "explanation": "Le Portfolio Sync est généralement mensuel. Lorsqu’une revue stratégique du portefeuille a lieu dans le mois, elle peut le remplacer.",
+        "options": [
+          "Uniquement en cas de crise",
+          "Tous les deux ans",
+          "Chaque mois",
+          "Chaque jour"
+        ],
+        "skillLabel": "Événements de gestion Lean du portefeuille"
+      },
+      "SAFE-D-001": {
+        "stem": "Selon SAFe, quel facteur détermine généralement la réussite d’une entreprise à l’ère numérique ?",
+        "explanation": "À l’ère du logiciel et du numérique, les entreprises qui réussissent réagissent vite aux changements grâce au numérique. La taille et l’ancienneté ne suffisent pas.",
+        "options": [
+          "Le nombre de brevets déjà détenus",
+          "Le montant de ses réserves de capital",
+          "L’ancienneté et la renommée de ses marques",
+          "La rapidité de réaction grâce aux solutions numériques"
+        ],
+        "skillLabel": "Ère des bouleversements"
+      },
+      "SAFE-D-002": {
+        "stem": "Comment les dirigeants peuvent-ils favoriser l’adoption des valeurs fondamentales de SAFe ?",
+        "explanation": "Selon SAFe, les dirigeants aident l’organisation à adopter les valeurs fondamentales en les illustrant par ce qu’ils disent et font.",
+        "options": [
+          "En organisant un examen annuel sur ces valeurs",
+          "En les incarnant dans leurs paroles et leurs actes",
+          "En les affichant sur tous les murs",
+          "En les inscrivant dans les contrats de travail"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-D-003": {
+        "stem": "Selon le principe nº 1 de SAFe, quelle cause fréquente explique l’échec des solutions ?",
+        "explanation": "Le principe nº 1 cite les mauvais choix économiques parmi les causes d’échec les plus courantes. Les considérations économiques doivent donc éclairer les décisions à chaque niveau.",
+        "options": [
+          "Les petits lots",
+          "Les itérations courtes",
+          "Les démonstrations du système trop nombreuses",
+          "De mauvais choix économiques"
+        ],
+        "skillLabel": "Principe nº 1"
+      },
+      "SAFE-D-004": {
+        "stem": "Pourquoi chaque membre d’une équipe Agile SAFe devrait-il généralement appartenir à une seule équipe ?",
+        "explanation": "L’affectation habituelle à une seule équipe favorise la concentration et évite les attentes liées au partage des personnes entre plusieurs équipes.",
+        "options": [
+          "Pour rester concentré et réduire les délais",
+          "Pour faciliter le suivi des heures par les responsables",
+          "Parce que le niveau salarial dépend de l’équipe",
+          "Parce que SAFe interdit tout partage de spécialistes"
+        ],
+        "skillLabel": "Équipes Agiles"
+      },
+      "SAFE-D-005": {
+        "stem": "La fonctionnalité A a un coût de retard de 18 et une taille de 6. Pour B, ces valeurs sont de 21 et 3. Quels sont leurs scores WSJF ?",
+        "explanation": "Le coût du retard divisé par la taille donne 18 / 6 = 3 pour A et 21 / 3 = 7 pour B. B passe en premier. Une multiplication donnerait 108 et 63.",
+        "options": [
+          "A vaut 6 et B vaut 7",
+          "A vaut 3 et B vaut 3",
+          "A vaut 108 et B vaut 63",
+          "A vaut 3 et B vaut 7"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-D-006": {
+        "stem": "Pourquoi SAFe préfère-t-il réunir tout l’ART au PI Planning ?",
+        "explanation": "La planification commune facilite le dialogue direct, l’alignement sur les objectifs métier, la détection précoce des dépendances et l’adéquation entre demande et capacité.",
+        "options": [
+          "Pour supprimer le besoin d’itérations",
+          "Pour coordonner plans et dépendances par le dialogue direct",
+          "Pour éviter les échanges entre équipes ensuite",
+          "Pour accélérer l’attribution des tâches individuelles par les cadres"
+        ],
+        "skillLabel": "PI Planning"
+      },
+      "SAFE-D-007": {
+        "stem": "Quel problème la budgétisation traditionnelle par projet pose-t-elle selon SAFe ?",
+        "explanation": "Les frais de gestion et le gel précoce du périmètre et des fonds peuvent empêcher l’organisation d’adopter les pratiques Lean-Agile.",
+        "options": [
+          "Elle finance les travaux trop vite",
+          "Elle laisse trop de liberté de dépense aux équipes",
+          "Elle supprime tout contrôle des coûts par les dirigeants",
+          "Elle peut entraver les pratiques Lean-Agile"
+        ],
+        "skillLabel": "Budgets Lean"
+      },
+      "SAFE-D-008": {
+        "stem": "Quelle étape suit immédiatement le point de bascule dans la feuille de route de mise en œuvre ?",
+        "explanation": "Après le point de bascule viennent la formation des agents du changement Lean-Agile, la création d’un LACE et la formation des dirigeants, des cadres et des responsables.",
+        "options": [
+          "Créer un centre d’excellence Lean-Agile",
+          "Lancer d’autres ART et flux de valeur",
+          "Améliorer le portefeuille",
+          "Former les agents du changement Lean-Agile"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-D-009": {
+        "stem": "Que représente le flux de valeur de l’agilité d’entreprise dans SAFe ?",
+        "explanation": "Ce flux montre comment l’entreprise passe d’une occasion commerciale identifiée à la livraison de valeur au client et à quelle vitesse elle y parvient.",
+        "options": [
+          "La liste des équipes prêtes à se former à l’agilité",
+          "Le classement des unités par bénéfice",
+          "Le parcours de l’occasion repérée à la valeur livrée",
+          "Le cycle budgétaire annuel des nouveaux projets"
+        ],
+        "skillLabel": "Agilité d’entreprise"
+      },
+      "SAFE-D-010": {
+        "stem": "Selon SAFe, que deviennent ses pratiques si les valeurs fondamentales font défaut ?",
+        "explanation": "Selon SAFe, sans les valeurs fondamentales, les pratiques du cadre ne produisent pas les résultats métier recherchés.",
+        "options": [
+          "Elles nécessitent moins de rôles",
+          "Elles fonctionnent comme prévu mais plus lentement",
+          "Elles accélèrent la livraison",
+          "Elles ne produisent pas les résultats visés"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-D-011": {
+        "stem": "Pourquoi le principe nº 3 déconseille-t-il de choisir une seule conception très tôt ?",
+        "explanation": "Le cône d’incertitude est le plus large au début du développement. Un choix unique précoce s’avère donc souvent erroné. Garder plusieurs options ouvertes évite des reprises coûteuses.",
+        "options": [
+          "Les clients interdisent tout changement tardif",
+          "Les tests ne peuvent démarrer avant le choix",
+          "L’incertitude est maximale au départ",
+          "Les choix précoces coûtent toujours moins cher"
+        ],
+        "skillLabel": "Principe nº 3"
+      },
+      "SAFE-D-012": {
+        "stem": "Qu’est-ce qui rend un Agile Release Train pluridisciplinaire ?",
+        "explanation": "Un ART comprend toutes les personnes nécessaires pour définir, construire, valider, publier et exploiter sa solution. Il évite ainsi d’attendre les passages de relais à d’autres groupes.",
+        "options": [
+          "Ses membres changent de poste à chaque itération",
+          "Il réunit des personnes de tous les pays",
+          "Il relève de plusieurs directeurs en structure matricielle",
+          "Il réunit toutes les compétences nécessaires à sa solution"
+        ],
+        "skillLabel": "Agile Release Trains"
+      },
+      "SAFE-D-013": {
+        "stem": "Quelle composante du coût du retard traduit la vitesse à laquelle une fonctionnalité perd de la valeur en attendant ?",
+        "explanation": "La criticité temporelle reflète la perte de valeur avec le temps, par exemple à l’approche d’une échéance fixe ou de la fermeture d’une fenêtre commerciale.",
+        "options": [
+          "Criticité temporelle",
+          "Valeur pour l’utilisateur et l’entreprise",
+          "Réduction du risque",
+          "Taille du travail"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-D-014": {
+        "stem": "Le PI Planning peut-il réunir des personnes sur plusieurs sites ?",
+        "explanation": "Une salle commune est préférable mais SAFe accepte le PI Planning virtuel en temps réel si tous les membres de l’ART participent.",
+        "options": [
+          "Uniquement en l’étalant sur une semaine complète",
+          "Non, sous aucune forme",
+          "Oui, si tous participent en temps réel",
+          "Seulement pour les Business Owners et le RTE"
+        ],
+        "skillLabel": "PI Planning"
+      },
+      "SAFE-D-015": {
+        "stem": "Qui répartit le budget approuvé entre les flux de valeur ?",
+        "explanation": "En tant que direction du portefeuille, la gestion Lean du portefeuille répartit le budget approuvé entre les flux de valeur. Chacun pilote ensuite ses dépenses dans les limites des garde-fous.",
+        "options": [
+          "La gestion Lean du portefeuille",
+          "La System Team",
+          "Chaque équipe Agile",
+          "Chaque Scrum Master"
+        ],
+        "skillLabel": "Budgets Lean"
+      },
+      "SAFE-D-016": {
+        "stem": "Dans la feuille de route de mise en œuvre, quelle étape précède la préparation du lancement du premier ART ?",
+        "explanation": "On s’organise autour de la valeur, on crée le plan de mise en œuvre, on prépare le lancement, on forme les équipes et on lance l’ART avant d’en accompagner l’exécution.",
+        "options": [
+          "Améliorer le portefeuille",
+          "Créer le plan de mise en œuvre",
+          "Lancer d’autres ART et flux de valeur",
+          "Accompagner l’exécution de l’ART"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-D-017": {
+        "stem": "Que devient la hiérarchie existante quand une entreprise adopte SAFe ?",
+        "explanation": "SAFe conserve la hiérarchie et y ajoute un réseau structuré par flux de valeur. L’organisation bénéficie ainsi de stabilité et de rapidité.",
+        "options": [
+          "Elle remplace progressivement les flux de valeur",
+          "Elle est confiée à un prestataire externe",
+          "Elle disparaît en un ou deux PI",
+          "Elle continue à fonctionner aux côtés du réseau"
+        ],
+        "skillLabel": "Double système de fonctionnement"
+      },
+      "SAFE-D-018": {
+        "stem": "Dans une culture de l’IA centrée sur l’humain, quel est selon SAFe le dernier contrôle de la valeur, de la sécurité et de la finalité ?",
+        "explanation": "Même lorsque l’IA accélère le travail, le jugement humain reste le contrôle final incontournable pour apprécier la valeur, la sécurité et la finalité.",
+        "options": [
+          "La note du modèle d’IA",
+          "Une suite de tests automatisés",
+          "Le jugement humain",
+          "La revue du fournisseur de l’outil"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-019": {
+        "stem": "Sur quoi les jalons SAFe doivent-ils reposer ?",
+        "explanation": "Le principe nº 5 fonde les jalons sur l’évaluation objective de systèmes opérationnels. Les documents et points de validation ne montrent pas si l’investissement porte ses fruits.",
+        "options": [
+          "Les heures consommées par rapport au plan",
+          "Les documents de conception approuvés à chaque fin de phase",
+          "Le pourcentage de tâches marquées comme commencées ce mois-ci",
+          "L’évaluation objective de systèmes en état de marche"
+        ],
+        "skillLabel": "Principe nº 5"
+      },
+      "SAFE-D-020": {
+        "stem": "Qui assure le pilotage de l’ART avec la gestion produit ?",
+        "explanation": "La gestion produit, l’architecte système, le Release Train Engineer et les Business Owners pilotent ensemble l’ART.",
+        "options": [
+          "Les Epic Owners et les coachs du LACE",
+          "Le RTE, l’architecte système et les Business Owners",
+          "Les responsables des finances, du droit et des ressources humaines",
+          "Les Scrum Masters de chaque équipe"
+        ],
+        "skillLabel": "Agile Release Trains"
+      },
+      "SAFE-D-021": {
+        "stem": "Quels travaux le WSJF tend-il à placer en tête ?",
+        "explanation": "Diviser le coût du retard par la taille favorise les petits travaux dont le retard coûte cher. Ils livrent le plus de valeur par unité de temps.",
+        "options": [
+          "Les petits travaux à coût de retard élevé",
+          "Ceux qui attendent depuis le plus longtemps",
+          "Les gros travaux quel que soit le coût du retard",
+          "Ceux qui ont déjà coûté le plus cher"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-D-022": {
+        "stem": "Quel avantage du PI Planning SAFe cite-t-il ?",
+        "explanation": "Adapter la demande à la capacité lors du PI Planning élimine l’excédent de travaux en cours. Cela accélère aussi les décisions et rend les dépendances visibles.",
+        "options": [
+          "La suppression du backlog de l’ART",
+          "La réduction des travaux excédentaires en cours",
+          "Des itérations plus longues",
+          "Moins de démonstrations du système par PI"
+        ],
+        "skillLabel": "PI Planning"
+      },
+      "SAFE-D-023": {
+        "stem": "Quel garde-fou équilibre les nouvelles fonctionnalités, les éléments facilitateurs et la maintenance ?",
+        "explanation": "La répartition fixe la part de la capacité de l’ART réservée à chaque type de travail pour préserver l’intégrité de la solution tout en livrant de la valeur.",
+        "options": [
+          "Horizons d’investissement",
+          "Participation des Business Owners",
+          "Répartition de la capacité",
+          "Approbation des epics"
+        ],
+        "skillLabel": "Garde-fous"
+      },
+      "SAFE-D-024": {
+        "stem": "Quelle est la dernière étape de la feuille de route de mise en œuvre de SAFe ?",
+        "explanation": "La feuille de route se termine par l’accélération, après le lancement d’autres ART et flux de valeur et l’amélioration du portefeuille.",
+        "options": [
+          "Améliorer le portefeuille",
+          "Accompagner l’exécution de l’ART",
+          "Accélérer",
+          "S’organiser autour de la valeur"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-D-025": {
+        "stem": "Que représentent l’admission et le traitement d’un patient à l’hôpital ?",
+        "explanation": "Les flux opérationnels regroupent les étapes qui fournissent un produit ou service à un client, comme l’admission et le traitement d’un patient. Ils utilisent les systèmes construits par les flux de développement.",
+        "options": [
+          "Un thème stratégique",
+          "Un flux de valeur opérationnel",
+          "Un backlog de Solution Train",
+          "Une epic facilitatrice du portefeuille"
+        ],
+        "skillLabel": "Flux de valeur"
+      },
+      "SAFE-D-026": {
+        "stem": "Comment une organisation peut-elle mesurer la préparation de chaque discipline SAFe à l’IA ?",
+        "explanation": "SAFe propose une évaluation AI-Empowered pour chaque discipline. Les équipes peuvent ainsi voir où l’IA les aide et sur quels points progresser.",
+        "options": [
+          "Par un décompte des licences d’IA achetées",
+          "Par une enquête annuelle auprès du personnel",
+          "Par une évaluation AI-Empowered",
+          "Par une démonstration du fournisseur"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-027": {
+        "stem": "Selon le principe nº 5, à qui incombe la responsabilité fiduciaire des fonds investis dans un grand système ?",
+        "explanation": "Selon SAFe, ceux qui construisent un système et leurs clients ont la responsabilité fiduciaire commune de veiller à ce que l’investissement procure un avantage économique.",
+        "options": [
+          "Au seul Release Train Engineer",
+          "Aux développeurs et aux clients",
+          "Au seul prestataire externe",
+          "À la seule équipe financière"
+        ],
+        "skillLabel": "Principe nº 5"
+      },
+      "SAFE-D-028": {
+        "stem": "À quelle fonction de l’organisation appartient le Product Owner selon SAFe ?",
+        "explanation": "Le Product Owner appartient à l’équipe Agile et à la fonction de gestion produit. Il porte la voix du client auprès de l’équipe.",
+        "options": [
+          "La gestion produit",
+          "Les Business Owners qui financent l’ART",
+          "Le groupe d’assurance qualité",
+          "Le bureau de gestion de projets"
+        ],
+        "skillLabel": "Rôles de l’équipe"
+      },
+      "SAFE-D-029": {
+        "stem": "Où SAFe applique-t-il le WSJF ?",
+        "explanation": "SAFe utilise le WSJF pour réordonner en continu les backlogs, notamment ceux de l’ART et du portefeuille, dans l’ordre le plus avantageux économiquement.",
+        "options": [
+          "Seulement aux décisions de recrutement et d’affectation",
+          "Aux backlogs des systèmes organisés en flux",
+          "Seulement aux tâches quotidiennes de chaque équipe",
+          "Seulement aux corrections après livraison"
+        ],
+        "skillLabel": "WSJF"
+      },
+      "SAFE-D-030": {
+        "stem": "Que recommande SAFe pour la durée d’un PI ?",
+        "explanation": "SAFe propose 8 à 12 semaines comme point de départ et préfère les PI courts. La durée est donc indicative.",
+        "options": [
+          "Une règle fixe de 12 semaines",
+          "Un alignement systématique sur l’exercice financier",
+          "Un choix indépendant par chaque équipe",
+          "Un repère avec une préférence pour les durées courtes"
+        ],
+        "skillLabel": "Intervalle de planification"
+      },
+      "SAFE-D-031": {
+        "stem": "Une epic importante nécessite un accord avant le début des travaux. Quel garde-fou s’applique ?",
+        "explanation": "Les grandes initiatives, par exemple les epics dont le coût dépasse un seuil donné, doivent obtenir l’accord de la gestion Lean du portefeuille avant la mise en œuvre.",
+        "options": [
+          "Approbation des initiatives importantes",
+          "Participation continue des Business Owners",
+          "Orientation des investissements par horizon",
+          "Répartition de la capacité"
+        ],
+        "skillLabel": "Garde-fous"
+      },
+      "SAFE-D-032": {
+        "stem": "Dans quelle mesure doit-on respecter l’ordre des étapes de la feuille de route de mise en œuvre ?",
+        "explanation": "La feuille de route n’est pas strictement séquentielle. Les organisations l’adaptent et certaines étapes se chevauchent ou se répètent.",
+        "options": [
+          "Seulement pour la première et la dernière étape",
+          "Dans l’ordre inverse après le premier PI",
+          "À la lettre, sans chevauchement",
+          "Avec souplesse, car c’est un guide"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-D-033": {
+        "stem": "Que transforme un flux de valeur de développement en une solution qui apporte de la valeur ?",
+        "explanation": "Un flux de développement est la suite d’activités qui transforme une hypothèse métier en solution numérique procurant de la valeur au client.",
+        "options": [
+          "Un dossier d’exigences terminé",
+          "Un contrat signé",
+          "Une hypothèse métier",
+          "Un budget annuel approuvé"
+        ],
+        "skillLabel": "Flux de valeur"
+      },
+      "SAFE-D-034": {
+        "stem": "Quelle place accorder aux éléments de droite du Manifeste Agile ?",
+        "explanation": "Le Manifeste reconnaît la valeur des éléments de droite tout en privilégiant ceux de gauche. Les plans et les documents gardent donc leur utilité.",
+        "options": [
+          "Les éliminer du travail",
+          "Les réserver aux cadres",
+          "Leur accorder de la valeur mais moins qu’à ceux de gauche",
+          "Leur donner autant de valeur qu’à ceux de gauche"
+        ],
+        "skillLabel": "Manifeste Agile"
+      },
+      "SAFE-D-035": {
+        "stem": "Comment SAFe définit-il l’efficience du flux ?",
+        "explanation": "L’efficience du flux mesure la part du temps total de traversée consacrée au travail actif sur un élément. Une valeur faible indique que l’attente domine.",
+        "options": [
+          "Éléments terminés divisés par éléments commencés",
+          "Points de récit divisés par effectif de l’équipe",
+          "Temps à valeur ajoutée divisé par temps total de traversée",
+          "Défauts trouvés divisés par versions livrées"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-D-036": {
+        "stem": "Un Scrum Master ou Team Coach peut-il accompagner plusieurs équipes ?",
+        "explanation": "Selon SAFe, ce rôle peut être exercé à temps plein ou partiel, par une personne ayant aussi d’autres fonctions dans l’équipe ou auprès de plusieurs équipes.",
+        "options": [
+          "Oui, son rôle peut couvrir plusieurs équipes",
+          "Uniquement dans les Solution Trains",
+          "Non, en aucun cas",
+          "Uniquement durant l’itération IP"
+        ],
+        "skillLabel": "Rôles de l’équipe"
+      },
+      "SAFE-D-037": {
+        "stem": "Comment SAFe décrit-il l’orientation client ?",
+        "explanation": "L’orientation client vise à créer des expériences positives sur l’ensemble des produits et services utilisés par le client.",
+        "options": [
+          "Un objectif de vente fixé à chaque ART par PI",
+          "Une règle imposant aux clients de rédiger les récits",
+          "Un état d’esprit centré sur l’expérience client",
+          "Une enquête après chaque livraison"
+        ],
+        "skillLabel": "Orientation client"
+      },
+      "SAFE-D-038": {
+        "stem": "Quelle activité convient à l’itération IP ?",
+        "explanation": "L’itération IP réserve du temps à l’innovation et à l’apprentissage, notamment aux hackathons et rencontres des communautés de pratique, ainsi qu’au PI Planning et à Inspect and Adapt.",
+        "options": [
+          "Une grande fonctionnalité",
+          "Un gel du code",
+          "Un hackathon",
+          "Une réorganisation de l’équipe"
+        ],
+        "skillLabel": "Itération d’innovation et de planification"
+      },
+      "SAFE-D-039": {
+        "stem": "Comment SAFe appelle-t-il une epic qui étend le socle architectural ?",
+        "explanation": "Les epics facilitatrices créent les fondations techniques comme le socle architectural. Les epics métier apportent directement de la valeur aux clients.",
+        "options": [
+          "Une epic métier",
+          "Un thème du portefeuille",
+          "Une capacité",
+          "Une epic facilitatrice"
+        ],
+        "skillLabel": "Epics"
+      },
+      "SAFE-D-040": {
+        "stem": "Quel accélérateur de Kotter figure dans la feuille de route ?",
+        "explanation": "Parmi les accélérateurs de Kotter figurent la création d’un sentiment d’urgence, la formation d’une coalition directrice, la définition d’une vision, la mobilisation de volontaires, la levée des obstacles, les victoires rapides et le maintien de l’accélération.",
+        "options": [
+          "Créer un sentiment d’urgence",
+          "Commencer par geler les recrutements",
+          "Externaliser la transformation",
+          "Attendre un consensus complet"
+        ],
+        "skillLabel": "Feuille de route de mise en œuvre"
+      },
+      "SAFE-D-041": {
+        "stem": "Au sein d’un ART, qui anime la cartographie du flux de valeur selon SAFe ?",
+        "explanation": "Parmi les missions du Release Train Engineer, SAFe cite l’animation de la cartographie du flux de valeur, l’utilisation des indicateurs de flux et l’accompagnement des équipes sur les accélérateurs de flux.",
+        "options": [
+          "Le Release Train Engineer",
+          "Le Product Owner de chaque équipe",
+          "Le contrôleur financier",
+          "Un auditeur externe"
+        ],
+        "skillLabel": "Flux de valeur"
+      },
+      "SAFE-D-042": {
+        "stem": "Pourquoi SAFe demande-t-il aux employés de comprendre les idées Lean-Agile au-delà de la simple application des règles ?",
+        "explanation": "Les personnes qui suivent seulement les règles ont du mal quand le contexte change. Comprendre les idées essentielles permet d’appliquer les principes à de nouveaux problèmes.",
+        "options": [
+          "Les règles seules ne suffisent pas en situation nouvelle",
+          "SAFe interdit de suivre les règles",
+          "La compréhension remplace toute formation",
+          "Des fournisseurs et consultants externes écrivent les règles"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-D-043": {
+        "stem": "Quel indicateur fait partie des six mesures de flux de SAFe ?",
+        "explanation": "Les six mesures du flux sont la répartition, la vélocité, le temps, la charge, l’efficience et la prévisibilité. La charge compte les éléments en cours dans le système.",
+        "options": [
+          "Taux d’utilisation des équipes",
+          "Charge du flux",
+          "Lignes de code",
+          "Consommation du budget"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-D-044": {
+        "stem": "Pour une itération de deux semaines, quelle durée SAFe recommande-t-il environ pour sa planification ?",
+        "explanation": "SAFe réserve environ 90 minutes à la planification d’une itération de deux semaines. L’équipe fixe les objectifs et choisit les récits qu’elle pense pouvoir terminer.",
+        "options": [
+          "4 heures",
+          "90 minutes",
+          "8 heures",
+          "30 minutes"
+        ],
+        "skillLabel": "Itérations"
+      },
+      "SAFE-D-045": {
+        "stem": "Quelle pratique SAFe juge-t-il essentielle pour guider l’évolution d’un produit ?",
+        "explanation": "Les démonstrations aux clients révèlent tôt leurs réactions réelles face à un produit fonctionnel. Selon SAFe, elles sont essentielles pour guider son évolution.",
+        "options": [
+          "Les démonstrations aux clients",
+          "Les offres au forfait",
+          "Les audits annuels",
+          "Les rapports d’avancement"
+        ],
+        "skillLabel": "Orientation client"
+      },
+      "SAFE-D-046": {
+        "stem": "Où se situe l’itération IP dans un PI ?",
+        "explanation": "L’itération IP est la dernière du PI. Elle se termine par Inspect and Adapt et la planification du PI suivant.",
+        "options": [
+          "À tout moment où l’équipe a de la capacité disponible",
+          "En dernière position",
+          "En première position",
+          "Au milieu du PI"
+        ],
+        "skillLabel": "Itération d’innovation et de planification"
+      },
+      "SAFE-D-047": {
+        "stem": "Que gère le Kanban du portefeuille ?",
+        "explanation": "Le Kanban du portefeuille recense et gère le flux des epics métier et facilitatrices depuis l’idée jusqu’à la mise en œuvre ou au rejet.",
+        "options": [
+          "Les tâches quotidiennes de chaque équipe",
+          "Les demandes de recrutement des ART",
+          "Les epics métier et facilitatrices",
+          "Les défauts en production"
+        ],
+        "skillLabel": "Kanban du portefeuille"
+      },
+      "SAFE-D-048": {
+        "stem": "Quelle compétence de direction figure dans la discipline Leadership et culture de SAFe ?",
+        "explanation": "Cette discipline comprend notamment la conduite par l’exemple, le pilotage du changement, le développement des dirigeants, l’adaptation et l’innovation, l’équilibre du double système et la création d’une organisation intégrant l’IA.",
+        "options": [
+          "Gérer par objectifs",
+          "Équilibrer le double système",
+          "Classer le personnel",
+          "Contrôler le budget"
+        ],
+        "skillLabel": "Conduite du changement"
+      },
+      "SAFE-D-049": {
+        "stem": "L’agilité organisationnelle de SAFe comporte trois dimensions. Laquelle en fait partie ?",
+        "explanation": "Les trois dimensions sont les personnes qui adoptent la pensée Lean et les équipes Agiles, les opérations métier Lean et l’agilité stratégique.",
+        "options": [
+          "Agilité stratégique",
+          "Agilité des transactions",
+          "Rotation des fournisseurs",
+          "Gel du budget"
+        ],
+        "skillLabel": "Organisation Lean-Agile"
+      },
+      "SAFE-D-050": {
+        "stem": "Selon SAFe, qu’est-ce qui permet avant tout d’ancrer l’agilité dans la durée ?",
+        "explanation": "L’agilité relève avant tout de l’état d’esprit. Les outils, l’argent et la documentation des processus ne suffisent pas si les convictions et comportements restent inchangés.",
+        "options": [
+          "Un budget supérieur",
+          "Un changement d’état d’esprit",
+          "Une nouvelle chaîne d’outils",
+          "Un manuel de procédures plus épais"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-D-051": {
+        "stem": "Pourquoi SAFe automatise-t-il le pipeline de livraison pour favoriser les petits lots ?",
+        "explanation": "La taille d’un lot résulte d’un équilibre entre coût de détention et coût de transaction. L’automatisation réduit le coût de transaction de chaque livraison et rend les petits lots économiques.",
+        "options": [
+          "Pour supprimer les tests",
+          "Pour abaisser le coût de chaque transaction",
+          "Pour agrandir chaque lot et réduire sa fréquence",
+          "Pour supprimer définitivement tous les coûts de détention"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-D-052": {
+        "stem": "En échange de l’engagement de l’équipe lors de la planification d’itération, que promettent les métiers ?",
+        "explanation": "La planification se termine par un engagement mutuel. L’équipe s’engage sur les objectifs et les métiers les maintiennent stables pendant l’itération.",
+        "options": [
+          "De sauter la prochaine démonstration du système",
+          "D’autoriser les heures supplémentaires dès que nécessaire",
+          "De maintenir les objectifs stables",
+          "D’accorder une prime par récit"
+        ],
+        "skillLabel": "Itérations"
+      },
+      "SAFE-D-053": {
+        "stem": "Quel mode de réflexion le design thinking emploie-t-il pour comprendre puis décider ?",
+        "explanation": "Pour le problème comme pour la solution, le design thinking commence par élargir les possibilités (divergence) puis les réduit au meilleur choix (convergence).",
+        "options": [
+          "Des essais et erreurs au hasard",
+          "Une convergence dès le début",
+          "Une réflexion linéaire par phases",
+          "Une divergence puis une convergence"
+        ],
+        "skillLabel": "Design thinking"
+      },
+      "SAFE-D-054": {
+        "stem": "Outre du temps pour innover, qu’apporte l’itération IP à l’ART pour atteindre ses objectifs de PI ?",
+        "explanation": "L’itération IP procure une marge pour atteindre les objectifs du PI et du temps pour innover, apprendre et planifier. Aucun travail n’y est affecté à l’avance.",
+        "options": [
+          "Des fonctionnalités supplémentaires planifiées",
+          "Un second PI Planning",
+          "Un gel du code pour les audits",
+          "Une marge sur les estimations"
+        ],
+        "skillLabel": "Itération IP"
+      },
+      "SAFE-D-055": {
+        "stem": "Quels événements servent à affiner le backlog du portefeuille ?",
+        "explanation": "Les responsables du portefeuille affinent et hiérarchisent son backlog lors du Portfolio Sync et de la revue stratégique du portefeuille.",
+        "options": [
+          "Démonstration du système et revue d’itération",
+          "Coach Sync et PO Sync dans l’ART Sync",
+          "Portfolio Sync et revue stratégique du portefeuille",
+          "Réunion quotidienne et rétrospective"
+        ],
+        "skillLabel": "Kanban du portefeuille"
+      },
+      "SAFE-D-056": {
+        "stem": "Qui SAFe décrit-il comme des agents du changement lors d’une transformation ?",
+        "explanation": "Les SAFe Program Consultants (SPC) agissent comme agents du changement en formant les dirigeants et les équipes et en aidant au lancement des ART.",
+        "options": [
+          "Les SAFe Program Consultants",
+          "Les équipes d’assistance et du centre de services",
+          "Les analystes métier de chaque équipe",
+          "Les auditeurs externes"
+        ],
+        "skillLabel": "Agents du changement"
+      },
+      "SAFE-D-057": {
+        "stem": "De quelle compétence SAFe relèvent les opérations métier Lean ?",
+        "explanation": "L’agilité organisationnelle comporte trois dimensions, à savoir les personnes qui adoptent la pensée Lean et les équipes Agiles, les opérations métier Lean et l’agilité stratégique.",
+        "options": [
+          "Culture d’apprentissage continu",
+          "Agilité des équipes et agilité technique",
+          "Livraison Agile de produits",
+          "Agilité organisationnelle"
+        ],
+        "skillLabel": "Organisation Lean-Agile"
+      },
+      "SAFE-D-058": {
+        "stem": "SAFe compare l’état d’esprit à une lentille. Que signifie cette comparaison ?",
+        "explanation": "L’expérience façonne le prisme à travers lequel on perçoit les choses et on y réagit. Changer d’état d’esprit modifie donc le comportement.",
+        "options": [
+          "Il ne concerne que les dirigeants",
+          "Il se fixe en début de carrière",
+          "Il influence la perception et les actions",
+          "Il s’achète avec de nouveaux outils"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-D-059": {
+        "stem": "Selon la théorie des contraintes, qu’est-ce qui limite le débit d’un système ?",
+        "explanation": "Selon la théorie des contraintes, le principal goulot d’étranglement limite le débit. Tant qu’il subsiste, améliorer les autres étapes apporte peu.",
+        "options": [
+          "Sa plus grande équipe",
+          "Son principal goulot d’étranglement",
+          "Son étape la plus rapide",
+          "Son outil le plus récent et le plus coûteux"
+        ],
+        "skillLabel": "Principe nº 6"
+      },
+      "SAFE-D-060": {
+        "stem": "Quelle activité fait partie des quatre activités de l’intégration continue ?",
+        "explanation": "L’intégration continue comprend le développement, la construction, les tests de bout en bout et la mise en préproduction. La surveillance et la réaction relèvent du déploiement continu qui suit.",
+        "options": [
+          "Surveiller",
+          "Réagir",
+          "Formuler une hypothèse",
+          "Placer en préproduction"
+        ],
+        "skillLabel": "Pipeline de livraison continue"
+      },
+      "SAFE-D-061": {
+        "stem": "Quel risque du développement séquentiel le design thinking réduit-il selon SAFe ?",
+        "explanation": "Le développement en cascade produit souvent des fonctionnalités inutilisées faute d’avoir étudié les besoins réels. Le design thinking commence par étudier le problème et son contexte.",
+        "options": [
+          "Livrer trop souvent aux utilisateurs réels",
+          "Tester trop tôt",
+          "Construire des fonctionnalités que les utilisateurs délaissent",
+          "Parler beaucoup trop aux clients"
+        ],
+        "skillLabel": "Design thinking"
+      },
+      "SAFE-D-062": {
+        "stem": "Quels événements de l’ART se tiennent pendant l’itération IP pour ne pas interrompre le flux de travail ?",
+        "explanation": "SAFe organise le PI Planning et Inspect and Adapt pendant l’itération IP, la dernière du PI, pour éviter d’interrompre la livraison.",
+        "options": [
+          "Réunions quotidiennes et revues",
+          "PI Planning et Inspect and Adapt",
+          "Démonstration du système et revue d’itération",
+          "Portfolio Sync et revue budgétaire"
+        ],
+        "skillLabel": "Itération IP"
+      },
+      "SAFE-D-063": {
+        "stem": "Comment les ART utilisent-ils les thèmes stratégiques ?",
+        "explanation": "Les thèmes stratégiques guident le portefeuille. Les ART et les équipes s’y réfèrent pour définir et hiérarchiser les epics et les fonctionnalités.",
+        "options": [
+          "Pour choisir la durée des itérations",
+          "Pour fixer les salaires de leurs équipes",
+          "Pour choisir les outils et plateformes de développement",
+          "Pour orienter les epics et les fonctionnalités"
+        ],
+        "skillLabel": "Thèmes stratégiques"
+      },
+      "SAFE-D-064": {
+        "stem": "Sur quoi le LACE se concentre-t-il par rapport au VMO ?",
+        "explanation": "Le LACE lance et accompagne la transformation. Le VMO facilite la gestion Lean du portefeuille et la gouvernance Lean.",
+        "options": [
+          "Gérer les budgets du portefeuille",
+          "Approuver les dépenses de chaque epic",
+          "Mesurer la vélocité de chaque équipe à chaque itération",
+          "Lancer et accompagner le changement"
+        ],
+        "skillLabel": "Agents du changement"
+      },
+      "SAFE-D-065": {
+        "stem": "Dans SAFe, qui construit les solutions dont dépendent les flux de valeur opérationnels ?",
+        "explanation": "Les flux de développement réunissent un ou plusieurs ART et construisent et entretiennent les systèmes que les flux opérationnels utilisent pour servir les clients.",
+        "options": [
+          "Les flux de valeur opérationnels eux-mêmes",
+          "Les équipes de services partagés",
+          "Les flux de valeur de développement",
+          "Les responsables des budgets Lean"
+        ],
+        "skillLabel": "Organisation Lean-Agile"
+      },
+      "SAFE-D-066": {
+        "stem": "Selon SAFe, qu’est-ce qui assure une adoption durable de l’IA ?",
+        "explanation": "Selon AI-Native SAFe, une culture de l’IA centrée sur l’humain pérennise le changement en plaçant les personnes au cœur des usages.",
+        "options": [
+          "Une culture de l’IA centrée sur l’humain",
+          "Un outil d’IA affecté à chaque rôle",
+          "Une seule équipe centrale d’IA",
+          "Une interdiction des outils d’IA générative"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-067": {
+        "stem": "Selon le principe nº 7, qu’ajoute la synchronisation à la cadence ?",
+        "explanation": "La synchronisation permet de comprendre, de concilier et d’intégrer simultanément plusieurs perspectives sur la solution. Associée à la cadence, elle donne une vision objective de l’avancement.",
+        "options": [
+          "L’intégration simultanée de plusieurs points de vue",
+          "L’approbation de chaque conception par un seul expert",
+          "Des livraisons à des dates distinctes pour chaque équipe",
+          "Un calendrier différent pour chaque équipe"
+        ],
+        "skillLabel": "Principe nº 7"
+      },
+      "SAFE-D-068": {
+        "stem": "Quelles activités composent le déploiement continu ?",
+        "explanation": "Le déploiement continu fait passer les changements de la préproduction à la production par le déploiement, la vérification, la surveillance et la réaction. Les fonctionnalités sont ainsi prêtes avant leur mise à disposition par les métiers.",
+        "options": [
+          "Développer, construire, tester de bout en bout et placer en préproduction",
+          "Déployer, vérifier, surveiller et réagir",
+          "Explorer, décider, financer et rendre compte",
+          "Planifier, concevoir, coder et passer le relais"
+        ],
+        "skillLabel": "Pipeline de livraison continue"
+      },
+      "SAFE-D-069": {
+        "stem": "Quels sont les quatre niveaux d’éléments de backlog de SAFe, du plus grand au plus petit ?",
+        "explanation": "Les éléments vont des epics aux récits en passant par les capacités et les fonctionnalités. Chaque taille correspond à un niveau de l’organisation.",
+        "options": [
+          "Portefeuille, train, équipe, membre",
+          "Projet, phase, tâche, sous-tâche",
+          "Thème, epic, tâche, défaut",
+          "Epic, capacité, fonctionnalité, récit"
+        ],
+        "skillLabel": "Récits utilisateurs"
+      },
+      "SAFE-D-070": {
+        "stem": "Outre les performances de l’ART lui-même, que montrent les objectifs de PI ?",
+        "explanation": "Les objectifs de PI aident l’ART à évaluer ses performances et la valeur métier obtenue. Ils montrent aussi ce que chaque équipe apporte à cette valeur.",
+        "options": [
+          "Quels fournisseurs payer en premier",
+          "Quelles équipes dissoudre au PI suivant",
+          "La contribution de chaque équipe à la valeur métier",
+          "Les heures travaillées par personne et par semaine"
+        ],
+        "skillLabel": "Objectifs de PI"
+      },
+      "SAFE-D-071": {
+        "stem": "Quelle image SAFe emploie-t-il pour une vision inspirante du portefeuille ?",
+        "explanation": "SAFe emprunte aux frères Heath l’image de la carte postale de la destination. Cette représentation vivante de l’avenir rend l’objectif clair et attrayant.",
+        "options": [
+          "L’ancre d’un navire",
+          "Une carte routière avec des péages",
+          "Une carte postale de la destination",
+          "Un ruban de ligne d’arrivée"
+        ],
+        "skillLabel": "Vision du portefeuille"
+      },
+      "SAFE-D-072": {
+        "stem": "Après l’adoption de SAFe, un dirigeant continue d’exiger des rapports d’avancement détaillés. Quelle pratique incarnerait mieux l’état d’esprit attendu ?",
+        "explanation": "Voir la solution fonctionner en démonstration apporte une preuve objective des progrès et remplace les rapports écrits, conformément au principe des jalons fondés sur des systèmes opérationnels.",
+        "options": [
+          "Assister à la démonstration du système",
+          "Ajouter une validation",
+          "Demander des feuilles de temps quotidiennes",
+          "Éviter le PI Planning"
+        ],
+        "skillLabel": "Montrer l’exemple"
+      },
+      "SAFE-D-073": {
+        "stem": "Dans Measure and Grow, quel domaine évalue l’efficience avec laquelle l’organisation livre de la valeur ?",
+        "explanation": "Le flux mesure l’efficience de la circulation de la valeur dans le système. Les résultats portent sur la satisfaction des besoins et la compétence sur la maîtrise des pratiques.",
+        "options": [
+          "Compétence",
+          "Flux",
+          "Résultats",
+          "Préparation"
+        ],
+        "skillLabel": "Mesure et progression"
+      },
+      "SAFE-D-074": {
+        "stem": "Quelle bonne habitude adopter pour rédiger une requête à un assistant IA au travail ?",
+        "explanation": "Une demande claire indique le contexte, la tâche et le format de réponse attendu. Les données sensibles restent exclues et les personnes gardent le pouvoir de décision.",
+        "options": [
+          "Se limiter à un mot",
+          "Lui laisser décider de tout le plan de l’équipe",
+          "Préciser le contexte et le résultat souhaité",
+          "Coller les mots de passe des clients"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-075": {
+        "stem": "Selon les recherches citées au principe nº 8, quel effet les récompenses financières peuvent-elles avoir sur les tâches qui nécessitent de chercher une solution ?",
+        "explanation": "Les études citées par SAFe montrent que les récompenses externes peuvent dégrader les performances dans les tâches créatives et heuristiques qui constituent l’essentiel du travail intellectuel.",
+        "options": [
+          "Elles n’ont aucun effet",
+          "Elles doublent la production",
+          "Elles peuvent réduire la performance",
+          "Elles aident seulement les débutants"
+        ],
+        "skillLabel": "Principe nº 8"
+      },
+      "SAFE-D-076": {
+        "stem": "Que produit principalement l’exploration continue ?",
+        "explanation": "L’exploration continue étudie les besoins du marché et des clients pour produire une vision partagée, une feuille de route prévisionnelle et un backlog de fonctionnalités classées par priorité.",
+        "options": [
+          "Du code en production",
+          "Des résultats de test pour chaque récit",
+          "Une vision, une feuille de route et un backlog de fonctionnalités",
+          "Un document d’exigences signé"
+        ],
+        "skillLabel": "Pipeline de livraison continue"
+      },
+      "SAFE-D-077": {
+        "stem": "Quelle catégorie fait partie des quatre types d’éléments facilitateurs de SAFe ?",
+        "explanation": "Les quatre catégories sont l’exploration, l’architecture, l’infrastructure et la conformité. Cette dernière couvre la vérification, la validation, les audits, les approbations et l’automatisation des politiques.",
+        "options": [
+          "Soutien aux ventes",
+          "Paie et avantages sociaux",
+          "Conformité",
+          "Campagnes marketing"
+        ],
+        "skillLabel": "Éléments facilitateurs"
+      },
+      "SAFE-D-078": {
+        "stem": "En quoi la démonstration du système diffère-t-elle de la revue d’itération d’une équipe ?",
+        "explanation": "La revue d’itération présente l’incrément d’une équipe. La démonstration du système, animée par le RTE, présente l’incrément intégré de toutes les équipes de l’ART.",
+        "options": [
+          "Elle présente les travaux intégrés de toutes les équipes",
+          "Elle n’a lieu qu’une fois par PI",
+          "Chaque développeur la réalise seul à son bureau",
+          "Elle remplace entièrement les retours des clients"
+        ],
+        "skillLabel": "Démonstration du système"
+      },
+      "SAFE-D-079": {
+        "stem": "Quel outil inspiré du Business Model Canvas décrit un portefeuille SAFe ?",
+        "explanation": "Le Portfolio Canvas adapte le Business Model Canvas pour montrer comment les flux de valeur et les solutions du portefeuille créent de la valeur.",
+        "options": [
+          "Portfolio Canvas",
+          "Carte Value Canvas",
+          "Tableau Lean Canvas",
+          "Tableau Kanban du portefeuille"
+        ],
+        "skillLabel": "Vision du portefeuille"
+      },
+      "SAFE-D-080": {
+        "stem": "Selon SAFe, qu’accomplissent les dirigeants par leur comportement ?",
+        "explanation": "La discipline Leadership et culture explique que le comportement des dirigeants façonne la culture. Incarner l’état d’esprit compte donc davantage que l’annoncer.",
+        "options": [
+          "Animer les réunions quotidiennes",
+          "Rédiger les récits",
+          "Estimer la taille du backlog",
+          "Façonner la culture"
+        ],
+        "skillLabel": "Montrer l’exemple"
+      },
+      "SAFE-D-081": {
+        "stem": "À quels niveaux les domaines de Measure and Grow s’appliquent-ils ?",
+        "explanation": "Les résultats, le flux et la compétence s’appliquent aux équipes, aux ART, aux Solution Trains et au portefeuille.",
+        "options": [
+          "Seulement à l’équipe à chaque itération",
+          "Seulement au portefeuille une fois par an",
+          "Uniquement à la direction",
+          "À tous les niveaux de l’équipe au portefeuille"
+        ],
+        "skillLabel": "Mesure et progression"
+      },
+      "SAFE-D-082": {
+        "stem": "Un outil d’IA résume les retours des clients sur une fonctionnalité. Quel usage responsable faire de ce résumé ?",
+        "explanation": "Une synthèse par IA peut omettre ou inventer des éléments. Il faut donc la confronter aux retours réels avant de s’en servir pour décider.",
+        "options": [
+          "Supprimer les retours initiaux pour économiser de l’espace",
+          "Livrer la fonctionnalité qu’il recommande",
+          "Le comparer aux retours d’origine",
+          "Le diffuser comme données clients vérifiées"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-083": {
+        "stem": "Qu’est-ce qui freine l’avancement lorsque toutes les décisions remontent à une autorité centrale ?",
+        "explanation": "Le principe nº 9 montre comment les demandes s’accumulent chez les cadres et retardent le travail. Les personnes proches du terrain ont souvent les informations pour décider plus vite.",
+        "options": [
+          "Une file d’attente de demandes de décision",
+          "Un excès d’autonomie des équipes",
+          "Des itérations plus courtes",
+          "Moins de cadres à qui rendre compte"
+        ],
+        "skillLabel": "Principe nº 9"
+      },
+      "SAFE-D-084": {
+        "stem": "Que signifie DevOps dans SAFe ?",
+        "explanation": "DevOps réunit un état d’esprit, une culture et des pratiques techniques favorisant l’intégration, l’automatisation et la collaboration dans tout le flux de valeur.",
+        "options": [
+          "Un intitulé de poste pour les responsables des versions",
+          "Un état d’esprit, une culture et des pratiques techniques",
+          "Un outil qui remplace les tests manuels dans le pipeline",
+          "Une équipe distincte qui déploie le code la nuit"
+        ],
+        "skillLabel": "DevOps"
+      },
+      "SAFE-D-085": {
+        "stem": "Une équipe réalise un prototype rapide pour comparer deux solutions de base de données. De quel type d’élément facilitateur s’agit-il ?",
+        "explanation": "L’exploration englobe recherche, prototypage et évaluation des possibilités. L’infrastructure crée ou améliore les environnements et la conformité couvre audits et approbations.",
+        "options": [
+          "Infrastructure",
+          "Exploration",
+          "Architecture",
+          "Conformité"
+        ],
+        "skillLabel": "Éléments facilitateurs"
+      },
+      "SAFE-D-086": {
+        "stem": "Comment SAFe décrit-il le Release Train Engineer ?",
+        "explanation": "Le RTE accompagne l’ART, anime ses événements, lève les obstacles, gère les risques et pilote l’amélioration. La gestion produit est responsable du backlog.",
+        "options": [
+          "Le supérieur de tous les ingénieurs",
+          "Le responsable du backlog de l’ART",
+          "Un dirigeant au service de l’ART et son coach",
+          "La personne qui finance le train"
+        ],
+        "skillLabel": "Release Train Engineer"
+      },
+      "SAFE-D-087": {
+        "stem": "Comment les missions du VMO et du LACE se distinguent-elles ?",
+        "explanation": "Le LACE lance et accompagne la transformation. Le VMO facilite la gestion Lean du portefeuille et la gouvernance Lean et mesure le flux de valeur.",
+        "options": [
+          "Le VMO finance les ART et le LACE construit les pipelines",
+          "Le VMO conduit le changement et le LACE gère le portefeuille Lean",
+          "Le VMO facilite la gestion Lean du portefeuille et le LACE conduit le changement",
+          "Le VMO forme les équipes et le LACE approuve les epics"
+        ],
+        "skillLabel": "Bureau de gestion de la valeur"
+      },
+      "SAFE-D-088": {
+        "stem": "Quel objectif poursuit la discipline Leadership et culture de SAFe ?",
+        "explanation": "Elle vise une organisation Lean-Agile fondée sur des dirigeants Lean-Agile, un modèle de fonctionnement adaptable et une culture d’apprentissage continu.",
+        "options": [
+          "Un plan quinquennal fixe",
+          "Une organisation Lean-Agile",
+          "Une grille de salaires plus uniforme",
+          "Un seul bureau mondial"
+        ],
+        "skillLabel": "Conduite du changement"
+      },
+      "SAFE-D-089": {
+        "stem": "Comment SAFe mesure-t-il le domaine de la compétence ?",
+        "explanation": "Les autoévaluations par discipline SAFe indiquent le niveau de maîtrise de l’organisation et les prochains axes d’amélioration.",
+        "options": [
+          "Par des évaluations pour chaque discipline",
+          "Par les lignes de code livrées",
+          "Par le nombre de certificats détenus par les employés",
+          "Par les heures de formation en salle suivies"
+        ],
+        "skillLabel": "Mesure et progression"
+      },
+      "SAFE-D-090": {
+        "stem": "À mesure que l’IA accélère la construction, quelle activité devient le goulot d’étranglement selon SAFe ?",
+        "explanation": "La mise à jour SAFe de juin 2026 indique que le goulot passe de la construction à la vérification de la sûreté, de la sécurité et de la valeur du travail.",
+        "options": [
+          "Imprimer le tableau du programme",
+          "Saisir le code de chaque récit",
+          "Vérifier la sécurité et la valeur du travail",
+          "Réserver les salles des événements d’équipe"
+        ],
+        "skillLabel": "Renforcer l’agilité avec l’IA"
+      },
+      "SAFE-D-091": {
+        "stem": "Quelle raison SAFe avance-t-il pour expliquer que certaines décisions restent indûment centralisées ?",
+        "explanation": "SAFe cite les cultures directives, le manque de confiance et l’importance accordée au contrôle pour expliquer la centralisation persistante des décisions.",
+        "options": [
+          "Des cycles de planification courts",
+          "De solides compétences dans les équipes",
+          "Un excès de transparence",
+          "Un manque de confiance"
+        ],
+        "skillLabel": "Principe nº 9"
+      },
+      "SAFE-D-092": {
+        "stem": "Qu’est-ce que le socle architectural (Architectural Runway) ?",
+        "explanation": "Le socle architectural réunit le code, les composants et l’infrastructure technique déjà disponibles pour réaliser les fonctionnalités à court terme avec peu de remaniements ou de retards.",
+        "options": [
+          "Le budget du matériel à acheter avant tout travail sur les nouvelles fonctionnalités",
+          "La liste des fonctionnalités prévues l’année prochaine",
+          "Le code et l’infrastructure existants utiles aux prochaines fonctionnalités",
+          "Le calendrier de toutes les mises en production"
+        ],
+        "skillLabel": "Socle architectural"
+      },
+      "SAFE-D-093": {
+        "stem": "Que se passe-t-il si une équipe impose des exigences non fonctionnelles excessives ?",
+        "explanation": "Des exigences trop strictes rendent la solution trop coûteuse et des exigences trop souples la rendent insuffisante. SAFe préconise donc de les adapter.",
+        "options": [
+          "Les tests deviennent totalement inutiles",
+          "La solution est toujours plus rapide pour les utilisateurs",
+          "La solution peut coûter trop cher",
+          "Les problèmes de sécurité disparaissent"
+        ],
+        "skillLabel": "Exigences non fonctionnelles"
+      },
+      "SAFE-D-094": {
+        "stem": "De quoi les Business Owners sont-ils principalement responsables dans un ART ?",
+        "explanation": "Ces parties prenantes clés assument la responsabilité métier et technique principale du retour sur investissement, de la gouvernance et de la conformité. SAFe suggère de commencer avec quatre à six Business Owners.",
+        "options": [
+          "De la création des environnements de test",
+          "De l’animation des événements de chaque équipe",
+          "Du retour sur investissement, de la gouvernance et de la conformité",
+          "De la rédaction et de l’estimation des récits"
+        ],
+        "skillLabel": "Business Owners"
+      },
+      "SAFE-D-095": {
+        "stem": "Combien de résultats clés un objectif comporte-t-il généralement selon SAFe ?",
+        "explanation": "SAFe évoque généralement deux à cinq résultats clés par objectif. C’est assez pour définir la réussite sans disperser l’attention.",
+        "options": [
+          "Le plus possible",
+          "Deux à cinq",
+          "Dix à vingt",
+          "Un seul"
+        ],
+        "skillLabel": "Objectifs et résultats clés"
+      },
+      "SAFE-D-096": {
+        "stem": "Quelle compétence SAFe a-t-il ajoutée à sa discipline de leadership pour l’ère de l’IA ?",
+        "explanation": "La discipline Leadership et culture inclut la création d’une organisation intégrant l’IA parmi ses compétences, aux côtés de la conduite par l’exemple et du pilotage du changement.",
+        "options": [
+          "Automatiser toutes les décisions de direction",
+          "Acheter des plateformes d’IA pour chaque équipe",
+          "Remplacer les cadres intermédiaires",
+          "Bâtir une organisation intégrant l’IA"
+        ],
+        "skillLabel": "L’IA au service des dirigeants"
+      },
+      "SAFE-D-097": {
+        "stem": "Pourquoi une entreprise purement hiérarchique peine-t-elle face aux bouleversements numériques selon SAFe ?",
+        "explanation": "Conçues pour l’efficience et la stabilité, les hiérarchies font monter et descendre les décisions lentement. Les bouleversements favorisent la rapidité de réaction du réseau de flux de valeur.",
+        "options": [
+          "Elle manque de cadres pour décider",
+          "Les décisions circulent trop lentement",
+          "Son personnel refuse tous les outils",
+          "Elle investit trop peu dans les nouvelles technologies"
+        ],
+        "skillLabel": "Ère des bouleversements"
+      },
+      "SAFE-D-098": {
+        "stem": "Quelle valeur fait partie des quatre valeurs fondamentales de SAFe ?",
+        "explanation": "Le respect des personnes est une valeur fondamentale de SAFe. L’engagement et le courage sont des valeurs Scrum. La qualité intégrée figurait dans une ancienne liste SAFe et constitue désormais un domaine de pratique.",
+        "options": [
+          "Qualité intégrée",
+          "Courage de s’opposer",
+          "Engagement",
+          "Respect des personnes"
+        ],
+        "skillLabel": "Valeurs fondamentales"
+      },
+      "SAFE-D-099": {
+        "stem": "Selon la pensée systémique, quelle perspective doit guider l’amélioration d’une solution ?",
+        "explanation": "La pensée systémique considère la solution entière, son environnement et l’organisation qui la construit, de la conception à la maintenance en passant par le développement et le déploiement.",
+        "options": [
+          "L’équipe la plus occupée de l’ART",
+          "L’ensemble du système et son environnement",
+          "Le composant le moins coûteux de la nomenclature",
+          "Chaque service évalué strictement de façon isolée"
+        ],
+        "skillLabel": "Principe nº 2"
+      },
+      "SAFE-D-100": {
+        "stem": "Quelle catégorie d’éléments facilitateurs construit le socle qui fluidifie le passage dans le pipeline ?",
+        "explanation": "SAFe distingue l’exploration, l’architecture, l’infrastructure et la conformité. Les éléments d’architecture construisent le socle qui fluidifie la progression dans le pipeline.",
+        "options": [
+          "Architecture",
+          "Exploration",
+          "Marketing client",
+          "Conformité"
+        ],
+        "skillLabel": "Socle architectural"
+      },
+      "SAFE-D-101": {
+        "stem": "Qui est responsable du backlog de l’ART et en fixe l’ordre ?",
+        "explanation": "La gestion produit gère et hiérarchise le backlog de l’ART en cohérence avec la stratégie, la vision et la feuille de route du produit. Chaque Product Owner gère le backlog de son équipe.",
+        "options": [
+          "Le Product Owner de chaque équipe",
+          "Les Business Owners",
+          "Le Release Train Engineer",
+          "La gestion produit"
+        ],
+        "skillLabel": "Backlog de l’ART"
+      },
+      "SAFE-D-102": {
+        "stem": "Qui dirige la démonstration du système ?",
+        "explanation": "Selon SAFe, le Release Train Engineer dirige la démonstration. Les équipes présentent les travaux intégrés de l’ART depuis un environnement proche de la production.",
+        "options": [
+          "Le RTE",
+          "L’architecte système",
+          "Le Product Owner de chaque équipe",
+          "Les Business Owners"
+        ],
+        "skillLabel": "Démonstration du système"
+      },
+      "SAFE-D-103": {
+        "stem": "À quelle fréquence SAFe suggère-t-il d’actualiser les budgets des flux de valeur ?",
+        "explanation": "SAFe suggère une mise à jour environ tous les deux PI, soit à peu près deux fois par an. Pour chaque epic, on ne budgétise que la part prévue durant la période à venir.",
+        "options": [
+          "À chaque itération",
+          "Uniquement à la dissolution d’un ART",
+          "Environ tous les deux PI",
+          "Une fois tous les trois ans"
+        ],
+        "skillLabel": "Planification stratégique des investissements"
+      },
+      "SAFE-D-104": {
+        "stem": "Un responsable envisage de confier à un outil d’IA le choix des objectifs de PI de l’ART. Que préconise une approche centrée sur l’humain ?",
+        "explanation": "L’IA peut suggérer et informer. Les équipes et les Business Owners qui s’engagent sur les objectifs de PI en restent responsables.",
+        "options": [
+          "Laisser l’outil décider pour gagner du temps",
+          "Exclure entièrement l’outil de la planification",
+          "Laisser le RTE reprendre le plan tel quel",
+          "L’IA conseille et les personnes décident et s’engagent"
+        ],
+        "skillLabel": "L’IA au service des dirigeants"
+      },
+      "SAFE-D-105": {
+        "stem": "Quelles qualités une entreprise agile doit-elle réunir selon SAFe ?",
+        "explanation": "Le double système de fonctionnement associe la stabilité et l’efficience de la hiérarchie à la rapidité et à l’adaptabilité du réseau.",
+        "options": [
+          "Grande échelle et périmètre fixe",
+          "Secret et contrôle",
+          "Stabilité et rapidité",
+          "Faibles coûts et absence de changement"
+        ],
+        "skillLabel": "Agilité d’entreprise"
+      },
+      "SAFE-D-106": {
+        "stem": "Comment SAFe décrit-il ses quatre valeurs fondamentales ?",
+        "explanation": "SAFe accorde la plus grande importance à quatre convictions profondes, à savoir l’alignement, la transparence, le respect des personnes et l’amélioration incessante.",
+        "options": [
+          "Des conseils facultatifs pour les équipes",
+          "Une note d’enquête annuelle",
+          "Des règles fixées par chaque ART",
+          "Ses convictions les plus profondes"
+        ],
+        "skillLabel": "État d’esprit Lean-Agile"
+      },
+      "SAFE-D-107": {
+        "stem": "Comment SAFe appelle-t-il l’association d’un réseau de flux de valeur et d’une hiérarchie ?",
+        "explanation": "Dans ce double système, la hiérarchie assure l’efficience et la stabilité et le réseau apporte rapidité et adaptabilité.",
+        "options": [
+          "Services partagés",
+          "Double système de fonctionnement",
+          "Centre d’excellence",
+          "Organisation matricielle"
+        ],
+        "skillLabel": "Principe nº 10"
+      },
+      "SAFE-D-108": {
+        "stem": "Quel avantage de la qualité intégrée SAFe cite-t-il ?",
+        "explanation": "SAFe cite une satisfaction client accrue, une meilleure vélocité et prévisibilité des livraisons, de meilleures performances du système et une plus grande capacité à innover et à respecter les exigences.",
+        "options": [
+          "Moins de livraisons annuelles et des tests plus longs",
+          "Des tests finaux plus longs",
+          "Plus de rapidité et de prévisibilité",
+          "Plus de défauts découverts en production"
+        ],
+        "skillLabel": "Qualité intégrée"
+      },
+      "SAFE-D-109": {
+        "stem": "Que privilégie le Lean UX par rapport à une conception théoriquement idéale ?",
+        "explanation": "Le Lean UX privilégie le travail en équipe, l’apprentissage par itérations et les résultats pour les clients. On teste de petits changements avec les utilisateurs sans chercher la perfection sur papier.",
+        "options": [
+          "La validation par un comité de conception",
+          "L’apprentissage itératif",
+          "Des maquettes parfaites au pixel près dès le départ",
+          "Des spécifications détaillées en amont"
+        ],
+        "skillLabel": "Lean UX"
+      },
+      "SAFE-D-110": {
+        "stem": "Quel événement fixe les objectifs d’une équipe pour les deux prochaines semaines ?",
+        "explanation": "Lors de la planification, l’équipe définit ses objectifs d’itération et choisit les récits qu’elle peut terminer selon sa capacité et sa vélocité passée.",
+        "options": [
+          "Réunion Portfolio Sync",
+          "Revue stratégique du portefeuille",
+          "Atelier Inspect and Adapt",
+          "Planification de l’itération"
+        ],
+        "skillLabel": "Itérations"
+      },
+      "SAFE-D-111": {
+        "stem": "Qui prend les décisions finales de financement après les forums de planification stratégique des investissements ?",
+        "explanation": "Les résultats des forums indiquent ce que financeraient les parties prenantes. La direction du portefeuille tranche lors de la revue stratégique du portefeuille.",
+        "options": [
+          "Les auditeurs externes",
+          "Le groupe le plus bruyant du forum",
+          "La direction du portefeuille",
+          "Chaque équipe Agile"
+        ],
+        "skillLabel": "Planification stratégique des investissements"
+      },
+      "SAFE-D-112": {
+        "stem": "Quelle approche SAFe permet aux dirigeants de fonder leurs décisions sur des données pendant la transformation ?",
+        "explanation": "Measure and Grow évalue les résultats, le flux et la compétence. Les dirigeants peuvent ainsi suivre les progrès et choisir les actions d’amélioration en fonction des données.",
+        "options": [
+          "Les seules enquêtes annuelles",
+          "Les rapports d’avancement des fournisseurs",
+          "Measure and Grow",
+          "L’intuition du plus haut dirigeant"
+        ],
+        "skillLabel": "Apprentissage continu"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Examen blanc SAFe Agilist",
+    "shortName": "SAFe Agilist",
+    "fullName": "SAFe Agilist",
+    "tagline": "45 questions en 90 minutes, sans documentation. Une seule réponse par question.",
+    "domainLabels": {
+      "safeAdapt": "S’adapter et prospérer avec SAFe",
+      "safeMindset": "État d’esprit, valeurs et IA",
+      "safePrinciples": "Principes Lean-Agile",
+      "safeTeam": "Agilité des équipes et agilité technique",
+      "safeCustomer": "Orientation client et backlog de l’ART",
+      "safePI": "Planification et exécution du PI",
+      "safeLPM": "Gestion Lean du portefeuille",
+      "safeLead": "Conduite du changement"
+    },
+    "goalNotes": {
+      "75": "Sous le seuil de 80 %",
+      "80": "Seuil de réussite de SAFe Agilist",
+      "85": "Bonne marge au-dessus du seuil",
+      "90": "Marge importante"
+    },
+    "testLength": "1 h 30",
+    "copy": {
+      "heroSubs": [
+        "Travaillez chaque compétence puis passez un examen complet.",
+        "Maîtrisez d'abord chaque série d'exercices.",
+        "Passez l'examen blanc 1 pour connaître votre score.",
+        "Atteignez votre objectif aux deux examens blancs.",
+        "Objectif atteint. Réservez votre examen SAFe Agilist."
+      ],
+      "sourceLine": "Questions originales fondées sur le guide de l’examen AI-Empowered SAFe Agilist de Scaled Agile. Tigertest est indépendant de Scaled Agile.",
+      "scoreNote": "Le score correspond au pourcentage de bonnes réponses. Le seuil de réussite est de 80 %, soit 36 bonnes réponses sur 45."
+    },
+    "compositeName": "Pourcentage de bonnes réponses",
+    "sections": [
+      {
+        "name": "SAFe Agilist",
+        "shortName": "SAFe Agilist",
+        "directions": "Répondez aux 45 questions en 90 minutes sans consulter de documentation. Choisissez une seule réponse par question. Une question sans réponse compte comme une erreur. Vous pouvez marquer une question pour y revenir."
+      }
+    ],
+    "drills": [
+      {
+        "name": "S’adapter et prospérer avec SAFe",
+        "blurb": "Reliez les flux de valeur, les ART et l’agilité d’entreprise."
+      },
+      {
+        "name": "État d’esprit, valeurs et IA",
+        "blurb": "Appliquez les valeurs de SAFe et gardez la maîtrise des décisions assistées par l’IA."
+      },
+      {
+        "name": "Principes Lean-Agile",
+        "blurb": "Repérez les goulots d’étranglement et raisonnez en termes de flux et de coûts."
+      },
+      {
+        "name": "Agilité des équipes et agilité technique",
+        "blurb": "Distinguez les rôles et les pratiques de qualité intégrée."
+      },
+      {
+        "name": "Orientation client et backlog de l’ART",
+        "blurb": "Classez les fonctionnalités à l’aide du WSJF."
+      },
+      {
+        "name": "Planification et exécution du PI",
+        "blurb": "Suivez les objectifs, les dépendances et les démonstrations du système."
+      },
+      {
+        "name": "Gestion Lean du portefeuille",
+        "blurb": "Répartissez les budgets et évaluez les epics."
+      },
+      {
+        "name": "Conduite du changement",
+        "blurb": "Identifiez les étapes de la transformation et le rôle du LACE."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen blanc 1"
+      },
+      {
+        "name": "Examen blanc 2"
+      }
+    ],
+    "benefits": [
+      "Examen blanc SAFe Agilist nº 2, dont les questions restent réservées à cet examen",
+      "Exercices · Orientation client et backlog de l’ART",
+      "Exercices · Planification et exécution du PI",
+      "Exercices · Gestion Lean du portefeuille",
+      "Exercices · Conduite du changement",
+      "Séries et tests suivants de tous les autres examens Tigertest",
+      "Paiement unique, sans abonnement"
+    ]
+  }
+}

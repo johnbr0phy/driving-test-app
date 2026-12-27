@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/driver-cpc-part-2-case-studies-practice-test";
 
-const title = "Free Driver CPC Part 2 Practice Test 2026 - Case Studies Test Prep";
+const title = "Free Driver CPC Part 2 Practice Test 2027 - Case Studies Test Prep";
 const metaDescription =
   "Driver CPC Part 2 case studies practice: 200 original questions on drivers' hours, tachographs, loads, road rules and incidents for lorry and bus drivers. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Driver CPC part 2 practice test, CPC module 2 case study, CPC case studies test, Driver CPC case study questions, lorry CPC case studies, bus CPC case studies, DVSA case studies test 2026",
+    "Driver CPC part 2 practice test, CPC module 2 case study, CPC case studies test, Driver CPC case study questions, lorry CPC case studies, bus CPC case studies, DVSA case studies test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function Ukcpc2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Driver CPC Part 2 Practice Test 2026
+            Free Driver CPC Part 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/driver-cpc-case-studies/dashboard"

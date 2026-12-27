@@ -45,6 +45,7 @@ export interface PaymentLike {
   currency?: unknown;
   amountUsdCents?: unknown;
   refundedCents?: unknown;
+  refundedUsdCents?: unknown;
 }
 
 /**
@@ -54,10 +55,9 @@ export interface PaymentLike {
  * when not a counted sale.
  */
 export function purchaseWeight(p: PaymentLike, windowStart: string): number {
-  if (p.status !== "succeeded") return 0;
+  if (p.status !== "succeeded" && p.status !== "partially_refunded") return 0;
   if (typeof p.createdAt !== "string" || p.createdAt.slice(0, 10) < windowStart) return 0;
-  const refunded = typeof p.refundedCents === "number" ? p.refundedCents : 0;
-  return paymentNetUsdCents(p, refunded) / stripeUnitAmount(USD_PRICE);
+  return (paymentNetUsdCents(p) ?? 0) / stripeUnitAmount(USD_PRICE);
 }
 
 /** answers / 100 + paywall views + price-weighted purchases x 40. */

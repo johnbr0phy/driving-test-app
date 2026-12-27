@@ -1,3 +1,4 @@
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { ExamLandingCTA, tryRichNodes } from "@/components/exam/ExamLandingHero";
@@ -23,7 +24,7 @@ export function spanishLandingInfo(exam: ExamV2Config) {
   const copy = SPANISH_LANDING_CONTENT[exam.id];
   const path = spanishV2Path(exam);
   if (!path || !copy) throw new Error("Missing Spanish landing for " + exam.id);
-  const title = "Examen de práctica de " + copy.name + " en español";
+  const title = "Examen de práctica de " + copy.name + " en español 2027";
   const description = copy.intro + " Resuelve preguntas de " + copy.name + " con explicaciones en español. Empieza gratis, sin cuenta.";
   return { ...copy, title, description, path, url: SITE_URL + path };
 }
@@ -107,6 +108,7 @@ export async function SpanishLanding({ original }: { original: ExamV2Config }) {
         <LandingLanguageLink examId={exam.id} lang="es" />
         <div className="relative max-w-4xl mx-auto px-6 pt-12 pb-16 md:pt-20 md:pb-24 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-balance">{title}</h1>
+          <PracticeReview examId={exam.id} lang="es" />
           <ExamLandingHeroClient
             key={exam.id}
             lang="es"

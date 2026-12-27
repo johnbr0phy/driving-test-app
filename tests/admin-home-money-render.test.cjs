@@ -66,8 +66,9 @@ test('Home: a snapshot of numbers, what is moving and the brief, with no to-do l
   assert.match(html, /Made-up Exam A: 600 answers, up 50% from 400/);
   assert.match(html, /Made-up Exam B: 100 answers, down 67% from 300/);
   assert.match(html, /Google \(visitor source\): 500 visitors, up 11% from 450/);
-  assert.match(html, /\$50/); // revenue, 7 days
-  assert.match(html, /\$3/); // variable costs $2.90
+  assert.match(html, /\$50\.00/); // revenue, 7 days
+  assert.match(html, /\$2\.90/); // variable costs
+  assert.match(html, /\$47\.10/); // profit before fixed bills
   assert.match(html, /A made-up headline/);
   assert.doesNotMatch(html, /NaN|undefined/);
 });

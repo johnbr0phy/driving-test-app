@@ -19,34 +19,150 @@
 import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
+import cosmetologycaKo from "./examTranslations/cosmetology-ca.ko.json";
+import barbercaKo from "./examTranslations/barber-ca.ko.json";
+import nailtechcaKo from "./examTranslations/nailtech-ca.ko.json";
+import estheticiancaKo from "./examTranslations/esthetician-ca.ko.json";
+import cosmetologytxKo from "./examTranslations/cosmetology-tx.ko.json";
+import nailtechtxKo from "./examTranslations/nailtech-tx.ko.json";
+import estheticiantxKo from "./examTranslations/esthetician-tx.ko.json";
+import barbertxKo from "./examTranslations/barber-tx.ko.json";
+import cosmetologymiKo from "./examTranslations/cosmetology-mi.ko.json";
+import barbermiKo from "./examTranslations/barber-mi.ko.json";
+import nailtechmiKo from "./examTranslations/nailtech-mi.ko.json";
+import estheticianmiKo from "./examTranslations/esthetician-mi.ko.json";
+import cosmetologyvaKo from "./examTranslations/cosmetology-va.ko.json";
+import barbervaKo from "./examTranslations/barber-va.ko.json";
+import nailtechvaKo from "./examTranslations/nailtech-va.ko.json";
+import estheticianvaKo from "./examTranslations/esthetician-va.ko.json";
+import nailtechpaKo from "./examTranslations/nailtech-pa.ko.json";
+import cosmetologypaKo from "./examTranslations/cosmetology-pa.ko.json";
+import estheticianpaKo from "./examTranslations/esthetician-pa.ko.json";
+import cosmetologynvKo from "./examTranslations/cosmetology-nv.ko.json";
+import nailtechnvKo from "./examTranslations/nailtech-nv.ko.json";
+import estheticiannvKo from "./examTranslations/esthetician-nv.ko.json";
+import cosmetologyarKo from "./examTranslations/cosmetology-ar.ko.json";
+import nailtecharKo from "./examTranslations/nailtech-ar.ko.json";
+import estheticianarKo from "./examTranslations/esthetician-ar.ko.json";
 import stateSpanishIds from "./stateSpanishIds.json";
 import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import { withoutHiddenSpanish } from "./hiddenSpanish";
 import type { Language, TestLanguage } from "@/i18n";
+import nailtechcaZh from "./examTranslations/nailtech-ca.zh.json";
+import nailtechtxZh from "./examTranslations/nailtech-tx.zh.json";
+import nailtechmiZh from "./examTranslations/nailtech-mi.zh.json";
+import nailtechpaZh from "./examTranslations/nailtech-pa.zh.json";
+import nailtechnvZh from "./examTranslations/nailtech-nv.zh.json";
+import estheticiancaZh from "./examTranslations/esthetician-ca.zh.json";
+import estheticiantxZh from "./examTranslations/esthetician-tx.zh.json";
+import estheticianmiZh from "./examTranslations/esthetician-mi.zh.json";
+import estheticianpaZh from "./examTranslations/esthetician-pa.zh.json";
+import cosmetologytxZh from "./examTranslations/cosmetology-tx.zh.json";
+import nscacptZh from "./examTranslations/nscacpt.zh.json";
+import imacma1Zh from "./examTranslations/imacma1.zh.json";
+import camsZh from "./examTranslations/cams.zh.json";
+import calrbsZh from "./examTranslations/calrbs.zh.json";
+import nyctlcZh from "./examTranslations/nyctlc.zh.json";
+import ai200Zh from "./examTranslations/ai200.zh.json";
+import auhrZh from "./examTranslations/auhr.zh.json";
+import aumotonswZh from "./examTranslations/aumotonsw.zh.json";
+import aunswZh from "./examTranslations/aunsw.zh.json";
+import auvicZh from "./examTranslations/auvic.zh.json";
+import awsdeaZh from "./examTranslations/awsdea.zh.json";
+import az305Zh from "./examTranslations/az305.zh.json";
+import cabcZh from "./examTranslations/cabc.zh.json";
+import ccspZh from "./examTranslations/ccsp.zh.json";
+import cia1Zh from "./examTranslations/cia1.zh.json";
+import cisaZh from "./examTranslations/cisa.zh.json";
+import dp700Zh from "./examTranslations/dp700.zh.json";
+import md102Zh from "./examTranslations/md102.zh.json";
+import pl300Zh from "./examTranslations/pl300.zh.json";
+import sc300Zh from "./examTranslations/sc300.zh.json";
+import sgbttZh from "./examTranslations/sgbtt.zh.json";
 import cdlEs from "./examTranslations/cdl.es.json";
+import dp700De from "./examTranslations/dp700.de.json";
+import dp700Fr from "./examTranslations/dp700.fr.json";
+import dp700Ja from "./examTranslations/dp700.ja.json";
 import dp700Es from "./examTranslations/dp700.es.json";
+import sc300De from "./examTranslations/sc300.de.json";
+import dp700Ko from "./examTranslations/dp700.ko.json";
+import sc300Ko from "./examTranslations/sc300.ko.json";
+import sc300Fr from "./examTranslations/sc300.fr.json";
+import sc300Ja from "./examTranslations/sc300.ja.json";
 import sc300Es from "./examTranslations/sc300.es.json";
+import md102De from "./examTranslations/md102.de.json";
+import md102Fr from "./examTranslations/md102.fr.json";
+import md102Ja from "./examTranslations/md102.ja.json";
 import md102Es from "./examTranslations/md102.es.json";
 import txmassageEs from "./examTranslations/txmassage.es.json";
 import txlimitedEs from "./examTranslations/txlimited.es.json";
+import aumotonswAr from "./examTranslations/aumotonsw.ar.json";
 import aumotonswEs from "./examTranslations/aumotonsw.es.json";
 import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
 import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
 import flcamEs from "./examTranslations/flcam.es.json";
 import gcpaceEs from "./examTranslations/gcpace.es.json";
+import cam1Fr from "./examTranslations/cam1.fr.json";
+import cam1Ar from "./examTranslations/cam1.ar.json";
 import cam1Es from "./examTranslations/cam1.es.json";
+import auhrAr from "./examTranslations/auhr.ar.json";
 import auhrEs from "./examTranslations/auhr.es.json";
+import az305De from "./examTranslations/az305.de.json";
+import az305Ko from "./examTranslations/az305.ko.json";
+import az305Fr from "./examTranslations/az305.fr.json";
+import az305Ja from "./examTranslations/az305.ja.json";
 import az305Es from "./examTranslations/az305.es.json";
 import calrbsEs from "./examTranslations/calrbs.es.json";
+import ccspDe from "./examTranslations/ccsp.de.json";
+import dkteoriDe from "./examTranslations/dkteori.de.json";
+import dkmotoDe from "./examTranslations/dkmoto.de.json";
+import dktruckDe from "./examTranslations/dktruck.de.json";
+import cisaDe from "./examTranslations/cisa.de.json";
+import camsAr from "./examTranslations/cams.ar.json";
+import camsDe from "./examTranslations/cams.de.json";
+import nlvcaDe from "./examTranslations/nlvca.de.json";
+import pl300De from "./examTranslations/pl300.de.json";
+import awssoaKo from "./examTranslations/awssoa.ko.json";
+import awsdeaKo from "./examTranslations/awsdea.ko.json";
+import cisaKo from "./examTranslations/cisa.ko.json";
+import awsscsKo from "./examTranslations/awsscs.ko.json";
+import pl300Ko from "./examTranslations/pl300.ko.json";
+import pl300Fr from "./examTranslations/pl300.fr.json";
+import pl300Ja from "./examTranslations/pl300.ja.json";
+import nscacptJa from "./examTranslations/nscacpt.ja.json";
+import kcnaJa from "./examTranslations/kcna.ja.json";
+import gcworkspaceJa from "./examTranslations/gcworkspace.ja.json";
+import genaileaderJa from "./examTranslations/genaileader.ja.json";
+import gcpaceJa from "./examTranslations/gcpace.ja.json";
+import awsscsJa from "./examTranslations/awsscs.ja.json";
+import cisaJa from "./examTranslations/cisa.ja.json";
+import awsdeaJa from "./examTranslations/awsdea.ja.json";
+import ccspJa from "./examTranslations/ccsp.ja.json";
+import awssoaJa from "./examTranslations/awssoa.ja.json";
 import pl300Es from "./examTranslations/pl300.es.json";
 import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
 import ncleEs from "./examTranslations/ncle.es.json";
 import aboEs from "./examTranslations/abo.es.json";
+import ai200De from "./examTranslations/ai200.de.json";
+import ai200Ar from "./examTranslations/ai200.ar.json";
+import ai200Ko from "./examTranslations/ai200.ko.json";
+import ai200Fr from "./examTranslations/ai200.fr.json";
+import ai200Ja from "./examTranslations/ai200.ja.json";
 import ai200Es from "./examTranslations/ai200.es.json";
+import nzroadKo from "./examTranslations/nzroad.ko.json";
+import aumotonswKo from "./examTranslations/aumotonsw.ko.json";
+import nzheavyKo from "./examTranslations/nzheavy.ko.json";
+import aunswKo from "./examTranslations/aunsw.ko.json";
+import cambKo from "./examTranslations/camb.ko.json";
+import caabKo from "./examTranslations/caab.ko.json";
 import wset3Es from "./examTranslations/wset3.es.json";
 import nscacscsEs from "./examTranslations/nscacscs.es.json";
+import cia1De from "./examTranslations/cia1.de.json";
 import cia1Es from "./examTranslations/cia1.es.json";
 import genaileaderEs from "./examTranslations/genaileader.es.json";
+import nzroadAr from "./examTranslations/nzroad.ar.json";
+import sacme1bAr from "./examTranslations/sacme1b.ar.json";
+import nyctlcAr from "./examTranslations/nyctlc.ar.json";
 import nyctlcEs from "./examTranslations/nyctlc.es.json";
 import fllifeonlyEs from "./examTranslations/fllifeonly.es.json";
 import cslblawEs from "./examTranslations/cslblaw.es.json";
@@ -64,14 +180,25 @@ import txadjusterEs from "./examTranslations/txadjuster.es.json";
 import cisaEs from "./examTranslations/cisa.es.json";
 import caonEs from "./examTranslations/caon.es.json";
 import caqcEs from "./examTranslations/caqc.es.json";
+import cabcAr from "./examTranslations/cabc.ar.json";
 import cabcEs from "./examTranslations/cabc.es.json";
+import caabAr from "./examTranslations/caab.ar.json";
+import cabcFr from "./examTranslations/cabc.fr.json";
+import caabFr from "./examTranslations/caab.fr.json";
 import caabEs from "./examTranslations/caab.es.json";
+import cambAr from "./examTranslations/camb.ar.json";
+import cambFr from "./examTranslations/camb.fr.json";
+import caabDe from "./examTranslations/caab.de.json";
+import cambDe from "./examTranslations/camb.de.json";
 import cambEs from "./examTranslations/camb.es.json";
+import aunswAr from "./examTranslations/aunsw.ar.json";
 import aunswEs from "./examTranslations/aunsw.es.json";
+import auvicAr from "./examTranslations/auvic.ar.json";
 import auvicEs from "./examTranslations/auvic.es.json";
 import setrafikEs from "./examTranslations/setrafik.es.json";
 import detheorieEs from "./examTranslations/detheorie.es.json";
 import demotorradEs from "./examTranslations/demotorrad.es.json";
+import nlvcaAr from "./examTranslations/nlvca.ar.json";
 import nlvcaEs from "./examTranslations/nlvca.es.json";
 import mblexEs from "./examTranslations/mblex.es.json";
 import smartserveEs from "./examTranslations/smartserve.es.json";
@@ -100,10 +227,20 @@ import rodrpcivRo from "./examTranslations/rodrpciv.ro.json";
 import grdrivingEl from "./examTranslations/grdriving.el.json";
 import bedrivingNl from "./examTranslations/bedriving.nl.json";
 import nltheorieNl from "./examTranslations/nltheorie.nl.json";
+import carssheetFr from "./examTranslations/carssheet.fr.json";
+import carsmillFr from "./examTranslations/carsmill.fr.json";
+import carshdetFr from "./examTranslations/carshdet.fr.json";
+import caairbrakeFr from "./examTranslations/caairbrake.fr.json";
+import camccqeFr from "./examTranslations/camccqe.fr.json";
+import cahambasicFr from "./examTranslations/cahambasic.fr.json";
+import cacireFr from "./examTranslations/cacire.fr.json";
+import cia1Fr from "./examTranslations/cia1.fr.json";
+import cisaFr from "./examTranslations/cisa.fr.json";
+import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "abrcore" | "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -300,6 +437,7 @@ export const hasTestSets = (exam: ExamConfig) => exam.trainingSets.some((s) => s
 
 const TEST_SET_NAMES: Record<TestLanguage, (n: number) => string> = {
   ru: (n) => `Задания ${n}`,
+  ar: (n) => `التدريب ${n}`,
   bn: (n) => `অনুশীলন ${n}`,
   en: (n) => `Training Set ${n}`,
   es: (n) => `Entrenamiento ${n}`,
@@ -2712,9 +2850,13 @@ const auwa: ExamConfig = {
 const camb: ExamConfig = {
   id: "camb",
   translations: {
+    de: examTranslation(cambDe),
     es: examTranslation(cambEs),
+    fr: examTranslation(cambFr),
+    ko: examTranslation(cambKo),
+    ar: examTranslation(cambAr),
   },
-  review: { es: "machine" },
+  review: { de: "machine", es: "machine", fr: "machine", ko: "machine", ar: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2848,9 +2990,13 @@ const caon: ExamConfig = {
 const caab: ExamConfig = {
   id: "caab",
   translations: {
+    de: examTranslation(caabDe),
     es: examTranslation(caabEs),
+    fr: examTranslation(caabFr),
+    ar: examTranslation(caabAr),
+    ko: examTranslation(caabKo),
   },
-  review: { es: "machine" },
+  review: { de: "machine", ar: "machine", es: "machine", fr: "machine", ko: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -2988,8 +3134,11 @@ const aunsw: ExamConfig = {
   id: "aunsw",
   translations: {
     es: examTranslation(aunswEs),
+    ar: examTranslation(aunswAr),
+    zh: examTranslation(aunswZh),
+    ko: examTranslation(aunswKo),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine", ko: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -3057,8 +3206,11 @@ const cabc: ExamConfig = {
   id: "cabc",
   translations: {
     es: examTranslation(cabcEs),
+    fr: examTranslation(cabcFr),
+    ar: examTranslation(cabcAr),
+    zh: examTranslation(cabcZh),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine", zh: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -3322,8 +3474,10 @@ const auvic: ExamConfig = {
   id: "auvic",
   translations: {
     es: examTranslation(auvicEs),
+    ar: examTranslation(auvicAr),
+    zh: examTranslation(auvicZh),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine" },
   stateCode: "AUVIC",
   idBase: 7300,
   slug: "/vic-learner-permit",
@@ -5837,6 +5991,8 @@ const uklitu: ExamConfig = {
 
 const cacit: ExamConfig = {
   id: "cacit",
+  translations: { fr: examTranslation(cacitFr) },
+  review: { fr: "machine" },
   stateCode: "CACIT",
   idBase: 10200,
   slug: "/canadian-citizenship",
@@ -7171,8 +7327,10 @@ const nlvca: ExamConfig = {
   id: "nlvca",
   translations: {
     es: examTranslation(nlvcaEs),
+    de: examTranslation(nlvcaDe),
+    ar: examTranslation(nlvcaAr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", de: "machine" },
   stateCode: "NLVCA",
   idBase: 45100,
   slug: "/vca-basic-safety",
@@ -12271,8 +12429,10 @@ const nyctlc: ExamConfig = {
   id: "nyctlc",
   translations: {
     es: examTranslation(nyctlcEs),
+    ar: examTranslation(nyctlcAr),
+    zh: examTranslation(nyctlcZh),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", zh: "machine" },
   stateCode: "NYCTLC",
   idBase: 55700,
   slug: "/nyc-tlc",
@@ -12383,8 +12543,9 @@ const genaileader: ExamConfig = {
   id: "genaileader",
   translations: {
     es: examTranslation(genaileaderEs),
+    ja: examTranslation(genaileaderJa),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine" },
   stateCode: "GENAILEADER",
   idBase: 57800,
   slug: "/google-generative-ai-leader",
@@ -12443,6 +12604,8 @@ const genaileader: ExamConfig = {
 // blocks preserve the 44/28/16/12 percentages; not full-length 60-question mocks.
 const kcna: ExamConfig = {
   "id": "kcna",
+  translations: { ja: examTranslation(kcnaJa) },
+  review: { ja: "machine" },
   "stateCode": "KCNA",
   "idBase": 57600,
   "slug": "/kubernetes-cloud-native-associate",
@@ -12907,9 +13070,12 @@ const caribo: ExamConfig = {
 const cia1: ExamConfig = {
   id: "cia1",
   translations: {
+    fr: examTranslation(cia1Fr),
+    de: examTranslation(cia1De),
     es: examTranslation(cia1Es),
+    zh: examTranslation(cia1Zh),
   },
-  review: { es: "machine" },
+  review: { fr: "machine", de: "machine", es: "machine", zh: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",
@@ -14953,6 +15119,8 @@ const defisch: ExamConfig = {
 
 const cams: ExamConfig = {
   id: "cams",
+  translations: { de: examTranslation(camsDe), zh: examTranslation(camsZh), ar: examTranslation(camsAr) },
+  review: { de: "machine", zh: "machine", ar: "machine" },
   stateCode: "CAMS",
   idBase: 62700,
   slug: "/cams",
@@ -15642,6 +15810,8 @@ const desbf: ExamConfig = {
 
 const awssoa: ExamConfig = {
   id: "awssoa",
+  translations: { ja: examTranslation(awssoaJa), ko: examTranslation(awssoaKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSOA",
   idBase: 63200,
   slug: "/aws-cloudops-engineer",
@@ -15705,6 +15875,8 @@ const awssoa: ExamConfig = {
 
 const ccsp: ExamConfig = {
   id: "ccsp",
+  translations: { ja: examTranslation(ccspJa), de: examTranslation(ccspDe), zh: examTranslation(ccspZh) },
+  review: { ja: "machine", de: "machine", zh: "machine" },
   stateCode: "CCSP",
   idBase: 63300,
   slug: "/ccsp",
@@ -16114,8 +16286,14 @@ const ai200: ExamConfig = {
   id: "ai200",
   translations: {
     es: examTranslation(ai200Es),
+    fr: examTranslation(ai200Fr),
+    ja: examTranslation(ai200Ja),
+    de: examTranslation(ai200De),
+    ar: examTranslation(ai200Ar),
+    zh: examTranslation(ai200Zh),
+    ko: examTranslation(ai200Ko),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", ar: "machine", zh: "machine", ko: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -18392,8 +18570,13 @@ const pl300: ExamConfig = {
   id: "pl300",
   translations: {
     es: examTranslation(pl300Es),
+    fr: examTranslation(pl300Fr),
+    ja: examTranslation(pl300Ja),
+    de: examTranslation(pl300De),
+    zh: examTranslation(pl300Zh),
+    ko: examTranslation(pl300Ko),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -18680,8 +18863,9 @@ const calrbs: ExamConfig = {
   id: "calrbs",
   translations: {
     es: examTranslation(calrbsEs),
+    zh: examTranslation(calrbsZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine" },
   stateCode: "CALRBS",
   idBase: 67700,
   slug: "/california-rbs",
@@ -19206,8 +19390,13 @@ const az305: ExamConfig = {
   id: "az305",
   translations: {
     es: examTranslation(az305Es),
+    fr: examTranslation(az305Fr),
+    ja: examTranslation(az305Ja),
+    de: examTranslation(az305De),
+    zh: examTranslation(az305Zh),
+    ko: examTranslation(az305Ko),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -19357,6 +19546,8 @@ const ukplab1: ExamConfig = {
 
 const imacma1: ExamConfig = {
   id: "imacma1",
+  translations: { zh: examTranslation(imacma1Zh) },
+  review: { zh: "machine" },
   stateCode: "IMACMA1",
   idBase: 68300,
   slug: "/ima-cma-part-1",
@@ -19484,8 +19675,10 @@ const cam1: ExamConfig = {
   id: "cam1",
   translations: {
     es: examTranslation(cam1Es),
+    ar: examTranslation(cam1Ar),
+    fr: examTranslation(cam1Fr),
   },
-  review: { es: "machine" },
+  review: { ar: "machine", es: "machine", fr: "machine" },
   stateCode: "CAM1",
   idBase: 69400,
   slug: "/ontario-m1",
@@ -19837,8 +20030,10 @@ const auhr: ExamConfig = {
   id: "auhr",
   translations: {
     es: examTranslation(auhrEs),
+    zh: examTranslation(auhrZh),
+    ar: examTranslation(auhrAr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine", ar: "machine" },
   stateCode: "AUHR",
   idBase: 68500,
   slug: "/nsw-heavy-vehicle-licence",
@@ -19905,6 +20100,8 @@ const auhr: ExamConfig = {
 
 const awsdea: ExamConfig = {
   id: "awsdea",
+  translations: { ja: examTranslation(awsdeaJa), zh: examTranslation(awsdeaZh), ko: examTranslation(awsdeaKo) },
+  review: { ja: "machine", zh: "machine", ko: "machine" },
   stateCode: "AWSDEA",
   idBase: 68600,
   slug: "/aws-data-engineer",
@@ -20103,8 +20300,9 @@ const gcpace: ExamConfig = {
   id: "gcpace",
   translations: {
     es: examTranslation(gcpaceEs),
+    ja: examTranslation(gcpaceJa),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine" },
   stateCode: "GCPACE",
   idBase: 69800,
   slug: "/google-cloud-associate-cloud-engineer",
@@ -21184,6 +21382,8 @@ const cslbb: ExamConfig = {
 
 const cacire: ExamConfig = {
   id: "cacire",
+  translations: { fr: examTranslation(cacireFr) },
+  review: { fr: "machine" },
   stateCode: "CACIRE",
   idBase: 70500,
   slug: "/ciro-cire",
@@ -21541,6 +21741,8 @@ const ukif2: ExamConfig = {
 
 const carshdet: ExamConfig = {
   id: "carshdet",
+  translations: { fr: examTranslation(carshdetFr) },
+  review: { fr: "machine" },
   stateCode: "CAHDET",
   idBase: 70800,
   slug: "/red-seal-heavy-duty-equipment-technician",
@@ -22043,6 +22245,8 @@ const series26: ExamConfig = {
 
 const carsmill: ExamConfig = {
   id: "carsmill",
+  translations: { fr: examTranslation(carsmillFr) },
+  review: { fr: "machine" },
   stateCode: "CARSMILL",
   idBase: 6150400,
   slug: "/red-seal-millwright",
@@ -22227,6 +22431,8 @@ const series57: ExamConfig = {
 
 const carssheet: ExamConfig = {
   id: "carssheet",
+  translations: { fr: examTranslation(carssheetFr) },
+  review: { fr: "machine" },
   stateCode: "CASMW",
   idBase: 8720100,
   slug: "/red-seal-sheet-metal-worker",
@@ -23497,8 +23703,11 @@ const aumotonsw: ExamConfig = {
   id: "aumotonsw",
   translations: {
     es: examTranslation(aumotonswEs),
+    zh: examTranslation(aumotonswZh),
+    ko: examTranslation(aumotonswKo),
+    ar: examTranslation(aumotonswAr),
   },
-  review: { es: "machine" },
+  review: { es: "machine", zh: "machine", ko: "machine", ar: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",
@@ -25019,6 +25228,8 @@ const patentbar: ExamConfig = {
 
 const camccqe: ExamConfig = {
   id: "camccqe",
+  translations: { fr: examTranslation(camccqeFr) },
+  review: { fr: "machine" },
   stateCode: "CAMCCQE",
   idBase: 1169200,
   slug: "/mccqe",
@@ -26481,6 +26692,8 @@ const praxis5422: ExamConfig = {
 
 const gcworkspace: ExamConfig = {
   id: "gcworkspace",
+  translations: { ja: examTranslation(gcworkspaceJa) },
+  review: { ja: "machine" },
   stateCode: "GCWORKSPACE",
   idBase: 7475600,
   slug: "/associate-google-workspace-administrator",
@@ -26670,6 +26883,8 @@ const hkmpfe: ExamConfig = {
 
 const sacme1b: ExamConfig = {
   id: "sacme1b",
+  translations: { ar: examTranslation(sacme1bAr) },
+  review: { ar: "machine" },
   stateCode: "SACME1B",
   idBase: 8432700,
   slug: "/saudi-cme-1b",
@@ -26857,8 +27072,12 @@ const md102: ExamConfig = {
   id: "md102",
   translations: {
     es: examTranslation(md102Es),
+    fr: examTranslation(md102Fr),
+    ja: examTranslation(md102Ja),
+    de: examTranslation(md102De),
+    zh: examTranslation(md102Zh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",
@@ -26919,8 +27138,13 @@ const sc300: ExamConfig = {
   id: "sc300",
   translations: {
     es: examTranslation(sc300Es),
+    fr: examTranslation(sc300Fr),
+    ja: examTranslation(sc300Ja),
+    de: examTranslation(sc300De),
+    zh: examTranslation(sc300Zh),
+    ko: examTranslation(sc300Ko),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27158,6 +27382,8 @@ const sfservice: ExamConfig = {
 
 const awsscs: ExamConfig = {
   id: "awsscs",
+  translations: { ja: examTranslation(awsscsJa), ko: examTranslation(awsscsKo) },
+  review: { ja: "machine", ko: "machine" },
   stateCode: "AWSSCS",
   idBase: 5910900,
   slug: "/aws-security-specialty",
@@ -27284,8 +27510,13 @@ const dp700: ExamConfig = {
   id: "dp700",
   translations: {
     es: examTranslation(dp700Es),
+    fr: examTranslation(dp700Fr),
+    ja: examTranslation(dp700Ja),
+    de: examTranslation(dp700De),
+    zh: examTranslation(dp700Zh),
+    ko: examTranslation(dp700Ko),
   },
-  review: { es: "machine" },
+  review: { es: "machine", fr: "machine", ja: "machine", de: "machine", zh: "machine", ko: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",
@@ -28250,6 +28481,83 @@ const mpje: ExamConfig = {
 // IDs: tests 9594501-9594504, sets 9594501-9594504 (fast build 2026-12-22).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const abrcore: ExamConfig = {
+  id: "abrcore",
+  stateCode: "ABRCORE",
+  idBase: 3079100,
+  slug: "/abr-core",
+  landingPath: "/abr-core-practice-test",
+  name: "ABR Qualifying (Core) Exam Practice Test",
+  shortName: "ABR Core",
+  examLabel: "ABR Qualifying (Core) Exam",
+  fullName: "American Board of Radiology Qualifying (Core) Exam for Diagnostic Radiology and IR/DR",
+  questionIdPrefix: "ABRCORE-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // ABR Qualifying (Core) Exam Domains v3, Physics Study Guide and 2026 NIS Study Guide. Tigertest
+  // allocation across domains for a 50-question session. CT, MRI and radiography/fluoroscopy appear
+  // across topics. Written findings plus selected public-domain images, without the ABR image viewer
+  // or point selection.
+  blueprint: {
+    abrBreast: 3,
+    abrCardio: 3,
+    abrChest: 4,
+    abrGI: 4,
+    abrGU: 3,
+    abrUS: 3,
+    abrIR: 3,
+    abrMSK: 4,
+    abrPeds: 3,
+    abrNeuro: 4,
+    abrNuclear: 3,
+    abrRisc: 3,
+    abrPhysics: 6,
+    abrNIS: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3079101, name: "Breast, Heart & Chest", categories: ["abrBreast", "abrCardio", "abrChest"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 3079102, name: "GI, GU & Ultrasound", categories: ["abrGI", "abrGU", "abrUS"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 3079103, name: "Procedures, MSK & Pediatrics", categories: ["abrIR", "abrMSK", "abrPeds"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 3079104, name: "Neuro, Nuclear & Isotope Safety", categories: ["abrNeuro", "abrNuclear", "abrRisc"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 3079105, name: "Physics & Noninterpretive Skills", categories: ["abrPhysics", "abrNIS"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    abrBreast: "Breast Imaging",
+    abrCardio: "Cardiovascular Imaging",
+    abrChest: "Thoracic Imaging",
+    abrGI: "Gastrointestinal Imaging",
+    abrGU: "Genitourinary Imaging",
+    abrUS: "Ultrasound",
+    abrIR: "Interventional Radiology",
+    abrMSK: "Musculoskeletal Imaging",
+    abrPeds: "Pediatric Radiology",
+    abrNeuro: "Neuroradiology",
+    abrNuclear: "Nuclear Radiology",
+    abrRisc: "Radioisotope Safety",
+    abrPhysics: "Imaging Physics",
+    abrNIS: "Noninterpretive Skills",
+  },
+  copy: {
+    guestPrompt: "to save your ABR Core progress and review the questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through imaging cases, physics and patient safety. Missed questions come back for another try.",
+    testsHeading: "Practice tests · 50 questions each, scored out of 50",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Breast, Heart & Chest.",
+      "Try a mixed test after your first two sets.",
+      "Check which imaging findings you missed, then revisit those topics.",
+      "Review your missed questions before your next test.",
+      "All done. Revisit your weakest topics to keep them fresh.",
+    ],
+    sourceLine: "Based on the ABR Qualifying (Core) Exam domains and study guides. Tigertest writes independent practice questions with written findings and selected public-domain images.",
+    analyticsKey: "abrcore",
+  },
+};
+// IDs: tests 3079101-3079104, sets 3079101-3079105 (fast build 2026-12-25).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -28508,8 +28816,10 @@ const nscacpt: ExamConfig = {
   id: "nscacpt",
   translations: {
     es: examTranslation(nscacptEs),
+    ja: examTranslation(nscacptJa),
+    zh: examTranslation(nscacptZh),
   },
-  review: { es: "machine" },
+  review: { es: "machine", ja: "machine", zh: "machine" },
   stateCode: "NSCACPT",
   idBase: 51500,
   slug: "/nsca-cpt",
@@ -29660,6 +29970,8 @@ const ukseru: ExamConfig = {
 
 const nzroad: ExamConfig = {
   id: "nzroad",
+  translations: { ar: examTranslation(nzroadAr), ko: examTranslation(nzroadKo) },
+  review: { ar: "machine", ko: "machine" },
   stateCode: "NZROAD",
   idBase: 12000,
   slug: "/nz-learner-licence",
@@ -29993,6 +30305,8 @@ const zak53c3: ExamConfig = {
 
 const sgbtt: ExamConfig = {
   id: "sgbtt",
+  translations: { zh: examTranslation(sgbttZh) },
+  review: { zh: "machine" },
   stateCode: "SGBTT",
   idBase: 12400,
   slug: "/singapore-btt",
@@ -31396,14 +31710,17 @@ const dkteori: ExamConfig = {
     sourceLine: "Based on Færdselsstyrelsen's category B teaching plan (undervisningsplan, 2026). Original questions in English; 25 per test, 20 to pass like the real test's five-error limit.",
     analyticsKey: "dkteori",
   },
-  review: { da: "machine" },
+  review: { da: "machine", de: "machine" },
   translations: {
     da: examTranslation(dkteoriDa),
+    de: examTranslation(dkteoriDe),
   },
 };
 
 const dkmoto: ExamConfig = {
   id: "dkmoto",
+  translations: { de: examTranslation(dkmotoDe) },
+  review: { de: "machine" },
   stateCode: "DKMOTO",
   idBase: 23700,
   slug: "/denmark-motorcycle-theory",
@@ -31476,6 +31793,8 @@ const dkmoto: ExamConfig = {
 
 const dktruck: ExamConfig = {
   id: "dktruck",
+  translations: { de: examTranslation(dktruckDe) },
+  review: { de: "machine" },
   stateCode: "DKTRUCK",
   idBase: 28600,
   slug: "/denmark-truck-theory",
@@ -38356,8 +38675,13 @@ const cisa: ExamConfig = {
   id: "cisa",
   translations: {
     es: examTranslation(cisaEs),
+    ja: examTranslation(cisaJa),
+    fr: examTranslation(cisaFr),
+    de: examTranslation(cisaDe),
+    zh: examTranslation(cisaZh),
+    ko: examTranslation(cisaKo),
   },
-  review: { es: "machine" },
+  review: { fr: "machine", es: "machine", de: "machine", ja: "machine", zh: "machine", ko: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",
@@ -41844,6 +42168,8 @@ const nzmoto: ExamConfig = {
 
 const nzheavy: ExamConfig = {
   id: "nzheavy",
+  translations: { ko: examTranslation(nzheavyKo) },
+  review: { ko: "machine" },
   stateCode: "NZHEAVY",
   idBase: 21400,
   slug: "/nz-heavy-vehicle-licence",
@@ -42489,6 +42815,8 @@ const caabguard: ExamConfig = {
 
 const caairbrake: ExamConfig = {
   id: "caairbrake",
+  translations: { fr: examTranslation(caairbrakeFr) },
+  review: { fr: "machine" },
   stateCode: "CAAIRBRAKE",
   idBase: 33400,
   slug: "/ontario-air-brake",
@@ -43172,6 +43500,8 @@ const ea3: ExamConfig = {
 
 const cahambasic: ExamConfig = {
   id: "cahambasic",
+  translations: { fr: examTranslation(cahambasicFr) },
+  review: { fr: "machine" },
   stateCode: "CAHAM",
   idBase: 34800,
   slug: "/canada-amateur-radio-basic",
@@ -45518,7 +45848,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [abrcore, cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,
@@ -45865,6 +46195,46 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
 
 // scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
 const spanishStates = new Set<string>(stateSpanishIds);
+const chineseStates: Partial<Record<string, ExamTranslation>> = {
+  "cosmetology-tx": examTranslation(cosmetologytxZh),
+  "esthetician-pa": examTranslation(estheticianpaZh),
+  "esthetician-mi": examTranslation(estheticianmiZh),
+  "esthetician-tx": examTranslation(estheticiantxZh),
+  "esthetician-ca": examTranslation(estheticiancaZh),
+  "nailtech-nv": examTranslation(nailtechnvZh),
+  "nailtech-pa": examTranslation(nailtechpaZh),
+  "nailtech-mi": examTranslation(nailtechmiZh),
+  "nailtech-tx": examTranslation(nailtechtxZh),
+  "nailtech-ca": examTranslation(nailtechcaZh),
+};
+
+const koreanStates: Partial<Record<string, ExamTranslation>> = {
+  "esthetician-ar": examTranslation(estheticianarKo),
+  "nailtech-ar": examTranslation(nailtecharKo),
+  "cosmetology-ar": examTranslation(cosmetologyarKo),
+  "esthetician-nv": examTranslation(estheticiannvKo),
+  "nailtech-nv": examTranslation(nailtechnvKo),
+  "cosmetology-nv": examTranslation(cosmetologynvKo),
+  "esthetician-pa": examTranslation(estheticianpaKo),
+  "cosmetology-pa": examTranslation(cosmetologypaKo),
+  "nailtech-pa": examTranslation(nailtechpaKo),
+  "esthetician-va": examTranslation(estheticianvaKo),
+  "nailtech-va": examTranslation(nailtechvaKo),
+  "barber-va": examTranslation(barbervaKo),
+  "cosmetology-va": examTranslation(cosmetologyvaKo),
+  "esthetician-mi": examTranslation(estheticianmiKo),
+  "nailtech-mi": examTranslation(nailtechmiKo),
+  "barber-mi": examTranslation(barbermiKo),
+  "cosmetology-mi": examTranslation(cosmetologymiKo),
+  "barber-tx": examTranslation(barbertxKo),
+  "esthetician-tx": examTranslation(estheticiantxKo),
+  "nailtech-tx": examTranslation(nailtechtxKo),
+  "cosmetology-tx": examTranslation(cosmetologytxKo),
+  "esthetician-ca": examTranslation(estheticiancaKo),
+  "nailtech-ca": examTranslation(nailtechcaKo),
+  "barber-ca": examTranslation(barbercaKo),
+  "cosmetology-ca": examTranslation(cosmetologycaKo),
+};
 
 /** The ExamConfig of one state version, from its spec row. */
 export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
@@ -45874,6 +46244,16 @@ export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | 
   if (spanishStates.has(exam.id)) {
     exam.translations = { es: stateSpanishTranslation(exam) };
     exam.review = { es: "machine" };
+  }
+  const korean = koreanStates[exam.id];
+  if (korean) {
+    exam.translations = { ...exam.translations, ko: korean };
+    exam.review = { ...exam.review, ko: "machine" };
+  }
+  const chinese = chineseStates[exam.id];
+  if (chinese) {
+    exam.translations = { ...exam.translations, zh: chinese };
+    exam.review = { ...exam.review, zh: "machine" };
   }
   return exam;
 }

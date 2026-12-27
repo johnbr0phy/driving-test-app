@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AZ-900 Practice Test 2026: Azure Fundamentals";
+const title = "Free AZ-900 Practice Test 2027: Azure Fundamentals";
 const metaDescription =
   "Free AZ-900 Azure Fundamentals practice tests: 150 original questions on cloud concepts, Azure architecture and services, and management and governance, all explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AZ-900 practice test, Azure Fundamentals practice exam, AZ-900 questions, Microsoft Azure Fundamentals exam prep 2026, free AZ-900 practice test, Azure certification practice questions, AZ-900 sample questions",
+    "AZ-900 practice test, Azure Fundamentals practice exam, AZ-900 questions, Microsoft Azure Fundamentals exam prep 2027, free AZ-900 practice test, Azure certification practice questions, AZ-900 sample questions",
   alternates: {
     languages: v2LandingAlternates("az900"),
     canonical: `${siteUrl}/az-900-practice-test`,
@@ -121,7 +121,7 @@ export default function Az900LandingPage() {
         <LandingLanguageLink examId="az900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AZ-900 Azure Fundamentals Practice Test 2026
+            Free AZ-900 Azure Fundamentals Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

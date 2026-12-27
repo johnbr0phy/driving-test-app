@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "VicRoads Learners Test Practice 2026 - Free";
+const title = "VicRoads Learners Test Practice 2027 - Free";
 const metaDescription =
   "Free Victoria learner permit test practice: 200 questions from Road to Solo Driving on give way, hook turns, trams, speed and L plate rules, all explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "VicRoads learners test, Victoria learner permit practice test, VicRoads practice test, learners test Victoria, Road to Solo Driving questions, VIC learner permit test 2026, free Ls test Victoria, VicRoads knowledge test",
+    "VicRoads learners test, Victoria learner permit practice test, VicRoads practice test, learners test Victoria, Road to Solo Driving questions, VIC learner permit test 2027, free Ls test Victoria, VicRoads knowledge test",
   alternates: {
     canonical: `${siteUrl}/vic-learner-permit-practice-test`,
     languages: examLandingAlternates("auvic"),
@@ -136,7 +136,7 @@ export default function VicLearnerPermitLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free VicRoads Learners Test Practice 2026
+            Free VicRoads Learners Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/vic-learner-permit/dashboard"

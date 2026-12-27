@@ -1,22 +1,23 @@
-import Link from "next/link";
-import { Languages } from "lucide-react";
+import { landingLanguagePicker } from "@/components/LandingLanguagePicker";
 import { getExamV2 } from "@/lib/v2/registry";
+import { koreanV2Path } from "@/lib/v2/koreanLandings";
+import { japaneseV2Path } from "@/lib/v2/japaneseLandings";
+import { arabicV2Path } from "@/lib/v2/arabicLandings";
+import { frenchV2Path } from "@/lib/v2/frenchLandings";
+import { germanV2Path } from "@/lib/v2/germanLandings";
+import { chineseV2Path } from "@/lib/v2/chineseLandings";
 import { spanishV2Path } from "@/lib/v2/spanishLandings";
 
-export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" }) {
+export function LandingLanguageLink({ examId, lang }: { examId: string; lang: "es" | "en" | "fr" | "zh" | "ko" | "ja" | "de" | "ar" }) {
   const exam = getExamV2(examId);
-  const target = lang === "en" ? spanishV2Path(exam) : exam.landingPath;
-  if (!target) return null;
-  const to = lang === "en" ? "es" : "en";
-  return (
-    <div className="relative flex justify-center px-6 pt-5">
-      <Link
-        href={target} hrefLang={to} lang={to} prefetch={false}
-        className="inline-flex min-h-10 items-center gap-2 rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-semibold text-gray-800 hover:underline dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
-      >
-        <Languages size={16} aria-hidden />
-        {to === "es" ? "Practicar en español" : "Practice in English"}
-      </Link>
-    </div>
-  );
+  return landingLanguagePicker(lang, {
+    en: exam.landingPath,
+    es: spanishV2Path(exam),
+    ko: koreanV2Path(examId),
+    de: germanV2Path(examId),
+    ar: arabicV2Path(examId),
+    fr: frenchV2Path(examId),
+    zh: chineseV2Path(examId),
+    ja: japaneseV2Path(examId),
+  });
 }

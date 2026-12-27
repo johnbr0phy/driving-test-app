@@ -27,13 +27,11 @@ export const SECURITYX: ExamV2Config = {
     { key: "identity", legacyKey: "engineering", name: "Identity and Access Troubleshooting", section: "securityx", domains: ["securityxEngineering"], skillFilter: { include: ["identityAccess"] }, blurb: "Diagnose authentication, authorization and account lifecycle issues." },
     { key: "cryptography", legacyKey: "engineering", name: "Cryptography and Key Management", section: "securityx", domains: ["securityxEngineering"], skillFilter: { include: ["cryptography"] }, blurb: "Choose cryptographic controls and manage keys through rotation, recovery and retirement." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 80, goalChoices: [70, 75, 80, 85, 90],
-  goalNotes: { 70: "Practice target", 75: "Practice target", 80: "Practice target", 85: "Practice target", 90: "Practice target" },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "2 hr 45 min",
   copy: {
-    heroSubs: ["Six drills and two practice tests. Start with Governance, Risk and Compliance.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Practice goals complete. Continue hands-on preparation for performance tasks."],
+    heroSubs: ["Six drills and two practice tests. Start with Governance, Risk and Compliance.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Continue hands-on preparation for performance tasks."],
     sourceLine: "Original CAS-005 conceptual practice aligned to CompTIA’s four-domain outline. MCQ-only; interactive performance tasks and exhaustive technology coverage are omitted. Not affiliated with CompTIA.",
-    scoreNote: "Percentage correct for study. CompTIA reports pass/fail only, with no scaled score or published percentage threshold. The 80% goal is editorial and is not a pass prediction.",
+    scoreNote: "Percentage correct for study. CompTIA reports pass/fail only, with no scaled score or published percentage threshold.",
   },
 };

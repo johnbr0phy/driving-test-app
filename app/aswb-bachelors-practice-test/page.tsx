@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ASWB Bachelors Practice Test 2026 - LBSW Exam Questions";
+const title = "Free ASWB Bachelors Practice Test 2027 - LBSW Exam Questions";
 const metaDescription =
   "Free ASWB Bachelors practice test: 200 original questions on the 2026 content outline, four 50-question mock exams and four training sets, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "aswb bachelors practice test, aswb bachelors exam, lbsw practice test, lbsw exam questions, aswb bachelors practice questions, bachelor social work licensing exam, aswb bachelors exam 2026, bsw license exam prep, aswb associate exam",
+    "aswb bachelors practice test, aswb bachelors exam, lbsw practice test, lbsw exam questions, aswb bachelors practice questions, bachelor social work licensing exam, aswb bachelors exam 2027, bsw license exam prep, aswb associate exam",
   alternates: {
     canonical: `${siteUrl}/aswb-bachelors-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ASWB Bachelors Practice Test",
+      name: "Tigertest - Free ASWB Bachelors Practice Test 2027",
       description,
       url: `${siteUrl}/aswb-bachelors-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function AswbBachelorsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ASWB Bachelors Practice Test 2026
+            Free ASWB Bachelors Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aswb-bachelors/dashboard"

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nursing-council-nz-state-final-exam-practice-test";
 
-const title = "Nursing Council NZ State Final Exam Practice Test 2026 - Free RN Questions";
+const title = "Nursing Council NZ State Final Exam Practice Test 2027 - Free RN Questions";
 const metaDescription =
   "Free practice for the Nursing Council of New Zealand State Final Examination for registered nurses: 200 original questions on NZ nursing practice, law and Te Tiriti, every answer explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "state final exam nz, nursing council state final examination, nz state finals nursing, registered nurse state final exam practice, ncnz state final exam questions, nz nursing exam practice 2026, state final nursing exam questions and answers, bachelor of nursing state finals revision",
+    "state final exam nz, nursing council state final examination, nz state finals nursing, registered nurse state final exam practice, ncnz state final exam questions, nz nursing exam practice 2027, state final nursing exam questions and answers, bachelor of nursing state finals revision",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -74,7 +74,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Nursing Council NZ State Final Exam Practice Test",
+      name: "Tigertest - Free Nursing Council NZ State Final Exam Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -138,7 +138,7 @@ export default function NzsfeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nursing Council NZ State Final Exam Practice Test 2026
+            Free Nursing Council NZ State Final Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-nursing-state-final/dashboard"

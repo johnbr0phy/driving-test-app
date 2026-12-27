@@ -1,0 +1,348 @@
+{
+  "id": "abrcore",
+  "stateCode": "ABRCORE",
+  "idBase": 3079100,
+  "slug": "/abr-core",
+  "landingPath": "/abr-core-practice-test",
+  "bankFile": "data/abr-core-questions.json",
+  "sourcesDir": "tools/next100/abrcore",
+  "name": "ABR Qualifying (Core) Exam Practice Test",
+  "shortName": "ABR Core",
+  "examLabel": "ABR Qualifying (Core) Exam",
+  "fullName": "American Board of Radiology Qualifying (Core) Exam for Diagnostic Radiology and IR/DR",
+  "questionIdPrefix": "ABRCORE-",
+  "icon": "stethoscope",
+  "passPct": null,
+  "blueprintComment": "ABR Qualifying (Core) Exam Domains v3, Physics Study Guide and 2026 NIS Study Guide. Tigertest allocation across domains for a 50-question session. CT, MRI and radiography/fluoroscopy appear across topics. Written findings plus selected public-domain images, without the ABR image viewer or point selection.",
+  "categories": [
+    {
+      "key": "abrBreast",
+      "label": "Breast Imaging",
+      "perTest": 3,
+      "segment": "BRE"
+    },
+    {
+      "key": "abrCardio",
+      "label": "Cardiovascular Imaging",
+      "perTest": 3,
+      "segment": "CVS"
+    },
+    {
+      "key": "abrChest",
+      "label": "Thoracic Imaging",
+      "perTest": 4,
+      "segment": "THX"
+    },
+    {
+      "key": "abrGI",
+      "label": "Gastrointestinal Imaging",
+      "perTest": 4,
+      "segment": "GIT"
+    },
+    {
+      "key": "abrGU",
+      "label": "Genitourinary Imaging",
+      "perTest": 3,
+      "segment": "GUT"
+    },
+    {
+      "key": "abrUS",
+      "label": "Ultrasound",
+      "perTest": 3,
+      "segment": "ULT"
+    },
+    {
+      "key": "abrIR",
+      "label": "Interventional Radiology",
+      "perTest": 3,
+      "segment": "INT"
+    },
+    {
+      "key": "abrMSK",
+      "label": "Musculoskeletal Imaging",
+      "perTest": 4,
+      "segment": "MSK"
+    },
+    {
+      "key": "abrPeds",
+      "label": "Pediatric Radiology",
+      "perTest": 3,
+      "segment": "PED"
+    },
+    {
+      "key": "abrNeuro",
+      "label": "Neuroradiology",
+      "perTest": 4,
+      "segment": "NEU"
+    },
+    {
+      "key": "abrNuclear",
+      "label": "Nuclear Radiology",
+      "perTest": 3,
+      "segment": "NUC"
+    },
+    {
+      "key": "abrRisc",
+      "label": "Radioisotope Safety",
+      "perTest": 3,
+      "segment": "RSC"
+    },
+    {
+      "key": "abrPhysics",
+      "label": "Imaging Physics",
+      "perTest": 6,
+      "segment": "PHY"
+    },
+    {
+      "key": "abrNIS",
+      "label": "Noninterpretive Skills",
+      "perTest": 4,
+      "segment": "NIS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Breast, Heart & Chest",
+      "categories": [
+        "abrBreast",
+        "abrCardio",
+        "abrChest"
+      ]
+    },
+    {
+      "name": "GI, GU & Ultrasound",
+      "categories": [
+        "abrGI",
+        "abrGU",
+        "abrUS"
+      ]
+    },
+    {
+      "name": "Procedures, MSK & Pediatrics",
+      "categories": [
+        "abrIR",
+        "abrMSK",
+        "abrPeds"
+      ]
+    },
+    {
+      "name": "Neuro, Nuclear & Isotope Safety",
+      "categories": [
+        "abrNeuro",
+        "abrNuclear",
+        "abrRisc"
+      ]
+    },
+    {
+      "name": "Physics & Noninterpretive Skills",
+      "categories": [
+        "abrPhysics",
+        "abrNIS"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ABR Core progress and review the questions you miss",
+    "trainingSub": "Work through imaging cases, physics and patient safety. Missed questions come back for another try.",
+    "testsHeading": "Practice tests · 50 questions each, scored out of 50",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Breast, Heart & Chest.",
+      "Try a mixed test after your first two sets.",
+      "Check which imaging findings you missed, then revisit those topics.",
+      "Review your missed questions before your next test.",
+      "All done. Revisit your weakest topics to keep them fresh."
+    ],
+    "sourceLine": "Based on the ABR Qualifying (Core) Exam domains and study guides. Tigertest writes independent practice questions with written findings and selected public-domain images."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 223,
+    "saturation": 5,
+    "lightness": 16,
+    "comment": "ABR Core radiology theme (US)"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "Prepare for the ABR Qualifying (Core) Exam with cases in diagnostic and interventional radiology, imaging physics, radioisotope safety and noninterpretive skills.",
+    "org": "American Board of Radiology",
+    "group": "Healthcare certification exams",
+    "aliases": "abr core exam abr qualifying exam american board of radiology diagnostic radiology boards radiology core exam ir dr residency",
+    "searchCases": [
+      [
+        "abr core",
+        "US"
+      ],
+      [
+        "abr qualifying exam",
+        "US"
+      ],
+      [
+        "radiology core exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "usmle1",
+      "arrtct",
+      "arrtmri"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the ABR Core Exam with original radiology cases, imaging physics and safety questions. Get explanations for every answer."
+  },
+  "teacherLed": "a radiology residency program",
+  "facts": {
+    "answer": "The American Board of Radiology (ABR) Qualifying (Core) Exam tests clinical judgment in diagnostic and interventional radiology. It covers imaging findings, procedures, physics and safety. Residents typically take it after 36 months of training.",
+    "rows": [
+      {
+        "label": "Delivery",
+        "value": "Remote, computer-based"
+      },
+      {
+        "label": "Duration",
+        "value": "3 days, about 5.5 hours per day"
+      },
+      {
+        "label": "Physics",
+        "value": "Integrated throughout the exam"
+      },
+      {
+        "label": "Result",
+        "value": "Overall pass or fail"
+      }
+    ],
+    "basedOn": "the ABR diagnostic radiology certification page and Core Exam guides, checked December 2026",
+    "source": {
+      "name": "ABR diagnostic radiology certification",
+      "url": "https://www.theabr.org/get-certified/diagnostic-radiology/"
+    }
+  },
+  "landing": {
+    "title": "Free ABR Core Practice Test 2026 - Diagnostic Radiology",
+    "metaDescription": "Prepare for the ABR Qualifying (Core) Exam with 200 original questions on radiology, physics and safety. Try a written case and see the explanation.",
+    "description": "Answer imaging questions, calculate radiation dose metrics and review patient safety. Five topic sets and four mixed practice tests draw on 200 questions, each with an explanation.",
+    "keywords": "ABR Core practice test, ABR Qualifying (Core) Exam, diagnostic radiology board questions, IR/DR Core Exam, radiology physics, noninterpretive skills",
+    "currency": "USD",
+    "subtitle": "Practice with 200 original questions on imaging, physics and safety. Enlarge real scans in selected cases. Free to start, no account needed.",
+    "featureList": [
+      "200 original multiple-choice questions",
+      "Four mixed tests of 50 questions each",
+      "Five topic sets for targeted review",
+      "An explanation for every answer",
+      "Scores by topic and review of missed questions"
+    ],
+    "howTrain": "Choose one of five sets. Read the imaging findings, pick the best answer and check the explanation. Questions you miss come back for another try.",
+    "howTest": "Take four 50-question tests drawn from the same bank. Each test uses different questions and reports your score by topic.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Each test mixes the ABR clinical domains with physics, radioisotope safety and noninterpretive skills. CT, MRI, radiography and fluoroscopy appear across topics. These percentages show how Tigertest divides its 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Breast Imaging",
+        "weight": "6%"
+      },
+      {
+        "name": "Cardiovascular Imaging",
+        "weight": "6%"
+      },
+      {
+        "name": "Thoracic Imaging",
+        "weight": "8%"
+      },
+      {
+        "name": "Gastrointestinal Imaging",
+        "weight": "8%"
+      },
+      {
+        "name": "Genitourinary Imaging",
+        "weight": "6%"
+      },
+      {
+        "name": "Ultrasound",
+        "weight": "6%"
+      },
+      {
+        "name": "Interventional Radiology",
+        "weight": "6%"
+      },
+      {
+        "name": "Musculoskeletal Imaging",
+        "weight": "8%"
+      },
+      {
+        "name": "Pediatric Radiology",
+        "weight": "6%"
+      },
+      {
+        "name": "Neuroradiology",
+        "weight": "8%"
+      },
+      {
+        "name": "Nuclear Radiology",
+        "weight": "6%"
+      },
+      {
+        "name": "Radioisotope Safety",
+        "weight": "6%"
+      },
+      {
+        "name": "Imaging Physics",
+        "weight": "12%"
+      },
+      {
+        "name": "Noninterpretive Skills",
+        "weight": "8%"
+      }
+    ],
+    "studyHeading": "How to study for the ABR Core Exam",
+    "studyTips": [
+      {
+        "title": "Name the decisive finding",
+        "body": "Before you look at the choices, summarize the location, distribution and time course. Pick the feature that separates your two leading diagnoses."
+      },
+      {
+        "title": "Pair descriptions with images",
+        "body": "Enlarge the scan and locate the finding before reading the options. Use your residency teaching files to check how it looks on another view or sequence."
+      },
+      {
+        "title": "Predict the effect of a protocol change",
+        "body": "When you change a scan setting, predict what happens to noise, resolution and dose. Check the units before you compare your calculation with the choices."
+      },
+      {
+        "title": "Review errors by cause",
+        "body": "For each miss, decide whether you overlooked a clue, confused two diagnoses or applied the wrong rule. Revisit that topic before your next mixed test."
+      }
+    ],
+    "faqHeading": "ABR Qualifying (Core) Exam FAQs",
+    "faqs": [
+      {
+        "q": "Who takes the ABR Core Exam?",
+        "a": "The Qualifying (Core) Exam is part of initial certification for diagnostic radiology and integrated interventional radiology/diagnostic radiology residents. The usual timing is after 36 months of residency."
+      },
+      {
+        "q": "How long is the ABR Qualifying (Core) Exam?",
+        "a": "The ABR administers it remotely over three days, about five and a half hours per day. Each Tigertest session is a shorter set of 50 questions."
+      },
+      {
+        "q": "Does this practice test include radiology images?",
+        "a": "Yes. Selected cases include real public-domain images. Tap an image to enlarge it. Each question also describes the findings so you can answer if a scan is unavailable. The ABR exam may also ask you to mark a location on an image."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "The ABR compares your overall performance with a set standard and reports pass or fail. Physics contributes to the overall result. Tigertest shows your score out of 50 without predicting an ABR result."
+      },
+      {
+        "q": "Are these official ABR questions?",
+        "a": "No. Tigertest writes original questions based on the published domains, study guides and clinical references. Tigertest is independent of the American Board of Radiology."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can try the first training sets and Test 1 without an account. Premium unlocks the remaining practice steps and full statistics."
+      }
+    ],
+    "ctaHeading": "Ready for your first radiology case?",
+    "ctaText": "Start with Breast, Heart & Chest or try a mixed test. No account required.",
+    "teachClass": "a radiology residency program",
+    "teachWhat": "radiology topics"
+  }
+}

@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Qudurat Practice Test 2026 - GAT in English (Qiyas)";
+const title = "Free Qudurat Practice Test 2027 - GAT in English (Qiyas)";
 const metaDescription =
   "Free Qudurat (GAT) practice in English: two full 120-question tests in 2 hours 5 minutes, eight drills on analogies, contextual error, reading, arithmetic, geometry, algebra and data, every answer explained.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Qudurat practice test, Qudurat test in English, GAT Saudi Arabia, General Aptitude Test Saudi, Qiyas GAT, Qiyas practice test, ETEC GAT, GAT English version, Qudurat verbal and quantitative, Qudurat 2026",
+    "Qudurat practice test, Qudurat test in English, GAT Saudi Arabia, General Aptitude Test Saudi, Qiyas GAT, Qiyas practice test, ETEC GAT, GAT English version, Qudurat verbal and quantitative, Qudurat 2027",
   alternates: {
     canonical: `${siteUrl}/qudurat-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Qudurat (GAT) Practice Test",
+      name: "Tigertest - Free Qudurat (GAT) Practice Test 2027",
       description,
       url: `${siteUrl}/qudurat-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function QuduratLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Qudurat Practice Test 2026
+            Free Qudurat Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/qudurat/dashboard"

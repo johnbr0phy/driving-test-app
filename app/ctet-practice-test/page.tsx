@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CTET Paper 1 Mock Test 2026 - Practice Questions";
+const title = "Free CTET Paper 1 Mock Test 2027 - Practice Questions";
 const metaDescription =
   "Free CTET Paper 1 mock tests: 160 original questions on Child Development and Pedagogy, English (Language I), Maths and EVS, with content and pedagogy items and explanations.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CTET mock test, CTET practice test, CTET Paper 1 mock test, CTET free mock test 2026, CTET CDP questions, CTET EVS pedagogy questions, CTET maths pedagogy, CTET English pedagogy, CTET previous year pattern",
+    "CTET mock test, CTET practice test, CTET Paper 1 mock test, CTET free mock test 2027, CTET CDP questions, CTET EVS pedagogy questions, CTET maths pedagogy, CTET English pedagogy, CTET previous year pattern",
   alternates: {
     canonical: `${siteUrl}/ctet-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CTET Paper 1 Mock Test",
+      name: "Tigertest - Free CTET Paper 1 Mock Test 2027",
       description,
       url: `${siteUrl}/ctet-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function CtetLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CTET Paper 1 Mock Test
+            Free CTET Paper 1 Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ctet/dashboard"

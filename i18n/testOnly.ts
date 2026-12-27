@@ -1,13 +1,14 @@
 import { createT, interfaceForTest, type Language, type TestLanguage } from "@/i18n";
 import type { ExamUi } from "@/lib/examUi";
+import { ar, arUi } from "./testOnly/ar";
 import { bn, bnUi } from "./nycfood/bn";
 import { ru, ruUi } from "./nycfood/ru";
 
 type TestOnlyCopy = { labels: Record<string, string>; ui: ExamUi };
 
-// Only NYC Food Protection currently offers these languages. Its category
-// labels stay here, outside the site dictionaries and account preferences.
+// These labels stay outside the site dictionaries and account preferences.
 const copy = {
+  ar: { labels: ar, ui: arUi },
   bn: { labels: bn, ui: bnUi },
   ru: { labels: ru, ui: ruUi },
 } satisfies Record<Exclude<TestLanguage, Language>, TestOnlyCopy>;

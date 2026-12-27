@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "SIRA Mock Test 2026 - Free Dubai Security Guard Exam Questions and Answers";
+const title = "SIRA Mock Test 2027 - Free Dubai Security Guard Exam Questions and Answers";
 const metaDescription =
   "Free practice for the Dubai SIRA security guard licensing exam: 200 original questions on SIRA law and licences, access control, patrols, reports, legal limits, emergencies, fire safety and first aid. Four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "sira exam, sira test questions, sira security guard exam, sira practice test, dubai security guard test, sira licence exam, sira exam questions and answers, dubai security licence, sira mock test, security guard exam dubai 2026",
+    "sira exam, sira test questions, sira security guard exam, sira practice test, dubai security guard test, sira licence exam, sira exam questions and answers, dubai security licence, sira mock test, security guard exam dubai 2027",
   alternates: {
     canonical: `${siteUrl}/sira-security-guard-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SIRA Security Guard Practice Test",
+      name: "Tigertest - Free SIRA Security Guard Practice Test 2027",
       description,
       url: `${siteUrl}/sira-security-guard-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function SiraSecurityLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SIRA Security Guard Practice Test 2026
+            Free SIRA Security Guard Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sira-security/dashboard"

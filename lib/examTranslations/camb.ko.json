@@ -1,0 +1,53 @@
+{
+  "landingPath": "/ko/moui-gosa/manitoba-class-5",
+  "locale": "ko-KR",
+  "name": "매니토바주 5종 운전면허 한국어 모의고사",
+  "shortName": "매니토바 5종",
+  "examLabel": "매니토바주 5종 운전면허",
+  "fullName": "매니토바주 5종 운전면허",
+  "trainingSets": {
+    "1": {
+      "name": "교통 표지, 신호와 노면 표시",
+      "weightLabel": "50문항 중 10문항"
+    },
+    "2": {
+      "name": "우선 통행권, 회전과 추월",
+      "weightLabel": "50문항 중 9문항"
+    },
+    "3": {
+      "name": "도로 공유, 속도와 주차",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "4": {
+      "name": "악조건과 운전 능력 저하",
+      "weightLabel": "50문항 중 11문항"
+    },
+    "5": {
+      "name": "면허와 단계별 면허 제도",
+      "weightLabel": "50문항 중 6문항"
+    }
+  },
+  "categoryLabels": {
+    "cambLicence": "면허와 단계별 면허 제도",
+    "cambSigns": "교통 표지, 신호와 노면 표시",
+    "cambRules": "우선 통행권, 회전과 추월",
+    "cambSharing": "도로 공유",
+    "cambSpeed": "속도, 주차와 장비",
+    "cambConditions": "악조건과 비상 상황",
+    "cambImpaired": "운전 능력 저하와 주의 산만"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "5개 영역에서 200문항을 연습하세요. 틀린 문제는 익숙해질 때까지 다시 나옵니다.",
+    "testsHeading": "회당 50문항의 모의고사 4회",
+    "heroSubs": [
+      "교통 표지, 신호와 노면 표시 영역부터 시작하세요.",
+      "각 영역을 익힌 뒤 실력을 확인하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "해설을 읽고 틀린 문제를 다시 풀어 보세요.",
+      "모두 마쳤습니다. MPI에서 응시 절차를 확인하세요."
+    ],
+    "sourceLine": "MPI 운전자 안내서(2026년 10월판)를 바탕으로 했습니다. 80%는 Tigertest의 연습 목표입니다."
+  }
+}

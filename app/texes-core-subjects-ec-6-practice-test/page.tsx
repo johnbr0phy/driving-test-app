@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/texes-core-subjects-ec-6-practice-test";
 
-const title = "Free TExES Core Subjects EC-6 Practice Test 2026 - 391 Exam Prep";
+const title = "Free TExES Core Subjects EC-6 Practice Test 2027 - 391 Exam Prep";
 const metaDescription =
   "TExES Core Subjects EC-6 (391) practice: 200 original questions on ELAR, math, social studies, science, and fine arts, health and PE. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "TExES Core Subjects EC-6 practice test, TExES 391 practice exam, TExES core subjects questions, Texas EC-6 teacher certification test, TExES 901 902 903 904 905, Texas elementary teacher exam 2026",
+    "TExES Core Subjects EC-6 practice test, TExES 391 practice exam, TExES core subjects questions, Texas EC-6 teacher certification test, TExES 901 902 903 904 905, Texas elementary teacher exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -136,7 +136,7 @@ export default function TexescoreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free TExES Core Subjects EC-6 Practice Test 2026
+            Free TExES Core Subjects EC-6 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/texes-core-subjects/dashboard"

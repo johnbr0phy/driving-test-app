@@ -58,3 +58,9 @@ Single (148), multi "Choose two" (12), yes/no statement sets as `matrix` with co
 
 ## Overlap check
 Stems and key-answer pairs checked against the az900, sc900, sc200 and gcdl banks on disk; none repeats a fact and answer.
+
+## AI901-D-045 endpoint explanation correction (read 2026-12-24)
+- Microsoft Learn, Quickstart: Get started with Microsoft Foundry SDK, confirms the Foundry project endpoint format. https://learn.microsoft.com/en-us/azure/foundry/quickstarts/get-started-code
+- Microsoft Learn, Azure OpenAI image and audio REST API reference, confirms the openai.azure.com/openai/deployments format. https://learn.microsoft.com/en-us/azure/foundry/openai/reference
+- Microsoft Learn, Quickstart: Create a Node.js Web App, identifies portal.azure.com as the Azure portal and azurewebsites.net as the app URL. https://learn.microsoft.com/en-us/azure/app-service/quickstart-nodejs
+- Microsoft Learn, Azure Blob Storage connector, confirms .blob.core.windows.net as the blob endpoint (not the distractor). https://learn.microsoft.com/en-us/connectors/azureblob

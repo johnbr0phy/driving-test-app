@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CPA TCP Practice Test 2026 - Free Questions with Explanations";
+const title = "CPA TCP Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free CPA Exam TCP practice: 200 original multiple-choice questions on the AICPA's 2026 Tax Compliance and Planning blueprint, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa tcp practice test, tcp cpa exam practice questions, tax compliance and planning practice, cpa tax discipline, free cpa tcp questions, cpa tcp mcq, cpa tcp mock exam, cpa tcp 2026",
+    "cpa tcp practice test, tcp cpa exam practice questions, tax compliance and planning practice, cpa tax discipline, free cpa tcp questions, cpa tcp mcq, cpa tcp mock exam, cpa tcp 2027",
   alternates: {
     canonical: `${siteUrl}/cpa-tcp-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CPA TCP Practice Test",
+      name: "Tigertest - Free CPA TCP Practice Test 2027",
       description,
       url: `${siteUrl}/cpa-tcp-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function CpaTcpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA TCP Practice Test 2026
+            Free CPA TCP Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-tcp/dashboard"

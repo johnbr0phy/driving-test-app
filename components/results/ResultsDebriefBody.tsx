@@ -1,5 +1,6 @@
 "use client";
 
+import type { TestLanguage } from "@/i18n";
 import { Fragment, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -27,6 +28,7 @@ function optionText(q: Question, letter: string): string {
 }
 
 interface Props {
+  testLanguage?: TestLanguage;
   results: ReadyTestResults;
   upgrade: ReturnType<typeof useUpgradeFlow>;
 }
@@ -40,7 +42,7 @@ interface Props {
 //      fixed some misses — a fail state never shows an ask before engagement.
 //   4. Correct answers collapsed behind one expander.
 //   5. Guest save banner, after they've seen what there is to lose.
-export function ResultsDebriefBody({ results, upgrade }: Props) {
+export function ResultsDebriefBody({ results, upgrade, testLanguage }: Props) {
   const price = usePremiumPrice();
   const unlockRef = useWalletPreload(results.routes.id);
   const isNative = useIsNativeApp();
@@ -253,7 +255,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                   question={question.question}
                   options={[question.optionA, question.optionB, question.optionC, question.optionD].filter(Boolean)}
                   correctAnswer={optionText(question, question.correctAnswer)}
-                  media={signId ? <QuestionImage questionId={question.questionId} /> : undefined}
+                  media={signId ? <QuestionImage testLanguage={testLanguage} questionId={question.questionId} /> : undefined}
                   onAnswer={(correct) => {
                     if (correct) setFixedCount((n) => n + 1);
                     trackDailyQuizAnswer(correct, "results_review");
@@ -346,7 +348,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                     options={[question.optionA, question.optionB, question.optionC, question.optionD].filter(Boolean)}
                     correctAnswer={optionText(question, question.correctAnswer)}
                     initialAnswer={optionText(question, answers[index])}
-                    media={signId ? <QuestionImage questionId={question.questionId} /> : undefined}
+                    media={signId ? <QuestionImage testLanguage={testLanguage} questionId={question.questionId} /> : undefined}
                     renderFooter={({ answered }) =>
                       answered && question.explanation ? (
                         <p className="pt-1 px-1 text-xs text-gray-500 dark:text-gray-400 leading-relaxed">

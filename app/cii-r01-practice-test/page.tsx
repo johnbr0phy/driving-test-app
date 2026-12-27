@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CII R01 Practice Test 2026";
+const title = "Free CII R01 Practice Test 2027";
 const metaDescription =
   "Revise UK financial services, regulation and ethics with 200 original CII R01 practice questions. Each of the four practice tests has 50 questions and explains every answer.";
 const description =
@@ -118,7 +118,7 @@ export default function Ukr01LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CII R01 Practice Test 2026
+            Free CII R01 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cii-r01/dashboard"

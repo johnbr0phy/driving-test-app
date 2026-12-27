@@ -30,10 +30,12 @@ Keep the exact same TigerTest character, normally rounded skull, ears, forehead 
 
 Use case: identity-preserve. Image 1 is the exact character and outfit reference. Change only the expression and requested crown, confetti or sweat, plus the required removal of all other headwear from crowned artwork.
 
+Use neutral whites with soft gray shading, dark brown irises, round black pupils and small round white catchlights. Keep stars and gold sparkles outside the eyes. Check both eyes at full size and at card size for stray stars or a yellow cast.
+
 | File suffix | Expression | Direction |
 | --- | --- | --- |
 | 01 | Crowned winner | A joyful, relaxed wide smile or open laugh. Keep both eyes visibly open with relaxed lids, warm centered pupils and small catchlights; preserve the joyful expression at icon size. Avoid star-shaped pupils, exaggerated staring eyes and a rigid toothy grin. Add a large gold crown with red jewels, matching the expression reference. Remove any hat, cap, helmet, hood or other headwear, including accessories attached to it. Seat the crown directly on the tiger's furry head, never on or over headwear. Retain all other clothing, props and role accessories. The complete crown must fit within the frame. |
-| 02 | Celebrating | A delighted wide open laughing smile, cheerful lifted eyebrows and sparkling eyes. Add a restrained scattering of clean colourful paper confetti around the head. No crown. Keep every confetti piece fully inside the frame. |
+| 02 | Celebrating | A delighted wide open laughing smile, cheerful lifted eyebrows and relaxed eyes. Add a restrained scattering of clean colourful paper confetti around the head. No crown. Keep every confetti piece fully inside the frame. |
 | 03 | Happy | The default friendly happy open-mouth smile. |
 | 04 | Confident smile | A confident warm CLOSED-mouth smile, clearly upturned corners and relaxed slightly lifted eyebrows. Mouth completely closed, no tongue and no teeth visible. No added decorations. |
 | 05 | Tentative smile | A small tentative CLOSED-mouth smile, distinctly subtler and flatter than a confident smile. Inner eyebrows lift in slight concern. Gentle, unsure but hopeful. No visible tongue or teeth. No added decorations. |

@@ -14,7 +14,7 @@ import { percentScale, overallPercent } from "../scales";
 // 4/3/5 here is ours. The open responses are not modelled. Real results are a
 // scale score of 200 to 400 with 300 needed for a successful outcome, worked
 // out by item response theory including the written answers, so there is no
-// fixed percent; the readiness line here is our estimate. Bank built by
+// fixed percent. Bank built by
 // tools/osslt/build.py. Test 2 is held out of the drills.
 const minutes = (n: number) => n * 60;
 
@@ -74,27 +74,17 @@ export const OSSLT: ExamV2Config = {
     { key: "ideasOrganize", name: "Main idea and organization", section: "writing", domains: ["ossltIdeas", "ossltOrganize"], blurb: "Pick the best topic sentence, supporting detail or conclusion, cut the sentence that does not belong and put ideas in order with transitions.", basics: ["topicSentences", "addingSentence", "deletingSentence", "keepOnGoal", "transitions"] },
     { key: "conventions", name: "Spelling, grammar and punctuation", section: "writing", domains: ["ossltConventions"], blurb: "Run-on sentences, commas, apostrophes, its and it's, agreement, pronouns, verb tense and commonly confused words.", basics: ["commaSplices", "listIntroCommas", "apostrophes", "itsIts", "subjectVerb", "pronounCase", "verbTense", "commonlyConfused"] },
   ],
-  composite: { name: "Overall score", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 75,
-  goalChoices: [60, 65, 70, 75, 80, 85],
-  goalNotes: {
-    60: "60% practice score target",
-    65: "65% practice score target",
-    70: "70% practice score target",
-    75: "75% practice score target, our estimate of a successful result",
-    80: "80% practice score target, a safe margin",
-    85: "85% practice score target",
-  },
+  composite: { name: "Overall score", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 5 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each part of the test.",
       "Master each drill first.",
       "Take a full practice test to see your score.",
-      "Hit your goal on the practice test.",
-      "Goal hit. You're ready for the OSSLT.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Based on the EQAO OSSLT Framework (reading forms, writing skills and question counts). Original questions; not affiliated with EQAO.",
-    scoreNote: "Percent correct on the 35 multiple-choice questions. The real OSSLT reports a scale score from 200 to 400, with 300 needed to be successful, and also scores two written answers not modelled here. Our estimate: about 75% here on both tests suggests you are on track to be successful.",
+    scoreNote: "Percent correct on the 35 multiple-choice questions. The real OSSLT reports a scale score from 200 to 400, with 300 needed to be successful, and also scores two written answers not modelled here.",
   },
 };

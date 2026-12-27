@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CeMAP 2 Practice Test 2026 - Free MORT (MRT1 and MRT2) Questions";
+const title = "CeMAP 2 Practice Test 2027 - Free MORT (MRT1 and MRT2) Questions";
 const metaDescription =
   "Free CeMAP 2 practice for LIBF's MORT module: 200 original questions on MCOB, affordability, surveys, property law, remortgages, arrears and mortgage products, four 50-question mock tests, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CeMAP 2 Practice Test",
+      name: "Tigertest - Free CeMAP 2 Practice Test 2027",
       description,
       url: `${siteUrl}/cemap-2-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function Cemap2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CeMAP 2 Practice Test 2026
+            Free CeMAP 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cemap-2/dashboard"

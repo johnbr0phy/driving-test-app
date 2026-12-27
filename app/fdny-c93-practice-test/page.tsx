@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-c93-practice-test";
 
-const title = "Free FDNY C-93 Practice Test 2026 - Dry Cleaning Supervision";
+const title = "Free FDNY C-93 Practice Test 2027 - Dry Cleaning Supervision";
 const metaDescription =
   "Prepare for the FDNY C-93 dry cleaning exam with four 20-question tests. Study solvents, equipment checks, spotting and fire safety. Free to start.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FDNY C-93 practice test, C93 dry cleaning supervision, supervision of dry cleaning facilities, NYC C-93 Certificate of Fitness, FDNY C93 exam 2026",
+    "FDNY C-93 practice test, C93 dry cleaning supervision, supervision of dry cleaning facilities, NYC C-93 Certificate of Fitness, FDNY C93 exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function Fdnyc93LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY C-93 Practice Test 2026
+            Free FDNY C-93 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-c93/dashboard"

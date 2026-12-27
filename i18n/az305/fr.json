@@ -1,0 +1,1602 @@
+{
+  "AZ305-IDN-001": {
+    "question": "Une entreprise veut une connexion hybride à Microsoft Entra ID avec le moins d’infrastructure locale à exploiter. Quelle méthode convient ?",
+    "optionA": "Synchronisation du hachage de mot de passe",
+    "optionB": "Authentification directe",
+    "optionC": "Fédération avec AD FS",
+    "optionD": "Fédération avec PingFederate",
+    "explanation": "La synchronisation du hachage de mot de passe demande le moins d’infrastructure locale des méthodes hybrides. L’authentification directe nécessite des agents locaux et la fédération une batterie de serveurs de fédération."
+  },
+  "AZ305-IDN-002": {
+    "question": "Une entreprise doit appliquer les verrouillages de compte et les horaires de connexion locaux lors de la connexion à Microsoft Entra ID. Aucun autre besoin n’impose la fédération. Quelle méthode choisir ?",
+    "optionA": "Synchronisation du hachage de mot de passe",
+    "optionB": "Authentification directe",
+    "optionC": "Fédération avec AD FS",
+    "optionD": "Comptes uniquement cloud avec MFA",
+    "explanation": "L’authentification directe valide le mot de passe auprès de l’Active Directory local à la connexion. Les états de compte, les stratégies de mot de passe et les horaires s’appliquent. La fédération le permet aussi, mais Microsoft la réserve aux besoins que Microsoft Entra ID ne couvre pas nativement."
+  },
+  "AZ305-IDN-003": {
+    "question": "Microsoft Entra ID confie l’authentification à un système de confiance distinct. Quelle méthode de connexion hybride fonctionne ainsi ?",
+    "optionA": "Authentification directe",
+    "optionB": "Synchronisation du hachage de mot de passe",
+    "optionC": "Fédération avec AD FS",
+    "optionD": "Authentification unique transparente",
+    "explanation": "Avec la fédération, Entra confie l’authentification à un autre système de confiance comme AD FS. L’authentification directe utilise un agent local pour vérifier le mot de passe."
+  },
+  "AZ305-IDN-004": {
+    "question": "Une entreprise utilise la fédération AD FS. Quelle méthode de connexion de secours Microsoft recommande-t-il d’activer ?",
+    "optionA": "SSO transparent",
+    "optionB": "Connexion par clé d’accès",
+    "optionC": "Un deuxième serveur Entra Connect",
+    "optionD": "Synchronisation du hachage de mot de passe",
+    "explanation": "Microsoft recommande d’activer la synchronisation du hachage de mot de passe en secours de l’authentification directe ou de la fédération. Un serveur Entra Connect en mode intermédiaire assure la continuité de la synchronisation sans fournir d’autre moyen de connexion."
+  },
+  "AZ305-IDN-005": {
+    "question": "Une entreprise utilise l’authentification directe. Quelle détection de Microsoft Entra ID Protection exige aussi la synchronisation du hachage de mot de passe ?",
+    "optionA": "Fuite d’informations d’identification",
+    "optionB": "Déplacement atypique",
+    "optionC": "Propriétés de connexion inhabituelles",
+    "optionD": "Adresse IP anonyme",
+    "explanation": "Le rapport sur les fuites d’informations d’identification exige la synchronisation du hachage de mot de passe. Les détections liées aux connexions utilisent les données de connexion et fonctionnent avec toutes les méthodes hybrides."
+  },
+  "AZ305-IDN-006": {
+    "question": "Une entreprise prévoit d’utiliser l’authentification directe en production pour 20 000 utilisateurs. Combien d’agents d’authentification Microsoft recommande-t-il ?",
+    "optionA": "Un",
+    "optionB": "Trois",
+    "optionC": "Deux",
+    "optionD": "Six",
+    "explanation": "Microsoft recommande trois agents d’authentification directe. Avec un seul agent, une panne de celui-ci bloquerait toutes les connexions cloud."
+  },
+  "AZ305-IDN-007": {
+    "question": "Quel contrôle local l’authentification directe applique-t-elle à la connexion alors que la seule synchronisation du hachage de mot de passe ne l’applique pas ?",
+    "optionA": "Détection des fuites d’informations d’identification",
+    "optionB": "Vérification locale des cartes à puce",
+    "optionC": "Horaires de connexion Active Directory",
+    "optionD": "Synchronisation des groupes Active Directory",
+    "explanation": "L’authentification directe vérifie le mot de passe localement à la connexion. L’état du compte, les stratégies de mot de passe et les horaires s’appliquent. À l’inverse, la détection des fuites exige la synchronisation du hachage de mot de passe."
+  },
+  "AZ305-IDN-008": {
+    "question": "Où une entreprise ne doit-elle PAS installer ses agents d’authentification directe ?",
+    "optionA": "Sur des serveurs joints au domaine",
+    "optionB": "À proximité des contrôleurs de domaine",
+    "optionC": "Sur le serveur Entra Connect",
+    "optionD": "Dans un réseau de périmètre",
+    "explanation": "Microsoft précise que les agents d’authentification directe ne doivent pas être placés dans un réseau de périmètre. Ils fonctionnent sur des serveurs pouvant joindre les contrôleurs de domaine."
+  },
+  "AZ305-IDN-009": {
+    "question": "Quand Microsoft recommande-t-il la fédération de préférence à l’authentification directe pour les identités hybrides ?",
+    "optionA": "Quand Entra ID ne couvre pas un besoin nativement",
+    "optionB": "Quand la stratégie locale de mot de passe doit s’appliquer",
+    "optionC": "Quand les PC du domaine ont besoin du SSO",
+    "optionD": "Quand plus de 100 000 utilisateurs se connectent par jour",
+    "explanation": "La fédération convient si Microsoft Entra ID ne couvre pas nativement un besoin de connexion. L’authentification directe applique la stratégie locale de mot de passe. Le nombre d’utilisateurs ne justifie pas la fédération."
+  },
+  "AZ305-IDN-010": {
+    "question": "Des machines virtuelles sont souvent remplacées. Il faut accorder les accès avant la création de chaque nouvelle machine sans gérer d’informations d’identification. Quelle identité convient ?",
+    "optionA": "Identité managée affectée par le système",
+    "optionB": "Identité managée affectée par l’utilisateur",
+    "optionC": "Principal de service avec secret",
+    "optionD": "Principal de service avec certificat",
+    "explanation": "Une identité managée affectée par l’utilisateur existe indépendamment des ressources. On peut lui accorder les accès avant de créer la machine et la partager entre plusieurs machines. Une identité affectée par le système suit le cycle de vie de sa machine. Les principaux de service proposés exigent de gérer des informations d’identification."
+  },
+  "AZ305-IDN-011": {
+    "question": "Une entreprise doit protéger ses clés Azure Key Vault dans des modules matériels de sécurité. Quel niveau de Key Vault faut-il ?",
+    "optionA": "Standard",
+    "optionB": "Standard avec protection contre la purge",
+    "optionC": "Premium",
+    "optionD": "Standard avec Azure RBAC",
+    "explanation": "Les clés protégées par HSM exigent le niveau Premium d’Azure Key Vault. Au niveau Standard, la protection reste logicielle quels que soient les réglages de suppression ou d’accès."
+  },
+  "AZ305-IDN-012": {
+    "question": "Une entreprise craint qu’un employé efface définitivement des secrets Key Vault supprimés avant la fin du délai de conservation. Quel réglage l’en empêche ?",
+    "optionA": "Suppression réversible",
+    "optionB": "Verrou CanNotDelete",
+    "optionC": "Point de terminaison privé",
+    "optionD": "Protection contre la purge",
+    "explanation": "La protection contre la purge impose un verrou temporel qui empêche même un employé malveillant de purger les éléments supprimés avant la fin du délai. La suppression réversible seule protège des suppressions accidentelles."
+  },
+  "AZ305-IDN-013": {
+    "question": "Une entreprise exploite cinq applications ayant chacune leurs propres secrets. Quelle organisation d’Azure Key Vault recommande Microsoft Learn ?",
+    "optionA": "Un coffre par application",
+    "optionB": "Un coffre par région",
+    "optionC": "Un coffre par locataire",
+    "optionD": "Un coffre par groupe d’administration",
+    "explanation": "Microsoft Learn recommande un coffre distinct par application pour limiter les conséquences d’une compromission. Si un coffre commun est compromis, les secrets de toutes les applications sont exposés."
+  },
+  "AZ305-IDN-014": {
+    "question": "Un architecte doit autoriser l’accès au stockage avant la création des applications web. Quelle identité managée toutes les applications peuvent-elles utiliser ?",
+    "optionA": "Une identité affectée par le système à la première application",
+    "optionB": "Une identité affectée par l’utilisateur créée séparément",
+    "optionC": "Une identité affectée par le système au stockage",
+    "optionD": "Une identité affectée par le système au plan d’hébergement",
+    "explanation": "On peut créer et autoriser à l’avance une identité affectée par l’utilisateur, puis la partager entre les applications. Une identité affectée par le système appartient à sa propre ressource."
+  },
+  "AZ305-IDN-015": {
+    "question": "Sans protection contre la purge, de quoi la suppression réversible de Key Vault protège-t-elle l’entreprise ?",
+    "optionA": "D’une purge malveillante par un employé",
+    "optionB": "De la perte de toute la région Azure",
+    "optionC": "De la suppression accidentelle de secrets",
+    "optionD": "De la lecture des secrets via un point de terminaison public",
+    "explanation": "La suppression réversible protège des suppressions accidentelles. La protection contre la purge ajoute un verrou temporel qui empêche aussi les purges internes malveillantes."
+  },
+  "AZ305-IDN-016": {
+    "question": "Une entreprise veut imposer la MFA par accès conditionnel pour les connexions externes à son réseau. Quelles sont les deux licences qui permettent chacune de le faire ?",
+    "optionA": "Entra ID Free ou Entra ID P1",
+    "optionB": "Entra ID P2 ou M365 Business Basic",
+    "optionC": "M365 Business Basic ou Entra ID Free",
+    "optionD": "Entra ID P1 ou Entra ID P2",
+    "explanation": "Les stratégies d’accès conditionnel exigent Microsoft Entra ID P1 ou P2. Chacune convient. Entra ID Free et Microsoft 365 Business Basic n’incluent ni P1 ni P2."
+  },
+  "AZ305-IDN-017": {
+    "question": "Les responsables doivent périodiquement confirmer qui a encore besoin de rôles sur les ressources Azure gérés dans PIM. Quelle fonctionnalité choisir ?",
+    "optionA": "Révisions d’accès",
+    "optionB": "Accès conditionnel",
+    "optionC": "Packages d’accès",
+    "optionD": "Approbation de l’activation PIM",
+    "explanation": "Les révisions d’accès permettent aux réviseurs désignés de réévaluer les attributions de rôles Azure existantes dans PIM. Elles peuvent être récurrentes."
+  },
+  "AZ305-IDN-018": {
+    "question": "Une entreprise sous Microsoft Entra ID Free veut des règles de connexion selon l’emplacement et l’état de l’appareil. Que doit-elle changer en premier ?",
+    "optionA": "Activer les paramètres de sécurité par défaut",
+    "optionB": "Acheter des licences P1 ou P2",
+    "optionC": "Activer Privileged Identity Management",
+    "optionD": "Déployer la synchronisation Entra Connect",
+    "explanation": "L’accès conditionnel exige Microsoft Entra ID P1 ou P2. Les paramètres de sécurité par défaut appliquent des protections fixes sans règles par emplacement ou état de l’appareil."
+  },
+  "AZ305-IDN-019": {
+    "question": "Un architecte prépare des révisions d’accès Microsoft Entra. Quel élément ne peut PAS être révisé ainsi ?",
+    "optionA": "Appartenance aux groupes",
+    "optionB": "Accès aux applications d’entreprise",
+    "optionC": "Clés d’accès des comptes de stockage",
+    "optionD": "Attributions de packages d’accès",
+    "explanation": "Ces révisions couvrent les groupes, les applications, les packages d’accès et les rôles Microsoft Entra et de ressources Azure gérés dans PIM. Une clé de compte de stockage est un secret partagé sans attribution individuelle."
+  },
+  "AZ305-IDN-020": {
+    "question": "Un partenaire accepte une invitation Microsoft Entra B2B. Qui gère normalement les informations d’identification et qui contrôle l’accès à l’application partagée ?",
+    "optionA": "L’hôte gère les identifiants, le partenaire contrôle l’accès",
+    "optionB": "Le partenaire gère les deux",
+    "optionC": "L’hôte gère les deux",
+    "optionD": "Le partenaire gère les identifiants, l’hôte contrôle l’accès",
+    "explanation": "Les invités utilisent leur propre identité, gérée par le partenaire ou son fournisseur d’identité. L’organisation qui invite contrôle l’accès à son application."
+  },
+  "AZ305-GOV-001": {
+    "question": "Une entreprise conçoit une hiérarchie de groupes d’administration. Combien de niveaux peut-elle comporter, hors racine et abonnements ?",
+    "optionA": "Six",
+    "optionB": "Quatre",
+    "optionC": "Huit",
+    "optionD": "Dix",
+    "explanation": "Une hiérarchie de groupes d’administration accepte jusqu’à six niveaux de profondeur, sans compter la racine ni les abonnements."
+  },
+  "AZ305-GOV-002": {
+    "question": "Une entreprise n’a défini aucun groupe d’administration par défaut. Où sont placés ses nouveaux abonnements ?",
+    "optionA": "Dans un groupe d’administration Sandbox",
+    "optionB": "Sous le groupe d’administration racine",
+    "optionC": "Sous le groupe supérieur du créateur",
+    "optionD": "Dans le groupe de plateforme",
+    "explanation": "Les nouveaux abonnements sont placés sous le groupe d’administration racine sauf si un autre groupe par défaut est configuré."
+  },
+  "AZ305-GOV-003": {
+    "question": "Un architecte prépare une hiérarchie de groupes d’administration. Quel nombre de niveaux le Cloud Adoption Framework juge-t-il idéal ?",
+    "optionA": "Un à deux",
+    "optionB": "Cinq à six",
+    "optionC": "Trois à quatre",
+    "optionD": "Six, la limite de la plateforme",
+    "explanation": "Le Cloud Adoption Framework recommande une hiérarchie peu profonde, idéalement trois à quatre niveaux. Six est la limite technique, pas un objectif."
+  },
+  "AZ305-GOV-004": {
+    "question": "Une charge de travail exige des environnements distincts de développement, de test et de production. Comment le Cloud Adoption Framework recommande-t-il de les séparer ?",
+    "optionA": "Par groupe d’administration",
+    "optionB": "Par groupe de ressources",
+    "optionC": "Par région Azure",
+    "optionD": "Par abonnement",
+    "explanation": "Le Cloud Adoption Framework sépare les environnements de développement, de test et de production par abonnement plutôt que par groupe d’administration."
+  },
+  "AZ305-GOV-005": {
+    "question": "Une entreprise souhaite reproduire son organigramme avec des groupes d’administration. À quoi servent ces groupes selon le Cloud Adoption Framework ?",
+    "optionA": "À affecter des stratégies Azure Policy",
+    "optionB": "À séparer développement et production",
+    "optionC": "À accorder des rôles RBAC aux équipes applicatives",
+    "optionD": "À reproduire les liens hiérarchiques",
+    "explanation": "Les groupes servent à affecter des stratégies. Ils ne reproduisent ni l’organigramme ni la facturation. Les abonnements séparent les environnements et les équipes des charges de travail ne reçoivent pas de rôles RBAC au niveau des groupes d’administration."
+  },
+  "AZ305-GOV-006": {
+    "question": "Une multinationale demande un groupe d’administration par région Azure. Dans quel cas le Cloud Adoption Framework le préconise-t-il ?",
+    "optionA": "Chaque région a son propre budget",
+    "optionB": "La résidence des données l’exige",
+    "optionC": "Chaque région a sa propre équipe informatique",
+    "optionD": "La latence varie selon la région",
+    "explanation": "Le Cloud Adoption Framework ne prévoit de groupes d’administration régionaux que si les exigences de résidence des données l’imposent."
+  },
+  "AZ305-GOV-007": {
+    "question": "Une équipe gère les ressources de sa charge de travail. À quelle étendue le Cloud Adoption Framework déconseille-t-il de lui accorder des rôles RBAC ?",
+    "optionA": "Abonnement",
+    "optionB": "Groupe de ressources",
+    "optionC": "Groupe d’administration",
+    "optionD": "Ressource individuelle",
+    "explanation": "Le Cloud Adoption Framework déconseille d’accorder aux équipes des charges de travail des rôles Azure RBAC au niveau du groupe d’administration."
+  },
+  "AZ305-GOV-008": {
+    "question": "Une charge de travail doit respecter des contrôles PCI qui ne concernent pas les autres. Que suggère Microsoft Learn ?",
+    "optionA": "Un groupe de ressources dédié",
+    "optionB": "Une région Azure dédiée",
+    "optionC": "Un locataire Entra dédié",
+    "optionD": "Un abonnement dédié",
+    "explanation": "Un abonnement dédié convient si la charge exige des stratégies supplémentaires, comme les contrôles PCI, ou si elle dépasserait les limites d’un abonnement."
+  },
+  "AZ305-GOV-009": {
+    "question": "Les nouveaux abonnements doivent rejoindre automatiquement le groupe d’administration Sandbox. Où un administrateur configure-t-il cela dans le portail ?",
+    "optionA": "Paramètres du groupe d’administration racine",
+    "optionB": "Paramètres du groupe d’administration Sandbox",
+    "optionC": "Affectations de stratégies de l’abonnement",
+    "optionD": "Paramètres du compte de facturation",
+    "explanation": "Modifiez le groupe d’administration par défaut dans les paramètres du groupe racine. Sinon les nouveaux abonnements rejoignent la racine."
+  },
+  "AZ305-GOV-010": {
+    "question": "Une entreprise utilise trois régions Azure sans contrainte de résidence des données et sépare développement et production. Quelle architecture suit le Cloud Adoption Framework ?",
+    "optionA": "Aucun groupe régional, environnements par groupe d’administration",
+    "optionB": "Aucun groupe régional, environnements par abonnement",
+    "optionC": "Un groupe par région, environnements par abonnement",
+    "optionD": "Un groupe par région, environnements par groupe d’administration",
+    "explanation": "Le Cloud Adoption Framework réserve les groupes régionaux aux contraintes de résidence des données. Il sépare développement et production par abonnement plutôt que par groupe d’administration."
+  },
+  "AZ305-GOV-011": {
+    "question": "Une équipe utilise trois abonnements sous un même groupe d’administration pour sa charge de travail. Où affecter son rôle Azure RBAC selon les recommandations du Cloud Adoption Framework sur ces groupes ?",
+    "optionA": "Sur ce groupe d’administration",
+    "optionB": "Sur le groupe d’administration racine",
+    "optionC": "Sur chaque abonnement",
+    "optionD": "Sur un groupe de ressources commun",
+    "explanation": "Le Cloud Adoption Framework déconseille d’accorder des rôles Azure RBAC aux équipes des charges de travail au niveau du groupe d’administration. Le rôle s’affecte donc aux abonnements."
+  },
+  "AZ305-GOV-012": {
+    "question": "Une charge partage un abonnement avec d’autres et dépassera une limite impossible à relever. Que suggère Microsoft Learn ?",
+    "optionA": "Utiliser un nouveau groupe de ressources",
+    "optionB": "Utiliser un nouveau groupe d’administration",
+    "optionC": "La répartir sur deux régions",
+    "optionD": "La déplacer vers un nouvel abonnement",
+    "explanation": "Un abonnement dédié convient si la charge exige des stratégies supplémentaires ou dépasserait les limites d’un abonnement. Ni les groupes de ressources ni les groupes d’administration ne modifient ces limites."
+  },
+  "AZ305-GOV-013": {
+    "question": "Une entreprise prévoit des groupes d’administration Finance, RH et Ventes, car chaque service reçoit sa propre facture. Que conseille le Cloud Adoption Framework ?",
+    "optionA": "Regrouper par besoins de stratégie",
+    "optionB": "Regrouper par environnement",
+    "optionC": "Regrouper par facture de service",
+    "optionD": "Regrouper par région Azure",
+    "explanation": "Le Cloud Adoption Framework utilise les groupes d’administration pour affecter des stratégies. Ils n’ont pas vocation à reproduire la facturation ni l’organigramme."
+  },
+  "AZ305-GOV-014": {
+    "question": "Une entreprise doit empêcher quiconque, même les propriétaires, de créer des machines virtuelles hors des régions autorisées. Quel contrôle choisir ?",
+    "optionA": "Un rôle Azure RBAC personnalisé",
+    "optionB": "Azure Policy avec effet deny",
+    "optionC": "Un verrou ReadOnly sur l’abonnement",
+    "optionD": "Un rôle RBAC sur le groupe d’administration",
+    "explanation": "Azure Policy évalue l’état de la ressource quel que soit l’auteur du changement, donc bloque aussi un propriétaire. Azure RBAC définit les actions permises et un propriétaire peut s’accorder davantage de droits."
+  },
+  "AZ305-GOV-015": {
+    "question": "Que contrôle Azure RBAC qu’Azure Policy ne contrôle pas ?",
+    "optionA": "Les références SKU autorisées pour les ressources",
+    "optionB": "Les régions autorisées pour les ressources",
+    "optionC": "Les actions permises aux utilisateurs",
+    "optionD": "Les étiquettes obligatoires des ressources",
+    "explanation": "Azure RBAC définit les actions qu’un utilisateur peut effectuer. Azure Policy évalue l’état de la ressource, notamment sa référence SKU, sa région ou ses étiquettes."
+  },
+  "AZ305-GOV-016": {
+    "question": "Une stratégie ajoute une étiquette manquante, mais les ressources existantes restent non conformes après affectation. Comment les rendre conformes ?",
+    "optionA": "Réaffecter la stratégie",
+    "optionB": "Lancer une analyse de conformité à la demande",
+    "optionC": "Élargir la portée de l’affectation",
+    "optionD": "Exécuter une tâche de correction",
+    "explanation": "Une tâche de correction met les ressources existantes en conformité. L’affectation seule ne suffit pas et une analyse se limite à les réévaluer."
+  },
+  "AZ305-GOV-017": {
+    "question": "Une stratégie deployIfNotExists est affectée à un abonnement où 200 machines virtuelles existantes n’ont pas le réglage voulu. Que leur arrive-t-il ?",
+    "optionA": "Elles attendent une tâche de correction",
+    "optionB": "Elles sont corrigées sous 24 heures",
+    "optionC": "Leur démarrage est bloqué",
+    "optionD": "Elles sont redéployées dans la nuit",
+    "explanation": "L’affectation seule ne corrige pas les ressources existantes. Les machines restent signalées comme non conformes jusqu’à l’exécution d’une tâche de correction."
+  },
+  "AZ305-GOV-018": {
+    "question": "Les ressources doivent porter l’étiquette de centre de coûts de leur groupe de ressources. Comment procéder ?",
+    "optionA": "Compter sur l’héritage par défaut des étiquettes",
+    "optionB": "Appliquer l’étiquette via Azure Policy",
+    "optionC": "Étiqueter l’abonnement",
+    "optionD": "Utiliser un verrou CanNotDelete",
+    "explanation": "Les ressources n’héritent pas des étiquettes du groupe de ressources ni de l’abonnement. Azure Policy permet de les exiger ou de les réappliquer."
+  },
+  "AZ305-GOV-019": {
+    "question": "Un architecte ajoute Owner=Finance à un groupe de ressources. Que deviennent les ressources déjà présentes ?",
+    "optionA": "Toutes reçoivent l’étiquette sous une heure",
+    "optionB": "Seules les nouvelles ressources la reçoivent",
+    "optionC": "Aucune ressource ne reçoit l’étiquette",
+    "optionD": "Seules les ressources sans étiquette la reçoivent",
+    "explanation": "Les ressources n’héritent pas des étiquettes du groupe. Azure Policy permet de les exiger ou de les réappliquer."
+  },
+  "AZ305-GOV-020": {
+    "question": "Une entreprise prévoit d’affecter la plupart de ses stratégies Azure au groupe d’administration racine. Que recommande le Cloud Adoption Framework ?",
+    "optionA": "Y placer les stratégies de base et des charges de travail",
+    "optionB": "Tout y affecter avec une portée définie par étiquette",
+    "optionC": "Tout y affecter puis exempter des abonnements",
+    "optionD": "Limiter au minimum les affectations à la racine",
+    "explanation": "Le Cloud Adoption Framework recommande de réduire au minimum les affectations de stratégies au groupe d’administration racine."
+  },
+  "AZ305-MON-001": {
+    "question": "Une entreprise doit envoyer des journaux de ressources Azure à un SIEM Splunk hors Azure. Quelle destination choisir dans les paramètres de diagnostic ?",
+    "optionA": "Hub d’événements",
+    "optionB": "Compte de stockage",
+    "optionC": "Espace de travail Log Analytics",
+    "optionD": "Application Insights",
+    "explanation": "Pour alimenter un SIEM ou un outil externe à Azure, les paramètres de diagnostic diffusent les journaux vers un hub d’événements. Un compte de stockage sert à l’archivage."
+  },
+  "AZ305-MON-002": {
+    "question": "Les journaux de ressources doivent être archivés sept ans et seront rarement lus. Quelle destination de diagnostic choisir ?",
+    "optionA": "Hub d’événements",
+    "optionB": "Compte de stockage",
+    "optionC": "Application Insights",
+    "optionD": "Point de terminaison de collecte de données",
+    "explanation": "L’envoi vers un compte de stockage permet d’archiver les données. Un hub d’événements les transmet en continu à un autre outil."
+  },
+  "AZ305-MON-003": {
+    "question": "Une entreprise doit collecter les journaux d’événements Windows de ses machines virtuelles Azure dans Log Analytics. Que faut-il ?",
+    "optionA": "Un paramètre de diagnostic par machine",
+    "optionB": "Des diagnostics de démarrage par machine",
+    "optionC": "L’agent Azure Monitor et une règle de collecte de données",
+    "optionD": "Une règle d’exportation du journal d’activité",
+    "explanation": "Les données du système invité comme les événements Windows, Syslog et les compteurs de performances nécessitent l’agent Azure Monitor avec une règle de collecte. Les paramètres de diagnostic de la machine couvrent les données de plateforme de l’hôte."
+  },
+  "AZ305-MON-004": {
+    "question": "Quel service Microsoft recommande-t-il pour imposer l’affectation d’une règle de collecte Azure Monitor à un parc de machines virtuelles ?",
+    "optionA": "Alertes Azure Monitor",
+    "optionB": "Azure Advisor",
+    "optionC": "Paramètres de diagnostic Azure Monitor",
+    "optionD": "Azure Policy",
+    "explanation": "Azure Policy permet d’imposer les affectations à grande échelle. Une association de ressources relie une règle de collecte de données à une machine."
+  },
+  "AZ305-MON-005": {
+    "question": "Une entreprise doit suivre une requête de l’interface web à un appel de base de données en passant par une API. Quel service le permet ?",
+    "optionA": "Application Insights",
+    "optionB": "VM insights",
+    "optionC": "Network Watcher",
+    "optionD": "Journal d’activité",
+    "explanation": "Application Insights assure le traçage distribué entre les composants de l’application. VM insights montre les performances et dépendances des machines sans retracer une requête individuelle."
+  },
+  "AZ305-MON-006": {
+    "question": "Laquelle de ces sources nécessite l’agent Azure Monitor pour la collecte ?",
+    "optionA": "Journal d’activité de l’abonnement",
+    "optionB": "Syslog des machines virtuelles Linux",
+    "optionC": "Métriques de plateforme du processeur hôte",
+    "optionD": "Journaux de ressources Key Vault",
+    "explanation": "Les données du système invité comme Syslog, les événements Windows et les compteurs de performances exigent l’agent Azure Monitor avec une règle de collecte. Azure fournit directement le journal d’activité, les métriques de plateforme et les journaux de ressources."
+  },
+  "AZ305-MON-007": {
+    "question": "Une entreprise exploite des workflows Logic Apps et des fonctions Azure. Quel outil Microsoft Learn indique-t-il pour surveiller les fonctions ?",
+    "optionA": "Historique d’exécution du portail Azure",
+    "optionB": "Rubriques système Event Grid",
+    "optionC": "Application Insights",
+    "optionD": "Journaux Network Watcher",
+    "explanation": "Microsoft Learn indique Application Insights pour Azure Functions. Les exécutions Logic Apps se surveillent dans le portail Azure et les journaux Azure Monitor."
+  },
+  "AZ305-MON-008": {
+    "question": "Selon Microsoft Learn, où surveille-t-on les exécutions des workflows Logic Apps ?",
+    "optionA": "Application Insights uniquement",
+    "optionB": "Rubriques système Event Grid",
+    "optionC": "Rapports Azure Advisor",
+    "optionD": "Portail et journaux Azure Monitor",
+    "explanation": "Les exécutions Logic Apps se surveillent dans le portail Azure et les journaux Azure Monitor. Azure Functions utilise Application Insights."
+  },
+  "AZ305-MON-009": {
+    "question": "Un architecte a isolé un passage en caisse lent dans Application Insights. Quelle vue montre la requête sur tous les composants, avec dépendances et détails des exceptions ?",
+    "optionA": "Diagnostics de transaction",
+    "optionB": "Performances",
+    "optionC": "Recherche",
+    "optionD": "Échecs",
+    "explanation": "Les diagnostics de transaction montrent l’opération de bout en bout. Les autres vues aident à trouver les opérations lentes, les éléments de télémétrie individuels ou les échecs à examiner."
+  },
+  "AZ305-MON-010": {
+    "question": "Quelle destination de diagnostic permet à un SIEM externe d’ingérer en continu les journaux de ressources Azure ?",
+    "optionA": "Espace de travail Log Analytics",
+    "optionB": "Azure Event Hubs",
+    "optionC": "Compte de stockage Azure",
+    "optionD": "Magasin de métriques Azure Monitor",
+    "explanation": "Les paramètres de diagnostic envoient les événements à Event Hubs pour l’ingestion externe. Un compte de stockage sert à l’archivage."
+  },
+  "AZ305-MON-011": {
+    "question": "Une entreprise a 12 abonnements dans trois régions, sans contrainte de souveraineté, de coût de transfert ou d’accès. Combien d’espaces de travail Log Analytics Microsoft Learn recommande-t-il ?",
+    "optionA": "3",
+    "optionB": "12",
+    "optionC": "1",
+    "optionD": "36",
+    "explanation": "Microsoft Learn recommande un seul espace de travail Log Analytics central tant qu’aucune exigence ne justifie d’en ajouter."
+  },
+  "AZ305-MON-012": {
+    "question": "Quelle raison justifie un deuxième espace de travail Log Analytics selon Microsoft Learn ?",
+    "optionA": "L’ingestion dépasse 1 To par jour",
+    "optionB": "Chaque équipe veut ses propres requêtes",
+    "optionC": "Les requêtes ralentissent avec le temps",
+    "optionD": "Les journaux doivent rester dans un pays",
+    "explanation": "La souveraineté des données, les frais de transfert sortant à éviter ou la séparation des données de groupes qui ne doivent pas se voir justifient des espaces distincts. Le volume seul ne le justifie pas."
+  },
+  "AZ305-MON-013": {
+    "question": "Dans un espace Log Analytics partagé, chaque équipe applicative doit interroger uniquement les journaux de ses ressources. Quel mode d’accès convient ?",
+    "optionA": "Accès en contexte de ressource",
+    "optionB": "Accès en contexte d’espace de travail",
+    "optionC": "Un espace de travail par équipe",
+    "optionD": "Rôle Lecteur de l’espace pour tous",
+    "explanation": "Le contexte de ressource limite la lecture aux journaux des ressources accessibles à l’utilisateur, sans autorisation globale sur l’espace. Un espace par équipe ne respecterait pas l’exigence de partage."
+  },
+  "AZ305-MON-014": {
+    "question": "En contexte de ressource dans Log Analytics, quelle autorisation faut-il pour lire les journaux d’une machine virtuelle ?",
+    "optionA": "Lecteur de l’espace de travail",
+    "optionB": "Accès en lecture à cette machine",
+    "optionC": "Contributeur Log Analytics",
+    "optionD": "Propriétaire de l’abonnement",
+    "explanation": "Le contexte de ressource permet de lire les journaux des ressources accessibles sans autorisation sur l’ensemble de l’espace de travail."
+  },
+  "AZ305-MON-015": {
+    "question": "Des machines virtuelles de la région USA Est envoient leurs journaux à un espace en Europe Ouest. Les transferts coûtent cher. Quelle solution Microsoft Learn préconise-t-il dans ce cas ?",
+    "optionA": "Relever le plafond quotidien de l’espace",
+    "optionB": "Envoyer les journaux USA Est via un hub d’événements",
+    "optionC": "Ajouter un espace en région USA Est",
+    "optionD": "Utiliser le plan de journaux De base",
+    "explanation": "Éviter des frais de transfert de données sortantes figure parmi les raisons que donne Microsoft Learn pour séparer les espaces Log Analytics."
+  },
+  "AZ305-MON-016": {
+    "question": "Une entreprise doit chiffrer ses données Log Analytics avec ses propres clés. Que lui faut-il ?",
+    "optionA": "Key Vault Standard seul",
+    "optionB": "Un espace par clé",
+    "optionC": "Le plan de journaux De base",
+    "optionD": "Un cluster dédié",
+    "explanation": "L’utilisation de clés gérées par le client pour les données Log Analytics exige un cluster dédié."
+  },
+  "AZ305-REL-001": {
+    "question": "Une entreprise prévoit une seule base Azure SQL dont la taille atteindra 20 To. Quel niveau de service convient ?",
+    "optionA": "Hyperscale",
+    "optionB": "Critique pour l’entreprise",
+    "optionC": "Usage général",
+    "optionD": "Premium (DTU)",
+    "explanation": "Dans Azure SQL Database, les niveaux Usage général et Critique pour l’entreprise acceptent jusqu’à 4 To par base, et Hyperscale jusqu’à 128 To."
+  },
+  "AZ305-REL-002": {
+    "question": "Une application OLTP sur Azure SQL Database exige une latence de stockage de 1 à 2 ms. Quel niveau vCore convient ?",
+    "optionA": "Usage général",
+    "optionB": "Critique pour l’entreprise",
+    "optionC": "Usage général serverless",
+    "optionD": "Standard (DTU)",
+    "explanation": "La latence de stockage est de 1 à 2 ms au niveau Critique pour l’entreprise, contre 5 à 10 ms au niveau Usage général."
+  },
+  "AZ305-REL-003": {
+    "question": "Une entreprise dimensionne une base Azure SQL Database au niveau Usage général. Quelle taille maximale peut atteindre une base ?",
+    "optionA": "1 To",
+    "optionB": "16 To",
+    "optionC": "4 To",
+    "optionD": "128 To",
+    "explanation": "Les niveaux Usage général et Critique pour l’entreprise acceptent jusqu’à 4 To par base. La limite de 128 To concerne Hyperscale."
+  },
+  "AZ305-REL-004": {
+    "question": "Une application utilise le modèle vCore d’Azure SQL Database et exige des tables OLTP en mémoire. Quel niveau faut-il ?",
+    "optionA": "Niveau Usage général",
+    "optionB": "Calcul serverless",
+    "optionC": "Usage général avec redondance de zone",
+    "optionD": "Niveau Critique pour l’entreprise",
+    "explanation": "Les tables OLTP en mémoire d’Azure SQL Database exigent le niveau Critique pour l’entreprise."
+  },
+  "AZ305-REL-005": {
+    "question": "Quelle latence de stockage prévoir avec Azure SQL Database au niveau Usage général ?",
+    "optionA": "5 à 10 ms",
+    "optionB": "1 à 2 ms",
+    "optionC": "Moins de 0,5 ms",
+    "optionD": "20 à 30 ms",
+    "explanation": "La latence de stockage est de 5 à 10 ms au niveau Usage général, contre 1 à 2 ms au niveau Critique pour l’entreprise."
+  },
+  "AZ305-REL-006": {
+    "question": "Une base Hyperscale envoie les requêtes de rapports à des réplicas en lecture seule. Hors réplicas nommés, combien peut-elle en avoir ?",
+    "optionA": "Un",
+    "optionB": "Quatre",
+    "optionC": "Deux",
+    "optionD": "Huit",
+    "explanation": "Hyperscale accepte jusqu’à quatre réplicas pour la montée en charge horizontale en lecture."
+  },
+  "AZ305-REL-007": {
+    "question": "Une base Azure SQL de développement reste inactive presque toute la journée avec de brefs pics. Quel mode de calcul facture à la seconde d’utilisation ?",
+    "optionA": "Approvisionné",
+    "optionB": "DTU De base",
+    "optionC": "Serverless",
+    "optionD": "Hyperscale approvisionné",
+    "explanation": "Le calcul serverless d’Azure SQL Database adapte automatiquement sa capacité et facture à la seconde le calcul utilisé. En mode approvisionné, la capacité est facturée même inutilisée."
+  },
+  "AZ305-REL-008": {
+    "question": "Une entreprise souhaite appliquer Azure Hybrid Benefit à ses licences SQL Server pour de nouvelles bases Azure SQL. Quel niveau ne le permet pas ?",
+    "optionA": "Usage général",
+    "optionB": "Critique pour l’entreprise",
+    "optionC": "Critique pour l’entreprise avec redondance de zone",
+    "optionD": "Hyperscale",
+    "explanation": "Azure Hybrid Benefit n’est pas disponible pour les nouvelles bases Hyperscale."
+  },
+  "AZ305-REL-009": {
+    "question": "Une base Critique pour l’entreprise nécessite un réplica en lecture seule pour les rapports sans frais supplémentaires. Que choisir ?",
+    "optionA": "Montée en charge horizontale en lecture",
+    "optionB": "Géoréplication active",
+    "optionC": "Un réplica nommé Hyperscale",
+    "optionD": "Une copie nocturne de la base",
+    "explanation": "Les niveaux Critique pour l’entreprise et Premium offrent un réplica en lecture seule sans supplément via la montée en charge horizontale en lecture. La géoréplication active ajoute une base secondaire facturée."
+  },
+  "AZ305-REL-010": {
+    "question": "Quels niveaux Azure SQL Database utilisent des SSD locaux avec jusqu’à trois réplicas secondaires ?",
+    "optionA": "Usage général et Standard",
+    "optionB": "Critique pour l’entreprise et Premium",
+    "optionC": "Critique pour l’entreprise et Standard",
+    "optionD": "Usage général et Premium",
+    "explanation": "Usage général, De base et Standard utilisent un stockage distant. Critique pour l’entreprise et Premium utilisent des SSD locaux avec jusqu’à trois réplicas secondaires."
+  },
+  "AZ305-REL-011": {
+    "question": "Où une base Azure SQL Database de niveau Usage général conserve-t-elle ses fichiers de données ?",
+    "optionA": "Sur un SSD local de chaque réplica",
+    "optionB": "Sur trois réplicas secondaires",
+    "optionC": "Sur un stockage distant",
+    "optionD": "Dans la mémoire du nœud de calcul",
+    "explanation": "Usage général, De base et Standard utilisent un stockage distant. Critique pour l’entreprise et Premium utilisent des SSD locaux avec jusqu’à trois réplicas secondaires."
+  },
+  "AZ305-REL-012": {
+    "question": "Un éditeur SaaS héberge 200 bases clients aux pics d’activité variables et imprévisibles. Quelle fonctionnalité Azure SQL minimise les coûts ?",
+    "optionA": "Requête élastique",
+    "optionB": "Gestionnaire de cartes de partitions",
+    "optionC": "Réplica nommé Hyperscale",
+    "optionD": "Pool élastique",
+    "explanation": "Les pools élastiques conviennent à de nombreuses bases à demande variable et imprévisible. La capacité du pool est facturée à l’heure sans frais par base. La requête élastique interroge plusieurs bases et le gestionnaire de cartes gère la répartition des données."
+  },
+  "AZ305-REL-013": {
+    "question": "Comment sont facturées les bases d’un pool élastique Azure SQL Database ?",
+    "optionA": "À l’heure selon la capacité du pool",
+    "optionB": "À l’heure par base",
+    "optionC": "À la seconde de calcul",
+    "optionD": "Par transaction exécutée",
+    "explanation": "La tarification horaire dépend de la capacité du pool sans frais individuels par base. La facturation à la seconde correspond au calcul serverless."
+  },
+  "AZ305-REL-014": {
+    "question": "Les données doivent résider dans différents pays et chaque partie doit pouvoir évoluer indépendamment. Quelle architecture Azure SQL Database convient ?",
+    "optionA": "Une base Hyperscale unique",
+    "optionB": "Partitionnement horizontal avec gestionnaire de cartes de partitions",
+    "optionC": "Géoréplication active",
+    "optionD": "Requête élastique sur des réplicas",
+    "explanation": "Le partitionnement horizontal avec gestionnaire de cartes convient à des emplacements différents ou à une mise à l’échelle indépendante des partitions. La géoréplication copie la base entière."
+  },
+  "AZ305-REL-015": {
+    "question": "Des rapports mensuels doivent interroger des données réparties entre plusieurs bases Azure SQL. Quelle fonctionnalité le permet ?",
+    "optionA": "Montée en charge horizontale en lecture",
+    "optionB": "Géoréplication active",
+    "optionC": "Requête élastique",
+    "optionD": "Pool élastique",
+    "explanation": "La requête élastique permet aux rapports d’interroger plusieurs bases Azure SQL. Un pool élastique partage la capacité sans fournir de requête interbases."
+  },
+  "AZ305-REL-016": {
+    "question": "Une entreprise migre sans refonte une application SQL Server qui utilise des travaux SQL Server Agent et des serveurs liés. Quelle cible PaaS convient ?",
+    "optionA": "Azure SQL Database Hyperscale",
+    "optionB": "Azure SQL Database serverless",
+    "optionC": "Pool élastique Azure SQL",
+    "optionD": "SQL Managed Instance",
+    "explanation": "SQL Managed Instance convient aux migrations sans refonte qui nécessitent des fonctionnalités d’instance comme SQL Server Agent, CLR, Database Mail, Service Broker ou les serveurs liés."
+  },
+  "AZ305-REL-017": {
+    "question": "Quel besoin applicatif oriente une migration SQL Server vers SQL Managed Instance plutôt que vers Azure SQL Database ?",
+    "optionA": "Alertes envoyées par Database Mail",
+    "optionB": "Jusqu’à 4 To de données",
+    "optionC": "Restauration à un instant donné",
+    "optionD": "Un réplica en lecture seule",
+    "explanation": "SQL Managed Instance convient aux fonctionnalités d’instance telles que Database Mail, SQL Server Agent, CLR, Service Broker et les serveurs liés."
+  },
+  "AZ305-REL-018": {
+    "question": "Une base Azure SQL, ses sauvegardes et ses journaux doivent être chiffrés au repos sans modifier l’application. Que faire ?",
+    "optionA": "Activer Always Encrypted",
+    "optionB": "Utiliser le chiffrement TDE par défaut",
+    "optionC": "Ajouter le masquage dynamique des données",
+    "optionD": "Chiffrer les données dans l’application",
+    "explanation": "Le chiffrement transparent des données (TDE) chiffre au repos la base, ses sauvegardes et ses journaux sans modifier l’application. Il est activé par défaut."
+  },
+  "AZ305-REL-019": {
+    "question": "Le support ne doit voir que les quatre derniers chiffres des numéros de carte et les données stockées doivent rester intactes. Quelle fonctionnalité convient ?",
+    "optionA": "Chiffrement transparent des données",
+    "optionB": "Always Encrypted",
+    "optionC": "Masquage dynamique des données",
+    "optionD": "Sécurité au niveau des lignes",
+    "explanation": "Le masquage dynamique cache les valeurs dans les résultats des requêtes sans modifier les données stockées. Always Encrypted modifie les données stockées et masque la valeur entière."
+  },
+  "AZ305-REL-020": {
+    "question": "Quelle fonctionnalité Azure SQL Database protège les sauvegardes et journaux de transactions au repos sans changer l’application ?",
+    "optionA": "Always Encrypted",
+    "optionB": "Sécurité de la couche de transport (TLS)",
+    "optionC": "Masquage dynamique des données",
+    "optionD": "Chiffrement transparent des données",
+    "explanation": "Le chiffrement transparent des données couvre la base, ses sauvegardes et ses journaux de transactions sans exiger de modification de l’application."
+  },
+  "AZ305-NRL-001": {
+    "question": "Une application IoT écrit des millions de petits objets par heure et exige une faible latence. Quel type de compte de stockage convient ?",
+    "optionA": "Objets blob de blocs Premium",
+    "optionB": "Usage général v2 Standard",
+    "optionC": "Objets blob de pages Premium",
+    "optionD": "Partages de fichiers Premium",
+    "explanation": "Les comptes d’objets blob de blocs Premium conviennent aux débits de transactions élevés, aux petits objets et aux faibles latences. Les objets blob de pages stockent des données de type disque."
+  },
+  "AZ305-NRL-002": {
+    "question": "Une entreprise déplace des objets blob vers le niveau d’accès Cold (froid). Combien de temps doivent-ils y rester pour éviter des frais de suppression anticipée ?",
+    "optionA": "30 jours",
+    "optionB": "90 jours",
+    "optionC": "60 jours",
+    "optionD": "180 jours",
+    "explanation": "Les durées minimales sont de 30 jours pour Cool, 90 jours pour Cold et 180 jours pour Archive."
+  },
+  "AZ305-NRL-003": {
+    "question": "Selon Microsoft, combien de temps peut prendre la réhydratation d’un objet blob Azure archivé vers un niveau en ligne ?",
+    "optionA": "Jusqu’à 4 heures",
+    "optionB": "Jusqu’à 24 heures",
+    "optionC": "Jusqu’à 15 heures",
+    "optionD": "Jusqu’à 1 heure",
+    "explanation": "La lecture des données archivées exige d’abord leur réhydratation. Selon la priorité, elle peut durer jusqu’à 15 heures, ce qui compromet un délai de quatre heures."
+  },
+  "AZ305-NRL-004": {
+    "question": "Quelle opération la gestion du cycle de vie du Stockage Blob Azure ne peut-elle PAS effectuer ?",
+    "optionA": "Déplacer des objets blob vers le niveau Cool",
+    "optionB": "Déplacer des objets blob vers le niveau Archive",
+    "optionC": "Supprimer les objets blob au-delà d’un certain âge",
+    "optionD": "Réhydrater les objets blob archivés",
+    "explanation": "La gestion du cycle de vie permet de déplacer les objets blob et de les faire expirer, mais elle ne peut pas réhydrater les objets archivés."
+  },
+  "AZ305-NRL-005": {
+    "question": "Une entreprise a besoin de géoredondance et du niveau Archive dans le même compte de stockage. Quelle option convient ?",
+    "optionA": "GRS",
+    "optionB": "ZRS",
+    "optionC": "GZRS",
+    "optionD": "RA-GZRS",
+    "explanation": "Le niveau Archive est indisponible pour les comptes ZRS, GZRS et RA-GZRS. Parmi ces choix, seul GRS combine géoredondance et archivage."
+  },
+  "AZ305-NRL-006": {
+    "question": "Une entreprise veut des partages de fichiers Azure sur SSD. Quelles options de redondance sont possibles ?",
+    "optionA": "LRS, ZRS ou GRS",
+    "optionB": "LRS ou ZRS uniquement",
+    "optionC": "GRS ou GZRS uniquement",
+    "optionD": "Toute option de redondance",
+    "explanation": "Les partages Azure sur SSD acceptent uniquement LRS et ZRS. Les partages GRS ou GZRS nécessitent donc des disques HDD."
+  },
+  "AZ305-NRL-007": {
+    "question": "Une entreprise migre un NAS d’entreprise qui dessert des charges SAP HANA sensibles à la latence. Quel service de fichiers convient ?",
+    "optionA": "Partages Azure Files sur HDD",
+    "optionB": "Stockage Blob avec NFS",
+    "optionC": "Azure NetApp Files",
+    "optionD": "Azure File Sync",
+    "explanation": "Azure NetApp Files convient aux migrations de NAS d’entreprise et aux charges sensibles à la latence comme SAP HANA."
+  },
+  "AZ305-NRL-008": {
+    "question": "Une application multimédia lit de gros fichiers du début à la fin et écrit rarement. Quel service Microsoft Learn suggère-t-il ?",
+    "optionA": "Azure Files",
+    "optionB": "Disques managés",
+    "optionC": "Stockage Table",
+    "optionD": "Stockage Blob",
+    "explanation": "Le Stockage Blob convient aux gros volumes lus surtout de façon séquentielle. Azure Files convient aux accès aléatoires."
+  },
+  "AZ305-NRL-009": {
+    "question": "Il faut régler séparément les IOPS et le débit du disque d’une machine virtuelle de base de données, indépendamment de sa taille et sans interruption. Que choisir ?",
+    "optionA": "SSD Premium v2, régler chaque valeur",
+    "optionB": "SSD Premium v2, changer de niveau de performance",
+    "optionC": "SSD Premium, régler chaque valeur",
+    "optionD": "SSD Premium, changer de niveau de performance",
+    "explanation": "Un SSD Premium v2 permet de modifier séparément la capacité, les IOPS et le débit sans interruption. Changer le niveau de performance d’un SSD Premium modifie les IOPS et le débit ensemble."
+  },
+  "AZ305-NRL-010": {
+    "question": "Une application sur Stockage Table Azure doit filtrer sur d’autres propriétés que PartitionKey et RowKey sans analyse complète. Quelle solution convient ?",
+    "optionA": "Une copie de la table par filtre",
+    "optionB": "Azure Cosmos DB for Table",
+    "optionC": "Étiquettes d’index d’objets blob",
+    "optionD": "Azure Cache for Redis",
+    "explanation": "Le Stockage Table Azure indexe uniquement PartitionKey et RowKey. Cosmos DB for Table indexe automatiquement chaque propriété."
+  },
+  "AZ305-NRL-011": {
+    "question": "Un compte Cosmos DB utilise plusieurs régions d’écriture. Quel niveau de cohérence est incompatible ?",
+    "optionA": "Obsolescence limitée",
+    "optionB": "Session",
+    "optionC": "Forte",
+    "optionD": "Éventuelle",
+    "explanation": "Cosmos DB ne permet pas la cohérence forte avec plusieurs régions d’écriture."
+  },
+  "AZ305-NRL-012": {
+    "question": "Quels niveaux de cohérence Cosmos DB doublent le coût des lectures en unités de requête ?",
+    "optionA": "Session et éventuelle",
+    "optionB": "Forte et session",
+    "optionC": "Obsolescence limitée et éventuelle",
+    "optionD": "Forte et obsolescence limitée",
+    "explanation": "Les lectures en cohérence forte ou à obsolescence limitée coûtent deux fois plus d’unités de requête qu’avec les trois niveaux plus faibles."
+  },
+  "AZ305-NRL-013": {
+    "question": "Un compte Cosmos DB multirégion utilise l’obsolescence limitée. Quel décalage minimal peut-on configurer ?",
+    "optionA": "100 000 écritures ou 300 secondes",
+    "optionB": "10 écritures ou 5 secondes",
+    "optionC": "1 000 écritures ou 60 secondes",
+    "optionD": "Un million d’écritures ou un jour",
+    "explanation": "Sur un compte Cosmos DB multirégion, le décalage de l’obsolescence limitée ne peut être inférieur à 100 000 écritures ou 300 secondes."
+  },
+  "AZ305-NRL-014": {
+    "question": "Les utilisateurs doivent toujours voir leurs modifications de profil dès l’enregistrement au moindre coût en unités de requête. Quelle cohérence Cosmos DB choisir ?",
+    "optionA": "Forte",
+    "optionB": "Session",
+    "optionC": "Obsolescence limitée",
+    "optionD": "Éventuelle",
+    "explanation": "La cohérence de session garantit la lecture de ses propres écritures dans la même session cliente. Les lectures en cohérence forte ou à obsolescence limitée coûtent deux fois plus d’unités de requête qu’aux niveaux plus faibles."
+  },
+  "AZ305-NRL-015": {
+    "question": "Un compte de stockage doit être joignable uniquement via une adresse IP à l’intérieur d’un réseau virtuel. Quelle fonctionnalité convient ?",
+    "optionA": "Règles de pare-feu du stockage",
+    "optionB": "Point de terminaison de service",
+    "optionC": "Point de terminaison privé",
+    "optionD": "Signatures d’accès partagé",
+    "explanation": "Un point de terminaison privé fournit au compte une interface dans le réseau virtuel. Le pare-feu du stockage se limite à restreindre l’accès au point de terminaison public à certaines IP ou certains sous-réseaux."
+  },
+  "AZ305-NRL-016": {
+    "question": "Que fait le pare-feu du compte de stockage en l’absence de point de terminaison privé ?",
+    "optionA": "Il attribue une IP privée au compte",
+    "optionB": "Il supprime le point de terminaison public",
+    "optionC": "Il chiffre les données avec des clés du client",
+    "optionD": "Il limite l’accès au point de terminaison public",
+    "explanation": "Le pare-feu limite l’accès au point de terminaison public à certaines IP ou certains sous-réseaux. Un point de terminaison privé fournit au compte une interface dans le réseau virtuel."
+  },
+  "AZ305-INT-001": {
+    "question": "Une entreprise doit exécuter ses packages SQL Server Integration Services existants dans Azure avec peu de changements. De quoi Azure Data Factory a-t-il besoin ?",
+    "optionA": "Runtime d’intégration Azure-SSIS",
+    "optionB": "Runtime d’intégration auto-hébergé",
+    "optionC": "Runtime d’intégration Azure",
+    "optionD": "Pool Spark Synapse",
+    "explanation": "Azure Data Factory exécute dans le cloud les packages SSIS existants sur un runtime d’intégration Azure-SSIS."
+  },
+  "AZ305-INT-002": {
+    "question": "Azure Data Factory doit copier les données d’un serveur SQL Server derrière un pare-feu d’entreprise. Que lui faut-il ?",
+    "optionA": "Runtime d’intégration Azure-SSIS",
+    "optionB": "Runtime d’intégration auto-hébergé",
+    "optionC": "Runtime d’intégration Azure public",
+    "optionD": "Azure Synapse Link",
+    "explanation": "Azure Data Factory accède aux données locales ou d’un réseau privé grâce à un runtime d’intégration auto-hébergé."
+  },
+  "AZ305-INT-003": {
+    "question": "Une entreprise a besoin de pipelines avec flux de données interrégionaux et de runtimes partagés entre fabriques. Quel service convient ?",
+    "optionA": "Pipelines Azure Synapse",
+    "optionB": "Azure Stream Analytics",
+    "optionC": "Azure Data Factory",
+    "optionD": "Logic Apps Consommation",
+    "explanation": "Azure Data Factory accepte les flux de données interrégionaux et le partage entre fabriques. Les pipelines Synapse n’offrent pas ces possibilités."
+  },
+  "AZ305-INT-004": {
+    "question": "Des analystes veulent exécuter des requêtes T-SQL ponctuelles sur les fichiers Parquet du lac sans chargement ni coût d’inactivité. Quelle option Synapse convient ?",
+    "optionA": "Pool SQL dédié",
+    "optionB": "Pool Data Explorer",
+    "optionC": "Pool Apache Spark",
+    "optionD": "Pool SQL serverless",
+    "explanation": "Le pool SQL serverless interroge à la demande les fichiers du lac. Un pool SQL dédié est un entrepôt de données persistant à traitement massivement parallèle."
+  },
+  "AZ305-INT-005": {
+    "question": "Un nouveau projet exige une analyse sans ETL des données opérationnelles Cosmos DB. Quelle fonctionnalité Microsoft recommande-t-il ?",
+    "optionA": "Mise en miroir dans Microsoft Fabric",
+    "optionB": "Azure Synapse Link",
+    "optionC": "Copie nocturne par Data Factory",
+    "optionD": "Restauration périodique de sauvegarde",
+    "explanation": "Microsoft recommande la mise en miroir de Cosmos DB dans Microsoft Fabric pour analyser ces données sans ETL. Synapse Link pour Cosmos DB n’est plus pris en charge pour les nouveaux projets et la copie nocturne est un traitement par lots."
+  },
+  "AZ305-INT-006": {
+    "question": "Des scientifiques des données veulent Apache Spark managé pour l’apprentissage automatique et les analystes veulent interroger le même lac en SQL. Quel service convient ?",
+    "optionA": "Pool SQL dédié Synapse",
+    "optionB": "Azure Databricks",
+    "optionC": "Azure Stream Analytics",
+    "optionD": "Azure Data Factory",
+    "explanation": "Azure Databricks fournit Apache Spark managé pour les données massives et l’apprentissage automatique, ainsi que Databricks SQL pour les analystes qui interrogent le lac."
+  },
+  "AZ305-INT-007": {
+    "question": "Les alertes des capteurs doivent apparaître en une seconde. Un traitement nocturne précalcule des agrégats mensuels. Quels chemins de données sont utilisés, dans cet ordre ?",
+    "optionA": "Tiède puis froid",
+    "optionB": "Chaud puis tiède",
+    "optionC": "Chaud puis froid",
+    "optionD": "Tiède puis chaud",
+    "explanation": "Le chemin chaud fournit des résultats en quelques secondes ou moins. Le chemin froid précalcule les vues agrégées par lots."
+  },
+  "AZ305-INT-008": {
+    "question": "Stream Analytics écrit des résultats en quasi-temps réel dans SQL Database pour un rapport. De quel chemin de données s’agit-il ?",
+    "optionA": "Chemin chaud",
+    "optionB": "Chemin froid",
+    "optionC": "Couche de traitement par lots",
+    "optionD": "Chemin tiède",
+    "explanation": "Le chemin tiède fournit des résultats en quasi-temps réel en associant Stream Analytics à un stockage intermédiaire comme SQL Database ou Cosmos DB."
+  },
+  "AZ305-BDR-001": {
+    "question": "Une entreprise veut un type de coffre compatible à la fois avec Azure Backup et Azure Site Recovery. Lequel choisir ?",
+    "optionA": "Coffre Recovery Services",
+    "optionB": "Coffre de sauvegarde",
+    "optionC": "Azure Key Vault",
+    "optionD": "Coffre de sauvegarde avec Resource Guard",
+    "explanation": "Un coffre de sauvegarde sert uniquement à Azure Backup. Un coffre Recovery Services accepte Azure Backup et Azure Site Recovery."
+  },
+  "AZ305-BDR-002": {
+    "question": "Une entreprise protège ses charges avec Azure Backup et Azure Site Recovery. Quelle répartition des coffres recommande Microsoft Learn ?",
+    "optionA": "Un coffre partagé",
+    "optionB": "Un coffre distinct pour chaque service",
+    "optionC": "Un coffre par paire de régions",
+    "optionD": "Un coffre par groupe de ressources",
+    "explanation": "Microsoft Learn recommande des coffres distincts pour Azure Backup et Azure Site Recovery."
+  },
+  "AZ305-BDR-003": {
+    "question": "Les sauvegardes doivent résister à un rançongiciel qui tente de les supprimer ou de raccourcir leur conservation. Quelle fonctionnalité convient ?",
+    "optionA": "Restauration interrégionale",
+    "optionB": "Stockage géoredondant du coffre",
+    "optionC": "Coffre immuable",
+    "optionD": "Rapports de sauvegarde",
+    "explanation": "Un coffre immuable protège les sauvegardes contre les rançongiciels. L’autorisation multi-utilisateur s’appuie sur Resource Guard pour protéger les opérations critiques."
+  },
+  "AZ305-BDR-004": {
+    "question": "Une entreprise doit sauvegarder fichiers, dossiers et état du système de serveurs Windows locaux sans serveur de sauvegarde. Que choisir ?",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure File Sync",
+    "optionC": "Extension de sauvegarde de machine virtuelle",
+    "optionD": "Agent MARS",
+    "explanation": "L’agent MARS sauvegarde les fichiers, dossiers et l’état du système. DPM ou MABS protège les machines virtuelles Hyper-V et VMware locales."
+  },
+  "AZ305-BDR-005": {
+    "question": "Les machines virtuelles VMware locales doivent basculer vers Azure en cas de perte du centre de données. Quel service convient ?",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure Backup avec MABS",
+    "optionC": "Azure Migrate",
+    "optionD": "Azure Resource Mover",
+    "explanation": "Azure Site Recovery réplique les machines virtuelles Azure entre régions et les machines Hyper-V, VMware et serveurs physiques locaux vers Azure."
+  },
+  "AZ305-BDR-006": {
+    "question": "Quel est l’intervalle de réplication le plus court proposé par Azure Site Recovery pour les machines virtuelles Hyper-V locales ?",
+    "optionA": "5 minutes",
+    "optionB": "30 secondes",
+    "optionC": "15 minutes",
+    "optionD": "1 heure",
+    "explanation": "Azure Site Recovery peut répliquer les machines Hyper-V toutes les 30 secondes. La réplication des machines Azure et VMware est continue."
+  },
+  "AZ305-BDR-007": {
+    "question": "Une application à trois niveaux doit basculer dans l’ordre base de données, application, puis web, avec un script final. Que choisir ?",
+    "optionA": "Stratégie Azure Backup",
+    "optionB": "Routage par priorité de Traffic Manager",
+    "optionC": "Plan de récupération Site Recovery",
+    "optionD": "Groupe à haute disponibilité par niveau",
+    "explanation": "Un plan de récupération Site Recovery ordonne le basculement de plusieurs niveaux et peut exécuter des runbooks Azure Automation."
+  },
+  "AZ305-BDR-008": {
+    "question": "Où sont stockées les données de sauvegarde opérationnelle des objets blob Azure ?",
+    "optionA": "Dans un coffre de sauvegarde",
+    "optionB": "Dans un coffre Recovery Services",
+    "optionC": "Dans la région secondaire jumelée",
+    "optionD": "Dans le compte de stockage source",
+    "explanation": "La sauvegarde opérationnelle des objets blob est continue. Ses données restent localement dans le compte de stockage source."
+  },
+  "AZ305-BDR-009": {
+    "question": "Un compte de stockage doit rester modifiable tout en étant protégé contre la suppression accidentelle. Quel verrou appliquer ?",
+    "optionA": "CanNotDelete sur le compte",
+    "optionB": "ReadOnly sur le compte",
+    "optionC": "CanNotDelete sur chaque conteneur",
+    "optionD": "ReadOnly sur le service Blob",
+    "explanation": "Un verrou CanNotDelete sur le compte bloque sa suppression tout en permettant aux utilisateurs autorisés de le modifier. ReadOnly bloque aussi les mises à jour."
+  },
+  "AZ305-BDR-010": {
+    "question": "La région principale d’un compte de stockage GRS tombe en panne. Qu’est-ce qui rétablit l’accès en écriture ?",
+    "optionA": "La lecture via le point de terminaison secondaire",
+    "optionB": "Le basculement du compte lancé par le client",
+    "optionC": "Le passage du compte en ZRS",
+    "optionD": "La restauration après suppression réversible",
+    "explanation": "Après une panne de la région principale, le stockage géoredondant nécessite un basculement du compte lancé par le client pour rétablir les écritures. L’accès en lecture au point secondaire permet seulement de lire."
+  },
+  "AZ305-BDR-011": {
+    "question": "Un compte GRS exige un engagement de service pour la copie des modifications des objets blob de blocs dans la région secondaire sous 15 minutes. Quelle fonctionnalité le fournit ?",
+    "optionA": "Géoredondance avec accès en lecture",
+    "optionB": "Redondance géographique et de zone",
+    "optionC": "Géoréplication prioritaire",
+    "optionD": "Basculement lancé par le client",
+    "explanation": "Pour les comptes GRS et GZRS, la géoréplication prioritaire garantit un retard de réplication des objets blob de blocs inférieur ou égal à 15 minutes pendant 99 % du mois de facturation. L’accès en lecture au secondaire et la redondance géographique et de zone n’offrent pas cette garantie à eux seuls."
+  },
+  "AZ305-BDR-012": {
+    "question": "Une entreprise a conservé les réglages de sauvegarde par défaut d’une base Azure SQL de niveau Standard. Jusqu’où peut-elle remonter pour une restauration ?",
+    "optionA": "14 jours",
+    "optionB": "30 jours",
+    "optionC": "35 jours",
+    "optionD": "7 jours",
+    "explanation": "La restauration à un instant donné d’Azure SQL Database conserve sept jours par défaut. La durée est réglable de 1 à 35 jours, ou de 1 à 7 jours au niveau De base."
+  },
+  "AZ305-BDR-013": {
+    "question": "La réglementation impose de garder d’anciennes sauvegardes Azure SQL Database. Jusqu’à quelle durée la conservation à long terme le permet-elle ?",
+    "optionA": "Jusqu’à 10 ans",
+    "optionB": "Jusqu’à 35 jours",
+    "optionC": "Jusqu’à 2 ans",
+    "optionD": "Jusqu’à 5 ans",
+    "explanation": "Azure SQL Database conserve les sauvegardes à long terme jusqu’à dix ans. La restauration à un instant donné couvre au maximum 35 jours."
+  },
+  "AZ305-BDR-014": {
+    "question": "Une entreprise prévoit la géorestauration pour la reprise après sinistre d’Azure SQL Database. Quelle condition doit être remplie ?",
+    "optionA": "Stockage des sauvegardes en LRS ou ZRS",
+    "optionB": "Stockage des sauvegardes en GRS ou GZRS",
+    "optionC": "Existence d’un groupe de basculement",
+    "optionD": "Conservation supérieure à sept jours",
+    "explanation": "La géorestauration exige un stockage des sauvegardes GRS ou GZRS. Ses objectifs de délai de reprise (RTO) et de point de récupération (RPO) vont de quelques minutes à plusieurs heures."
+  },
+  "AZ305-BDR-015": {
+    "question": "Quel délai de reprise Microsoft indique-t-il pour les groupes de basculement Azure SQL et la géoréplication active ?",
+    "optionA": "Généralement 5 à 10 minutes",
+    "optionB": "De quelques minutes à plusieurs heures",
+    "optionC": "Généralement moins de 60 secondes",
+    "optionD": "Jusqu’à 12 heures",
+    "explanation": "Les groupes de basculement Azure SQL et la géoréplication active permettent généralement une reprise en moins de 60 secondes. La géorestauration prend de quelques minutes à plusieurs heures."
+  },
+  "AZ305-BDR-016": {
+    "question": "Après un basculement régional d’Azure SQL Database, l’application doit conserver sa chaîne de connexion. Quelle option convient ?",
+    "optionA": "Géoréplication active",
+    "optionB": "Géorestauration",
+    "optionC": "Restauration à un instant donné",
+    "optionD": "Groupe de basculement",
+    "explanation": "Un groupe de basculement conserve les points de terminaison des écouteurs en lecture-écriture et en lecture seule. Les chaînes de connexion restent donc identiques après le basculement."
+  },
+  "AZ305-BDR-017": {
+    "question": "Il faut trois bases secondaires lisibles pour une base Azure SQL, dont une dans la même région. Quelle option convient ?",
+    "optionA": "Géoréplication active",
+    "optionB": "Groupe de basculement",
+    "optionC": "Montée en charge horizontale en lecture",
+    "optionD": "Configuration avec redondance de zone",
+    "explanation": "La géoréplication active accepte plusieurs réplicas lisibles, y compris dans la même région. Un groupe de basculement possède une seule base secondaire dans une autre région."
+  },
+  "AZ305-BDR-018": {
+    "question": "Quelle fonctionnalité Azure SQL Managed Instance réplique toutes les bases utilisateur vers une autre région et les fait basculer ensemble ?",
+    "optionA": "Géoréplication active",
+    "optionB": "Groupe de basculement",
+    "optionC": "Géorestauration",
+    "optionD": "Redondance de zone",
+    "explanation": "Les groupes de basculement gèrent la réplication et le basculement de toutes les bases utilisateur de l’instance managée. La géoréplication active concerne Azure SQL Database."
+  },
+  "AZ305-BDR-019": {
+    "question": "Un compte Cosmos DB avec une région d’écriture et au moins une de lecture ne doit perdre aucune donnée en cas de panne régionale. Quel niveau de cohérence convient ?",
+    "optionA": "Session",
+    "optionB": "Préfixe cohérent",
+    "optionC": "Forte",
+    "optionD": "Éventuelle",
+    "explanation": "Avec une région d’écriture et au moins une autre région, les cohérences de session, à préfixe cohérent et éventuelle offrent un RPO inférieur à 15 minutes en cas de panne régionale. La cohérence forte offre un RPO nul."
+  },
+  "AZ305-BDR-020": {
+    "question": "Une panne régionale bloque les écritures d’un compte Cosmos DB. Selon le guide de fiabilité de Microsoft, comment les rétablir au plus vite dans une autre région ?",
+    "optionA": "Attendre le basculement géré par le service",
+    "optionB": "Restaurer à un instant donné",
+    "optionC": "Restaurer une sauvegarde périodique",
+    "optionD": "Lancer un basculement forcé",
+    "explanation": "Selon Microsoft Learn, le basculement forcé par le client prend généralement quelques secondes. Celui géré par le service peut prendre une heure ou plus. Une restauration récupère les données sans rétablir les écritures dans une nouvelle région."
+  },
+  "AZ305-HAV-001": {
+    "question": "Les machines virtuelles doivent rester disponibles si un centre de données entier de la région tombe en panne. Quelle option convient ?",
+    "optionA": "Zones de disponibilité",
+    "optionB": "Groupe à haute disponibilité",
+    "optionC": "Groupe de placement de proximité",
+    "optionD": "Hôte dédié",
+    "explanation": "Les groupes à haute disponibilité protègent contre les pannes internes à un centre de données. Les zones de disponibilité protègent contre la perte d’un centre entier."
+  },
+  "AZ305-HAV-002": {
+    "question": "Quel nombre minimal de machines virtuelles faut-il dans un groupe à haute disponibilité pour bénéficier du SLA Azure de 99,95 % sur les machines virtuelles ?",
+    "optionA": "Un",
+    "optionB": "Deux",
+    "optionC": "Trois",
+    "optionD": "Cinq",
+    "explanation": "Un groupe à haute disponibilité d’au moins deux machines virtuelles satisfait aux conditions du SLA Azure de 99,95 % pour ces machines."
+  },
+  "AZ305-HAV-003": {
+    "question": "Une architecture place chaque machine virtuelle dans un groupe à haute disponibilité et dans une zone de disponibilité. Quel est le problème ?",
+    "optionA": "Les groupes exigent des disques Premium",
+    "optionB": "Les zones exigent un groupe de machines virtuelles identiques",
+    "optionC": "Une machine ne peut pas combiner les deux",
+    "optionD": "Les groupes ne couvrent que deux zones",
+    "explanation": "Une machine virtuelle ne peut pas utiliser à la fois un groupe à haute disponibilité et une zone de disponibilité."
+  },
+  "AZ305-HAV-004": {
+    "question": "Deux machines virtuelles SQL Server occupent des zones de disponibilité différentes. Quelle solution protège contre une panne interne au système invité ?",
+    "optionA": "Une troisième zone de disponibilité",
+    "optionB": "Un groupe à haute disponibilité Azure",
+    "optionC": "Une machine virtuelle de plus grande taille",
+    "optionD": "Un groupe de disponibilité SQL Server",
+    "explanation": "Ni les groupes à haute disponibilité Azure ni les zones ne couvrent une panne interne au système invité. Il faut des groupes de disponibilité ou des instances de cluster de basculement."
+  },
+  "AZ305-HAV-005": {
+    "question": "Quelle option de haute disponibilité SQL Server sur machines virtuelles Azure n’exige aucun stockage partagé ?",
+    "optionA": "Groupes de disponibilité",
+    "optionB": "Instance de cluster de basculement",
+    "optionC": "Cluster Espaces de stockage direct",
+    "optionD": "Cluster à disques partagés",
+    "explanation": "Les groupes de disponibilité SQL Server ne nécessitent aucun stockage partagé. Les nœuds d’une instance de cluster de basculement partagent leur stockage."
+  },
+  "AZ305-HAV-006": {
+    "question": "Une entreprise exploite une instance de cluster de basculement SQL Server sur des machines virtuelles Azure. Que faut-il ajouter pour la reprise après sinistre ?",
+    "optionA": "Un second nœud FCI dans la même zone",
+    "optionB": "L’envoi de journaux vers une autre région",
+    "optionC": "Des disques SSD Premium partagés",
+    "optionD": "Un groupe de placement de proximité",
+    "explanation": "Une instance de cluster de basculement SQL Server assure la haute disponibilité. Pour la reprise après sinistre, ajoutez l’envoi de journaux ou un groupe de disponibilité."
+  },
+  "AZ305-HAV-007": {
+    "question": "Une entreprise prévoit des groupes de disponibilité distribués SQL Server sur deux régions. Quelle édition de SQL Server lui faut-il ?",
+    "optionA": "Standard",
+    "optionB": "Web",
+    "optionC": "Enterprise",
+    "optionD": "Express",
+    "explanation": "Les groupes de disponibilité distribués exigent l’édition Enterprise et évitent qu’un unique cluster de basculement Windows Server constitue un point de défaillance unique."
+  },
+  "AZ305-HAV-008": {
+    "question": "Pour SQL Server sur machines virtuelles Azure, quelle approche de reprise après sinistre offre généralement le RPO le plus faible ?",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure Backup",
+    "optionC": "Réplication du stockage géoredondant",
+    "optionD": "Réplication native de la base de données",
+    "explanation": "Pour SQL Server, la reprise native de la base de données offre généralement un RPO inférieur à celui d’Azure Site Recovery."
+  },
+  "AZ305-HAV-009": {
+    "question": "Quelle option Azure SQL Database offre généralement une reprise en moins de 30 secondes avec un RPO nul ?",
+    "optionA": "Redondance de zone",
+    "optionB": "Groupes de basculement",
+    "optionC": "Géorestauration",
+    "optionD": "Conservation à long terme",
+    "explanation": "La redondance de zone d’Azure SQL Database offre généralement une reprise en moins de 30 secondes avec un RPO nul."
+  },
+  "AZ305-HAV-010": {
+    "question": "Une base Azure SQL Database de niveau Standard (DTU) exige la redondance de zone. Que faut-il changer ?",
+    "optionA": "Activer la géoréplication",
+    "optionB": "Quitter le niveau Standard",
+    "optionC": "Augmenter le nombre de DTU",
+    "optionD": "Ajouter un réplica de montée en charge horizontale en lecture",
+    "explanation": "Les niveaux De base et Standard d’Azure SQL Database ne proposent pas la redondance de zone."
+  },
+  "AZ305-HAV-011": {
+    "question": "Comment Stockage Azure réplique-t-il une écriture sur un compte GZRS ?",
+    "optionA": "En synchrone dans un centre de données, puis en asynchrone vers une autre région",
+    "optionB": "En asynchrone entre zones, puis en synchrone vers une autre région",
+    "optionC": "En synchrone entre zones, puis en asynchrone vers une autre région",
+    "optionD": "En synchrone entre zones et en synchrone vers une autre région",
+    "explanation": "GZRS utilise une réplication synchrone entre les zones de la région principale. La copie vers la région secondaire est asynchrone."
+  },
+  "AZ305-HAV-012": {
+    "question": "Quand le supplément de redondance de zone Cosmos DB est-il supprimé ?",
+    "optionA": "Comptes avec une seule région d’écriture",
+    "optionB": "Comptes serverless",
+    "optionC": "Comptes de moins de 1 To",
+    "optionD": "Comptes avec plusieurs régions d’écriture",
+    "explanation": "Le supplément de redondance de zone est supprimé pour les comptes à écritures multirégions et les collections à mise à l’échelle automatique."
+  },
+  "AZ305-HAV-013": {
+    "question": "Un compte Cosmos DB accepte les écritures dans deux régions. Que doit prévoir l’architecture ?",
+    "optionA": "Une stratégie de résolution des conflits",
+    "optionB": "Une cohérence forte",
+    "optionC": "Une réplication synchrone",
+    "optionD": "Une priorité de basculement sur une seule région",
+    "explanation": "Cosmos DB réplique les écritures multirégions de manière asynchrone. Une stratégie de résolution des conflits est donc nécessaire."
+  },
+  "AZ305-HAV-014": {
+    "question": "Une application web s’exécute sur App Service dans deux régions. Que faut-il placer en amont pour basculer entre elles ?",
+    "optionA": "Une passerelle Application Gateway régionale",
+    "optionB": "Un routeur global",
+    "optionC": "Un appairage global de réseaux virtuels",
+    "optionD": "Un équilibreur de charge interne",
+    "explanation": "App Service, AKS, Functions et les autres plateformes de calcul Azure sont régionales. Une architecture multirégion exige donc un routeur global en amont."
+  },
+  "AZ305-HAV-015": {
+    "question": "Une seule passerelle Application Gateway en région USA Est dessert des serveurs web en régions USA Est et USA Ouest. Quel est le défaut principal ?",
+    "optionA": "Le trafic USA Ouest n’est pas chiffré",
+    "optionB": "Deux régions exigent deux zones DNS",
+    "optionC": "USA Est est un point de défaillance unique",
+    "optionD": "Les passerelles ne peuvent pas joindre les autres régions",
+    "explanation": "Placer un équilibreur de charge régional devant des serveurs répartis entre plusieurs régions fait de sa région un point de défaillance unique."
+  },
+  "AZ305-HAV-016": {
+    "question": "Pourquoi les applications utilisant Azure SQL Database doivent-elles prévoir de nouvelles tentatives ?",
+    "optionA": "Les sauvegardes verrouillent les tables la nuit",
+    "optionB": "Les quotas DTU sont réinitialisés chaque heure",
+    "optionC": "Les requêtes s’arrêtent après 30 secondes",
+    "optionD": "Le basculement d’un nœud coupe les connexions ouvertes",
+    "explanation": "Les applications utilisant des bases PaaS Azure doivent prévoir de nouvelles tentatives, car le basculement d’un nœud interrompt les connexions ouvertes."
+  },
+  "AZ305-CMP-001": {
+    "question": "Un opérateur veut accéder directement à l’API et au plan de contrôle Kubernetes. Quel service Azure le permet ?",
+    "optionA": "AKS",
+    "optionB": "Container Apps",
+    "optionC": "Container Instances",
+    "optionD": "App Service pour conteneurs",
+    "explanation": "AKS expose l’API et le plan de contrôle Kubernetes. Container Apps repose sur Kubernetes sans exposer les API sous-jacentes."
+  },
+  "AZ305-CMP-002": {
+    "question": "Une équipe souhaite une mise à l’échelle automatique de ses conteneurs fondée sur Kubernetes sans gérer de cluster ni son API. Quel service convient ?",
+    "optionA": "Azure Kubernetes Service",
+    "optionB": "Azure Container Apps",
+    "optionC": "Azure Container Instances",
+    "optionD": "Azure Batch",
+    "explanation": "Azure Container Apps repose sur Kubernetes sans exposer son API. L’équipe n’a donc pas à gérer le cluster. Container Instances ne propose pas de mise à l’échelle automatique."
+  },
+  "AZ305-CMP-003": {
+    "question": "Une entreprise exécute à la demande un groupe de conteneurs sans orchestration ni mise à l’échelle automatique. Quel service minimise la gestion ?",
+    "optionA": "Azure Kubernetes Service",
+    "optionB": "Azure Service Fabric",
+    "optionC": "Azure Container Instances",
+    "optionD": "App Service Environment",
+    "explanation": "Azure Container Instances exécute des conteneurs seuls ou en groupe sans orchestration ni mise à l’échelle automatique."
+  },
+  "AZ305-CMP-004": {
+    "question": "Quelle fonctionnalité manque à Azure Container Instances par rapport à Azure Container Apps ?",
+    "optionA": "Groupes de conteneurs",
+    "optionB": "Conteneurs Linux",
+    "optionC": "Facturation à la seconde",
+    "optionD": "Mise à l’échelle automatique",
+    "explanation": "Azure Container Instances exécute des conteneurs seuls ou en groupe sans orchestration ni mise à l’échelle automatique."
+  },
+  "AZ305-CMP-005": {
+    "question": "Une tâche de rendu hebdomadaire exige des milliers de cœurs. L’entreprise ne veut aucun coût de calcul entre deux exécutions. Quel service convient ?",
+    "optionA": "Azure Batch",
+    "optionB": "Groupe de machines virtuelles identiques de taille fixe",
+    "optionC": "Cluster AKS toujours actif",
+    "optionD": "Plan Functions Premium",
+    "explanation": "Azure Batch convient aux travaux parallèles à grande échelle et au calcul haute performance. Il peut ramener son pool à zéro à la fin du travail."
+  },
+  "AZ305-CMP-006": {
+    "question": "Une entreprise lance 500 travaux Azure Batch courts par jour, chacun sur un nouveau pool. Que recommande Microsoft Learn à la place ?",
+    "optionA": "Plusieurs travaux avec un nouveau pool chacun",
+    "optionB": "Un travail composé de nombreuses tâches sur un pool",
+    "optionC": "Un travail avec un pool par tâche",
+    "optionD": "Plusieurs travaux avec des machines plus grandes par pool",
+    "explanation": "Azure Batch fonctionne mieux avec un travail regroupant de nombreuses tâches qu’avec beaucoup de petits travaux. Créer un pool par travail court fait perdre du temps."
+  },
+  "AZ305-CMP-007": {
+    "question": "Une entreprise exécute des appliances virtuelles réseau et des traitements par lots sur des machines virtuelles. Quelle famille de tailles recommande Microsoft Learn ?",
+    "optionA": "Optimisée pour la mémoire",
+    "optionB": "Optimisée pour le stockage",
+    "optionC": "Optimisée pour le calcul",
+    "optionD": "Accélérée par GPU",
+    "explanation": "Les machines optimisées pour le calcul conviennent aux traitements par lots, aux appliances réseau et aux serveurs web à trafic modéré."
+  },
+  "AZ305-CMP-008": {
+    "question": "Une fonction s’exécute pendant 20 minutes par appel. Quel plan Azure Functions ne peut pas l’héberger ?",
+    "optionA": "Consommation flexible",
+    "optionB": "Premium élastique",
+    "optionC": "Dédié (App Service)",
+    "optionD": "Consommation classique",
+    "explanation": "Le plan Consommation classique impose un délai maximal de dix minutes. Les plans Consommation flexible, Premium et Dédié ont un délai par défaut de 30 minutes sans maximum."
+  },
+  "AZ305-CMP-009": {
+    "question": "Quel est le délai d’expiration par défaut des fonctions Azure Functions avec les plans Consommation flexible, Premium et Dédié ?",
+    "optionA": "30 minutes",
+    "optionB": "5 minutes",
+    "optionC": "10 minutes",
+    "optionD": "60 minutes",
+    "explanation": "Ces trois plans ont un délai par défaut de 30 minutes sans maximum. Le plan Consommation classique prévoit cinq minutes par défaut et dix minutes au maximum."
+  },
+  "AZ305-CMP-010": {
+    "question": "Des fonctions doivent joindre une base privée par intégration au réseau virtuel et pouvoir descendre à zéro instance. Quel plan convient ?",
+    "optionA": "Consommation classique",
+    "optionB": "Consommation flexible",
+    "optionC": "Premium",
+    "optionD": "Dédié",
+    "explanation": "Le plan Consommation flexible réunit intégration au réseau virtuel et réduction à zéro instance, contrairement au plan Consommation classique. Premium et Dédié ne descendent pas à zéro."
+  },
+  "AZ305-CMP-011": {
+    "question": "Quel plan Azure Functions conserve toujours au moins une instance prête à servir et ne descend donc jamais à zéro ?",
+    "optionA": "Plan Consommation flexible",
+    "optionB": "Plan Consommation classique",
+    "optionC": "Plan Premium",
+    "optionD": "Hébergement Container Apps",
+    "explanation": "Le plan Functions Premium garde toujours au moins une instance prête à servir. Il ne descend donc jamais à zéro instance."
+  },
+  "AZ305-CMP-012": {
+    "question": "Une fonction traite 10 000 messages de file d’attente par minute et une autre s’exécute une fois par jour. Comment les déployer ?",
+    "optionA": "Dans une application de fonctions commune",
+    "optionB": "Dans une application avec deux emplacements",
+    "optionC": "Dans une application sur un plan plus puissant",
+    "optionD": "Dans des applications de fonctions distinctes",
+    "explanation": "Les fonctions aux profils de charge différents se placent dans des applications de fonctions distinctes, car la mise à l’échelle se fait par application de fonctions."
+  },
+  "AZ305-CMP-013": {
+    "question": "Un workflow enchaîne quatre fonctions et doit reprendre à un point de contrôle après redémarrage. Que choisir ?",
+    "optionA": "Durable Functions",
+    "optionB": "Déclencheurs Event Grid",
+    "optionC": "Fonctions déclenchées par minuteur",
+    "optionD": "Fonctions déclenchées par HTTP",
+    "explanation": "Durable Functions gère l’état, les points de contrôle et les reprises des workflows avec état comme les enchaînements de fonctions."
+  },
+  "AZ305-CMP-014": {
+    "question": "Une entreprise souhaite intégrer ses workflows Logic Apps au réseau virtuel et en regrouper plusieurs dans une seule application. Quel plan convient ?",
+    "optionA": "Logic Apps Consommation",
+    "optionB": "Logic Apps Standard",
+    "optionC": "Flux cloud Power Automate",
+    "optionD": "Functions Consommation",
+    "explanation": "Logic Apps Standard est monolocataire et permet l’intégration au réseau virtuel et plusieurs workflows par application. Le plan Consommation est multilocataire avec facturation à l’exécution et un workflow par ressource."
+  },
+  "AZ305-CMP-015": {
+    "question": "Comment les plans Logic Apps Consommation et Standard diffèrent-ils quant au partage entre locataires ?",
+    "optionA": "Consommation monolocataire, Standard multilocataire",
+    "optionB": "Les deux plans sont multilocataires",
+    "optionC": "Consommation multilocataire, Standard monolocataire",
+    "optionD": "Les deux plans sont monolocataires",
+    "explanation": "Logic Apps Consommation est multilocataire, facturé à l’exécution, avec un workflow par ressource. Standard est monolocataire avec plusieurs workflows par application."
+  },
+  "AZ305-CMP-016": {
+    "question": "Selon Microsoft Learn, quelle exigence rend Logic Apps peu adapté ?",
+    "optionA": "Nombreux connecteurs SaaS",
+    "optionB": "Concepteur par glisser-déposer",
+    "optionC": "Workflows planifiés",
+    "optionD": "Règles métier complexes",
+    "explanation": "Logic Apps privilégie la conception visuelle avec de nombreux connecteurs. Il convient mal aux exigences temps réel et aux règles métier complexes."
+  },
+  "AZ305-CMP-017": {
+    "question": "Une entreprise veut des emplacements de préproduction pour mettre en production les nouvelles versions App Service par échange. Quel niveau minimal faut-il ?",
+    "optionA": "Standard",
+    "optionB": "De base",
+    "optionC": "Gratuit",
+    "optionD": "Partagé",
+    "explanation": "Les emplacements de déploiement App Service exigent au moins le niveau Standard. L’échange préchauffe les instances à l’échelle de la production."
+  },
+  "AZ305-CMP-018": {
+    "question": "Un cluster AKS de production exige un SLA de disponibilité sans support à long terme. Quel niveau AKS répond au besoin au moindre coût ?",
+    "optionA": "Niveau Gratuit",
+    "optionB": "Niveau Standard",
+    "optionC": "Niveau Premium",
+    "optionD": "Niveau Gratuit avec zones",
+    "explanation": "Le niveau Gratuit n’a pas de SLA. Standard ajoute un SLA de disponibilité pour la production. Premium ajoute un support à long terme de 24 mois."
+  },
+  "AZ305-CMP-019": {
+    "question": "Des pods AKS sont en attente, car tous les nœuds sont pleins. Quel composant ajoute des nœuds ?",
+    "optionA": "Autoscaler horizontal de pods",
+    "optionB": "Autoscaler vertical de pods",
+    "optionC": "Autoscaler de cluster",
+    "optionD": "Planificateur Kubernetes",
+    "explanation": "Dans AKS, l’autoscaler horizontal adapte le nombre de pods. L’autoscaler de cluster ajoute des nœuds quand il est impossible de planifier les pods."
+  },
+  "AZ305-CMP-020": {
+    "question": "Une entreprise dispose de capacité libre sur un plan App Service existant pour ses fonctions. Quel plan d’hébergement Functions convient ?",
+    "optionA": "Plan Consommation flexible",
+    "optionB": "Plan Consommation classique",
+    "optionC": "Container Apps",
+    "optionD": "Plan Dédié",
+    "explanation": "Les plans Functions Dédiés utilisent les instances App Service. Ils évitent les démarrages à froid, mais ne descendent pas à zéro instance."
+  },
+  "AZ305-APP-001": {
+    "question": "Une fonction doit s’exécuter à chaque création d’objet blob sans interrogation périodique. Quel service achemine cet événement ?",
+    "optionA": "Event Grid",
+    "optionB": "Event Hubs",
+    "optionC": "File d’attente Service Bus",
+    "optionD": "Stockage File d’attente",
+    "explanation": "Event Grid achemine les événements individuels dès leur survenue. Event Hubs diffuse de grands volumes de données et les files exigent un récepteur qui récupère les messages."
+  },
+  "AZ305-APP-002": {
+    "question": "Un pipeline de télémétrie ingère des millions d’événements par seconde et doit pouvoir les relire plus tard. Quel service convient ?",
+    "optionA": "Event Grid",
+    "optionB": "Event Hubs",
+    "optionC": "Service Bus Premium",
+    "optionD": "Stockage File d’attente",
+    "explanation": "Event Hubs diffuse de grands volumes de données en préservant l’ordre par partition. Il prend en charge le protocole Kafka et la relecture."
+  },
+  "AZ305-APP-003": {
+    "question": "Un workflow de paiement exige une livraison FIFO, des transactions et la détection des doublons. Quel service convient ?",
+    "optionA": "Event Hubs",
+    "optionB": "Event Grid",
+    "optionC": "Service Bus",
+    "optionD": "Stockage File d’attente",
+    "explanation": "Service Bus assure l’ordre FIFO via les sessions et propose les transactions, la détection des doublons et la mise en file des messages non distribuables pour la messagerie d’entreprise."
+  },
+  "AZ305-APP-004": {
+    "question": "Un workflow de commande exige un traitement des événements dans un ordre strict. Quel service faut-il ÉVITER ?",
+    "optionA": "Service Bus avec sessions",
+    "optionB": "Event Hubs avec une partition",
+    "optionC": "File FIFO Service Bus",
+    "optionD": "Event Grid",
+    "explanation": "Event Grid achemine les événements individuels dès leur survenue sans garantie d’ordre. Les sessions Service Bus et les partitions Event Hubs préservent l’ordre."
+  },
+  "AZ305-APP-005": {
+    "question": "Trois systèmes doivent chacun recevoir leur propre copie de chaque message de commande. Quelle architecture convient ?",
+    "optionA": "Une rubrique avec trois abonnements",
+    "optionB": "Une file avec consommateurs concurrents",
+    "optionC": "Trois files du Stockage Azure",
+    "optionD": "Une file avec sessions",
+    "explanation": "Une rubrique Service Bus convient quand chaque récepteur doit obtenir sa propre copie de chaque message. Avec des consommateurs concurrents sur une file, chacun ne reçoit qu’une partie des messages."
+  },
+  "AZ305-APP-006": {
+    "question": "Une équipe compare Event Hubs à Service Bus. Quelles fonctionnalités manquent à Event Hubs ?",
+    "optionA": "Relecture et prise en charge de Kafka",
+    "optionB": "File de messages non distribuables et détection des doublons",
+    "optionC": "File de messages non distribuables et prise en charge de Kafka",
+    "optionD": "Relecture et détection des doublons",
+    "explanation": "Event Hubs diffuse de grands volumes de données avec ordre par partition, prise en charge de Kafka et relecture. Il ne propose ni file de messages non distribuables ni détection des doublons."
+  },
+  "AZ305-APP-007": {
+    "question": "Une file de messages doit contenir plus de 80 Go. Quel service Microsoft Learn suggère-t-il ?",
+    "optionA": "File Service Bus Standard",
+    "optionB": "File Service Bus Premium",
+    "optionC": "Stockage File d’attente",
+    "optionD": "Rubrique Event Grid",
+    "explanation": "Le Stockage File d’attente convient à une file dépassant 80 Go. Les files Service Bus conviennent aux messages dépassant 64 Ko."
+  },
+  "AZ305-APP-008": {
+    "question": "Une file doit transporter des messages de 200 Ko chacun. Quel service Microsoft Learn suggère-t-il ?",
+    "optionA": "File du Stockage File d’attente",
+    "optionB": "Rubrique Event Grid",
+    "optionC": "Notification Hubs",
+    "optionD": "File d’attente Service Bus",
+    "explanation": "Les files Service Bus conviennent aux messages dépassant 64 Ko. Le Stockage File d’attente convient à une file dépassant 80 Go."
+  },
+  "AZ305-APP-009": {
+    "question": "Chaque message Service Bus doit être traité au moins une fois, même si le récepteur tombe en panne en cours de tâche. Quel mode choisir ?",
+    "optionA": "PeekLock",
+    "optionB": "ReceiveAndDelete",
+    "optionC": "Prérécupération",
+    "optionD": "Transfert automatique",
+    "explanation": "Dans Service Bus, PeekLock permet un traitement au moins une fois et ReceiveAndDelete un traitement au plus une fois."
+  },
+  "AZ305-APP-010": {
+    "question": "Un espace de noms Event Hubs Standard doit ingérer 5 Mo par seconde. Combien d’unités de débit faut-il ?",
+    "optionA": "Deux",
+    "optionB": "Cinq",
+    "optionC": "Trois",
+    "optionD": "Dix",
+    "explanation": "Une unité de débit Standard accepte en entrée 1 Mo par seconde ou 1 000 événements par seconde. Il en faut donc cinq pour 5 Mo par seconde. Le chiffre de 2 Mo par seconde concerne la sortie."
+  },
+  "AZ305-APP-011": {
+    "question": "Un flux d’événements doit être conservé 90 jours avec des clés gérées par le client. Quel niveau Event Hubs convient ?",
+    "optionA": "Standard",
+    "optionB": "De base",
+    "optionC": "Premium",
+    "optionD": "Standard avec Capture",
+    "explanation": "Event Hubs Premium conserve les événements 90 jours et ajoute l’isolation des ressources, les clés gérées par le client et la géoréplication."
+  },
+  "AZ305-APP-012": {
+    "question": "Une entreprise veut un niveau API Management prêt en quelques minutes et capable de joindre des services principaux privés. Lequel coûte le moins cher parmi ceux qui conviennent ?",
+    "optionA": "De base v2",
+    "optionB": "Premium v2",
+    "optionC": "Développeur",
+    "optionD": "Standard v2",
+    "explanation": "Les niveaux v2 sont provisionnés en quelques minutes. Standard v2 et Premium v2 ajoutent l’isolation réseau pour les services principaux privés. Standard v2 coûte moins cher que Premium v2."
+  },
+  "AZ305-APP-013": {
+    "question": "Chaque équipe API doit disposer d’un espace de travail dans une même instance API Management. Selon le tableau comparatif des niveaux de Microsoft, lequel ne propose aucun espace de travail ?",
+    "optionA": "Consommation",
+    "optionB": "De base v2",
+    "optionC": "Standard v2",
+    "optionD": "Premium v2",
+    "explanation": "Le comparatif Microsoft indique des espaces de travail aux niveaux De base v2, Standard v2, Premium et Premium v2. Consommation n’en fait pas partie."
+  },
+  "AZ305-APP-014": {
+    "question": "Une entreprise veut une copie immuable des paramètres de son application pour revenir en arrière après une mauvaise publication. Quelle fonctionnalité choisir ?",
+    "optionA": "Suppression réversible de Key Vault",
+    "optionB": "Instantanés App Configuration",
+    "optionC": "Indicateurs de fonctionnalité App Configuration",
+    "optionD": "Correction Azure Policy",
+    "explanation": "Les instantanés Azure App Configuration sont des copies immuables des paramètres à un instant précis. Ils servent à la restauration d’une version antérieure et à l’audit."
+  },
+  "AZ305-APP-015": {
+    "question": "Des auditeurs exigent la preuve des paramètres exacts de l’application en production à une date donnée. Quelle fonctionnalité App Configuration convient ?",
+    "optionA": "Indicateurs de fonctionnalité",
+    "optionB": "Références Key Vault",
+    "optionC": "Instantanés",
+    "optionD": "Géoréplicas",
+    "explanation": "Les instantanés App Configuration sont des copies immuables des paramètres à un instant précis. Ils servent à la restauration d’une version antérieure et à l’audit."
+  },
+  "AZ305-APP-016": {
+    "question": "API Management doit joindre des services principaux privés et l’entreprise veut un niveau v2. Quels niveaux v2 assurent cette isolation réseau ?",
+    "optionA": "De base v2 et Standard v2",
+    "optionB": "De base v2 et Premium v2",
+    "optionC": "Premium v2 uniquement",
+    "optionD": "Standard v2 et Premium v2",
+    "explanation": "Standard v2 et Premium v2 proposent l’isolation réseau pour les services principaux privés. De base v2 ne la propose pas."
+  },
+  "AZ305-MIG-001": {
+    "question": "Une entreprise doit déplacer rapidement une application vers Azure sans changer son code. Quelle stratégie de migration convient ?",
+    "optionA": "Réhéberger",
+    "optionB": "Refactoriser",
+    "optionC": "Revoir l’architecture",
+    "optionD": "Reconstruire",
+    "explanation": "Le réhébergement déplace la charge telle quelle sans modifier le code. La refactorisation apporte des changements minimes pour utiliser des services PaaS."
+  },
+  "AZ305-MIG-002": {
+    "question": "Une entreprise décompose une application monolithique en microservices afin que chacun évolue indépendamment dans Azure. Quelle stratégie applique-t-elle ?",
+    "optionA": "Réhéberger",
+    "optionB": "Revoir l’architecture",
+    "optionC": "Refactoriser",
+    "optionD": "Retirer",
+    "explanation": "Revoir l’architecture modifie le code pour adapter l’application à l’échelle du cloud, par exemple en décomposant un monolithe en microservices. La refactorisation limite les modifications."
+  },
+  "AZ305-MIG-003": {
+    "question": "Une entreprise veut dimensionner ses machines virtuelles Azure selon l’utilisation locale réelle et estimer les coûts sans agent sur les serveurs. Que choisir ?",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Database Migration Service",
+    "optionC": "Appliance Azure Migrate",
+    "optionD": "Azure Resource Mover",
+    "explanation": "L’appliance Azure Migrate découvre les serveurs sans agent et collecte les données de performances pour dimensionner les machines virtuelles et estimer les coûts."
+  },
+  "AZ305-MIG-004": {
+    "question": "Une entreprise déplace des machines virtuelles Azure existantes d’Europe Ouest vers Europe Nord. Quel outil convient ?",
+    "optionA": "Appliance Azure Migrate",
+    "optionB": "Database Migration Service",
+    "optionC": "Azure Data Box",
+    "optionD": "Azure Resource Mover",
+    "explanation": "Azure Resource Mover déplace les ressources Azure existantes entre régions, abonnements et groupes de ressources. Il ne migre pas les ressources locales vers Azure."
+  },
+  "AZ305-MIG-005": {
+    "question": "Azure Database Migration Service migre SQL Server vers Azure. Quelle cible accepte uniquement la migration hors connexion ?",
+    "optionA": "Azure SQL Database",
+    "optionB": "Azure SQL Managed Instance",
+    "optionC": "SQL Server sur machines virtuelles Azure",
+    "optionD": "Managed Instance de niveau Critique pour l’entreprise",
+    "explanation": "La migration de SQL Server vers Azure SQL Database exige le mode hors connexion. Vers SQL Managed Instance ou SQL Server sur machine virtuelle, le service accepte les modes en ligne et hors connexion."
+  },
+  "AZ305-MIG-006": {
+    "question": "Une entreprise doit expédier 200 To de données hors connexion vers Azure. Que suggère Microsoft Learn pour ce volume ?",
+    "optionA": "Azure Storage Mover",
+    "optionB": "Data Box 120 To",
+    "optionC": "Data Box Disk",
+    "optionD": "Disques Import/Export",
+    "explanation": "Microsoft Learn suggère Azure Data Box de 120 To pour des transferts de 40 à 480 To. Azure Storage Mover copie par le réseau et ne convient pas au transfert hors connexion."
+  },
+  "AZ305-MIG-007": {
+    "question": "Une entreprise prépare une tâche Azure Import/Export pour extraire des données d’Azure sur des disques. Quelle source peut-elle exporter ?",
+    "optionA": "Azure Files uniquement",
+    "optionB": "Stockage Blob et Azure Files",
+    "optionC": "Stockage Blob uniquement",
+    "optionD": "Disques managés uniquement",
+    "explanation": "Azure Import/Export utilise vos propres disques expédiés physiquement. Seul le Stockage Blob est pris en charge pour l’exportation, ce qui exclut Azure Files."
+  },
+  "AZ305-MIG-008": {
+    "question": "Après une copie en bloc de partages SMB par Data Box, il faut synchroniser les changements ultérieurs vers Azure. Quel service convient ?",
+    "optionA": "Azure Data Box Disk",
+    "optionB": "Azure Resource Mover",
+    "optionC": "Appliance Azure Migrate",
+    "optionD": "Azure Storage Mover",
+    "explanation": "Azure Storage Mover migre les partages SMB et NFS via un agent proche de la source et peut rattraper les changements après une copie en bloc par Data Box."
+  },
+  "AZ305-NET-001": {
+    "question": "Une application web mondiale exige un cache en périphérie, le déchargement TLS, le routage par chemin et un basculement interrégional rapide. Quel service convient ?",
+    "optionA": "Azure Front Door",
+    "optionB": "Traffic Manager",
+    "optionC": "Application Gateway",
+    "optionD": "Azure Load Balancer",
+    "explanation": "Azure Front Door est la solution globale pour les applications HTTP(S) nécessitant cache, déchargement TLS, routage par chemin et basculement rapide. Application Gateway est régional."
+  },
+  "AZ305-NET-002": {
+    "question": "Le routeur d’une agence doit relier tout son réseau à un réseau virtuel Azure via l’Internet public avec IPsec. Que choisir ?",
+    "optionA": "VPN point à site",
+    "optionB": "VPN site à site",
+    "optionC": "Appairage privé ExpressRoute",
+    "optionD": "VPN entre réseaux virtuels",
+    "explanation": "Un VPN site à site relie un réseau local à Azure par des tunnels IPsec. Le mode point à site sert aux utilisateurs distants individuels."
+  },
+  "AZ305-NET-003": {
+    "question": "Deux réseaux virtuels satellites sont chacun appairés à un réseau central mais ne communiquent pas entre eux. Pourquoi ?",
+    "optionA": "Les satellites exigent le transit par passerelle",
+    "optionB": "Les satellites doivent être dans la même région",
+    "optionC": "L’appairage n’est pas transitif",
+    "optionD": "L’appairage exige une passerelle VPN",
+    "explanation": "L’appairage de réseaux virtuels n’est pas transitif. Le trafic entre satellites passe par un pare-feu central ou une appliance virtuelle réseau avec des routes définies par l’utilisateur, ou par un appairage direct entre satellites."
+  },
+  "AZ305-NET-004": {
+    "question": "Une application mondiale utilise UDP sur un port personnalisé et doit basculer entre régions. Quel service convient ?",
+    "optionA": "Azure Front Door",
+    "optionB": "Application Gateway",
+    "optionC": "Azure CDN",
+    "optionD": "Traffic Manager",
+    "explanation": "Traffic Manager repose sur le DNS et accepte donc les protocoles autres que HTTP(S). Le cache DNS et la durée de vie des enregistrements ralentissent le basculement. Front Door et Application Gateway traitent HTTP(S)."
+  },
+  "AZ305-NET-005": {
+    "question": "Que fournit par défaut un circuit ExpressRoute via un fournisseur ?",
+    "optionA": "Un circuit privé non chiffré",
+    "optionB": "Un circuit privé chiffré par IPsec",
+    "optionC": "Un circuit chiffré par MACsec",
+    "optionD": "Un chemin Internet chiffré",
+    "explanation": "Le circuit privé ExpressRoute n’est pas chiffré par défaut. MACsec exige ExpressRoute Direct et IPsec s’ajoute par-dessus ExpressRoute."
+  },
+  "AZ305-NET-006": {
+    "question": "Le trafic entre satellites d’un réseau en étoile doit être inspecté. Quelle architecture convient ?",
+    "optionA": "Transit par passerelle sur chaque satellite",
+    "optionB": "Pare-feu central avec routes définies par l’utilisateur",
+    "optionC": "Appairage direct entre satellites",
+    "optionD": "Groupes de sécurité réseau sur le seul sous-réseau central",
+    "explanation": "Des routes définies par l’utilisateur dirigent le trafic entre satellites vers un pare-feu central ou une appliance virtuelle réseau. L’appairage direct contourne l’inspection centrale."
+  },
+  "AZ305-NET-007": {
+    "question": "Une application web régionale exige un pare-feu d’applications web et le routage par chemin vers deux pools de serveurs principaux. Quel service convient ?",
+    "optionA": "Azure Load Balancer",
+    "optionB": "Traffic Manager",
+    "optionC": "Application Gateway",
+    "optionD": "NAT Gateway",
+    "explanation": "Application Gateway est un équilibreur de charge régional de couche 7 avec WAF, déchargement TLS et routage par chemin ou multisite."
+  },
+  "AZ305-NET-008": {
+    "question": "Une entreprise exige un port dédié de 100 Gbit/s vers le réseau Microsoft. Que choisir ?",
+    "optionA": "Circuit ExpressRoute via un fournisseur",
+    "optionB": "VPN Gateway",
+    "optionC": "VPN Virtual WAN",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "ExpressRoute Direct propose des ports de 10, 100 ou 400 Gbit/s."
+  },
+  "AZ305-NET-009": {
+    "question": "Les réseaux satellites doivent utiliser la passerelle ExpressRoute du réseau central. Quels réglages d’appairage faut-il ?",
+    "optionA": "Transit par passerelle au centre et passerelles distantes sur les satellites",
+    "optionB": "Passerelles distantes au centre et transit par passerelle sur les satellites",
+    "optionC": "Transit par passerelle au centre et sur les satellites",
+    "optionD": "Passerelles distantes au centre et sur les satellites",
+    "explanation": "Pour partager la passerelle VPN ou ExpressRoute centrale, le réseau central autorise le transit par passerelle et chaque satellite utilise des passerelles distantes."
+  },
+  "AZ305-NET-010": {
+    "question": "Un service régional doit répartir les connexions TCP entrantes sur le port 1433 entre des machines virtuelles en couche 4. Quel service convient ?",
+    "optionA": "Azure Traffic Manager",
+    "optionB": "Azure Load Balancer",
+    "optionC": "Azure Front Door",
+    "optionD": "Azure NAT Gateway",
+    "explanation": "Azure Load Balancer répartit le trafic TCP ou UDP entre les machines virtuelles en couche 4. Traffic Manager assure le routage via le DNS."
+  },
+  "AZ305-NET-011": {
+    "question": "Le trafic d’un port ExpressRoute Direct doit être chiffré en couche 2. Que choisir ?",
+    "optionA": "IPsec",
+    "optionB": "TLS 1.3",
+    "optionC": "MACsec",
+    "optionD": "Tunnels SSH",
+    "explanation": "On peut chiffrer le trafic par MACsec sur ExpressRoute Direct ou par IPsec sur ExpressRoute. IPsec fonctionne à la couche IP et non en couche 2."
+  },
+  "AZ305-NET-012": {
+    "question": "Quel est le plus grand espace d’adressage que Microsoft Learn conseille pour un seul réseau virtuel ?",
+    "optionA": "/8",
+    "optionB": "/12",
+    "optionC": "/14",
+    "optionD": "/16",
+    "explanation": "Microsoft Learn conseille de ne pas dépasser un espace d’adressage de taille /16 par réseau virtuel."
+  },
+  "AZ305-NET-013": {
+    "question": "Une application web mondiale exige dans chaque région un traitement par requête, notamment un WAF et des réécritures d’URL. Quelle architecture convient ?",
+    "optionA": "Front Door avec Application Gateway",
+    "optionB": "Traffic Manager avec Load Balancer",
+    "optionC": "Front Door avec Load Balancer",
+    "optionD": "Traffic Manager avec App Gateway",
+    "explanation": "Pour traiter chaque requête dans chaque région, l’application web mondiale utilise Front Door en amont d’Application Gateway."
+  },
+  "AZ305-NET-014": {
+    "question": "Une entreprise veut une voie de secours en cas de panne de son appairage privé ExpressRoute. Que choisir ?",
+    "optionA": "Un deuxième appairage de réseaux virtuels",
+    "optionB": "Un VPN site à site en coexistence",
+    "optionC": "Un VPN point à site pour les utilisateurs",
+    "optionD": "Une passerelle NAT par sous-réseau",
+    "explanation": "Un VPN site à site peut coexister avec l’appairage privé ExpressRoute et lui servir de voie de secours."
+  },
+  "AZ305-NET-015": {
+    "question": "Un réseau virtuel créé après le 31 mars 2026 contient des machines virtuelles sans IP publique qui doivent accéder à Internet. Que faut-il ajouter ?",
+    "optionA": "Rien, la sortie est activée par défaut",
+    "optionB": "Un point de terminaison de service",
+    "optionC": "NAT Gateway",
+    "optionD": "Un point de terminaison privé",
+    "explanation": "Depuis le 31 mars 2026, les nouveaux réseaux virtuels n’ont plus d’accès Internet sortant par défaut. Il faut configurer NAT Gateway, Azure Firewall, une IP publique ou des règles de sortie sur un équilibreur de charge."
+  },
+  "AZ305-NET-016": {
+    "question": "Une API mondiale publiée dans plusieurs régions exige un point d’entrée unique. Quelle architecture convient ?",
+    "optionA": "Load Balancer avec API Management",
+    "optionB": "Traffic Manager avec Load Balancer",
+    "optionC": "App Gateway avec Load Balancer",
+    "optionD": "Front Door avec API Management",
+    "explanation": "Pour une API mondiale, Front Door se place en amont d’API Management."
+  },
+  "AZ305-NET-017": {
+    "question": "Une entreprise de 40 agences veut des hubs gérés par Microsoft avec connectivité entre agences. Quel service convient ?",
+    "optionA": "Azure Virtual WAN",
+    "optionB": "Réseau en étoile avec appairage",
+    "optionC": "Azure Route Server",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "Azure Virtual WAN remplace les hubs gérés par le client par des hubs entièrement maillés et assure la connectivité entre agences."
+  },
+  "AZ305-NET-018": {
+    "question": "Un réseau partenaire doit joindre un seul compte de stockage via une interface dans son propre réseau sans appairage. Que choisir ?",
+    "optionA": "Appairage de réseaux virtuels",
+    "optionB": "Private Link",
+    "optionC": "Point de terminaison de service",
+    "optionD": "Transit par passerelle",
+    "explanation": "Private Link expose une ressource unique via un point de terminaison privé dans le réseau partenaire sans appairer les réseaux. Un point de terminaison de service utilise toujours le point de terminaison public du compte."
+  },
+  "AZ305-NET-019": {
+    "question": "Front Door doit joindre une origine via Private Link sans point de terminaison public sur l’origine. Quel niveau Front Door convient ?",
+    "optionA": "Standard",
+    "optionB": "Classique",
+    "optionC": "Premium",
+    "optionD": "Standard avec WAF",
+    "explanation": "Les connexions Private Link de Front Door aux origines privées nécessitent le niveau Premium."
+  },
+  "AZ305-NET-020": {
+    "question": "Le trafic sortant d’un réseau virtuel ne doit être autorisé que vers certains noms de domaine. Quel service convient ?",
+    "optionA": "Groupes de sécurité réseau",
+    "optionB": "NAT Gateway",
+    "optionC": "Tables de routage",
+    "optionD": "Azure Firewall",
+    "explanation": "Azure Firewall filtre le trafic sortant HTTP(S) et MSSQL par nom de domaine complet (FQDN). Les groupes de sécurité réseau ne permettent pas ce filtrage."
+  }
+}

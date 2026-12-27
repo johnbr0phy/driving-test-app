@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Belgium Driving Theory Test 2026 - Free Practice in English";
+const title = "Belgium Driving Theory Test 2027 - Free Practice in English";
 const metaDescription =
   "Free Belgian driving theory practice in English: 200 original questions on the Highway Code, four 50-question mock tests at the real 41/50 pass mark, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "belgium driving theory test, belgian theory exam english, rijbewijs b theorie examen english, permis theorique belgique anglais, belgian driving licence theory test, goca theory exam, belgium driving test questions, theory exam flanders english, brussels driving theory test, wallonia permis theorique, belgian highway code questions 2026",
+    "belgium driving theory test, belgian theory exam english, rijbewijs b theorie examen english, permis theorique belgique anglais, belgian driving licence theory test, goca theory exam, belgium driving test questions, theory exam flanders english, brussels driving theory test, wallonia permis theorique, belgian highway code questions 2027",
   alternates: {
     canonical: `${siteUrl}/belgium-driving-theory-test`,
     languages: examLandingAlternates("bedriving"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Belgium Driving Theory Practice Test",
+      name: "Tigertest - Free Belgium Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/belgium-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function BelgiumDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Belgium Driving Theory Test Practice 2026
+            Free Belgium Driving Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/belgium-driving-theory/dashboard"

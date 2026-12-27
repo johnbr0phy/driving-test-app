@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CCS Practice Test 2026 - Free AHIMA Certified Coding Specialist Questions";
+const title = "CCS Practice Test 2027 - Free AHIMA Certified Coding Specialist Questions";
 const metaDescription =
   "Free CCS practice test: 200 original questions on the AHIMA Certified Coding Specialist exam outline, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ccs practice test, ccs exam practice, ahima ccs practice test, certified coding specialist practice test, ccs exam questions, ccs mock exam, ahima ccs exam 2026, inpatient coding exam, hospital coding certification, ccs coding exam",
+    "ccs practice test, ccs exam practice, ahima ccs practice test, certified coding specialist practice test, ccs exam questions, ccs mock exam, ahima ccs exam 2027, inpatient coding exam, hospital coding certification, ccs coding exam",
   alternates: {
     canonical: `${siteUrl}/ccs-practice-test`,
   },
@@ -46,6 +46,10 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
+  {
+    q: "Who can apply for the CCS exam from May 3, 2027?",
+    a: "AHIMA requires a high school diploma or equivalent plus one of four routes. You can complete the required courses, hold an active CCS-P, RHIT or RHIA, or have a year of full-time paid work directly applying codes (two years part-time). With an active CCA, the paid coding requirement drops to six months full-time or one year part-time.",
+  },
   {
     q: "What is the CCS exam?",
     a: "The Certified Coding Specialist (CCS) is AHIMA's mastery-level coding credential for hospital and facility coders. It shows you can code inpatient, outpatient and emergency department records with ICD-10-CM, ICD-10-PCS and CPT, apply the official guidelines, and handle documentation, queries, compliance and coding software. AHIMA recommends, but does not require, experience such as two years of coding, a CCA plus one year, or a CCS-P, RHIT or RHIA credential.",
@@ -73,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CCS Practice Test",
+      name: "Tigertest - Free CCS Practice Test 2027",
       description,
       url: `${siteUrl}/ccs-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +127,7 @@ export default function CcsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCS Practice Test 2026
+            Free CCS Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ccs/dashboard"

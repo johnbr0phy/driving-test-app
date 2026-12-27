@@ -1,0 +1,47 @@
+{
+  "landingPath": "/jp/aws-data-engineer-associate",
+  "name": "AWS Data Engineer Associate 日本語模擬試験",
+  "shortName": "AWS Data Engineer",
+  "examLabel": "AWS Certified Data Engineer - Associate 試験",
+  "fullName": "AWS Certified Data Engineer - Associate（DEA-C01）",
+  "trainingSets": {
+    "1": {
+      "name": "データの取り込みと変換",
+      "weightLabel": "50問中13問"
+    },
+    "2": {
+      "name": "データストアとカタログ",
+      "weightLabel": "50問中13問"
+    },
+    "3": {
+      "name": "オーケストレーションと運用",
+      "weightLabel": "50問中15問"
+    },
+    "4": {
+      "name": "セキュリティとガバナンス",
+      "weightLabel": "50問中9問"
+    }
+  },
+  "categoryLabels": {
+    "awsdeaIngest": "データの取り込み",
+    "awsdeaTransform": "変換と処理",
+    "awsdeaStore": "データストア管理",
+    "awsdeaOrchestrate": "オーケストレーションとプログラミング",
+    "awsdeaOps": "データ運用とサポート",
+    "awsdeaSecurity": "データセキュリティとガバナンス"
+  },
+  "copy": {
+    "guestPrompt": "してAWS Data Engineerの進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "DEA-C01試験ガイドの4分野に沿って4セットで練習します。Kinesis、Firehose、AWS GlueからRedshift、Athena、Step Functions、Lake Formation、KMSまで扱います。間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（DEA-C01の分野別比率に沿った各50問、目標正答率72%）",
+    "heroSubs": [
+      "練習は4セット、模擬試験は4回分です。まずは「データの取り込みと変換」から始めましょう。",
+      "各分野を習得したら、模擬試験で力を試しましょう。",
+      "どの分野も模擬試験に出ます。この調子で練習を続けましょう。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。AWS Data Engineer試験の受験を予約しましょう。"
+    ],
+    "sourceLine": "AWS Certified Data Engineer - Associate（DEA-C01）の試験ガイドとAWSドキュメントに基づくTigertest独自の問題です。AWSの機能や制限は変わる場合があるため、最新の資料をご確認ください。"
+  }
+}

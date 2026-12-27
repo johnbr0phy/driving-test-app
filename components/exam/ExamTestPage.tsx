@@ -291,6 +291,7 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
         )}
         <div className="mb-6">
           <QuestionCard
+            testLanguage={lang}
             key={currentQuestion.questionId}
             question={currentQuestion}
             selectedAnswer={answers[currentQuestionIndex]}

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/praxis-special-education-5355-practice-test";
 
-const title = "Free Praxis Special Education 5355 Practice Test 2026";
+const title = "Free Praxis Special Education 5355 Practice Test 2027";
 const metaDescription =
   "Practice for Praxis Special Education 5355 with 200 questions. Try classroom cases, interpret progress data and review the reasoning behind each teacher decision.";
 const description =
@@ -135,7 +135,7 @@ export default function Praxis5355LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Praxis Special Education 5355 Practice Test 2026
+            Free Praxis Special Education 5355 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/praxis-special-education-5355/dashboard"

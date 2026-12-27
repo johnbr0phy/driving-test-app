@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nccco-overhead-crane-practice-test";
 
-const title = "Free NCCCO Overhead Crane Practice Test 2026 - CCO Overhead Crane Operator Exam Prep";
+const title = "Free NCCCO Overhead Crane Practice Test 2027 - CCO Overhead Crane Operator Exam Prep";
 const metaDescription =
   "NCCCO Overhead Crane Operator practice: 160 original questions on pre-shift checks, slings, hand signals and load handling. Four 40-question tests. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCCO overhead crane practice test, CCO overhead crane operator exam, overhead crane certification test, bridge crane operator test, overhead crane exam questions 2026, pendant crane test, overhead crane operator practice questions",
+    "NCCCO overhead crane practice test, CCO overhead crane operator exam, overhead crane certification test, bridge crane operator test, overhead crane exam questions 2027, pendant crane test, overhead crane operator practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -136,7 +136,7 @@ export default function NcccooverheadLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCCO Overhead Crane Practice Test 2026
+            Free NCCCO Overhead Crane Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nccco-overhead-crane/dashboard"

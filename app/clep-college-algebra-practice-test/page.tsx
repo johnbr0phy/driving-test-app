@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/clep-college-algebra-practice-test";
 
-const title = "Free CLEP College Algebra Practice Test 2026 - Exam Prep";
+const title = "Free CLEP College Algebra Practice Test 2027 - Exam Prep";
 const metaDescription =
   "CLEP College Algebra practice: 200 original questions on exponents, factoring, logs, equations, functions, complex numbers and the binomial theorem. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CLEP College Algebra practice test, CLEP algebra practice exam, CLEP College Algebra questions, college algebra credit by exam, CLEP math practice 2026, CLEP College Algebra study guide, test out of college algebra",
+    "CLEP College Algebra practice test, CLEP algebra practice exam, CLEP College Algebra questions, college algebra credit by exam, CLEP math practice 2027, CLEP College Algebra study guide, test out of college algebra",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -135,7 +135,7 @@ export default function ClepalgLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CLEP College Algebra Practice Test 2026
+            Free CLEP College Algebra Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/clep-college-algebra/dashboard"

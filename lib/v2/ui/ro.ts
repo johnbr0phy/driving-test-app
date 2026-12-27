@@ -160,22 +160,11 @@ export const RO: V2UiTranslation = {
 
   dashboard: {
     tigerAlt: "Mascota tigru",
-
-    goalChangeTitle: "Schimbă-ți obiectivul",
-    goalPickHint: "Alege o țintă. Planul tău se încheie când un test complet de exersare o atinge.",
-    keepGoal: (goal: number) => `Păstrează ${goal}`,
-
-    goalLabel: "Obiectiv",
     bestLabel: "Cel mai bun",
-    changeGoal: "Schimbă",
-    takeTestToSeeScore: "Dă testul complet ca să-ți vezi scorul",
-    goalHitShort: "Obiectiv atins",
-    pointsToGo: (n: number) => `încă ${n}`,
 
     stampComplete: "Finalizat!",
     stampStartHere: "Începe aici",
     stampKeepGoing: "Continuă",
-    stampGoalHit: "Obiectiv atins!",
     stampRetake: "Dă-l din nou",
 
     phoneHeading: "Exersează pe abilități · pe telefon",
@@ -196,8 +185,6 @@ export const RO: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · niciodată în exersări" : ""}`,
     testInProgress: (sectionName: string, module: number) => `În desfășurare · ${sectionName}, modulul ${module}`,
-    testBestHit: (best: number, goal: number) => `Cel mai bun: ${best} · obiectivul de ${goal} atins`,
-    testBestToGo: (best: number, goal: number) => `Cel mai bun: ${best} · încă ${goal - best} până la obiectivul de ${goal}`,
     attempts: (n: number) => cnt(n, "încercare", "încercări"),
     practiceTestN: (n: number) => `Testul de exersare ${n}`,
 
@@ -245,16 +232,10 @@ export const RO: V2UiTranslation = {
     takeTheTest: "Dă testul",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Testul de exersare ${testNumber}`,
-    goalReachedEyebrow: "Obiectiv de exersare atins",
     fullMarks: "Punctaj maxim!",
-    hitYourGoal: "Ți-ai atins obiectivul!",
-    testCompleteGreen: (testNumber: number) =>
-      `Testul de exersare ${testNumber} este finalizat. Vezi cum devine verde în panoul tău.`,
+    testComplete: "Ai terminat testul de exersare!",
     compositeEstimate: (compositeName: string) => `${compositeName} (estimare)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · obiectiv ${goal}`,
-    atYourGoal: "La obiectivul tău",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} față de încercarea anterioară`,
-    toYourGoal: (n: number) => `încă ${n} până la obiectiv`,
     seeYourProgress: "Vezi-ți progresul",
     reviewYourAnswers: "Revezi-ți răspunsurile",
     untimedNote: "Exersare fără limită de timp. Această încercare nu a simulat limita de timp a examenului.",
@@ -302,9 +283,6 @@ export const RO: V2UiTranslation = {
     startADrill: "Începe o exersare",
 
     estimatedScore: (examShortName: string) => `Scor ${examShortName} estimat`,
-    atYourGoalOf: (goal: string) => `La obiectivul tău de ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Obiectiv ${goal} · încă ${percent ? cnt(gap, "punct", "puncte") : gap}`,
     sectionToGo: (n: number) => `încă ${n}`,
     neededOne: (n: number) => `Încă ${q(n)} ca să-ți vezi scorul.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

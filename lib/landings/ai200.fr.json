@@ -1,0 +1,103 @@
+{
+  "metaTitle": "Examen blanc Microsoft AI-200 en français 2027",
+  "metaDescription": "Préparez AI-200 avec 200 questions expliquées sur le développement de solutions cloud Azure pour l’IA. Entraînez-vous par thème ou passez un examen blanc de 50 questions.",
+  "keywords": "Microsoft AI-200, le développement de solutions cloud Azure pour l’IA, examen blanc",
+  "breadcrumb": {
+    "home": "Accueil",
+    "allTests": "Tous les examens",
+    "current": "Microsoft AI-200"
+  },
+  "h1": "Examen blanc Microsoft AI-200 en français 2027",
+  "subtitle": "Entraînez-vous sur le développement de solutions cloud Azure pour l’IA. Gratuit pour commencer, sans compte.",
+  "facts": {
+    "h2": "Que faut-il savoir pour AI-200 ?",
+    "answer": "Le test d’entraînement AI-200 porte sur les services Azure utilisés par les applications cloud d’IA. Les exercices couvrent le déploiement de conteneurs, les recherches vectorielles, la messagerie, la configuration et la télémétrie.",
+    "tigertest": "Tigertest propose quatre examens blancs de 50 questions et des séries par thème. Les premiers exercices sont gratuits, les suivants nécessitent Premium.",
+    "rows": [
+      {
+        "label": "Conteneurs, ACR, Container Apps et AKS",
+        "value": "12 questions sur 50"
+      },
+      {
+        "label": "Cosmos DB, PostgreSQL et Redis",
+        "value": "14 questions sur 50"
+      },
+      {
+        "label": "Messagerie et Azure Functions",
+        "value": "12 questions sur 50"
+      },
+      {
+        "label": "Sécurité, configuration et surveillance",
+        "value": "12 questions sur 50"
+      }
+    ],
+    "footnote": "Cette répartition concerne les examens blancs de Tigertest. Le nombre de bonnes réponses ne donne pas le score officiel de Microsoft.",
+    "source": {
+      "name": "Microsoft Learn · AI-200",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "Comment utiliser les exercices",
+    "cards": [
+      {
+        "h3": "Révisez un thème",
+        "p": "Commencez par les images de conteneurs et le déploiement dans Azure."
+      },
+      {
+        "h3": "Passez un examen blanc",
+        "p": "Répondez aux 50 questions, puis repérez les thèmes qui vous ont coûté des points."
+      },
+      {
+        "h3": "Reprenez vos erreurs",
+        "p": "Reprenez les erreurs en vérifiant le service et la valeur par défaut du paramètre concerné."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Thèmes de révision",
+    "p": "Chaque examen blanc combine les thèmes suivants.",
+    "items": [
+      "Conteneurs, ACR, Container Apps et AKS",
+      "Cosmos DB, PostgreSQL et Redis",
+      "Messagerie et Azure Functions",
+      "Sécurité, configuration et surveillance"
+    ]
+  },
+  "howToPass": {
+    "h2": "Comment départager les réponses",
+    "steps": [
+      {
+        "h3": "Repérez la portée du changement",
+        "p": "Dans Container Apps, une nouvelle image crée une révision. Les réglages d’entrée s’appliquent aux révisions existantes."
+      },
+      {
+        "h3": "Comparez les index",
+        "p": "IVFFlat s’appuie sur des données pour son apprentissage. HNSW peut être créé sur une table vide."
+      },
+      {
+        "h3": "Vérifiez le mode de réception",
+        "p": "Dans Service Bus, distinguez le verrouillage temporaire du message et sa suppression dès l’envoi au récepteur."
+      }
+    ]
+  },
+  "faqTitle": "Questions fréquentes",
+  "faqs": [
+    {
+      "q": "Une règle HTTP Container Apps suit-elle le même intervalle d’interrogation qu’une règle KEDA personnalisée ?",
+      "a": "Non. L’intervalle de 30 secondes des règles KEDA personnalisées ne s’applique pas aux règles HTTP ou TCP."
+    },
+    {
+      "q": "Pourquoi garder la casse dans les exemples KQL ?",
+      "a": "Les noms des tables et des colonnes KQL sont sensibles à la casse. Vérifiez aussi si la requête vise les tables classiques ou celles d’un espace de travail."
+    },
+    {
+      "q": "Puis-je changer la langue du test ?",
+      "a": "Oui. Dans les réglages de ce test, choisissez le français, l’anglais ou l’espagnol. Le pays et la langue du site restent inchangés."
+    }
+  ],
+  "finalCta": {
+    "h2": "Essayez un examen blanc en français",
+    "p": "Répondez à 50 questions, puis consultez vos résultats."
+  }
+}

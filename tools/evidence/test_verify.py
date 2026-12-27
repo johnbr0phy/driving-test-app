@@ -7,7 +7,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import verify as v
-from changes import gate
+from changes import gate, new_exam_bank
+from test_build_review import current_manifest
 
 URL = "https://example.org/handbook"
 QUOTE = "The minimum age is eighteen on the date of application."
@@ -265,6 +266,7 @@ export const SIGN_DESCRIPTIONS: Record<string, string> = {
         self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
 
     def test_shared_handbook_is_live_once_per_run_and_each_bank_is_checked(self):
+        self.src.write_text(URL + "\n" + current_manifest())
         self.complete()
         sibling = "data/sibling-questions.json"
         v.write(self.root / sibling, list(self.rows.values()))
@@ -284,6 +286,55 @@ export const SIGN_DESCRIPTIONS: Record<string, string> = {
         self.assertFalse(v.audit(self.root, [BANK, sibling], out))
         self.assertEqual(self.download.call_count, 3)
         self.assertEqual(v.read(out / "summary.json")["counts"], {"verified": 2, "blocked": 2})
+
+    def test_new_state_and_v2_exams_check_the_ledger_source_before_fetching(self):
+        # The example bank already existed. Its original manifest is unchanged.
+        self.complete()
+        self.commit()
+        state = "data/example-ca-questions.json"
+        second = "data/v2/other/test1.json"
+        for bank, row in [
+            (state, dict(self.rows["one"], state="CA", sourceQuestionId="one")),
+            (second, dict(id="one", stem="How old?", options=["18", "20"], correct=[0],
+                          explanation="The minimum age is 18.")),
+        ]:
+            with self.subTest(path=bank):
+                source = f"tools/references/{Path(bank).stem}/sources.md"
+                manifest = self.root / source
+                manifest.parent.mkdir(parents=True)
+                manifest.write_text(URL)
+                v.write(self.root / bank, [row])
+                v.write(v.ledger(self.root, bank), dict(bank=bank, sources=source,
+                                                        items={"one": v.read(self.log)["items"]["one"]}))
+                self.git("add", ".")
+                self.download.reset_mock()
+                with self.assertRaisesRegex(ValueError, source):
+                    gate(self.root, "HEAD", allow_unreachable=True)
+                self.download.assert_not_called()
+
+                manifest.write_text(URL + "\n" + current_manifest())
+                rows = dict(v.banks.items(self.root, bank))
+                packet = self.out / (Path(bank).stem + ".json")
+                v.make_packet(self.root, bank, rows, packet)
+                data = v.read(packet)
+                data["one"]["review"].update(reviewer="reader", reason="Section 7 expressly fixes this age.",
+                                             math="none", **dict.fromkeys(v.CRITERIA, True))
+                v.write(packet, data)
+                v.record(self.root, bank, rows, packet)
+                with patch.object(v.check_sources, "require_current", wraps=v.check_sources.require_current) as verify:
+                    self.assertTrue(gate(self.root, "HEAD"))
+                    verify.assert_called_once_with(manifest.read_text(), rows=rows)
+                self.commit()
+
+    def test_current_source_scope_does_not_backfill_or_treat_a_split_as_a_new_exam(self):
+        prior = {BANK, "data/v2/old/test1.json", "data/v2/new/notes.md"}
+        for path in (BANK, "data/example-questions_en.json", "data/questions_es.json",
+                     "data/v2/old/test2.json", "data/v2/basics/new.json", "data/v2-study/new.es.json",
+                     "data/quizzes/example.json"):
+            self.assertFalse(new_exam_bank(path, prior), path)
+        for path in ("data/new-questions.json", "data/new-tx-questions.json", "data/v2/new/test1.json",
+                     "data/v2/new/test2.json"):
+            self.assertTrue(new_exam_bank(path, prior), path)
 
     def test_new_or_modified_unverified_row_blocks_legacy_bank(self):
         self.log.unlink()

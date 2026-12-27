@@ -13,14 +13,14 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Google Generative AI Leader Practice Test 2026";
+const title = "Free Google Generative AI Leader Practice Test 2027";
 const metaDescription = "Prepare for Google Cloud Generative AI Leader with 200 original questions, four topic sets and four 50-question practice tests. Raw scores. Free to start.";
 const description = "Study Google Cloud Generative AI Leader topics through 200 original questions, four topic sets and four nonoverlapping 50-question practice tests. Review explanations and saved progress. Raw practice scores have no official pass conversion.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
-  keywords: "Google Generative AI Leader practice test, Google Cloud gen AI certification, Gemini exam prep, Generative AI Leader questions 2026",
+  keywords: "Google Generative AI Leader practice test, Google Cloud gen AI certification, Gemini exam prep, Generative AI Leader questions 2027",
   alternates: {
     canonical: `${siteUrl}/google-generative-ai-leader-practice-test`,
     languages: examLandingAlternates("genaileader"),
@@ -108,7 +108,7 @@ export default function GenerativeAiLeaderLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Google Generative AI Leader Practice Test 2026
+            Free Google Generative AI Leader Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/google-generative-ai-leader/dashboard"

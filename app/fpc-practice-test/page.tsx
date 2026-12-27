@@ -14,11 +14,11 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free FPC Practice Test 2026 - Fundamental Payroll Certification Exam Questions";
+const title = "Free FPC Practice Test 2027 - Fundamental Payroll Certification Exam Questions";
 const metaDescription =
   "Free FPC practice test: 200 original payroll questions on FLSA overtime, 2026 payroll taxes, gross-to-net, deposits, audits and payroll accounting, with every answer explained.";
 const description =
-  "Practice, free to start, for PayrollOrg's Fundamental Payroll Certification (FPC) exam: 200 original questions on the content outline effective September 5, 2026 and the federal law the exam tests, in effect January 1, 2026. Four 50-question practice tests and four training sets covering worker status and the FLSA, employment taxes, benefits and forms, compliance and deposits, paycheck calculations, payroll systems, administration, audits and payroll accounting.";
+  "Practice, free to start, for PayrollOrg's Fundamental Payroll Certification (FPC) exam: 200 original questions on the content outline effective September 5, 2026 using federal law as of January 1, 2026. Check the applicable law year for your exam date. Four 50-question practice tests and four training sets covering worker status and the FLSA, employment taxes, benefits and forms, compliance and deposits, paycheck calculations, payroll systems, administration, audits and payroll accounting.";
 
 export const metadata: Metadata = {
   title,
@@ -59,7 +59,7 @@ const FAQ = [
   },
   {
     q: "Which tax year does the FPC exam test?",
-    a: "Exams given from September 2026 through early September 2027 are based on federal laws and regulations in effect January 1, 2026, and the 2026 Form W-2. Changes made in the middle of the year are not on that year's exam. These practice questions use the 2026 figures, such as the $184,500 social security wage base.",
+    a: "Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. These practice questions use the 2026 figures, such as the $184,500 social security wage base.",
   },
   {
     q: "Are these the real FPC exam questions?",
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free FPC Practice Test",
+      name: "Tigertest - Free FPC Practice Test 2027",
       description,
       url: `${siteUrl}/fpc-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function FpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FPC Practice Test 2026
+            Free FPC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fpc/dashboard"
@@ -229,9 +229,9 @@ export default function FpcLandingPage() {
           </h2>
           <div className="space-y-8 text-gray-600 dark:text-gray-300">
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Learn the 2026 numbers</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Match the figures to your exam date</h3>
               <p>
-                The exam tests federal law in effect January 1, 2026. Know the social security wage base, the FICA and FUTA rates, the 22% and 37% supplemental rates and the deposit thresholds cold, so the math questions go fast.
+                Exams from September 5, 2026 through September 3, 2027 use federal law as of January 1, 2026. From September 4, 2027 through September 1, 2028, use federal law as of January 1, 2027. Know the social security wage base, the FICA and FUTA rates, the 22% and 37% supplemental rates and the deposit thresholds cold, so the math questions go fast.
               </p>
             </div>
             <div>

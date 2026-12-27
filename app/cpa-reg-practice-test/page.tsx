@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CPA REG Practice Test 2026 - Free Questions with Explanations";
+const title = "CPA REG Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free CPA Exam REG practice: 200 original multiple-choice questions on the AICPA's 2026 Taxation and Regulation blueprint, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa reg practice test, reg cpa exam practice questions, cpa exam regulation, taxation and regulation practice, free cpa reg questions, cpa reg mcq, cpa reg mock exam, cpa reg 2026",
+    "cpa reg practice test, reg cpa exam practice questions, cpa exam regulation, taxation and regulation practice, free cpa reg questions, cpa reg mcq, cpa reg mock exam, cpa reg 2027",
   alternates: {
     canonical: `${siteUrl}/cpa-reg-practice-test`,
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA REG section?",
-    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2026 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%).",
+    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2026 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%). From January 1, 2027, Area IV explicitly includes digital assets in the examples for calculating and classifying capital gains.",
   },
   {
     q: "How many questions are on REG and what score do I need?",
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CPA REG Practice Test",
+      name: "Tigertest - Free CPA REG Practice Test 2027",
       description,
       url: `${siteUrl}/cpa-reg-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -118,7 +118,7 @@ export default function CpaRegLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA REG Practice Test 2026
+            Free CPA REG Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-reg/dashboard"

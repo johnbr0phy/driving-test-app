@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nab-nha-practice-test";
 
-const title = "Free NAB NHA Practice Test 2026 - Nursing Home Administrator Exam Prep";
+const title = "Free NAB NHA Practice Test 2027 - Nursing Home Administrator Exam Prep";
 const metaDescription =
   "NAB NHA practice: 200 original questions on resident care, rights, finance, risk, staffing, life safety, surveys and QAPI, weighted like the real exam. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NAB NHA practice test, nursing home administrator exam practice questions, NHA exam prep, NAB exam practice test, NHA line of service exam, nursing home administrator license exam, LNHA exam questions 2026",
+    "NAB NHA practice test, nursing home administrator exam practice questions, NHA exam prep, NAB exam practice test, NHA line of service exam, nursing home administrator license exam, LNHA exam questions 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function NabnhaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NAB NHA Practice Test 2026
+            Free NAB NHA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nab-nha/dashboard"

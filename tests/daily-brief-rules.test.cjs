@@ -39,10 +39,10 @@ function noDashes(brief) {
 
 test('normal numbers give a money headline and 3 to 5 short bullets', () => {
   const brief = writeRuleBrief(numbers(), null);
-  assert.equal(brief.headline, 'Sales up this week: $120, against $80');
+  assert.equal(brief.headline, 'Sales up this week: $119.60, against $80.20');
   assert.ok(brief.bullets.length >= 3 && brief.bullets.length <= 5, brief.bullets.join('\n'));
-  assert.ok(brief.bullets[0].startsWith('$120 in sales this week from 12 purchases, up from $80.'));
-  assert.ok(brief.bullets[0].includes('$413 over 30 days, against $300 before'));
+  assert.ok(brief.bullets[0].startsWith('$119.60 in sales this week from 12 purchases, up from $80.20.'));
+  assert.ok(brief.bullets[0].includes('$412.50 over 30 days, against $300.00 before'));
   assert.ok(brief.bullets.some((b) => b === '1,234 new accounts this week, up from 1,100.'));
   assert.ok(brief.bullets.some((b) => b.startsWith('Busiest exam: UK Theory Test (UK), 6,000 answers this week')));
   assert.ok(brief.bullets.some((b) => b.startsWith('United Kingdom: 5,000 answers over 30 days, up from 3,000')));
@@ -106,7 +106,7 @@ test('searches that found nothing are the last bullet', () => {
 
 test('refunds and tracking problems show when there are any', () => {
   const brief = writeRuleBrief(numbers({ byCountry: [], busiestExams: [], refunds: { count: 1, cents: 999 }, trackingProblems: ['Stripe webhook quiet'] }), null);
-  assert.ok(brief.bullets.includes('1 refund in Stripe, $10 in all.'));
+  assert.ok(brief.bullets.includes('1 refund in Stripe, $9.99 in all.'));
   assert.ok(brief.bullets.includes('Tracking needs a look: Stripe webhook quiet.'));
 });
 

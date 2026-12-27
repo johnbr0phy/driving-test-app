@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Malta Driving Theory Test 2026 - Free Practice Test";
+const title = "Malta Driving Theory Test 2027 - Free Practice Test";
 const metaDescription =
   "Free Malta driving theory test practice: 200 original questions on Maltese road rules and signs, five 35-question mock tests with 30 to pass, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "malta driving theory test, malta theory test, transport malta theory test, malta driving test questions, theory test malta practice, malta driving licence test, category b theory test malta, malta highway code test, learner permit malta, driving theory test malta 2026",
+    "malta driving theory test, malta theory test, transport malta theory test, malta driving test questions, theory test malta practice, malta driving licence test, category b theory test malta, malta highway code test, learner permit malta, driving theory test malta 2027",
   alternates: {
     canonical: `${siteUrl}/malta-driving-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Malta Driving Theory Practice Test",
+      name: "Tigertest - Free Malta Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/malta-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function MaltaDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta Driving Theory Test Practice 2026
+            Free Malta Driving Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-driving-theory/dashboard"

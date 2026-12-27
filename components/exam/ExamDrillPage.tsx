@@ -11,7 +11,7 @@ export function ExamDrillPage({ exam }: { exam: ExamConfig }) {
   const translate = useReviewTranslation(exam, lang);
   return (
     <Suspense fallback={<div className="flex-1 bg-gray-50 dark:bg-gray-950" />}>
-      <MissDrill routes={routes} translateQuestions={translate} />
+      <MissDrill testLanguage={lang} routes={routes} translateQuestions={translate} />
     </Suspense>
   );
 }

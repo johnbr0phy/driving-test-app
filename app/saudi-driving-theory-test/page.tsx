@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Saudi Driving Theory Practice Test 2026 - Muroor Signs and Rules";
+const title = "Free Saudi Driving Theory Practice Test 2027 - Muroor Signs and Rules";
 const metaDescription =
   "Free Saudi driving theory practice test: 200 original questions on the Traffic Law, SHC 602 road signs, markings and signals, and right of way. Start for free.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "saudi driving theory test, saudi driving test questions, muroor test, ksa driving licence test, saudi driving school computer test, saudi road signs test, saudi traffic rules test 2026, saudi driving test practice",
+    "saudi driving theory test, saudi driving test questions, muroor test, ksa driving licence test, saudi driving school computer test, saudi road signs test, saudi traffic rules test 2027, saudi driving test practice",
   alternates: {
     canonical: `${siteUrl}/saudi-driving-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Saudi Driving Theory Practice Test",
+      name: "Tigertest - Free Saudi Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/saudi-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function SaudiDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Saudi Driving Theory Practice Test 2026
+            Free Saudi Driving Theory Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/saudi-driving-theory/dashboard"

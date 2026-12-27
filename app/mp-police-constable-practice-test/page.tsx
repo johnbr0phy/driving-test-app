@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free MP Police Constable Mock Test 2026 - Practice Test";
+const title = "Free MP Police Constable Mock Test 2027 - Practice Test";
 const metaDescription =
   "Free MP Police Constable mock tests: 232 original questions on GK and reasoning, intellectual and mental ability, science and simple arithmetic, with two full 100-question, 2-hour tests and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "MP Police Constable mock test, MP Police mock test, MP Police Constable practice test free, MP Police Constable 2026, MPESB constable exam questions, MP Police GK questions, MP GK questions, MP Police reasoning practice",
+    "MP Police Constable mock test, MP Police mock test, MP Police Constable practice test free, MP Police Constable 2027, MPESB constable exam questions, MP Police GK questions, MP GK questions, MP Police reasoning practice",
   alternates: {
     canonical: `${siteUrl}/mp-police-constable-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free MP Police Constable Mock Test",
+      name: "Tigertest - Free MP Police Constable Mock Test 2027",
       description,
       url: `${siteUrl}/mp-police-constable-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function MpPoliceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MP Police Constable Mock Test 2026
+            Free MP Police Constable Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/mp-police-constable/dashboard"

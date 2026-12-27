@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-s12-practice-test";
 
-const title = "Free FDNY S-12 Practice Test 2026 - Sprinkler Certificate of Fitness";
+const title = "Free FDNY S-12 Practice Test 2027 - Sprinkler Certificate of Fitness";
 const metaDescription =
   "FDNY S-12 practice: 200 original questions on sprinkler systems, valves, tanks, fire pumps, out-of-service tags and test intervals. 70% pass mark. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FDNY S-12 practice test, S12 certificate of fitness practice exam, FDNY sprinkler test questions, S-12 citywide sprinkler systems exam, NYC sprinkler certificate of fitness, FDNY S12 exam 2026",
+    "FDNY S-12 practice test, S12 certificate of fitness practice exam, FDNY sprinkler test questions, S-12 citywide sprinkler systems exam, NYC sprinkler certificate of fitness, FDNY S12 exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -151,7 +151,7 @@ export default function Fdnys12LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY S-12 Practice Test 2026
+            Free FDNY S-12 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-s12/dashboard"

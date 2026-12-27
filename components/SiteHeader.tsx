@@ -12,7 +12,8 @@ import { AdminLink } from "@/components/AdminLink";
 import { BrandLockup } from "@/components/BrandLockup";
 import { DailyRankChip, useRankChipVisible } from "@/components/DailyRank";
 import { noteStatsSource } from "@/lib/statsViews";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { landingLanguagePicker } from "@/components/LandingLanguagePicker";
+import { dmvLandingLanguages, examLandingPaths } from "@/lib/landingLanguages";
 import { TestSearchSheet } from "@/components/TestSearchSheet";
 import { currentClassCode, forgetCurrentClass, rememberCurrentClass, useStudentClass, useTeacherClasses, useTeaches } from "@/components/TeachLink";
 import { useAuth } from "@/contexts/AuthContext";
@@ -24,8 +25,7 @@ import { useThemePath } from "@/hooks/useThemePath";
 import { states } from "@/data/states";
 import { navigationCopy } from "@/i18n/navigation";
 import { catalogShortName } from "@/components/home/catalogLabels";
-import { DMV_LANGUAGES, type TestLanguage } from "@/i18n";
-import { examBaseLanguage, examLandingPath, examLandingLanguages, getExamByPath, getExamVariants } from "@/lib/exams";
+import { getExamByPath, getExamVariants } from "@/lib/exams";
 import { examForAppPath, examLandingLanguage, isDmvLandingPath, isDmvPath } from "@/lib/pageLanguage";
 import { classExamHome } from "@/lib/classes";
 import { REGIONS, regionHomePath } from "@/lib/region";
@@ -201,29 +201,18 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   const landing = !!landingLang ||
     path === examV2?.landingPath || isDmvLandingPath(path) || HOME_PATHS.has(path);
 
-  // Languages: the DMV landing and a translated exam's landings switch by URL here.
   let languages: ReactNode = null;
-  if (path === "/dmv-practice-test") languages = <LanguageSwitcher compact menuId="header-language-menu" languages={DMV_LANGUAGES} />;
-  if (exam && landingLang && !path.startsWith(`${examLandingPath(exam)}/`)) {
-    const langs = examLandingLanguages(exam);
-    if (langs.length > 1) {
-      const hrefs: Partial<Record<TestLanguage, string>> = {};
-      for (const lang of langs) {
-        const href = lang === examBaseLanguage(exam) ? examLandingPath(exam) : exam.translations?.[lang]?.landingPath;
-        if (href) hrefs[lang] = href;
-      }
-      languages = (
-        <LanguageSwitcher compact menuId="header-language-menu"
-          languages={langs}
-          current={landingLang}
-          hrefs={hrefs}
-          onSelect={lang => setTestLanguage(exam.id, lang)}
-        />
-      );
+  if (exam && landingLang) {
+    const paths = examLandingPaths(exam);
+    if (paths[landingLang] === path) {
+      languages = landingLanguagePicker(landingLang, paths, code => setTestLanguage(exam.id, code));
     }
+  } else if (isDmvLandingPath(path)) {
+    const page = dmvLandingLanguages(path, pageLanguage);
+    if (page) languages = landingLanguagePicker(page.lang, page.paths, hydrated ? code => setTestLanguage("dmv", code) : undefined);
   }
 
-  return (
+  const header = (
     <header className={searchHome ? "bg-white dark:bg-gray-950" : "border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"}>
       <div className="flex h-14 items-center gap-1.5 px-3 sm:gap-3 sm:px-6">
         <BrandLockup landing={landing && path !== "/"} />
@@ -250,7 +239,6 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
         )}
 
         <div className="ml-auto flex shrink-0 items-center gap-1">
-          {languages}
           {rankChip ? (
             <DailyRankChip compact href={statsPath} />
           ) : statsPath && (
@@ -279,6 +267,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
       <TestSearchSheet open={searchOpen} onOpenChange={setSearchOpen} />
     </header>
   );
+  return <>{header}{languages}</>;
 }
 
 function ClassPill({ code }: { code: string }) {

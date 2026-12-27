@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Microsoft SC-200 Practice Test 2026";
+const title = "Free Microsoft SC-200 Practice Test 2027";
 const metaDescription =
   "Free SC-200 practice tests: 212 original questions on Defender XDR, Microsoft Sentinel, KQL hunting, detections and incident response, all explained.";
 const description =
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "What is on the SC-200 exam?",
-    a: "Three skill areas, in the skills measured as of October 21, 2026: Manage a security operations environment 40 to 45 percent, Respond to security incidents 35 to 40 percent, and Perform threat hunting 20 to 25 percent. That covers Defender XDR, Defender for Endpoint, Microsoft Sentinel, Microsoft Entra ID, Microsoft Purview, Security Copilot and KQL.",
+    a: "Three skill areas, in the skills measured as of October 21, 2026: Manage a security operations environment 40 to 45 percent, Respond to security incidents 35 to 40 percent, and Perform threat hunting 20 to 25 percent. For English exams from January 19, 2027, Microsoft keeps those weights and makes minor changes to Defender XDR and Sentinel automation and to threat detection in Defender XDR.",
   },
   {
     q: "Do I need to know KQL for SC-200?",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SC-200 practice test, Microsoft SC-200 practice exam, free SC-200 questions, Security Operations Analyst practice test, SC-200 exam prep 2026, Microsoft Sentinel practice questions, Defender XDR practice test, KQL practice questions",
+    "SC-200 practice test, Microsoft SC-200 practice exam, free SC-200 questions, Security Operations Analyst practice test, SC-200 exam prep 2027, Microsoft Sentinel practice questions, Defender XDR practice test, KQL practice questions",
   alternates: {
     languages: v2LandingAlternates("sc200"),
     canonical: `${siteUrl}/sc-200-practice-test`,
@@ -129,7 +129,7 @@ export default function Sc200LandingPage() {
         <LandingLanguageLink examId="sc200" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Microsoft SC-200 Practice Test 2026
+            Free Microsoft SC-200 Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"
@@ -183,7 +183,7 @@ export default function Sc200LandingPage() {
                 Built on the SC-200 Skills Measured
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Microsoft publishes the skills measured and their weights in the SC-200 study guide. Every practice test follows the version as of October 21, 2026, including the Sentinel data lake, KQL jobs and summary rules, automatic attack disruption and investigating incidents with Security Copilot.
+                Microsoft publishes the skills measured and their weights in the SC-200 study guide. These practice tests follow the October 21, 2026 outline, including the Sentinel data lake, KQL jobs and summary rules, automatic attack disruption and investigating incidents with Security Copilot.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

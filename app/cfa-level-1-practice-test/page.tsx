@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CFA Level I Practice Test 2026 - Free Questions with Explanations";
+const title = "CFA Level I Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free CFA Level I practice: 200 original questions across all ten topics, weighted like the 2027 Level I outline, four 50-question tests and every calculation explained.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CFA Level I Practice Test",
+      name: "Tigertest - Free CFA Level I Practice Test 2027",
       description,
       url: `${siteUrl}/cfa-level-1-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function CfaLevel1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CFA Level I Practice Test 2026
+            Free CFA Level I Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cfa-level-1/dashboard"

@@ -101,27 +101,18 @@ export const KCET: ExamV2Config = {
     { key: "geometry", name: "Trigonometry, Vectors and Geometry", section: "math", domains: ["kcetMathGeom"], blurb: "Trigonometric and inverse trigonometric functions, straight lines, conic sections, vectors and 3D geometry." },
     { key: "stats", name: "Statistics, Probability and LPP", section: "math", domains: ["kcetMathStats"], blurb: "Measures of dispersion, probability, conditional probability and Bayes, and linear programming." },
   ],
-  composite: { name: "Percent of marks", min: 0, max: 100, combine: percentOfMarks },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you cover the syllabus",
-    60: "Building up: drill your weakest topics",
-    70: "A solid all-round score",
-    80: "Strong: aiming for a top engineering rank",
-    90: "Topper territory",
-  },
+  composite: { name: "Percent of marks", min: 0, max: 100, unit: "%", combine: percentOfMarks },
   testLength: "2 hr 10 min",
   copy: {
     heroSubs: [
       "Drill each topic, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for KCET.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the KCET Physics, Chemistry and Mathematics syllabus and pattern. Not affiliated with or endorsed by the Karnataka Examinations Authority.",
     scoreNote:
-      "Percent of marks, with Physics, Chemistry and Mathematics counting equally, as each real paper is 60 of the 180 PCM marks. Each mock test is half the real length at the real pace: 30 questions in 40 minutes per subject; the real papers are 60 questions in 80 minutes each. There is no negative marking, so answer every question. KEA ranks engineering candidates on CET and II PUC PCM marks in equal proportion, so treat your goal as a readiness line, not a rank.",
+      "Percent of marks, with Physics, Chemistry and Mathematics counting equally, as each real paper is 60 of the 180 PCM marks. Each mock test is half the real length at the real pace: 30 questions in 40 minutes per subject; the real papers are 60 questions in 80 minutes each. There is no negative marking, so answer every question. KEA ranks engineering candidates on CET and II PUC PCM marks in equal proportion.",
   },
 };

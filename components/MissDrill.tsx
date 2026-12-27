@@ -7,6 +7,7 @@
 // premium-only tests (3 and 4) sit behind Premium; other exams decide via
 // their ExamRoutes. Shared by /drill (DMV) and /htl/drill.
 
+import type { TestLanguage } from "@/i18n";
 import { Fragment, useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -35,7 +36,8 @@ function optionText(q: Question, letter: string): string {
   return map[letter] ?? "";
 }
 
-export function MissDrill({ routes, translateQuestions }: {
+export function MissDrill({ routes, translateQuestions, testLanguage }: {
+  testLanguage?: TestLanguage;
   routes: ExamRoutes;
   translateQuestions?: (questions: Question[]) => Question[];
 }) {
@@ -279,7 +281,7 @@ export function MissDrill({ routes, translateQuestions }: {
                 question={q.question}
                 options={[q.optionA, q.optionB, q.optionC, q.optionD].filter(Boolean)}
                 correctAnswer={optionText(q, q.correctAnswer)}
-                media={signId ? <QuestionImage questionId={q.questionId} /> : undefined}
+                media={signId ? <QuestionImage testLanguage={testLanguage} questionId={q.questionId} /> : undefined}
                 onAnswer={(correct) => {
                   if (correct) setFixedCount((n) => n + 1);
                 }}

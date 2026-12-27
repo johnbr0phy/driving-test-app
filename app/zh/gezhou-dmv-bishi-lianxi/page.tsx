@@ -9,7 +9,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "各州DMV笔试模拟考试 2026 - 免费 | Tigertest" },
+  title: { absolute: "各州DMV笔试模拟考试 2027 - 免费 | Tigertest" },
   description:
     "美国各州免费DMV驾照笔试模拟考试。根据各州官方驾驶手册编写，每州200道题。一次通过笔试。",
   alternates: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "各州DMV笔试模拟考试 2026 | Tigertest",
+    title: "各州DMV笔试模拟考试 2027 | Tigertest",
     description:
       "免费DMV驾照笔试模拟考试。每州200道题，每道题都能立即查看解析。",
     type: "website",

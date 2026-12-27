@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free FCC GROL Practice Test 2026 - Elements 1 and 3";
+const title = "Free FCC GROL Practice Test 2027 - Elements 1 and 3";
 const metaDescription =
   "Free-to-start FCC GROL practice test: 200 original Element 1 and Element 3 questions, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free FCC GROL Practice Test",
+      name: "Tigertest - Free FCC GROL Practice Test 2027",
       description,
       url: `${siteUrl}/grol-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function GrolLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FCC GROL Practice Test 2026
+            Free FCC GROL Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/grol/dashboard"

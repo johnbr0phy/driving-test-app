@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ts-c-practice-test";
 
-const title = "Free NCCT TS-C Practice Test 2026 - Tech in Surgery Certified Prep";
+const title = "Free NCCT TS-C Practice Test 2027 - Tech in Surgery Certified Prep";
 const metaDescription =
   "NCCT TS-C practice: 200 original Tech in Surgery questions on sterile technique, sterilization, counts, set-up, surgeon support and turnover. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCT TS-C practice test, tech in surgery certified practice exam, TS-C exam questions, NCCT surgical technologist exam, TS-C NCCT 2026, tech in surgery certification prep, surgical tech practice questions",
+    "NCCT TS-C practice test, tech in surgery certified practice exam, TS-C exam questions, NCCT surgical technologist exam, TS-C NCCT 2027, tech in surgery certification prep, surgical tech practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -151,7 +151,7 @@ export default function TscLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCT TS-C Practice Test 2026
+            Free NCCT TS-C Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ts-c/dashboard"

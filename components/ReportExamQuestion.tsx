@@ -32,6 +32,12 @@ const EN: Copy = {
 
 const COPY: Record<string, Copy> = {
   en: EN,
+  ar: {
+    open: "أبلغ عن هذا السؤال", what: "ما المشكلة؟", note: "ما التصحيح المقترح؟ (اختياري)", email: "بريدك الإلكتروني إذا أردت ردا (اختياري)",
+    send: "إرسال", sending: "جار الإرسال…", cancel: "إلغاء",
+    thanks: "شكرا لك. نراجع كل بلاغ ونصحح السؤال إذا وجدنا خطأ.", error: "تعذر إرسال البلاغ. حاول مرة أخرى.",
+    reasons: { wrong_answer: "الإجابة المحددة على أنها صحيحة خاطئة", two_answers: "هناك أكثر من إجابة صحيحة", unclear: "السؤال غير واضح", outdated: "القاعدة أو المعلومة قديمة", typo: "هناك خطأ مطبعي", other: "مشكلة أخرى" },
+  },
   es: {
     open: "Reportar esta pregunta", what: "¿Qué está mal?", note: "¿Qué debería decir? (opcional)", email: "Tu correo, si quieres respuesta (opcional)", send: "Enviar", sending: "Enviando...", cancel: "Cancelar",
     thanks: "Gracias. Revisamos cada reporte y corregimos la pregunta si está mal.", error: "No se pudo enviar. Inténtalo de nuevo.",
@@ -120,7 +126,8 @@ const COPY: Record<string, Copy> = {
 };
 
 export function ReportExamQuestion({ examId, questionId, picked }: { examId: string; questionId: string; picked?: number }) {
-  const { language } = useTranslation();
+  const { language: interfaceLanguage, testLanguage } = useTranslation();
+  const language = testLanguage === "ar" ? testLanguage : interfaceLanguage;
   const { user } = useAuth();
   const c = COPY[language] ?? EN;
   const [open, setOpen] = useState(false);

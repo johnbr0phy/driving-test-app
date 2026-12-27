@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free UPTET Paper 1 Mock Test 2026 - Practice Questions";
+const title = "Free UPTET Paper 1 Mock Test 2027 - Practice Questions";
 const metaDescription =
   "Free UPTET Paper 1 mock tests: 200 original questions on Child Development and Pedagogy, Hindi, English, Maths and EVS, with content and pedagogy items and explanations.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "UPTET mock test, UPTET practice test, UPTET Paper 1 mock test, UP TET free mock test 2026, UPTET CDP questions, UPTET Hindi questions, UPTET EVS pedagogy, UPTET maths pedagogy, Uttar Pradesh teacher eligibility test",
+    "UPTET mock test, UPTET practice test, UPTET Paper 1 mock test, UP TET free mock test 2027, UPTET CDP questions, UPTET Hindi questions, UPTET EVS pedagogy, UPTET maths pedagogy, Uttar Pradesh teacher eligibility test",
   alternates: {
     canonical: `${siteUrl}/uptet-paper-1-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free UPTET Paper 1 Mock Test",
+      name: "Tigertest - Free UPTET Paper 1 Mock Test 2027",
       description,
       url: `${siteUrl}/uptet-paper-1-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function UptetLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UPTET Paper 1 Mock Test
+            Free UPTET Paper 1 Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uptet/dashboard"

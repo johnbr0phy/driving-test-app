@@ -21,8 +21,8 @@ function proceeds(p: Row, internal: Set<string>) {
   if (p.gift || p.country !== "US" || p.currency !== "usd" || internalBuyer(p, internal) ||
       !["succeeded", "partially_refunded", "refunded"].includes(String(p.status)) ||
       typeof p.amount !== "number" || !Number.isSafeInteger(p.amount) || p.amount <= 0) return null;
-  const refunded = p.status === "refunded" ? p.amount : typeof p.refundedCents === "number" ? p.refundedCents : 0;
-  return { gross: p.amount, net: paymentNetUsdCents({ amount: p.amount, currency: p.currency }, refunded) };
+  const net = paymentNetUsdCents(p);
+  return net === null ? null : { gross: p.amount, net: Math.max(0, net) };
 }
 
 function add(totals: ReturnType<typeof sales>, { gross, net }: { gross: number; net: number }) {

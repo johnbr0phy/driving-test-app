@@ -1,4 +1,6 @@
 """Exercise both change checks against the same base used by a PR."""
+from datetime import datetime, timezone
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -11,6 +13,16 @@ import changes
 import difficulty
 import verify
 from verify import ledger, read, write
+
+
+def current_manifest():
+    entry = dict(kind="exam", topic="Example scope and format", authority="https://example.org/outline",
+                 crossCheck="https://example.org/updates", edition="Example 2025",
+                 checked=datetime.now(timezone.utc).date().isoformat(),
+                 effective="2025-01-01", outcome="confirmed",
+                 finding="The owner lists the 2025 outline for current sittings.")
+    return (f"{entry['authority']}\n{entry['crossCheck']}\n"
+            f"```source-review\n{json.dumps([entry])}\n```\n")
 
 
 class InitialReviewTests(unittest.TestCase):
@@ -28,7 +40,7 @@ class InitialReviewTests(unittest.TestCase):
         write(self.src / "spec.json", dict(id="example", stateCode="EX", questionIdPrefix="EX-",
                                            bankFile=self.bank, sourcesDir="tools/next100/example"))
         write(self.src / "keysources.json", {q["questionId"]: "F001 Rule 1" for q in self.rows})
-        (self.src / "sources.md").write_text("https://example.org/rules")
+        (self.src / "sources.md").write_text("https://example.org/rules\n" + current_manifest())
         (self.src / "facts.py").write_text("# F001 Rule 1")
         review.record(self.root, self.bank, "example", self.rows, dict(blind=9, options=8))
         self.git("add", ".")
@@ -63,10 +75,31 @@ class InitialReviewTests(unittest.TestCase):
             self.assertFalse(verify.main())
 
     def test_changed_sources_and_missing_question_tag(self):
-        (self.src / "sources.md").write_text("https://example.org/revised")
+        (self.src / "sources.md").write_text("https://example.org/revised\n" + current_manifest())
         self.rejected("stale")
         write(self.src / "keysources.json", {})
         self.rejected("fact reference")
+
+    def test_new_build_requires_review_on_its_own_source_list_even_with_valid_digest(self):
+        other = self.root / "tools/other/example/sources.md"
+        other.parent.mkdir(parents=True)
+        other.write_text(current_manifest())
+        (self.src / "sources.md").write_text("https://example.org/rules")
+        scores = dict(blind=9, options=8)
+        with self.assertRaisesRegex(ValueError, "sources.md"):
+            review.record(self.root, self.bank, "example", self.rows, scores)
+        # Simulate an old summary that bound the correct files but lacked the check.
+        with patch.object(verify.check_sources, "require_current"):
+            review.record(self.root, self.bank, "example", self.rows, scores)
+        with patch("passages._download") as download:
+            self.rejected("sources.md")
+            download.assert_not_called()
+
+    def test_new_build_cannot_cover_a_statutory_penalty_with_only_the_exam_outline(self):
+        self.rows[4]["question"] = "Which violation results in a licence suspension?"
+        write(self.root / self.bank, self.rows)
+        with self.assertRaisesRegex(ValueError, "EX-4"):
+            review.record(self.root, self.bank, "example", self.rows, dict(blind=9, options=8))
 
     def test_new_state_copy_and_wrong_bank(self):
         self.rows[0].update(state="CA", sourceQuestionId="BASE-1")
@@ -106,7 +139,19 @@ class InitialReviewTests(unittest.TestCase):
             self.assertEqual(set(check.call_args.args[2]), {"EX-1", "EX-2"})
             return result
 
-        reviewed = dict(reader="fresh reader", date="2026-12-24", list=changes.digest(categories))
+        # A new list may not use the old digest of just the selected IDs.
+        legacy = dict(reader="fresh reader", date="2026-12-24", list=changes.digest(categories))
+        self.assertFalse(passes(legacy, "verified"))
+        text = {q["questionId"]: [q.get(field) for field in changes.READ]
+                for q in self.rows if q["questionId"] in categories["rules"]}
+        reviewed = dict(legacy, list=changes.digest(dict(categories=categories, questions=text)))
+        # A single source is identical whether the list uses a string or array.
+        book = dict(exam="example-pa", bank=self.bank, categories=categories)
+        read_bank = lambda _: self.rows
+        single = changes.universal_selection(book, "list", {self.bank}, read_bank)
+        array = changes.universal_selection(dict(book, bank=[self.bank]), "list", {self.bank}, read_bank)
+        self.assertEqual(single, array)
+        self.assertEqual(single[1], reviewed["list"])
         self.assertTrue(passes(reviewed, "verified"))
         self.assertFalse(passes(reviewed, "missing"))
         self.assertFalse(passes(None, "verified"))
@@ -114,6 +159,73 @@ class InitialReviewTests(unittest.TestCase):
         categories["rules"][1] = "EX-404"
         with self.assertRaisesRegex(ValueError, "missing from"):
             passes(reviewed, "verified")
+
+    def test_single_national_bank_legacy_review_only_survives_unchanged_listed_text(self):
+        name = "data/universal/example-pa.json"
+        categories = {"rules": ["EX-1", "EX-2"]}
+        review_row = dict(reader="old reader", date="2026-12-24", list=changes.digest(categories))
+        book = dict(exam="example-pa", bank=self.bank, categories=categories, review=review_row)
+        write(self.root / name, book)
+        self.git("add", ".")
+        self.git("commit", "-qm", "old state list already reviewed and live")
+
+        def gate():
+            def check(root, path, asked, **_):
+                return dict.fromkeys(asked, "verified")
+            with patch.object(changes, "check", side_effect=check):
+                return changes.gate(self.root, "HEAD")
+
+        # The existing review is untouched. A source edit outside the list
+        # does not impose a new state-fit read, even though bank evidence is checked.
+        self.assertTrue(gate())
+        self.rows[3]["question"] = "An unlisted question changed?"
+        write(self.root / self.bank, self.rows)
+        self.assertTrue(gate())
+        # An altered selection with a newly calculated legacy ID-only digest
+        # cannot borrow the trusted base's old approval on a new branch.
+        other = {"rules": ["EX-1", "EX-4"]}
+        write(self.root / name, dict(book, categories=other,
+                                     review=dict(review_row, list=changes.digest(other))))
+        self.assertFalse(gate())
+        write(self.root / name, book)
+        # A listed question's text change alone is enough, including options,
+        # keys and explanations, even when the list file itself is unchanged.
+        for field, value in (("question", "A changed question?"), ("optionB", "Two or more"),
+                             ("correctAnswer", "B"), ("explanation", "A changed rule.")):
+            with self.subTest(field=field):
+                old = self.rows[1][field]
+                self.rows[1][field] = value
+                write(self.root / self.bank, self.rows)
+                self.assertFalse(gate())
+                self.rows[1][field] = old
+        self.rows[1]["explanation"] = "A changed rule."
+        write(self.root / self.bank, self.rows)
+        # Editing the date alone is not a new review of the changed text.
+        book["review"] = dict(review_row, date="2026-12-25")
+        write(self.root / name, book)
+        self.assertFalse(gate())
+        text = {q["questionId"]: [q.get(field) for field in changes.READ]
+                for q in self.rows if q["questionId"] in categories["rules"]}
+        book["review"] = dict(reader="new independent reader", date="2026-12-25",
+                              list=changes.digest(dict(categories=categories, questions=text)))
+        write(self.root / name, book)
+        self.assertTrue(gate())
+        self.git("add", ".")
+        self.git("commit", "-qm", "new text reviewed and approved")
+
+        # Once migrated, the recorded text digest cannot be replaced by a
+        # category-only digest, even if the selected rows did not change.
+        book["review"] = review_row
+        write(self.root / name, book)
+        self.assertFalse(gate())
+        # Removing a referenced question or its source bank fails closed.
+        self.rows.pop(1)
+        write(self.root / self.bank, self.rows)
+        with self.assertRaisesRegex(ValueError, "missing from"):
+            gate()
+        (self.root / self.bank).unlink()
+        with self.assertRaisesRegex(ValueError, "unknown bank"):
+            gate()
 
     def test_a_list_over_sibling_banks_checks_each_question_in_its_own_bank(self):
         siblings = {st: f"data/example-{st}-questions.json" for st in ("al", "tx")}

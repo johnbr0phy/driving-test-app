@@ -11,11 +11,11 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Canadian Amateur Radio Basic Practice Test 2026 - Ham Radio Exam Questions";
+const title = "Free Canadian Amateur Radio Basic Practice Test 2027 - Ham Radio Exam Questions";
 const metaDescription =
   "Free-to-start practice for Canada's Amateur Radio Operator Certificate with Basic Qualification: 200 original questions on ISED's Basic syllabus, RBR-4 and the Radiocommunication Regulations, four 50-question tests, every answer explained.";
 const description =
@@ -50,6 +50,7 @@ export const metadata: Metadata = {
   keywords:
     "canadian amateur radio basic exam, ham radio licence canada, amateur radio operator certificate basic qualification, ised amateur radio exam, basic with honours, ham radio practice test canada, ve call sign, amateur radio exam canada",
   alternates: {
+    languages: examLandingAlternates("cahambasic"),
     canonical: `${siteUrl}/canada-amateur-radio-basic-practice-test`,
   },
   openGraph: {
@@ -73,7 +74,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Canadian Amateur Radio Basic Practice Test",
+      name: "Tigertest - Free Canadian Amateur Radio Basic Practice Test 2027",
       description,
       url: `${siteUrl}/canada-amateur-radio-basic-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +127,7 @@ export default function CahambasicLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canadian Amateur Radio Basic Practice Test 2026
+            Free Canadian Amateur Radio Basic Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canada-amateur-radio-basic/dashboard"

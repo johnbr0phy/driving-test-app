@@ -9,11 +9,11 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/dkmoto";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Denmark Motorcycle Theory Test 2026 in English - Free Practice";
+const title = "Denmark Motorcycle Theory Test 2027 in English - Free Practice";
 const metaDescription =
   "Free Danish motorcycle theory test (teoriprøve, A1, A2 and A) practice in English: 200 original questions, eight 25-question mock tests and every answer explained.";
 const description =
@@ -23,9 +23,10 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "denmark motorcycle theory test, danish motorcycle theory test in english, teoriprøve motorcykel, motorcycle teoriprøve english, mc teori, kørekort motorcykel, category a theory test denmark, a2 theory test denmark, færdselsstyrelsen motorcycle test, teoriprøve 2026",
+    "denmark motorcycle theory test, danish motorcycle theory test in english, teoriprøve motorcykel, motorcycle teoriprøve english, mc teori, kørekort motorcykel, category a theory test denmark, a2 theory test denmark, færdselsstyrelsen motorcycle test, teoriprøve 2027",
   alternates: {
     canonical: `${siteUrl}/denmark-motorcycle-theory-test`,
+    languages: examLandingAlternates("dkmoto"),
   },
   openGraph: {
     title,
@@ -71,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Denmark Motorcycle Theory Practice Test",
+      name: "Tigertest - Free Denmark Motorcycle Theory Practice Test 2027",
       description,
       url: `${siteUrl}/denmark-motorcycle-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +125,7 @@ export default function DenmarkMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Denmark Motorcycle Theory Test Practice 2026
+            Free Denmark Motorcycle Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/denmark-motorcycle-theory/dashboard"

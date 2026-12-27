@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/osteopathic-clinical-knowledge-practice-test";
 
-const title = "Free Osteopathic Clinical Knowledge Practice Test 2026";
+const title = "Free Osteopathic Clinical Knowledge Practice Test 2027";
 const metaDescription =
   "Try free osteopathic clinical knowledge practice. Work through 200 original patient cases in four mixed tests with explanations for each answer.";
 const description =
@@ -136,7 +136,7 @@ export default function Comlex2ceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Osteopathic Clinical Knowledge Practice Test 2026
+            Free Osteopathic Clinical Knowledge Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/osteopathic-clinical-knowledge/dashboard"

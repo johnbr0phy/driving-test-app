@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free RRB JE Mock Test 2026 - CBT 1 Practice";
+const title = "Free RRB JE Mock Test 2027 - CBT 1 Practice";
 const metaDescription =
   "Free RRB JE CBT 1 mock tests: 224 original questions on Mathematics, Reasoning, General Awareness and General Science, with two full 100-question tests in 90 minutes and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "RRB JE mock test, RRB JE practice test, RRB JE CBT 1 mock test free, RRB JE 2026, railway junior engineer exam questions, RRB JE general science questions, RRB JE maths and reasoning practice, CEN 04/2026 JE mock test",
+    "RRB JE mock test, RRB JE practice test, RRB JE CBT 1 mock test free, RRB JE 2027, railway junior engineer exam questions, RRB JE general science questions, RRB JE maths and reasoning practice, CEN 04/2026 JE mock test",
   alternates: {
     canonical: `${siteUrl}/rrb-je-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free RRB JE Mock Test",
+      name: "Tigertest - Free RRB JE Mock Test 2027",
       description,
       url: `${siteUrl}/rrb-je-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function RrbJeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RRB JE Mock Test 2026
+            Free RRB JE Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/rrb-je/dashboard"

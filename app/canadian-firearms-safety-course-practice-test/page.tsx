@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/canadian-firearms-safety-course-practice-test";
 
-const title = "Canadian Firearms Safety Course (CFSC) Practice Test 2026 - Free PAL Test";
+const title = "Canadian Firearms Safety Course (CFSC) Practice Test 2027 - Free PAL Test";
 const metaDescription =
   "Free CFSC practice for the PAL written test: 200 original questions on ACTS and PROVE, actions, ammunition, safe storage and transport, and Canadian firearms law. 80% to pass.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CFSC practice test, PAL test practice, Canadian Firearms Safety Course test, PAL exam questions, firearms safety course Canada, ACTS and PROVE, non-restricted PAL test 2026",
+    "CFSC practice test, PAL test practice, Canadian Firearms Safety Course test, PAL exam questions, firearms safety course Canada, ACTS and PROVE, non-restricted PAL test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -51,7 +51,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Canadian Firearms Safety Course Practice Test",
+      name: "Tigertest - Free Canadian Firearms Safety Course Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -140,7 +140,7 @@ export default function CanadianFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canadian Firearms Safety Course Practice Test 2026
+            Free Canadian Firearms Safety Course Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canadian-firearms/dashboard"

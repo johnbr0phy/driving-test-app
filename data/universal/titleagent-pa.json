@@ -1,0 +1,92 @@
+{
+  "exam": "titleagent-pa",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-ia-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/title-agent-fl-questions.json"
+  ],
+  "categories": {
+    "taProperty": [
+      "REBRAR-TITLE-004",
+      "REBRDE-TITLE-041",
+      "REBRLA-PROP-045",
+      "REBROH-TITLE-001",
+      "REBRTX-TITLE-005"
+    ],
+    "taDescriptions": [
+      "REBRCA-PROP-010",
+      "REBRPA-MATH-041"
+    ],
+    "taSearch": [
+      "REBRCA-LOAN-010",
+      "REBRCA-PROP-017",
+      "REBRCA-TITLE-017",
+      "REBRDE-TITLE-017",
+      "REBRDE-TITLE-045",
+      "REBRHI-PROP-043",
+      "REBRLA-TITLE-044",
+      "REBRMN-AGENCY-044",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-043",
+      "REBRMN-TITLE-013",
+      "REBROH-PROP-024",
+      "REBRPA-PROP-045",
+      "REBRPA-TITLE-047"
+    ],
+    "taPolicies": [
+      "TIAFL-POL-008"
+    ],
+    "taClosing": [
+      "REBRAL-FIN-002",
+      "REBRAR-FIN-103",
+      "REBRCA-FIN-020",
+      "REBRCA-TTL-008",
+      "REBRCT-AGENCY-046",
+      "REBRCT-TITLE-044",
+      "REBRDE-MATH-045",
+      "REBRHI-FIN-014",
+      "REBRHI-TITLE-043",
+      "REBRIA-MATH-042",
+      "REBRID-FIN-041",
+      "REBRID-FIN-045",
+      "REBRMD-MATH-041",
+      "REBRMD-MATH-044",
+      "REBRMI-AGENCY-011",
+      "REBROH-AGENCY-003",
+      "REBRPA-AGENCY-042",
+      "REBRPA-AGENCY-043",
+      "REBRPA-AGENCY-044",
+      "REBRPA-AGENCY-045",
+      "REBRPA-AGENCY-047",
+      "REBRPA-FIN-048",
+      "REBRSC-AGENCY-036",
+      "REBRVA-AGENCY-045",
+      "REBRVA-FIN-002"
+    ],
+    "taFederal": [
+      "REBRDE-FIN-046",
+      "REBRID-FIN-046",
+      "TIAFL-CLO-010"
+    ]
+  },
+  "review": {
+    "reader": "Claude, two independent state-fit reads after an independent pick",
+    "date": "2026-12-24",
+    "list": "621077017fa3516cc88dda782f74c3b2b801a0b7590ed6463b24e0438b4b6714"
+  }
+}

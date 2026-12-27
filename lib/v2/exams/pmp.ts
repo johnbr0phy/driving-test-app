@@ -12,7 +12,7 @@ import { percentScale, overallPercent } from "../scales";
 // tasks into 7 clusters (per test 15/15/13/14/10/14/9 = People 30, Process 37,
 // Business Environment 23). Matching is modelled as matrix items and calculations
 // (EVM, PERT, channels) as typed numeric items, which the real exam does not
-// have (its calculations are multiple choice); hotspots are not modelled. PMI publishes no pass mark, so the goal line is a readiness line.
+// have (its calculations are multiple choice); hotspots are not modelled. PMI publishes no pass mark.
 // Sources: tools/pmp/sources.md.
 const minutes = (n: number) => n * 60;
 
@@ -60,26 +60,17 @@ export const PMP: ExamV2Config = {
     { key: "governance", name: "Governance and Change", section: "pmp", domains: ["pmpGovernance"], blurb: "Change control, compliance, ethics, organizational change and the outside world." },
     { key: "risk", name: "Risk and Impediments", section: "pmp", domains: ["pmpRisk"], blurb: "Risk responses, EMV, issues, escalation and removing blockers." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 75,
-  goalChoices: [65, 70, 75, 80, 85],
-  goalNotes: {
-    65: "Below the readiness line",
-    70: "The readiness line",
-    75: "A margin over the readiness line",
-    80: "Strong: ready to book",
-    85: "Well above the readiness line",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "2 hr",
   copy: {
     heroSubs: [
       "Drill each task area, then take a full test.",
       "Master each drill first.",
       "Take Practice Test 1 to see your score.",
-      "Hit your goal on both practice tests.",
-      "Goal hit. Book your PMP exam.",
+      "Review your answers after each practice test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original situational questions on the PMI PMP Examination Content Outline effective July 2026. Not affiliated with or endorsed by PMI.",
-    scoreNote: "Percent correct. PMI does not publish a pass mark: it reports pass or fail plus a rating for each domain (Above Target, Target, Below Target or Needs Improvement). Treat 70 percent here as a readiness line and aim higher.",
+    scoreNote: "Percent correct. PMI does not publish a pass mark: it reports pass or fail plus a rating for each domain (Above Target, Target, Below Target or Needs Improvement).",
   },
 };

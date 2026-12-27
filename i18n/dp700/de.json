@@ -1,0 +1,1602 @@
+{
+  "DP700-MGT-001": {
+    "question": "In einem Arbeitsbereich beträgt die maximale Laufzeit für Spark-Aufträge 2 Stunden. Ein Notebooklauf und ein Wartungsauftrag für eine Lakehouse-Tabelle überschreiten beide 2 Stunden. Was wird beendet?",
+    "optionA": "Nur der Notebooklauf",
+    "optionB": "Nur die Tabellenwartung",
+    "optionC": "Beide Aufträge",
+    "optionD": "Keiner der Aufträge",
+    "explanation": "Die Einstellung beendet von Benutzern übermittelte Aufträge wie Notebookläufe und Ausführungen von Spark-Auftragsdefinitionen. Systemverwaltete Aufträge wie die Wartung von Lakehouse-Tabellen laufen bis zum Abschluss."
+  },
+  "DP700-MGT-002": {
+    "question": "Wie viele Notebooks können in Fabric standardmäßig dieselbe Spark-Sitzung mit hoher Parallelität nutzen?",
+    "optionA": "3 Notebooks",
+    "optionB": "5 Notebooks",
+    "optionC": "10 Notebooks",
+    "optionD": "50 Notebooks",
+    "explanation": "Standardmäßig können bis zu fünf Notebooks eine Sitzung mit hoher Parallelität teilen. Das Limit von 50 gilt erst nach dem Erhöhen von spark.highConcurrency.max in der Umgebung."
+  },
+  "DP700-MGT-003": {
+    "question": "Ein Arbeitsbereich sendet seine OneLake-Diagnoseereignisse an ein Lakehouse. Was müssen Lakehouse und Arbeitsbereich gemeinsam haben?",
+    "optionA": "Dieselbe Domäne",
+    "optionB": "Denselben Arbeitsbereich",
+    "optionC": "Dieselbe Kapazität",
+    "optionD": "Denselben Git-Branch",
+    "explanation": "Das Ziel-Lakehouse für die OneLake-Diagnose muss dieselbe Kapazität nutzen wie der Arbeitsbereich, dessen Ereignisse es erfasst. Es muss weder in diesem Arbeitsbereich noch in dessen Domäne liegen."
+  },
+  "DP700-MGT-004": {
+    "question": "Welche Arbeitsbereichsrolle ist in der Git-Integration von Fabric mindestens erforderlich, um einen Branch in einem anderen Arbeitsbereich zu erstellen (Branch out to another workspace)?",
+    "optionA": "Betrachter",
+    "optionB": "Mitglied",
+    "optionC": "Administrator",
+    "optionD": "Mitwirkender",
+    "explanation": "Ab der Rolle „Mitwirkender“ kannst du einen Branch in einem anderen Arbeitsbereich erstellen. Für „Checkout new branch“ brauchst du die Rolle „Administrator“ im Arbeitsbereich."
+  },
+  "DP700-MGT-005": {
+    "question": "In der Zielphase gibt es ein Element mit gleichem Namen, Typ und Ordner wie das bereitzustellende Element. Die beiden sind aber nicht gekoppelt. Was passiert bei der Bereitstellung?",
+    "optionA": "Ein Duplikat wird erstellt",
+    "optionB": "Das Zielelement wird überschrieben",
+    "optionC": "Die Bereitstellung bricht mit einem Kopplungsfehler ab",
+    "optionD": "Das Element wird übersprungen",
+    "explanation": "Nicht gekoppelte Elemente werden auch bei gleichem Namen, Typ und Ordner nicht überschrieben. Die Bereitstellung erstellt in der Zielphase ein Duplikat."
+  },
+  "DP700-MGT-006": {
+    "question": "Für ein bereits in der Testphase bereitgestelltes Notebook wird eine Regel für das Standard-Lakehouse hinzugefügt. Welches Lakehouse nutzt das Notebook nach dem Speichern der Regel?",
+    "optionA": "Das bisherige bis zum nächsten Notebooklauf",
+    "optionB": "Das bisherige bis zur nächsten Bereitstellung in der Testphase",
+    "optionC": "Sofort das in der Regel festgelegte",
+    "optionD": "Das in der Regel festgelegte nach Zustimmung des Besitzers",
+    "explanation": "Das Speichern einer Bereitstellungsregel allein ändert noch nichts. Sie greift bei der nächsten Bereitstellung von Inhalten in der zugehörigen Phase."
+  },
+  "DP700-MGT-007": {
+    "question": "Nach welcher Zeit läuft eine interaktive Spark-Notebooksitzung in einem Fabric-Arbeitsbereich standardmäßig ab?",
+    "optionA": "2 Minuten",
+    "optionB": "10 Minuten",
+    "optionC": "20 Minuten",
+    "optionD": "60 Minuten",
+    "explanation": "Interaktive Spark-Sitzungen laufen standardmäßig nach 20 Minuten ab. Die 2 Minuten gelten für das automatische Anhalten eines benutzerdefinierten Pools."
+  },
+  "DP700-MGT-008": {
+    "question": "Ein Arbeitsbereichsadministrator kann keinen benutzerdefinierten Spark-Pool erstellen. Wer muss zuerst welche Einstellung ändern?",
+    "optionA": "Der Fabric-Administrator aktiviert benutzerdefinierte Arbeitsbereichspools",
+    "optionB": "Der Kapazitätsadministrator deaktiviert den Starterpool",
+    "optionC": "Der Fabric-Administrator deaktiviert den Starterpool",
+    "optionD": "Der Kapazitätsadministrator aktiviert benutzerdefinierte Arbeitsbereichspools",
+    "explanation": "Ein Kapazitätsadministrator muss in den Spark-Computeeinstellungen der Kapazität „Customized workspace pools“ aktivieren. Erst dann kann ein Arbeitsbereichsadministrator einen benutzerdefinierten Pool erstellen."
+  },
+  "DP700-MGT-009": {
+    "question": "Nach welcher Inaktivitätsdauer wird ein benutzerdefinierter Spark-Pool standardmäßig automatisch angehalten?",
+    "optionA": "2 Minuten",
+    "optionB": "1 Minute",
+    "optionC": "5 Minuten",
+    "optionD": "20 Minuten",
+    "explanation": "Ein benutzerdefinierter Spark-Pool wird standardmäßig nach 2 Minuten Inaktivität automatisch angehalten. Die 20 Minuten gelten für das Ablaufen einer interaktiven Sitzung."
+  },
+  "DP700-MGT-010": {
+    "question": "Ein Team legt die Größe eines benutzerdefinierten Spark-Pools in Fabric fest. Wie viele Knoten kann der Pool höchstens haben?",
+    "optionA": "50 Knoten",
+    "optionB": "200 Knoten",
+    "optionC": "100 Knoten",
+    "optionD": "500 Knoten",
+    "explanation": "Ein benutzerdefinierter Spark-Pool kann bis zu 200 Knoten umfassen."
+  },
+  "DP700-MGT-011": {
+    "question": "Welche Knotengröße nutzen Spark-Starterpools in Fabric?",
+    "optionA": "Small",
+    "optionB": "Large",
+    "optionC": "Medium",
+    "optionD": "X-Large",
+    "explanation": "Spark-Starterpools verwenden Knoten der Größe „Medium“. Für eine andere Knotengröße erstellt das Team einen benutzerdefinierten Spark-Pool."
+  },
+  "DP700-MGT-012": {
+    "question": "Zwei Notebooks verwenden dasselbe Benutzerkonto und dieselben Spark-Computeeinstellungen. Was muss für eine gemeinsame Sitzung mit hoher Parallelität noch übereinstimmen?",
+    "optionA": "Notebook-Sprache",
+    "optionB": "Arbeitsbereichsordner",
+    "optionC": "Vertraulichkeitsbezeichnung",
+    "optionD": "Standard-Lakehouse",
+    "explanation": "Notebooks teilen eine Sitzung mit hoher Parallelität, wenn sie unter demselben Benutzerkonto mit demselben Standard-Lakehouse und denselben Spark-Computeeinstellungen ausgeführt werden."
+  },
+  "DP700-MGT-013": {
+    "question": "Nach welcher Inaktivitätsdauer wird ein Starterpool für Apache Airflow-Aufträge heruntergefahren?",
+    "optionA": "20 Minuten",
+    "optionB": "5 Minuten",
+    "optionC": "30 Minuten",
+    "optionD": "120 Minuten",
+    "explanation": "Ein Starterpool für Apache Airflow-Aufträge wird nach 20 Minuten Inaktivität heruntergefahren. Ein benutzerdefinierter Pool bleibt aktiv, bis du ihn manuell anhältst."
+  },
+  "DP700-MGT-014": {
+    "question": "Du fügst einem benutzerdefinierten Apache Airflow-Pool einen Knoten hinzu. Wie viele zusätzliche Worker kann der Pool ausführen?",
+    "optionA": "Einen",
+    "optionB": "Drei",
+    "optionC": "Zwei",
+    "optionD": "Fünf",
+    "explanation": "Jeder zusätzliche Knoten eines benutzerdefinierten Apache Airflow-Pools bietet Kapazität für drei weitere Worker."
+  },
+  "DP700-MGT-015": {
+    "question": "Wer kann eine Fabric-Domäne umbenennen oder ihr einen weiteren Domänenadministrator hinzufügen?",
+    "optionA": "Domänenadministrator",
+    "optionB": "Domänenmitwirkender",
+    "optionC": "Fabric-Administrator",
+    "optionD": "Kapazitätsadministrator",
+    "explanation": "Ein Domänenadministrator kann die Domäne weder löschen noch umbenennen und auch keine anderen Domänenadministratoren hinzufügen oder entfernen. Dafür ist ein Fabric-Administrator erforderlich."
+  },
+  "DP700-MGT-016": {
+    "question": "Für einen Benutzer wird eine Standarddomäne festgelegt. Welche seiner Arbeitsbereiche werden ihr zugewiesen?",
+    "optionA": "Nur neue Arbeitsbereiche",
+    "optionB": "Nur bisher nicht zugewiesene Arbeitsbereiche",
+    "optionC": "Alle bestehenden und neuen Arbeitsbereiche",
+    "optionD": "Bisher nicht zugewiesene und neue Arbeitsbereiche",
+    "explanation": "Bereits zugewiesene Arbeitsbereiche behalten ihre Domäne. Arbeitsbereiche ohne Domäne sowie später vom Benutzer erstellte Arbeitsbereiche werden der Standarddomäne zugewiesen."
+  },
+  "DP700-MGT-017": {
+    "question": "Wer verwaltet eine Unterdomäne in Fabric?",
+    "optionA": "Die Administratoren ihrer übergeordneten Domäne",
+    "optionB": "Ihre eigenen Unterdomänenadministratoren",
+    "optionC": "Die Mitwirkenden der übergeordneten Domäne",
+    "optionD": "Die Administratoren der einzelnen Arbeitsbereiche darin",
+    "explanation": "Eine Unterdomäne hat keine eigenen Domänenadministratoren. Die Administratoren der übergeordneten Domäne verwalten sie."
+  },
+  "DP700-MGT-018": {
+    "question": "Wer kann einen Fabric-Arbeitsbereich mit einem Git-Repository verbinden?",
+    "optionA": "Mitglieder oder Administratoren des Arbeitsbereichs",
+    "optionB": "Nur Administratoren des Arbeitsbereichs",
+    "optionC": "Mitwirkende des Arbeitsbereichs und höhere Rollen",
+    "optionD": "Alle mit Schreibzugriff auf das Repository",
+    "explanation": "Nur Arbeitsbereichsadministratoren können den Arbeitsbereich mit einem Git-Repository verbinden oder die Verbindung trennen."
+  },
+  "DP700-MGT-019": {
+    "question": "Was übernimmt „Aktualisieren“ bei der Git-Integration in Fabric in den Arbeitsbereich?",
+    "optionA": "Den gesamten Branch mit einem ausgewählten Commit",
+    "optionB": "Ausgewählte Elemente mit dem neuesten Commit",
+    "optionC": "Den gesamten Branch mit dem neuesten Commit",
+    "optionD": "Ausgewählte Elemente mit einem ausgewählten Commit",
+    "explanation": "„Aktualisieren“ synchronisiert den gesamten Branch mit seinem neuesten Commit. Anders als beim Commit oder Rückgängigmachen kannst du keine einzelnen Elemente auswählen."
+  },
+  "DP700-MGT-020": {
+    "question": "Ein Benutzer wechselt in einem mit Git verbundenen Fabric-Arbeitsbereich zu einem anderen Branch. Was passiert mit den Arbeitsbereichselementen?",
+    "optionA": "Sie werden mit diesem Branch zusammengeführt",
+    "optionB": "Sie bleiben neben den neuen Elementen erhalten",
+    "optionC": "Sie werden in einen neuen Arbeitsbereich verschoben",
+    "optionD": "Der Inhalt dieses Branches überschreibt sie",
+    "explanation": "Beim Branchwechsel werden alle Elemente des Arbeitsbereichs mit dem Inhalt des ausgewählten Branches überschrieben."
+  },
+  "DP700-MGT-021": {
+    "question": "Ein Team versucht, mehrere Fabric-Arbeitsbereiche mit Git zu verbinden. Bei welchem wird die Verbindung abgelehnt?",
+    "optionA": "Bei einem mit installierter Vorlagen-App",
+    "optionB": "Bei einem mit Domänenzuweisung",
+    "optionC": "Bei einem mit benutzerdefiniertem Spark-Pool",
+    "optionD": "Bei einem, der als Pipelinephase dient",
+    "explanation": "Ein Arbeitsbereich mit installierter Vorlagen-App lässt sich nicht mit Git verbinden. Das gilt auch für „Mein Arbeitsbereich“."
+  },
+  "DP700-MGT-022": {
+    "question": "Wie viele Phasen kann eine Fabric-Bereitstellungspipeline haben?",
+    "optionA": "2 bis 20",
+    "optionB": "2 bis 10",
+    "optionC": "3 bis 10",
+    "optionD": "3 bis 20",
+    "explanation": "Eine Bereitstellungspipeline hat zwei bis zehn Phasen."
+  },
+  "DP700-MGT-023": {
+    "question": "Eine Bereitstellungspipeline wurde mit vier Phasen erstellt. Was kannst du laut Microsofts Seite zum Bereitstellungsprozess später ändern, die Anzahl der Phasen oder ihre Namen?",
+    "optionA": "Nur die Namen",
+    "optionB": "Nur die Anzahl",
+    "optionC": "Weder Anzahl noch Namen",
+    "optionD": "Beides",
+    "explanation": "Anzahl und Namen der Phasen stehen nach dem Erstellen der Pipeline fest und können nicht mehr geändert werden."
+  },
+  "DP700-MGT-024": {
+    "question": "Eine Bereitstellungspipeline überträgt ein semantisches Modell von der Entwicklungs- in die Testphase. Was wird in die Testphase kopiert?",
+    "optionA": "Modelldefinition und Daten",
+    "optionB": "Modelldaten ohne Definition",
+    "optionC": "Ein Link zum Entwicklungsmodell",
+    "optionD": "Modelldefinition ohne Daten",
+    "explanation": "Eine Bereitstellung kopiert die Definitionen der Elemente ohne ihre Daten. Deshalb wird das semantische Modell in der Zielphase nach der Bereitstellung aktualisiert."
+  },
+  "DP700-MGT-025": {
+    "question": "Wie viele Elemente kannst du mit einer einzigen Bereitstellung in einer Fabric-Bereitstellungspipeline höchstens bereitstellen?",
+    "optionA": "300 Elemente",
+    "optionB": "100 Elemente",
+    "optionC": "500 Elemente",
+    "optionD": "1.000 Elemente",
+    "explanation": "Pro Bereitstellung lassen sich höchstens 300 Elemente bereitstellen."
+  },
+  "DP700-MGT-026": {
+    "question": "Ein bereitzustellendes Element hängt von einem Element ab, das weder in der Zielphase vorhanden noch in der Bereitstellung enthalten ist. Was passiert?",
+    "optionA": "Die Bereitstellung überspringt das Element",
+    "optionB": "Die Bereitstellung schlägt fehl",
+    "optionC": "Die Bereitstellung ergänzt das fehlende Element",
+    "optionD": "Die Bereitstellung wartet auf Genehmigung",
+    "explanation": "Die Bereitstellung schlägt fehl, wenn ein benötigtes Element in der Zielphase fehlt und nicht mit bereitgestellt wird."
+  },
+  "DP700-MGT-027": {
+    "question": "Was kann eine Bereitstellungsregel für ein Notebook in der Zielphase festlegen?",
+    "optionA": "Die angefügte Umgebung",
+    "optionB": "Die Größe des Spark-Pools",
+    "optionC": "Das Standard-Lakehouse",
+    "optionD": "Den Ausführungszeitplan",
+    "explanation": "Für Notebooks ist die Regel für das Standard-Lakehouse verfügbar. Sie legt das Standard-Lakehouse des Notebooks in der Zielphase fest."
+  },
+  "DP700-MGT-028": {
+    "question": "Die Zuordnung eines Arbeitsbereichs zu einer Phase einer Bereitstellungspipeline wird aufgehoben. Was verliert die Phase?",
+    "optionA": "Elemente im Arbeitsbereich",
+    "optionB": "Git-Verbindung und Branch",
+    "optionC": "Rollenzuweisungen des Arbeitsbereichs",
+    "optionD": "Bereitstellungsverlauf und Regeln",
+    "explanation": "Beim Aufheben der Arbeitsbereichszuordnung gehen der Bereitstellungsverlauf und die konfigurierten Regeln der Phase verloren."
+  },
+  "DP700-SEC-001": {
+    "question": "Ein Benutzer hat nur die Arbeitsbereichsrolle „Betrachter“ und keine Elementberechtigungen. Wie kann er Lakehouse-Daten lesen?",
+    "optionA": "Mit T-SQL am SQL-Endpunkt",
+    "optionB": "Mit Spark in einem Notebook",
+    "optionC": "Über die OneLake-APIs",
+    "optionD": "Mit einer Spark-Auftragsdefinition",
+    "explanation": "Betrachter können Lakehouse- und Warehouse-Daten mit T-SQL über den SQL-Endpunkt lesen. Für den Lesezugriff über OneLake-APIs und Spark ist mindestens die Rolle „Mitwirkender“ erforderlich."
+  },
+  "DP700-SEC-002": {
+    "question": "Der Besitzer einer Tabelle in einem Fabric-Warehouse fragt sie bei aktivierter Filterrichtlinie für Sicherheit auf Zeilenebene ab. Was erhält er?",
+    "optionA": "Alle Tabellenzeilen",
+    "optionB": "Die vom Prädikat zugelassenen Zeilen",
+    "optionC": "Gar keine Zeilen",
+    "optionD": "Alle Zeilen mit maskierten Spalten",
+    "explanation": "Im Warehouse filtert eine Richtlinie für Sicherheit auf Zeilenebene auch die Zeilen für dbo-Benutzer, Mitglieder von db_owner und den Tabellenbesitzer. Auch für den Besitzer gilt das Prädikat."
+  },
+  "DP700-SEC-003": {
+    "question": "Was zeigt die Maske partial(1,\"XXXXXXX\",0) für die Telefonnummer 555.123.1234 an?",
+    "optionA": "XXXXXXX4",
+    "optionB": "5XXXXXXX4",
+    "optionC": "5XXXXXXX",
+    "optionD": "555XXXXXXX",
+    "explanation": "Das erste Argument behält ein Zeichen am Anfang bei. Darauf folgt die Füllzeichenfolge. Das letzte Argument behält null Zeichen am Ende bei. Das ergibt 5XXXXXXX."
+  },
+  "DP700-SEC-004": {
+    "question": "Ein Benutzer gehört in einem Lakehouse zwei OneLake-Sicherheitsrollen an. Wie werden die Zugriffsrechte beider Rollen kombiniert?",
+    "optionA": "Als Schnittmenge der Rollen",
+    "optionB": "Die zuerst erstellte Rolle gilt",
+    "optionC": "Die zuletzt erstellte Rolle gilt",
+    "optionD": "Als Vereinigungsmenge der Rollen",
+    "explanation": "Innerhalb einer Rolle gilt die Schnittmenge der Objekt-, Zeilen- und Spaltenregeln. Über mehrere Rollen hinweg bildet OneLake die Vereinigungsmenge der Ergebnisse. Es gilt also das am wenigsten restriktive Modell."
+  },
+  "DP700-SEC-005": {
+    "question": "Wie lange dauert es ungefähr, bis eine Änderung der Definition einer OneLake-Sicherheitsrolle wirksam wird?",
+    "optionA": "5 Minuten",
+    "optionB": "30 Sekunden",
+    "optionC": "2 Stunden",
+    "optionD": "24 Stunden",
+    "explanation": "Microsoft nennt für Änderungen an Rollendefinitionen etwa 5 Minuten. Die zwei Stunden beziehen sich auf den Entzug einer Elementberechtigung bei einem angemeldeten Benutzer."
+  },
+  "DP700-SEC-006": {
+    "question": "Wer darf im Rahmen der Empfehlungen in Fabric ein Element zertifizieren?",
+    "optionA": "Jeder Benutzer mit Schreibberechtigung für das Element",
+    "optionB": "Vom Fabric-Administrator benannte Benutzer",
+    "optionC": "Jedes Mitglied des Arbeitsbereichs",
+    "optionD": "Der Besitzer des Elements",
+    "explanation": "Wer Schreibberechtigung für ein Element hat, kann es höher stufen. Jeder Benutzer kann eine Zertifizierung beantragen. Zertifizieren dürfen nur vom Fabric-Administrator benannte Benutzer."
+  },
+  "DP700-SEC-007": {
+    "question": "Mit welchen Arbeitsbereichsrollen kannst du einen Benutzer als Mitglied zum Arbeitsbereich hinzufügen?",
+    "optionA": "Nur Administrator",
+    "optionB": "Administrator, Mitglied und Mitwirkender",
+    "optionC": "Administrator und Mitglied",
+    "optionD": "Mit allen vier Arbeitsbereichsrollen",
+    "explanation": "Mitglieder und Administratoren können Mitglieder sowie Benutzer mit niedrigeren Rollen hinzufügen. Mitwirkende dürfen das nicht. Für weitere Administratoren brauchst du die Rolle „Administrator“."
+  },
+  "DP700-SEC-008": {
+    "question": "Ein Benutzer gehört mehreren Gruppen mit unterschiedlichen Rollen im selben Arbeitsbereich an. Welche Berechtigungsstufe gilt?",
+    "optionA": "Die der niedrigsten Rolle",
+    "optionB": "Die der neuesten Gruppe",
+    "optionC": "Die der größten Gruppe",
+    "optionD": "Die der höchsten Rolle",
+    "explanation": "Ein Benutzer in mehreren Gruppen erhält die höchste Berechtigungsstufe, die diese Rollen gewähren."
+  },
+  "DP700-SEC-009": {
+    "question": "Ein Lakehouse wird ohne zusätzliche Berechtigungen für einen Benutzer freigegeben. Er erhält also nur „Lesen“. Wie kann er laut Microsofts Seite zum Fabric-Berechtigungsmodell die Daten lesen?",
+    "optionA": "Weder über SQL noch über OneLake",
+    "optionB": "Nur über SQL",
+    "optionC": "Nur über OneLake",
+    "optionD": "Über SQL und OneLake",
+    "explanation": "Die Freigabe gewährt standardmäßig „Lesen“ für das Element. Diese Berechtigung allein ermöglicht keinen Zugriff auf die zugrunde liegenden Daten in SQL oder OneLake."
+  },
+  "DP700-SEC-010": {
+    "question": "Einem angemeldeten Benutzer wird eine Elementberechtigung entzogen. Wie lange kann es höchstens dauern, bis die Änderung wirksam wird?",
+    "optionA": "15 Minuten",
+    "optionB": "2 Stunden",
+    "optionC": "1 Stunde",
+    "optionD": "24 Stunden",
+    "explanation": "Bei einem angemeldeten Benutzer kann es bis zu zwei Stunden dauern, bis der Entzug einer Elementberechtigung wirksam wird."
+  },
+  "DP700-SEC-011": {
+    "question": "Fabric hat vier Arbeitsbereichsrollen. Wie viele können eine Pipelineausführung abbrechen und wie viele können deren Ausgabe anzeigen?",
+    "optionA": "2 können abbrechen, 4 anzeigen",
+    "optionB": "3 können abbrechen, 3 anzeigen",
+    "optionC": "3 können abbrechen, 4 anzeigen",
+    "optionD": "2 können abbrechen, 3 anzeigen",
+    "explanation": "Administratoren, Mitglieder und Mitwirkende können Pipelines ausführen und abbrechen. Betrachter können die Ausgabe von Pipeline- und Notebookläufen anzeigen, diese aber weder starten noch abbrechen."
+  },
+  "DP700-SEC-012": {
+    "question": "Am SQL-Analyseendpunkt eines Direct Lake-Berichts ist Sicherheit auf Zeilenebene definiert. Was passiert mit den Abfragen?",
+    "optionA": "Sie bleiben im Direct Lake-Modus",
+    "optionB": "Sie wechseln in den Importmodus",
+    "optionC": "Sie schlagen bis zum Löschen der Richtlinie fehl",
+    "optionD": "Sie greifen auf den DirectQuery-Modus zurück",
+    "explanation": "Ist am SQL-Analyseendpunkt Sicherheit auf Zeilen- oder Objektebene definiert, greifen Direct Lake-Abfragen automatisch auf DirectQuery zurück."
+  },
+  "DP700-SEC-013": {
+    "question": "Eine Sicherheitsrichtlinie wird mit SCHEMABINDING = OFF erstellt. Welche zusätzliche Berechtigung benötigen Benutzer zum Abfragen der Tabelle?",
+    "optionA": "SELECT oder EXECUTE für die Prädikatfunktion",
+    "optionB": "ALTER oder CONTROL für die Sicherheitsrichtlinie",
+    "optionC": "VIEW DEFINITION für das Schema",
+    "optionD": "UNMASK für die gefilterten Spalten",
+    "explanation": "Bei SCHEMABINDING = OFF benötigen Benutzer SELECT oder EXECUTE für die Prädikatfunktion. Bei der Standardeinstellung ON entfallen diese Prüfungen."
+  },
+  "DP700-SEC-014": {
+    "question": "Welche Anweisung lehnt der SQL-Analyseendpunkt eines Lakehouse ab?",
+    "optionA": "CREATE SCHEMA",
+    "optionB": "CREATE TABLE",
+    "optionC": "CREATE FUNCTION",
+    "optionD": "CREATE SECURITY POLICY",
+    "explanation": "Der SQL-Analyseendpunkt eines Lakehouse lässt CREATE TABLE nicht zu. CREATE SCHEMA, CREATE FUNCTION und CREATE SECURITY POLICY sind zulässig."
+  },
+  "DP700-SEC-015": {
+    "question": "Mit welcher T-SQL-Anweisung beschränkst du den Zugriff eines Fabric-Warehouse-Benutzers auf bestimmte Spalten einer Tabelle?",
+    "optionA": "CREATE SECURITY POLICY mit Filter",
+    "optionB": "ALTER COLUMN mit ADD MASKED",
+    "optionC": "GRANT SELECT mit Spaltenliste",
+    "optionD": "CREATE ROLE mit Spaltenliste",
+    "explanation": "Für Sicherheit auf Spaltenebene listest du die zulässigen Spalten in einer GRANT SELECT-Anweisung auf. Ein SELECT * dieses Benutzers schlägt dann wegen der ausgelassenen Spalte fehl."
+  },
+  "DP700-SEC-016": {
+    "question": "Mitwirkende im Arbeitsbereich sehen in einem Fabric-Warehouse standardmäßig unmaskierte Daten. Welche Berechtigung haben sie für das Warehouse?",
+    "optionA": "ALTER ANY MASK",
+    "optionB": "VIEW DEFINITION",
+    "optionC": "SELECT",
+    "optionD": "CONTROL",
+    "explanation": "Administratoren, Mitglieder und Mitwirkende des Arbeitsbereichs haben systembedingt CONTROL für das Warehouse und sehen daher standardmäßig unmaskierte Daten."
+  },
+  "DP700-SEC-017": {
+    "question": "Was zeigt die Maske email() für die Adresse anna@contoso.org an?",
+    "optionA": "aXXX@XXXX.com",
+    "optionB": "aXXX@XXXX.org",
+    "optionC": "XXXX@contoso.org",
+    "optionD": "aXXX@contoso.com",
+    "explanation": "Die Maske email() zeigt den ersten Buchstaben der Adresse und die feste Endung .com in der Form aXXX@XXXX.com an."
+  },
+  "DP700-SEC-018": {
+    "question": "Welcher Spaltendatentyp unterstützt die Maskierungsfunktion random()?",
+    "optionA": "varchar",
+    "optionB": "int",
+    "optionC": "date",
+    "optionD": "uniqueidentifier",
+    "explanation": "Die Maske random() funktioniert mit numerischen Datentypen und ersetzt den Wert durch einen Zufallswert innerhalb eines vorgegebenen Bereichs."
+  },
+  "DP700-SEC-019": {
+    "question": "Was zeigt die Maske default() für eine Spalte vom Typ date an?",
+    "optionA": "1970-01-01",
+    "optionB": "0001-01-01",
+    "optionC": "1900-01-01",
+    "optionD": "XXXX",
+    "explanation": "Die Maske default() zeigt für Datums- und Uhrzeittypen 1900-01-01 an. Bei Zeichenfolgen zeigt sie XXXX an."
+  },
+  "DP700-SEC-020": {
+    "question": "Ein Benutzer sieht nur maskierte Gehälter. Welche Werte vergleicht eine WHERE-Klausel für die Gehaltsspalte?",
+    "optionA": "Die maskierten Werte",
+    "optionB": "NULL für jede Zeile",
+    "optionC": "Einen Zufallswert je Zeile",
+    "optionD": "Die tatsächlichen Werte",
+    "explanation": "Eine WHERE-Klausel filtert weiterhin nach den tatsächlichen Werten, sodass der Benutzer sie erschließen kann. Maskierung allein verhindert solche Rückschlüsse nicht."
+  },
+  "DP700-SEC-021": {
+    "question": "Welche Rollentypen kannst du in der OneLake-Sicherheit erstellen?",
+    "optionA": "Rollen zum Gewähren von Zugriff",
+    "optionB": "Rollen zum Verweigern von Zugriff",
+    "optionC": "Rollen zum Gewähren und Verweigern von Zugriff",
+    "optionD": "Besitzer- und Leserrollen",
+    "explanation": "Die OneLake-Sicherheit kennt Grant-Rollen, aber keine Deny-Rollen. Standardmäßig ist der Zugriff verweigert, bis eine Rolle dem Benutzer Datenzugriff gewährt."
+  },
+  "DP700-SEC-022": {
+    "question": "Was ist in einer OneLake-Sicherheitsrolle mit der Berechtigung ReadWrite unzulässig?",
+    "optionA": "Entra-Sicherheitsgruppen als Mitglieder",
+    "optionB": "Regeln für Sicherheit auf Zeilenebene",
+    "optionC": "Ordner unter „Files“",
+    "optionD": "Mehr als eine Tabelle",
+    "explanation": "Eine OneLake-Sicherheitsrolle mit ReadWrite darf keine Sicherheitseinschränkungen auf Zeilen- oder Spaltenebene enthalten."
+  },
+  "DP700-SEC-023": {
+    "question": "Für welche Benutzer gilt die OneLake-Sicherheitsrolle DefaultReader eines neuen Lakehouse?",
+    "optionA": "Benutzer mit Read",
+    "optionB": "Benutzer mit ReadData",
+    "optionC": "Benutzer mit ReadAll",
+    "optionD": "Benutzer mit Reshare",
+    "explanation": "Ein neues Lakehouse erhält die Rolle DefaultReader. Sie gewährt allen Benutzern mit der Berechtigung ReadAll die Berechtigung Read."
+  },
+  "DP700-SEC-024": {
+    "question": "Mit welcher Identität greift eine Verknüpfung zwischen zwei OneLake-Speicherorten standardmäßig auf ihr Ziel zu?",
+    "optionA": "Identität des Erstellers der Verknüpfung",
+    "optionB": "Eigene Identität des Arbeitsbereichs",
+    "optionC": "Gespeicherter Dienstprinzipal",
+    "optionD": "Identität des aufrufenden Benutzers",
+    "explanation": "Verknüpfungen innerhalb von OneLake reichen standardmäßig die Identität des aufrufenden Benutzers durch. Verknüpfungen mit externen Systemen verwenden delegierte Authentifizierung."
+  },
+  "DP700-SEC-025": {
+    "question": "Welches Element kann das Abzeichen „Stammdaten“ erhalten?",
+    "optionA": "Lakehouse",
+    "optionB": "Pipeline",
+    "optionC": "Notebook",
+    "optionD": "Umgebung",
+    "explanation": "Das Abzeichen „Stammdaten“ ist für Elemente bestimmt, die Daten enthalten, etwa Lakehouses und semantische Modelle."
+  },
+  "DP700-SEC-026": {
+    "question": "Wo durchsuchst du das Fabric-Überwachungsprotokoll?",
+    "optionA": "Im Fabric-Verwaltungsportal",
+    "optionB": "Im Microsoft Purview-Portal",
+    "optionC": "Im Fabric-Überwachungshub",
+    "optionD": "Im Azure-Portal",
+    "explanation": "Das Überwachungsprotokoll durchsuchst du im Microsoft Purview-Portal. Dafür brauchst du in Exchange Online die Rolle „Audit Logs“."
+  },
+  "DP700-SEC-027": {
+    "question": "Ein Mandant aktiviert verpflichtende Vertraulichkeitsbezeichnungen. Welche Elemente lassen sich nicht mehr ohne Bezeichnung speichern?",
+    "optionA": "Lakehouses und Warehouses",
+    "optionB": "Pipelines und Notebooks",
+    "optionC": "Power BI-Elemente",
+    "optionD": "Fabric-Elemente aller Typen",
+    "explanation": "Die Pflicht zur Kennzeichnung gilt für Power BI-Elemente. Lakehouses, Pipelines und Warehouses kannst du weiterhin ohne Bezeichnung speichern."
+  },
+  "DP700-SEC-028": {
+    "question": "In welcher Richtung wird die Vererbung von Vertraulichkeitsbezeichnungen an nachgelagerte Elemente NICHT unterstützt?",
+    "optionA": "Von Fabric zu Power BI",
+    "optionB": "Von Fabric zu Fabric",
+    "optionC": "Von Power BI zu Power BI",
+    "optionD": "Von Power BI zu Fabric",
+    "explanation": "Die Vererbung an nachgelagerte Elemente funktioniert von einem Fabric-Element zu einem Power BI-Element, aber nicht umgekehrt."
+  },
+  "DP700-ORC-001": {
+    "question": "Ein Pipelinezeitplan übergibt einen Parameter, dessen Name keinem Pipelineparameter entspricht. Was passiert zur Laufzeit?",
+    "optionA": "Der Parameter wird ignoriert",
+    "optionB": "Die Ausführung scheitert beim Start",
+    "optionC": "Der Zeitplan wird deaktiviert",
+    "optionD": "Ein neuer Parameter wird erstellt",
+    "explanation": "Parameternamen im Zeitplan müssen mit denen der Pipeline exakt übereinstimmen. Abweichende Namen werden zur Laufzeit ignoriert und führen daher nicht zum Fehlschlag der Ausführung."
+  },
+  "DP700-ORC-002": {
+    "question": "Was gibt die Zeichenfolge \"@@\" in dynamischen Inhalten einer Fabric-Pipeline zurück?",
+    "optionA": "Die zweistellige Zeichenfolge '@@'",
+    "optionB": "Die einstellige Zeichenfolge '@'",
+    "optionC": "Eine leere Zeichenfolge",
+    "optionD": "Einen NULL-Wert",
+    "explanation": "Das doppelte Zeichen dient als Escape-Sequenz für ein wörtliches At-Zeichen. \"@@\" gibt die Zeichenfolge mit dem einzelnen Zeichen '@' zurück."
+  },
+  "DP700-ORC-003": {
+    "question": "Welches Tool lädt laut Microsofts Entscheidungshilfe Tabellen mit aktivierter Änderungsdatenerfassung (CDC) per Low-Code zunächst vollständig und dann inkrementell?",
+    "optionA": "Kopieraktivität",
+    "optionB": "Dataflow Gen2",
+    "optionC": "Kopierauftrag",
+    "optionD": "Spiegelung",
+    "explanation": "Für Quelltabellen mit aktivierter CDC empfiehlt die Entscheidungshilfe den Kopierauftrag als Low-Code-Lösung. Nach dem vollständigen Laden wechselt er automatisch zu inkrementellen Ladevorgängen."
+  },
+  "DP700-ORC-004": {
+    "question": "Welches Tool empfiehlt Microsofts Entscheidungshilfe einem Power Query-Benutzer, der überschaubare Datenmengen für mehrere Ziele bereinigt?",
+    "optionA": "Kopierauftrag",
+    "optionB": "Spark-Notebook",
+    "optionC": "Eventstream",
+    "optionD": "Dataflow Gen2",
+    "explanation": "Für Power Query-Benutzer, die kleine bis mittlere Datenmengen bereinigen und in mehrere Ziele schreiben, empfiehlt die Entscheidungshilfe Dataflow Gen2."
+  },
+  "DP700-ORC-005": {
+    "question": "Welche Pipelines kann die Aktivität „Invoke pipeline (Legacy)“ aufrufen?",
+    "optionA": "Fabric-Pipelines im selben Arbeitsbereich",
+    "optionB": "Fabric-Pipelines in beliebigen Arbeitsbereichen",
+    "optionC": "Data Factory-Pipelines in derselben Region",
+    "optionD": "Data Factory-Pipelines in beliebigen Regionen",
+    "explanation": "Die ältere Aktivität ruft Fabric-Pipelines im Arbeitsbereich der übergeordneten Pipeline auf. Sie kann keine Azure Data Factory- oder Synapse-Pipelines aufrufen."
+  },
+  "DP700-ORC-006": {
+    "question": "Welche Datumsangaben erfordert der Zeitplan einer Fabric-Pipeline?",
+    "optionA": "Ein Startdatum, Enddatum optional",
+    "optionB": "Ein Startdatum und ein Enddatum",
+    "optionC": "Ein Enddatum, Startdatum optional",
+    "optionD": "Keine, beide Angaben sind optional",
+    "explanation": "Ein Pipelinezeitplan hat ein Start- und ein Enddatum. Ein unbefristeter Zeitplan ist nicht möglich."
+  },
+  "DP700-ORC-007": {
+    "question": "Wie viele Zeitpläne kann eine Fabric-Pipeline haben?",
+    "optionA": "Bis zu 5",
+    "optionB": "Bis zu 10",
+    "optionC": "Bis zu 20",
+    "optionD": "Bis zu 50",
+    "explanation": "Eine Pipeline kann bis zu 20 Zeitpläne haben."
+  },
+  "DP700-ORC-008": {
+    "question": "Für eine Fabric-Pipeline sind Fehlerbenachrichtigungen konfiguriert. Bei welchen Ausführungen wird die E-Mail gesendet?",
+    "optionA": "Bei fehlgeschlagenen Ausführungen auf Anforderung",
+    "optionB": "Bei Fehlern beider Ausführungsarten",
+    "optionC": "Bei vom Benutzer abgebrochenen Ausführungen",
+    "optionD": "Bei fehlgeschlagenen geplanten Ausführungen",
+    "explanation": "Fehlerbenachrichtigungen per E-Mail werden bei fehlgeschlagenen geplanten Ausführungen gesendet. Für Ausführungen auf Anforderung werden sie nicht gesendet."
+  },
+  "DP700-ORC-009": {
+    "question": "Du fügst einer Fabric-Pipeline einen Speicherereignistrigger hinzu. Als welches Element wird der Trigger im Arbeitsbereich gespeichert?",
+    "optionA": "Reflex-Element",
+    "optionB": "Umgebung",
+    "optionC": "KQL-Abfrageset",
+    "optionD": "Spark-Auftragsdefinition",
+    "explanation": "Der Trigger wird als Reflex-Element im Arbeitsbereich gespeichert. Für die Ereignisse wird ein Eventstream erstellt."
+  },
+  "DP700-ORC-010": {
+    "question": "Eine Pipeline führt ein Notebook mit einer Parameterzelle aus. Wie gelangen die übergebenen Werte ins Notebook?",
+    "optionA": "In einer neuen Zelle darüber",
+    "optionB": "In einer neuen Zelle darunter",
+    "optionC": "Durch Ändern der Parameterzelle",
+    "optionD": "Über Umgebungsvariablen der Sitzung",
+    "explanation": "Die Engine fügt unterhalb der Parameterzelle eine neue Zelle mit den übergebenen Werten ein. Diese überschreiben die Standardwerte."
+  },
+  "DP700-ORC-011": {
+    "question": "Welcher Aufruf gibt einen Wert aus einem Fabric-Notebook an die aufrufende Pipeline zurück?",
+    "optionA": "mssparkutils.notebook.run",
+    "optionB": "mssparkutils.session.stop",
+    "optionC": "mssparkutils.notebook.exit",
+    "optionD": "mssparkutils.runtime.context",
+    "explanation": "Das Notebook gibt einen Wert an den Aufrufer zurück, indem es vor Abschluss der Ausführung mssparkutils.notebook.exit mit diesem Wert aufruft."
+  },
+  "DP700-ORC-012": {
+    "question": "Wie liefern die Systemvariablen für Triggerdatum und -uhrzeit ihre Werte in Ausdrücken von Fabric-Pipelines zurück?",
+    "optionA": "ISO 8601 in der Zeitzone des Zeitplans",
+    "optionB": "Sekunden seit der Unix-Epoche in UTC",
+    "optionC": "Sekunden seit der Unix-Epoche in der Zeitzone des Zeitplans",
+    "optionD": "ISO 8601 in UTC",
+    "explanation": "Die Systemvariablen für Triggerdatum und -uhrzeit liefern UTC-Werte im Format ISO 8601."
+  },
+  "DP700-ING-001": {
+    "question": "Welche Pipelineaktivität speichert in Microsofts Tutorial zum inkrementellen Kopieren mit Wasserzeichen nach dem Kopieren das neue Wasserzeichen?",
+    "optionA": "Gespeicherte Prozedur",
+    "optionB": "Lookup",
+    "optionC": "Variable festlegen",
+    "optionD": "Skript",
+    "explanation": "Zwei Lookup-Aktivitäten lesen das letzte Wasserzeichen und den neuen Höchstwert. Die Pipeline kopiert die Zeilen dazwischen und führt dann die Aktivität „Gespeicherte Prozedur“ aus, die das neue Wasserzeichen für den nächsten Lauf speichert."
+  },
+  "DP700-ING-002": {
+    "question": "Wie viele Buckets erlaubt die inkrementelle Aktualisierung in Dataflow Gen2 für eine einzelne Abfrage?",
+    "optionA": "10 Buckets",
+    "optionB": "50 Buckets",
+    "optionC": "150 Buckets",
+    "optionD": "300 Buckets",
+    "explanation": "Pro Abfrage sind höchstens 50 Buckets zulässig. Das Limit von 150 gilt für den gesamten Dataflow."
+  },
+  "DP700-ING-003": {
+    "question": "Eine OneLake-Verknüpfung kann auf eine weitere Verknüpfung verweisen. Wie viele direkte Verweise von einer Verknüpfung auf eine andere sind höchstens zulässig?",
+    "optionA": "2 Verweise",
+    "optionB": "10 Verweise",
+    "optionC": "5 Verweise",
+    "optionD": "20 Verweise",
+    "explanation": "Es sind höchstens 5 direkte Verweise von Verknüpfung zu Verknüpfung zulässig. Die Zahl 10 bezeichnet die Anzahl der Verknüpfungen, die ein einzelner OneLake-Pfad unterstützt."
+  },
+  "DP700-ING-004": {
+    "question": "Eine gespiegelte Datenbank kopiert nur ausgewählte Tabellen. Eine davon wird an der Quelle gelöscht. Was passiert mit der gespiegelten Tabelle?",
+    "optionA": "Sie bleibt erhalten, die Überwachung zeigt keine Änderung",
+    "optionB": "Sie wird gelöscht, die Überwachung zeigt einen Fehler",
+    "optionC": "Sie wird gelöscht, die Überwachung zeigt keine Änderung",
+    "optionD": "Sie bleibt erhalten, die Überwachung zeigt einen Fehler",
+    "explanation": "Werden nur ausgewählte Tabellen gespiegelt, bleibt die gespiegelte Tabelle nach dem Löschen der Quelltabelle erhalten. Die Überwachung meldet den Fehler „The source table doesn't exist“."
+  },
+  "DP700-ING-005": {
+    "question": "Eine COPY INTO-Anweisung in einem Fabric-Warehouse gibt keine Anmeldeinformationen an. Welche Identität liest die Quelldateien?",
+    "optionA": "Die Entra-Identität des ausführenden Benutzers",
+    "optionB": "Die verwaltete Identität des Arbeitsbereichs",
+    "optionC": "Die Entra-Identität des Warehouse-Besitzers",
+    "optionD": "Ein SAS-Token",
+    "explanation": "COPY INTO greift standardmäßig mit der Microsoft Entra-Identität des Benutzers auf die Quelle zu, der die Anweisung ausführt."
+  },
+  "DP700-ING-006": {
+    "question": "„Require fast copy“ ist deaktiviert. Ab welcher CSV-Dateigröße startet das schnelle Kopieren in Dataflow Gen2 automatisch?",
+    "optionA": "4 MB",
+    "optionB": "100 MB",
+    "optionC": "1 GB",
+    "optionD": "5 GB",
+    "explanation": "Das schnelle Kopieren startet bei CSV- oder Parquet-Dateien ab 100 MB und bei Datenbankquellen ab 5 Millionen Zeilen automatisch. „Require fast copy“ umgeht diese Schwellenwerte."
+  },
+  "DP700-ING-007": {
+    "question": "Die inkrementelle Aktualisierung in Dataflow Gen2 prüft jeden Bucket auf Änderungen. Was vergleicht sie mit der letzten Aktualisierung?",
+    "optionA": "Das Minimum der Änderungsspalte",
+    "optionB": "Die Zeilenanzahl des Buckets",
+    "optionC": "Das Maximum der Änderungsspalte",
+    "optionD": "Eine Prüfsumme jeder Zeile",
+    "explanation": "Ein Bucket wird erneut extrahiert, wenn der Höchstwert der ausgewählten Änderungsspalte in diesem Bucket von dem der letzten Aktualisierung abweicht. Andernfalls wird er übersprungen."
+  },
+  "DP700-ING-008": {
+    "question": "Wie aktualisiert die inkrementelle Aktualisierung in Dataflow Gen2 das Ziel bei einem geänderten Bucket?",
+    "optionA": "Sie führt Zeilen anhand der Schlüsselspalten zusammen",
+    "optionB": "Sie fügt die geänderten Zeilen an",
+    "optionC": "Sie leert die Tabelle und lädt sie neu",
+    "optionD": "Sie löscht die Zeilen des Buckets und fügt neue ein",
+    "explanation": "Die Aktualisierungsmethode ist „Ersetzen“. Die alten Zeilen des geänderten Buckets werden gelöscht und die neuen eingefügt. Daten außerhalb des Bucketbereichs bleiben unverändert."
+  },
+  "DP700-ING-009": {
+    "question": "Welche Anforderung stellt die inkrementelle Aktualisierung in Dataflow Gen2 an die Zieltabelle?",
+    "optionA": "Ein festes Schema",
+    "optionB": "Ein dynamisches Schema",
+    "optionC": "Einen Primärschlüssel",
+    "optionD": "Eine Partitionsspalte",
+    "explanation": "Für die inkrementelle Aktualisierung muss für die Zieltabelle ein festes Schema eingestellt sein. Ein dynamisches Schema musst du zuerst umstellen."
+  },
+  "DP700-ING-010": {
+    "question": "Eine inkrementelle Aktualisierung in Dataflow Gen2 umfasst Buckets für die letzten 12 Monate. Das Ziel enthält auch drei Jahre alte Zeilen. Was passiert bei der Aktualisierung mit ihnen?",
+    "optionA": "Sie werden gelöscht, da sie außerhalb des Bereichs liegen",
+    "optionB": "Sie bleiben unverändert",
+    "optionC": "Sie werden aus der Quelle neu geladen",
+    "optionD": "Sie werden in eine Stagingtabelle verschoben",
+    "explanation": "Die inkrementelle Aktualisierung ersetzt die Zeilen der geänderten Buckets. Daten im Ziel außerhalb des Bucketbereichs bleiben unberührt."
+  },
+  "DP700-ING-011": {
+    "question": "Was ist laut Microsofts Entscheidungshilfe neben den Kenntnissen des Teams für die Wahl zwischen Warehouse und Lakehouse ausschlaggebend?",
+    "optionA": "Erwartetes Datenvolumen",
+    "optionB": "Bedarf an Streamingerfassung",
+    "optionC": "Bedarf an tabellenübergreifenden Transaktionen",
+    "optionD": "Speicherkosten pro Terabyte",
+    "explanation": "Als wichtigste Kriterien für die Wahl zwischen Warehouse und Lakehouse nennt die Entscheidungshilfe die Kenntnisse des Teams und den Bedarf an Transaktionen über mehrere Tabellen hinweg."
+  },
+  "DP700-ING-012": {
+    "question": "Ein Team beherrscht PySpark und T-SQL. Die T-SQL-Benutzer lesen Daten nur. Welcher Speicher passt laut Microsofts Entscheidungshilfe?",
+    "optionA": "Warehouse",
+    "optionB": "Eventhouse",
+    "optionC": "SQL-Datenbank",
+    "optionD": "Lakehouse",
+    "explanation": "Für ein Team mit PySpark- und T-SQL-Kenntnissen, dessen T-SQL-Benutzer nur lesend zugreifen, empfiehlt die Entscheidungshilfe ein Lakehouse."
+  },
+  "DP700-ING-013": {
+    "question": "Für welchen Fabric-Datenspeicher musst du die Verfügbarkeit in OneLake im offenen Tabellenformat ausdrücklich aktivieren?",
+    "optionA": "KQL-Datenbank",
+    "optionB": "Warehouse",
+    "optionC": "Lakehouse",
+    "optionD": "Gespiegelte Datenbank",
+    "explanation": "Fabric-Datenspeicher sind standardmäßig im offenen Tabellenformat in OneLake verfügbar. Bei einer KQL-Datenbank in einem Eventhouse musst du die OneLake-Verfügbarkeit jedoch aktivieren."
+  },
+  "DP700-ING-014": {
+    "question": "Wo im Ordner „Tables“ eines Lakehouse kannst du eine Verknüpfung erstellen?",
+    "optionA": "Eine Ebene tiefer",
+    "optionB": "Auf der obersten Ebene",
+    "optionC": "In beliebiger Tiefe",
+    "optionD": "In einem Tabellenordner",
+    "explanation": "Im Ordner „Tables“ erstellst du Verknüpfungen auf der obersten Ebene. Seine Unterverzeichnisse lassen keine Verknüpfungen zu."
+  },
+  "DP700-ING-015": {
+    "question": "Der Name einer Verknüpfung im Lakehouse-Ordner „Tables“ enthält ein Leerzeichen. Was ist die Folge?",
+    "optionA": "Die Erstellung wird abgelehnt",
+    "optionB": "Das Leerzeichen wird durch einen Unterstrich ersetzt",
+    "optionC": "Sie wird nicht als Delta-Tabelle erkannt",
+    "optionD": "Sie erscheint stattdessen unter „Files“",
+    "explanation": "Das Lakehouse erkennt eine Verknüpfung mit einem Leerzeichen im Namen nicht als Delta-Tabelle."
+  },
+  "DP700-ING-016": {
+    "question": "Eine KQL-Datenbank enthält eine OneLake-Verknüpfung. Als was behandelt die Datenbank sie?",
+    "optionA": "Als materialisierte Sicht",
+    "optionB": "Als native Tabelle",
+    "optionC": "Als gespeicherte Funktion",
+    "optionD": "Als externe Tabelle",
+    "explanation": "Eine KQL-Datenbank behandelt die Verknüpfung als externe Tabelle. Du fragst sie mit der Funktion external_table ab."
+  },
+  "DP700-ING-017": {
+    "question": "Wie lange kann der Verknüpfungscache in OneLake eine Datei höchstens aufbewahren?",
+    "optionA": "28 Tage",
+    "optionB": "7 Tage",
+    "optionC": "56 Tage",
+    "optionD": "90 Tage",
+    "explanation": "Die Aufbewahrungsdauer im Verknüpfungscache lässt sich auf 1 bis 28 Tage einstellen."
+  },
+  "DP700-ING-018": {
+    "question": "Bei Überschreitung welcher Dateigröße überspringt der OneLake-Verknüpfungscache eine einzelne Datei?",
+    "optionA": "100 MB",
+    "optionB": "1 GB",
+    "optionC": "6 GB",
+    "optionD": "50 GB",
+    "explanation": "Einzelne Dateien mit mehr als 1 GB werden nicht im Verknüpfungscache gespeichert."
+  },
+  "DP700-ING-019": {
+    "question": "Wie viele Verknüpfungen unterstützt ein einzelner OneLake-Pfad?",
+    "optionA": "Bis zu 5 Verknüpfungen",
+    "optionB": "Bis zu 20 Verknüpfungen",
+    "optionC": "Bis zu 10 Verknüpfungen",
+    "optionD": "Bis zu 100 Verknüpfungen",
+    "explanation": "Ein einzelner OneLake-Pfad unterstützt bis zu 10 Verknüpfungen. Das Limit von 5 gilt für direkte Verweise von einer Verknüpfung auf eine andere."
+  },
+  "DP700-ING-020": {
+    "question": "Im Lakehouse-Ordner „Files“ wird eine Verknüpfung mit einer Delta-Tabelle erstellt. Wie zeigt das Lakehouse sie an?",
+    "optionA": "Als Ordner bis zur nächsten Metadatensynchronisierung",
+    "optionB": "Als automatisch erkannte Tabelle",
+    "optionC": "Als schreibgeschützte Tabelle",
+    "optionD": "Als Ordner ohne Tabellenerkennung",
+    "explanation": "Die Tabellenerkennung für Verknüpfungen erfolgt im Lakehouse-Ordner „Tables“. Im Ordner „Files“ findet sie nicht statt, daher bleibt die Verknüpfung dort ein Ordner."
+  },
+  "DP700-ING-021": {
+    "question": "Braucht die Spiegelung in Fabric eine aktive Kapazität und verbraucht die Hintergrundreplikation Kapazitätseinheiten?",
+    "optionA": "Kapazität erforderlich, kein Einheitenverbrauch",
+    "optionB": "Kapazität erforderlich, Einheitenverbrauch",
+    "optionC": "Keine Kapazität erforderlich, kein Einheitenverbrauch",
+    "optionD": "Keine Kapazität erforderlich, Einheitenverbrauch",
+    "explanation": "Für die Spiegelung muss eine Fabric-Kapazität aktiv sein. Die Hintergrundverarbeitung zur Datenreplikation verbraucht jedoch keine Kapazitätseinheiten."
+  },
+  "DP700-ING-022": {
+    "question": "Der Speicher für die Spiegelung liegt unter dem kostenlosen Limit der Kapazität. Wann fallen trotzdem Kosten dafür an?",
+    "optionA": "Beim Hochskalieren der Kapazität",
+    "optionB": "Beim Anhalten der Kapazität",
+    "optionC": "Beim Anhalten der Replikation",
+    "optionD": "Beim Neustart der Replikation",
+    "explanation": "Speicher für die Spiegelung ist bis zu einem von der Kapazitätsgröße abhängigen Limit kostenlos. Kosten fallen an, wenn du das Limit überschreitest oder die Kapazität anhältst."
+  },
+  "DP700-ING-023": {
+    "question": "Eine gespiegelte Quelldatenbank enthält reguläre Tabellen und Sichten. Was wird bei der Spiegelung repliziert?",
+    "optionA": "Nur Sichten",
+    "optionB": "Reguläre Tabellen und Sichten",
+    "optionC": "Nur reguläre Tabellen",
+    "optionD": "Reguläre Tabellen und indizierte Sichten",
+    "explanation": "Die Datenbankspiegelung repliziert reguläre Tabellen. Sichten der Quelle werden nicht repliziert."
+  },
+  "DP700-ING-024": {
+    "question": "Du musst Daten zwischen zwei Quellen mit unterschiedlichen lokalen Datengateways kopieren. Wie gehst du vor?",
+    "optionA": "Eine Aktivität mit beiden Gateways",
+    "optionB": "Eine Aktivität mit einem Gatewaycluster",
+    "optionC": "Zwei Aktivitäten über ein drittes Gateway",
+    "optionD": "Zwei Aktivitäten über einen Cloudspeicher",
+    "explanation": "Eine Kopieraktivität kann nur ein lokales Datengateway nutzen. Du kopierst die Daten daher in zwei Aktivitäten über einen zwischengeschalteten Cloudspeicher."
+  },
+  "DP700-ING-025": {
+    "question": "Nach welcher Zeit tritt beim Staging im Arbeitsbereich einer Kopieraktivität eine Zeitüberschreitung auf?",
+    "optionA": "60 Minuten",
+    "optionB": "15 Minuten",
+    "optionC": "30 Minuten",
+    "optionD": "120 Minuten",
+    "explanation": "Das Zeitlimit für das Staging im Arbeitsbereich beträgt bei einer Kopieraktivität 60 Minuten."
+  },
+  "DP700-ING-026": {
+    "question": "Wo muss sich die Quelltabelle für die Datenerfassung mit T-SQL in einem Fabric-Warehouse befinden?",
+    "optionA": "In derselben Fabric-Kapazität",
+    "optionB": "Im selben Fabric-Arbeitsbereich",
+    "optionC": "In derselben Fabric-Domäne",
+    "optionD": "In einem beliebigen Arbeitsbereich des Mandanten",
+    "explanation": "Bei der Erfassung mit T-SQL müssen Quelltabellen im selben Fabric-Arbeitsbereich liegen. Quelldateien müssen in Azure Data Lake oder Azure Blob Storage liegen."
+  },
+  "DP700-ING-027": {
+    "question": "Wie groß sollte für optimale Leistung jede Datei sein, die als externe Daten in ein Fabric-Warehouse geladen wird?",
+    "optionA": "Mindestens 1 MB",
+    "optionB": "Mindestens 64 MB",
+    "optionC": "Mindestens 4 MB",
+    "optionD": "Mindestens 256 MB",
+    "explanation": "Für optimale Leistung sollten Dateien, die als externe Daten in ein Warehouse geladen werden, jeweils mindestens 4 MB groß sein."
+  },
+  "DP700-ING-028": {
+    "question": "Das schnelle Kopieren soll ein anderes Ziel als ein Lakehouse versorgen. Wie verarbeitet Dataflow Gen2 die Abfrage?",
+    "optionA": "Direkt laden bei deaktiviertem Staging",
+    "optionB": "In eine Abfrage pro Partition aufteilen",
+    "optionC": "In einem Durchgang auf dem Gateway ausführen",
+    "optionD": "Zwischenspeichern und mit einer zweiten Abfrage lesen",
+    "explanation": "Zuerst erfolgt das Staging der Abfrage. Eine zweite Abfrage verweist auf die erste und schreibt die Daten in das gewünschte Ziel."
+  },
+  "DP700-TRN-001": {
+    "question": "Eine Faktenzeile wird für eine Dimension vom SCD-Typ 2 geladen. Welchen Dimensionsschlüssel schlägt der Ladeprozess nach?",
+    "optionA": "Den Ersatzschlüssel der aktuellen Version",
+    "optionB": "Den Ersatzschlüssel der ersten Version",
+    "optionC": "Den natürlichen Schlüssel der aktuellen Version",
+    "optionD": "Den natürlichen Schlüssel der ersten Version",
+    "explanation": "Mehrere Versionen eines Dimensionselements vom Typ 2 teilen sich einen natürlichen Schlüssel. Beim Laden der Fakten wird daher der Ersatzschlüssel der aktuellen Version des Elements abgerufen."
+  },
+  "DP700-TRN-002": {
+    "question": "Eine Abfrage soll für jeden Key die vollständige Zeile mit dem neuesten Timestamp zurückgeben. Welcher KQL-Ausdruck leistet das?",
+    "optionA": "summarize max(Timestamp) by Key",
+    "optionB": "summarize arg_max(Timestamp, *) by Key",
+    "optionC": "summarize arg_max(Key, *) by Timestamp",
+    "optionD": "summarize max(Timestamp), take_any(*) by Key",
+    "explanation": "arg_max() gibt zusammen mit dem Maximalwert weitere Spalten zurück. Der Stern liefert somit die gesamte Zeile mit dem neuesten Timestamp. max() gibt nur den Timestamp-Wert zurück."
+  },
+  "DP700-TRN-003": {
+    "question": "Für ein abgeleitetes Dimensionselement treffen die Quelldetails ein. Wie behandelt der Ladeprozess die Zeile und das Kennzeichen IsInferredMember?",
+    "optionA": "Zeile aktualisieren, Kennzeichen bleibt TRUE",
+    "optionB": "Neue Version einfügen, Kennzeichen auf FALSE setzen",
+    "optionC": "Zeile aktualisieren, Kennzeichen auf FALSE setzen",
+    "optionD": "Neue Version einfügen, Kennzeichen bleibt TRUE",
+    "explanation": "Der Ladeprozess aktualisiert die Attribute der vorhandenen Zeile und setzt das Kennzeichen auf FALSE. Da dies nicht als SCD-Änderung gilt, wird keine neue Version eingefügt."
+  },
+  "DP700-TRN-004": {
+    "question": "Wie wirkt sich eine Änderung vom SCD-Typ 2 auf eine Dimensionstabelle aus?",
+    "optionA": "Die vorhandene Zeile wird direkt aktualisiert",
+    "optionB": "Die Zeile wird überschrieben und der alte Wert beibehalten",
+    "optionC": "Die Zeile wird gelöscht und neu geladen",
+    "optionD": "Die aktuelle Zeile verliert ihre Gültigkeit und eine neue wird eingefügt",
+    "explanation": "Eine Änderung vom Typ 2 beendet die Gültigkeit der aktuellen Zeilenversion und fügt eine neue Zeile ein. Typ 1 aktualisiert die vorhandene Zeile direkt."
+  },
+  "DP700-TRN-005": {
+    "question": "Was haben mehrere Versionen desselben Elements in einer Dimension vom SCD-Typ 2 gemeinsam?",
+    "optionA": "Den natürlichen Schlüssel",
+    "optionB": "Den Ersatzschlüssel",
+    "optionC": "Das Startdatum",
+    "optionD": "Das Kennzeichen für die aktuelle Version",
+    "explanation": "Mehrere Versionen eines Elements haben denselben natürlichen Schlüssel. Deshalb braucht eine Dimension vom Typ 2 einen Ersatzschlüssel."
+  },
+  "DP700-TRN-006": {
+    "question": "Welche Dimensionstabellen solltest du nicht leeren und vollständig neu laden?",
+    "optionA": "Tabellen mit ausschließlich natürlichen Schlüsseln",
+    "optionB": "Tabellen mit generierten Ersatzschlüsseln",
+    "optionC": "Tabellen mit weniger als 1.000 Zeilen",
+    "optionD": "Tabellen, die einmal täglich geladen werden",
+    "explanation": "Eine Dimensionstabelle mit automatisch generierten Ersatzschlüsseln solltest du nicht leeren und vollständig neu laden."
+  },
+  "DP700-TRN-007": {
+    "question": "Welcher SCD-Typ überschreibt die Zeile und speichert einen begrenzten Verlauf in zusätzlichen Attributen?",
+    "optionA": "Typ 1",
+    "optionB": "Typ 2",
+    "optionC": "Typ 3",
+    "optionD": "Typ 6",
+    "explanation": "Eine Änderung vom Typ 3 überschreibt wie Typ 1 die Zeile und speichert einen begrenzten Verlauf in zusätzlichen Attributen, ohne eine neue Zeile einzufügen."
+  },
+  "DP700-TRN-008": {
+    "question": "Eine Faktentabelle mit periodischen Momentaufnahmen speichert den Lagerbestand je Produkt, Filiale und Tag. Welche Art von Measure ist die Bestandsmenge?",
+    "optionA": "Vollständig additiv",
+    "optionB": "Nicht additiv",
+    "optionC": "Abgeleitet",
+    "optionD": "Semiadditiv",
+    "explanation": "Ein Measure in einer Faktentabelle mit periodischen Momentaufnahmen ist semiadditiv. Du kannst es über bestimmte Dimensionen wie Produkt oder Filiale summieren, aber nicht über Zeiträume hinweg."
+  },
+  "DP700-TRN-009": {
+    "question": "Bei einem KQL-Join fehlt die Angabe kind. Welche Joinvariante wird ausgeführt?",
+    "optionA": "innerunique",
+    "optionB": "inner",
+    "optionC": "leftouter",
+    "optionD": "fullouter",
+    "explanation": "Ohne Angabe von kind gilt innerunique. Diese Variante entfernt vor dem Abgleich doppelte Schlüssel auf der linken Seite."
+  },
+  "DP700-TRN-010": {
+    "question": "Was gibt die KQL-Funktion dcount() zurück?",
+    "optionA": "Die genaue Anzahl unterschiedlicher Werte",
+    "optionB": "Die geschätzte Anzahl unterschiedlicher Werte",
+    "optionC": "Die Anzahl der Zeilen ohne NULL-Wert",
+    "optionD": "Die Anzahl doppelter Zeilen",
+    "explanation": "dcount() schätzt die Anzahl unterschiedlicher Werte und liefert keine exakte Zählung."
+  },
+  "DP700-TRN-011": {
+    "question": "Eine KQL-Spalte enthält 10, null und 20. Was liefert avg() dafür in einem summarize-Ausdruck?",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "15",
+    "optionD": "null",
+    "explanation": "avg() ignoriert NULL-Werte und berechnet daher aus 10 und 20 den Mittelwert 15."
+  },
+  "DP700-TRN-012": {
+    "question": "Eine KQL-Tabelle enthält vier Zeilen mit den Werten 7, 9, null und 12 in Price. Was liefert summarize count()?",
+    "optionA": "3",
+    "optionB": "1",
+    "optionC": "28",
+    "optionD": "4",
+    "explanation": "count() zählt auch Zeilen mit NULL-Werten mit. Daher werden alle vier Zeilen gezählt."
+  },
+  "DP700-TRN-013": {
+    "question": "Welche Option ist für eine UNIQUE-Einschränkung in einem Fabric-Warehouse erforderlich?",
+    "optionA": "NOT ENFORCED",
+    "optionB": "WITH CHECK",
+    "optionC": "CLUSTERED",
+    "optionD": "NOT FOR REPLICATION",
+    "explanation": "Ein Fabric-Warehouse akzeptiert PRIMARY KEY-, UNIQUE- und FOREIGN KEY-Einschränkungen mit der Option NOT ENFORCED."
+  },
+  "DP700-TRN-014": {
+    "question": "Beim Laden von Fakten wird ein Dimensionselement eingefügt, dessen natürlicher Schlüssel als Einziges bekannt ist. Was enthalten die übrigen Attribute?",
+    "optionA": "Den Wert NULL",
+    "optionB": "Den Wert Unknown",
+    "optionC": "Eine leere Zeichenfolge",
+    "optionD": "Eine Kopie des natürlichen Schlüssels",
+    "explanation": "Eine solche Zeile ist ein abgeleitetes Dimensionselement. Seine Attribute erhalten den Wert Unknown und IsInferredMember wird auf TRUE gesetzt."
+  },
+  "DP700-TRN-015": {
+    "question": "Faktenzeilen wurden mit dem speziellen Dimensionselement Unknown geladen. Was muss ein regelmäßig ausgeführter Prozess später tun?",
+    "optionA": "Die Zeilen löschen und neu laden",
+    "optionB": "Ausgleichszeilen einfügen",
+    "optionC": "Die Dimensionsschlüssel der Zeilen aktualisieren",
+    "optionD": "Die Zeilen in eine Fehlertabelle verschieben",
+    "explanation": "Ein regelmäßiger Prozess setzt die Dimensionsschlüssel dieser Faktenzeilen später auf die tatsächlichen Werte."
+  },
+  "DP700-TRN-016": {
+    "question": "Tabelle A hat zwei Zeilen mit Key 1 und Tabelle B drei Zeilen mit Key 1. Wie viele Zeilen liefert A | join B on Key?",
+    "optionA": "1 Zeile",
+    "optionB": "2 Zeilen",
+    "optionC": "6 Zeilen",
+    "optionD": "3 Zeilen",
+    "explanation": "Ohne Angabe von kind gilt innerunique, ein innerer Join, der zuerst doppelte Schlüssel links entfernt. Eine Zeile aus A bleibt erhalten und passt zu den drei Zeilen aus B. Das ergibt drei Ergebniszeilen."
+  },
+  "DP700-STR-001": {
+    "question": "Ein Eventstream sendet Ereignisse an eine noch nicht vorhandene Lakehouse-Tabelle. Woraus bestimmt er die Spalten der neuen Tabelle?",
+    "optionA": "Aus dem ersten Datensatz",
+    "optionB": "Aus den ersten 100 Datensätzen",
+    "optionC": "Aus dem ersten Datensatzbatch",
+    "optionD": "Aus dem letzten Datensatz des ersten Batches",
+    "explanation": "Das Schema einer neuen Delta-Tabelle entsteht aus dem ersten Datensatz. Später auftretende Spalten, die im Tabellenschema fehlen, werden beim Schreiben ausgelassen."
+  },
+  "DP700-STR-002": {
+    "question": "Welche maximale Aufbewahrungsdauer kannst du für die Ereignisse eines Eventstreams einstellen?",
+    "optionA": "7 Tage",
+    "optionB": "90 Tage",
+    "optionC": "30 Tage",
+    "optionD": "365 Tage",
+    "explanation": "Ein Eventstream bewahrt Ereignisse standardmäßig einen Tag lang auf. Du kannst die Aufbewahrungsdauer auf höchstens 90 Tage erhöhen."
+  },
+  "DP700-STR-003": {
+    "question": "Welche Spark-Methode kann die Anzahl der Partitionen nur verringern und verschiebt weniger Daten als ein vollständiger Shuffle?",
+    "optionA": "repartition()",
+    "optionB": "partitionBy()",
+    "optionC": "coalesce()",
+    "optionD": "bucketBy()",
+    "explanation": "coalesce() kann die Partitionsanzahl nur verringern und bewegt dabei wenig Daten. repartition() kann sie erhöhen oder verringern, führt aber einen vollständigen Shuffle aus."
+  },
+  "DP700-STR-004": {
+    "question": "Die Funktion einer KQL-Aktualisierungsrichtlinie verwendet den Operator join. Welche Richtlinie muss dafür deaktiviert sein?",
+    "optionA": "Richtlinie zur Batchverarbeitung bei der Erfassung",
+    "optionB": "Cachingrichtlinie",
+    "optionC": "Aufbewahrungsrichtlinie",
+    "optionD": "Richtlinie für Streamingerfassung",
+    "explanation": "Eine Funktion mit dem Operator join kann in einer Aktualisierungsrichtlinie nur ausgeführt werden, wenn die Richtlinie für Streamingerfassung deaktiviert ist."
+  },
+  "DP700-STR-005": {
+    "question": "Eine Streamabfrage gruppiert nach HoppingWindow(second,10,5). Wie oft beginnt ein neues Fenster?",
+    "optionA": "Alle 5 Sekunden",
+    "optionB": "Alle 2 Sekunden",
+    "optionC": "Alle 10 Sekunden",
+    "optionD": "Alle 15 Sekunden",
+    "explanation": "Das Fenster dauert 10 Sekunden und die Schrittweite beträgt 5 Sekunden. Daher beginnt alle 5 Sekunden ein neues Fenster. Ein Ereignis kann in mehrere Fenster fallen."
+  },
+  "DP700-STR-006": {
+    "question": "Welche beiden Erfassungsmodi bietet ein Eventhouse-Ziel in einem Eventstream?",
+    "optionA": "Direkte Erfassung oder Erfassung über eine Warteschlange",
+    "optionB": "Direkte Erfassung oder Ereignisverarbeitung vor der Erfassung",
+    "optionC": "Streamingerfassung oder Erfassung über eine Warteschlange",
+    "optionD": "Streamingerfassung oder Ereignisverarbeitung vor der Erfassung",
+    "explanation": "Ein Eventhouse-Ziel bietet die direkte Erfassung und die Ereignisverarbeitung vor der Erfassung. Den zweiten Modus wählst du, wenn Operatoren wie Filter oder Aggregationen vor dem Speichern der Daten ausgeführt werden sollen."
+  },
+  "DP700-STR-007": {
+    "question": "Ein Eventstream-Ziel unterstützt vor der Erfassung keinen Operator. Wohin wird die Ausgabe des Operators gesendet?",
+    "optionA": "An den Standardstream",
+    "optionB": "An eine Stagingtabelle",
+    "optionC": "An einen abgeleiteten Stream",
+    "optionD": "An einen benutzerdefinierten Endpunkt",
+    "explanation": "Wenn ein Ziel vor der Erfassung keinen Operator unterstützt, geht dessen Ausgabe an einen abgeleiteten Stream."
+  },
+  "DP700-STR-008": {
+    "question": "Welchen Höchstwert kannst du für „Minimum rows“ pro Datei bei einem Lakehouse-Ziel eines Eventstreams einstellen?",
+    "optionA": "100.000 Zeilen",
+    "optionB": "1 Million Zeilen",
+    "optionC": "10 Millionen Zeilen",
+    "optionD": "2 Millionen Zeilen",
+    "explanation": "Die Einstellung „Minimum rows“ reicht von 1 Zeile bis zu 2 Millionen Zeilen pro Datei."
+  },
+  "DP700-STR-009": {
+    "question": "Wie werden Ereignisse aus einem Eventstream entfernt?",
+    "optionA": "Bei Ablauf der Aufbewahrungsdauer",
+    "optionB": "Durch einen manuellen Löschbefehl",
+    "optionC": "Bei Empfangsbestätigung durch ein Ziel",
+    "optionD": "Bei erneuter Veröffentlichung des Eventstreams",
+    "explanation": "Ereignisse in einem Eventstream lassen sich nicht manuell löschen. Sie werden entfernt, wenn die Aufbewahrungsdauer abläuft."
+  },
+  "DP700-STR-010": {
+    "question": "Ein Eventstream überträgt CDC-Daten aus einer Datenbank mit ständig wechselndem Schema. Von welchem Ziel rät Microsoft dafür ab?",
+    "optionA": "Eventhouse",
+    "optionB": "Lakehouse",
+    "optionC": "Activator",
+    "optionD": "Benutzerdefinierter Endpunkt",
+    "explanation": "Ein Lakehouse-Ziel bildet das Tabellenschema aus dem ersten Datensatz. Bei Schemaänderungen können daher Spalten oder ganze Datensätze verloren gehen. Für solche Streams, etwa CDC-Daten aus Datenbanken, empfiehlt Microsoft kein Lakehouse."
+  },
+  "DP700-STR-011": {
+    "question": "Wann wird der Standardstream eines Eventstreams erstellt?",
+    "optionA": "Beim Hinzufügen eines Ziels",
+    "optionB": "Beim Hinzufügen eines Operators",
+    "optionC": "Beim Hinzufügen einer Quelle",
+    "optionD": "Beim Veröffentlichen des Eventstreams",
+    "explanation": "Beim Hinzufügen einer Quelle entsteht automatisch der Standardstream. Ein abgeleiteter Stream ist der Standardstream nach der Verarbeitung."
+  },
+  "DP700-STR-012": {
+    "question": "Für eine OneLake-Verknüpfung in einem Eventhouse wird eine Richtlinie zur Abfragebeschleunigung festgelegt. Was bestimmt sie für die zwischengespeicherten Daten?",
+    "optionA": "Die Anzahl der Spalten",
+    "optionB": "Die Anzahl der Dateien",
+    "optionC": "Die Anzahl der Zeilen",
+    "optionD": "Die Anzahl der Tage",
+    "explanation": "Die Richtlinie legt fest, für wie viele Tage die Daten der externen Delta-Tabelle für schnelle Abfragen zwischengespeichert werden."
+  },
+  "DP700-STR-013": {
+    "question": "Warum können Abfragen über eine einfache OneLake-Verknüpfung im Eventhouse langsamer sein als Abfragen erfasster Daten?",
+    "optionA": "Fehlende Indizes für die Daten",
+    "optionB": "Fehlendes Schema für die Daten",
+    "optionC": "Fehlende Aufbewahrungsrichtlinie",
+    "optionD": "Fehlende Partitionsordner",
+    "explanation": "Abfragen über eine einfache Verknüpfung können wegen der Netzwerkzugriffe auf den Speicher und fehlender Indizes langsamer sein."
+  },
+  "DP700-STR-014": {
+    "question": "Wie viele Spalten darf eine externe Tabelle für die Abfragebeschleunigung in Eventhouse höchstens enthalten?",
+    "optionA": "300 Spalten",
+    "optionB": "900 Spalten",
+    "optionC": "500 Spalten",
+    "optionD": "1.600 Spalten",
+    "explanation": "Die Abfragebeschleunigung unterstützt externe Tabellen mit höchstens 900 Spalten."
+  },
+  "DP700-STR-015": {
+    "question": "Eine KQL-Tabelle lässt sich nicht umbenennen. Welche Einstellung ist dafür aktiviert?",
+    "optionA": "Streamingerfassung",
+    "optionB": "Abfragebeschleunigung",
+    "optionC": "OneLake-Verfügbarkeit",
+    "optionD": "Richtlinie für den heißen Cache",
+    "explanation": "Solange die OneLake-Verfügbarkeit für eine KQL-Tabelle aktiviert ist, lässt sich die Tabelle nicht umbenennen."
+  },
+  "DP700-STR-016": {
+    "question": "Eine Abfrage in Spark Structured Streaming hat keinen Trigger. Wann startet jeder Microbatch?",
+    "optionA": "Sobald eine neue Datei eintrifft",
+    "optionB": "Alle 10 Sekunden",
+    "optionC": "Einmal pro Minute",
+    "optionD": "Sobald der vorherige endet",
+    "explanation": "Ohne Trigger beginnt jeder Microbatch unmittelbar nach Abschluss des vorherigen. Ein processingTime-Trigger bündelt Ereignisse zu weniger, dafür größeren Schreibvorgängen."
+  },
+  "DP700-STR-017": {
+    "question": "Was empfiehlt Microsoft für einen Streamingauftrag, der in der Produktion kontinuierlich laufen muss?",
+    "optionA": "Eine Spark-Auftragsdefinition mit Wiederholungsrichtlinie",
+    "optionB": "Eine Spark-Auftragsdefinition mit täglichem Zeitplan",
+    "optionC": "Ein Notebook mit minütlicher Ausführung",
+    "optionD": "Ein Notebook in einer Sitzung mit hoher Parallelität",
+    "explanation": "Für kontinuierliche Streamingaufträge empfiehlt Microsoft statt eines Notebooks eine Spark-Auftragsdefinition mit Wiederholungsrichtlinie."
+  },
+  "DP700-STR-018": {
+    "question": "Bei einer Aktualisierungsrichtlinie bleibt IsTransactional auf dem Standardwert. Die Abfrage schlägt fehl. Wo werden die Daten erfasst?",
+    "optionA": "Nur in der Zieltabelle",
+    "optionB": "Nur in der Quelltabelle",
+    "optionC": "In beiden Tabellen",
+    "optionD": "In keiner Tabelle",
+    "explanation": "IsTransactional ist standardmäßig false. Scheitert die Aktualisierungsrichtlinie, werden die Daten trotzdem in der Quelltabelle erfasst, aber nicht in der Zieltabelle."
+  },
+  "DP700-STR-019": {
+    "question": "Nur transformierte Daten sollen erhalten bleiben. Welche Tabelle erhält die Frist 0sec für vorläufiges Löschen und wie wird die Aktualisierungsrichtlinie eingestellt?",
+    "optionA": "Quelltabelle, nicht transaktionale Richtlinie",
+    "optionB": "Zieltabelle, transaktionale Richtlinie",
+    "optionC": "Quelltabelle, transaktionale Richtlinie",
+    "optionD": "Zieltabelle, nicht transaktionale Richtlinie",
+    "explanation": "Du setzt die Frist für vorläufiges Löschen in der Quelltabelle auf 0sec und konfigurierst die Aktualisierungsrichtlinie als transaktional."
+  },
+  "DP700-STR-020": {
+    "question": "Welche Daten können in einer Abfrage mit der Funktion materialized_view() fehlen?",
+    "optionA": "Die ältesten Datensätze",
+    "optionB": "Datensätze mit NULL-Schlüsseln",
+    "optionC": "Datensätze im heißen Cache",
+    "optionD": "Die neuesten Datensätze",
+    "explanation": "Die Funktion fragt den materialisierten Teil der Sicht ab. Das geht schneller, kann aber die neuesten Datensätze auslassen."
+  },
+  "DP700-STR-021": {
+    "question": "Bei einem Hopping Window entspricht die Schrittweite der Fenstergröße. Welchem Fenstertyp entspricht es jetzt?",
+    "optionA": "Tumbling",
+    "optionB": "Sliding",
+    "optionC": "Session",
+    "optionD": "Snapshot",
+    "explanation": "Ein Hopping Window mit einer Schrittweite in Fenstergröße verhält sich wie ein Tumbling Window."
+  },
+  "DP700-STR-022": {
+    "question": "Wann liefert ein Sliding Window eine Ausgabe?",
+    "optionA": "Bei jedem festen Schrittintervall",
+    "optionB": "Wenn sich der Fensterinhalt ändert",
+    "optionC": "Am Ende jedes festen Zeitraums",
+    "optionD": "Wenn ein Zeitlimit ohne Ereignisse verstreicht",
+    "explanation": "Ein Sliding Window liefert genau dann eine Ausgabe, wenn sich der Inhalt des Fensters tatsächlich ändert."
+  },
+  "DP700-STR-023": {
+    "question": "Welcher Fenstertyp verwendet ein Zeitlimit, eine Höchstdauer und einen optionalen Partitionierungsschlüssel?",
+    "optionA": "Tumbling",
+    "optionB": "Hopping",
+    "optionC": "Session",
+    "optionD": "Sliding",
+    "explanation": "Ein Session Window verwendet ein Zeitlimit, eine Höchstdauer und einen optionalen Partitionierungsschlüssel. Treffen innerhalb des Zeitlimits weitere Ereignisse ein, verlängert es sich bis zur Höchstdauer."
+  },
+  "DP700-STR-024": {
+    "question": "Was haben die in einem Snapshot Window gruppierten Ereignisse gemeinsam?",
+    "optionA": "Denselben Partitionsschlüssel",
+    "optionB": "Denselben Quellstream",
+    "optionC": "Dieselbe Schrittweite von 5 Sekunden",
+    "optionD": "Denselben Zeitstempel",
+    "explanation": "Ein Snapshot Window gruppiert Ereignisse mit identischem Zeitstempel."
+  },
+  "DP700-MON-001": {
+    "question": "Wie lange bewahrt die Arbeitsbereichsüberwachung in Fabric die erfassten Daten standardmäßig auf?",
+    "optionA": "30 Tage",
+    "optionB": "7 Tage",
+    "optionC": "14 Tage",
+    "optionD": "90 Tage",
+    "explanation": "Daten der Arbeitsbereichsüberwachung bleiben standardmäßig 30 Tage erhalten."
+  },
+  "DP700-MON-002": {
+    "question": "Welche Aktualisierung führt die Pipelineaktivität „Semantisches Modell aktualisieren“ standardmäßig aus?",
+    "optionA": "Eine inkrementelle Aktualisierung",
+    "optionB": "Eine vollständige Aktualisierung",
+    "optionC": "Eine Metadatenaktualisierung",
+    "optionD": "Die Aktualisierung einer einzelnen Tabelle",
+    "explanation": "Standardmäßig aktualisiert die Aktivität das Modell vollständig. Optional kannst du bestimmte Tabellen und Partitionen auswählen, um die Aktualisierung zu beschleunigen."
+  },
+  "DP700-MON-003": {
+    "question": "Eine zustandsbehaftete Activator-Regel überwacht, ob die Temperatur eines Gefrierschranks über 5 liegt. Die Messwerte lauten 4, 6, 8, 8, 3, 7. Wie oft wird die Regel laut Microsofts Übersicht zu Activator-Regeln ausgelöst?",
+    "optionA": "1",
+    "optionB": "3",
+    "optionC": "2",
+    "optionD": "4",
+    "explanation": "Eine zustandsbehaftete Regel löst nur beim Eintritt in einen neuen Zustand aus. Der Zustand „über 5“ beginnt zweimal, bei 6 und nach dem Abfall auf 3 erneut bei 7. Beide Messwerte von 8 gehören zum selben Zustand und lösen nichts aus, obwohl vier Werte über 5 liegen und drei Anstiege vorliegen. Der Abfall auf 3 beendet den Zustand ohne Auslösung."
+  },
+  "DP700-MON-004": {
+    "question": "Welche Aktivitäten zeigt der Fabric-Überwachungshub einem Benutzer an?",
+    "optionA": "Vom Benutzer gestartete Aktivitäten",
+    "optionB": "Aktivitäten in den von ihm verwalteten Arbeitsbereichen",
+    "optionC": "Aktivitäten der gesamten Kapazität",
+    "optionD": "Aktivitäten für Elemente, die er anzeigen darf",
+    "explanation": "Jeder Fabric-Benutzer kann den Überwachungshub öffnen. Er zeigt Aktivitäten für die Elemente, für die der Benutzer Anzeigeberechtigung hat."
+  },
+  "DP700-MON-005": {
+    "question": "Protokolle von Pipelineausführungen sollen in einem Eventhouse gespeichert und mit KQL abgefragt werden. Welche Option aktivierst du?",
+    "optionA": "Arbeitsbereichsüberwachung",
+    "optionB": "OneLake-Diagnose",
+    "optionC": "Abfrageerkenntnisse",
+    "optionD": "Capacity Metrics-App",
+    "explanation": "Die Arbeitsbereichsüberwachung speichert Ausführungsprotokolle auf Pipeline- und Aktivitätsebene in einem Eventhouse. Dort kannst du sie mit KQL für den gesamten Arbeitsbereich abfragen."
+  },
+  "DP700-MON-006": {
+    "question": "Wie viele Monitoring-Elemente können gleichzeitig Telemetriedaten für einen Fabric-Arbeitsbereich erfassen?",
+    "optionA": "2",
+    "optionB": "1",
+    "optionC": "5",
+    "optionD": "10",
+    "explanation": "Für einen Arbeitsbereich kann jeweils nur ein Monitoring-Element Telemetriedaten erfassen."
+  },
+  "DP700-MON-007": {
+    "question": "Wer kann die Überwachungsdatenbank eines Arbeitsbereichs abfragen?",
+    "optionA": "Ein Betrachter im Arbeitsbereich",
+    "optionB": "Ein Kapazitätsadministrator ohne Arbeitsbereichsrolle",
+    "optionC": "Ein Mitwirkender im Arbeitsbereich",
+    "optionD": "Ein Domänenadministrator ohne Arbeitsbereichsrolle",
+    "explanation": "Zum Abfragen der Überwachungsdatenbank brauchst du im Arbeitsbereich mindestens die Rolle „Mitwirkender“."
+  },
+  "DP700-MON-008": {
+    "question": "Ein Dataflow Gen2 wurde diesen Monat 80-mal aktualisiert. Wie viele Aktualisierungen zeigt die Seite mit dem Aktualisierungsverlauf an?",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "80",
+    "optionD": "50",
+    "explanation": "Die Seite mit dem Aktualisierungsverlauf zeigt höchstens 50 Aktualisierungen an."
+  },
+  "DP700-MON-009": {
+    "question": "Ein Dataflow Gen2 wird einmal pro Woche aktualisiert. Wie weit reicht sein Aktualisierungsverlauf auf der entsprechenden Seite zurück?",
+    "optionA": "Sechs Monate",
+    "optionB": "Einen Monat",
+    "optionC": "Drei Monate",
+    "optionD": "Zwölf Monate",
+    "explanation": "Die Seite zeigt bis zu sechs Monate Verlauf an. Bei wöchentlicher Aktualisierung bleibt die Anzahl der Aktualisierungen in diesem Zeitraum unter dem Limit."
+  },
+  "DP700-MON-010": {
+    "question": "Wie lange kannst du detaillierte Aktualisierungsprotokolle von Dataflow Gen2 herunterladen?",
+    "optionA": "14 Tage",
+    "optionB": "28 Tage",
+    "optionC": "30 Tage",
+    "optionD": "60 Tage",
+    "explanation": "Detaillierte Aktualisierungsprotokolle stehen bis zu 28 Tage zum Download bereit."
+  },
+  "DP700-MON-011": {
+    "question": "Wie lange bewahrt die Funktion „Abfrageerkenntnisse“ im Fabric-Warehouse den Abfrageverlauf auf?",
+    "optionA": "24 Stunden",
+    "optionB": "7 Tage",
+    "optionC": "30 Tage",
+    "optionD": "180 Tage",
+    "explanation": "Die Abfrageerkenntnisse speichern den Abfrageverlauf für 30 Tage."
+  },
+  "DP700-MON-012": {
+    "question": "Eine Warehouse-Abfrage ist gerade abgeschlossen worden. Wie lange kann es höchstens dauern, bis sie in den Abfrageerkenntnissen erscheint?",
+    "optionA": "5 Minuten",
+    "optionB": "60 Minuten",
+    "optionC": "24 Stunden",
+    "optionD": "15 Minuten",
+    "explanation": "Es kann bis zu 15 Minuten dauern, bis eine abgeschlossene Abfrage in den Abfrageerkenntnissen erscheint."
+  },
+  "DP700-MON-013": {
+    "question": "Welche Abfragen lassen die Abfrageerkenntnisse im Fabric-Warehouse aus?",
+    "optionA": "Systemabfragen",
+    "optionB": "Fehlgeschlagene Benutzerabfragen",
+    "optionC": "Abfragen unter einer Sekunde",
+    "optionD": "Abfragen aus Power BI",
+    "explanation": "Die Abfrageerkenntnisse erfassen Abfragen, die im Kontext eines Benutzers ausgeführt werden. Systemabfragen bleiben unberücksichtigt."
+  },
+  "DP700-MON-014": {
+    "question": "Auf die Aktivität „Semantisches Modell aktualisieren“ mit Standardeinstellungen folgt eine E-Mail-Aktivität. Die E-Mail darf erst nach Abschluss der Aktualisierung versendet werden. Was ist nötig?",
+    "optionA": "„Auf Abschluss warten“ aktivieren",
+    "optionB": "Die Standardeinstellungen beibehalten",
+    "optionC": "Danach eine Warteaktivität hinzufügen",
+    "optionD": "Die Aktivität in eine Until-Aktivität einbetten",
+    "explanation": "„Auf Abschluss warten“ ist standardmäßig aktiviert. Die Pipeline wartet also auf das Ende der Aktualisierung, bevor sie fortfährt. Du musst nichts hinzufügen."
+  },
+  "DP700-MON-015": {
+    "question": "Mit welchen semantischen Modellen funktioniert die Pipelineaktivität „Semantisches Modell aktualisieren“?",
+    "optionA": "Modellen im selben Arbeitsbereich",
+    "optionB": "Modellen, für die der Benutzer die Berechtigung „Erstellen“ hat",
+    "optionC": "Modellen, die der Benutzer selbst erstellt hat",
+    "optionD": "Modellen in derselben Kapazität",
+    "explanation": "Die Aktivität funktioniert mit semantischen Modellen, die der Benutzer selbst erstellt hat."
+  },
+  "DP700-MON-016": {
+    "question": "Die Arbeitsbereichsüberwachung in Fabric ist aktiv. Das Team möchte bei einer bestimmten Art von Eintrag in den erfassten Protokollen benachrichtigt werden. Was erstellt es auf Grundlage dieser Daten?",
+    "optionA": "Eine Metrikwarnung",
+    "optionB": "Eine Aktionsgruppe",
+    "optionC": "Eine Diagnoseeinstellung",
+    "optionD": "Einen Activator",
+    "explanation": "Für Warnungen auf Basis der Protokolle der Arbeitsbereichsüberwachung erstellst du Activators für die erfassten Daten. Metrikwarnungen, Aktionsgruppen und Diagnoseeinstellungen gehören zu Azure Monitor, wo diese Protokolle nicht vorliegen."
+  },
+  "DP700-ERR-001": {
+    "question": "Ein Notebook wird übermittelt, während alle Spark-vCores der Kapazität ausgelastet sind. Mit welchem HTTP-Statuscode schlägt die Ausführung fehl?",
+    "optionA": "430",
+    "optionB": "409",
+    "optionC": "429",
+    "optionD": "503",
+    "explanation": "Das Notebook schlägt mit TooManyRequestsForCapacity und HTTP-Statuscode 430 fehl. Damit ist das Spark-Computelimit der Kapazität erreicht."
+  },
+  "DP700-ERR-002": {
+    "question": "Zwei Transaktionen in einem Fabric-Warehouse aktualisieren dieselbe Tabelle. Bei der Momentaufnahmeisolation tritt ein Aktualisierungskonflikt auf. Welche Transaktion ist erfolgreich?",
+    "optionA": "Die zuerst gestartete",
+    "optionB": "Die zuerst per Commit abgeschlossene",
+    "optionC": "Die zuletzt per Commit abgeschlossene",
+    "optionD": "Die mit weniger geänderten Zeilen",
+    "explanation": "Bei einem Konflikt zwischen Schreibvorgängen wird die erste Transaktion mit erfolgreichem Commit abgeschlossen. Die übrigen werden mit einem Fehler zurückgesetzt."
+  },
+  "DP700-ERR-003": {
+    "question": "Ein Dataflow Gen2 auf einem Gateway scheitert beim Lesen zwischengespeicherter Stagingdaten über den SQL-Analyseendpunkt des Lakehouse. Welcher ausgehende Port ist dafür nötig?",
+    "optionA": "TCP 443",
+    "optionB": "TCP 445",
+    "optionC": "TCP 1433",
+    "optionD": "TCP 3389",
+    "explanation": "Das Lesen von Stagingdaten über den SQL-Analyseendpunkt des Lakehouse erfordert am Gateway den ausgehenden TCP-Port 1433. Schreibvorgänge ins Lakehouse nutzen Port 443."
+  },
+  "DP700-ERR-004": {
+    "question": "Du brichst die Aktualisierung eines Dataflow Gen2 ab, während eine Abfrage Zeilen in ihr Datenziel schreibt. Was passiert mit den bereits geschriebenen Zeilen?",
+    "optionA": "Sie werden zurückgesetzt",
+    "optionB": "Sie werden in eine Stagingtabelle verschoben",
+    "optionC": "Sie werden bei der nächsten Aktualisierung entfernt",
+    "optionD": "Sie bleiben im Ziel",
+    "explanation": "Brichst du eine Aktualisierung ab, während eine Abfrage Daten ins Ziel lädt, bleiben die bis zum Abbruch geschriebenen Daten verfügbar. Sie werden nicht zurückgesetzt."
+  },
+  "DP700-ERR-005": {
+    "question": "Für eine Tabelle mit einem Sternchen in einem Spaltennamen lässt sich keine KQL-Datenbankverknüpfung erstellen. Wie löst du das Problem?",
+    "optionA": "Zuerst die Spalten umbenennen",
+    "optionB": "Abfragebeschleunigung aktivieren",
+    "optionC": "OneLake-Verfügbarkeit aktivieren",
+    "optionD": "Den Namen in eckige Klammern setzen",
+    "explanation": "Schon ein Sternchen in einem Spaltennamen verhindert eine Verknüpfung mit der Tabelle. Benenne die betreffenden Spalten vor dem Erstellen der Verknüpfung um."
+  },
+  "DP700-ERR-006": {
+    "question": "Die Spark-Kapazität ist ausgelastet. Ein Notebooklauf kommt vom Planer, ein weiterer über die öffentliche Notebook-API. Was kommt in die Warteschlange?",
+    "optionA": "Nur der Lauf über die öffentliche API",
+    "optionB": "Nur der geplante Lauf",
+    "optionC": "Beide Läufe",
+    "optionD": "Keiner der Läufe",
+    "explanation": "Über Pipelines, den Planer und Spark-Auftragsdefinitionen gestartete Aufträge werden in die Warteschlange gestellt und erneut versucht. Das gilt weder für interaktive Notebookaufträge noch für solche über die öffentliche Notebook-API."
+  },
+  "DP700-ERR-007": {
+    "question": "Wie lange nach der Übermittlung wird ein wartender Spark-Auftrag aus der Warteschlange entfernt?",
+    "optionA": "2 Stunden",
+    "optionB": "12 Stunden",
+    "optionC": "24 Stunden",
+    "optionD": "72 Stunden",
+    "explanation": "Ein wartender Spark-Auftrag wird 24 Stunden nach der Übermittlung aus der Warteschlange entfernt. Du musst ihn dann manuell erneut übermitteln."
+  },
+  "DP700-ERR-008": {
+    "question": "Eine Fabric-Kapazität wird gedrosselt. Was passiert mit einem neuen Spark-Auftrag aus einer Pipeline?",
+    "optionA": "Er wird eingereiht und erneut versucht",
+    "optionB": "Er wird eingereiht und nach 24 Stunden abgelehnt",
+    "optionC": "Er läuft auf Burst-Kernen",
+    "optionD": "Er wird sofort abgelehnt",
+    "explanation": "Bei gedrosselter Kapazität werden neue Spark-Aufträge abgelehnt, statt sie in die Warteschlange zu stellen."
+  },
+  "DP700-ERR-009": {
+    "question": "Das Laden in eine Lakehouse-Tabelle scheitert wegen eines ungültigen Spaltennamens. Wie lang darf ein Spaltenname im Lakehouse höchstens sein?",
+    "optionA": "128 Zeichen",
+    "optionB": "64 Zeichen",
+    "optionC": "256 Zeichen",
+    "optionD": "1.024 Zeichen",
+    "explanation": "Spaltennamen im Lakehouse dürfen höchstens 128 Zeichen lang sein und nur Unicode-Wortzeichen ohne Leerzeichen enthalten. Andernfalls scheitert das Laden wegen eines ungültigen Spaltennamens."
+  },
+  "DP700-ERR-010": {
+    "question": "Ein Notebook scheitert mit der Meldung „User requires at least 'ReadAll' permission on the artifact.“ Auf welches Element greift es lesend oder schreibend zu?",
+    "optionA": "Ein Warehouse",
+    "optionB": "Ein Lakehouse",
+    "optionC": "Ein Eventhouse",
+    "optionD": "Ein semantisches Modell",
+    "explanation": "Diese Meldung weist auf ein Notebook oder eine Spark-Auftragsdefinition hin, die ohne die nötige Elementberechtigung Daten aus einem Lakehouse liest oder dorthin schreibt."
+  },
+  "DP700-ERR-011": {
+    "question": "Ein MERGE für eine Tabelle im Fabric-Warehouse fügt nur neue Zeilen hinzu. Gleichzeitig ändert eine andere Transaktion dieselbe Tabelle. Was bewirkt MERGE?",
+    "optionA": "Ein Commit wie bei einem einfachen INSERT",
+    "optionB": "Warten auf eine Tabellensperre",
+    "optionC": "Einen Konflikt zwischen Schreibvorgängen",
+    "optionD": "Überspringen der geänderten Zeilen",
+    "explanation": "Auch ein MERGE, das nur Zeilen anfügt, erzeugt bei gleichzeitigen DML-Vorgängen an der Tabelle einen Schreibkonflikt. Es wird nicht wie ein einfaches INSERT behandelt."
+  },
+  "DP700-ERR-012": {
+    "question": "In einer expliziten Warehouse-Transaktion, die auch zwei Tabellen erstellt hat, schlägt eine Anweisung fehl. Was passiert mit den Tabellen?",
+    "optionA": "Die zweite wird zurückgesetzt, die erste bleibt",
+    "optionB": "Beide bleiben erhalten",
+    "optionC": "Beide bleiben erhalten, werden aber geleert",
+    "optionD": "Die Erstellung beider Tabellen wird rückgängig gemacht",
+    "explanation": "Scheitert eine Anweisung in einer expliziten Transaktion in einem Fabric-Warehouse, werden die Schemaänderungen dieser Transaktion rückgängig gemacht."
+  },
+  "DP700-ERR-013": {
+    "question": "Welche Anweisung scheitert in einem Fabric-Warehouse, weil der Objekttyp nicht unterstützt wird?",
+    "optionA": "CREATE TRIGGER",
+    "optionB": "CREATE VIEW",
+    "optionC": "CREATE PROCEDURE",
+    "optionD": "CREATE FUNCTION",
+    "explanation": "Fabric Warehouse unterstützt keine Trigger. Auch Synonyme, rekursive Abfragen und materialisierte Sichten werden nicht unterstützt."
+  },
+  "DP700-ERR-014": {
+    "question": "Ein Dataflow Gen2 auf einem Gateway scheitert beim Lesen von Stagingdaten. Welche Umgestaltung kann das beheben?",
+    "optionA": "Laden per Gateway, dann ein zweites Gateway",
+    "optionB": "Laden per Gateway, dann ein reiner Cloud-Dataflow",
+    "optionC": "Schnelles Kopieren für jede Gatewayabfrage",
+    "optionD": "Eine Abfrage pro Gateway-Quelltabelle",
+    "explanation": "Eine Lösung besteht darin, die Daten mit dem Gateway-Dataflow zu laden und in einem zweiten Dataflow Gen2 mit ausschließlich Cloudverbindungen zu transformieren."
+  },
+  "DP700-ERR-015": {
+    "question": "Ein Dataflow Gen2 enthält 6 Abfragen, von denen 2 ein Gateway verwenden. Wie viele übertragen Daten über dieses Gateway?",
+    "optionA": "2 Abfragen",
+    "optionB": "3 Abfragen",
+    "optionC": "6 Abfragen",
+    "optionD": "4 Abfragen",
+    "explanation": "Sobald für eine Abfrage eines Dataflow Gen2 ein Gateway konfiguriert ist, übertragen alle Abfragen dieses Dataflows ihre Daten über das Gateway."
+  },
+  "DP700-ERR-016": {
+    "question": "Welches Zeitlimit gilt für die Auswertung einer einzelnen Abfrage in Dataflow Gen2?",
+    "optionA": "1 Stunde",
+    "optionB": "24 Stunden",
+    "optionC": "72 Stunden",
+    "optionD": "8 Stunden",
+    "explanation": "Eine einzelne Abfrageauswertung ist auf 8 Stunden begrenzt. Das Limit von 24 Stunden gilt für die Aktualisierung eines gesamten Dataflows."
+  },
+  "DP700-ERR-017": {
+    "question": "Wie viele Abfragen mit Staging und Abfragen mit Ausgabeziel darf ein Dataflow Gen2 insgesamt enthalten?",
+    "optionA": "50 Abfragen",
+    "optionB": "20 Abfragen",
+    "optionC": "100 Abfragen",
+    "optionD": "500 Abfragen",
+    "explanation": "Ein Dataflow Gen2 darf insgesamt höchstens 50 Abfragen mit Staging oder Ausgabeziel enthalten."
+  },
+  "DP700-ERR-018": {
+    "question": "Eine Webaktivität in einer Pipeline scheitert mit Fehlercode 2001. Welche Größe hat ihre Ausführungsausgabe ungefähr überschritten?",
+    "optionA": "256 KB",
+    "optionB": "4 MB",
+    "optionC": "16 MB",
+    "optionD": "64 MB",
+    "explanation": "Eine Webaktivität schlägt mit Fehlercode 2001 fehl, wenn ihre Ausführungsausgabe größer als etwa 4 MB ist."
+  },
+  "DP700-ERR-019": {
+    "question": "Eine Kopieraktivität scheitert an einer ZIP-Datei mit einem nicht unterstützten Algorithmus. Mit welchem Algorithmus musst du die Datei neu komprimieren?",
+    "optionA": "deflate64",
+    "optionB": "bzip2",
+    "optionC": "deflate",
+    "optionD": "LZMA",
+    "explanation": "Die ZIP-Bibliothek von Data Factory unterstützt deflate. Eine mit deflate64 komprimierte Datei verursacht einen Fehler und muss mit deflate neu gepackt werden."
+  },
+  "DP700-ERR-020": {
+    "question": "Wie lange bleiben Einträge zu Erfassungsfehlern in Eventhouse erhalten?",
+    "optionA": "3 Tage",
+    "optionB": "21 Tage",
+    "optionC": "90 Tage",
+    "optionD": "14 Tage",
+    "explanation": "Einträge zu Erfassungsfehlern in Eventhouse werden 14 Tage aufbewahrt."
+  },
+  "DP700-ERR-021": {
+    "question": "Welche Fehler erfasst der KQL-Befehl .show ingestion failures?",
+    "optionA": "Fehler bei Verwaltungsbefehlen zur Datenerfassung",
+    "optionB": "Fehler in jeder Phase der Erfassung",
+    "optionC": "Abfragefehler für die Tabelle",
+    "optionD": "Fehler bei Exportbefehlen",
+    "explanation": "Der Befehl erfasst Fehler bei Verwaltungsbefehlen zur Datenerfassung. Fehler aus anderen Phasen der Erfassung sind nicht enthalten."
+  },
+  "DP700-ERR-022": {
+    "question": "Eine KQL-Aktualisierungsrichtlinie liest eine externe Delta-Tabelle und scheitert wiederholt an einem abweichenden Schema. Nach wie vielen aufeinanderfolgenden Tagen wird sie deaktiviert?",
+    "optionA": "1 Tag",
+    "optionB": "7 Tage",
+    "optionC": "3 Tage",
+    "optionD": "14 Tage",
+    "explanation": "Die Aktualisierungsrichtlinie wird automatisch deaktiviert, wenn ein dauerhafter Fehler wie eine Schemaabweichung sieben Tage in Folge anhält."
+  },
+  "DP700-ERR-023": {
+    "question": "Für die Quelltabelle einer Verknüpfung gilt in OneLake Sicherheit auf Zeilenebene. Wie behandelt ein SQL-Analyseendpunkt im delegierten Modus die Verknüpfung?",
+    "optionA": "Er sperrt die für den Benutzer nicht sichtbaren Zeilen",
+    "optionB": "Er gibt alle Zeilen ungefiltert zurück",
+    "optionC": "Er blockiert die Verknüpfung",
+    "optionD": "Er gibt eine leere Tabelle zurück",
+    "explanation": "Im Modus mit delegierter Identität wird eine Verknüpfung blockiert, wenn für ihre Quelltabelle in der OneLake-Sicherheit Regeln auf Zeilen-, Spalten- oder Objektebene definiert sind."
+  },
+  "DP700-ERR-024": {
+    "question": "Eine OneLake-Verknüpfung wird wegen ihres Namens abgelehnt. Welche beiden Zeichen sind laut Microsofts Einschränkungen in Verknüpfungsnamen verboten?",
+    "optionA": "# und &",
+    "optionB": "? und =",
+    "optionC": "@ und !",
+    "optionD": "% und +",
+    "explanation": "Weder der Verknüpfungsname noch der übergeordnete Pfad oder der Zielpfad darf ein % oder + enthalten."
+  },
+  "DP700-OPT-001": {
+    "question": "Für eine Fabric-Kapazität wurden 128 Spark-vCores erworben. Wie viele vCores können Spark-Aufträge mit Bursting höchstens verwenden?",
+    "optionA": "384 vCores",
+    "optionB": "192 vCores",
+    "optionC": "256 vCores",
+    "optionD": "512 vCores",
+    "explanation": "Bursting erlaubt bis zum Dreifachen der erworbenen Spark-vCores. Hier ergibt das 128 × 3 = 384."
+  },
+  "DP700-OPT-002": {
+    "question": "Eine KQL-Tabelle hat eine Frist von 56 Tagen für vorläufiges Löschen und eine Richtlinie von 28 Tagen für den heißen Cache. Für wie viele Tage kannst du Daten abfragen?",
+    "optionA": "14 Tage",
+    "optionB": "56 Tage",
+    "optionC": "28 Tage",
+    "optionD": "84 Tage",
+    "explanation": "Die letzten 28 Tage liegen auf SSD, die 28 Tage davor im kalten Speicher. Du kannst weiterhin alle 56 Tage abfragen."
+  },
+  "DP700-OPT-003": {
+    "question": "Im Portal wird für eine Lakehouse-Tabelle VACUUM mit 3 Tagen Aufbewahrungsdauer angefordert. Die Spark-Eigenschaften haben ihre Standardwerte. Was passiert?",
+    "optionA": "Dateien älter als 3 Tage werden entfernt",
+    "optionB": "Dateien älter als 7 Tage werden entfernt",
+    "optionC": "Die Anforderung schlägt fehl",
+    "optionD": "Stattdessen werden kleine Tabellendateien zusammengeführt",
+    "explanation": "Die standardmäßige Mindestaufbewahrungsdauer beträgt sieben Tage. Wartungsanforderungen über Portal und API mit kürzeren Fristen schlagen standardmäßig fehl."
+  },
+  "DP700-OPT-004": {
+    "question": "Welcher Wert von result_cache_hit in queryinsights.exec_requests_history zeigt, dass eine Abfrage den Resultsetcache genutzt hat?",
+    "optionA": "0",
+    "optionB": "1",
+    "optionC": "3",
+    "optionD": "2",
+    "explanation": "Der Wert 2 steht für einen Cachetreffer. Bei 1 hat die Abfrage den Cache erstellt und bei 0 kam die Zwischenspeicherung nicht zur Anwendung."
+  },
+  "DP700-OPT-005": {
+    "question": "Für wie viele Spalten kannst du mit CLUSTER BY das Datenclustering einer Tabelle im Fabric-Warehouse definieren?",
+    "optionA": "Eine bis vier",
+    "optionB": "Nur eine",
+    "optionC": "Eine bis acht",
+    "optionD": "Eine bis sechzehn",
+    "explanation": "CLUSTER BY erfordert mindestens eine und erlaubt höchstens vier Spalten. Du legst es beim Erstellen der Tabelle fest."
+  },
+  "DP700-OPT-006": {
+    "question": "Drei Notebooks teilen sich eine Spark-Sitzung mit hoher Parallelität. Welches wird abgerechnet?",
+    "optionA": "Das mit der längsten Laufzeit",
+    "optionB": "Das, das die Sitzung gestartet hat",
+    "optionC": "Das, das die Sitzung beendet hat",
+    "optionD": "Jedes entsprechend seiner Laufzeit",
+    "explanation": "Im Modus mit hoher Parallelität wird das Notebook oder die Pipelineaktivität abgerechnet, das bzw. die die gemeinsame Spark-Sitzung startet."
+  },
+  "DP700-OPT-007": {
+    "question": "Eine Fabric-Kapazität hat 64 Kapazitätseinheiten. Wie vielen Spark-vCores entspricht das vor dem Bursting?",
+    "optionA": "32 vCores",
+    "optionB": "64 vCores",
+    "optionC": "128 vCores",
+    "optionD": "192 vCores",
+    "explanation": "Eine Kapazitätseinheit entspricht bei Spark zwei Spark-vCores. Damit ergeben 64 Kapazitätseinheiten 64 × 2 = 128 vCores."
+  },
+  "DP700-OPT-008": {
+    "question": "In einer Fabric-Kapazität ist Bursting auf Auftragsebene deaktiviert. Können Spark-Aufträge weiterhin die Burst-Kerne nutzen?",
+    "optionA": "Ja, aber nur wenn kein anderer Auftrag wartet",
+    "optionB": "Nein, alle Aufträge zusammen bleiben innerhalb der Basiskernzahl",
+    "optionC": "Nein, die Burst-Kerne werden aus der Kapazität entfernt",
+    "optionD": "Ja, aber ein einzelner Auftrag bleibt innerhalb der Basiskernzahl",
+    "explanation": "Bei deaktiviertem Bursting auf Auftragsebene ist jeder einzelne Spark-Auftrag auf die Anzahl der Basiskerne begrenzt. Der Kapazität bleiben die Burst-Kerne erhalten, sodass für andere Aufträge Spielraum bleibt."
+  },
+  "DP700-OPT-009": {
+    "question": "Autotune ist standardmäßig deaktiviert. Für welche Bereiche kannst du es mit spark.ms.autotune.enabled=true aktivieren?",
+    "optionA": "Eine Umgebung oder eine einzelne Sitzung",
+    "optionB": "Einen Arbeitsbereich oder eine Kapazität",
+    "optionC": "Eine Kapazität oder einen Mandanten",
+    "optionD": "Eine Tabelle oder eine Abfrage",
+    "explanation": "Mit spark.ms.autotune.enabled=true aktivierst du Autotune für eine Umgebung oder eine einzelne Sitzung."
+  },
+  "DP700-OPT-010": {
+    "question": "Bei welchen Abfragen wirkt Autotune für Fabric Spark am besten?",
+    "optionA": "Spark SQL-API, unter 15 Sekunden",
+    "optionB": "Spark SQL-API, über 15 Sekunden",
+    "optionC": "RDD-API, über 15 Sekunden",
+    "optionD": "RDD-API, unter 15 Sekunden",
+    "explanation": "Autotune eignet sich besonders für wiederkehrende, lang laufende Abfragen über die Spark SQL-API mit mehr als 15 Sekunden Laufzeit, nicht für Code der RDD-API."
+  },
+  "DP700-OPT-011": {
+    "question": "Welche Cachegröße verwendet der intelligente Cache in einem Fabric Spark-Pool standardmäßig?",
+    "optionA": "10 %",
+    "optionB": "25 %",
+    "optionC": "50 %",
+    "optionD": "80 %",
+    "explanation": "Bei Fabric Spark-Pools ist der intelligente Cache standardmäßig mit einer Cachegröße von 50 % aktiviert. Ist er voll, gibt er die am seltensten gelesenen Daten frei."
+  },
+  "DP700-OPT-012": {
+    "question": "Die Standardrichtlinie für die Batchverarbeitung bei der Erfassung in Eventhouse schließt einen Batch bei 500 Elementen oder 1 GB ab. Welches Zeitlimit gilt?",
+    "optionA": "1 Minute",
+    "optionB": "10 Minuten",
+    "optionC": "30 Minuten",
+    "optionD": "5 Minuten",
+    "explanation": "Die Standardrichtlinie schließt den Batch nach 5 Minuten, bei 500 Elementen oder bei 1 GB ab, je nachdem, welche Grenze zuerst erreicht wird."
+  },
+  "DP700-OPT-013": {
+    "question": "Es dauert zu lange, bis Ereignisse aus der Warteschlange in einer KQL-Tabelle abfragbar sind. Welche Grenze solltest du für die wirksamste Verringerung der Verzögerung senken?",
+    "optionA": "Das Zeitlimit der Batchrichtlinie",
+    "optionB": "Das Elementlimit der Batchrichtlinie",
+    "optionC": "Das Größenlimit der Batchrichtlinie",
+    "optionD": "Die Zeilenanzahl der Shardingrichtlinie",
+    "explanation": "Die End-to-End-Latenz steuerst du über die Batchrichtlinie für die Erfassung am wirksamsten, indem du ihr Zeitlimit auf Tabellenebene änderst. Auch Element- und Größenlimits schließen Batches ab, aber Microsoft nennt für die Latenz das Zeitlimit."
+  },
+  "DP700-OPT-014": {
+    "question": "In einer KQL-Aufbewahrungsrichtlinie ist die Wiederherstellbarkeit aktiviert. Wie lange kannst du Daten nach dem vorläufigen Löschen wiederherstellen?",
+    "optionA": "24 Stunden",
+    "optionB": "14 Tage",
+    "optionC": "7 Tage",
+    "optionD": "56 Tage",
+    "explanation": "Bei aktivierter Wiederherstellbarkeit kannst du durch die Richtlinie entfernte Daten ab dem vorläufigen Löschen 14 Tage lang wiederherstellen."
+  },
+  "DP700-OPT-015": {
+    "question": "Ein Eventstream hat aktive Knoten, die Anhalten und Fortsetzen unterstützen. Was tust du zuerst, um die Durchsatzstufe zu ändern?",
+    "optionA": "Diese Knoten löschen",
+    "optionB": "Den Eventstream erneut veröffentlichen",
+    "optionC": "Diese Knoten deaktivieren",
+    "optionD": "Die Kapazität hochskalieren",
+    "explanation": "Solange diese Knoten aktiv sind, lässt sich die Durchsatzstufe nicht ändern. Deaktiviere sie zuerst und aktiviere sie nach der Aktualisierung wieder."
+  },
+  "DP700-OPT-016": {
+    "question": "Wie ist V-Order in einem neuen Fabric-Arbeitsbereich standardmäßig eingestellt und welche Workloads begünstigt das?",
+    "optionA": "Deaktiviert für leseintensive Workloads",
+    "optionB": "Aktiviert für schreibintensive Workloads",
+    "optionC": "Aktiviert für leseintensive Workloads",
+    "optionD": "Deaktiviert für schreibintensive Workloads",
+    "explanation": "V-Order ist in neuen Arbeitsbereichen standardmäßig deaktiviert, um schreibintensive Workloads zu begünstigen. Für leseintensive Workloads wie interaktive Abfragen und Dashboards wird es aktiviert."
+  },
+  "DP700-OPT-017": {
+    "question": "Welche Dateigröße strebt Fabric Spark bei adaptiver Zieldateigröße für eine Delta-Tabelle unter 10 GB an?",
+    "optionA": "128 MB",
+    "optionB": "64 MB",
+    "optionC": "256 MB",
+    "optionD": "1 GB",
+    "explanation": "Fabric Spark strebt für Delta-Tabellen unter 10 GB Dateien von 128 MB an und erhöht die Zielgröße bei Tabellen über 10 TB auf bis zu 1 GB."
+  },
+  "DP700-OPT-018": {
+    "question": "Für welches Schreibmuster bei einer Delta-Tabelle nennt Microsoft „Optimize Write“ als häufig vorteilhaft?",
+    "optionA": "Anfügen großer Datenmengen an eine nicht partitionierte Tabelle",
+    "optionB": "MERGE-Vorgänge, die viele Dateien betreffen",
+    "optionC": "Vollständiges Überschreiben einer nicht partitionierten Tabelle",
+    "optionD": "Einmaliges Massenladen vorsortierter Daten",
+    "explanation": "„Optimize Write“ hilft besonders bei partitionierten Tabellen, häufigen kleinen Einfügevorgängen und MERGE-, UPDATE- oder DELETE-Vorgängen, die viele Dateien betreffen."
+  },
+  "DP700-OPT-019": {
+    "question": "Welche Statistiken kannst du in einem Fabric-Warehouse manuell erstellen?",
+    "optionA": "Histogrammstatistiken für mehrere Spalten",
+    "optionB": "Gefilterte Statistiken für eine Spalte",
+    "optionC": "Histogrammstatistiken für eine Spalte",
+    "optionD": "Gefilterte Statistiken für mehrere Spalten",
+    "explanation": "Benutzer können Histogrammstatistiken für eine einzelne Spalte manuell erstellen und aktualisieren. Statistiken für mehrere Spalten werden nicht unterstützt."
+  },
+  "DP700-OPT-020": {
+    "question": "Wie ist die Zwischenspeicherung von Resultsets in einem Fabric-Warehouse ursprünglich konfiguriert?",
+    "optionA": "Standardmäßig aus, pro Element konfigurierbar",
+    "optionB": "Standardmäßig an, pro Arbeitsbereich konfigurierbar",
+    "optionC": "Standardmäßig aus, pro Arbeitsbereich konfigurierbar",
+    "optionD": "Standardmäßig an, pro Element konfigurierbar",
+    "explanation": "Die Zwischenspeicherung von Resultsets ist in Fabric-Warehouses und an SQL-Analyseendpunkten von Lakehouses standardmäßig aktiviert. Du konfigurierst sie auf Elementebene."
+  },
+  "DP700-OPT-021": {
+    "question": "Nach welcher Dauer ohne Nutzung wird ein zwischengespeichertes Resultset im Fabric-Warehouse nicht mehr wiederverwendet?",
+    "optionA": "24 Stunden",
+    "optionB": "1 Stunde",
+    "optionC": "12 Stunden",
+    "optionD": "7 Tage",
+    "explanation": "Ein zwischengespeichertes Resultset wird nicht wiederverwendet, wenn die zugehörige Abfrage 24 Stunden lang nicht genutzt wurde."
+  },
+  "DP700-OPT-022": {
+    "question": "Eine große Warehouse-Tabelle ist nach OrderDate geclustert. Welche Klausel einer wiederholten Abfrage profitiert laut Microsoft am meisten vom Clustering?",
+    "optionA": "ORDER BY OrderDate DESC",
+    "optionB": "WHERE OrderDate BETWEEN zwei Datumswerten",
+    "optionC": "GROUP BY OrderDate",
+    "optionD": "COUNT(DISTINCT OrderDate)",
+    "explanation": "Datenclustering hilft bei wiederholten Abfragen mit WHERE-Filtern für die Clusterspalten, weil nur Dateien mit Zeilen im Filterbereich gescannt werden."
+  },
+  "DP700-OPT-023": {
+    "question": "Für eine Kopieraktivität ist der Parallelitätsgrad des Kopiervorgangs auf 8 festgelegt. Was begrenzt dieser Wert?",
+    "optionA": "Verbindungen zum Datenspeicher",
+    "optionB": "Kapazitätseinheiten für die Ausführung",
+    "optionC": "Threads innerhalb der Aktivität",
+    "optionD": "Gleichzeitig ausgeführte Kopieraktivitäten",
+    "explanation": "Der Parallelitätsgrad des Kopiervorgangs bestimmt die maximale Threadanzahl innerhalb der Kopieraktivität. Die intelligente Durchsatzoptimierung ist eine separate Einstellung mit den Werten Auto, Standard, Balanced oder Maximum."
+  },
+  "DP700-OPT-024": {
+    "question": "Bei einer Kopieraktivität bleibt der Parallelitätsgrad des Kopiervorgangs unbestimmt. Worauf stützt der Dienst die Einstellung für paralleles Kopieren bei jedem Lauf?",
+    "optionA": "Kapazitätsgröße und freie Kerne",
+    "optionB": "Dauer und Zeilenanzahl des letzten Laufs",
+    "optionC": "CPU-Anzahl und Arbeitsspeicher des Gateways",
+    "optionD": "Kombination aus Quelle und Ziel sowie Datenmuster",
+    "explanation": "Ohne ausdrückliche Einstellung wählt der Dienst die Parallelität bei jedem Lauf anhand der Kombination aus Quelle und Ziel sowie des Datenmusters."
+  }
+}

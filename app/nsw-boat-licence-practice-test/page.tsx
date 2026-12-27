@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nsw-boat-licence-practice-test";
 
-const title = "Free NSW General Boat Licence Practice Test 2026 - 50 Questions";
+const title = "Free NSW General Boat Licence Practice Test 2027 - 50 Questions";
 const metaDescription =
   "Practise NSW boat licence questions on lifejackets, towing, navigation and rescue. Try four 50-question tests and review your answers. Free to start.";
 const description =
@@ -152,7 +152,7 @@ export default function NswboatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NSW General Boat Licence Practice Test 2026
+            Free NSW General Boat Licence Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nsw-boat-licence/dashboard"

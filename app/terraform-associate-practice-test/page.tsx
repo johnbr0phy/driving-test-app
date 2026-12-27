@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/terraform-associate-practice-test";
 
-const title = "Free Terraform Associate Practice Test 2026 - 004 Exam Prep";
+const title = "Free Terraform Associate Practice Test 2027 - 004 Exam Prep";
 const metaDescription =
   "Terraform Associate (004) practice: 200 original questions on providers, init, plan and apply, variables, modules, state, import and HCP Terraform. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Terraform Associate practice test, Terraform Associate 004 practice exam, HashiCorp Terraform certification questions, Terraform Associate exam questions 2026, HCP Terraform exam questions, Terraform 1.12 practice questions, Terraform certification prep",
+    "Terraform Associate practice test, Terraform Associate 004 practice exam, HashiCorp Terraform certification questions, Terraform Associate exam questions 2027, HCP Terraform exam questions, Terraform 1.12 practice questions, Terraform certification prep",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function TerraformLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Terraform Associate Practice Test 2026
+            Free Terraform Associate Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/terraform-associate/dashboard"

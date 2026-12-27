@@ -1,0 +1,50 @@
+{
+  "landingPath": "/jp/md-102",
+  "name": "Microsoft MD-102 日本語模擬試験",
+  "shortName": "Microsoft MD-102",
+  "examLabel": "MD-102 試験",
+  "fullName": "Microsoft MD-102 試験（エンドポイント管理者）",
+  "trainingSets": {
+    "1": {
+      "name": "IDとデバイス登録",
+      "weightLabel": "50問中12問"
+    },
+    "2": {
+      "name": "デバイス管理",
+      "weightLabel": "50問中14問"
+    },
+    "3": {
+      "name": "セキュリティと更新",
+      "weightLabel": "50問中9問"
+    },
+    "4": {
+      "name": "アプリの展開と保護",
+      "weightLabel": "50問中9問"
+    },
+    "5": {
+      "name": "自動化と監視",
+      "weightLabel": "50問中6問"
+    }
+  },
+  "categoryLabels": {
+    "md102Infrastructure": "IDとデバイス登録",
+    "md102Devices": "デバイス管理",
+    "md102Protection": "セキュリティと更新",
+    "md102Applications": "アプリの展開と保護",
+    "md102Operations": "自動化と監視"
+  },
+  "copy": {
+    "guestPrompt": "してMD-102の進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "練習セットを選び、解答するたびに解説を確認しましょう。",
+    "testsHeading": "模擬試験（各50問）",
+    "heroSubs": [
+      "まずはIntuneへのデバイス登録とEntra参加の違いを確認しましょう。",
+      "デバイスの所有者に合った展開方法を選びましょう。",
+      "各ポリシーがどのデバイスに適用されるか確認しましょう。",
+      "間違えた問題は、デバイスの利用者と所有者を区別して解き直しましょう。",
+      "5分野の練習と模擬試験が完了しました。結果を確認しましょう。"
+    ],
+    "sourceLine": "Microsoft Intuneによるデバイス管理を扱うTigertest独自の問題です。結果には正解数が表示されます。"
+  }
+}

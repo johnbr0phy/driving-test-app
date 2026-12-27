@@ -87,23 +87,15 @@ export const ITA2: ExamV2Config = {
     { key: "parole", name: "Parole di tutti i giorni", section: "lingua", domains: ["ita2Lessico"], blurb: "Casa, lavoro, salute, negozi, uffici e trasporti." },
   ],
   fromV1: { drills: { messaggi: [35201], articoli: [35202], comunicare: [35203], grammatica: [35204], parole: [35205] } },
-  composite: { name: "Risposte giuste", min: 0, max: 100, combine: overall },
-  defaultGoal: 80,
-  goalChoices: [60, 70, 80, 90],
-  goalNotes: {
-    60: "Un primo obiettivo mentre ripassi",
-    70: "Ci sei quasi: lavora sugli errori",
-    80: "La soglia del test vero: l'80%",
-    90: "Un margine sicuro per il giorno della prova",
-  },
+  composite: { name: "Risposte giuste", min: 0, max: 100, unit: "%", combine: overall },
   testLength: "45 min",
   copy: {
     heroSubs: [
       "Cinque esercitazioni e quattro prove da 50 domande. Comincia da lettere, avvisi e cartelli.",
       "Prendi sicurezza con le esercitazioni, poi fai la prova.",
       "Continua così. Ripassa le risposte ai messaggi e i moduli.",
-      "Raggiungi il tuo obiettivo in tutte le prove.",
-      "Obiettivo raggiunto. Sei pronto per il test di italiano A2 in Prefettura.",
+      "Controlla le risposte dopo ogni prova.",
+      "Hai completato tutte le prove. Ripassa gli argomenti più difficili.",
     ],
     sourceLine:
       "Domande originali sul D.M. 7 dicembre 2021 e sul vademecum del Ministero (lettura e interazione scritta di livello A2), novembre 2026. L'ascolto non è incluso. Non è un servizio della Prefettura o del Ministero dell'Interno.",

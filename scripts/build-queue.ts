@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 /**
  * Build queue: which tests to build next, ranked from live data.
  *
@@ -138,8 +139,7 @@ async function main() {
     const row = live.get(paywallExam(key.split(":")[0], byLength));
     if (row) row.views += sumSince(v.daily, d14);
   }
-  payments.forEach((doc) => {
-    const p = doc.data();
+  (await reportPayments(payments.docs)).forEach((p) => {
     if (isInternalEmail(p.email)) return;
     const row = live.get(p.exam || "dmv");
     if (row) row.purchases += purchaseWeight(p, purchasesFrom);

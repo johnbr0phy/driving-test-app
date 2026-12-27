@@ -104,7 +104,8 @@ edition of publication 125010.
 
 ## The bank behind the form
 
-The full-length exam is the 60 questions above. The bank adds 72 general questions (ids `TIASC-X...`), so it holds
-132. They come from the national bank, or are general questions first written for another state's title agent
-bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+The full-length exam is the 60 questions above. The bank adds 72 general questions (ids `TIASC-X...`), and
+68 more are listed by ID in `data/universal/titleagent-sc.json` (21 from other title agent states, 47 from the real estate broker
+states), so it holds 200. The copied ones come from the national bank, or are general questions first written for another state's title agent
+bank. All of them feed the three short tests and the training sets, and never the full-length exam. `bank` in
 `lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

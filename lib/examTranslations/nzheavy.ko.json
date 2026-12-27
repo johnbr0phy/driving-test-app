@@ -1,0 +1,53 @@
+{
+  "landingPath": "/ko/moui-gosa/nz-heavy-vehicle-licence",
+  "locale": "ko-KR",
+  "name": "뉴질랜드 2종 대형차 연습면허 한국어 모의고사",
+  "shortName": "뉴질랜드 2종",
+  "examLabel": "뉴질랜드 2종 대형차 연습면허",
+  "fullName": "뉴질랜드 2종 대형차 연습면허",
+  "trainingSets": {
+    "1": {
+      "name": "면허와 근무 시간",
+      "weightLabel": "35문항 중 10문항"
+    },
+    "2": {
+      "name": "중량, 크기와 적재",
+      "weightLabel": "35문항 중 6문항"
+    },
+    "3": {
+      "name": "공기 브레이크와 차량 점검",
+      "weightLabel": "35문항 중 6문항"
+    },
+    "4": {
+      "name": "속도, 경사로와 비상 상황",
+      "weightLabel": "35문항 중 8문항"
+    },
+    "5": {
+      "name": "도로 공유",
+      "weightLabel": "35문항 중 5문항"
+    }
+  },
+  "categoryLabels": {
+    "nzhvLicence": "면허, 면허 종류와 음주",
+    "nzhvWork": "근무 시간과 운행일지",
+    "nzhvMass": "중량, 크기와 적재",
+    "nzhvBrakes": "공기 브레이크와 차량 점검",
+    "nzhvRoad": "속도, 경사로와 주행 위치",
+    "nzhvSharing": "도로 공유와 사각지대",
+    "nzhvSafety": "날씨, 고장과 비상 상황"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "5개 영역에서 200문항을 연습하세요. 틀린 문제는 익숙해질 때까지 다시 나옵니다.",
+    "testsHeading": "회당 35문항의 모의고사 5회 · 합격선 33문항",
+    "heroSubs": [
+      "면허와 근무 시간 영역부터 시작하세요.",
+      "각 영역을 익힌 뒤 실력을 확인하세요.",
+      "모의고사 35문항을 풀어 보세요.",
+      "해설을 읽고 틀린 문제를 다시 풀어 보세요.",
+      "모두 마쳤습니다. NZTA에서 응시 절차를 확인하세요."
+    ],
+    "sourceLine": "뉴질랜드 대형차 운전자 규칙(2026년)을 바탕으로 자체 제작한 문제입니다. 합격 기준은 35문항 중 33문항입니다. 응시 전 NZTA에서 최신 기준을 확인하세요. Tigertest는 NZTA와 제휴 관계가 없습니다."
+  }
+}

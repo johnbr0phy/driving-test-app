@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free BC Security Guard Practice Test 2026 - BST Exam Questions";
+const title = "Free BC Security Guard Practice Test 2027 - BST Exam Questions";
 const metaDescription =
   "Free practice for the BC Basic Security Training (BST) exam for a security worker licence: 200 original questions on the Security Services Act, arrest and use of force, BC's Trespass Act, the Code of Conduct, privacy, report writing and personal safety. Four 50-question tests, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free BC Security Guard Practice Test",
+      name: "Tigertest - Free BC Security Guard Practice Test 2027",
       description,
       url: `${siteUrl}/bc-security-guard-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function BcSecurityGuardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free BC Security Guard Practice Test 2026
+            Free BC Security Guard Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/bc-security-guard/dashboard"

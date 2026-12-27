@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Network+ Practice Test 2026 (N10-009)";
+const title = "Free CompTIA Network+ Practice Test 2027 (N10-009)";
 const metaDescription =
   "Free Network+ N10-009 practice tests: 204 original questions on ports, subnetting, routing, VLANs, Wi-Fi, security and troubleshooting, all explained.";
 const description =
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Network+ practice test, CompTIA Network+ N10-009 practice exam, free Network+ questions, Network+ exam prep 2026, Network+ subnetting practice, Network+ sample questions, Network+ mock exam",
+    "Network+ practice test, CompTIA Network+ N10-009 practice exam, free Network+ questions, Network+ exam prep 2027, Network+ subnetting practice, Network+ sample questions, Network+ mock exam",
   alternates: {
     languages: v2LandingAlternates("netplus"),
     canonical: `${siteUrl}/comptia-network-plus-practice-test`,
@@ -127,7 +127,7 @@ export default function NetworkPlusLandingPage() {
         <LandingLanguageLink examId="netplus" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Network+ Practice Test 2026
+            Free CompTIA Network+ Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

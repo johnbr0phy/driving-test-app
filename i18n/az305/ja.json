@@ -1,0 +1,1602 @@
+{
+  "AZ305-IDN-001": {
+    "question": "Microsoft Entra ID へのハイブリッド サインインで、運用するオンプレミス インフラを最小限にしたいと考えています。適切な方法はどれですか。",
+    "optionA": "パスワード ハッシュ同期",
+    "optionB": "パススルー認証",
+    "optionC": "AD FS とのフェデレーション",
+    "optionD": "PingFederate とのフェデレーション",
+    "explanation": "ハイブリッド サインインの中でオンプレミス インフラが最も少なくて済むのはパスワード ハッシュ同期です。パススルー認証にはオンプレミスのエージェント、フェデレーションにはフェデレーション サーバー ファームが必要です。"
+  },
+  "AZ305-IDN-002": {
+    "question": "Microsoft Entra ID へのサインイン時にオンプレミスのアカウント ロックアウトとサインイン時間制限を適用します。ほかにフェデレーションを必要とする要件はありません。適切な方法はどれですか。",
+    "optionA": "パスワード ハッシュ同期",
+    "optionB": "パススルー認証",
+    "optionC": "AD FS とのフェデレーション",
+    "optionD": "MFA を使うクラウド専用アカウント",
+    "explanation": "パススルー認証はサインイン時にオンプレミスの Active Directory でパスワードを検証するため、アカウントの状態、パスワード ポリシー、サインイン時間制限が適用されます。フェデレーションでも適用できますが、Microsoft は Microsoft Entra ID の標準機能で要件を満たせない場合に限って推奨しています。"
+  },
+  "AZ305-IDN-003": {
+    "question": "Microsoft Entra ID がサインイン時の認証を別の信頼できるシステムに委ねます。該当するハイブリッド サインイン方法はどれですか。",
+    "optionA": "パススルー認証",
+    "optionB": "パスワード ハッシュ同期",
+    "optionC": "AD FS とのフェデレーション",
+    "optionD": "シームレス シングル サインオン",
+    "explanation": "フェデレーションでは Entra が AD FS などの信頼できる別のシステムに認証を委ねます。パススルー認証ではオンプレミスのエージェントでパスワードを検証します。"
+  },
+  "AZ305-IDN-004": {
+    "question": "AD FS フェデレーションでユーザーがサインインしています。予備のサインイン方法として Microsoft が有効化を推奨するのはどれですか。",
+    "optionA": "シームレス SSO",
+    "optionB": "パスキー サインイン",
+    "optionC": "2 台目の Entra Connect サーバー",
+    "optionD": "パスワード ハッシュ同期",
+    "explanation": "Microsoft はパススルー認証またはフェデレーションと併せて予備のパスワード ハッシュ同期を有効にするよう推奨しています。ステージング用の Entra Connect サーバーは同期の継続に役立ちますが、別のサインイン手段は提供しません。"
+  },
+  "AZ305-IDN-005": {
+    "question": "パススルー認証を使う企業で、パスワード ハッシュ同期も有効にした場合にのみ機能する Microsoft Entra ID Protection の検出項目はどれですか。",
+    "optionA": "漏洩した資格情報",
+    "optionB": "通常とは異なる移動",
+    "optionC": "通常とは異なるサインイン プロパティ",
+    "optionD": "匿名 IP アドレス",
+    "explanation": "Microsoft Entra ID Protection の漏洩した資格情報のレポートにはパスワード ハッシュ同期の有効化が必要です。サインインの検出にはサインイン データを使うため、どのハイブリッド方式でも機能します。"
+  },
+  "AZ305-IDN-006": {
+    "question": "20,000 人向けに本番環境でパススルー認証を導入します。Microsoft が推奨する認証エージェント数はいくつですか。",
+    "optionA": "1 つ",
+    "optionB": "3 つ",
+    "optionC": "2 つ",
+    "optionD": "6 つ",
+    "explanation": "Microsoft はパススルー認証エージェントを 3 つ推奨しています。1 つだけではすべてのクラウド サインインに対する単一障害点になります。"
+  },
+  "AZ305-IDN-007": {
+    "question": "サインイン時にパススルー認証では適用でき、パスワード ハッシュ同期だけでは適用できないオンプレミスの制御はどれですか。",
+    "optionA": "漏洩した資格情報の検出",
+    "optionB": "オンプレミスのスマート カードの確認",
+    "optionC": "Active Directory のログオン時間制限",
+    "optionD": "Active Directory のグループ同期",
+    "explanation": "パススルー認証はサインイン時にオンプレミスでパスワードを確認するため、アカウントの状態、パスワード ポリシー、サインイン時間制限が適用されます。逆に、漏洩した資格情報の検出にはパスワード ハッシュ同期が必要です。"
+  },
+  "AZ305-IDN-008": {
+    "question": "パススルー認証エージェントをインストールしてはいけない場所はどれですか。",
+    "optionA": "ドメイン参加済みサーバー上",
+    "optionB": "ドメイン コントローラーの近く",
+    "optionC": "Entra Connect サーバー上",
+    "optionD": "境界ネットワーク内",
+    "explanation": "Microsoft はパススルー認証エージェントを境界ネットワーク内に配置しないよう指定しています。ドメイン コントローラーに接続できるサーバーで実行します。"
+  },
+  "AZ305-IDN-009": {
+    "question": "Microsoft のハイブリッド ID の指針でパススルー認証よりフェデレーションが推奨されるのはいつですか。",
+    "optionA": "Entra ID の標準機能で要件を満たせないとき",
+    "optionB": "オンプレミスのパスワード ポリシーを適用するとき",
+    "optionC": "ドメイン参加 PC にシングル サインオンが必要なとき",
+    "optionD": "毎日 100,000 人を超えるユーザーがサインインするとき",
+    "explanation": "Microsoft Entra ID の標準機能ではサインイン要件を満たせない場合にフェデレーションが適しています。オンプレミスのパスワード ポリシーはパススルー認証で適用でき、ユーザー数はフェデレーションを選ぶ理由になりません。"
+  },
+  "AZ305-IDN-010": {
+    "question": "VM を頻繁に作り直します。資格情報を管理せず、新しい VM ができる前に毎回アクセス権を付与するにはどの ID が適切ですか。",
+    "optionA": "システム割り当てマネージド ID",
+    "optionB": "ユーザー割り当てマネージド ID",
+    "optionC": "シークレットを持つサービス プリンシパル",
+    "optionD": "証明書を持つサービス プリンシパル",
+    "explanation": "ユーザー割り当てマネージド ID は個々のリソースから独立しているため、VM 作成前にアクセス権を付与でき、複数の VM で共有できます。システム割り当て ID は VM とともに作成、削除され、サービス プリンシパルには管理すべき資格情報があります。"
+  },
+  "AZ305-IDN-011": {
+    "question": "Azure Key Vault のキーをハードウェア セキュリティ モジュールで保護します。必要な Key Vault の価格レベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "消去保護付きの Standard",
+    "optionC": "Premium",
+    "optionD": "Azure RBAC 付きの Standard",
+    "explanation": "Azure Key Vault で HSM によって保護されたキーを使うには Premium が必要です。Standard は削除やアクセスの設定にかかわらずソフトウェアでキーを保護します。"
+  },
+  "AZ305-IDN-012": {
+    "question": "削除された Key Vault のシークレットを保持期間が終わる前に内部者が完全に消去することを懸念しています。防止できる設定はどれですか。",
+    "optionA": "論理的な削除",
+    "optionB": "CanNotDelete ロック",
+    "optionC": "プライベート エンドポイント",
+    "optionD": "消去保護",
+    "explanation": "消去保護は時間に基づくロックを追加するため、悪意のある内部者でも保持期間が終わる前に削除済みの項目を消去できません。論理的な削除だけでは誤削除に対する保護にとどまります。"
+  },
+  "AZ305-IDN-013": {
+    "question": "企業が個別のシークレットを必要とする 5 つのアプリを運用しています。Microsoft Learn が推奨する Azure Key Vault の構成はどれですか。",
+    "optionA": "アプリごとに 1 つのコンテナー",
+    "optionB": "リージョンごとに 1 つのコンテナー",
+    "optionC": "テナントごとに 1 つのコンテナー",
+    "optionD": "管理グループごとに 1 つのコンテナー",
+    "explanation": "Microsoft Learn は侵害時の影響範囲を抑えるためアプリごとに別のキー コンテナーを推奨しています。共有すると侵害時にすべてのアプリのシークレットが漏洩するおそれがあります。"
+  },
+  "AZ305-IDN-014": {
+    "question": "設計者は Web アプリの作成前にストレージへのアクセスを許可する必要があります。全アプリが利用できるマネージド ID はどれですか。",
+    "optionA": "最初のアプリのシステム割り当て ID",
+    "optionB": "個別に作成したユーザー割り当て ID",
+    "optionC": "ストレージのシステム割り当て ID",
+    "optionD": "ホスティング プランのシステム割り当て ID",
+    "explanation": "ユーザー割り当て ID は事前に作成して権限を付与し、後から複数のアプリで共有できます。システム割り当て ID は個々のリソースに属します。"
+  },
+  "AZ305-IDN-015": {
+    "question": "消去保護を使わずに Key Vault の論理的な削除だけを使うと、何から保護されますか。",
+    "optionA": "内部者による悪意のある消去",
+    "optionB": "Azure リージョン全体の喪失",
+    "optionC": "シークレットの誤削除",
+    "optionD": "パブリック エンドポイントでのシークレットの読み取り",
+    "explanation": "論理的な削除は誤削除から保護します。消去保護を追加すると時間に基づくロックがかかり、悪意のある内部者による消去も防げます。"
+  },
+  "AZ305-IDN-016": {
+    "question": "社外ネットワークからのサインインで条件付きアクセスにより MFA を必須にします。どちらのライセンスでも実現できる組み合わせはどれですか。",
+    "optionA": "Entra ID Free または Entra ID P1",
+    "optionB": "Entra ID P2 または M365 Business Basic",
+    "optionC": "M365 Business Basic または Entra ID Free",
+    "optionD": "Entra ID P1 または Entra ID P2",
+    "explanation": "条件付きアクセス ポリシーには Microsoft Entra ID P1 または P2 のライセンスが必要で、いずれでも使えます。Entra ID Free と Microsoft 365 Business Basic はどちらもこれらを含みません。"
+  },
+  "AZ305-IDN-017": {
+    "question": "上司が PIM で管理する Azure リソース ロールを引き続き必要とする人を定期的に確認します。適切な機能はどれですか。",
+    "optionA": "アクセス レビュー",
+    "optionB": "条件付きアクセス",
+    "optionC": "アクセス パッケージ",
+    "optionD": "PIM のアクティブ化の承認",
+    "explanation": "アクセス レビューでは指定された担当者が PIM の既存の Azure ロール割り当てを再評価できます。定期的な実行も可能です。"
+  },
+  "AZ305-IDN-018": {
+    "question": "Microsoft Entra ID Free を利用する企業で場所とデバイスの状態に基づくサインイン ルールが必要です。まず何を変更しますか。",
+    "optionA": "セキュリティの既定値を有効にする",
+    "optionB": "P1 または P2 ライセンスを購入する",
+    "optionC": "Privileged Identity Management を有効にする",
+    "optionD": "Entra Connect 同期を導入する",
+    "explanation": "条件付きアクセスには Microsoft Entra ID P1 または P2 ライセンスが必要です。セキュリティの既定値では固定された一連の保護が適用され、場所やデバイスの状態によるルールは設定できません。"
+  },
+  "AZ305-IDN-019": {
+    "question": "設計者が Microsoft Entra のアクセス レビューを計画しています。対象にできないのはどれですか。",
+    "optionA": "グループ メンバーシップ",
+    "optionB": "エンタープライズ アプリへのアクセス",
+    "optionC": "ストレージ アカウントのアクセス キー",
+    "optionD": "アクセス パッケージの割り当て",
+    "explanation": "アクセス レビューはグループ メンバーシップ、アプリへのアクセス、アクセス パッケージ、PIM で管理する Microsoft Entra および Azure リソースのロールが対象です。ストレージ アカウント キーは人への割り当てではなく共有シークレットです。"
+  },
+  "AZ305-IDN-020": {
+    "question": "パートナーが Microsoft Entra B2B 招待を承諾しました。通常、資格情報の管理と共有アプリへのアクセス制御はそれぞれ誰が行いますか。",
+    "optionA": "ホストが資格情報を管理し、パートナーがアクセスを制御",
+    "optionB": "どちらもパートナーが担当",
+    "optionC": "どちらもホストが担当",
+    "optionD": "パートナーが資格情報を管理し、ホストがアクセスを制御",
+    "explanation": "ゲストはパートナーまたはその ID プロバイダーが管理する自分の ID を使います。アプリへのアクセスは招待した組織が制御します。"
+  },
+  "AZ305-GOV-001": {
+    "question": "企業が管理グループの階層を設計しています。ルートとサブスクリプションの階層を除いて最大何階層にできますか。",
+    "optionA": "6 階層",
+    "optionB": "4 階層",
+    "optionC": "8 階層",
+    "optionD": "10 階層",
+    "explanation": "管理グループはルートとサブスクリプションの階層を除いて最大 6 階層までサポートされます。"
+  },
+  "AZ305-GOV-002": {
+    "question": "既定の管理グループを設定していません。新しいサブスクリプションはどこに配置されますか。",
+    "optionA": "サンドボックス管理グループ内",
+    "optionB": "ルート管理グループの下",
+    "optionC": "作成者の最上位グループの下",
+    "optionD": "プラットフォーム グループ内",
+    "explanation": "既定の管理グループを設定しない限り、新しいサブスクリプションはルート管理グループの下に配置されます。"
+  },
+  "AZ305-GOV-003": {
+    "question": "設計者が管理グループの階層案を作成します。Cloud Adoption Framework が理想とするのは何階層ですか。",
+    "optionA": "1 ～ 2 階層",
+    "optionB": "5 ～ 6 階層",
+    "optionC": "3 ～ 4 階層",
+    "optionD": "プラットフォーム上限の 6 階層",
+    "explanation": "Cloud Adoption Framework は階層を浅く保ち、理想的には 3 ～ 4 階層にするよう推奨しています。6 階層はプラットフォームの上限で、目標ではありません。"
+  },
+  "AZ305-GOV-004": {
+    "question": "1 つのワークロードで開発、テスト、本番環境を分けます。Cloud Adoption Framework では何を単位に分けることを推奨していますか。",
+    "optionA": "管理グループ",
+    "optionB": "リソース グループ",
+    "optionC": "Azure リージョン",
+    "optionD": "サブスクリプション",
+    "explanation": "Cloud Adoption Framework では開発、テスト、本番を管理グループではなくサブスクリプションで分けます。"
+  },
+  "AZ305-GOV-005": {
+    "question": "企業が組織図を反映した管理グループを希望しています。Cloud Adoption Framework が示す管理グループの用途はどれですか。",
+    "optionA": "Azure Policy の割り当て",
+    "optionB": "開発と本番の分離",
+    "optionC": "アプリ チームへの RBAC ロール付与",
+    "optionD": "指揮命令系統の反映",
+    "explanation": "Cloud Adoption Framework では管理グループを組織図や請求の構造の反映ではなく、ポリシーの割り当てに使います。環境はサブスクリプションで分け、ワークロード チームに管理グループ スコープで RBAC ロールを付与しません。"
+  },
+  "AZ305-GOV-006": {
+    "question": "グローバル企業が Azure リージョンごとに管理グループを 1 つ設けたいと考えています。Cloud Adoption Framework がこの構成を認めるのはいつですか。",
+    "optionA": "リージョンごとに予算がある場合",
+    "optionB": "データ所在地の要件で必要な場合",
+    "optionC": "リージョンごとに IT チームがある場合",
+    "optionD": "リージョンごとに遅延が異なる場合",
+    "explanation": "Cloud Adoption Framework では、データ所在地の要件で必要な場合に限りリージョン別の管理グループを作成します。"
+  },
+  "AZ305-GOV-007": {
+    "question": "ワークロード チームが自分たちのリソースを管理します。Cloud Adoption Framework がこのチームに RBAC ロールを付与しないよう推奨するスコープはどれですか。",
+    "optionA": "サブスクリプション",
+    "optionB": "リソース グループ",
+    "optionC": "管理グループ",
+    "optionD": "個別のリソース",
+    "explanation": "Cloud Adoption Framework はワークロード チームに管理グループ スコープで Azure RBAC ロールを付与しないよう推奨しています。"
+  },
+  "AZ305-GOV-008": {
+    "question": "社内のほかのワークロードには不要な PCI 統制を満たす必要があるワークロードがあります。Microsoft Learn が推奨するのはどれですか。",
+    "optionA": "専用のリソース グループを用意する",
+    "optionB": "専用の Azure リージョンを用意する",
+    "optionC": "専用の Entra テナントを用意する",
+    "optionD": "専用のサブスクリプションを用意する",
+    "explanation": "PCI 統制など追加のポリシーが必要な場合や、サブスクリプションの制限を超える場合は、そのワークロードに専用のサブスクリプションを用意します。"
+  },
+  "AZ305-GOV-009": {
+    "question": "新しいサブスクリプションを自動的にサンドボックス管理グループに入れます。管理者はポータルのどこで設定しますか。",
+    "optionA": "ルート管理グループの設定",
+    "optionB": "サンドボックス管理グループの設定",
+    "optionC": "サブスクリプションのポリシー割り当て",
+    "optionD": "課金アカウントの設定",
+    "explanation": "ルート管理グループの設定で既定の管理グループを変更します。変更しないと新しいサブスクリプションはルート管理グループに入ります。"
+  },
+  "AZ305-GOV-010": {
+    "question": "データ所在地の規則がない企業が 3 つの Azure リージョンを使い、開発と本番を分けます。Cloud Adoption Framework に沿う設計はどれですか。",
+    "optionA": "リージョン別グループなし、管理グループで環境を分離",
+    "optionB": "リージョン別グループなし、サブスクリプションで環境を分離",
+    "optionC": "リージョン別グループあり、サブスクリプションで環境を分離",
+    "optionD": "リージョン別グループあり、管理グループで環境を分離",
+    "explanation": "Cloud Adoption Framework ではデータ所在地の要件で必要な場合だけリージョン別の管理グループを作り、開発と本番は管理グループではなくサブスクリプションで分けます。"
+  },
+  "AZ305-GOV-011": {
+    "question": "ワークロード チームが 1 つの管理グループ配下の 3 つのサブスクリプションを使います。Cloud Adoption Framework の管理グループ指針ではチームの Azure RBAC ロールをどこに割り当てますか。",
+    "optionA": "その管理グループ",
+    "optionB": "ルート管理グループ",
+    "optionC": "各サブスクリプション",
+    "optionD": "共有リソース グループ 1 つ",
+    "explanation": "Cloud Adoption Framework はワークロード チームに管理グループ スコープで Azure RBAC ロールを付与しないよう推奨しているため、サブスクリプションに割り当てます。"
+  },
+  "AZ305-GOV-012": {
+    "question": "ほかとサブスクリプションを共有するワークロードが、引き上げられないサブスクリプションの上限を超える見込みです。Microsoft Learn が推奨する対応はどれですか。",
+    "optionA": "新しいリソース グループを使う",
+    "optionB": "新しい管理グループを使う",
+    "optionC": "2 つのリージョンに分ける",
+    "optionD": "新しいサブスクリプションに移す",
+    "explanation": "追加のポリシーが必要な場合やサブスクリプションの制限を超える場合は、専用のサブスクリプションを用意します。リソース グループや管理グループではサブスクリプションの上限は変わりません。"
+  },
+  "AZ305-GOV-013": {
+    "question": "財務、人事、営業の各部門に個別の請求書が届くため、部門別の管理グループを計画しています。Cloud Adoption Framework が推奨する分類基準はどれですか。",
+    "optionA": "ポリシーの要件",
+    "optionB": "環境",
+    "optionC": "部門ごとの請求",
+    "optionD": "Azure リージョン",
+    "explanation": "Cloud Adoption Framework では管理グループを請求や組織図の反映ではなくポリシーの割り当てに使います。"
+  },
+  "AZ305-GOV-014": {
+    "question": "所有者を含め誰も承認されたリージョン以外に VM を作成できないようにします。適切な制御はどれですか。",
+    "optionA": "カスタム Azure RBAC ロール",
+    "optionB": "deny 効果の Azure Policy",
+    "optionC": "サブスクリプションの ReadOnly ロック",
+    "optionD": "管理グループの RBAC ロール",
+    "explanation": "Azure Policy は変更者に関係なくリソースの状態を評価するため、所有者もブロックされます。Azure RBAC はユーザーが実行できる操作を制御しますが、所有者は自分に権限を追加できます。"
+  },
+  "AZ305-GOV-015": {
+    "question": "Azure Policy ではなく Azure RBAC が制御するのはどれですか。",
+    "optionA": "リソースで利用できる SKU",
+    "optionB": "リソースで利用できるリージョン",
+    "optionC": "ユーザーが実行できる操作",
+    "optionD": "リソースに必須のタグ",
+    "explanation": "Azure RBAC はユーザーが実行できる操作を制御します。Azure Policy は SKU、リージョン、タグなどのリソースの状態を評価します。"
+  },
+  "AZ305-GOV-016": {
+    "question": "不足しているタグを追加するポリシーを割り当てました。既存リソースは非準拠のままです。準拠させるには何が必要ですか。",
+    "optionA": "ポリシーの再割り当て",
+    "optionB": "オンデマンドのコンプライアンス スキャン",
+    "optionC": "割り当てスコープの拡大",
+    "optionD": "修復タスク",
+    "explanation": "既存リソースを準拠させるには割り当てだけでは足りず、修復タスクが必要です。コンプライアンス スキャンは再評価するだけです。"
+  },
+  "AZ305-GOV-017": {
+    "question": "対象の設定がない既存の VM が 200 台あるサブスクリプションに deployIfNotExists ポリシーを割り当てました。これらの VM はどうなりますか。",
+    "optionA": "修復タスクの実行を待つ",
+    "optionB": "24 時間以内に修復される",
+    "optionC": "起動をブロックされる",
+    "optionD": "夜間に再デプロイされる",
+    "explanation": "既存リソースを準拠させるにはポリシーの割り当てだけでは足りず、修復タスクが必要です。それまでは VM は非準拠と表示されます。"
+  },
+  "AZ305-GOV-018": {
+    "question": "リソースに所属先のリソース グループと同じコスト センター タグを付ける必要があります。どう実現しますか。",
+    "optionA": "既定のタグ継承を使う",
+    "optionB": "Azure Policy で適用する",
+    "optionC": "サブスクリプションにタグを付ける",
+    "optionD": "CanNotDelete ロックを使う",
+    "explanation": "リソース グループのタグはリソースに継承されないため、Azure Policy で必須にするか再適用します。サブスクリプションのタグも継承されません。"
+  },
+  "AZ305-GOV-019": {
+    "question": "設計者がリソース グループに Owner=Finance タグを付けました。中にある既存リソースはどうなりますか。",
+    "optionA": "1 時間以内にすべてに付く",
+    "optionB": "新規リソースだけに付く",
+    "optionC": "どのリソースにも付かない",
+    "optionD": "タグのないリソースだけに付く",
+    "explanation": "リソース グループのタグはリソースに継承されません。Azure Policy でタグを必須にするか再適用します。"
+  },
+  "AZ305-GOV-020": {
+    "question": "Azure ポリシーの大半をルート管理グループに割り当てる計画です。Cloud Adoption Framework の推奨はどれですか。",
+    "optionA": "基本ポリシーとワークロード ポリシーをそこに置く",
+    "optionB": "各ポリシーをそこに割り当てタグで範囲を絞る",
+    "optionC": "そこに割り当ててからサブスクリプションを除外する",
+    "optionD": "ルートでの割り当てを最小限にする",
+    "explanation": "Cloud Adoption Framework はルート管理グループへのポリシー割り当てを最小限にするよう推奨しています。"
+  },
+  "AZ305-MON-001": {
+    "question": "Azure リソース ログを Azure 外で稼働する Splunk SIEM に送ります。適切な診断設定の送信先はどれですか。",
+    "optionA": "イベント ハブ",
+    "optionB": "ストレージ アカウント",
+    "optionC": "Log Analytics ワークスペース",
+    "optionD": "Application Insights",
+    "explanation": "Azure 外の SIEM やツールに Azure ログを送るには、診断設定でイベント ハブにストリーミングします。ストレージ アカウントはアーカイブ用です。"
+  },
+  "AZ305-MON-002": {
+    "question": "リソース ログをアーカイブとして 7 年間保持し、読み取ることはほとんどありません。適切な診断設定の送信先はどれですか。",
+    "optionA": "イベント ハブ",
+    "optionB": "ストレージ アカウント",
+    "optionC": "Application Insights",
+    "optionD": "データ収集エンドポイント",
+    "explanation": "アーカイブには診断設定でデータをストレージ アカウントに送ります。イベント ハブは別のツールにデータをストリーミングします。"
+  },
+  "AZ305-MON-003": {
+    "question": "Azure VM から Windows イベント ログを Log Analytics に収集します。何が必要ですか。",
+    "optionA": "各 VM の診断設定",
+    "optionB": "各 VM のブート診断",
+    "optionC": "Azure Monitor エージェントとデータ収集ルール",
+    "optionD": "アクティビティ ログのエクスポート ルール",
+    "explanation": "Windows イベント、Syslog、パフォーマンス カウンターなどのゲスト OS データには Azure Monitor エージェントとデータ収集ルールが必要です。VM の診断設定はゲスト OS ではなくホストのプラットフォーム データが対象です。"
+  },
+  "AZ305-MON-004": {
+    "question": "多数の VM に Azure Monitor のデータ収集ルールの割り当てを強制するために Microsoft が推奨するサービスはどれですか。",
+    "optionA": "Azure Monitor アラート",
+    "optionB": "Azure Advisor",
+    "optionC": "Azure Monitor 診断設定",
+    "optionD": "Azure Policy",
+    "explanation": "大規模にルールの割り当てを強制するには Azure Policy を使います。リソースの関連付けによってデータ収集ルールとマシンを結び付けます。"
+  },
+  "AZ305-MON-005": {
+    "question": "Web フロントエンド、API、データベース呼び出しにまたがる 1 件の要求を追跡します。対応するサービスはどれですか。",
+    "optionA": "Application Insights",
+    "optionB": "VM insights",
+    "optionC": "Network Watcher",
+    "optionD": "アクティビティ ログ",
+    "explanation": "Application Insights はアプリの各コンポーネントにまたがる分散トレースを提供します。VM insights は VM の性能と依存関係を表示しますが、個々の要求の経路は表示しません。"
+  },
+  "AZ305-MON-006": {
+    "question": "収集に Azure Monitor エージェントが必要なデータ ソースはどれですか。",
+    "optionA": "サブスクリプションのアクティビティ ログ",
+    "optionB": "Linux VM の Syslog",
+    "optionC": "ホスト CPU のプラットフォーム メトリック",
+    "optionD": "Key Vault のリソース ログ",
+    "explanation": "Syslog、Windows イベント、パフォーマンス カウンターなどのゲスト OS データには Azure Monitor エージェントとデータ収集ルールが必要です。アクティビティ ログ、プラットフォーム メトリック、リソース ログは Azure 自体が提供します。"
+  },
+  "AZ305-MON-007": {
+    "question": "Logic Apps ワークフローと Azure Functions を併用しています。Microsoft Learn が関数の監視用に挙げているツールはどれですか。",
+    "optionA": "Azure portal の実行履歴",
+    "optionB": "Event Grid システム トピック",
+    "optionC": "Application Insights",
+    "optionD": "Network Watcher ログ",
+    "explanation": "Microsoft Learn によると、Azure Functions は Application Insights で監視し、Logic Apps の実行は Azure portal と Azure Monitor ログで監視します。"
+  },
+  "AZ305-MON-008": {
+    "question": "Microsoft Learn によると、Logic Apps ワークフローの実行はどこで監視しますか。",
+    "optionA": "Application Insights のみ",
+    "optionB": "Event Grid システム トピック",
+    "optionC": "Azure Advisor のレポート",
+    "optionD": "ポータルと Azure Monitor ログ",
+    "explanation": "Logic Apps の実行は Azure portal と Azure Monitor ログで監視し、Azure Functions には Application Insights を使います。"
+  },
+  "AZ305-MON-009": {
+    "question": "設計者が Application Insights で遅い決済処理を 1 件特定しました。依存関係や例外の詳細を含め、各コンポーネントにまたがる要求全体を表示できるのはどれですか。",
+    "optionA": "トランザクション診断ビュー",
+    "optionB": "パフォーマンス ビュー",
+    "optionC": "検索ビュー",
+    "optionD": "障害ビュー",
+    "explanation": "トランザクション診断は操作を最初から最後まで表示します。ほかのビューは調査対象の遅い操作、個々のテレメトリ項目、障害を探すのに役立ちます。"
+  },
+  "AZ305-MON-010": {
+    "question": "外部 SIEM が Azure リソース ログを継続的に取り込める診断設定の送信先はどれですか。",
+    "optionA": "Log Analytics ワークスペース",
+    "optionB": "Azure Event Hubs",
+    "optionC": "Azure ストレージ アカウント",
+    "optionD": "Azure Monitor メトリック ストア",
+    "explanation": "外部で取り込む場合、診断設定から Event Hubs にイベントを送ります。ストレージ アカウントはアーカイブ先です。"
+  },
+  "AZ305-MON-011": {
+    "question": "3 リージョンに 12 のサブスクリプションがあります。データ主権、転送コスト、アクセスに関する規則はありません。Microsoft Learn が推奨する Log Analytics ワークスペースの数はいくつですか。",
+    "optionA": "3",
+    "optionB": "12",
+    "optionC": "1",
+    "optionD": "36",
+    "explanation": "Microsoft Learn は複数必要な要件がない限り、中央の Log Analytics ワークスペース 1 つに集約するよう推奨しています。"
+  },
+  "AZ305-MON-012": {
+    "question": "Microsoft Learn によると、Log Analytics ワークスペースをもう 1 つ設ける正当な理由はどれですか。",
+    "optionA": "取り込み量が 1 日 1 TB を超える",
+    "optionB": "各チームが独自のクエリを使いたい",
+    "optionC": "時間とともにクエリが遅くなる",
+    "optionD": "ログを特定の国内に置く必要がある",
+    "explanation": "ワークスペースを分ける理由はデータ主権、送信データ転送料の回避、互いのデータを閲覧できないようにする必要のあるグループの存在などで、規模ではありません。"
+  },
+  "AZ305-MON-013": {
+    "question": "各アプリ チームが共有の Log Analytics ワークスペース 1 つで自分のリソースのログだけを照会します。適切なアクセス方法はどれですか。",
+    "optionA": "リソース コンテキスト アクセス",
+    "optionB": "ワークスペース コンテキスト アクセス",
+    "optionC": "チームごとにワークスペースを作成",
+    "optionD": "全員にワークスペース閲覧者を付与",
+    "explanation": "リソース コンテキスト アクセスではワークスペース全体の権限なしで、アクセス権のあるリソースのログだけを読めます。チーム別に分けると共有要件を満たせません。"
+  },
+  "AZ305-MON-014": {
+    "question": "Log Analytics のリソース コンテキスト アクセスで VM のログを読むにはどの権限が必要ですか。",
+    "optionA": "ワークスペースの閲覧者",
+    "optionB": "その VM の読み取り権限",
+    "optionC": "Log Analytics 共同作成者",
+    "optionD": "サブスクリプションの所有者",
+    "explanation": "リソース コンテキスト アクセスではワークスペース全体の権限がなくても、アクセス権のあるリソースのログ データを読めます。"
+  },
+  "AZ305-MON-015": {
+    "question": "米国東部の VM が西ヨーロッパのワークスペースにログを送り、転送料が高額です。Microsoft Learn の指針に沿った対応はどれですか。",
+    "optionA": "ワークスペースの日次上限を上げる",
+    "optionB": "米国東部のログをイベント ハブ経由で送る",
+    "optionC": "米国東部にワークスペースを追加する",
+    "optionD": "Basic ログ プランを使う",
+    "explanation": "Microsoft Learn は Log Analytics ワークスペースを分ける理由の 1 つとして送信データ転送料の回避を挙げています。"
+  },
+  "AZ305-MON-016": {
+    "question": "Log Analytics のデータを自社のキーで暗号化する必要があります。何が必要ですか。",
+    "optionA": "Key Vault Standard のみ",
+    "optionB": "キーごとに 1 つのワークスペース",
+    "optionC": "Basic ログ プラン",
+    "optionD": "専用クラスター",
+    "explanation": "Log Analytics のデータにカスタマー マネージド キーを使うには専用クラスターが必要です。"
+  },
+  "AZ305-REL-001": {
+    "question": "20 TB まで拡大する Azure SQL データベースを 1 つ計画しています。適切なサービス レベルはどれですか。",
+    "optionA": "Hyperscale",
+    "optionB": "Business Critical",
+    "optionC": "General Purpose",
+    "optionD": "Premium（DTU）",
+    "explanation": "Azure SQL Database の General Purpose と Business Critical はデータベースあたり最大 4 TB、Hyperscale は最大 128 TB をサポートします。"
+  },
+  "AZ305-REL-002": {
+    "question": "Azure SQL Database 上の OLTP アプリでストレージの待機時間を 1 ～ 2 ミリ秒にする必要があります。適切な仮想コア モデルのレベルはどれですか。",
+    "optionA": "General Purpose",
+    "optionB": "Business Critical",
+    "optionC": "General Purpose サーバーレス",
+    "optionD": "Standard（DTU）",
+    "explanation": "ストレージの待機時間は Business Critical が 1 ～ 2 ミリ秒、General Purpose が 5 ～ 10 ミリ秒です。"
+  },
+  "AZ305-REL-003": {
+    "question": "Azure SQL Database で General Purpose のデータベースの容量を見積もります。1 データベースの最大サイズはいくつですか。",
+    "optionA": "1 TB",
+    "optionB": "16 TB",
+    "optionC": "4 TB",
+    "optionD": "128 TB",
+    "explanation": "General Purpose と Business Critical はデータベースあたり最大 4 TB です。128 TB は Hyperscale の上限です。"
+  },
+  "AZ305-REL-004": {
+    "question": "仮想コア モデルの Azure SQL Database でインメモリ OLTP テーブルを必要とするアプリがあります。どのレベルを使う必要がありますか。",
+    "optionA": "General Purpose レベル",
+    "optionB": "サーバーレス コンピューティング",
+    "optionC": "ゾーン冗長の General Purpose",
+    "optionD": "Business Critical レベル",
+    "explanation": "Azure SQL Database のインメモリ OLTP テーブルには Business Critical レベルが必要です。"
+  },
+  "AZ305-REL-005": {
+    "question": "Azure SQL Database の General Purpose で設計者が想定すべきストレージの待機時間はどれですか。",
+    "optionA": "5 ～ 10 ミリ秒",
+    "optionB": "1 ～ 2 ミリ秒",
+    "optionC": "0.5 ミリ秒未満",
+    "optionD": "20 ～ 30 ミリ秒",
+    "explanation": "ストレージの待機時間は General Purpose が 5 ～ 10 ミリ秒、Business Critical が 1 ～ 2 ミリ秒です。"
+  },
+  "AZ305-REL-006": {
+    "question": "Hyperscale データベースがレポート クエリを読み取り専用レプリカに送ります。名前付きレプリカを除き、最大いくつ持てますか。",
+    "optionA": "1 つ",
+    "optionB": "4 つ",
+    "optionC": "2 つ",
+    "optionD": "8 つ",
+    "explanation": "Hyperscale は読み取りスケールアウト レプリカを最大 4 つサポートします。"
+  },
+  "AZ305-REL-007": {
+    "question": "開発用 Azure SQL データベースは短時間の集中利用を除き、一日の大半はアイドル状態です。使用量に応じて秒単位で課金されるコンピューティング オプションはどれですか。",
+    "optionA": "プロビジョニング済み",
+    "optionB": "DTU Basic",
+    "optionC": "サーバーレス",
+    "optionD": "Hyperscale プロビジョニング済み",
+    "explanation": "Azure SQL Database のサーバーレス コンピューティングは自動でスケーリングし、使用した分を秒単位で課金します。プロビジョニング済みでは使用の有無にかかわらず容量に対して課金されます。"
+  },
+  "AZ305-REL-008": {
+    "question": "新しい Azure SQL データベースで SQL Server ライセンスの Azure ハイブリッド特典を利用したいと考えています。利用できないレベルはどれですか。",
+    "optionA": "General Purpose",
+    "optionB": "Business Critical",
+    "optionC": "ゾーン冗長の Business Critical",
+    "optionD": "Hyperscale",
+    "explanation": "新しい Hyperscale データベースでは Azure ハイブリッド特典を利用できません。"
+  },
+  "AZ305-REL-009": {
+    "question": "Business Critical データベースでレポート用の読み取り専用レプリカを追加料金なしで使います。何を使うべきですか。",
+    "optionA": "読み取りスケールアウト",
+    "optionB": "アクティブ geo レプリケーション",
+    "optionC": "Hyperscale の名前付きレプリカ",
+    "optionD": "毎晩のデータベース コピー",
+    "explanation": "Business Critical と Premium では読み取りスケールアウトで追加料金なしの読み取り専用レプリカを利用できます。アクティブ geo レプリケーションでは課金対象のセカンダリが追加されます。"
+  },
+  "AZ305-REL-010": {
+    "question": "ローカル SSD ストレージと最大 3 つのセカンダリ レプリカを使う Azure SQL Database のレベルはどれですか。",
+    "optionA": "General Purpose と Standard",
+    "optionB": "Business Critical と Premium",
+    "optionC": "Business Critical と Standard",
+    "optionD": "General Purpose と Premium",
+    "explanation": "General Purpose、Basic、Standard はリモート ストレージを使い、Business Critical と Premium はローカル SSD と最大 3 つのセカンダリ レプリカを使います。"
+  },
+  "AZ305-REL-011": {
+    "question": "Azure SQL Database の General Purpose データベースはどこにデータ ファイルを保存しますか。",
+    "optionA": "各レプリカのローカル SSD",
+    "optionB": "3 つのセカンダリ レプリカ",
+    "optionC": "リモート ストレージ",
+    "optionD": "コンピューティング ノードのメモリ",
+    "explanation": "General Purpose、Basic、Standard はリモート ストレージを使い、Business Critical と Premium はローカル SSD と最大 3 つのセカンダリ レプリカを使います。"
+  },
+  "AZ305-REL-012": {
+    "question": "SaaS ベンダーが顧客用データベースを 200 個ホストしており、ピーク時間はまちまちで予測できません。コストを最小にする Azure SQL の機能はどれですか。",
+    "optionA": "エラスティック クエリ",
+    "optionB": "シャード マップ マネージャー",
+    "optionC": "Hyperscale の名前付きレプリカ",
+    "optionD": "エラスティック プール",
+    "explanation": "エラスティック プールは負荷が変動して予測しにくい多数のデータベースに適し、プール容量に応じた時間課金で個別のデータベース料金はありません。エラスティック クエリとシャード マップ マネージャーはコスト対策ではなく、それぞれデータベース横断の照会とデータ配置に使います。"
+  },
+  "AZ305-REL-013": {
+    "question": "Azure SQL Database のエラスティック プール内のデータベースはどう課金されますか。",
+    "optionA": "プール容量に応じて時間単位で課金",
+    "optionB": "データベースごとに時間単位で課金",
+    "optionC": "コンピューティングの秒数で課金",
+    "optionD": "実行したトランザクションごとに課金",
+    "explanation": "エラスティック プールはプール容量に応じた時間課金で、データベースごとの料金はありません。秒単位の課金はサーバーレス コンピューティングの方式です。"
+  },
+  "AZ305-REL-014": {
+    "question": "企業のデータを複数の国に分けて配置し、各部分を独立してスケーリングする必要があります。適切な Azure SQL Database の設計はどれですか。",
+    "optionA": "単一の Hyperscale データベース",
+    "optionB": "シャード マップ マネージャーによるシャーディング",
+    "optionC": "アクティブ geo レプリケーション",
+    "optionD": "レプリカをまたぐエラスティック クエリ",
+    "explanation": "データを別々の場所に配置する場合や各部分を独立してスケーリングする場合は、シャード マップ マネージャーによるシャーディングが適しています。geo レプリケーションではデータベース全体をコピーします。"
+  },
+  "AZ305-REL-015": {
+    "question": "月次レポートで複数の Azure SQL データベースに分散したデータを照会します。対応する機能はどれですか。",
+    "optionA": "読み取りスケールアウト",
+    "optionB": "アクティブ geo レプリケーション",
+    "optionC": "エラスティック クエリ",
+    "optionD": "エラスティック プール",
+    "explanation": "エラスティック クエリは複数の Azure SQL データベースを横断するレポート クエリに対応します。エラスティック プールは容量を共有しますが、データベース横断の照会は行いません。"
+  },
+  "AZ305-REL-016": {
+    "question": "SQL Server エージェント ジョブとリンク サーバーを使う SQL Server アプリをリフト アンド シフトします。適切な移行先の PaaS はどれですか。",
+    "optionA": "Azure SQL Database Hyperscale",
+    "optionB": "Azure SQL Database サーバーレス",
+    "optionC": "Azure SQL エラスティック プール",
+    "optionD": "SQL Managed Instance",
+    "explanation": "SQL Server エージェント、CLR、データベース メール、Service Broker、リンク サーバーなどインスタンス単位の機能が必要なリフト アンド シフトには SQL Managed Instance が適しています。"
+  },
+  "AZ305-REL-017": {
+    "question": "SQL Server の移行先に Azure SQL Database より SQL Managed Instance が適するアプリ要件はどれですか。",
+    "optionA": "データベース メールによるアラート送信",
+    "optionB": "最大 4 TB のデータ",
+    "optionC": "ポイントインタイム リストア",
+    "optionD": "読み取り専用レプリカ 1 つ",
+    "explanation": "データベース メール、SQL Server エージェント、CLR、Service Broker、リンク サーバーなどインスタンス単位の機能が必要な場合は SQL Managed Instance が適しています。"
+  },
+  "AZ305-REL-018": {
+    "question": "アプリを変更せずに Azure SQL データベースとそのバックアップ、ログを保存時に暗号化します。どうすべきですか。",
+    "optionA": "Always Encrypted を有効にする",
+    "optionB": "既定の TDE を使う",
+    "optionC": "動的データ マスクを追加する",
+    "optionD": "アプリでデータを暗号化する",
+    "explanation": "透過的なデータ暗号化（TDE）はアプリの変更なしでデータベース、バックアップ、ログを保存時に暗号化し、既定で有効です。"
+  },
+  "AZ305-REL-019": {
+    "question": "サポート担当者にはカード番号の下 4 桁だけを表示し、保存データは変更しないようにします。適切な機能はどれですか。",
+    "optionA": "透過的なデータ暗号化",
+    "optionB": "Always Encrypted",
+    "optionC": "動的データ マスク",
+    "optionD": "行レベルのセキュリティ",
+    "explanation": "動的データ マスクは保存データを変えずにクエリ結果の値を隠します。Always Encrypted は保存内容を変更し、値全体を隠します。"
+  },
+  "AZ305-REL-020": {
+    "question": "アプリの変更なしで保存時のバックアップとトランザクション ログを保護する Azure SQL Database の機能はどれですか。",
+    "optionA": "Always Encrypted",
+    "optionB": "トランスポート層セキュリティ",
+    "optionC": "動的データ マスク",
+    "optionD": "透過的なデータ暗号化",
+    "explanation": "透過的なデータ暗号化はアプリの変更なしで、データベースと関連するバックアップ、トランザクション ログを保護します。"
+  },
+  "AZ305-NRL-001": {
+    "question": "IoT アプリが毎時数百万個の小さなオブジェクトを書き込み、低遅延を必要としています。適切なストレージ アカウントの種類はどれですか。",
+    "optionA": "Premium ブロック BLOB",
+    "optionB": "Standard 汎用 v2",
+    "optionC": "Premium ページ BLOB",
+    "optionD": "Premium ファイル共有",
+    "explanation": "Premium ブロック BLOB アカウントは高いトランザクション頻度、小さなオブジェクト、低遅延を求めるワークロードに適しています。ページ BLOB はディスク形式のデータを格納します。"
+  },
+  "AZ305-NRL-002": {
+    "question": "BLOB をコールド アクセス層に移します。早期削除料金を避けるには少なくとも何日間そこに保持する必要がありますか。",
+    "optionA": "30 日",
+    "optionB": "90 日",
+    "optionC": "60 日",
+    "optionD": "180 日",
+    "explanation": "最小保存期間はクール層が 30 日、コールド層が 90 日、アーカイブ層が 180 日です。"
+  },
+  "AZ305-NRL-003": {
+    "question": "Microsoft によると、アーカイブ済み Azure BLOB をオンライン層にリハイドレートするのにどれくらいかかることがありますか。",
+    "optionA": "最大 4 時間",
+    "optionB": "最大 24 時間",
+    "optionC": "最大 15 時間",
+    "optionD": "最大 1 時間",
+    "explanation": "アーカイブ済みデータは読み取る前にリハイドレートする必要があります。優先度により最大 15 時間かかるため、4 時間の期限には間に合わないおそれがあります。"
+  },
+  "AZ305-NRL-004": {
+    "question": "Azure Blob Storage のライフサイクル管理で実行できない操作はどれですか。",
+    "optionA": "BLOB をクール層に移す",
+    "optionB": "BLOB をアーカイブ層に移す",
+    "optionC": "一定期間を過ぎた BLOB を削除する",
+    "optionD": "アーカイブ済み BLOB をリハイドレートする",
+    "explanation": "ライフサイクル管理では BLOB の移動や期限切れによる削除はできますが、アーカイブ済み BLOB のリハイドレートはできません。"
+  },
+  "AZ305-NRL-005": {
+    "question": "同じストレージ アカウントで geo 冗長ストレージとアーカイブ層を使います。適切な冗長性オプションはどれですか。",
+    "optionA": "GRS",
+    "optionB": "ZRS",
+    "optionC": "GZRS",
+    "optionD": "RA-GZRS",
+    "explanation": "ZRS、GZRS、RA-GZRS のアカウントではアーカイブ層がサポートされないため、この中で geo 冗長性とアーカイブを併用できるのは GRS だけです。"
+  },
+  "AZ305-NRL-006": {
+    "question": "SSD の Azure ファイル共有を使いたいと考えています。利用できる冗長性オプションはどれですか。",
+    "optionA": "LRS、ZRS または GRS",
+    "optionB": "LRS または ZRS のみ",
+    "optionC": "GRS または GZRS のみ",
+    "optionD": "すべての冗長性オプション",
+    "explanation": "SSD の Azure ファイル共有は LRS と ZRS だけに対応するため、GRS や GZRS には HDD ファイル共有が必要です。"
+  },
+  "AZ305-NRL-007": {
+    "question": "遅延に敏感な SAP HANA ワークロードに対応するエンタープライズ NAS を移行します。適切なファイル サービスはどれですか。",
+    "optionA": "Azure Files の HDD 共有",
+    "optionB": "NFS 対応 Blob Storage",
+    "optionC": "Azure NetApp Files",
+    "optionD": "Azure File Sync",
+    "explanation": "Azure NetApp Files はエンタープライズ NAS の移行や SAP HANA など遅延に敏感なワークロードに適しています。"
+  },
+  "AZ305-NRL-008": {
+    "question": "メディア アプリが大きなファイルを先頭から末尾まで読み取り、書き込みはほとんどしません。Microsoft Learn が推奨するストレージ サービスはどれですか。",
+    "optionA": "Azure Files",
+    "optionB": "マネージド ディスク",
+    "optionC": "Table Storage",
+    "optionD": "Blob Storage",
+    "explanation": "Blob Storage は大容量でシーケンシャル読み取りが多いワークロードに適し、Azure Files はランダム アクセスに適しています。"
+  },
+  "AZ305-NRL-009": {
+    "question": "データベース VM のディスクの IOPS とスループットを、容量とは別に個々に停止なしで調整します。適切な方法はどれですか。",
+    "optionA": "Premium SSD v2 で各値を設定",
+    "optionB": "Premium SSD v2 でパフォーマンス レベルを変更",
+    "optionC": "Premium SSD で各値を設定",
+    "optionD": "Premium SSD でパフォーマンス レベルを変更",
+    "explanation": "Premium SSD v2 では容量、IOPS、スループットを独立して設定し、停止なしで変更できます。Premium SSD のパフォーマンス レベルでは IOPS とスループットが一緒に変わり、個別の値は指定できません。"
+  },
+  "AZ305-NRL-010": {
+    "question": "Azure Table Storage 上のアプリで、全件スキャンせずに PartitionKey と RowKey 以外のプロパティで絞り込む必要があります。適切なのはどれですか。",
+    "optionA": "フィルターごとにテーブルをコピー",
+    "optionB": "Azure Cosmos DB for Table",
+    "optionC": "BLOB インデックス タグ",
+    "optionD": "Azure Cache for Redis",
+    "explanation": "Azure Table Storage は PartitionKey と RowKey だけにインデックスを作成しますが、Cosmos DB for Table はすべてのプロパティに自動でインデックスを作成します。"
+  },
+  "AZ305-NRL-011": {
+    "question": "Cosmos DB アカウントが複数の書き込みリージョンを使用しています。使用できない整合性レベルはどれですか。",
+    "optionA": "制限付きの古いデータ",
+    "optionB": "セッション",
+    "optionC": "厳密",
+    "optionD": "最終的",
+    "explanation": "Cosmos DB の厳密な整合性は複数の書き込みリージョンでは使用できません。"
+  },
+  "AZ305-NRL-012": {
+    "question": "Cosmos DB で読み取りの要求ユニットが 2 倍になる整合性レベルはどれですか。",
+    "optionA": "セッションと最終的",
+    "optionB": "厳密とセッション",
+    "optionC": "制限付きの古いデータと最終的",
+    "optionD": "厳密と制限付きの古いデータ",
+    "explanation": "Cosmos DB の「厳密」と「制限付きの古いデータ」での読み取りは、より弱いほかの 3 レベルの 2 倍の要求ユニットを消費します。"
+  },
+  "AZ305-NRL-013": {
+    "question": "複数リージョンにまたがる Cosmos DB アカウントで「制限付きの古いデータ」を使います。設定できる最小の遅れはどれですか。",
+    "optionA": "書き込み 100,000 回または 300 秒",
+    "optionB": "書き込み 10 回または 5 秒",
+    "optionC": "書き込み 1,000 回または 60 秒",
+    "optionD": "書き込み 100 万回または 1 日",
+    "explanation": "複数リージョンの Cosmos DB アカウントでは「制限付きの古いデータ」の遅れの設定下限は書き込み 100,000 回または 300 秒です。"
+  },
+  "AZ305-NRL-014": {
+    "question": "ユーザーが自分のプロフィールの編集結果を保存直後に必ず確認できるようにし、要求ユニットのコストを最小化します。適切な Cosmos DB の整合性レベルはどれですか。",
+    "optionA": "厳密",
+    "optionB": "セッション",
+    "optionC": "制限付きの古いデータ",
+    "optionD": "最終的",
+    "explanation": "セッション整合性は同じクライアント セッション内で自分の書き込みを読み取れることを保証します。「厳密」と「制限付きの古いデータ」の読み取りは、より弱いレベルの 2 倍の要求ユニットを消費します。"
+  },
+  "AZ305-NRL-015": {
+    "question": "ストレージ アカウントに仮想ネットワーク内の IP アドレス経由でのみ接続できるようにします。適切な機能はどれですか。",
+    "optionA": "ストレージ ファイアウォール規則",
+    "optionB": "サービス エンドポイント",
+    "optionC": "プライベート エンドポイント",
+    "optionD": "共有アクセス署名",
+    "explanation": "プライベート エンドポイントはストレージ アカウントに仮想ネットワーク内のネットワーク インターフェイスを提供します。ストレージ ファイアウォールはパブリック エンドポイントへのアクセスを指定の IP やサブネットに制限するだけです。"
+  },
+  "AZ305-NRL-016": {
+    "question": "プライベート エンドポイントがない場合、ストレージ アカウントのファイアウォールは何をしますか。",
+    "optionA": "アカウントにプライベート IP を付与する",
+    "optionB": "パブリック エンドポイントを削除する",
+    "optionC": "顧客のキーでデータを暗号化する",
+    "optionD": "パブリック エンドポイントに接続できる相手を制限する",
+    "explanation": "ストレージ ファイアウォールはパブリック エンドポイントへのアクセスを指定の IP やサブネットに制限するだけです。仮想ネットワーク内にネットワーク インターフェイスを提供するのはプライベート エンドポイントです。"
+  },
+  "AZ305-INT-001": {
+    "question": "既存の SQL Server Integration Services パッケージをほとんど変更せずに Azure で実行します。Azure Data Factory に何が必要ですか。",
+    "optionA": "Azure-SSIS 統合ランタイム",
+    "optionB": "セルフホステッド統合ランタイム",
+    "optionC": "Azure 統合ランタイム",
+    "optionD": "Synapse Spark プール",
+    "explanation": "Azure Data Factory は Azure-SSIS 統合ランタイム上で既存の SSIS パッケージをクラウド実行します。"
+  },
+  "AZ305-INT-002": {
+    "question": "Azure Data Factory が企業のファイアウォールの内側にある SQL Server からデータをコピーします。何が必要ですか。",
+    "optionA": "Azure-SSIS 統合ランタイム",
+    "optionB": "セルフホステッド統合ランタイム",
+    "optionC": "パブリック Azure 統合ランタイム",
+    "optionD": "Azure Synapse Link",
+    "explanation": "Azure Data Factory はセルフホステッド統合ランタイムを通じてオンプレミスやプライベート ネットワークのデータにアクセスします。"
+  },
+  "AZ305-INT-003": {
+    "question": "リージョン間のデータ フローと、複数ファクトリ間で共有するランタイムを備えたパイプラインが必要です。適切なサービスはどれですか。",
+    "optionA": "Azure Synapse パイプライン",
+    "optionB": "Azure Stream Analytics",
+    "optionC": "Azure Data Factory",
+    "optionD": "Logic Apps 従量課金",
+    "explanation": "Azure Data Factory はリージョン間のデータ フローとファクトリ間の共有に対応しますが、Synapse パイプラインは対応しません。"
+  },
+  "AZ305-INT-004": {
+    "question": "分析担当者がレイクの Parquet ファイルに対して、事前の読み込みやアイドル時のコストなしでアドホックな T-SQL を実行します。適切な Synapse のオプションはどれですか。",
+    "optionA": "専用 SQL プール",
+    "optionB": "Data Explorer プール",
+    "optionC": "Apache Spark プール",
+    "optionD": "サーバーレス SQL プール",
+    "explanation": "サーバーレス SQL は必要に応じてデータ レイク内のファイルを照会します。専用 SQL プールはデータを永続化する超並列処理（MPP）データ ウェアハウスです。"
+  },
+  "AZ305-INT-005": {
+    "question": "新しい設計で Cosmos DB の運用データをゼロ ETL で分析します。Microsoft が推奨する機能はどれですか。",
+    "optionA": "Microsoft Fabric のミラーリング",
+    "optionB": "Azure Synapse Link",
+    "optionC": "毎晩の Data Factory コピー",
+    "optionD": "定期的なバックアップの復元",
+    "explanation": "Microsoft は運用データのゼロ ETL 分析に Microsoft Fabric の Cosmos DB ミラーリングを推奨しています。Cosmos DB 用 Synapse Link は新規プロジェクトではすでにサポートされておらず、毎晩のコピーはバッチ処理です。"
+  },
+  "AZ305-INT-006": {
+    "question": "データ サイエンティストが機械学習にマネージド Apache Spark を使い、分析担当者が同じレイクで SQL を使います。適切なサービスはどれですか。",
+    "optionA": "Synapse 専用 SQL プール",
+    "optionB": "Azure Databricks",
+    "optionC": "Azure Stream Analytics",
+    "optionD": "Azure Data Factory",
+    "explanation": "Azure Databricks はビッグ データと機械学習向けのマネージド Apache Spark を提供し、レイクを照会する分析担当者は Databricks SQL を使用できます。"
+  },
+  "AZ305-INT-007": {
+    "question": "センサーのアラートは 1 秒以内に表示し、夜間バッチで月次集計を事前計算します。各データ パスを順に示すのはどれですか。",
+    "optionA": "ウォーム、コールド",
+    "optionB": "ホット、ウォーム",
+    "optionC": "ホット、コールド",
+    "optionD": "ウォーム、ホット",
+    "explanation": "ホット データ パスは数秒以内に結果を返します。コールド パスは集計ビューを事前計算するバッチ層です。"
+  },
+  "AZ305-INT-008": {
+    "question": "Stream Analytics がレポート用に準リアルタイムの結果を SQL Database に書き込みます。これはどのデータ パスですか。",
+    "optionA": "ホット パス",
+    "optionB": "コールド パス",
+    "optionC": "バッチ層",
+    "optionD": "ウォーム パス",
+    "explanation": "ウォーム データ パスは Stream Analytics と SQL Database や Cosmos DB などのウォーム ストレージを組み合わせて準リアルタイムの結果を提供します。"
+  },
+  "AZ305-BDR-001": {
+    "question": "Azure Backup と Azure Site Recovery の両方に対応する 1 種類のコンテナーを使います。適切なのはどれですか。",
+    "optionA": "Recovery Services コンテナー",
+    "optionB": "バックアップ コンテナー",
+    "optionC": "Azure Key Vault",
+    "optionD": "Resource Guard 付きバックアップ コンテナー",
+    "explanation": "バックアップ コンテナーは Azure Backup 専用ですが、Recovery Services コンテナーは Azure Backup と Azure Site Recovery に対応します。"
+  },
+  "AZ305-BDR-002": {
+    "question": "Azure Backup と Azure Site Recovery でワークロードを保護します。Microsoft Learn が推奨するコンテナーの配置はどれですか。",
+    "optionA": "共有コンテナー 1 つ",
+    "optionB": "サービスごとに別のコンテナー",
+    "optionC": "リージョン ペアごとに 1 つ",
+    "optionD": "リソース グループごとに 1 つ",
+    "explanation": "Microsoft Learn は Azure Backup と Azure Site Recovery に別々のコンテナーを使うよう推奨しています。"
+  },
+  "AZ305-BDR-003": {
+    "question": "バックアップの削除や保持期間の短縮を試みるランサムウェアからバックアップを守ります。適切なコンテナー機能はどれですか。",
+    "optionA": "リージョン間の復元",
+    "optionB": "geo 冗長コンテナー ストレージ",
+    "optionC": "不変コンテナー",
+    "optionD": "バックアップ レポート",
+    "explanation": "不変コンテナーはランサムウェアからバックアップを保護します。複数ユーザー承認は Resource Guard を使って重要な操作を保護します。"
+  },
+  "AZ305-BDR-004": {
+    "question": "バックアップ サーバーを使わずにオンプレミスの Windows サーバーからファイル、フォルダー、システム状態をバックアップします。適切なのはどれですか。",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure File Sync",
+    "optionC": "VM バックアップ拡張機能",
+    "optionD": "MARS エージェント",
+    "explanation": "MARS エージェントはファイル、フォルダー、システム状態をバックアップします。オンプレミスの Hyper-V や VMware の VM は DPM または MABS で保護します。"
+  },
+  "AZ305-BDR-005": {
+    "question": "自社データセンターを失った場合、オンプレミスの VMware VM を Azure にフェールオーバーします。適切なサービスはどれですか。",
+    "optionA": "Azure Site Recovery",
+    "optionB": "MABS を使う Azure Backup",
+    "optionC": "Azure Migrate",
+    "optionD": "Azure Resource Mover",
+    "explanation": "Azure Site Recovery は Azure VM をリージョン間でレプリケートし、オンプレミスの Hyper-V、VMware、物理サーバーを Azure にレプリケートします。"
+  },
+  "AZ305-BDR-006": {
+    "question": "Azure Site Recovery でオンプレミスの Hyper-V VM に指定できる最短のレプリケーション間隔はどれですか。",
+    "optionA": "5 分",
+    "optionB": "30 秒",
+    "optionC": "15 分",
+    "optionD": "1 時間",
+    "explanation": "Azure Site Recovery は Hyper-V VM を最短 30 秒間隔でレプリケートし、Azure と VMware の VM は継続的にレプリケートします。"
+  },
+  "AZ305-BDR-007": {
+    "question": "3 層アプリでデータベース、アプリ層、Web 層の順にフェールオーバーし、最後にスクリプトを実行します。適切なのはどれですか。",
+    "optionA": "Azure Backup ポリシー",
+    "optionB": "Traffic Manager の優先順位ルーティング",
+    "optionC": "Site Recovery の復旧計画",
+    "optionD": "層ごとの可用性セット",
+    "explanation": "Site Recovery の復旧計画では多層構成のフェールオーバー順序を決め、Azure Automation の Runbook を実行できます。"
+  },
+  "AZ305-BDR-008": {
+    "question": "Azure BLOB の運用バックアップはデータをどこに保存しますか。",
+    "optionA": "バックアップ コンテナー内",
+    "optionB": "Recovery Services コンテナー内",
+    "optionC": "ペアのセカンダリ リージョン内",
+    "optionD": "ソース ストレージ アカウント内",
+    "explanation": "BLOB の運用バックアップは継続的に行われ、ソース ストレージ アカウント内にローカル保存されます。"
+  },
+  "AZ305-BDR-009": {
+    "question": "ストレージ アカウントを編集可能なまま誤削除から保護します。どのロックを設定しますか。",
+    "optionA": "アカウントに CanNotDelete",
+    "optionB": "アカウントに ReadOnly",
+    "optionC": "各コンテナーに CanNotDelete",
+    "optionD": "BLOB サービスに ReadOnly",
+    "explanation": "ストレージ アカウントに CanNotDelete を設定すると、権限のあるユーザーはアカウントを変更できますが削除できません。ReadOnly は更新もブロックします。"
+  },
+  "AZ305-BDR-010": {
+    "question": "GRS ストレージ アカウントのプライマリ リージョンが停止しました。書き込みアクセスを回復する方法はどれですか。",
+    "optionA": "セカンダリ エンドポイントから読み取る",
+    "optionB": "顧客がアカウントのフェールオーバーを開始する",
+    "optionC": "アカウントを ZRS に変更する",
+    "optionD": "論理的な削除から復元する",
+    "explanation": "geo 冗長ストレージでプライマリ リージョン障害後に書き込みを回復するには、顧客がアカウントのフェールオーバーを開始します。セカンダリ エンドポイントからの読み取りでは読み取りしかできません。"
+  },
+  "AZ305-BDR-011": {
+    "question": "GRS アカウントでブロック BLOB の変更を 15 分以内にセカンダリ リージョンにコピーする SLA が必要です。提供する機能はどれですか。",
+    "optionA": "読み取りアクセス geo 冗長性",
+    "optionB": "geo ゾーン冗長性",
+    "optionC": "geo 優先レプリケーション",
+    "optionD": "顧客が開始するフェールオーバー",
+    "explanation": "GRS と GZRS では geo 優先レプリケーションにより、請求月の 99% の時間でブロック BLOB の geo レプリケーションの遅れを 15 分以内に保つ SLA が追加されます。セカンダリへの読み取りアクセスや geo ゾーン冗長性自体には遅れの SLA はありません。"
+  },
+  "AZ305-BDR-012": {
+    "question": "Standard レベルの Azure SQL データベースでバックアップ設定を変更していません。何日前までさかのぼって復元できますか。",
+    "optionA": "14 日",
+    "optionB": "30 日",
+    "optionC": "35 日",
+    "optionD": "7 日",
+    "explanation": "Azure SQL Database のポイントインタイム リストアの既定の保持期間は 7 日で、1 ～ 35 日に設定できます。Basic では 1 ～ 7 日です。"
+  },
+  "AZ305-BDR-013": {
+    "question": "規制により過去の Azure SQL Database バックアップが必要です。長期保有ではどれくらい保持できますか。",
+    "optionA": "最大 10 年",
+    "optionB": "最大 35 日",
+    "optionC": "最大 2 年",
+    "optionD": "最大 5 年",
+    "explanation": "Azure SQL Database の長期保有ではバックアップを最大 10 年保持できます。ポイントインタイム リストアでは最大 35 日です。"
+  },
+  "AZ305-BDR-014": {
+    "question": "Azure SQL Database のディザスター リカバリーに geo リストアを計画しています。必要な条件はどれですか。",
+    "optionA": "バックアップ ストレージが LRS または ZRS",
+    "optionB": "バックアップ ストレージが GRS または GZRS",
+    "optionC": "フェールオーバー グループが存在する",
+    "optionD": "保持期間が 7 日を超える",
+    "explanation": "Azure SQL Database の geo リストアはバックアップ ストレージが GRS または GZRS の場合にのみ機能し、RTO と RPO は数分から数時間です。"
+  },
+  "AZ305-BDR-015": {
+    "question": "Microsoft が示す Azure SQL フェールオーバー グループとアクティブ geo レプリケーションの復旧時間はどれですか。",
+    "optionA": "通常 5 ～ 10 分",
+    "optionB": "数分から数時間",
+    "optionC": "通常 60 秒未満",
+    "optionD": "最大 12 時間",
+    "explanation": "Azure SQL フェールオーバー グループとアクティブ geo レプリケーションでは通常 60 秒未満で復旧します。geo リストアは数分から数時間かかります。"
+  },
+  "AZ305-BDR-016": {
+    "question": "Azure SQL Database のリージョン間フェールオーバー後もアプリで同じ接続文字列を使う必要があります。適切なのはどれですか。",
+    "optionA": "アクティブ geo レプリケーション",
+    "optionB": "geo リストア",
+    "optionC": "ポイントインタイム リストア",
+    "optionD": "フェールオーバー グループ",
+    "explanation": "フェールオーバー グループでは読み書き用と読み取り専用のリスナー エンドポイントが維持されるため、フェールオーバー後も接続文字列は変わりません。"
+  },
+  "AZ305-BDR-017": {
+    "question": "Azure SQL データベースに読み取り可能なセカンダリが 3 つ必要で、うち 1 つは同じリージョンに置きます。適切なのはどれですか。",
+    "optionA": "アクティブ geo レプリケーション",
+    "optionB": "フェールオーバー グループ",
+    "optionC": "読み取りスケールアウト",
+    "optionD": "ゾーン冗長構成",
+    "explanation": "アクティブ geo レプリケーションでは同じリージョンを含め、読み取り可能なレプリカを複数配置できます。フェールオーバー グループは別リージョンにセカンダリを 1 つ持ちます。"
+  },
+  "AZ305-BDR-018": {
+    "question": "Azure SQL Managed Instance の全ユーザー データベースを別リージョンにレプリケートし、一括で切り替える機能はどれですか。",
+    "optionA": "アクティブ geo レプリケーション",
+    "optionB": "フェールオーバー グループ",
+    "optionC": "geo リストア",
+    "optionD": "ゾーン冗長性",
+    "explanation": "フェールオーバー グループはマネージド インスタンス上の全ユーザー データベースのレプリケーションとフェールオーバーを管理します。アクティブ geo レプリケーションは Azure SQL Database が対象です。"
+  },
+  "AZ305-BDR-019": {
+    "question": "Cosmos DB アカウントに書き込みリージョンが 1 つ、読み取りリージョンが 1 つ以上あります。リージョン障害でデータを一切失えません。適切な整合性レベルはどれですか。",
+    "optionA": "セッション",
+    "optionB": "一貫性のあるプレフィックス",
+    "optionC": "厳密",
+    "optionD": "最終的",
+    "explanation": "書き込みリージョンが 1 つ、ほかに少なくとも 1 リージョンある Cosmos DB アカウントでは、リージョン障害時の RPO はセッション、一貫性のあるプレフィックス、最終的整合性では 15 分未満、厳密な整合性ではゼロです。"
+  },
+  "AZ305-BDR-020": {
+    "question": "リージョン障害で Cosmos DB アカウントへの書き込みが止まりました。別リージョンでできるだけ早く書き込みを再開するには、Microsoft の Cosmos DB 信頼性ガイドに従うとどうすべきですか。",
+    "optionA": "サービス管理のフェールオーバーを待つ",
+    "optionB": "ポイントインタイム リストアを実行する",
+    "optionC": "定期バックアップを復元する",
+    "optionD": "強制フェールオーバーを開始する",
+    "explanation": "Microsoft Learn によると顧客が開始する強制フェールオーバーは通常数秒ですが、サービス管理のフェールオーバーは 1 時間以上かかる場合があります。復元で回復するのはデータであり、新しいリージョンでの書き込みではありません。"
+  },
+  "AZ305-HAV-001": {
+    "question": "リージョン内のデータセンターが丸ごと停止しても VM の稼働を維持します。適切なのはどれですか。",
+    "optionA": "可用性ゾーン",
+    "optionB": "可用性セット",
+    "optionC": "近接配置グループ",
+    "optionD": "専用ホスト",
+    "explanation": "可用性セットは 1 つのデータセンター内の障害に、可用性ゾーンはデータセンター全体の喪失に備えます。"
+  },
+  "AZ305-HAV-002": {
+    "question": "仮想マシンに対する Azure の 99.95% の SLA を満たすために、可用性セットに最低何台の VM が必要ですか。",
+    "optionA": "1 台",
+    "optionB": "2 台",
+    "optionC": "3 台",
+    "optionD": "5 台",
+    "explanation": "可用性セット内に VM が 2 台以上あると、仮想マシンに対する Azure の 99.95% の SLA を満たします。"
+  },
+  "AZ305-HAV-003": {
+    "question": "各 VM を可用性セットと可用性ゾーンの両方に配置する設計です。何が問題ですか。",
+    "optionA": "セットには Premium ディスクが必要",
+    "optionB": "ゾーンにはスケール セットが必要",
+    "optionC": "1 台の VM で両者を併用できない",
+    "optionD": "セットは 2 ゾーンにしかまたがれない",
+    "explanation": "1 台の VM で可用性セットと可用性ゾーンを併用することはできません。"
+  },
+  "AZ305-HAV-004": {
+    "question": "SQL Server の VM が 2 台、異なる可用性ゾーンにあります。ゲスト OS 内の障害への対策はどれですか。",
+    "optionA": "3 つ目の可用性ゾーン",
+    "optionB": "可用性セット",
+    "optionC": "より大きい VM サイズ",
+    "optionD": "可用性グループ",
+    "explanation": "可用性セットも可用性ゾーンもゲスト OS 内の障害には対応しません。可用性グループまたはフェールオーバー クラスター インスタンスが必要です。"
+  },
+  "AZ305-HAV-005": {
+    "question": "Azure VM 上の SQL Server の高可用性オプションで共有ストレージが不要なのはどれですか。",
+    "optionA": "可用性グループ",
+    "optionB": "フェールオーバー クラスター インスタンス",
+    "optionC": "記憶域スペース ダイレクト クラスター",
+    "optionD": "共有ディスク クラスター",
+    "explanation": "SQL Server の可用性グループには共有ストレージが不要です。フェールオーバー クラスター インスタンスはノード間でストレージを共有します。"
+  },
+  "AZ305-HAV-006": {
+    "question": "Azure VM 上で SQL Server フェールオーバー クラスター インスタンスを実行しています。ディザスター リカバリーを追加する方法はどれですか。",
+    "optionA": "同じゾーンの 2 つ目の FCI ノード",
+    "optionB": "別リージョンへのログ配布",
+    "optionC": "Premium SSD 共有ディスク",
+    "optionD": "近接配置グループ",
+    "explanation": "SQL Server フェールオーバー クラスター インスタンスは高可用性を提供しますが、ディザスター リカバリーにはログ配布や可用性グループを追加します。"
+  },
+  "AZ305-HAV-007": {
+    "question": "2 つのリージョンにまたがる SQL Server の分散型可用性グループを計画しています。必要な SQL Server エディションはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Web",
+    "optionC": "Enterprise",
+    "optionD": "Express",
+    "explanation": "分散型可用性グループには Enterprise エディションが必要です。単一の Windows Server フェールオーバー クラスターが障害点になるのを防げます。"
+  },
+  "AZ305-HAV-008": {
+    "question": "Azure VM 上の SQL Server で一般に RPO がより小さくなるディザスター リカバリー方式はどれですか。",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Azure Backup",
+    "optionC": "geo 冗長ストレージのレプリケーション",
+    "optionD": "データベース標準のレプリケーション",
+    "explanation": "SQL Server では一般にデータベース標準のディザスター リカバリーのほうが Azure Site Recovery より RPO が小さくなります。"
+  },
+  "AZ305-HAV-009": {
+    "question": "Azure SQL Database で通常 30 秒未満で復旧し、RPO がゼロになるオプションはどれですか。",
+    "optionA": "ゾーン冗長性",
+    "optionB": "フェールオーバー グループ",
+    "optionC": "geo リストア",
+    "optionD": "長期保有",
+    "explanation": "Azure SQL Database のゾーン冗長性では通常 30 秒未満で復旧し、RPO はゼロです。"
+  },
+  "AZ305-HAV-010": {
+    "question": "Azure SQL Database の Standard（DTU）レベルのデータベースにゾーン冗長性が必要です。何を変更しますか。",
+    "optionA": "geo レプリケーションを有効にする",
+    "optionB": "Standard から別のレベルに移す",
+    "optionC": "DTU 数を増やす",
+    "optionD": "読み取りスケールアウト レプリカを追加する",
+    "explanation": "Azure SQL Database の Basic と Standard ではゾーン冗長性を利用できません。"
+  },
+  "AZ305-HAV-011": {
+    "question": "Azure Storage は GZRS アカウントへの書き込みをどのようにレプリケートしますか。",
+    "optionA": "単一データセンター内で同期し、別リージョンに非同期で複製",
+    "optionB": "ゾーン間で非同期に複製し、別リージョンには同期で複製",
+    "optionC": "ゾーン間で同期し、別リージョンに非同期で複製",
+    "optionD": "ゾーン間と別リージョンの両方に同期で複製",
+    "explanation": "GZRS はプライマリ リージョン内で同期方式のゾーン冗長性を使い、セカンダリ リージョンには非同期でデータをコピーします。"
+  },
+  "AZ305-HAV-012": {
+    "question": "Cosmos DB のゾーン冗長性の追加料金が免除されるのはどの場合ですか。",
+    "optionA": "単一リージョン書き込みアカウント",
+    "optionB": "サーバーレス アカウント",
+    "optionC": "1 TB 未満のアカウント",
+    "optionD": "複数リージョン書き込みアカウント",
+    "explanation": "Cosmos DB のゾーン冗長性の追加料金は複数リージョン書き込みアカウントと自動スケーリング コレクションで免除されます。"
+  },
+  "AZ305-HAV-013": {
+    "question": "Cosmos DB アカウントが 2 つのリージョンで書き込みを受け付けます。設計に必須なのはどれですか。",
+    "optionA": "競合解決ポリシー",
+    "optionB": "厳密な整合性",
+    "optionC": "同期レプリケーション",
+    "optionD": "単一リージョンのフェールオーバー優先順位",
+    "explanation": "Cosmos DB の複数リージョン書き込みでは非同期でレプリケートするため、競合解決ポリシーが必要です。"
+  },
+  "AZ305-HAV-014": {
+    "question": "Web アプリが 2 つのリージョンの App Service で稼働しています。リージョン間でフェールオーバーするために前段に何を置きますか。",
+    "optionA": "リージョン単位の Application Gateway",
+    "optionB": "グローバル ルーター",
+    "optionC": "グローバル VNet ピアリング",
+    "optionD": "内部ロード バランサー",
+    "explanation": "App Service、AKS、Functions などの Azure コンピューティング プラットフォームはリージョン単位です。複数リージョン構成では前段にグローバル ルーターが必要です。"
+  },
+  "AZ305-HAV-015": {
+    "question": "米国東部と米国西部の Web サーバーの前段に米国東部の Application Gateway を 1 つ置きます。主な問題点はどれですか。",
+    "optionA": "米国西部の通信が暗号化されない",
+    "optionB": "2 リージョンには DNS ゾーンが 2 つ必要",
+    "optionC": "米国東部が単一障害点になる",
+    "optionD": "ゲートウェイが別リージョンに接続できない",
+    "explanation": "複数リージョンのバックエンドの前段にリージョン単位のロード バランサーを置くと、そのリージョンが単一障害点になります。"
+  },
+  "AZ305-HAV-016": {
+    "question": "Azure SQL Database を使うアプリに再試行ロジックが必要なのはなぜですか。",
+    "optionA": "夜間にバックアップがテーブルをロックするため",
+    "optionB": "DTU クォータが毎時リセットされるため",
+    "optionC": "クエリが 30 秒で停止するため",
+    "optionD": "ノードのフェールオーバーで既存接続が切れるため",
+    "explanation": "Azure の PaaS データベースではノードのフェールオーバーで開いている接続が切れるため、アプリに再試行ロジックが必要です。"
+  },
+  "AZ305-CMP-001": {
+    "question": "運用担当者が Kubernetes API とコントロール プレーンに直接アクセスする必要があります。対応する Azure サービスはどれですか。",
+    "optionA": "AKS",
+    "optionB": "Container Apps",
+    "optionC": "Container Instances",
+    "optionD": "App Service for Containers",
+    "explanation": "AKS は Kubernetes API とコントロール プレーンを公開します。Container Apps は Kubernetes 上で動きますが、基盤の API は公開しません。"
+  },
+  "AZ305-CMP-002": {
+    "question": "クラスターやその API を管理せず、コンテナーに Kubernetes ベースの自動スケーリングを使います。適切なサービスはどれですか。",
+    "optionA": "Azure Kubernetes Service",
+    "optionB": "Azure Container Apps",
+    "optionC": "Azure Container Instances",
+    "optionD": "Azure Batch",
+    "explanation": "Azure Container Apps は Kubernetes 上で動き、Kubernetes API へのアクセスがないためチームはクラスターを管理しません。Container Instances に自動スケーリングはありません。"
+  },
+  "AZ305-CMP-003": {
+    "question": "コンテナー グループを 1 つオンデマンドで実行し、オーケストレーションも自動スケーリングも不要です。管理の手間が最も少ないサービスはどれですか。",
+    "optionA": "Azure Kubernetes Service",
+    "optionB": "Azure Service Fabric",
+    "optionC": "Azure Container Instances",
+    "optionD": "App Service Environment",
+    "explanation": "Azure Container Instances はオーケストレーションや自動スケーリングなしで単一コンテナーやコンテナー グループを実行します。"
+  },
+  "AZ305-CMP-004": {
+    "question": "Azure Container Apps と比べて Azure Container Instances にないものはどれですか。",
+    "optionA": "コンテナー グループ",
+    "optionB": "Linux コンテナー",
+    "optionC": "秒単位の課金",
+    "optionD": "自動スケーリング",
+    "explanation": "Azure Container Instances はオーケストレーションや自動スケーリングなしで単一コンテナーやコンテナー グループを実行します。"
+  },
+  "AZ305-CMP-005": {
+    "question": "毎週のレンダリング ジョブに数千コアが必要で、実行の合間にはコンピューティング費用がかからないようにします。適切なサービスはどれですか。",
+    "optionA": "Azure Batch",
+    "optionB": "固定サイズの VM スケール セット",
+    "optionC": "常時稼働の AKS クラスター",
+    "optionD": "Functions Premium プラン",
+    "explanation": "Azure Batch は大規模な並列処理や HPC ジョブに適しており、ジョブ終了時にプールをゼロまで縮小できます。"
+  },
+  "AZ305-CMP-006": {
+    "question": "毎日 500 件の短い Azure Batch ジョブをそれぞれ新しいプールで実行しています。Microsoft Learn が代わりに推奨する構成はどれですか。",
+    "optionA": "多数のジョブにそれぞれ新しいプール",
+    "optionB": "多数のタスクを含む 1 ジョブに 1 プール",
+    "optionC": "1 ジョブでタスクごとに 1 プール",
+    "optionD": "多数のジョブで各プールの VM を大型化",
+    "explanation": "Azure Batch は多数の小さなジョブより多数のタスクを含む 1 ジョブで効率よく動作します。短いジョブごとに新しいプールを作ると実行時間を浪費します。"
+  },
+  "AZ305-CMP-007": {
+    "question": "ネットワーク仮想アプライアンスとバッチ処理を VM で実行します。Microsoft Learn が推奨する VM サイズ ファミリはどれですか。",
+    "optionA": "メモリ最適化",
+    "optionB": "ストレージ最適化",
+    "optionC": "コンピューティング最適化",
+    "optionD": "GPU 高速化",
+    "explanation": "コンピューティング最適化 VM サイズはバッチ処理、ネットワーク アプライアンス、中程度のトラフィックの Web サーバーに適しています。"
+  },
+  "AZ305-CMP-008": {
+    "question": "関数の実行に呼び出しごとに 20 分かかります。この関数をホストできない Azure Functions プランはどれですか。",
+    "optionA": "Flex 従量課金",
+    "optionB": "Elastic Premium",
+    "optionC": "専用（App Service）",
+    "optionD": "従来の従量課金",
+    "explanation": "従来の従量課金プランのタイムアウトは最大 10 分です。Flex 従量課金、Premium、専用は既定で 30 分で、上限はありません。"
+  },
+  "AZ305-CMP-009": {
+    "question": "Azure Functions の Flex 従量課金、Premium、専用プランで関数の既定のタイムアウトは何分ですか。",
+    "optionA": "30 分",
+    "optionB": "5 分",
+    "optionC": "10 分",
+    "optionD": "60 分",
+    "explanation": "Flex 従量課金、Premium、専用は既定で 30 分、上限なしです。従来の従量課金プランは既定で 5 分、最大 10 分です。"
+  },
+  "AZ305-CMP-010": {
+    "question": "Functions から仮想ネットワーク統合を使ってプライベート データベースに接続し、さらにゼロまでスケールインする必要があります。適切なプランはどれですか。",
+    "optionA": "従来の従量課金",
+    "optionB": "Flex 従量課金",
+    "optionC": "Premium",
+    "optionD": "専用",
+    "explanation": "Flex 従量課金プランは仮想ネットワーク統合とゼロへのスケールインを両立でき、従来の従量課金プランでは両立できません。Premium と専用はゼロまで縮小しません。"
+  },
+  "AZ305-CMP-011": {
+    "question": "ウォーム インスタンスを常に最低 1 つ維持し、ゼロまでスケールインしない Azure Functions プランはどれですか。",
+    "optionA": "Flex 従量課金プラン",
+    "optionB": "従来の従量課金プラン",
+    "optionC": "Premium プラン",
+    "optionD": "Container Apps ホスティング",
+    "explanation": "Functions Premium プランは常にウォーム インスタンスを少なくとも 1 つ維持するため、ゼロまでスケールインしません。"
+  },
+  "AZ305-CMP-012": {
+    "question": "ある関数は毎分 10,000 件のキュー メッセージを処理し、別の関数は 1 日 1 回実行されます。どうデプロイすべきですか。",
+    "optionA": "1 つの関数アプリに配置",
+    "optionB": "1 つのアプリの 2 つのスロットに配置",
+    "optionC": "より大きいプランの 1 つのアプリに配置",
+    "optionD": "別々の関数アプリに配置",
+    "explanation": "スケーリングは関数アプリ単位で行われるため、負荷の特性が異なる関数は別々の関数アプリに配置します。"
+  },
+  "AZ305-CMP-013": {
+    "question": "4 つの関数を連鎖させるワークフローを再起動後にチェックポイントから再開します。適切なのはどれですか。",
+    "optionA": "Durable Functions",
+    "optionB": "Event Grid トリガー",
+    "optionC": "タイマー トリガー関数",
+    "optionD": "HTTP トリガー関数",
+    "explanation": "Durable Functions は関数チェーンなどステートフルなワークフローの状態とチェックポイントを管理し、再起動に対応します。"
+  },
+  "AZ305-CMP-014": {
+    "question": "仮想ネットワーク統合を使い、1 つのアプリで多数の Logic Apps ワークフローを実行します。適切なプランはどれですか。",
+    "optionA": "Logic Apps 従量課金",
+    "optionB": "Logic Apps Standard",
+    "optionC": "Power Automate クラウド フロー",
+    "optionD": "Functions 従量課金",
+    "explanation": "Logic Apps Standard はシングルテナントで仮想ネットワーク統合に対応し、アプリごとに多数のワークフローを実行できます。従量課金はマルチテナントで実行ごとに課金され、リソースごとに 1 ワークフローです。"
+  },
+  "AZ305-CMP-015": {
+    "question": "Logic Apps の従量課金プランと Standard プランはテナント構成がどう異なりますか。",
+    "optionA": "従量課金はシングルテナント、Standard はマルチテナント",
+    "optionB": "どちらもマルチテナント",
+    "optionC": "従量課金はマルチテナント、Standard はシングルテナント",
+    "optionD": "どちらもシングルテナント",
+    "explanation": "Logic Apps 従量課金はマルチテナントで実行ごとに課金され、リソースごとに 1 ワークフローです。Standard はシングルテナントでアプリごとに多数のワークフローを実行できます。"
+  },
+  "AZ305-CMP-016": {
+    "question": "Microsoft Learn によると Logic Apps が適さない要件はどれですか。",
+    "optionA": "多数の SaaS コネクタ",
+    "optionB": "ドラッグ アンド ドロップ式のデザイナー",
+    "optionC": "スケジュール実行するワークフロー",
+    "optionD": "複雑なビジネス ルール",
+    "explanation": "Logic Apps は設計を中心にしたサービスで豊富なコネクタを備えていますが、リアルタイム要件や複雑なビジネス ルールには適していません。"
+  },
+  "AZ305-CMP-017": {
+    "question": "App Service の新しいリリースを本番にスワップするためステージング スロットが必要です。最低限必要な App Service の価格レベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Basic",
+    "optionC": "Free",
+    "optionD": "Shared",
+    "explanation": "App Service のデプロイ スロットには Standard 以上が必要です。スワップ時にインスタンスが本番の規模までウォームアップされます。"
+  },
+  "AZ305-CMP-018": {
+    "question": "本番 AKS クラスターに稼働時間 SLA が必要ですが、長期サポートは不要です。最小コストで対応する AKS レベルはどれですか。",
+    "optionA": "Free レベル",
+    "optionB": "Standard レベル",
+    "optionC": "Premium レベル",
+    "optionD": "ゾーンを使う Free レベル",
+    "explanation": "AKS の Free には SLA がなく、Standard は本番用の稼働時間 SLA を提供し、Premium には 24 か月の長期サポートが加わります。"
+  },
+  "AZ305-CMP-019": {
+    "question": "すべてのノードが満杯で AKS のポッドが保留中です。ノードを追加するコンポーネントはどれですか。",
+    "optionA": "水平ポッド オートスケーラー",
+    "optionB": "垂直ポッド オートスケーラー",
+    "optionC": "クラスター オートスケーラー",
+    "optionD": "Kubernetes スケジューラ",
+    "explanation": "AKS の水平ポッド オートスケーラーはポッド数を調整します。ポッドをスケジュールできないときにノードを追加するのはクラスター オートスケーラーです。"
+  },
+  "AZ305-CMP-020": {
+    "question": "既存の App Service プランに関数を実行できる余剰容量があります。適切な Functions ホスティング プランはどれですか。",
+    "optionA": "Flex 従量課金プラン",
+    "optionB": "従来の従量課金プラン",
+    "optionC": "Container Apps",
+    "optionD": "専用プラン",
+    "explanation": "Functions の専用プランは App Service インスタンスで実行するためコールド スタートを回避できますが、ゼロまでスケールインしません。"
+  },
+  "AZ305-APP-001": {
+    "question": "ポーリングせず、BLOB が作成されるたびに関数を実行します。このイベントをルーティングするサービスはどれですか。",
+    "optionA": "Event Grid",
+    "optionB": "Event Hubs",
+    "optionC": "Service Bus キュー",
+    "optionD": "Queue Storage",
+    "explanation": "Event Grid は個々のイベントの発生に応じてルーティングします。Event Hubs はビッグ データをストリーミングし、キューでは受信側がメッセージを取り出す必要があります。"
+  },
+  "AZ305-APP-002": {
+    "question": "テレメトリ パイプラインが毎秒数百万件のイベントを取り込み、後で再生する必要があります。適切なサービスはどれですか。",
+    "optionA": "Event Grid",
+    "optionB": "Event Hubs",
+    "optionC": "Service Bus Premium",
+    "optionD": "Queue Storage",
+    "explanation": "Event Hubs はビッグ データをストリーミングし、パーティション内の順序維持、Kafka プロトコル、再生に対応します。"
+  },
+  "AZ305-APP-003": {
+    "question": "決済ワークフローに FIFO 配信、トランザクション、重複検出が必要です。適切なサービスはどれですか。",
+    "optionA": "Event Hubs",
+    "optionB": "Event Grid",
+    "optionC": "Service Bus",
+    "optionD": "Queue Storage",
+    "explanation": "Service Bus は企業向けメッセージングにセッションによる FIFO、トランザクション、重複検出、配信不能メッセージの処理を提供します。"
+  },
+  "AZ305-APP-004": {
+    "question": "注文ワークフローでイベントを厳密な順序で処理する必要があります。選ぶべきでないサービスはどれですか。",
+    "optionA": "セッションを使う Service Bus",
+    "optionB": "単一パーティションの Event Hubs",
+    "optionC": "Service Bus FIFO キュー",
+    "optionD": "Event Grid",
+    "explanation": "Event Grid は個々のイベントの発生に応じてルーティングし、順序を保証しません。Service Bus のセッションと Event Hubs のパーティションは順序を維持します。"
+  },
+  "AZ305-APP-005": {
+    "question": "3 つのシステムがそれぞれすべての注文メッセージのコピーを受け取る必要があります。適切な設計はどれですか。",
+    "optionA": "3 つのサブスクリプションを持つトピック",
+    "optionB": "1 つのキューと競合コンシューマー",
+    "optionC": "3 つの Storage キュー",
+    "optionD": "セッションを使う 1 つのキュー",
+    "explanation": "複数の受信者がそれぞれ全メッセージのコピーを必要とする場合は Service Bus トピックが適しています。1 つのキューで競合するコンシューマーはそれぞれ一部のメッセージしか受け取りません。"
+  },
+  "AZ305-APP-006": {
+    "question": "Event Hubs と Service Bus を比較します。Event Hubs にない 2 つの機能はどれですか。",
+    "optionA": "再生と Kafka 対応",
+    "optionB": "配信不能キューへの移動と重複検出",
+    "optionC": "配信不能キューへの移動と Kafka 対応",
+    "optionD": "再生と重複検出",
+    "explanation": "Event Hubs はビッグ データをストリーミングし、パーティション内の順序維持、Kafka、再生に対応しますが、配信不能キューへの移動や重複検出には対応しません。"
+  },
+  "AZ305-APP-007": {
+    "question": "メッセージ キューに 80 GB を超えるデータを保持する必要があります。Microsoft Learn が推奨するサービスはどれですか。",
+    "optionA": "Service Bus Standard キュー",
+    "optionB": "Service Bus Premium キュー",
+    "optionC": "Queue Storage",
+    "optionD": "Event Grid トピック",
+    "explanation": "80 GB を超えるキューには Queue Storage が適し、64 KB を超えるメッセージには Service Bus キューが適しています。"
+  },
+  "AZ305-APP-008": {
+    "question": "キューで 1 件 200 KB のメッセージを扱う必要があります。Microsoft Learn が推奨するサービスはどれですか。",
+    "optionA": "Queue Storage キュー",
+    "optionB": "Event Grid トピック",
+    "optionC": "Notification Hubs",
+    "optionD": "Service Bus キュー",
+    "explanation": "64 KB を超えるメッセージには Service Bus キューが適し、80 GB を超えるキューには Queue Storage が適しています。"
+  },
+  "AZ305-APP-009": {
+    "question": "受信側が作業途中で停止しても Service Bus の各メッセージを少なくとも 1 回処理する必要があります。適切な受信モードはどれですか。",
+    "optionA": "PeekLock",
+    "optionB": "ReceiveAndDelete",
+    "optionC": "プリフェッチ",
+    "optionD": "自動転送",
+    "explanation": "Service Bus の PeekLock は少なくとも 1 回、ReceiveAndDelete は最大 1 回の処理を提供します。"
+  },
+  "AZ305-APP-010": {
+    "question": "Event Hubs Standard 名前空間で毎秒 5 MB を取り込みます。スループット ユニットはいくつ必要ですか。",
+    "optionA": "2 つ",
+    "optionB": "5 つ",
+    "optionC": "3 つ",
+    "optionD": "10 個",
+    "explanation": "Event Hubs Standard の 1 スループット ユニットで受信できるのは毎秒 1 MB または毎秒 1,000 イベントなので、毎秒 5 MB には 5 つ必要です。毎秒 2 MB は送信の値です。"
+  },
+  "AZ305-APP-011": {
+    "question": "カスタマー マネージド キーを使ってイベント ストリームを 90 日間保持します。適切な Event Hubs レベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Basic",
+    "optionC": "Premium",
+    "optionD": "Capture 付き Standard",
+    "explanation": "Event Hubs Premium はイベントを 90 日間保持でき、リソース分離、カスタマー マネージド キー、geo レプリケーションにも対応します。"
+  },
+  "AZ305-APP-012": {
+    "question": "数分でプロビジョニングできてプライベート バックエンドに接続できる API Management が必要です。最小コストで対応するレベルはどれですか。",
+    "optionA": "Basic v2",
+    "optionB": "Premium v2",
+    "optionC": "Developer",
+    "optionD": "Standard v2",
+    "explanation": "API Management の v2 レベルは数分でプロビジョニングでき、Standard v2 と Premium v2 はプライベート バックエンドのためのネットワーク分離に対応します。Standard v2 のほうが Premium v2 より安価です。"
+  },
+  "AZ305-APP-013": {
+    "question": "1 つの API Management インスタンスで各 API チームに個別のワークスペースが必要です。Microsoft の API Management レベル比較表でワークスペースがないのはどれですか。",
+    "optionA": "従量課金",
+    "optionB": "Basic v2",
+    "optionC": "Standard v2",
+    "optionD": "Premium v2",
+    "explanation": "Microsoft の API Management 機能比較表でワークスペースがあるのは Basic v2、Standard v2、Premium、Premium v2 です。従量課金は含まれません。"
+  },
+  "AZ305-APP-014": {
+    "question": "リリース失敗時のロールバック用に、アプリ設定の変更できないコピーが必要です。適切な機能はどれですか。",
+    "optionA": "Key Vault の論理的な削除",
+    "optionB": "App Configuration のスナップショット",
+    "optionC": "App Configuration の機能フラグ",
+    "optionD": "Azure Policy の修復",
+    "explanation": "Azure App Configuration のスナップショットはある時点の設定を変更できない形でコピーしたもので、ロールバックや監査に使います。"
+  },
+  "AZ305-APP-015": {
+    "question": "監査担当者が特定の日に本番で使われていた正確なアプリ設定を証明する必要があります。適切な App Configuration の機能はどれですか。",
+    "optionA": "機能フラグ",
+    "optionB": "Key Vault 参照",
+    "optionC": "スナップショット",
+    "optionD": "geo レプリカ",
+    "explanation": "App Configuration のスナップショットはある時点の設定を変更できない形でコピーしたもので、ロールバックや監査に使います。"
+  },
+  "AZ305-APP-016": {
+    "question": "API Management からプライベート バックエンドに接続する必要があり、v2 レベルを希望しています。このネットワーク分離を提供する v2 レベルはどれですか。",
+    "optionA": "Basic v2 と Standard v2",
+    "optionB": "Basic v2 と Premium v2",
+    "optionC": "Premium v2 のみ",
+    "optionD": "Standard v2 と Premium v2",
+    "explanation": "Standard v2 と Premium v2 はプライベート バックエンドのためのネットワーク分離を提供します。Basic v2 は対応していません。"
+  },
+  "AZ305-MIG-001": {
+    "question": "コードを変更せず、アプリを迅速に Azure に移す必要があります。適切な移行戦略はどれですか。",
+    "optionA": "リホスト",
+    "optionB": "リファクタリング",
+    "optionC": "リアーキテクト",
+    "optionD": "再構築",
+    "explanation": "リホストはコードを変更せずワークロードをそのまま移します。リファクタリングではアプリが PaaS サービスを使えるように最小限の変更を加えます。"
+  },
+  "AZ305-MIG-002": {
+    "question": "Azure で各部分を独立してスケーリングできるよう、モノリシックなアプリをマイクロサービスに分割します。どの移行戦略ですか。",
+    "optionA": "リホスト",
+    "optionB": "リアーキテクト",
+    "optionC": "リファクタリング",
+    "optionD": "廃止",
+    "explanation": "リアーキテクトではモノリシックなアプリのマイクロサービスへの分割など、クラウドでの拡張に向けてアプリのコードを変更します。リファクタリングは最小限の変更にとどまります。"
+  },
+  "AZ305-MIG-003": {
+    "question": "サーバーにエージェントを入れず、オンプレミスの実際の使用状況から Azure VM のサイズと推定コストを求めます。適切なのはどれですか。",
+    "optionA": "Azure Site Recovery",
+    "optionB": "Database Migration Service",
+    "optionC": "Azure Migrate アプライアンス",
+    "optionD": "Azure Resource Mover",
+    "explanation": "Azure Migrate アプライアンスはエージェントなしでサーバーを検出し、性能に基づく VM サイズの選定とコスト見積もりに使うパフォーマンス データを収集します。"
+  },
+  "AZ305-MIG-004": {
+    "question": "既存の Azure VM を西ヨーロッパから北ヨーロッパに移します。適切なツールはどれですか。",
+    "optionA": "Azure Migrate アプライアンス",
+    "optionB": "Database Migration Service",
+    "optionC": "Azure Data Box",
+    "optionD": "Azure Resource Mover",
+    "explanation": "Azure Resource Mover は既存の Azure リソースをリージョン間、サブスクリプション間、リソース グループ間で移動します。オンプレミスから Azure への移行用ではありません。"
+  },
+  "AZ305-MIG-005": {
+    "question": "Azure Database Migration Service で SQL Server を Azure に移行します。オフライン移行にしか対応しない移行先はどれですか。",
+    "optionA": "Azure SQL Database",
+    "optionB": "Azure SQL Managed Instance",
+    "optionC": "Azure VM 上の SQL Server",
+    "optionD": "Business Critical の Managed Instance",
+    "explanation": "Azure Database Migration Service での SQL Server から Azure SQL Database への移行はオフラインのみです。SQL Managed Instance や VM 上の SQL Server にはオンラインでもオフラインでも移行できます。"
+  },
+  "AZ305-MIG-006": {
+    "question": "200 TB のデータをオフラインで Azure に配送します。この容量に Microsoft Learn が推奨するのはどれですか。",
+    "optionA": "Azure Storage Mover",
+    "optionB": "Data Box 120 TB",
+    "optionC": "Data Box Disk",
+    "optionD": "Import/Export 用ディスク",
+    "explanation": "Microsoft Learn は 40 ～ 480 TB の転送に 120 TB 構成の Azure Data Box を推奨しています。Azure Storage Mover はオフラインではなくネットワーク経由でコピーします。"
+  },
+  "AZ305-MIG-007": {
+    "question": "Azure Import/Export ジョブで Azure からディスクにデータをコピーします。エクスポート元にできるのはどれですか。",
+    "optionA": "Azure Files のみ",
+    "optionB": "Blob Storage と Azure Files",
+    "optionC": "Blob Storage のみ",
+    "optionD": "マネージド ディスクのみ",
+    "explanation": "Azure Import/Export は自分のディスクを配送する方式で、エクスポート元にできるのは Blob Storage だけです。Azure Files からはエクスポートできません。"
+  },
+  "AZ305-MIG-008": {
+    "question": "Data Box で SMB 共有を一括コピーした後、それ以降の変更を Azure に同期する必要があります。適切なサービスはどれですか。",
+    "optionA": "Azure Data Box Disk",
+    "optionB": "Azure Resource Mover",
+    "optionC": "Azure Migrate アプライアンス",
+    "optionD": "Azure Storage Mover",
+    "explanation": "Azure Storage Mover はソースの近くに置いたエージェントで SMB や NFS の共有を移行し、Data Box の一括コピー後の差分も反映できます。"
+  },
+  "AZ305-NET-001": {
+    "question": "グローバル Web アプリにエッジ キャッシュ、TLS オフロード、パス ルーティング、リージョン間の高速フェールオーバーが必要です。適切なサービスはどれですか。",
+    "optionA": "Azure Front Door",
+    "optionB": "Traffic Manager",
+    "optionC": "Application Gateway",
+    "optionD": "Azure Load Balancer",
+    "explanation": "Azure Front Door はキャッシュ、TLS オフロード、パス ルーティング、高速フェールオーバーが必要な HTTP(S) アプリ向けのグローバル サービスです。Application Gateway はリージョン単位です。"
+  },
+  "AZ305-NET-002": {
+    "question": "支店ルーターから支店のネットワーク全体を、パブリック インターネット経由で IPsec を使って Azure VNet に接続します。適切なのはどれですか。",
+    "optionA": "ポイント対サイト VPN",
+    "optionB": "サイト間 VPN",
+    "optionC": "ExpressRoute プライベート ピアリング",
+    "optionD": "VNet 間 VPN",
+    "explanation": "サイト間 VPN は IPsec トンネルでオンプレミス ネットワークと Azure を接続します。ポイント対サイトは個々のリモート ユーザー向けです。"
+  },
+  "AZ305-NET-003": {
+    "question": "2 つのスポーク仮想ネットワークがそれぞれハブとピアリングされていますが、相互に接続できません。なぜですか。",
+    "optionA": "スポークにはゲートウェイ転送が必要なため",
+    "optionB": "スポークは同じリージョンにある必要があるため",
+    "optionC": "ピアリングには推移性がないため",
+    "optionD": "ピアリングには VPN ゲートウェイが必要なため",
+    "explanation": "仮想ネットワーク ピアリングには推移性がないため、スポーク間の通信はユーザー定義ルートでハブのファイアウォールや NVA を経由させるか、スポークを直接ピアリングします。"
+  },
+  "AZ305-NET-004": {
+    "question": "グローバル アプリがカスタム ポートで UDP を使い、リージョン間のフェールオーバーを必要としています。適切なサービスはどれですか。",
+    "optionA": "Azure Front Door",
+    "optionB": "Application Gateway",
+    "optionC": "Azure CDN",
+    "optionD": "Traffic Manager",
+    "explanation": "Traffic Manager は DNS ベースで HTTP(S) 以外の通信も扱えますが、DNS キャッシュと TTL のためフェールオーバーが遅くなります。Front Door と Application Gateway は HTTP(S) を扱います。"
+  },
+  "AZ305-NET-005": {
+    "question": "プロバイダー経由の ExpressRoute 回線が既定で提供するのはどれですか。",
+    "optionA": "暗号化されていないプライベート回線",
+    "optionB": "IPsec で暗号化したプライベート回線",
+    "optionC": "MACsec で暗号化した回線",
+    "optionD": "暗号化されたインターネット経路",
+    "explanation": "ExpressRoute はプライベート回線を使い、既定では暗号化されません。MACsec には ExpressRoute Direct が必要で、IPsec は ExpressRoute 上に追加します。"
+  },
+  "AZ305-NET-006": {
+    "question": "ハブスポーク ネットワークでスポーク間の通信を必ず検査します。適切な設計はどれですか。",
+    "optionA": "各スポークでゲートウェイ転送",
+    "optionB": "ハブのファイアウォールとユーザー定義ルート",
+    "optionC": "スポーク間の直接ピアリング",
+    "optionD": "ハブ サブネット上の NSG のみ",
+    "explanation": "スポーク間の通信はユーザー定義ルートでハブのファイアウォールや NVA を経由させます。スポークの直接ピアリングでも通信できますが、ハブの検査を通りません。"
+  },
+  "AZ305-NET-007": {
+    "question": "リージョン内の Web アプリに Web アプリケーション ファイアウォールと 2 つのバックエンド プールへのパスベース ルーティングが必要です。適切なサービスはどれですか。",
+    "optionA": "Azure Load Balancer",
+    "optionB": "Traffic Manager",
+    "optionC": "Application Gateway",
+    "optionD": "NAT Gateway",
+    "explanation": "Application Gateway は WAF、TLS オフロード、パスベースまたはマルチサイトのルーティングを備えたリージョン単位のレイヤー 7 ロード バランサーです。"
+  },
+  "AZ305-NET-008": {
+    "question": "Microsoft のネットワークへの専用の 100 Gbps ポートが必要です。適切なのはどれですか。",
+    "optionA": "プロバイダー経由の ExpressRoute 回線",
+    "optionB": "VPN Gateway",
+    "optionC": "Virtual WAN VPN",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "ExpressRoute Direct は 10、100、400 Gbps のポートを提供します。"
+  },
+  "AZ305-NET-009": {
+    "question": "スポークがハブの ExpressRoute ゲートウェイを使います。必要なピアリング設定はどれですか。",
+    "optionA": "ハブでゲートウェイ転送、スポークでリモート ゲートウェイ",
+    "optionB": "ハブでリモート ゲートウェイ、スポークでゲートウェイ転送",
+    "optionC": "ハブとスポークでゲートウェイ転送",
+    "optionD": "ハブとスポークでリモート ゲートウェイ",
+    "explanation": "スポークがハブの VPN または ExpressRoute ゲートウェイを使うには、ハブでゲートウェイ転送を許可し、各スポークでリモート ゲートウェイを使用します。"
+  },
+  "AZ305-NET-010": {
+    "question": "リージョン内のサービスでポート 1433 の受信 TCP 接続をレイヤー 4 で複数の VM に分散します。適切なサービスはどれですか。",
+    "optionA": "Azure Traffic Manager",
+    "optionB": "Azure Load Balancer",
+    "optionC": "Azure Front Door",
+    "optionD": "Azure NAT Gateway",
+    "explanation": "Azure Load Balancer はレイヤー 4 で TCP または UDP トラフィックを複数の VM に分散します。Traffic Manager は DNS でルーティングします。"
+  },
+  "AZ305-NET-011": {
+    "question": "ExpressRoute Direct ポートのトラフィックをレイヤー 2 で暗号化します。適切なのはどれですか。",
+    "optionA": "IPsec",
+    "optionB": "TLS 1.3",
+    "optionC": "MACsec",
+    "optionD": "SSH トンネル",
+    "explanation": "ExpressRoute の通信は ExpressRoute Direct の MACsec または ExpressRoute 上の IPsec で暗号化します。IPsec はレイヤー 2 ではなく IP 層で動作します。"
+  },
+  "AZ305-NET-012": {
+    "question": "Microsoft Learn が推奨する 1 つの仮想ネットワークのアドレス空間の最大サイズはどれですか。",
+    "optionA": "/8",
+    "optionB": "/12",
+    "optionC": "/14",
+    "optionD": "/16",
+    "explanation": "Microsoft Learn は 1 つの仮想ネットワークのアドレス空間を /16 より大きくしないよう推奨しています。"
+  },
+  "AZ305-NET-013": {
+    "question": "グローバル Web アプリの各リージョンで WAF や URL 書き換えなど要求ごとの処理が必要です。適切な設計はどれですか。",
+    "optionA": "Front Door と Application Gateway",
+    "optionB": "Traffic Manager と Load Balancer",
+    "optionC": "Front Door と Load Balancer",
+    "optionD": "Traffic Manager と App Gateway",
+    "explanation": "各リージョンで要求ごとの処理が必要なグローバル Web アプリでは Application Gateway の前段に Front Door を置きます。"
+  },
+  "AZ305-NET-014": {
+    "question": "ExpressRoute プライベート ピアリングに障害が起きた場合の予備経路が必要です。適切なのはどれですか。",
+    "optionA": "2 つ目の仮想ネットワーク ピアリング",
+    "optionB": "併設したサイト間 VPN",
+    "optionC": "ユーザー用のポイント対サイト VPN",
+    "optionD": "各サブネットの NAT ゲートウェイ",
+    "explanation": "ExpressRoute プライベート ピアリングとサイト間 VPN を併設し、VPN を予備経路にできます。"
+  },
+  "AZ305-NET-015": {
+    "question": "2026 年 3 月 31 日より後に作成した仮想ネットワークで、パブリック IP のない VM がインターネット アクセスを必要としています。何を追加しますか。",
+    "optionA": "送信は既定で可能なので追加不要",
+    "optionB": "サービス エンドポイント",
+    "optionC": "NAT Gateway",
+    "optionD": "プライベート エンドポイント",
+    "explanation": "2026 年 3 月 31 日以降、新しい仮想ネットワークではインターネットへの既定の送信アクセスがないため、NAT Gateway、Azure Firewall、パブリック IP、ロード バランサーの送信規則のいずれかを設定します。"
+  },
+  "AZ305-NET-016": {
+    "question": "複数リージョンで公開するグローバル API に単一のエントリ ポイントが必要です。適切な設計はどれですか。",
+    "optionA": "Load Balancer と API Management",
+    "optionB": "Traffic Manager と Load Balancer",
+    "optionC": "App Gateway と Load Balancer",
+    "optionD": "Front Door と API Management",
+    "explanation": "グローバル API では API Management の前段に Front Door を置きます。"
+  },
+  "AZ305-NET-017": {
+    "question": "40 支店を持つ企業が、支店間を接続できる Microsoft 管理のハブを希望しています。適切なサービスはどれですか。",
+    "optionA": "Azure Virtual WAN",
+    "optionB": "ピアリングを使うハブスポーク構成",
+    "optionC": "Azure Route Server",
+    "optionD": "ExpressRoute Direct",
+    "explanation": "Azure Virtual WAN は顧客管理のハブに代わり、支店間を接続できるフルメッシュ構成のハブを提供します。"
+  },
+  "AZ305-NET-018": {
+    "question": "パートナーのネットワークからピアリングなしで、そのネットワーク内のネットワーク インターフェイスを通じて特定のストレージ アカウント 1 つに接続します。適切なのはどれですか。",
+    "optionA": "仮想ネットワーク ピアリング",
+    "optionB": "Private Link",
+    "optionC": "サービス エンドポイント",
+    "optionD": "ゲートウェイ転送",
+    "explanation": "Private Link はネットワーク間をピアリングせず、接続元ネットワーク内のプライベート エンドポイントを通じて単一のリソースを公開します。サービス エンドポイントは引き続きアカウントのパブリック エンドポイントを使います。"
+  },
+  "AZ305-NET-019": {
+    "question": "Front Door がパブリック エンドポイントのない配信元に Private Link 経由で接続する必要があります。適切な Front Door レベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Classic",
+    "optionC": "Premium",
+    "optionD": "WAF 付き Standard",
+    "explanation": "Front Door からプライベートな配信元への Private Link 接続には Premium レベルが必要です。"
+  },
+  "AZ305-NET-020": {
+    "question": "仮想ネットワークからの送信トラフィックを特定のドメイン名宛てにだけ許可します。適切なサービスはどれですか。",
+    "optionA": "ネットワーク セキュリティ グループ",
+    "optionB": "NAT Gateway",
+    "optionC": "ルート テーブル",
+    "optionD": "Azure Firewall",
+    "explanation": "Azure Firewall は送信 HTTP(S) および MSSQL トラフィックを FQDN でフィルター処理できます。ネットワーク セキュリティ グループではできません。"
+  }
+}

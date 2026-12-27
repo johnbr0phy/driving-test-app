@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free EKG Technician Practice Test 2026 - NHA CET";
+const title = "Free EKG Technician Practice Test 2027 - NHA CET";
 const metaDescription =
   "Free EKG technician practice tests: 200 questions on the NHA CET test plan, from lead placement and artifacts to rhythm analysis and patient safety.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "EKG technician practice test, NHA CET practice test, CET exam questions, EKG certification practice exam, ECG technician test prep 2026, EKG rhythm quiz, free EKG practice questions",
+    "EKG technician practice test, NHA CET practice test, CET exam questions, EKG certification practice exam, ECG technician test prep 2027, EKG rhythm quiz, free EKG practice questions",
   alternates: {
     canonical: `${siteUrl}/ekg-technician-practice-test`,
   },
@@ -124,7 +124,7 @@ export default function EkgLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free EKG Technician Practice Test 2026
+            Free EKG Technician Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ekg/dashboard"

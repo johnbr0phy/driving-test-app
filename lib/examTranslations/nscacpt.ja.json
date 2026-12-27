@@ -1,0 +1,52 @@
+{
+  "landingPath": "/jp/nsca-cpt",
+  "name": "NSCA-CPT 日本語模擬試験",
+  "shortName": "NSCA-CPT",
+  "examLabel": "NSCA-CPT試験",
+  "fullName": "NSCA認定パーソナルトレーナー（NSCA-CPT）試験",
+  "trainingSets": {
+    "1": {
+      "name": "クライアントとの面談と評価",
+      "weightLabel": "50問中11問"
+    },
+    "2": {
+      "name": "プログラムの計画",
+      "weightLabel": "50問中15問"
+    },
+    "3": {
+      "name": "エクササイズのテクニックと指導",
+      "weightLabel": "50問中14問"
+    },
+    "4": {
+      "name": "トレーニングへの適応・安全管理・法的問題",
+      "weightLabel": "50問中10問"
+    }
+  },
+  "categoryLabels": {
+    "nscaIntake": "初回面談と健康評価",
+    "nscaEval": "パフォーマンス評価",
+    "nscaWellness": "基本的な健康習慣の確認",
+    "nscaDesign": "プログラムの設計",
+    "nscaSpecial": "特別な配慮が必要な対象者",
+    "nscaCoaching": "エクササイズの指導とコーチング",
+    "nscaResistance": "レジスタンス運動のテクニック",
+    "nscaFlexCardio": "柔軟性・プライオメトリクス・有酸素運動のテクニック",
+    "nscaAdapt": "トレーニングへの適応",
+    "nscaSafety": "安全管理と緊急時対応",
+    "nscaLegal": "専門職としての責任・法的問題・倫理"
+  },
+  "copy": {
+    "guestPrompt": "してNSCA-CPTの学習の進み具合を保存し、間違えた問題をすべて確認しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "NSCAの出題範囲詳細の全4分野を4セットで練習します。解答後すぐに正誤を確認でき、間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（NSCA-CPT本試験の出題比率に合わせた各50問）",
+    "heroSubs": [
+      "練習は4セット、模擬試験は4回分です。「クライアントとの面談と評価」から始めましょう。",
+      "各分野を習得したら模擬試験で力を試しましょう。",
+      "この調子です。練習したすべての分野が模擬試験に出ます。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。NSCA-CPT試験の受験日を決めましょう。"
+    ],
+    "sourceLine": "NSCAのNSCA-CPT出題範囲詳細（2025年7月）に基づくTigertest独自の問題です。NSCAとの提携はありません。模擬試験は各50問で、練習の合格ラインは正答率70%です。"
+  }
+}

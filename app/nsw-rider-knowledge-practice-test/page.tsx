@@ -16,7 +16,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nsw-rider-knowledge-practice-test";
 
-const title = "Free NSW Rider Knowledge Practice Test 2026 - Motorcycle RKT";
+const title = "Free NSW Rider Knowledge Practice Test 2027 - Motorcycle RKT";
 const metaDescription =
   "Prepare for the NSW Rider Knowledge Test with 180 original questions. Try 45 at a time and learn the two pass marks. Free to start.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NSW Rider Knowledge Test, RKT practice test, NSW motorcycle learner licence, Transport for NSW rider test, NSW motorcycle knowledge 2026",
+    "NSW Rider Knowledge Test, RKT practice test, NSW motorcycle learner licence, Transport for NSW rider test, NSW motorcycle knowledge 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("aumotonsw"),
@@ -142,7 +142,7 @@ export default function AumotonswLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NSW Rider Knowledge Practice Test 2026
+            Free NSW Rider Knowledge Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nsw-rider-knowledge/dashboard"

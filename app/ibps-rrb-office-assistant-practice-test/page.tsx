@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS RRB Office Assistant Prelims Mock Test 2026";
+const title = "Free IBPS RRB Office Assistant Prelims Mock Test 2027";
 const metaDescription =
   "Free IBPS RRB Clerk (Office Assistant) Prelims mock tests: 200 original questions in Reasoning and Numerical Ability, timed 25 and 20 minutes like the real exam.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS RRB Clerk mock test, IBPS RRB Office Assistant mock test, IBPS RRB Clerk prelims mock test free, IBPS RRB Office Assistant prelims 2026, RRB Clerk practice test, CRP RRBs XV, gramin bank clerk mock test, IBPS RRB reasoning puzzles, IBPS RRB numerical ability, IBPS RRB sectional timing",
+    "IBPS RRB Clerk mock test, IBPS RRB Office Assistant mock test, IBPS RRB Clerk prelims mock test free, IBPS RRB Office Assistant prelims 2027, RRB Clerk practice test, CRP RRBs XV, gramin bank clerk mock test, IBPS RRB reasoning puzzles, IBPS RRB numerical ability, IBPS RRB sectional timing",
   alternates: {
     canonical: `${siteUrl}/ibps-rrb-office-assistant-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free IBPS RRB Office Assistant Prelims Mock Test",
+      name: "Tigertest - Free IBPS RRB Office Assistant Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/ibps-rrb-office-assistant-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function IbpsRrbLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free IBPS RRB Office Assistant Prelims Mock Test
+            Free IBPS RRB Office Assistant Prelims Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ibps-rrb-clerk/dashboard"

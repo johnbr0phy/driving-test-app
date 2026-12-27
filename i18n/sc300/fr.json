@@ -1,0 +1,1602 @@
+{
+  "SC300-USR-001": {
+    "question": "Le support doit réinitialiser les mots de passe d’une seule agence. À quel niveau attribuer le rôle ?",
+    "optionA": "Unité administrative",
+    "optionB": "Emplacement nommé",
+    "optionC": "Package d’accès",
+    "optionD": "Groupe d’administration",
+    "explanation": "Limitez le rôle à une unité regroupant les utilisateurs de cette agence. Une attribution à l’échelle du locataire couvrirait aussi d’autres utilisateurs."
+  },
+  "SC300-USR-002": {
+    "question": "Une unité contient un groupe, mais aucun utilisateur. Pour qui l’administrateur de cette unité peut-il réinitialiser les mots de passe à ce titre ?",
+    "optionA": "Les membres directs",
+    "optionB": "Aucun membre du groupe",
+    "optionC": "Les membres imbriqués",
+    "optionD": "Les propriétaires du groupe",
+    "explanation": "Ajouter un groupe délègue la gestion du groupe lui-même. La réinitialisation des mots de passe exige que chaque utilisateur concerné relève de l’unité."
+  },
+  "SC300-USR-003": {
+    "question": "Un administrateur régional voit les autres agences dans Entra. Quelle activité échappe aux restrictions de portée de son unité ?",
+    "optionA": "Réinitialisation déléguée des mots de passe",
+    "optionB": "Gestion déléguée des groupes",
+    "optionC": "Consultation ordinaire de l’annuaire",
+    "optionD": "Modification des comptes de l’unité",
+    "explanation": "Les unités administratives limitent les opérations de gestion sans empêcher la consultation ordinaire de l’annuaire."
+  },
+  "SC300-USR-004": {
+    "question": "Une équipe veut déléguer la gestion par région. Quel objet peut faire partie d’une unité administrative ?",
+    "optionA": "Principal de service",
+    "optionB": "Inscription d’application",
+    "optionC": "Emplacement nommé",
+    "optionD": "Appareil de l’entreprise",
+    "explanation": "Les unités administratives peuvent contenir des utilisateurs, des groupes et des appareils."
+  },
+  "SC300-USR-005": {
+    "question": "Un groupe de sécurité existant ne peut pas recevoir de rôle. Comment les administrateurs peuvent-ils attribuer des rôles Entra à un groupe ?",
+    "optionA": "Créer un groupe pouvant recevoir des rôles",
+    "optionB": "Passer à une appartenance Microsoft 365",
+    "optionC": "Modifier l’attribut du groupe existant",
+    "optionD": "Ajouter un propriétaire éligible dans PIM",
+    "explanation": "La conversion d’un groupe existant est impossible. Créez un groupe en activant isAssignableToRole."
+  },
+  "SC300-USR-006": {
+    "question": "Un nouveau groupe recevra un rôle d’annuaire Entra. Quel type d’appartenance convient ?",
+    "optionA": "Utilisateur dynamique",
+    "optionB": "Attribuée",
+    "optionC": "Appareil dynamique",
+    "optionD": "Utilisateur dynamique avec memberOf",
+    "explanation": "L’appartenance attribuée empêche les règles dynamiques d’accorder automatiquement un rôle d’annuaire."
+  },
+  "SC300-USR-007": {
+    "question": "Un processus automatisé gère les membres de groupes pouvant recevoir des rôles. Quelle autorisation Graph lui faut-il ?",
+    "optionA": "Group.ReadWrite.All",
+    "optionB": "Directory.ReadWrite.All",
+    "optionC": "RoleManagement.ReadWrite.Directory",
+    "optionD": "GroupMember.ReadWrite.All",
+    "explanation": "Graph exige RoleManagement.ReadWrite.Directory pour modifier ces groupes privilégiés. Group.ReadWrite.All ne suffit pas."
+  },
+  "SC300-USR-008": {
+    "question": "Deux analystes doivent rejoindre un groupe pouvant recevoir des rôles. Quelle méthode fonctionne ?",
+    "optionA": "Imbriquer leur groupe de sécurité",
+    "optionB": "Imbriquer leur groupe Microsoft 365",
+    "optionC": "Créer une règle par service",
+    "optionD": "Ajouter directement les deux utilisateurs",
+    "explanation": "Un groupe pouvant recevoir des rôles ne peut pas compter un autre groupe parmi ses membres."
+  },
+  "SC300-USR-009": {
+    "question": "Quel rôle d’annuaire minimal permet à un technicien de créer un groupe pouvant recevoir des rôles Entra ?",
+    "optionA": "Administrateur de rôle privilégié",
+    "optionB": "Administrateur de groupes",
+    "optionC": "Administrateur d’authentification privilégié",
+    "optionD": "Administrateur de la gouvernance des identités",
+    "explanation": "Le rôle Administrateur de rôle privilégié est le minimum requis pour créer un groupe pouvant recevoir des rôles."
+  },
+  "SC300-USR-010": {
+    "question": "Un administrateur vérifie un nouveau domaine racine. Quelle paire propose deux types d’enregistrements DNS valides pour cette vérification ?",
+    "optionA": "A ou AAAA",
+    "optionB": "TXT ou MX",
+    "optionC": "CNAME ou SRV",
+    "optionD": "PTR ou NS",
+    "explanation": "La vérification de chaque nouveau domaine racine exige un enregistrement DNS TXT ou MX qui lui est propre."
+  },
+  "SC300-USR-011": {
+    "question": "Une unité régionale ne contient que le groupe des ventes. Comment inclure les employés dans le périmètre de gestion des utilisateurs ?",
+    "optionA": "Désigner un second propriétaire du groupe",
+    "optionB": "Imbriquer le groupe sous Ventes",
+    "optionC": "Ajouter les utilisateurs individuellement",
+    "optionD": "Rendre le groupe des ventes dynamique",
+    "explanation": "La gestion du groupe porte sur le groupe lui-même. Ajoutez ses utilisateurs à l’unité pour les gérer individuellement."
+  },
+  "SC300-USR-012": {
+    "question": "L’attribut isAssignableToRole d’un groupe est activé. Que se passe-t-il si un propriétaire tente de le désactiver avant d’attribuer des rôles ?",
+    "optionA": "Entra désactive l’attribut",
+    "optionB": "La modification prend effet après synchronisation",
+    "optionC": "L’attribut se désactive à la première attribution",
+    "optionD": "Entra refuse la modification",
+    "explanation": "L’attribut qui permet d’attribuer des rôles est immuable une fois le groupe créé."
+  },
+  "SC300-USR-013": {
+    "question": "Un groupe dynamique doit réunir les ordinateurs portables de l’entreprise. Quel type de groupe choisir ?",
+    "optionA": "Sécurité",
+    "optionB": "Microsoft 365",
+    "optionC": "Liste de distribution",
+    "optionD": "Liste de contacts de messagerie",
+    "explanation": "L’appartenance dynamique des appareils exige un groupe de sécurité. Un groupe Microsoft 365 ne convient pas."
+  },
+  "SC300-USR-014": {
+    "question": "Les RH demandent de regrouper le personnel et les ordinateurs portables par règle. Quelle solution fonctionne ?",
+    "optionA": "Deux clauses dans un même groupe de sécurité",
+    "optionB": "Un groupe d’utilisateurs et un groupe d’appareils",
+    "optionC": "Une règle utilisateur pour les deux types",
+    "optionD": "Une règle appareil pour les deux types",
+    "explanation": "Une même règle dynamique ne peut pas combiner utilisateurs et appareils."
+  },
+  "SC300-USR-015": {
+    "question": "Les RH mutent un employé hors du service financier. Que fait Entra en réévaluant la règle d’appartenance à ce service ?",
+    "optionA": "Il transfère la propriété",
+    "optionB": "Il passe à une appartenance attribuée",
+    "optionC": "Il retire l’employé du groupe",
+    "optionD": "Il attend que le propriétaire examine l’accès",
+    "explanation": "Entra retire les membres qui ne remplissent plus les conditions de la règle du groupe dynamique."
+  },
+  "SC300-USR-016": {
+    "question": "Un portable est joint uniquement à Microsoft Entra. Quelle identité permet à l’employé d’ouvrir une session Windows ?",
+    "optionA": "Compte Microsoft personnel",
+    "optionB": "Certificat d’inscription de l’appareil",
+    "optionC": "Compte de service administré",
+    "optionD": "Compte professionnel",
+    "explanation": "La jonction à Entra lie l’ouverture de session sur l’appareil à un compte professionnel. L’inscription permet de conserver une connexion personnelle."
+  },
+  "SC300-USR-017": {
+    "question": "Le service informatique veut conserver la connexion Windows locale d’un employé tout en donnant à son appareil une identité professionnelle. Quel état convient ?",
+    "optionA": "Inscrit dans Entra",
+    "optionB": "Joint à Entra",
+    "optionC": "Joint de façon hybride",
+    "optionD": "Joint au domaine AD",
+    "explanation": "L’inscription dans Entra permet d’ouvrir une session personnelle sur l’appareil sans compte professionnel."
+  },
+  "SC300-USR-018": {
+    "question": "Lors de la configuration, un PC Windows 11 ne peut pas être joint à Entra. Quelle édition explique ce problème ?",
+    "optionA": "Professionnel",
+    "optionB": "Famille",
+    "optionC": "Éducation",
+    "optionD": "Entreprise",
+    "explanation": "Les éditions Famille de Windows ne prennent pas en charge la jonction à Microsoft Entra."
+  },
+  "SC300-USR-019": {
+    "question": "Une conceptrice doit définir de nouveaux attributs de salaire sans attribuer de valeurs. Quel rôle convient ?",
+    "optionA": "Administrateur d’attribution d’attributs",
+    "optionB": "Administrateur des journaux d’attributs",
+    "optionC": "Administrateur de définition d’attributs",
+    "optionD": "Lecteur de définition d’attributs",
+    "explanation": "Le rôle de définition permet de gérer les ensembles et les champs disponibles. L’attribution de valeurs exige une autorisation distincte."
+  },
+  "SC300-USR-020": {
+    "question": "Un technicien doit renseigner un attribut de projet sur un principal de service. Quel rôle l’y autorise ?",
+    "optionA": "Administrateur de définition d’attributs",
+    "optionB": "Lecteur d’attribution d’attributs",
+    "optionC": "Administrateur d’applications cloud",
+    "optionD": "Administrateur d’attribution d’attributs",
+    "explanation": "Le rôle d’attribution permet de modifier les valeurs des principaux de service et des utilisateurs. La définition des champs est une tâche distincte."
+  },
+  "SC300-USR-021": {
+    "question": "Un administrateur général n’a aucun autre rôle. De quel accès dispose-t-il par défaut aux attributs de sécurité personnalisés ?",
+    "optionA": "Aucune autorisation",
+    "optionB": "Lire les valeurs",
+    "optionC": "Modifier les définitions",
+    "optionD": "Attribuer des valeurs",
+    "explanation": "Le rôle d’administrateur général ne confère aucun droit implicite de lecture ou d’écriture sur ces champs. Des rôles dédiés régissent l’accès."
+  },
+  "SC300-USR-022": {
+    "question": "Le lieu d’utilisation d’une recrue est vide. Quel lieu sert à attribuer les licences par groupe ?",
+    "optionA": "Pays du responsable",
+    "optionB": "Emplacement du locataire",
+    "optionC": "Lieu de connexion",
+    "optionD": "Adresse du contact de facturation",
+    "explanation": "L’attribution de licences par groupe utilise l’emplacement du locataire si le lieu d’utilisation de l’utilisateur est vide."
+  },
+  "SC300-USR-023": {
+    "question": "Un groupe dynamique suit le personnel d’un service. Pourquoi l’ajout d’une condition portant sur les appareils échoue-t-il ?",
+    "optionA": "Elle fait référence à un groupe vide",
+    "optionB": "Elle exige un alias de messagerie",
+    "optionC": "Elle mélange les types d’objets",
+    "optionD": "Elle cible des appareils inscrits",
+    "explanation": "Une règle évalue soit des utilisateurs, soit des appareils. Elle ne prend pas en charge un second type d’objet."
+  },
+  "SC300-USR-024": {
+    "question": "Une analyste doit mettre à jour la valeur d’un attribut de sécurité personnalisé existant pour des employés. Quel rôle lui en donne le droit ?",
+    "optionA": "Lecteur de définition d’attributs",
+    "optionB": "Administrateur des journaux d’attributs",
+    "optionC": "Administrateur de définition d’attributs",
+    "optionD": "Administrateur d’attribution d’attributs",
+    "explanation": "Modifier les valeurs des utilisateurs relève de l’attribution. Définir l’attribut exige une autorisation distincte."
+  },
+  "SC300-USR-025": {
+    "question": "Contoso limite l’accès de ses employés aux applications de Fabrikam. Quel paramètre de Contoso régit cet accès ?",
+    "optionA": "Accès sortant",
+    "optionB": "Accès entrant",
+    "optionC": "Confiance entrante",
+    "optionD": "Restrictions d’invitation des invités",
+    "explanation": "Les employés quittent leur annuaire d’origine pour utiliser une ressource partenaire. Contoso contrôle donc l’accès sortant."
+  },
+  "SC300-USR-026": {
+    "question": "Une université héberge une application destinée aux enseignants d’un partenaire. Où limite-t-elle les utilisateurs du partenaire autorisés à y accéder ?",
+    "optionA": "Accès sortant",
+    "optionB": "Accès entrant",
+    "optionC": "Workflow de consentement",
+    "optionD": "Fédération de domaines",
+    "explanation": "L’université possède la ressource. Ses paramètres entrants régissent les accès depuis d’autres annuaires."
+  },
+  "SC300-USR-027": {
+    "question": "Les partenaires ont déjà effectué une authentification multifacteur (MFA) dans leur locataire d’origine. Quel paramètre du locataire de ressources permet à l’accès conditionnel de reconnaître cette preuve ?",
+    "optionA": "Périmètre des applications en sortie",
+    "optionB": "Échange automatique",
+    "optionC": "Paramètres de confiance entrants",
+    "optionD": "Valeurs par défaut de la collaboration externe",
+    "explanation": "La confiance entrante permet à l’accès conditionnel d’accepter les revendications MFA ou d’appareil d’un partenaire."
+  },
+  "SC300-USR-028": {
+    "question": "Contoso veut établir une connexion directe B2B avec un client. Que faut-il aux deux locataires ?",
+    "optionA": "Fédération à sens unique",
+    "optionB": "Fusion des annuaires",
+    "optionC": "Propriété partagée du domaine",
+    "optionD": "Confiance mutuelle",
+    "explanation": "La connexion directe exige que les deux parties se fassent confiance. Un accord unilatéral ne suffit pas."
+  },
+  "SC300-USR-029": {
+    "question": "Une invitation B2B demande encore le consentement malgré l’échange automatique en sortie à la source. Que manque-t-il ?",
+    "optionA": "Échange en entrée à la cible",
+    "optionB": "Échange en entrée à la source",
+    "optionC": "Échange en sortie à la cible",
+    "optionD": "Confiance dans les appareils à la source",
+    "explanation": "L’échange automatique supprime l’invitation B2B et la demande de consentement quand il est actif en sortie chez le locataire d’origine et en entrée chez celui de la ressource."
+  },
+  "SC300-USR-030": {
+    "question": "Après une fusion, les changements de personnel dans un annuaire doivent mettre à jour les comptes invités d’un autre. Quelle fonctionnalité convient ?",
+    "optionA": "Paramètres d’accès inter-locataires",
+    "optionB": "Synchronisation inter-locataires",
+    "optionC": "Gestion des droits d’utilisation",
+    "optionD": "Paramètres de collaboration externe",
+    "explanation": "La synchronisation inter-locataires gère le cycle de vie des comptes B2B, y compris leur suppression."
+  },
+  "SC300-USR-031": {
+    "question": "Un locataire source contient des employés et des invités externes. Qui la synchronisation inter-locataires peut-elle transférer comme utilisateurs ?",
+    "optionA": "Les invités externes",
+    "optionB": "Les deux populations",
+    "optionC": "Les membres internes",
+    "optionD": "Les seuls parrains des invités",
+    "explanation": "La source peut transférer ses propres membres internes. Les comptes déjà externes à cet annuaire sont exclus."
+  },
+  "SC300-USR-032": {
+    "question": "Les RH demandent de modifier un mappage d’attributs inter-locataires. Où l’administrateur doit-il le faire ?",
+    "optionA": "Locataire cible",
+    "optionB": "Manifeste de l’application de ressources",
+    "optionC": "Catalogue destinataire",
+    "optionD": "Locataire source",
+    "explanation": "Le locataire source contrôle le périmètre de synchronisation et les mappages d’attributs."
+  },
+  "SC300-USR-033": {
+    "question": "Un invité ne dispose d’aucun autre fournisseur d’identité utilisable. Que peut lui envoyer Entra en dernier recours ?",
+    "optionA": "Code secret à usage unique par courriel",
+    "optionB": "Passe d’accès temporaire",
+    "optionC": "Lien d’acceptation de l’invitation seul",
+    "optionD": "Synchronisation du hachage de mot de passe",
+    "explanation": "Un code secret à usage unique par courriel permet d’authentifier les invités B2B sans autre fournisseur d’identité utilisable."
+  },
+  "SC300-USR-034": {
+    "question": "Un invité utilise des codes à usage unique par courriel. Quel contrôle d’octroi de l’accès conditionnel doit imposer un second facteur ?",
+    "optionA": "Exiger une force sans mot de passe",
+    "optionB": "Exiger la MFA",
+    "optionC": "Exiger une force résistante à l’hameçonnage",
+    "optionD": "Exiger une force d’authentification personnalisée",
+    "explanation": "Pour les invités utilisant un code par courriel, imposez le contrôle Exiger la MFA. Une stratégie de force d’authentification ne convient pas pour leur imposer la MFA."
+  },
+  "SC300-USR-035": {
+    "question": "Les portables gérés d’un client subissent deux contrôles de conformité. Quel paramètre permet d’accepter la revendication d’appareil du locataire d’origine ?",
+    "optionA": "Périmètre des ressources en sortie",
+    "optionB": "Règles d’acceptation des invitations",
+    "optionC": "Confiance entrante",
+    "optionD": "Paramètres de domaine fédéré",
+    "explanation": "La confiance entrante permet au locataire destinataire d’accepter les revendications de conformité des appareils du partenaire."
+  },
+  "SC300-USR-036": {
+    "question": "Fabrikam reçoit des utilisateurs synchronisés depuis Contoso. Qui choisit les employés concernés ?",
+    "optionA": "Propriétaire du catalogue de Fabrikam",
+    "optionB": "Administrateur de synchronisation de Fabrikam",
+    "optionC": "Propriétaire du catalogue de Contoso",
+    "optionD": "Administrateur de synchronisation de Contoso",
+    "explanation": "Le locataire émetteur détermine quels utilisateurs sa tâche de synchronisation inter-locataires transfère."
+  },
+  "SC300-USR-037": {
+    "question": "Un domaine fédéré veut tester l’authentification cloud avant de migrer tous les utilisateurs. Quelle fonctionnalité convient ?",
+    "optionA": "Déploiement par étapes",
+    "optionB": "Filtrage du périmètre",
+    "optionC": "Authentification unique transparente",
+    "optionD": "Actualisation des métadonnées de fédération",
+    "explanation": "Le déploiement par étapes fait passer certains utilisateurs à l’authentification cloud tandis que les autres peuvent rester en mode fédéré."
+  },
+  "SC300-USR-038": {
+    "question": "Une entreprise veut une authentification cloud qui vérifie immédiatement les heures de connexion AD. Quelle méthode convient ?",
+    "optionA": "Synchronisation du hachage de mot de passe",
+    "optionB": "Authentification directe",
+    "optionC": "Authentification unique transparente",
+    "optionD": "Mots de passe exclusivement cloud",
+    "explanation": "L’agent consulte AD local à chaque connexion. AD peut donc appliquer immédiatement ses restrictions horaires."
+  },
+  "SC300-USR-039": {
+    "question": "Entra confie la validation des mots de passe à AD FS. Quel modèle de connexion est utilisé ?",
+    "optionA": "Authentification directe",
+    "optionB": "Synchronisation du hachage de mot de passe",
+    "optionC": "Connexion fédérée",
+    "optionD": "Mot de passe cloud",
+    "explanation": "La fédération délègue la validation des mots de passe à un service de confiance comme AD FS."
+  },
+  "SC300-USR-040": {
+    "question": "Une entreprise fédérée souhaite un rapport sur les fuites d’identifiants des utilisateurs synchronisés. Que doit-elle activer ?",
+    "optionA": "Réécriture des mots de passe",
+    "optionB": "Authentification unique transparente",
+    "optionC": "Authentification directe",
+    "optionD": "Synchronisation du hachage de mot de passe",
+    "explanation": "Le rapport sur les fuites d’identifiants dépend de la synchronisation des hachages, même si AD FS valide les connexions."
+  },
+  "SC300-USR-041": {
+    "question": "Un agent d’authentification directe peut joindre les contrôleurs de domaine. Quelle autre communication réseau faut-il autoriser ?",
+    "optionA": "Accès Internet sortant",
+    "optionB": "HTTPS public entrant",
+    "optionC": "Trafic de fédération entrant",
+    "optionD": "Relais de messagerie sortant",
+    "explanation": "Les agents d’authentification directe ont besoin d’un accès sortant à Internet et d’un accès aux contrôleurs de domaine."
+  },
+  "SC300-USR-042": {
+    "question": "Un agent d’authentification directe fonctionne sur Connect. Combien d’agents supplémentaires Microsoft recommande-t-il pour la disponibilité ?",
+    "optionA": "Un",
+    "optionB": "Deux",
+    "optionC": "Trois",
+    "optionD": "Quatre",
+    "explanation": "Pour assurer la disponibilité, Microsoft recommande deux agents d’authentification directe en plus du premier."
+  },
+  "SC300-USR-043": {
+    "question": "Tous les agents d’authentification directe sont en panne. Le secours par hachage des mots de passe est prêt. Comment rétablir la connexion cloud ?",
+    "optionA": "Attendre le basculement automatique",
+    "optionB": "Lancer une synchronisation complète de l’annuaire",
+    "optionC": "Changer manuellement de méthode",
+    "optionD": "Activer la réécriture des mots de passe",
+    "explanation": "En cas de panne des agents d’authentification directe, le passage au secours par hachage déjà configuré exige une intervention manuelle."
+  },
+  "SC300-USR-044": {
+    "question": "Un changement de mot de passe est synchronisé pendant que l’utilisateur travaille en ligne. Quel effet la synchronisation seule a-t-elle sur sa session cloud en cours ?",
+    "optionA": "Elle se termine aussitôt",
+    "optionB": "Elle demande une MFA",
+    "optionC": "Elle passe en mode fédéré",
+    "optionD": "Elle reste ouverte",
+    "explanation": "La synchronisation du hachage du mot de passe n’interrompt pas la session cloud en cours de l’utilisateur connecté."
+  },
+  "SC300-USR-045": {
+    "question": "Après un rachat, un même locataire doit intégrer des forêts AD sans connexion entre elles. Quel service le prend en charge nativement ?",
+    "optionA": "Microsoft Entra Cloud Sync",
+    "optionB": "Proxy d’application",
+    "optionC": "Synchronisation inter-locataires",
+    "optionD": "Authentification directe",
+    "explanation": "Cloud Sync prend en charge plusieurs forêts AD déconnectées les unes des autres."
+  },
+  "SC300-USR-046": {
+    "question": "Un client déploie Entra Cloud Sync. Quel agent s’exécute sur son réseau ?",
+    "optionA": "Connecteur de réseau privé",
+    "optionB": "Agent d’approvisionnement Entra",
+    "optionC": "Agent d’authentification",
+    "optionD": "Client Global Secure Access",
+    "explanation": "Cloud Sync utilise un agent d’approvisionnement pour synchroniser les données d’annuaire. Un agent d’authentification directe valide les mots de passe."
+  },
+  "SC300-USR-047": {
+    "question": "Le compte d’un employé est verrouillé dans AD local. Quelle méthode cloud vérifie cet état lors de la validation du mot de passe ?",
+    "optionA": "Validation du mot de passe dans le cloud",
+    "optionB": "Synchronisation du hachage de mot de passe",
+    "optionC": "Authentification directe",
+    "optionD": "Réinitialisation du mot de passe en libre-service",
+    "explanation": "L’agent d’authentification directe consulte AD à la connexion. L’accès est donc refusé au compte verrouillé."
+  },
+  "SC300-USR-048": {
+    "question": "Un déploiement d’authentification directe dispose d’un secours par hachage. Qu’est-ce qui déclenche son utilisation en cas de panne ?",
+    "optionA": "Premier échec d’authentification",
+    "optionB": "Déconnexion du dernier agent",
+    "optionC": "Prochaine synchronisation planifiée des hachages",
+    "optionD": "Intervention de l’administrateur",
+    "explanation": "La synchronisation des hachages offre une solution de secours, mais le changement de méthode de connexion est manuel."
+  },
+  "SC300-AUT-001": {
+    "question": "Un employé n’a enregistré aucun facteur. Quel moyen d’authentification Entra permet d’amorcer la configuration sans mot de passe ?",
+    "optionA": "Passe d’accès temporaire",
+    "optionB": "Code par courriel",
+    "optionC": "Jeton d’ID",
+    "optionD": "Code d’acceptation d’une invitation B2B",
+    "explanation": "Un passe d’accès temporaire (TAP) donne à l’utilisateur un délai limité pour se connecter et enregistrer une méthode sans mot de passe."
+  },
+  "SC300-AUT-002": {
+    "question": "Le service informatique a exclu un employé de la connexion par TAP. Où l’administrateur doit-il corriger le ciblage ?",
+    "optionA": "Paramètres de réinitialisation du mot de passe",
+    "optionB": "Méthodes d’authentification",
+    "optionC": "Campagne d’inscription",
+    "optionD": "Contrôles de session",
+    "explanation": "La connexion par TAP exige d’activer la méthode et de cibler les utilisateurs dans la stratégie des méthodes d’authentification."
+  },
+  "SC300-AUT-003": {
+    "question": "Un administrateur général perd une clé de sécurité. Quel rôle permet à un collègue de lui délivrer un TAP ?",
+    "optionA": "Administrateur d’authentification",
+    "optionB": "Administrateur de rôle privilégié",
+    "optionC": "Administrateur d’authentification privilégié",
+    "optionD": "Administrateur de stratégie d’authentification",
+    "explanation": "L’administrateur d’authentification privilégié peut délivrer des passes aux autres administrateurs. L’administrateur d’authentification ordinaire s’occupe des membres."
+  },
+  "SC300-AUT-004": {
+    "question": "Un responsable demande à un opérateur de modifier le périmètre du TAP. Quel rôle permet de le faire ?",
+    "optionA": "Administrateur d’authentification privilégié",
+    "optionB": "Administrateur de l’accès conditionnel",
+    "optionC": "Administrateur d’authentification",
+    "optionD": "Administrateur de stratégie d’authentification",
+    "explanation": "Les administrateurs de stratégie d’authentification peuvent modifier le ciblage de la stratégie TAP."
+  },
+  "SC300-AUT-005": {
+    "question": "Un administrateur remplace un TAP valide. Quel passe reste ensuite utilisable ?",
+    "optionA": "Le nouveau passe",
+    "optionB": "Le passe initial",
+    "optionC": "Les deux passes",
+    "optionD": "Aucun des deux",
+    "explanation": "La création d’un TAP de remplacement invalide le passe précédent encore valide."
+  },
+  "SC300-AUT-006": {
+    "question": "La réinitialisation en libre-service (SSPR) exige deux méthodes. Un employé en a inscrit une admissible et une désactivée. Lesquelles comptent ?",
+    "optionA": "Les deux méthodes",
+    "optionB": "Une méthode",
+    "optionC": "Aucune des deux",
+    "optionD": "La méthode désactivée seule",
+    "explanation": "Seules les méthodes activées par la stratégie de réinitialisation comptent. L’employé ne remplit donc pas l’exigence de deux méthodes."
+  },
+  "SC300-AUT-007": {
+    "question": "Les réinitialisations dans le cloud des employés synchronisés doivent se répercuter dans AD local. Quelle fonctionnalité est indispensable ?",
+    "optionA": "Synchronisation des hachages de mots de passe",
+    "optionB": "Confiance cloud",
+    "optionC": "Réécriture des mots de passe",
+    "optionD": "Fédération",
+    "explanation": "La réinitialisation en libre-service exige la réécriture pour modifier les mots de passe gérés localement."
+  },
+  "SC300-AUT-008": {
+    "question": "Un client ajoute une liste personnalisée de mots de passe interdits. Que devient la liste intégrée de Microsoft ?",
+    "optionA": "Elle passe en mode audit",
+    "optionB": "Les entrées personnalisées la remplacent",
+    "optionC": "Elle exclut les utilisateurs synchronisés",
+    "optionD": "Elle reste en vigueur",
+    "explanation": "Microsoft applique automatiquement sa liste globale. Les entrées propres au locataire viennent la compléter sans la remplacer."
+  },
+  "SC300-AUT-009": {
+    "question": "Une entreprise veut que son nom de marque soit contrôlé lors des changements de mot de passe. Où l’inscrire ?",
+    "optionA": "Liste personnalisée des termes interdits",
+    "optionB": "Liste globale des termes interdits",
+    "optionC": "Historique des mots de passe",
+    "optionD": "Exclusions SSPR",
+    "explanation": "La liste personnalisée accepte les termes propres à l’entreprise, notamment les marques. La liste globale reste applicable."
+  },
+  "SC300-AUT-010": {
+    "question": "Deux variantes de mot de passe diffèrent par les majuscules. Quelle étape supprime cette différence ?",
+    "optionA": "Segmentation",
+    "optionB": "Normalisation",
+    "optionC": "Hachage",
+    "optionD": "Notation",
+    "explanation": "La normalisation convertit les lettres en minuscules et traite les substitutions de caractères courantes."
+  },
+  "SC300-AUT-011": {
+    "question": "Les dirigeants ont besoin d’exigences FIDO2 plus strictes que le personnel. Quel outil permet des règles par groupe ?",
+    "optionA": "Campagnes d’authentification",
+    "optionB": "Restrictions d’appareils",
+    "optionC": "Profils de clés d’accès",
+    "optionD": "Rapports d’inscription des identifiants",
+    "explanation": "Les profils de clés d’accès permettent d’appliquer des exigences différentes selon les groupes."
+  },
+  "SC300-AUT-012": {
+    "question": "Un fournisseur envoie un AAGUID. Qu’identifie-t-il lors de l’inscription FIDO2 ?",
+    "optionA": "Un employé précis",
+    "optionB": "Le numéro de série de la clé",
+    "optionC": "L’annuaire du locataire",
+    "optionD": "Le modèle d’authentificateur",
+    "explanation": "L’AAGUID identifie le type de clé FIDO2 sans désigner son propriétaire individuel."
+  },
+  "SC300-AUT-013": {
+    "question": "Un employé a perdu son moyen d’authentification sans mot de passe. Quelle méthode de récupération autorise plusieurs connexions pendant une durée limitée ?",
+    "optionA": "TAP à usages multiples",
+    "optionB": "Invitation par courriel",
+    "optionC": "Code d’appareil",
+    "optionD": "TAP à usage unique",
+    "explanation": "Un TAP peut autoriser plusieurs connexions pendant sa durée de validité limitée, ce qui facilite la récupération des moyens d’authentification."
+  },
+  "SC300-AUT-014": {
+    "question": "Priya et Jo ont le rôle d’administrateur d’authentification privilégié. Priya a besoin d’un TAP. Qui peut le délivrer ?",
+    "optionA": "Priya uniquement",
+    "optionB": "Jo uniquement",
+    "optionC": "L’un ou l’autre",
+    "optionD": "Aucun des deux",
+    "explanation": "Les titulaires de ce rôle peuvent délivrer des passes à d’autres administrateurs, mais pas à eux-mêmes."
+  },
+  "SC300-AUT-015": {
+    "question": "AD local gère les mots de passe. La réécriture SSPR est absente. Vers qui ou quoi la réinitialisation oriente-t-elle les utilisateurs ?",
+    "optionA": "Mon accès",
+    "optionB": "Configuration d’Authenticator",
+    "optionC": "Leur administrateur",
+    "optionD": "Inscription de l’appareil",
+    "explanation": "Sans réécriture, la SSPR invite les utilisateurs dont le mot de passe est géré localement à contacter un administrateur."
+  },
+  "SC300-AUT-016": {
+    "question": "Un fournisseur propose plusieurs modèles de clés FIDO2. Quel identifiant distingue le type de produit ?",
+    "optionA": "UPN",
+    "optionB": "ID d’appareil",
+    "optionC": "ID d’identifiant",
+    "optionD": "AAGUID",
+    "explanation": "L’AAGUID représente le type d’authentificateur et permet donc de reconnaître un modèle chez différents utilisateurs."
+  },
+  "SC300-AUT-017": {
+    "question": "Deux stratégies distinctes exigent respectivement la MFA et la conformité de l’appareil. Toutes deux s’appliquent. Que faut-il pour obtenir l’accès ?",
+    "optionA": "Satisfaire aux deux contrôles",
+    "optionB": "Satisfaire à l’un des contrôles",
+    "optionC": "Respecter la stratégie la plus récente",
+    "optionD": "Respecter la stratégie la plus précise",
+    "explanation": "Les contrôles relèvent de stratégies distinctes en vigueur. Satisfaire à l’une laisse subsister l’autre exigence."
+  },
+  "SC300-AUT-018": {
+    "question": "Un blocage actif vise un employé qui a effectué la MFA. À quel résultat le support doit-il s’attendre ?",
+    "optionA": "Accès en lecture seule",
+    "optionB": "Accès refusé",
+    "optionC": "Nouvelle demande d’authentification",
+    "optionD": "Accès accordé",
+    "explanation": "Un blocage applicable et actif interdit l’accès même si une autre stratégie l’accorde."
+  },
+  "SC300-AUT-019": {
+    "question": "Une application doit limiter la session après vérification de la conformité de l’appareil. Quel ordre Entra suit-il ?",
+    "optionA": "Session puis octroi",
+    "optionB": "Les deux en parallèle",
+    "optionC": "Octroi puis session",
+    "optionD": "Session puis attribution",
+    "explanation": "Entra applique les contrôles de session après satisfaction des conditions d’octroi."
+  },
+  "SC300-AUT-020": {
+    "question": "L’octroi exige soit la MFA, soit la conformité. Quelle logique sélectionner ?",
+    "optionA": "Exiger tous les contrôles",
+    "optionB": "Appliquer deux stratégies distinctes",
+    "optionC": "Utiliser deux stratégies en mode rapport seul",
+    "optionD": "Exiger un des contrôles",
+    "explanation": "Le réglage OU accepte l’un ou l’autre des contrôles sélectionnés. Le réglage ET par défaut exigerait les deux."
+  },
+  "SC300-AUT-021": {
+    "question": "Entra authentifie un employé avec Windows Hello Entreprise. Quelle condition d’octroi est ainsi directement remplie ?",
+    "optionA": "MFA",
+    "optionB": "Conformité de l’appareil",
+    "optionC": "Jonction hybride",
+    "optionD": "Protection des applications",
+    "explanation": "Windows Hello Entreprise satisfait à l’exigence de MFA de l’accès conditionnel."
+  },
+  "SC300-AUT-022": {
+    "question": "Un portable Windows conforme échoue au contrôle d’appareil dans Edge InPrivate. Comment l’accès conditionnel le classe-t-il ?",
+    "optionA": "Conforme",
+    "optionB": "Non conforme",
+    "optionC": "Uniquement joint de façon hybride",
+    "optionD": "Uniquement inscrit",
+    "explanation": "Sous Windows, Edge InPrivate est considéré comme non conforme pour le contrôle de conformité des appareils."
+  },
+  "SC300-AUT-023": {
+    "question": "Un responsable veut qu’une application limite l’accès selon les informations d’appareil fournies par Entra. Quel contrôle de session convient ?",
+    "optionA": "Fréquence de connexion",
+    "optionB": "Session de navigateur persistante",
+    "optionC": "Restrictions appliquées par l’application",
+    "optionD": "Force d’authentification",
+    "explanation": "Les restrictions appliquées par l’application transmettent les informations de l’appareil aux applications compatibles."
+  },
+  "SC300-AUT-024": {
+    "question": "Une application financière doit redemander une authentification au bout de quatre heures. Quel contrôle règle ce délai ?",
+    "optionA": "Protection des applications",
+    "optionB": "Persistance de session",
+    "optionC": "Filtrage des appareils",
+    "optionD": "Fréquence de connexion",
+    "explanation": "La fréquence de connexion détermine quand Entra redemande une authentification. La persistance concerne la réouverture du navigateur."
+  },
+  "SC300-AUT-025": {
+    "question": "Les employés doivent rester connectés à la réouverture du navigateur. Quel réglage le permet ?",
+    "optionA": "Session persistante",
+    "optionB": "Fréquence de connexion",
+    "optionC": "Protection des jetons",
+    "optionD": "Restrictions d’application",
+    "explanation": "La persistance conserve la session entre deux démarrages du navigateur. La fréquence de connexion fixe le moment de la prochaine authentification."
+  },
+  "SC300-AUT-026": {
+    "question": "Une équipe veut évaluer un blocage envisagé sur des connexions réelles sans refuser l’accès. Quel état convient ?",
+    "optionA": "Désactivé",
+    "optionB": "Rapport uniquement",
+    "optionC": "Activé",
+    "optionD": "Appliqué",
+    "explanation": "En mode rapport uniquement, les stratégies consignent leurs résultats dans les détails de connexion sans être appliquées."
+  },
+  "SC300-AUT-027": {
+    "question": "Un employé remplit les conditions d’un blocage simulé. Quel résultat cette stratégie affiche-t-elle en mode rapport uniquement ?",
+    "optionA": "Non appliquée",
+    "optionB": "Réussite",
+    "optionC": "Échec",
+    "optionD": "Action de l’utilisateur requise",
+    "explanation": "Comme le blocage refuserait l’accès, la simulation enregistre un échec sans imposer ce refus."
+  },
+  "SC300-AUT-028": {
+    "question": "Une stratégie simulée demanderait une MFA. Quel résultat en mode rapport uniquement indique que cette étape manque ?",
+    "optionA": "Non appliquée",
+    "optionB": "Échec",
+    "optionC": "Réussite",
+    "optionD": "Action de l’utilisateur requise",
+    "explanation": "Une demande de MFA exigerait une action de l’utilisateur. Le mode rapport uniquement enregistre ce résultat sans présenter la demande."
+  },
+  "SC300-AUT-029": {
+    "question": "Une stratégie exclut explicitement Priya. Quel résultat doit apparaître pour sa connexion en mode rapport uniquement ?",
+    "optionA": "Non appliquée",
+    "optionB": "Échec",
+    "optionC": "Réussite",
+    "optionD": "Interrompue",
+    "explanation": "L’exclusion empêche la stratégie de s’appliquer. Une réussite signifierait que les conditions et les contrôles sont satisfaits."
+  },
+  "SC300-AUT-030": {
+    "question": "Un administrateur sélectionne la conformité et la MFA sans modifier l’opérateur d’octroi. Que faut-il pour respecter la stratégie ?",
+    "optionA": "L’une ou l’autre",
+    "optionB": "La MFA et la conformité",
+    "optionC": "La conformité seule",
+    "optionD": "La MFA seule",
+    "explanation": "L’opérateur par défaut exige de satisfaire à tous les contrôles d’octroi sélectionnés."
+  },
+  "SC300-AUT-031": {
+    "question": "Le service informatique demande à un employé de se connecter sous une stratégie simulée. Où consulter son évaluation ?",
+    "optionA": "Historique d’approvisionnement",
+    "optionB": "Détails du journal d’audit",
+    "optionC": "Détails du journal des connexions",
+    "optionD": "Résultats des révisions d’accès",
+    "explanation": "Dans les détails de connexion, l’onglet Rapport uniquement montre les évaluations des stratégies simulées."
+  },
+  "SC300-AUT-032": {
+    "question": "Quel contrôle d’octroi applicable met fin à l’évaluation de l’accès conditionnel avant toute demande supplémentaire ?",
+    "optionA": "Exiger la MFA",
+    "optionB": "Exiger la conformité",
+    "optionC": "Exiger un changement de mot de passe",
+    "optionD": "Bloquer l’accès",
+    "explanation": "Un blocage actif interrompt l’accès avant qu’Entra demande de satisfaire à d’autres contrôles d’octroi."
+  },
+  "SC300-AUT-033": {
+    "question": "Une analyste confirme un faux positif. Quel rôle le moins privilégié permet d’écarter le risque utilisateur ?",
+    "optionA": "Opérateur de sécurité",
+    "optionB": "Lecteur de sécurité",
+    "optionC": "Administrateur de sécurité",
+    "optionD": "Lecteur général",
+    "explanation": "Opérateur de sécurité est le rôle le moins privilégié permettant d’écarter un risque utilisateur."
+  },
+  "SC300-AUT-034": {
+    "question": "Une connexion à risque déclenche une stratégie MFA. Qu’est-ce qui peut corriger ce risque pendant la connexion ?",
+    "optionA": "Inscription de l’appareil",
+    "optionB": "MFA réussie",
+    "optionC": "Consentement de l’administrateur",
+    "optionD": "Déverrouillage du compte",
+    "explanation": "Une MFA réussie peut corriger le risque de connexion dans le cadre d’une stratégie MFA fondée sur le risque."
+  },
+  "SC300-AUT-035": {
+    "question": "Un utilisateur à risque connaît son mot de passe actuel. Quel contrôle d’octroi peut imposer une correction sécurisée de ses identifiants ?",
+    "optionA": "Exiger la conformité",
+    "optionB": "Exiger la jonction hybride",
+    "optionC": "Exiger un changement de mot de passe",
+    "optionD": "Exiger la protection des applications",
+    "explanation": "Exiger le changement de mot de passe dans une stratégie de risque utilisateur déclenche une procédure sécurisée de changement de mot de passe."
+  },
+  "SC300-AUT-036": {
+    "question": "Le personnel laisse des connexions à risque sans résolution. Sur quelle évaluation du compte cela peut-il influer ?",
+    "optionA": "Confiance dans l’appareil",
+    "optionB": "Consentement à l’application",
+    "optionC": "Éligibilité au groupe",
+    "optionD": "Risque utilisateur",
+    "explanation": "Un risque de connexion non résolu contribue au risque utilisateur."
+  },
+  "SC300-AUT-037": {
+    "question": "Un identifiant de session reste valide bien plus longtemps que prévu et semble avoir été réutilisé. Quelle alerte correspond ?",
+    "optionA": "Jeton anormal",
+    "optionB": "Déplacement impossible",
+    "optionC": "Adresse IP anonyme",
+    "optionD": "Adresse IP malveillante",
+    "explanation": "Entra examine les jetons de session et d’actualisation pour détecter des caractéristiques inhabituelles comme la durée de vie. Une anomalie peut signaler un rejeu même sans déplacement."
+  },
+  "SC300-AUT-038": {
+    "question": "Des identifiants de compte valides apparaissent dans une fuite de données connue. Quelle détection examiner ?",
+    "optionA": "Déplacement atypique",
+    "optionB": "Fuite d’identifiants",
+    "optionC": "Jeton anormal",
+    "optionD": "Navigateur suspect",
+    "explanation": "La détection repose sur la présence d’identifiants valides dans les données divulguées. Une connexion suspecte ne suffit pas à l’établir."
+  },
+  "SC300-AUT-039": {
+    "question": "Une connexion diffère des habitudes de l’utilisateur en matière d’appareil et de réseau. Quelle détection compare ces caractéristiques ?",
+    "optionA": "Fuite d’identifiants",
+    "optionB": "Pulvérisation de mots de passe",
+    "optionC": "Propriétés de connexion inhabituelles",
+    "optionD": "Adresse IP anonyme",
+    "explanation": "Entra compare l’appareil, le navigateur et le réseau à ceux des connexions antérieures. Un changement peut être inhabituel pour cet utilisateur même si l’adresse IP est inoffensive."
+  },
+  "SC300-AUT-040": {
+    "question": "Quelle détection de risque de connexion est classée hors connexion dans le tableau de décembre 2026 d’Entra ID Protection ?",
+    "optionA": "Déplacement atypique",
+    "optionB": "Adresse IP anonyme",
+    "optionC": "Approbation suspecte d’une authentification MFA",
+    "optionD": "Déplacement impossible",
+    "explanation": "Le déplacement impossible est détecté hors connexion, tandis que le déplacement atypique est détecté en temps réel."
+  },
+  "SC300-AUT-041": {
+    "question": "Un proxy inverse malveillant a intercepté une session de connexion. Quelle détection de risque décrit précisément ce cas ?",
+    "optionA": "Attaque par interposition",
+    "optionB": "Pulvérisation de mots de passe",
+    "optionC": "Fuite d’identifiants",
+    "optionD": "Propriétés de connexion inhabituelles",
+    "explanation": "Un proxy inverse malveillant peut intercepter les identifiants et les jetons émis pendant l’authentification. Entra identifie ce scénario comme une attaque par interposition."
+  },
+  "SC300-AUT-042": {
+    "question": "Un lecteur de sécurité doit écarter des alertes utilisateur dont le caractère bénin est confirmé. Quelle élévation minimale de rôle convient ?",
+    "optionA": "Administrateur de sécurité",
+    "optionB": "Opérateur de sécurité",
+    "optionC": "Administrateur général",
+    "optionD": "Lecteur général",
+    "explanation": "Opérateur de sécurité est le rôle le moins privilégié permettant d’écarter le risque utilisateur."
+  },
+  "SC300-AUT-043": {
+    "question": "Un employé résout un risque de connexion en réussissant la MFA. Quel est le nouvel état du risque ?",
+    "optionA": "Écarté",
+    "optionB": "À risque",
+    "optionC": "Corrigé",
+    "optionD": "Confirmé sans risque",
+    "explanation": "Lorsque la MFA résout le risque de connexion, son état devient Corrigé."
+  },
+  "SC300-AUT-044": {
+    "question": "Une équipe de sécurité veut une alerte de déplacement en temps réel. Quelle détection convient selon le tableau des risques Entra de décembre 2026 ?",
+    "optionA": "Déplacement impossible",
+    "optionB": "Nouveau pays",
+    "optionC": "Adresse IP malveillante",
+    "optionD": "Déplacement atypique",
+    "explanation": "Microsoft classe le déplacement atypique parmi les détections en temps réel et le déplacement impossible parmi les détections hors connexion."
+  },
+  "SC300-AUT-045": {
+    "question": "Un client correspond aux trois types de trafic Global Secure Access. Quel profil est examiné en premier ?",
+    "optionA": "Microsoft",
+    "optionB": "Privé",
+    "optionC": "Internet",
+    "optionD": "Celui de priorité la plus basse",
+    "explanation": "Le service examine d’abord le trafic Microsoft, puis le trafic privé et enfin le trafic Internet. Le profil le plus large passe en dernier."
+  },
+  "SC300-AUT-046": {
+    "question": "Deux profils du même type correspondent à un appareil. Comment le client tranche-t-il ?",
+    "optionA": "Date de création",
+    "optionB": "Priorité du profil",
+    "optionC": "Règles combinées",
+    "optionD": "Date d’attribution",
+    "explanation": "Si plusieurs profils d’un type de trafic correspondent, le client retient le profil correspondant de priorité la plus élevée."
+  },
+  "SC300-AUT-047": {
+    "question": "Un administrateur veut acheminer Exchange par le tunnel tout en laissant Teams le contourner. Où configurer cette répartition ?",
+    "optionA": "Profil Internet",
+    "optionB": "Profil privé",
+    "optionC": "Profil Microsoft",
+    "optionD": "Groupe de connecteurs",
+    "explanation": "Le profil Microsoft permet de choisir le transfert ou le contournement pour chaque charge de travail parmi Teams, SharePoint Online et Exchange Online."
+  },
+  "SC300-AUT-048": {
+    "question": "Une agence veut protéger le trafic Microsoft sans agents sur les postes. Que configurer ?",
+    "optionA": "Connecteur de réseau privé",
+    "optionB": "Confiance de fédération du site",
+    "optionC": "Connecteur de proxy d’application",
+    "optionD": "Connexion réseau à distance",
+    "explanation": "Le trafic Microsoft peut atteindre le service par une connexion réseau à distance ou par le client."
+  },
+  "SC300-AUT-049": {
+    "question": "Une entreprise définit des destinations internes dans Accès rapide. Quel profil de transfert les prend en charge ?",
+    "optionA": "Accès privé",
+    "optionB": "Accès Internet",
+    "optionC": "Trafic Microsoft",
+    "optionD": "SaaS public",
+    "explanation": "Les profils privés acheminent le trafic vers les ressources définies par Accès rapide et les applications d’entreprise d’Accès privé."
+  },
+  "SC300-AUT-050": {
+    "question": "Les appareils de terrain ont besoin d’applications internes différentes de celles des appareils de bureau. Quelle configuration convient ?",
+    "optionA": "Profils Internet personnalisés",
+    "optionB": "Profils Accès privé personnalisés",
+    "optionC": "Profil Microsoft par défaut",
+    "optionD": "Profil Internet par défaut",
+    "explanation": "Les profils Accès privé personnalisés permettent de distinguer les ensembles d’applications par utilisateur ou par appareil."
+  },
+  "SC300-AUT-051": {
+    "question": "Les sites publics sont couverts, mais le trafic Exchange Online manque. Quel profil complète le profil Internet ?",
+    "optionA": "Profil privé",
+    "optionB": "Accès rapide",
+    "optionC": "Profil Microsoft",
+    "optionD": "Segment d’application",
+    "explanation": "Le profil Internet exclut les destinations couvertes par le profil Microsoft."
+  },
+  "SC300-AUT-052": {
+    "question": "Accès rapide dispose d’un profil de transfert. Quel agent doit fonctionner dans son groupe de connecteurs ?",
+    "optionA": "Agent d’approvisionnement",
+    "optionB": "Agent d’authentification directe",
+    "optionC": "Client Global Secure Access",
+    "optionD": "Connecteur de réseau privé",
+    "explanation": "Accès rapide exige le profil privé et un groupe de connecteurs doté d’un connecteur de réseau privé actif."
+  },
+  "SC300-AUT-053": {
+    "question": "Une entreprise publie un hôte interne via Accès rapide. Qu’est-ce qui distingue deux services à cette adresse ?",
+    "optionA": "Ports et protocole",
+    "optionB": "Locataire et utilisateur",
+    "optionC": "Sous-réseau et identité",
+    "optionD": "Région et appareil",
+    "explanation": "Les segments d’Accès rapide peuvent cibler des noms de domaine complets ou des adresses IP en précisant les ports et le protocole."
+  },
+  "SC300-AUT-054": {
+    "question": "Le trafic ne correspond à aucune règle Microsoft. Quel type de profil Global Secure Access évalue-t-il ensuite ?",
+    "optionA": "Accès Internet",
+    "optionB": "Accès privé",
+    "optionC": "Profil de secours Microsoft",
+    "optionD": "Contournement global",
+    "explanation": "Le service examine les règles Microsoft, puis les règles privées et enfin les règles Internet."
+  },
+  "SC300-AUT-055": {
+    "question": "Un télétravailleur n’a pas de connexion au réseau de l’agence. Que peut-il utiliser pour transférer le trafic Microsoft depuis son poste ?",
+    "optionA": "Proxy AD FS",
+    "optionB": "Connecteur de réseau privé",
+    "optionC": "Client Global Secure Access",
+    "optionD": "Agent Cloud Sync",
+    "explanation": "Le client peut transférer directement le trafic Microsoft sans connexion au réseau de l’agence."
+  },
+  "SC300-AUT-056": {
+    "question": "Un service privé change d’adresse mais garde son nom DNS. Quelle destination utiliser dans Accès rapide ?",
+    "optionA": "Adresse IPv4",
+    "optionB": "Plage IP",
+    "optionC": "Sous-réseau",
+    "optionD": "Nom de domaine complet (FQDN)",
+    "explanation": "Accès rapide accepte un nom de domaine complet, ce qui évite d’avoir besoin d’une adresse IP fixe."
+  },
+  "SC300-APP-001": {
+    "question": "Une machine virtuelle doit accéder au stockage sans gérer d’identifiants. Que peut lui attribuer Azure à cette fin ?",
+    "optionA": "Identité managée",
+    "optionB": "Inscription d’appareil",
+    "optionC": "Modèle de rôle d’annuaire",
+    "optionD": "Mot de passe d’application",
+    "explanation": "Les identités managées permettent aux ressources de calcul Azure d’accéder aux ressources en aval sans stocker de secrets d’application."
+  },
+  "SC300-APP-002": {
+    "question": "Une machine virtuelle dotée de sa propre identité attribuée par le système est supprimée. Que devient le principal de service associé ?",
+    "optionA": "Il devient attribué par l’utilisateur",
+    "optionB": "Azure le supprime",
+    "optionC": "Il reste désactivé",
+    "optionD": "Azure le réattribue",
+    "explanation": "Azure lie ce principal de service au cycle de vie de la machine virtuelle. Sa suppression entraîne celle de son identité attribuée par le système."
+  },
+  "SC300-APP-003": {
+    "question": "Trois réplicas ont besoin d’une même identité Azure indépendante de chacun d’eux. Quel type convient ?",
+    "optionA": "Attribuée par le système",
+    "optionB": "Joint de façon hybride",
+    "optionC": "Attribuée par l’utilisateur",
+    "optionD": "Appareil inscrit",
+    "explanation": "Une identité attribuée par l’utilisateur existe indépendamment des ressources de calcul. Plusieurs réplicas peuvent la partager."
+  },
+  "SC300-APP-004": {
+    "question": "Une autorisation de base de données doit exister avant le déploiement d’une machine virtuelle. Que créer en premier ?",
+    "optionA": "Identité attribuée par le système",
+    "optionB": "Extension de machine virtuelle",
+    "optionC": "Inscription de la machine comme appareil",
+    "optionD": "Identité attribuée par l’utilisateur",
+    "explanation": "L’identité attribuée par l’utilisateur existe avant le déploiement et peut recevoir un rôle à l’avance. Celle attribuée par le système est créée avec la machine virtuelle."
+  },
+  "SC300-APP-005": {
+    "question": "Un pool crée rapidement des machines virtuelles temporaires. Quelle identité Microsoft recommande-t-il ?",
+    "optionA": "Identité attribuée par l’utilisateur",
+    "optionB": "Identité attribuée par le système",
+    "optionC": "Identité d’appareil",
+    "optionD": "Compte d’utilisateur fédéré",
+    "explanation": "Réutiliser une identité attribuée par l’utilisateur réduit le nombre d’objets créés dans l’annuaire. Un afflux d’identités attribuées par le système peut atteindre les limites de création."
+  },
+  "SC300-APP-006": {
+    "question": "Les auditeurs doivent distinguer les serveurs par les identités des journaux. Quelle architecture Microsoft recommande-t-il ?",
+    "optionA": "Une identité par région attribuée par l’utilisateur",
+    "optionB": "Une identité par serveur attribuée par le système",
+    "optionC": "Une identité par cluster attribuée par le système",
+    "optionD": "Une identité par service attribuée par l’utilisateur",
+    "explanation": "Microsoft recommande les identités attribuées par le système pour distinguer les ressources individuelles dans les journaux d’audit."
+  },
+  "SC300-APP-007": {
+    "question": "Une identité managée rejoint un groupe, mais l’accès échoue encore plusieurs heures après. Quelle explication est plausible ?",
+    "optionA": "Retard de réécriture des mots de passe",
+    "optionB": "Cookies de session du navigateur",
+    "optionC": "Jetons en cache",
+    "optionD": "Expiration de l’attribution utilisateur",
+    "explanation": "Azure met en cache les jetons des identités managées. Un ancien jeton peut refléter pendant des heures les appartenances antérieures aux groupes."
+  },
+  "SC300-APP-008": {
+    "question": "Les modifications d’appartenance aux groupes d’une identité managée prennent trop de temps. Quelle solution Microsoft recommande-t-il ?",
+    "optionA": "Droits par groupe pour une identité système",
+    "optionB": "Groupes imbriqués pour les identités attribuées par l’utilisateur",
+    "optionC": "Groupes dynamiques pour les identités système",
+    "optionD": "Droits directs pour une identité attribuée par l’utilisateur",
+    "explanation": "Accordez les autorisations directement à une identité attribuée par l’utilisateur pour éviter d’attendre la mise à jour des appartenances aux groupes."
+  },
+  "SC300-APP-009": {
+    "question": "Malgré la présence d’un principal de service, quel objet Entra manque à une identité managée ?",
+    "optionA": "Objet application",
+    "optionB": "ID d’objet du principal",
+    "optionC": "Identité d’annuaire",
+    "optionD": "Enregistrement du principal de service",
+    "explanation": "Entra représente cette identité par un principal de service spécial. À la différence d’une application inscrite, elle n’a pas d’objet application lié."
+  },
+  "SC300-APP-010": {
+    "question": "Une application utilise une identité managée. Comment son développeur doit-il récupérer le secret de l’identité ?",
+    "optionA": "L’exporter depuis Key Vault",
+    "optionB": "Aucune récupération nécessaire",
+    "optionC": "Le lire dans le manifeste",
+    "optionD": "Le copier lors de l’attribution",
+    "explanation": "Les développeurs n’ont pas accès aux identifiants de l’identité managée. Azure les gère pour l’application."
+  },
+  "SC300-APP-011": {
+    "question": "Des utilisateurs appartiennent à un sous-groupe d’un groupe affecté à une application. Quel accès obtiennent-ils par ce biais ?",
+    "optionA": "Affectation directe à l’application",
+    "optionB": "Accès après synchronisation",
+    "optionC": "Aucun accès par imbrication",
+    "optionD": "Rôle par défaut hérité",
+    "explanation": "L’affectation d’un groupe ne se propage pas aux groupes imbriqués. Le seul sous-groupe ne donne aucun accès à cette application."
+  },
+  "SC300-APP-012": {
+    "question": "Un opérateur affecte des groupes à des applications d’entreprise. Quel niveau Entra ID minimal le permet ?",
+    "optionA": "Gratuit",
+    "optionB": "P2",
+    "optionC": "Module complémentaire de gouvernance seul",
+    "optionD": "P1",
+    "explanation": "L’affectation d’applications par groupe exige Entra ID P1 ou P2. P1 est le niveau minimal admissible."
+  },
+  "SC300-APP-013": {
+    "question": "Des télétravailleurs ont besoin d’une application web interne via Entra. Quel service peut la publier ?",
+    "optionA": "Proxy d’application Entra",
+    "optionB": "Authentification directe",
+    "optionC": "Synchronisation inter-locataires",
+    "optionD": "Authentification unique transparente",
+    "explanation": "Le proxy d’application fournit un accès distant aux applications web internes."
+  },
+  "SC300-APP-014": {
+    "question": "Le proxy d’application utilise la préauthentification. Que devient une requête sans jeton valide ?",
+    "optionA": "Envoyée pour validation locale",
+    "optionB": "Bloquée avant le transfert",
+    "optionC": "Transmise à un connecteur de secours",
+    "optionD": "Dirigée vers une autre application",
+    "explanation": "Avec la préauthentification, le proxy d’application bloque toute requête sans jeton valide avant son entrée sur le réseau."
+  },
+  "SC300-APP-015": {
+    "question": "Un pare-feu bloque les communications entrantes non sollicitées. Comment les connecteurs de réseau privé joignent-ils le service proxy ?",
+    "optionA": "Connexions entrantes",
+    "optionB": "Tunnel de gestion entrant",
+    "optionC": "Connexions sortantes",
+    "optionD": "Écouteur public sur chaque application",
+    "explanation": "Les connecteurs de réseau privé installés sur les serveurs Windows internes établissent des connexions sortantes."
+  },
+  "SC300-APP-016": {
+    "question": "Deux bureaux hébergent des applications différentes. Quel élément associe chaque application au bon ensemble d’agents proxy ?",
+    "optionA": "Unité administrative",
+    "optionB": "Profil de transfert du trafic",
+    "optionC": "Emplacement réseau nommé",
+    "optionD": "Groupe de connecteurs",
+    "explanation": "Un groupe de connecteurs achemine le trafic d’applications précises via les connecteurs choisis pour répartir la charge et assurer la disponibilité."
+  },
+  "SC300-APP-017": {
+    "question": "Combien de connecteurs au minimum Microsoft recommande-t-il par groupe de proxy d’application pour la haute disponibilité ?",
+    "optionA": "Deux connecteurs",
+    "optionB": "Un connecteur",
+    "optionC": "Trois connecteurs",
+    "optionD": "Quatre connecteurs",
+    "explanation": "Microsoft recommande au moins deux connecteurs par groupe pour assurer la haute disponibilité."
+  },
+  "SC300-APP-018": {
+    "question": "Un employé ne peut pas accorder les autorisations demandées par une application. Quelle fonctionnalité transmet sa demande aux réviseurs ?",
+    "optionA": "Renouvellement du package d’accès",
+    "optionB": "Workflow de consentement administrateur",
+    "optionC": "Obligation d’affecter les utilisateurs",
+    "optionD": "Stratégie de certification d’application",
+    "explanation": "Le workflow de consentement administrateur permet aux utilisateurs de demander une approbation quand ils ne peuvent pas donner leur consentement."
+  },
+  "SC300-APP-019": {
+    "question": "Un réviseur désigné ne peut pas accorder les autorisations demandées. Que lui confère sa seule désignation ?",
+    "optionA": "Droit de consentir pour tout le locataire",
+    "optionB": "Propriété de l’application",
+    "optionC": "Aucun nouveau privilège",
+    "optionD": "Rôle d’annuaire temporaire",
+    "explanation": "Les réviseurs doivent disposer du droit d’accorder le consentement indépendamment de leur désignation dans le workflow."
+  },
+  "SC300-APP-020": {
+    "question": "Une analyste doit examiner les autorisations des principaux de service du locataire. Quelle page ouvrir ?",
+    "optionA": "Inscriptions d’applications",
+    "optionB": "Méthodes d’authentification",
+    "optionC": "Paramètres de collaboration externe",
+    "optionD": "Applications d’entreprise",
+    "explanation": "La page Applications d’entreprise permet de gérer les principaux de service du locataire et leurs autorisations."
+  },
+  "SC300-APP-021": {
+    "question": "Un client accorde le consentement administrateur à une application multilocataire. Que voit-on apparaître dans son annuaire ?",
+    "optionA": "Principal de service",
+    "optionB": "Copie de l’inscription",
+    "optionC": "Identité managée",
+    "optionD": "Identifiant fédéré",
+    "explanation": "Après consentement administrateur, chaque locataire utilisant l’application multilocataire possède son propre principal de service."
+  },
+  "SC300-APP-022": {
+    "question": "Un connecteur tombe en panne pendant qu’il dessert une application. Quels autres connecteurs sont prévus pour partager la charge ?",
+    "optionA": "Tous ceux du locataire",
+    "optionB": "Les autres de son groupe",
+    "optionC": "Les agents du même sous-réseau",
+    "optionD": "Tous les agents de sa région",
+    "explanation": "Les connecteurs d’un groupe fonctionnent ensemble pour répartir la charge et assurer la disponibilité."
+  },
+  "SC300-APP-023": {
+    "question": "Une demande de consentement entre dans le workflow configuré. Comment les réviseurs sont-ils avertis ?",
+    "optionA": "Par une alerte PIM",
+    "optionB": "Par SMS",
+    "optionC": "Par courriel",
+    "optionD": "Par une invite de connexion",
+    "explanation": "Le workflow envoie un courriel aux réviseurs désignés lorsqu’un utilisateur demande une approbation."
+  },
+  "SC300-APP-024": {
+    "question": "Deux locataires clients consentent à utiliser la même application d’un éditeur. Quel objet diffère entre eux ?",
+    "optionA": "Objet application d’origine",
+    "optionB": "Inscription de l’éditeur",
+    "optionC": "Objet de l’annuaire d’origine",
+    "optionD": "Principal de service local",
+    "explanation": "Chaque annuaire client conserve un principal de service local qui représente sa propre utilisation de l’application."
+  },
+  "SC300-APP-025": {
+    "question": "Un service multilocataire a des clients dans le monde entier. Quel annuaire contient l’objet d’inscription initial ?",
+    "optionA": "Locataire d’origine",
+    "optionB": "Premier locataire client",
+    "optionC": "Chaque locataire ayant consenti",
+    "optionD": "Dernier locataire client",
+    "explanation": "L’objet application réside dans le locataire d’origine."
+  },
+  "SC300-APP-026": {
+    "question": "Un processus automatisé crée une application via Microsoft Graph. Quel objet nécessite encore une demande de création distincte ?",
+    "optionA": "Définition de l’application",
+    "optionB": "Principal de service",
+    "optionC": "Objet d’inscription d’application",
+    "optionD": "Annuaire de l’éditeur",
+    "explanation": "Lorsqu’on crée un objet application avec Graph, le principal de service local nécessite une étape supplémentaire. L’inscription via le portail crée les deux ensemble."
+  },
+  "SC300-APP-027": {
+    "question": "Une équipe doit suspendre l’émission de jetons tout en conservant les deux objets de l’application. Quelle action convient ?",
+    "optionA": "Supprimer son inscription",
+    "optionB": "Supprimer le principal de service",
+    "optionC": "Désactiver l’application",
+    "optionD": "Renouveler un certificat client",
+    "explanation": "La désactivation empêche l’émission de nouveaux jetons tout en conservant l’objet application et le principal de service."
+  },
+  "SC300-APP-028": {
+    "question": "Un employé accorde l’autorisation déléguée Files.Read.All. Quels documents l’application peut-elle lire en son nom ?",
+    "optionA": "Tous les fichiers du locataire",
+    "optionB": "Les fichiers appartenant à l’application",
+    "optionC": "Les fichiers créés par l’utilisateur",
+    "optionD": "Les fichiers que l’utilisateur peut lire",
+    "explanation": "Les autorisations déléguées respectent les droits de l’utilisateur connecté. Files.Read.All exclut donc les fichiers qu’il ne peut pas lire."
+  },
+  "SC300-APP-029": {
+    "question": "Une tâche planifiée appelle une API sans utilisateur connecté. Quel modèle d’autorisation convient ?",
+    "optionA": "Autorisations d’application",
+    "optionB": "Autorisations déléguées",
+    "optionC": "Attribution de rôle d’annuaire",
+    "optionD": "Emprunt d’identité utilisateur",
+    "explanation": "Aucun utilisateur ne délègue de droits. La tâche exige des autorisations d’application accordées au client lui-même."
+  },
+  "SC300-APP-030": {
+    "question": "Un service en arrière-plan dispose de Files.Read.All dans Graph comme autorisation d’application. Que peut-il lire ?",
+    "optionA": "Fichiers personnels de l’opérateur",
+    "optionB": "Fichiers de tout le locataire",
+    "optionC": "Fichiers créés par l’application",
+    "optionD": "Fichiers partagés avec son propriétaire",
+    "explanation": "L’autorisation d’application Files.Read.All permet de lire les fichiers du locataire via Graph sans utilisateur connecté."
+  },
+  "SC300-APP-031": {
+    "question": "Un développeur définit un rôle Auditeur pour une API. Où le déclarer ?",
+    "optionA": "Affectation à l’application d’entreprise",
+    "optionB": "Catalogue des rôles du locataire",
+    "optionC": "Inscription de l’API",
+    "optionD": "Paramètres d’appareil du client",
+    "explanation": "Les rôles d’application sont définis dans l’inscription de l’application."
+  },
+  "SC300-APP-032": {
+    "question": "Un principal de service reçoit un rôle d’application via son appartenance à un groupe. Qu’ajoute cette attribution à son jeton ?",
+    "optionA": "Le nom du groupe comme rôle",
+    "optionB": "La valeur du rôle attribué",
+    "optionC": "Une étendue d’autorisation déléguée",
+    "optionD": "Aucune revendication roles",
+    "explanation": "L’attribution d’un rôle d’application à un principal de service via un groupe ne lui donne pas de revendication roles."
+  },
+  "SC300-APP-033": {
+    "question": "Un rôle d’application doit accepter les principaux de service. Quel champ le détermine ?",
+    "optionA": "Types de membres autorisés",
+    "optionB": "Nom d’affichage du rôle",
+    "optionC": "URI d’ID d’application",
+    "optionD": "Types de comptes pris en charge",
+    "explanation": "Le champ Types de membres autorisés détermine si des utilisateurs ou des applications peuvent recevoir le rôle."
+  },
+  "SC300-APP-034": {
+    "question": "Le code attend Invoice.Read dans un jeton. Quelle propriété du rôle d’application doit correspondre à cette chaîne ?",
+    "optionA": "Description",
+    "optionB": "Valeur",
+    "optionC": "Nom d’affichage",
+    "optionD": "Identifiant",
+    "explanation": "La valeur du rôle d’application doit correspondre à la chaîne attendue par le code dans la revendication roles."
+  },
+  "SC300-APP-035": {
+    "question": "Une URL de rappel web en production utilise un domaine public. Quel schéma d’URI le développeur doit-il préciser ?",
+    "optionA": "HTTP",
+    "optionB": "FTP",
+    "optionC": "HTTPS",
+    "optionD": "MSAL",
+    "explanation": "En production, les URI de redirection web en dehors de localhost exigent HTTPS."
+  },
+  "SC300-APP-036": {
+    "question": "La connexion échoue avec AADSTS50011 après un changement de majuscules dans le chemin de rappel. Quel paramètre vérifier ?",
+    "optionA": "URI d’ID d’application",
+    "optionB": "Domaine de l’éditeur",
+    "optionC": "Étendues déléguées",
+    "optionD": "URI de redirection",
+    "explanation": "Entra compare la casse du chemin de rappel à celle des URI de redirection inscrits. Un écart peut provoquer l’erreur AADSTS50011."
+  },
+  "SC300-APP-037": {
+    "question": "Un client a reçu un large droit de lecture par délégation. Quels droits limitent encore l’accès aux documents ?",
+    "optionA": "Ceux de l’utilisateur connecté",
+    "optionB": "Ceux du propriétaire de l’application",
+    "optionC": "Ceux de l’administrateur ayant consenti",
+    "optionD": "Ceux de l’éditeur",
+    "explanation": "Les autorisations de l’utilisateur limitent toujours l’accès délégué, même si la délégation est étendue."
+  },
+  "SC300-APP-038": {
+    "question": "Un développeur saisit une espace dans un champ de rôle d’application utilisé par le code. Quel champ la refuse ?",
+    "optionA": "Description",
+    "optionB": "Valeur",
+    "optionC": "Nom d’affichage",
+    "optionD": "Nom de l’éditeur",
+    "explanation": "La valeur du rôle figure dans la revendication roles et ne peut pas contenir d’espaces."
+  },
+  "SC300-APP-039": {
+    "question": "Une analyste veut évaluer l’utilisation des applications SaaS à partir des journaux du proxy. Quelle fonctionnalité de Defender for Cloud Apps convient ?",
+    "optionA": "Contrôles de session",
+    "optionB": "Gouvernance des applications",
+    "optionC": "Cloud Discovery",
+    "optionD": "Informations sur l’accès conditionnel",
+    "explanation": "Cloud Discovery compare les journaux de trafic au catalogue de Defender for Cloud Apps pour évaluer les risques des applications."
+  },
+  "SC300-APP-040": {
+    "question": "Une analyste charge manuellement les journaux du pare-feu de la veille. Quel rapport de découverte convient ?",
+    "optionA": "Rapport continu",
+    "optionB": "Autorisations OAuth",
+    "optionC": "Évaluation de la configuration",
+    "optionD": "Instantané",
+    "explanation": "Un instantané analyse un chargement ponctuel de journaux. La découverte continue reçoit un flux de journaux transférés."
+  },
+  "SC300-APP-041": {
+    "question": "Une passerelle transfère quotidiennement les journaux réseau. Quel rapport suit l’évolution de l’utilisation des applications ?",
+    "optionA": "Découverte continue",
+    "optionB": "Découverte par instantané",
+    "optionC": "Analyse ponctuelle des risques",
+    "optionD": "Export de l’inventaire des applications",
+    "explanation": "Les rapports continus analysent les journaux réseau transférés au fil du temps."
+  },
+  "SC300-APP-042": {
+    "question": "Le personnel peut utiliser un navigateur, mais pas le client natif Dropbox. Quelle stratégie Defender doit bloquer ce client ?",
+    "optionA": "Stratégie de session",
+    "optionB": "Stratégie d’accès",
+    "optionC": "Stratégie d’inspection des fichiers",
+    "optionD": "Stratégie de découverte des applications",
+    "explanation": "Une stratégie d’accès peut refuser l’entrée à un client précis. Les contrôles de session régissent les actions une fois l’accès accordé."
+  },
+  "SC300-APP-043": {
+    "question": "Les employés peuvent ouvrir OneDrive sans pouvoir enregistrer de fichiers sensibles localement. Quel contrôle Defender convient ?",
+    "optionA": "Règle de découverte des applications",
+    "optionB": "Stratégie d’accès",
+    "optionC": "Stratégie de session",
+    "optionD": "Stratégie d’application OAuth",
+    "explanation": "Les contrôles de session peuvent bloquer le téléchargement de données sensibles en laissant l’application ouverte. Un blocage de l’accès empêcherait toute entrée."
+  },
+  "SC300-APP-044": {
+    "question": "Hors d’Edge, l’adresse d’une application protégée prend le suffixe mcas.ms. Quel composant gère la session ?",
+    "optionA": "Courtier local de l’appareil",
+    "optionB": "Agent d’authentification directe",
+    "optionC": "Service de fédération",
+    "optionD": "Proxy inverse",
+    "explanation": "Edge prend en charge la protection directement dans le navigateur. Les autres navigateurs utilisent un proxy inverse avec le suffixe mcas.ms."
+  },
+  "SC300-APP-045": {
+    "question": "Les utilisateurs doivent accéder à une application cloud avec surveillance de leur activité en temps réel. Quelle stratégie le permet ?",
+    "optionA": "Stratégie de session",
+    "optionB": "Stratégie d’accès",
+    "optionC": "Stratégie de découverte",
+    "optionD": "Stratégie de consentement OAuth",
+    "explanation": "Les stratégies de session permettent de surveiller et de limiter l’activité tout en autorisant l’accès à l’application."
+  },
+  "SC300-APP-046": {
+    "question": "Teams utilise une stratégie d’accès Defender. Qu’est-ce qui régit les fichiers ouverts dans SharePoint via Teams ?",
+    "optionA": "Stratégie héritée de l’hôte",
+    "optionB": "Stratégie distincte de la ressource",
+    "optionC": "Règles de connecteur partagées",
+    "optionD": "Paramètres de consentement de Teams",
+    "explanation": "Une stratégie d’accès Teams ne couvre pas automatiquement ses ressources SharePoint."
+  },
+  "SC300-APP-047": {
+    "question": "Une application protégée s’ouvre sans suffixe mcas.ms dans Edge. Quel mécanisme l’explique ?",
+    "optionA": "Routage par proxy direct",
+    "optionB": "Authentification de l’appareil",
+    "optionC": "Protection dans le navigateur",
+    "optionD": "Redirection fédérée",
+    "explanation": "Edge peut assurer la protection dans le navigateur sans rediriger les sessions via le proxy inverse."
+  },
+  "SC300-APP-048": {
+    "question": "Les employés peuvent lire des documents OneDrive sensibles en ligne sans en conserver de copie téléchargée. Quelle action de session convient ?",
+    "optionA": "Auditer les téléchargements ciblés",
+    "optionB": "Protéger les téléchargements par des étiquettes",
+    "optionC": "Bloquer les chargements ciblés",
+    "optionD": "Bloquer les téléchargements ciblés",
+    "explanation": "Bloquer empêche les téléchargements correspondant aux filtres. Auditer les autorise et Protéger étiquette les fichiers téléchargés."
+  },
+  "SC300-GOV-001": {
+    "question": "Des prestataires souhaitent obtenir un groupe, une application et un site de projet en une seule demande. Que doivent publier les RH ?",
+    "optionA": "Package d’accès",
+    "optionB": "Rôle de catalogue",
+    "optionC": "Révision d’accès",
+    "optionD": "Groupe dynamique",
+    "explanation": "Un package d’accès peut réunir un groupe, une application et un site SharePoint."
+  },
+  "SC300-GOV-002": {
+    "question": "Un package sert aux fournisseurs et aux employés. Où séparer leurs circuits d’approbation ?",
+    "optionA": "Propriété du catalogue",
+    "optionB": "Stratégies d’attribution",
+    "optionC": "Rôles de ressources",
+    "optionD": "Calendriers de révision",
+    "explanation": "Un même ensemble peut servir les deux populations, car chaque stratégie d’attribution définit ses propres règles d’accès."
+  },
+  "SC300-GOV-003": {
+    "question": "Un projet se termine en septembre. Où l’administrateur peut-il fixer la date de fin de l’accès demandé ?",
+    "optionA": "Liste des ressources du catalogue",
+    "optionB": "Récurrence de la révision",
+    "optionC": "Stratégie d’attribution du package",
+    "optionD": "Organisation connectée",
+    "explanation": "Les stratégies de package d’accès permettent de définir l’expiration de l’accès."
+  },
+  "SC300-GOV-004": {
+    "question": "Quel objet de gestion des droits d’utilisation relie le domaine d’un partenaire aux demandes de collaboration ?",
+    "optionA": "Fournisseur d’identité externe",
+    "optionB": "Domaine vérifié",
+    "optionC": "Stratégie d’accès partenaire",
+    "optionD": "Organisation connectée",
+    "explanation": "Les organisations connectées représentent des annuaires ou domaines externes à des fins de collaboration."
+  },
+  "SC300-GOV-005": {
+    "question": "Un partenaire peut recevoir un package par attribution directe mais ne peut pas le demander. Quel paramètre du catalogue peut l’expliquer ?",
+    "optionA": "Activé pour les utilisateurs externes",
+    "optionB": "Approbation du parrain de l’invité",
+    "optionC": "Renouvellement d’attribution externe",
+    "optionD": "Acceptation de l’invitation par l’invité",
+    "explanation": "Le paramètre des utilisateurs externes régit les demandes en libre-service. Les attributions directes aux utilisateurs externes relèvent de la stratégie du package."
+  },
+  "SC300-GOV-006": {
+    "question": "Le service informatique envoie à un client un lien pour demander les ressources d’un projet. Quel portail traite la demande ?",
+    "optionA": "Mes applications",
+    "optionB": "Mon accès",
+    "optionC": "Mon compte",
+    "optionD": "Portail d’entreprise",
+    "explanation": "Les demandeurs externes utilisent le portail Mon accès pour demander un package."
+  },
+  "SC300-GOV-007": {
+    "question": "Un invité perd son dernier package d’accès. Quels paramètres peuvent alors bloquer automatiquement sa connexion ?",
+    "optionA": "Approbation des demandes externes",
+    "optionB": "Paramètres d’invitation des invités",
+    "optionC": "Cycle de vie des utilisateurs externes",
+    "optionD": "Restrictions de domaines externes",
+    "explanation": "Les paramètres de cycle de vie des utilisateurs externes peuvent bloquer l’accès après la fin de la dernière attribution de package."
+  },
+  "SC300-GOV-008": {
+    "question": "Le service financier veut confier des packages d’accès et des ressources liés à un même propriétaire. Quel conteneur convient ?",
+    "optionA": "Révision d’accès",
+    "optionB": "Unité administrative",
+    "optionC": "Collection de groupes",
+    "optionD": "Catalogue",
+    "explanation": "Les catalogues organisent les ressources et les packages associés."
+  },
+  "SC300-GOV-009": {
+    "question": "Un catalogue refuse un groupe synchronisé depuis AD. Quelle opération est impossible dans Entra pour ce groupe ?",
+    "optionA": "Modifier les appartenances",
+    "optionB": "Planifier des révisions",
+    "optionC": "Télécharger des rapports",
+    "optionD": "Analyser les connexions",
+    "explanation": "L’appartenance à un groupe synchronisé depuis AD se gère à la source. Le catalogue ne peut donc pas attribuer ce groupe comme ressource."
+  },
+  "SC300-GOV-010": {
+    "question": "Nina crée un catalogue pour les ressources d’Omar. Lee approuve les demandes. À qui appartient initialement le catalogue ?",
+    "optionA": "Omar",
+    "optionB": "Nina",
+    "optionC": "Lee",
+    "optionD": "Nina et Omar",
+    "explanation": "La personne qui crée le catalogue en devient le premier propriétaire et peut déléguer la gestion en ajoutant d’autres propriétaires."
+  },
+  "SC300-GOV-011": {
+    "question": "Une équipe sert des demandeurs internes et externes. Qu’est-ce qui peut varier au sein d’un même package ?",
+    "optionA": "Locataire d’origine",
+    "optionB": "Catalogue parent",
+    "optionC": "Stratégies de demande",
+    "optionD": "Identifiant du package",
+    "explanation": "Des stratégies distinctes permettent de définir des circuits internes et externes pour un même ensemble de ressources."
+  },
+  "SC300-GOV-012": {
+    "question": "La créatrice d’un catalogue veut confier sa gestion complète à un adjoint. Quel rôle lui attribuer ?",
+    "optionA": "Gestionnaire de package d’accès",
+    "optionB": "Approbateur de package d’accès",
+    "optionC": "Parrain d’organisation connectée",
+    "optionD": "Propriétaire de catalogue",
+    "explanation": "Le premier propriétaire peut déléguer la gestion en ajoutant un autre propriétaire au même catalogue."
+  },
+  "SC300-GOV-013": {
+    "question": "Les RH demandent à un responsable de réviser un groupe contenant un sous-groupe. Comment les membres du sous-groupe apparaissent-ils aux réviseurs ?",
+    "optionA": "Comme utilisateurs individuels",
+    "optionB": "Comme un seul sous-groupe",
+    "optionC": "Comme utilisateurs inconnus",
+    "optionD": "Comme propriétaires indirects",
+    "explanation": "Les révisions affichent individuellement les utilisateurs des groupes imbriqués."
+  },
+  "SC300-GOV-014": {
+    "question": "Une révision confiée aux responsables inclut un utilisateur sans responsable. Quelle désignation prévoit ce cas ?",
+    "optionA": "Approbateur suppléant",
+    "optionB": "Réviseur de secours",
+    "optionC": "Parrain de la ressource",
+    "optionD": "Propriétaire délégué",
+    "explanation": "Si aucun responsable n’est enregistré, la décision revient au réviseur de secours."
+  },
+  "SC300-GOV-015": {
+    "question": "Une équipe veut supprimer les attributions directes refusées dès la fin de la révision sans intervention administrative. Quelle option choisir ?",
+    "optionA": "Suivre les recommandations",
+    "optionB": "Retirer les personnes sans réponse",
+    "optionC": "Appliquer automatiquement les résultats",
+    "optionD": "Planifier la récurrence",
+    "explanation": "L’application automatique des résultats retire les accès directs refusés à la fin de la révision."
+  },
+  "SC300-GOV-016": {
+    "question": "Pour les utilisateurs sans décision de révision, il faut suivre l’avis du système. Quelle option de non-réponse convient ?",
+    "optionA": "Approuver l’accès",
+    "optionB": "Ne rien changer",
+    "optionC": "Supprimer l’accès",
+    "optionD": "Suivre les recommandations",
+    "explanation": "Le paramètre de non-réponse permet de suivre la recommandation du système."
+  },
+  "SC300-GOV-017": {
+    "question": "Après une révision terminée, les employés dont l’accès est refusé figurent toujours dans un groupe cloud. Quelle action exécute les décisions ?",
+    "optionA": "Appliquer",
+    "optionB": "Réinitialiser",
+    "optionC": "Télécharger",
+    "optionD": "Arrêter",
+    "explanation": "Terminer la révision enregistre les décisions. Si l’application automatique est désactivée, Appliquer supprime les appartenances directes refusées."
+  },
+  "SC300-GOV-018": {
+    "question": "Un opérateur a révisé dans Entra un groupe synchronisé depuis AD. Où supprimer les appartenances refusées ?",
+    "optionA": "Instance de révision",
+    "optionB": "AD local",
+    "optionC": "Applications d’entreprise",
+    "optionD": "Catalogue des packages d’accès",
+    "explanation": "Les modifications d’appartenance aux groupes locaux doivent être appliquées à la source."
+  },
+  "SC300-GOV-019": {
+    "question": "Un responsable refuse l’accès d’un membre indirect appartenant à un sous-groupe. Que se passe-t-il à l’application des résultats du groupe parent ?",
+    "optionA": "Le lien avec le parent est supprimé",
+    "optionB": "L’appartenance au sous-groupe prend fin",
+    "optionC": "L’appartenance au sous-groupe est maintenue",
+    "optionD": "L’accès devient direct",
+    "explanation": "La révision du groupe parent ne modifie pas le groupe imbriqué. L’appartenance au sous-groupe peut donc encore donner accès."
+  },
+  "SC300-GOV-020": {
+    "question": "Une révision refuse l’accès d’un employé qui utilise une application via un groupe. Que se passe-t-il à l’application des résultats ?",
+    "optionA": "L’accès par groupe prend fin",
+    "optionB": "L’appartenance expire",
+    "optionC": "L’affectation devient directe",
+    "optionD": "L’accès par groupe subsiste",
+    "explanation": "Les révisions d’applications ne retirent pas les utilisateurs des groupes qui leur donnent accès à ces applications."
+  },
+  "SC300-GOV-021": {
+    "question": "Après un refus, un utilisateur remplit toujours les critères d’un groupe dynamique. Qu’est-ce qui régit son maintien dans le groupe ?",
+    "optionA": "Évaluation de la règle",
+    "optionB": "Résultat de la révision",
+    "optionC": "Ancienneté du réviseur",
+    "optionD": "Date du refus",
+    "explanation": "Les règles d’un groupe dynamique continuent de déterminer l’appartenance après un refus."
+  },
+  "SC300-GOV-022": {
+    "question": "Une équipe désigne les propriétaires de groupes comme réviseurs. Quand le réviseur de secours prend-il le relais ?",
+    "optionA": "Le propriétaire dépasse le délai",
+    "optionB": "Le groupe n’a pas de propriétaire",
+    "optionC": "Le propriétaire refuse une demande",
+    "optionD": "Le groupe a plusieurs propriétaires",
+    "explanation": "Le réviseur de secours intervient en l’absence de propriétaire ou de responsable si la révision est confiée à ces personnes."
+  },
+  "SC300-GOV-023": {
+    "question": "Un responsable approuve le retrait d’employés d’un groupe synchronisé. Comment transmettre les décisions à AD ?",
+    "optionA": "Réinitialiser la série",
+    "optionB": "Activer la réécriture dans la révision",
+    "optionC": "Télécharger les résultats de la révision",
+    "optionD": "Activer l’application automatique",
+    "explanation": "Téléchargez les décisions et exécutez-les dans l’annuaire d’origine. Entra ne peut pas modifier les appartenances de ce groupe."
+  },
+  "SC300-GOV-024": {
+    "question": "Un employé dont l’accès a été refusé réapparaît sans cesse dans un groupe régi par une règle. Que doit examiner le support ?",
+    "optionA": "Délai d’approbation",
+    "optionB": "Historique des instances",
+    "optionC": "Disponibilité des réviseurs",
+    "optionD": "Conditions d’appartenance",
+    "explanation": "Les décisions de révision ne priment pas sur les règles d’appartenance. Vérifiez pourquoi l’employé satisfait encore aux conditions."
+  },
+  "SC300-GOV-025": {
+    "question": "Une ingénieure doit pouvoir demander à tout moment une élévation sans disposer de privilèges permanents. Quelle attribution PIM convient ?",
+    "optionA": "Éligible permanente",
+    "optionB": "Active permanente",
+    "optionC": "Active à durée limitée",
+    "optionD": "Éligible à durée limitée",
+    "explanation": "L’éligibilité rend le rôle disponible à la demande. L’ingénieure doit l’activer avant d’utiliser les privilèges."
+  },
+  "SC300-GOV-026": {
+    "question": "Un technicien gère les attributions de rôles de ressources Azure dans PIM. Quel rôle sur la ressource le permet ?",
+    "optionA": "Administrateur de sécurité",
+    "optionB": "Administrateur de l’accès utilisateur",
+    "optionC": "Administrateur de groupes",
+    "optionD": "Administrateur de rôle privilégié",
+    "explanation": "Les propriétaires de ressources Azure et les administrateurs de l’accès utilisateur peuvent gérer ces attributions dans PIM."
+  },
+  "SC300-GOV-027": {
+    "question": "Quel rôle minimal permet à un technicien de modifier les paramètres des rôles d’annuaire Entra dans PIM ?",
+    "optionA": "Administrateur d’utilisateurs",
+    "optionB": "Opérateur de sécurité",
+    "optionC": "Administrateur de rôle privilégié",
+    "optionD": "Administrateur d’authentification",
+    "explanation": "Administrateur de rôle privilégié est le rôle minimal permettant de gérer les paramètres des rôles Entra dans PIM."
+  },
+  "SC300-GOV-028": {
+    "question": "Un opérateur modifie les paramètres PIM d’un rôle d’annuaire. Quelles attributions sont concernées ?",
+    "optionA": "Uniquement celle de l’opérateur",
+    "optionB": "Les futures attributions uniquement",
+    "optionC": "Tous les rôles du locataire",
+    "optionD": "Toutes les attributions de ce rôle",
+    "explanation": "Les paramètres d’un rôle Entra s’appliquent à toutes ses attributions."
+  },
+  "SC300-GOV-029": {
+    "question": "Une équipe veut que les élévations prennent fin après deux heures. Quel paramètre PIM le détermine ?",
+    "optionA": "Durée maximale d’activation",
+    "optionB": "Expiration de l’éligibilité",
+    "optionC": "Heure de début d’attribution",
+    "optionD": "Délai d’approbation",
+    "explanation": "La durée maximale d’activation limite le temps pendant lequel un rôle reste actif après son activation."
+  },
+  "SC300-GOV-030": {
+    "question": "Un opérateur doit saisir un numéro de ticket dans PIM. Que devient le numéro envoyé ?",
+    "optionA": "Supprimé sans vérification",
+    "optionB": "Enregistré sans vérification",
+    "optionC": "Comparé à l’identité du demandeur",
+    "optionD": "Vérifié pour savoir si le ticket est ouvert",
+    "explanation": "PIM conserve le numéro à titre informatif sans le vérifier auprès du système de support."
+  },
+  "SC300-GOV-031": {
+    "question": "Un employé doit approuver l’activation PIM d’un collègue. Quel rôle administratif doit-il détenir ?",
+    "optionA": "Lecteur général",
+    "optionB": "Administrateur de rôle privilégié",
+    "optionC": "Aucun rôle requis",
+    "optionD": "Opérateur de sécurité",
+    "explanation": "L’approbateur d’une activation n’a besoin d’aucun rôle administratif."
+  },
+  "SC300-GOV-032": {
+    "question": "Des responsables ont temporairement besoin d’être propriétaires d’un groupe de sécurité. Quelle fonctionnalité le permet ?",
+    "optionA": "Révisions d’accès",
+    "optionB": "Appartenance dynamique",
+    "optionC": "Adhésion au groupe en libre-service",
+    "optionD": "PIM pour les groupes",
+    "explanation": "PIM pour les groupes permet de devenir membre ou propriétaire juste à temps."
+  },
+  "SC300-GOV-033": {
+    "question": "Une ingénieure active son rôle de propriétaire d’un groupe. L’autre propriétaire quitte ensuite le groupe. Que peut-il se passer à l’expiration de l’élévation ?",
+    "optionA": "La désactivation reste en attente",
+    "optionB": "Le groupe perd son propriétaire",
+    "optionC": "L’appartenance expire à la place",
+    "optionD": "L’ancien propriétaire revient",
+    "explanation": "PIM ne peut pas laisser le groupe sans propriétaire actif. La présence d’un autre propriétaire actif permet de terminer la désactivation."
+  },
+  "SC300-GOV-034": {
+    "question": "La fédération tombe en panne. Quelle identité de secours respecte les recommandations de Microsoft ?",
+    "optionA": "Utilisateur onmicrosoft.com synchronisé",
+    "optionB": "Utilisateur onmicrosoft.com exclusivement cloud",
+    "optionC": "Utilisateur fédéré d’un domaine personnalisé",
+    "optionD": "Invité cloud d’un partenaire",
+    "explanation": "Microsoft recommande au moins deux comptes de secours exclusivement cloud utilisant le domaine onmicrosoft.com."
+  },
+  "SC300-GOV-035": {
+    "question": "L’accès de secours doit fonctionner même si l’activation PIM échoue. Comment attribuer le rôle d’administrateur général ?",
+    "optionA": "Éligibilité permanente",
+    "optionB": "Éligibilité à durée limitée",
+    "optionC": "Activation permanente",
+    "optionD": "Approbation obligatoire",
+    "explanation": "Pour un compte de secours, le rôle d’administrateur général doit rester actif en permanence. Une simple éligibilité ne suffit pas."
+  },
+  "SC300-GOV-036": {
+    "question": "Un intervenant doit commencer sans activer de rôle. Quelle attribution PIM donne des privilèges immédiats ?",
+    "optionA": "Éligible",
+    "optionB": "En attente d’approbation",
+    "optionC": "En attente d’activation",
+    "optionD": "Active",
+    "explanation": "Une attribution active confère déjà les privilèges. L’éligibilité exige une étape d’activation distincte."
+  },
+  "SC300-GOV-037": {
+    "question": "La désactivation de l’unique propriétaire d’un groupe est en attente. Quelle modification permet à PIM de terminer l’opération ?",
+    "optionA": "Ajouter un propriétaire actif",
+    "optionB": "Ajouter un propriétaire éligible",
+    "optionC": "Ajouter un membre actif",
+    "optionD": "Ajouter un membre éligible",
+    "explanation": "Entra conserve le dernier propriétaire actif. Ajouter un second propriétaire actif permet au premier de partir."
+  },
+  "SC300-GOV-038": {
+    "question": "Une organisation a un compte de secours exclusivement cloud. Quel nombre total minimal Microsoft recommande-t-il ?",
+    "optionA": "Un compte",
+    "optionB": "Deux comptes",
+    "optionC": "Trois comptes",
+    "optionD": "Quatre comptes",
+    "explanation": "Microsoft recommande au moins deux comptes de secours exclusivement cloud. Un seul compte ne suffit donc pas."
+  },
+  "SC300-GOV-039": {
+    "question": "Entra affiche une erreur à un employé qui se connecte à l’application de paie. Par où le support doit-il commencer ?",
+    "optionA": "Journaux d’audit",
+    "optionB": "Journaux d’approvisionnement",
+    "optionC": "Journaux des connexions",
+    "optionD": "Historique des révisions d’accès",
+    "explanation": "Les événements de connexion consignent les échecs d’authentification et aident à identifier l’application que l’utilisateur tentait de joindre."
+  },
+  "SC300-GOV-040": {
+    "question": "Quelqu’un a modifié la composition d’un groupe hier. Quels enregistrements Entra retracent cette modification ?",
+    "optionA": "Détections de risque",
+    "optionB": "Journaux des connexions",
+    "optionC": "Rapports d’utilisation",
+    "optionD": "Journaux d’audit",
+    "explanation": "La piste d’audit consigne les modifications de l’annuaire, notamment les mises à jour des groupes. Les journaux de connexion portent sur l’authentification."
+  },
+  "SC300-GOV-041": {
+    "question": "Une recrue n’apparaît jamais dans l’annuaire SaaS cible. Où le support peut-il examiner chaque étape de création ?",
+    "optionA": "Journaux d’approvisionnement",
+    "optionB": "Connexions des principaux de service",
+    "optionC": "Détails d’authentification",
+    "optionD": "Historique des révisions",
+    "explanation": "Le journal d’approvisionnement montre chaque étape de création du compte dans l’application cible et fournit des détails de dépannage."
+  },
+  "SC300-GOV-042": {
+    "question": "Une plateforme de sécurité reçoit un flux en direct d’événements Entra. Quelle destination de diagnostic convient ?",
+    "optionA": "Compte de stockage",
+    "optionB": "Hub d’événements",
+    "optionC": "Révision d’accès",
+    "optionD": "Classeur",
+    "explanation": "Les paramètres de diagnostic permettent de diffuser les journaux Entra vers un hub d’événements."
+  },
+  "SC300-GOV-043": {
+    "question": "Un locataire doit archiver ses journaux dans des objets blob Azure. Quelle destination de diagnostic utiliser ?",
+    "optionA": "Hub d’événements",
+    "optionB": "Espace de travail Log Analytics",
+    "optionC": "Compte de stockage",
+    "optionD": "Classeur Azure",
+    "explanation": "Les paramètres de diagnostic permettent d’archiver les journaux dans un compte de stockage."
+  },
+  "SC300-GOV-044": {
+    "question": "Un auditeur veut configurer les diagnostics des événements d’attributs de sécurité personnalisés. Quel rôle peut le faire ?",
+    "optionA": "Administrateur de définition d’attributs",
+    "optionB": "Administrateur d’attribution d’attributs",
+    "optionC": "Lecteur des journaux d’attributs",
+    "optionD": "Administrateur des journaux d’attributs",
+    "explanation": "La configuration des diagnostics de ces journaux exige le rôle Administrateur des journaux d’attributs."
+  },
+  "SC300-GOV-045": {
+    "question": "L’équipe chargée des rapports doit interroger l’activité Entra en KQL. Où les diagnostics doivent-ils envoyer ces événements ?",
+    "optionA": "Espace de travail Log Analytics",
+    "optionB": "Stockage Azure",
+    "optionC": "Hub d’événements",
+    "optionD": "Historique des révisions d’accès",
+    "explanation": "Envoyez les enregistrements d’activité dans un espace de travail avant de les interroger. La requête lit les données acheminées vers cet espace."
+  },
+  "SC300-GOV-046": {
+    "question": "Plusieurs requêtes apparaissent lors d’une connexion interactive. Quel identifiant peut les relier ?",
+    "optionA": "ID de locataire",
+    "optionB": "ID de corrélation",
+    "optionC": "ID d’application",
+    "optionD": "ID d’utilisateur",
+    "explanation": "Plusieurs requêtes d’une même connexion interactive peuvent partager un ID de corrélation."
+  },
+  "SC300-GOV-047": {
+    "question": "Un tableau de bord indique en pourcentage le degré de conformité aux recommandations de Microsoft sur les identités. Quel est cet indicateur ?",
+    "optionA": "Niveau de risque utilisateur",
+    "optionB": "Niveau de risque de connexion",
+    "optionC": "Score de sécurité des identités",
+    "optionD": "Taux de réalisation des révisions d’accès",
+    "explanation": "Ce pourcentage compare les paramètres du locataire aux mesures de sécurité préconisées. Il ne mesure pas le risque d’une connexion précise."
+  },
+  "SC300-GOV-048": {
+    "question": "Le portail indique une seule connexion, mais Log Analytics affiche plusieurs lignes associées. Quelle peut en être la raison ?",
+    "optionA": "Objets utilisateur en double",
+    "optionB": "Packages d’accès qui se chevauchent",
+    "optionC": "Attributions expirées",
+    "optionD": "Plusieurs requêtes pour une connexion",
+    "explanation": "Log Analytics peut afficher plusieurs requêtes partageant le même ID de corrélation pour une seule connexion interactive."
+  }
+}

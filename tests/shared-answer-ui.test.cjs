@@ -54,3 +54,8 @@ test("v2 questions and drills render through the shared components", () => {
   assert.match(drill, /from "@\/components\/question\/NextButton"/);
   assert.match(drill, /<FocusBar/);
 });
+
+test("practice shows the full explanation before Next Question, followed by Report", () => {
+  assert.match(v1, /<ExplanationDiagram[^>]*\/>[\s\S]*?<Button onClick=\{onNext\}[\s\S]*?<ReportExamQuestion/);
+  assert.match(read("components/v2/QuestionView.tsx"), /<\/AnswerFeedback>\s*\{actions\}\s*\{footer\}/);
+});

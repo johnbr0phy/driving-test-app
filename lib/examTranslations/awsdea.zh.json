@@ -1,0 +1,48 @@
+{
+  "landingPath": "/zh/moni-kaoshi/aws-data-engineer-associate",
+  "name": "AWS 数据工程师助理级简体中文模拟考试",
+  "shortName": "AWS 数据工程师",
+  "examLabel": "AWS 数据工程师助理级认证考试",
+  "fullName": "AWS 数据工程师助理级认证（AWS Certified Data Engineer - Associate，DEA-C01）",
+  "trainingSets": {
+    "1": {
+      "name": "数据摄取与转换",
+      "weightLabel": "每 50 题中占 13 题"
+    },
+    "2": {
+      "name": "数据存储与目录",
+      "weightLabel": "每 50 题中占 13 题"
+    },
+    "3": {
+      "name": "编排与运维",
+      "weightLabel": "每 50 题中占 15 题"
+    },
+    "4": {
+      "name": "安全与治理",
+      "weightLabel": "每 50 题中占 9 题"
+    }
+  },
+  "categoryLabels": {
+    "awsdeaIngest": "数据摄取",
+    "awsdeaTransform": "数据转换与处理",
+    "awsdeaStore": "数据存储管理",
+    "awsdeaOrchestrate": "编排与编程",
+    "awsdeaOps": "数据运维与支持",
+    "awsdeaSecurity": "数据安全与治理"
+  },
+  "copy": {
+    "guestPrompt": "即可保存 AWS 数据工程师练习进度并跟踪每一道错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "四组练习涵盖 DEA-C01 考试指南的四个领域，涉及 Kinesis、Firehose、AWS Glue、Redshift、Athena、Step Functions、Lake Formation 和 KMS。答错的题会再次出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题 · 按 DEA-C01 各领域权重出题 · 练习目标为答对 72%",
+    "heroSubs": [
+      "共四组练习、四套模拟考试。先从“数据摄取与转换”开始。",
+      "掌握各个领域的知识后，做套模拟题检验一下。",
+      "继续练习。你学到的每个领域都会在模拟考试中出现。",
+      "先复习错题，再重做尚未通过的模拟试卷。",
+      "已完成全部练习。可以预约 AWS 数据工程师考试了。"
+    ],
+    "sourceLine": "Tigertest 依据 AWS Certified Data Engineer - Associate（DEA-C01）考试指南和 AWS 文档编写原创练习题。AWS 功能和限额可能变化，请查阅最新文档。"
+  },
+  "locale": "zh-Hans"
+}

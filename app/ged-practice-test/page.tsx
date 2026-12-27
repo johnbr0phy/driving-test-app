@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free GED Practice Test 2026 - All Four Subjects";
+const title = "Free GED Practice Test 2027 - All Four Subjects";
 const metaDescription =
   "Free GED practice test covering all four subjects: Reasoning Through Language Arts, Math, Science and Social Studies, timed like the real test, with the basics taught first.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "GED practice test, free GED practice test, GED test 2026, GED math practice test, GED RLA practice, GED science practice test, GED social studies practice test, high school equivalency practice test, adult education GED prep",
+    "GED practice test, free GED practice test, GED test 2027, GED math practice test, GED RLA practice, GED science practice test, GED social studies practice test, high school equivalency practice test, adult education GED prep",
   alternates: {
     languages: v2LandingAlternates("ged"),
     canonical: `${siteUrl}/ged-practice-test`,
@@ -84,7 +84,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free GED Practice Test",
+      name: "Tigertest - Free GED Practice Test 2027",
       description,
       url: `${siteUrl}/ged-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -136,7 +136,7 @@ export default function GedLandingPage() {
         <LandingLanguageLink examId="ged" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free GED Practice Test 2026
+            Free GED Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

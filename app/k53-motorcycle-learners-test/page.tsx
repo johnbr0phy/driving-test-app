@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "K53 Motorcycle Learner's Test 2026 - Free Code 1 Practice";
+const title = "K53 Motorcycle Learner's Test 2027 - Free Code 1 Practice";
 const metaDescription =
   "Free K53 Code 1 learner's licence practice for South Africa, the learner's for a motorcycle, tricycle or quadricycle: 200 original questions on rules, signs and markings and motorcycle controls.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free K53 Motorcycle Learner's Practice Test",
+      name: "Tigertest - Free K53 Motorcycle Learner's Practice Test 2027",
       description,
       url: `${siteUrl}/k53-motorcycle-learners-test`,
       applicationCategory: "EducationalApplication",
@@ -116,7 +116,7 @@ export default function K53MotorcycleLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free K53 Motorcycle Learner&apos;s Practice Test 2026
+            Free K53 Motorcycle Learner&apos;s Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/k53-motorcycle/dashboard"

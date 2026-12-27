@@ -33,7 +33,9 @@ export interface ExamFacts {
  * these are about to book or have just failed, so the facts block shows them.
  * Re-check the file when a fee changes; never add a figure from a prep site.
  */
-export const EXAM_COSTS_CHECKED: string = costs.checked;
+export function examCostsChecked(examId: string): string {
+  return (costs.exams as Record<string, { checked?: string }>)[examId]?.checked ?? costs.checked;
+}
 
 export function examCostRows(examId: string): (ExamFactRow & { url: string })[] {
   const c = (costs.exams as Record<string, { fee?: { value: string; url: string }; retake?: { value: string; url: string } }>)[examId];
@@ -45,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  abrcore: {
+    answer:
+      "The American Board of Radiology (ABR) Qualifying (Core) Exam tests clinical judgment in diagnostic and interventional radiology. It covers imaging findings, procedures, physics and safety. Residents typically take it after 36 months of training.",
+    rows: [
+      { label: "Delivery", value: "Remote, computer-based" },
+      { label: "Duration", value: "3 days, about 5.5 hours per day" },
+      { label: "Physics", value: "Integrated throughout the exam" },
+      { label: "Result", value: "Overall pass or fail" },
+    ],
+    basedOn: "the ABR diagnostic radiology certification page and Core Exam guides, checked December 2026",
+    source: { name: "ABR diagnostic radiology certification", url: "https://www.theabr.org/get-certified/diagnostic-radiology/" },
+  },
   cfer: {
     answer:
       "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",
@@ -131,6 +145,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Official format", value: "Six papers, 450 multiple-choice questions in total" },
       { label: "General pass rule", value: "75% general average with no subject below 65%" },
       { label: "Practice format", value: "Four mixed tests of 50 questions, scored by number correct" },
+      { label: "2027 PRC dates", value: "May 26–28 and October 22–24" },
     ],
     basedOn: "PRC Board of Accountancy Resolution 30 of 2022 and section 16 of Republic Act 9298",
     source: { name: "PRC Board of Accountancy tables of specifications", url: "https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf" },
@@ -611,6 +626,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Applied mathematics, surveying, transport and construction", value: "5 hours, 35%" },
       { label: "Hydraulics and geotechnical engineering", value: "4 hours, 30%" },
       { label: "Practice format", value: "Four mixed tests with 50 questions each" },
+      { label: "2027 PRC dates", value: "March 1–2 and September 25–26" },
     ],
     basedOn: "the 2022 board tables and the September 2026 examination program, checked in December 2026",
     source: { name: "PRC Civil Engineering board", url: "https://www.prc.gov.ph/Pages/PRBv4/CivilEngineering.htm" },
@@ -619,6 +635,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Fundamentals of Surveying exam has 110 questions. You have 5 hours and 20 minutes to answer them during a six-hour appointment. The official result is pass or fail.",
     rows: [
+      { label: "From July 2027", value: "Use the 2026 ALTA/NSPS minimum standard detail requirements when studying land title surveys." },
       { label: "Questions", value: "110" },
       { label: "Answering time", value: "5 hours and 20 minutes" },
       { label: "Appointment", value: "6 hours including a break and introductory steps" },
@@ -753,6 +770,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Principles of Surgery in General", value: "120 questions in 2 hours" },
       { label: "Answer format", value: "One best answer from five" },
       { label: "Marking", value: "No penalty for an incorrect answer" },
+      { label: "Glasgow college dates", value: "13 January and 29 April 2027" },
     ],
     basedOn: "the intercollegiate Part A regulations, candidate guide and test centre instructions, checked December 2026",
     source: { name: "Royal College of Physicians and Surgeons of Glasgow, Part A and content guide", url: "https://rcpsg.ac.uk/exams/mrcs-part-a" },
@@ -1787,8 +1805,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   imacma1: {
     answer:
-      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a constructed-response section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
+      "CMA Part 1 (Financial Planning, Performance, and Analytics) is the first of the two exams for IMA's Certified Management Accountant credential. Each part has 100 multiple-choice questions in the first three hours of a four-hour sitting, then a second section worth 25% of the score. IMA scores each part from 0 to 500, and 360 passes.",
     rows: [
+      { label: "Second section", value: "From September 2026, most English exams use case-based questions. Mainland China, Hong Kong, Taiwan and Japan retain essays. This practice covers multiple choice only." },
       { label: "Multiple choice", value: "100 questions, 3 hours" },
       { label: "Whole part", value: "4 hours" },
       { label: "Pass mark", value: "360 on a 0 to 500 scale" },
@@ -2282,6 +2301,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
     rows: [
+      { label: "ACCA transition", value: "The new on-demand K2 Management Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Section A", value: "35 objective test questions, 2 marks each" },
       { label: "Section B", value: "3 multi-task questions, 10 marks each" },
       { label: "Time", value: "2 hours" },
@@ -2462,10 +2482,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",
     rows: [
+      { label: "September 4, 2027 to September 1, 2028", value: "Use federal law as of January 1, 2027. These practice questions use 2026 figures." },
       { label: "Questions", value: "190 multiple choice (165 scored, 25 pre-test)" },
       { label: "Time", value: "4 hours" },
       { label: "Passing score", value: "Scaled score of 300" },
-      { label: "Law tested", value: "Federal law in effect January 1, 2026" },
+      { label: "September 5, 2026 to September 3, 2027", value: "Federal law as of January 1, 2026" },
       { label: "Eligibility", value: "18 months to 3 years of payroll practice, by path" },
     ],
     basedOn: "PayrollOrg's CPP page, the CPP Exam Content Outline and KSAs effective September 5, 2026, and the 2026-2027 CPP Candidate Handbook, checked December 2026",
@@ -2709,6 +2730,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",
     rows: [
+      { label: "Retakes", value: "NFA shortens the waiting periods on January 19, 2027. Check Notice I-26-21 before scheduling another attempt." },
       { label: "Questions", value: "120 scored, plus 5 experimental" },
       { label: "Time", value: "2 hours 30 minutes" },
       { label: "Pass mark", value: "70% on each of two parts" },
@@ -2971,6 +2993,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The RIBO Level 1 Entry-Level Broker Exam is the first step to a general insurance broker licence in Ontario. The Registered Insurance Brokers of Ontario states that it runs three hours and has 100 multiple-choice questions: general insurance and industry knowledge 25, personal lines automobile 25, personal lines habitational 25, commercial lines 20 and travel health 5. A passing grade requires at least 75%.",
     rows: [
+      { label: "From January 1, 2027", value: "All RIBO exams are in person. Choose a test centre when booking." },
       { label: "Questions", value: "100 multiple choice; RIBO adds that 15 piloted questions do not count" },
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "At least 75%" },
@@ -3090,7 +3113,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Languages", value: "English and Japanese" },
       { label: "Practice size", value: "200 original items: two 40-question tests and 120 additional drill-only items" },
       { label: "Practice format", value: "70 minutes per test; 36 single-choice and 4 tap-based matching items" },
-      { label: "Practice score", value: "Percent correct; 70% is an editorial study target" },
+      { label: "Practice score", value: "Percent correct" },
       { label: "Access", value: "First three drills and Test 1 free; final three drills, Test 2 and full stats in Premium" },
     ],
     basedOn: "the current Fortinet NSE 6 FortiManager Administrator outline and FortiManager 7.6.1 Administration Guide, checked November 28, 2026",
@@ -3119,7 +3142,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass rule", value: "Scaled scoring; numeric cutoff not published in the current manual" },
       { label: "Practice size", value: "200 original items in two nonoverlapping 100-question tests" },
       { label: "Practice timing", value: "86 minutes per test, approximating the real item pace" },
-      { label: "Practice score", value: "Percent correct; 80% is an editorial study target" },
+      { label: "Practice score", value: "Percent correct" },
       { label: "Access", value: "First three drills and Test 1 free; final three drills, Test 2 and full stats in Premium" },
     ],
     basedOn: "the current NCCPT outline and August 2026 Certification Exam Policies and Procedures Manual, checked November 28, 2026",
@@ -3681,6 +3704,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Water Treatment Operator Class I exam is the entry-level certification exam for drinking water treatment plant operators. Most US states certify operators themselves, and many use the standardized exam from Water Professionals International (WPI, formerly the Association of Boards of Certification, ABC). WPI's 2025 Need-to-Know Criteria give it 100 scored questions plus up to 10 unscored pre-test questions: Treatment Process 31, Equipment Operation and Maintenance 26, Laboratory Analysis 16, Source Water Characteristics 15, and Security, Safety, and Administrative Procedures 12. About 10% are calculations, printed in US and metric units, and WPI's formula/conversion table is provided. The pass mark, time limit and class names are set by each state; North Carolina, for example, requires 70 percent.",
     rows: [
+      { label: "Missouri only", value: "Missouri switches to standardized WPI drinking water exams on January 1, 2027. Practice calculations with the new formula sheet for your operator class." },
       { label: "Questions", value: "100 scored + up to 10 unscored pre-test (WPI standardized exam)" },
       { label: "Weights", value: "Treatment 31, Equipment 26, Lab 16, Source water 15, Safety and admin 12" },
       { label: "Calculations", value: "About 10%, with WPI's formula/conversion table provided" },
@@ -4174,6 +4198,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Focus on how accounting systems interact with blockchain. The task on designing controls for blockchain risks has been removed." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "82, in two testlets of 41" },
       { label: "Task-based simulations", value: "6" },
@@ -4189,6 +4214,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, with only one task reworded for 2027, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Study other postemployment benefits for both types of plans, those administered through a trust and those without a trust." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "50, in two testlets of 25" },
       { label: "Task-based simulations", value: "7" },
@@ -4282,17 +4308,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   pl900: {
     answer:
-      "PL-900, Microsoft Power Platform Fundamentals, is Microsoft's beginner exam for people starting to build solutions with Power Platform, and the only exam for the Microsoft Certified: Power Platform Fundamentals certification. It covers the business value of Power Platform, Microsoft Dataverse and environment administration, Power Apps, Power Automate and agents in Microsoft Copilot Studio. The skills measured as of July 24, 2026 dropped Power BI and the separate Power Pages area and added Copilot Studio at 20 to 25 percent. Candidates have 45 minutes; Microsoft publishes no question count for PL-900. Scores run from 1 to 1000 and 700 is needed to pass. Microsoft says the English exam will be updated on December 18, 2026. It is offered in English and 11 other languages, and the price depends on the country where it is taken.",
+      "PL-900, Microsoft Power Platform Fundamentals, is Microsoft's beginner exam for people starting to build solutions with Power Platform, and the only exam for the Microsoft Certified: Power Platform Fundamentals certification. It covers the business value of Power Platform, Microsoft Dataverse and environment administration, Power Apps, Power Automate and agents in Microsoft Copilot Studio. The skills measured as of July 24, 2026 dropped Power BI and the separate Power Pages area and added Copilot Studio at 20 to 25 percent. Candidates have 45 minutes; Microsoft publishes no question count for PL-900. Scores run from 1 to 1000 and 700 is needed to pass. Microsoft revised the English exam on December 18, 2026 and kept the same topic weights. It is offered in English and 11 other languages, and the price depends on the country where it is taken.",
     rows: [
       { label: "Time", value: "45 minutes, proctored" },
       { label: "Questions", value: "Not published for PL-900" },
       { label: "Passing score", value: "700 on a scale of 1 to 1000" },
       { label: "Skill areas", value: "Business value 5-10%, environment 20-25%, Power Apps 20-25%, Power Automate 20-25%, Copilot Studio agents 20-25%" },
-      { label: "Next update", value: "English exam updated December 18, 2026" },
+      { label: "English exam update", value: "December 18, 2026" },
       { label: "Languages", value: "English and 11 others, including Spanish, German, French and Japanese" },
       { label: "Given by", value: "Microsoft" },
     ],
-    basedOn: "the Microsoft Learn PL-900 study guide (skills measured as of July 24, 2026) and the Power Platform Fundamentals certification page, checked November 2026",
+    basedOn: "the Microsoft Learn PL-900 study guide and Power Platform Fundamentals certification page, checked November 2026. December 18 update checked December 26, 2026",
     source: { name: "Microsoft Learn: Study guide for Exam PL-900", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900" },
   },
   ai901: {
@@ -4459,8 +4485,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   sc200: {
     answer:
-      "Exam SC-200: Microsoft Security Operations Analyst is the exam for the Microsoft Certified: Security Operations Analyst Associate certification. Microsoft gives 100 minutes and a passing score of 700 on a scale of 1 to 1,000; it does not publish a fixed question count, and says most of its certification exams have 40 to 60 questions, with types that can include case studies and, on some role-based exams, labs. The skills measured as of October 21, 2026 are Manage a security operations environment 40-45%, Respond to security incidents 35-40% and Perform threat hunting 20-25%, across Microsoft Defender XDR, Microsoft Sentinel, Microsoft Entra ID, Microsoft Purview, Defender for Cloud and KQL. The exam is proctored through Pearson VUE in 10 languages, and the certification is renewed every 12 months with a free online assessment.",
+      "Exam SC-200: Microsoft Security Operations Analyst is the exam for the Microsoft Certified: Security Operations Analyst Associate certification. Microsoft gives 100 minutes and a passing score of 700 on a scale of 1 to 1,000; it does not publish a fixed question count, and says most of its certification exams have 40 to 60 questions, with types that can include case studies and, on some role-based exams, labs. The October 21, 2026 and January 19, 2027 English outlines use the same weights for Manage a security operations environment 40-45%, Respond to security incidents 35-40% and Perform threat hunting 20-25%, across Microsoft Defender XDR, Microsoft Sentinel, Microsoft Entra ID, Microsoft Purview, Defender for Cloud and KQL. The exam is proctored through Pearson VUE in 10 languages, and the certification is renewed every 12 months with a free online assessment.",
     rows: [
+      { label: "January 19, 2027", value: "Minor changes to automation and Defender XDR threat detection on the English exam" },
       { label: "Time", value: "100 minutes" },
       { label: "Questions", value: "Not published (Microsoft: most exams have 40 to 60)" },
       { label: "Pass mark", value: "700 on a scale of 1 to 1,000" },
@@ -4477,6 +4504,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The EC-Council Certified Ethical Hacker exam (CEH v13, exam 312-50) has 125 multiple-choice questions in 4 hours and is not open book. EC-Council sets a cut score for each exam form between 60% and 85%, depending on how hard that form's questions are. The CEH Exam Blueprint v5.0 weights nine domains: Information Security and Ethical Hacking Overview 6%, Reconnaissance Techniques 17%, System Hacking Phases and Attack Techniques 15%, Network and Perimeter Hacking 24%, Web Application Hacking 14%, Wireless Network Hacking 5%, Mobile Platform, IoT and OT Hacking 10%, Cloud Computing 5% and Cryptography 5%. The credential is valid for three years and is renewed with 120 continuing education credits.",
     rows: [
+      { label: "Exam version", value: "Blueprint v6 exams start February 1, 2027. Complete the v5 exam by November 1, 2027. These practice questions follow v5." },
       { label: "Questions", value: "125 multiple choice" },
       { label: "Time", value: "4 hours" },
       { label: "Passing score", value: "60% to 85%, set for each exam form" },
@@ -4496,7 +4524,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Official passing standard", value: "700/1000; not a 70% raw-score cutoff" },
       { label: "Practice coverage", value: "260 original MCQs; seven drills and two fixed 100-question tests" },
       { label: "Not simulated", value: "CAT, no-backtracking rule, unscored items and advanced formats" },
-      { label: "Practice scoring", value: "Percentage correct; 80% editorial study goal" },
+      { label: "Practice scoring", value: "Percentage correct" },
       { label: "Access", value: "The first six drills and Practice Test 1 are free. Premium adds the final drill and Practice Test 2." },
     ],
     basedOn: "ISC2 SSCP outline effective October 2025 and current CAT FAQ, checked 17 November 2026. Each practice test follows domain weights of 16/15/15/14/9/16/15% exactly. Selected concepts, not exhaustive outline coverage",
@@ -4511,7 +4539,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Official cut score", value: "Not published; no fixed raw-percentage claim" },
       { label: "Practice coverage", value: "200 original questions; six drills and two 60-question tests" },
       { label: "Multiple-select scoring", value: "All correct choices required; no partial credit" },
-      { label: "Practice goal", value: "80% editorial study target, not a passing-score prediction" },
+      { label: "Practice scoring", value: "Percentage correct" },
       { label: "Access", value: "The first five drills and Practice Test 1 are free. Premium adds the final drill and Practice Test 2." },
     ],
     basedOn: "ServiceNow CSA blueprint updated January 2026, checked 17 November 2026. Domain weights 7/10/20/20/30/13% become 4/6/12/12/18/8 questions per test after rounding. Selected coverage; no official exam-release codename claimed",
@@ -4526,7 +4554,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Official result", value: "Pass/fail only; no scaled score" },
       { label: "Practice coverage", value: "240 original MCQs; six drills and two 90-question tests" },
       { label: "Not included", value: "Interactive performance tasks and exhaustive technology coverage" },
-      { label: "Practice scoring", value: "Percentage correct; 80% study goal is not an official threshold" },
+      { label: "Practice scoring", value: "Percentage correct" },
       { label: "Access", value: "The first three drills and Practice Test 1 are free. Premium adds the last three drills and Practice Test 2." },
     ],
     basedOn: "CompTIA CAS-005 V5 objectives document version 7.0, checked 17 November 2026. Official domain weights 20/27/31/22% are rounded to 18/24/28/20 questions per practice test",
@@ -4949,6 +4977,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
         { label: "Retakes", value: "Up to 8 attempts in 2 years, 30 days apart" },
         { label: "Where", value: "Pearson VUE testing centers, English only" },
         { label: "Run by", value: "Behavior Analyst Certification Board (BACB)" },
+        { label: "From January 1, 2027", value: "Bachelor’s degree or higher and supervised fieldwork. Choose an ABAI-accredited degree or complete qualifying behavior-analytic coursework." },
       ],
       basedOn: "The BACB BCaBA Test Content Outline (6th ed.) and the BCaBA Handbook (updated October 2026), checked November 2026",
       source: { name: "BACB: BCaBA certification", url: "https://www.bacb.com/bcaba/" },
@@ -4965,6 +4994,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
         { label: "Retakes", value: "Up to 8 attempts in 2 years, 30 days apart" },
         { label: "Where", value: "Pearson VUE testing centers, English only" },
         { label: "Run by", value: "Behavior Analyst Certification Board (BACB)" },
+        { label: "From January 1, 2027", value: "Master’s degree or higher and supervised fieldwork. Choose an accredited or recognized program or complete qualifying behavior-analytic coursework." },
       ],
       basedOn: "The BACB BCBA Test Content Outline (6th ed.) and the BCBA Handbook (updated November 2026), checked November 2026",
       source: { name: "BACB: BCBA certification", url: "https://www.bacb.com/bcba/" },
@@ -5055,6 +5085,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The digital SAT has 98 questions in 2 hours 14 minutes: Reading and Writing (54 questions, two 32-minute modules) and Math (44 questions, two 35-minute modules). It is adaptive by module and scored 400 to 1600, with each section scored 200 to 800. There is no pass mark; colleges set their own expectations.",
     rows: [
+      { label: "From spring 2027", value: "The Science Practices and Foundations score draws on existing SAT questions. It does not count toward your total or go to colleges with your scores." },
       { label: "Questions", value: "98 (54 Reading and Writing, 44 Math)" },
       { label: "Time", value: "2 hours 14 minutes, plus a 10-minute break" },
       { label: "Score", value: "400 to 1600 (200 to 800 per section)" },
@@ -5344,6 +5375,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75% pass line; the others are similar. The exam is proctored and accepted by health departments nationwide.",
     rows: [
+      { label: "ServSafe Manager", value: "For the ninth edition, study how managers build a food safety culture and put food safety management systems into daily practice." },
       { label: "Questions", value: "About 90 (ServSafe: 80 scored)" },
       { label: "Time", value: "About 2 hours" },
       { label: "Passing score", value: "75% (ServSafe Manager)" },
@@ -5510,6 +5542,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "90 minutes" },
       { label: "Passing score", value: "700 on a 100 to 1000 scale" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
+      { label: "Exam languages", value: "German and Italian available through December 31, 2026" },
     ],
     basedOn: "the AWS CLF-C02 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-cloud-practitioner/" },
@@ -5687,6 +5720,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Fee", value: "£23" },
       { label: "Minimum age", value: "16 for a moped, 17 for a motorcycle" },
       { label: "Certificate valid", value: "2 years" },
+      { label: "First aid", value: "Practise adult CPR and when to get an automated external defibrillator (AED)." },
     ],
     basedOn: "the DVSA motorcycle theory test guidance and The Highway Code",
     source: { name: "GOV.UK: Motorcycle theory test", url: "https://www.gov.uk/motorcycle-theory-test" },
@@ -5747,6 +5781,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Minimum age", value: "17 (16 with higher-rate PIP mobility)" },
       { label: "Certificate valid", value: "2 years" },
       { label: "Given by", value: "DVSA, in England, Scotland and Wales" },
+      { label: "First aid", value: "Practise adult CPR and when to get an automated external defibrillator (AED)." },
     ],
     basedOn: "The Highway Code and the DVSA theory test rules on GOV.UK",
     source: { name: "GOV.UK: Theory test", url: "https://www.gov.uk/theory-test" },
@@ -5990,6 +6025,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "BPEC", value: "52 multiple-choice questions in 104 minutes, open book" },
       { label: "Pass mark", value: "BPEC 42 of 52 (80%); City & Guilds does not publish one" },
       { label: "Leads to", value: "Approved contractors' schemes such as WIAPS, APHC, CIPHE and SNIPEF" },
+      { label: "City & Guilds 3345-21", value: "Last registration 31 August 2027, last certification 31 August 2028" },
     ],
     basedOn: "the City & Guilds 3345 handbook (v1.8), BPEC's Water Regulations qualification page and SI 1999/1148, checked November 2026",
     source: { name: "legislation.gov.uk: The Water Supply (Water Fittings) Regulations 1999", url: "https://www.legislation.gov.uk/uksi/1999/1148/contents/made" },
@@ -6017,6 +6053,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "ST0303 paper 1", value: "60 questions in 120 minutes, 36 to pass, 50 for a distinction" },
       { label: "Pass mark", value: "About 60% (City & Guilds); 36 of 60 (ST0303)" },
       { label: "Rules used", value: "Approved Documents G, H and L, HSE guidance (England)" },
+      { label: "City & Guilds 6035-02", value: "Last registration 31 December 2027" },
     ],
     basedOn: "the City & Guilds 6035-02 handbook (v5.12, September 2026) and the ST0303 v1.2 end-point assessment plan, checked November 2026",
     source: { name: "Skills England: Plumbing and domestic heating technician (ST0303)", url: "https://skillsengland.education.gov.uk/apprenticeship-standards/st0303-v1-2" },
@@ -6428,6 +6465,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Places", value: "About 1,000 across four schools; 85% standard merit, up to 10% equity, up to 5% principal discretion" },
       { label: "Passing score", value: "No pass mark; places offered in rank order" },
       { label: "Given by", value: "ACER for the Victorian Department of Education, on paper at exam centres in June" },
+      { label: "Year 9 entry in 2028", value: "Applications open 15 February 2027. The exam is on 5 June 2027." },
     ],
     basedOn: "the Victorian Government's selective entry high schools page and ACER's published exam format",
     source: { name: "Victorian Government: selective entry high schools", url: "https://www.vic.gov.au/selective-entry-high-schools" },
@@ -6565,6 +6603,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and for the 2025 to 2027 exams every candidate is given a physics equation sheet.",
     rows: [
+      { label: "AQA exams from 2027", value: "When a multi-step calculation says “show your working”, write down the steps. A correct answer alone earns only one mark." },
       { label: "Who takes it", value: "Most Year 11 students in England, in May and June" },
       { label: "Papers", value: "Six: two biology, two chemistry, two physics" },
       { label: "Time", value: "1 hour 15 minutes a paper on the largest specification" },
@@ -6637,6 +6676,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass valid for a card", value: "2 years" },
       { label: "Versions", value: "Operatives, Specialists, Managers and Professionals" },
       { label: "Given by", value: "CITB, for CSCS cards in Great Britain" },
+      { label: "Separate card fee", value: "£42 for applications completed and paid for from 1 February 2027. Apprentice cards remain free." },
     ],
     basedOn: "the CITB HS&E test pages and the CSCS test FAQ",
     source: { name: "CITB: Operatives test", url: "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/operatives-test" },
@@ -6738,6 +6778,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Life in the UK test is a 45-minute computer test of 24 multiple-choice questions about British values, history, culture, government and law. Most people applying for settlement (indefinite leave to remain) or British citizenship must pass it, and the pass mark is 18 correct answers, 75 percent. Every question comes from the official Home Office handbook, Life in the United Kingdom: A Guide for New Residents, and the test is taken only at approved test centres in the UK.",
     rows: [
+      { label: "Booking ID", value: "With an eVisa, get a share code from your UKVI account. If you cannot access your eVisa or do not have one, you can book with a valid passport." },
       { label: "Questions", value: "24 multiple choice" },
       { label: "Time", value: "45 minutes" },
       { label: "Pass mark", value: "18 of 24 (75%)" },
@@ -6918,6 +6959,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "720 on a 100 to 1000 scale" },
       { label: "Fee", value: "150 USD" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
+      { label: "Exam languages", value: "Italian available through December 31, 2026" },
     ],
     basedOn: "the AWS SAA-C03 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-solutions-architect-associate/" },
@@ -6968,6 +7010,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   ukcabseru: {
     answer: "Transport for London's taxi driver SERU assessment covers safety, equality and regulatory understanding for black-cab drivers. Drivers answer 36 questions in approximately an hour and can refer to the Taxi Driver Handbook. The pass mark is 60%. London private hire drivers have a separate SERU assessment.",
     rows: [
+      { label: "From 4 January 2027", value: "Taxi drivers must check that TfL signs with safety and complaints information are displayed in the designated position." },
       { label: "Questions", value: "36" },
       { label: "Time", value: "Approximately 1 hour" },
       { label: "Pass mark", value: "60%" },
@@ -7065,6 +7108,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Before the exam", value: "40-hour training and competency assessment" },
       { label: "Where", value: "Pearson VUE test centers" },
       { label: "Run by", value: "Behavior Analyst Certification Board (BACB)" },
+      { label: "Australia", value: "From January 1, 2027, Australian residents can maintain existing RBT certification but cannot apply for initial certification." },
     ],
     basedOn: "The BACB RBT Test Content Outline (3rd ed.), effective January 2026, checked October 2026",
     source: { name: "BACB: RBT Certification", url: "https://www.bacb.com/rbt/" },
@@ -7104,6 +7148,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The CCA is AHIMA's Certified Coding Associate exam, the entry-level credential for medical coders in hospitals and physician practices. It has 105 multiple-choice questions, 90 scored and 15 unscored pretest items, in 2 hours at a Pearson VUE test center, and you cannot go back to an earlier question. The passing score is a scaled 300. It covers six domains: clinical classification systems (30 to 34 percent), reimbursement methodologies, health records and data content, compliance, information technologies, and confidentiality and privacy. You must bring the current ICD-10-CM, ICD-10-PCS and AMA CPT Professional code books.",
     rows: [
+      { label: "May 1, 2027", value: "AHIMA changes three domain weights and adds tasks on AI in coding and patient privacy." },
       { label: "Questions", value: "105 multiple choice (90 scored, 15 pretest)" },
       { label: "Time", value: "2 hours, no going back" },
       { label: "Pass mark", value: "Scaled score of 300" },
@@ -7361,6 +7406,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "SERU (Safety, Equality and Regulatory Understanding) is the computer-based assessment that people applying for or holding a London private hire (PHV) driver's licence take at a TfL assessment centre. It tests the PHV Driver's Handbook: licensing rules, carrying out bookings, staying safe, driver behaviour, driving and parking in London, equality and disability, safeguarding and ridesharing. Passing it also shows the English reading and writing a London PHV licence needs. TfL does not publish the question count; driver guides report about 36 to 37 multiple-choice and sentence-completion questions with a 60 percent pass mark.",
     rows: [
+      { label: "From 4 January 2027", value: "Unless your private hire vehicle is exempt, check that it displays the required TfL signs with safety information and instructions for making a complaint." },
       { label: "Questions", value: "About 36 to 37 (reported)" },
       { label: "Format", value: "Multiple choice and sentence completion" },
       { label: "Time", value: "45 to 60 minutes (reported)" },
@@ -7447,6 +7493,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Next step", value: "Provisional Driving Licence, valid 2 years" },
       { label: "Study material", value: "Basic Theory of Driving, Part B (2 Jan 2026)" },
       { label: "Run by", value: "Traffic Police, at BBDC, CDC and SSDC" },
+      { label: "Theory test fee", value: "S$7.20 until 12 March 2027, then S$8.00 from 13 March 2027" },
     ],
     basedOn: "Traffic Police Basic Theory of Driving handbook (last updated 2.1.2026) and the Provisional Driving Licence page, checked October 2026",
     source: { name: "Singapore Police Force: Provisional Driving Licence", url: "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Provisional-Driving-Licence" },
@@ -7585,6 +7632,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Minimum age", value: "15" },
       { label: "Result valid", value: "24 calendar months" },
       { label: "Given by", value: "FAA, at authorized testing centers" },
+      { label: "Booking", value: "PSI switches platforms on January 26, 2027. Existing appointments transfer automatically." },
     ],
     basedOn: "the FAA Private Pilot for Airplane Category ACS (FAA-S-ACS-6C) and the FAA ACS knowledge test table",
     source: { name: "FAA", url: "https://www.faa.gov/training_testing/testing/acs" },
@@ -7991,7 +8039,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "IIBC's standard TOEIC Listening & Reading Test Format and Content and ETS's test overview, checked November 29, 2026",
     source: { name: "IIBC: Test Format and Content", url: "https://www.iibc-global.org/english/toeic/test/lr/about/format.html" },
-    tigertest: "Tigertest has two Reading tests of 100 original questions each. Take 25 questions at a time and see your score after each sitting, or choose a full 75-minute mock. The six drills reuse Test 1. Test 2 has its own questions. Goals are personal practice targets. Listening, Speaking, Writing and adaptive institutional testing are not covered. TOEIC is a registered trademark of ETS, which does not sponsor or endorse Tigertest.",
+    tigertest: "Tigertest has two Reading tests of 100 original questions each. Take 25 questions at a time and see your score after each sitting, or choose a full 75-minute mock. The six drills reuse Test 1. Test 2 has its own questions. Listening, Speaking, Writing and adaptive institutional testing are not covered. TOEIC is a registered trademark of ETS, which does not sponsor or endorse Tigertest.",
   },
   toeflread: {
     answer:
@@ -8063,6 +8111,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Domains", value: "8, weighted 10% to 16%" },
       { label: "Experience", value: "5 years in 2 or more domains (or Associate of ISC2)" },
       { label: "Given by", value: "ISC2, at Pearson VUE test centers" },
+      { label: "Exam outline", value: "A new outline takes effect on April 15, 2027" },
     ],
     basedOn: "the ISC2 CISSP exam outline effective April 15, 2024",
     source: { name: "ISC2", url: "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline" },
@@ -9014,6 +9063,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish category B theory test (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "15 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "11 of 15, 43 of 50 and 4 of 5, each part separately" },
@@ -9030,6 +9080,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "20 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 43 of 50 and 4 of 5, each part separately" },
@@ -9047,6 +9098,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
     rows: [
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
       { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
       { label: "Format", value: "20 multiple choice, 30 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 26 of 30 and 4 of 5, each part separately" },
@@ -9935,8 +9987,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Both levels", value: "Verbal, numerical, general information" },
       { label: "Level-specific", value: "Analytical (Professional), clerical (Subprofessional)" },
       { label: "Passing", value: "General rating of 80.00" },
-      { label: "2026 dates", value: "8 March and 9 August 2026" },
       { label: "Run by", value: "Civil Service Commission (CSC)" },
+      { label: "CSE-PPT date", value: "March 14, 2027 for both levels" },
     ],
     basedOn: "the CSC examination announcements for the March and August 2026 CSE-PPT (No. 08, s. 2025 and No. 03, s. 2026) as reported, checked November 2026",
     source: { name: "Civil Service Commission", url: "https://csc.gov.ph" },
@@ -10110,8 +10162,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Weights (elementary)", value: "General Education 40%, Professional Education 60% (with a specialization, guides report 20/40/40)" },
       { label: "Pass mark", value: "General average 75%, no part below 50%" },
       { label: "Biggest area", value: "Curriculum, methods and educational technology, 45 of 150 ProfEd items" },
-      { label: "Sittings", value: "Usually twice a year (March and September); check PRC" },
       { label: "Not modelled here", value: "Secondary and elementary specialization subjects" },
+      { label: "2027 PRC dates", value: "March 21 and September 19" },
     ],
     basedOn: "PRC enhanced Table of Specifications for the LEPT (Board Resolution No. 11, s. 2022, Annex A, amended by Board Resolution No. 11, s. 2025), the PRC LEPT examination program and BPT Resolution No. 228, s. 1996, checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10126,8 +10178,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Items", value: "Guides report 100 per part (500 in all)" },
       { label: "Pass mark", value: "General average 75%, no subject below 60% (R.A. 9173)" },
       { label: "Format", value: "Pen and paper; calculators not allowed" },
-      { label: "2026 sittings", value: "February 26-27 and August 29-30; check PRC for the next" },
       { label: "Not modelled here", value: "Situational item sets and the 60% subject floor" },
+      { label: "2027 PRC dates", value: "May 17–18 and November 20–21" },
     ],
     basedOn: "PRC program of the Nurses Licensure Examination, August 29-30, 2026, Board of Nursing Resolution No. 10, s. 2025 and R.A. 9173, checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10142,8 +10194,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Weights", value: "Chemistry, Micro/Para, Hematology, Blood Bank/Serology 20% each; Clinical Microscopy, Histopath/Laws 10% each" },
       { label: "Pass mark", value: "General average 75%, no major subject below 50%" },
       { label: "Calculator", value: "Non-programmable calculators allowed (PRC list)" },
-      { label: "Sittings", value: "March and August in 2026; check PRC" },
       { label: "Not modelled here", value: "The per-subject 50% floor and the 60%-of-subjects rule" },
+      { label: "2027 PRC dates", value: "March 10–11 and August 7–8" },
     ],
     basedOn: "PRC Professional Regulatory Board of Medical Technology Resolution No. 13, s. 2023 and its Annex A tables of specifications, the PRC program for the August 15 and 16, 2026 MTLE, and RA 5527 (Philippine Medical Technology Act of 1969), checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10158,8 +10210,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time per subject", value: "1.5 to 2 hours (April 2026 program)" },
       { label: "Pass mark", value: "General weighted average 75%, no subject below 50%" },
       { label: "Calculator", value: "Basic only (+, -, x, /, memory and square root)" },
-      { label: "Sittings", value: "Twice a year; check PRC for dates" },
       { label: "Not modelled here", value: "The 50% per-subject floor" },
+      { label: "2027 PRC dates", value: "April 17–18 and October 25–26" },
     ],
     basedOn: "PRC Professional Regulatory Board of Pharmacy, revised program of the Pharmacists Licensure Examination on April 18 and 19, 2026, and R.A. 10918 (Philippine Pharmacy Act) Sec. 15 to 17, checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10173,8 +10225,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "2 hours per subject, over two days" },
       { label: "Pass mark", value: "General rating 75%, no subject below 50% (R.A. 7392, Sec. 16)" },
       { label: "Format", value: "Pen and paper; calculators not allowed" },
-      { label: "Sittings", value: "Usually twice a year; check PRC for the next" },
       { label: "Not modelled here", value: "The 50% floor per subject" },
+      { label: "2027 PRC dates", value: "April 22–23 and November 6–7" },
     ],
     basedOn: "PRC programs of the Midwife Licensure Examination (April 29-30, 2024 and April 14-15, 2026) and R.A. 7392, checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10191,6 +10243,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Calculator", value: "Non-programmable calculators on PRC's approved list" },
       { label: "Law", value: "R.A. 10029, Philippine Psychology Act of 2009" },
       { label: "Not modelled here", value: "The 60% floor per subject" },
+      { label: "2027 PRC dates", value: "August 26–27" },
     ],
     basedOn: "PRC programs for the Psychometricians Licensure Examination of August 2024, September 2025 and August 2026, R.A. 10029 and the Code of Ethics and Professional Standards for Psychology Practitioners (Board Resolution No. 11, s. 2017), checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10253,8 +10306,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "Morning subjects 8:00 to 11:30 a.m., afternoon subjects 1:30 to 4:00 p.m." },
       { label: "Items", value: "100 in each 20% subject (Board table of specifications)" },
       { label: "Pass mark", value: "Weighted average 75%, no subject below 60%" },
-      { label: "Sittings", value: "February and August in 2026; check PRC for later dates" },
       { label: "Not modelled here", value: "The 60% subject floor and the full exam length" },
+      { label: "2027 PRC dates", value: "February 12–14 and August 2–4" },
     ],
     basedOn: "PRC programs of the February and August 2026 Licensure Examinations for Criminologists, Board of Criminology Resolution No. 05, s. 2022 (table of specifications) and R.A. 11131 Sec. 17, checked November 2026",
     source: { name: "Professional Regulation Commission", url: "https://www.prc.gov.ph/" },
@@ -10587,6 +10640,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Study material", value: "Riding Theory Booklet (2 Jan 2026)" },
       { label: "Practice sets", value: "English, Malay, Mandarin, Tamil (Traffic Police)" },
       { label: "Run by", value: "Traffic Police; booked through your driving centre" },
+      { label: "Theory test fee", value: "S$7.20 until 12 March 2027, then S$8.00 from 13 March 2027" },
     ],
     basedOn: "Traffic Police Riding Theory Booklet, Official Handbook (published online 2.1.2026), the Online Learning Portal and the Practise Driving and Riding Theory Test page, checked November 2026",
     source: { name: "Singapore Police Force: Online Learning Portal", url: "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal" },
@@ -10847,7 +10901,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   aissee: {
     answer:
-      "The AISSEE (All India Sainik Schools Entrance Examination) is the National Testing Agency's entrance test for Class 6 and Class 9 of the Sainik Schools and approved New Sainik Schools, run for the Sainik Schools Society of the Ministry of Defence. Under the AISSEE-2026 Information Bulletin, the Class 6 paper has 125 multiple-choice questions for 300 marks in 150 minutes, on an OMR sheet: Language 25 questions (2 marks each), Mathematics 50 (3 marks each), Intelligence 25 and General Knowledge 25 (2 marks each), with no negative marking. Candidates aged 10 to 12 can take it in English, Hindi or 11 other languages, and girls may apply for Class 6. To qualify for the existing Sainik Schools a candidate needs at least 25 percent in each subject and 40 percent overall (no minimum for SC and ST candidates there); seats are then given by school-wise merit lists and e-counselling.",
+      "The AISSEE (All India Sainik Schools Entrance Examination) is the National Testing Agency's entrance test for Class 6 and Class 9 of the Sainik Schools and approved New Sainik Schools, run for the Sainik Schools Society of the Ministry of Defence. Under the AISSEE-2027 Information Bulletin, the Class 6 paper has 125 multiple-choice questions for 300 marks in 150 minutes, on an OMR sheet: Language 25 questions (2 marks each), Mathematics 50 (3 marks each), Intelligence 25 and General Knowledge 25 (2 marks each), with no negative marking. Candidates aged 10 to 12 can take it in English, Hindi or 11 other languages, and girls may apply for Class 6. To qualify for the existing Sainik Schools a candidate needs at least 25 percent in each subject and 40 percent overall (no minimum for SC and ST candidates there); seats are then given by school-wise merit lists and e-counselling.",
     rows: [
       { label: "Questions", value: "125 multiple choice, 300 marks" },
       { label: "Time", value: "150 minutes" },
@@ -10856,9 +10910,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Qualifying marks", value: "25% in each subject and 40% overall (existing Sainik Schools; none for SC/ST)" },
       { label: "Who can take it", value: "Boys and girls aged 10 to 12 on 31 March of the admission year" },
       { label: "Given by", value: "National Testing Agency (NTA) for the Sainik Schools Society" },
+      { label: "Class 6 exam", value: "January 31, 2027, 2:00 to 4:30 pm IST" },
     ],
-    basedOn: "the AISSEE-2026 Information Bulletin (exam held on 18 January 2026); check the AISSEE-2027 bulletin when NTA publishes it",
-    source: { name: "National Testing Agency", url: "https://exams.nta.nic.in/sainik-school-society/" },
+    basedOn: "the AISSEE-2026 Information Bulletin for practice content. The schedule and format above follow the AISSEE-2027 bulletin",
+    source: { name: "NTA AISSEE-2027 Information Bulletin", url: "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf" },
   },
   aphug: {
     answer:
@@ -10986,7 +11041,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Exam owner", value: "Joint Admissions and Matriculation Board (JAMB), Nigeria" },
       { label: "Practice format", value: "Two 40-question tests, four literary-skills drills" },
       { label: "Practice timer", value: "30 minutes per test, chosen by Tigertest" },
-      { label: "Practice score", value: "Percentage correct; a study target, not an admission pass mark" },
+      { label: "Practice score", value: "Percentage correct on the literary skills covered" },
       { label: "Not covered", value: "Knowledge of the prescribed books and poems" },
       { label: "Price", value: "All drills and both practice tests are free" },
     ],
@@ -11125,6 +11180,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "The state and local government references now include National Council on Governmental Accounting statements and interpretations." },
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "50 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
@@ -11140,6 +11196,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Practice calculating and classifying capital gains on digital asset sales, including whether the gain is short-term or long-term." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "72, in two testlets of 36" },
       { label: "Task-based simulations", value: "8" },
@@ -11169,6 +11226,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 65 is the Uniform Investment Adviser Law Examination, written by NASAA and administered by FINRA. It has 130 scored multiple-choice questions plus 10 unscored pretest questions in 180 minutes, and you pass by answering at least 92 of the 130 scored questions correctly. Most states require it, or an approved professional designation such as the CFP, before registering an investment adviser representative. No firm sponsorship is needed. Its four sections are economic factors (15%), investment vehicles (25%), client recommendations and strategies (30%), and laws, regulations and ethics (30%).",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "130 scored, plus 10 unscored" },
       { label: "Time", value: "180 minutes" },
       { label: "Passing score", value: "92 of 130 correct" },
@@ -11184,6 +11242,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 63 is the Uniform Securities Agent State Law Examination, written by NASAA and administered by FINRA. It has 65 multiple-choice questions, 60 scored and 5 unscored, in 75 minutes, and you pass by answering at least 43 of the 60 scored questions correctly. Most states require it before an agent of a broker-dealer can register there. It tests the Uniform Securities Act of 1956 as amended by NASAA, NASAA's model rules and statements of policy, and federal and FINRA rules on agents, ethics and customer communications, with ethical practices the largest subject at 25%.",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "60 scored, plus 5 unscored" },
       { label: "Time", value: "75 minutes" },
       { label: "Passing score", value: "43 of 60 correct" },
@@ -11229,6 +11288,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Series 66 is the Uniform Combined State Law Examination, written by NASAA and administered by FINRA. It has 110 multiple-choice questions, 100 scored and 10 unscored, in 150 minutes, and you pass by answering at least 73 of the 100 scored questions correctly. Passed with the Series 7, its corequisite, it lets a state register a person as both an agent of a broker-dealer and an investment adviser representative. NASAA's outline has four sections: laws, regulations and ethics 45%, client recommendations and strategies 30%, investment vehicles 17% and economic factors 8%.",
     rows: [
+      { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
       { label: "Questions", value: "100 scored, plus 10 unscored" },
       { label: "Time", value: "150 minutes" },
       { label: "Passing score", value: "73 of 100 correct" },
@@ -11360,6 +11420,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Where", value: "PSI test center or live remote proctoring" },
       { label: "Recertification", value: "Every 60 months, by CEUs or by exam" },
       { label: "Run by", value: "Certifying Board of the American Association of Medical Assistants (AAMA)" },
+      { label: "Exam outline", value: "A revised outline applies from July 2027" },
     ],
     basedOn: "The AAMA Content Outline for the CMA (AAMA) Certification Exam (Rev 1/26) and the AAMA certification FAQ, checked November 2026",
     source: { name: "AAMA: CMA (AAMA) Certification", url: "https://www.aama-ntl.org/certification" },
@@ -11487,6 +11548,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
     rows: [
+      { label: "January 1, 2027 blueprint", value: "Review how to judge the reliability of evidence, choose a sampling method and audit fair value measurements and disclosures for securities." },
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "78 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
@@ -11502,6 +11564,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA lists no syllabus change for September 2026 to August 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
     rows: [
+      { label: "ACCA transition", value: "The new on-demand K1 Financial Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Time", value: "2 hours" },
       { label: "Section A", value: "35 objective test questions, 2 marks each" },
       { label: "Section B", value: "2 multi-task questions, 15 marks each" },
@@ -11592,14 +11655,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   fpc: {
     answer:
-      "The FPC (Fundamental Payroll Certification) is PayrollOrg's entry-level payroll certification. The exam has 150 multiple-choice questions (125 scored, 25 unscored pre-test) with four choices each, taken in 3 hours at a Pearson VUE center or online through OnVUE in North America. There are no eligibility requirements. PayrollOrg sets each form's passing raw score with the Bookmark method and reports it as a scaled 300; no percentage is published. Exams from September 2026 to September 2027 test federal law in effect January 1, 2026.",
+      "The FPC (Fundamental Payroll Certification) is PayrollOrg's entry-level payroll certification. The exam has 150 multiple-choice questions (125 scored, 25 unscored pre-test) with four choices each, taken in 3 hours at a Pearson VUE center or online through OnVUE in North America. There are no eligibility requirements. PayrollOrg sets each form's passing raw score with the Bookmark method and reports it as a scaled 300; no percentage is published. Exams from September 5, 2026 through September 3, 2027 test federal law in effect January 1, 2026.",
     rows: [
+      { label: "September 4, 2027 to September 1, 2028", value: "Use federal law as of January 1, 2027. These practice questions use 2026 figures." },
       { label: "Run by", value: "PayrollOrg (formerly the American Payroll Association), delivered by Pearson VUE" },
       { label: "Questions", value: "150 multiple choice: 125 scored, 25 unscored pre-test" },
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "Scaled score of 300; raw cut set per form by the Bookmark method" },
       { label: "Content", value: "Core concepts 29%, paycheck calculation 24%, systems 13%, compliance 12%, audits 8%, accounting 8%, administration 6%" },
-      { label: "Law tested", value: "Federal law in effect January 1, 2026, for exams September 2026 to September 2027" },
+      { label: "September 5, 2026 to September 3, 2027", value: "Federal law as of January 1, 2026" },
       { label: "Valid for", value: "Three full calendar years; recertify with 60 RCHs or by retaking the exam" },
     ],
     basedOn: "PayrollOrg's FPC exam outline and KSAs effective September 5, 2026 and the 2026-2027 FPC Candidate Handbook, checked November 2026",
@@ -11767,6 +11831,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Format", value: "Stand-alone items, short scenarios, case studies" },
       { label: "Largest domain", value: "Retirement Savings and Income Planning, 18%" },
       { label: "Pass rate", value: "66% (July 2026)" },
+      { label: "Certification experience", value: "From Q4 2027, Standard Pathway experience must cover at least three financial planning steps. Up to 500 qualifying pro bono hours count toward the 6,000 hours." },
     ],
     basedOn: "CFP Board exam pages (format, topics, scoring, exam statistics), checked November 2026",
     source: { name: "CFP Board: What you'll be tested on", url: "https://www.cfp.net/get-certified/certification-process/exam-requirement/about-the-cfp-exam/what-youll-be-tested-on" },
@@ -11808,9 +11873,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "Scaled score of 300" },
       { label: "Code books", value: "ICD-10-CM, ICD-10-PCS and CPT Professional (2026, required)" },
       { label: "Biggest domain", value: "Coding Knowledge and Skills, 39-41%" },
-      { label: "Eligibility", value: "Recommended: coding experience or a CCA, RHIT or RHIA" },
       { label: "Where", value: "Pearson VUE test centers" },
       { label: "Run by", value: "AHIMA" },
+      { label: "Applications from May 3, 2027", value: "High school diploma or equivalent plus one AHIMA pathway through coursework, paid coding experience or credentials" },
     ],
     basedOn: "AHIMA's CCS certification page, the CCS Exam Content Outline (effective May 1, 2024) and the 2026 required code book list, checked November 2026",
     source: { name: "AHIMA: Certified Coding Specialist (CCS)", url: "https://ahima.org/certification/ccs/" },
@@ -11842,6 +11907,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Through 2026", value: "Principles 21%, Nutrition Care 45%, Management 21%, Foodservice 13%" },
       { label: "Where", value: "Pearson VUE test centers, year-round" },
       { label: "Run by", value: "Commission on Dietetic Registration (CDR)" },
+      { label: "Attempt limit", value: "Eight lifetime attempts if first eligible on or after January 1, 2027" },
     ],
     basedOn: "The CDR Registered Dietitian Examination Test Specifications (2022 to 2026 and 2027 to 2031) and the CDR RD and DTR Exam FAQ (2025), checked November 2026",
     source: { name: "CDR: Registration Examination for Dietitians", url: "https://www.cdrnet.org/rdexamoverview" },
@@ -11994,10 +12060,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   ukif1: {
     answer: "Insurance, Legal and Regulatory (IF1) is a Chartered Insurance Institute unit covering the principles of insurance and the legal and regulatory framework for insurance business. The real exam has 100 multiple-choice questions in two hours. The CII lists a standard pass mark of 70%.",
     rows: [
+      { label: "2027 exams", value: "Use the 2027 IF1 syllabus from 1 January to 31 December. The weights for all 14 learning outcomes are unchanged." },
       { label: "Awarding body", value: "Chartered Insurance Institute" },
       { label: "Exam length", value: "100 multiple-choice questions in two hours" },
       { label: "Standard pass mark", value: "70%" },
-      { label: "Syllabus", value: "1 January to 31 December 2026" },
+      { label: "Practice syllabus", value: "1 January to 31 December 2026" },
       { label: "Practice format", value: "Four 50-question tests" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
@@ -12195,6 +12262,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Next step", value: "Practical driving test" },
       { label: "Study material", value: "Final Theory of Driving (2 Jan 2026)" },
       { label: "Run by", value: "Traffic Police, at the three driving centres" },
+      { label: "Theory test fee", value: "S$7.20 until 12 March 2027, then S$8.00 from 13 March 2027" },
     ],
     basedOn: "Traffic Police Final Theory of Driving handbook (published online 2.1.2026) and the Traffic Police Online Learning Portal, checked November 2026",
     source: { name: "Singapore Police Force: Online Learning Portal", url: "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal" },
@@ -12229,14 +12297,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hklesfi1: {
     answer:
-      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.5, in force from 30 June 2026, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct.",
+      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.5, used from 30 June 2026 to 14 February 2027, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct.",
     rows: [
       { label: "Questions", value: "60 multiple choice" },
       { label: "Time", value: "90 minutes" },
       { label: "Pass mark", value: "70%" },
       { label: "Languages", value: "English or Traditional Chinese" },
       { label: "Format", value: "Computer-based, in Hong Kong or at global centres" },
-      { label: "Syllabus", value: "Version 3.5, from 30 June 2026, nine topics" },
+      { label: "Syllabus", value: "Version 3.5 through 14 February 2027. Version 3.6 from 15 February 2027." },
       { label: "Run by", value: "HKSI Institute, for SFC licensing" },
     ],
     basedOn: "HKSI Institute LE overview page and the Paper 1 syllabus Version 3.5, checked November 2026",

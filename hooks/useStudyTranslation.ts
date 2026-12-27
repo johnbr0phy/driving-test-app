@@ -60,7 +60,7 @@ export function useGuidedSpanish(examId: string, supported: boolean) {
 }
 
 export function useStudyTranslation(examId: string) {
-  const language: StudyLanguage | null = getBank(examId).spanishCopy ? null : studyLanguages(examId)[0] ?? null;
+  const language: StudyLanguage | null = (getBank(examId).spanishCopy || getBank(examId).localizedCopy) ? null : studyLanguages(examId)[0] ?? null;
   const guided = useGuidedSpanish(examId, language === "es");
   const [preferred, setPreferred] = useState(false);
   const [shown, setShown] = useState(false);

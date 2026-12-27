@@ -1,3 +1,4 @@
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
 import "@/lib/v2/banks/techplus";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -14,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Tech+ Practice Test 2026";
+const title = "Free CompTIA Tech+ Practice Test 2027";
 const metaDescription =
   "Free CompTIA Tech+ (FC0-U71) practice tests: 214 original questions on computing basics, hardware, networking, software, programming, databases and security, all explained.";
 const description =
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CompTIA Tech+ practice test, Tech+ practice exam, FC0-U71 practice test, free Tech+ questions, CompTIA IT Fundamentals practice test, ITF+ practice test, Tech+ exam prep 2026",
+    "CompTIA Tech+ practice test, Tech+ practice exam, FC0-U71 practice test, free Tech+ questions, CompTIA IT Fundamentals practice test, ITF+ practice test, Tech+ exam prep 2027",
   alternates: {
     canonical: `${siteUrl}/comptia-tech-plus-practice-test`,
   },
@@ -125,9 +126,10 @@ export default function TechPlusLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="techplus" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Tech+ Practice Test 2026
+            Free CompTIA Tech+ Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-tech-plus/dashboard"

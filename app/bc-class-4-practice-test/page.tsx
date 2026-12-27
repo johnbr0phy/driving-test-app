@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/bc-class-4-practice-test";
 
-const title = "Free BC Class 4 Practice Test 2026 - ICBC Knowledge Prep";
+const title = "Free BC Class 4 Practice Test 2027 - ICBC Knowledge Prep";
 const metaDescription =
   "Study for the BC Class 4 knowledge test with 140 original questions on ride-hailing, taxi and bus rules, road signs and pre-trip inspections. Start free.";
 const description =
@@ -153,7 +153,7 @@ export default function Cabc4LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free BC Class 4 Practice Test 2026
+            Free BC Class 4 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/bc-class-4/dashboard"

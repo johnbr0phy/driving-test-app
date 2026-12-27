@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free GRE Practice Test 2026 - Shorter GRE Format";
+const title = "Free GRE Practice Test 2027 - Shorter GRE Format";
 const metaDescription =
   "Free GRE practice tests in the shorter format: adaptive Verbal and Quant sections, 194 original questions with explanations and a 130 to 170 score estimate.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free GRE Practice Test",
+      name: "Tigertest - Free GRE Practice Test 2027",
       description,
       url: `${siteUrl}/gre-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function GreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free GRE Practice Test 2026
+            Free GRE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/gre/dashboard"

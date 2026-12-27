@@ -101,28 +101,18 @@ export const JEEMAIN: ExamV2Config = {
     { key: "inorganic", name: "Inorganic Chemistry", section: "chem", domains: ["jeemainInorganic"], blurb: "Periodic trends, p-block, d- and f-block elements and coordination compounds." },
     { key: "organic", name: "Organic Chemistry", section: "chem", domains: ["jeemainOrganic"], blurb: "Nomenclature, electronic effects, hydrocarbons, haloalkanes, oxygen and nitrogen compounds, biomolecules and tests for elements." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 60,
-  goalChoices: [30, 40, 50, 60, 70, 80],
-  goalNotes: {
-    30: "A first target while you work through the syllabus",
-    40: "Building up: drill your weakest chapters",
-    50: "Solid: aim to keep wrong answers low as well",
-    60: "Strong across all three subjects",
-    70: "Very strong: high percentile territory",
-    80: "Topper territory",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "3 hr",
   copy: {
     heroSubs: [
       "Drill each chapter group, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for JEE Main.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the JEE (Main) Paper 1 syllabus and pattern. Not affiliated with or endorsed by the National Testing Agency or the Ministry of Education.",
     scoreNote:
-      "Percent correct across all three subjects. Each mock test is the real length and pace: 75 questions in 3 hours, 25 per subject (20 multiple choice and 5 numerical value). The real paper gives 4 marks for a correct answer and takes 1 mark off for a wrong one in both sections, out of 300; this mock does not deduct marks, so count your guesses. NTA converts raw marks into NTA scores (percentiles) for each session, and the cut-offs change every year, so treat your goal as a readiness line.",
+      "Percent correct across all three subjects. Each mock test is the real length and pace: 75 questions in 3 hours, 25 per subject (20 multiple choice and 5 numerical value). The real paper gives 4 marks for a correct answer and takes 1 mark off for a wrong one in both sections, out of 300; this mock does not deduct marks, so count your guesses. NTA converts raw marks into NTA scores (percentiles) for each session, and the cut-offs change every year.",
   },
 };

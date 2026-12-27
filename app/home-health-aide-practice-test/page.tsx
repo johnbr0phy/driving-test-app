@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Home Health Aide Practice Test 2026 - Free HHA Written Test Prep";
+const title = "Home Health Aide Practice Test 2027 - Free HHA Written Test Prep";
 const metaDescription =
   "Free home health aide practice test: 200 original HHA questions on the subjects the federal rule lists, from patient rights and reporting to personal care, transfers, infection control, home safety and nutrition.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "home health aide practice test, hha practice test, home health aide test, home health aide exam questions, hha written test, home health aide competency test, home health aide certification practice, free hha test, home health aide practice test 2026",
+    "home health aide practice test, hha practice test, home health aide test, home health aide exam questions, hha written test, home health aide competency test, home health aide certification practice, free hha test, home health aide practice test 2027",
   alternates: {
     canonical: `${siteUrl}/home-health-aide-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Home Health Aide Practice Test",
+      name: "Tigertest - Free Home Health Aide Practice Test 2027",
       description,
       url: `${siteUrl}/home-health-aide-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function HhaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Home Health Aide Practice Test 2026
+            Free Home Health Aide Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hha/dashboard"

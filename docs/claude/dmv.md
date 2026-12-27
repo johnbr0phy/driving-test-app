@@ -4,6 +4,7 @@ Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code chang
 
 - `/dmv-practice-test` — the DMV landing (the homepage until Oct 2026; same copy, own canonical; the catalog's DMV `href`)
 - `/dmv/dashboard` — main hub (4 tests + 4 training sets), open to guests; the state picker is a card at the top until a state is chosen (`components/dashboard/DmvStatePicker.tsx`), then one line in the hero with Change (which asks first, since switching deletes progress). State landings link here with `?state=XX`, taken only while no state is set. `/dashboard` and the old `/onboarding/select-state` redirect here (`next.config.ts`); signup no longer asks for a state
+- The dashboard tiger shows the total across the four sets and opens the first unfinished set or test in display order. It prompts for a state when the rows require one.
 - `/test/[id]` — practice test (1-4)
 - `/test/[id]/results` — test results with performance breakdown
 - `/practice/[n]` — mastery-based training set n (1-4); `/training` with no set is free practice

@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LCQ Practice Test 2026 - Free Licence Controller Qualification Questions (NZ)";
+const title = "LCQ Practice Test 2027 - Free Licence Controller Qualification Questions (NZ)";
 const metaDescription =
   "Free LCQ practice for New Zealand duty managers: 200 original questions on the Sale and Supply of Alcohol Act 2012 and host responsibility (unit standards 4646 and 16705), four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "lcq practice test, lcq test answers practice, licence controller qualification, lcq nz, duty manager test nz, unit standard 4646, unit standard 16705, sale and supply of alcohol act quiz, manager's certificate nz, host responsibility nz, lcq practice test 2026",
+    "lcq practice test, lcq test answers practice, licence controller qualification, lcq nz, duty manager test nz, unit standard 4646, unit standard 16705, sale and supply of alcohol act quiz, manager's certificate nz, host responsibility nz, lcq practice test 2027",
   alternates: {
     canonical: `${siteUrl}/lcq-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LCQ Practice Test",
+      name: "Tigertest - Free LCQ Practice Test 2027",
       description,
       url: `${siteUrl}/lcq-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function LcqLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LCQ Practice Test 2026
+            Free LCQ Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/lcq/dashboard"

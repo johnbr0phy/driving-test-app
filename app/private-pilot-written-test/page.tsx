@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Private Pilot Practice Test 2026 - FAA Written Exam (PAR)";
+const title = "Free Private Pilot Practice Test 2027 - FAA Written Exam (PAR)";
 const metaDescription =
   "Free FAA private pilot written test practice: 202 original three-choice questions on regulations, airspace, weather, aerodynamics, performance, navigation and human factors, with explanations.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Private Pilot Written Test Practice",
+      name: "Tigertest - Free Private Pilot Written Test Practice 2027",
       description,
       url: `${siteUrl}/private-pilot-written-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function PrivatePilotLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Private Pilot Written Test Practice
+            Free Private Pilot Written Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/private-pilot/dashboard"

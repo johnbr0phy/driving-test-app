@@ -293,6 +293,8 @@ Pages read again on 2026-12-04 after the blind review:
   priority over related environment variables. AI200-MON-007 now tests F264 instead; no question
   rests on F246.
 
+- F244/F245: Microsoft Learn Python Azure Monitor distro documentation (read 2026-12-25) identifies the default as rate limited at 5.0 traces per second; `traces_per_second` explicitly sets that rate, while `sampling_ratio` selects fixed-percentage sampling. Corrected MON-005 and clarified MON-006; the questions scope the named Azure Monitor Python distro, not the newer Microsoft OpenTelemetry Distro.
+
 ## Could not be confirmed (left out)
 
 - A Cosmos DB 429 status and retry header, autoscale range, and the change feed processor's

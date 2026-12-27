@@ -1,4 +1,6 @@
-# ukmoto sources (checked 29 Oct 2026)
+# ukmoto sources
+
+## Original bank references (checked 29 Oct 2026)
 
 Official, GOV.UK / DVSA:
 - Motorcycle theory test overview: https://www.gov.uk/motorcycle-theory-test
@@ -49,3 +51,38 @@ users, other types of vehicle, road conditions and motorcycle handling, motorway
 road, road and traffic signs, documents, incidents accidents and emergencies, motorcycle loading.
 Merged into 7 categories. All items are original; nothing copied from the licensed DVSA revision bank.
 Not modelled: hazard perception clips, the case study / video questions.
+
+## First aid update for UKMOTO-DOC-006
+
+- [DVSA first aid update](https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate), fetched 2026-12-27. The 13 August 2025 notice covers car and motorcycle candidates. A bystander should fetch an automated external defibrillator while another person gives CPR.
+- [DVSA multiple-choice questions](https://www.gov.uk/motorcycle-theory-test/multiple-choice-questions), fetched 2026-12-27. The motorcycle test still has 50 questions in 57 minutes.
+- [Highway Code, Annex 7](https://www.gov.uk/guidance/the-highway-code/annex-7-first-aid-on-the-road), fetched 2026-12-27. Sections 2 and 4 cover calling 999 and giving CPR.
+- [DVSA business plan, 2026 to 2027](https://www.gov.uk/government/publications/dvsa-business-plan-2026-to-2027/driver-and-vehicle-standards-agency-business-plan-2026-to-2027), fetched 2026-12-27. The theory test section confirms the plan to test CPR and defibrillator use.
+- [Resuscitation Council UK, adult basic life support in community settings](https://www.resus.org.uk/sites/default/files/2025-10/RCUK%20G2025%20ADULT%20BLS%20Community%20Oct%20V2_0.pdf), fetched 2026-12-27. The 2025 algorithm confirms that a helper can fetch the AED while CPR continues. Use it as soon as it arrives.
+
+```source-review
+[
+  {
+    "kind": "exam",
+    "topic": "GB motorcycle theory test, multiple choice and first aid",
+    "authority": "https://www.gov.uk/motorcycle-theory-test/multiple-choice-questions",
+    "crossCheck": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+    "edition": "DVSA motorcycle theory guide and 2026 first aid update",
+    "checked": "2026-12-27",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "The current guide gives 50 questions in 57 minutes. DVSA names car and motorcycle learners for CPR and AED use from 2026 without a specific start day."
+  },
+  {
+    "kind": "guidance",
+    "topic": "Adult cardiac arrest, CPR and defibrillator use",
+    "authority": "https://www.resus.org.uk/sites/default/files/2025-10/RCUK%20G2025%20ADULT%20BLS%20Community%20Oct%20V2_0.pdf",
+    "crossCheck": "https://www.gov.uk/government/news/new-theory-test-questions-aim-to-boost-cardiac-arrest-survival-rate",
+    "edition": "Resuscitation Council UK Guidelines 2025, adult basic life support in community settings",
+    "checked": "2026-12-27",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "The 2025 community algorithm and DVSA advice agree. Send a helper for an AED, continue CPR and start using the AED as soon as it arrives."
+  }
+]
+```

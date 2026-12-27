@@ -37,6 +37,7 @@ fetch_base() {
 check_banks_against_base() {
   python3 -I tools/evidence/verify.py changed --base "$base_sha"
   python3 -I tools/evidence/difficulty.py changed --base "$base_sha"
+  node scripts/translation-review.cjs --base "$base_sha"
 }
 
 require_same_checkout() {

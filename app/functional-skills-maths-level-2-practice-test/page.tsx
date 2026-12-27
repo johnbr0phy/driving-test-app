@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Functional Skills Maths Level 2 Practice Test";
+const title = "Free Functional Skills Maths Level 2 Practice Test 2027";
 const metaDescription =
   "Free Functional Skills Maths Level 2 practice: two full practice papers with a non-calculator and a calculator section, four topic drills and a short lesson before each topic.";
 const description =
@@ -79,7 +79,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Functional Skills Maths Level 2 Practice Test",
+      name: "Tigertest - Free Functional Skills Maths Level 2 Practice Test 2027",
       description,
       url: `${siteUrl}/functional-skills-maths-level-2-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function FunctionalSkillsMathsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Functional Skills Maths Level 2 Practice Test
+            Free Functional Skills Maths Level 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/functional-skills-maths/dashboard"

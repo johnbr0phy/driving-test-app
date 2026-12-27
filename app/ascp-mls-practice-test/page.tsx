@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free MLS(ASCP) Practice Test 2026 - ASCP Medical Laboratory Scientist Questions";
+const title = "Free MLS(ASCP) Practice Test 2027 - ASCP Medical Laboratory Scientist Questions";
 const metaDescription =
   "Free-to-start MLS(ASCP) practice test: 200 original medical laboratory scientist questions on the ASCP BOC content guideline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "mls ascp practice test, ascp mls exam, mls practice test, medical laboratory scientist practice test, ascp boc mls, mls(ascp) 2026, mls exam questions, clinical laboratory scientist certification",
+    "mls ascp practice test, ascp mls exam, mls practice test, medical laboratory scientist practice test, ascp boc mls, mls(ascp) 2027, mls exam questions, clinical laboratory scientist certification",
   alternates: {
     canonical: `${siteUrl}/ascp-mls-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free MLS(ASCP) Practice Test",
+      name: "Tigertest - Free MLS(ASCP) Practice Test 2027",
       description,
       url: `${siteUrl}/ascp-mls-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function AscpMlsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MLS(ASCP) Practice Test 2026
+            Free MLS(ASCP) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ascp-mls/dashboard"

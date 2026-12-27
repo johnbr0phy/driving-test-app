@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/new-york-concealed-carry-practice-test";
 
-const title = "Free New York Concealed Carry Practice Test 2026 - NY CCW Course Prep";
+const title = "Free New York Concealed Carry Practice Test 2027 - NY CCW Course Prep";
 const metaDescription =
   "New York concealed carry practice test: 200 original questions on sensitive places, deadly force, gun laws, safe storage and firearm safety. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "New York concealed carry practice test, NY CCW test, NY concealed carry class test, CCIA 16 hour course test, New York pistol permit class test, NY sensitive places, Penal Law 35.15 duty to retreat, New York concealed carry course 2026",
+    "New York concealed carry practice test, NY CCW test, NY concealed carry class test, CCIA 16 hour course test, New York pistol permit class test, NY sensitive places, Penal Law 35.15 duty to retreat, New York concealed carry course 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -149,7 +149,7 @@ export default function NyccwLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free New York Concealed Carry Practice Test 2026
+            Free New York Concealed Carry Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/new-york-concealed-carry/dashboard"

@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free STAAR Biology Practice Test",
+      name: "Tigertest - Free STAAR Biology Practice Test 2027",
       description,
       url: `${siteUrl}/staar-biology-practice-test`,
       applicationCategory: "EducationalApplication",

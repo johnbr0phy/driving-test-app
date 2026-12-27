@@ -1,0 +1,54 @@
+{
+  "landingPath": "/fr/examen-blanc/dp-700",
+  "name": "Examen blanc Microsoft DP-700 en français",
+  "shortName": "Microsoft DP-700",
+  "examLabel": "Examen DP-700",
+  "fullName": "Microsoft DP-700 · L’ingénierie des données avec Microsoft Fabric",
+  "trainingSets": {
+    "1": {
+      "name": "Espaces de travail, cycle de vie et sécurité",
+      "weightLabel": "14 questions sur 50"
+    },
+    "2": {
+      "name": "Orchestration et ingestion par lots",
+      "weightLabel": "10 questions sur 50"
+    },
+    "3": {
+      "name": "Transformation et traitement en continu",
+      "weightLabel": "10 questions sur 50"
+    },
+    "4": {
+      "name": "Surveillance et erreurs",
+      "weightLabel": "10 questions sur 50"
+    },
+    "5": {
+      "name": "Optimisation des performances",
+      "weightLabel": "6 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "Espaces de travail et cycle de vie",
+    "dp700Security": "Sécurité et gouvernance",
+    "dp700Orchestrate": "Orchestration",
+    "dp700Ingest": "Chargement et ingestion par lots",
+    "dp700Transform": "Transformation par lots",
+    "dp700Streaming": "Traitement en continu",
+    "dp700Monitor": "Surveillance et alertes",
+    "dp700Errors": "Diagnostic et correction des erreurs",
+    "dp700Optimize": "Optimisation des performances"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par les rôles des espaces de travail et les autorisations sur les données.",
+      "Distinguez le chargement initial des copies incrémentielles.",
+      "Comparez les lignes que renvoient les différentes requêtes KQL.",
+      "Reprenez les scénarios manqués et identifiez le réglage qui change le résultat.",
+      "Vous avez terminé les cinq thèmes et les examens. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur l’ingénierie des données avec Microsoft Fabric. Le résultat indique le nombre de bonnes réponses."
+  }
+}

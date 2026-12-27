@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/soa-exam-p-practice-test";
 
-const title = "Free SOA Exam P Practice Test 2026 - Probability for Actuaries";
+const title = "Free SOA Exam P Practice Test 2027 - Probability for Actuaries";
 const metaDescription =
   "Practice for SOA Exam P with 120 original probability problems. Try a 30-question test or study by topic, from Bayes' rule to insurance payments.";
 const description =
@@ -150,7 +150,7 @@ export default function SoapLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SOA Exam P Practice Test 2026
+            Free SOA Exam P Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/soa-exam-p/dashboard"

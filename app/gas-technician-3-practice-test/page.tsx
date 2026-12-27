@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "G3 Gas Technician Practice Test 2026 - Free TSSA G3 Exam Questions";
+const title = "G3 Gas Technician Practice Test 2027 - Free TSSA G3 Exam Questions";
 const metaDescription =
   "Free TSSA Gas Technician 3 (G3) practice test for Ontario: 200 original questions on gas properties, O. Reg. 212/01 and 215/01, the B149.1-25 Ontario amendments, piping, electricity, venting and safety. Four 50-question tests, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "g3 practice test, g3 gas technician practice test, tssa g3 exam, gas technician 3, g3 gas license ontario, tssa practice test, g3 exam questions, ontario gas technician, b149.1 practice questions, g3 test 2026",
+    "g3 practice test, g3 gas technician practice test, tssa g3 exam, gas technician 3, g3 gas license ontario, tssa practice test, g3 exam questions, ontario gas technician, b149.1 practice questions, g3 test 2027",
   alternates: {
     canonical: `${siteUrl}/gas-technician-3-practice-test`,
   },
@@ -125,7 +125,7 @@ export default function GasTech3LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free G3 Gas Technician Practice Test 2026
+            Free G3 Gas Technician Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/gas-technician-3/dashboard"

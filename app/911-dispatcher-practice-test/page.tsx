@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "911 Dispatcher Practice Test 2026 - Free Telecommunicator Questions";
+const title = "911 Dispatcher Practice Test 2027 - Free Telecommunicator Questions";
 const metaDescription =
   "Free 911 dispatcher practice test: 200 original questions on APCO's telecommunicator training standard, NENA call processing, FCC 911 rules, TTY, radio procedure and NIMS. Four 50-question tests, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "911 dispatcher practice test, 911 dispatcher test, emergency dispatcher exam, public safety telecommunicator practice test, apco pst1 practice, telecommunicator certification, 911 call taker test, dispatcher exam questions, 911 dispatcher 2026",
+    "911 dispatcher practice test, 911 dispatcher test, emergency dispatcher exam, public safety telecommunicator practice test, apco pst1 practice, telecommunicator certification, 911 call taker test, dispatcher exam questions, 911 dispatcher 2027",
   alternates: {
     canonical: `${siteUrl}/911-dispatcher-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free 911 Dispatcher Practice Test",
+      name: "Tigertest - Free 911 Dispatcher Practice Test 2027",
       description,
       url: `${siteUrl}/911-dispatcher-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function DispatcherLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free 911 Dispatcher Practice Test 2026
+            Free 911 Dispatcher Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/dispatcher/dashboard"

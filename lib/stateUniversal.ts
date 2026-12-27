@@ -3,7 +3,7 @@
  * full-length form (`bank` on its row in lib/stateVariantSpecs.json). The extra ones are either
  * copied into the state's own bank file or, as here, listed by ID: data/universal/<id>.json
  * names questions of the family's national bank, or of several sibling state banks (the four
- * beauty families also share theirs with each other), under the state's own categories, and the state's bank module (scripts/build-state-bank-modules.ts)
+ * beauty families also share theirs with each other, and title agent states list real estate broker questions), under the state's own categories, and the state's bank module (scripts/build-state-bank-modules.ts)
  * adds them when it loads. A fix to a question then reaches every state that lists it.
  *
  * A listed question's ID is the state's prefix, "X" and the rest of the ID it has at home:
@@ -60,8 +60,11 @@ export function withUniversal(own: Question[], source: Question[], list: Univers
     })
   );
   // The full-length form takes the first question IDs of each category: an added one must never be among them.
+  // Not compared: a row copied into the state's own file (title agent), which carries the X and names its origin. Those
+  // sort after the form's questions too, and tests/state-universal.test.cjs compares the whole form, question by question.
+  const originals = own.filter((o) => !(o.questionId.startsWith(prefixes.state + MARK) && o.sourceQuestionId && o.sourceQuestionId !== o.questionId));
   for (const q of added) {
-    const late = own.find((o) => o.category === q.category && o.questionId.localeCompare(q.questionId) >= 0);
+    const late = originals.find((o) => o.category === q.category && o.questionId.localeCompare(q.questionId) >= 0);
     if (late) throw new Error(`${list.exam}: ${q.questionId} must sort after ${late.questionId}, or the full-length form changes`);
   }
   return [...own, ...added];

@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CMFAS M8 Practice Test 2026";
+const title = "Free CMFAS M8 Practice Test 2027";
 const description =
   "Prepare for Singapore CMFAS Module 8 with 200 original questions on investment assets, risk and return, unit trusts and fund products.";
 
@@ -97,7 +97,7 @@ export default function CmfasM8LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS M8 Practice Test 2026
+            Free CMFAS M8 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m8/dashboard"

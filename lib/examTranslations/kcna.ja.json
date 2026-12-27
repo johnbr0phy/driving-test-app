@@ -1,0 +1,45 @@
+{
+  "landingPath": "/jp/kcna",
+  "name": "KCNA 日本語模擬試験",
+  "shortName": "KCNA",
+  "examLabel": "CNCF KCNA試験",
+  "fullName": "Kubernetes and Cloud Native Associate（KCNA）",
+  "trainingSets": {
+    "1": {
+      "name": "Kubernetesの基礎",
+      "weightLabel": "50問中22問",
+      "partNames": [
+        "クラスターオブジェクトとワークロード",
+        "配置、イメージ、運用"
+      ]
+    },
+    "2": {
+      "name": "コンテナオーケストレーション",
+      "weightLabel": "50問中14問"
+    },
+    "3": {
+      "name": "デリバリーとアーキテクチャ",
+      "weightLabel": "50問中14問"
+    }
+  },
+  "categoryLabels": {
+    "kcnaFundamentals": "Kubernetesの基礎",
+    "kcnaOrchestration": "コンテナオーケストレーション",
+    "kcnaDelivery": "クラウドネイティブアプリのデリバリー",
+    "kcnaArchitecture": "クラウドネイティブアーキテクチャ"
+  },
+  "copy": {
+    "guestPrompt": "してKCNAの進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "現行のKCNA出題分野を4つのパートに分けて練習します。",
+    "testsHeading": "模擬試験",
+    "heroSubs": [
+      "練習は4パート、模擬試験は4回分です。「クラスターオブジェクトとワークロード」から始めましょう。",
+      "分野別の練習を続けてから次の模擬試験に挑戦しましょう。",
+      "間違えた問題を復習して、残りの分野に進みましょう。",
+      "残りのステップを終え、特に苦手な分野を復習しましょう。",
+      "全8ステップが完了しました。間違えた問題を復習し、公式の試験案内を確認しましょう。"
+    ],
+    "sourceLine": "CNCFの現行KCNAカリキュラムの出題比率は基礎44%、オーケストレーション28%、デリバリー16%、アーキテクチャ12%です。Tigertestの独自問題による模擬試験は各50問、本試験は90分で60問です。"
+  }
+}

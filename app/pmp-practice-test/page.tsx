@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PMP Practice Test 2026 - New Exam Outline";
+const title = "Free PMP Practice Test 2027 - July 2026 Exam Outline";
 const metaDescription =
   "Free PMP practice exam questions on the July 2026 PMP outline: 210 original situational questions on people, process and business environment, with case studies and EVM math.";
 const description =
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "What score do I need to pass the PMP?",
-    a: "PMI does not publish a passing percentage. Your report shows pass or fail plus a rating for each domain: Above Target, Target, Below Target or Needs Improvement. Tigertest scores percent correct on its own practice items, so treat 70 percent as a readiness line and aim for 75 to 80 percent with every domain solid.",
+    a: "PMI does not publish a passing percentage. Your report shows pass or fail plus a rating for each domain: Above Target, Target, Below Target or Needs Improvement. Tigertest shows the percentage of practice questions you got right. Review the breakdown by domain to see what to study next.",
   },
   {
     q: "Is this practice test the same format as the real PMP?",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PMP practice test, PMP practice exam 2026, free PMP questions, PMP exam prep, new PMP exam July 2026, PMP situational questions, PMP earned value practice, project management professional practice test",
+    "PMP practice test, PMP practice exam 2027, free PMP questions, PMP exam prep, new PMP exam July 2026, PMP situational questions, PMP earned value practice, project management professional practice test",
   alternates: {
     languages: v2LandingAlternates("pmp"),
     canonical: `${siteUrl}/pmp-practice-test`,
@@ -75,7 +75,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PMP Practice Test",
+      name: "Tigertest - Free PMP Practice Test 2027",
       description,
       url: `${siteUrl}/pmp-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function PmpLandingPage() {
         <LandingLanguageLink examId="pmp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PMP Practice Test 2026
+            Free PMP Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"
@@ -249,7 +249,7 @@ export default function PmpLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Practice the math, then drill your weak areas</h3>
               <p>
-                Earned value (CPI, SPI, EAC, TCPI), PERT estimates, float, communication channels and expected monetary value are quick points if you know the formulas. Tigertest tracks your accuracy by task area, so retake the drill you miss most until you are comfortably over the 70 percent readiness line.
+                Earned value (CPI, SPI, EAC, TCPI), PERT estimates, float, communication channels and expected monetary value are quick points if you know the formulas. Tigertest tracks your accuracy by task area, so repeat the drill where you missed the most questions.
               </p>
             </div>
           </div>

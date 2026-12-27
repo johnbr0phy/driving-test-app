@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/california-general-building-practice-test";
 
-const title = "Free California CSLB General Building (B) Practice Test 2026";
+const title = "Free California CSLB General Building (B) Practice Test 2027";
 const metaDescription =
   "Prepare for the California CSLB B trade exam with 200 original questions on estimating, framing, core trades, finishes and safety. Free to start.";
 const description =
@@ -153,7 +153,7 @@ export default function CslbbLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free California CSLB General Building (B) Practice Test 2026
+            Free California CSLB General Building (B) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/california-general-building/dashboard"

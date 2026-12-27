@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Boating License Practice Test 2026";
+const title = "Free Boating License Practice Test 2027";
 const metaDescription =
   "Free boating license practice test: 200 questions on NASBLA standards, navigation rules, buoys, lights, life jackets and emergencies. Pass your boater exam.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "boating license practice test, boater safety test, boat ed practice test, boater education exam questions, boating safety certificate test, boating test answers 2026, free boater exam practice",
+    "boating license practice test, boater safety test, boat ed practice test, boater education exam questions, boating safety certificate test, boating test answers 2027, free boater exam practice",
   alternates: {
     canonical: `${siteUrl}/boating-license-practice-test`,
   },
@@ -132,7 +132,7 @@ export default function BoatingLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Boating License Practice Test 2026
+            Free Boating License Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/boating/dashboard"

@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CAT Mock Test 2026 - VARC, DILR and QA";
+const title = "Free CAT Mock Test 2027 - VARC, DILR and QA";
 const metaDescription =
   "Start CAT practice for free: 193 original questions in VARC, DILR and QA on the IIM pattern, 40 minutes per section in a fixed order, with typed TITA answers and explanations.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CAT mock test, CAT mock test free, CAT practice test, CAT 2026 mock test, IIM CAT mock test, CAT exam practice, CAT VARC practice, CAT DILR practice, CAT quant practice, CAT TITA questions, MBA entrance exam practice, common admission test",
+    "CAT mock test, CAT mock test free, CAT practice test, CAT 2027 mock test, IIM CAT mock test, CAT exam practice, CAT VARC practice, CAT DILR practice, CAT quant practice, CAT TITA questions, MBA entrance exam practice, common admission test",
   alternates: {
     canonical: `${siteUrl}/cat-exam-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CAT Mock Test",
+      name: "Tigertest - Free CAT Mock Test 2027",
       description,
       url: `${siteUrl}/cat-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function CatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CAT Mock Test
+            Free CAT Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/iim-cat/dashboard"

@@ -1,0 +1,77 @@
+{
+  "bank": "data/life-health-tx-questions.json",
+  "sources": "tools/insurance/states/insurance-tx/sources.md",
+  "items": {
+    "LHTX-TXUND-001": {
+      "author": "dot-tx-source-correction",
+      "citations": [
+        {
+          "claim": "Adoption of §21.705 without changes establishes that the proposed operative text is the final rule.",
+          "url": "https://txsos-prod.sos.texas.gov/sites/default/files/register/issue-2ae5b18d-2026-12-04/html/December42026/Adopted%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register December 4, 2026, adopted rules",
+          "locator": "Chapter 21, Trade Practices, adoption announcement",
+          "quote": "Amendments to §§21.109, 21.120, 21.701, 21.705, 21.4502, 21.4703, 21.5501, and 21.5503 are adopted without changes to the proposed text published in the July 31, 2026 issue of the Texas Register (51 TexReg 4991)."
+        },
+        {
+          "claim": "The amended §21.705 is effective December 9, 2026.",
+          "url": "https://txsos-prod.sos.texas.gov/sites/default/files/register/issue-2ae5b18d-2026-12-04/html/December42026/Adopted%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register December 4, 2026, adopted rules",
+          "locator": "Subchapter H, Unfair Discrimination, TRD-202605013",
+          "quote": "TRD-202605013 Jessica Barta General Counsel Texas Department of Insurance Effective date: December 9, 2026 Proposal publication date: July 31, 2026"
+        },
+        {
+          "claim": "Testing must be nondiscriminatory across the same class.",
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register July 31, 2026, 51 TexReg 4995, proposal adopted without changes",
+          "locator": "28 TAC §21.705(1)",
+          "quote": "the testing is required on a nondiscriminatory basis for all individuals in the same class"
+        },
+        {
+          "claim": "Coverage denial and substandard rating based on testing are prohibited unless the rule's conditions are met.",
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register July 31, 2026, 51 TexReg 4995, proposal adopted without changes",
+          "locator": "28 TAC §21.705(2)",
+          "quote": "no proposed insured is denied coverage or rated a substandard risk on the basis of such testing unless"
+        },
+        {
+          "claim": "The applicable blood test must be included in the current CDC laboratory algorithm for serum or plasma specimens; a saliva screen alone is not sufficient.",
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register July 31, 2026, 51 TexReg 4995, proposal adopted without changes",
+          "locator": "28 TAC §21.705(2)(A)",
+          "quote": "the proposed insured is tested to determine the existence of HIV antibodies or antigens in the blood using a test that is included in the current Centers for Disease Control and Prevention (CDC) recommended laboratory HIV testing algorithm for serum or plasma specimens"
+        },
+        {
+          "claim": "The positive result must meet the current algorithm or a more reliable confirmatory test/protocol, not merely one or two ELISA screens without confirmation.",
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register July 31, 2026, 51 TexReg 4995, proposal adopted without changes",
+          "locator": "28 TAC §21.705(2)(B)",
+          "quote": "the test is considered positive only if testing results meet the most current CDC recommended HIV testing algorithm or a more reliable confirmatory test or test protocol"
+        },
+        {
+          "claim": "The tests and procedures must have FDA approval.",
+          "url": "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html",
+          "edition": "Texas Register July 31, 2026, 51 TexReg 4995, proposal adopted without changes",
+          "locator": "28 TAC §21.705(3)",
+          "quote": "the tests and testing procedures used have been approved by the United States Food and Drug Administration (FDA)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9829be8659eef34be906e93ca3b5f1931e9a2e5e96effa7b29a7d4d9f3a7676e",
+        "reviewer": "/root/spanish_review_cna",
+        "reason": "Texas SOS Register Dec4 adoption explicitly adopted §21.705 unchanged effective Dec9; July31 proposed operative text applies life/health/accident insurers and requires nondiscriminatory testing within class (1); §21.705(2)(A) CDC algorithm blood serum/plasma, (2)(B) positive only when current CDC algorithm or more reliable confirmatory test/protocol met, (3) FDA approval. A captures positive-result standard, B single/C duplicate ELISA screens alone lack confirmation, D saliva alone violates serum/plasma standard; explanation faithful, no math.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://txsos-prod.sos.texas.gov/sites/default/files/register/issue-2ae5b18d-2026-12-04/html/December42026/Adopted%20Rules/28.INSURANCE.html": "e125c7bd1f58b5cbe7c6ab62ad96470483e1a52dafe2e46b34e4df7265169ab9",
+        "https://www.sos.texas.gov/sites/default/files/register/issue-75c99111-2026-07-31/html/July312026/Proposed%20Rules/28.INSURANCE.html": "bf0c4c755e04fa748ab711ffdc5c967274a674ef2de06bf781432a84e8b38110"
+      }
+    }
+  }
+}

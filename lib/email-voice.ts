@@ -168,7 +168,7 @@ function voiceForV2(exam: ExamV2Config): EmailVoice {
     questionsPerTest: perTest,
     testCount: exam.tests.length,
     stepCount: exam.drills.length + exam.tests.length,
-    passPct: exam.defaultGoal,
+    passPct: exam.passPct ?? null,
     dashboardPath: `${exam.slug}/dashboard`,
     statsPath: `${exam.slug}/stats`,
     hasPremium: v2PremiumBenefits(exam).length > 0,

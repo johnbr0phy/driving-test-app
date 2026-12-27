@@ -1,0 +1,55 @@
+{
+  "landingPath": "/ko/moui-gosa/dp-700",
+  "locale": "ko-KR",
+  "name": "Microsoft DP-700 한국어 모의고사",
+  "shortName": "Microsoft DP-700",
+  "examLabel": "DP-700 시험",
+  "fullName": "Microsoft DP-700 Microsoft Fabric 데이터 엔지니어",
+  "trainingSets": {
+    "1": {
+      "name": "작업 영역, 수명 주기와 보안",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "2": {
+      "name": "오케스트레이션과 일괄 수집",
+      "weightLabel": "50문항 중 10문항"
+    },
+    "3": {
+      "name": "변환과 스트림 처리",
+      "weightLabel": "50문항 중 10문항"
+    },
+    "4": {
+      "name": "모니터링과 오류",
+      "weightLabel": "50문항 중 10문항"
+    },
+    "5": {
+      "name": "성능 최적화",
+      "weightLabel": "50문항 중 6문항"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "작업 영역과 수명 주기",
+    "dp700Security": "보안과 거버넌스",
+    "dp700Orchestrate": "오케스트레이션",
+    "dp700Ingest": "일괄 로드와 수집",
+    "dp700Transform": "일괄 변환",
+    "dp700Streaming": "스트림 처리",
+    "dp700Monitor": "모니터링과 경고",
+    "dp700Errors": "오류 진단과 수정",
+    "dp700Optimize": "성능 최적화"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "항목이 있는 작업 영역과 해당 항목에 컴퓨팅 리소스를 제공하는 용량을 구분하세요.",
+      "마지막 워터마크와 새 상한값을 찾고 새 상한값을 저장하는 시점을 확인하세요.",
+      "모의고사 50문항을 풀어 보세요.",
+      "max()는 최댓값을 반환합니다. 해당 행의 다른 열도 필요하다면 arg_max()를 살펴보세요.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 DP-700 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

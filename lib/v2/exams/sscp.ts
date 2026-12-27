@@ -30,13 +30,11 @@ export const SSCP: ExamV2Config = {
     { key: "network", name: "Network and Communications", section: "sscp", domains: ["sscpNetwork"], blurb: "Network controls, remote access, wireless, IoT and device management." },
     { key: "systems", name: "Systems and Application Security", section: "sscp", domains: ["sscpSystems"], blurb: "Endpoints, mobile devices, cloud, virtualization and application controls." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 80, goalChoices: [70, 75, 80, 85, 90],
-  goalNotes: { 70: "Practice target", 75: "Practice target", 80: "Practice target", 85: "Practice target", 90: "Practice target" },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "2 hours",
   copy: {
-    heroSubs: ["Seven drills and two practice tests. Start with Security Concepts and Practices.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Practice goals complete. Continue with the official outline and practical preparation."],
+    heroSubs: ["Seven drills and two practice tests. Start with Security Concepts and Practices.", "Work through the domain drills and explanations.", "Use Practice Test 1 to check your understanding.", "Review missed concepts before Practice Test 2.", "Continue with the official outline and practical preparation."],
     sourceLine: "Original conceptual MCQs following the seven-domain ISC2 SSCP outline effective October 2025. Fixed-length practice; CAT, advanced item types and exhaustive technology coverage are not included. Not affiliated with ISC2.",
-    scoreNote: "Percentage correct for study only. ISC2 publishes a 700/1000 passing standard, not a 70% raw-score cutoff, and reports pass/fail. The 80% practice goal is editorial and does not predict certification results.",
+    scoreNote: "Percentage correct for study only. ISC2 publishes a 700/1000 passing standard, not a 70% raw-score cutoff, and reports pass/fail. Practice scores do not predict certification results.",
   },
 };

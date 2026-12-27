@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSW OC Practice Test 2026 - Reading, Maths, Thinking Skills";
+const title = "Free NSW OC Practice Test 2027 - Reading, Maths, Thinking Skills";
 const metaDescription =
   "Free NSW Opportunity Class (OC) Placement Test practice for Year 4: Reading, Mathematical Reasoning and Thinking Skills, timed like the real computer-based test, with explanations for every question.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "OC test practice, opportunity class placement test, free OC practice test, OC test Year 4, OC thinking skills practice, OC mathematical reasoning practice, OC reading practice test, NSW OC trial test, OC test 2026",
+    "OC test practice, opportunity class placement test, free OC practice test, OC test Year 4, OC thinking skills practice, OC mathematical reasoning practice, OC reading practice test, NSW OC trial test, OC test 2027",
   alternates: {
     canonical: `${siteUrl}/oc-test-practice-test`,
   },
@@ -81,7 +81,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free OC Test Practice",
+      name: "Tigertest - Free OC Test Practice 2027",
       description,
       url: `${siteUrl}/oc-test-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -133,7 +133,7 @@ export default function OcTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free OC Test Practice
+            Free OC Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/oc-test/dashboard"

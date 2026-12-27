@@ -75,7 +75,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free KCET Mock Test",
+      name: "Tigertest - Free KCET Mock Test 2027",
       description,
       url: `${siteUrl}/kcet-practice-test`,
       applicationCategory: "EducationalApplication",

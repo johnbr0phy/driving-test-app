@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/massachusetts-ltc-practice-test";
 
-const title = "Free Massachusetts LTC Practice Test 2026 - Firearms Safety Course Exam Prep";
+const title = "Free Massachusetts LTC Practice Test 2027 - Firearms Safety Course Exam Prep";
 const metaDescription =
   "Massachusetts LTC practice test: 200 original questions on safe handling, storage, license and carry law, prohibited areas and self-defense. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Massachusetts LTC practice test, Massachusetts license to carry test, MA basic firearms safety course test, BFS course exam questions, Massachusetts gun license test 2026, MA LTC class test, Massachusetts FID card test, Massachusetts firearms safety certificate",
+    "Massachusetts LTC practice test, Massachusetts license to carry test, MA basic firearms safety course test, BFS course exam questions, Massachusetts gun license test 2027, MA LTC class test, Massachusetts FID card test, Massachusetts firearms safety certificate",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -148,7 +148,7 @@ export default function MaltcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Massachusetts LTC Practice Test 2026
+            Free Massachusetts LTC Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/massachusetts-ltc/dashboard"

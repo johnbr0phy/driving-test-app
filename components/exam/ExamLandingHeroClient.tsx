@@ -81,6 +81,7 @@ const COPY = {
     mobileAlt: (name: string) => `Тренировка в Tigertest на телефоне, ${name}`,
     desktopAlt: (name: string) => `Тест в Tigertest на компьютере, ${name}`,
   },
+  ar: { start: "ابدأ التدريب", dashboard: "انتقل إلى لوحة التحكم", mobile: "تدرب على هاتفك", desktop: "اختبر نفسك على الكمبيوتر", mobileAlt: (name: string) => `تدريب ${name} على الهاتف`, desktopAlt: (name: string) => `اختبار ${name} على الكمبيوتر` },
   bn: {
     start: "অনুশীলন শুরু করুন",
     dashboard: "ড্যাশবোর্ডে যান",

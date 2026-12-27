@@ -32,7 +32,7 @@ const statePractice = insuranceStatePractice("insurance", {
 });
 const stateCoverage = `We offer practice for ${statePractice.length} states. Choose your state above for three shorter tests and a full practice exam covering general topics and state law. If your state is missing, use the 200 general questions here and study your state laws separately.`;
 
-const title = "Free Life and Health Insurance Practice Test 2026";
+const title = "Free Life and Health Insurance Practice Test 2027";
 const metaDescription =
   "Free life and health insurance practice tests: 200 questions on the general portion of the license exam, from policies and riders to annuities and Medicare.";
 const description =
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "life and health insurance practice test, insurance license exam prep, life insurance exam practice questions, health insurance license test 2026, life accident and health exam, free insurance practice exam, insurance producer exam",
+    "life and health insurance practice test, insurance license exam prep, life insurance exam practice questions, health insurance license test 2027, life accident and health exam, free insurance practice exam, insurance producer exam",
   alternates: {
     canonical: `${siteUrl}/life-health-insurance-practice-test`,
   },
@@ -156,7 +156,7 @@ export default function InsuranceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Life & Health Insurance Practice Test 2026
+            Free Life & Health Insurance Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/life-health-insurance/dashboard"

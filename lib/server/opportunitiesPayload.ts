@@ -20,7 +20,7 @@ async function build(): Promise<OpportunitiesPayload> {
 
 export function cachedOpportunities(refresh: boolean) {
   return cachedAdminPayload({
-    key: 'opportunities',
+    key: 'opportunities-usd',
     ttlMs: ACCOUNT_REPORT_TTL_MS,
     staleMs: 24 * 3_600_000,
     refresh,

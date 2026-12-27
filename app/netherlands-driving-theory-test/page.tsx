@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Netherlands Driving Theory Test 2026 in English - Free Practice";
+const title = "Netherlands Driving Theory Test 2027 in English - Free Practice";
 const metaDescription =
   "Free practice for the Dutch CBR theory exam for a car licence (category B) in English: 350 original questions on Dutch traffic rules, seven 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "netherlands driving theory test, dutch driving theory test in english, cbr theory exam, cbr theorie examen auto, theorie examen auto oefenen, dutch car theory test english, rijbewijs b theorie, cbr theory test practice 2026, voorrang van rechts, dutch road signs test",
+    "netherlands driving theory test, dutch driving theory test in english, cbr theory exam, cbr theorie examen auto, theorie examen auto oefenen, dutch car theory test english, rijbewijs b theorie, cbr theory test practice 2027, voorrang van rechts, dutch road signs test",
   alternates: {
     canonical: `${siteUrl}/netherlands-driving-theory-test`,
     languages: examLandingAlternates("nltheorie"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Netherlands Driving Theory Practice Test",
+      name: "Tigertest - Free Netherlands Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/netherlands-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function NetherlandsDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Netherlands Driving Theory Test Practice 2026
+            Free Netherlands Driving Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/netherlands-driving-theory/dashboard"

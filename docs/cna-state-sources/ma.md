@@ -10,6 +10,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
+| Exam transition | Massachusetts expects to revise the exam in early 2027. Ask your training provider which curriculum applies to your test date. | https://www.mass.gov/news/new-certified-nurse-aide-cna-curriculum-framework (checked 2026-12-26) |
 | Exam provider | D&S Diversified Technologies (Headmaster) gives the Massachusetts nurse aide exam for the Department of Public Health | https://www.mass.gov/info-details/nurse-aide-registry-program-vendor-change-faqs |
 | Format | Knowledge test of 60 multiple-choice questions in 60 minutes, plus a skills test of 3 or 4 tasks in 40 minutes | https://hdmaster.com/assets/ma-na-candidate-handbook-11.2026.pdf |
 | Pass score | 76% on the knowledge test; on the skills test, every key step and 80% of other steps in each task | https://hdmaster.com/assets/ma-na-candidate-handbook-11.2026.pdf |

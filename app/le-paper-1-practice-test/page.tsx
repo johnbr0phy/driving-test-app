@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "LE Paper 1 Practice Test 2026 - Free HKSI Licensing Exam Questions (Hong Kong)";
+const title = "LE Paper 1 Practice Test 2027 - Free HKSI Licensing Exam Questions (Hong Kong)";
 const metaDescription =
   "Free practice for HKSI LE Paper 1, Fundamentals of Securities and Futures Regulation: 200 original questions on the SFO, licensing, the Code of Conduct, AML and market misconduct, three 60-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "le paper 1 practice test, hksi paper 1, hksi le paper 1 questions, fundamentals of securities and futures regulation, hong kong licensing examination paper 1, sfc licensing exam, hksi mock exam, le paper 1 mock test, hksi paper 1 practice test 2026",
+    "le paper 1 practice test, hksi paper 1, hksi le paper 1 questions, fundamentals of securities and futures regulation, hong kong licensing examination paper 1, sfc licensing exam, hksi mock exam, le paper 1 mock test, hksi paper 1 practice test 2027",
   alternates: {
     canonical: `${siteUrl}/le-paper-1-practice-test`,
   },
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on LE Paper 1 and what is the pass mark?",
-    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. The current syllabus, Version 3.5, applies to exams from 30 June 2026.",
+    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. Version 3.5 applies from 30 June 2026 through 14 February 2027. Use Version 3.6 for exams from 15 February 2027.",
   },
   {
     q: "Do I need Paper 1 for my licence?",
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free LE Paper 1 Practice Test",
+      name: "Tigertest - Free LE Paper 1 Practice Test 2027",
       description,
       url: `${siteUrl}/le-paper-1-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function LePaper1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LE Paper 1 Practice Test 2026
+            Free LE Paper 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/le-paper-1/dashboard"
@@ -173,7 +173,7 @@ export default function LePaper1LandingPage() {
                 Built on the Paper 1 Syllabus
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass, on the nine topics of syllabus Version 3.5. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
+                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass. These practice tests follow the nine topics of Version 3.5. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

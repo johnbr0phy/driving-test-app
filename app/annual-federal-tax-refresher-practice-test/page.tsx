@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AFTR Practice Test 2026 - IRS Annual Filing Season Program";
+const title = "Free AFTR Practice Test 2027 - IRS Annual Filing Season Program";
 const metaDescription =
   "AFTR practice for the IRS Annual Filing Season Program, free to start: 200 original questions on the 2026 AFTR course outline and 2026 tax law, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "aftr practice test, annual federal tax refresher test, afsp test, annual filing season program practice test, aftr course test questions, irs afsp record of completion, aftr 2026",
+    "aftr practice test, annual federal tax refresher test, afsp test, annual filing season program practice test, aftr course test questions, irs afsp record of completion, aftr 2027",
   alternates: {
     canonical: `${siteUrl}/annual-federal-tax-refresher-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free AFTR Practice Test",
+      name: "Tigertest - Free AFTR Practice Test 2027",
       description,
       url: `${siteUrl}/annual-federal-tax-refresher-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -116,7 +116,7 @@ export default function AnnualFederalTaxRefresherLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AFTR Practice Test 2026
+            Free AFTR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/annual-federal-tax-refresher/dashboard"

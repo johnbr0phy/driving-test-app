@@ -37,6 +37,7 @@ const COPY: Partial<Record<LandingCopyLanguage, { label: string; hint: string; r
   vi: { label: "Thử một câu ngay", hint: "Chọn một đáp án", right: "Chính xác!", wrong: "Chưa đúng.", next: "Tiếp tục", saved: "Đã tính vào phần luyện tập của bạn.", more: "Cuộn để đọc hết đoạn văn" },
   ko: { label: "지금 한 문제 풀어 보기", hint: "답을 하나 고르세요", right: "정답입니다!", wrong: "아쉽네요.", next: "계속하기", saved: "연습 기록에 반영됐어요.", more: "스크롤해서 지문 전체를 읽으세요" },
   ru: { label: "Попробуйте ответить", hint: "Выберите ответ", right: "Верно!", wrong: "Неверно.", next: "Продолжить", saved: "Ответ учтён в тренировке.", more: "Прокрутите, чтобы прочитать весь текст" },
+  ar: { label: "جرب سؤالا", hint: "اختر إجابة", right: "إجابة صحيحة!", wrong: "إجابة خاطئة.", next: "متابعة", saved: "سجلنا إجابتك في التدريب.", more: "مرر لقراءة النص كاملا" },
   bn: { label: "একটি প্রশ্ন চেষ্টা করুন", hint: "একটি উত্তর বেছে নিন", right: "সঠিক!", wrong: "উত্তরটি সঠিক নয়।", next: "এগিয়ে যান", saved: "উত্তরটি অনুশীলনে গণনা করা হয়েছে।", more: "পুরো অনুচ্ছেদটি পড়তে স্ক্রল করুন" },
   zh: { label: "现在试一题", hint: "选一个答案", right: "答对了！", wrong: "不太对。", next: "继续", saved: "已计入你的练习记录。", more: "滚动阅读全文" },
   de: { label: "Probier eine Frage", hint: "Wähle eine Antwort", right: "Richtig!", wrong: "Nicht ganz.", next: "Weiter üben", saved: "Zählt für dein Training.", more: "Scrollen für den ganzen Text" },

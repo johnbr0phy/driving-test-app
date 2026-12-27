@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/illinois-concealed-carry-practice-test";
 
-const title = "Free Illinois Concealed Carry Practice Test 2026 - CCL Class Prep";
+const title = "Free Illinois Concealed Carry Practice Test 2027 - CCL Class Prep";
 const metaDescription =
   "Illinois CCL practice test: 200 original questions on prohibited areas, use of force, traffic stops, firearm safety, handgun care and marksmanship. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Illinois CCL practice test, Illinois concealed carry test, Illinois concealed carry class test, Illinois CCW test questions, Illinois CCL written test, 16 hour concealed carry class Illinois, Illinois prohibited areas concealed carry, Illinois CCL 2026",
+    "Illinois CCL practice test, Illinois concealed carry test, Illinois concealed carry class test, Illinois CCW test questions, Illinois CCL written test, 16 hour concealed carry class Illinois, Illinois prohibited areas concealed carry, Illinois CCL 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -148,7 +148,7 @@ export default function IlcclLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Illinois Concealed Carry Practice Test 2026
+            Free Illinois Concealed Carry Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/illinois-ccl/dashboard"

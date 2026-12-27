@@ -22,11 +22,16 @@ const lists = readdirSync(join(root, 'data/universal')).filter((name) => name.en
 const filled = EXAM_VARIANTS.filter((e) => lists.includes(e.id));
 const listOf = (exam) => json(`data/universal/${exam.id}.json`);
 const prefixesOf = (exam) => ({ state: exam.questionIdPrefix, national: getExamById(exam.variantOf).questionIdPrefix });
-const isListed = (exam) => (q) => nationalQuestionId(q.questionId, prefixesOf(exam)) !== null;
 const ownRows = (exam) => json(`data/${STATE_FAMILY_REGISTRY.find((f) => f.id === exam.variantOf).bankStem}-${exam.jurisdiction.code.toLowerCase()}-questions.json`);
+/** Not in the state's own file. Its copied rows (title agent) carry the X too, so the ID alone cannot tell. */
+const isListed = (exam) => {
+  const own = new Set(ids(ownRows(exam)));
+  return (q) => !own.has(q.questionId);
+};
 
 const BEAUTY = ['cosmetology', 'esthetician', 'nailtech', 'barber'];
-const related = (a, b) => a === b || (BEAUTY.includes(a) && BEAUTY.includes(b));
+// Title agent states list real estate broker questions, and not the other way round.
+const related = (a, b) => a === b || (BEAUTY.includes(a) && BEAUTY.includes(b)) || (a === 'titleagent' && b === 'realestatebroker');
 
 test('every list belongs to a state version with a larger bank, and brings it to 200', () => {
   assert.ok(filled.length > 0);
@@ -72,10 +77,14 @@ test('listed IDs sort after every original ID, so the full-length exam people to
   for (const exam of filled) {
     const own = ownRows(exam);
     assert.ok(own.length >= exam.questionsPerTest, exam.id);
-    assert.ok(!own.some(isListed(exam)), exam.id);
+    assert.deepEqual(ids(getExamQuestions(exam.id).filter(isListed(exam)).map((q) => ({ questionId: q.sourceQuestionId }))), Object.values(listOf(exam).categories).flat().sort(), exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
+    // A copied row that names its origin (title agent) carries the X as well: it only has to stay out of the form, checked below.
+    const mark = `${prefixesOf(exam).state}X`;
+    const copied = own.filter((o) => o.questionId.startsWith(mark) && o.sourceQuestionId && o.sourceQuestionId !== o.questionId);
+    assert.ok(!own.slice(0, exam.questionsPerTest).some((o) => copied.includes(o)), `${exam.id}: a copied row is in the form`);
     for (const q of listed) {
-      for (const o of own) if (o.category === q.category) assert.ok(o.questionId.localeCompare(q.questionId) < 0, `${q.questionId} sorts before ${o.questionId}`);
+      for (const o of own) if (!copied.includes(o) && o.category === q.category) assert.ok(o.questionId.localeCompare(q.questionId) < 0, `${q.questionId} sorts before ${o.questionId}`);
     }
     // The form exactly as the state's own file alone makes it: same questions, same order. The file lists the
     // form's questions first, so one of its own added later that sorted among them would change the form.
@@ -154,6 +163,7 @@ test('a bad list or row is refused', () => {
   assert.throws(() => from(['TGA-A-001', 'TVA-A-004']), /listed twice/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-A-009', 'NATIONAL-A-001')]), /already in the state bank/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-XZ-001', 'TPA-XZ-001')]), /must sort after/);
+  assert.equal(from(['TGA-A-001'], [q('TPA-XZ-001', 'NATIONAL-Z-001')]).length, 2);
   // From sibling banks and the national one together: a national question and a sibling's adaptation of it never meet.
   const both = (list) => withUniversal([], [...rows, q('NATIONAL-A-001'), q('NATIONAL-A-002')], { exam: 't', bank: ['national', 'ga', 'va'], categories: { a: list }, review: null }, 'PA', prefixes);
   assert.deepEqual(both(['NATIONAL-A-002', 'TGA-A-001']).map((r) => r.questionId), ['TPA-XA-002', 'TPA-XGA-A-001']);

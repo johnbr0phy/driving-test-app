@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Delhi Police Constable Mock Test 2026 - CBE Practice";
+const title = "Free Delhi Police Constable Mock Test 2027 - CBE Practice";
 const metaDescription =
   "Free Delhi Police Constable mock tests: 234 original questions on general knowledge, reasoning, numerical ability and computer, with two full 100-question, 90-minute tests and an explanation on every answer.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Delhi Police Constable mock test, Delhi Police Constable mock test free, Delhi Police constable practice set, Delhi Police constable 2026, Delhi Police constable exam pattern, Delhi Police GK questions, Delhi Police reasoning questions, Delhi Police computer questions, SSC Delhi Police online test",
+    "Delhi Police Constable mock test, Delhi Police Constable mock test free, Delhi Police constable practice set, Delhi Police constable 2027, Delhi Police constable exam pattern, Delhi Police GK questions, Delhi Police reasoning questions, Delhi Police computer questions, SSC Delhi Police online test",
   alternates: {
     canonical: `${siteUrl}/delhi-police-constable-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Delhi Police Constable Mock Test",
+      name: "Tigertest - Free Delhi Police Constable Mock Test 2027",
       description,
       url: `${siteUrl}/delhi-police-constable-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function DelhiPoliceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Delhi Police Constable Mock Test 2026
+            Free Delhi Police Constable Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/delhi-police-constable/dashboard"

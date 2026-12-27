@@ -171,25 +171,12 @@ export const SV: V2UiTranslation = {
   dashboard: {
     // ---- Hero ----
     tigerAlt: "Tigermaskot",
-
-    // ---- Goal picker ----
-    goalChangeTitle: "Ändra ditt mål",
-    goalPickHint: "Välj ett mål. Din plan är klar när ett helt övningsprov når det.",
-    keepGoal: (goal: number) => `Behåll ${goal}`,
-
-    // ---- Goal strip ----
-    goalLabel: "Mål",
     bestLabel: "Bästa",
-    changeGoal: "Ändra",
-    takeTestToSeeScore: "Gör hela provet för att se ditt resultat",
-    goalHitShort: "Målet nått",
-    pointsToGo: (n: number) => `${n} kvar`,
 
     // ---- Step stamps ----
     stampComplete: "Klart!",
     stampStartHere: "Börja här",
     stampKeepGoing: "Fortsätt",
-    stampGoalHit: "Målet nått!",
     stampRetake: "Gör om",
 
     // ---- Phone drills ----
@@ -212,8 +199,6 @@ export const SV: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · aldrig i träningen" : ""}`,
     testInProgress: (sectionName: string, module: number) => `Pågår · ${sectionName}, modul ${module}`,
-    testBestHit: (best: number, goal: number) => `Bästa ${best} · målet ${goal} nått`,
-    testBestToGo: (best: number, goal: number) => `Bästa ${best} · ${goal - best} kvar till ditt mål ${goal}`,
     attempts: (n: number) => (n === 1 ? "1 försök" : `${n} försök`),
     practiceTestN: (n: number) => `Övningsprov ${n}`,
 
@@ -267,16 +252,10 @@ export const SV: V2UiTranslation = {
 
     // ResultsV2: header and score
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Övningsprov ${testNumber}`,
-    goalReachedEyebrow: "Övningsmålet nått",
     fullMarks: "Full pott!",
-    hitYourGoal: "Du nådde ditt mål!",
-    testCompleteGreen: (testNumber: number) =>
-      `Övningsprov ${testNumber} är klart. Se det bli grönt i din översikt.`,
+    testComplete: "Övningsprovet är klart!",
     compositeEstimate: (compositeName: string) => `${compositeName} (uppskattning)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · mål ${goal}`,
-    atYourGoal: "Målet nått",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} jämfört med förra försöket`,
-    toYourGoal: (n: number) => `${n} kvar till ditt mål`,
     seeYourProgress: "Se dina framsteg",
     reviewYourAnswers: "Granska dina svar",
     untimedNote: "Övning utan tidsgräns. Det här försöket efterliknade inte provets tidsgräns.",
@@ -331,8 +310,6 @@ export const SV: V2UiTranslation = {
 
     // StatsV2: score today
     estimatedScore: (examShortName: string) => `Uppskattat resultat på ${examShortName}`,
-    atYourGoalOf: (goal: string) => `Ditt mål på ${goal} är nått`,
-    goalToGo: (goal: string, gap: number, percent: boolean) => `Mål ${goal} · ${percent ? `${gap} poäng` : gap} kvar`,
     sectionToGo: (n: number) => `${n} kvar`,
     neededOne: (n: number) => `${n} ${fragor(n)} till för att se ditt resultat.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

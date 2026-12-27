@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free HVAC Journeyman Practice Test 2026 - Mechanical Code Exam Prep";
+const title = "Free HVAC Journeyman Practice Test 2027 - Mechanical Code Exam Prep";
 const metaDescription =
   "HVAC and mechanical journeyman license exam practice, free to start: 200 original questions on the 2024 International Mechanical Code and Fuel Gas Code, with every answer explained.";
 const description =
@@ -125,7 +125,7 @@ export default function HvacJourneymanLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HVAC Journeyman Practice Test 2026
+            Free HVAC Journeyman Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/hvac-journeyman/dashboard"

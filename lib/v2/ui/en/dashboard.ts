@@ -4,25 +4,12 @@
 export const dashboard = {
   // ---- Hero ----
   tigerAlt: "Tiger mascot",
-
-  // ---- Goal picker ----
-  goalChangeTitle: "Change your goal",
-  goalPickHint: "Pick a target. Your plan finishes when a full practice test hits it.",
-  keepGoal: (goal: number) => `Keep ${goal}`,
-
-  // ---- Goal strip ----
-  goalLabel: "Goal",
   bestLabel: "Best",
-  changeGoal: "Change",
-  takeTestToSeeScore: "Take the full test to see your score",
-  goalHitShort: "Goal hit",
-  pointsToGo: (n: number) => `${n} to go`,
 
   // ---- Step stamps ----
   stampComplete: "Complete!",
   stampStartHere: "Start here",
   stampKeepGoing: "Keep going",
-  stampGoalHit: "Goal hit!",
   stampRetake: "Retake it",
 
   // ---- Phone drills ----
@@ -47,8 +34,6 @@ export const dashboard = {
   testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
     `Premium · ${shape} · ${length}${heldOut ? " · never in drills" : ""}`,
   testInProgress: (sectionName: string, module: number) => `In progress · ${sectionName}, module ${module}`,
-  testBestHit: (best: number, goal: number) => `Best ${best} · goal ${goal} hit`,
-  testBestToGo: (best: number, goal: number) => `Best ${best} · ${goal - best} to your goal of ${goal}`,
   attempts: (n: number) => (n === 1 ? "1 attempt" : `${n} attempts`),
   /** Fallback name of a test with none in the config. */
   practiceTestN: (n: number) => `Practice Test ${n}`,

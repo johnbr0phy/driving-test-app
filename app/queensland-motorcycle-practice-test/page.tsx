@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/queensland-motorcycle-practice-test";
 
-const title = "Free Queensland Motorcycle Knowledge Practice Test 2026 - RE or R";
+const title = "Free Queensland Motorcycle Knowledge Practice Test 2027 - RE or R";
 const metaDescription =
   "Try 30 Queensland motorcycle questions with the 27/30 pass mark. Practise filtering, passenger rules and handling hazards. Free to start.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Queensland motorcycle knowledge test, QLD motorbike practice test, Queensland RE learner, QLD motorcycle licence, TMR motorcycle test 2026",
+    "Queensland motorcycle knowledge test, QLD motorbike practice test, Queensland RE learner, QLD motorcycle licence, TMR motorcycle test 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function AumotoqldLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Queensland Motorcycle Knowledge Practice Test 2026
+            Free Queensland Motorcycle Knowledge Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/queensland-motorcycle/dashboard"

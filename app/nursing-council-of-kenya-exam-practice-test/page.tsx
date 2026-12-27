@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nursing-council-of-kenya-exam-practice-test";
 
-const title = "Nursing Council of Kenya Exam Practice Test 2026 - Free NCK Questions";
+const title = "Nursing Council of Kenya Exam Practice Test 2027 - Free NCK Questions";
 const metaDescription =
   "Free practice for the Nursing Council of Kenya licensure exam for KRCHN, BScN and KRN/M: 200 original questions on Kenyan nursing, midwifery and community health, every answer explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nck exam, nursing council of kenya exam, nck licensure exam, nck past papers practice, krchn exam questions, bscn licensure exam kenya, krn/m exam, nursing council of kenya licensing exam 2026, kenya nursing exam questions and answers, nck revision questions",
+    "nck exam, nursing council of kenya exam, nck licensure exam, nck past papers practice, krchn exam questions, bscn licensure exam kenya, krn/m exam, nursing council of kenya licensing exam 2027, kenya nursing exam questions and answers, nck revision questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -74,7 +74,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Nursing Council of Kenya Exam Practice Test",
+      name: "Tigertest - Free Nursing Council of Kenya Exam Practice Test 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -134,7 +134,7 @@ export default function KenckLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nursing Council of Kenya Exam Practice Test 2026
+            Free Nursing Council of Kenya Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/kenya-nursing-council/dashboard"

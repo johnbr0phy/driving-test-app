@@ -1,0 +1,51 @@
+{
+  "landingPath": "/zh/moni-kaoshi/md-102",
+  "name": "Microsoft MD-102 简体中文模拟考试",
+  "shortName": "Microsoft MD-102",
+  "examLabel": "MD-102 考试",
+  "fullName": "Microsoft MD-102 使用 Intune 管理和保护 Microsoft 365 终结点",
+  "trainingSets": {
+    "1": {
+      "name": "标识与设备注册",
+      "weightLabel": "每 50 题中占 12 题"
+    },
+    "2": {
+      "name": "设备管理",
+      "weightLabel": "每 50 题中占 14 题"
+    },
+    "3": {
+      "name": "终结点安全与更新",
+      "weightLabel": "每 50 题中占 9 题"
+    },
+    "4": {
+      "name": "应用部署与保护",
+      "weightLabel": "每 50 题中占 9 题"
+    },
+    "5": {
+      "name": "自动化与监视",
+      "weightLabel": "每 50 题中占 6 题"
+    }
+  },
+  "categoryLabels": {
+    "md102Infrastructure": "标识与设备注册",
+    "md102Devices": "设备管理",
+    "md102Protection": "终结点安全与更新",
+    "md102Applications": "应用部署与保护",
+    "md102Operations": "自动化与监视"
+  },
+  "copy": {
+    "guestPrompt": "即可保存 MD-102 练习成绩并复习错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "按主题练习如何使用 Intune 管理设备。每次作答后阅读解析，复习错题后再继续下一组。",
+    "testsHeading": "MD-102 模拟考试 · 每套 50 题 · 按答对题数计分",
+    "heroSubs": [
+      "从“标识与设备注册”开始，先分清注册到 Intune 和加入 Entra 的区别。",
+      "完成一个主题后，试做一套模拟题。",
+      "复习容易混淆的 Intune 策略，确认每项策略会分配给哪些设备。",
+      "下次模拟考试前，重点练习最薄弱的主题。",
+      "你已完成全部练习。正式考试前记得复习错题。"
+    ],
+    "sourceLine": "Tigertest 根据 Microsoft Learn 的 MD-102 技能大纲编写的原创练习题。练习成绩显示答对的题数，Microsoft 正式考试采用换算分数。"
+  },
+  "locale": "zh-Hans"
+}

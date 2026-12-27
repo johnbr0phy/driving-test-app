@@ -12,7 +12,7 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import { examOffers } from "@/lib/examSeo";
 import { SITE_URL } from "@/lib/siteUrl";
 
-const title = "Free CompTIA SecurityX Practice Test";
+const title = "Free CompTIA SecurityX Practice Test 2027";
 const metaDescription = "240 original SecurityX CAS-005 multiple-choice questions. Six topic drills and two 90-question tests. Free to start; interactive performance tasks are not included.";
 const description = "Free to start CompTIA SecurityX (CAS-005, formerly CASP+) practice with 240 original multiple-choice questions weighted to the CAS-005 V5 objectives: Governance, Risk and Compliance, Security Architecture, Security Engineering and Security Operations. Six topic drills and two 90-question tests in 165 minutes. Interactive performance tasks are not included.";
 const url = `${SITE_URL}/comptia-securityx-practice-test`;
@@ -20,7 +20,7 @@ const faqs = [
   { q: "Is SecurityX the same certification as CASP+?", a: "SecurityX is the renamed CompTIA advanced security certification formerly called CASP+. This practice follows CAS-005 V5 objectives document version 7.0, checked on 17 November 2026. It does not claim to reproduce older CAS-004 questions." },
   { q: "What is the SecurityX exam format?", a: "CompTIA specifies a maximum of 90 multiple-choice and performance-based questions in 165 minutes. These two practice tests each contain 90 original single-answer MCQs with a 165-minute timer. Interactive performance tasks are omitted, so these are not complete format simulations." },
   { q: "What does the practice bank cover?", a: "Governance, Risk and Compliance, Security Architecture, Security Engineering and Security Operations. Each test uses 18, 24, 28 and 20 questions respectively, rounding the official 20%, 27%, 31% and 22% weights. There are 60 additional drill-only questions. Selected concepts span all numbered objectives, but not every technology example in the outline." },
-  { q: "What score do I need to pass SecurityX?", a: "CompTIA reports pass/fail only, with no scaled score or published percentage cutoff. Tigertest reports percentage correct. Its default 80% study goal is editorial, not an official threshold or a prediction that you will pass." },
+  { q: "What score do I need to pass SecurityX?", a: "CompTIA reports pass/fail only, with no scaled score or published percentage cutoff. Tigertest reports percentage correct. Your practice percentage does not predict your exam result." },
   { q: "How should I prepare for performance-based questions?", a: "Combine conceptual study with authorized hands-on practice and the current CompTIA objectives. These questions exercise interpretation and design decisions, but do not assess your ability to operate an interactive lab or configure a live system." },
   { q: "Is this SecurityX practice free?", a: "It is free to start with no account required. Practice Test 1 and the first three drills are free. The last three drills and Practice Test 2 require Tigertest Premium, one payment with no subscription. CompTIA does not endorse or sponsor Tigertest." },
 ];
@@ -102,7 +102,7 @@ export default function SecurityXLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA SecurityX Practice Test
+            Free CompTIA SecurityX Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-securityx/dashboard"

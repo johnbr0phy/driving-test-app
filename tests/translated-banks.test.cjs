@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 require("tsx/cjs");
 require("./fixtures/spanish-switch.cjs").showAllSpanish(); // hidden translations keep being checked
-const { EXAMS, examPracticeLanguages } = require("../lib/exams.ts");
+const { EXAMS, EXAM_VARIANTS, examPracticeLanguages } = require("../lib/exams.ts");
 const { getExamQuestions, translateAttempt, registerExamBanks } = require("../lib/examData.ts");
 const { translatedQuestions } = require("../lib/translatedQuestions.ts");
 const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
@@ -12,11 +12,11 @@ const options = ["optionA", "optionB", "optionC", "optionD"];
 const textFields = ["question", ...options, "explanation"];
 const textOf = row => Object.fromEntries(textFields.map(k => [k, row[k]]));
 
-for (const exam of EXAMS) {
+for (const exam of [...EXAMS, ...EXAM_VARIANTS.filter(e => e.translations?.zh)]) {
   const [base, ...languages] = examPracticeLanguages(exam);
   if (!languages.length) continue;
   test(`${exam.id} translations preserve access, answer keys and shuffled attempts`, () => {
-    require(`../lib/banks/${exam.id}.ts`);
+    require(`../lib/banks/${exam.jurisdiction ? "states/" : ""}${exam.id}.ts`);
     const paid = v1BankForAccess(exam, true);
     const free = v1BankForAccess(exam, false);
     assert.deepEqual(Object.keys(paid.translations), languages);

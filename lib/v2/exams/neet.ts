@@ -92,27 +92,18 @@ export const NEET: ExamV2Config = {
     { key: "ecology", name: "Human Welfare, Biotechnology and Ecology", section: "bio", domains: ["neetEcology"], blurb: "Human diseases and immunity, microbes, recombinant DNA and its uses, populations, ecosystems and biodiversity." },
     { key: "humanphys", name: "Human Physiology", section: "bio", domains: ["neetHumanPhys"], blurb: "Animal tissues, breathing, blood and circulation, excretion, locomotion, nerves and hormones." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you work through the syllabus",
-    60: "Building up: keep drilling your weakest chapters",
-    70: "A solid target with a margin, once wrong answers cost marks",
-    80: "Strong: aiming for a government medical college seat",
-    90: "Topper territory",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 40 min",
   copy: {
     heroSubs: [
       "Drill each chapter group, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for NEET.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the NEET (UG) syllabus and pattern. Not affiliated with or endorsed by the National Testing Agency or the National Medical Commission.",
     scoreNote:
-      "Percent correct across all three subjects. Each mock test is 100 questions at about the real pace (Physics 25 in 30 minutes, Chemistry 25 in 25 minutes, Biology 50 in 45 minutes), a little over half the real length; the real paper is 180 questions for 720 marks in 3 hours, with no clock per subject. The real exam gives 4 marks for a right answer and takes off 1 for a wrong one, so guess only when you can rule out at least one option. Admission needs at least the 50th percentile (40th for SC, ST and OBC-NCL candidates), and the marks that make that percentile change every year, so treat your goal as a readiness line.",
+      "Percent correct across all three subjects. Each mock test is 100 questions at about the real pace (Physics 25 in 30 minutes, Chemistry 25 in 25 minutes, Biology 50 in 45 minutes), a little over half the real length; the real paper is 180 questions for 720 marks in 3 hours, with no clock per subject. The real exam gives 4 marks for a right answer and takes off 1 for a wrong one, so guess only when you can rule out at least one option. Admission needs at least the 50th percentile (40th for SC, ST and OBC-NCL candidates), and the marks that make that percentile change every year.",
   },
 };

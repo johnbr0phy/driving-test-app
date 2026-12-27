@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CMFAS M9A Practice Test 2026 - Free Module 9A Structured Products and ILP Questions";
+const title = "CMFAS M9A Practice Test 2027 - Free Module 9A Structured Products and ILP Questions";
 const metaDescription =
   "Free practice for CMFAS Module 9A, Life Insurance and Investment-Linked Policies II: 200 original questions on structured products, their risks, derivatives, Structured ILPs, portfolio insurance and case studies, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cmfas m9a practice test, cmfas module 9a, m9a mock exam, life insurance and investment-linked policies ii, cmfas m9a questions, structured ilp exam, structured products exam singapore, sci m9a, cm-lip, m9a mock test 2026",
+    "cmfas m9a practice test, cmfas module 9a, m9a mock exam, life insurance and investment-linked policies ii, cmfas m9a questions, structured ilp exam, structured products exam singapore, sci m9a, cm-lip, m9a mock test 2027",
   alternates: {
     canonical: `${siteUrl}/cmfas-m9a-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CMFAS M9A Practice Test",
+      name: "Tigertest - Free CMFAS M9A Practice Test 2027",
       description,
       url: `${siteUrl}/cmfas-m9a-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -119,7 +119,7 @@ export default function CmfasM9aLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS M9A Practice Test 2026
+            Free CMFAS M9A Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m9a/dashboard"

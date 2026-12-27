@@ -1,12 +1,11 @@
 // Server only. Resolve exam from the registry and verify access before calling.
 import { getBank } from "./bank";
-import { hasSpanishV2 } from "./languages";
-import { spanishBank, type SpanishV2Bank } from "./spanishBank";
-import spanishCopy from "./spanishCopy.json";
+import { v2Translations } from "./languages";
+import { loadTranslation } from "./loadTranslation";
 import { studyLanguages, type TranslationMap } from "./studyTranslations";
 import { drillQuestions } from "./training";
-import type { Language } from "@/i18n";
-import type { ExamV2Config, QuestionBank, QuestionV2, SpanishV2Copy } from "./types";
+import type { TestLanguage } from "@/i18n";
+import type { ExamV2Config, QuestionBank, QuestionV2 } from "./types";
 
 /**
  * Keep the union of free tests and actual free drill selections, including
@@ -44,18 +43,17 @@ function freeBank(exam: ExamV2Config, bank: QuestionBank): QuestionBank {
   return { questions, stimuli };
 }
 
-export async function getV2BankForAccess(exam: ExamV2Config, fullAccess: boolean, language?: Language): Promise<QuestionBank> {
+export async function getV2BankForAccess(exam: ExamV2Config, fullAccess: boolean, language?: TestLanguage): Promise<QuestionBank> {
   await import(`./banks/${exam.id}`);
   const original = getBank(exam.id);
   const bank = fullAccess ? original : freeBank(exam, original);
 
   // The translation files contain full prompts and answers too. Never import
   // them in a client module or attach them to the process-wide bank.
-  if (language === "es" && hasSpanishV2(exam.id)) {
-    const es: SpanishV2Bank = (await import(`../../data/v2-es/${exam.id}.json`)).default;
-    const copy = (spanishCopy as unknown as Record<string, SpanishV2Copy>)[exam.id];
-    if (!copy) throw new Error("Missing Spanish exam copy for " + exam.id);
-    return { ...spanishBank(exam.id, bank, es), spanishCopy: copy };
+  if (language && v2Translations(exam.id).includes(language)) {
+    const { localized, copy } = await loadTranslation(exam, bank, language);
+    return language === "es" ? { ...localized, spanishCopy: copy }
+      : { ...localized, localizedCopy: { language, copy } };
   }
 
   const languages = studyLanguages(exam.id);

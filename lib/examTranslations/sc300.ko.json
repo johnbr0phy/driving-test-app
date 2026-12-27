@@ -1,0 +1,46 @@
+{
+  "landingPath": "/ko/moui-gosa/sc-300",
+  "locale": "ko-KR",
+  "name": "Microsoft SC-300 한국어 모의고사",
+  "shortName": "Microsoft SC-300",
+  "examLabel": "SC-300 시험",
+  "fullName": "Microsoft SC-300 Microsoft ID 및 액세스 관리자",
+  "trainingSets": {
+    "1": {
+      "name": "사용자 ID 관리",
+      "weightLabel": "50문항 중 12문항"
+    },
+    "2": {
+      "name": "인증과 액세스",
+      "weightLabel": "50문항 중 14문항"
+    },
+    "3": {
+      "name": "워크로드 ID",
+      "weightLabel": "50문항 중 12문항"
+    },
+    "4": {
+      "name": "ID 거버넌스",
+      "weightLabel": "50문항 중 12문항"
+    }
+  },
+  "categoryLabels": {
+    "sc300Usr": "사용자 ID 관리",
+    "sc300Aut": "인증과 액세스",
+    "sc300App": "워크로드 ID",
+    "sc300Gov": "ID 거버넌스"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "모의고사 · 회당 50문항",
+    "heroSubs": [
+      "지점 관리를 위임할 때는 해당 관리 단위에 포함할 사용자를 먼저 확인하세요.",
+      "로그인한 사용자가 없는 작업에는 애플리케이션 권한이 필요합니다. 위임된 권한을 사용하는 경우 사용자의 권한에 따라 액세스가 제한됩니다.",
+      "모의고사 50문항을 풀어 보세요.",
+      "검토 후 직접 할당과 중첩 그룹을 통한 액세스를 구분하세요. 직접 할당을 제거해도 하위 그룹은 변경되지 않습니다.",
+      "모든 영역과 모의고사를 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest가 직접 만든 SC-300 연습 문제입니다. 성적은 맞힌 문항 수로 표시됩니다."
+  }
+}

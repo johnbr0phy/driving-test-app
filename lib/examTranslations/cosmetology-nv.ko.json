@@ -1,0 +1,53 @@
+{
+  "landingPath": "/ko/moui-gosa/cosmetology-nv",
+  "locale": "ko-KR",
+  "name": "네바다주 미용사 면허 한국어 모의고사",
+  "shortName": "네바다주 미용사",
+  "examLabel": "네바다주 미용사 면허 필기시험",
+  "fullName": "네바다주 미용사 면허 필기시험",
+  "trainingSets": {
+    "1": {
+      "name": "네바다주 법규",
+      "weightLabel": "전체 모의고사의 20%"
+    },
+    "2": {
+      "name": "안전과 위생",
+      "weightLabel": "전체 모의고사의 22%"
+    },
+    "3": {
+      "name": "모발, 두피, 커트와 염색",
+      "weightLabel": "전체 모의고사의 30%"
+    },
+    "4": {
+      "name": "펌, 릴랙서, 피부와 손발톱",
+      "weightLabel": "전체 모의고사의 28%"
+    }
+  },
+  "categoryLabels": {
+    "nvSafety": "규칙, 규정과 안전",
+    "nvTrichology": "모발학",
+    "nvShampoo": "샴푸와 두피 분석",
+    "nvStyling": "스타일링",
+    "nvCutting": "헤어커트",
+    "nvColor": "염색과 탈색",
+    "nvWaving": "퍼머넌트 웨이브",
+    "nvRelaxing": "화학적 스트레이트와 릴랙싱",
+    "nvSkin": "피부 미용",
+    "nvNails": "손발톱",
+    "nvLaw": "네바다주 법규"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "단축 모의고사 3회와 전체 모의고사 1회",
+    "heroSubs": [
+      "네바다주 법규 영역부터 시작하세요.",
+      "각 영역의 문제를 풀며 해설을 확인하세요.",
+      "단축 모의고사로 이해도를 점검하세요.",
+      "총 125문항이 나오는 전체 모의고사를 풀어 보세요.",
+      "연습을 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest에서 만든 네바다주 미용사 면허 필기시험 연습 문제입니다."
+  }
+}

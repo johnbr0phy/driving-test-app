@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Instrument Rating Practice Test 2026 - FAA IFR Written Exam (IRA)";
+const title = "Free Instrument Rating Practice Test 2027 - FAA IFR Written Exam (IRA)";
 const metaDescription =
   "Free FAA instrument rating written test practice: 200 original three-choice questions on IFR regulations, weather, instruments, navigation, holding, approaches and human factors, with explanations.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Instrument Rating Written Test Practice",
+      name: "Tigertest - Free Instrument Rating Written Test Practice 2027",
       description,
       url: `${siteUrl}/instrument-rating-written-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function InstrumentRatingLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Instrument Rating Practice Test 2026
+            Free Instrument Rating Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/instrument-rating/dashboard"

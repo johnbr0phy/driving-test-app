@@ -97,24 +97,14 @@ export const SEHP: ExamV2Config = {
     // Medelvärdet av de två normerade delarna, avrundat till 0,05 som på riktigt.
     combine: (sections) => Math.round((sections.reduce((a, s) => a + s.scaled, 0) / Math.max(1, sections.length)) * 20) / 20,
   },
-  defaultGoal: 1.0,
-  goalChoices: [0.8, 1.0, 1.2, 1.4, 1.6, 1.8],
-  goalNotes: {
-    0.8: "En första milstolpe",
-    1.0: "Mitt på skalan",
-    1.2: "Över mitten på skalan",
-    1.4: "Ett starkt resultat",
-    1.6: "Ett mycket starkt resultat",
-    1.8: "Nära toppen av skalan",
-  },
   testLength: "1 tim 50 min",
   copy: {
     heroSubs: [
       "Öva varje delprov, gör sedan ett helt övningsprov.",
       "Bemästra delproven först.",
       "Gör övningsprov 1 och se ditt resultat.",
-      "Nå ditt mål på båda övningsproven.",
-      "Målet nått. Anmäl dig till högskoleprovet.",
+      "Gå igenom dina svar efter varje övningsprov.",
+      "Du är klar med alla steg. Se vilka områden du vill öva mer på.",
     ],
     scoreLabel: "Uppskattat högskoleprovsresultat",
     sourceLine: "Egna uppgifter skrivna efter UHR:s beskrivning av högskoleprovet, aldrig kopierade från tidigare prov. Tigertest är inte knutet till UHR. Resultatet är en uppskattning.",

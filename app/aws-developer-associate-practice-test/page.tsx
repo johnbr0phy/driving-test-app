@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AWS Developer Associate Practice Test 2026 (DVA-C03)";
+const title = "Free AWS Developer Associate Practice Test 2027 (DVA-C03)";
 const metaDescription =
   "Free AWS Certified Developer - Associate practice tests: 212 original DVA-C03 questions on Lambda, DynamoDB, API Gateway, IAM and KMS, CI/CD with CodeDeploy, X-Ray and AI service security, all explained.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS Developer Associate practice test, DVA-C03 practice exam, DVA-C02 practice test, AWS Certified Developer Associate practice questions, AWS developer exam prep 2026, free DVA-C03 practice test",
+    "AWS Developer Associate practice test, DVA-C03 practice exam, DVA-C02 practice test, AWS Certified Developer Associate practice questions, AWS developer exam prep 2027, free DVA-C03 practice test",
   alternates: {
     languages: v2LandingAlternates("awsdva"),
     canonical: `${siteUrl}/aws-developer-associate-practice-test`,
@@ -126,7 +126,7 @@ export default function AwsDvaLandingPage() {
         <LandingLanguageLink examId="awsdva" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Developer Associate Practice Test 2026
+            Free AWS Developer Associate Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

@@ -14,7 +14,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 
 const siteUrl = SITE_URL;
 
-const title = "Free NZ Forklift Practice Test 2026 - Forklift Licence and F Endorsement";
+const title = "Free NZ Forklift Practice Test 2027 - Forklift Licence and F Endorsement";
 const metaDescription =
   "Free-to-start practice for the New Zealand forklift operator certificate: 200 original questions on NZQA skill standards 40735, 40736 and 40737 (formerly 10851 and 10852), the Health and Safety at Work Act and the F endorsement, in four 50-question tests.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NZ Forklift Practice Test",
+      name: "Tigertest - Free NZ Forklift Practice Test 2027",
       description,
       url: `${siteUrl}/nz-forklift-licence-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function NzForkliftLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Forklift Practice Test 2026
+            Free NZ Forklift Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-forklift/dashboard"

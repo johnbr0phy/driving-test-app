@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nbcot-cota-practice-test";
 
-const title = "Free NBCOT COTA Practice Test 2026 - OTA Exam Prep";
+const title = "Free NBCOT COTA Practice Test 2027 - OTA Exam Prep";
 const metaDescription =
   "NBCOT COTA practice: 200 original questions on gathering information, occupation-based interventions, orthoses, assistive technology and safety. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NBCOT COTA practice test, COTA exam practice questions, occupational therapy assistant exam prep, COTA practice exam 2026, NBCOT exam questions, OTA certification exam, COTA boards practice",
+    "NBCOT COTA practice test, COTA exam practice questions, occupational therapy assistant exam prep, COTA practice exam 2027, NBCOT exam questions, OTA certification exam, COTA boards practice",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function CotaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NBCOT COTA Practice Test 2026
+            Free NBCOT COTA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cota/dashboard"

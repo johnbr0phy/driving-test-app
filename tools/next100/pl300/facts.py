@@ -69,7 +69,7 @@ FACTS = [
     ("F081", "MOD", "rule", "Marking a date table needs a Date or Date/Time column with unique, non-blank, contiguous values and, for Date/Time, the same time in every row.", "Date tables 2025-10-23"),
     ("F082", "MOD", "rule", "Marking a table as a date table removes the auto date/time tables, so visuals built on them stop working properly.", "Date tables 2025-10-23"),
     ("F083", "MOD", "condition", "A date table must be marked when Classic time intelligence functions are used or when relationships use integer date keys such as 20241231.", "Date tables 2025-10-23"),
-    ("F084", "MOD", "rule", "CALENDARAUTO returns full years covering every date in the model and takes an optional fiscal year-end month.", "Date table guidance 2024-12-30"),
+    ("F084", "MOD", "rule", "CALENDARAUTO finds the earliest and latest model dates excluding calculated columns and calculated tables, and returns the corresponding full fiscal years.", "Date table guidance 2024-12-30"),
     ("F086", "MOD", "rule", "Calculated columns are computed at data refresh and stored in the model, so they add to its size; measures are computed at query time.", "Calc options 2025-11-04"),
     ("F087", "MOD", "rule", "A value used in a slicer, as a filter, or on rows or columns must be a column, because measures can only be visual values or visual-level filters.", "Calc options 2025-11-04"),
     ("F088", "MOD", "rule", "Explicit measures are required when report users query the model through MDX, as Analyze in Excel PivotTables do.", "Star schema 2024-12-30; DAX glossary"),

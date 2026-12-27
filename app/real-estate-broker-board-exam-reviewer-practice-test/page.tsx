@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/real-estate-broker-board-exam-reviewer-practice-test";
 
-const title = "Real Estate Broker Board Exam Reviewer 2026 - Free PRC Practice Test";
+const title = "Real Estate Broker Board Exam Reviewer 2027 - Free PRC Practice Test";
 const metaDescription =
   "Free reviewer for the PRC Real Estate Brokers Licensure Examination: 200 original questions on property ownership, R.A. 9646, ethics, P.D. 957, condominiums, sale, mortgage and lease, registration, brokerage, finance, zoning, ecology and appraisal, with four 50-item mock exams and every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "real estate broker board exam reviewer, real estate broker licensure exam, reble reviewer, prc real estate broker exam, real estate broker exam philippines, ra 9646 reviewer, real estate broker practice test, real estate broker board exam questions, resa reviewer, real estate broker reviewer 2026",
+    "real estate broker board exam reviewer, real estate broker licensure exam, reble reviewer, prc real estate broker exam, real estate broker exam philippines, ra 9646 reviewer, real estate broker practice test, real estate broker board exam questions, resa reviewer, real estate broker reviewer 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Real Estate Broker Board Exam Reviewer",
+      name: "Tigertest - Free Real Estate Broker Board Exam Reviewer 2027",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function PhrebrokerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Real Estate Broker Board Exam Reviewer 2026
+            Free Real Estate Broker Board Exam Reviewer 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/real-estate-broker-exam-philippines/dashboard"

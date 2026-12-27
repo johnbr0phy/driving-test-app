@@ -1,0 +1,50 @@
+{
+  "landingPath": "/jp/cisa",
+  "name": "CISA 日本語模擬試験",
+  "shortName": "CISA",
+  "examLabel": "CISA試験",
+  "fullName": "ISACA 公認情報システム監査人（CISA）",
+  "trainingSets": {
+    "1": {
+      "name": "監査プロセス",
+      "weightLabel": "50問中9問"
+    },
+    "2": {
+      "name": "ITのガバナンスとマネジメント",
+      "weightLabel": "50問中9問"
+    },
+    "3": {
+      "name": "調達と開発",
+      "weightLabel": "50問中6問"
+    },
+    "4": {
+      "name": "運用とレジリエンス",
+      "weightLabel": "50問中13問"
+    },
+    "5": {
+      "name": "情報資産の保護",
+      "weightLabel": "50問中13問"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "情報システム監査のプロセス",
+    "cisaGovernance": "ITのガバナンスとマネジメント",
+    "cisaAcquisition": "情報システムの調達・開発・導入",
+    "cisaOperations": "情報システムの運用と事業レジリエンス",
+    "cisaProtection": "情報資産の保護"
+  },
+  "copy": {
+    "guestPrompt": "してCISAの学習の進み具合を保存し、間違えた問題をすべて確認しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "CISAの5つの職務分野に対応する練習セットです。解答後すぐに正誤と解説を確認でき、間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "模擬試験（本試験の分野別比率に沿った各50問、目標正答率70%）",
+    "heroSubs": [
+      "分野別練習は5セット、模擬試験は4回分です。「運用とレジリエンス」と「情報資産の保護」が最も多く出題されます。",
+      "各セットを習得してから模擬試験に挑戦しましょう。",
+      "この調子です。模擬試験で今の実力を確認しましょう。",
+      "間違えた問題を復習し、目標に届かなかった模擬試験に再挑戦しましょう。",
+      "すべて完了しました。CISA試験の受験を予約しましょう。"
+    ],
+    "sourceLine": "ISACAのCISA職務分野（2024年8月適用）に基づくTigertest独自の問題です。各回50問で、本試験の分野別出題比率に合わせています。TigertestはISACAと提携していません。"
+  }
+}

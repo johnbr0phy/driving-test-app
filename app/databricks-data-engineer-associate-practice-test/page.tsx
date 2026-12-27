@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/databricks-data-engineer-associate-practice-test";
 
-const title = "Free Databricks Data Engineer Associate Practice Test 2026 - Exam Prep";
+const title = "Free Databricks Data Engineer Associate Practice Test 2027 - Exam Prep";
 const metaDescription =
   "Databricks Certified Data Engineer Associate practice: 200 original questions on Auto Loader, Lakeflow pipelines and Jobs, bundles, Spark tuning and Unity Catalog. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Databricks Data Engineer Associate practice test, Databricks certification practice exam, Databricks Data Engineer Associate exam questions, Databricks Certified Data Engineer Associate 2026, Lakeflow Jobs exam questions, Auto Loader and Unity Catalog practice questions",
+    "Databricks Data Engineer Associate practice test, Databricks certification practice exam, Databricks Data Engineer Associate exam questions, Databricks Certified Data Engineer Associate 2027, Lakeflow Jobs exam questions, Auto Loader and Unity Catalog practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -138,7 +138,7 @@ export default function DatabricksdeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Databricks Data Engineer Associate Practice Test 2026
+            Free Databricks Data Engineer Associate Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/databricks-data-engineer-associate/dashboard"

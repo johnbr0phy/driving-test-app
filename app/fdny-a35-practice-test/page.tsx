@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-a35-practice-test";
 
-const title = "Free FDNY A-35 Practice Test 2026 - Air Compressors";
+const title = "Free FDNY A-35 Practice Test 2027 - Air Compressors";
 const metaDescription =
   "Practice for FDNY A-35 with four 20-question tests on air compressor controls, maintenance and NYC permits. Aim for 14 out of 20. Start free.";
 const description =
@@ -144,7 +144,7 @@ export default function Fdnya35LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY A-35 Practice Test 2026
+            Free FDNY A-35 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-a35/dashboard"

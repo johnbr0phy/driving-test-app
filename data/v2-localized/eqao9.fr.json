@@ -1,0 +1,2039 @@
+{
+  "overlay": {
+    "questions": {
+      "EQAO9-T1-001": {
+        "stem": "Un taxi facture un montant fixe de 4,50 \\$ plus 1,75 \\$ par kilomètre. Quelle expression donne le prix en dollars d’un trajet de k kilomètres ?",
+        "explanation": "On paie le montant fixe une seule fois et les 1,75 \\$ à chaque kilomètre. Le coût est donc de 4,50 + 1,75k. Avec 6,25k, on paierait le montant fixe à chaque kilomètre.",
+        "options": [
+          "4,50 + 1,75k",
+          "1,75 + 4,50k",
+          "6,25k",
+          "4,50k + 1,75k"
+        ],
+        "skillLabel": "Écriture d’expressions"
+      },
+      "EQAO9-T1-002": {
+        "stem": "Quel nombre est rationnel sans être entier ?",
+        "explanation": "−3/4 est le quotient de deux entiers, donc un rationnel. Il se situe entre deux entiers consécutifs sur la droite numérique. −12 est entier, tandis que √2 et π sont irrationnels.",
+        "options": [
+          "−12",
+          "−3/4",
+          "√2",
+          "π"
+        ],
+        "skillLabel": "Ensembles de nombres"
+      },
+      "EQAO9-T1-003": {
+        "stem": "Voici les temps en minutes de 8 élèves pour terminer un casse-tête : 12, 15, 17, 18, 21, 24, 26, 30. Quel est l’écart interquartile en minutes ? Entre seulement le nombre.",
+        "explanation": "Sépare les données en deux groupes de 4. La médiane de 12, 15, 17, 18 donne Q1 = 16 et celle de 21, 24, 26, 30 donne Q3 = 25. L’écart interquartile vaut 25 − 16 = 9.",
+        "skillLabel": "Quartiles et écart interquartile"
+      },
+      "EQAO9-T1-004": {
+        "stem": "Une échelle de 6,5 m est appuyée contre un mur. Son pied se trouve à 2,5 m du mur. Quelle hauteur atteint-elle sur le mur ? Entre seulement le nombre de mètres.",
+        "explanation": "L’échelle forme l’hypoténuse. On a h² + 2,5² = 6,5², donc h² = 42,25 − 6,25 = 36 et h = 6 m.",
+        "skillLabel": "Relation de Pythagore"
+      },
+      "EQAO9-T1-005": {
+        "stem": "Maya dépose 800 \\$ dans un compte d’épargne à intérêt simple de 3 % par an. Combien d’intérêts gagne-t-elle en 4 ans ? Entre seulement le nombre de dollars.",
+        "explanation": "L’intérêt simple vaut capital × taux × durée = 800 × 0,03 × 4 = 96 \\$.",
+        "skillLabel": "Intérêt simple"
+      },
+      "EQAO9-T1-006": {
+        "stem": "Résous 3(x − 4) = 2x + 5.",
+        "explanation": "En développant, on obtient 3x − 12 = 2x + 5. Soustrais 2x des deux membres. Il reste x − 12 = 5, donc x = 17. On vérifie que 3(13) = 39 et 2(17) + 5 = 39.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-T1-007": {
+        "stem": "Calcule 2⁻³. Entre un nombre décimal ou une fraction.",
+        "explanation": "L’exposant négatif indique qu’on prend l’inverse. Ainsi 2⁻³ = 1/2³ = 1/8 = 0,125. Le signe de l’exposant ne rend pas la valeur négative, donc on n’obtient pas −8.",
+        "skillLabel": "Exposants négatifs"
+      },
+      "EQAO9-T1-008": {
+        "stem": "Qu’affiche ce code Python ? La ligne 3 est en retrait et s’exécute donc dans la boucle. range(1, 5) donne 1, 2, 3, 4.",
+        "explanation": "La boucle s’exécute une fois pour chacune des valeurs 1, 2, 3 et 4. On ajoute donc 3 quatre fois et on obtient 0 + 3 + 3 + 3 + 3 = 12. Comme range(1, 5) s’arrête avant 5, le résultat n’est pas 15.",
+        "options": [
+          "15",
+          "3",
+          "12",
+          "10"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | total = 0 |\n| 2 | for n in range(1, 5): |\n| 3 | total = total + 3 |\n| 4 | print(total) |",
+        "skillLabel": "Lecture de code"
+      },
+      "EQAO9-T1-009": {
+        "stem": "Un nuage de points représente le temps quotidien devant un écran (x) et les heures de sommeil (y) de 30 élèves. Les points descendent du haut à gauche vers le bas à droite et restent près d’une droite. Comment décrire la corrélation ?",
+        "explanation": "La descente de gauche à droite indique une corrélation négative. La proximité des points avec une droite indique qu’elle est forte.",
+        "options": [
+          "Négative faible",
+          "Positive forte",
+          "Aucune corrélation",
+          "Négative forte"
+        ],
+        "skillLabel": "Corrélation"
+      },
+      "EQAO9-T1-010": {
+        "stem": "Un cylindre et un cône ont le même rayon et la même hauteur. Le cylindre contient 900 mL. Quelle est la capacité du cône ?",
+        "explanation": "Le volume du cône est le tiers de celui du cylindre de même base et de même hauteur. On obtient 900 ÷ 3 = 300 mL.",
+        "options": [
+          "300 mL",
+          "450 mL",
+          "900 mL",
+          "2 700 mL"
+        ],
+        "skillLabel": "Volume du cylindre et du cône"
+      },
+      "EQAO9-T1-011": {
+        "stem": "Une voiture neuve coûte 32 000 \\$ et perd 15 % de sa valeur chaque année. Combien vaut-elle après 2 ans ?",
+        "explanation": "Chaque année, elle conserve 85 % de sa valeur précédente. On a 32 000 × 0,85 = 27 200, puis 27 200 × 0,85 = 23 120. On obtiendrait 22 400 \\$ en enlevant deux fois 15 % du prix initial.",
+        "options": [
+          "22 400 \\$",
+          "23 120 \\$",
+          "27 200 \\$",
+          "24 000 \\$"
+        ],
+        "skillLabel": "Dépréciation"
+      },
+      "EQAO9-T1-012": {
+        "stem": "Un contenant de 1,89 L de jus coûte 4,29 \\$ et un contenant de 2,5 L coûte 5,49 \\$. Lequel est le plus économique et de combien environ par litre ?",
+        "explanation": "Les prix unitaires sont 4,29 \\$ ÷ 1,89 ≈ 2,27 \\$ le litre et 5,49 \\$ ÷ 2,5 ≈ 2,20 \\$ le litre. Le contenant de 2,5 L coûte environ 0,07 \\$ de moins par litre. L’écart de 1,20 \\$ porte sur les contenants entiers.",
+        "options": [
+          "Celui de 1,89 L, d’environ 0,07 \\$ le litre",
+          "Celui de 2,5 L, d’environ 1,20 \\$ le litre",
+          "Celui de 2,5 L, d’environ 0,07 \\$ le litre",
+          "Celui de 1,89 L, d’environ 1,20 \\$ le litre"
+        ],
+        "skillLabel": "Comparaison de taux unitaires"
+      },
+      "EQAO9-T1-013": {
+        "stem": "Quelle équation correspond à cette table de valeurs ?",
+        "explanation": "Quand x augmente de 1, y augmente de 3. Le taux de variation vaut donc 3. Comme y = 5 lorsque x = 0, la valeur initiale est 5. On obtient y = 3x + 5.",
+        "options": [
+          "y = 5x + 3",
+          "y = x + 3",
+          "y = 3x",
+          "y = 3x + 5"
+        ],
+        "passage": "| x | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| y | 5 | 8 | 11 | 14 |",
+        "skillLabel": "Équation à partir d’une table de valeurs"
+      },
+      "EQAO9-T1-014": {
+        "stem": "Simplifie 4a + 3b − a + 2b.",
+        "explanation": "Regroupe les termes en a (4a − a = 3a) et ceux en b (3b + 2b = 5b). Des termes non semblables comme a et b ne se réduisent pas à un seul terme comme 8ab.",
+        "options": [
+          "3a + 5b",
+          "5a + 5b",
+          "3a + b",
+          "8ab"
+        ],
+        "skillLabel": "Réduction de termes semblables"
+      },
+      "EQAO9-T1-015": {
+        "stem": "Simplifie x⁵ × x³.",
+        "explanation": "Pour multiplier des puissances de même base, additionne les exposants. Comme 5 + 3 = 8, on obtient x⁸. La multiplication des exposants qui donnerait x¹⁵ s’applique à une puissance élevée à une puissance.",
+        "options": [
+          "x¹⁵",
+          "x⁸",
+          "x²",
+          "2x⁸"
+        ],
+        "skillLabel": "Multiplication de puissances"
+      },
+      "EQAO9-T1-016": {
+        "stem": "Quelle est la médiane de 7, 3, 9, 4, 15 ?",
+        "explanation": "Dans l’ordre croissant, on a 3, 4, 7, 9, 15. La valeur centrale est 7. La moyenne vaut 7,6 et l’étendue vaut 12.",
+        "options": [
+          "7,6",
+          "9",
+          "7",
+          "12"
+        ],
+        "skillLabel": "Médiane"
+      },
+      "EQAO9-T1-017": {
+        "stem": "Combien de centimètres y a-t-il dans 3,2 m ?",
+        "explanation": "Un mètre contient 100 cm, donc 3,2 × 100 = 320 cm. En millimètres, on obtiendrait 3200.",
+        "options": [
+          "32 cm",
+          "3200 cm",
+          "0,032 cm",
+          "320 cm"
+        ],
+        "skillLabel": "Conversions métriques"
+      },
+      "EQAO9-T1-018": {
+        "stem": "Calcule 2x² − 3 lorsque x = 4.",
+        "explanation": "Calcule d’abord le carré de 4, soit 4² = 16. Ensuite, 2 × 16 − 3 = 29.",
+        "skillLabel": "Substitution"
+      },
+      "EQAO9-T1-019": {
+        "stem": "Quelle équation représente une droite horizontale ?",
+        "explanation": "Sur la droite y = 3, tous les points ont pour ordonnée 3, peu importe x. La droite est donc horizontale. La droite x = 3 est verticale.",
+        "options": [
+          "y = 3",
+          "x = 3",
+          "y = 3x",
+          "x + y = 3"
+        ],
+        "skillLabel": "Graphiques de y = k et x = k"
+      },
+      "EQAO9-T1-020": {
+        "stem": "Le loyer mensuel de Jas augmente de 75 \\$. Elle veut continuer à épargner 200 \\$ et prend donc les 75 \\$ dans le poste « Autres ». Combien reste-t-il dans ce poste ?",
+        "explanation": "Le poste « Autres » passe de 140 \\$ à 140 \\$ − 75 \\$ = 65 \\$. Le total reste de 1500 \\$, car les 75 \\$ passent du poste « Autres » au loyer.",
+        "options": [
+          "140 \\$",
+          "65 \\$",
+          "215 \\$",
+          "125 \\$"
+        ],
+        "passage": "| Budget mensuel | Montant |\n|---|---|\n| Loyer | \\$600 |\n| Alimentation | \\$350 |\n| Transport | \\$150 |\n| Téléphone | \\$60 |\n| Épargne | \\$200 |\n| Autres | \\$140 |\n| Total | \\$1500 |",
+        "skillLabel": "Modification d’un budget"
+      },
+      "EQAO9-T1-021": {
+        "stem": "Qu’affiche ce code Python ?",
+        "explanation": "On obtient b = 5 + 2 = 7. La nouvelle valeur de a est 7 × 3 = 21. Le code affiche donc 21. On obtiendrait 15 en utilisant l’ancienne valeur de a.",
+        "options": [
+          "15",
+          "7",
+          "21",
+          "17"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | a = 5 |\n| 2 | b = a + 2 |\n| 3 | a = b * 3 |\n| 4 | print(a) |",
+        "skillLabel": "Variables dans le code"
+      },
+      "EQAO9-T1-022": {
+        "stem": "Une recette demande 3/4 de tasse de farine par fournée. Combien de tasses faut-il pour 6 fournées ? Entre seulement le nombre de tasses en notation décimale.",
+        "explanation": "Il faut 6 × 3/4 = 18/4 = 4,5 tasses.",
+        "skillLabel": "Multiplication de fractions"
+      },
+      "EQAO9-T1-023": {
+        "stem": "Quelle question de sondage permet de recueillir des données numériques ?",
+        "explanation": "On mesure la durée en minutes, donc les réponses sont des nombres. Les autres questions donnent des catégories comme autobus, mathématiques ou oui.",
+        "options": [
+          "Comment vas-tu habituellement à l’école ?",
+          "Quelle est ta matière préférée à l’école ?",
+          "Déjeunes-tu avant d’aller à l’école ?",
+          "Combien de minutes dure ton trajet vers l’école ?"
+        ],
+        "skillLabel": "Types de données"
+      },
+      "EQAO9-T1-024": {
+        "stem": "Deux angles d’un triangle mesurent 47° et 68°. Quelle est la mesure du troisième angle en degrés ? Entre seulement le nombre.",
+        "explanation": "La somme des angles d’un triangle vaut 180°. On obtient 180 − 47 − 68 = 65°.",
+        "skillLabel": "Angles d’un triangle"
+      },
+      "EQAO9-T1-025": {
+        "stem": "Résous x/3 + 2 = 9.",
+        "explanation": "Soustrais 2 pour obtenir x/3 = 7. Multiplie par 3 pour obtenir x = 21.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-T1-026": {
+        "stem": "Le forfait téléphonique A coûte 25 \\$ par mois plus 0,10 \\$ par texto. Le forfait B coûte 15 \\$ par mois plus 0,15 \\$ par texto. Pour combien de textos par mois les deux forfaits coûtent-ils autant ?",
+        "explanation": "Égalise les coûts. On a 25 + 0,10t = 15 + 0,15t, donc 10 = 0,05t et t = 200. Chaque forfait coûte alors 45 \\$.",
+        "options": [
+          "200",
+          "100",
+          "250",
+          "40"
+        ],
+        "skillLabel": "Interprétation d’un point d’intersection"
+      },
+      "EQAO9-T1-027": {
+        "stem": "Simplifie (2x³)² ÷ (4x²).",
+        "explanation": "On élève au carré 2 et x³, donc (2x³)² = 4x⁶. Ensuite, 4x⁶ ÷ 4x² = x⁴, car les 4 se simplifient et on soustrait les exposants, soit 6 − 2 = 4. Dans 2x⁴ et 4x⁴, il reste un coefficient de 2 ou de 4, alors que le quotient des deux 4 vaut 1.",
+        "options": [
+          "2x⁴",
+          "x⁴",
+          "x³",
+          "4x⁴"
+        ],
+        "skillLabel": "Puissance d’un produit"
+      },
+      "EQAO9-T1-028": {
+        "stem": "Un diagramme de quartiles présente les résultats d’un jeu-questionnaire. Le minimum est 4, le premier quartile est 9, la médiane est 12, le troisième quartile est 15 et le maximum est 20. Quel énoncé est nécessairement vrai ?",
+        "explanation": "La boîte va de Q1 à Q3 et représente la moitié centrale des données. Le diagramme montre la médiane et ne donne pas la moyenne. La médiane sépare les résultats en deux moitiés. L’étendue vaut 20 − 4 = 16.",
+        "options": [
+          "La moyenne est de 12",
+          "Environ le quart des résultats dépassent 12",
+          "Environ la moitié des résultats se situent entre 9 et 15",
+          "L’étendue est de 6"
+        ],
+        "skillLabel": "Lecture d’un diagramme de quartiles"
+      },
+      "EQAO9-T1-029": {
+        "stem": "On double chaque dimension d’un prisme droit à base rectangulaire. Que devient son volume ?",
+        "explanation": "Le volume est V = Llh. En doublant les trois dimensions, on obtient (2L)(2l)(2h) = 8Llh. C’est l’aire d’une face qui est multipliée par 4.",
+        "options": [
+          "Il double",
+          "Il est multiplié par 4",
+          "Il est multiplié par 6",
+          "Il est multiplié par 8"
+        ],
+        "skillLabel": "Changement de dimensions"
+      },
+      "EQAO9-T1-030": {
+        "stem": "La droite y = 2x subit une réflexion par rapport à l’axe des x. Quelle est l’équation de la nouvelle droite ?",
+        "explanation": "La réflexion par rapport à l’axe des x remplace chaque ordonnée par son opposé. Ainsi, y = 2x devient y = −2x. Une rotation de 90° autour de l’origine donnerait y = −x/2.",
+        "options": [
+          "y = −2x",
+          "y = x/2",
+          "y = −x/2",
+          "y = 2x − 2"
+        ],
+        "skillLabel": "Réflexion d’une droite"
+      },
+      "EQAO9-T1-031": {
+        "stem": "Résous (2x + 1)/5 = (x − 1)/2.",
+        "explanation": "Multiplie les deux membres par 10. On a 2(2x + 1) = 5(x − 1), donc 4x + 2 = 5x − 5 et x = 7. En vérifiant, on trouve 15/5 = 3 et 6/2 = 3.",
+        "skillLabel": "Équations avec fractions"
+      },
+      "EQAO9-T1-032": {
+        "stem": "En 5 ans, combien d’intérêts supplémentaires rapporte un placement de 2000 \\$ à 4 % d’intérêt composé annuellement par rapport à un placement à 4 % d’intérêt simple ?",
+        "explanation": "À intérêt simple, on gagne 2000 × 0,04 × 5 = 400 \\$. À intérêt composé, on obtient 2000 × 1,04⁵ = 2433,31 \\$, soit 433,31 \\$ d’intérêts. Les intérêts produisent à leur tour des intérêts, soit 33,31 \\$ de plus ici.",
+        "options": [
+          "0 \\$",
+          "33,31 \\$",
+          "433,31 \\$",
+          "16,65 \\$"
+        ],
+        "skillLabel": "Intérêts simples et composés"
+      },
+      "EQAO9-T1-033": {
+        "stem": "Qu’affiche ce code Python ? La ligne 3 est en retrait et se répète donc tant que la condition de la ligne 2 est vraie.",
+        "explanation": "La variable x prend les valeurs 1, 3, 9, 27. Comme 27 est encore inférieur à 50, la boucle s’exécute une fois de plus et x vaut 81. La condition 81 < 50 est fausse, donc la boucle s’arrête et le code affiche 81.",
+        "options": [
+          "27",
+          "50",
+          "81",
+          "243"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | x = 1 |\n| 2 | while x < 50: |\n| 3 | x = x * 3 |\n| 4 | print(x) |",
+        "skillLabel": "Suivi d’une boucle"
+      },
+      "EQAO9-T1-034": {
+        "stem": "Sur une carte à l’échelle 1 : 50 000, deux villes sont à 7,4 cm l’une de l’autre. Quelle distance réelle les sépare en kilomètres ? Entre seulement le nombre.",
+        "explanation": "On obtient 7,4 cm × 50 000 = 370 000 cm. Comme un kilomètre contient 100 000 cm, la distance est de 3,7 km.",
+        "skillLabel": "Échelle et proportion"
+      },
+      "EQAO9-T1-035": {
+        "stem": "Dans un café, la droite la mieux ajustée aux ventes de chocolat chaud a pour équation s = −4t + 120, où t est la température en °C et s le nombre de tasses vendues en une journée. Prédis les ventes pour une journée où il fait −5 °C. Entre seulement le nombre de tasses.",
+        "explanation": "On a s = −4(−5) + 120 = 20 + 120 = 140 tasses. Les ventes augmentent quand il fait plus froid, ce qui correspond à la pente négative.",
+        "skillLabel": "Prédiction à l’aide d’une droite d’ajustement"
+      },
+      "EQAO9-T1-036": {
+        "stem": "Un parc rectangulaire mesure 120 m de long sur 50 m de large. Combien de mètres économise-t-on en suivant la diagonale au lieu de longer deux côtés ? Entre seulement le nombre de mètres.",
+        "explanation": "La diagonale mesure √(120² + 50²) = √16 900 = 130 m. Les deux côtés totalisent 120 + 50 = 170 m. La diagonale raccourcit donc le trajet de 170 − 130 = 40 m.",
+        "skillLabel": "Application de la relation de Pythagore"
+      },
+      "EQAO9-T1-037": {
+        "stem": "Sélectionne les deux expressions équivalentes à 6x − 9.",
+        "explanation": "On a 3(2x − 3) = 6x − 9 et −3(3 − 2x) = −9 + 6x, ce qui revient au même. Par contre, 6(x − 9) = 6x − 54 et −3(2x − 3) = −6x + 9.",
+        "options": [
+          "−3(2x − 3)",
+          "3(2x − 3)",
+          "−3(3 − 2x)",
+          "6(x − 9)",
+          "3(2x − 9)"
+        ],
+        "skillLabel": "Expressions équivalentes"
+      },
+      "EQAO9-T1-038": {
+        "stem": "Dans chaque table de valeurs, x prend les valeurs 0, 1, 2, 3. Quelle liste de valeurs de y représente une relation linéaire ?",
+        "explanation": "Dans 4, 7, 10, 13, on ajoute toujours 3. Le taux de variation est donc constant. Dans 1, 2, 4, 8, les valeurs doublent. Dans les deux autres listes, les écarts augmentent à chaque étape.",
+        "options": [
+          "1, 2, 4, 8",
+          "0, 1, 4, 9",
+          "5, 6, 8, 11",
+          "4, 7, 10, 13"
+        ],
+        "skillLabel": "Relations linéaires et non linéaires"
+      },
+      "EQAO9-T1-039": {
+        "stem": "Une particule de poussière a une masse de 0,000 000 753 g. Comment exprimer cette masse en notation scientifique ?",
+        "explanation": "On déplace la virgule de 7 rangs vers la droite pour obtenir 7,53. L’exposant est donc −7. Un nombre positif inférieur à 1 exige un exposant négatif en notation scientifique, ce qui exclut 10⁷.",
+        "options": [
+          "7,53 × 10⁻⁷ g",
+          "7,53 × 10⁷ g",
+          "7,53 × 10⁻⁶ g",
+          "7,53 × 10⁻⁸ g"
+        ],
+        "skillLabel": "Notation scientifique"
+      },
+      "EQAO9-T1-040": {
+        "stem": "Les membres d’une chorale de jeunes ont 13, 14, 14, 15, 16, 16 et 17 ans. On ajoute aux données l’âge de la personne qui dirige la chorale, soit 52 ans. Quelle mesure de tendance centrale varie le plus ?",
+        "explanation": "La moyenne passe de 105 ÷ 7 = 15 à 157 ÷ 8 ≈ 19,6. La médiane passe seulement de 15 à 15,5 et les modes, 14 et 16, restent les mêmes.",
+        "options": [
+          "La médiane",
+          "La moyenne",
+          "Le mode",
+          "Elles varient toutes autant"
+        ],
+        "skillLabel": "Effet d’une valeur aberrante"
+      },
+      "EQAO9-T1-041": {
+        "stem": "Un réservoir d’eau cylindrique a un rayon de 0,5 m et une hauteur de 1,2 m. Quel est son volume en mètres cubes ? Arrondis au centième et entre seulement le nombre.",
+        "explanation": "V = πr²h = π × 0,5² × 1,2 = 0,3π ≈ 0,942, soit 0,94 m³.",
+        "skillLabel": "Volume d’un cylindre"
+      },
+      "EQAO9-T1-042": {
+        "stem": "Rosa emprunte pour acheter une voiture de 24 000 \\$. À taux égal, quel choix lui fait payer le moins d’intérêts au total ?",
+        "explanation": "Une mise de fonds plus élevée réduit la somme empruntée. Un prêt plus court réduit la période pendant laquelle les intérêts s’accumulent. Les deux réduisent le total des intérêts.",
+        "options": [
+          "Mise de fonds plus faible, durée plus courte",
+          "Mise de fonds plus élevée, durée plus longue",
+          "Mise de fonds plus élevée, durée plus courte",
+          "Mise de fonds plus faible, durée plus longue"
+        ],
+        "skillLabel": "Coût d’un emprunt"
+      },
+      "EQAO9-T1-043": {
+        "stem": "Une droite passe par (2, 5) et (6, 17). Quelle est sa pente ?",
+        "explanation": "Pente = déplacement vertical ÷ déplacement horizontal = (17 − 5) ÷ (6 − 2) = 12 ÷ 4 = 3.",
+        "skillLabel": "Pente à partir de deux points"
+      },
+      "EQAO9-T1-044": {
+        "stem": "À 6 h, il faisait −14 °C à Thunder Bay. La température a monté de 9 °C jusqu’à 15 h, puis a baissé de 6 °C entre 15 h et minuit. Quelle était la température à minuit en °C ? Entre seulement le nombre.",
+        "explanation": "On obtient −14 + 9 = −5, puis −5 − 6 = −11 °C.",
+        "skillLabel": "Entiers en contexte"
+      },
+      "EQAO9-T1-045": {
+        "stem": "On vide une piscine. Après t heures, le volume en litres est V = 48 000 − 3000t. Que représente 3000 ?",
+        "explanation": "On multiplie 3000 par la durée. C’est le débit de vidange, donc le volume diminue de 3000 L chaque heure. Le volume initial est de 48 000 L.",
+        "options": [
+          "Le volume de la piscine pleine",
+          "Le nombre d’heures pour la vider",
+          "Le nombre de litres après une heure",
+          "Le nombre de litres évacués par heure"
+        ],
+        "skillLabel": "Interprétation du taux de variation"
+      },
+      "EQAO9-T1-046": {
+        "stem": "En sciences, une classe compte les bactéries dans une boîte de culture toutes les heures et obtient 50, 100, 200, 400, 800. Quel modèle convient le mieux aux données ?",
+        "explanation": "Le nombre double chaque heure. On multiplie donc par le même facteur à chaque étape, ce qui correspond à une croissance exponentielle. Dans un modèle linéaire, on ajouterait la même quantité chaque heure.",
+        "options": [
+          "Un modèle exponentiel",
+          "Un modèle linéaire",
+          "Un modèle constant",
+          "Un modèle linéaire décroissant"
+        ],
+        "skillLabel": "Choix d’un modèle"
+      },
+      "EQAO9-T1-047": {
+        "stem": "Un bâton de hockey mesure 60 pouces. Sachant que 1 pouce = 2,54 cm, quelle est sa longueur en centimètres ?",
+        "explanation": "Chaque pouce vaut 2,54 cm. On multiplie donc 60 × 2,54 = 152,4 cm. La division donnerait 23,6, une mesure numérique plus petite malgré une unité plus petite.",
+        "options": [
+          "23,6 cm",
+          "152,4 cm",
+          "62,54 cm",
+          "15,24 cm"
+        ],
+        "skillLabel": "Conversion entre systèmes de mesure"
+      },
+      "EQAO9-T1-048": {
+        "stem": "Un tableau acheté 5000 \\$ prend 6 % de valeur par année. Combien vaut-il après 3 ans ? Arrondis au dollar près et entre seulement le nombre.",
+        "explanation": "On obtient 5000 × 1,06³ = 5000 × 1,191016 = 5955,08, soit environ 5955 \\$. En ajoutant trois fois 6 % de 5000 \\$, on obtient 5900 \\$ sans tenir compte de la croissance des gains précédents.",
+        "skillLabel": "Appréciation"
+      },
+      "EQAO9-T1-049": {
+        "stem": "Un chandail à capuchon de 60 \\$ est soldé à 30 % de rabais. On ajoute ensuite la TVH de 13 % au prix réduit. Quel est le coût total ?",
+        "explanation": "Le prix réduit vaut 60 \\$ × 0,70 = 42,00 \\$. Avec la TVH, on paie 42,00 \\$ × 1,13 = 47,46 \\$. On obtiendrait 49,80 \\$ en calculant la taxe sur le prix courant au lieu du prix réduit.",
+        "options": [
+          "49,80 \\$",
+          "42,00 \\$",
+          "47,46 \\$",
+          "46,20 \\$"
+        ],
+        "skillLabel": "Pourcentage et taxe"
+      },
+      "EQAO9-T1-050": {
+        "stem": "Ce code Python affiche des couples de valeurs de x et de y. Les lignes 2 et 3 sont en retrait dans la boucle. Quels couples affiche-t-il ?",
+        "explanation": "Avec range(0, 4), x prend les valeurs 0, 1, 2, 3, car on s’arrête avant 4. La formule y = 2x + 1 donne alors 1, 3, 5, 7.",
+        "options": [
+          "(0, 1), (1, 3), (2, 5), (3, 7), (4, 9)",
+          "(1, 3), (2, 5), (3, 7), (4, 9)",
+          "(0, 2), (1, 4), (2, 6), (3, 8)",
+          "(0, 1), (1, 3), (2, 5), (3, 7)"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | for x in range(0, 4): |\n| 2 | y = 2 * x + 1 |\n| 3 | print(x, y) |",
+        "skillLabel": "Code produisant une table de valeurs"
+      },
+      "EQAO9-T1-051": {
+        "stem": "Développe 5(2x − 3).",
+        "explanation": "Multiplie chaque terme entre parenthèses par 5. On obtient 5 × 2x = 10x et 5 × (−3) = −15. Dans 10x − 3, on a oublié de multiplier le deuxième terme.",
+        "options": [
+          "10x − 15",
+          "10x − 3",
+          "7x − 8",
+          "10x + 15"
+        ],
+        "skillLabel": "Développement"
+      },
+      "EQAO9-T1-052": {
+        "stem": "Quel énoncé décrit −7 ?",
+        "explanation": "Les entiers positifs ou nuls sont 0, 1, 2, 3, etc. Un nombre négatif en est exclu. Comme −7 est un entier et que tout entier est rationnel, −7 ne peut pas être irrationnel.",
+        "options": [
+          "Un entier positif ou nul qui n’est pas strictement positif",
+          "Un entier qui n’appartient pas à l’ensemble des entiers positifs ou nuls",
+          "Un entier strictement positif",
+          "Un nombre irrationnel"
+        ],
+        "skillLabel": "Ensembles de nombres"
+      },
+      "EQAO9-T1-053": {
+        "stem": "Voici des pointures de chaussures : 7, 8, 8, 9, 9, 9, 10, 11. Quel est le mode ?",
+        "explanation": "Le mode est la valeur la plus fréquente. Ici, 9 apparaît trois fois. La moyenne est de 8,875 et l’étendue est de 4.",
+        "options": [
+          "8",
+          "8,875",
+          "9",
+          "4"
+        ],
+        "skillLabel": "Mode"
+      },
+      "EQAO9-T1-054": {
+        "stem": "Un cercle a un diamètre de 14 cm. Quelle est sa circonférence au dixième près ?",
+        "explanation": "C = πd = π × 14 ≈ 44,0 cm. L’aire πr² pour r = 7 vaut environ 153,9 cm². On obtiendrait 88,0 cm en doublant à nouveau le diamètre.",
+        "options": [
+          "153,9 cm",
+          "22,0 cm",
+          "88,0 cm",
+          "44,0 cm"
+        ],
+        "skillLabel": "Circonférence"
+      },
+      "EQAO9-T1-055": {
+        "stem": "Résous 4x − 7 = 21.",
+        "explanation": "Ajoute 7 pour obtenir 4x = 28. Divise par 4 pour obtenir x = 7.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-T1-056": {
+        "stem": "Quel point appartient à la droite y = 2x − 1 ?",
+        "explanation": "En remplaçant x par 3, on trouve y = 2(3) − 1 = 5, ce qui convient. Pour x = 0, on a y = −1 et non 1.",
+        "options": [
+          "(3, 5)",
+          "(5, 3)",
+          "(2, 5)",
+          "(0, 1)"
+        ],
+        "skillLabel": "Points d’une droite"
+      },
+      "EQAO9-T1-057": {
+        "stem": "Quel bien perd généralement de la valeur ?",
+        "explanation": "Les appareils électroniques perdent de la valeur avec le temps et la sortie de nouveaux modèles. Les maisons, les terrains et les objets de collection rares prennent souvent de la valeur.",
+        "options": [
+          "Une maison dans une ville en expansion",
+          "Un téléphone neuf",
+          "Une carte de hockey rare",
+          "Un terrain près d’une nouvelle ligne de transport en commun"
+        ],
+        "skillLabel": "Appréciation et dépréciation"
+      },
+      "EQAO9-T1-058": {
+        "stem": "Quelle relation est non linéaire ?",
+        "explanation": "Pour x = 1, 2, 3, 4, le carré x² donne 1, 4, 9, 16. Les écarts augmentent et le graphique est une courbe. Les autres relations ont x à la puissance 1 et donnent des droites.",
+        "options": [
+          "y = 4x",
+          "y = 3 − x",
+          "y = x²",
+          "y = x/2 + 7"
+        ],
+        "skillLabel": "Relations linéaires et non linéaires"
+      },
+      "EQAO9-T1-059": {
+        "stem": "Calcule 5⁰ + 3².",
+        "explanation": "Tout nombre non nul à la puissance 0 vaut 1. Comme 3² = 9, la somme est 1 + 9 = 10.",
+        "skillLabel": "Exposant zéro"
+      },
+      "EQAO9-T1-060": {
+        "stem": "Pour quelle paire de variables une absence de corrélation est-elle la plus probable ?",
+        "explanation": "On ne s’attend à aucun lien entre le mois de naissance et la pointure. Le temps d’étude et les notes ont tendance à augmenter ensemble. Les deux autres paires tendent à varier en sens contraire.",
+        "options": [
+          "Les heures d’étude d’un élève et sa note à un test",
+          "La température extérieure et la facture de chauffage d’une maison",
+          "L’âge d’une voiture et sa valeur de revente",
+          "La pointure d’une personne et son mois de naissance"
+        ],
+        "skillLabel": "Corrélation"
+      },
+      "EQAO9-T1-061": {
+        "stem": "Les deux angles égaux d’un triangle isocèle mesurent chacun 52°. Combien mesure le troisième angle ?",
+        "explanation": "On calcule 180 − 52 − 52 = 76°. Pour obtenir 128°, on n’aurait soustrait qu’un des deux angles de 52°.",
+        "options": [
+          "76°",
+          "52°",
+          "128°",
+          "38°"
+        ],
+        "skillLabel": "Triangles isocèles"
+      },
+      "EQAO9-T1-062": {
+        "stem": "Dans la relation y = 4x + 9, le taux de variation vaut [[1]] et la valeur initiale est [[2]].",
+        "explanation": "Dans y = mx + b, m est le taux de variation et b la valeur initiale, soit la valeur de y lorsque x = 0. Ici, m = 4 et b = 9.",
+        "blanks": [
+          [
+            "4x",
+            "4",
+            "13",
+            "9"
+          ],
+          [
+            "9",
+            "4",
+            "13",
+            "0"
+          ]
+        ],
+        "skillLabel": "Taux de variation et valeur initiale"
+      },
+      "EQAO9-T1-063": {
+        "stem": "Quel point se trouve dans la région définie par x + y < 6 ?",
+        "explanation": "On a 2 + 3 = 5, ce qui est inférieur à 6. Le point (4, 2) donne exactement 6 et se trouve donc sur la droite frontière. L’inégalité stricte exclut cette droite.",
+        "options": [
+          "(4, 2)",
+          "(2, 3)",
+          "(5, 3)",
+          "(6, 1)"
+        ],
+        "skillLabel": "Inéquations linéaires"
+      },
+      "EQAO9-T1-064": {
+        "stem": "Quel énoncé sur les nombres rationnels est vrai ?",
+        "explanation": "Les rationnels sont denses. La moyenne de deux rationnels distincts est un rationnel situé entre les deux. Par exemple, 0,105 se situe entre 0,1 et 0,11. Le nombre 1/3 = 0,333… est rationnel même si son écriture décimale est infinie.",
+        "options": [
+          "Il existe un plus petit nombre rationnel strictement supérieur à 0",
+          "Il n’y a aucun rationnel entre 0,1 et 0,11 sur la droite numérique",
+          "Entre deux rationnels distincts, il existe toujours un autre rationnel",
+          "L’écriture décimale de tout rationnel s’arrête après quelques chiffres"
+        ],
+        "skillLabel": "Densité des rationnels"
+      },
+      "EQAO9-T1-065": {
+        "stem": "Place les étapes de la modélisation mathématique dans l’ordre.",
+        "explanation": "On pose une question, on planifie la collecte des données nécessaires et on les recueille. On peut alors les analyser pour construire un modèle. Enfin, on présente ce que montre le modèle et ses limites.",
+        "options": [
+          "Poser une question à étudier",
+          "Planifier la collecte des données et noter les hypothèses",
+          "Recueillir les données",
+          "Représenter et analyser les données pour construire un modèle",
+          "Indiquer dans quelle mesure le modèle répond à la question"
+        ],
+        "skillLabel": "Processus de modélisation"
+      },
+      "EQAO9-T1-066": {
+        "stem": "Une pyramide a une base carrée de 6 m sur 6 m et une hauteur de 10 m. Quel est son volume ?",
+        "explanation": "V = aire de la base × hauteur ÷ 3 = 36 × 10 ÷ 3 = 120 m³. Le prisme de même base et de même hauteur aurait un volume de 360 m³.",
+        "options": [
+          "360 m³",
+          "180 m³",
+          "40 m³",
+          "120 m³"
+        ],
+        "skillLabel": "Volume d’une pyramide"
+      },
+      "EQAO9-T1-067": {
+        "stem": "La droite y = 3x subit une rotation de 90° autour de l’origine. Quelle équation décrit la nouvelle droite ?",
+        "explanation": "Une rotation de 90° autour de l’origine transforme la droite de pente 3 passant par l’origine en une droite perpendiculaire de pente −1/3. Une réflexion par rapport à l’axe des x donnerait y = −3x.",
+        "options": [
+          "y = −x/3",
+          "y = −3x",
+          "y = x/3",
+          "y = 3x + 3"
+        ],
+        "skillLabel": "Rotation d’une droite"
+      },
+      "EQAO9-T1-068": {
+        "stem": "Résous 0,4(x + 5) = 1,2x − 6.",
+        "explanation": "En développant, on trouve 0,4x + 2 = 1,2x − 6. Alors 8 = 0,8x, donc x = 10. On vérifie que 0,4(15) = 6 et 1,2(10) − 6 = 6.",
+        "skillLabel": "Équations avec décimaux"
+      },
+      "EQAO9-T1-069": {
+        "stem": "Ali doit 1500 \\$ sur une carte de crédit au taux annuel de 19,99 %. Une marge de crédit offre un taux annuel de 8 %. S’il doit attendre un an pour rembourser sa dette, combien d’intérêts économise-t-il environ en la transférant à la marge ? Ne tiens pas compte des intérêts composés.",
+        "explanation": "L’écart entre les taux est de 19,99 − 8 = 11,99 points de pourcentage et 0,1199 × 1500 ≈ 180 \\$. Les intérêts s’élèvent à environ 300 \\$ sur la carte et à 120 \\$ sur la marge.",
+        "options": [
+          "Environ 300 \\$",
+          "Environ 180 \\$",
+          "Environ 120 \\$",
+          "Environ 12 \\$"
+        ],
+        "skillLabel": "Comparaison de taux d’intérêt"
+      },
+      "EQAO9-T1-070": {
+        "stem": "Ce code Python affiche le coût de location d’un canot, soit 20 \\$ de frais fixes plus 12 \\$ l’heure. Le commerce supprime les frais fixes et porte le tarif à 15 \\$ l’heure. Par quoi faut-il remplacer la ligne 2 pour calculer le nouveau coût ?",
+        "explanation": "Sans frais fixes, le coût est le tarif horaire multiplié par le nombre d’heures, soit 15 × hours. Garder le 20 ferait encore payer les anciens frais.",
+        "options": [
+          "cost = 20 + 15 * hours",
+          "cost = 15 + 12 * hours",
+          "cost = 15 * hours",
+          "cost = 12 * hours + 15"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | hours = 3 |\n| 2 | cost = 20 + 12 * hours |\n| 3 | print(cost) |",
+        "skillLabel": "Modification de code"
+      },
+      "EQAO9-T1-071": {
+        "stem": "La lumière parcourt environ 3 × 10⁸ mètres par seconde. Combien de secondes lui faut-il environ pour parcourir les 1,5 × 10¹¹ mètres qui séparent le Soleil de la Terre ? Entre seulement le nombre de secondes.",
+        "explanation": "Temps = distance ÷ vitesse = (1,5 × 10¹¹) ÷ (3 × 10⁸) = 0,5 × 10³ = 500 secondes.",
+        "skillLabel": "Division en notation scientifique"
+      },
+      "EQAO9-T1-072": {
+        "stem": "Une application d’activité physique recueille les données de localisation de millions de personnes et publie une carte des parcours de course populaires. Quel risque concerne la vie privée ?",
+        "explanation": "Beaucoup de parcours commencent et finissent à la maison. Le tracé peut donc révéler où une personne habite. Les autres effets possibles de la carte ne concernent pas les renseignements personnels.",
+        "options": [
+          "Les parcours populaires peuvent devenir plus fréquentés",
+          "La carte représente moins les adeptes de course en milieu rural qu’en ville",
+          "La carte peut être dépassée après quelques mois",
+          "Les points de départ peuvent révéler le domicile des personnes"
+        ],
+        "skillLabel": "Conséquences de la collecte de données"
+      },
+      "EQAO9-T1-073": {
+        "stem": "Une corde d’un cercle mesure 16 cm et son milieu est à 6 cm du centre. Quel est le rayon du cercle ?",
+        "explanation": "La droite passant par le centre et le milieu de cette corde lui est perpendiculaire. On obtient un triangle rectangle dont les cathètes mesurent 8 cm (la moitié de la corde) et 6 cm. Le rayon mesure √(8² + 6²) = √100 = 10 cm.",
+        "options": [
+          "10 cm",
+          "8 cm",
+          "14 cm",
+          "17 cm"
+        ],
+        "skillLabel": "Cordes et relation de Pythagore"
+      },
+      "EQAO9-T1-074": {
+        "stem": "Fais glisser chaque équation vers la forme de son graphique.",
+        "explanation": "La droite x = k est verticale et la droite y = k est horizontale. On peut écrire x + y = 4 sous la forme y = −x + 4, une droite oblique. L’équation xy = 12 donne y = 12/x, une courbe à deux branches qui ne touche jamais les axes.",
+        "rows": [
+          "x = −2",
+          "y = 5",
+          "x + y = 4",
+          "xy = 12"
+        ],
+        "columns": [
+          "Droite verticale",
+          "Droite horizontale",
+          "Droite oblique",
+          "Courbe"
+        ],
+        "skillLabel": "Graphiques d’équations particulières"
+      },
+      "EQAO9-T2-001": {
+        "stem": "Dans une suite de figures, la figure 1 contient 5 carreaux et chaque figure contient 3 carreaux de plus que la précédente. Quelle expression donne le nombre de carreaux de la figure n ?",
+        "explanation": "Comme on ajoute 3 chaque fois, l’expression commence par 3n auquel on ajoute une constante. La figure 1 compte 5 carreaux et 3(1) + 2 = 5. Avec 3n + 5, elle en aurait 8.",
+        "options": [
+          "3n + 5",
+          "3n + 2",
+          "5n + 3",
+          "2n + 3"
+        ],
+        "skillLabel": "Expressions à partir de suites"
+      },
+      "EQAO9-T2-002": {
+        "stem": "Quel nombre est irrationnel ?",
+        "explanation": "Comme 50 n’est pas un carré parfait, l’écriture décimale de √50 = 7,071… est infinie et non périodique. On a √49 = 7, un décimal périodique est rationnel et −22/7 est un quotient d’entiers.",
+        "options": [
+          "√49",
+          "0,333… (le 3 se répète)",
+          "√50",
+          "−22/7"
+        ],
+        "skillLabel": "Ensembles de nombres"
+      },
+      "EQAO9-T2-003": {
+        "stem": "La moyenne de cinq notes est de 76. Quatre notes sont 68, 80, 71 et 77. Quelle est la cinquième note ?",
+        "explanation": "Le total doit être de 5 × 76 = 380. Les quatre notes connues totalisent 296. La cinquième vaut donc 380 − 296 = 84.",
+        "skillLabel": "Valeur manquante à partir de la moyenne"
+      },
+      "EQAO9-T2-004": {
+        "stem": "Un cube a des arêtes de 4 cm. Quelle est son aire totale ?",
+        "explanation": "Le cube a 6 faces carrées de 4 × 4 = 16 cm² chacune, soit 6 × 16 = 96 cm². Son volume est de 64 cm³.",
+        "options": [
+          "64 cm²",
+          "16 cm²",
+          "48 cm²",
+          "96 cm²"
+        ],
+        "skillLabel": "Aire totale d’un cube"
+      },
+      "EQAO9-T2-005": {
+        "stem": "Un prêt de 500 \\$ sur 2 ans coûte 70 \\$ en intérêts simples. Quel est le taux d’intérêt annuel ?",
+        "explanation": "Les intérêts annuels valent 70 \\$ ÷ 2 = 35 \\$ et 35 ÷ 500 = 0,07 = 7 %. Le résultat de 14 % correspond aux deux années ensemble.",
+        "options": [
+          "7 %",
+          "14 %",
+          "3,5 %",
+          "70 %"
+        ],
+        "skillLabel": "Taux d’intérêt simple"
+      },
+      "EQAO9-T2-006": {
+        "stem": "Résous 5x + 8 = 2x − 13.",
+        "explanation": "Soustrais 2x pour obtenir 3x + 8 = −13. Soustrais 8 pour obtenir 3x = −21, donc x = −7.",
+        "skillLabel": "Variables dans les deux membres"
+      },
+      "EQAO9-T2-007": {
+        "stem": "Calcule (−2)³ − (−3)².",
+        "explanation": "On a (−2)³ = −8, car une puissance impaire d’un nombre négatif est négative, et (−3)² = 9. Ensuite, −8 − 9 = −17.",
+        "skillLabel": "Opérations sur les entiers avec puissances"
+      },
+      "EQAO9-T2-008": {
+        "stem": "Qu’affiche ce code Python ? Les lignes 3 et 4 se trouvent dans la boucle et la ligne 4 s’exécute seulement si la condition de la ligne 3 est vraie. L’expression i % 2 donne le reste de la division de i par 2 et range(10) donne les entiers de 0 à 9.",
+        "explanation": "La condition est vraie pour les nombres pairs 0, 2, 4, 6 et 8. La variable count augmente donc 5 fois. En oubliant le 0, on obtient 4.",
+        "options": [
+          "4",
+          "5",
+          "10",
+          "6"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | count = 0 |\n| 2 | for i in range(10): |\n| 3 | if i % 2 == 0: |\n| 4 | count = count + 1 |\n| 5 | print(count) |",
+        "skillLabel": "Boucles et conditions"
+      },
+      "EQAO9-T2-009": {
+        "stem": "On a tracé une droite d’ajustement à partir de la hauteur de plantes âgées de 0 à 30 jours. Quelle prédiction fondée sur cette droite est la moins fiable ?",
+        "explanation": "Prédire une valeur dans l’intervalle observé de 0 à 30 jours est une interpolation. À 90 jours, on est loin de cet intervalle et la croissance pourrait ne plus être linéaire. Une telle extrapolation est risquée.",
+        "options": [
+          "La hauteur à 15 jours",
+          "La hauteur à 22 jours",
+          "La hauteur à 90 jours",
+          "La hauteur à 28 jours"
+        ],
+        "skillLabel": "Interpolation et extrapolation"
+      },
+      "EQAO9-T2-010": {
+        "stem": "Un tapis a une aire de 2,4 m². Quelle est son aire en centimètres carrés ? Entre seulement le nombre, sans virgule ni espace.",
+        "explanation": "Comme 1 m = 100 cm, on a 1 m² = 100 × 100 = 10 000 cm². On obtient 2,4 × 10 000 = 24 000 cm². En multipliant seulement par 100, on obtiendrait 240.",
+        "skillLabel": "Conversion d’unités d’aire"
+      },
+      "EQAO9-T2-011": {
+        "stem": "Une motoneige vaut 12 000 \\$ à l’état neuf, 9600 \\$ après 1 an et 7680 \\$ après 2 ans. Quel énoncé décrit sa dépréciation ?",
+        "explanation": "On a 9600 ÷ 12 000 = 0,8 et 7680 ÷ 9600 = 0,8. Elle conserve donc 80 % de sa valeur chaque année. La deuxième baisse est de 1920 \\$ au lieu de 2400 \\$. La perte en dollars varie donc.",
+        "options": [
+          "Elle perd 2400 \\$ par année",
+          "Elle perd 25 % de sa valeur chaque année",
+          "Elle perd 20 % du prix initial chaque année",
+          "Elle perd 20 % de sa valeur chaque année"
+        ],
+        "skillLabel": "Dépréciation"
+      },
+      "EQAO9-T2-012": {
+        "stem": "Amira tape 312 mots en 6 minutes. À ce rythme, combien de temps lui faudra-t-il pour taper une rédaction de 1300 mots ?",
+        "explanation": "Elle tape 312 ÷ 6 = 52 mots par minute. Il lui faut donc 1300 ÷ 52 = 25 minutes.",
+        "options": [
+          "25 minutes",
+          "22 minutes",
+          "26 minutes",
+          "30 minutes"
+        ],
+        "skillLabel": "Taux"
+      },
+      "EQAO9-T2-013": {
+        "stem": "Une droite passe par (0, −2) et (3, 4). Quelle est son équation ?",
+        "explanation": "La pente vaut (4 − (−2)) ÷ (3 − 0) = 6 ÷ 3 = 2 et la droite coupe l’axe des y à −2. On a donc y = 2x − 2. Dans y = x/2 − 2, on a divisé le déplacement horizontal par le déplacement vertical.",
+        "options": [
+          "y = 2x + 4",
+          "y = 2x − 2",
+          "y = −2x + 2",
+          "y = x/2 − 2"
+        ],
+        "skillLabel": "Équation à partir de deux points"
+      },
+      "EQAO9-T2-014": {
+        "stem": "Simplifie 3(x + 2) − x.",
+        "explanation": "On a 3(x + 2) = 3x + 6 et 3x + 6 − x = 2x + 6. Dans 2x + 2, on a oublié de multiplier 2 par 3.",
+        "options": [
+          "2x + 2",
+          "4x + 6",
+          "2x + 6",
+          "3x + 5"
+        ],
+        "skillLabel": "Développement et simplification"
+      },
+      "EQAO9-T2-015": {
+        "stem": "Combien valent les 5/8 de 72 ?",
+        "explanation": "On calcule 72 ÷ 8 = 9, puis 5 × 9 = 45.",
+        "skillLabel": "Fraction d’une quantité"
+      },
+      "EQAO9-T2-016": {
+        "stem": "Quelle est l’étendue de 18, 25, 11, 30, 22 ?",
+        "explanation": "Étendue = maximum − minimum = 30 − 11 = 19. La médiane est de 22 et la moyenne de 21,2.",
+        "options": [
+          "22",
+          "30",
+          "21,2",
+          "19"
+        ],
+        "skillLabel": "Étendue"
+      },
+      "EQAO9-T2-017": {
+        "stem": "Les cathètes d’un triangle rectangle mesurent 9 cm et 12 cm. Quelle est la longueur de l’hypoténuse ?",
+        "explanation": "On a c² = 9² + 12² = 81 + 144 = 225, donc c = 15 cm. Le nombre 225 correspond à c² avant l’extraction de la racine carrée.",
+        "options": [
+          "15 cm",
+          "21 cm",
+          "7,9 cm",
+          "225 cm"
+        ],
+        "skillLabel": "Relation de Pythagore"
+      },
+      "EQAO9-T2-018": {
+        "stem": "Que vaut 4n + 20 lorsque n = −3 ?",
+        "explanation": "On calcule 4 × (−3) = −12, puis −12 + 20 = 8.",
+        "skillLabel": "Substitution"
+      },
+      "EQAO9-T2-019": {
+        "stem": "Quelle équation représente la droite verticale passant par (5, 2) ?",
+        "explanation": "Tous les points d’une droite verticale ont la même abscisse. La droite passe par (5, 2), donc x = 5. La droite y = 2 est l’horizontale passant par ce point.",
+        "options": [
+          "y = 5",
+          "x = 5",
+          "y = 2",
+          "x = 2"
+        ],
+        "skillLabel": "Graphiques de y = k et x = k"
+      },
+      "EQAO9-T2-020": {
+        "stem": "Un manteau coûte 80 \\$ avant taxe. Quel est le total après l’ajout de la TVH de 13 % ? Entre seulement le nombre de dollars.",
+        "explanation": "La TVH de 13 % sur 80 \\$ vaut 10,40 \\$, pour un total de 90,40 \\$. On peut aussi multiplier 80 × 1,13 = 90,40.",
+        "skillLabel": "Taxe de vente"
+      },
+      "EQAO9-T2-021": {
+        "stem": "Qu’affiche ce code Python ?",
+        "explanation": "On obtient area = 4 × 7 = 28. La somme des dimensions vaut 11 et le périmètre du rectangle vaut 22.",
+        "options": [
+          "11",
+          "22",
+          "28",
+          "47"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | width = 4 |\n| 2 | length = 7 |\n| 3 | area = width * length |\n| 4 | print(area) |",
+        "skillLabel": "Lecture de code"
+      },
+      "EQAO9-T2-022": {
+        "stem": "Simplifie y⁸ ÷ y².",
+        "explanation": "Pour diviser des puissances de même base, soustrais les exposants, soit 8 − 2 = 6. Diviser les exposants donnerait y⁴, mais cette opération ne correspond à aucune règle des puissances.",
+        "options": [
+          "y⁴",
+          "y¹⁰",
+          "y¹⁶",
+          "y⁶"
+        ],
+        "skillLabel": "Division de puissances"
+      },
+      "EQAO9-T2-023": {
+        "stem": "Quel diagramme montre le mieux l’évolution annuelle du prix d’un laissez-passer mensuel d’autobus de 2015 à 2025 ?",
+        "explanation": "Un diagramme à ligne brisée montre l’évolution d’une quantité dans le temps. Un diagramme circulaire montre les parties d’un tout et un diagramme de quartiles montre la dispersion des données.",
+        "options": [
+          "Un diagramme à ligne brisée",
+          "Un diagramme circulaire",
+          "Un diagramme de quartiles",
+          "Un diagramme à tige et à feuilles"
+        ],
+        "skillLabel": "Choix d’un diagramme"
+      },
+      "EQAO9-T2-024": {
+        "stem": "Quel est le volume d’un prisme droit à base rectangulaire de 5 cm de long, 4 cm de large et 3 cm de haut ?",
+        "explanation": "V = Llh = 5 × 4 × 3 = 60 cm³. L’aire totale en cm² vaut 2(20 + 15 + 12) = 94.",
+        "options": [
+          "94 cm³",
+          "60 cm³",
+          "12 cm³",
+          "20 cm³"
+        ],
+        "skillLabel": "Volume d’un prisme"
+      },
+      "EQAO9-T2-025": {
+        "stem": "Résous 2(x + 3) = 20.",
+        "explanation": "Divise les deux membres par 2. On obtient x + 3 = 10, donc x = 7.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-T2-026": {
+        "stem": "Ravi part du début d’une piste et roule à vélo à 18 km/h, donc sa distance est d = 18t. Mei part à 6 km du début de la même piste et roule à 15 km/h, donc d = 15t + 6. Qu’indique le point d’intersection des deux droites ?",
+        "explanation": "L’équation 18t = 15t + 6 donne 3t = 6, donc t = 2 et d = 18 × 2 = 36 km. Ravi part derrière et va plus vite. C’est donc lui qui rattrape Mei.",
+        "options": [
+          "Mei rattrape Ravi après 2 h, au kilomètre 36",
+          "Ravi rattrape Mei après 6 h, au kilomètre 108",
+          "Ravi rattrape Mei après 2 h, au kilomètre 36",
+          "Après 2 h, au kilomètre 36, ils sont à 6 km l’un de l’autre"
+        ],
+        "skillLabel": "Interprétation d’un point d’intersection"
+      },
+      "EQAO9-T2-027": {
+        "stem": "Écris (3 × 10⁴)(5 × 10⁻⁷) en notation scientifique.",
+        "explanation": "Comme 3 × 5 = 15 et 10⁴ × 10⁻⁷ = 10⁻³, on obtient 15 × 10⁻³. En notation scientifique, le premier facteur doit être au moins 1 et inférieur à 10. Ainsi, 15 × 10⁻³ = 1,5 × 10⁻².",
+        "options": [
+          "1,5 × 10⁻³",
+          "8 × 10⁻³",
+          "1,5 × 10⁻²⁸",
+          "1,5 × 10⁻²"
+        ],
+        "skillLabel": "Multiplication en notation scientifique"
+      },
+      "EQAO9-T2-028": {
+        "stem": "Quel énoncé est appuyé par les données des diagrammes de quartiles résumées dans le tableau ?",
+        "explanation": "L’écart interquartile mesure la dispersion de la moitié centrale. Il vaut 80 − 64 = 16 en A et 78 − 66 = 12 en B. Cette dispersion est moindre en B. La classe B a la médiane la plus élevée (74) et la classe A la plus grande étendue (43 contre 30).",
+        "options": [
+          "La moitié centrale des notes de la classe B est moins dispersée",
+          "La classe A a la note médiane la plus élevée",
+          "La classe B a la plus grande étendue de notes",
+          "La note minimale de la classe A dépasse celle de la classe B"
+        ],
+        "passage": "| Classe | Minimum | Q1 | Médiane | Q3 | Maximum |\n|---|---|---|---|---|---|\n| A | 52 | 64 | 71 | 80 | 95 |\n| B | 58 | 66 | 74 | 78 | 88 |",
+        "skillLabel": "Comparaison de diagrammes de quartiles"
+      },
+      "EQAO9-T2-029": {
+        "stem": "On triple le rayon d’un cercle. Que devient son aire ?",
+        "explanation": "Comme A = πr², tripler r donne π(3r)² = 9πr². C’est la circonférence qui triple.",
+        "options": [
+          "Elle est multipliée par 3",
+          "Elle est multipliée par 9",
+          "Elle est multipliée par 6",
+          "Elle est multipliée par 27"
+        ],
+        "skillLabel": "Changement de dimensions"
+      },
+      "EQAO9-T2-030": {
+        "stem": "Quelle expression est équivalente à 2(3x − 1) − 4(x − 2) ?",
+        "explanation": "On a 2(3x − 1) = 6x − 2 et −4(x − 2) = −4x + 8. Leur somme vaut 2x + 6. On obtiendrait 2x − 10 en attribuant par erreur la valeur −8 au produit de −4 et de −2.",
+        "options": [
+          "2x − 10",
+          "2x + 1",
+          "2x + 6",
+          "10x + 6"
+        ],
+        "skillLabel": "Expressions équivalentes"
+      },
+      "EQAO9-T2-031": {
+        "stem": "Quelle est la solution de 3x − 5 > 7 ?",
+        "explanation": "Ajoute 5 pour obtenir 3x > 12. Comme tu divises par un nombre positif, 3, le sens de l’inégalité reste le même. On obtient x > 4.",
+        "options": [
+          "x < 4",
+          "x > 2/3",
+          "x > 12",
+          "x > 4"
+        ],
+        "skillLabel": "Résolution d’inéquations"
+      },
+      "EQAO9-T2-032": {
+        "stem": "Deux prêts de 10 000 \\$ portent intérêt simple à 6 % par an. L’un dure 3 ans et l’autre 5 ans. Combien d’intérêts supplémentaires coûte le prêt de 5 ans ?",
+        "explanation": "Chaque année coûte 10 000 × 0,06 = 600 \\$ en intérêts. Les deux années de plus coûtent 2 × 600 \\$ = 1200 \\$. Les intérêts du prêt de 5 ans totalisent 3000 \\$.",
+        "options": [
+          "1200 \\$",
+          "600 \\$",
+          "3000 \\$",
+          "1800 \\$"
+        ],
+        "skillLabel": "Durée de l’emprunt"
+      },
+      "EQAO9-T2-033": {
+        "stem": "Ce code Python affiche 3, 7, 11, 15, 19. Les lignes 3 et 4 s’exécutent dans la boucle. Quelle modification lui fera afficher 3, 6, 12, 24, 48 ?",
+        "explanation": "Dans 3, 6, 12, 24, 48, chaque terme est le double du précédent. Il faut multiplier par 2 au lieu d’ajouter 4. En multipliant par 3, on obtiendrait 3, 9, 27, 81, 243.",
+        "options": [
+          "Remplacer la ligne 4 par term = term + 3",
+          "Remplacer la ligne 4 par term = term * 2",
+          "Remplacer la ligne 1 par term = 6",
+          "Remplacer la ligne 4 par term = term * 3"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | term = 3 |\n| 2 | for i in range(5): |\n| 3 | print(term) |\n| 4 | term = term + 4 |",
+        "skillLabel": "Modification de code"
+      },
+      "EQAO9-T2-034": {
+        "stem": "Un sac de riz de 2,4 kg coûte 7,92 \\$. Au même prix par kilogramme, combien coûteraient 5 kg ? Entre seulement le nombre de dollars.",
+        "explanation": "Le prix par kilogramme vaut 7,92 \\$ ÷ 2,4 = 3,30 \\$. Pour 5 kg, on paie 5 × 3,30 \\$ = 16,50 \\$.",
+        "skillLabel": "Prix unitaire"
+      },
+      "EQAO9-T2-035": {
+        "stem": "Pendant un été, une ville constate une forte corrélation positive entre les ventes quotidiennes de crème glacée et le nombre de visites à la piscine. Quelle est la meilleure conclusion ?",
+        "explanation": "Une corrélation ne prouve pas qu’une variable cause l’autre. Une troisième variable, la température, peut faire augmenter les deux valeurs les jours de chaleur.",
+        "options": [
+          "Manger de la crème glacée incite les gens à nager",
+          "Nager incite les gens à acheter de la crème glacée",
+          "La chaleur peut faire augmenter les deux",
+          "Les données contiennent forcément une erreur"
+        ],
+        "skillLabel": "Corrélation et causalité"
+      },
+      "EQAO9-T2-036": {
+        "stem": "Un cône a un rayon de 3 cm et un apothème de 5 cm. Quel est son volume en centimètres cubes ? Arrondis au dixième et entre seulement le nombre.",
+        "explanation": "Trouve la hauteur à l’aide de h² + 3² = 5², donc h = 4 cm. Ensuite, V = πr²h ÷ 3 = π × 9 × 4 ÷ 3 = 12π ≈ 37,7 cm³. Employer l’apothème comme hauteur donnerait 47,1.",
+        "skillLabel": "Volume d’un cône"
+      },
+      "EQAO9-T2-037": {
+        "stem": "Une droite de pente −2/3 coupe l’axe des y à 4. Que vaut y lorsque x = 9 ?",
+        "explanation": "L’équation est y = −(2/3)x + 4. Lorsque x = 9, y = −6 + 4 = −2.",
+        "skillLabel": "Utilisation de la pente et de la valeur initiale"
+      },
+      "EQAO9-T2-038": {
+        "stem": "Quelle équation correspond à cette table de valeurs ?",
+        "explanation": "Quand x augmente de 1, y diminue de 3. Le taux de variation est donc −3. Lorsque x = 0, y = 4. L’équation y = −3x + 7 prend comme valeur initiale la valeur de y pour x = −1.",
+        "options": [
+          "y = 3x + 4",
+          "y = −3x + 7",
+          "y = 4x − 3",
+          "y = −3x + 4"
+        ],
+        "passage": "| x | −1 | 0 | 1 | 2 |\n|---|---|---|---|---|\n| y | 7 | 4 | 1 | −2 |",
+        "skillLabel": "Équation à partir d’une table de valeurs"
+      },
+      "EQAO9-T2-039": {
+        "stem": "Une planche mesure 2 m et 3/4 de mètre. On la coupe en morceaux de 3/8 de mètre. Combien de morceaux complets peut-on obtenir ?",
+        "explanation": "La longueur est de 2 + 3/4 = 22/8 de mètre. On calcule 22/8 ÷ 3/8 = 22 ÷ 3 = 7,33… On obtient donc 7 morceaux complets et une petite chute.",
+        "options": [
+          "7",
+          "8",
+          "6",
+          "10"
+        ],
+        "skillLabel": "Division de nombres fractionnaires"
+      },
+      "EQAO9-T2-040": {
+        "stem": "Quels sont les premier et troisième quartiles de 3, 5, 6, 8, 9, 11, 12, 14, 15, 18, 20 ? Sépare les données à la médiane, exclus cette valeur des deux moitiés et trouve la médiane de chacune.",
+        "explanation": "Parmi les 11 valeurs, la médiane est la sixième, soit 11. En l’excluant, on obtient 3, 5, 6, 8, 9 de médiane 6 et 12, 14, 15, 18, 20 de médiane 15.",
+        "options": [
+          "Q1 = 5 et Q3 = 18",
+          "Q1 = 6 et Q3 = 15",
+          "Q1 = 8 et Q3 = 14",
+          "Q1 = 9 et Q3 = 12"
+        ],
+        "skillLabel": "Quartiles"
+      },
+      "EQAO9-T2-041": {
+        "stem": "Un angle extérieur d’un triangle mesure 125°. L’un des deux angles intérieurs qui ne lui sont pas adjacents mesure 70°. Combien mesure l’autre ?",
+        "explanation": "La mesure d’un angle extérieur est la somme des mesures des deux angles intérieurs non adjacents. On trouve donc 125 − 70 = 55°.",
+        "options": [
+          "35°",
+          "65°",
+          "55°",
+          "110°"
+        ],
+        "skillLabel": "Angles extérieurs"
+      },
+      "EQAO9-T2-042": {
+        "stem": "Nadia gagne un salaire net de 2400 \\$ par mois et en consacre 35 % au loyer. Son loyer augmente de 90 \\$. Quel pourcentage de son salaire représente-t-il maintenant ?",
+        "explanation": "Le loyer était de 0,35 × 2400 = 840 \\$. Il est maintenant de 930 \\$ et 930 ÷ 2400 = 0,3875 = 38,75 %. Seule l’augmentation représente 3,75 % du salaire.",
+        "options": [
+          "3,75 %",
+          "38,5 %",
+          "45 %",
+          "38,75 %"
+        ],
+        "skillLabel": "Budgets et pourcentages"
+      },
+      "EQAO9-T2-043": {
+        "stem": "Résous 7 − 2x = 19.",
+        "explanation": "Soustrais 7 pour obtenir −2x = 12. Divise par −2 pour obtenir x = −6. On vérifie que 7 − 2(−6) = 7 + 12 = 19.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-T2-044": {
+        "stem": "Une école compte 840 élèves, dont 35 % prennent l’autobus. Combien d’élèves prennent l’autobus ? Entre seulement le nombre.",
+        "explanation": "On calcule 35 % de 840, soit 0,35 × 840 = 294.",
+        "skillLabel": "Pourcentage d’une quantité"
+      },
+      "EQAO9-T2-045": {
+        "stem": "Ce code Python demande une vitesse. La ligne 3 s’exécute seulement si la condition de la ligne 2 est vraie. Sinon, la ligne 5 s’exécute. Quelle valeur fait afficher « Too fast » ?",
+        "explanation": "Seule une vitesse supérieure à 50 rend la condition vraie. Comme 50 ne dépasse pas 50, le code afficherait « OK ».",
+        "options": [
+          "55",
+          "50",
+          "45",
+          "30"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | speed = int(input()) |\n| 2 | if speed > 50: |\n| 3 | print(\"Too fast\") |\n| 4 | else: |\n| 5 | print(\"OK\") |",
+        "skillLabel": "Conditions dans le code"
+      },
+      "EQAO9-T2-046": {
+        "stem": "Pour savoir comment les élèves de 9e année se rendent à l’école, Jordan interroge seulement les élèves qui attendent à l’arrêt d’autobus. Pourquoi les résultats pourraient-ils être biaisés ?",
+        "explanation": "À l’arrêt, Jordan interroge des élèves qui prennent l’autobus. Le sondage surestime donc leur proportion et oublie les élèves qui marchent, se déplacent à vélo ou se font conduire.",
+        "options": [
+          "L’échantillon compte trop d’élèves de 9e année",
+          "Les élèves qui marchent ou se font conduire sont exclus",
+          "Les élèves qui prennent l’autobus sont trop jeunes pour répondre honnêtement",
+          "Les sondages ne permettent pas de recueillir des données catégorielles"
+        ],
+        "skillLabel": "Biais dans la collecte de données"
+      },
+      "EQAO9-T2-047": {
+        "stem": "Une boîte de conserve a un rayon de 4 cm et une hauteur de 10 cm. Quelle surface de métal faut-il pour toute la boîte, couvercle, fond et côté compris, au centimètre carré près ?",
+        "explanation": "Les deux disques ont une aire de 2π(4²) = 32π. L’aire latérale vaut 2π(4)(10) = 80π. Au total, on obtient 112π ≈ 352 cm². Le volume π(4²)(10) vaut environ 503 cm³.",
+        "options": [
+          "503 cm²",
+          "251 cm²",
+          "352 cm²",
+          "302 cm²"
+        ],
+        "skillLabel": "Aire totale d’un cylindre"
+      },
+      "EQAO9-T2-048": {
+        "stem": "Quel compte contient le plus d’argent après 1 an pour un dépôt de 1000 \\$ ?",
+        "explanation": "En un an, l’intérêt simple de 5 % et l’intérêt de 5 % composé annuellement donnent tous deux 1050 \\$. Avec la capitalisation mensuelle, les intérêts ajoutés au solde chaque mois produisent à leur tour des intérêts. On obtient environ 1051,16 \\$.",
+        "options": [
+          "Intérêt simple de 5 %",
+          "Intérêt de 5 % composé annuellement",
+          "Intérêt simple de 4,9 %",
+          "Intérêt de 5 % composé mensuellement"
+        ],
+        "skillLabel": "Calcul des intérêts"
+      },
+      "EQAO9-T2-049": {
+        "stem": "Un ruban à mesurer est gradué en seizièmes de pouce. Un boulon dépasse de 3 graduations la marque de 1 pouce et demi. Quelle est sa longueur ?",
+        "explanation": "Un demi-pouce vaut 8/16 de pouce. Trois graduations de plus donnent 11/16. Le boulon mesure donc 1 pouce et 11/16. Avec 1 pouce et 3/16, on oublie le demi-pouce.",
+        "options": [
+          "1 pouce et 11/16",
+          "1 pouce et 5/8",
+          "1 pouce et 13/16",
+          "1 pouce et 3/16"
+        ],
+        "skillLabel": "Lecture d’un instrument de mesure"
+      },
+      "EQAO9-T2-050": {
+        "stem": "On laisse tomber une balle du haut d’une tour. À 0, 1, 2 et 3 secondes, sa hauteur est respectivement de 80 m, 75 m, 60 m et 35 m. Comment décrire le taux de variation ?",
+        "explanation": "La balle descend de 5 m, puis de 15 m et de 25 m. Le taux de variation change et la balle accélère. Avec un taux constant, elle descendrait de la même distance chaque seconde.",
+        "options": [
+          "Constant, la balle descend de 15 m chaque seconde",
+          "Variable, la balle descend de plus en plus chaque seconde",
+          "Constant, la balle descend de 5 m chaque seconde",
+          "Variable, la balle descend de moins en moins chaque seconde"
+        ],
+        "skillLabel": "Taux de variation des relations non linéaires"
+      },
+      "EQAO9-T2-051": {
+        "stem": "Simplifie 7m − 2 + 3 − 4m.",
+        "explanation": "On a 7m − 4m = 3m et −2 + 3 = 1, d’où 3m + 1. On obtiendrait 11m en additionnant les coefficients 7 et 4 au lieu de les soustraire.",
+        "options": [
+          "3m − 5",
+          "11m + 1",
+          "3m + 1",
+          "4m"
+        ],
+        "skillLabel": "Réduction de termes semblables"
+      },
+      "EQAO9-T2-052": {
+        "stem": "Calcule −6 × (−4) ÷ 3.",
+        "explanation": "Le produit de deux nombres négatifs est positif. On a −6 × (−4) = 24, puis 24 ÷ 3 = 8.",
+        "options": [
+          "−8",
+          "72",
+          "−72",
+          "8"
+        ],
+        "skillLabel": "Opérations sur les entiers"
+      },
+      "EQAO9-T2-053": {
+        "stem": "Quel ensemble de données a une moyenne de 6 ?",
+        "explanation": "On a 4 + 5 + 6 + 9 = 24 et 24 ÷ 4 = 6. Pour 2, 6, 6, 12, la médiane et le mode valent 6, mais la moyenne est de 26 ÷ 4 = 6,5.",
+        "options": [
+          "4, 5, 6, 9",
+          "2, 6, 6, 12",
+          "5, 6, 7, 8",
+          "3, 6, 9, 10"
+        ],
+        "skillLabel": "Moyenne"
+      },
+      "EQAO9-T2-054": {
+        "stem": "Un rectangle mesure 7,5 m de long et 3 m de large. Quel est son périmètre ?",
+        "explanation": "P = 2(L + l) = 2(7,5 + 3) = 21 m. L’aire vaut 22,5 m².",
+        "options": [
+          "22,5 m",
+          "21 m",
+          "10,5 m",
+          "42 m"
+        ],
+        "skillLabel": "Périmètre"
+      },
+      "EQAO9-T2-055": {
+        "stem": "Le périmètre d’un rectangle est P = 2(l + w). Trouve P lorsque l = 8,5 et w = 4.",
+        "explanation": "On a l + w = 12,5 et 2 × 12,5 = 25.",
+        "skillLabel": "Substitution"
+      },
+      "EQAO9-T2-056": {
+        "stem": "Quelle équation a un graphique qui passe par l’origine ?",
+        "explanation": "Lorsque x = 0, y = 5(0) = 0. La droite y = 5x passe donc par (0, 0). Les autres donnent y = 1 ou y = 5 lorsque x = 0.",
+        "options": [
+          "y = 5x + 1",
+          "y = 5",
+          "y = 5x",
+          "x + y = 5"
+        ],
+        "skillLabel": "Variation directe"
+      },
+      "EQAO9-T2-057": {
+        "stem": "Un téléphone vaut 900 \\$ à l’état neuf et perd 150 \\$ de valeur chaque année. Combien vaut-il après 4 ans ?",
+        "explanation": "Il perd 4 × 150 \\$ = 600 \\$. Il vaut donc 900 \\$ − 600 \\$ = 300 \\$. Les 600 \\$ représentent la perte de valeur.",
+        "options": [
+          "600 \\$",
+          "150 \\$",
+          "750 \\$",
+          "300 \\$"
+        ],
+        "skillLabel": "Dépréciation linéaire"
+      },
+      "EQAO9-T2-058": {
+        "stem": "Qu’affiche ce code Python ?",
+        "explanation": "Au départ, n vaut 10, puis 10 − 3 = 7 et enfin 7 × 2 = 14. On obtiendrait 7 en s’arrêtant après la ligne 2.",
+        "options": [
+          "14",
+          "4",
+          "17",
+          "7"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | n = 10 |\n| 2 | n = n - 3 |\n| 3 | n = n * 2 |\n| 4 | print(n) |",
+        "skillLabel": "Lecture de code"
+      },
+      "EQAO9-T2-059": {
+        "stem": "Écris 4,2 × 10⁵ en notation décimale. Entre le nombre sans virgule ni espace.",
+        "explanation": "Multiplier par 10⁵ déplace la virgule de 5 rangs vers la droite, ce qui donne 420 000.",
+        "skillLabel": "Passage de la notation scientifique à la notation décimale"
+      },
+      "EQAO9-T2-060": {
+        "stem": "Une classe représente sur un graphique l’envergure des bras (x) et la taille (y) en centimètres. La droite d’ajustement est y = 0,9x + 17. Prédis la taille d’un élève dont l’envergure des bras est de 160 cm. Entre seulement le nombre de centimètres.",
+        "explanation": "On obtient y = 0,9(160) + 17 = 144 + 17 = 161 cm.",
+        "skillLabel": "Prédiction à l’aide d’une droite d’ajustement"
+      },
+      "EQAO9-T2-061": {
+        "stem": "Combien de millilitres y a-t-il dans 2,75 L ? Entre seulement le nombre.",
+        "explanation": "Un litre contient 1000 mL, donc 2,75 × 1000 = 2750 mL.",
+        "skillLabel": "Conversions métriques"
+      },
+      "EQAO9-T2-062": {
+        "stem": "Un centre de conditionnement physique demande 50 \\$ à l’inscription et 20 \\$ par mois. Le coût est donc C = 20m + 50. Le graphique de C en fonction de m est une ligne [[1]] qui coupe l’axe des C à [[2]].",
+        "explanation": "Le taux de variation est constant à 20 \\$ par mois. Le graphique est donc une droite. Lorsque m = 0, le coût correspond aux frais d’inscription de 50 \\$.",
+        "blanks": [
+          [
+            "courbe",
+            "droite",
+            "verticale"
+          ],
+          [
+            "20",
+            "50",
+            "0",
+            "70"
+          ]
+        ],
+        "skillLabel": "Modèles linéaires"
+      },
+      "EQAO9-T2-063": {
+        "stem": "Pour quelle valeur de k la droite kx + 2y = 8 passe-t-elle par le point (2, 1) ?",
+        "explanation": "Remplace x par 2 et y par 1. On obtient 2k + 2 = 8, donc 2k = 6 et k = 3.",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        "skillLabel": "Points d’une droite"
+      },
+      "EQAO9-T2-064": {
+        "stem": "Que vaut (2³)⁻¹ × 2⁵ ?",
+        "explanation": "On a (2³)⁻¹ = 2⁻³ et 2⁻³ × 2⁵ = 2². La valeur est donc 4.",
+        "options": [
+          "1/4",
+          "16",
+          "4",
+          "1/16"
+        ],
+        "skillLabel": "Puissance d’une puissance avec exposant négatif"
+      },
+      "EQAO9-T2-065": {
+        "stem": "La population d’une ville suit le modèle P = 12 000(1,03)ᵗ, où t est le nombre d’années à partir d’aujourd’hui. Que signifie 1,03 ?",
+        "explanation": "Multiplier par 1,03 chaque année revient à conserver 100 % de la population et à ajouter 3 %. La population initiale est de 12 000 habitants.",
+        "options": [
+          "La population augmente de 1,03 personne par année",
+          "La population augmente de 103 % par année",
+          "La population initiale est de 1,03 millier d’habitants",
+          "La population augmente de 3 % par année"
+        ],
+        "skillLabel": "Interprétation d’un modèle exponentiel"
+      },
+      "EQAO9-T2-066": {
+        "stem": "Un prisme à base triangulaire et une pyramide à base triangulaire ont la même base et la même hauteur. Le volume de la pyramide est de 45 cm³. Quel est celui du prisme ?",
+        "explanation": "Le volume d’une pyramide est le tiers de celui du prisme de même base et de même hauteur. Le volume du prisme vaut donc 3 × 45 = 135 cm³.",
+        "options": [
+          "135 cm³",
+          "15 cm³",
+          "90 cm³",
+          "45 cm³"
+        ],
+        "skillLabel": "Volume du prisme et de la pyramide"
+      },
+      "EQAO9-T2-067": {
+        "stem": "La droite y = −x subit une translation de 4 unités vers le haut. Quelle équation représente la nouvelle droite ?",
+        "explanation": "Déplacer la droite de 4 unités vers le haut ajoute 4 à chaque ordonnée. Ainsi, y = −x devient y = −x + 4. La pente reste égale à −1.",
+        "options": [
+          "y = −x − 4",
+          "y = −x + 4",
+          "y = −4x",
+          "y = x + 4"
+        ],
+        "skillLabel": "Translation d’une droite"
+      },
+      "EQAO9-T2-068": {
+        "stem": "Résous 3(2x − 5) − 2(x + 1) = 7.",
+        "explanation": "En développant, on obtient 6x − 15 − 2x − 2 = 7, donc 4x − 17 = 7, puis 4x = 24 et x = 6.",
+        "skillLabel": "Développement et résolution"
+      },
+      "EQAO9-T2-069": {
+        "stem": "On peut acheter un vélo électrique de 1500 \\$ en versant 300 \\$ au départ puis 12 mensualités de 112 \\$. Combien paie-t-on de plus qu’en réglant le prix entier dès maintenant ? Entre seulement le nombre de dollars.",
+        "explanation": "Le plan coûte 300 + 12 × 112 = 300 + 1344 = 1644 \\$. La différence de 1644 \\$ − 1500 \\$ = 144 \\$ représente le coût de l’emprunt.",
+        "skillLabel": "Coût d’un plan de paiement"
+      },
+      "EQAO9-T2-070": {
+        "stem": "Sélectionne les deux points qui satisfont à y ≥ 2x + 1.",
+        "explanation": "Pour (0, 3), on a 3 ≥ 1 et pour (−2, 0), on a 0 ≥ −3, deux inégalités vraies. Les points (1, 2), (3, 6) et (2, 4) donnent respectivement 2 ≥ 3, 6 ≥ 7 et 4 ≥ 5, trois inégalités fausses.",
+        "options": [
+          "(0, 3)",
+          "(2, 4)",
+          "(1, 2)",
+          "(−2, 0)",
+          "(3, 6)"
+        ],
+        "skillLabel": "Régions définies par des inéquations"
+      },
+      "EQAO9-T2-071": {
+        "stem": "Une voiture consomme 7,6 L de carburant aux 100 km. Combien de litres consomme-t-elle sur 425 km ? Entre seulement le nombre.",
+        "explanation": "Une distance de 425 km représente 4,25 fois 100 km. La consommation est donc de 7,6 × 4,25 = 32,3 L.",
+        "skillLabel": "Taux"
+      },
+      "EQAO9-T2-072": {
+        "stem": "Voici un ensemble de données : 2, 4, 4, 5, 7, 9, 30. Sélectionne les deux énoncés vrais.",
+        "explanation": "La valeur centrale est 5. Comme Q1 = 4 et Q3 = 9, l’écart interquartile vaut 5. Toute valeur dépassant 9 + 1,5 × 5 = 16,5 est aberrante, donc 30 l’est. La moyenne de 61 ÷ 7 ≈ 8,7 dépasse la médiane. Le mode est 4 et l’étendue est 28.",
+        "options": [
+          "L’étendue vaut 26",
+          "La moyenne est inférieure à la médiane",
+          "La médiane vaut 5",
+          "30 est une valeur aberrante",
+          "Le mode vaut 5"
+        ],
+        "skillLabel": "Mesures de tendance centrale et valeurs aberrantes"
+      },
+      "EQAO9-T2-073": {
+        "stem": "On réduit de moitié chaque arête d’un cube. Quelle fraction de l’aire totale initiale obtient-on ?",
+        "explanation": "Chaque face est carrée. En divisant son côté par deux, on obtient (1/2)² = 1/4 de son aire. Les six faces subissent la même réduction. C’est le volume qui est réduit à 1/8 de sa valeur.",
+        "options": [
+          "1/2",
+          "1/8",
+          "1/4",
+          "1/6"
+        ],
+        "skillLabel": "Changement de dimensions"
+      },
+      "EQAO9-T2-074": {
+        "stem": "Léo a économisé 40 \\$ et ajoute 15 \\$ chaque semaine. Les lignes 4 et 5 s’exécutent dans la boucle. Qu’affiche ce code Python ?",
+        "explanation": "Après 7 semaines, Léo a 40 + 105 = 145, ce qui reste sous 150. La boucle s’exécute encore une fois. Après 8 semaines, il a 160 et la boucle s’arrête. La variable week vaut donc 8.",
+        "options": [
+          "7",
+          "110",
+          "160",
+          "8"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | savings = 40 |\n| 2 | week = 0 |\n| 3 | while savings < 150: |\n| 4 | savings = savings + 15 |\n| 5 | week = week + 1 |\n| 6 | print(week) |",
+        "skillLabel": "Codage d’un modèle"
+      },
+      "EQAO9-D-001": {
+        "stem": "Combien représentent 15 % de 240 \\$ ? Entre seulement le nombre de dollars.",
+        "explanation": "On calcule 0,15 × 240 = 36, soit 36 \\$. On peut aussi additionner 10 % (24 \\$) et 5 % (12 \\$).",
+        "skillLabel": "Pourcentage d’une quantité"
+      },
+      "EQAO9-D-002": {
+        "stem": "Quelle est la moyenne de 12, 15, 9 et 14 ?",
+        "explanation": "La somme vaut 50 et 50 ÷ 4 = 12,5. La médiane vaut 13.",
+        "options": [
+          "12,5",
+          "13",
+          "12",
+          "50"
+        ],
+        "skillLabel": "Moyenne"
+      },
+      "EQAO9-D-003": {
+        "stem": "Quelles longueurs de côtés forment un triangle rectangle ?",
+        "explanation": "On a 5² + 12² = 25 + 144 = 169 = 13². Pour 6, 8, 12, on obtient 36 + 64 = 100, ce qui diffère de 144.",
+        "options": [
+          "4, 5, 6",
+          "5, 12, 13",
+          "6, 8, 12",
+          "7, 7, 10"
+        ],
+        "skillLabel": "Relation de Pythagore"
+      },
+      "EQAO9-D-004": {
+        "stem": "Quel nombre appartient aux entiers positifs ou nuls sans faire partie des nombres de comptage ?",
+        "explanation": "Les nombres de comptage commencent à 1. Pour obtenir tous les entiers positifs ou nuls, on y ajoute 0. Seul 0 appartient donc au deuxième ensemble sans appartenir au premier.",
+        "options": [
+          "−1",
+          "1",
+          "0",
+          "1/2"
+        ],
+        "skillLabel": "Ensembles de nombres"
+      },
+      "EQAO9-D-005": {
+        "stem": "Quelle expression représente le double d’un nombre n diminué ensuite de 5 ?",
+        "explanation": "Le double du nombre est 2n. On en soustrait 5 pour obtenir 2n − 5. L’expression 5 − 2n inverse l’ordre de la soustraction.",
+        "options": [
+          "5 − 2n",
+          "2(n − 5)",
+          "5n − 2",
+          "2n − 5"
+        ],
+        "skillLabel": "Écriture d’expressions"
+      },
+      "EQAO9-D-006": {
+        "stem": "On offre un rabais de 20 % sur un chandail à capuchon de 45 \\$. Quel est le prix réduit ?",
+        "explanation": "On calcule 20 % de 45 \\$, soit 9 \\$, puis 45 \\$ − 9 \\$ = 36 \\$. Les 9 \\$ représentent le rabais.",
+        "options": [
+          "36 \\$",
+          "9 \\$",
+          "25 \\$",
+          "40 \\$"
+        ],
+        "skillLabel": "Rabais"
+      },
+      "EQAO9-D-007": {
+        "stem": "Quelle est la médiane de 4, 9, 2, 7, 5, 8 ?",
+        "explanation": "Dans l’ordre croissant, on a 2, 4, 5, 7, 8, 9. Avec six valeurs, la médiane est à mi-chemin entre la troisième et la quatrième, soit (5 + 7) ÷ 2 = 6.",
+        "skillLabel": "Médiane d’un nombre pair de valeurs"
+      },
+      "EQAO9-D-008": {
+        "stem": "Un écran rectangulaire mesure 48 cm de large et 36 cm de haut. Quelle est la longueur de sa diagonale en centimètres ? Entre seulement le nombre.",
+        "explanation": "On a d² = 48² + 36² = 2304 + 1296 = 3600, donc d = 60 cm.",
+        "skillLabel": "Relation de Pythagore"
+      },
+      "EQAO9-D-009": {
+        "stem": "Calcule 10⁻². Entre ta réponse en notation décimale.",
+        "explanation": "10⁻² = 1/10² = 1/100 = 0,01.",
+        "skillLabel": "Exposants négatifs"
+      },
+      "EQAO9-D-010": {
+        "stem": "Développe −2(4 − 3x).",
+        "explanation": "On a −2 × 4 = −8 et −2 × (−3x) = +6x. Le produit de deux nombres négatifs est positif, ce qu’on oublie dans −8 − 6x.",
+        "options": [
+          "−8 − 6x",
+          "−8 + 6x",
+          "8 − 6x",
+          "−6 + 6x"
+        ],
+        "skillLabel": "Développement avec nombres négatifs"
+      },
+      "EQAO9-D-011": {
+        "stem": "Combien d’intérêts simples rapporte un placement de 1500 \\$ à 4 % par année pendant 3 ans ?",
+        "explanation": "On obtient 1500 × 0,04 × 3 = 180 \\$. Le solde de 1680 \\$ comprend les 1500 \\$ du départ. Les intérêts composés rapporteraient 187,30 \\$.",
+        "options": [
+          "60 \\$",
+          "1680 \\$",
+          "180 \\$",
+          "187,30 \\$"
+        ],
+        "skillLabel": "Intérêt simple"
+      },
+      "EQAO9-D-012": {
+        "stem": "Le tableau résume un diagramme de quartiles des durées d’entraînement en minutes. Quel est l’écart interquartile ?",
+        "explanation": "Écart interquartile = Q3 − Q1 = 50 − 35 = 15. L’étendue vaut 70 − 20 = 50.",
+        "options": [
+          "50",
+          "8",
+          "30",
+          "15"
+        ],
+        "passage": "| Minimum | Q1 | Médiane | Q3 | Maximum |\n|---|---|---|---|---|\n| 20 | 35 | 42 | 50 | 70 |",
+        "skillLabel": "Écart interquartile"
+      },
+      "EQAO9-D-013": {
+        "stem": "Un cercle a un rayon de 6 m. Quelle est son aire au mètre carré près ?",
+        "explanation": "A = πr² = π × 36 ≈ 113 m². La circonférence vaut environ 38 m. On obtient 452 en élevant au carré le diamètre au lieu du rayon.",
+        "options": [
+          "113 m²",
+          "38 m²",
+          "36 m²",
+          "452 m²"
+        ],
+        "skillLabel": "Aire d’un cercle"
+      },
+      "EQAO9-D-014": {
+        "stem": "Simplifie (m⁴)³.",
+        "explanation": "Pour une puissance d’une puissance, on multiplie les exposants, soit 4 × 3 = 12. On les additionnerait pour multiplier des puissances de même base, ce qui donnerait m⁷.",
+        "options": [
+          "m⁷",
+          "m¹²",
+          "m⁶⁴",
+          "3m⁴"
+        ],
+        "skillLabel": "Puissance d’une puissance"
+      },
+      "EQAO9-D-015": {
+        "stem": "Une maison achetée 400 000 \\$ a été revendue 460 000 \\$. De quel pourcentage sa valeur a-t-elle augmenté ?",
+        "explanation": "Le gain est de 60 000 \\$ et 60 000 ÷ 400 000 = 0,15 = 15 %. On obtiendrait environ 13 % en divisant par le prix de vente.",
+        "options": [
+          "13 %",
+          "60 %",
+          "15 %",
+          "1,15 %"
+        ],
+        "skillLabel": "Appréciation"
+      },
+      "EQAO9-D-016": {
+        "stem": "Résous 6x + 4 = 40.",
+        "explanation": "Soustrais 4 pour obtenir 6x = 36. Divise par 6 pour obtenir x = 6.",
+        "skillLabel": "Résolution d’équations"
+      },
+      "EQAO9-D-017": {
+        "stem": "Dans un nuage de points, les points se répartissent sur tout le graphique sans tendance apparente. Comment décrire la corrélation ?",
+        "explanation": "Lorsque les points ne montrent aucune tendance à la hausse ou à la baisse, il n’y a pas de corrélation linéaire apparente entre les deux variables.",
+        "options": [
+          "Positive forte",
+          "Négative faible",
+          "Négative forte",
+          "Aucune corrélation"
+        ],
+        "skillLabel": "Corrélation"
+      },
+      "EQAO9-D-018": {
+        "stem": "Un cercle a une circonférence de 50 cm. Quel est son diamètre au dixième près ?",
+        "explanation": "On a C = πd, donc d = 50 ÷ π ≈ 15,9 cm. Le rayon mesure environ 8,0 cm.",
+        "options": [
+          "15,9 cm",
+          "8,0 cm",
+          "25,0 cm",
+          "157,1 cm"
+        ],
+        "skillLabel": "Circonférence"
+      },
+      "EQAO9-D-019": {
+        "stem": "Comment écrit-on 0,0042 en notation scientifique ?",
+        "explanation": "On déplace la virgule de 3 rangs vers la droite pour obtenir 4,2. L’exposant est donc −3.",
+        "options": [
+          "4,2 × 10³",
+          "4,2 × 10⁻³",
+          "4,2 × 10⁻²",
+          "4,2 × 10⁻⁴"
+        ],
+        "skillLabel": "Notation scientifique"
+      },
+      "EQAO9-D-020": {
+        "stem": "La valeur d’un vélo passe de 800 \\$ à 600 \\$. Quel est le pourcentage de dépréciation ?",
+        "explanation": "La perte de valeur est de 200 \\$ et 200 ÷ 800 = 0,25 = 25 %. On obtiendrait environ 33 % en divisant par la nouvelle valeur.",
+        "options": [
+          "33 %",
+          "20 %",
+          "25 %",
+          "75 %"
+        ],
+        "skillLabel": "Dépréciation"
+      },
+      "EQAO9-D-021": {
+        "stem": "Entre quelles années la ville a-t-elle ajouté le plus de kilomètres de pistes cyclables ?",
+        "explanation": "Les augmentations sont de 12, 9, 14 et 8 km. La plus grande, de 2022 à 2023, vaut 75 − 61 = 14 km.",
+        "options": [
+          "2020 et 2021",
+          "2021 et 2022",
+          "2023 et 2024",
+          "2022 et 2023"
+        ],
+        "passage": "| Année | 2020 | 2021 | 2022 | 2023 | 2024 |\n|---|---|---|---|---|---|\n| Pistes cyclables (km) | 40 | 52 | 61 | 75 | 83 |",
+        "skillLabel": "Lecture d’un tableau"
+      },
+      "EQAO9-D-022": {
+        "stem": "Un triangle rectangle a un angle de 34°. Quelle est la mesure du troisième angle en degrés ? Entre seulement le nombre.",
+        "explanation": "La somme des angles est de 180° et l’angle droit mesure 90°. On trouve 180 − 90 − 34 = 56°.",
+        "skillLabel": "Angles d’un triangle"
+      },
+      "EQAO9-D-023": {
+        "stem": "Calcule 3a² − b lorsque a = −2 et b = 5.",
+        "explanation": "On a a² = (−2)² = 4, donc 3a² = 12 et 12 − 5 = 7.",
+        "skillLabel": "Substitution"
+      },
+      "EQAO9-D-024": {
+        "stem": "Calcule −3/4 + 5/6. Entre ta réponse sous forme de fraction.",
+        "explanation": "Exprime les fractions en douzièmes, soit −9/12 + 10/12 = 1/12.",
+        "skillLabel": "Addition de fractions avec nombres négatifs"
+      },
+      "EQAO9-D-025": {
+        "stem": "Quelle formule donne la valeur après t années d’un placement de 5000 \\$ à 4 % d’intérêt annuel composé une fois par an ?",
+        "explanation": "Une croissance de 4 % conserve 100 % et ajoute 4 %. On multiplie donc la valeur par 1,04 chaque année. Le facteur 1,4 correspondrait à une croissance de 40 %.",
+        "options": [
+          "V = 5000(1,04)ᵗ",
+          "V = 5000(0,04)ᵗ",
+          "V = 5000 + 0,04t",
+          "V = 5000(1,4)ᵗ"
+        ],
+        "skillLabel": "Formule de croissance composée"
+      },
+      "EQAO9-D-026": {
+        "stem": "Le tableau montre le refroidissement d’une tasse de thé. Estime sa température après 15 minutes.",
+        "explanation": "Comme 15 minutes se situent à mi-chemin entre 10 et 20 minutes, on estime la température à mi-chemin entre 70 °C et 56 °C, soit 63 °C.",
+        "options": [
+          "Environ 70 °C",
+          "Environ 63 °C",
+          "Environ 51 °C",
+          "Environ 80 °C"
+        ],
+        "passage": "| Temps (min) | 0 | 10 | 20 | 30 |\n|---|---|---|---|---|\n| Température (°C) | 90 | 70 | 56 | 46 |",
+        "skillLabel": "Interpolation"
+      },
+      "EQAO9-D-027": {
+        "stem": "Combien mesure chaque angle d’un triangle équilatéral ?",
+        "explanation": "Les trois angles sont égaux et leur somme vaut 180°. Chacun mesure donc 180 ÷ 3 = 60°.",
+        "options": [
+          "90°",
+          "45°",
+          "60°",
+          "120°"
+        ],
+        "skillLabel": "Triangles équilatéraux"
+      },
+      "EQAO9-D-028": {
+        "stem": "Quelle formule donne la valeur après t années d’un camion de 20 000 \\$ qui perd 12 % de sa valeur chaque année ?",
+        "explanation": "Après une perte de 12 %, il reste 88 % de la valeur. On multiplie donc par 0,88 chaque année. Le facteur 1,12 correspondrait à une augmentation de 12 %.",
+        "options": [
+          "V = 20 000(1,12)ᵗ",
+          "V = 20 000(0,12)ᵗ",
+          "V = 20 000 − 0,12t",
+          "V = 20 000(0,88)ᵗ"
+        ],
+        "skillLabel": "Formule de dépréciation"
+      },
+      "EQAO9-D-029": {
+        "stem": "Calcule 2/3 ÷ 4/9.",
+        "explanation": "Multiplie par l’inverse de la deuxième fraction, soit 2/3 × 9/4 = 18/12 = 3/2. On obtiendrait 8/27 en multipliant sans inverser la deuxième fraction.",
+        "options": [
+          "3/2",
+          "8/27",
+          "1/6",
+          "2/3"
+        ],
+        "skillLabel": "Division de fractions"
+      },
+      "EQAO9-D-030": {
+        "stem": "Quelle est la pente de la droite passant par (−1, 3) et (3, −5) ?",
+        "explanation": "Pente = (−5 − 3) ÷ (3 − (−1)) = −8 ÷ 4 = −2. La droite descend de gauche à droite, donc la pente est négative.",
+        "options": [
+          "2",
+          "−2",
+          "−1/2",
+          "1/2"
+        ],
+        "skillLabel": "Pente à partir de deux points"
+      },
+      "EQAO9-D-031": {
+        "stem": "Une plante mesure 4 cm la première semaine, 7 cm la deuxième, 10 cm la troisième et 13 cm la quatrième. Si la régularité se maintient, quelle sera sa hauteur la sixième semaine ?",
+        "explanation": "Elle grandit de 3 cm par semaine. Elle mesurera donc 16 cm la cinquième semaine et 19 cm la sixième.",
+        "options": [
+          "16 cm",
+          "22 cm",
+          "19 cm",
+          "26 cm"
+        ],
+        "skillLabel": "Extrapolation"
+      },
+      "EQAO9-D-032": {
+        "stem": "Un cylindre a un rayon de 2 cm et une hauteur de 7 cm. Quel est son volume au centimètre cube près ?",
+        "explanation": "V = πr²h = π × 4 × 7 = 28π ≈ 88 cm³. On obtient 44 en utilisant le rayon au lieu de son carré et 28 en oubliant π.",
+        "options": [
+          "44 cm³",
+          "28 cm³",
+          "176 cm³",
+          "88 cm³"
+        ],
+        "skillLabel": "Volume d’un cylindre"
+      },
+      "EQAO9-D-033": {
+        "stem": "Quelle dépense est généralement fixe dans un budget mensuel ?",
+        "explanation": "Le loyer est généralement le même chaque mois. L’épicerie, les loisirs et les vêtements coûtent des montants qui changent d’un mois à l’autre. Ce sont des dépenses variables.",
+        "options": [
+          "Le loyer",
+          "L’épicerie",
+          "Les loisirs",
+          "Les vêtements"
+        ],
+        "skillLabel": "Budgets"
+      },
+      "EQAO9-D-034": {
+        "stem": "Un sous-marin se trouve à −120 m. Il remonte de 45 m, puis plonge de 70 m. Quelle est sa nouvelle position en mètres ? Entre le nombre avec un signe négatif pour indiquer une position sous le niveau de la mer.",
+        "explanation": "On a −120 + 45 = −75, puis −75 − 70 = −145 m.",
+        "skillLabel": "Entiers en contexte"
+      },
+      "EQAO9-D-035": {
+        "stem": "Quelle donnée est catégorielle ?",
+        "explanation": "Un genre musical est une catégorie. Les autres données sont des nombres obtenus par comptage ou par mesure.",
+        "options": [
+          "La taille en centimètres",
+          "Le genre musical préféré",
+          "Le nombre de frères et sœurs",
+          "Le temps pour courir 100 m"
+        ],
+        "skillLabel": "Types de données"
+      },
+      "EQAO9-D-036": {
+        "stem": "Une recette demande 750 g de farine. Combien de kilogrammes cela représente-t-il ?",
+        "explanation": "Un kilogramme contient 1000 g, donc 750 ÷ 1000 = 0,75 kg.",
+        "options": [
+          "7,5 kg",
+          "75 kg",
+          "0,75 kg",
+          "0,075 kg"
+        ],
+        "skillLabel": "Conversions métriques"
+      },
+      "EQAO9-D-037": {
+        "stem": "Quelle est la solution de −4x ≤ 12 ?",
+        "explanation": "La division de 12 par −4 donne −3. Comme on divise les deux membres par un nombre négatif, on inverse le sens de l’inégalité. On obtient x ≥ −3.",
+        "options": [
+          "x ≤ −3",
+          "x ≥ 3",
+          "x ≤ 3",
+          "x ≥ −3"
+        ],
+        "skillLabel": "Résolution d’inéquations"
+      },
+      "EQAO9-D-038": {
+        "stem": "Voici le budget mensuel de Tariq. Combien reste-t-il pour l’épargne ? Entre seulement le nombre de dollars.",
+        "explanation": "Ses dépenses totalisent 750 + 400 + 120 + 55 = 1325 \\$. Il reste 1800 \\$ − 1325 \\$ = 475 \\$.",
+        "passage": "| Poste | Montant |\n|---|---|\n| Salaire net | \\$1800 |\n| Loyer | \\$750 |\n| Alimentation | \\$400 |\n| Transport | \\$120 |\n| Téléphone | \\$55 |\n| Épargne | ? |",
+        "skillLabel": "Budgets"
+      },
+      "EQAO9-D-039": {
+        "stem": "Quelle expression a une valeur négative ?",
+        "explanation": "Dans −2⁴, seul le 2 est élevé à la puissance 4. On obtient donc −(16) = −16. Dans (−2)⁴, les parenthèses font de −2 la base. Une puissance paire d’un nombre négatif est positive.",
+        "options": [
+          "−2⁴",
+          "(−2)⁴",
+          "(−3)(−5)",
+          "(−1)⁶"
+        ],
+        "skillLabel": "Signes et puissances"
+      },
+      "EQAO9-D-040": {
+        "stem": "Quel échantillon a le plus de chances de représenter tous les élèves d’une école ?",
+        "explanation": "Un tirage au hasard dans toute l’école donne la même chance à chaque élève. Les premiers arrivés, les membres d’une équipe et les volontaires forment chacun un groupe particulier.",
+        "options": [
+          "Les 20 premiers élèves à arriver le matin",
+          "20 noms tirés au hasard dans la liste complète",
+          "20 élèves de l’équipe de basketball",
+          "20 volontaires qui répondent à un sondage en ligne"
+        ],
+        "skillLabel": "Échantillonnage"
+      },
+      "EQAO9-D-041": {
+        "stem": "Un panneau indique une hauteur libre de 12 pieds sous un pont. Sachant que 1 pied = 0,3048 m, quelle est cette hauteur approximative en mètres ?",
+        "explanation": "On multiplie 12 × 0,3048 ≈ 3,66 m, soit environ 3,7 m. Diviser par 0,3048 donnerait 39,4, ce qui supposerait qu’un mètre est plus court qu’un pied.",
+        "options": [
+          "Environ 39,4 m",
+          "Environ 12,3 m",
+          "Environ 3,7 m",
+          "Environ 1,2 m"
+        ],
+        "skillLabel": "Conversion entre systèmes de mesure"
+      },
+      "EQAO9-D-042": {
+        "stem": "Kai emprunte 2000 \\$ à 5 % d’intérêt simple par année. Combien d’intérêts supplémentaires paie-t-il s’il rembourse en 4 ans au lieu de 2 ?",
+        "explanation": "Chaque année coûte 2000 × 0,05 = 100 \\$. Deux années de plus coûtent 200 \\$. Les intérêts sur 4 ans totalisent 400 \\$.",
+        "options": [
+          "100 \\$",
+          "400 \\$",
+          "2200 \\$",
+          "200 \\$"
+        ],
+        "skillLabel": "Durée de l’emprunt"
+      },
+      "EQAO9-D-043": {
+        "stem": "Qu’affiche ce code Python ? La ligne 3 s’exécute dans la boucle et range(3) donne 0, 1, 2.",
+        "explanation": "Au départ, x vaut 2 et la boucle ajoute 0, puis 1 et enfin 2, soit 2 + 0 + 1 + 2 = 5. Ajouter plutôt 1, 2 et 3 donnerait 8.",
+        "options": [
+          "5",
+          "8",
+          "6",
+          "2"
+        ],
+        "passage": "| Ligne | Code |\n|---|---|\n| 1 | x = 2 |\n| 2 | for i in range(3): |\n| 3 | x = x + i |\n| 4 | print(x) |",
+        "skillLabel": "Suivi d’une boucle"
+      },
+      "EQAO9-D-044": {
+        "stem": "On mélange de la peinture bleue et de la peinture blanche dans le rapport 3 : 5. Combien de litres de peinture bleue y a-t-il dans 12 L de mélange ? Entre seulement le nombre de litres.",
+        "explanation": "Le mélange comprend 3 + 5 = 8 parts de 12 ÷ 8 = 1,5 L chacune. Le bleu représente 3 parts, soit 3 × 1,5 = 4,5 L.",
+        "skillLabel": "Rapports"
+      },
+      "EQAO9-D-045": {
+        "stem": "Quelle valeur peut-on ajouter à 10, 12, 14, 16 sans changer la moyenne ?",
+        "explanation": "La moyenne vaut 52 ÷ 4 = 13. Ajouter une valeur égale à la moyenne la laisse inchangée, car 65 ÷ 5 = 13. La somme initiale vaut 52.",
+        "options": [
+          "10",
+          "13",
+          "16",
+          "52"
+        ],
+        "skillLabel": "Moyenne"
+      },
+      "EQAO9-D-046": {
+        "stem": "Quelle droite passe toujours par le centre d’un cercle ?",
+        "explanation": "La médiatrice d’une corde est l’ensemble des points équidistants des deux extrémités de la corde. Le centre en fait partie. Une tangente touche le cercle en un seul point et ne passe jamais par le centre.",
+        "options": [
+          "Toute droite qui coupe le cercle en deux points",
+          "Une tangente en un point quelconque du cercle",
+          "La médiatrice de toute corde du cercle",
+          "Toute droite passant par le milieu d’une corde"
+        ],
+        "skillLabel": "Propriétés du cercle"
+      },
+      "EQAO9-D-047": {
+        "stem": "Sam achète une voiture de 28 000 \\$ et verse une mise de fonds de 20 %. Combien doit emprunter Sam ?",
+        "explanation": "La mise de fonds est de 0,20 × 28 000 = 5600 \\$. La somme empruntée est donc de 28 000 \\$ − 5600 \\$ = 22 400 \\$.",
+        "options": [
+          "5600 \\$",
+          "27 980 \\$",
+          "33 600 \\$",
+          "22 400 \\$"
+        ],
+        "skillLabel": "Mises de fonds"
+      },
+      "EQAO9-D-048": {
+        "stem": "Classe chaque relation selon qu’elle est linéaire ou non linéaire.",
+        "explanation": "Dans y = 3x − 2 et x + y = 10, les variables sont du premier degré et ne sont pas multipliées entre elles. Ces relations sont linéaires. Les relations avec x², 2ˣ et xy = 12 donnent toutes des courbes.",
+        "rows": [
+          "y = 3x − 2",
+          "y = x² + 1",
+          "y = 2ˣ",
+          "x + y = 10",
+          "xy = 12"
+        ],
+        "columns": [
+          "Linéaire",
+          "Non linéaire"
+        ],
+        "skillLabel": "Relations linéaires et non linéaires"
+      },
+      "EQAO9-D-049": {
+        "stem": "Le prix d’un laissez-passer mensuel d’autobus passe de 120 \\$ à 129 \\$. Quel est le pourcentage d’augmentation ?",
+        "explanation": "L’augmentation de 9 \\$ se compare au prix initial, soit 9 ÷ 120 = 0,075 = 7,5 %. On obtiendrait 6,98 % en divisant par le nouveau prix.",
+        "options": [
+          "7,5 %",
+          "9 %",
+          "7,0 %",
+          "6,98 %"
+        ],
+        "skillLabel": "Variation en pourcentage"
+      },
+      "EQAO9-D-050": {
+        "stem": "Pour chaque paire de variables, choisis la corrélation à laquelle tu t’attends.",
+        "explanation": "Plus on roule, plus on consomme de carburant. Plus on s’entraîne, plus on tend à réussir de paniers. Ces deux corrélations sont positives. Plus il fait chaud, moins on chauffe, d’où une corrélation négative. Le numéro de téléphone n’a aucun lien avec la taille.",
+        "rows": [
+          "Distance parcourue en voiture et carburant consommé",
+          "Température extérieure et utilisation du chauffage",
+          "Dernier chiffre d’un numéro de téléphone et taille de la personne",
+          "Heures d’entraînement et nombre de lancers francs réussis"
+        ],
+        "columns": [
+          "Positive",
+          "Négative",
+          "Aucune"
+        ],
+        "skillLabel": "Corrélation"
+      },
+      "EQAO9-D-051": {
+        "stem": "Associe chaque mesure à sa formule.",
+        "explanation": "Le volume du cylindre est l’aire du cercle multipliée par la hauteur, soit πr²h. Celui du cône en vaut le tiers à base et hauteur égales. L’aire du cercle est πr² et sa circonférence est 2πr.",
+        "rows": [
+          "Volume d’un cône",
+          "Aire d’un cercle",
+          "Volume d’un cylindre",
+          "Circonférence d’un cercle"
+        ],
+        "columns": [
+          "πr²",
+          "πr²h",
+          "πr²h/3",
+          "2πr"
+        ],
+        "skillLabel": "Formules de mesure"
+      },
+      "EQAO9-D-052": {
+        "stem": "Chaque bien prend-il ou perd-il généralement de la valeur ?",
+        "explanation": "Les voitures et les ordinateurs portables perdent de la valeur avec le temps et l’usage. Les maisons dans les villes en expansion et les objets de collection rares ont tendance à prendre de la valeur.",
+        "rows": [
+          "Une voiture neuve",
+          "Une maison dans une ville en expansion",
+          "Un ordinateur portable",
+          "Une pièce de monnaie de collection rare"
+        ],
+        "columns": [
+          "Prend de la valeur",
+          "Perd de la valeur"
+        ],
+        "skillLabel": "Appréciation et dépréciation"
+      }
+    },
+    "stimuli": {}
+  },
+  "copy": {
+    "name": "Test de mathématiques de 9e année de l’OQRE – entraînement",
+    "shortName": "Mathématiques 9e · OQRE",
+    "fullName": "Test de mathématiques de 9e année de l’OQRE",
+    "tagline": "Deux séances adaptatives, des exercices et des notions de base pour chaque domaine.",
+    "breakNote": "Le test officiel comporte deux séances que ton école peut organiser à des jours différents.",
+    "domainLabels": {
+      "eqao9Number": "Nombres",
+      "eqao9Algebra": "Algèbre",
+      "eqao9Data": "Données",
+      "eqao9Geometry": "Géométrie et mesure",
+      "eqao9Financial": "Littératie financière"
+    },
+    "goalNotes": {
+      "50": "Un premier objectif pendant le cours",
+      "60": "À l’aise dans chaque domaine",
+      "70": "Des bases solides dans les cinq domaines",
+      "75": "Une bonne marge pour viser une bonne note au cours",
+      "80": "Des résultats solides même aux questions difficiles",
+      "90": "Prêt pour les modules de niveau moyen ou élevé"
+    },
+    "testLength": "2 h",
+    "compositeName": "Résultat global",
+    "copy": {
+      "heroSubs": [
+        "Révise les bases, puis exerce-toi dans chaque domaine.",
+        "Maîtrise d’abord chaque série d’exercices.",
+        "Fais un test complet pour connaître ton résultat.",
+        "Atteins ton objectif à un test complet.",
+        "Objectif atteint ! Tu peux passer le test de l’OQRE."
+      ],
+      "sourceLine": "Questions originales fondées sur le cadre et le plan du test de mathématiques de 9e année de l’OQRE et sur le programme-cadre MTH1W de l’Ontario (2021). Tigertest est indépendant de l’OQRE et du ministère de l’Éducation de l’Ontario.",
+      "scoreNote": "Ici, ton résultat est le pourcentage de bonnes réponses. Le test officiel donne un niveau de 1 à 4 selon les questions réussies et leur difficulté. Le niveau 3 correspond à la norme provinciale. Ton pourcentage sert de repère et ne donne pas directement ton niveau."
+    },
+    "sections": [
+      {
+        "name": "Séance A",
+        "shortName": "Séance A",
+        "reference": "**Feuille de formules**\n\n| Figure | Périmètre | Aire |\n|---|---|---|\n| Cercle | C = πd ou C = 2πr | A = πr² |\n| Parallélogramme | P = 2(b + c) | A = bh |\n| Rectangle | P = 2(l + w) | A = lw |\n| Trapèze | P = a + b + c + d | A = (a + b)h ÷ 2 |\n| Triangle | P = a + b + c | A = bh ÷ 2 |\n\nTriangle rectangle: a² + b² = c²\n\n| Solide | Aire totale | Volume |\n|---|---|---|\n| Cône | A = πr² + πrs | V = πr²h ÷ 3 |\n| Cube | A = 6b² | V = b³ |\n| Cylindre | A = 2πr² + 2πrh | V = πr²h |\n| Prisme à base rectangulaire | A = 2(wh + lw + lh) | V = lwh |\n| Pyramide à base carrée | A = b² + 2bs | V = b²h ÷ 3 |\n| Prisme à base triangulaire | A = bl + ah + bh + ch | V = blh ÷ 2 |\n\nLa lettre s représente l’apothème. Volume d’un prisme ou d’un cylindre = aire de la base × hauteur. Une pyramide ou un cône de même base et de même hauteur a le tiers de ce volume.",
+        "directions": "Prévois environ une heure pour les cinq domaines : nombres, algèbre (y compris lire et modifier du code), données, géométrie et mesure, littératie financière. Tes résultats aux 13 premières questions de niveau moyen déterminent si les 12 suivantes seront plus faciles ou plus difficiles, comme au test officiel. La calculatrice et une feuille de formules inspirée de celle de l’OQRE sont disponibles à chaque question. Pour une réponse à taper, entre seulement un nombre, sans unité, par exemple 0,5, une fraction comme 3/4 ou un nombre négatif comme -7."
+      },
+      {
+        "name": "Séance B",
+        "shortName": "Séance B",
+        "reference": "**Feuille de formules**\n\n| Figure | Périmètre | Aire |\n|---|---|---|\n| Cercle | C = πd ou C = 2πr | A = πr² |\n| Parallélogramme | P = 2(b + c) | A = bh |\n| Rectangle | P = 2(l + w) | A = lw |\n| Trapèze | P = a + b + c + d | A = (a + b)h ÷ 2 |\n| Triangle | P = a + b + c | A = bh ÷ 2 |\n\nTriangle rectangle: a² + b² = c²\n\n| Solide | Aire totale | Volume |\n|---|---|---|\n| Cône | A = πr² + πrs | V = πr²h ÷ 3 |\n| Cube | A = 6b² | V = b³ |\n| Cylindre | A = 2πr² + 2πrh | V = πr²h |\n| Prisme à base rectangulaire | A = 2(wh + lw + lh) | V = lwh |\n| Pyramide à base carrée | A = b² + 2bs | V = b²h ÷ 3 |\n| Prisme à base triangulaire | A = bl + ah + bh + ch | V = blh ÷ 2 |\n\nLa lettre s représente l’apothème. Volume d’un prisme ou d’un cylindre = aire de la base × hauteur. Une pyramide ou un cône de même base et de même hauteur a le tiers de ce volume.",
+        "directions": "Prévois environ une heure pour les cinq domaines : nombres, algèbre (y compris lire et modifier du code), données, géométrie et mesure, littératie financière. Tes résultats aux 13 premières questions de niveau moyen déterminent si les 12 suivantes seront plus faciles ou plus difficiles, comme au test officiel. La calculatrice et une feuille de formules inspirée de celle de l’OQRE sont disponibles à chaque question. Pour une réponse à taper, entre seulement un nombre, sans unité, par exemple 0,5, une fraction comme 3/4 ou un nombre négatif comme -7."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Test préparatoire 1"
+      },
+      {
+        "name": "Test préparatoire 2"
+      }
+    ],
+    "drills": [
+      {
+        "name": "Nombres",
+        "blurb": "Ensembles de nombres, puissances et lois des exposants, notation scientifique, fractions et entiers, taux, pourcentages et proportions. 20 % du test."
+      },
+      {
+        "name": "Algèbre",
+        "blurb": "Expressions et équations, lecture et modification de code, relations linéaires et non linéaires, pente, intersections et inéquations. 36 % du test."
+      },
+      {
+        "name": "Données",
+        "blurb": "Quartiles et diagrammes de quartiles, nuages de points et corrélation, droites d’ajustement, choix d’un modèle et modélisation."
+      },
+      {
+        "name": "Géométrie et mesure",
+        "blurb": "Relation de Pythagore, propriétés du cercle et du triangle, conversions d’unités, aire totale, volume et changements de dimensions."
+      },
+      {
+        "name": "Littératie financière",
+        "blurb": "Intérêts simples et composés, appréciation et dépréciation, coût d’un emprunt, mises de fonds et budgets."
+      }
+    ]
+  }
+}

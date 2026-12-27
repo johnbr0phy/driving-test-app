@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CSPDT Practice Test 2026 - CBSPD Sterile Processing Technician Questions";
+const title = "Free CSPDT Practice Test 2027 - CBSPD Sterile Processing Technician Questions";
 const metaDescription =
   "Free-to-start CBSPD CSPDT practice test: 200 original questions on the 2026 CBSPD technician exam outline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cspdt practice test, cbspd practice test, cbspd exam, certified sterile processing and distribution technician, cspdt exam questions 2026, cbspd technician exam, sterile processing certification practice test, central service technician exam",
+    "cspdt practice test, cbspd practice test, cbspd exam, certified sterile processing and distribution technician, cspdt exam questions 2027, cbspd technician exam, sterile processing certification practice test, central service technician exam",
   alternates: {
     canonical: `${siteUrl}/cbspd-cspdt-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CSPDT (CBSPD) Practice Test",
+      name: "Tigertest - Free CSPDT (CBSPD) Practice Test 2027",
       description,
       url: `${siteUrl}/cbspd-cspdt-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +126,7 @@ export default function CbspdCspdtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CBSPD CSPDT Practice Test 2026
+            Free CBSPD CSPDT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cspdt/dashboard"

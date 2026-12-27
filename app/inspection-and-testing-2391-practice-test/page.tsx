@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/inspection-and-testing-2391-practice-test";
 
-const title = "Free 2391 Inspection and Testing Practice Test 2026 - City & Guilds 2391-52";
+const title = "Free 2391 Inspection and Testing Practice Test 2027 - City & Guilds 2391-52";
 const metaDescription =
   "City & Guilds 2391-52 practice: 200 original questions on EICR coding, safe isolation, continuity, insulation resistance, Zs, fault current and RCD tests. Start free.";
 const description =
@@ -136,7 +136,7 @@ export default function Uk2391LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free 2391 Inspection and Testing Practice Test 2026
+            Free 2391 Inspection and Testing Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/inspection-and-testing-2391/dashboard"

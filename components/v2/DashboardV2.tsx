@@ -3,17 +3,17 @@
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 import { FirstQuestionStep, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 
-// v2 dashboard in the Tigertest style: progress and goal, then a numbered step list
+// v2 dashboard in the Tigertest style: a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
 // that turn green, and the tiger cheering up as steps complete. Built on the
 // same ProgressCard and tiger artwork as the v1 exam dashboards.
 
 import { Suspense, useContext, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
-import { BarChart3, ChevronRight, Smartphone, Monitor, Pencil, CheckCircle, Users } from "lucide-react";
+import { BarChart3, ChevronRight, Smartphone, Monitor, CheckCircle, Users } from "lucide-react";
 import { ExamV2Config, TestResultV2 } from "@/lib/v2/types";
-import { goalFor } from "@/lib/v2/goals";
+import { testProgress } from "@/lib/v2/testProgress";
+import { examUi } from "@/lib/examUi";
 import { getBank } from "@/lib/v2/bank";
 import { getSectionV2, v2Routes } from "@/lib/v2/registry";
 import { sessionKey, sessionStagesOf } from "@/lib/v2/session";
@@ -27,7 +27,7 @@ import { v2Languages } from "@/lib/v2/languages";
 import { useAuth } from "@/contexts/AuthContext";
 import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
-import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
+import { ProgressBanner, type StepAction } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { getTigerAsset } from "@/lib/tigerAssets";
@@ -43,10 +43,10 @@ import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { TeachNudge } from "@/components/TeachNudge";
 import { regionOfTest } from "@/lib/region";
 import { useV2Language, useV2Ui } from "@/lib/v2/ui";
-import type { Language } from "@/i18n";
+import { createT, interfaceForTest, type TestLanguage } from "@/i18n";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 
-function shortDate(iso: string, examId: string, lang: Language) {
+function shortDate(iso: string, examId: string, lang: TestLanguage) {
   const locale = lang === "en" ? (regionOfTest(examId) === "UK" ? "en-GB" : "en-US") : lang;
   return new Date(iso).toLocaleDateString(locale, { month: "short", day: "numeric" });
 }
@@ -56,6 +56,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const routes = v2Routes(exam);
   const language = useV2Language();
   const { dashboard: ui, runner, results: resultLabels } = useV2Ui();
+  const completedTestLabel = exam.passPct === undefined ? ui.stampComplete : createT(interfaceForTest(language))("dashboard.stampPassed");
   const hydrated = useHydration();
   // Opening this dashboard makes it the current test (the logo's home).
   const setPrimaryExam = useStore((s) => s.setPrimaryExam);
@@ -71,12 +72,9 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const syncedUid = useV2Store((s) => s.syncedUid);
   const questionStats = useV2Store((s) => s.questionStats?.[exam.id]);
   const basics = useV2Store((s) => s.basics);
-  const savedGoal = useV2Store((s) => s.goals[exam.id]);
-  const setGoal = useV2Store((s) => s.setGoal);
   const removeSession = useV2Store((s) => s.removeSession);
   const bank = useMemo(() => getBank(exam.id).questions, [exam.id]);
   const history = useMemo(() => resultsForExam(results, exam.id), [results, exam.id]);
-  const [editingGoal, setEditingGoal] = useState(false);
   const [expandedTest, setExpandedTest] = useState<number | null>(null);
   const { isPremium, ready: premiumReady } = useV2Premium(exam.id);
   const paywall = useV2Paywall(exam, "dashboard");
@@ -87,9 +85,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const signedOut = hydrated && !authLoading && !user;
   // What a signed-out visitor stands to lose: drill answers plus test items.
   const guestAnswered = useMemo(() => v2GuestAnswered(drills, history, exam), [drills, history, exam]);
-
-  const fixedGoal = exam.fixedGoal !== undefined;
-  const goal = goalFor(exam, savedGoal);
 
   // ---- Step state ----
   const drillSteps = exam.drills.map((d) => {
@@ -104,11 +99,12 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   });
   const testSteps = exam.tests.map((t) => {
     const attempts = history.filter((r) => r.testNumber === t.number);
-    const best = attempts.length ? Math.max(...attempts.map((a) => a.composite)) : null;
+    const progress = attempts.map((a) => testProgress(exam, a));
+    const best = progress.length ? Math.max(...progress.map((a) => a.score)) : null;
     const session = hydrated ? sessions[sessionKey(exam.id, t.number)] : undefined;
     // Keep past scores accessible. The runner checks access again on retake.
     const locked = premiumReady && isTestLocked(exam, t.number, isPremium) && attempts.length === 0;
-    return { def: t, attempts, best, session, locked, complete: best !== null && best >= goal };
+    return { def: t, attempts, best, session, locked, complete: progress.some((a) => a.complete) };
   });
   // Phone steps: a Basics step in front of each drill that has one, then the
   // drill's exam-level step. Both count toward the N/N at the top.
@@ -127,7 +123,25 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   );
   const justStarted = first === 1 && !completedPractice && guestAnswered === 1;
   const anyProgress = drillSteps.some((s) => s.started) || testSteps.some((s) => s.attempts.length > 0 || s.session);
-  const bestOverall = history.length ? Math.max(...history.map((r) => r.composite)) : null;
+  const startHere = justStarted || !anyProgress;
+  const phoneAction = (step: PhoneStep): StepAction => {
+    const { def, locked } = step.drill;
+    const title = step.kind === "basics" ? ui.basicsStepTitle(def.name) : def.name;
+    if (locked) return { title, onClick: () => paywall.open(`drill_${def.key}`, ui.drillItemLabel(def.name)) };
+    if (step.kind === "exam") return { title, href: routes.drillQuestions(def.key) };
+    // The first Times Tables step opens its walkthrough directly.
+    const firstSkill = basicsFor(def)[0];
+    return { title, href: exam.id === "timestables" && step === phoneSteps[0] && startHere && firstSkill
+      ? routes.basics(def.key, firstSkill.id) : routes.drill(def.key) };
+  };
+  const testAction = ({ def, locked }: (typeof testSteps)[number]): StepAction => {
+    const title = `🎯 ${def.name}`;
+    return locked
+      ? { title, onClick: () => paywall.open(`test_${def.number}`, def.name) }
+      : { title, href: routes.test(def.number) };
+  };
+  const nextPhone = phoneSteps.find((step) => !step.complete);
+  const nextTest = testSteps.find((step) => !step.complete);
 
   // The row a celebration returned to. Only that row shows a focus ring, so a
   // plain tap on a row (which focuses its tabIndex=-1 wrapper) draws nothing.
@@ -154,46 +168,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
     url.searchParams.delete("completed");
     window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
   }, [hydrated, exam.id]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  // ---- Goal picker: opened from Change on the goal strip. Nobody is asked
-  // up front: the strip shows the exam's default until the learner picks one,
-  // and no choice is saved on their behalf. ----
-  const goalPicker = (
-    <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-      <div className="flex items-center gap-4">
-        <Image src={getTigerAsset(exam.id, 3)} alt={ui.tigerAlt} width={48} height={48} className="w-12 h-12 flex-shrink-0" />
-        <div className="flex-1 min-w-0">
-          <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.goalChangeTitle}</h1>
-          <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{ui.goalPickHint}</p>
-        </div>
-      </div>
-      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-        {exam.goalChoices.map((g) => {
-          const selected = g === goal;
-          return (
-            <button
-              key={g}
-              type="button"
-              onClick={() => {
-                setGoal(exam.id, g);
-                setEditingGoal(false);
-              }}
-              className={`v2-tap rounded-xl border-2 px-3 py-2.5 text-left transition-colors ${
-                selected ? "border-green-500 bg-green-50 dark:bg-green-950" : "border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 active:bg-brand-light [@media(hover:hover)]:hover:border-brand"
-              }`}
-            >
-              <div className={`text-xl font-black tabular-nums ${selected ? "text-green-700 dark:text-green-300" : "text-gray-900 dark:text-gray-50"}`}>{g}</div>
-              <div className="text-[11px] leading-snug text-gray-500 dark:text-gray-400">{exam.goalNotes[g]}</div>
-            </button>
-          );
-        })}
-      </div>
-      {exam.copy.progressNote && <p className="mt-3 text-xs text-gray-600 dark:text-gray-300">{exam.copy.progressNote}</p>}
-      <button type="button" onClick={() => setEditingGoal(false)} className="mt-3 w-full text-center text-xs font-semibold text-gray-500 dark:text-gray-400">
-        {ui.keepGoal(goal)}
-      </button>
-    </div>
-  );
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
@@ -227,22 +201,22 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             </p>
           )}
           {!hydrated ? (
-            <div className="h-40" />
-          ) : !fixedGoal && editingGoal ? (
-            goalPicker
+            <div className="h-28" />
           ) : (
-            /* Hero: tiger, one line and the step bar, then the goal strip */
+            /* Count each drill once, even when it also has a Basics row. */
             <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
               <ProgressBanner
                 done={doneSteps}
                 total={totalSteps}
                 lang={language}
+                welcome={startHere}
+                questions={ui.testShapeQuestions(drillSteps.reduce((sum, d) => sum + d.total, 0))}
+                next={nextPhone ? phoneAction(nextPhone) : nextTest && testAction(nextTest)}
                 tiger={(expression) => getTigerAsset(exam.id, expression)}
                 tigerAlt={ui.tigerAlt}
               />
               <TestLanguageSettings offered={v2Languages(exam)} value={language}
                 onChange={lang => setTestLanguage(exam.id, lang)} />
-              <GoalStrip exam={exam} goal={goal} best={bestOverall} onEdit={fixedGoal ? undefined : () => setEditingGoal(true)} />
               {exam.copy.progressNote && <p className="mt-3 text-xs text-gray-600 dark:text-gray-300">{exam.copy.progressNote}</p>}
               <TeachNudge dashboardKey={`v2:${exam.id}`} examId={exam.id} done={completedPractice} />
             </div>
@@ -257,7 +231,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             {phoneSteps.map((step, index) => {
               const s = step.drill;
               const section = getSectionV2(exam, s.def.section);
-              const isStartHere = index === 0 && (justStarted || !anyProgress);
+              const isStartHere = index === 0 && startHere;
               // Section labels only help when the drills span more than one section.
               const newSection =
                 exam.sections.length > 1 && (index === 0 || phoneSteps[index - 1].drill.def.section !== s.def.section);
@@ -278,14 +252,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                 : gated
                   ? ui.drillSubtitleLocked(s.total)
                   : ui.drillSubtitle(s.mastered, s.total);
-              // Basics opens the skill list; the exam step goes straight to the
-              // questions. Anyone who already knows the basics just taps step 2.
-              const firstSkill = basicsFor(s.def)[0];
-              const href = basics
-                ? fixedGoal && isStartHere && firstSkill
-                  ? routes.basics(s.def.key, firstSkill.id)
-                  : routes.drill(s.def.key)
-                : routes.drillQuestions(s.def.key);
               return (
                 <div key={`${s.def.key}-${step.kind}`}>
                   {/* The section name sits outside the row, so the "you came
@@ -301,15 +267,13 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                   className={`progress-row rounded-xl scroll-mt-6 focus:outline-none ${returnedTo === `${basics ? "basics" : "drill"}:${s.def.key}` ? `focus:ring-2 ${step.complete ? "focus:ring-green-500" : "focus:ring-brand"} focus:ring-offset-4 dark:focus:ring-offset-gray-950` : ""}`}
                 >
                   <ProgressCard
-                    title={basics ? ui.basicsStepTitle(s.def.name) : s.def.name}
+                    {...phoneAction(step)}
                     subtitle={subtitle}
                     completed={step.complete}
                     stepNumber={first + index + 1}
                     stamp={stamp}
                     isPremiumLocked={gated}
                     unlockRef={unlockRef}
-                    href={gated ? undefined : href}
-                    onClick={gated ? () => paywall.open(`drill_${s.def.key}`, ui.drillItemLabel(s.def.name)) : undefined}
                   />
                 </div>
                 </div>
@@ -325,6 +289,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
             {testSteps.map((s, index) => {
               const hasAttempts = s.attempts.length > 0;
               const isExpanded = expandedTest === s.def.number;
+              const action = testAction(s);
               const def = s.session ? sessionStagesOf(exam, s.session.length)[s.session.stage] : undefined;
 
               const adaptive = exam.sections.some((x) => x.modules.some((m) => m.adaptive));
@@ -336,28 +301,30 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               if (s.locked) subtitle = ui.testSubtitleLocked(practiceShape, practiceLength, !!s.def.heldOut);
               else if (s.session?.length === "blocks") subtitle = runner.resumeBlock(s.session.stage + 1, s.session.stages.length);
               else if (s.session && def) subtitle = ui.testInProgress(def.section.name, def.module.module);
-              else if (s.complete && s.best !== null) subtitle = ui.testBestHit(s.best, goal);
-              else if (s.best !== null) subtitle = ui.testBestToGo(s.best, goal);
+              else if (s.best !== null) {
+                subtitle = `${ui.bestLabel}: ${s.best}${exam.composite.unit ?? ""}`;
+                if (!s.complete && exam.passPct !== undefined) subtitle += ` · ${examUi(language).needToPass(exam.passPct)}`;
+              }
 
               let stamp: { label: string; color: "green" | "amber" | "red" } | undefined;
               if (s.session) stamp = { label: ui.stampKeepGoing, color: "amber" };
-              else if (s.complete) stamp = { label: ui.stampGoalHit, color: "green" };
+              else if (s.complete) stamp = { label: completedTestLabel, color: "green" };
               else if (hasAttempts) stamp = { label: ui.stampRetake, color: "amber" };
 
               return (
                 <div key={s.def.number} id={`progress-test:${s.def.number}`} tabIndex={-1} aria-label={ui.rowLabel(s.def.name, subtitle)} onBlur={() => setReturnedTo(null)} className={`progress-row rounded-xl scroll-mt-6 focus:outline-none ${returnedTo === `test:${s.def.number}` ? "focus:ring-2 focus:ring-green-500 focus:ring-offset-4 dark:focus:ring-offset-gray-950" : ""}`}>
                   <ProgressCard
-                    title={`🎯 ${s.def.name}`}
+                    title={action.title}
                     subtitle={subtitle}
                     completed={s.complete}
                     stepNumber={first + phoneSteps.length + index + 1}
                     stamp={stamp}
                     isPremiumLocked={s.locked}
                     unlockRef={unlockRef}
-                    href={hasAttempts || s.locked ? undefined : routes.test(s.def.number)}
+                    href={hasAttempts ? undefined : action.href}
                     onClick={
                       s.locked
-                        ? () => paywall.open(`test_${s.def.number}`, s.def.name)
+                        ? action.onClick
                         : hasAttempts
                           ? () => setExpandedTest(isExpanded ? null : s.def.number)
                           : undefined
@@ -376,7 +343,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                       <AttemptsPanel
                         exam={exam}
                         attempts={s.attempts}
-                        goal={goal}
                         complete={s.complete}
                         resultsHref={routes.results(s.def.number)}
                         testHref={routes.test(s.def.number)}
@@ -452,44 +418,9 @@ function PurchaseBanner({ exam }: { exam: ExamV2Config }) {
   );
 }
 
-/** Goal vs best on the exam scale. Fixed targets have no edit control. */
-function GoalStrip({ exam, goal, best, onEdit }: { exam: ExamV2Config; goal: number; best: number | null; onEdit?: () => void }) {
-  const ui = useV2Ui().dashboard;
-  const { min, max } = exam.composite;
-  const pos = (v: number) => `${Math.max(0, Math.min(100, ((v - min) / (max - min)) * 100))}%`;
-  const hit = best !== null && best >= goal;
-  return (
-    <div className="mt-4 border-t border-gray-100 dark:border-gray-800 pt-3">
-      <div className="flex items-center justify-between text-xs">
-        <span className="text-gray-500 dark:text-gray-400">
-          {ui.goalLabel} <span className="font-bold text-gray-900 dark:text-gray-50 tabular-nums">{goal}{exam.fixedGoal !== undefined && exam.composite.max === 100 ? "%" : ""}</span>
-          {best !== null && (
-            <>
-              {" · "}{ui.bestLabel} <span className={`font-bold tabular-nums ${hit ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>{best}</span>
-            </>
-          )}
-        </span>
-        {onEdit && <button type="button" onClick={onEdit} className="flex items-center gap-1 font-semibold text-brand-dark">
-          <Pencil className="h-3 w-3" /> {ui.changeGoal}
-        </button>}
-      </div>
-      <div className="relative mt-2 h-2 rounded-full bg-gray-100 dark:bg-gray-800">
-        {best !== null && <div className={`absolute inset-y-0 left-0 rounded-full ${hit ? "bg-green-500" : "bg-brand"}`} style={{ width: pos(best) }} />}
-        <div className="absolute -top-1 h-4 w-0.5 rounded bg-gray-900 dark:bg-gray-100" style={{ left: pos(goal) }} aria-hidden />
-      </div>
-      <div className="mt-1 flex justify-between text-[10px] tabular-nums text-gray-500 dark:text-gray-400">
-        <span>{min}</span>
-        <span>{best === null ? ui.takeTestToSeeScore : hit ? ui.goalHitShort : ui.pointsToGo(goal - best)}</span>
-        <span>{max}</span>
-      </div>
-    </div>
-  );
-}
-
 function AttemptsPanel({
   exam,
   attempts,
-  goal,
   complete,
   resultsHref,
   testHref,
@@ -498,7 +429,6 @@ function AttemptsPanel({
 }: {
   exam: ExamV2Config;
   attempts: TestResultV2[];
-  goal: number;
   complete: boolean;
   resultsHref: string;
   testHref: string;
@@ -510,17 +440,20 @@ function AttemptsPanel({
   return (
     <div className={`rounded-b-xl border border-t-0 px-4 pb-4 ${complete ? "bg-gradient-to-r from-green-50 dark:from-green-950 to-emerald-50 dark:to-emerald-950 border-green-200 dark:border-green-800" : "bg-white dark:bg-gray-900 border-gray-100 dark:border-gray-800"}`}>
       <div className="divide-y divide-gray-100 dark:divide-gray-800">
-        {attempts.map((a, i) => (
-          <div key={a.completedAt} className="flex items-center justify-between py-2 text-sm">
-            <span className="text-gray-500 dark:text-gray-400">
-              {i === attempts.length - 1 ? ui.attemptFirst : ui.attemptNumber(attempts.length - i)} · {shortDate(a.completedAt, exam.id, lang)}
-            </span>
-            <span className="flex items-center gap-3 tabular-nums">
-              <span className="text-xs text-gray-500 dark:text-gray-400">{a.sections.map((s) => `${getSectionV2(exam, s.section).shortName} ${s.scaled}`).join(" · ")}</span>
-              <span className={`font-bold ${a.composite >= goal ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>{a.composite}</span>
-            </span>
-          </div>
-        ))}
+        {attempts.map((a, i) => {
+          const progress = testProgress(exam, a);
+          return (
+            <div key={a.completedAt} className="flex items-center justify-between py-2 text-sm">
+              <span className="text-gray-500 dark:text-gray-400">
+                {i === attempts.length - 1 ? ui.attemptFirst : ui.attemptNumber(attempts.length - i)} · {shortDate(a.completedAt, exam.id, lang)}
+              </span>
+              <span className="flex items-center gap-3 tabular-nums">
+                <span className="text-xs text-gray-500 dark:text-gray-400">{a.sections.map((s) => `${getSectionV2(exam, s.section).shortName} ${s.scaled}`).join(" · ")}</span>
+                <span className={`font-bold ${exam.passPct !== undefined && progress.complete ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>{progress.score}{exam.composite.unit}</span>
+              </span>
+            </div>
+          );
+        })}
       </div>
       <div className="mt-2 space-y-2">
         <Link href={resultsHref} className="w-full flex items-center justify-center gap-1.5 rounded-lg bg-brand text-white font-bold text-sm px-4 py-3">

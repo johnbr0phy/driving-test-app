@@ -1,0 +1,50 @@
+{
+  "landingPath": "/fr/examen-blanc/md-102",
+  "name": "Examen blanc Microsoft MD-102 en français",
+  "shortName": "Microsoft MD-102",
+  "examLabel": "Examen MD-102",
+  "fullName": "Microsoft MD-102 · La gestion des appareils avec Microsoft Intune",
+  "trainingSets": {
+    "1": {
+      "name": "Identité et inscription",
+      "weightLabel": "12 questions sur 50"
+    },
+    "2": {
+      "name": "Gestion des appareils",
+      "weightLabel": "14 questions sur 50"
+    },
+    "3": {
+      "name": "Sécurité et mises à jour",
+      "weightLabel": "9 questions sur 50"
+    },
+    "4": {
+      "name": "Déploiement et protection des applications",
+      "weightLabel": "9 questions sur 50"
+    },
+    "5": {
+      "name": "Automatisation et surveillance",
+      "weightLabel": "6 questions sur 50"
+    }
+  },
+  "categoryLabels": {
+    "md102Infrastructure": "Identité et inscription",
+    "md102Devices": "Gestion des appareils",
+    "md102Protection": "Sécurité et mises à jour",
+    "md102Applications": "Déploiement et protection des applications",
+    "md102Operations": "Automatisation et surveillance"
+  },
+  "copy": {
+    "guestPrompt": "pour enregistrer votre progression et revoir vos erreurs",
+    "trainingHeading": "Révision par thème",
+    "trainingSub": "Choisissez une série et lisez l’explication après chaque réponse.",
+    "testsHeading": "Examens blancs · 50 questions par examen",
+    "heroSubs": [
+      "Commencez par distinguer l’inscription des appareils et leur jonction à Entra.",
+      "Choisissez un mode de déploiement adapté au propriétaire de l’appareil.",
+      "Vérifiez quels appareils reçoivent chaque stratégie.",
+      "Reprenez les scénarios manqués en précisant qui utilise l’appareil et à qui il appartient.",
+      "Vous avez terminé les cinq thèmes et les examens. Consultez vos résultats."
+    ],
+    "sourceLine": "Questions originales de Tigertest sur la gestion des appareils avec Microsoft Intune. Le résultat indique le nombre de bonnes réponses."
+  }
+}

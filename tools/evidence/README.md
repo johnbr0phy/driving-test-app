@@ -13,6 +13,11 @@ Reviewers run in separate agent sessions. The program never calls a paid model.
 
 ## Verify a bank
 
+For every new exam, follow [Current exam sources](../../docs/current-exam-sources.md) before
+preparing evidence. The exact `sources.md` in the ledger must include the dated review.
+Changes to that list invalidate the earlier evidence. The source reader independently checks
+the version and searches for amendments even when the cited passage still matches.
+
 In a fast build, `tools/fastbuild/review.py` runs these steps: it fills the ledger from the passages
 saved with each fact, splits the packet between readers, and records and verifies the result.
 

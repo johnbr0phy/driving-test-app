@@ -66,3 +66,11 @@ Daily updates use `lib/server/ai.ts` for atomic per-request reservations and pro
 - **Crawlers skip the funnel beacon (Dec 2026).** `trackFunnelStep` (`lib/funnel.ts`) sends nothing when `isCrawlerBrowser()` (`lib/botUserAgent.ts`, the named-crawler list `CRAWLER_UA` only) matches. Crawlers keep no storage, so the once-per-browser visit beacon fired on every page they rendered, and each send is a billed Vercel CDN request. The server already dropped these posts (`isBotRequest`), so /admin counts do not change, and nothing on the page reads the beacon, so the page is the same for crawlers. Pinned by `tests/cdn-crawler-beacons.test.cjs`.
 
 **Gift links.** The Gift sales card reports visits, checkouts and sales from the Premium thank-you under `welcome`. The former Settings source is kept for historical sales. The report no longer reads test groups.
+
+### USD revenue and settlement coverage
+
+On report rebuild, `lib/server/paymentReports.ts` joins payment records to captured Stripe charges by PaymentIntent, resolving older Checkout session IDs when necessary. It reads paginated charges and refunds with expanded balance transactions and keeps only monetary fields and identifiers in memory for one minute. No backfill writes are needed. A payment must have a record in the app to count. Premium grants alone add no revenue. Internal accounts stay out.
+
+The payer table pairs the original price with gross USD. Revenue is gross less successful refunds at their own USD settlement amounts, attributed to the original purchase day. This can leave an FX difference on a full refund. Missing USD details exclude the payment from revenue and flag incomplete totals. Money withholds profit and the optional planning reserve for affected periods. Costs deduct Stripe fees once on the balance transaction date, including standalone fee debits. Payouts are transfers. The reserve is a planning estimate on tracked profit. These reports do not calculate tax owed or the Stripe balance.
+
+The last ten payers show current account site and test languages. Only those buyers' saved settings are read. The test follows the listed exam's language rules, including DMV state coverage and v2 defaults. Unknown means the setting could not be established. This is not a checkout snapshot.

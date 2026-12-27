@@ -16,9 +16,7 @@ const { SAMPLE_COPY } = require("../components/exam/ExamSampleQuestions.tsx");
 const { EXAM_FACTS } = require("../lib/examFacts.ts");
 const { states } = require("../data/states.ts");
 
-// Read the actual page exports, so a route left off disk or wired to another
-// exam or language fails even when the registry itself is consistent.
-test("each selectable registry translation has a matching, reciprocal landing", async t => {
+function setupLandingRender(t) {
   const css = require.extensions[".css"];
   require.extensions[".css"] = () => {};
   t.after(() => {
@@ -27,6 +25,12 @@ test("each selectable registry translation has a matching, reciprocal landing", 
   });
   global.React = require("react");
   t.after(() => { delete global.React; });
+}
+
+// Read the actual page exports, so a route left off disk or wired to another
+// exam or language fails even when the registry itself is consistent.
+test("each selectable registry translation has a matching, reciprocal landing", async t => {
+  setupLandingRender(t);
   const { translatedLandingCurrency } = require("../components/exam/TranslatedExamLanding.tsx");
   assert.equal(translatedLandingCurrency("CA"), "CAD");
   assert.equal(translatedLandingCurrency("AU"), "AUD");
@@ -106,6 +110,122 @@ test("DMV has a localized landing for exactly the languages available in each st
     for (const [lang, ending] of Object.entries(endings)) {
       const url = SITE_URL + "/" + lang + "/" + state.slug + "-" + ending;
       assert.equal(localized.includes(url), available.includes(lang), url);
+    }
+  }
+});
+
+test("Canadian citizenship and Arabic practice samples and Quiz answers use guest rows", t => {
+  setupLandingRender(t);
+  const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
+  const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
+  const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
+  const findSample = node => {
+    if (node?.type === ExamSampleQuestions) return node;
+    if (!node?.props) return;
+    for (const child of React.Children.toArray(node.props.children)) {
+      const found = findSample(child);
+      if (found) return found;
+    }
+  };
+  for (const [id, lang] of [["cacit", "en"], ["cacit", "fr"], ["cabc", "ar"], ["aunsw", "ar"], ["caab", "ar"], ["auvic", "ar"], ["nyctlc", "ar"], ["nzroad", "en"], ["nzroad", "ar"], ["cam1", "ar"], ["sacme1b", "ar"], ["auhr", "ar"], ["aumotonsw", "ar"], ["nlvca", "ar"], ["camb", "ar"], ["cams", "ar"], ["ai200", "ar"]]) {
+    const exam = EXAMS.find(e => e.id === id);
+    const path = landingIn(getCatalogEntry(exam.id), lang);
+    const page = require("../app" + path + "/page.tsx").default();
+    const sample = findSample(lang === "en" ? page : TranslatedExamLanding(page.props));
+    assert.ok(sample, path);
+    const guest = v1BankForAccess(exam, false);
+    const rows = lang === "en" ? guest.questions : guest.translations[lang];
+    if (lang === "ar") {
+      const opener = pickLandingTryQuestion(exam.slug + "/dashboard", lang);
+      const row = rows.find(q => q.questionId === opener.questionId);
+      assert.ok(row?.question && row.explanation, opener.questionId);
+      assert.ok(opener.practiceHref.startsWith(exam.slug + "/practice/"));
+      assert.ok(isHeld(path));
+    }
+    const visible = rows.filter(q => q.question);
+    const section = ExamSampleQuestions(sample.props);
+    const children = React.Children.toArray(section.props.children);
+    const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
+    const list = children.find(e => e.type === "ol").props.children;
+    // The picker takes at most one question per category.
+    const count = Math.min(6, Object.keys(exam.categoryLabels).length);
+    assert.equal(quiz.hasPart.length, count, path);
+    assert.equal(list.length, count, path);
+    for (const [i, item] of quiz.hasPart.entries()) {
+      const q = visible.find(row => row.questionId === list[i].key);
+      assert.ok(q, list[i].key);
+      assert.equal(item.text, q.question);
+      assert.equal(item.acceptedAnswer.text, q["option" + q.correctAnswer]);
+      assert.equal(item.comment.text, q.explanation);
+    }
+  }
+});
+
+test("Chinese practice pages start the selected exam and expose only guest questions and Quiz answers", t => {
+  setupLandingRender(t);
+  const { ExamSampleQuestions } = require("../components/exam/ExamSampleQuestions.tsx");
+  const { ExamLandingHero, ExamLandingCTA } = require("../components/exam/ExamLandingHero.tsx");
+  const { ExamLandingHeroClient } = require("../components/exam/ExamLandingHeroClient.tsx");
+  const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
+  const { TranslatedExamLanding } = require("../components/exam/TranslatedExamLanding.tsx");
+  function find(node, type) {
+    if (node?.type === type) return node.props;
+    if (!node?.props) return;
+    for (const child of React.Children.toArray(node.props.children)) {
+      const props = find(child, type);
+      if (props) return props;
+    }
+  }
+  const { EXAM_VARIANTS } = require("../lib/exams.ts");
+  const exams = [...EXAMS, ...EXAM_VARIANTS].filter(e => e.translations?.zh?.landingPath.startsWith("/zh/moni-kaoshi/"));
+  assert.ok(exams.length);
+  for (const exam of exams) {
+    const path = exam.jurisdiction ? exam.translations.zh.landingPath : landingIn(getCatalogEntry(exam.id), "zh");
+    assert.ok(isHeld(path), path);
+    const page = require("../app" + path + "/page.tsx");
+    if (exam.jurisdiction) {
+      const { stateDashboardHref } = require("../lib/stateForward.ts");
+      assert.equal(stateDashboardHref(exam, "zh"), exam.slug + "/dashboard?lang=zh");
+      const routes = getExamRoutes(exam.id, "zh");
+      const { examTestQuestions } = require("../lib/examTestGenerator.ts");
+      for (const id of routes.testIds) {
+        assert.match(routes.stateTestLabel(id), /完整模拟试卷|短卷/);
+        const n = routes.displayTestNumber(id);
+        const ids = lang => examTestQuestions(exam, n, lang).map(q => q.questionId);
+        assert.deepEqual(ids("zh"), ids("en"));
+      }
+    }
+    assert.equal(page.metadata.robots.index, false);
+    const tree = TranslatedExamLanding(page.default().props);
+    const hero = find(ExamLandingHero(find(tree, ExamLandingHero)), ExamLandingHeroClient);
+    const cta = find(tree, ExamLandingCTA);
+    assert.equal(hero.lang, "zh");
+    assert.equal(cta.lang, "zh");
+    assert.equal(cta.dashboardHref, exam.slug + "/dashboard?lang=zh");
+    assert.equal(hero.dashboardHref, cta.dashboardHref);
+    const first = hero.tryQuestion;
+    assert.equal(first.examId, exam.id);
+    assert.ok(first.practiceHref.startsWith(exam.slug + "/practice/"));
+    assert.equal(new URL(first.practiceHref, SITE_URL).searchParams.get("lang"), "zh");
+    const guest = v1BankForAccess(exam, false).translations.zh;
+    const visible = new Map(guest.filter(q => q.question).map(q => [q.questionId, q]));
+    const row = visible.get(first.questionId);
+    assert.equal(first.stem, row.question);
+    assert.equal(first.options[first.correctIndex], row["option" + row.correctAnswer]);
+    assert.equal(first.explanation, row.explanation);
+    const sample = find(tree, ExamSampleQuestions);
+    assert.equal(sample.guestOnly, true);
+    const children = React.Children.toArray(ExamSampleQuestions(sample).props.children);
+    const quiz = JSON.parse(children.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
+    const list = children.find(e => e.type === "ol").props.children;
+    assert.ok(list.length);
+    assert.equal(quiz.hasPart.length, list.length);
+    for (const [i, item] of quiz.hasPart.entries()) {
+      const q = visible.get(list[i].key);
+      assert.ok(q, list[i].key);
+      assert.equal(item.text, q.question);
+      assert.equal(item.acceptedAnswer.text, q["option" + q.correctAnswer]);
+      assert.equal(item.comment.text, q.explanation);
     }
   }
 });

@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Standard First Aid Practice Test 2026 - Free Canada CPR C Quiz";
+const title = "Standard First Aid Practice Test 2027 - Free Canada CPR C Quiz";
 const metaDescription =
   "Free Standard First Aid and CPR Level C practice for Canada: 200 original questions on CPR and AEDs, choking, bleeding, fractures, medical emergencies and burns, every answer explained.";
 const description =
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Standard First Aid Practice Test",
+      name: "Tigertest - Free Standard First Aid Practice Test 2027",
       description,
       url: `${siteUrl}/standard-first-aid-canada-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function StandardFirstAidLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Standard First Aid Practice Test 2026
+            Free Standard First Aid Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/standard-first-aid/dashboard"

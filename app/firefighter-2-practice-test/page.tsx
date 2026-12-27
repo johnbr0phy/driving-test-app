@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/firefighter-2-practice-test";
 
-const title = "Free Firefighter II Practice Test 2026 - NFPA 1010 FF2 Exam Prep";
+const title = "Free Firefighter II Practice Test 2027 - NFPA 1010 FF2 Exam Prep";
 const metaDescription =
   "Firefighter II practice test: 200 original questions on command, incident reports, foam, gas cylinder fires, interior attack, extrication and preplans. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Firefighter II practice test, firefighter 2 practice exam, FF2 written test, NFPA 1010 firefighter II, firefighter II certification exam questions, IFSAC firefighter II, Pro Board firefighter II, firefighter II study guide 2026",
+    "Firefighter II practice test, firefighter 2 practice exam, FF2 written test, NFPA 1010 firefighter II, firefighter II certification exam questions, IFSAC firefighter II, Pro Board firefighter II, firefighter II study guide 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function FfiiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Firefighter II Practice Test 2026
+            Free Firefighter II Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/firefighter-2/dashboard"

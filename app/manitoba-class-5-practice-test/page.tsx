@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Manitoba Class 5 Practice Test 2026 - Free MPI Test";
+const title = "Manitoba Class 5 Practice Test 2027 - Free MPI Test";
 const metaDescription =
   "Free Manitoba Class 5 practice test: 200 questions from the MPI Driver's Handbook on signs, right-of-way, GDL stages and impaired driving, all explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Manitoba Class 5 practice test, MPI practice test, Manitoba knowledge test, Manitoba learner test, Class 5L practice test, MPI driver's handbook quiz, Manitoba driving test 2026, free Manitoba permit practice test",
+    "Manitoba Class 5 practice test, MPI practice test, Manitoba knowledge test, Manitoba learner test, Class 5L practice test, MPI driver's handbook quiz, Manitoba driving test 2027, free Manitoba permit practice test",
   alternates: {
     canonical: `${siteUrl}/manitoba-class-5-practice-test`,
     languages: examLandingAlternates("camb"),
@@ -135,7 +135,7 @@ export default function ManitobaClass5LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Manitoba Class 5 Practice Test 2026
+            Free Manitoba Class 5 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/manitoba-class-5/dashboard"

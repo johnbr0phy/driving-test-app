@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free R-410A Certification Practice Test 2026 - R-410A Safety Exam Prep";
+const title = "Free R-410A Certification Practice Test 2027 - R-410A Safety Exam Prep";
 const metaDescription =
   "R-410A safety certification practice, free to start: 200 original questions on safe handling, cylinders, pressures, POE oil, evacuation, charging and the EPA rules for HFCs, with every answer explained.";
 const description =
@@ -58,8 +58,12 @@ const faqs = [
     a: "ESCO lists three areas: proper safety, handling, and application of R-410A. Its training manual covers servicing systems with R-410A and R-407C, the R-22 phase-out, the right refrigerant and oil for each application, service techniques and safe handling. This practice bank adds the federal rules a technician works under: EPA venting, sales and evacuation rules, the AIM Act transition away from high-GWP refrigerants, DOT cylinder rules and OSHA safety rules.",
   },
   {
+    q: "Which deadlines apply to new variable refrigerant flow (VRF) systems?",
+    a: "Under 40 CFR 84.54(c)(2), the limit includes refrigerants with a GWP of exactly 700 as well as those above it. For new residential or light commercial VRF air conditioners and heat pumps using these refrigerants, including R-410A, all specified components must have been manufactured or imported before January 1, 2026. Installation must be complete before January 1, 2027. The deadline extends to before January 1, 2028 only if an approved building permit issued before October 5, 2023 specified the restricted substance or blend for that system. The same component cutoff still applies.",
+  },
+  {
     q: "Can new R-410A systems still be installed?",
-    a: "Under EPA's Technology Transitions rule, self-contained residential and light commercial air conditioners and heat pumps using a refrigerant with a GWP of 700 or more, such as R-410A, may no longer be made or imported from January 1, 2025, and new split systems may be installed only if all their components were made or imported before 2025. EPA's May 2026 final rule removed the January 1, 2026 installation deadline, so that pre-2025 inventory may still be installed until it runs out. Existing R-410A systems may still be serviced.",
+    a: "Under EPA's Technology Transitions rule, self-contained residential and light commercial air conditioners and heat pumps using a refrigerant with a GWP of 700 or more, such as R-410A, may no longer be made or imported from January 1, 2025. For new residential and light commercial split systems other than variable refrigerant flow (VRF), all specified components must have been made or imported before January 1, 2025. EPA's May 2026 final rule removed the January 1, 2026 installation deadline, so that pre-2025 inventory may still be installed until it runs out. Existing R-410A systems may still be serviced.",
   },
   {
     q: "Are these the real ESCO questions?",
@@ -124,7 +128,7 @@ export default function R410aLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free R-410A Certification Practice Test 2026
+            Free R-410A Certification Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/r410a/dashboard"

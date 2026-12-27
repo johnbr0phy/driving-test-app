@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/microsoft-md-102-practice-test";
 
-const title = "Free Microsoft MD-102 Practice Test 2026 - Endpoint Administrator";
+const title = "Free Microsoft MD-102 Practice Test 2027 - Endpoint Administrator";
 const metaDescription =
   "Practice Microsoft MD-102 with 200 Intune questions. Try four tests on enrollment, device management, apps, security and monitoring. Start free.";
 const description =
@@ -138,7 +138,7 @@ export default function Md102LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Microsoft MD-102 Practice Test 2026
+            Free Microsoft MD-102 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/md-102/dashboard"

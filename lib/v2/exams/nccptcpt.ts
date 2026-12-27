@@ -89,10 +89,7 @@ export const NCCPTCPT: ExamV2Config = {
         "blurb": "Professional boundaries, ethics, records and client-service responsibilities."
     }
 ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 80,
-  goalChoices: [70, 75, 80, 85, 90],
-  goalNotes: { 70: "70% study target", 75: "75% study target", 80: "80% study target", 85: "85% study target", 90: "90% study target" },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 26 min",
   copy: {
     progressNote: "Six domain drills and two representative practice tests.",
@@ -105,6 +102,6 @@ export const NCCPTCPT: ExamV2Config = {
       "Keep reviewing the topics you want to strengthen.",
     ],
     sourceLine: "Based on the current NCCPT outline and August 2026 manual. Original representative practice, not affiliated with NCCPT or ISSA.",
-    scoreNote: "Percent correct only. NCCPT uses scaled scoring; its current manual does not publish a numeric passing cutoff or raw conversion. The 80% default is a study target, not an official pass rule.",
+    scoreNote: "Percent correct only. NCCPT uses scaled scoring; its current manual does not publish a numeric passing cutoff or raw conversion.",
   },
 };

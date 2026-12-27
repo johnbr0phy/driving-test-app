@@ -15,7 +15,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free EPA 609 Practice Test 2026 - MVAC Refrigerant Prep";
+const title = "Free EPA 609 Practice Test 2027 - MVAC Refrigerant Prep";
 const metaDescription =
   "EPA 609 practice with 100 original questions on MVAC refrigerant rules, recovery, equipment and R-1234yf. Four 25-question tests. Free to start.";
 const description =
@@ -24,7 +24,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description: metaDescription,
-  keywords: "EPA 609 practice test, Section 609, MVAC certification practice, automotive refrigerant recovery, R-1234yf, MACS study, EPA 609 prep 2026",
+  keywords: "EPA 609 practice test, Section 609, MVAC certification practice, automotive refrigerant recovery, R-1234yf, MACS study, EPA 609 prep 2027",
   alternates: {
     canonical: `${siteUrl}/epa-609-practice-test`,
     languages: examLandingAlternates("epa609"),
@@ -134,7 +134,7 @@ export default function Epa609LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free EPA 609 Practice Test 2026
+            Free EPA 609 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/epa609/dashboard"

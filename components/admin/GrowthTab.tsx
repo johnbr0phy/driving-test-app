@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd as fmtDollars } from "@/lib/costs";
+
 import { runQuestionsBackfill } from "@/lib/questionsBackfillClient";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
@@ -38,6 +40,7 @@ interface Metrics {
     revenueThisMonthCents: number;
     revenuePrevMonthCents: number;
     estimatedPurchases: number;
+    missingPayments: number;
     payingUsers: number;
     purchasesThisMonth: number;
     conversionRate: number;
@@ -103,10 +106,6 @@ type Pt = { key: string; label: string; value: number };
 const fmtInt = (n: number) => n.toLocaleString("en-US");
 const fmtCompact = (n: number) =>
   n >= 10000 ? `${(n / 1000).toFixed(n >= 100000 ? 0 : 1).replace(/\.0$/, "")}k` : fmtInt(n);
-const fmtDollars = (cents: number) =>
-  `$${Math.round(cents / 100).toLocaleString("en-US")}`;
-const fmtDollarsExact = (cents: number) =>
-  (cents / 100).toLocaleString("en-US", { style: "currency", currency: "USD" });
 
 const fmtDayLabel = (key: string) =>
   new Date(key + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -1115,7 +1114,7 @@ export function GrowthTab() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-4 sm:mb-6">
           <StatTile
             label="Revenue (all-time)"
-            value={fmtDollarsExact(kpis.revenueAllTimeCents)}
+            value={kpis.missingPayments ? `${fmtDollars(kpis.revenueAllTimeCents)} (excludes ${kpis.missingPayments} missing USD)` : fmtDollars(kpis.revenueAllTimeCents)}
             accent={COLORS.revenue}
             spark={sparks.revenue}
             delta={<Delta now={kpis.revenueThisMonthCents} prev={kpis.revenuePrevMonthCents}
@@ -1187,7 +1186,7 @@ export function GrowthTab() {
           <ChartCard
             title="Revenue"
             subtitle={`per ${bucketNoun}${!isToday && kpis.estimatedPurchases > 0
-              ? ` · ${kpis.estimatedPurchases} pre-Stripe-log purchase${kpis.estimatedPurchases === 1 ? "" : "s"} at $9.99`
+              ? ` · ${kpis.estimatedPurchases} pre-Stripe-log purchase${kpis.estimatedPurchases === 1 ? "" : "s"} excluded from revenue`
               : ""}`}
             footnote={chartNote}
           >
@@ -1199,7 +1198,7 @@ export function GrowthTab() {
                 <YAxis tick={axisTickStyle} tickLine={false} axisLine={false} width={44}
                   tickFormatter={(v: number) => fmtDollars(v)} />
                 <Tooltip cursor={{ fill: "rgba(0,0,0,0.03)" }}
-                  content={<ChartTooltip format={fmtDollarsExact} />} />
+                  content={<ChartTooltip format={fmtDollars} />} />
                 <Bar dataKey="value" fill={COLORS.revenue} maxBarSize={24} radius={[4, 4, 0, 0]}
                   isAnimationActive={false}>
                   {revenueBarLabels && (

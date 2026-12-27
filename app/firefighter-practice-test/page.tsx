@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Firefighter I Practice Test 2026 - Free NFPA 1010 Exam Prep";
+const title = "Firefighter I Practice Test 2027 - Free NFPA 1010 Exam Prep";
 const metaDescription =
   "Free Firefighter I practice test: 200 original questions on the NFPA 1010 Firefighter I job performance requirements, four 50-question mock tests, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "firefighter i practice test, firefighter 1 practice test, firefighter i exam, firefighter 1 certification test, nfpa 1010 firefighter i, nfpa 1001 practice test, firefighter written exam questions, fire academy test prep, firefighter i study guide 2026",
+    "firefighter i practice test, firefighter 1 practice test, firefighter i exam, firefighter 1 certification test, nfpa 1010 firefighter i, nfpa 1001 practice test, firefighter written exam questions, fire academy test prep, firefighter i study guide 2027",
   alternates: {
     canonical: `${siteUrl}/firefighter-practice-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Firefighter I Practice Test",
+      name: "Tigertest - Free Firefighter I Practice Test 2027",
       description,
       url: `${siteUrl}/firefighter-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -138,7 +138,7 @@ export default function FirefighterLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Firefighter I Practice Test 2026
+            Free Firefighter I Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/firefighter/dashboard"

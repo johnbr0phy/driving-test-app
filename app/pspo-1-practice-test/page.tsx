@@ -1,3 +1,4 @@
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
 import "@/lib/v2/banks/pspo";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -14,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PSPO I (PSPO1) Practice Test 2026 - Product Owner Questions";
+const title = "Free PSPO I (PSPO1) Practice Test 2027 - Product Owner Questions";
 const metaDescription =
   "Free PSPO I practice exam: 200 original Product Owner questions on product value, backlog management, stakeholders and Evidence-Based Management, with two full 80-question tests in 60 minutes.";
 const description =
@@ -72,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PSPO I Practice Test",
+      name: "Tigertest - Free PSPO I Practice Test 2027",
       description,
       url: `${siteUrl}/pspo-1-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,9 +123,10 @@ export default function PspoLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="pspo" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PSPO I Practice Test 2026
+            Free PSPO I Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/pspo-1/dashboard"

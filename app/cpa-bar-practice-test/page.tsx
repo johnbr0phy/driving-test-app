@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "CPA BAR Practice Test 2026 - Free Questions with Explanations";
+const title = "CPA BAR Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free CPA Exam BAR practice: 200 original multiple-choice questions on the AICPA's 2026 Business Analysis and Reporting blueprint, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa bar practice test, bar cpa exam practice questions, business analysis and reporting practice, cpa bar discipline, free cpa bar questions, cpa bar mcq, cpa bar mock exam, cpa bar 2026",
+    "cpa bar practice test, bar cpa exam practice questions, business analysis and reporting practice, cpa bar discipline, free cpa bar questions, cpa bar mcq, cpa bar mock exam, cpa bar 2027",
   alternates: {
     canonical: `${siteUrl}/cpa-bar-practice-test`,
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA BAR section?",
-    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). The AICPA's summary of 2027 changes revises the wording of one state and local government task and does not change what is tested.",
+    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). From January 1, 2027, the state and local government task on other postemployment benefits explicitly covers plans with and without a trust.",
   },
   {
     q: "How many questions are on BAR and what score do I need?",
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CPA BAR Practice Test",
+      name: "Tigertest - Free CPA BAR Practice Test 2027",
       description,
       url: `${siteUrl}/cpa-bar-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -116,7 +116,7 @@ export default function CpaBarLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA BAR Practice Test 2026
+            Free CPA BAR Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-bar/dashboard"

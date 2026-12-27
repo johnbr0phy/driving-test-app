@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Victorian Selective Entry Exam Practice - Year 9 Entry Test";
+const title = "Free Victorian Selective Entry Exam Practice 2027 - Year 9 Entry Test";
 const metaDescription =
   "Free practice for the Victorian Selective Entry High Schools exam: Mathematics and Quantitative Reasoning, Reading and Verbal Reasoning, timed like the real Year 9 entry exam, with explanations for every question.";
 const description =
@@ -129,7 +129,7 @@ export default function VicSelectiveLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Victorian Selective Entry Practice
+            Free Victorian Selective Entry Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/victorian-selective/dashboard"

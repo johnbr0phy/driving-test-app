@@ -1,6 +1,6 @@
 ---
 name: exam-bank
-description: Write, validate and wire a new Tigertest practice exam (a 200-question bank in data/, its ExamConfig, app routes, landing page). Use this whenever the user asks to add, build, generate or rewrite a practice test, question bank, exam, or quiz for any certification, license, entrance or permit test, or to review or fix the quality of an existing bank in data/*-questions.json. Also use it when adding questions to an existing exam, even if the word "skill" or "bank" never appears.
+description: Write, validate and wire a new Tigertest practice exam (a 200-question bank in data/, its ExamConfig, app routes, landing page). Use this whenever the user asks to add, build, generate or rewrite a practice test, question bank, exam, or quiz for any certification, license, entrance or permit test, or to review or fix the quality of an existing bank in data/*-questions.json. Also use it when adding questions or adding, repairing or restoring practice languages on an existing exam, even if the word "skill" or "bank" never appears.
 ---
 
 # Exam bank
@@ -19,13 +19,17 @@ CLAUDE.md).
 
 Work in this order. Do not skip the validator between steps.
 
+For adding, repairing or restoring any language of an existing practice test, follow the [full translation workflow](../../../docs/claude/v1-engine.md#full-translations) instead of treating it as a new bank. Use the actual loader and translation preflight before independent final review. Preserve original questions, ordered options, keys, context, progress and access; only repair material translation problems. A native-language original is not a translation.
+
 ## 0. Research the exam before the spec
 
 First make sure the site does not already have it: `npx tsx scripts/check-duplicates.ts --name
 "<exam>" --search "<terms>"`. A `BLOCK` (same exam, or a state version of an existing family) is
 never built; a US state's version of a family with a state picker is added as a state version.
 
-A bank is only as good as what it was written from. Do this before step 1, and stop if it fails.
+Follow [Current exam sources](../../../docs/current-exam-sources.md) before step 1, including on
+resumed builds. An independent source reader must repeat the search and verify the applicable
+editions, amendments and effective dates, even when the handbook looks recent.
 
 1. **Find the exam owner's own documents.** The body that sets or runs the exam (the certifying
    body, regulator, board, ministry or test vendor named on its site). Fetch them, do not rely on
@@ -36,19 +40,20 @@ A bank is only as good as what it was written from. Do this before step 1, and s
    page for a newer outline or a dated change, and use the version in force on the build date.
 2. **Write facts from primary text.** Every rule, number and definition in a question must be
    traceable to an official or primary source you read. Prep sites, forums, Quizlet, YouTube and
-   AI answers may point you to a source; they never confirm a fact. Two independent prep sources
-   may support format facts only, and only when the owner publishes none, labelled "guides say".
+   AI answers can suggest where to look. Omit format claims the owner does not confirm.
 3. **Never use question material.** No official sample or past questions, question pools, review
    manual items, commercial practice tests or leaked material, not even reworded. Write originals
    from the rules.
 4. **Keep it current.** Skip facts that change often or are disputed (fees, fines, indexed dollar
-   limits, office-holders, current affairs, rules in a pending reform). When two sources disagree,
-   use the official one, or leave the fact out and say so in sources.md.
+   limits, office-holders, current affairs, rules in a pending reform). When official sources disagree,
+   establish which governs this sitting. Check legal penalties against the law in force. Record
+   the resolution or leave the claim out and explain why.
 5. **Record it in `tools/<dir>/<examId>/sources.md`.** Like `tools/next100/cisa/sources.md`: a
    line that every question is original, then one section each for the outline, format and law or
    standards, each source as title, full https URL and "fetched YYYY-MM-DD" with what it gave you;
    what could not be loaded or confirmed and how the copy words it; and what was deliberately
-   left out. `tools/check_sources.py <examId>` checks the file.
+   left out. Append the `source-review` block from the guide. For a new exam run
+   `python3 -I tools/check_sources.py <examId> --new` now and after the last source edit.
 
 **Stop rule.** If you cannot fetch an official outline, syllabus, handbook or primary law for the
 exam, do not build it. Say what you tried and why it was not enough. A thin bank written from

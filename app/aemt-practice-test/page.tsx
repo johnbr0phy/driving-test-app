@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AEMT Practice Test 2026 - NREMT Advanced EMT Exam Prep";
+const title = "Free AEMT Practice Test 2027 - NREMT Advanced EMT Exam Prep";
 const metaDescription =
   "Free NREMT Advanced EMT practice tests: 200 questions on the AEMT exam specifications, with clinical judgment scenarios, supraglottic airways, IV and IO access and AEMT medications.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AEMT practice test, Advanced EMT practice test, NREMT AEMT exam, AEMT exam questions, AEMT test prep 2026, free AEMT practice questions, advanced emergency medical technician exam",
+    "AEMT practice test, Advanced EMT practice test, NREMT AEMT exam, AEMT exam questions, AEMT test prep 2027, free AEMT practice questions, advanced emergency medical technician exam",
   alternates: {
     canonical: `${siteUrl}/aemt-practice-test`,
   },
@@ -121,7 +121,7 @@ export default function AemtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AEMT Practice Test 2026
+            Free AEMT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/aemt/dashboard"

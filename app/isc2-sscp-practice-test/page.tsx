@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISC2 SSCP Practice Test";
+const title = "Free ISC2 SSCP Practice Test 2027";
 const metaDescription =
   "260 original ISC2 SSCP multiple-choice questions. Seven domain drills and two fixed 100-question tests. Free to start; CAT and advanced formats are not simulated.";
 const description =
@@ -25,7 +25,7 @@ const description =
 const faqs = [
   { q: "What is the current SSCP exam format?", a: "The ISC2 outline effective 1 October 2025 specifies computerized adaptive testing with 100-125 items in two hours. Items include multiple-choice and advanced types. The CAT FAQ states that 25 items are unscored and finalized answers cannot be revisited. These practice tests are fixed-length MCQs and do not simulate those features." },
   { q: "What does this SSCP practice cover?", a: "Selected operational concepts across all seven domains: security practices, access controls, risk analysis, incident recovery, cryptography, networks and systems. Each test allocates 16, 15, 15, 14, 9, 16 and 15 questions respectively, matching the official percentages. The 60 drill questions are separate from both tests. This is not exhaustive coverage of every outline example." },
-  { q: "Is 70% enough to pass the real SSCP?", a: "ISC2 publishes a passing standard of 700 out of 1000, which is not a 70% raw-score cutoff. CAT evaluates ability using its scoring process, and candidates receive a pass/fail result rather than a numeric score. Tigertest shows percentage correct and uses an editorial 80% study goal; neither predicts an official result." },
+  { q: "Is 70% enough to pass the real SSCP?", a: "ISC2 publishes a passing standard of 700 out of 1000, which is not a 70% raw-score cutoff. CAT evaluates ability using its scoring process, and candidates receive a pass/fail result rather than a numeric score. Tigertest shows the percentage of practice questions you got right. This does not predict your SSCP result." },
   { q: "Can I go back to earlier questions here?", a: "Yes. You may flag and revisit questions in these fixed practice tests to support learning. The real CAT exam does not allow revisiting a finalized answer. Practice with the official exam rules as well as using these explanations." },
   { q: "How should I use the questions?", a: "Study the requirement in each scenario, explain why the alternatives do not fit it, and review missed concepts. Combine this bank with the current ISC2 outline and authorized practical work. It does not assess hands-on administration, advanced item interaction or adaptive exam performance." },
   { q: "Is this SSCP practice free?", a: "It is free to start with no account required. Practice Test 1 and the first six drills are free. The Systems and Application Security drill and Practice Test 2 require Tigertest Premium, one payment with no subscription. ISC2 does not endorse or sponsor Tigertest." },
@@ -113,7 +113,7 @@ export default function SSCPLandingPage() {
         <LandingLanguageLink examId="sscp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISC2 SSCP Practice Test
+            Free ISC2 SSCP Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

@@ -1,0 +1,108 @@
+{
+  "metaTitle": "Microsoft DP-700 Übungstest auf Deutsch 2027",
+  "metaDescription": "Bereite dich mit 200 Fragen auf DP-700 vor. Data Engineering mit Microsoft Fabric. Übe einzelne Themen oder löse 50 Fragen im Test. Jede Antwort wird erklärt.",
+  "keywords": "Microsoft DP-700, Data Engineering mit Microsoft Fabric, Übungstest Deutsch",
+  "breadcrumb": {
+    "home": "Start",
+    "allTests": "Alle Tests",
+    "current": "Microsoft DP-700"
+  },
+  "h1": "Microsoft DP-700 Übungstest auf Deutsch 2027",
+  "subtitle": "Data Engineering mit Microsoft Fabric. Übe mit 200 Fragen und Erklärungen. Kostenlos starten, ohne Anmeldung.",
+  "facts": {
+    "h2": "Was kommt im DP-700-Übungstest vor?",
+    "answer": "Du wählst passende Verfahren zum Laden und Transformieren von Daten in Microsoft Fabric, planst den Ablauf von Pipelines und untersuchst fehlgeschlagene Ausführungen.",
+    "tigertest": "Tigertest bietet vier Übungstests mit je 50 Fragen. Du kannst auch gezielt eines von 5 Themen üben. Starte kostenlos. Für den vollständigen Zugriff brauchst du Premium.",
+    "rows": [
+      {
+        "label": "Arbeitsbereiche, Lebenszyklus und Sicherheit",
+        "value": "14 von 50 Fragen"
+      },
+      {
+        "label": "Orchestrierung und Batchaufnahme",
+        "value": "10 von 50 Fragen"
+      },
+      {
+        "label": "Transformation und Streamverarbeitung",
+        "value": "10 von 50 Fragen"
+      },
+      {
+        "label": "Überwachung und Fehlerbehebung",
+        "value": "10 von 50 Fragen"
+      },
+      {
+        "label": "Leistungsoptimierung",
+        "value": "6 von 50 Fragen"
+      }
+    ],
+    "footnote": "Die Verteilung und das Übungsziel von 35 richtigen Antworten gelten für Tigertest. Dein Ergebnis lässt sich nicht direkt in die Microsoft-Punktzahl umrechnen.",
+    "source": {
+      "name": "Microsoft Learn · DP-700",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/"
+    }
+  },
+  "howItWorks": {
+    "h2": "So übst du für DP-700",
+    "cards": [
+      {
+        "h3": "Ein Thema auswählen",
+        "p": "Beginne mit den Rollen in Arbeitsbereichen und den Zugriffsrechten auf Daten."
+      },
+      {
+        "h3": "Einen Test lösen",
+        "p": "Beantworte 50 Fragen aus allen Themenbereichen. Pro Frage ist eine Antwort richtig."
+      },
+      {
+        "h3": "Fehler nachvollziehen",
+        "p": "Lies die Erklärung und prüfe, welche Vorgabe in der Aufgabe für die Lösung entscheidend war."
+      }
+    ]
+  },
+  "topics": {
+    "h2": "Themen im Überblick",
+    "p": "Diese Aufgaben kannst du gezielt üben.",
+    "items": [
+      "Arbeitsbereiche und Zugriffsrechte einrichten",
+      "Pipelines und Batchvorgänge planen",
+      "Daten in Batches und Streams transformieren",
+      "Ausführungen überwachen und Fehler untersuchen",
+      "Die Leistung von Abfragen verbessern"
+    ]
+  },
+  "howToPass": {
+    "h2": "Worauf solltest du beim Lösen achten?",
+    "steps": [
+      {
+        "h3": "Zeitbedarf prüfen",
+        "p": "Wie schnell müssen neue Daten vorliegen? Unterscheide laufende Ereignisströme von regelmäßig geladenen Dateien."
+      },
+      {
+        "h3": "Änderungen erkennen",
+        "p": "Prüfe, anhand welcher Spalte du neue oder geänderte Datensätze auswählen kannst."
+      },
+      {
+        "h3": "Fehler eingrenzen",
+        "p": "Welche Aktivität ist fehlgeschlagen? Untersuche ihre Eingaben und die Fehlermeldung, bevor du die Pipeline änderst."
+      }
+    ]
+  },
+  "faqTitle": "Häufige Fragen",
+  "faqs": [
+    {
+      "q": "Kann ich die Microsoft-Prüfung DP-700 auf Deutsch ablegen?",
+      "a": "Ja. Microsoft führt Deutsch als Prüfungssprache für DP-700 auf."
+    },
+    {
+      "q": "Wie wechsle ich beim Üben zwischen Deutsch und Englisch?",
+      "a": "Wähle in den Testeinstellungen die gewünschte Testsprache. Dein Land und die Sprache der Website bleiben gleich."
+    },
+    {
+      "q": "Was ist beim inkrementellen Laden anders als beim vollständigen Laden?",
+      "a": "Beim vollständigen Laden wird der gesamte Datenbestand übertragen. Beim inkrementellen Laden werden nur die seit dem letzten Stand erkannten Änderungen verarbeitet."
+    }
+  ],
+  "finalCta": {
+    "h2": "Starte deinen DP-700-Übungstest",
+    "p": "Löse 50 Fragen und finde heraus, welche Themen du noch üben solltest."
+  }
+}

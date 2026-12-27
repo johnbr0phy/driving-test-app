@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/canadian-securities-course-exam-2-practice-test";
 
-const title = "Free CSC Exam 2 Practice Test 2026 - Canadian Securities Course";
+const title = "Free CSC Exam 2 Practice Test 2027 - Canadian Securities Course";
 const metaDescription =
   "CSC Exam 2 practice: 200 original questions on company and portfolio analysis, mutual funds, ETFs, alternative and structured products, clients and tax. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CSC exam 2 practice test, Canadian Securities Course exam 2, CSC exam 2 questions, CSC2 practice test, Canadian Securities Institute exam 2, CSC exam prep 2026, CSC practice questions",
+    "CSC exam 2 practice test, Canadian Securities Course exam 2, CSC exam 2 questions, CSC2 practice test, Canadian Securities Institute exam 2, CSC exam prep 2027, CSC practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -140,7 +140,7 @@ export default function Cacsc2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CSC Exam 2 Practice Test 2026
+            Free CSC Exam 2 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/canadian-securities-course-exam-2/dashboard"

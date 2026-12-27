@@ -12,7 +12,7 @@ import { shareImageUrl } from "@/lib/shareImageUrl";
 import { examOffers } from "@/lib/examSeo";
 import { SITE_URL } from "@/lib/siteUrl";
 
-const title = "Free CDM Practice Test 2026 - Certified Dietary Manager";
+const title = "Free CDM Practice Test 2027 - Certified Dietary Manager";
 const description = "CDM, CFPP practice with 200 original questions on nutrition, foodservice, staffing, sanitation and business operations. Five topic sets and four practice tests.";
 const url = `${SITE_URL}/cdm-practice-test`;
 export const metadata: Metadata = {
@@ -42,7 +42,7 @@ const tips = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebApplication", name: "Tigertest - Free CDM Practice Test", description, url, applicationCategory: "EducationalApplication", operatingSystem: "Any", offers: examOffers("cdm"), publisher: { "@id": `${SITE_URL}/#organization` }, featureList: ["200 original practice questions", "Five topic training sets", "Four 50-question tests", "Explanations and saved progress"] },
+    { "@type": "WebApplication", name: "Tigertest - Free CDM Practice Test 2027", description, url, applicationCategory: "EducationalApplication", operatingSystem: "Any", offers: examOffers("cdm"), publisher: { "@id": `${SITE_URL}/#organization` }, featureList: ["200 original practice questions", "Five topic training sets", "Four 50-question tests", "Explanations and saved progress"] },
     { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Tigertest", url: SITE_URL },
     { "@type": "FAQPage", mainEntity: [...faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })), classFaqJsonLd("cdm")] },
   ],
@@ -53,7 +53,7 @@ export default function CdmLandingPage() {
     <div className="relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
       <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">Free CDM Practice Test 2026</h1>
+        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">Free CDM Practice Test 2027</h1>
         <ExamLandingHero dashboardHref="/cdm/dashboard" shortName="CDM" subtitle="200 questions across the five CBDM domains, with explanations. Free to start, no account needed." shots={{ mobile: "/landing/cdm-mobile.png", desktop: "/landing/cdm-desktop.png" }} />
       </div>
     </div>

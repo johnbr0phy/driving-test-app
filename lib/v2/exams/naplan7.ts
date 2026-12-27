@@ -143,23 +143,14 @@ export const NAPLAN7: ExamV2Config = {
     { key: "measure", name: "Measurement, Space and Statistics", section: "numeracy", domains: ["nap7Measure", "nap7Stats"], blurb: "Area, volume, angles, units, time and maps, then mean, median, mode, data displays and chance." },
   ],
   composite: { name: "Overall scale score", min: 260, max: 740, combine: overall },
-  defaultGoal: 500,
-  goalChoices: [440, 500, 560, 610, 640],
-  goalNotes: {
-    440: "Developing in every domain",
-    500: "At the Strong line in every domain",
-    560: "Solidly Strong",
-    610: "Exceeding in reading and spelling",
-    640: "Exceeding in every domain",
-  },
   testLength: "2 hr 8 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each domain.",
       "Master each drill first.",
       "Take the full test to see your score.",
-      "Reach your goal on the full test.",
-      "Goal reached. You are ready for NAPLAN.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Written to the Australian Curriculum (Version 9.0) and ACARA's published NAPLAN test design for Year 7. Original questions; not affiliated with ACARA.",
     scoreNote:

@@ -1,4 +1,4 @@
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import type { StudyLanguage, TranslationMap } from "./studyTranslations";
 /**
  * Tigertest v2: question model and exam configuration for sectioned, timed,
@@ -40,6 +40,8 @@ export interface QuestionV2 {
   variant?: "lower" | "upper";
   domain: string;
   skill?: string;
+  /** Display only. Drill filters continue to use the source skill. */
+  skillLabel?: string;
   /** The Basics skill (lib/v2/basics) this item really tests, for the "Brush up" card under a miss. Set by hand; absent means no card. */
   basics?: string;
   difficulty: 1 | 2 | 3;
@@ -86,6 +88,7 @@ export interface QuestionBank {
   stimuli: Record<string, Stimulus>;
   /** Only for a full Spanish version, separate from bilingual drill hints. */
   spanishCopy?: SpanishV2Copy;
+  localizedCopy?: { language: TestLanguage; copy: SpanishV2Copy };
   translations?: Partial<Record<StudyLanguage, TranslationMap>>;
   /** Set by the browser loader from the server's decision for this request. */
   fullAccess?: boolean;
@@ -191,11 +194,11 @@ export interface ExamV2Config {
   /** Header and catalog icon key (see TestIcon). */
   icon: string;
   /** The exam's own language when it is not English (base bank and copy), as on ExamConfig. */
-  language?: Language;
+  language?: TestLanguage;
   locale?: string;
   /** English names for English surfaces (catalog, /tests, llms.txt, admin) when `language` is set. */
   english?: { name: string; shortName: string; fullName: string };
-  review?: Partial<Record<Language, "machine" | "model" | "native">>;
+  review?: Partial<Record<TestLanguage, "machine" | "model" | "native">>;
   /** Theme brand colour tokens (HSL triplets like the v1 themes). */
   theme: { brand: string; brandDark: string; brandLight: string };
   sections: SectionDef[];
@@ -222,14 +225,9 @@ export interface ExamV2Config {
    */
   fromV1?: { drills: Record<string, number[]> };
   /** Composite from the scored sections (scaled, raw and total per section, in exam order). */
-  composite: { name: string; min: number; max: number; combine: (sections: SectionResult[]) => number };
-  /** Default goal for the goal picker. */
-  /** Fixed targets skip the picker and override previously saved goals. */
-  fixedGoal?: number;
-  defaultGoal: number;
-  goalChoices: number[];
-  /** One line under each goal choice, e.g. "Top 25% of test takers". */
-  goalNotes: Record<number, string>;
+  composite: { name: string; min: number; max: number; unit?: "%"; combine: (sections: SectionResult[]) => number };
+  /** Only for exams with a published overall pass percentage on the practice scoring scale. */
+  passPct?: number;
   /** Total test time shown on the test step, e.g. "2 hr 14 min". */
   testLength: string;
   /**
@@ -245,7 +243,7 @@ export interface ExamV2Config {
     benefits: string[];
   };
   copy: {
-    /** Optional guidance shown beside goal selection and dashboard progress. */
+    /** Optional guidance shown alongside dashboard progress. */
     progressNote?: string;
     /** Optional results label replacing the default composite estimate label. */
     scoreLabel?: string;
@@ -259,7 +257,7 @@ export interface ExamV2Config {
 
 /** Text fields only. Sections, tests and drills follow registry order. */
 export type SpanishV2Copy = Pick<ExamV2Config,
-  "name" | "shortName" | "fullName" | "tagline" | "domainLabels" | "goalNotes" | "testLength" | "copy" | "breakNote"
+  "name" | "shortName" | "fullName" | "tagline" | "domainLabels" | "testLength" | "copy" | "breakNote"
 > & {
   compositeName: string;
   sections: Pick<SectionDef, "name" | "shortName" | "directions" | "reference">[];
@@ -273,7 +271,7 @@ export type SessionLength = "full" | "half" | "blocks";
 /** One in-progress or finished practice test. */
 export interface TestSessionV2 {
   /** Missing on older sessions, which used the exam's original language. */
-  language?: Language;
+  language?: TestLanguage;
   /** Untimed practice is chosen before the first module starts. */
   timing?: "standard" | "untimed";
   /** A saved session without a length uses the original full-length format. */
@@ -320,7 +318,7 @@ export interface SectionResult {
 }
 
 export interface TestResultV2 {
-  language?: Language;
+  language?: TestLanguage;
   timing?: "standard" | "untimed";
   /** Only half-length sittings estimate section scores from a subset of the form. */
   length?: SessionLength;

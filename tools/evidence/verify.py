@@ -75,6 +75,14 @@ def load(root, path):
     return book
 
 
+def current_sources(source, text, rows):
+    """Apply the first-release check to the same manifest the review hashes."""
+    try:
+        check_sources.require_current(text, rows=rows)
+    except ValueError as error:
+        raise ValueError(f"{source}: {error}") from error
+
+
 def prepare(root, path, rows, author, sources):
     dest = ledger(root, path)
     book = load(root, path) if dest.exists() else dict(bank=path, sources=sources, items={})
@@ -87,7 +95,7 @@ def prepare(root, path, rows, author, sources):
 
 
 class Evidence:
-    def __init__(self, root, path, book, live=None):
+    def __init__(self, root, path, book, live=None, *, new_rows=None):
         self.path = path
         self.book = book
         self.live = live if live is not None else Sources()
@@ -95,6 +103,8 @@ class Evidence:
         require(src.name == "sources.md" and src.parts[0] == "tools" and ".." not in src.parts and
                 (root / src).resolve().is_relative_to((root / "tools").resolve()), "expected tools/.../sources.md")
         source_text = (root / src).read_text(encoding="utf-8")
+        if new_rows is not None:
+            current_sources(src, source_text, new_rows)
         self.urls = {s.rstrip(".,;:") for s in check_sources.URL_RE.findall(source_text)}
         self.inputs = {"sources": str(src), "list_hash": digest(source_text)}
         folder = (root / src).parent
@@ -210,7 +220,7 @@ def record(root, path, rows, packet):
     print(f"Recorded {len(rows)} independent verdicts.")
 
 
-def check(root, path, rows, *, full=True, live=None, unreachable=False):
+def check(root, path, rows, *, full=True, live=None, unreachable=False, new_bank=False):
     """Return one status per row, even on missing records or inaccessible documents.
     With unreachable=True, a source that could not be fetched reads "unreachable"
     instead of "blocked"."""
@@ -219,7 +229,7 @@ def check(root, path, rows, *, full=True, live=None, unreachable=False):
     book = load(root, path)
     if full:
         require(not book["items"].keys() - rows.keys(), "ledger contains obsolete IDs")
-    evidence = Evidence(root, path, book, live)
+    evidence = Evidence(root, path, book, live, new_rows=rows if new_bank else None)
 
     def verify_one(qid):
         if qid not in book["items"]:

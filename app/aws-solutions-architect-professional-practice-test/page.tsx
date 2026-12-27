@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free AWS Solutions Architect Professional Practice Test 2026";
+const title = "Free AWS Solutions Architect Professional Practice Test 2027";
 const metaDescription = "AWS Solutions Architect Professional SAP-C03 practice: 200 original scenario questions, eight drills and two 75-question tests in 180 minutes. Free to start.";
 const description = "AWS Certified Solutions Architect - Professional (SAP-C03) practice with 200 original scenario questions weighted to the exam guide: cloud-native design, AI and hybrid integration, networks and data, identity and encryption, governance and compliance, cost, migration and resilience, and operational automation.";
 
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS Solutions Architect Professional practice test, SAP-C03 practice exam, AWS SAP practice questions, AWS solutions architect professional exam prep 2026, SAP-C03 questions",
+    "AWS Solutions Architect Professional practice test, SAP-C03 practice exam, AWS SAP practice questions, AWS solutions architect professional exam prep 2027, SAP-C03 questions",
   alternates: {
     languages: v2LandingAlternates("awssap"),
     canonical: `${siteUrl}/aws-solutions-architect-professional-practice-test`,
@@ -126,7 +126,7 @@ export default function AwsSapLandingPage() {
         <LandingLanguageLink examId="awssap" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Solutions Architect Professional Practice Test 2026
+            Free AWS Solutions Architect Professional Practice Test 2027
           </h1>
           <ExamLandingHero
             lang="en"

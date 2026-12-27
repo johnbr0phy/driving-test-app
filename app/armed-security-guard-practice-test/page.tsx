@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/armed-security-guard-practice-test";
 
-const title = "Free Armed Security Guard Practice Test 2026 - Firearms Permit Exam Prep";
+const title = "Free Armed Security Guard Practice Test 2027 - Firearms Permit Exam Prep";
 const metaDescription =
   "Armed security guard practice test: 200 original questions on carry law, handgun safety, use of force, de-escalation and range rules. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "armed security guard practice test, armed guard exam questions, firearms permit written test, BSIS firearms permit practice test, armed security officer test, Class G license practice test, Level 3 security practice test, armed guard license exam 2026",
+    "armed security guard practice test, armed guard exam questions, firearms permit written test, BSIS firearms permit practice test, armed security officer test, Class G license practice test, Level 3 security practice test, armed guard license exam 2027",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function ArmedguardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Armed Security Guard Practice Test 2026
+            Free Armed Security Guard Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/armed-guard/dashboard"

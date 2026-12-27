@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Title Insurance Agent Practice Test 2026 - Title Agent Exam Questions";
+const title = "Free Title Insurance Agent Practice Test 2027 - Title Agent Exam Questions";
 const metaDescription =
   "Free title insurance agent practice test: 200 original questions on title policies, search, liens, closing and RESPA, four 50-question practice tests, every answer explained.";
 const description =
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Title Insurance Agent Practice Test",
+      name: "Tigertest - Free Title Insurance Agent Practice Test 2027",
       description,
       url: `${siteUrl}/title-insurance-agent-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function TitleAgentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Title Insurance Agent Practice Test 2026
+            Free Title Insurance Agent Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/title-insurance-agent/dashboard"

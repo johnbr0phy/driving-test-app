@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ardms-spi-practice-test";
 
-const title = "Free ARDMS SPI Practice Test 2026 - Sonography Physics Prep";
+const title = "Free ARDMS SPI Practice Test 2027 - Sonography Physics Prep";
 const metaDescription =
   "ARDMS SPI practice: 200 original questions on ultrasound physics, transducers, image optimization, Doppler, bioeffects and quality assurance. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ARDMS SPI practice test, SPI exam questions, sonography principles and instrumentation practice, ultrasound physics practice test, ARDMS physics exam, SPI exam prep 2026, sonography physics questions",
+    "ARDMS SPI practice test, SPI exam questions, sonography principles and instrumentation practice, ultrasound physics practice test, ARDMS physics exam, SPI exam prep 2027, sonography physics questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function ArdmsspiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ARDMS SPI Practice Test 2026
+            Free ARDMS SPI Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ardms-spi/dashboard"

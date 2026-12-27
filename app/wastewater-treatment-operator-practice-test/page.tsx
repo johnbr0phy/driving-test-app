@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Wastewater Treatment Operator Class I Practice Test 2026";
+const title = "Free Wastewater Treatment Operator Class I Practice Test 2027";
 const metaDescription =
   "Wastewater treatment operator Class I (Grade 1) exam practice, free to start: 200 original questions on plant equipment, activated sludge, ponds, disinfection, solids, lab tests, NPDES permits and safety, with F/M, SVI and feed rate math worked out.";
 const description =
@@ -121,7 +121,7 @@ export default function WastewaterOpLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Wastewater Treatment Operator Class I Practice Test 2026
+            Free Wastewater Treatment Operator Class I Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/wastewater-treatment-operator/dashboard"

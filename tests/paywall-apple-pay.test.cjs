@@ -90,11 +90,17 @@ test("Google Pay uses the secure web capability check, skips native and supports
   const previousWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
   const previousNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator");
   const previousFlag = process.env.NEXT_PUBLIC_PAYWALL_GOOGLE_PAY;
-  const win = { isSecureContext: true, PaymentRequest: class {} };
+  const win = { isSecureContext: true };
   const nav = { userAgent: "Android Chrome" };
   try {
     Object.defineProperty(globalThis, "window", { configurable: true, value: win });
     Object.defineProperty(globalThis, "navigator", { configurable: true, value: nav });
+    assert.equal(canOfferWallet(), true, "Android lets Stripe check even without PaymentRequest");
+    nav.userAgent = "Desktop Chrome";
+    assert.equal(canOfferWallet(), false);
+    win.PaymentRequest = class {};
+    assert.equal(canOfferWallet(), true);
+    nav.userAgent = "Android Chrome";
     assert.equal(canOfferWallet(), true);
     win.isSecureContext = false;
     assert.equal(canOfferWallet(), false);
@@ -216,7 +222,7 @@ test("a successful payment still claims Premium if the offer changes after autho
   close();
 });
 
-test("an unmounted paywall cannot start preparing or mount its stale wallet", async () => {
+test("closing a paywall prevents preparation or destroys the pending wallet without exposing a stale secret", async () => {
   const f = fixture();
   mountPaywallWallet({}, f.view, "light").destroy();
   await nextTurn();
@@ -225,10 +231,15 @@ test("an unmounted paywall cannot start preparing or mount its stale wallet", as
   f.view.prepare = () => new Promise(resolve => { release = resolve; });
   const close = mountPaywallWallet({}, f.view, "light").destroy;
   await nextTurn();
+  assert.equal(f.element.mount.mock.callCount(), 1);
+  const { clientSecret } = f.stripe.initCheckout.mock.calls[0].arguments[0];
   close();
   release(f.payment);
+  await assert.rejects(clientSecret, /Wallet offer unavailable/);
   await nextTurn();
-  assert.equal(f.element.mount.mock.callCount(), 0);
+  assert.equal(f.element.destroy.mock.callCount(), 1);
+  assert.deepEqual(f.totals, []);
+  assert.equal(f.confirms.length, 0);
 });
 
 test("guest approval includes wallet email and hands off only once to the verified purchase return", async () => {
@@ -289,7 +300,7 @@ test("signed-in payment retains the account email and a declined payment keeps o
   close();
 });
 
-test("a session is made only after Stripe.js reports Apple Pay, then iframe and validated Checkout actions overlap", async () => {
+test("after a positive probe, Stripe mounts the wallet while the server prepares the checkout", async () => {
   const f = fixture();
   const script = deferred(), probe = deferred(), payment = deferred(), actions = deferred();
   f.view.load = test.mock.fn(() => script.promise);
@@ -310,14 +321,18 @@ test("a session is made only after Stripe.js reports Apple Pay, then iframe and 
   probe.resolve(true);
   await nextTurn();
   assert.equal(f.view.prepare.mock.callCount(), 1);
-  payment.resolve(f.payment);
-  await nextTurn();
   assert.equal(f.checkout.loadActions.mock.callCount(), 1);
   assert.equal(f.element.mount.mock.callCount(), 1);
+  const { clientSecret } = f.stripe.initCheckout.mock.calls[0].arguments[0];
+  assert.ok(clientSecret instanceof Promise);
   f.events.ready({ availablePaymentMethods: {applePay: true} });
   assert.deepEqual(f.totals, []);
+  f.events.cancel();
   await f.events.confirm(f.event);
   assert.equal(f.confirms.length, 0);
+  payment.resolve(f.payment);
+  assert.equal(await clientSecret, f.payment.clientSecret);
+  assert.ok(f.totals.every(value => value === null));
   actions.resolve({ type: "success", actions: f.actions });
   await nextTurn();
   assert.equal(f.totals.at(-1), "CA$13.99");
@@ -336,6 +351,27 @@ test("a session is made only after Stripe.js reports Apple Pay, then iframe and 
   assert.equal(f.view.prepare.mock.callCount(), 1);
   assert.equal(f.element.mount.mock.callCount(), 1);
   wallet.destroy();
+});
+
+test("early Google Pay readiness cannot show a button before the server validates the offer", async () => {
+  for (const failure of ["request", "buyer", "offer", "init"]) {
+    const f = fixture(), pending = deferred();
+    f.view.prepare = () => pending.promise;
+    if (failure === "init") f.stripe.initCheckout.mock.mockImplementation(() => { throw Error("SDK failed"); });
+    const wallet = mountPaywallWallet({}, f.view, "light");
+    await nextTurn();
+    f.events.ready?.({ availablePaymentMethods: { googlePay: true } });
+    f.events.cancel?.();
+    if (failure === "buyer") f.payment.isCurrentBuyer = () => false;
+    if (failure === "offer") f.payment.isCurrentOffer = () => false;
+    if (failure === "request" || failure === "init") pending.reject(Error("Server failed"));
+    else pending.resolve(f.payment);
+    await nextTurn();
+    assert.deepEqual(f.totals, [null], failure);
+    assert.equal(f.payment.onClick.mock.callCount(), 0);
+    assert.equal(f.confirms.length, 0);
+    wallet.destroy();
+  }
 });
 
 test("an early ready signal cannot expose an unavailable or invalid session", async () => {
@@ -391,9 +427,10 @@ test("a device whose wallet Stripe reports unavailable never creates a Checkout 
   }
 });
 
-test("the session-free probe checks Google Pay, cleans up after load failure and caches a successful result", async () => {
+test("Android requests Google Pay setup in both the retryable probe and the live GBP checkout", async () => {
   const helper = require.resolve("../lib/paywallStripe.ts");
   const oldWindow = globalThis.window, oldDocument = globalThis.document;
+  const oldNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator");
   const events = {};
   const host = { setAttribute() {}, style: {}, remove: test.mock.fn() };
   const element = {
@@ -402,27 +439,52 @@ test("the session-free probe checks Google Pay, cleans up after load failure and
     destroy: test.mock.fn(),
   };
   const create = test.mock.fn(() => element);
-  const stripe = { elements: test.mock.fn(() => ({ create })) };
-  globalThis.window = { setTimeout, clearTimeout };
+  const f = fixture();
+  f.stripe.elements = test.mock.fn(() => ({ create }));
+  globalThis.window = { isSecureContext: true, setTimeout, clearTimeout };
   globalThis.document = { createElement: () => host, body: { appendChild() {} } };
   try {
+    Object.defineProperty(globalThis, "navigator", {
+      configurable: true, value: { userAgent: "Mozilla/5.0 (Linux; Android 14) Chrome/131.0 Mobile Safari/537.36" },
+    });
     const { probePaywallWallet } = require(helper);
-    const first = probePaywallWallet(stripe);
-    assert.match(host.style.cssText, /visibility:hidden/);
-    assert.equal(create.mock.calls[0].arguments[0], "expressCheckout");
-    assert.equal(create.mock.calls[0].arguments[1].paymentMethods.googlePay, "auto");
+    assert.equal(canOfferWallet(), true);
+    const first = probePaywallWallet(f.stripe);
     events.loaderror();
     assert.equal(await first, false);
     assert.equal(host.remove.mock.callCount(), 1);
-    const retry = probePaywallWallet(stripe);
+    assert.match(host.style.cssText, /visibility:hidden/);
+    assert.equal(create.mock.calls[0].arguments[0], "expressCheckout");
+    const probeOptions = create.mock.calls[0].arguments[1];
+    const methods = probeOptions.paymentMethods;
+    assert.equal(methods.googlePay, "always");
+    assert.equal(methods.applePay, "auto");
+    const retry = probePaywallWallet(f.stripe);
     events.ready({ availablePaymentMethods: { googlePay: true } });
     assert.equal(await retry, true);
-    assert.equal(await probePaywallWallet(stripe), true);
-    assert.equal(element.mount.mock.callCount(), 2);
+
+    f.view.available = probePaywallWallet;
+    f.payment.quote = { currency: "gbp", minorUnitsAmount: 799 };
+    f.session.currency = "gbp";
+    f.session.total.total = { amount: "£7.99", minorUnitsAmount: 799 };
+    const wallet = mountPaywallWallet({}, f.view, "light");
+    await nextTurn();
+    assert.equal(element.mount.mock.callCount(), 2, "the live checkout reuses the cached probe");
     assert.equal(element.destroy.mock.callCount(), 2);
     assert.equal(host.remove.mock.callCount(), 2);
+    const options = f.checkout.createExpressCheckoutElement.mock.calls[0].arguments[0];
+    assert.deepEqual(options, probeOptions);
+    assert.deepEqual(options.layout, { maxColumns: 1, maxRows: 2, overflow: "never" });
+    assert.equal(options.buttonHeight, 48);
+    f.events.ready({ availablePaymentMethods: null });
+    assert.deepEqual(f.totals, [null]);
+    f.events.ready({ availablePaymentMethods: { googlePay: true } });
+    assert.deepEqual(f.totals, [null, "£7.99"]);
+    wallet.destroy();
   } finally {
     delete require.cache[helper];
+    if (oldNavigator) Object.defineProperty(globalThis, "navigator", oldNavigator);
+    else delete globalThis.navigator;
     if (oldDocument === undefined) delete globalThis.document;
     else globalThis.document = oldDocument;
     if (oldWindow === undefined) delete globalThis.window;

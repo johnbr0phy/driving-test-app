@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CNOR Practice Test 2026 - CCI Perioperative Nurse Exam Questions";
+const title = "Free CNOR Practice Test 2027 - CCI Perioperative Nurse Exam Questions";
 const metaDescription =
   "Free-to-start CNOR practice test: 200 original questions on the CCI Certified Perioperative Nurse subject areas, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cnor practice test, cnor exam questions, cci cnor practice test, certified perioperative nurse practice test, perioperative nursing exam, or nurse certification practice test, cnor 2026",
+    "cnor practice test, cnor exam questions, cci cnor practice test, certified perioperative nurse practice test, perioperative nursing exam, or nurse certification practice test, cnor 2027",
   alternates: {
     canonical: `${siteUrl}/cnor-practice-test`,
   },
@@ -77,7 +77,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free CNOR (CCI) Practice Test",
+      name: "Tigertest - Free CNOR (CCI) Practice Test 2027",
       description,
       url: `${siteUrl}/cnor-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -130,7 +130,7 @@ export default function CnorLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CNOR (CCI) Practice Test 2026
+            Free CNOR (CCI) Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cnor/dashboard"

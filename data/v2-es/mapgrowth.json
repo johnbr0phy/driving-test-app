@@ -8,7 +8,7 @@
     "6 decenas",
     "6 unidades de millar"
    ],
-   "explanation": "El 6 está en la posición de las centenas. Representa 6 centenas, es decir, 600."
+   "explanation": "El 6 está en la posición de las centenas, así que representa 6 centenas, es decir, 600. No está en la posición de las decenas; esa cifra es el 8."
   },
   "MAP-T1-002": {
    "stem": "Ava empezó a leer a las 3:15 p. m. y leyó durante 40 minutos. ¿A qué hora terminó?",
@@ -18,7 +18,7 @@
     "4:05 p. m.",
     "4:55 p. m."
    ],
-   "explanation": "Si sumas 40 minutos a las 3:15 p. m., obtienes las 3:55 p. m. Todavía no ha pasado una hora."
+   "explanation": "Cuenta 40 minutos a partir de las 3:15. Las 3:15 más 40 minutos son las 3:55 p. m. No son las 4:55, porque pasó menos de una hora."
   },
   "MAP-T1-003": {
    "stem": "¿Qué expresión muestra 4 grupos de 6 manzanas?",
@@ -28,7 +28,7 @@
     "6 × 6 manzanas",
     "4 × 4 manzanas"
    ],
-   "explanation": "Cuatro grupos iguales de 6 manzanas se representan con la multiplicación 4 × 6, que da 24 manzanas."
+   "explanation": "4 grupos iguales de 6 son 4 × 6, es decir, 24 manzanas. La expresión 4 + 6 solo suma un grupo de cada uno."
   },
   "MAP-T1-004": {
    "stem": "¿Cuántos lados tiene un pentágono?",
@@ -48,7 +48,7 @@
     "4,370",
     "4,400"
    ],
-   "explanation": "La cifra de las decenas es 7. Como es mayor o igual que 5, se redondea hacia arriba, de 4,300 a 4,400."
+   "explanation": "Mira la cifra de las decenas, que es 7. Como es 5 o más, las centenas se redondean hacia arriba, de 4,300 a 4,400. En cambio, 4,370 es el número redondeado a la decena más cercana."
   },
   "MAP-T1-006": {
    "stem": "Un jardín rectangular mide 7 metros de largo y 6 metros de ancho. ¿Cuál es su área?",
@@ -58,7 +58,7 @@
     "42 metros cuadrados",
     "48 metros cuadrados"
    ],
-   "explanation": "Multiplica el largo por el ancho. El área es 7 × 6 = 42 metros cuadrados. El perímetro mide 26 metros."
+   "explanation": "El área es el largo por el ancho: 7 × 6 = 42 metros cuadrados. 26 es el perímetro, la distancia alrededor."
   },
   "MAP-T1-007": {
    "stem": "En 7 × n = 56, ¿qué número representa n? Escribe el número.",
@@ -82,7 +82,7 @@
     "89 centavos",
     "99 centavos"
    ],
-   "explanation": "Las monedas de 25 centavos suman 75 centavos, las de 10 suman 20 y las de 1 suman 4. En total tiene 75 + 20 + 4 = 99 centavos."
+   "explanation": "3 monedas de 25 centavos son 75 centavos, 2 de 10 centavos son 20 centavos y 4 de 1 centavo son 4 centavos. 75 + 20 + 4 = 99 centavos. 9 es solo la cantidad de monedas."
   },
   "MAP-T1-010": {
    "stem": "¿Qué expresión tiene el mismo producto que 3 × 8?",
@@ -92,10 +92,10 @@
     "8 × 8",
     "3 × 3"
    ],
-   "explanation": "Cambiar el orden de los factores no cambia el producto. Tanto 8 × 3 como 3 × 8 dan 24."
+   "explanation": "Puedes multiplicar en cualquier orden y obtienes el mismo producto, así que 8 × 3 = 24, igual que 3 × 8. La expresión 3 + 8 es 11."
   },
   "MAP-T1-011": {
-   "stem": "Una figura tiene 4 lados de la misma longitud y ningún ángulo recto. ¿Cómo se llama?",
+   "stem": "Una figura tiene 4 lados de la misma longitud, pero ningún ángulo recto. ¿Cuál es el nombre más adecuado para esta figura?",
    "options": [
     "Rectángulo",
     "Cuadrado",
@@ -112,7 +112,7 @@
     "7/8 de la pizza",
     "1/8 de la pizza"
    ],
-   "explanation": "Leo come 1 de las 8 partes iguales, es decir, 1/8. Quedan 7/8 de la pizza."
+   "explanation": "Leo se comió 1 de 8 partes iguales, así que se comió 1/8. La fracción 7/8 es la parte que queda."
   },
   "MAP-T1-013": {
    "stem": "Una alfombra es un rectángulo de 9 pies de largo y 5 pies de ancho. ¿Cuál es el perímetro de la alfombra?",
@@ -122,7 +122,7 @@
     "28 pies",
     "45 pies"
    ],
-   "explanation": "Suma los cuatro lados. El perímetro es 9 + 5 + 9 + 5 = 28 pies. Si sumas solo dos lados obtienes 14 pies."
+   "explanation": "Suma los cuatro lados: 9 + 5 + 9 + 5 = 28 pies. 14 pies cuenta solo dos lados, y 45 es el área."
   },
   "MAP-T1-014": {
    "stem": "¿Qué comparación es verdadera?",
@@ -132,7 +132,7 @@
     "45,091 > 45,019",
     "72,019 > 72,109"
    ],
-   "explanation": "En 45,091 y 45,019 las primeras tres cifras son iguales. En las decenas, 9 es mayor que 1, por lo que 45,091 > 45,019."
+   "explanation": "45,091 y 45,019 coinciden hasta la posición de las decenas, donde 9 decenas son más que 1 decena. En 38,207 y 38,270, las 7 decenas hacen que 38,270 sea el mayor."
   },
   "MAP-T1-015": {
    "stem": "Ben reparte 35 canicas en partes iguales entre 5 bolsas. ¿Cuántas canicas hay en cada bolsa?",
@@ -142,12 +142,12 @@
     "30 canicas",
     "7 canicas"
    ],
-   "explanation": "Divide 35 entre 5. Como 5 × 7 = 35, en cada bolsa hay 7 canicas."
+   "explanation": "35 ÷ 5 = 7, porque 5 × 7 = 35. El número 30 sale de restar, y así no se reparte."
   },
   "MAP-T1-016": {
    "stem": "¿Cuántos estudiantes más eligieron uvas que bananas? Escribe el número.",
    "passage": "La tabla muestra la fruta favorita de los estudiantes de una clase.\n\n| Fruta | Estudiantes |\n|---|---|\n| Manzanas | 8 |\n| Bananas | 5 |\n| Uvas | 11 |\n| Naranjas | 6 |",
-   "explanation": "Las uvas recibieron 11 votos y las bananas recibieron 5. La diferencia es 11 - 5 = 6 estudiantes."
+   "explanation": "Las uvas tienen 11 estudiantes y las bananas tienen 5. 11 - 5 = 6 estudiantes más."
   },
   "MAP-T1-017": {
    "stem": "Un rectángulo se corta en 6 partes iguales. ¿Qué fracción del rectángulo entero es una parte?",
@@ -161,7 +161,7 @@
   },
   "MAP-T1-018": {
    "stem": "La biblioteca de una escuela tenía 5,000 libros y regaló 1,326. ¿Cuántos libros quedan? Escribe el número.",
-   "explanation": "Resta 5,000 - 1,326 = 3,674. Para hacer la resta puedes descomponer 5,000 en 4,990 + 10."
+   "explanation": "5,000 - 1,326 = 3,674. Reagrupa a través de los ceros: 5,000 es lo mismo que 4,990 + 10."
   },
   "MAP-T1-019": {
    "stem": "Rosa compra 3 cuadernos a \\$4 cada uno y un bolígrafo de \\$2. Paga con un billete de \\$20. ¿Cuánto recibe de cambio?",
@@ -181,7 +181,7 @@
     "1,058",
     "1,158"
    ],
-   "explanation": "Calcula 23 × 40 = 920 y 23 × 6 = 138. Al sumar los productos, 920 + 138 = 1,058."
+   "explanation": "23 × 40 = 920 y 23 × 6 = 138. Súmalos: 920 + 138 = 1,058. Si te quedas en 920, olvidas la parte de las unidades."
   },
   "MAP-T1-021": {
    "stem": "¿Qué dos medidas son iguales a 1 yarda? Elige dos.",
@@ -192,7 +192,7 @@
     "36 pulgadas",
     "100 pulgadas"
    ],
-   "explanation": "Una yarda equivale a 3 pies y cada pie equivale a 12 pulgadas. Por tanto, una yarda mide 3 × 12 = 36 pulgadas."
+   "explanation": "1 yarda son 3 pies, y cada pie tiene 12 pulgadas, así que 1 yarda son 36 pulgadas. 12 pulgadas es solo 1 pie."
   },
   "MAP-T1-022": {
    "stem": "¿Qué dos números son factores de 24? Elige dos.",
@@ -203,7 +203,7 @@
     "9",
     "48"
    ],
-   "explanation": "Como 6 × 4 = 24 y 8 × 3 = 24, los números 6 y 8 son factores de 24. En cambio, 48 es un múltiplo de 24."
+   "explanation": "Como 6 × 4 = 24 y 8 × 3 = 24, los números 6 y 8 son factores de 24. En cambio, 48 es un múltiplo de 24, no un factor."
   },
   "MAP-T1-023": {
    "stem": "¿Qué dos fracciones equivalen a 2/3? Elige dos.",
@@ -214,11 +214,11 @@
     "3/4",
     "6/8"
    ],
-   "explanation": "Multiplica el numerador y el denominador de 2/3 por el mismo número. Al multiplicar por 2 se obtiene 4/6 y al multiplicar por 4 se obtiene 8/12."
+   "explanation": "Multiplica el numerador y el denominador de 2/3 por el mismo número: por 2 se obtiene 4/6 y por 4 se obtiene 8/12. La fracción 6/8 es igual a 3/4, no a 2/3."
   },
   "MAP-T1-024": {
    "stem": "¿Cuántos ejes de simetría tiene un cuadrado? Escribe el número.",
-   "explanation": "El cuadrado tiene 4 ejes de simetría. Dos unen los puntos medios de lados opuestos y los otros dos son las diagonales."
+   "explanation": "Un cuadrado se dobla sobre sí mismo por 2 líneas que pasan por la mitad de lados opuestos y por sus 2 diagonales. Son 4 ejes."
   },
   "MAP-T1-025": {
    "stem": "Una jarra contiene 2 litros de jugo. ¿Cuántos mililitros son?",
@@ -248,7 +248,7 @@
     "4.7",
     "47.0"
    ],
-   "explanation": "Cuarenta y siete centésimas se escribe 0.47. El número 4.7 representa 47 décimas, diez veces más."
+   "explanation": "47 centésimas se escribe 0.47. El número 4.7 significa 47 décimas, que es diez veces más."
   },
   "MAP-T1-028": {
    "stem": "El ángulo ABC está formado por dos ángulos que no se superponen. Uno mide 35 grados y el otro, 48 grados. ¿Cuánto mide el ángulo ABC?",
@@ -258,7 +258,7 @@
     "83 grados",
     "93 grados"
    ],
-   "explanation": "Como los ángulos no se superponen, suma sus medidas. El ángulo mide 35 + 48 = 83 grados."
+   "explanation": "Cuando los ángulos no se superponen, se suman: 35 + 48 = 83 grados. 13 grados sale de restar en vez de sumar."
   },
   "MAP-T1-029": {
    "stem": "¿Cuánto es 158 ÷ 6? La letra R indica el residuo.",
@@ -268,17 +268,17 @@
     "26 R 2",
     "27 R 2"
    ],
-   "explanation": "Como 6 × 26 = 156 y 158 - 156 = 2, el resultado es 26 R 2. El residuo tiene que ser menor que 6."
+   "explanation": "6 × 26 = 156 y 158 - 156 = 2, así que el resultado es 26 R 2. Un residuo de 8 no puede ser correcto, porque es mayor que 6."
   },
   "MAP-T1-030": {
    "stem": "Van de excursión 27 estudiantes. En cada camioneta caben 6 estudiantes. ¿Cuántas camionetas hacen falta para que todos tengan asiento?",
    "options": [
-    "4 furgonetas",
-    "5 furgonetas",
-    "3 furgonetas",
-    "6 furgonetas"
+    "4 camionetas",
+    "5 camionetas",
+    "3 camionetas",
+    "6 camionetas"
    ],
-   "explanation": "En 4 camionetas caben 24 estudiantes. Para los 3 restantes hace falta una más, así que se necesitan 5 camionetas."
+   "explanation": "27 ÷ 6 = 4 R 3. Cuatro camionetas llevan a 24 estudiantes, y los 3 que sobran necesitan una camioneta más, así que son 5 camionetas."
   },
   "MAP-T1-031": {
    "stem": "Un triángulo tiene ángulos de 90, 45 y 45 grados. ¿Qué dos nombres lo describen? Elige dos.",
@@ -309,7 +309,7 @@
     "0.503, 0.35, 0.305",
     "0.305, 0.503, 0.35"
    ],
-   "explanation": "Escribe los números con tres cifras decimales y compara las milésimas. Como 305 < 350 < 503, el orden es 0.305, 0.350 y 0.503."
+   "explanation": "Escribe cada número con tres cifras decimales: 0.305, 0.350 y 0.503. Entonces 305 < 350 < 503. Un decimal más largo como 0.305 no es mayor solo porque tiene más cifras."
   },
   "MAP-T1-034": {
    "stem": "¿Cuál es el valor de 3 × (8 + 2) - 4?",
@@ -319,7 +319,7 @@
     "26",
     "30"
    ],
-   "explanation": "Primero calcula 8 + 2 = 10. Luego multiplica 3 × 10 = 30 y resta 30 - 4 = 26."
+   "explanation": "Primero resuelve el paréntesis: 8 + 2 = 10. Luego 3 × 10 = 30, y 30 - 4 = 26. Si te saltas el paréntesis, obtienes 3 × 8 + 2 - 4 = 22."
   },
   "MAP-T1-035": {
    "stem": "Una caja mide 4 cm de largo, 3 cm de ancho y 5 cm de alto. ¿Cuál es su volumen?",
@@ -329,7 +329,7 @@
     "60 centímetros cúbicos",
     "94 centímetros cúbicos"
    ],
-   "explanation": "Multiplica largo, ancho y alto. El volumen es 4 × 3 × 5 = 60 centímetros cúbicos."
+   "explanation": "El volumen es largo × ancho × alto: 4 × 3 × 5 = 60 centímetros cúbicos. 12 usa solo el largo y el ancho."
   },
   "MAP-T1-036": {
    "stem": "¿Cuánto es 1/2 + 1/3?",
@@ -339,7 +339,7 @@
     "2/5",
     "5/6"
    ],
-   "explanation": "Convierte ambas fracciones a sextos. Como 1/2 = 3/6 y 1/3 = 2/6, la suma es 5/6."
+   "explanation": "Usa sextos: 1/2 = 3/6 y 1/3 = 2/6, así que la suma es 5/6. Sumar los numeradores y los denominadores para obtener 2/5 no funciona."
   },
   "MAP-T1-037": {
    "stem": "En el plano de coordenadas, P está en (3, 5) y Q está en (3, 9). ¿Cuántas unidades los separan? Escribe el número.",
@@ -347,7 +347,7 @@
   },
   "MAP-T1-038": {
    "stem": "La sucesión A empieza en 0 y aumenta de 3 en 3. La sucesión B empieza en 0 y aumenta de 6 en 6. Cuando A llega a 12, ¿cuál es el término correspondiente de B? Escribe el número.",
-   "explanation": "Los términos de A son 0, 3, 6, 9 y 12. Los de B son 0, 6, 12, 18 y 24. Los quintos términos son 12 y 24."
+   "explanation": "La sucesión A va 0, 3, 6, 9, 12 y la sucesión B va 0, 6, 12, 18, 24. Los quintos términos son 12 y 24, y cada término de B es el doble del término de A."
   },
   "MAP-T1-039": {
    "stem": "¿Cuánto miden en total todas las cintas de 3/4 de pulgada?",
@@ -358,51 +358,51 @@
     "12 pulgadas"
    ],
    "passage": "Ana midió sus cintas y representó los resultados. Cada X representa una cinta.\n\n| Longitud (pulgadas) | Cintas |\n|---|---|\n| 1/4 | X X X |\n| 1/2 | X X |\n| 3/4 | X X X X |",
-   "explanation": "Hay 4 cintas de esa longitud. Multiplica 4 × 3/4 = 12/4, que equivale a 3 pulgadas."
+   "explanation": "Hay 4 cintas que miden 3/4 de pulgada. 4 × 3/4 = 12/4, que son 3 pulgadas. La respuesta 12 pulgadas olvida que cada parte es un cuarto."
   },
   "MAP-T1-040": {
-   "stem": "Ana usa 3/4 de taza de harina por tanda de panecillos. ¿Cuántas tazas necesita para 4 tandas? Escribe el número.",
-   "explanation": "Multiplica 4 × 3/4 = 12/4. Al simplificar obtienes 3 tazas."
+   "stem": "Ana usa 3/4 de taza de harina por cada tanda de panquecitos. ¿Cuántas tazas necesita para 4 tandas? Escribe el número.",
+   "explanation": "4 × 3/4 = 12/4, y 12/4 = 3. Necesita 3 tazas."
   },
   "MAP-T1-041": {
-   "stem": "Maya estaba tan «hambrienta» después de entrenar que se comió dos sándwiches. ¿Qué significa «hambrienta»?",
+   "stem": "Lee la oración. Maya estaba tan «famélica» después de su práctica de fútbol que se comió dos sándwiches. ¿Qué significa «famélica»?",
    "options": [
     "Con mucha hambre",
     "Muy cansada",
     "Muy contenta",
     "Muy enferma"
    ],
-   "explanation": "Que Maya se comiera dos sándwiches indica que tenía mucha hambre."
+   "explanation": "Maya se comió dos sándwiches, lo que es una pista de que tenía mucha hambre. Estar cansada no la haría comer tanto."
   },
   "MAP-T1-042": {
    "stem": "¿Cuál es la lección de la fábula?",
    "options": [
     "Las ardillas son más rápidas que los caracoles",
     "El invierno es la temporada más fría",
-    "Los ritmos de trabajo de alta velocidad",
+    "Trabajar con constancia es mejor que apresurarse",
     "Las bellotas son la mejor comida invernal"
    ],
-   "explanation": "La ardilla se precipita y deja caer las bellotas, mientras que el caracol lleva uno a la vez y termina con más. La ardilla es más rápida, pero eso es un detalle, no la lección."
+   "explanation": "La ardilla se apresura y deja caer bellotas, mientras que el caracol lleva una a la vez y termina con más. La ardilla es más rápida, pero eso es un detalle, no la lección."
   },
   "MAP-T1-043": {
    "stem": "¿Cuál es la idea principal de «El asombroso pulpo»?",
    "options": [
-    "Un pulpo puede picar tinta oscura",
+    "Un pulpo puede lanzar tinta oscura",
     "El océano es el hogar de muchos animales",
-    "Los octapús tienen características inusuales",
+    "Los pulpos tienen características poco comunes",
     "Un pulpo tiene ocho brazos largos"
    ],
-   "explanation": "Todo el artículo enumera cosas inusuales sobre el pulpo, como tres corazones, sin huesos y cambios de color. La tinta de la toma es uno de esos detalles, no la idea principal."
+   "explanation": "Todo el artículo enumera cosas poco comunes del pulpo, como que tiene tres corazones, que no tiene huesos y que cambia de color. Lanzar tinta es uno de esos detalles, no la idea principal."
   },
   "MAP-T1-044": {
-   "stem": "Leo tuvo que «releer» las instrucciones para entenderlas. ¿Qué significa «releer»?",
+   "stem": "Lee la oración. Leo tuvo que «releer» las instrucciones para entenderlas. ¿Qué significa «releer»?",
    "options": [
     "Leer antes",
     "No leer",
     "Volver a leer",
     "Leer mal"
    ],
-   "explanation": "El prefijo «re-» indica que se repite la acción de leer."
+   "explanation": "El prefijo «re-» significa «de nuevo», así que «releer» es volver a leer. El prefijo «pre-» significaría «antes»."
   },
   "MAP-T1-045": {
    "stem": "¿Qué par de palabras del poema riman?",
@@ -412,27 +412,27 @@
     "Balde y gotea",
     "Ojos y manta"
    ],
-   "explanation": "«Anochecer» y «caer» terminan con el mismo sonido. «Techo» y «tambor» empiezan con el mismo sonido, pero no riman."
+   "explanation": "«Anochecer» y «caer» terminan con el mismo sonido, así que riman. «Techo» y «tambor» empiezan con el mismo sonido, pero no riman."
   },
   "MAP-T1-046": {
-   "stem": "¿Qué debe hacer un lector justo después de deslizar el frijol en la taza?",
+   "stem": "¿Qué debe hacer el lector justo después de deslizar el frijol dentro del vaso?",
    "options": [
-    "Pon la taza en una ventana soleada",
-    "Dobla una toalla de papel en la taza",
-    "Revise la taza para una sesión verde",
-    "Vierta un poco de agua en la taza"
+    "Poner el vaso en una ventana soleada",
+    "Doblar una toalla de papel dentro del vaso",
+    "Revisar si hay un brote verde en el vaso",
+    "Verter un poco de agua en el vaso"
    ],
-   "explanation": "Paso 3, derramando agua en la taza, viene justo después del paso 2. Doblar la toalla de papel ocurre antes de que el frijol entre."
+   "explanation": "El paso 3, verter agua en el vaso, viene justo después del paso 2. La toalla de papel se dobla antes de meter el frijol."
   },
   "MAP-T1-047": {
-   "stem": "La vieja linterna era «inservible» porque no tenía pilas. ¿Qué significa «inservible»?",
+   "stem": "Lee la oración. La vieja linterna era «inservible» porque no tenía pilas. ¿Qué significa «inservible»?",
    "options": [
     "Que se ha usado demasiado",
     "Que no sirve",
     "Que sirve para muchas cosas",
     "Que se ha vuelto a usar"
    ],
-   "explanation": "Sin pilas, la linterna no puede alumbrar. El prefijo «in-» niega que algo sirva."
+   "explanation": "El prefijo «in-» significa «no», así que «inservible» es algo que no sirve. «Que sirve para muchas cosas» sería lo contrario."
   },
   "MAP-T1-048": {
    "stem": "¿Qué parte de la escena es una indicación para los actores?",
@@ -445,24 +445,24 @@
    "explanation": "Las indicaciones escénicas van entre paréntesis y explican cómo deben actuar los personajes. Las demás opciones son frases que dicen en voz alta."
   },
   "MAP-T1-049": {
-   "stem": "¿Cómo ayudó a los hermanos Wright tener un taller de bicicletas?",
+   "stem": "¿Cómo ayudó a los hermanos Wright tener una tienda de bicicletas?",
    "options": [
-    "Pagó por un viaje a Ohio",
-    "Les enseñó a volar los gliders",
+    "Les pagó un viaje a Ohio",
+    "Les enseñó a volar planeadores",
     "Los ayudó a diseñar un avión",
     "Les dio un lugar para aterrizar"
    ],
-   "explanation": "El artículo dice que los hermanos usaron lo que sabían sobre la construcción de bicicletas para diseñar su máquina voladora. Aprendieron sobre volar con pruebas de deslizadores, no de la tienda."
+   "explanation": "El artículo dice que los hermanos usaron lo que sabían sobre la construcción de bicicletas para diseñar su máquina voladora. Aprendieron a volar probando planeadores, no en la tienda."
   },
   "MAP-T1-050": {
-   "stem": "El lanzador tiró la pelota y Sam levantó el «bate». ¿Qué significa «bate» en esta oración?",
+   "stem": "Lee la oración. El lanzador tiró la pelota y Sam hizo un swing con el «bate». ¿Qué significa «bate» en esta oración?",
    "options": [
     "Un animal volador",
     "Mezcla los ingredientes",
     "Un ruido fuerte",
     "Un palo para golpear la pelota"
    ],
-   "explanation": "El lanzador y la pelota indican que se trata de un partido de béisbol. El bate es el palo con el que se golpea la pelota."
+   "explanation": "Sam lo movió para pegarle a una pelota, así que el bate es un palo para golpear. «Bate» también puede venir del verbo «batir», como al mezclar ingredientes, pero ese significado no encaja aquí."
   },
   "MAP-T1-051": {
    "stem": "La palabra «telescopio» contiene la raíz griega «tele». ¿Qué significa «tele»?",
@@ -472,17 +472,17 @@
     "Lejos",
     "Escribir"
    ],
-   "explanation": "Un telescopio permite observar objetos que están lejos."
+   "explanation": "Un telescopio te ayuda a ver cosas que están lejos, y la raíz «tele» significa lejos. «Grafo» es la raíz que significa escribir."
   },
   "MAP-T1-052": {
    "stem": "¿Qué palabra describe mejor a Jaylen?",
    "options": [
-    "Olvídalo",
+    "Olvidadizo",
     "Generoso",
-    "Jefe",
-    "Tímida"
+    "Mandón",
+    "Tímido"
    ],
-   "explanation": "Jaylen le da su paraguas a Ana para que se quede seca, lo que es una cosa generosa que hacer. Él no olvida nada; él toma una decisión."
+   "explanation": "Jaylen le da su paraguas a Ana para que ella no se moje, lo cual es un gesto generoso. No se olvida de nada: toma una decisión."
   },
   "MAP-T1-053": {
    "stem": "¿Cuál es la idea principal del artículo?",
@@ -492,7 +492,7 @@
     "En las montañas de México crecen abetos",
     "La mayoría de las mariposas viven solo unas semanas"
    ],
-   "explanation": "El artículo describe el largo viaje de las monarcas y termina explicando cómo podemos ayudarlas. El algodoncillo es un detalle importante, pero solo aparece en una parte del artículo."
+   "explanation": "El artículo habla del largo viaje de las monarcas y termina diciendo cómo las personas pueden ayudarlas. El algodoncillo es un detalle importante, pero no es de lo que trata todo el artículo."
   },
   "MAP-T1-054": {
    "stem": "Según el artículo, ¿por qué vuelan las monarcas al sur en otoño?",
@@ -522,10 +522,10 @@
     "Para contar qué distancia pueden volar las monarcas",
     "Para mostrar cómo pueden ayudar los lectores"
    ],
-   "explanation": "El último apartado explica que plantar algodoncillo ayuda a las monarcas a encontrar lugares donde descansar y poner huevos. La distancia que recorren se menciona en el primer apartado."
+   "explanation": "El último apartado cuenta cómo plantar algodoncillo les da a las monarcas lugares donde descansar y poner huevos, así que los lectores aprenden cómo pueden ayudar. La distancia que vuelan las monarcas se dice en el primer apartado."
   },
   "MAP-T1-057": {
-   "stem": "Los excursionistas estaban «agotados» tras subir la cuesta durante todo el día. ¿Qué dos palabras tienen un significado parecido a «agotados»? Elige dos.",
+   "stem": "Lee la oración. Los excursionistas estaban «agotados» tras subir la cuesta durante todo el día. ¿Qué dos palabras tienen un significado parecido a «agotados»? Elige dos.",
    "options": [
     "Cansados",
     "Impacientes",
@@ -533,7 +533,7 @@
     "Alegres",
     "Perdidos"
    ],
-   "explanation": "«Cansados» y «exhaustos» indican que los excursionistas tenían poca energía después de la subida."
+   "explanation": "Subir una cuesta empinada todo el día deja a las personas cansadas y exhaustas. «Impacientes» y «alegres» describen a personas llenas de energía."
   },
   "MAP-T1-058": {
    "stem": "¿Cuándo y dónde tiene lugar la historia?",
@@ -543,7 +543,7 @@
     "Un campo de nieve en invierno",
     "Un parque verde en primavera"
    ],
-   "explanation": "La historia cuenta de un campo congelado, nieve profunda y árboles desnudos, que suceden en invierno. El fuerte se construye fuera, no en un gimnasio."
+   "explanation": "La historia habla de un campo congelado, nieve profunda y árboles sin hojas, cosas propias del invierno. El fuerte se construye afuera, no en un gimnasio."
   },
   "MAP-T1-059": {
    "stem": "¿Por qué aparece en negrita la palabra «evaporación» en el artículo?",
@@ -553,128 +553,128 @@
     "Es el título del artículo.",
     "Es una palabra inventada por el autor."
    ],
-   "explanation": "La negrita destaca las palabras clave que conviene aprender. La evaporación es el paso del agua líquida a gas."
+   "explanation": "Los autores usan la negrita para señalar las palabras clave que los lectores deben aprender. «Evaporación» es la palabra científica para el agua que pasa al aire en forma de gas."
   },
   "MAP-T1-060": {
-   "stem": "El cachorro era «tímido» y se escondía detrás del sofá cuando llegaban visitas. ¿Qué palabra tiene un significado parecido a «tímido»?",
+   "stem": "Lee la oración. El cachorro era «tímido» y se escondía detrás del sofá cuando llegaban visitas. ¿Qué palabra tiene un significado parecido a «tímido»?",
    "options": [
     "Valiente",
     "Hambriento",
     "Somnoliento",
     "Vergonzoso"
    ],
-   "explanation": "El cachorro se esconde de las visitas por timidez. «Vergonzoso» puede describir a quien siente vergüenza con facilidad."
+   "explanation": "El cachorro se escondía de las visitas, así que era vergonzoso. «Valiente» significa lo contrario de «tímido»."
   },
   "MAP-T1-061": {
    "stem": "¿Qué lección aprende Mia en la historia?",
    "options": [
-    "Las cosas buenas pueden tomar tiempo",
-    "Los jardines necesitan mucho sol",
-    "Los amigos siempre saben lo mejor",
-    "Los gráficos te ayudan a contar días"
+    "Las cosas buenas pueden tardar en llegar",
+    "Los huertos necesitan mucho sol",
+    "Los amigos siempre saben qué es lo mejor",
+    "Las tablas ayudan a contar los días"
    ],
-   "explanation": "Mia quiere que sus semillas crezcan de inmediato, pero ella aprende que debe esperar. El sol también importa, pero la lección de la historia es sobre ser paciente."
+   "explanation": "Mia quiere que sus semillas crezcan de inmediato, pero aprende que debe esperar. El sol también importa, pero la lección de la historia es tener paciencia."
   },
   "MAP-T1-062": {
    "stem": "¿Cómo se siente Mia en el cuarto día de espera?",
    "options": [
-    "Orgulloso de su parche de frijoles tibios",
-    "Calma y esperanzadora",
-    "Frustrado e impaciente",
-    "Temido del jardín"
+    "Orgullosa de su parcela de frijoles bien cuidada",
+    "Tranquila y esperanzada",
+    "Frustrada e impaciente",
+    "Con miedo del huerto"
    ],
-   "explanation": "Mia vuelve a clase y dice que sus semillas están rotas. Esas acciones muestran que está frustrada y no quiere esperar."
+   "explanation": "Mia vuelve a clase pisando fuerte y dice que sus semillas están dañadas. Esas acciones muestran que está frustrada y no quiere esperar."
   },
   "MAP-T1-063": {
-   "stem": "¿Qué hace Mia para evitar desenterrar las semillas?",
+   "stem": "¿Qué hace Mia para no desenterrar las semillas?",
    "options": [
-    "Ella pide a Theo que los desenterra",
-    "Ella guarda un gráfico diario",
+    "Le pide a Theo que las desentierre",
+    "Lleva una tabla diaria",
     "Planta semillas de girasol",
-    "Ella mueve su parche al sol"
+    "Cambia sus plantas a un lugar con sol"
    ],
-   "explanation": "Mia dibuja un gráfico y lo marca cada día cuando se regalan. Su hermanito planta las semillas de girasol, no Mia."
+   "explanation": "Mia dibuja una tabla y la marca cada día cuando riega. Es su hermanito quien planta las semillas de girasol, no Mia."
   },
   "MAP-T1-064": {
-   "stem": "¿Por qué es la última parte de la historia, sobre el hermano pequeño de Mia, importante?",
+   "stem": "¿Por qué es importante la última parte de la historia, la del hermanito de Mia?",
    "options": [
     "Muestra que los girasoles crecen rápido",
-    "Dice cómo Mia conoció a Theo",
+    "Cuenta cómo Mia conoció a Theo",
     "Explica cómo plantar frijoles",
     "Muestra lo que Mia aprendió"
    ],
-   "explanation": "Mia repite las palabras de su maestro a su hermano, así que el final muestra que ahora entiende la lección. Nada en esa parte dice que los girasoles crecen rápido."
+   "explanation": "Mia le repite a su hermano las palabras de su maestra, así que el final muestra que ahora entiende la lección. Nada en esa parte dice que los girasoles crezcan rápido."
   },
   "MAP-T1-065": {
    "stem": "¿Por qué se vuelven amarillas y anaranjadas muchas hojas en otoño?",
    "options": [
-    "Las hojas tienen más luz solar",
+    "Las hojas reciben más luz del sol",
     "El color verde se desvanece",
-    "El árbol hace más comida",
+    "El árbol produce más alimento",
     "Las hojas caen al suelo"
    ],
-   "explanation": "Cuando los árboles dejan de hacer clorofila, las verdes se desvanecen y los colores ocultos amarillos y naranjas muestran. Las hojas caen después de cambiar de color, por lo que caer no es la causa."
+   "explanation": "Cuando los árboles dejan de producir clorofila, el verde se desvanece y se ven los colores amarillos y anaranjados que estaban escondidos. Las hojas caen después de cambiar de color, así que la caída no es la causa."
   },
   "MAP-T1-066": {
-   "stem": "La hermana pequeña de Kenji estuvo «tan atareada como una abeja» toda la mañana en el jardín. ¿Qué nos dice esta comparación?",
+   "stem": "Lee la oración. La hermana pequeña de Kenji estuvo «tan atareada como una abeja» toda la mañana en el jardín. ¿Qué nos dice esta comparación?",
    "options": [
     "Le daban miedo las abejas.",
     "Trabajó sin parar.",
     "Tarareó una canción en voz alta.",
     "Descansó a la sombra."
    ],
-   "explanation": "La comparación con una abeja destaca que la niña estuvo ocupada toda la mañana."
+   "explanation": "Las abejas siempre se están moviendo y trabajando, así que la comparación significa que ella trabajó sin parar. No significa que estuviera cerca de abejas de verdad."
   },
   "MAP-T1-067": {
    "stem": "¿Por qué el abuelo Lee va al lago tan temprano?",
    "options": [
     "Disfruta del amanecer tranquilo",
-    "Él quiere pescar muchos peces",
-    "Necesita comprar un té",
+    "Quiere pescar muchos peces",
+    "Necesita comprar té",
     "Quiere despertar a los pájaros"
    ],
-   "explanation": "El abuelo dice que el amanecer es la hora más tranquila de la semana. Él deja ir a la mayoría de los peces, así que capturar peces no es su razón."
+   "explanation": "El abuelo dice que el amanecer es la hora más tranquila de la semana. Suelta casi todos los peces, así que pescar no es su motivo."
   },
   "MAP-T1-068": {
-   "stem": "¿Cuál es el propósito principal de «Necesitamos un carril para bicicletas en la calle Elm»?",
+   "stem": "¿Cuál es el propósito principal del autor al escribir «Necesitamos un carril para bicicletas en la calle Elm»?",
    "options": [
-    "Para convencer al pueblo de que agregue un carril de bicicletas",
-    "Para explicar cómo montar una bicicleta de forma segura",
-    "Para describir los camiones en la calle Elm",
-    "Para contar una historia sobre una carrera de bicicletas de escuela"
+    "Convencer al pueblo de que agregue un carril para bicicletas",
+    "Explicar cómo andar en bicicleta de forma segura",
+    "Describir los camiones de la calle Elm",
+    "Contar una historia sobre una carrera escolar de bicicletas"
    ],
-   "explanation": "El autor dice que la ciudad debe pintar un carril de bicicletas y da razones, por lo que el propósito es persuadir. El artículo no enseña cómo montar una bicicleta."
+   "explanation": "El autor dice que el pueblo debe pintar un carril para bicicletas y da razones, así que el propósito es persuadir. El artículo no enseña a andar en bicicleta."
   },
   "MAP-T1-069": {
-   "stem": "Ava practicó las palabras del dictado todas las noches. Cuando llegó el examen, fue «pan comido». ¿Qué significa «pan comido» aquí?",
+   "stem": "Lee las oraciones. Ava practicó las palabras del dictado todas las noches. Cuando llegó el examen, fue «pan comido». ¿Qué significa «pan comido» aquí?",
    "options": [
     "Muy fácil",
     "Muy dulce",
     "Muy largo",
     "Muy desordenado"
    ],
-   "explanation": "«Pan comido» describe algo fácil de hacer. Ava se había preparado bien para el examen."
+   "explanation": "Ava estudió mucho, así que el examen le pareció muy fácil. La expresión no habla de pan de verdad, así que «muy dulce» no corresponde."
   },
   "MAP-T1-070": {
-   "stem": "La caja de almohadas era «ligera», así que Omar la llevó sin ayuda. Según el diccionario, ¿qué significa «ligera» en esta oración?",
+   "stem": "Lee la entrada del diccionario y esta oración: La caja de almohadas era «ligera», así que Omar la llevó sin ayuda. ¿Qué significado de «ligera» se usa en la oración?",
    "options": [
     "Rápida",
     "Poco intensa",
     "De poco peso",
     "Poco profunda"
    ],
-   "explanation": "Omar pudo cargar la caja sin ayuda porque pesaba poco.",
-   "passage": "**Ligero, ligera**\n\n1. Que pesa poco. 2. Que se mueve con rapidez. 3. De poca intensidad. 4. Superficial o poco profundo."
+   "explanation": "Omar pudo cargar la caja sin ayuda porque no pesaba mucho. Algo de poca intensidad no haría que una caja fuera fácil de cargar.",
+   "passage": "**Ligero, ligera**\n\n(adjetivo) 1. Que pesa poco. 2. Que se mueve con rapidez. 3. De poca intensidad. 4. Superficial o poco profundo."
   },
   "MAP-T1-071": {
-   "stem": "¿Qué hace Rosa justo después de que exprime los limones?",
+   "stem": "¿Qué hace Rosa justo después de exprimir los limones?",
    "options": [
-    "Ella le pregunta a su padre",
-    "Ella hace una señal",
-    "Vende cada taza",
-    "Ella ve al equipo de fútbol"
+    "Le pregunta a su papá",
+    "Hace un letrero",
+    "Vende todos los vasos",
+    "Ve al equipo de fútbol"
    ],
-   "explanation": "La palabra Luego muestra que hacer la señal viene después. Preguntando a su padre sucede antes de que ella exprime los limones."
+   "explanation": "La palabra «Luego» muestra que hacer el letrero es lo que sigue. Rosa le pregunta a su papá antes de exprimir los limones."
   },
   "MAP-T1-072": {
    "stem": "¿Cómo organiza el autor la información en «Ranas y sapos»?",
@@ -687,75 +687,75 @@
    "explanation": "El autor explica en qué se parecen las ranas y los sapos y luego en qué se diferencian. Es una estructura de comparación y contraste."
   },
   "MAP-T1-073": {
-   "stem": "Aquella fría mañana de invierno, el lago helado era «una lámina de cristal». ¿Qué nos dice esta metáfora sobre el lago?",
+   "stem": "Lee la oración. Aquella fría mañana de invierno, el lago helado era «una lámina de cristal». ¿Qué nos dice esta metáfora sobre el lago?",
    "options": [
     "Estaba cubierto de papel.",
     "Su superficie era lisa y resbaladiza.",
     "Estaba roto en pedazos.",
     "Estaba hecho de cristal de verdad."
    ],
-   "explanation": "La metáfora compara la superficie del hielo con una lámina lisa de cristal."
+   "explanation": "La metáfora compara el hielo con el cristal para mostrar que era liso y resbaladizo. El lago no era de cristal de verdad."
   },
   "MAP-T1-074": {
    "stem": "¿Quién está contando esta historia?",
    "options": [
-    "El entrenador de natación",
+    "La entrenadora de natación",
     "Un padre en las gradas",
     "Un narrador fuera de la historia",
     "Un nadador en la carrera"
    ],
-   "explanation": "Las palabras que yo y mi show que un personaje en la historia lo está contando, y ese personaje nada en la carrera. El entrenador se habla, no se cuenta."
+   "explanation": "Palabras como «me» y «mis» muestran que un personaje de la historia la está contando, y ese personaje nada en la carrera. De la entrenadora se habla, pero ella no cuenta la historia."
   },
   "MAP-T1-075": {
-   "stem": "¿Qué dos detalles apoyan la idea de que los camellos son adecuados al desierto? Elige dos.",
+   "stem": "¿Qué dos detalles apoyan la idea de que los camellos están bien adaptados al desierto? Elige dos.",
    "options": [
-    "Los pies anchos no se hunden en la arena",
-    "Mucha gente piensa que los humps aguantan",
-    "Los zapatos de nieve ayudan a la gente a caminar sobre la nieve",
-    "Los desiertos son lugares calientes y secos",
-    "Las pestañas largas mantienen la arena fuera"
+    "Sus patas anchas no se hunden en la arena",
+    "Mucha gente piensa que las jorobas guardan agua",
+    "Las raquetas de nieve ayudan a la gente a caminar sobre la nieve",
+    "Los desiertos son lugares calurosos y secos",
+    "Sus pestañas largas impiden que entre la arena"
    ],
-   "explanation": "Las pestañas que bloquean la arena y los pies que permanecen encima de la arena ayudan a los camellos a vivir en el desierto. La frase de la nieve es una comparación, no un hecho sobre los camellos."
+   "explanation": "Las pestañas que bloquean la arena y las patas que no se hunden en ella ayudan a los camellos a vivir en el desierto. La frase sobre las raquetas de nieve es una comparación, no un dato sobre los camellos."
   },
   "MAP-T1-076": {
-   "stem": "Tras la larga carrera, Jamal estaba tan cansado que apenas podía ___ hasta la mesa del agua. ¿Qué expresión indica que avanzaba despacio y con mucho esfuerzo?",
+   "stem": "Lee la oración. Tras la larga carrera, Jamal estaba tan cansado que apenas podía ___ hasta la mesa del agua. ¿Qué expresión indica que avanzaba despacio y con mucho esfuerzo?",
    "options": [
     "Salir disparado",
     "Dar saltos",
     "Marchar con firmeza",
     "Arrastrar los pies"
    ],
-   "explanation": "«Arrastrar los pies» indica que le costaba levantar los pies para avanzar."
+   "explanation": "«Arrastrar los pies» significa caminar despacio y con pasos pesados, como un corredor cansado. «Salir disparado» significa moverse rápido, y eso no encaja."
   },
   "MAP-T1-077": {
-   "stem": "¿Cómo es diferente Luis de Ben?",
+   "stem": "¿En qué se diferencia Luis de Ben?",
    "options": [
     "Luis construye una torre más alta",
     "Luis gana por construir rápido",
     "Luis es más cuidadoso",
     "Luis choca con la mesa"
    ],
-   "explanation": "Luis prueba cada bloque antes de añadir el siguiente, por lo que es más cuidadoso que Ben. Ben es el que construye rápido, y la Sra. Park golpea la mesa."
+   "explanation": "Luis prueba cada bloque antes de poner el siguiente, así que es más cuidadoso que Ben. Ben es el que construye rápido, y la Srta. Park es la que choca con la mesa."
   },
   "MAP-T1-078": {
    "stem": "¿Qué información aparece solo en el texto 2?",
    "options": [
-    "Donde las tortugas ponen huevos",
-    "Cuando las tortugas bebés se eclosionan",
-    "Cómo la gente protege las tortugas bebé",
-    "Donde las tortugas pasan sus vidas"
+    "Dónde ponen los huevos las hembras",
+    "Cuándo salen del cascarón las tortuguitas",
+    "Cómo protege la gente a las crías de tortuga",
+    "Dónde pasan su vida las tortugas"
    ],
-   "explanation": "Sólo el texto 2 dice sobre apagar las luces y colocar cercas alrededor de los nidos. Texto 1 dice dónde las tortugas ponen huevos y cuando los bebés se detienen."
+   "explanation": "Solo el texto 2 habla de apagar las luces y de poner cercas alrededor de los nidos. El texto 1 dice dónde ponen los huevos las tortugas y cuándo nacen las crías."
   },
   "MAP-T1-079": {
-   "stem": "«Transportar», «exportar» y «portátil» comparten la raíz latina «port». ¿Qué significa esa raíz?",
+   "stem": "«Transportar», «exportar» y «portátil» comparten la raíz latina «port». ¿Qué es lo más probable que signifique esa raíz?",
    "options": [
     "Ver",
     "Oír",
     "Llevar",
     "Escribir"
    ],
-   "explanation": "Transportar es llevar algo de un lugar a otro. Algo portátil se puede llevar con facilidad."
+   "explanation": "Una radio portátil es una que puedes llevar contigo, y transportar es llevar algo de un lugar a otro. «Vis» es la raíz que significa ver."
   },
   "MAP-T1-080": {
    "stem": "Maria is writing about how to make a jar garden. Which sentence would be the best topic sentence to come before sentence 1?",
@@ -1166,7 +1166,7 @@
     "2,650",
     "2,700"
    ],
-   "explanation": "La cifra de las unidades es 7, que es mayor o igual que 5. Se redondea hacia arriba, de 2,640 a 2,650."
+   "explanation": "La cifra de las unidades es 7, que es 5 o más, así que 2,640 se redondea hacia arriba a 2,650. 2,600 es la centena más cercana, no la decena."
   },
   "MAP-T2-002": {
    "stem": "En un reloj, la aguja de las horas acaba de pasar el 9 y la de los minutos apunta al 4. ¿Qué hora es?",
@@ -1176,7 +1176,7 @@
     "8:20",
     "9:20"
    ],
-   "explanation": "El minutero apunta al 4, lo que significa que han pasado 4 × 5 = 20 minutos. Como la aguja de las horas acaba de pasar el 9, son las 9:20."
+   "explanation": "El minutero en el 4 significa 4 × 5 = 20 minutos. La aguja de las horas, que acaba de pasar el 9, significa que la hora es 9. Así que son las 9:20."
   },
   "MAP-T2-003": {
    "stem": "¿Qué operación representa el reparto de 18 lápices en partes iguales entre 3 amigos?",
@@ -1186,7 +1186,7 @@
     "18 × 3 = 54",
     "18 + 3 = 21"
    ],
-   "explanation": "Para repartir en partes iguales se divide. Cada uno recibe 18 ÷ 3 = 6 lápices."
+   "explanation": "Repartir en partes iguales es dividir: 18 ÷ 3 = 6 lápices para cada uno. Las otras operaciones son correctas, pero no representan un reparto."
   },
   "MAP-T2-004": {
    "stem": "¿Qué figura tiene exactamente 3 lados y 3 ángulos?",
@@ -1196,7 +1196,7 @@
     "Hexágono",
     "Triángulo"
    ],
-   "explanation": "Un triángulo tiene 3 lados y 3 ángulos. El prefijo «tri-» significa tres."
+   "explanation": "«Tri» significa tres, y un triángulo tiene 3 lados y 3 ángulos. Un cuadrado tiene 4 de cada uno."
   },
   "MAP-T2-005": {
    "stem": "Omar tiene 832 calcomanías y le regala 457 a su hermana. ¿Cuántas le quedan?",
@@ -1206,7 +1206,7 @@
     "485 calcomanías",
     "1,289 calcomanías"
    ],
-   "explanation": "Para saber cuántas le quedan, resta las que regaló. El resultado es 832 - 457 = 375."
+   "explanation": "832 - 457 = 375. Restar la cifra menor de la mayor en cada posición da 425, que es un error común."
   },
   "MAP-T2-006": {
    "stem": "¿Cuál es la mejor estimación para la masa de un lápiz?",
@@ -1216,10 +1216,10 @@
     "5 gramos",
     "500 gramos"
    ],
-   "explanation": "Un lápiz pesa muy poco, casi lo mismo que unos cuantos clips. Por eso, 5 gramos es la estimación más razonable."
+   "explanation": "Un lápiz pesa muy poco, casi lo mismo que unos cuantos clips, así que 5 gramos es lo adecuado. 5 kilogramos pesan tanto como una bolsa grande de harina."
   },
   "MAP-T2-007": {
-   "stem": "¿Qué número sigue en la sucesión 5, 9, 13, 17?",
+   "stem": "La sucesión 5, 9, 13, 17 continúa. ¿Qué número sigue?",
    "options": [
     "20",
     "21",
@@ -1236,15 +1236,15 @@
     "3/4",
     "4/3"
    ],
-   "explanation": "Cada parte vale 1/4. Como el punto está a 3 partes del 0, representa 3/4."
+   "explanation": "Cada parte es 1/4, y el punto está a 3 partes del 0, así que representa 3/4. Si usas la cantidad de marcas como denominador, obtienes 3/5 por error."
   },
   "MAP-T2-009": {
    "stem": "Un rectángulo está cubierto de cuadrados unitarios sin espacios ni superposiciones. Hay 3 filas de 8 cuadrados cada una. ¿Cuál es el área en unidades cuadradas? Escribe el número.",
-   "explanation": "Cada fila tiene 8 cuadrados. En 3 filas hay 3 × 8 = 24 cuadrados, así que el área es de 24 unidades cuadradas."
+   "explanation": "Cuenta los cuadrados por filas: 3 filas de 8 son 3 × 8 = 24 unidades cuadradas."
   },
   "MAP-T2-010": {
    "stem": "Kai tenía algunas conchas de mar. Encontró 9 más y ahora tiene 23. ¿Cuántas tenía al principio? Escribe el número.",
-   "explanation": "Resta las 9 conchas que encontró del total actual. Al principio tenía 23 - 9 = 14 conchas."
+   "explanation": "Algo + 9 = 23, así que resta: 23 - 9 = 14 conchas."
   },
   "MAP-T2-011": {
    "stem": "Las rectas AB y CD se cruzan formando cuatro ángulos rectos. ¿Qué tipo de rectas son?",
@@ -1264,7 +1264,7 @@
     "400,000",
     "4,000,000"
    ],
-   "explanation": "El 2 ocupa la posición de los millones y el 4, la de las centenas de millar. Por eso, el 4 representa 400,000."
+   "explanation": "Leyendo desde la izquierda, el 2 está en la posición de los millones y el 4 en la de las centenas de millar, así que vale 400,000."
   },
   "MAP-T2-013": {
    "stem": "¿Cuántas tazas hay en 3 cuartos de galón?",
@@ -1274,7 +1274,7 @@
     "12 tazas",
     "24 tazas"
    ],
-   "explanation": "Un cuarto de galón equivale a 4 tazas, así que 3 cuartos equivalen a 3 × 4 = 12 tazas."
+   "explanation": "Un cuarto de galón son 4 tazas, así que 3 cuartos son 3 × 4 = 12 tazas. 6 tazas sería usar 2 tazas por cuarto, que es una pinta."
   },
   "MAP-T2-014": {
    "stem": "En una granja se empacan 1,235 huevos al día. ¿Cuántos huevos se empacan en 7 días?",
@@ -1294,7 +1294,7 @@
     "21 sellos",
     "3 sellos"
    ],
-   "explanation": "El cuádruple significa cuatro veces la cantidad. Multiplica 4 × 7 = 28 sellos."
+   "explanation": "«El cuádruple» significa que hay que multiplicar: 4 × 7 = 28 sellos. Sumar 4 + 7 = 11 es un error común."
   },
   "MAP-T2-016": {
    "stem": "Un rectángulo tiene un perímetro de 30 pulgadas. Su longitud es de 9 pulgadas. ¿Cuál es su ancho?",
@@ -1304,7 +1304,7 @@
     "12 pulgadas",
     "21 pulgadas"
    ],
-   "explanation": "El largo más el ancho es la mitad del perímetro. Calcula 30 ÷ 2 = 15 y resta el largo. El ancho mide 15 - 9 = 6 pulgadas."
+   "explanation": "El largo más el ancho es la mitad del perímetro: 30 ÷ 2 = 15. Luego 15 - 9 = 6 pulgadas. 12 pulgadas son los dos anchos juntos, así que un ancho es la mitad de 12."
   },
   "MAP-T2-017": {
    "stem": "¿Cuántas caras tiene un prisma rectangular?",
@@ -1314,7 +1314,7 @@
     "8 caras",
     "12 caras"
    ],
-   "explanation": "Un prisma rectangular, como una caja de zapatos, tiene una cara superior, una inferior y 4 laterales. En total tiene 6 caras."
+   "explanation": "Un prisma rectangular, como una caja de zapatos, tiene una cara superior, una inferior y 4 laterales, o sea, 6 caras. Tiene 8 vértices y 12 aristas."
   },
   "MAP-T2-018": {
    "stem": "¿Qué fracción es mayor que 1/2?",
@@ -1324,7 +1324,7 @@
     "3/7",
     "5/8"
    ],
-   "explanation": "La mitad de 8 es 4. Como 5/8 es mayor que 4/8, también es mayor que 1/2."
+   "explanation": "La mitad de 8 es 4, y 5/8 tiene más de 4 octavos, así que es mayor que 1/2. La fracción 3/7 es un poco menos de la mitad, porque la mitad de 7 es 3.5."
   },
   "MAP-T2-019": {
    "stem": "¿Qué dos números son múltiplos de 7? Elige dos.",
@@ -1335,7 +1335,7 @@
     "47",
     "63"
    ],
-   "explanation": "Los productos 7 × 6 = 42 y 7 × 9 = 63 muestran los dos múltiplos. No basta con que un número tenga la cifra 7."
+   "explanation": "7 × 6 = 42 y 7 × 9 = 63. Los números como 27, 47 y 17 tienen un 7, pero no se pueden dividir exactamente entre 7."
   },
   "MAP-T2-020": {
    "stem": "Un panadero reparte 744 panecillos en bolsas de 6. ¿Cuántas bolsas llena? Escribe el número.",
@@ -1369,7 +1369,7 @@
     "8 centésimas",
     "8 milésimas"
    ],
-   "explanation": "La primera posición después del punto decimal corresponde a las décimas y la segunda a las centésimas. El 8 está en la segunda posición."
+   "explanation": "La primera posición después del punto decimal son las décimas y la siguiente, las centésimas. El 8 está en la posición de las centésimas."
   },
   "MAP-T2-024": {
    "stem": "Partes de (0, 0) en el plano de coordenadas y avanzas 4 unidades a la derecha y 2 hacia arriba. ¿A qué punto llegas?",
@@ -1379,7 +1379,7 @@
     "(4, 2)",
     "(6, 0)"
    ],
-   "explanation": "La primera coordenada indica cuánto avanzas hacia la derecha y la segunda cuánto subes. Llegas al punto (4, 2)."
+   "explanation": "La primera coordenada indica cuánto avanzas hacia la derecha y la segunda cuánto subes, así que el punto es (4, 2). En (2, 4) el orden está invertido."
   },
   "MAP-T2-025": {
    "stem": "Un patio en forma de L está hecho de dos rectángulos que no se superponen. Uno mide 6 pies por 4 pies y el otro mide 3 pies por 2 pies. ¿Cuál es el área total del patio?",
@@ -1389,7 +1389,7 @@
     "30 pies cuadrados",
     "36 pies cuadrados"
    ],
-   "explanation": "Calcula las áreas de los rectángulos, 6 × 4 = 24 y 3 × 2 = 6. La suma es 24 + 6 = 30 pies cuadrados."
+   "explanation": "Calcula cada área y súmalas: 6 × 4 = 24 y 3 × 2 = 6, así que 24 + 6 = 30 pies cuadrados. 24 es solo el rectángulo más grande."
   },
   "MAP-T2-026": {
    "stem": "Un huerto tiene 6 filas de 8 plantas de tomate cada una. Sam trasplanta 15 de ellas a macetas. ¿Cuántas quedan en el huerto? Escribe el número.",
@@ -1403,7 +1403,7 @@
     "3 3/4 millas",
     "4 3/4 millas"
    ],
-   "explanation": "Suma los enteros, 2 + 1 = 3, y luego los cuartos, 1/4 + 2/4 = 3/4. Caminó 3 3/4 millas."
+   "explanation": "Suma los enteros, 2 + 1 = 3, y los cuartos, 1/4 + 2/4 = 3/4, para obtener 3 3/4 millas. El denominador sigue siendo 4, así que 3 3/8 está mal."
   },
   "MAP-T2-028": {
    "stem": "Una bolsa de manzanas pesa 5 libras. ¿Cuántas onzas pesa?",
@@ -1413,7 +1413,7 @@
     "60 onzas",
     "80 onzas"
    ],
-   "explanation": "Una libra equivale a 16 onzas, por lo que 5 libras equivalen a 5 × 16 = 80 onzas."
+   "explanation": "Una libra son 16 onzas, así que 5 libras son 5 × 16 = 80 onzas. 60 onzas sería usar 12 en una libra, que es la cantidad de pulgadas que hay en un pie."
   },
   "MAP-T2-029": {
    "stem": "¿Qué dos números equivalen a 0.6? Elige dos.",
@@ -1424,7 +1424,7 @@
     "0.60",
     "6/10"
    ],
-   "explanation": "El número 0.6 representa seis décimas, es decir, 6/10. Seis décimas equivalen a sesenta centésimas, que se escribe 0.60."
+   "explanation": "0.6 son 6 décimas, es decir, 6/10, y 6 décimas es lo mismo que 60 centésimas, 0.60. Los números 0.06 y 6/100 son solo 6 centésimas."
   },
   "MAP-T2-030": {
    "stem": "¿Qué expresión equivale a 6 × 14?",
@@ -1434,7 +1434,7 @@
     "(6 × 10) + (6 × 4)",
     "(6 × 1) + (6 × 4)"
    ],
-   "explanation": "Descompón 14 en 10 + 4 y multiplica cada parte por 6. Así se obtiene (6 × 10) + (6 × 4) = 60 + 24 = 84."
+   "explanation": "Descompón 14 en 10 + 4 y multiplica cada parte por 6: 60 + 24 = 84, que es 6 × 14. En (6 × 10) + 4, el 4 nunca se multiplicó por 6."
   },
   "MAP-T2-031": {
    "stem": "Un ángulo mide 130 grados. ¿Qué clase de ángulo es?",
@@ -1444,7 +1444,7 @@
     "Ángulo recto",
     "Ángulo llano"
    ],
-   "explanation": "Un ángulo obtuso mide más de 90 grados y menos de 180 grados. Un ángulo de 130 grados cumple las dos condiciones."
+   "explanation": "Un ángulo obtuso mide más de 90 grados y menos de 180 grados, así que 130 grados es obtuso."
   },
   "MAP-T2-032": {
    "stem": "¿Cuántos libros leyó la clase en total el martes y el miércoles?",
@@ -1455,7 +1455,7 @@
     "32 libros"
    ],
    "passage": "La tabla muestra los libros que leyó una clase. Cada dibujo representa 4 libros.\n\n| Día | Dibujos |\n|---|---|\n| Lunes | 3 |\n| Martes | 5 |\n| Miércoles | 2 |",
-   "explanation": "El martes y el miércoles suman 5 + 2 = 7 dibujos. Cada dibujo representa 4 libros, así que la clase leyó 7 × 4 = 28 libros."
+   "explanation": "El martes y el miércoles tienen 5 + 2 = 7 dibujos. Cada dibujo son 4 libros, así que 7 × 4 = 28 libros. 7 es solo la cantidad de dibujos."
   },
   "MAP-T2-033": {
    "stem": "¿Cuánto es 4.5 + 2.37?",
@@ -1465,7 +1465,7 @@
     "6.87",
     "7.87"
    ],
-   "explanation": "Alinea los puntos decimales y escribe 4.5 como 4.50. La suma es 4.50 + 2.37 = 6.87."
+   "explanation": "Alinea los puntos decimales: 4.50 + 2.37 = 6.87. Si en cambio alineas las últimas cifras, obtienes 2.82."
   },
   "MAP-T2-034": {
    "stem": "¿Qué expresión significa «suma 5 y 7 y luego multiplica el resultado por 3»?",
@@ -1475,7 +1475,7 @@
     "3 × 5 + 7",
     "(5 × 7) + 3"
    ],
-   "explanation": "Los paréntesis indican que primero debes sumar 5 y 7. Después se multiplica la suma por 3. Sin paréntesis, la multiplicación se haría primero."
+   "explanation": "Los paréntesis hacen que primero sumes 5 y 7 y luego multipliques la suma por 3. En 5 + 7 × 3 multiplicarías primero 7 × 3."
   },
   "MAP-T2-035": {
    "stem": "Un estante de juguetes se arma con dos cajas rectangulares que no se superponen. Una mide 5 × 2 × 3 pulgadas y la otra, 4 × 2 × 3 pulgadas. ¿Cuál es el volumen total?",
@@ -1485,7 +1485,7 @@
     "30 pulgadas cúbicas",
     "54 pulgadas cúbicas"
    ],
-   "explanation": "Calcula el volumen de cada caja. Una ocupa 5 × 2 × 3 = 30 pulgadas cúbicas y la otra 4 × 2 × 3 = 24. En total son 30 + 24 = 54 pulgadas cúbicas."
+   "explanation": "Calcula cada volumen y súmalos: 5 × 2 × 3 = 30 y 4 × 2 × 3 = 24, así que 30 + 24 = 54 pulgadas cúbicas. 30 es solo una caja."
   },
   "MAP-T2-036": {
    "stem": "¿Cuánto es 2/3 × 3/5?",
@@ -1495,7 +1495,7 @@
     "6/8",
     "10/9"
    ],
-   "explanation": "Multiplica los numeradores, 2 × 3 = 6, y los denominadores, 3 × 5 = 15. Simplifica 6/15 para obtener 2/5."
+   "explanation": "Multiplica los numeradores y los denominadores: 2 × 3 = 6 y 3 × 5 = 15, así que es 6/15, que se simplifica a 2/5. Sumar los numeradores y los denominadores da 5/8, y eso no es multiplicar."
   },
   "MAP-T2-037": {
    "stem": "¿Qué dos afirmaciones son siempre verdaderas? Elige dos.",
@@ -1506,7 +1506,7 @@
     "Un rombo es un cuadrado.",
     "Un cuadrado es un rectángulo."
    ],
-   "explanation": "Todo cuadrado tiene 4 ángulos rectos, así que es un rectángulo. Todo rombo tiene dos pares de lados paralelos, así que es un paralelogramo."
+   "explanation": "Un cuadrado tiene 4 ángulos rectos, así que siempre es un rectángulo. Un rombo tiene dos pares de lados paralelos, así que siempre es un paralelogramo. Un rectángulo es un cuadrado solo cuando todos sus lados son iguales."
   },
   "MAP-T2-038": {
    "stem": "Una sucesión empieza en 3. Para obtener cada término siguiente, multiplica por 2 y luego resta 1. ¿Cuál es el cuarto término?",
@@ -1516,7 +1516,7 @@
     "17",
     "24"
    ],
-   "explanation": "El primer término es 3. Después se obtiene 3 × 2 - 1 = 5, luego 5 × 2 - 1 = 9 y finalmente 9 × 2 - 1 = 17."
+   "explanation": "3, luego 3 × 2 - 1 = 5, luego 5 × 2 - 1 = 9, luego 9 × 2 - 1 = 17. El número 9 es solo el tercer término."
   },
   "MAP-T2-039": {
    "stem": "Un ángulo llano mide 180 grados. Se divide en dos ángulos. Si uno mide 125 grados, ¿cuántos grados mide el otro? Escribe el número.",
@@ -1530,17 +1530,17 @@
     "3/5 de un sándwich",
     "2/5 de un sándwich"
    ],
-   "explanation": "Al dividir 3 sándwiches entre 5 personas, cada una recibe 3 ÷ 5 = 3/5 de un sándwich."
+   "explanation": "Repartir 3 entre 5 es 3 ÷ 5, que es 3/5. Cada amigo recibe menos de un sándwich entero, así que 5/3 es demasiado."
   },
   "MAP-T2-041": {
-   "stem": "La encimera de la cocina estaba llena de migas y platos. Papá le pidió a Nora que la «aseara» antes de cenar. ¿Qué significa «asear»?",
+   "stem": "Lee las oraciones. La encimera de la cocina estaba llena de migas y platos. Papá le pidió a Nora que la «aseara» antes de cenar. ¿Qué significa «asear»?",
    "options": [
     "Limpiar",
     "Cubrir",
     "Mirar",
     "Cocinar"
    ],
-   "explanation": "Las migas y los platos indican que la encimera necesitaba una limpieza."
+   "explanation": "La encimera estaba desordenada, así que Papá quería que Nora la limpiara. Cocinar en ella no arreglaría el desorden."
   },
   "MAP-T2-042": {
    "stem": "¿Qué lección aprende la nutria en la fábula?",
@@ -1550,57 +1550,57 @@
     "Hay que prepararse para los tiempos difíciles.",
     "El invierno es para dormir."
    ],
-   "explanation": "La nutria juega todo el verano y pasa frío al llegar el invierno. Por eso decide ayudar a construir la presa el próximo verano."
+   "explanation": "La nutria juega todo el verano y pasa frío al llegar el invierno, así que decide ayudar a construir la próxima vez. La fábula no dice que los castores naden bien."
   },
   "MAP-T2-043": {
    "stem": "¿De qué trata «Pequeños voladores»?",
    "options": [
-    "Cómo las flores hacen dulce néctar",
-    "Cómo los helicópteros se mueven en el aire",
-    "Qué colibríes pueden hacer",
+    "Cómo las flores producen néctar dulce",
+    "Cómo los helicópteros se quedan suspendidos en el aire",
+    "Lo que pueden hacer los colibríes",
     "Por qué las aves necesitan comer a menudo"
    ],
-   "explanation": "El artículo dice cómo los colibríes acuden, vuelan hacia atrás y golpean sus alas rápidamente. Los helicópteros sólo se utilizan como comparación."
+   "explanation": "El artículo cuenta cómo los colibríes se quedan suspendidos, vuelan hacia atrás y baten las alas muy rápido. Los helicópteros solo se usan como comparación."
   },
   "MAP-T2-044": {
-   "stem": "Un cartel indicaba que el sendero estaba «inseguro» después de la tormenta. ¿Qué significa «inseguro»?",
+   "stem": "Lee la oración. Un cartel indicaba que el sendero estaba «inseguro» después de la tormenta. ¿Qué significa «inseguro»?",
    "options": [
     "Muy seguro",
     "Seguro de nuevo",
     "Seguro antes",
     "Que no es seguro"
    ],
-   "explanation": "El prefijo «in-» niega el significado de «seguro»."
+   "explanation": "El prefijo «in-» significa «no», así que «inseguro» quiere decir que no es seguro. Para decir «seguro de nuevo» haría falta el prefijo «re-»."
   },
   "MAP-T2-045": {
-   "stem": "¿Qué palabra mejor describe Kofi?",
+   "stem": "¿Qué palabra describe mejor a Kofi?",
    "options": [
-    "Perezosa",
-    "Cuidado",
-    "Determinados",
-    "No es fácil"
+    "Perezoso",
+    "Descuidado",
+    "Decidido",
+    "Antipático"
    ],
-   "explanation": "Kofi sigue intentando nuevas formas de recuperar su cometa después de que cada uno falla, así que está determinado. Él no es perezoso, porque nunca se rinde."
+   "explanation": "Kofi sigue probando nuevas maneras de recuperar su cometa cada vez que una falla, así que es decidido. No es perezoso, porque nunca se rinde."
   },
   "MAP-T2-046": {
-   "stem": "¿Qué es lo que el diagrama descrito a continuación ayuda a un lector a ver?",
+   "stem": "¿Qué le permite ver al lector el diagrama que se describe al final del artículo?",
    "options": [
-    "¡Qué alto crecen los girasoles!",
-    "Donde cada parte de la planta",
+    "Lo altos que crecen los girasoles",
+    "Dónde está cada parte de la planta",
     "Cómo las semillas se convierten en flores",
-    "Qué plantas de alimentos hacen"
+    "Qué alimento producen las plantas"
    ],
-   "explanation": "El diagrama etiqueta las raíces, tallo, hojas y flor en un dibujo, por lo que muestra dónde está cada parte. No muestra lo alto que crece un girasol."
+   "explanation": "El diagrama nombra las raíces, el tallo, las hojas y la flor en un dibujo, así que muestra dónde está cada parte. No muestra qué tan alto crece un girasol."
   },
   "MAP-T2-047": {
-   "stem": "El agua del estanque era «poco profunda» y los patos podían estar de pie en ella. ¿Qué palabra significa lo contrario de «poco profunda»?",
+   "stem": "Lee la oración. El agua del estanque era «poco profunda» y los patos podían estar de pie en ella. ¿Qué palabra significa lo contrario de «poco profunda»?",
    "options": [
     "Turbia",
-    "Profunda",
+    "Honda",
     "Fría",
     "Quieta"
    ],
-   "explanation": "El agua profunda llega a mayor profundidad, mientras que en agua poco profunda los patos alcanzan el fondo."
+   "explanation": "El agua poco profunda no es honda, y por eso los patos podían estar de pie. «Turbia» describe el aspecto del agua, no su profundidad."
   },
   "MAP-T2-048": {
    "stem": "¿Cómo se organiza el poema «El viejo roble»?",
@@ -1610,37 +1610,37 @@
     "Por las partes del árbol",
     "Por los niños de la escuela"
    ],
-   "explanation": "El poema pasa de la primavera al otoño y luego al invierno, siguiendo las estaciones del año."
+   "explanation": "El poema pasa de la primavera al otoño y luego al invierno, así que sigue las estaciones. A los niños se les menciona una vez, pero no marcan el orden."
   },
   "MAP-T2-049": {
    "stem": "¿Por qué es famosa Sally Ride?",
    "options": [
-    "Ella fue la primera mujer en jugar al tenis",
-    "Ella fue la primera persona en construir un transbordador",
-    "Ella fue la primera chica en estudiar ciencia",
-    "Ella fue la primera mujer americana en el espacio"
+    "Fue la primera mujer que jugó al tenis",
+    "Fue la primera persona que construyó un transbordador",
+    "Fue la primera niña que estudió ciencias",
+    "Fue la primera mujer estadounidense en el espacio"
    ],
-   "explanation": "El artículo dice que en 1983 se convirtió en la primera mujer americana en viajar al espacio. Le encantaba el tenis, pero no es por eso que ella es famosa."
+   "explanation": "El artículo dice que en 1983 se convirtió en la primera mujer estadounidense en viajar al espacio. Le encantaba el tenis, pero no es famosa por eso."
   },
   "MAP-T2-050": {
-   "stem": "Priya se sentía «agradecida» por la ayuda que recibió con su proyecto de ciencias. ¿Qué significa «agradecida»?",
+   "stem": "Lee la oración. Priya se sentía «agradecida» por la ayuda que recibió con su proyecto de ciencias. ¿Qué significa «agradecida»?",
    "options": [
     "Que siente gratitud",
     "Que no siente gratitud",
     "Que recibió las gracias otra vez",
     "Que aún no ha recibido las gracias"
    ],
-   "explanation": "Priya siente gratitud hacia las personas que la ayudaron."
+   "explanation": "«Agradecida» describe a quien está llena de gratitud. Quien no siente gratitud es «desagradecido»."
   },
   "MAP-T2-051": {
-   "stem": "Ben estaba en «desacuerdo» con su amigo sobre qué equipo ganaría. ¿Qué significa que estaba en «desacuerdo»?",
+   "stem": "Lee la oración. Ben estaba en «desacuerdo» con su amigo sobre qué equipo ganaría. ¿Qué significa que estaba en «desacuerdo»?",
    "options": [
     "Volvía a estar de acuerdo.",
     "Estaba de acuerdo desde el principio.",
     "No estaba de acuerdo.",
     "Decía en voz alta que estaba de acuerdo."
    ],
-   "explanation": "El prefijo «des-» indica aquí lo contrario de «acuerdo». Los dos amigos tenían opiniones diferentes."
+   "explanation": "El prefijo «des-» significa aquí «no», así que estar en desacuerdo es no estar de acuerdo. Ben y su amigo eligieron equipos diferentes."
   },
   "MAP-T2-052": {
    "stem": "¿Qué información ofrece la lista del reparto al principio de la escena?",
@@ -1650,17 +1650,17 @@
     "Cómo termina la obra",
     "Quiénes son los personajes"
    ],
-   "explanation": "El reparto identifica a los personajes antes de comenzar la escena. La ubicación de la jaula aparece en las indicaciones escénicas."
+   "explanation": "La lista del reparto nombra a los personajes antes de que empiece la escena. El lugar donde está la jaula se sabe por las indicaciones escénicas, no por el reparto."
   },
   "MAP-T2-053": {
    "stem": "En «El ciclo del agua», ¿qué ocurre justo después de que el agua se convierta en gas y ascienda?",
    "options": [
     "Cae como lluvia o nieve",
-    "Se corre hacia los ríos",
+    "Corre hacia los ríos",
     "El sol calienta los océanos",
-    "Enfría y forma nubes"
+    "Se enfría y forma nubes"
    ],
-   "explanation": "La palabra Siguiente muestra que el gas se enfría y forma nubes después de que sube. La lluvia y la nieve caen más tarde, cuando las gotas crecen pesadas."
+   "explanation": "La palabra «Luego» muestra que el gas se enfría y forma nubes después de subir. La lluvia y la nieve caen más tarde, cuando las gotas se vuelven pesadas."
   },
   "MAP-T2-054": {
    "stem": "«Audiencia», «audio» y «audible» comparten la raíz latina «aud». ¿Qué significa esa raíz?",
@@ -1670,67 +1670,67 @@
     "Llevar",
     "Escribir"
    ],
-   "explanation": "El audio se escucha y algo audible se puede oír."
+   "explanation": "La audiencia escucha un espectáculo, y un sonido audible es uno que se puede oír. «Port» es la raíz que significa llevar."
   },
   "MAP-T2-055": {
    "stem": "¿Por qué Grace trabaja tan duro en su proyecto?",
    "options": [
-    "Ella quiere ser una científica",
+    "Quiere ser científica",
     "Quiere vencer a Lily",
-    "Su maestra la hizo quedarse",
-    "Quiere un nuevo cuaderno"
+    "Su maestra la obligó a quedarse despierta hasta tarde",
+    "Quiere un cuaderno nuevo"
    ],
-   "explanation": "Grace dice que quiere ser científica algún día y que los científicos revisen su trabajo. Nada en la historia dice que quiere vencer a Lily."
+   "explanation": "Grace dice que quiere ser científica algún día y que los científicos revisan su trabajo. Nada en la historia dice que quiera vencer a Lily."
   },
   "MAP-T2-056": {
    "stem": "Según «El día y la noche», ¿qué causa el día y la noche en la Tierra?",
    "options": [
-    "El sol que se mueve a través del cielo",
-    "Nubes cubriendo el sol",
-    "Tierra girando como una parte superior",
-    "La luna bloquea la luz del sol"
+    "El movimiento del sol por el cielo",
+    "Las nubes que tapan el sol",
+    "La Tierra, que gira como un trompo",
+    "La luna, que bloquea la luz del sol"
    ],
-   "explanation": "El artículo dice que la Tierra gira una vez cada 24 horas, así que cada lado se enfrenta al sol y luego se aleja. Dice que el sol no se mueve realmente a través del cielo."
+   "explanation": "El artículo dice que la Tierra da una vuelta cada 24 horas aproximadamente, así que cada lado queda de cara al sol y luego se aleja de él. Dice que en realidad el sol no se mueve por el cielo."
   },
   "MAP-T2-057": {
-   "stem": "El viento «susurraba» entre los altos pinos. ¿Qué quiere decir el autor al atribuirle esta acción humana al viento?",
+   "stem": "Lee la oración. El viento «susurraba» entre los altos pinos. ¿Qué quiere decir el autor al atribuirle esta acción humana al viento?",
    "options": [
     "El viento contó un secreto.",
     "El viento sopló con mucha fuerza.",
     "El viento se detuvo de repente.",
     "El viento sopló suavemente."
    ],
-   "explanation": "Un susurro es un sonido suave. La comparación ayuda a imaginar el ruido del viento entre las ramas."
+   "explanation": "Un susurro es suave y bajo, así que el viento soplaba suavemente. El viento no puede contar un secreto de verdad; el autor le da una acción humana."
   },
   "MAP-T2-058": {
    "stem": "¿En qué se parecen Maya y Mira?",
    "options": [
-    "A ambos les gusta contar chistes",
-    "Ambas hermanas aman a los animales",
-    "Ambos les gusta leer en esquinas",
-    "Ambos les gusta hacer amigos"
+    "A las dos les gusta contar chistes",
+    "Las dos hermanas aman a los animales",
+    "A las dos les gusta leer en un rincón",
+    "A las dos les gusta hacer amigos"
    ],
-   "explanation": "La historia dice que ambas hermanas aman a los animales y ayudan en el refugio. Contar chistes es verdad sólo de Maya, y leer en esquinas sólo de Mira."
+   "explanation": "La historia dice que las dos hermanas aman a los animales y ayudan en el refugio. Contar chistes solo se dice de Maya, y leer en un rincón solo de Mira."
   },
   "MAP-T2-059": {
    "stem": "¿Cuál es el punto de vista del autor sobre los jardines escolares?",
    "options": [
     "Cada escuela debe tener uno",
-    "Ellos toman demasiado espacio",
-    "Sólo las grandes escuelas pueden tener una",
-    "Son principalmente para maestros"
+    "Ocupan demasiado espacio",
+    "Solo las escuelas grandes pueden tener uno",
+    "Son sobre todo para los maestros"
    ],
    "explanation": "El autor comienza con \"Creo que cada escuela debe tener un jardín\" y da razones. El autor dice que un jardín no necesita mucho espacio."
   },
   "MAP-T2-060": {
-   "stem": "Rosa puso un «sello» en la carta antes de enviársela a su prima. ¿Qué significa «sello» en esta oración?",
+   "stem": "Lee la oración. Rosa puso un «sello» en la carta antes de mandársela a su prima. ¿Qué significa «sello» en esta oración?",
    "options": [
     "Una marca de identidad",
     "Una pieza que impide que se escape un líquido",
     "Una estampilla que paga el envío",
     "Un objeto para estampar una firma"
    ],
-   "explanation": "Rosa va a enviar una carta por correo. En ese contexto, el sello sirve para pagar el envío."
+   "explanation": "Antes de enviar una carta, se le pone un sello para pagar el envío. «Sello» también puede ser una marca de identidad, pero ese significado no encaja aquí."
   },
   "MAP-T2-061": {
    "stem": "¿Desde el punto de vista de quién se cuenta «Biscuit vuelve a casa»?",
@@ -1740,7 +1740,7 @@
     "Zoe, la hermana pequeña",
     "Biscuit, el perro perdido"
    ],
-   "explanation": "La persona que cuenta la historia habla en primera persona y dice «mi hermana pequeña, Zoe». Es un hermano o una hermana mayor de Zoe."
+   "explanation": "Quien cuenta la historia usa la primera persona y habla de «mi hermana pequeña, Zoe». Así que la cuenta un hermano o una hermana mayor de Zoe, no Zoe ni el perro."
   },
   "MAP-T2-062": {
    "stem": "¿Qué oración resume mejor la historia?",
@@ -1750,7 +1750,7 @@
     "Una familia recorre la cuadra llamando a un perro.",
     "Una familia usa carteles para encontrar a su perro perdido."
    ],
-   "explanation": "Un resumen incluye los hechos principales. El perro se pierde, la familia hace carteles y consigue encontrarlo. Las otras opciones solo cuentan detalles."
+   "explanation": "Un resumen cuenta los hechos más importantes: el perro se pierde, la familia hace carteles y lo encuentran. Las otras opciones son solo pequeños detalles de la historia."
   },
   "MAP-T2-063": {
    "stem": "¿Cómo cambia el llanto de Zoe entre el comienzo y el final de la historia?",
@@ -1760,7 +1760,7 @@
     "Las lágrimas de alegría se convierten en lágrimas de tristeza.",
     "Las lágrimas silenciosas se convierten en gritos de enojo."
    ],
-   "explanation": "Zoe llora de tristeza cuando se pierde Biscuit y de alegría cuando lo encuentra."
+   "explanation": "Zoe llora mucho cuando se pierde Biscuit, y al final llora de alegría. El orden va de la tristeza a la alegría, no al revés."
   },
   "MAP-T2-064": {
    "stem": "¿Por qué se incluye el último párrafo en la historia?",
@@ -1770,77 +1770,77 @@
     "Para describir el porche de la señora Adeyemi",
     "Para explicar cómo hacer un cartel"
    ],
-   "explanation": "Ahora quien cuenta la historia revisa la reja y guarda un cartel para ayudar a otros. Esos cambios muestran lo que aprendió."
+   "explanation": "El último párrafo cuenta que ahora quien narra revisa la reja y guarda un cartel para ayudar a otros, lo que muestra lo que aprendió. No cuenta cómo se escapó Biscuit."
   },
   "MAP-T2-065": {
-   "stem": "¿Qué frase mejor establece la idea central de \"El Pony Express\"?",
+   "stem": "¿Qué oración expresa mejor la idea central de «El Pony Express»?",
    "options": [
-    "Los corredores hicieron el correo más rápido hasta el telégrafo",
-    "Los ciclistas cruzaron ríos y montañas nevadas",
-    "Mucha gente se mudó a California en los años 1850",
-    "Los arqueros llevaron el correo en cubiertas de cuero"
+    "Los jinetes aceleraron el correo hasta que llegó el telégrafo",
+    "Los jinetes cruzaron ríos y montañas nevadas",
+    "Mucha gente se mudó a California en la década de 1850",
+    "Los jinetes llevaban el correo en fundas de cuero"
    ],
-   "explanation": "El artículo dice cómo el Pony Express hizo el correo más rápido y por qué terminó cuando llegó el telégrafo. Cruzar ríos y montañas es un detalle de una sección."
+   "explanation": "El artículo cuenta cómo el Pony Express hizo que el correo llegara más rápido y por qué terminó cuando llegó el telégrafo. Cruzar ríos y montañas es un detalle de una sola sección."
   },
   "MAP-T2-066": {
-   "stem": "¿Cómo está organizado el artículo \"El Pony Express\"?",
+   "stem": "¿Cómo está organizado principalmente el artículo «El Pony Express»?",
    "options": [
     "Como una lista de los nombres de los jinetes",
     "Como comparación de dos rutas",
     "Como pasos para montar un caballo",
-    "En el orden del tiempo, de principio a fin"
+    "En orden cronológico, de principio a fin"
    ],
-   "explanation": "El artículo pasa de los años 1850 a 1860 a 1861, contando eventos en el orden que sucedieron. No compara dos rutas."
+   "explanation": "El artículo pasa de la década de 1850 a 1860 y luego a 1861, y cuenta los hechos en el orden en que ocurrieron. No compara dos rutas."
   },
   "MAP-T2-067": {
-   "stem": "¿Por qué el Pony Express cerró después de sólo unos dieciocho meses?",
+   "stem": "¿Por qué cerró el Pony Express después de solo unos dieciocho meses?",
    "options": [
     "Los jinetes se perdieron en tormentas",
-    "El telégrafo fue más rápido",
+    "El telégrafo era más rápido",
     "Los caballos se cansaron demasiado",
-    "La gente dejó de moverse hacia el oeste"
+    "La gente dejó de mudarse al oeste"
    ],
-   "explanation": "La última sección dice que un mensaje telegráfico tomó minutos, por lo que el Pony Express ya no era necesario. Las tormentas eran un peligro, pero no lo hicieron cerca."
+   "explanation": "La última sección dice que un mensaje por telégrafo tardaba minutos, así que el Pony Express dejó de ser necesario. Las tormentas eran un peligro, pero no fueron la causa del cierre."
   },
   "MAP-T2-068": {
-   "stem": "¿Por qué explica el autor que los jinetes podrían cambiar a un caballo fresco en cada estación?",
+   "stem": "¿Por qué explica el autor que los jinetes podían cambiar a un caballo descansado en las estaciones?",
    "options": [
-    "Para mostrar cómo el correo se movió rápido",
+    "Para mostrar cómo el correo avanzaba rápido",
     "Para demostrar que los caballos eran baratos",
     "Para mostrar dónde dormían los jinetes",
     "Para mostrar cuán grandes eran las estaciones"
    ],
-   "explanation": "Los caballos frescos podrían seguir galopando, por lo que una carta podría llegar en unos diez días. El artículo nunca dice que los caballos eran baratos."
+   "explanation": "Los caballos descansados podían seguir al galope, y por eso una carta podía llegar en unos diez días. El artículo nunca dice que los caballos fueran baratos."
   },
   "MAP-T2-069": {
-   "stem": "Grace olvidó su diálogo en la obra de teatro. Su amiga le dijo que a cualquiera le pasaba y añadió «¡Arriba ese ánimo!». ¿Qué le aconseja?",
+   "stem": "Lee las oraciones. Grace olvidó su diálogo en la obra de teatro. Su amiga le dijo que a cualquiera le pasaba y añadió «¡Arriba ese ánimo!». ¿Qué le aconseja?",
    "options": [
-    "Que mantenga el ánimo",
+    "Que tenga esperanza",
     "Que mire al cielo",
     "Que se ponga de pie",
     "Que deje de hablar"
    ],
-   "explanation": "Su amiga quiere animarla después del olvido. Le está diciendo que no se desanime."
+   "explanation": "Su amiga quiere que Grace tenga esperanza y no se sienta triste. La expresión no le pide que mire hacia arriba."
   },
   "MAP-T2-070": {
-   "stem": "Owen quería terminar su maqueta de un puente a toda prisa. Su entrenador le recordó el dicho «Vísteme despacio, que tengo prisa». ¿Qué le quiso decir?",
+   "stem": "Lee las oraciones. Owen quería terminar su maqueta de un puente a toda prisa. Su entrenador le recordó el dicho «Lento pero seguro se gana la carrera». ¿Qué le quiso decir?",
    "options": [
     "Los corredores rápidos siempre ganan.",
     "Las carreras son demasiado difíciles.",
     "Los puentes deben ser lentos.",
-    "Conviene trabajar con cuidado para lograr un buen resultado."
+    "El trabajo cuidadoso da frutos."
    ],
-   "explanation": "El dicho aconseja actuar con calma para evitar errores que podrían hacer perder más tiempo."
+   "explanation": "El dicho significa que trabajar con cuidado, paso a paso, lleva al éxito. En realidad no se trata de correr."
   },
   "MAP-T2-071": {
-   "stem": "¿Cómo cambia el escenario lo que Eli y su tía hacen?",
+   "stem": "¿Cómo influye el escenario en lo que hacen Eli y su tía?",
    "options": [
-    "Las rocas hacen que suban",
-    "El cactus los hace volver atrás",
-    "La lluvia los hace apresurarse",
-    "El calor los hace descansar"
+    "Las rocas los obligan a trepar",
+    "Los cactus los hacen regresar",
+    "La lluvia hace que se apresuren",
+    "El calor hace que descansen"
    ],
-   "explanation": "El desierto es muy caliente, así que descansan a la sombra hasta que se enfríe. La historia no tiene lluvia, y las plantas de cactus no hacen que se devuelvan."
+   "explanation": "En el desierto hace mucho calor, así que descansan a la sombra hasta que refresca. En la historia no llueve, y los cactus no los hacen regresar."
   },
   "MAP-T2-072": {
    "stem": "¿Cómo organiza el autor la información en «Un parque más limpio»?",
@@ -1850,48 +1850,48 @@
     "Descripción de un lugar",
     "Pasos a seguir en orden"
    ],
-   "explanation": "El artículo presenta un problema, la basura en el parque, y explica cómo lo resolvieron los estudiantes con más botes de basura y letreros."
+   "explanation": "El artículo presenta un problema, la basura en el parque, y cómo lo resolvieron los estudiantes con más botes de basura y letreros. Esa es una estructura de problema y solución."
   },
   "MAP-T2-073": {
-   "stem": "El conejo es «presa» del zorro. Según el glosario, ¿qué nos dice esta oración sobre el conejo?",
+   "stem": "Lee el glosario y esta oración: El conejo es «presa» del zorro. ¿Qué te dice la oración sobre el conejo?",
    "options": [
     "Caza al zorro.",
     "El zorro lo caza.",
     "Vive con el zorro.",
     "Es el hogar del zorro."
    ],
-   "explanation": "La presa es el animal al que se caza. En este caso el zorro caza al conejo.",
+   "explanation": "Una presa es un animal al que se caza, así que el zorro caza al conejo. El depredador es el que caza.",
    "passage": "**Glosario**\n\n**Hábitat**. Lugar natural donde vive un animal o una planta.\n\n**Depredador**. Animal que caza a otros animales.\n\n**Presa**. Animal al que otro caza para alimentarse."
   },
   "MAP-T2-074": {
    "stem": "¿Cómo encaja el Capítulo 3 en toda la historia sobre Carlos?",
    "options": [
-    "Le muestra finalmente montar",
-    "Dice cómo salvó dinero",
-    "Cuenta lo de su viaje escolar",
-    "Explica por qué eligió rojo"
+    "Muestra que por fin logra andar en bicicleta",
+    "Cuenta cómo ahorró dinero",
+    "Cuenta su viaje a la escuela",
+    "Explica por qué eligió el rojo"
    ],
-   "explanation": "El Capítulo 2 dice que Carlos seguía cayendo, y el Capítulo 3 le muestra finalmente montar por su cuenta. Salvar dinero sucede en el Capítulo 1."
+   "explanation": "El Capítulo 2 dice que Carlos se caía una y otra vez, y el Capítulo 3 muestra que por fin anda solo. El ahorro del dinero ocurre en el Capítulo 1."
   },
   "MAP-T2-075": {
    "stem": "¿Qué detalle apoya mejor la idea de que los pingüinos son nadadores expertos?",
    "options": [
-    "Los Flippers los empujan hacia adelante",
+    "Las aletas los impulsan hacia adelante",
     "Son aves que no pueden volar",
-    "Sus alas son cortas y duras",
-    "Los pingüinos son una especie de pájaro"
+    "Sus alas son cortas y rígidas",
+    "Los pingüinos son un tipo de ave"
    ],
-   "explanation": "Acercarse con sus volteretas muestra lo bien que los pingüinos nadan. Ese pingüinos no puede volar es verdad, pero no muestra que nadan bien."
+   "explanation": "Que se impulsen a toda velocidad al batir las aletas muestra lo bien que nadan los pingüinos. Es cierto que no pueden volar, pero eso no demuestra que naden bien."
   },
   "MAP-T2-076": {
-   "stem": "Cuando su equipo ganó el campeonato, los aficionados estaban más que contentos. Estaban ___. ¿Qué palabra expresa la alegría más intensa?",
+   "stem": "Lee las oraciones. Cuando su equipo ganó el campeonato, los aficionados estaban más que contentos. Estaban ___. ¿Qué palabra expresa el sentimiento más intenso?",
    "options": [
     "Eufóricos",
     "Satisfechos",
     "Alegres",
     "Conformes"
    ],
-   "explanation": "«Eufóricos» expresa una alegría muy intensa, mayor que la de estar satisfecho o conforme."
+   "explanation": "«Eufóricos» significa extremadamente felices, que es más fuerte que «contentos». «Satisfechos», «alegres» y «conformes» son sentimientos más suaves."
   },
   "MAP-T2-077": {
    "stem": "¿Cuál es el tema de «Sonidos nocturnos»?",
@@ -1901,7 +1901,7 @@
     "El miedo disminuye cuando comprendes lo que pasa.",
     "Las linternas ayudan a ver en la oscuridad."
    ],
-   "explanation": "Cuando Noah identifica cada sonido, Aiden deja de sentir miedo. El canto del búho es solo un detalle de la historia."
+   "explanation": "Cuando Noah identifica cada sonido, Aiden deja de tener miedo. El búho ulula en la historia, pero eso es un detalle, no el tema."
   },
   "MAP-T2-078": {
    "stem": "¿Cómo ayuda el glosario a comprender «Dentro de un volcán»?",
@@ -1914,14 +1914,14 @@
    "explanation": "El glosario explica el significado de las dos palabras en negrita, magma y lava. No incluye una lista de volcanes ni una imagen."
   },
   "MAP-T2-079": {
-   "stem": "«Autógrafo» viene de las raíces griegas «auto», que significa «uno mismo», y «grafo», relacionada con escribir. ¿Qué es un autógrafo?",
+   "stem": "«Autógrafo» viene de las raíces griegas «auto», que significa «uno mismo», y «grafo». ¿Qué es un autógrafo?",
    "options": [
     "Una foto de uno mismo",
     "Un vehículo que se conduce solo",
-    "El nombre que alguien escribe de su puño y letra",
+    "Tu nombre escrito por ti",
     "Una canción que se canta a solas"
    ],
-   "explanation": "La combinación de las raíces indica que la persona escribe ella misma su nombre o firma."
+   "explanation": "«Grafo» se relaciona con escribir, así que un autógrafo es tu nombre escrito por ti. Una foto no es algo escrito."
   },
   "MAP-T2-080": {
    "stem": "Which sentence would be the best topic sentence to come before sentence 1?",
@@ -2333,7 +2333,7 @@
     "1/3",
     "3/1"
    ],
-   "explanation": "Hay 3 partes iguales y 1 está sombreada, por lo que la fracción es 1/3. El número de lados de la figura no interviene en la fracción."
+   "explanation": "Hay 3 partes iguales y 1 está sombreada, así que la fracción es 1/3. Los 6 lados del hexágono no indican cuántas partes hay."
   },
   "MAP-D-002": {
    "stem": "¿Qué expresión tiene el mismo valor que (4 × 5) × 3?",
@@ -2363,7 +2363,7 @@
     "7,000 + 4 + 5",
     "7,000 + 40 + 5"
    ],
-   "explanation": "Hay 7 millares, 0 centenas, 4 decenas y 5 unidades. Eso equivale a 7,000 + 40 + 5."
+   "explanation": "7,045 tiene 7 millares, 0 centenas, 4 decenas y 5 unidades, así que es 7,000 + 40 + 5. El 4 está en la posición de las decenas, así que vale 40, no 400."
   },
   "MAP-D-005": {
    "stem": "¿Qué medida corresponde a un ángulo agudo?",
@@ -2373,7 +2373,7 @@
     "120 grados",
     "180 grados"
    ],
-   "explanation": "Un ángulo agudo mide menos de 90 grados, así que 60 grados es la medida correcta."
+   "explanation": "Un ángulo agudo mide menos de 90 grados, así que 60 grados es agudo. 90 grados es un ángulo recto."
   },
   "MAP-D-006": {
    "stem": "Hay 5 filas con 9 estrellas en cada fila. ¿Cuántas estrellas hay en total?",
@@ -2383,7 +2383,7 @@
     "40 estrellas",
     "54 estrellas"
    ],
-   "explanation": "Cada una de las 5 filas tiene 9 estrellas. El total es 5 × 9 = 45 estrellas."
+   "explanation": "5 filas de 9 son 5 × 9 = 45 estrellas. El número 14 sale de sumar 5 + 9."
   },
   "MAP-D-007": {
    "stem": "Un sendero mide 3 kilómetros de largo. ¿Cuántos metros son?",
@@ -2413,7 +2413,7 @@
     "5.8",
     "6.0"
    ],
-   "explanation": "La cifra de las centésimas es 8. Como es mayor que 5, las 6 décimas se redondean a 7 décimas y el resultado es 5.7."
+   "explanation": "La cifra de las centésimas es 8, que es 5 o más, así que las 6 décimas suben a 7 décimas: 5.7."
   },
   "MAP-D-010": {
    "stem": "Mia tiene 50 cuentas. Usa 8 cuentas por pulsera y hace tantas pulseras como puede. ¿Cuántas cuentas le sobran?",
@@ -2423,7 +2423,7 @@
     "42 cuentas",
     "2 cuentas"
    ],
-   "explanation": "Para 6 pulseras usa 8 × 6 = 48 cuentas. Le sobran 50 - 48 = 2 cuentas."
+   "explanation": "8 × 6 = 48, así que hace 6 pulseras y le sobran 50 - 48 = 2 cuentas. El 6 es la cantidad de pulseras, no las cuentas que sobran."
   },
   "MAP-D-011": {
    "stem": "Dos calles se cruzan formando una esquina como la de una hoja de papel. ¿Qué tipo de ángulo forman?",
@@ -2433,7 +2433,7 @@
     "Ángulo recto",
     "Ángulo llano"
    ],
-   "explanation": "La esquina de una hoja de papel rectangular forma un ángulo recto, que mide 90 grados."
+   "explanation": "La esquina de una hoja de papel es una esquina cuadrada, que es un ángulo recto de 90 grados."
   },
   "MAP-D-012": {
    "stem": "¿Qué dos rectángulos tienen un área de 24 unidades cuadradas? Elige dos.",
@@ -2444,7 +2444,7 @@
     "2 unidades por 10 unidades",
     "12 unidades por 12 unidades"
    ],
-   "explanation": "Multiplica los lados de cada rectángulo. Los productos 4 × 6 y 3 × 8 dan 24 unidades cuadradas. El área de un rectángulo de 12 por 12 es 144."
+   "explanation": "Multiplica los lados: 4 × 6 = 24 y 3 × 8 = 24. Los lados 12 y 12 suman 24, pero el área de un rectángulo de 12 por 12 es 144."
   },
   "MAP-D-013": {
    "stem": "¿Cuántos vértices o esquinas tiene un cubo? Escribe el número.",
@@ -2458,7 +2458,7 @@
     "6 y 7",
     "8 y 4"
    ],
-   "explanation": "Como 4 × 9 = 36, los factores son 4 y 9. Los otros pares dan productos distintos."
+   "explanation": "4 × 9 = 36, así que 4 y 9 son un par de factores. El par 8 y 4 da 32, y el par 5 y 7 da 35."
   },
   "MAP-D-015": {
    "stem": "¿Cuánto es 3/4 - 1/6?",
@@ -2468,7 +2468,7 @@
     "1/2",
     "7/12"
    ],
-   "explanation": "Usa doceavos. Como 3/4 = 9/12 y 1/6 = 2/12, la diferencia es 9/12 - 2/12 = 7/12."
+   "explanation": "Usa doceavos: 3/4 = 9/12 y 1/6 = 2/12, así que 9/12 - 2/12 = 7/12. No puedes restar solo los numeradores; las fracciones necesitan primero el mismo denominador."
   },
   "MAP-D-016": {
    "stem": "Una caja contiene 2 capas de cubos unitarios. Cada capa tiene 3 filas de 5 cubos. ¿Cuántos cubos hay en la caja? Escribe el número.",
@@ -2482,7 +2482,7 @@
     "Rectángulo",
     "Rombo"
    ],
-   "explanation": "Un trapecio tiene un solo par de lados paralelos. Un paralelogramo, un rectángulo y un rombo tienen dos pares."
+   "explanation": "Un trapecio puede tener un solo par de lados paralelos. Un paralelogramo, un rectángulo y un rombo tienen dos pares."
   },
   "MAP-D-018": {
    "stem": "Una sucesión empieza en 4 y en cada paso se suma 5. ¿Qué afirmación sobre sus números es verdadera?",
@@ -2492,7 +2492,7 @@
     "Todos son impares.",
     "Todos son múltiplos de 5."
    ],
-   "explanation": "La sucesión comienza con 4, 9, 14 y 19. Sumar un número impar como 5 convierte un número par en impar y uno impar en par."
+   "explanation": "La sucesión va 4, 9, 14, 19. Sumar un número impar como 5 cambia cada vez de par a impar y de impar a par."
   },
   "MAP-D-019": {
    "stem": "¿Qué opción describe una semirrecta?",
@@ -2502,7 +2502,7 @@
     "Dos rectas que nunca se cruzan",
     "Parte de una recta con un solo extremo"
    ],
-   "explanation": "Una semirrecta parte de un punto y continúa indefinidamente en una dirección. Un segmento tiene dos extremos."
+   "explanation": "Una semirrecta empieza en un extremo y continúa sin fin en una dirección. Una parte de una recta con dos extremos es un segmento de recta."
   },
   "MAP-D-020": {
    "stem": "¿Cuánto es 6.4 - 2.15? Escribe el número.",
@@ -2516,7 +2516,7 @@
     "110 grados",
     "170 grados"
    ],
-   "explanation": "Lee la escala que comienza en 0. En esa escala el ángulo mide 70 grados. La escala opuesta indica 110 grados."
+   "explanation": "Lee la escala que empieza en 0, así que el ángulo mide 70 grados. 110 sale de leer la otra escala."
   },
   "MAP-D-022": {
    "stem": "Un triángulo tiene lados de 7 cm, 7 cm y 7 cm. ¿Qué tipo de triángulo es?",
@@ -2526,7 +2526,7 @@
     "Triángulo equilátero",
     "Triángulo obtusángulo"
    ],
-   "explanation": "Los tres lados miden lo mismo, por lo que es equilátero. En un triángulo escaleno los tres lados son diferentes."
+   "explanation": "Los tres lados miden lo mismo, así que es equilátero. Un triángulo escaleno no tiene lados iguales."
   },
   "MAP-D-023": {
    "stem": "Una caja tiene 24 crayones. Un maestro compra 5 cajas y reparte 70 crayones. ¿Cuántos le quedan? Escribe el número.",
@@ -2540,7 +2540,7 @@
     "5 unidades",
     "13 unidades"
    ],
-   "explanation": "Ambos puntos tienen la misma coordenada y. Resta las coordenadas x para hallar la distancia, 7 - 2 = 5 unidades."
+   "explanation": "Los dos lugares tienen y = 6, así que están en la misma línea horizontal de la cuadrícula. Resta las coordenadas x: 7 - 2 = 5 unidades."
   },
   "MAP-D-025": {
    "stem": "Cada bolígrafo cuesta \\$1.25. ¿Cuánto cuestan 4 bolígrafos?",
@@ -2560,7 +2560,7 @@
     "2.35",
     "2.40"
    ],
-   "explanation": "La cifra de las milésimas es 6, así que las centésimas se redondean hacia arriba, de 2.34 a 2.35."
+   "explanation": "La cifra de las milésimas es 6, así que 2.34 se redondea hacia arriba a 2.35. El número 2.3 está redondeado a la décima más cercana."
   },
   "MAP-D-027": {
    "stem": "¿Qué expresión tiene un valor de 20?",
@@ -2570,7 +2570,7 @@
     "2 + (6 × 4)",
     "(2 + 6) × 4"
    ],
-   "explanation": "Primero suma los números del paréntesis. Luego multiplica 2 × (6 + 4) = 2 × 10 = 20."
+   "explanation": "2 × (6 + 4) = 2 × 10 = 20. Las otras son 12 + 4 = 16, 2 + 24 = 26 y 8 × 4 = 32."
   },
   "MAP-D-028": {
    "stem": "El punto M está 5 unidades a la derecha del eje vertical y 3 unidades por encima del eje horizontal. ¿Cuáles son sus coordenadas?",
@@ -2580,7 +2580,7 @@
     "(5, 0)",
     "(0, 3)"
    ],
-   "explanation": "La primera coordenada indica cuánto se avanza a la derecha y la segunda cuánto se sube. M está en (5, 3)."
+   "explanation": "La coordenada x indica cuánto a la derecha y va primero, así que M está en (5, 3). (3, 5) tiene los números cambiados."
   },
   "MAP-D-029": {
    "stem": "¿Cuáles dos cantidades son iguales a 2 galones? Elige dos.",
@@ -2591,7 +2591,7 @@
     "8 tazas",
     "32 tazas"
    ],
-   "explanation": "Un galón equivale a 4 cuartos y cada cuarto equivale a 4 tazas. Dos galones son 8 cuartos, es decir, 32 tazas."
+   "explanation": "Un galón son 4 cuartos de galón, y cada cuarto son 4 tazas. Así que 2 galones son 8 cuartos, y 8 cuartos son 8 × 4 = 32 tazas."
   },
   "MAP-D-030": {
    "stem": "¿Qué dos expresiones significan \"tres veces la suma de 8 y 2\"? Elige dos.",
@@ -2602,7 +2602,7 @@
     "3 + (8 × 2)",
     "3 × (8 + 2)"
    ],
-   "explanation": "Para triplicar la suma de 8 y 2, primero se agrupa la suma entre paréntesis y se multiplica por 3. El factor 3 puede ir antes o después del paréntesis."
+   "explanation": "Primero hay que hallar la suma de 8 y 2, así que va entre paréntesis, y luego se multiplica por 3 en cualquier orden. En 3 × 8 + 2 solo se triplica el 8."
   },
   "MAP-D-031": {
    "stem": "¿Qué dos figuras tienen siempre 4 ángulos rectos? Elige dos.",
@@ -2613,7 +2613,7 @@
     "Rectángulo",
     "Paralelogramo"
    ],
-   "explanation": "Todo cuadrado y todo rectángulo tienen 4 ángulos rectos. Un rombo o un paralelogramo pueden tener ángulos distintos de 90 grados."
+   "explanation": "Todo cuadrado y todo rectángulo tienen 4 ángulos rectos. Un rombo o un paralelogramo pueden estar inclinados y no tener ningún ángulo recto."
   },
   "MAP-D-032": {
    "stem": "¿Cuánto es 0.4 × 0.3?",
@@ -2623,7 +2623,7 @@
     "0.7",
     "1.2"
    ],
-   "explanation": "Como 4 × 3 = 12 y décimas por décimas dan centésimas, el resultado es 12 centésimas, es decir, 0.12."
+   "explanation": "4 × 3 = 12, y décimas por décimas dan centésimas, así que el resultado es 0.12. El número 0.7 sale de sumar."
   },
   "MAP-D-033": {
    "stem": "Un rectángulo mide 8 pulgadas de largo y 3 de ancho. ¿Cuántos ejes de simetría tiene?",
@@ -2633,7 +2633,7 @@
     "2",
     "4"
    ],
-   "explanation": "El rectángulo se puede doblar exactamente por la mitad a lo largo y a lo ancho, pero no en diagonal. Tiene 2 ejes de simetría."
+   "explanation": "Se puede doblar en partes iguales por la mitad a lo largo y a lo ancho, así que tiene 2 ejes. Sus diagonales no son ejes de simetría porque no todos sus lados son iguales."
   },
   "MAP-D-034": {
    "stem": "Una jarra contiene 4 litros de agua. Se vierte 1 litro y 500 mililitros en otro recipiente. ¿Cuánta agua queda en la jarra?",
@@ -2643,7 +2643,7 @@
     "3,000 mL",
     "3,500 mL"
    ],
-   "explanation": "Cuatro litros son 4,000 mL. Al retirar 1,500 mL quedan 4,000 - 1,500 = 2,500 mL."
+   "explanation": "4 litros son 4,000 mL, y se vierten 1,500 mL. 4,000 - 1,500 = 2,500 mL. 1,500 mL es la cantidad que se vierte, no la que queda."
   },
   "MAP-D-035": {
    "stem": "La sucesión X empieza en 0 y aumenta de 2 en 2. La sucesión Y empieza en 0 y aumenta de 8 en 8. ¿Qué relación hay entre cada término de Y y el término correspondiente de X?",
@@ -2653,7 +2653,7 @@
     "Y es 4 veces X",
     "Y es 6 más que X"
    ],
-   "explanation": "X comienza con 0, 2, 4 y 6. Y comienza con 0, 8, 16 y 24. Cada término de Y es el cuádruple del término correspondiente de X."
+   "explanation": "X va 0, 2, 4, 6 y Y va 0, 8, 16, 24. Cada término de Y es 4 veces el término de X. La diferencia es 6 solo en los segundos términos; sigue creciendo."
   },
   "MAP-D-036": {
    "stem": "¿Cuántas caras tiene una pirámide de base cuadrada?",
@@ -2663,7 +2663,7 @@
     "8 caras",
     "5 caras"
    ],
-   "explanation": "Una pirámide de base cuadrada tiene 1 base cuadrada y 4 caras triangulares. Son 5 caras en total."
+   "explanation": "Una pirámide de base cuadrada tiene 1 base cuadrada y 4 caras triangulares, así que tiene 5 caras. Tiene 8 aristas, no 8 caras."
   },
   "MAP-D-037": {
    "stem": "¿Qué dos números equivalen a 4 × 2/3? Elige dos.",
@@ -2674,7 +2674,7 @@
     "2 2/3",
     "4 2/3"
    ],
-   "explanation": "Calcula 4 × 2/3 = 8/3. Esta fracción equivale a 2 enteros y 2/3 más, es decir, 2 2/3."
+   "explanation": "4 × 2/3 = 8/3, y 8/3 son 2 enteros y 2/3 más, es decir, 2 2/3. Si también multiplicas el denominador por 4, obtienes 8/12, que es demasiado pequeño."
   },
   "MAP-D-038": {
    "stem": "¿Cuál es la diferencia de peso entre la calabaza más pesada y la calabaza más ligera?",
@@ -2685,7 +2685,7 @@
     "12 1/2 libras"
    ],
    "passage": "La tabla muestra los pesos de las calabazas de un puesto de venta. Cada X representa una calabaza.\n\n| Peso (libras) | Calabazas |\n|---|---|\n| 5 1/2 | X |\n| 6 | X X |\n| 6 1/2 | X X X |\n| 7 | X |",
-   "explanation": "La calabaza más pesada pesa 7 libras y la más ligera, 5 1/2 libras. La diferencia es 7 - 5 1/2 = 1 1/2 libras."
+   "explanation": "La más pesada pesa 7 libras y la más ligera, 5 1/2 libras. 7 - 5 1/2 = 1 1/2 libras. 12 1/2 las suma en vez de restarlas."
   },
   "MAP-D-039": {
    "stem": "¿Cuál es el valor de 40 - (12 + 8) ÷ 4?",
@@ -2695,7 +2695,7 @@
     "30",
     "35"
    ],
-   "explanation": "Primero resuelve el paréntesis, 12 + 8 = 20. Luego divide 20 ÷ 4 = 5 y por último resta 40 - 5 = 35."
+   "explanation": "Primero el paréntesis: 12 + 8 = 20. Luego divide, 20 ÷ 4 = 5, y resta al final, 40 - 5 = 35. Si restas antes de dividir, obtienes 5."
   },
   "MAP-D-040": {
    "stem": "¿Qué dos figuras son siempre paralelogramos? Elige dos.",
@@ -2706,47 +2706,47 @@
     "Pentágono",
     "Triángulo"
    ],
-   "explanation": "El rombo y el rectángulo tienen dos pares de lados paralelos. Por eso, los dos son paralelogramos."
+   "explanation": "Un rombo y un rectángulo tienen dos pares de lados paralelos cada uno, así que los dos son paralelogramos. Un trapecio puede tener solo un par."
   },
   "MAP-D-041": {
-   "stem": "El profesor García pidió a la clase que hiciera una «prelectura» del capítulo. ¿Qué significa «prelectura»?",
+   "stem": "Lee la oración. El profesor García pidió a la clase que hiciera una «prelectura» del capítulo. ¿Qué significa «prelectura»?",
    "options": [
-    "Un vistazo previo al texto",
+    "Un vistazo antes de leer",
     "Una lectura repetida",
     "Una lectura muy lenta",
     "Evitar leer el texto"
    ],
-   "explanation": "El prefijo «pre-» significa «antes». Se hace una prelectura antes de leer un texto en detalle."
+   "explanation": "El prefijo «pre-» significa «antes», así que una prelectura es un vistazo al texto antes de leerlo. Leerlo una vez más sería un repaso."
   },
   "MAP-D-042": {
    "stem": "¿Cómo se siente Lucas al final de la historia?",
    "options": [
-    "Preocupada y molesta",
-    "Borrado y somnoliento",
-    "Enfadada con su padre",
+    "Preocupado y molesto",
+    "Aburrido y somnoliento",
+    "Enojado con su papá",
     "Feliz y divertido"
    ],
-   "explanation": "Lucas se ríe muy duro y lo llama el mejor desayuno de la historia, así que es feliz y divertido. Nada muestra que está enojado."
+   "explanation": "Lucas se ríe muchísimo y dice que fue el mejor desayuno de la historia, así que está feliz y divertido. Nada muestra que esté enojado."
   },
   "MAP-D-043": {
-   "stem": "¿Cuál frase es el mejor resumen de \"Una Biblioteca sobre ruedas\"?",
+   "stem": "¿Qué oración resume mejor «Una biblioteca sobre ruedas»?",
    "options": [
-    "Un librero trae libros a los lectores",
-    "Algunas ciudades tienen una biblioteca grande cerca",
-    "Los lectores necesitan una tarjeta para revisar los libros",
-    "Un autobús puede conducir a granjas y escuelas"
+    "Un bibliobús les lleva libros a los lectores",
+    "Algunos pueblos tienen una biblioteca grande cerca",
+    "Los lectores necesitan una tarjeta para sacar libros",
+    "Un autobús puede llegar a granjas y escuelas"
    ],
-   "explanation": "El artículo explica que un librero lleva libros a lugares que no tienen biblioteca cerca. Necesitar una tarjeta de biblioteca es sólo un pequeño detalle."
+   "explanation": "El artículo explica que un bibliobús lleva libros a lugares que no tienen una biblioteca cerca. Necesitar una tarjeta de la biblioteca es solo un detalle."
   },
   "MAP-D-044": {
-   "stem": "Hana «malinterpretó» una palabra del examen y después corrigió su respuesta. ¿Qué hizo Hana?",
+   "stem": "Lee la oración. Hana «malinterpretó» una palabra del examen y después corrigió su respuesta. ¿Qué hizo Hana?",
    "options": [
     "La interpretó de nuevo.",
     "La entendió bien.",
     "La leyó en voz alta.",
-    "La entendió mal."
+    "La entendió incorrectamente."
    ],
-   "explanation": "«Malinterpretar» significa entender algo de manera incorrecta. Por eso Hana tuvo que corregir su respuesta."
+   "explanation": "El prefijo «mal-» significa «de forma incorrecta», así que «malinterpretar» es entender mal. Por eso Hana tuvo que corregirlo."
   },
   "MAP-D-045": {
    "stem": "¿Qué verso del poema «La primavera» se repite al final de cada estrofa?",
@@ -2756,27 +2756,27 @@
     "Brillan los charcos, cantan los pájaros.",
     "Suben las cometas, nos quitamos las botas,"
    ],
-   "explanation": "Las dos estrofas terminan con el saludo a la primavera. Los otros versos aparecen solo una vez."
+   "explanation": "Las dos estrofas terminan con el mismo verso, así que se repite. Los otros versos aparecen solo una vez en el poema."
   },
   "MAP-D-046": {
-   "stem": "¿Por qué la gente ve rayos antes de oír truenos?",
+   "stem": "¿Por qué la gente ve el relámpago antes de oír el trueno?",
    "options": [
-    "La luz se mueve más rápido que el sonido",
-    "El rayo pasa antes del trueno",
-    "El sonido se mueve más rápido que la luz",
+    "La luz viaja más rápido que el sonido",
+    "El relámpago ocurre antes que el trueno",
+    "El sonido viaja más rápido que la luz",
     "Los ojos funcionan más rápido que los oídos"
    ],
-   "explanation": "El artículo dice que la luz viaja mucho más rápido que el sonido, por lo que el flash llega primero. También dice que el rayo y el trueno suceden al mismo tiempo."
+   "explanation": "El artículo dice que la luz viaja mucho más rápido que el sonido, por lo que el destello llega primero. También dice que el relámpago y el trueno ocurren al mismo tiempo."
   },
   "MAP-D-047": {
-   "stem": "El viaje en autobús al museo fue «ininterrumpido». ¿Qué significa «ininterrumpido»?",
+   "stem": "Lee la oración. El viaje en autobús al museo fue «ininterrumpido». ¿Qué significa «ininterrumpido»?",
    "options": [
     "Con muchas paradas",
     "Sin paradas",
     "Con una parada más",
     "Antes de parar"
    ],
-   "explanation": "El prefijo «in-» niega el significado de «interrumpido». El autobús completó el viaje sin detenerse."
+   "explanation": "El prefijo «in-» significa «no», así que un viaje ininterrumpido no tiene paradas. «Con muchas paradas» significa lo contrario."
   },
   "MAP-D-048": {
    "stem": "¿Qué oración resume mejor «El frasco de estrellas»?",
@@ -2784,39 +2784,39 @@
     "Leah aprende a silbar en un día especial",
     "Leah guarda buenos recuerdos todo el año",
     "La prima de Leah la visita en su cumpleaños",
-    "Leah encuentra un mariquita y lo pone en un frasco"
+    "Leah encuentra una mariquita y la mete en un frasco"
    ],
-   "explanation": "La historia es sobre Leah escribiendo cosas buenas en estrellas todo el año y leyendolas en su cumpleaños. Aprender a silbar es sólo una de las estrellas."
+   "explanation": "La historia trata de cómo Leah escribe cosas buenas en estrellas durante todo el año y las lee el día de su cumpleaños. Aprender a silbar es solo una de las estrellas."
   },
   "MAP-D-049": {
-   "stem": "¿Cuál es la idea principal de \"Vida en una colmena\"?",
+   "stem": "¿Cuál es la idea principal de «La vida en una colmena»?",
    "options": [
     "Las abejas reina ponen muchos huevos",
-    "Cada abeja en una colmena tiene un trabajo",
-    "La miel se almacena en células cera",
-    "Las abejas visitan flores para néctar"
+    "Cada abeja de una colmena tiene una tarea",
+    "La miel se guarda en celdas de cera",
+    "Las abejas visitan las flores en busca de néctar"
    ],
-   "explanation": "El artículo comienza diciendo que cada abeja tiene un trabajo y luego dice los trabajos de la reina y los trabajadores. Poner huevos es sólo el trabajo de la reina, un detalle."
+   "explanation": "El artículo comienza diciendo que cada abeja tiene una tarea y luego explica las de la reina y las obreras. Poner huevos es solo la tarea de la reina, un detalle."
   },
   "MAP-D-050": {
-   "stem": "¿Por qué baila una abeja trabajadora cuando vuelve a la colmena?",
+   "stem": "¿Por qué baila una abeja obrera cuando regresa a la colmena?",
    "options": [
     "Para despertar a la reina dormida",
     "Para mantener la miel caliente",
-    "Para limpiar las células de cera",
+    "Para limpiar las celdas de cera",
     "Para mostrar dónde están las flores"
    ],
-   "explanation": "El artículo dice que el baile cuenta a otras abejas que camino a volar y hasta dónde ir. Los jóvenes trabajadores limpian la colmena, pero no bailando."
+   "explanation": "El artículo dice que el baile les indica a las otras abejas en qué dirección volar y qué tan lejos ir. Las obreras jóvenes limpian la colmena, pero no bailando."
   },
   "MAP-D-051": {
    "stem": "¿Qué ocurre con el néctar después de que las obreras mayores lo llevan a la colmena?",
    "options": [
     "La reina se lo come todo a la vez",
-    "Las abejas lo alimentan a las flores",
-    "Las abejas la convierten en miel",
-    "Los trabajadores bailan afuera"
+    "Las abejas se lo dan de comer a las flores",
+    "Las abejas lo convierten en miel",
+    "Las obreras bailan con él afuera"
    ],
-   "explanation": "La última frase dice que en la colmena, las abejas convierten el néctar en miel y lo almacenan. El trabajo de la reina es poner huevos."
+   "explanation": "La última oración dice que, dentro de la colmena, las abejas convierten el néctar en miel y la guardan. La tarea de la reina es poner huevos."
   },
   "MAP-D-052": {
    "stem": "«Geografía» y «geología» comparten la raíz griega «geo». ¿Qué significa «geo»?",
@@ -2826,7 +2826,7 @@
     "Luz",
     "Tierra"
    ],
-   "explanation": "Tanto la geografía como la geología estudian aspectos de la Tierra."
+   "explanation": "La geografía y la geología tratan de la Tierra y su suelo. «Bio» es la raíz que significa vida."
   },
   "MAP-D-053": {
    "stem": "«Visión», «visible» e «invisible» comparten la raíz latina «vis». ¿Qué significa esa raíz?",
@@ -2836,47 +2836,47 @@
     "Ver",
     "Construir"
    ],
-   "explanation": "La visión es el sentido que permite ver y algo visible se puede ver."
+   "explanation": "La visión es el sentido de la vista, y «visible» significa que se puede ver. «Aud» es la raíz que significa oír."
   },
   "MAP-D-054": {
-   "stem": "¿Cómo cambian los sentimientos de Ruby sobre su trabajo?",
+   "stem": "¿Cómo cambia lo que Ruby siente por su trabajo?",
    "options": [
-    "De ansiosos a aburrimientos",
-    "De aburrimiento a ansiosa",
-    "De miedo a calmarse",
-    "De cansado a somnoliento"
+    "De entusiasmada a aburrida",
+    "De aburrida a entusiasmada",
+    "De asustada a tranquila",
+    "De cansada a somnolienta"
    ],
-   "explanation": "Al principio Ruby piensa que el trabajo es aburrido, pero después de ayudar al chico que quiere aprender donde vive cada libro. El cambio va de aburrirse a ansiosa, no de otra manera."
+   "explanation": "Al principio Ruby piensa que el trabajo es aburrido, pero después de ayudar al niño quiere aprender dónde va cada libro. Pasa de aburrida a entusiasmada, no al revés."
   },
   "MAP-D-055": {
    "stem": "¿Qué evento hace que Ruby cambie de opinión sobre el trabajo de la biblioteca?",
    "options": [
     "El Sr. Kim le da un premio",
     "Lee un libro sobre ballenas",
-    "Ella encuentra un carro de libro más ligero",
+    "Encuentra un carrito para libros más liviano",
     "Ayuda a un niño a encontrar un libro"
    ],
-   "explanation": "Ruby usa lo que sabe de los estantes para ayudar a un niño a encontrar un libro de ballenas. La historia nunca dice que el Sr. Kim le da un premio."
+   "explanation": "Ruby usa lo que sabe de los estantes para ayudar a un niño a encontrar un libro sobre ballenas. La historia nunca dice que el Sr. Kim le dé un premio."
   },
   "MAP-D-056": {
    "stem": "¿Qué enseña «La ayudante de la biblioteca»?",
    "options": [
-    "Los libros de océano son los mejores para leer",
-    "Estantes de biblioteca a menudo son muy altos",
+    "Los libros sobre el océano son los mejores para leer",
+    "Los estantes de las bibliotecas suelen ser muy altos",
     "Los pequeños trabajos pueden ayudar a otros",
-    "Grandes libros son difíciles de llevar a casa"
+    "Es difícil llevar libros grandes a casa"
    ],
-   "explanation": "El trabajo de Ruby se siente aburrido hasta que vea que ayuda a los lectores. Estantes de cola son un detalle de la historia, no su lección."
+   "explanation": "A Ruby su trabajo le parece aburrido hasta que ve que ayuda a los lectores. Los estantes altos son un detalle de la historia, no su lección."
   },
   "MAP-D-057": {
-   "stem": "¿Qué evento en \"Lewis y Clark\" ocurrió el último?",
+   "stem": "¿Qué suceso de «Lewis y Clark» ocurrió al final?",
    "options": [
     "El grupo llegó al Pacífico",
-    "El grupo se estableció en barco",
+    "El grupo partió en bote",
     "Estados Unidos compró tierra",
     "El grupo regresó a casa"
    ],
-   "explanation": "El grupo regresó a casa en 1806, después de llegar al Océano Pacífico en 1805. La compra de la tierra ocurrió primero, en 1803."
+   "explanation": "El grupo regresó a casa en 1806, después de llegar al océano Pacífico en 1805. La compra del territorio ocurrió primero, en 1803."
   },
   "MAP-D-058": {
    "stem": "El sufijo «-able» puede indicar que algo se puede hacer. ¿Qué dos palabras tienen ese sufijo? Elige dos.",
@@ -2887,37 +2887,37 @@
     "Bondad",
     "Rápidamente"
    ],
-   "explanation": "Algo plegable se puede plegar y algo lavable se puede lavar. Las otras palabras tienen terminaciones diferentes."
+   "explanation": "«Plegable» significa que se puede plegar, y «lavable», que se puede lavar. «Descuidado» lleva el prefijo «des-», que indica falta de algo."
   },
   "MAP-D-059": {
-   "stem": "¿Cómo es diferente el zorro joven del zorro viejo?",
+   "stem": "¿En qué se diferencia el zorro joven del zorro viejo?",
    "options": [
-    "Encuentra una manera de conseguir la uva",
-    "Salta mucho más alto que él",
-    "Ella piensa que las uvas son amargas",
+    "Encuentra la manera de conseguir las uvas",
+    "Salta mucho más alto que el viejo",
+    "Piensa que las uvas están agrias",
     "Se rinde y se aleja"
    ],
-   "explanation": "El viejo zorro dice que habría llamado a las uvas amargas y izquierdas, pero el zorro joven roda un tronco y sube. Ella no se rinde."
+   "explanation": "El zorro viejo dice que habría dicho que las uvas estaban agrias y se habría ido, pero el zorro joven hace rodar un tronco y sube. No se rinde."
   },
   "MAP-D-060": {
    "stem": "¿Qué razón da el autor para conservar el recreo?",
    "options": [
-    "Los maestros necesitan un descanso en el receso",
-    "Los niños se centran mejor después de jugar",
+    "Los maestros necesitan un descanso durante el recreo",
+    "Los niños se concentran mejor después de jugar",
     "Las lecciones son demasiado largas y aburridas",
-    "Los campos de juego cuestan mucho para construir"
+    "Construir patios de juego cuesta mucho"
    ],
-   "explanation": "El autor dice que muchos estudiantes encuentran más fácil prestar atención después del receso. El artículo nunca menciona a los maestros que necesitan un descanso."
+   "explanation": "El autor dice que a muchos estudiantes les resulta más fácil prestar atención después del recreo. El artículo nunca menciona que los maestros necesiten un descanso."
   },
   "MAP-D-061": {
-   "stem": "A diferencia de su «bullicioso» hermano mayor, Theo era callado y tranquilo. ¿Qué significa «bullicioso»?",
+   "stem": "Lee la oración. A diferencia de su «bullicioso» hermano mayor, Theo era callado y tranquilo. ¿Qué significa «bullicioso»?",
    "options": [
     "Amable y cariñoso",
     "Ruidoso y muy activo",
     "Callado y tranquilo",
     "Bajo y joven"
    ],
-   "explanation": "«A diferencia de» indica que los hermanos se comportan de manera opuesta. Si Theo era callado, su hermano hacía mucho ruido."
+   "explanation": "La expresión «a diferencia de» muestra que el hermano es lo opuesto de callado y tranquilo, así que es ruidoso y muy activo."
   },
   "MAP-D-062": {
    "stem": "Which sentence best combines the two sentences about Zoe?",
@@ -3139,11 +3139,11 @@
  },
  "stimuli": {
   "MAP-ReadLit-T1-A": {
-   "text": "En otoño, Ardilla y Caracoles recogieron bellotas para el invierno. La ardilla metió sus mejillas con cinco bellotas a la vez y corrió el árbol. En el camino, dejó tres de ellos cada viaje.\n\nSnail llevaba una araña a la vez. Se movía lentamente, pero nunca dejó caer una sola.\n\nCuando llegó la nieve, Ardilla miró su pequeña pila. Luego miró la altura y la pila de Snail. \"¿Cómo conseguiste tantos?\" preguntó.\n\n\"Sólo llevaba lo que podía sostener\", dijo Snail.",
+   "text": "En otoño, Ardilla y Caracol recogieron bellotas para el invierno. Ardilla se llenaba los cachetes con cinco bellotas a la vez y subía corriendo por el árbol. En el camino, se le caían tres en cada viaje.\n\nCaracol llevaba una bellota a la vez. Se movía lentamente, pero nunca dejó caer ni una sola.\n\nCuando llegó la nieve, Ardilla miró su pequeño montón. Luego miró el montón alto y ordenado de Caracol. «¿Cómo juntaste tantas?», preguntó.\n\n«Solo llevaba lo que podía sostener», dijo Caracol.",
    "title": "La ardilla y el caracol"
   },
   "MAP-ReadInfo-T1-A": {
-   "text": "El pulpo puede ser uno de los animales más inusuales del océano. Tiene ocho brazos, y cada brazo está cubierto con tazas de succión que le ayudan a tomar comida. Un pulpo tiene tres corazones y sangre azul. No tiene huesos en absoluto, por lo que puede apretar a través de grietas muy pequeñas.\n\nUn pulpo también puede cambiar el color de su piel en menos de un segundo. Esto ayuda a ocultar de enemigos. Si ocultar no funciona, puede squirt una nube de tinta oscura y nadar lejos.",
+   "text": "El pulpo puede ser uno de los animales más inusuales del océano. Tiene ocho brazos, y cada brazo está cubierto de ventosas que le ayudan a agarrar la comida. Un pulpo tiene tres corazones y sangre azul. No tiene ningún hueso, por lo que puede escurrirse por grietas muy pequeñas.\n\nUn pulpo también puede cambiar el color de su piel en menos de un segundo. Esto le ayuda a esconderse de sus enemigos. Si esconderse no funciona, puede lanzar una nube de tinta oscura y alejarse nadando.",
    "title": "El asombroso pulpo"
   },
   "MAP-ReadLit-T1-B": {
@@ -3151,7 +3151,7 @@
    "title": "Lluvia en el techo"
   },
   "MAP-ReadInfo-T1-C": {
-   "text": "Puedes ver una semilla brotar justo en tu alféizar. Aquí está cómo.\n\n1. Doblar una toalla de papel y presionar contra el interior de una taza de plástico transparente.\n2. Deslice una semilla de frijol seco entre la toalla de papel y la taza.\n3. Vierta un poco de agua en el fondo de la taza para que la toalla de papel se moje.\n4. Pon la taza en una ventana soleada.\n5. Revise la taza cada día y agregue agua si la toalla se siente seca.\n\nEn una semana, deberías ver crecer una pequeña raíz y crecer un tiro verde.",
+   "text": "Puedes ver brotar una semilla en el alféizar de tu ventana. Así se hace.\n\n1. Dobla una toalla de papel y presiónala contra el interior de un vaso de plástico transparente.\n2. Desliza una semilla de frijol seca entre la toalla de papel y el vaso.\n3. Vierte un poco de agua en el fondo del vaso para que la toalla de papel se moje.\n4. Pon el vaso en una ventana soleada.\n5. Revisa el vaso todos los días y agrega agua si la toalla se siente seca.\n\nEn una semana más o menos, deberías ver una raíz diminuta que crece hacia abajo y un brote verde que crece hacia arriba.",
    "title": "Cómo cultivar un frijol en un vaso"
   },
   "MAP-ReadLit-T1-C": {
@@ -3159,11 +3159,11 @@
    "title": "El calcetín perdido (escena de teatro)"
   },
   "MAP-ReadInfo-T1-F": {
-   "text": "Durante cientos de años, la gente soñaba con volar como pájaros. Dos hermanos de Ohio, Orville y Wilbur Wright, decidieron hacer realidad ese sueño.\n\nLos hermanos tenían una tienda de bicicletas. Usaban lo que sabían sobre la construcción de bicicletas para diseñar una máquina voladora. Probaron los aglomeradores durante varios años. Luego, el 17 de diciembre de 1903, cerca de Kitty Hawk, Carolina del Norte, Orville voló su avión durante 12 segundos. Fue el primer vuelo de aviones en la historia. Más tarde ese día, Wilbur voló por casi un minuto completo.",
+   "text": "Durante cientos de años, la gente soñó con volar como los pájaros. Dos hermanos de Ohio, Orville y Wilbur Wright, decidieron hacer realidad ese sueño.\n\nLos hermanos tenían una tienda de bicicletas. Usaron lo que sabían sobre la construcción de bicicletas para diseñar una máquina voladora. Probaron planeadores durante varios años. Luego, el 17 de diciembre de 1903, cerca de Kitty Hawk, Carolina del Norte, Orville voló su avión durante 12 segundos. Fue el primer vuelo de un avión con motor en la historia. Más tarde ese día, Wilbur voló casi un minuto entero.",
    "title": "El primer vuelo en avión"
   },
   "MAP-ReadLit-T1-D": {
-   "text": "La campana sonó, y la lluvia se derramó afuera. Jaylen tenía su paraguas verde grande. Junto a él, la nueva estudiante, Ana, tenía sólo una chaqueta delgada.\n\nJaylen miró el cielo y miró a Ana. \"Aquí\", dijo, sosteniendo el paraguas. \"Vives más lejos de lo que yo hago. Puedo correr rápido a casa.\"\n\nAna sonrió. \"¿Estás seguro?\"\n\n\"Estoy seguro\", dijo Jaylen, sacó su capucha y se detuvo en la lluvia.",
+   "text": "Sonó la campana y afuera llovía a cántaros. Jaylen tenía su paraguas verde grande. A su lado, la estudiante nueva, Ana, solo tenía una chaqueta delgada. Se cubría la cabeza con la mochila.\n\nJaylen miró el cielo. Luego miró a Ana. «Toma», dijo, ofreciéndole el paraguas. «Tú vives más lejos que yo. Yo puedo llegar corriendo a casa».\n\nAna sonrió. «¿Estás seguro?».\n\n«Estoy seguro», dijo Jaylen. Se puso la capucha y salió corriendo bajo la lluvia.",
    "title": "El regreso a casa bajo la lluvia"
   },
   "MAP-ReadInfo-T1-SET": {
@@ -3171,7 +3171,7 @@
    "title": "El largo viaje de la mariposa monarca"
   },
   "MAP-ReadLit-T1-F": {
-   "text": "El viento se arrastró por el campo congelado detrás de la casa de Sam. Había nevado toda la noche, y ahora la nieve subió por las botas de Sam. El cielo era gris, y los árboles estaban desnudos.\n\nSam y su primo Priya agarraron dos palas. Al mediodía habían construido una fortaleza de nieve con paredes tan altas como sus hombros. En el interior, por el viento, se sentía casi caliente.",
+   "text": "El viento silbaba por el campo congelado detrás de la casa de Sam. Había nevado toda la noche, y ahora la nieve le llegaba a Sam por encima de las botas. El cielo estaba gris y los árboles, sin hojas.\n\nSam y su prima Priya agarraron dos palas. Para la hora del almuerzo habían construido un fuerte de nieve con paredes que les llegaban a los hombros. Adentro, protegidos del viento, casi se sentía calorcito.",
    "title": "El fuerte de nieve"
   },
   "MAP-ReadInfo-T1-B": {
@@ -3179,23 +3179,23 @@
    "title": "¿Adónde va el agua de un charco?"
   },
   "MAP-ReadLit-T1-SET": {
-   "text": "Mia nunca había crecido nada antes. Cuando la Sra. Ortiz le dio a cada estudiante una pequeña plaza en el jardín de la escuela, Mia plantó seis semillas de frijol y esperó.\n\nTodas las mañanas salía corriendo antes de la campana. Cada mañana la suciedad se veía exactamente igual. Al cuarto día, volvió a la clase. \"Mis semillas están rotas\", le dijo a su amigo Theo. \"No está pasando nada\".\n\nTheo se encogió. \"Quizá estén ocupados bajo tierra.\"\n\nMia no le creyó. Esa tarde casi se cavaron las semillas para comprobar. La Sra. Ortiz se arrodilló junto a ella. \"Las semillas necesitan agua, sol y tiempo\", dijo. \"Usted les ha dado dos de ellos. El tercero es el más difícil\".\n\nMia hizo un plan, sacó un gráfico en una tarjeta y lo grabó en su escritorio. Cada día regañó su parche y dibujó un pequeño círculo en la carta. No cavaba. No me miró debajo de la suciedad.\n\nEn el noveno día, un pequeño bucle verde se levantó por el suelo. Para la próxima semana, cinco más se habían unido. Mia añadió una estrella a su carta por cada brote, y ella mostró a Theo cada uno.\n\nCuando su hermano pequeño plantó semillas de girasol en casa y se quejó de que no estaban creciendo, Mia le sonrió. \"Déles agua, sol y tiempo,\" dijo. \"El tercero es el más difícil.\"",
+   "text": "Mia nunca había cultivado nada. Cuando la Sra. Ortiz le dio a cada estudiante una pequeña parcela en el huerto de la escuela, Mia plantó seis semillas de frijol y esperó.\n\nTodas las mañanas salía corriendo antes de que sonara la campana. Cada mañana la tierra se veía exactamente igual. Al cuarto día, volvió a clase pisando fuerte. «Mis semillas están dañadas», le dijo a su amigo Theo. «No está pasando nada».\n\nTheo se encogió de hombros. «A lo mejor están ocupadas bajo tierra».\n\nMia no le creyó. Esa tarde casi desenterró las semillas para revisarlas. La Sra. Ortiz se arrodilló a su lado. «Las semillas necesitan agua, sol y tiempo», dijo. «Ya les diste dos de esas cosas. La tercera es la más difícil».\n\nEntonces Mia hizo un plan. Dibujó una tabla en una tarjeta y la pegó en su pupitre. Cada día regaba su parcela y dibujaba un circulito en la tabla. No escarbó. No miró debajo de la tierra.\n\nAl noveno día, un diminuto arco verde asomó entre la tierra. Para la semana siguiente, ya habían salido otros cinco. Mia agregó una estrella a su tabla por cada brote y le mostró cada uno a Theo.\n\nCuando su hermanito plantó semillas de girasol en casa y se quejó de que no crecían, Mia le sonrió. «Dales agua, sol y tiempo», le dijo. «La tercera es la más difícil».",
    "title": "Las plantas de frijol de Mia"
   },
   "MAP-ReadInfo-T1-D": {
-   "text": "En verano, la mayoría de las hojas de árboles son verdes, debido a la clorofila, un material que ayuda a las hojas a utilizar la luz solar para hacer alimentos para el árbol.\n\nEn el otoño, los días crecen más cortos y más frescos. Muchos árboles dejan de hacer clorofila. Mientras el verde se desvanece, otros colores que se ocultaban en la hoja comienzan a mostrar. Por eso las hojas de muchos árboles se vuelven amarillas y naranjas. Poco después, las hojas caen al suelo, y el árbol descansa para el invierno.",
+   "text": "En verano, la mayoría de las hojas de los árboles son verdes. Son verdes por la clorofila, una sustancia que ayuda a las hojas a usar la luz del sol para producir alimento para el árbol.\n\nEn el otoño, los días se vuelven más cortos y frescos. Muchos árboles dejan de producir clorofila. A medida que el verde se desvanece, empiezan a verse otros colores que estaban escondidos en la hoja. Por eso las hojas de muchos árboles se vuelven amarillas y anaranjadas. Poco después, las hojas caen al suelo, y el árbol descansa durante el invierno.",
    "title": "Por qué cambian de color las hojas"
   },
   "MAP-ReadLit-T1-E": {
-   "text": "Cada sábado, el abuelo Lee se despertó antes del sol. Llenó un termo con té y caminó hasta el lago con su poste de pesca. No se preocupaba mucho por pescar pescado. La mayoría de los días los dejó ir.\n\n\"¿Entonces por qué te levantas tan temprano?\" preguntó su nieta, Kim.\n\nEl abuelo sonrió. \"Al amanecer, el lago está tranquilo. Los pájaros despiertan uno por uno. Es la hora más tranquila de toda la semana.\"",
+   "text": "Todos los sábados, el abuelo Lee se despertaba antes de que saliera el sol. Llenaba un termo con té y caminaba hasta el lago con su caña de pescar. No le importaba mucho atrapar peces. Casi siempre los soltaba.\n\n«¿Entonces por qué te levantas tan temprano?», le preguntó su nieta, Kim.\n\nEl abuelo sonrió. «Al amanecer, el lago está en silencio. Los pájaros se despiertan uno por uno. Es la hora más tranquila de toda la semana».",
    "title": "La madrugada del abuelo"
   },
   "MAP-ReadInfo-T1-E": {
-   "text": "Muchos estudiantes de nuestra ciudad montan sus bicicletas a la Escuela Elm Street. Ahora mismo, deben montar junto a coches y camiones ocupados. Esto no es seguro.\n\nNuestro pueblo debe pintar un carril de bicicleta en la calle Elm. Un carril de bicicleta daría a los pilotos su propio espacio en la carretera. Los conductores sabrían dónde ver para bicicletas. Más familias podrían elegir montar en lugar de conducir, lo que significaría menos tráfico por la mañana. Un carril de bicicleta es una manera sencilla de mantener a los niños a salvo.",
+   "text": "Muchos estudiantes de nuestro pueblo van en bicicleta a la Escuela Elm Street. Ahora mismo, tienen que circular junto a carros y camiones en una calle con mucho tráfico. Esto no es seguro.\n\nNuestro pueblo debe pintar un carril para bicicletas en la calle Elm. Un carril para bicicletas les daría a los ciclistas su propio espacio en la calle. Los conductores sabrían dónde estar atentos a las bicicletas. Más familias podrían decidir ir en bicicleta en lugar de en carro, lo que significaría menos tráfico por la mañana. Un carril para bicicletas es una manera sencilla de proteger a los niños.",
    "title": "Necesitamos un carril para bicicletas en la calle Elm"
   },
   "MAP-ReadLit-T1-G": {
-   "text": "Rosa quería comprar una nueva bolsa de libros de biblioteca. Primero, le preguntó a su padre si podía vender limonada. Dijo que sí. Luego, apretó un gran tazón de limones y se movió en azúcar y agua. Luego hizo una señal que decía \"Cold Lemonade\" y estableció una mesa junto a la acera.\n\nAl principio, nadie se detuvo. Después de un tiempo, un porta correspondencia compró una taza. Pronto, todo un equipo de fútbol se alinearon. Por la noche, Rosa había vendido cada taza.",
+   "text": "Rosa quería comprar una bolsa nueva para los libros de la biblioteca. Primero, le preguntó a su papá si podía vender limonada. Él dijo que sí. Después, exprimió un tazón grande de limones y le mezcló azúcar y agua. Luego hizo un letrero que decía «Limonada fría» y puso una mesa junto a la acera.\n\nAl principio, nadie se detenía. Al cabo de un rato, un cartero compró un vaso. Pronto, todo un equipo de fútbol hizo fila. Al anochecer, Rosa había vendido todos los vasos.",
    "title": "El puesto de limonada"
   },
   "MAP-ReadInfo-T1-G": {
@@ -3203,19 +3203,19 @@
    "title": "Ranas y sapos"
   },
   "MAP-ReadLit-T1-H": {
-   "text": "Me quedé al borde de la piscina, y mis rodillas no dejarían de temblar. Los otros nadadores parecían tan altos. Cuando el silbato soplaba, me metí y pateé lo más duro que pude.\n\nNo gané, llegué en cuarto de seis pero cuando salí, mi entrenador me dio cinco. \"Me ganaste tu mejor momento\", dijo. Me sonrió todo el camino a casa.",
+   "text": "Me paré en la orilla de la piscina y las rodillas no dejaban de temblarme. Los demás nadadores se veían tan altos. Cuando sonó el silbato, me lancé al agua y pataleé con todas mis fuerzas.\n\nNo gané. Quedé en cuarto lugar entre seis. Pero cuando salí del agua, mi entrenadora me chocó los cinco. «Superaste tu mejor tiempo», me dijo. Sonreí todo el camino a casa.",
    "title": "Mi primera competencia de natación"
   },
   "MAP-ReadInfo-T1-H": {
-   "text": "Los camellos son muy adecuados para la vida en el desierto caliente y seco. La joroba de un camello no sostiene el agua, como muchos piensan. En cambio, almacena grasa que el camello puede utilizar para la energía cuando la comida es difícil de encontrar.\n\nLos cáscaras tienen pestañas largas y gruesas que siguen soplando arena de sus ojos. Pueden cerrar sus fosas nasales durante una tormenta de arena. Sus pies anchos y acolchados les impiden hundirse en arena suave, la forma en que los nevados ayudan a una persona a caminar sobre la nieve.",
+   "text": "Los camellos están muy bien adaptados a la vida en el desierto caluroso y seco. La joroba de un camello no guarda agua, como muchos piensan. En cambio, almacena grasa que el camello puede usar como energía cuando es difícil encontrar comida.\n\nLos camellos tienen pestañas largas y gruesas que impiden que la arena que vuela les entre en los ojos. Pueden cerrar los orificios de la nariz durante una tormenta de arena. Sus patas anchas y acolchadas evitan que se hundan en la arena blanda, así como las raquetas de nieve ayudan a una persona a caminar sobre la nieve.",
    "title": "Hechos para el desierto"
   },
   "MAP-ReadLit-T1-I": {
-   "text": "Ben y Luis construyeron una torre de bloques para el concurso de clases. Ben construyó rápido. Apiló los bloques tan alto como pudo y no comprobó si eran rectos. Luis construyó lentamente. Probó cada bloque antes de que él colocara el siguiente en la parte superior.\n\nCuando la Srta. Park golpeó la mesa, la torre de Ben se estrelló al suelo. La torre de Luis se agitaba, pero se quedó de pie.",
+   "text": "Ben y Luis construyeron cada uno una torre de bloques para el concurso de la clase. Ben construyó rápido. Apiló los bloques tan alto como pudo y no revisó si estaban derechos. Luis construyó despacio. Probó cada bloque antes de poner el siguiente encima.\n\nCuando la Srta. Park chocó con la mesa, la torre de Ben se vino abajo. La torre de Luis se tambaleó, pero se quedó en pie.",
    "title": "Dos constructores"
   },
   "MAP-ReadInfo-T1-I": {
-   "text": "Texto 1: Las tortugas marinas pasan casi toda su vida en el océano. Pero cada pocos años, una hembra nada a una playa de arena por la noche. Ella cava un agujero, pone sus huevos y los cubre con arena. Unos dos meses después, las tortugas bebés se desvanzan y se arrastran hacia el agua.\n\nTexto 2: Muchas ciudades de playa piden ahora a la gente que apague las luces al aire libre cerca de la orilla por la noche. Las tortugas marinas del bebé encuentran el océano dirigiéndose hacia la luz más brillante. Los voluntarios también ponen cercas alrededor de los nidos para que la gente no se les pise.",
+   "text": "Texto 1: Las tortugas marinas pasan casi toda su vida en el océano. Pero cada pocos años, una hembra nada hasta una playa de arena durante la noche. Cava un hoyo, pone sus huevos y los cubre con arena. Unos dos meses después, las tortuguitas salen del cascarón y se arrastran hacia el agua.\n\nTexto 2: Muchos pueblos de playa ahora le piden a la gente que apague de noche las luces exteriores cerca de la orilla. Las crías de tortuga marina encuentran el océano dirigiéndose hacia la luz más brillante. Las luces fuertes de las casas pueden hacer que se arrastren en la dirección equivocada. Los voluntarios también ponen cercas alrededor de los nidos para que la gente no los pise.",
    "title": "Dos textos sobre tortugas marinas"
   },
   "MAP-ReadLit-T2-A": {
@@ -3223,15 +3223,15 @@
    "title": "El castor y la nutria"
   },
   "MAP-ReadInfo-T2-A": {
-   "text": "Los colibríes son las aves más pequeñas del mundo. Algunos no son mucho más grandes que tu pulgar. Sus alas vencieron docenas de veces cada segundo, lo que hace el sonido de acolchado que les da su nombre.\n\nLos colibríes pueden volar de maneras que la mayoría de los pájaros no pueden. Pueden hover en un lugar como un helicóptero. Incluso pueden volar hacia atrás. Un colibrí utiliza su pico largo y delgado para beber néctar dulce de las flores. Debe comer a menudo, porque volar de esta manera utiliza una gran cantidad de energía.",
+   "text": "Los colibríes son las aves más pequeñas del mundo. Algunos no son mucho más grandes que tu pulgar. Sus alas baten docenas de veces por segundo, lo que produce el zumbido que les da su nombre en inglés.\n\nLos colibríes pueden volar de maneras en que la mayoría de las aves no pueden. Pueden quedarse suspendidos en un mismo lugar como un helicóptero. Incluso pueden volar hacia atrás. Un colibrí usa su pico largo y delgado para beber el néctar dulce de las flores. Tiene que comer a menudo, porque volar así gasta muchísima energía.",
    "title": "Pequeños voladores"
   },
   "MAP-ReadLit-T2-D": {
-   "text": "La cuerda de Kofi se rompió, y la cometa cayó en un árbol alto. Sus amigos dijeron: \"Permítela. Vamos a jugar pelota\".\n\nKofi no se rindió. Pidió al guardaparques para que le ayudara. Cuando el guardabosques dijo que no tenía escalera, Kofi encontró un palo largo y trató de alcanzarlo. Eso tampoco funcionó. Finalmente, él esperó una ráfaga de viento. La cometa se deslizó de la rama, y Kofi lo cogió en sus brazos.",
+   "text": "Se rompió el hilo de la cometa de Kofi y la cometa fue a parar a un árbol alto. Sus amigos le dijeron: «Olvídala. Vamos a jugar a la pelota».\n\nKofi no se rindió. Le pidió ayuda a la guardaparques. Cuando ella le dijo que no tenía escalera, Kofi encontró un palo largo y trató de alcanzar la cometa. Eso tampoco funcionó. Por último, esperó una ráfaga de viento. La cometa se deslizó de la rama y Kofi la atrapó en sus brazos.",
    "title": "La cometa rota"
   },
   "MAP-ReadInfo-T2-B": {
-   "text": "Cada parte de una planta tiene un trabajo. Las raíces crecen bajo la tierra. Mantienen la planta en su lugar y toman agua. El tallo lleva ese agua hasta las hojas. Las hojas usan la luz solar para hacer alimentos para la planta. La flor hace semillas que pueden crecer en nuevas plantas.\n\nDiagrama: Un dibujo de un girasol. Las líneas apuntan a cuatro etiquetas: raíces en la parte inferior, tallo en el medio, hojas en los lados y flor en la parte superior.",
+   "text": "Cada parte de una planta tiene una función. Las raíces crecen bajo la tierra. Sujetan la planta en su lugar y absorben agua. El tallo lleva esa agua hasta las hojas. Las hojas usan la luz del sol para producir alimento para la planta. La flor produce semillas de las que pueden crecer plantas nuevas.\n\nDiagrama: Un dibujo de un girasol. Unas líneas señalan cuatro etiquetas: raíces en la parte de abajo, tallo en el medio, hojas a los lados y flor arriba.",
    "title": "Las partes de una planta"
   },
   "MAP-ReadLit-T2-B": {
@@ -3239,7 +3239,7 @@
    "title": "El viejo roble"
   },
   "MAP-ReadInfo-T2-F": {
-   "text": "Cuando Sally Ride era una chica, le encantaba la ciencia y el tenis. Estudió duro y se convirtió en científica.\n\nEn 1978, la NASA la eligió para entrenar como astronauta. Cinco años después, en junio de 1983, voló al espacio en el transbordador espacial Challenger. Se convirtió en la primera mujer americana en viajar al espacio. Más tarde en su vida, Sally Ride comenzó programas para ayudar a niñas y niños a explorar la ciencia. Quería que cada niño supiera que podían alcanzar las estrellas.",
+   "text": "Cuando Sally Ride era niña, le encantaban la ciencia y el tenis. Estudió mucho y se convirtió en científica.\n\nEn 1978, la NASA la eligió para prepararse como astronauta. Cinco años después, en junio de 1983, voló al espacio en el transbordador espacial Challenger. Se convirtió en la primera mujer estadounidense en viajar al espacio. Más adelante en su vida, Sally Ride creó programas para ayudar a niñas y niños a explorar la ciencia. Quería que cada niño y niña supiera que podía alcanzar las estrellas.",
    "title": "Sally Ride llega al espacio"
   },
   "MAP-ReadLit-T2-C": {
@@ -3247,23 +3247,23 @@
    "title": "La mascota de la clase (escena de teatro)"
   },
   "MAP-ReadInfo-T2-C": {
-   "text": "El agua en la Tierra se utiliza una y otra vez. Esto se llama ciclo de agua.\n\nPrimero, el sol calienta el agua en los océanos, lagos y ríos. El agua se convierte en un gas y se eleva al cielo. Luego, el gas se enfría en el aire y se convierte en pequeñas gotas que forman nubes. Cuando las gotas en una nube se vuelven pesadas, caen como lluvia o nieve. Finalmente, el agua corre hacia ríos, lagos y océanos, y el ciclo comienza de nuevo.",
+   "text": "El agua de la Tierra se usa una y otra vez. Esto se llama el ciclo del agua.\n\nPrimero, el sol calienta el agua de los océanos, los lagos y los ríos. El agua se convierte en gas y sube al cielo. Luego, el gas se enfría en lo alto y se convierte en gotitas que forman nubes. Cuando las gotas de una nube se vuelven pesadas, caen en forma de lluvia o nieve. Finalmente, el agua corre hacia los ríos, los lagos y los océanos, y el ciclo comienza de nuevo.",
    "title": "El ciclo del agua"
   },
   "MAP-ReadLit-T2-E": {
-   "text": "Grace se quedó levantada tarde todas las noches durante una semana. Probó qué tipo de toalla de papel empapaba más agua. Midió cada una tres veces y escribió los números en un cuaderno.\n\nSu amiga Lily preguntó, \"Por qué estás trabajando tan duro? Es sólo la feria de la escuela\".\n\nGrace retuvo su cuaderno. \"Quiero ser científico algún día\", dijo. \"Los científicos de la real verifican su trabajo más de una vez.\"",
+   "text": "Grace se quedó despierta hasta tarde todas las noches durante una semana. Puso a prueba qué tipo de toalla de papel absorbía más agua. Midió cada una tres veces y anotó los números en un cuaderno.\n\nSu amiga Lily le preguntó: «¿Por qué te esfuerzas tanto? Es solo la feria de la escuela».\n\nGrace levantó su cuaderno. «Quiero ser científica algún día», dijo. «Los científicos de verdad revisan su trabajo más de una vez».",
    "title": "La feria de ciencias"
   },
   "MAP-ReadInfo-T2-D": {
-   "text": "¿Alguna vez se ha preguntado por qué el sol parece levantarse por la mañana y ponerse de noche? El sol no se mueve realmente a través del cielo. En lugar, la Tierra está girando.\n\nLa Tierra gira como una parte superior, haciendo un giro completo cada 24 horas. Cuando tu lado de la Tierra se enfrenta al sol, es día. Mientras la Tierra sigue girando, tu lado se aleja del sol, y se vuelve noche. En ese mismo momento, es día en el otro lado del mundo.",
+   "text": "¿Alguna vez te has preguntado por qué parece que el sol sale por la mañana y se pone por la noche? En realidad, el sol no se mueve por el cielo. Es la Tierra la que está girando.\n\nLa Tierra gira como un trompo y da una vuelta completa cada 24 horas aproximadamente. Cuando tu lado de la Tierra está de cara al sol, es de día. A medida que la Tierra sigue girando, tu lado se aleja del sol y se hace de noche. En ese mismo momento, es de día al otro lado del mundo.",
    "title": "El día y la noche"
   },
   "MAP-ReadLit-T2-G": {
-   "text": "Maya y Mira son gemelos, pero son muy diferentes. Maya le encanta hablar. Ella cuenta chistes en la cena y hace nuevos amigos por todas partes ella va. Mira es tranquila. Ella preferiría leer un libro en un rincón que ir a una fiesta.\n\nPero ambas hermanas aman a los animales. Los sábados ayudan en el refugio de animales juntos. Maya habla con los visitantes, y Mira cepilla suavemente a los gatos tímidos.",
+   "text": "Maya y Mira son gemelas, pero son muy diferentes. A Maya le encanta hablar. Cuenta chistes en la cena y hace nuevos amigos dondequiera que va. Mira es callada. Prefiere leer un libro en un rincón antes que ir a una fiesta.\n\nPero las dos hermanas aman a los animales. Los sábados ayudan juntas en el refugio de animales. Maya conversa con los visitantes y Mira cepilla con suavidad a los gatos tímidos.",
    "title": "Hermanas gemelas"
   },
   "MAP-ReadInfo-T2-E": {
-   "text": "Creo que cada escuela debe tener un jardín. Cuando los estudiantes crecen sus propias verduras, están más dispuestos a probarlas. Un jardín es también un gran lugar para aprender ciencia. Los estudiantes pueden ver cómo brotan las semillas, cómo las abejas visitan las flores y cómo las plantas necesitan agua y sol.\n\nLos jardines también enseñan trabajo en equipo. Alguien tiene que regar, alguien tiene que tirar de malas hierbas y alguien tiene que elegir los tomates. Un jardín escolar no necesita mucho espacio. Incluso algunas ollas grandes pueden hacer una gran diferencia.",
+   "text": "Creo que cada escuela debe tener un jardín. Cuando los estudiantes cultivan sus propias verduras, están más dispuestos a probarlas. Un jardín también es un lugar excelente para aprender ciencias. Los estudiantes pueden ver cómo brotan las semillas, cómo las abejas visitan las flores y cómo las plantas necesitan agua y sol.\n\nLos jardines también enseñan a trabajar en equipo. Alguien tiene que regar, alguien tiene que arrancar las malas hierbas y alguien tiene que recoger los tomates. Un jardín escolar no necesita mucho espacio. Incluso unas cuantas macetas grandes pueden marcar una gran diferencia.",
    "title": "Todas las escuelas necesitan un jardín"
   },
   "MAP-ReadLit-T2-SET": {
@@ -3271,39 +3271,39 @@
    "title": "Biscuit vuelve a casa"
   },
   "MAP-ReadInfo-T2-SET": {
-   "text": "**El correo tarda mucho en llegar**\n\nEn la década de 1850, muchos estadounidenses se mudaron al oeste, a California. Una carta enviada desde los estados del este podía tardar semanas o incluso meses en llegar a California. La gente quería recibir noticias más rápido.\n\n**Un plan atrevido**\n\nEn abril de 1860, una empresa puso en marcha el Pony Express. Jóvenes jinetes llevaban el correo a caballo desde St. Joseph, Misuri, hasta Sacramento, California. La ruta tenía casi 2,000 millas. En el camino había pequeñas estaciones donde los jinetes podían cambiar de caballo y seguir al galope. Una carta que antes tardaba semanas ahora podía llegar en unos diez días.\n\n**Peligros del viaje**\n\nLos jinetes se enfrentaban a tormentas de nieve en las montañas, un calor abrasador en los desiertos y ríos que debían cruzar. La mayoría pesaba poco para que los caballos pudieran correr rápido. Cada jinete llevaba el correo en una funda de cuero que se ajustaba a la silla de montar y se podía pasar rápidamente al siguiente caballo.\n\n**El final del camino**\n\nEn octubre de 1861 se terminó de instalar una línea telegráfica que atravesaba todo el país. Los mensajes por telégrafo viajaban por cables y tardaban minutos en llegar en lugar de días. El Pony Express dejó de ser necesario y cerró tras solo unos dieciocho meses. Aun así, la gente recuerda a los valientes jinetes que llevaban el correo al oeste.",
+   "text": "**El correo tarda mucho en llegar**\n\nEn la década de 1850, muchos estadounidenses se mudaron al oeste, a California. Una carta enviada desde los estados del este podía tardar semanas o incluso meses en llegar a California. La gente quería recibir noticias más rápido.\n\n**Un plan atrevido**\n\nEn abril de 1860, una empresa puso en marcha el Pony Express. Jóvenes jinetes llevaban el correo a caballo desde St. Joseph, Misuri, hasta Sacramento, California. La ruta tenía casi 2,000 millas. En el camino había pequeñas estaciones donde los jinetes podían montar un caballo descansado y seguir al galope. Una carta que antes tardaba semanas ahora podía llegar en unos diez días.\n\n**Peligros del viaje**\n\nLos jinetes se enfrentaban a tormentas de nieve en las montañas, un calor abrasador en los desiertos y ríos que debían cruzar. La mayoría pesaba poco para que los caballos pudieran correr rápido. Cada jinete llevaba el correo en una funda de cuero que se ajustaba a la silla de montar y se podía pasar rápidamente al siguiente caballo.\n\n**El final del camino**\n\nEn octubre de 1861 se terminó de instalar una línea telegráfica que atravesaba todo el país. Los mensajes por telégrafo viajaban por cables y tardaban minutos en llegar en lugar de días. El Pony Express dejó de ser necesario y cerró tras solo unos dieciocho meses. Aun así, la gente recuerda a los valientes jinetes que llevaban el correo al oeste.",
    "title": "El Pony Express"
   },
   "MAP-ReadLit-T2-F": {
-   "text": "El sol se arrojó sobre las rocas rojas del cañón. No había árboles para sombra, sólo arbustos pequeños y polvorientos y algunas plantas de cactus altos. Al mediodía, el suelo estaba tan caliente que Eli podía sentirlo a través de sus zapatillas.\n\n\"Bebe un poco de agua\", dijo su tía. \"Aquí, el calor es el mayor peligro.\" Eli tomó un largo sorbo y bajó su sombrero. Decidieron descansar en la sombra de una gran roca hasta la tarde enfriado.",
+   "text": "El sol ardía sobre las rocas rojas del cañón. No había árboles que dieran sombra, solo arbustos pequeños y polvorientos y unos cuantos cactus altos. Al mediodía, el suelo estaba tan caliente que Eli podía sentirlo a través de sus tenis.\n\n«Toma agua», le dijo su tía. «Aquí, el calor es el mayor peligro». Eli tomó un trago largo y se bajó más el sombrero. Decidieron descansar a la sombra de una gran roca hasta que refrescara por la tarde.",
    "title": "Una caminata por el desierto"
   },
   "MAP-ReadInfo-T2-G": {
-   "text": "La primavera pasada, el Parque Maple estaba lleno de basura. Los Wrappers se volaron por la hierba, y las botellas se sentaron debajo de las bancas. Los estudiantes de la Escuela Lincoln querían arreglarlo.\n\nPrimero, contaron los botes de basura en el parque. Sólo había dos. Los estudiantes escribieron una carta al ayuntamiento pidiendo más latas. El consejo añadió seis nuevas. Luego los estudiantes pintaron señales que decían \"Mantener nuestro parque limpio\". En verano, el parque se veía mucho mejor.",
+   "text": "La primavera pasada, el Parque Maple estaba lleno de basura. Las envolturas volaban por el césped y había botellas debajo de las bancas. Los estudiantes de la Escuela Lincoln querían solucionarlo.\n\nPrimero, contaron los botes de basura del parque. Solo había dos. Los estudiantes le escribieron una carta al concejo municipal para pedir más botes. El concejo agregó seis nuevos. Después, los estudiantes pintaron letreros que decían «Mantengamos limpio nuestro parque». Para el verano, el parque se veía mucho mejor.",
    "title": "Un parque más limpio"
   },
   "MAP-ReadLit-T2-H": {
-   "text": "El Capítulo 1 dijo cómo Carlos salvó su estipendio durante todo un año. El Capítulo 2 dijo cómo finalmente compró una bicicleta roja pero siguió cayendo de ella.\n\nCapítulo 3: Cada noche, Carlos practicaba en el estacionamiento vacío. Su padre tenía la parte posterior del asiento. El viernes, Carlos pedaleó hasta el final del lote y se dio la vuelta. Su padre estaba de pie lejos, saludando. Él había dejado ir hace mucho tiempo, y Carlos ni siquiera había notado.\n\nEl capítulo 4 hablará del primer viaje de Carlos a la escuela.",
+   "text": "El Capítulo 1 contó cómo Carlos ahorró su mesada durante todo un año. El Capítulo 2 contó cómo por fin compró una bicicleta roja, pero se caía una y otra vez.\n\nCapítulo 3: Todas las tardes, Carlos practicaba en el estacionamiento vacío. Su papá sujetaba la parte de atrás del asiento. El viernes, Carlos pedaleó hasta el final del estacionamiento y dio la vuelta. Su papá estaba parado muy lejos, saludándolo con la mano. Lo había soltado hacía rato, y Carlos ni siquiera se había dado cuenta.\n\nEl Capítulo 4 contará el primer viaje de Carlos a la escuela en bicicleta.",
    "title": "La bicicleta nueva, capítulo 3"
   },
   "MAP-ReadInfo-T2-H": {
-   "text": "Los pingüinos son aves, pero no pueden volar. Sus alas son cortas, rígidas volteretas. Eso puede sonar como un problema, pero los pingüinos son nadadores expertos.\n\nEn el agua, un pingüino aplaude sus volteretas para acercarse, casi como si estuviera volando bajo el agua. Su forma suave del cuerpo le ayuda a deslizarse por el agua. Sus pies y cola le ayudan a dirigir. Algunos pingüinos pueden bucear profundo y contener su aliento durante varios minutos mientras cazan para peces.",
+   "text": "Los pingüinos son aves, pero no pueden volar. Sus alas son aletas cortas y rígidas. Eso puede parecer un problema, pero los pingüinos son nadadores expertos.\n\nEn el agua, un pingüino bate las aletas para impulsarse a toda velocidad, casi como si volara bajo el agua. La forma lisa de su cuerpo le ayuda a deslizarse por el agua. Las patas y la cola le ayudan a cambiar de dirección. Algunos pingüinos pueden bucear a gran profundidad y aguantar la respiración varios minutos mientras cazan peces.",
    "title": "Los pingüinos en el agua"
   },
   "MAP-ReadLit-T2-I": {
-   "text": "Cuando Aiden fue a acampar por primera vez, cada sonido lo hizo saltar. Un twig se rompió, y se sentó directamente hacia arriba. Un búho arrasado, y él tomó su linterna.\n\nSu hermano mayor Noé se rió suavemente. \"Esos son sólo los bosques hablando\", dijo. Él nombró cada sonido para Aiden: el búho, las ranas, el viento en los pinos. Pronto los sonidos no parecían aterradores. Aiden se quedó dormido escuchando las ranas cantar.",
+   "text": "Cuando Aiden fue a acampar por primera vez, cada sonido lo hacía sobresaltarse. Se quebró una ramita y Aiden se incorporó de golpe. Ululó un búho y él agarró su linterna.\n\nSu hermano mayor Noah se rio bajito. «Es solo el bosque que está hablando», le dijo. Le fue diciendo a Aiden qué era cada sonido: el búho, las ranas, el viento entre los pinos. Pronto los sonidos ya no le daban nada de miedo. Aiden se quedó dormido escuchando cantar a las ranas.",
    "title": "Sonidos nocturnos"
   },
   "MAP-ReadInfo-T2-I": {
-   "text": "Un volcán es una abertura en la superficie de la Tierra. Bajo tierra, es tan caliente que algunas rocas se funden. Esta roca fundida se llama **magma**. Cuando la presión se acumula, el magma empuja hacia arriba a través del volcán. Una vez que fluye hacia la superficie, se llama **lava**.\n\nGlosario\nmagma: roca fundida que todavía está bajo la tierra\nlava: roca fundida que ha salido sobre la superficie de la Tierra",
+   "text": "Un volcán es una abertura en la superficie de la Tierra. A gran profundidad bajo tierra, hace tanto calor que parte de la roca se derrite. Esta roca derretida se llama **magma**. Cuando se acumula la presión, el magma empuja hacia arriba a través del volcán. Cuando sale a la superficie, se llama **lava**.\n\nGlosario\nmagma: roca derretida que todavía está bajo la tierra\nlava: roca derretida que ha salido a la superficie de la Tierra",
    "title": "Dentro de un volcán"
   },
   "MAP-ReadLit-D-B": {
-   "text": "Papá volteó una tortita tan alta que se quedó en el techo. Lucas y su hermana miraron hacia arriba. Por un segundo, nadie dijo una palabra. Luego el panquequequeque se pegó y aterrizó, plop, de vuelta en la sartén.\n\nLucas se reía tan fuerte que la leche salió de su nariz, fue el mejor desayuno dominical de la historia.",
+   "text": "Papá lanzó un panqueque tan alto que se quedó pegado al techo. Lucas y su hermana lo miraron desde abajo. Por un segundo, nadie dijo una palabra. Luego el panqueque se despegó y cayó, ¡plaf!, de vuelta en la sartén.\n\nPapá hizo una reverencia. Lucas se rio tanto que le salió leche por la nariz. Fue el mejor desayuno de domingo de la historia.",
    "title": "Una mañana de panqueques"
   },
   "MAP-ReadInfo-D-D": {
-   "text": "No todos los pueblos tienen una biblioteca cerca. En algunos lugares, la biblioteca viene a la gente en su lugar. Un bookmobile es un camión grande o autobús lleno de estanterías de libros.\n\nEl bookmobile conduce a barrios, granjas y escuelas en un horario establecido. Los lectores suben a bordo, recogen libros y los echan a la vista con una tarjeta de biblioteca. Cuando el bookmobile regresa la próxima semana, pueden traer los libros de vuelta y elegir nuevos.",
+   "text": "No todos los pueblos tienen una biblioteca cerca. En algunos lugares, es la biblioteca la que va adonde está la gente. Un bibliobús es un camión grande o un autobús lleno de estantes con libros.\n\nEl bibliobús va a barrios, granjas y escuelas en un horario fijo. Los lectores suben a bordo, escogen libros y los sacan prestados con una tarjeta de la biblioteca. Cuando el bibliobús regresa la semana siguiente, pueden devolver los libros y escoger otros.",
    "title": "Una biblioteca sobre ruedas"
   },
   "MAP-ReadLit-D-D": {
@@ -3311,31 +3311,31 @@
    "title": "La primavera"
   },
   "MAP-ReadInfo-D-A": {
-   "text": "Durante una tormenta, usted ve un relámpago primero. Unos segundos después, usted escucha el boom del trueno. Pero el relámpago y el trueno realmente suceden al mismo tiempo.\n\nEl rayo primero porque la luz viaja mucho más rápido que el sonido. La luz llega a sus ojos casi de inmediato. El sonido tarda más tiempo en llegar a sus oídos. Cuanto más lejos esté la tormenta, más tiempo tendrá que esperar entre el flash y el boom.",
+   "text": "Durante una tormenta, primero ves el destello de un relámpago. Unos segundos después, oyes el estruendo del trueno. Pero el relámpago y el trueno en realidad ocurren al mismo tiempo.\n\nVes primero el relámpago porque la luz viaja mucho más rápido que el sonido. La luz llega a tus ojos casi de inmediato. El sonido tarda más en llegar a tus oídos. Cuanto más lejos está la tormenta, más tienes que esperar entre el destello y el estruendo.",
    "title": "Relámpagos y truenos"
   },
   "MAP-ReadLit-D-C": {
-   "text": "Cada noche antes de acostarse, Leah escribió una buena cosa sobre su día en una estrella de papel. Ella lo dobló y lo dejó caer en un frasco de vidrio.\n\nEn su cumpleaños, el frasco estaba lleno. Leah derramó todas las estrellas y las leyó una a una. Había el día que aprendió a silbar, el día que su prima visitó y el día que encontró un mariquita. \"Tenía muchos días buenos,\" dijo.",
+   "text": "Todas las noches antes de acostarse, Leah escribía en una estrella de papel una cosa buena de su día. La doblaba y la dejaba caer en un frasco de vidrio.\n\nEl día de su cumpleaños, el frasco estaba lleno. Leah vació todas las estrellas y las leyó una por una. Estaba el día en que aprendió a silbar, el día en que su prima la visitó y el día en que encontró una mariquita. «Tuve muchos días buenos», dijo.",
    "title": "El frasco de estrellas"
   },
   "MAP-ReadInfo-D-SET": {
-   "text": "Una colmena de abejas es un lugar ocupado. Miles de abejas viven y trabajan juntas, y cada una tiene un trabajo.\n\nCada colmena tiene una abeja reina. Su trabajo principal es poner huevos, y puede poner más de mil en un solo día. La mayoría de las otras abejas son abejas obreras, y todas son mujeres. Los jóvenes trabajadores limpian la colmena y alimentan a los bebés. Los trabajadores mayores vuelan para recoger el néctar y el polen de las flores.\n\nCuando un trabajador encuentra un buen par de flores, vuelve a la colmena y hace un baile especial. La forma en que se mueve le dice a las otras abejas que camino a volar y hasta dónde ir. De regreso en la colmena, las abejas convierten el néctar en miel, que almacenan en células cera para comer durante el invierno.",
+   "text": "Una colmena de abejas es un lugar de mucha actividad. Miles de abejas viven y trabajan juntas, y cada una tiene una tarea.\n\nCada colmena tiene una abeja reina. Su tarea principal es poner huevos, y puede poner más de mil en un solo día. La mayoría de las demás abejas son obreras, y todas son hembras. Las obreras jóvenes limpian la colmena y alimentan a las crías. Las obreras mayores salen volando a recoger el néctar y el polen de las flores.\n\nCuando una obrera encuentra un buen grupo de flores, regresa a la colmena y hace un baile especial. La forma en que se mueve les dice a las otras abejas en qué dirección volar y qué tan lejos ir. Dentro de la colmena, las abejas convierten el néctar en miel, que guardan en celdas de cera para comer durante el invierno.",
    "title": "La vida en una colmena"
   },
   "MAP-ReadLit-D-SET": {
-   "text": "Cada martes después de la escuela, Ruby ayudó al Sr. Kim en la biblioteca de la ciudad. Su trabajo era poner libros de vuelta en los estantes. Al principio, ella pensó que el trabajo era aburrido. Los libros eran pesados, y los estantes eran altos.\n\nUn martes, un niño pequeño llegó al escritorio. Estaba buscando un libro sobre ballenas pero no pudo encontrar uno. Ruby sabía justo donde estaban los libros del océano porque los había arrasado esa mañana. Lo acompañó a la fila derecha y sacó un gran libro con una ballena azul en la cubierta.\n\nEl chico abrazó el libro. \"¡Este es el mejor!\" dijo.\n\nDespués de eso, Ruby no pensó que su trabajo era aburrido. Comenzó a aprender donde vivía todo tipo de libro, así que también podía ayudar al próximo lector.",
+   "text": "Todos los martes después de la escuela, Ruby ayudaba al Sr. Kim en la biblioteca del pueblo. Su tarea era volver a colocar en los estantes los libros devueltos. Al principio, el trabajo le parecía aburrido. Los libros pesaban y los estantes eran altos.\n\nUn martes, un niño pequeño se acercó al mostrador. Buscaba un libro sobre ballenas, pero no lograba encontrar ninguno. Ruby sabía exactamente dónde estaban los libros sobre el océano porque los había acomodado esa mañana. Lo acompañó hasta el pasillo correcto y sacó un libro grande con una ballena azul en la portada.\n\nEl niño abrazó el libro. «¡Este es el mejor!», dijo.\n\nDespués de eso, a Ruby ya no le pareció aburrido su trabajo. Empezó a aprender dónde iba cada tipo de libro, para poder ayudar también al siguiente lector.",
    "title": "La ayudante de la biblioteca"
   },
   "MAP-ReadInfo-D-B": {
-   "text": "En 1803, los Estados Unidos compraron una enorme zona de tierra en Occidente. El presidente Thomas Jefferson pidió a Meriwether Lewis y William Clark que lo exploraran.\n\nEn mayo de 1804, su grupo se estableció cerca de St. Louis. Viajaron por el río Missouri en barco. Una mujer de Shoshone llamada Sacagawea se unió a ellos y les ayudó a hablar con grupos nativos americanos que se encontraron. En noviembre de 1805, el grupo finalmente llegó al Océano Pacífico. Regresaron a casa en 1806 con mapas y notas sobre plantas y animales.",
+   "text": "En 1803, Estados Unidos compró un enorme territorio en el Oeste. El presidente Thomas Jefferson les pidió a Meriwether Lewis y William Clark que lo exploraran.\n\nEn mayo de 1804, su grupo partió desde un lugar cerca de St. Louis. Viajaron en bote río arriba por el Missouri. Una mujer shoshone llamada Sacagawea se unió a ellos y los ayudó a comunicarse con los grupos indígenas que encontraban. En noviembre de 1805, el grupo por fin llegó al océano Pacífico. Regresaron a casa en 1806 con mapas y apuntes sobre plantas y animales.",
    "title": "Lewis y Clark"
   },
   "MAP-ReadLit-D-A": {
-   "text": "Un zorro joven encontró una vid de uva creciendo en una pared alta. Saltó y saltó pero no pudo llegar a las uvas. En lugar de alejarse, ella rodó un tronco en la pared, subió en la parte superior y eligió un montón.\n\nUn viejo zorro la vio. \"Cuando era joven,\" dijo, \"Yo habría dicho que esas uvas eran amargas y se fueron. Me has enseñado algo hoy.\"",
+   "text": "Un zorro joven encontró una parra que crecía sobre un muro alto. Saltó y saltó, pero no alcanzaba las uvas. En lugar de irse, hizo rodar un tronco hasta el muro, se subió encima y arrancó un racimo.\n\nUn zorro viejo lo observaba. «Cuando yo era joven», dijo, «habría dicho que esas uvas estaban agrias y me habría ido. Hoy me has enseñado algo».",
    "title": "El zorro joven"
   },
   "MAP-ReadInfo-D-C": {
-   "text": "Algunas escuelas han reducido el tiempo de recreo para hacer más espacio para las lecciones.\n\nLos niños necesitan tiempo para correr, saltar y jugar afuera. Después del receso, muchos estudiantes encuentran más fácil sentarse y prestar atención en la clase. La recesa también es cuando los niños aprenden a compartir, tomar turnos y resolver problemas con los amigos. Unos minutos de juego pueden ayudar al resto del día escolar a ir mejor para todos.",
+   "text": "Algunas escuelas han acortado el recreo para dejar más tiempo para las clases. Eso es un error.\n\nLos niños necesitan tiempo para correr, saltar y jugar al aire libre. Después del recreo, a muchos estudiantes les resulta más fácil quedarse quietos y prestar atención en clase. En el recreo, los niños también aprenden a compartir, a turnarse y a resolver problemas con sus amigos. Unos minutos de juego pueden ayudar a que el resto del día escolar sea mejor para todos.",
    "title": "Por qué es importante el recreo"
   }
  }

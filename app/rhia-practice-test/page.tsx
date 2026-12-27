@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "RHIA Practice Test 2026 - Free AHIMA Registered Health Information Administrator Questions";
+const title = "RHIA Practice Test 2027 - Free AHIMA Registered Health Information Administrator Questions";
 const metaDescription =
   "Free RHIA practice test: 200 original questions on the AHIMA RHIA exam content outline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rhia practice test, rhia exam practice, ahima rhia practice test, registered health information administrator practice test, rhia exam questions, rhia mock exam, rhia exam 2026, health information management exam, him certification exam",
+    "rhia practice test, rhia exam practice, ahima rhia practice test, registered health information administrator practice test, rhia exam questions, rhia mock exam, rhia exam 2027, health information management exam, him certification exam",
   alternates: {
     canonical: `${siteUrl}/rhia-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free RHIA Practice Test",
+      name: "Tigertest - Free RHIA Practice Test 2027",
       description,
       url: `${siteUrl}/rhia-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function RhiaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RHIA Practice Test 2026
+            Free RHIA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/rhia/dashboard"

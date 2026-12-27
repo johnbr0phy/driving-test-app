@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Poland Driver CPC Qualification Test 2026 - Free Practice";
+const title = "Poland Driver CPC Qualification Test 2027 - Free Practice";
 const metaDescription =
   "Practice for the Polish professional driver qualification test (kwalifikacja wstępna) at the WORD, for truck and bus drivers: 200 original questions in English, basic part plus C and D specialist blocks. Free to start.";
 const description =
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Poland driver CPC test, kwalifikacja wstępna test, test kwalifikacyjny kierowcy zawodowego, Polish CPC practice test in English, WORD qualification test, code 95 Poland, truck driver Poland test, bus driver Poland test 2026",
+    "Poland driver CPC test, kwalifikacja wstępna test, test kwalifikacyjny kierowcy zawodowego, Polish CPC practice test in English, WORD qualification test, code 95 Poland, truck driver Poland test, bus driver Poland test 2027",
   alternates: {
     canonical: `${siteUrl}/poland-driver-cpc-practice-test`,
     languages: examLandingAlternates("plcpc"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Poland Driver CPC Qualification Test Practice",
+      name: "Tigertest - Free Poland Driver CPC Qualification Test Practice 2027",
       description,
       url: `${siteUrl}/poland-driver-cpc-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -129,7 +129,7 @@ export default function PolandDriverCpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Poland Driver CPC Qualification Test Practice 2026
+            Free Poland Driver CPC Qualification Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/poland-driver-cpc/dashboard"

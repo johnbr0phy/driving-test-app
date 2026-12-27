@@ -174,25 +174,12 @@ export const IT: V2UiTranslation = {
   dashboard: {
     // ---- Hero ----
     tigerAlt: "Mascotte tigre",
-
-    // ---- Goal picker ----
-    goalChangeTitle: "Cambia il tuo obiettivo",
-    goalPickHint: "Scegli un obiettivo. Il tuo piano è completo quando un test di esercitazione completo lo raggiunge.",
-    keepGoal: (goal: number) => `Tieni ${goal}`,
-
-    // ---- Goal strip ----
-    goalLabel: "Obiettivo",
     bestLabel: "Migliore",
-    changeGoal: "Cambia",
-    takeTestToSeeScore: "Fai il test completo per vedere il tuo punteggio",
-    goalHitShort: "Obiettivo raggiunto",
-    pointsToGo: (n: number) => `Ne mancano ${n}`,
 
     // ---- Step stamps ----
     stampComplete: "Completato!",
     stampStartHere: "Inizia qui",
     stampKeepGoing: "Continua così",
-    stampGoalHit: "Obiettivo raggiunto!",
     stampRetake: "Rifallo",
 
     // ---- Phone drills ----
@@ -215,8 +202,6 @@ export const IT: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · mai negli allenamenti" : ""}`,
     testInProgress: (sectionName: string, module: number) => `In corso · ${sectionName}, modulo ${module}`,
-    testBestHit: (best: number, goal: number) => `Migliore ${best} · obiettivo ${goal} raggiunto`,
-    testBestToGo: (best: number, goal: number) => `Migliore ${best} · ne mancano ${goal - best} per l'obiettivo di ${goal}`,
     attempts: (n: number) => (n === 1 ? "1 tentativo" : `${n} tentativi`),
     practiceTestN: (n: number) => `Test di esercitazione ${n}`,
 
@@ -270,16 +255,10 @@ export const IT: V2UiTranslation = {
 
     // ResultsV2: header and score
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Test di esercitazione ${testNumber}`,
-    goalReachedEyebrow: "Obiettivo di esercitazione raggiunto",
     fullMarks: "Punteggio pieno!",
-    hitYourGoal: "Hai raggiunto il tuo obiettivo!",
-    testCompleteGreen: (testNumber: number) =>
-      `Il test di esercitazione ${testNumber} è completato. Guardalo diventare verde nella tua dashboard.`,
+    testComplete: "Test di esercitazione completato!",
     compositeEstimate: (compositeName: string) => `${compositeName} (stima)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · obiettivo ${goal}`,
-    atYourGoal: "Al tuo obiettivo",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} rispetto all'ultimo tentativo`,
-    toYourGoal: (n: number) => `Ne mancano ${n} all'obiettivo`,
     seeYourProgress: "Guarda i tuoi progressi",
     reviewYourAnswers: "Rivedi le tue risposte",
     untimedNote: "Esercitazione senza tempo. Questo tentativo non ha simulato il limite di tempo dell'esame.",
@@ -334,9 +313,6 @@ export const IT: V2UiTranslation = {
 
     // StatsV2: score today
     estimatedScore: (examShortName: string) => `Punteggio stimato di ${examShortName}`,
-    atYourGoalOf: (goal: string) => `Al tuo obiettivo di ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Obiettivo ${goal} · ${percent ? `mancano ${gap} punti` : `ne mancano ${gap}`}`,
     sectionToGo: (n: number) => `ne mancano ${n}`,
     neededOne: (n: number) => `Ancora ${n} ${domande(n)} per vedere il tuo punteggio.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

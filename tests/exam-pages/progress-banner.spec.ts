@@ -35,6 +35,7 @@ function saved(done: number) {
 test.skip(!(process.env.EXAMS ?? "").split(/[\s,]+/).includes("ukhs2"), "only with the sample exam");
 
 const rowCount = examTrainingParts(exam).length + getExamRoutes(exam.id).testIds.length;
+const questionCount = exam.trainingSets.reduce((sum, set) => sum + set.size, 0);
 for (const width of [320, 402]) {
   for (const done of [0, 1, 3, 5, 9, 10]) {
     test(`banner at ${done} done, ${width}px wide`, async ({ page }) => {
@@ -55,6 +56,16 @@ for (const width of [320, 402]) {
       await expect(bar).toHaveAttribute("aria-valuenow", String(done));
       await expect(bar.locator("> span")).toHaveCount(total);
       await expect(bar.locator("> span.bg-green-600")).toHaveCount(done);
+      const banner = bar.locator("xpath=../..");
+      await expect(banner).toContainText(`${questionCount} questions`);
+      if (done === 0) await expect(banner).toContainText("Welcome!");
+      if (done <= 1) {
+        const row = page.locator("#training-1-1 a");
+        await expect(row).toContainText(`${done}/${exam.trainingSets[0].size} correct`);
+        await expect(row).not.toContainText("test questions");
+        await expect(banner.getByRole("link")).toHaveAttribute("href", getExamRoutes(exam.id).training(1));
+      }
+      if (done === total) await expect(banner.locator("a, button")).toHaveCount(0);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
       mkdirSync(SHOTS, { recursive: true });
       await page.waitForTimeout(1500); // The segments fill in one after another.

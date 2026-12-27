@@ -1,0 +1,1602 @@
+{
+  "AI200-CON-001": {
+    "question": "要将注册表异地复制到第二个区域，需要使用 Azure 容器注册表的哪个层级？",
+    "optionA": "高级",
+    "optionB": "标准",
+    "optionC": "基本",
+    "optionD": "标准或高级",
+    "explanation": "只有高级层支持异地复制。与基本层相比，标准层提供更多存储空间和更高吞吐量，但不支持副本。"
+  },
+  "AI200-CON-002": {
+    "question": "团队要求只能通过专用终结点访问其容器注册表。ACR 的哪些层级支持这种配置？",
+    "optionA": "标准和高级",
+    "optionB": "仅高级",
+    "optionC": "虚拟网络中的任意层级",
+    "optionD": "基本和高级",
+    "explanation": "注册表的专用终结点需要高级层。标准层和基本层的注册表不支持专用终结点。"
+  },
+  "AI200-CON-003": {
+    "question": "Azure 容器注册表的哪些层级允许匿名拉取映像？",
+    "optionA": "仅高级",
+    "optionB": "基本、标准和高级",
+    "optionC": "标准和高级",
+    "optionD": "基本和标准",
+    "explanation": "标准层和高级层的注册表支持匿名拉取，基本层不支持。"
+  },
+  "AI200-CON-004": {
+    "question": "默认情况下，az acr build 如何处理源代码？",
+    "optionA": "在本地生成映像后推送",
+    "optionB": "在 Azure 中生成映像但不推送",
+    "optionC": "排队等待下次基础映像更新",
+    "optionD": "在 Azure 中生成映像并推送",
+    "explanation": "az acr build 会运行快速任务，在 Azure 中生成映像，无需本地 Docker 引擎，并默认将映像推送到注册表。"
+  },
+  "AI200-CON-005": {
+    "question": "为 GitHub 存储库创建 ACR 任务时，未设置任何触发器选项。哪些触发器会启用？",
+    "optionA": "启用提交，禁用拉取请求",
+    "optionB": "禁用提交，启用拉取请求",
+    "optionC": "启用提交和拉取请求",
+    "optionD": "禁用提交和拉取请求",
+    "explanation": "根据 ACR 任务概述，默认启用提交触发器，禁用拉取请求触发器。使用 --pull-request-trigger-enabled true 可启用拉取请求触发器。"
+  },
+  "AI200-CON-006": {
+    "question": "ACR 任务配置了基础映像更新触发器。哪种更改会触发该任务？",
+    "optionA": "推送带有 node:9.1 等新版本标记的映像",
+    "optionB": "就地更新 node:9-alpine",
+    "optionC": "在同一存储库中新增任意标记",
+    "optionD": "删除未标记的清单",
+    "explanation": "当稳定标记下的基础映像更新时，触发器就会启动任务。新版本标记代表另一个映像，不会触发任务。"
+  },
+  "AI200-CON-007": {
+    "question": "任务的基础映像位于 Docker Hub。ACR 任务多久能检测到更新？",
+    "optionA": "推送时立即检测到",
+    "optionB": "24 小时内",
+    "optionC": "10 到 60 分钟内",
+    "optionD": "要等到下次提交源代码时",
+    "explanation": "对于 Docker Hub 或 MCR 中的基础映像，ACR 任务每隔 10 到 60 分钟检查一次更新。只有 Azure 容器注册表中的基础映像更新才会立即触发任务。"
+  },
+  "AI200-CON-008": {
+    "question": "刚创建的 ACR 任务配置了基础映像触发器。为什么更新基础映像还不能触发它？",
+    "optionA": "基础映像触发器需要计时器",
+    "optionB": "拉取请求触发器仍处于禁用状态",
+    "optionC": "基础映像使用稳定标记",
+    "optionD": "尚未运行过生成任务来记录依赖项",
+    "explanation": "ACR 任务要先生成一次映像，才能识别任务所依赖的基础映像。在此之前，没有可监视的对象。"
+  },
+  "AI200-CON-009": {
+    "question": "对于多阶段 Dockerfile，ACR 任务会跟踪哪些基础映像的更新？",
+    "optionA": "仅运行时映像所用的基础映像",
+    "optionB": "仅生成阶段使用的映像",
+    "optionC": "所有 FROM 指令指定的映像",
+    "optionD": "多阶段文件中的映像都不跟踪",
+    "explanation": "ACR 任务跟踪运行时映像所用的基础映像。仅在生成阶段使用的映像不在跟踪范围内。"
+  },
+  "AI200-CON-010": {
+    "question": "为确保每个发布版本都指向一个确定的映像，部署时应引用哪类标记？",
+    "optionA": "myapp:1 等稳定标记",
+    "optionB": "生成 ID 等唯一标记",
+    "optionC": "latest 标记",
+    "optionD": "node:9 等基础映像标记",
+    "explanation": "Microsoft 建议在部署中使用唯一标记，以免发布版本所指向的映像意外改变。稳定标记适合需要接收补丁的基础映像。"
+  },
+  "AI200-CON-011": {
+    "question": "推送的新映像使用 myapp:1 标记，旧映像原来使用该标记。旧映像会怎样？",
+    "optionA": "标记转移时被删除",
+    "optionB": "保留 7 天后删除",
+    "optionC": "留在注册表中，但没有标记",
+    "optionD": "也保留 myapp:1 标记",
+    "explanation": "标记会转移到新映像上。旧映像以未标记清单的形式留在注册表中，在清除前仍占用存储空间。"
+  },
+  "AI200-CON-012": {
+    "question": "如何防止 ACR 中已部署映像的标记被覆盖或删除？",
+    "optionA": "将 read-enabled 设为 false",
+    "optionB": "重新标记为稳定版本",
+    "optionC": "启用异地复制",
+    "optionD": "将 write-enabled 设为 false",
+    "explanation": "将 write-enabled 设为 false 可锁定映像，防止覆盖或删除。将 read-enabled 设为 false 则会阻止拉取。"
+  },
+  "AI200-CON-013": {
+    "question": "经典模式下的应用服务自定义容器侦听端口 8080。应如何配置应用设置？",
+    "optionA": "将 WEBSITES_PORT 设为 8080",
+    "optionB": "将 PORT 设为 8080",
+    "optionC": "将 WEBSITES_PORT 设为 80",
+    "optionD": "将 WEBSITE_PORT 设为 8080",
+    "explanation": "在这种容器模式下，应用服务默认使用端口 80。应将 WEBSITES_PORT 设为容器实际使用的端口。"
+  },
+  "AI200-CON-014": {
+    "question": "应用服务中的自定义容器可以公开多少个端口来接收 HTTP 请求？",
+    "optionA": "两个",
+    "optionB": "一个",
+    "optionC": "最多五个",
+    "optionD": "数量不限",
+    "explanation": "应用服务将 HTTP 请求发送到自定义容器的单个端口。从外部无法访问其他端口。"
+  },
+  "AI200-CON-015": {
+    "question": "应用服务使用系统分配的标识，注册表仅使用 RBAC。哪种配置允许获取映像而不授予上传权限？",
+    "optionA": "AcrPush, acrUseManagedIdentityCreds true",
+    "optionB": "AcrPull, acrUseManagedIdentityCreds false",
+    "optionC": "AcrPull, acrUseManagedIdentityCreds true",
+    "optionD": "AcrPush, acrUseManagedIdentityCreds false",
+    "explanation": "AcrPull 授予读取权限，AcrPush 还允许上传。将 acrUseManagedIdentityCreds 设为 true，应用服务就会使用托管标识。"
+  },
+  "AI200-CON-016": {
+    "question": "Linux 自定义容器写入 /home 的文件在重启后丢失。哪项设置可保留这些文件？",
+    "optionA": "将 WEBSITES_ENABLE_APP_SERVICE_STORAGE 设为 false",
+    "optionB": "将 acrUseManagedIdentityCreds 设为 true",
+    "optionC": "将 WEBSITES_PORT 设为 80",
+    "optionD": "将 WEBSITES_ENABLE_APP_SERVICE_STORAGE 设为 true",
+    "explanation": "Linux 自定义容器默认关闭持久性存储。将 WEBSITES_ENABLE_APP_SERVICE_STORAGE 设为 true 后，重启也会保留 /home 中的内容。"
+  },
+  "AI200-CON-017": {
+    "question": "应用服务中未指定版本的 Key Vault 引用指向已轮换的机密。正常的缓存刷新间隔是多久？",
+    "optionA": "24 小时",
+    "optionB": "30 分钟",
+    "optionC": "48 小时",
+    "optionD": "12 小时",
+    "explanation": "应用服务会缓存 Key Vault 引用，每 24 小时重新获取一次。未指定版本的引用会在刷新时获取最新机密。"
+  },
+  "AI200-CON-018": {
+    "question": "运行时，某项应用设置的值是原样显示的文本 @Microsoft.KeyVault(...)。这意味着什么？",
+    "optionA": "过去一天内轮换了机密",
+    "optionB": "无法解析引用",
+    "optionC": "机密值已缓存 24 小时",
+    "optionD": "机密的 URI 未包含版本",
+    "explanation": "如果应用服务无法解析 Key Vault 引用，就会将引用文本本身传给应用。应检查所用标识、访问权限和 URI。"
+  },
+  "AI200-CON-019": {
+    "question": "若未另行指定，应用服务使用哪个标识来解析 Key Vault 引用？",
+    "optionA": "任意用户分配的标识",
+    "optionB": "部署用户",
+    "optionC": "系统分配的标识",
+    "optionD": "注册表管理员用户",
+    "explanation": "应用服务使用系统分配的标识。若要使用用户分配的标识，请将 keyVaultReferenceIdentity 设为该标识。"
+  },
+  "AI200-CON-020": {
+    "question": "某个应用服务应用使用 Key Vault 引用。更改一项应用设置后会发生什么？",
+    "optionA": "只重新加载该设置",
+    "optionB": "机密等到下一个 24 小时周期才刷新",
+    "optionC": "手动重启前不会发生变化",
+    "optionD": "应用完全重启并重新获取机密",
+    "explanation": "任何配置更改都会使应用重启。重启时会立即重新获取所有引用的机密。"
+  },
+  "AI200-ORC-001": {
+    "question": "在单修订版模式下，容器应用的新修订版启动失败。流量将流向何处？",
+    "optionA": "继续流向旧修订版",
+    "optionB": "转到启动失败的修订版",
+    "optionC": "平均分配给两个修订版",
+    "optionD": "流量中断，直到执行回滚",
+    "explanation": "默认采用单修订版模式。在此模式下，旧修订版会一直保持活动状态，直到新修订版就绪。如果更新失败，流量将继续流向旧修订版。"
+  },
+  "AI200-ORC-002": {
+    "question": "对容器应用做出哪项更改会创建新修订版？",
+    "optionA": "设置新的机密值",
+    "optionB": "设置新的容器映像标记",
+    "optionC": "开启外部入口",
+    "optionD": "设置新的注册表密码",
+    "explanation": "容器映像位于 properties.template 下，因此更改映像会创建修订版。机密、入口和注册表凭据位于 properties.configuration 下。"
+  },
+  "AI200-ORC-003": {
+    "question": "对容器应用做出哪项更改不会创建新修订版？",
+    "optionA": "更改缩放规则",
+    "optionB": "更改映像",
+    "optionC": "添加机密",
+    "optionD": "更改最大副本数",
+    "explanation": "机密位于 properties.configuration 下，适用于所有修订版。映像和缩放设置位于 properties.template 下，更改这些设置会创建修订版。"
+  },
+  "AI200-ORC-004": {
+    "question": "更新容器应用的入口设置后，其修订版会发生什么变化？",
+    "optionA": "创建新修订版",
+    "optionB": "仅最新修订版发生变化",
+    "optionC": "停用旧修订版",
+    "optionD": "更改应用于所有修订版",
+    "explanation": "入口位于 properties.configuration 下，其中的更改适用于每个修订版，不会创建新修订版。"
+  },
+  "AI200-ORC-005": {
+    "question": "更改 Container Apps 中的机密值后，必须执行什么操作，容器才能读取新值？",
+    "optionA": "重启或重新部署修订版",
+    "optionB": "无需操作，立即生效",
+    "optionC": "等待 24 小时刷新周期结束",
+    "optionD": "更改入口设置",
+    "explanation": "更改机密不会创建修订版，因此运行中的容器仍使用旧值。请重启该修订版或部署新修订版。"
+  },
+  "AI200-ORC-006": {
+    "question": "为什么要为 Container Apps 修订版添加标签？",
+    "optionA": "将一个 URL 同时绑定到多个修订版",
+    "optionB": "提供可转指其他修订版的固定 URL",
+    "optionC": "按百分比权重分配流量",
+    "optionD": "防止修订版缩减至零个副本",
+    "explanation": "标签提供固定的 URL。可以将标签移到其他修订版，URL 保持不变，但一个标签同时只能用于一个修订版。"
+  },
+  "AI200-ORC-007": {
+    "question": "要将 80% 的流量发送到一个修订版，20% 发送到另一个修订版，需要什么设置？",
+    "optionA": "单修订版模式，权重之和为 100",
+    "optionB": "多修订版模式，权重之和不限",
+    "optionC": "多修订版模式，权重之和为 100",
+    "optionD": "两个修订版均设置标签，不设置权重",
+    "explanation": "拆分流量需要使用多修订版模式，且权重之和必须为 100%。"
+  },
+  "AI200-ORC-008": {
+    "question": "默认情况下，Container Apps 保留多少个非活动修订版？",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "1,000",
+    "optionD": "100",
+    "explanation": "Container Apps 默认保留 100 个非活动修订版。1,000 是副本数上限，并非修订版数。"
+  },
+  "AI200-ORC-009": {
+    "question": "容器应用未定义缩放规则。将采用哪种缩放方式？",
+    "optionA": "HTTP 规则，0 到 10 个副本",
+    "optionB": "HTTP 规则，1 到 100 个副本",
+    "optionC": "CPU 规则，0 到 10 个副本",
+    "optionD": "固定为 1 个副本",
+    "explanation": "如果未定义规则，Container Apps 会应用 HTTP 缩放规则，最少 0 个副本，最多 10 个副本。"
+  },
+  "AI200-ORC-010": {
+    "question": "Container Apps 的 HTTP 缩放规则中，concurrentRequests 的默认阈值是多少？",
+    "optionA": "100",
+    "optionB": "10",
+    "optionC": "50",
+    "optionD": "1",
+    "explanation": "除非另行设置，否则 HTTP 缩放规则会为每 10 个并发请求增加一个副本。"
+  },
+  "AI200-ORC-011": {
+    "question": "Container Apps 多久轮询一次自定义 KEDA 缩放规则的事件源？",
+    "optionA": "每 10 秒",
+    "optionB": "每 300 秒",
+    "optionC": "每 30 秒",
+    "optionD": "每 60 分钟",
+    "explanation": "自定义 KEDA 规则每 30 秒轮询一次。HTTP 和 TCP 规则不使用此轮询间隔。"
+  },
+  "AI200-ORC-012": {
+    "question": "Container Apps 缩放时，在哪个阶段应用 300 秒的冷却期？",
+    "optionA": "每次缩减副本时",
+    "optionB": "每次增加副本时",
+    "optionC": "每次轮询自定义 KEDA 源时",
+    "optionD": "最后一步，从一个副本缩减至零个时",
+    "explanation": "300 秒的冷却期仅适用于从一个副本缩减至零个的最后一步。其他缩减步骤无需等待此冷却期。"
+  },
+  "AI200-ORC-013": {
+    "question": "某应用关闭了入口，未设置自定义缩放规则，minReplicas 为 0。会发生什么情况？",
+    "optionA": "缩减至零个副本后将一直保持该状态",
+    "optionB": "保持一个副本运行",
+    "optionC": "改为根据 CPU 使用率缩放",
+    "optionD": "每 300 秒重启一次",
+    "explanation": "如果没有入口，也没有自定义规则，应用缩减至零个副本后就没有机制可以唤醒它。请设置自定义规则或将最小副本数设为 1。"
+  },
+  "AI200-ORC-014": {
+    "question": "KEDA 的服务总线缩放规则不得存储连接字符串。可以使用什么方式进行身份验证？",
+    "optionA": "规则元数据中的明文密钥",
+    "optionB": "托管标识",
+    "optionC": "客户端证书",
+    "optionD": "注册表管理员用户",
+    "explanation": "服务总线、事件中心和队列存储的自定义缩放规则可以使用托管标识。其他源使用 secretRef。"
+  },
+  "AI200-ORC-015": {
+    "question": "某个源不支持使用标识进行身份验证，其 KEDA 缩放规则需要密码。应如何提供密码？",
+    "optionA": "在规则元数据中提供明文值",
+    "optionB": "将变量预置到映像中",
+    "optionC": "使用指向应用机密的 secretRef",
+    "optionD": "为应用设置修订版标签",
+    "explanation": "缩放规则通过指向容器应用机密的 secretRef 获取凭据。"
+  },
+  "AI200-ORC-016": {
+    "question": "Container Apps 修订版的最大副本数最高可以设为多少？",
+    "optionA": "500",
+    "optionB": "100",
+    "optionC": "10",
+    "optionD": "1,000",
+    "explanation": "根据 Container Apps 当前的缩放限制，最大副本数最高可设为 1,000。10 只是未设置时采用的默认上限。"
+  },
+  "AI200-ORC-017": {
+    "question": "队列规则的目标是每个副本处理 5 条消息，队列中有 23 条消息。需要多少个副本？",
+    "optionA": "5",
+    "optionB": "4",
+    "optionC": "6",
+    "optionD": "23",
+    "explanation": "所需副本数等于指标值除以目标值后向上取整。23 / 5 = 4.6，因此需要 5 个副本。"
+  },
+  "AI200-ORC-018": {
+    "question": "HTTP 规则的目标是 10 个并发请求，当前有 41 个请求正在处理。所需副本数是多少？",
+    "optionA": "4",
+    "optionB": "5",
+    "optionC": "41",
+    "optionD": "10",
+    "explanation": "41 / 10 = 4.1，Container Apps 会向上取整，因此需要 5 个副本。"
+  },
+  "AI200-ORC-019": {
+    "question": "容器应用的容器映像拉取错误出现在哪种日志中？",
+    "optionA": "控制台日志",
+    "optionB": "Kubernetes 事件",
+    "optionC": "系统日志",
+    "optionD": "访问日志",
+    "explanation": "系统日志报告映像拉取错误、预配错误等服务事件。控制台日志只包含容器的 stdout 和 stderr。"
+  },
+  "AI200-ORC-020": {
+    "question": "你需要查看容器应用的映像拉取错误等服务事件，并持续显示新条目。应使用哪个命令？",
+    "optionA": "az containerapp logs show --type console --follow",
+    "optionB": "az containerapp logs show --type system --tail 300",
+    "optionC": "az containerapp logs show --type console --tail 300",
+    "optionD": "az containerapp logs show --type system --follow",
+    "explanation": "映像拉取错误等服务事件记录在系统日志中。除非传入 --type system，否则 logs show 会流式显示控制台日志。--follow 使日志流保持打开状态。"
+  },
+  "AI200-ORC-021": {
+    "question": "az containerapp logs show 默认返回多少条日志消息？",
+    "optionA": "最后 20 条",
+    "optionB": "最后 300 条",
+    "optionC": "最后 100 条",
+    "optionD": "最后 50 条",
+    "explanation": "默认返回最后 20 条消息。使用 --tail 最多可将此数量提高到 300 条。"
+  },
+  "AI200-ORC-022": {
+    "question": "某个修订版一直处于 Provisioning（预配中）状态，其副本始终未就绪。可能的原因是什么？",
+    "optionA": "非活动修订版过多",
+    "optionB": "运行状况探针配置错误",
+    "optionC": "缺少修订版标签",
+    "optionD": "缩放规则轮询过于频繁",
+    "explanation": "修订版一直处于 Provisioning 状态，或处于 Degraded（已降级）状态且副本未就绪，都表明运行状况探针可能始终未通过检查。"
+  },
+  "AI200-ORC-023": {
+    "question": "Container Apps 的机密引用了未指定版本的 Key Vault 机密。何时会获取新版本？",
+    "optionA": "24 小时内",
+    "optionB": "仅在手动重启后",
+    "optionC": "30 分钟内",
+    "optionD": "下次推送映像时",
+    "explanation": "Container Apps 会在 30 分钟内获取新版本，并重启在环境变量中使用该机密的修订版。24 小时是应用服务的刷新周期。"
+  },
+  "AI200-ORC-024": {
+    "question": "Container Apps 的机密引用了 Key Vault。应用的托管标识需要哪个角色？",
+    "optionA": "Key Vault Secrets Officer",
+    "optionB": "Key Vault Reader",
+    "optionC": "AcrPull",
+    "optionD": "Key Vault Secrets User",
+    "explanation": "读取机密需要 Key Vault Secrets User 角色。Key Vault Secrets Officer 还包含应用不需要的创建和删除权限。"
+  },
+  "AI200-ORC-025": {
+    "question": "az aks get-credentials 有什么作用？",
+    "optionA": "将 kubectl 指向群集",
+    "optionB": "将注册表附加到群集",
+    "optionC": "创建群集服务主体",
+    "optionD": "测试对注册表的访问权限",
+    "explanation": "该命令下载群集凭据并配置 kubectl 以使用这些凭据。"
+  },
+  "AI200-ORC-026": {
+    "question": "az aks update --attach-acr 会授予什么权限？",
+    "optionA": "向 kubelet 标识授予 AcrPush 角色",
+    "optionB": "向 kubelet 标识授予 AcrPull 角色",
+    "optionC": "向你的用户帐户授予 AcrPull 角色",
+    "optionD": "授予注册表的所有者角色",
+    "explanation": "--attach-acr 向群集的 kubelet 托管标识授予注册表的 AcrPull 角色，使节点能够拉取映像。"
+  },
+  "AI200-ORC-027": {
+    "question": "如果未使用容器见解存储 Kubernetes 事件，AKS 会将这些事件保留多久？",
+    "optionA": "24 小时",
+    "optionB": "30 天",
+    "optionC": "1 小时",
+    "optionD": "7 天",
+    "explanation": "Kubernetes 事件只保留 1 小时。若要回溯更早的事件，请使用容器见解存储这些事件。"
+  },
+  "AI200-ORC-028": {
+    "question": "使用 az aks check-acr 测试注册表访问权限时，应向 --acr 传入哪个值？",
+    "optionA": "注册表资源 ID",
+    "optionB": "仅注册表资源名称",
+    "optionC": "存储库和映像标记",
+    "optionD": "注册表主机名",
+    "explanation": "检查从 AKS 群集发起。请提供完全限定的注册表主机名，例如 demo.azurecr.io。"
+  },
+  "AI200-COS-001": {
+    "question": "在 Cosmos DB 中点读取一个 1 KB 的项需要多少个请求单位？",
+    "optionA": "1 RU",
+    "optionB": "2 RU",
+    "optionC": "5 RU",
+    "optionD": "10 RU",
+    "explanation": "点读取一个 1 KB 的项消耗 1 个请求单位，这是衡量其他操作消耗量的基准。"
+  },
+  "AI200-COS-002": {
+    "question": "已知某个项的 id 和分区键。读取该项开销最小的方法是什么？",
+    "optionA": "按 id 执行 SELECT 查询",
+    "optionB": "点读取",
+    "optionC": "跨分区查询",
+    "optionD": "读取更改源",
+    "explanation": "按 id 和分区键进行点读取，比返回同一项的任何查询消耗的 RU 都少。"
+  },
+  "AI200-COS-003": {
+    "question": "从 Cosmos DB 索引策略中排除未使用的路径有什么好处？",
+    "optionA": "降低对这些路径进行查询的开销",
+    "optionB": "允许对两个属性使用 ORDER BY",
+    "optionC": "降低写入的 RU 消耗和延迟",
+    "optionD": "提高读取一致性级别",
+    "explanation": "编制索引的路径越少，每次写入需要处理的索引工作就越少，因此写入消耗的 RU 更少，完成速度也更快。查询被排除的路径反而会增加开销。"
+  },
+  "AI200-COS-004": {
+    "question": "某查询使用 ORDER BY c.name, c.age 排序。容器的索引策略必须包含什么？",
+    "optionA": "每个属性各有一个范围索引",
+    "optionB": "age 的空间索引",
+    "optionC": "name 的向量索引",
+    "optionD": "复合索引 (name, age)",
+    "explanation": "对两个或更多属性使用 ORDER BY 需要复合索引。单个属性上的范围索引无法满足要求。"
+  },
+  "AI200-COS-005": {
+    "question": "某复合索引为 (name ASC, age ASC)。它可以支持哪个 ORDER BY 子句？",
+    "optionA": "name DESC, age DESC",
+    "optionB": "name ASC, age DESC",
+    "optionC": "name DESC, age ASC",
+    "optionD": "age ASC, name ASC",
+    "explanation": "复合索引支持按自身的顺序排序，也支持将每条路径的排序方向全部反转。混用不同方向或更改路径顺序需要另一个索引。"
+  },
+  "AI200-COS-006": {
+    "question": "某 Cosmos DB 查询按 age > 18、city = 'y' 和 name = 'x' 筛选。哪种复合索引顺序可以支持该查询？",
+    "optionA": "age, city, name",
+    "optionB": "city, name, age",
+    "optionC": "name, age, city",
+    "optionD": "age, name, city",
+    "explanation": "每个复合索引可优化一个范围筛选条件，且用于范围筛选的属性应放在最后。范围筛选应用于 age，因此它排在等值筛选属性之后。"
+  },
+  "AI200-COS-007": {
+    "question": "Cosmos DB 中哪个一致性级别介于有限过期和一致前缀之间？",
+    "optionA": "最终一致性",
+    "optionB": "强一致性",
+    "optionC": "会话一致性",
+    "optionD": "快照一致性",
+    "explanation": "一致性级别从强到弱依次为强一致性、有限过期、会话一致性、一致前缀和最终一致性。"
+  },
+  "AI200-COS-008": {
+    "question": "在 RU 相同的情况下，与会话一致性相比，强一致性对读取吞吐量有何影响？",
+    "optionA": "增加一倍",
+    "optionB": "保持不变",
+    "optionC": "减少四分之一",
+    "optionD": "减半",
+    "explanation": "强一致性和有限过期级别的读取需要使用两个副本，因此在 RU 相同的情况下，读取吞吐量只有其他级别的一半。"
+  },
+  "AI200-COS-009": {
+    "question": "某 Cosmos DB 帐户有多个写入区域。该帐户不能使用哪个一致性级别？",
+    "optionA": "强一致性",
+    "optionB": "会话一致性",
+    "optionC": "最终一致性",
+    "optionD": "一致前缀",
+    "explanation": "有多个写入区域的帐户无法使用强一致性。"
+  },
+  "AI200-COS-010": {
+    "question": "向量嵌入策略未设置维数或距离函数。默认值是什么？",
+    "optionA": "1,536 维，欧氏距离",
+    "optionB": "1,536 维，余弦距离",
+    "optionC": "505 维，余弦距离",
+    "optionD": "4,096 维，点积",
+    "explanation": "Cosmos DB 向量嵌入策略默认为 1,536 维，使用余弦距离函数。"
+  },
+  "AI200-COS-011": {
+    "question": "Cosmos DB 的 flat 向量索引最多支持多少维？",
+    "optionA": "1,536",
+    "optionB": "2,000",
+    "optionC": "505",
+    "optionD": "4,096",
+    "explanation": "flat 索引最多支持 505 维。quantizedFlat 和 diskANN 最多支持 4,096 维。"
+  },
+  "AI200-COS-012": {
+    "question": "某容器包含 400 个向量，且具有 diskANN 索引。向量查询将如何执行？",
+    "optionA": "通过 diskANN 索引执行",
+    "optionB": "失败并报错",
+    "optionC": "改用 flat 索引执行",
+    "optionD": "执行全量扫描",
+    "explanation": "quantizedFlat 和 diskANN 至少需要 1,000 个向量。向量数不足时，查询会执行全量扫描。"
+  },
+  "AI200-COS-013": {
+    "question": "如何编写 Cosmos DB 向量搜索查询以降低 RU 消耗？",
+    "optionA": "同时使用 TOP N 和 ORDER BY VectorDistance",
+    "optionB": "使用 SELECT * 并在 WHERE 中对 VectorDistance 设置条件",
+    "optionC": "使用 TOP N，不使用 ORDER BY",
+    "optionD": "使用 ORDER BY VectorDistance，不使用 TOP",
+    "explanation": "应选用 TOP N 和 ORDER BY VectorDistance。缺少这些子句会使查询返回更多结果，消耗更多 RU。"
+  },
+  "AI200-COS-014": {
+    "question": "哪种帐户配置会导致无法使用 Cosmos DB 向量索引和搜索？",
+    "optionA": "专用吞吐量",
+    "optionB": "数据库共享吞吐量",
+    "optionC": "会话一致性",
+    "optionD": "多个读取区域",
+    "explanation": "使用共享吞吐量的帐户不支持向量索引和搜索。"
+  },
+  "AI200-COS-015": {
+    "question": "必须将容器的向量索引从 quantizedFlat 改为 diskANN。应如何操作？",
+    "optionA": "就地编辑索引类型",
+    "optionB": "重新创建整个帐户",
+    "optionC": "删除索引后重新添加",
+    "optionD": "在 SDK 中为每次查询设置类型",
+    "explanation": "向量索引和嵌入策略的设置无法就地编辑。请删除索引，然后使用新类型重新添加。"
+  },
+  "AI200-COS-016": {
+    "question": "租约容器在 Cosmos DB 更改源处理器中起什么作用？",
+    "optionA": "存储已删除项的副本",
+    "optionB": "存放受监视的项",
+    "optionC": "缓存最近的查询结果",
+    "optionD": "跟踪各工作进程的进度",
+    "explanation": "租约容器保存每个处理器的进度，并协调各计算实例的工作。"
+  },
+  "AI200-COS-017": {
+    "question": "更改源处理器的委托引发异常。接下来会发生什么情况？",
+    "optionA": "从上一个检查点重新发送该批次",
+    "optionB": "跳过该批次并记录日志",
+    "optionC": "处理器停止运行，直到重新启动",
+    "optionD": "将该批次移到死信容器",
+    "explanation": "处理器从上一个已保存的检查点重新开始，并再次传递同一批次。由于采用至少传递一次的机制，处理程序必须具备幂等性。"
+  },
+  "AI200-COS-018": {
+    "question": "更改源的最新版本模式不记录删除操作。如何捕获这些操作？",
+    "optionA": "从租约容器读取",
+    "optionB": "使用软删除标志并设置 TTL",
+    "optionC": "切换到更改源处理器",
+    "optionD": "查询容器的 _deleted 字段",
+    "explanation": "为项设置软删除标志，更改源会将此操作视为更新。再为该项设置生存时间（TTL），使其稍后被移除。"
+  },
+  "AI200-COS-019": {
+    "question": "新的更改源处理器还必须读取较早的更改。WithStartTime 在何时生效？",
+    "optionA": "每次重启处理器时",
+    "optionB": "保存第一个检查点后",
+    "optionC": "首次创建租约时",
+    "optionD": "每当委托引发异常时",
+    "explanation": "如果在首次初始化租约时未设置 WithStartTime，新处理器会跳过较早的更改。以后重启时将从租约记录的进度继续。"
+  },
+  "AI200-COS-020": {
+    "question": "Python 同步客户端执行的查询未指定分区键，结果失败。哪个参数可以解决此问题？",
+    "optionA": "partition_key=None",
+    "optionB": "max_item_count=-1",
+    "optionC": "populate_query_metrics=True",
+    "optionD": "enable_cross_partition_query=True",
+    "explanation": "在 Python 同步客户端中，跨分区查询需要设置 enable_cross_partition_query=True。"
+  },
+  "AI200-PGS-001": {
+    "question": "要在 Azure Database for PostgreSQL 灵活服务器上使用 pgvector，第一步是什么？",
+    "optionA": "将 vector 加入 azure.extensions 允许列表",
+    "optionB": "运行 CREATE EXTENSION vector",
+    "optionC": "使用 pip 安装 pgvector",
+    "optionD": "将 vector 添加到 shared_preload_libraries",
+    "explanation": "先将 vector 加入服务器参数 azure.extensions 的允许列表，然后在每个要使用它的数据库中运行 CREATE EXTENSION vector。"
+  },
+  "AI200-PGS-002": {
+    "question": "如何声明用于存储三维嵌入的 pgvector 列？",
+    "optionA": "vector[3]",
+    "optionB": "vector(3)",
+    "optionC": "embedding(3)",
+    "optionD": "float4(3)",
+    "explanation": "pgvector 列的维数写在圆括号内，因此三维应写作 vector(3)。"
+  },
+  "AI200-PGS-003": {
+    "question": "哪种 pgvector 索引能更好地兼顾速度和召回率，但构建速度较慢？",
+    "optionA": "IVFFlat",
+    "optionB": "B-tree",
+    "optionC": "HNSW",
+    "optionD": "GIN",
+    "explanation": "IVFFlat 构建速度更快，占用的内存更少，但 HNSW 能更好地兼顾速度和召回率。"
+  },
+  "AI200-PGS-004": {
+    "question": "为什么应在加载表数据后再构建 IVFFlat 索引？",
+    "optionA": "它会在表为空时锁定表",
+    "optionB": "表上必须先有 HNSW 索引",
+    "optionC": "它无法为 NULL 向量编制索引",
+    "optionD": "它的训练步骤需要数据",
+    "explanation": "IVFFlat 使用构建时已有的数据训练其列表。HNSW 没有训练步骤，因此可以在空表上创建。"
+  },
+  "AI200-PGS-005": {
+    "question": "某表有 500,000 行。其 IVFFlat 索引的 lists 初始值应设为多少？",
+    "optionA": "500",
+    "optionB": "707",
+    "optionC": "50",
+    "optionD": "5,000",
+    "explanation": "当行数不超过 100 万时，lists 等于行数除以 1,000，即 500,000 / 1,000 = 500。平方根规则（结果为 707）适用于超过 100 万行的表。"
+  },
+  "AI200-PGS-006": {
+    "question": "某表的 lists 设为 500。根据 Azure PostgreSQL 指南，ivfflat.probes 初始值应设为多少？",
+    "optionA": "1",
+    "optionB": "50",
+    "optionC": "5",
+    "optionD": "500",
+    "explanation": "对于不超过 100 万行的表，probes 初始值应为 lists 除以 10，即 500 / 10 = 50。采用默认值 1 时召回率较低。"
+  },
+  "AI200-PGS-007": {
+    "question": "pgvector 的 HNSW 索引中，m 和 ef_construction 的默认值分别是多少？",
+    "optionA": "m 64, ef_construction 16",
+    "optionB": "m 16, ef_construction 40",
+    "optionC": "m 16, ef_construction 64",
+    "optionD": "m 32, ef_construction 100",
+    "explanation": "HNSW 的 m 默认为 16，ef_construction 默认为 64。40 是查询时设置项 hnsw.ef_search 的默认值。"
+  },
+  "AI200-PGS-008": {
+    "question": "HNSW 索引的召回率过低。查询时应调高哪项设置？",
+    "optionA": "ivfflat.probes",
+    "optionB": "diskann.l_value_is",
+    "optionC": "hnsw.m",
+    "optionD": "hnsw.ef_search",
+    "explanation": "调高 hnsw.ef_search 可以提高召回率，但会减慢查询速度。ivfflat.probes 和 diskann.l_value_is 用于调整其他类型的索引。"
+  },
+  "AI200-PGS-009": {
+    "question": "hnsw.ef_search 的默认值是多少？",
+    "optionA": "40",
+    "optionB": "16",
+    "optionC": "64",
+    "optionD": "100",
+    "explanation": "hnsw.ef_search 默认为 40。16 和 64 是构建 HNSW 索引时的默认参数值，100 是 DiskANN 的 l_value_is 默认值。"
+  },
+  "AI200-PGS-010": {
+    "question": "构建 HNSW 索引时使用了 vector_cosine_ops。哪个查询运算符可让查询规划器使用该索引？",
+    "optionA": "<->",
+    "optionB": "<=>",
+    "optionC": "<#>",
+    "optionD": "=",
+    "explanation": "只有查询运算符与索引的运算符类匹配时，才会使用该索引。vector_cosine_ops 匹配余弦距离运算符 <=>。"
+  },
+  "AI200-PGS-011": {
+    "question": "嵌入向量已归一化为长度 1。哪个 pgvector 运算符性能最佳？",
+    "optionA": "<=> 余弦距离",
+    "optionB": "<-> 欧氏距离",
+    "optionC": "<#> 内积",
+    "optionD": "<~> 汉明距离",
+    "explanation": "对于长度为 1 的向量，内积与余弦相似度给出的排序相同，且内积运算速度最快。"
+  },
+  "AI200-PGS-012": {
+    "question": "pgvector 的 HNSW 或 IVFFlat 索引最多可以覆盖多少维？",
+    "optionA": "1,536",
+    "optionB": "4,096",
+    "optionC": "505",
+    "optionD": "2,000",
+    "explanation": "pgvector 的 HNSW 和 IVFFlat 索引可覆盖最多 2,000 维的列。"
+  },
+  "AI200-PGS-013": {
+    "question": "某查询忽略了同一表上的部分向量索引。可能的原因是什么？",
+    "optionA": "WHERE 条件采用了不同写法",
+    "optionB": "为索引设置的 lists 值过小",
+    "optionC": "shared_buffers 设为 25%",
+    "optionD": "查询使用了 TOP N 而非 LIMIT",
+    "explanation": "当查询条件与索引条件的写法不同时，PostgreSQL 可能会跳过部分索引。"
+  },
+  "AI200-PGS-014": {
+    "question": "哪个命令可显示向量查询是否使用了索引、并行执行并进行了分区裁剪？",
+    "optionA": "对表执行 ANALYZE VERBOSE",
+    "optionB": "EXPLAIN (ANALYZE, VERBOSE, BUFFERS)",
+    "optionC": "SHOW work_mem",
+    "optionD": "VACUUM (VERBOSE, ANALYZE)",
+    "explanation": "使用 ANALYZE、VERBOSE 和 BUFFERS 选项执行 EXPLAIN 会运行查询，并显示实际使用的执行计划，包括索引扫描、并行工作进程和分区裁剪情况。"
+  },
+  "AI200-PGS-015": {
+    "question": "如何在 Azure Database for PostgreSQL 上启用 DiskANN？",
+    "optionA": "CREATE EXTENSION diskann",
+    "optionB": "SET diskann.enabled = on",
+    "optionC": "CREATE EXTENSION pg_diskann CASCADE",
+    "optionD": "仅执行 CREATE EXTENSION vector",
+    "explanation": "用 CREATE EXTENSION pg_diskann CASCADE 启用 DiskANN，然后在创建索引时指定 USING diskann。"
+  },
+  "AI200-PGS-016": {
+    "question": "diskann.l_value_is 的默认值是多少？调高它有什么影响？",
+    "optionA": "100，速度更快，召回率更低",
+    "optionB": "40，召回率更高，速度更慢",
+    "optionC": "40，速度更快，召回率更低",
+    "optionD": "100，召回率更高，速度更慢",
+    "explanation": "diskann.l_value_is 默认为 100。调高此值能提高召回率，但可能减慢查询速度。"
+  },
+  "AI200-PGS-017": {
+    "question": "DiskANN 索引构建缓慢。哪项设置允许 PostgreSQL 使用并行工作进程构建该索引？",
+    "optionA": "max_parallel_maintenance_workers",
+    "optionB": "max_parallel_workers_per_gather",
+    "optionC": "diskann.l_value_is",
+    "optionD": "会话的 work_mem",
+    "explanation": "构建索引属于维护工作，因此调高 max_parallel_maintenance_workers 可让 DiskANN 索引的构建并行执行。"
+  },
+  "AI200-PGS-018": {
+    "question": "Azure Database for PostgreSQL 的内置 PgBouncer 侦听哪个端口？",
+    "optionA": "5432",
+    "optionB": "6432",
+    "optionC": "6380",
+    "optionD": "10000",
+    "explanation": "内置 PgBouncer 在同一主机上侦听端口 6432。端口 5432 直接连接到 PostgreSQL。"
+  },
+  "AI200-PGS-019": {
+    "question": "如何为 Azure PostgreSQL 服务器启用内置 PgBouncer？",
+    "optionA": "将 pgbouncer.enabled 设为 true 并重启",
+    "optionB": "在服务器旁部署一个 PgBouncer 容器",
+    "optionC": "将 pgbouncer.enabled 设为 true，无需重启",
+    "optionD": "将 pgbouncer 添加到 azure.extensions",
+    "explanation": "通过服务器参数 pgbouncer.enabled 启用内置 PgBouncer，无需重启服务器。"
+  },
+  "AI200-PGS-020": {
+    "question": "内置 PgBouncer 默认使用哪种连接池模式？",
+    "optionA": "会话模式",
+    "optionB": "语句模式",
+    "optionC": "连接模式",
+    "optionD": "事务模式",
+    "explanation": "内置 PgBouncer 默认为事务池模式，每个用户和数据库组合对应 50 个服务器连接。"
+  },
+  "AI200-PGS-021": {
+    "question": "哪个计算层不提供内置 PgBouncer？",
+    "optionA": "可突发",
+    "optionB": "常规用途",
+    "optionC": "内存优化",
+    "optionD": "任何启用高可用性的层",
+    "explanation": "可突发层不提供内置 PgBouncer。请使用其他层或自行运行连接池管理器。"
+  },
+  "AI200-PGS-022": {
+    "question": "某 Python 应用使用 Microsoft Entra 连接 Azure Database for PostgreSQL。它传入什么作为密码？",
+    "optionA": "用于 postgres.database.azure.com 的令牌",
+    "optionB": "用于 ossrdbms-aad.database.windows.net 的令牌",
+    "optionC": "用于 management.azure.com 的令牌",
+    "optionD": "用于 database.windows.net 的令牌",
+    "explanation": "应用获取范围为 https://ossrdbms-aad.database.windows.net/.default 的访问令牌，并将其作为密码传入。"
+  },
+  "AI200-PGS-023": {
+    "question": "在 psycopg 中，如何将值安全地传入 SQL 查询？",
+    "optionA": "在 SQL 中使用 f 字符串",
+    "optionB": "使用 @name 占位符和列表",
+    "optionC": "使用 %s 占位符和元组",
+    "optionD": "使用 ? 占位符和字典",
+    "explanation": "psycopg 使用 %s 占位符，以元组形式接收值，因此可自行处理引号。"
+  },
+  "AI200-PGS-024": {
+    "question": "某服务器有 64 GB 内存用于向量工作负载。shared_buffers 的初始值应设为多少？",
+    "optionA": "约 32 GB",
+    "optionB": "约 4 GB",
+    "optionC": "约 48 GB",
+    "optionD": "约 16 GB",
+    "explanation": "先将 shared_buffers 设为内存的约 25%。64 GB 的 25% 是 16 GB。然后调整其大小，使其能容纳向量索引。"
+  },
+  "AI200-PGS-025": {
+    "question": "某大量使用向量的 PostgreSQL 工作负载的缓存命中率为 95%。这说明什么？",
+    "optionA": "shared_buffers 太小",
+    "optionB": "maintenance_work_mem 太低",
+    "optionC": "hnsw.ef_search 太低",
+    "optionD": "IVFFlat 的 lists 太高",
+    "explanation": "向量工作负载的缓存命中率低于 99%，说明 shared_buffers 可能无法容纳全部索引。"
+  },
+  "AI200-PGS-026": {
+    "question": "执行大规模 PostgreSQL 向量搜索时，为什么要局部调高 work_mem，而不更改服务器默认值？",
+    "optionA": "它设置单个共享缓存的大小",
+    "optionB": "每个连接上的每项操作都可以使用这份内存额度",
+    "optionC": "它为存储的每个向量预留内存",
+    "optionD": "它会更改索引的维数",
+    "explanation": "排序和哈希联接操作各自都可以使用 work_mem。全局调高此值会让并发查询消耗更多内存，因此请使用 SET 仅为需要的会话调整此值。"
+  },
+  "AI200-PGS-027": {
+    "question": "100 万个 1,536 维的 float4 向量需要多少空间？",
+    "optionA": "约 1.5 GB",
+    "optionB": "约 12 GB",
+    "optionC": "约 6 GB",
+    "optionD": "约 600 MB",
+    "explanation": "每个 float4 占 4 字节，因此一个向量占 1,536 × 4 = 6,144 字节，100 万个向量约需 6 GB。"
+  },
+  "AI200-PGS-028": {
+    "question": "何时对向量表分区可加快搜索速度？",
+    "optionA": "每次查询都扫描所有分区时",
+    "optionB": "表中不足 1,000 行时",
+    "optionC": "索引类型为 HNSW 而非 IVFFlat 时",
+    "optionD": "查询能裁剪掉大部分分区时",
+    "explanation": "只有查询通过筛选将范围缩小到部分分区，从而裁剪掉其他分区时，分区才有帮助。"
+  },
+  "AI200-RED-001": {
+    "question": "客户端使用哪个端口连接 Azure Managed Redis？",
+    "optionA": "10000",
+    "optionB": "6380",
+    "optionC": "6379",
+    "optionD": "6432",
+    "explanation": "Azure Managed Redis 侦听端口 10000。6380 是旧版 Azure Cache for Redis 的 TLS 端口。"
+  },
+  "AI200-RED-002": {
+    "question": "你需要在 Azure Managed Redis 中使用 RediSearch 模块。哪些群集策略支持它？",
+    "optionA": "仅 OSS",
+    "optionB": "Enterprise 或 Non-clustered",
+    "optionC": "OSS 或 Enterprise",
+    "optionD": "三种策略均可",
+    "explanation": "RediSearch 支持 Enterprise 或 Non-clustered 策略，不支持 OSS 群集策略。"
+  },
+  "AI200-RED-003": {
+    "question": "采用默认逐出策略时，内存已满，且没有任何键设置了 TTL。哪些键会被逐出？",
+    "optionA": "最久未使用的键",
+    "optionB": "优先逐出最旧的键",
+    "optionC": "不逐出任何键",
+    "optionD": "随机选择的键",
+    "explanation": "volatile-lru 仅逐出设置了 TTL 的键。如果所有键都没有 TTL，就没有可逐出的键，写入操作会开始失败。"
+  },
+  "AI200-RED-004": {
+    "question": "使用 Redis Python 客户端时，哪个调用可以在一次操作中将值 \"ready\" 存入键 \"status\" 并保留 60 秒？",
+    "optionA": "r.setex(\"status\", \"ready\", 60)",
+    "optionB": "r.psetex(\"status\", 60, \"ready\")",
+    "optionC": "r.psetex(\"status\", \"ready\", 60)",
+    "optionD": "r.setex(\"status\", 60, \"ready\")",
+    "explanation": "SETEX 依次接收键、以秒为单位的生存时间和字符串值。PSETEX 使用毫秒。"
+  },
+  "AI200-RED-005": {
+    "question": "对某个键执行 Redis 的 TTL 命令，返回 -2。这表示什么？",
+    "optionA": "键不存在",
+    "optionB": "键没有过期时间",
+    "optionC": "键将在 2 秒后过期",
+    "optionD": "键保存在两个分片中",
+    "explanation": "键不存在时 TTL 返回 -2，键没有过期时间时返回 -1。"
+  },
+  "AI200-RED-006": {
+    "question": "采用旁路缓存模式时，数据发生变化后应按什么顺序操作？",
+    "optionA": "先移除缓存项，再更新数据存储",
+    "optionB": "先更新数据存储，再移除缓存项",
+    "optionC": "先更新缓存，再更新数据存储",
+    "optionD": "先更新数据存储，再等待 TTL 到期",
+    "explanation": "先更新数据存储，再移除缓存项。如果顺序相反，另一个读取方可能会将过时数据重新载入缓存。"
+  },
+  "AI200-RED-007": {
+    "question": "按模式使缓存失效时，为什么应使用 SCAN 而非 KEYS？",
+    "optionA": "SCAN 是原子操作",
+    "optionB": "KEYS 会遗漏设置了 TTL 的键",
+    "optionC": "KEYS 会阻塞服务器",
+    "optionD": "SCAN 边扫描边删除",
+    "explanation": "KEYS 会在一次调用中遍历整个键空间并阻塞 Redis。SCAN 则分小批次返回键。"
+  },
+  "AI200-RED-008": {
+    "question": "在 Redis 混合向量查询中，元数据筛选条件应放在哪里？",
+    "optionA": "=> 箭头之后",
+    "optionB": "单独的 FT.SEARCH 调用中",
+    "optionC": "DIALECT 子句内",
+    "optionD": "=> 箭头之前",
+    "explanation": "将筛选条件放在 => 之前，Redis 就会先筛选，再执行向量搜索。向量查询还需要使用方言版本 2。"
+  },
+  "AI200-MSG-001": {
+    "question": "要读取名为 orders 的服务总线队列的死信队列，应使用哪个路径？",
+    "optionA": "orders/$deadletterqueue",
+    "optionB": "orders/deadletter",
+    "optionC": "$deadletterqueue/orders",
+    "optionD": "orders-dlq",
+    "explanation": "队列的死信队列是一个子队列，可通过 <queue>/$deadletterqueue 读取。"
+  },
+  "AI200-MSG-002": {
+    "question": "默认情况下，服务总线尝试传递多少次后会将消息移入死信队列？",
+    "optionA": "5",
+    "optionB": "10",
+    "optionC": "30",
+    "optionD": "100",
+    "explanation": "最大传递次数默认为 10 次。30 次是事件网格的重试上限。"
+  },
+  "AI200-MSG-003": {
+    "question": "消息在服务总线死信队列中会保留多久？",
+    "optionA": "直到生存时间结束",
+    "optionB": "直到 14 天后",
+    "optionC": "直到接收方将其标记为已完成",
+    "optionD": "直到 7 天后",
+    "explanation": "死信消息永不过期，也不会被自动清理。接收方必须读取消息并将其标记为已完成。"
+  },
+  "AI200-MSG-004": {
+    "question": "服务总线已启用消息过期时转入死信队列的功能。一条活动消息和一条已延迟的消息过期了。哪些消息会在过期时移入死信队列（DLQ）？",
+    "optionA": "两条消息都会",
+    "optionB": "仅已延迟的消息",
+    "optionC": "两条消息都不会",
+    "optionD": "仅活动消息",
+    "explanation": "启用此设置后，活动消息过期时会移入 DLQ。已延迟的消息不受此过期行为的影响。"
+  },
+  "AI200-MSG-005": {
+    "question": "在默认锁设置下，处理一条采用查看锁定模式的消息需要 3 分钟。接收方必须做什么？",
+    "optionA": "续订锁",
+    "optionB": "无需操作，锁可持续 5 分钟",
+    "optionC": "切换到接收并删除模式",
+    "optionD": "放弃该消息并重新接收",
+    "explanation": "查看锁定的默认持续时间为 1 分钟，最长可设为 5 分钟。如果处理时间超过锁定时间，必须续订锁，否则消息将返回队列。"
+  },
+  "AI200-MSG-006": {
+    "question": "在接收并删除模式下，接收方在处理消息时崩溃。消息会怎样？",
+    "optionA": "重新传递",
+    "optionB": "丢失",
+    "optionC": "进入死信队列（DLQ）",
+    "optionD": "锁过期后返回队列",
+    "explanation": "在接收并删除模式下，消息一经发送就会被移除，因此处理期间发生故障会导致消息丢失。"
+  },
+  "AI200-MSG-007": {
+    "question": "接收方将消息标记为已完成之前，查看锁定已过期。会发生什么情况？",
+    "optionA": "消息返回队列，传递计数不变",
+    "optionB": "消息直接进入死信队列（DLQ）",
+    "optionC": "消息返回队列，传递计数增加",
+    "optionD": "消息从队列中删除",
+    "explanation": "与放弃消息一样，锁过期会使消息返回队列以便重新传递，且本次传递计入最大传递次数。"
+  },
+  "AI200-MSG-008": {
+    "question": "哪种服务总线订阅筛选器对主题吞吐量的影响最小？",
+    "optionA": "针对 sys.Label 的 SQL 筛选器",
+    "optionB": "带有操作的 SQL 筛选器",
+    "optionC": "针对用户属性的 SQL 筛选器",
+    "optionD": "相关性筛选器",
+    "explanation": "相关性筛选器比 SQL 筛选器高效得多，对订阅吞吐量的影响也更小。"
+  },
+  "AI200-MSG-009": {
+    "question": "新的服务总线订阅收到了发往主题的每条消息。为什么？",
+    "optionA": "其默认规则是始终为真的筛选器",
+    "optionB": "其默认规则是相关性筛选器",
+    "optionC": "主题始终将消息复制到所有订阅",
+    "optionD": "主题关闭了会话功能",
+    "explanation": "新订阅默认使用始终为真的筛选器，会选中每条消息。若要筛选消息，请替换此规则。"
+  },
+  "AI200-MSG-010": {
+    "question": "服务总线 SQL 筛选器能否匹配消息正文中的值？",
+    "optionA": "可以，使用 sys. 前缀即可",
+    "optionB": "不可以，只能匹配属性",
+    "optionC": "可以，但仅限高级层",
+    "optionD": "仅当正文为 JSON 时可以",
+    "explanation": "SQL 筛选器只读取消息属性，不读取正文。sys. 前缀用于 sys.Label 等系统属性。"
+  },
+  "AI200-MSG-011": {
+    "question": "同一订单的消息必须按顺序处理。应为这些消息设置什么？",
+    "optionA": "相同的 MessageId",
+    "optionB": "相同的相关性筛选器",
+    "optionC": "相同的会话 ID",
+    "optionD": "相同的传递计数",
+    "explanation": "服务总线仅保证同一会话内的消息顺序。会话接收方会锁定具有该会话 ID 的所有消息。"
+  },
+  "AI200-MSG-012": {
+    "question": "服务总线的哪个层既不支持会话，也不支持重复检测？",
+    "optionA": "标准层",
+    "optionB": "高级层",
+    "optionC": "标准层和高级层",
+    "optionD": "基本层",
+    "explanation": "基本层不支持会话和重复检测。标准层和高级层都支持这两项功能。"
+  },
+  "AI200-MSG-013": {
+    "question": "服务总线的重复检测比较什么内容？默认时间窗口是多久？",
+    "optionA": "MessageId，10 分钟",
+    "optionB": "MessageId，7 天",
+    "optionC": "SessionId，10 分钟",
+    "optionD": "正文哈希值，10 分钟",
+    "explanation": "重复检测在默认 10 分钟的时间窗口内比较 MessageId，窗口最长可设为 7 天。"
+  },
+  "AI200-MSG-014": {
+    "question": "必须通过服务总线发送一条 2 MB 的消息。哪个层可以支持？",
+    "optionA": "标准层",
+    "optionB": "高级层",
+    "optionC": "基本层",
+    "optionD": "使用批处理的标准层",
+    "explanation": "标准层允许的消息大小上限为 256 KB。高级层通过 AMQP 传输时允许的消息大小上限为 100 MB。"
+  },
+  "AI200-MSG-015": {
+    "question": "事件网格默认的传递重试限制是什么？",
+    "optionA": "1,440 分钟内尝试 10 次",
+    "optionB": "60 分钟内尝试 30 次",
+    "optionC": "1,440 分钟内尝试 30 次",
+    "optionD": "7 天内尝试次数不限",
+    "explanation": "事件网格在 1,440 分钟的生存时间内最多重试 30 次，达到任一限制时即丢弃事件。"
+  },
+  "AI200-MSG-016": {
+    "question": "事件网格订阅需要启用死信功能。必须为其提供什么？",
+    "optionA": "服务总线死信队列",
+    "optionB": "事件中心命名空间",
+    "optionC": "Log Analytics 工作区",
+    "optionD": "存储帐户中的 Blob 容器",
+    "explanation": "事件网格的死信功能默认关闭。启用后，未能传递的事件将写入存储帐户中的 Blob 容器。"
+  },
+  "AI200-MSG-017": {
+    "question": "事件网格终结点返回 400 Bad Request。事件网格会怎么做？",
+    "optionA": "不重试，若已配置死信功能则转入死信处理",
+    "optionB": "最多重试 30 次",
+    "optionC": "30 秒后重试一次",
+    "optionD": "删除订阅",
+    "explanation": "收到 400 或 413 响应时，事件网格不会重试。如果已配置死信功能，事件会直接转入死信处理。"
+  },
+  "AI200-MSG-018": {
+    "question": "事件网格等待终结点响应多久后会将事件放入重试队列？",
+    "optionA": "10 秒",
+    "optionB": "30 秒",
+    "optionC": "60 秒",
+    "optionD": "5 分钟",
+    "explanation": "事件网格等待响应的时间为 30 秒。超过该时间后，事件网格会认定传递失败并将事件加入重试队列。"
+  },
+  "AI200-MSG-019": {
+    "question": "Webhook 终结点如何响应事件网格的 SubscriptionValidationEvent？",
+    "optionA": "在响应标头中原样返回 validationCode",
+    "optionB": "向 validationUrl 发送 GET 请求",
+    "optionC": "将 validationCode 作为 validationResponse 返回",
+    "optionD": "返回正文为空的 HTTP 202 响应",
+    "explanation": "终结点在 30 秒内返回 HTTP 200 响应，并将 validationCode 作为 validationResponse 的值返回。向 validationUrl 发送 GET 请求是手动验证方式。"
+  },
+  "AI200-MSG-020": {
+    "question": "手动验证事件网格 Webhook 时，必须在多长时间内向 validationUrl 发送 GET 请求？",
+    "optionA": "30 秒",
+    "optionB": "24 小时",
+    "optionC": "60 分钟",
+    "optionD": "10 分钟",
+    "explanation": "必须在 10 分钟内调用 validationUrl，否则订阅将失败。"
+  },
+  "AI200-MSG-021": {
+    "question": "哪种事件网格处理程序必须在自己的代码中执行验证握手？",
+    "optionA": "由 HTTP 触发的函数",
+    "optionB": "事件网格触发器",
+    "optionC": "服务总线队列",
+    "optionD": "存储队列",
+    "explanation": "事件网格触发器会自动处理验证。由 HTTP 触发的函数收到的是原始请求，必须自行响应。"
+  },
+  "AI200-MSG-022": {
+    "question": "一个高级筛选器列出了值 A 和 B，随后又添加了第二个筛选器。这些条件如何组合？",
+    "optionA": "值之间用 AND，筛选器之间用 OR",
+    "optionB": "值之间用 OR，筛选器之间用 AND",
+    "optionC": "全部用 AND",
+    "optionD": "全部用 OR",
+    "explanation": "同一筛选器中的多个值以 OR 组合。多个不同的筛选器以 AND 组合。"
+  },
+  "AI200-MSG-023": {
+    "question": "如何使用访问密钥向事件网格自定义主题发布事件？",
+    "optionA": "单个 JSON 对象，使用 aeg-sas-key 标头",
+    "optionB": "JSON 数组，使用 x-functions-key 标头",
+    "optionC": "JSON 数组，使用 aeg-sas-key 标头",
+    "optionD": "XML 批次，使用 Authorization 标头",
+    "explanation": "事件以 JSON 数组形式发送，访问密钥放在 aeg-sas-key 标头中。"
+  },
+  "AI200-MSG-024": {
+    "question": "向事件网格发布一个 150 KB 的事件，会按多少个事件计算？",
+    "optionA": "1",
+    "optionB": "2",
+    "optionC": "150",
+    "optionD": "3",
+    "explanation": "每个 64 KB 的块计为一个事件，因此 150 KB 分为三个块（64 + 64 + 22）。"
+  },
+  "AI200-FUN-001": {
+    "question": "一个 Azure 函数可以有多少个触发器？",
+    "optionA": "恰好一个",
+    "optionB": "一个或多个",
+    "optionC": "零个或一个",
+    "optionD": "每个绑定一个",
+    "explanation": "每个函数都恰好有一个触发器。输入和输出绑定是可选的，可以有多个。"
+  },
+  "AI200-FUN-002": {
+    "question": "在 Python v2 编程模型中，如何声明触发器和绑定？",
+    "optionA": "使用每个函数各自的 function.json",
+    "optionB": "使用 function_app.py 中的装饰器",
+    "optionC": "使用 host.json 的绑定部分",
+    "optionD": "使用 local.settings.json 中的条目",
+    "explanation": "v2 模型在 function_app.py 中为函数添加装饰器。function.json 用于 v1 模型。"
+  },
+  "AI200-FUN-003": {
+    "question": "如何将 Python v2 函数拆分到多个文件中？",
+    "optionA": "每个文件夹放一个 function_app.py",
+    "optionB": "使用 func.Module 和 app.import_functions",
+    "optionC": "使用 func.Blueprint 和 register_functions",
+    "optionD": "每个文件中放一个 function.json",
+    "explanation": "在另一个文件中通过 func.Blueprint 定义函数，再用 app.register_functions 将该蓝图添加到应用中。"
+  },
+  "AI200-FUN-004": {
+    "question": "Azure Functions 的某个 Python v2 终结点映射到 products/{id}。对于 products/42?id=7，哪个表达式能读取到 42？",
+    "optionA": "req.params.get(\"id\")",
+    "optionB": "req.route_params.get(\"42\")",
+    "optionC": "req.params.get(\"42\")",
+    "optionD": "req.route_params.get(\"id\")",
+    "explanation": "路径段为 route_params 中的 id 键提供值。键是占位符名称，而非占位符的值。"
+  },
+  "AI200-FUN-005": {
+    "question": "设置在本地有效，但发布函数应用后却找不到这些设置。为什么？",
+    "optionA": "local.settings.json 仅保留在本地",
+    "optionB": "Azure 中的 host.json 覆盖了这些设置",
+    "optionC": "需要重启才能加载设置",
+    "optionD": "未设置 FUNCTIONS_WORKER_RUNTIME",
+    "explanation": "local.settings.json 只保留在本机上。请在 Azure 中将相同的值添加为应用程序设置。"
+  },
+  "AI200-FUN-006": {
+    "question": "新建的 HTTP 触发函数默认使用哪个授权级别？",
+    "optionA": "anonymous",
+    "optionB": "function",
+    "optionC": "admin",
+    "optionD": "system",
+    "explanation": "HTTP 触发器默认使用 function 级别，需要函数密钥。anonymous 级别不需要密钥。"
+  },
+  "AI200-FUN-007": {
+    "question": "HTTP 触发器的哪个授权级别要求使用主密钥？",
+    "optionA": "function",
+    "optionB": "anonymous",
+    "optionC": "admin",
+    "optionD": "user",
+    "explanation": "admin 级别只接受主密钥。function 级别接受函数密钥。"
+  },
+  "AI200-FUN-008": {
+    "question": "客户端如何随 HTTP 请求发送函数密钥？",
+    "optionA": "只能使用 Authorization 标头中的 Bearer 方案",
+    "optionB": "使用 aeg-sas-key 标头或 key 参数",
+    "optionC": "只能使用 api-key 查询参数",
+    "optionD": "使用 code 参数或 x-functions-key 标头",
+    "explanation": "函数密钥放在查询字符串的 code 参数或 x-functions-key 标头中。"
+  },
+  "AI200-FUN-009": {
+    "question": "某函数的 authLevel 为 function，但在本地运行时却接受未发送密钥的调用。为什么？",
+    "optionA": "本地运行时跳过 HTTP 授权",
+    "optionB": "function 级别本身就允许不提供密钥",
+    "optionC": "local.settings.json 中保存了密钥",
+    "optionD": "缺少密钥时回退到 anonymous 级别",
+    "explanation": "在本地运行函数时，无论 authLevel 设置为何值，HTTP 授权都会被禁用。在 Azure 中则强制要求提供密钥。"
+  },
+  "AI200-FUN-010": {
+    "question": "如何移除所有 HTTP 函数路由开头的 /api？",
+    "optionA": "在每个装饰器中设置 route",
+    "optionB": "在 host.json 中设置 routePrefix",
+    "optionC": "将其添加到 local.settings.json",
+    "optionD": "将 WEBSITES_PORT 设为 80",
+    "explanation": "路由默认以 /api 开头。可通过 host.json 中的 extensions.http.routePrefix 更改此前缀，将其设为空值即可移除前缀。"
+  },
+  "AI200-FUN-011": {
+    "question": "某 HTTP 函数在超时期限为 30 分钟的计划上运行 5 分钟。客户端会收到什么响应？",
+    "optionA": "300 秒后收到 HTTP 200",
+    "optionB": "120 秒后收到 HTTP 504",
+    "optionC": "230 秒后收到 HTTP 502",
+    "optionD": "1,800 秒后收到 HTTP 503",
+    "explanation": "无论函数超时期限如何设置，HTTP 函数都必须在 230 秒内响应，否则负载均衡器将返回 502。耗时较长的工作应异步执行。"
+  },
+  "AI200-FUN-012": {
+    "question": "弹性消耗计划的默认函数超时期限和最长超时期限分别是多少？",
+    "optionA": "默认 5 分钟，最长 10 分钟",
+    "optionB": "默认 30 分钟，最长 60 分钟",
+    "optionC": "默认 10 分钟，无强制上限",
+    "optionD": "默认 30 分钟，无强制上限",
+    "explanation": "弹性消耗计划的默认超时期限为 30 分钟，无强制上限。5 分钟和 10 分钟是旧版消耗计划的对应值。"
+  },
+  "AI200-FUN-013": {
+    "question": "旧版消耗计划的函数超时期限最长是多少？",
+    "optionA": "10 分钟",
+    "optionB": "5 分钟",
+    "optionC": "30 分钟",
+    "optionD": "230 秒",
+    "explanation": "旧版消耗计划的默认超时期限为 5 分钟，最长可设为 10 分钟。"
+  },
+  "AI200-FUN-014": {
+    "question": "团队需要为 Windows 函数应用设置部署槽。为什么弹性消耗计划不合适？",
+    "optionA": "仅支持 Windows，不支持部署槽",
+    "optionB": "仅支持 Linux，不支持部署槽",
+    "optionC": "仅 4,096 MB 规格支持部署槽",
+    "optionD": "部署槽需要始终就绪的实例",
+    "explanation": "弹性消耗计划仅在 Linux 上运行，且不支持部署槽。"
+  },
+  "AI200-FUN-015": {
+    "question": "弹性消耗计划推荐的默认实例内存大小是多少？",
+    "optionA": "512 MB",
+    "optionB": "4,096 MB",
+    "optionC": "2,048 MB",
+    "optionD": "1,536 MB",
+    "explanation": "弹性消耗计划提供 512 MB、2,048 MB 和 4,096 MB 的实例，推荐的默认大小为 2,048 MB。"
+  },
+  "AI200-FUN-016": {
+    "question": "在弹性消耗计划下，哪些触发器按组缩放，而非按单个函数缩放？",
+    "optionA": "计时器、队列和服务总线",
+    "optionB": "事件中心、Cosmos DB 和服务总线",
+    "optionC": "服务总线、HTTP 和队列",
+    "optionD": "HTTP、Blob（事件网格）和 Durable",
+    "explanation": "弹性消耗计划通常对每个函数独立缩放，例外是 HTTP、Blob（事件网格）和 Durable 触发器，这些触发器采用分组缩放。"
+  },
+  "AI200-FUN-017": {
+    "question": "弹性消耗计划中的应用默认有多少个始终就绪的实例？",
+    "optionA": "0",
+    "optionB": "1",
+    "optionC": "3",
+    "optionD": "10",
+    "explanation": "始终就绪的实例数默认为 0，因此应用可缩减至零个实例。调高此值可以避免冷启动。"
+  },
+  "AI200-FUN-018": {
+    "question": "弹性消耗计划中的应用最多可以横向扩展到多少个实例？",
+    "optionA": "100",
+    "optionB": "1,000",
+    "optionC": "200",
+    "optionD": "10",
+    "explanation": "弹性消耗计划中的应用可以横向扩展到 1,000 个实例。"
+  },
+  "AI200-FUN-019": {
+    "question": "某函数必须访问仅在虚拟网络内部开放的数据库。哪个计划无法满足此要求？",
+    "optionA": "弹性消耗计划",
+    "optionB": "专用计划",
+    "optionC": "旧版消耗计划",
+    "optionD": "弹性高级计划",
+    "explanation": "旧版消耗计划不支持虚拟网络集成。弹性消耗计划支持虚拟网络集成和专用终结点。"
+  },
+  "AI200-FUN-020": {
+    "question": "使用哪项应用设置可让 Functions 运行时通过标识连接到其存储帐户？",
+    "optionA": "AzureWebJobsStorage",
+    "optionB": "AzureWebJobsStorage:accountName",
+    "optionC": "WEBSITE_STORAGE_IDENTITY",
+    "optionD": "AzureWebJobsStorage__accountName",
+    "explanation": "AzureWebJobsStorage 存放连接字符串。AzureWebJobsStorage__accountName 则指示运行时使用标识进行连接。"
+  },
+  "AI200-FUN-021": {
+    "question": "在 Functions 应用设置名称中，哪种层次结构分隔符同时适用于 Windows 和 Linux？",
+    "optionA": "双下划线",
+    "optionB": "冒号",
+    "optionC": "单个句点",
+    "optionD": "单下划线",
+    "explanation": "双下划线在两个平台上都适用。冒号仅适用于 Windows。"
+  },
+  "AI200-FUN-022": {
+    "question": "FUNCTIONS_WORKER_RUNTIME 应用设置用于设置什么？",
+    "optionA": "运行时主机版本",
+    "optionB": "应用的编程语言",
+    "optionC": "存储帐户名称",
+    "optionD": "Python 次版本",
+    "explanation": "FUNCTIONS_WORKER_RUNTIME 指定函数应用运行时所用的唯一编程语言。主机版本通过 FUNCTIONS_EXTENSION_VERSION 设置，例如 ~4。"
+  },
+  "AI200-FUN-023": {
+    "question": "弹性消耗计划支持哪种 Blob 存储触发器源？",
+    "optionA": "仅轮询",
+    "optionB": "轮询或事件网格",
+    "optionC": "仅事件网格",
+    "optionD": "队列通知",
+    "explanation": "弹性消耗计划中的 Blob 触发器仅支持事件网格源，无法使用轮询源。"
+  },
+  "AI200-FUN-024": {
+    "question": "哪些 Functions 绑定无需注册绑定扩展即可使用？",
+    "optionA": "HTTP 和 Blob",
+    "optionB": "计时器和队列",
+    "optionC": "服务总线和事件网格",
+    "optionD": "HTTP 和计时器",
+    "explanation": "除 HTTP 和计时器以外，其他绑定都需要注册各自的扩展。"
+  },
+  "AI200-SEC-001": {
+    "question": "Python 的 SecretClient 接受哪个 vault_url？",
+    "optionA": "https://<name>.vault.azure.net",
+    "optionB": "https://<name>.azconfig.io",
+    "optionC": "https://vault.azure.net/<name>",
+    "optionD": "https://<name>.keyvault.windows.net",
+    "explanation": "SecretClient 接受保管库 URL https://<vault-name>.vault.azure.net 以及 DefaultAzureCredential 等凭据。"
+  },
+  "AI200-SEC-002": {
+    "question": "SecretClient.begin_delete_secret 返回什么？",
+    "optionA": "已删除的机密，机密会立即移除",
+    "optionB": "轮询器，调用 result() 可等待操作完成",
+    "optionC": "不返回任何内容，因为删除会立即完成",
+    "optionD": "该机密的清除令牌",
+    "explanation": "begin_delete_secret 启动长时间运行的删除操作并返回轮询器。调用轮询器的 result 方法可等待删除完成。"
+  },
+  "AI200-SEC-003": {
+    "question": "Key Vault 对象的默认软删除保留期是多久？",
+    "optionA": "7 天",
+    "optionB": "30 天",
+    "optionC": "90 天",
+    "optionD": "14 天",
+    "explanation": "已删除的对象在可配置的保留期内仍可恢复，默认保留期为 90 天。"
+  },
+  "AI200-SEC-004": {
+    "question": "某密钥保管库已启用软删除。以后能否关闭？",
+    "optionA": "可以，由保管库所有者关闭",
+    "optionB": "可以，90 天后即可关闭",
+    "optionC": "只有未启用清除保护时才可以",
+    "optionD": "不可以，将一直启用",
+    "explanation": "软删除一旦启用就无法关闭。"
+  },
+  "AI200-SEC-005": {
+    "question": "创建机密时返回 Conflict，因为同名机密刚刚被删除。应如何处理？",
+    "optionA": "恢复或清除该机密",
+    "optionB": "等待 24 小时后重试",
+    "optionC": "以新版本创建该机密",
+    "optionD": "先关闭软删除",
+    "explanation": "软删除后，机密名称仍被保留。要创建同名机密，必须先恢复或清除原机密。"
+  },
+  "AI200-SEC-006": {
+    "question": "保管库已启用清除保护。何时可以清除已删除的机密？",
+    "optionA": "保管库所有者可立即清除",
+    "optionB": "保留期结束时",
+    "optionC": "24 小时后",
+    "optionD": "关闭清除保护后",
+    "explanation": "启用清除保护后，任何人都无法在保留期结束前执行清除操作，且该设置无法关闭。"
+  },
+  "AI200-SEC-007": {
+    "question": "Key Vault 在机密过期前多少天发布 SecretNearExpiry？",
+    "optionA": "7",
+    "optionB": "14",
+    "optionC": "30",
+    "optionD": "90",
+    "explanation": "Key Vault 会在过期日期前 30 天向事件网格发送 SecretNearExpiry。"
+  },
+  "AI200-SEC-008": {
+    "question": "某函数应提前 30 天轮换 Key Vault 机密。应在事件网格中订阅哪种事件来触发该函数？",
+    "optionA": "Microsoft.KeyVault.KeyNearExpiry",
+    "optionB": "Microsoft.KeyVault.SecretExpired",
+    "optionC": "Microsoft.KeyVault.SecretNewVersionCreated",
+    "optionD": "Microsoft.KeyVault.SecretNearExpiry",
+    "explanation": "Key Vault 会在过期前 30 天向事件网格发布 SecretNearExpiry。KeyNearExpiry 针对的是密钥而非机密。"
+  },
+  "AI200-SEC-009": {
+    "question": "某应用只需从 Key Vault 读取机密。应向其标识授予哪个角色？",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Administrator",
+    "optionD": "Key Vault Reader",
+    "explanation": "Key Vault Secrets User 可以读取机密值。Key Vault Secrets Officer 还拥有创建和删除权限，超出了只读操作的需要。"
+  },
+  "AI200-SEC-010": {
+    "question": "某轮换作业需要创建和删除机密。哪个 Key Vault 角色适合该作业？",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Reader",
+    "optionD": "App Configuration Data Owner",
+    "explanation": "创建和删除机密需要 Key Vault Secrets Officer 角色。Key Vault Secrets User 只能读取机密。"
+  },
+  "AI200-SEC-011": {
+    "question": "在应用配置中，App:Color 和 app:color 是同一个键吗？",
+    "optionA": "是，键不区分大小写",
+    "optionB": "如果标签相同就是",
+    "optionC": "不是，键区分大小写",
+    "optionD": "仅在 Python 提供程序中是同一个键",
+    "explanation": "应用配置的键区分大小写，因此这是两个不同的键。"
+  },
+  "AI200-SEC-012": {
+    "question": "应用配置中一个键值对的大小限制是多少？",
+    "optionA": "仅值的上限为 10 KB",
+    "optionB": "键和值合计 1 MB",
+    "optionC": "仅值的上限为 64 KB",
+    "optionD": "所有部分合计 10 KB",
+    "explanation": "每个键值对的键、值和属性合计不得超过 10 KB。"
+  },
+  "AI200-SEC-013": {
+    "question": "应用配置的哪个标签筛选器仅匹配没有标签的键？",
+    "optionA": "\\0",
+    "optionB": "*",
+    "optionC": "null",
+    "optionD": "default",
+    "explanation": "使用标签筛选器 \\0 匹配没有标签的键。* 匹配所有标签。"
+  },
+  "AI200-SEC-014": {
+    "question": "如何为应用配置中的同一个键分别保存开发环境和生产环境的值？",
+    "optionA": "使用快照",
+    "optionB": "为键添加标签",
+    "optionC": "使用功能标志",
+    "optionD": "使用哨兵键",
+    "explanation": "标签可为同一个键创建不同版本，例如为每个环境创建一个版本。"
+  },
+  "AI200-SEC-015": {
+    "question": "调用 Python 提供程序的 load() 时未指定 selects。会加载哪些键值对？",
+    "optionA": "所有键及其所有标签对应的键值对",
+    "optionB": "带有 Production 标签的键值对",
+    "optionC": "没有标签的键值对",
+    "optionD": "仅功能标志",
+    "explanation": "除非通过 selects 指定标签，否则 load 仅读取没有标签的键值对。"
+  },
+  "AI200-SEC-016": {
+    "question": "Python 提供程序中的两个选择器加载了同一个键。哪个值优先？",
+    "optionA": "排在最前面的选择器加载的值",
+    "optionB": "没有标签的值",
+    "optionC": "最近更改的值",
+    "optionD": "排在最后面的选择器加载的值",
+    "explanation": "选择器的匹配范围重叠时，以排在最后面的选择器加载的值为准。"
+  },
+  "AI200-SEC-017": {
+    "question": "应用配置中存有 Key Vault 引用。由谁获取机密值？",
+    "optionA": "应用中的提供程序",
+    "optionB": "应用配置服务本身",
+    "optionC": "Key Vault 将值推送到应用",
+    "optionD": "事件网格在每次更改时获取",
+    "explanation": "应用负责解析引用。提供程序需要自己的 Key Vault 凭据，例如通过 keyvault_credential 提供的凭据。"
+  },
+  "AI200-SEC-018": {
+    "question": "默认情况下，Python 应用配置提供程序最快多久刷新一次？",
+    "optionA": "每 24 小时",
+    "optionB": "每 30 秒",
+    "optionC": "每 30 分钟",
+    "optionD": "每 100 秒",
+    "explanation": "默认刷新间隔为 30 秒。100 秒是启动超时时间。"
+  },
+  "AI200-SEC-019": {
+    "question": "使用默认设置时，在上次刷新 10 秒后调用 refresh()。会发生什么情况？",
+    "optionA": "重新加载所有设置",
+    "optionB": "只重新加载哨兵键",
+    "optionC": "暂时不执行任何操作",
+    "optionD": "提供程序引发错误",
+    "explanation": "在 30 秒的刷新间隔结束之前，调用刷新不会执行任何操作。"
+  },
+  "AI200-SEC-020": {
+    "question": "为什么要使用 refresh_on 监视单个哨兵键？",
+    "optionA": "按每个键各自的计时器重新加载",
+    "optionB": "在部署期间锁定键",
+    "optionC": "跳过没有标签的键",
+    "optionD": "仅在该键发生变化时重新加载全部设置",
+    "explanation": "监视单个哨兵键可减少请求次数，只有在该键发生变化时才会重新加载设置。"
+  },
+  "AI200-SEC-021": {
+    "question": "Azure 应用配置的 Python 提供程序设置了 feature_flag_enabled=True，但未指定功能标志选择器。会加载哪些标志？",
+    "optionA": "没有标签的标志",
+    "optionB": "带有任意标签或没有标签的标志",
+    "optionC": "仅带有 Production 标签的标志",
+    "optionD": "仅处于启用状态的标志",
+    "explanation": "启用功能标志后，默认加载没有标签的标志。要指定某个标签，请使用 feature_flag_selectors。"
+  },
+  "AI200-SEC-022": {
+    "question": "应用配置的一项错误更改已发布。如何使用快照回滚？",
+    "optionA": "就地编辑当前快照",
+    "optionB": "重新部署上一个确认可用的快照",
+    "optionC": "删除最新的标签",
+    "optionD": "恢复已软删除的键",
+    "explanation": "快照不可修改，因此回滚时应将应用指向上一个确认可用的快照。"
+  },
+  "AI200-SEC-023": {
+    "question": "默认情况下，Python 应用配置提供程序在启动时允许加载多长时间？",
+    "optionA": "30 秒",
+    "optionB": "10 秒",
+    "optionC": "100 秒",
+    "optionD": "300 秒",
+    "explanation": "startup_timeout 默认为 100 秒。30 秒是刷新间隔。"
+  },
+  "AI200-SEC-024": {
+    "question": "Azure 应用配置中有一个键 MyApp:Db:Host。采用哪项 trim_prefixes 设置可让 Python 将它读取为 Db:Host？",
+    "optionA": "[\"MyApp:*\"]",
+    "optionB": "[\"MyApp\"]",
+    "optionC": "[\"MyApp:Db:\"]",
+    "optionD": "[\"MyApp:\"]",
+    "explanation": "提供程序会去掉指定的前缀，包括末尾的冒号，并保留键的其余部分。"
+  },
+  "AI200-MON-001": {
+    "question": "安装 azure-monitor-opentelemetry 后，哪个函数可将 Python 应用的遥测数据发送到 Application Insights？",
+    "optionA": "configure_azure_monitor",
+    "optionB": "setup_application_insights",
+    "optionC": "start_azure_exporter",
+    "optionD": "enable_azure_tracing",
+    "explanation": "只需在启动时调用一次 configure_azure_monitor，即可配置 azure-monitor-opentelemetry 发行版。"
+  },
+  "AI200-MON-002": {
+    "question": "调用 configure_azure_monitor() 时未传入参数。哪个环境变量为 Azure Monitor 的 Python 导出器提供目标地址？",
+    "optionA": "APPINSIGHTS_CONNECTION_STRING",
+    "optionB": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+    "optionC": "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "optionD": "APPLICATIONINSIGHTS_INSTRUMENTATIONKEY",
+    "explanation": "调用时省略 connection_string 参数，Python 发行版就会改用 APPLICATIONINSIGHTS_CONNECTION_STRING。"
+  },
+  "AI200-MON-003": {
+    "question": "Application Insights 使用哪些资源属性构成云角色名称？",
+    "optionA": "仅 service.instance.id",
+    "optionB": "service.name 和 service.version",
+    "optionC": "service.namespace 和 service.name",
+    "optionD": "service.name 和 service.instance.id",
+    "explanation": "云角色名称来自 service.namespace 和 service.name。service.instance.id 用于设置角色实例。"
+  },
+  "AI200-MON-004": {
+    "question": "OTEL_SERVICE_NAME 为 api，OTEL_RESOURCE_ATTRIBUTES 中设置了 service.name=web。将使用哪个名称？",
+    "optionA": "web",
+    "optionB": "web.api",
+    "optionC": "api.web",
+    "optionD": "api",
+    "explanation": "OTEL_SERVICE_NAME 的优先级高于在 OTEL_RESOURCE_ATTRIBUTES 中设置的 service.name。"
+  },
+  "AI200-MON-005": {
+    "question": "未覆盖任何采样设置时，azure-monitor-opentelemetry 的 Python 发行版默认使用哪种跟踪采样器？",
+    "optionA": "限速采样，每秒 5 条跟踪",
+    "optionB": "固定比例采样，50%",
+    "optionC": "固定比例采样，10%",
+    "optionD": "始终关闭采样",
+    "explanation": "该发行版默认使用限速采样器，每秒采样 5.0 条跟踪。如果显式选择固定比例采样器，则改用取值为 0 到 1 的 sampling_ratio。"
+  },
+  "AI200-MON-006": {
+    "question": "configure_azure_monitor 的哪个选项可显式设置每秒采样的最大跟踪数？",
+    "optionA": "sampling_ratio",
+    "optionB": "traces_per_second",
+    "optionC": "OTEL_SERVICE_NAME",
+    "optionD": "logger_name",
+    "explanation": "traces_per_second 设置速率上限并选用限速采样器。sampling_ratio 则选用固定比例采样。"
+  },
+  "AI200-MON-007": {
+    "question": "某 KQL 筛选条件必须精确匹配值 Error，且大小写相同。哪个运算符执行速度最快？",
+    "optionA": "=~",
+    "optionB": "in~",
+    "optionC": "==",
+    "optionD": "contains",
+    "explanation": "两个运算符能完成同一项工作时，区分大小写的那个执行速度更快。== 表示区分大小写的相等比较，=~ 和 in~ 忽略大小写，contains 则匹配任意子字符串。"
+  },
+  "AI200-MON-008": {
+    "question": "跟踪采样率设为 0.1。应用的自定义指标会怎样？",
+    "optionA": "发送 10%",
+    "optionB": "随对应的跟踪一起采样",
+    "optionC": "全部不发送",
+    "optionD": "全部发送，不采样",
+    "explanation": "Azure Monitor 的采样只适用于跟踪。指标从不采样。"
+  },
+  "AI200-MON-009": {
+    "question": "某应用的网络连接中断了 6 小时。其遥测数据会怎样？",
+    "optionA": "缓存数据，最多重试 48 小时",
+    "optionB": "发送失败后立即丢弃",
+    "optionC": "最多重试 1 小时",
+    "optionD": "保留在内存中，直到重启",
+    "explanation": "Azure Monitor 导出器在离线期间缓存遥测数据，并在最长 48 小时内重试发送。"
+  },
+  "AI200-MON-010": {
+    "question": "某个传出的 HTTP 调用记录为 CLIENT 类型的跨度（span）。它会出现在 Application Insights 的哪个类别中？",
+    "optionA": "请求",
+    "optionB": "依赖项",
+    "optionC": "跟踪",
+    "optionD": "异常",
+    "explanation": "客户端、生成方和内部跨度记录为依赖项。服务器和使用方跨度记录为请求。"
+  },
+  "AI200-MON-011": {
+    "question": "你为跨度（span）添加了自定义属性。Application Insights 中的哪个字段存放这些属性？",
+    "optionA": "customMetrics",
+    "optionB": "operation_Name",
+    "optionC": "customDimensions",
+    "optionD": "cloud_RoleName",
+    "explanation": "跨度属性会导出到 Application Insights 各表的 customDimensions 字段中。"
+  },
+  "AI200-MON-012": {
+    "question": "Azure SDK 自身的日志出现在你的遥测数据中。应设置哪一项来阻止这种情况？",
+    "optionA": "sampling_ratio",
+    "optionB": "instrumentation_options",
+    "optionC": "OTEL_LOG_LEVEL",
+    "optionD": "logger_name",
+    "explanation": "将 logger_name 设为应用的记录器名称，这样就只会收集该记录器的日志，排除 SDK 自身的日志。"
+  },
+  "AI200-MON-013": {
+    "question": "在 Azure Monitor 的 Python 发行版中，哪个 instrumentation_options 值可禁用 Flask 跟踪，同时保持 Django 跟踪启用？",
+    "optionA": "{\"flask\": {\"enabled\": False}}",
+    "optionB": "{\"flask\": False}",
+    "optionC": "{\"disabled\": [\"flask\"]}",
+    "optionD": "{\"enabled\": {\"flask\": False}}",
+    "explanation": "该选项接受以库名为键的嵌套字典。将 flask 条目中的 enabled 设为 False 即可。Django 默认保持启用。"
+  },
+  "AI200-MON-014": {
+    "question": "Azure Monitor 会报告 OpenTelemetry 直方图的最小值、最大值和平均值。完整的聚合结果还包括哪两项？",
+    "optionA": "总和和中位数",
+    "optionB": "总和和计数",
+    "optionC": "计数和方差",
+    "optionD": "中位数和方差",
+    "explanation": "Azure Monitor 将直方图转换为五项聚合结果。除最小值、最大值和平均值外，还包括总和与计数。"
+  },
+  "AI200-MON-015": {
+    "question": "在基于工作区的 Application Insights 中，哪个表存放依赖项调用记录？",
+    "optionA": "dependencies",
+    "optionB": "AppRequests",
+    "optionC": "AppDependencies",
+    "optionD": "AppTraces",
+    "explanation": "工作区中的表包括 AppRequests、AppDependencies、AppTraces 和 AppExceptions。dependencies 是经典版本中的表名。"
+  },
+  "AI200-MON-016": {
+    "question": "在基于工作区的表中，哪一列取代了经典版本中的 timestamp 列？",
+    "optionA": "Timestamp",
+    "optionB": "EventTime",
+    "optionC": "DurationMs",
+    "optionD": "TimeGenerated",
+    "explanation": "timestamp 改为 TimeGenerated，operation_Id 改为 OperationId，duration 改为 DurationMs。"
+  },
+  "AI200-MON-017": {
+    "question": "一条以 requests 开头的经典查询在 Log Analytics 工作区中执行失败。如何修复？",
+    "optionA": "使用 AppRequests 表",
+    "optionB": "将表名写为 Requests",
+    "optionC": "添加针对 itemType 的 where 条件",
+    "optionD": "用 union * 包裹该查询",
+    "explanation": "KQL 的表名和列名区分大小写，且工作区中的表使用新名称，因此 requests 应改为 AppRequests。"
+  },
+  "AI200-MON-018": {
+    "question": "哪个 KQL 运算符表示不区分大小写的相等比较？",
+    "optionA": "==",
+    "optionB": "=~",
+    "optionC": "!~",
+    "optionD": "has",
+    "explanation": "== 表示区分大小写的相等比较，=~ 则忽略大小写。"
+  },
+  "AI200-MON-019": {
+    "question": "哪个 KQL 字符串运算符可匹配索引中的完整词项，且运行速度更快？",
+    "optionA": "contains",
+    "optionB": "matches regex",
+    "optionC": "has",
+    "optionD": "endswith",
+    "explanation": "has 匹配索引中的完整词项。contains 匹配任意子字符串，速度较慢。"
+  },
+  "AI200-MON-020": {
+    "question": "词项至少需要包含多少个字符，KQL 才会为其编制索引？",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "5",
+    "optionD": "3",
+    "explanation": "KQL 为包含三个或更多字符的词项编制索引。如果词项更短，或使用 contains 搜索，查询就需要扫描整列。"
+  },
+  "AI200-MON-021": {
+    "question": "哪条 KQL 语句可按 5 分钟的时间段分组统计行数？",
+    "optionA": "summarize count() by bin(TimeGenerated, 5m)",
+    "optionB": "summarize count() by TimeGenerated",
+    "optionC": "extend count() by bin(TimeGenerated, 5m)",
+    "optionD": "project count(), bin(TimeGenerated, 5m)",
+    "explanation": "将 summarize 与 by bin(TimeGenerated, 5m) 配合使用，可将行按 5 分钟的时间段分组，并统计每组的行数。"
+  },
+  "AI200-MON-022": {
+    "question": "哪个 KQL 运算符能添加计算列并保留其他列？",
+    "optionA": "project",
+    "optionB": "extend",
+    "optionC": "summarize",
+    "optionD": "where",
+    "explanation": "extend 添加计算列。project 仅保留列出的列。"
+  },
+  "AI200-MON-023": {
+    "question": "哪条 KQL 管道可找出 AppRequests 中耗时最长的 10 行请求记录？",
+    "optionA": "top 10 by DurationMs asc",
+    "optionB": "take 10 | sort by DurationMs desc",
+    "optionC": "top 10 by DurationMs",
+    "optionD": "sort by DurationMs asc | take 10",
+    "explanation": "DurationMs 表示请求耗时。top 运算符默认按降序排列。先取十行再排序可能会漏掉耗时最长的请求。"
+  },
+  "AI200-MON-024": {
+    "question": "哪个 KQL 筛选条件可返回 AppRequests 表中失败的请求？",
+    "optionA": "where success == 'False'",
+    "optionB": "where Success == 'False'",
+    "optionC": "where success == false",
+    "optionD": "where Success == false",
+    "explanation": "工作区表中的 Success 是布尔值，首字母 S 大写。经典版本中的 success 列存放字符串。"
+  }
+}

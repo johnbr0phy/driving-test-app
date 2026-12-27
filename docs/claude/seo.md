@@ -13,15 +13,13 @@ A full practice translation gets one stable URL. A translated menu, a PDF, a stu
 
 #### Spanish releases
 
-**Paused since Dec 24 2026** (`paused: true`): batch 1 is live and stays, and no new batch is published. Most of the remaining pages are hidden for repair (`lib/hiddenSpanish.json`, see "Hidden Spanish versions" in [v1-engine.md](v1-engine.md)): they redirect (307) to the exam's own landing and are in no sitemap or llms file. Before unpausing, repair the hidden pages or move them out of the unpublished batches. A batch with a hidden page would never appear complete in the sitemap and would block the ones after it.
+Keep the eight original URLs in batch 1 in their published order. Batch 2 adds 142 reviewed pages. The 14 unresolved paths in `held` remain outside the publication plan and redirect to the original exam while hidden. Restoring practice access requires the independent translation review in [v1-engine.md](v1-engine.md). Before moving a held URL to a new batch, check its landing, guest samples and dashboard in Spanish. Never edit an already published batch.
 
-The 164 Spanish pages in `lib/spanishRelease.json` are available for practice unless hidden. The first eight become eligible for indexing on the initial deployment. The remaining batches stay out of search through `lib/indexHold.ts`. This keeps the original URL available, omits the held translation from both sides of hreflang and keeps it out of the sitemap, IndexNow and the weekly inspection sample. Existing Spanish pages and the four NYC pages are outside the queue.
+The production build checks the live `/spanish-release.json` against the exam sitemap and releases all pending reviewed batches together. There is no weekly delay or page quota. A paused plan preserves deployed batches. Development previews the reviewed plan. Only a successful deployment changes the public record. Newly listed URLs use their release date as a floor for sitemap lastmod. Existing Spanish pages and the NYC pilot are outside this plan.
 
-The production build reads the previous deployment's public `/spanish-release.json`. The first normal deployment at least seven UTC calendar days after a release adds one batch of up to eight pages, provided the earlier batches appear in the live exam sitemap. A quiet week delays the next batch. Missed weeks never accumulate. Only a successful deployment publishes the new record. It contains dates and public URLs. Each newly listed URL gets its own release date as a floor for the sitemap lastmod, so IndexNow can pick it up without changing dates on unrelated pages.
+Use `npm run release:spanish` for a read-only preview. See [deploys.md](deploys.md) for recovery.
 
-Use `npm run release:spanish` for a read-only preview. To pause, set `paused` in `lib/spanishRelease.json` and deploy. Keep the order and paths of all published batches intact. Unpausing resumes one batch at a time. See [deploys.md](deploys.md) for recovery.
-
-The private weekly Search Console report groups live sitemap URLs by batch. Growth > Signups > Translated landing pages compares the same URLs across both 28-day windows and shows the release date, pages with data, clicks, impressions, CTR, impression-weighted position, indexing and canonical differences. The NYC comparison stays separate. A new batch can have only a few days of data. A missing data row is different from a measured zero. Use `node --test tests/spanish-release.test.cjs tests/gsc-translations.test.cjs tests/translated-*.test.cjs tests/state-spanish.test.cjs tests/v2-spanish*.test.cjs` to check coverage before deployment.
+The private weekly Search Console report groups live sitemap URLs by batch. Growth > Signups > Translated landing pages compares the same URLs across both 28-day windows and shows the release date, pages with data, clicks, impressions, CTR, impression-weighted position, indexing and canonical differences. The NYC comparison stays separate. A new batch can have only a few days of data. A missing data row is different from a measured zero. Use `node --test tests/spanish-*.test.cjs tests/gsc-translations.test.cjs tests/translated-*.test.cjs tests/state-spanish.test.cjs tests/v2-spanish*.test.cjs` to check coverage before deployment.
 
 Google's guidance covers [localized pages](https://developers.google.com/search/docs/specialty/international/localized-versions), [AI-assisted content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) and [scaled content and doorway abuse](https://developers.google.com/search/docs/essentials/spam-policies).
 
@@ -73,3 +71,26 @@ Google's guidance covers [localized pages](https://developers.google.com/search/
 - **Link prefetch on long lists (Dec 2026):** every prefetch is one billed Vercel CDN request, and crawlers that render a page trigger them too. Long link lists set `prefetch={false}`: the homepage catalog (`TestCatalogStatic`) and test cards (`TestCard`, also the `/tests` grid), the homepage and `/dmv-practice-test` state grids, `/practice-tests-by-state`, the `/dmv-practice-test` all-tests chips, topic lists on `/questions/<exam>/<topic>`, and every link in `components/exam/ExamRelatedTests.tsx` (on every landing). The links stay plain `<a href>` in the HTML, so crawling, anchors and the sitemap are unchanged; only the background fetch of the next page goes. Add `prefetch={false}` to any new list of more than a handful of links. Pinned by `tests/cdn-request-budget.test.cjs`.
 
 During the optional US price split, `examOffers()` publishes the US Premium range as an AggregateOffer. Public copy names the US price through `usPremiumPriceText()` (`lib/pricing.ts`), which says "$9.99 or $16.99" in split mode and "$9.99" otherwise. The purchase page displays the actual quote. See [US Premium price test](../us-premium-price.md).
+
+### Practice year
+
+The 2027 practice year is static so a normal December deployment serves
+the same markup on both sides of January 1. It dates practice, never the
+official exam or its sources. Review landing titles, headings, app names
+in JSON-LD and search terms together, including state templates, DMV data,
+translated landing JSON and Spanish v2. Share artwork is year-neutral.
+Keep handbook editions, legal citations, release dates, exam codes and
+assessment windows intact. Do not change index holds or landingDates to
+promote a new year. A practice year alone conveys no review status.
+
+### Verified practice labels
+
+Only add a language-specific entry to `lib/practiceReviews.json` after the
+owner comparison in `audits/exam-changes/2027-review.csv`. Keep the effective
+date empty if the owner gives none. Record SHA-256 of the reviewed bank and
+landing source. Changed files retire the label on the next build. Recheck
+the affected change before recording a new digest. The build excludes held
+URLs. The server uses the exact exam and language, without family fallback.
+Use `verified unchanged` for matching requirements and `verified repair`
+with a repair reference only after checking a substantive fix. A notice or
+new year in the title alone never grants a label.

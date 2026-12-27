@@ -36,10 +36,8 @@ export const UKCABSERU: ExamV2Config = {
   ],
   domainLabels: Object.fromEntries(topics.map((topic) => [topic.domain, topic.name])),
   drills: topics.map(({ key, domain, name, blurb }) => ({ key, name, section: "cabSeru", domains: [domain], blurb })),
-  composite: { name: "Practice percentage", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 60,
-  goalChoices: [60, 70, 80, 90, 100],
-  goalNotes: { 60: "TfL pass mark", 70: "70% practice target", 80: "80% practice target", 90: "90% practice target", 100: "Every item correct" },
+  composite: { name: "Practice percentage", min: 0, max: 100, unit: "%", combine: overallPercent },
+  passPct: 60,
   testLength: "1 hour",
   copy: {
     progressNote: "Work through the six topics, then take a timed mock.",

@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Sweden Driving Theory Test 2026 in English - Free Practice";
+const title = "Sweden Driving Theory Test 2027 in English - Free Practice";
 const metaDescription =
   "Free practice for the Swedish driving theory test (kunskapsprov B) in English: 200 original questions on Swedish rules, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "sweden driving theory test, swedish driving theory test in english, kunskapsprov b, trafikverket theory test, teoriprov körkort, swedish driving licence test english, körkortsprov practice, sweden theory test questions 2026, högerregeln, swedish road signs test",
+    "sweden driving theory test, swedish driving theory test in english, kunskapsprov b, trafikverket theory test, teoriprov körkort, swedish driving licence test english, körkortsprov practice, sweden theory test questions 2027, högerregeln, swedish road signs test",
   alternates: {
     canonical: `${siteUrl}/sweden-driving-theory-test`,
     languages: examLandingAlternates("setrafik"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Sweden Driving Theory Practice Test",
+      name: "Tigertest - Free Sweden Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/sweden-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function SwedenDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Sweden Driving Theory Test Practice 2026
+            Free Sweden Driving Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sweden-driving-theory/dashboard"

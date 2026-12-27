@@ -13,7 +13,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Portugal Driving Theory Test 2026 - Free IMT Exam Practice in English";
+const title = "Portugal Driving Theory Test 2027 - Free IMT Exam Practice in English";
 const metaDescription =
   "Free practice in English for the IMT driving theory exam (exame de código), category B: 200 original questions on the Código da Estrada and six 30-question mock tests.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "portugal driving theory test, imt theory exam english, exame de codigo, codigo da estrada test, portugal driving test in english, carta de conducao exam, category b theory test portugal, imt exam questions practice, portuguese driving licence theory, driving test portugal 2026",
+    "portugal driving theory test, imt theory exam english, exame de codigo, codigo da estrada test, portugal driving test in english, carta de conducao exam, category b theory test portugal, imt exam questions practice, portuguese driving licence theory, driving test portugal 2027",
   alternates: {
     canonical: `${siteUrl}/portugal-driving-theory-test`,
     languages: examLandingAlternates("ptimt"),
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Portugal Driving Theory Practice Test",
+      name: "Tigertest - Free Portugal Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/portugal-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -122,7 +122,7 @@ export default function PortugalDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Portugal Driving Theory Test Practice 2026
+            Free Portugal Driving Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/portugal-driving-theory/dashboard"

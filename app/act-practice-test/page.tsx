@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free ACT Practice Test 2026 - Full-Length & Timed";
+const title = "Free ACT Practice Test 2027 - Full-Length & Timed";
 const metaDescription =
   "Free full-length ACT practice test in the enhanced format: English, Math, Reading and Science, timed by section, with a 1-36 score estimate and skill drills.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ACT practice test, free ACT practice test, full length ACT practice test, enhanced ACT practice, ACT English practice, ACT math practice, ACT reading practice, ACT science practice, ACT score calculator, ACT prep 2026",
+    "ACT practice test, free ACT practice test, full length ACT practice test, enhanced ACT practice, ACT English practice, ACT math practice, ACT reading practice, ACT science practice, ACT score calculator, ACT prep 2027",
   alternates: {
     canonical: `${siteUrl}/act-practice-test`,
   },
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "What is a good ACT score?",
-    a: "The national average composite is around 20. A 24 is above average and opens most state universities, a 28 is roughly the top 10 percent, and a 30 or higher is competitive for the most selective schools and many scholarships. Set the score your target colleges expect as your goal on the dashboard.",
+    a: "The national average composite is around 20. A 24 is above average and opens most state universities, a 28 is roughly the top 10 percent, and a 30 or higher is competitive for the most selective schools and many scholarships. Check the ACT score range for each college on your list.",
   },
   {
     q: "Why are there two practice tests?",
@@ -80,7 +80,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ACT Practice Test",
+      name: "Tigertest - Free ACT Practice Test 2027",
       description,
       url: `${siteUrl}/act-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -128,7 +128,7 @@ export default function ActLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACT Practice Test 2026
+            Free ACT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/act/dashboard"

@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Water Regulations Practice Test 2026 - Free Water Regs Mock Exams";
+const title = "Water Regulations Practice Test 2027 - Free Water Regs Mock Exams";
 const metaDescription =
   "Free Water Regulations practice for the City & Guilds 3345 and BPEC tests: 200 original questions on fluid categories, backflow, notification and Schedule 2.";
 const description =
@@ -117,7 +117,7 @@ export default function UkwaterLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Water Regulations Practice Test 2026
+            Free Water Regulations Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/water-regulations/dashboard"

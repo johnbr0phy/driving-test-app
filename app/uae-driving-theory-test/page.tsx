@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "UAE Driving Theory Test 2026 - Free RTA Mock Test (Dubai)";
+const title = "UAE Driving Theory Test 2027 - Free RTA Mock Test (Dubai)";
 const metaDescription =
   "Free UAE driving theory practice test: 200 original questions for the RTA Dubai knowledge test, four 40-question mock tests with the real 30-of-40 pass mark, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "uae driving theory test, rta theory test, dubai theory test, rta knowledge test, dubai driving licence theory test, rta theory test questions 2026, uae driving test practice, rta mock test, dubai driving test questions",
+    "uae driving theory test, rta theory test, dubai theory test, rta knowledge test, dubai driving licence theory test, rta theory test questions 2027, uae driving test practice, rta mock test, dubai driving test questions",
   alternates: {
     canonical: `${siteUrl}/uae-driving-theory-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free UAE Driving Theory Practice Test",
+      name: "Tigertest - Free UAE Driving Theory Practice Test 2027",
       description,
       url: `${siteUrl}/uae-driving-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function UaeDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UAE Driving Theory Practice Test 2026
+            Free UAE Driving Theory Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uae-driving-theory/dashboard"

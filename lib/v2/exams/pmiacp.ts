@@ -12,7 +12,7 @@ import { percentScale, overallPercent } from "../scales";
 // 4-7, Leadership tasks 1 and 6 and tasks 2-5, Product, Delivery tasks 1, 2
 // and 6 and tasks 3, 4, 5 and 7; 9/8/8/7/11/8/9 per test). Drag and drop is
 // modelled as matrix items; exhibits as short tables or numbers in the stem.
-// PMI publishes no pass mark, so the goal line is a readiness line.
+// PMI publishes no pass mark.
 // Sources: tools/next100/pmiacp/sources.md.
 const minutes = (n: number) => n * 60;
 
@@ -65,26 +65,17 @@ export const PMIACP: ExamV2Config = {
     { key: "feedback", name: "Feedback, Metrics and Customers", section: "acp", domains: ["acpDeliveryValue"], blurb: "Early feedback, velocity, flow metrics, burn charts, earned value and acceptance criteria." },
     { key: "flow", name: "Risk, Waste and Flow", section: "acp", domains: ["acpDeliveryFlow"], blurb: "Spikes, risk-adjusted backlogs, value streams, continuous improvement and WIP limits." },
   ],
-  composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
-  defaultGoal: 75,
-  goalChoices: [65, 70, 75, 80, 85],
-  goalNotes: {
-    65: "Below the readiness line",
-    70: "The readiness line",
-    75: "A margin over the readiness line",
-    80: "A wider margin",
-    85: "Well above the readiness line",
-  },
+  composite: { name: "Percent correct", min: 0, max: 100, unit: "%", combine: overallPercent },
   testLength: "1 hr 30 min",
   copy: {
     heroSubs: [
       "Drill each domain, then take a full test.",
       "Master each drill first.",
       "Take Practice Test 1 to see your score.",
-      "Hit your goal on both practice tests.",
-      "Goal hit. Book your PMI-ACP exam.",
+      "Review your answers after each practice test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the PMI-ACP Examination Content Outline (November 2024, revised March 2026). Not affiliated with or endorsed by PMI.",
-    scoreNote: "Percent correct. PMI does not publish a pass mark for the PMI-ACP: the real exam has 120 items, 100 of them scored. Treat 70 percent here as a readiness line and aim higher.",
+    scoreNote: "Percent correct. PMI does not publish a pass mark for the PMI-ACP: the real exam has 120 items, 100 of them scored.",
   },
 };

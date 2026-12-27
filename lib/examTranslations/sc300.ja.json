@@ -1,0 +1,45 @@
+{
+  "landingPath": "/jp/sc-300",
+  "name": "Microsoft SC-300 日本語模擬試験",
+  "shortName": "Microsoft SC-300",
+  "examLabel": "SC-300 試験",
+  "fullName": "Microsoft SC-300 試験（Microsoft ID およびアクセス管理者）",
+  "trainingSets": {
+    "1": {
+      "name": "ユーザー ID の管理",
+      "weightLabel": "50問中12問"
+    },
+    "2": {
+      "name": "認証とアクセス",
+      "weightLabel": "50問中14問"
+    },
+    "3": {
+      "name": "ワークロード ID",
+      "weightLabel": "50問中12問"
+    },
+    "4": {
+      "name": "ID ガバナンス",
+      "weightLabel": "50問中12問"
+    }
+  },
+  "categoryLabels": {
+    "sc300Usr": "ユーザー ID の管理",
+    "sc300Aut": "認証とアクセス",
+    "sc300App": "ワークロード ID",
+    "sc300Gov": "ID ガバナンス"
+  },
+  "copy": {
+    "guestPrompt": "してSC-300の進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "Microsoft Entraの4分野を練習できます。間違えた問題は習得するまで繰り返し出題されます。",
+    "testsHeading": "SC-300 模擬試験（各50問、結果は正答数で表示）",
+    "heroSubs": [
+      "「ユーザー ID の管理」から始めて、全分野が出る模擬試験に挑戦しましょう。",
+      "制御方法を選ぶ前に、誰がアクセスを必要としているか確認しましょう。",
+      "アプリとユーザーのアクセス許可の違いを復習しましょう。",
+      "次の模擬試験の前に、間違えた問題の状況をもう一度確認しましょう。",
+      "4分野の練習と模擬試験がすべて終わりました。結果を確認しましょう。"
+    ],
+    "sourceLine": "2026年10月のMicrosoft SC-300学習ガイドに基づくTigertest独自の練習問題です。"
+  }
+}

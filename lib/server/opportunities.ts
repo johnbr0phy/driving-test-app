@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 import type Stripe from 'stripe';
 import type { Firestore } from 'firebase-admin/firestore';
 import { TEST_CATALOG, TEST_GROUPS } from '@/lib/testCatalog';
@@ -8,7 +9,8 @@ import { shareDailyCounts } from '@/lib/shareCounts';
 import { paywallHitFeature, purchaseExam, purchaseLocationLabel } from '@/lib/purchaseAttribution';
 import { PAYWALL_HITS, PAYWALL_RETURN_ARMS, PAYWALL_TEST_ID, PAYWALL_VARIANTS } from '@/lib/paywallTestIds';
 import { REGIONS, regionFromCountry, regionOfTest, type TestRegion } from '@/lib/region';
-import { paymentNetUsdCents } from '@/lib/pricing';
+import { fmtUsd as dollars } from "@/lib/costs";
+import { paymentGrossUsdCents, paymentNetUsdCents } from '@/lib/pricing';
 
 // The /admin Today tab: where the next dollar and the next user come from.
 // The /admin Growth tab says how the site is doing; this page says what to do about it:
@@ -24,7 +26,6 @@ const SOURCE_LABELS: Record<string, string> = {
   chatgpt: 'ChatGPT', perplexity: 'Perplexity', gemini: 'Gemini', copilot: 'Copilot', claude: 'Claude',
   ai_other: 'Other AI', search: 'Search engines', friend: "Friend's link (tell a friend)", direct: 'Direct / unknown', other: 'Other sites',
 };
-const PREMIUM_PRICE_CENTS = 999;
 
 // The By country card: each Tigertest country, then the worldwide exams (one
 // exam everywhere, so their practice belongs to no country).
@@ -43,6 +44,7 @@ type Win = { cur7: number; prev7: number | null; cur30: number; prev30: number |
 export interface OpportunitiesPayload {
   generatedAt: string;
   scoreboard: {
+    missingPayments: number;
     revenue: Win;
     purchases: Win;
     visits: Win;
@@ -206,7 +208,6 @@ function windows(now: number) {
 // ─── Stripe (read-only, best effort) ────────────────────────────────────────
 interface StripeFacts {
   locationByPaymentIntent: Map<string, string | null>;
-  refundedByPaymentIntent: Map<string, number>;
   webhookEvents: string[] | null;
   error: string | null;
 }
@@ -214,7 +215,6 @@ interface StripeFacts {
 async function readStripe(stripe: Stripe | null): Promise<StripeFacts> {
   const facts: StripeFacts = {
     locationByPaymentIntent: new Map(),
-    refundedByPaymentIntent: new Map(),
     webhookEvents: null,
     error: null,
   };
@@ -223,12 +223,6 @@ async function readStripe(stripe: Stripe | null): Promise<StripeFacts> {
     for await (const s of stripe.checkout.sessions.list({ limit: 100, status: 'complete' })) {
       const pi = typeof s.payment_intent === 'string' ? s.payment_intent : s.payment_intent?.id;
       if (pi) facts.locationByPaymentIntent.set(pi, s.metadata?.location || null);
-    }
-    for await (const r of stripe.refunds.list({ limit: 100 })) {
-      const pi = typeof r.payment_intent === 'string' ? r.payment_intent : r.payment_intent?.id;
-      if (pi && r.status !== 'failed' && r.status !== 'canceled') {
-        facts.refundedByPaymentIntent.set(pi, (facts.refundedByPaymentIntent.get(pi) || 0) + r.amount);
-      }
     }
     const hooks = await stripe.webhookEndpoints.list({ limit: 20 });
     const site = (process.env.NEXT_PUBLIC_SITE_URL || 'tigertest.io').replace(/^https?:\/\//, '').replace(/\/$/, '');
@@ -306,28 +300,26 @@ export async function buildOpportunities(
   let paymentsMissingLocation = 0;
   let paymentsLocatedFromStripe = 0;
   const paidUserIds = new Set<string>();
-  for (const doc of paymentsSnap.docs) {
-    const p = doc.data();
+  let missingPayments = 0;
+  for (const p of await reportPayments(paymentsSnap.docs, stripe)) {
     const userId = typeof p.userId === 'string' ? p.userId : null;
     if ((userId && internalUids.has(userId)) || isInternalEmail(p.email as string | undefined)) continue;
     if (userId) paidUserIds.add(userId);
-    const refunded = Math.max(
-      typeof p.refundedCents === 'number' ? p.refundedCents : 0,
-      stripeFacts.refundedByPaymentIntent.get(doc.id) || 0,
-    );
+    const net = paymentNetUsdCents(p);
+    if (net === null) missingPayments++;
     let location: string | null = typeof p.location === 'string' ? p.location : null;
     if (!('location' in p)) {
       paymentsMissingLocation++;
-      if (stripeFacts.locationByPaymentIntent.has(doc.id)) {
-        location = stripeFacts.locationByPaymentIntent.get(doc.id) ?? null;
+      if (stripeFacts.locationByPaymentIntent.has(p.id)) {
+        location = stripeFacts.locationByPaymentIntent.get(p.id) ?? null;
         paymentsLocatedFromStripe++;
       }
     }
     payments.push({
       day: dayKey(p.createdAt),
       // Both in US cents, whatever the buyer paid in (lib/pricing.ts).
-      net: paymentNetUsdCents(p, refunded),
-      refunded: paymentNetUsdCents(p, 0) - paymentNetUsdCents(p, refunded),
+      net: net ?? 0,
+      refunded: net === null ? 0 : paymentGrossUsdCents(p)! - net,
       location,
       exam: typeof p.exam === 'string' ? p.exam : purchaseExam(location),
       userId,
@@ -338,14 +330,7 @@ export async function buildOpportunities(
       ...(typeof p.landing === 'string' && { landing: p.landing }),
     });
   }
-  // Premium accounts with no payment record (granted before payments
-  // existed, or by hand) count at list price on their purchase day, like the /admin Growth tab.
-  let premiumWithoutPayment = 0;
-  for (const u of users) {
-    if (!u.premium || paidUserIds.has(u.id)) continue;
-    premiumWithoutPayment++;
-    payments.push({ day: dayKey(u.purchasedAt), net: PREMIUM_PRICE_CENTS, refunded: 0, location: null, exam: 'dmv', userId: u.id });
-  }
+  const premiumWithoutPayment = users.filter(u => u.premium && !paidUserIds.has(u.id)).length;
   const revenueByDay: Record<string, number> = {};
   const purchasesByDay: Record<string, number> = {};
   for (const p of payments) {
@@ -372,12 +357,10 @@ export async function buildOpportunities(
     .map((k) => Object.keys(steps[k]?.daily || {}).sort()[0])
     .filter(Boolean)
     .sort()[0] ?? null;
-  const refundTotals = stripeFacts.error
-    ? null
-    : [...stripeFacts.refundedByPaymentIntent.values()].reduce(
-        (acc, cents) => ({ count: acc.count + 1, cents: acc.cents + cents }),
-        { count: 0, cents: 0 },
-      );
+  const refundTotals = missingPayments ? null : payments.filter(p => p.refunded > 0).reduce(
+    (acc, p) => ({ count: acc.count + 1, cents: acc.cents + p.refunded }),
+    { count: 0, cents: 0 },
+  );
 
   // ── Exams ──────────────────────────────────────────────────────────────
   const groupOf = new Map<string, string>();
@@ -613,6 +596,8 @@ export async function buildOpportunities(
 
   // ── Data health ────────────────────────────────────────────────────────
   const health: OpportunitiesPayload['health'] = [];
+  if (missingPayments) health.push({ id: 'settlement', status: 'warn', title: 'Incomplete revenue',
+    detail: `${missingPayments} payments missing USD settlement or refund details are excluded from revenue.` });
   const webhookHasRefunds = stripeFacts.webhookEvents?.some((e) => e === 'charge.refunded' || e === '*') ?? null;
   health.push({
     id: 'payment-location',
@@ -629,7 +614,7 @@ export async function buildOpportunities(
     title: 'Refunds',
     detail: stripeFacts.error
       ? `Could not read Stripe: ${stripeFacts.error}`
-      : `${refundTotals?.count ?? 0} refunds in Stripe, subtracted from revenue here. ${
+      : `${refundTotals ? refundTotals.count + ' refunded payments' : 'Refund total unavailable'}. ${
           webhookHasRefunds
             ? 'The webhook receives charge.refunded, so payments are marked as they happen.'
             : 'Add the charge.refunded event to the Stripe webhook so payments are marked refunded in Firestore (Stripe Dashboard, Developers, Webhooks).'
@@ -642,7 +627,7 @@ export async function buildOpportunities(
     detail:
       premiumWithoutPayment === 0
         ? 'Every Premium account has a Stripe payment.'
-        : `${premiumWithoutPayment} Premium accounts have no Stripe payment (granted by hand or before payments were recorded). Counted at $9.99 on their purchase day.`,
+        : `${premiumWithoutPayment} Premium accounts have no Stripe payment (granted by hand or before payments were recorded). Excluded from revenue.`,
   });
   health.push({
     id: 'signup-source',
@@ -713,7 +698,6 @@ export async function buildOpportunities(
   // Plain readings of the numbers above, strongest lever first. Each one
   // only appears when the data behind it exists.
   const insights: OpportunitiesPayload['insights'] = [];
-  const dollars = (cents: number) => `$${Math.round(cents / 100).toLocaleString('en-US')}`;
   const pctOf = (n: number, d: number) => `${Math.round((n / d) * 100)}%`;
   if (revenue.prev30 !== null && revenue.prev30 > 0) {
     const change = revenue.cur30 / revenue.prev30 - 1;
@@ -820,6 +804,7 @@ export async function buildOpportunities(
   return {
     generatedAt: new Date(now).toISOString(),
     scoreboard: {
+      missingPayments,
       revenue,
       purchases,
       visits,

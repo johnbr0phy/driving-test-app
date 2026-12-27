@@ -191,9 +191,11 @@ questions tagged with it.
 - Design guidance for date tables in Power BI Desktop
   https://learn.microsoft.com/en-us/power-bi/guidance/model-date-tables
   fetched 2026-12-12 (last updated 2024-12-30). Tag "Date table guidance". Gave: CALENDAR takes
-  a start and end date; CALENDARAUTO covers all model dates in full years with an optional
-  fiscal year-end month; date table spans full years; auto date/time cannot be one table that
+  a start and end date; CALENDARAUTO returns full fiscal years, with the exact date selection
+  defined by the function reference below; date table spans full years; auto date/time cannot be one table that
   filters many tables; clone a date table with a calculated table for role-playing.
+
+- Microsoft Learn, CALENDARAUTO function, read 2026-12-24, exact exclusions for calculated columns and calculated tables and range expansion to fiscal years. https://learn.microsoft.com/en-us/dax/calendarauto-function-dax/
 
 ## DAX (DAX)
 

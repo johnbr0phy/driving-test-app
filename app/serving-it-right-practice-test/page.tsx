@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Serving It Right Practice Test 2026 - Free BC Responsible Beverage Service Questions";
+const title = "Serving It Right Practice Test 2027 - Free BC Responsible Beverage Service Questions";
 const metaDescription =
   "Free Serving It Right practice test for British Columbia: 200 original questions on the Liquor Control and Licensing Act, minors and two-piece ID, standard drinks, signs of intoxication, refusing service and duty of care. Five 35-question mock exams, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "serving it right practice test, serving it right test, serving it right exam, serving it right bc, bc bartender certification, bc server certification, responsible beverage service bc, serving it right answers, serving it right questions 2026",
+    "serving it right practice test, serving it right test, serving it right exam, serving it right bc, bc bartender certification, bc server certification, responsible beverage service bc, serving it right answers, serving it right questions 2027",
   alternates: {
     canonical: `${siteUrl}/serving-it-right-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Serving It Right Practice Test",
+      name: "Tigertest - Free Serving It Right Practice Test 2027",
       description,
       url: `${siteUrl}/serving-it-right-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -120,7 +120,7 @@ export default function ServingItRightLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Serving It Right Practice Test 2026
+            Free Serving It Right Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/serving-it-right/dashboard"

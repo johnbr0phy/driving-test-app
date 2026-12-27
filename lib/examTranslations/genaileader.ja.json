@@ -1,0 +1,47 @@
+{
+  "landingPath": "/jp/google-generative-ai-leader",
+  "name": "Google Generative AI Leader 日本語模擬試験",
+  "shortName": "Generative AI Leader",
+  "examLabel": "Generative AI Leader 試験",
+  "fullName": "Google Cloud Generative AI Leader",
+  "trainingSets": {
+    "1": {
+      "name": "AIの基礎",
+      "weightLabel": "50問中15問"
+    },
+    "2": {
+      "name": "GoogleのAIアプリケーション",
+      "weightLabel": "50問中8問"
+    },
+    "3": {
+      "name": "プラットフォームとモデル出力",
+      "weightLabel": "50問中15問"
+    },
+    "4": {
+      "name": "デプロイとガバナンス",
+      "weightLabel": "50問中12問"
+    }
+  },
+  "categoryLabels": {
+    "galFundamentals": "AIの基礎",
+    "galApplications": "GoogleのAIアプリケーション",
+    "galPlatform": "プラットフォームとエージェント用ツール",
+    "galPrompting": "プロンプトとサンプリング",
+    "galQuality": "グラウンディングと評価",
+    "galBusiness": "ビジネスと責任あるAI"
+  },
+  "copy": {
+    "guestPrompt": "してGenerative AI Leaderの進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "4つの練習セットで、AIの基礎、Googleのアプリケーション、プラットフォーム、プロンプト、評価、企業のガバナンスを学べます。間違えた問題は復習用に再出題されます。",
+    "testsHeading": "模擬試験（各50問、正答数と正答率を表示）",
+    "heroSubs": [
+      "練習は4セット、模擬試験は4回分です。まずは「AIの基礎」から始めましょう。",
+      "各分野を習得したら、模擬試験で力を試しましょう。",
+      "どの分野も模擬試験に出ます。この調子で練習を続けましょう。",
+      "間違えた問題を復習してから、最も苦手な分野をもう一度練習しましょう。",
+      "すべてのステップが完了しました。結果と公式試験ガイドを確認しましょう。"
+    ],
+    "sourceLine": "GoogleのGenerative AI Leader試験ガイドに基づく練習問題です。本試験は90分で50～60問です。練習では正答数と正答率を表示します。Googleは合格基準の点数を公表していません。"
+  }
+}

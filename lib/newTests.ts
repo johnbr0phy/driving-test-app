@@ -100,6 +100,7 @@ export interface NewTestRow {
   answered: number;
   /** Premium purchases credited to this test since launch, and their net revenue. */
   sales: number;
+  missingPayments: number;
   revenueUsdCents: number;
   /** Sent to Bing through IndexNow; null if never (or before records began). */
   bing: BingSent | null;

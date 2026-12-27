@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS PO Prelims Mock Test 2026 - Sectional Timing";
+const title = "Free IBPS PO Prelims Mock Test 2027 - Sectional Timing";
 const metaDescription =
   "Free IBPS PO Prelims mock tests: 225 original questions in English, Quant and Reasoning, timed 20 minutes per section like the real exam. Every answer explained.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS PO mock test, IBPS PO prelims mock test free, IBPS PO practice test, IBPS PO prelims 2026, bank PO mock test, IBPS PO reasoning puzzles, IBPS PO quant data interpretation, IBPS PO English practice, IBPS PO sectional timing",
+    "IBPS PO mock test, IBPS PO prelims mock test free, IBPS PO practice test, IBPS PO prelims 2027, bank PO mock test, IBPS PO reasoning puzzles, IBPS PO quant data interpretation, IBPS PO English practice, IBPS PO sectional timing",
   alternates: {
     canonical: `${siteUrl}/ibps-po-prelims-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free IBPS PO Prelims Mock Test",
+      name: "Tigertest - Free IBPS PO Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/ibps-po-prelims-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function IbpsPoLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free IBPS PO Prelims Mock Test
+            Free IBPS PO Prelims Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ibps-po/dashboard"

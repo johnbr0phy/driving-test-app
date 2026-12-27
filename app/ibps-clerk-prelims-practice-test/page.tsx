@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS Clerk Prelims Mock Test 2026 - Sectional Timing";
+const title = "Free IBPS Clerk Prelims Mock Test 2027 - Sectional Timing";
 const metaDescription =
   "Free IBPS Clerk Prelims mock tests: 227 original questions in English, Numerical Ability and Reasoning, timed 20 minutes per section like the real exam.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS Clerk mock test, IBPS Clerk prelims mock test free, IBPS Clerk practice test, IBPS Clerk prelims 2026, IBPS CSA mock test, bank clerk mock test, IBPS Clerk reasoning puzzles, IBPS Clerk numerical ability, IBPS Clerk English practice, IBPS Clerk sectional timing",
+    "IBPS Clerk mock test, IBPS Clerk prelims mock test free, IBPS Clerk practice test, IBPS Clerk prelims 2027, IBPS CSA mock test, bank clerk mock test, IBPS Clerk reasoning puzzles, IBPS Clerk numerical ability, IBPS Clerk English practice, IBPS Clerk sectional timing",
   alternates: {
     canonical: `${siteUrl}/ibps-clerk-prelims-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free IBPS Clerk Prelims Mock Test",
+      name: "Tigertest - Free IBPS Clerk Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/ibps-clerk-prelims-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function IbpsClerkLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free IBPS Clerk Prelims Mock Test
+            Free IBPS Clerk Prelims Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ibps-clerk/dashboard"

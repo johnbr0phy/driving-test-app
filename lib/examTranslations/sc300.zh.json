@@ -1,0 +1,46 @@
+{
+  "landingPath": "/zh/moni-kaoshi/sc-300",
+  "name": "Microsoft SC-300 标识和访问管理员简体中文模拟考试",
+  "shortName": "Microsoft SC-300",
+  "examLabel": "SC-300 考试",
+  "fullName": "Microsoft SC-300 标识和访问管理员",
+  "trainingSets": {
+    "1": {
+      "name": "管理用户标识",
+      "weightLabel": "每 50 题中占 12 题"
+    },
+    "2": {
+      "name": "身份验证和访问",
+      "weightLabel": "每 50 题中占 14 题"
+    },
+    "3": {
+      "name": "工作负载标识",
+      "weightLabel": "每 50 题中占 12 题"
+    },
+    "4": {
+      "name": "标识治理",
+      "weightLabel": "每 50 题中占 12 题"
+    }
+  },
+  "categoryLabels": {
+    "sc300Usr": "管理用户标识",
+    "sc300Aut": "身份验证和访问",
+    "sc300App": "工作负载标识",
+    "sc300Gov": "标识治理"
+  },
+  "copy": {
+    "guestPrompt": "即可保存 SC-300 练习进度并复习错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "选择一个 Microsoft Entra 主题，每次作答后阅读解析。答错的题目会再次出现，直到你掌握为止。",
+    "testsHeading": "SC-300 模拟考试 · 每套 50 题 · 按答对题数计分",
+    "heroSubs": [
+      "先练习“管理用户标识”，再尝试综合模拟考试。",
+      "先确认谁需要访问权限，再选择控制措施。",
+      "复习应用权限和用户权限的区别。",
+      "再次阅读答错的情景题，分析原先的选择为什么不合适。",
+      "你已完成全部四个主题的练习和模拟考试。查看你的成绩。"
+    ],
+    "sourceLine": "Tigertest 根据 Microsoft SC-300 学习指南编写的原创练习题。成绩显示答对的题数。"
+  },
+  "locale": "zh-Hans"
+}

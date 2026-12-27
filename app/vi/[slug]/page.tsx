@@ -1,3 +1,5 @@
+import { DmvRuleChange } from "@/components/dmv/DmvRuleChange";
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -59,7 +61,7 @@ export async function generateMetadata({
     return { title: "Không Tìm Thấy Tiểu Bang" };
   }
 
-  const title = `Thi Thử DMV ${state.name} 2026 - Miễn Phí | Tigertest`;
+  const title = `Thi Thử DMV ${state.name} 2027 - Miễn Phí | Tigertest`;
   const description = dmvStateDescription("vi", state);
   const canonicalUrl = `${siteUrl}/vi/${state.slug}-thi-thu-dmv`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
@@ -280,8 +282,10 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
         {/* Hero */}
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-            Thi Thử DMV {state.name} Miễn Phí 2026
+            Thi Thử DMV {state.name} Miễn Phí 2027
           </h1>
+          <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="vi" />
+          <DmvRuleChange code={state.code} lang="vi" />
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("vi", state, landingInfo)}
           </p>

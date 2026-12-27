@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "ACCA FA Practice Test 2026 - Free Financial Accounting Questions";
+const title = "ACCA FA Practice Test 2027 - Free Financial Accounting Questions";
 const metaDescription =
   "Free ACCA Financial Accounting (FA) practice: 200 original objective test questions on the 2026-27 syllabus with IFRS 18 formats, four 50-question tests and every calculation explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "acca fa practice test, acca financial accounting questions, acca fa mock exam, acca f3 practice questions, acca ffa practice test, acca fa 2026, acca fa objective test questions, free acca practice questions",
+    "acca fa practice test, acca financial accounting questions, acca fa mock exam, acca f3 practice questions, acca ffa practice test, acca fa 2027, acca fa objective test questions, free acca practice questions",
   alternates: {
     canonical: `${siteUrl}/acca-fa-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free ACCA FA Practice Test",
+      name: "Tigertest - Free ACCA FA Practice Test 2027",
       description,
       url: `${siteUrl}/acca-fa-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -127,7 +127,7 @@ export default function AccaFaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACCA FA Practice Test 2026
+            Free ACCA FA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/acca-fa/dashboard"

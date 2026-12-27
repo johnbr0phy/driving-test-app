@@ -1,3 +1,5 @@
+import { DmvRuleChange } from "@/components/dmv/DmvRuleChange";
+import { PracticeReview } from "@/components/exam/PracticeReview";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -58,7 +60,7 @@ export async function generateMetadata({
     return { title: "해당 주를 찾을 수 없습니다" };
   }
 
-  const title = `${state.name} DMV 필기시험 연습문제 2026 - 무료 | Tigertest`;
+  const title = `${state.name} DMV 필기시험 연습문제 2027 - 무료 | Tigertest`;
   const description = dmvStateDescription("ko", state);
   const canonicalUrl = `${siteUrl}/ko/${state.slug}-dmv-pilgi-siheom`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
@@ -272,8 +274,10 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
         {/* Hero */}
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-            {state.name} DMV 필기시험 무료 연습문제 2026
+            {state.name} DMV 필기시험 무료 연습문제 2027
           </h1>
+          <PracticeReview examId={`dmv-${state.code.toLowerCase()}`} lang="ko" />
+          <DmvRuleChange code={state.code} lang="ko" />
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("ko", state, landingInfo)}
           </p>

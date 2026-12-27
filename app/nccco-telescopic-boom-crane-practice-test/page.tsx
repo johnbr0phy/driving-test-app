@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nccco-telescopic-boom-crane-practice-test";
 
-const title = "Free NCCCO Telescopic Boom Crane Practice Test 2026 - CCO TLL and TSS Exam Prep";
+const title = "Free NCCCO Telescopic Boom Crane Practice Test 2027 - CCO TLL and TSS Exam Prep";
 const metaDescription =
   "NCCCO Telescopic Boom Crane (TLL and TSS) practice: 112 original questions on outriggers, on-rubber lifts, anti-two-block rules and load charts. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCCCO telescopic boom practice test, CCO TLL exam, CCO TSS exam, telescopic boom swing cab practice test, telescopic boom fixed cab test, boom truck crane practice test, NCCCO specialty exam 2026, crane load chart practice questions",
+    "NCCCO telescopic boom practice test, CCO TLL exam, CCO TSS exam, telescopic boom swing cab practice test, telescopic boom fixed cab test, boom truck crane practice test, NCCCO specialty exam 2027, crane load chart practice questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -136,7 +136,7 @@ export default function NcccotelescopicLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCCCO Telescopic Boom Crane Practice Test 2026
+            Free NCCCO Telescopic Boom Crane Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nccco-telescopic-boom/dashboard"

@@ -86,27 +86,18 @@ export const MHTCET: ExamV2Config = {
     { key: "algebra", name: "Algebra, Vectors and Geometry", section: "maths", domains: ["mhtcetMathAlg"], blurb: "Logic, matrices, trigonometric functions, pair of lines, vectors, line and plane, linear programming, plus Std XI complex numbers, circles and conics." },
     { key: "calculus", name: "Calculus and Probability", section: "maths", domains: ["mhtcetMathCalc"], blurb: "Differentiation and its applications, integration, area, differential equations, probability and binomial distributions, plus Std XI limits." },
   ],
-  composite: { name: "Percent of marks", min: 0, max: 100, combine: percentOfMarks },
-  defaultGoal: 70,
-  goalChoices: [50, 60, 70, 80, 90],
-  goalNotes: {
-    50: "A first target while you cover the syllabus",
-    60: "Building up: drill your weakest topics",
-    70: "A solid all-round score",
-    80: "Strong: aiming for the top colleges",
-    90: "Topper territory",
-  },
+  composite: { name: "Percent of marks", min: 0, max: 100, unit: "%", combine: percentOfMarks },
   testLength: "1 hr 30 min",
   copy: {
     heroSubs: [
       "Drill each topic, then take a full mock test.",
       "Master each drill first.",
       "Take Mock Test 1 to see your score.",
-      "Hit your goal on both mock tests.",
-      "Goal hit. You are ready for MHT-CET.",
+      "Review your answers after each mock test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original practice questions on the MHT-CET PCM syllabus and pattern. Not affiliated with or endorsed by the State Common Entrance Test Cell, Maharashtra.",
     scoreNote:
-      "Percent of marks, with each section worth half, as each real paper is 100 of the 200 marks (a Mathematics question is worth 2 marks, a Physics or Chemistry question 1). Each mock test is half the real length at the real pace: Physics and Chemistry 50 questions in 45 minutes, Mathematics 25 in 45 minutes; the real papers are 100 and 50 questions, 90 minutes each. There is no negative marking, so answer every question. The CET Cell reports results as percentiles across sessions, so treat your goal as a readiness line, not a percentile.",
+      "Percent of marks, with each section worth half, as each real paper is 100 of the 200 marks (a Mathematics question is worth 2 marks, a Physics or Chemistry question 1). Each mock test is half the real length at the real pace: Physics and Chemistry 50 questions in 45 minutes, Mathematics 25 in 45 minutes; the real papers are 100 and 50 questions, 90 minutes each. There is no negative marking, so answer every question. The CET Cell reports results as percentiles across sessions.",
   },
 };

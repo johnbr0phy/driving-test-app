@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Police Exam Practice Test 2026 - Police Written Exam";
+const title = "Free Police Exam Practice Test 2027 - Police Written Exam";
 const metaDescription =
   "Free police officer written exam practice: 200 original questions on reading, grammar, report writing, math and judgment, four 50-question tests, every answer explained.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "police exam practice test, police officer written exam, police entrance exam practice, law enforcement written test, police test questions, police written test 2026, free police practice test, police exam study guide",
+    "police exam practice test, police officer written exam, police entrance exam practice, law enforcement written test, police test questions, police written test 2027, free police practice test, police exam study guide",
   alternates: {
     canonical: `${siteUrl}/police-exam-practice-test`,
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Police Exam Practice Test",
+      name: "Tigertest - Free Police Exam Practice Test 2027",
       description,
       url: `${siteUrl}/police-exam-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -136,7 +136,7 @@ export default function PoliceExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Police Exam Practice Test 2026
+            Free Police Exam Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/police-exam/dashboard"

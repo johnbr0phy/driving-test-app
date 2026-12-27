@@ -154,22 +154,11 @@ export const NL: V2UiTranslation = {
   },
   dashboard: {
     tigerAlt: "Tijger-mascotte",
-
-    goalChangeTitle: "Wijzig je doel",
-    goalPickHint: "Kies een doel. Je plan is klaar zodra een volledige oefentoets dat doel haalt.",
-    keepGoal: (goal: number) => `${goal} houden`,
-
-    goalLabel: "Doel",
     bestLabel: "Beste",
-    changeGoal: "Wijzigen",
-    takeTestToSeeScore: "Maak de volledige toets om je score te zien",
-    goalHitShort: "Doel gehaald",
-    pointsToGo: (n: number) => `Nog ${n}`,
 
     stampComplete: "Voltooid!",
     stampStartHere: "Begin hier",
     stampKeepGoing: "Ga door",
-    stampGoalHit: "Doel gehaald!",
     stampRetake: "Opnieuw maken",
 
     phoneHeading: "Train per vaardigheid · op je telefoon",
@@ -190,8 +179,6 @@ export const NL: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · nooit in de trainingen" : ""}`,
     testInProgress: (sectionName: string, module: number) => `Bezig · ${sectionName}, module ${module}`,
-    testBestHit: (best: number, goal: number) => `Beste ${best} · doel ${goal} gehaald`,
-    testBestToGo: (best: number, goal: number) => `Beste ${best} · nog ${goal - best} tot je doel van ${goal}`,
     attempts: (n: number) => (n === 1 ? "1 poging" : `${n} pogingen`),
     practiceTestN: (n: number) => `Oefentoets ${n}`,
 
@@ -238,16 +225,10 @@ export const NL: V2UiTranslation = {
     takeTheTest: "Maak de toets",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Oefentoets ${testNumber}`,
-    goalReachedEyebrow: "Oefendoel gehaald",
     fullMarks: "Alles goed!",
-    hitYourGoal: "Je hebt je doel gehaald!",
-    testCompleteGreen: (testNumber: number) =>
-      `Oefentoets ${testNumber} is voltooid. Kijk hoe hij groen wordt in je overzicht.`,
+    testComplete: "Oefentoets voltooid!",
     compositeEstimate: (compositeName: string) => `${compositeName} (schatting)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · doel ${goal}`,
-    atYourGoal: "Op je doel",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} t.o.v. vorige poging`,
-    toYourGoal: (n: number) => `Nog ${n} tot je doel`,
     seeYourProgress: "Bekijk je voortgang",
     reviewYourAnswers: "Bekijk je antwoorden",
     untimedNote: "Oefenen zonder tijd. Deze poging gebruikte de tijdslimiet van het examen niet.",
@@ -295,9 +276,6 @@ export const NL: V2UiTranslation = {
     startADrill: "Start een training",
 
     estimatedScore: (examShortName: string) => `Geschatte ${examShortName}-score`,
-    atYourGoalOf: (goal: string) => `Op je doel van ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Doel ${goal} · nog ${percent ? `${gap} punten` : gap}`,
     sectionToGo: (n: number) => `Nog ${n}`,
     neededOne: (n: number) => `Nog ${n} ${vragen(n)} om je score te zien.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

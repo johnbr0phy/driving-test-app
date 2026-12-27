@@ -7,17 +7,27 @@ in `tools/next100/<id>/WIRING.md` (v1), and the landing `app/<landing>/page.tsx`
 wiring shared files at the same time: touch ONLY your exam's files listed above. No git, no npm.
 
 ## 1. Read every item
+Follow [Current exam sources](../../docs/current-exam-sources.md) independently, including for
+cached and resumed work. Start at the official index. Reopen the exam owner's outline and
+format, each controlling text and the official change notices. Verify the fenced `source-review` block in
+`sources.md` covers the exam and each changing authority or topic. Check both URLs, verification
+date, edition, applicable effective dates and how each conflict was resolved. Check penalties
+against the legal provision and its effective date. A handbook cannot override the law.
+Reject claims that depend on an unread amendment or an unresolved conflict, even if the stem
+was narrowed. Defer if the gap prevents required coverage.
+
 For each question ask: is the key right, is anything in the stem or explanation factually wrong or
-out of date (as of October 2026), could a well-prepared candidate defend a different option, is it
+out of date for the target sitting, could a well-prepared candidate defend a different option, is it
 too easy because the key stands out by length or tone? Does it ask about the test itself (its
 length, pass mark, time, languages, booking, retakes, how long a pass is valid, who may sit it)?
 Rewrite those as real subject questions in the same category: no real test asks them, however
 accurate the fact. Recompute every number, every arithmetic and
 data item, every unit conversion. For language items, check grammar and idiom in the language used
 (Hindi items in `uppolice` need a careful Hindi read: spelling, matras, the grammar rule tested).
-Use web search (ToolSearch `select:WebSearch`) for any fact you are not sure of.
 
 ## 2. Fix in the sources, then rebuild
+Require `python3 -I tools/check_sources.py <id> --new` to pass before writing replacements.
+Have a different reader verify your edits against the controlling sources.
 Fix items in the Python sources (never hand-edit the JSON), keep the item count and every
 `questionId` the same, rebuild with `python3 -I tools/next100/<id>/build.py`, and validate:
 - v1: `python3 -I .claude/skills/exam-bank/scripts/validate_bank.py <file> --pool k=n ...` (pools
@@ -70,11 +80,10 @@ For a bank written in (or translated into) another language, read it in that lan
 
 ## 4. Landing and facts
 Check every claim about the real exam on the landing, in the config's `scoreNote`/copy and in the
-examFacts block of `WIRING.md` against `sources.md`. Fix anything unsupported or label it ("guides
-say"). Try once more to reach the official notice or syllabus (direct PDF links on the exam body's
-site often work when the HTML page does not, e.g. `ssc.gov.in/api/attachment/uploads/...`); if you
-confirm or correct a figure, update `sources.md` with URL and date, and the landing, config and
-WIRING.md examFacts block to match. No em-dashes. Plain apostrophes in metadata and JSON-LD,
+examFacts block of `WIRING.md` against the current official notice or syllabus. Correct or
+remove unsupported claims. Update `sources.md` with the URL and date and keep the landing,
+config and WIRING.md examFacts block in sync. Require `python3 -I tools/check_sources.py <id> --new`
+to pass on final sources. No em-dashes. Plain apostrophes in metadata and JSON-LD,
 `&apos;` in JSX text.
 
 ## Report

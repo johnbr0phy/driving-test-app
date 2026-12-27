@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/uscg-able-seaman-practice-test";
 
-const title = "Free USCG Able Seaman Practice Test 2026 - AB Deck Exam Prep";
+const title = "Free USCG Able Seaman Practice Test 2027 - AB Deck Exam Prep";
 const metaDescription =
   "USCG Able Seaman practice: 200 original questions on running lights, whistle signals, helm orders, knots, ground tackle, lifeboats and pollution rules. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "able seaman practice test, USCG able seaman exam questions, AB seaman test, able seafarer exam, lifeboatman practice questions, Coast Guard deck rating exam 2026, able seaman rules of the road",
+    "able seaman practice test, USCG able seaman exam questions, AB seaman test, able seafarer exam, lifeboatman practice questions, Coast Guard deck rating exam 2027, able seaman rules of the road",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -146,7 +146,7 @@ export default function UscgabLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free USCG Able Seaman Practice Test 2026
+            Free USCG Able Seaman Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/uscg-able-seaman/dashboard"

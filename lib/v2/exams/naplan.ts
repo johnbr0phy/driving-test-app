@@ -144,23 +144,14 @@ export const NAPLAN: ExamV2Config = {
     { key: "measure", name: "Measurement, Geometry and Statistics", section: "numeracy", domains: ["napMeasure", "napStats"], blurb: "Area, volume, Pythagoras, angles and scale, then mean, median, data displays and probability." },
   ],
   composite: { name: "Overall scale score", min: 300, max: 780, combine: overall },
-  defaultGoal: 540,
-  goalChoices: [480, 540, 600, 660, 700],
-  goalNotes: {
-    480: "Developing in every domain",
-    540: "At the Strong line in most domains",
-    600: "Solidly Strong",
-    660: "Exceeding in reading, spelling and grammar",
-    700: "Exceeding in every domain",
-  },
   testLength: "2 hr 8 min",
   copy: {
     heroSubs: [
       "Learn the basics, then drill each domain.",
       "Master each drill first.",
       "Take the full test to see your score.",
-      "Reach your goal on the full test.",
-      "Goal reached. You are ready for NAPLAN.",
+      "Check your answers after the test.",
+      "Use your results to pick a topic to review.",
     ],
     sourceLine: "Written to the Australian Curriculum (Version 9.0) and ACARA's published NAPLAN test design for Year 9. Original questions; not affiliated with ACARA.",
     scoreNote:

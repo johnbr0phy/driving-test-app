@@ -14,7 +14,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Texas Personal Lines Insurance Practice Test 2026";
+const title = "Free Texas Personal Lines Insurance Practice Test 2027";
 const metaDescription =
   "Prepare for the Texas Personal Lines Property and Casualty Agent exam with 200 questions on home and auto policies, insurance contracts and Texas law.";
 const description =
@@ -115,7 +115,7 @@ export default function TxpersonalLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Texas Personal Lines Insurance Practice Test 2026
+            Free Texas Personal Lines Insurance Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/txpersonal/dashboard"

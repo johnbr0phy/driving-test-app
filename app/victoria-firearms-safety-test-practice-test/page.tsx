@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Victoria Firearms Safety Test Practice 2026 - Vic Gun Licence Questions";
+const title = "Free Victoria Firearms Safety Test Practice 2027 - Vic Gun Licence Questions";
 const metaDescription =
   "Free-to-start Victorian firearm safety course practice test: 200 original questions on the Firearms Act 1996 (Vic), licence categories, permits, storage and the ten safety rules, four 50-question tests, every answer explained.";
 const description =
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Victoria Firearms Safety Practice Test",
+      name: "Tigertest - Free Victoria Firearms Safety Practice Test 2027",
       description,
       url: `${siteUrl}/victoria-firearms-safety-test-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function VicFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Victoria Firearms Safety Practice Test 2026
+            Free Victoria Firearms Safety Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/vic-firearms-licence/dashboard"

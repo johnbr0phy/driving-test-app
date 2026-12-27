@@ -185,6 +185,20 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    abrBreast: "Breast Imaging",
+    abrCardio: "Cardiovascular Imaging",
+    abrChest: "Thoracic Imaging",
+    abrGI: "Gastrointestinal Imaging",
+    abrGU: "Genitourinary Imaging",
+    abrUS: "Ultrasound",
+    abrIR: "Interventional Radiology",
+    abrMSK: "Musculoskeletal Imaging",
+    abrPeds: "Pediatric Radiology",
+    abrNeuro: "Neuroradiology",
+    abrNuclear: "Nuclear Radiology",
+    abrRisc: "Radioisotope Safety",
+    abrPhysics: "Imaging Physics",
+    abrNIS: "Noninterpretive Skills",
     cferRules: "Rules, Regulations & Safety",
     cferLife: "Life Sciences",
     cferScopes: "Scopes & Accessories",

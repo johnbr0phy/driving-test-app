@@ -17,7 +17,7 @@ import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/ontario-m1-practice-test";
 
-const title = "Free Ontario M1 Practice Test 2026 - Motorcycle Knowledge Test Prep";
+const title = "Free Ontario M1 Practice Test 2027 - Motorcycle Knowledge Test Prep";
 const metaDescription =
   "Ontario M1 practice test: 200 original questions on M1 conditions, braking, countersteering, lane position, group riding, hazards and signs. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Ontario M1 practice test, M1 test, M1 knowledge test, Ontario motorcycle licence test, MTO motorcycle handbook questions, M1 written test 2026, Ontario motorcycle test questions",
+    "Ontario M1 practice test, M1 test, M1 knowledge test, Ontario motorcycle licence test, MTO motorcycle handbook questions, M1 written test 2027, Ontario motorcycle test questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
     languages: examLandingAlternates("cam1"),
@@ -141,7 +141,7 @@ export default function Cam1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ontario M1 Practice Test 2026
+            Free Ontario M1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ontario-m1/dashboard"

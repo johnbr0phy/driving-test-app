@@ -1,0 +1,55 @@
+{
+  "landingPath": "/de/ccsp-uebungstest",
+  "name": "ISC2 CCSP Übungstest auf Deutsch",
+  "shortName": "CCSP",
+  "examLabel": "ISC2-Prüfung CCSP",
+  "fullName": "ISC2 Certified Cloud Security Professional (CCSP)",
+  "trainingSets": {
+    "1": {
+      "name": "Cloudkonzepte und Architektur",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "2": {
+      "name": "Datensicherheit in der Cloud",
+      "weightLabel": "10 von 50 Fragen"
+    },
+    "3": {
+      "name": "Plattform und Infrastruktur",
+      "weightLabel": "9 von 50 Fragen"
+    },
+    "4": {
+      "name": "Anwendungssicherheit und IAM",
+      "weightLabel": "8 von 50 Fragen"
+    },
+    "5": {
+      "name": "Sicherheitsbetrieb",
+      "weightLabel": "8 von 50 Fragen"
+    },
+    "6": {
+      "name": "Recht, Risiko und Compliance",
+      "weightLabel": "6 von 50 Fragen"
+    }
+  },
+  "categoryLabels": {
+    "ccspConcepts": "Cloudkonzepte, Architektur und Entwurf",
+    "ccspData": "Datensicherheit in der Cloud",
+    "ccspPlatform": "Sicherheit von Cloudplattformen und Infrastruktur",
+    "ccspApp": "Sicherheit von Cloudanwendungen",
+    "ccspOps": "Sicherheitsbetrieb in der Cloud",
+    "ccspLegal": "Recht, Risiko und Compliance"
+  },
+  "copy": {
+    "guestPrompt": "um deinen Lernfortschritt für CCSP zu speichern und falsch beantwortete Fragen zu wiederholen",
+    "trainingHeading": "Nach Themen üben",
+    "trainingSub": "Übe die sechs Bereiche der CCSP-Prüfung, von der Cloudarchitektur über den Schutz von Daten bis zu Risiko und Compliance. Falsch beantwortete Fragen kommen wieder.",
+    "testsHeading": "Übungstests · Je 50 Fragen, Übungsziel 70 %",
+    "heroSubs": [
+      "Sechs Themen und vier Tests. Beginne mit Cloudkonzepten und Architektur.",
+      "Übe alle sechs Themen und probiere dann einen Test aus.",
+      "Jeder Test enthält Fragen aus allen sechs Bereichen.",
+      "Sieh dir deine Fehler an und wiederhole die Tests, in denen du das Ziel noch nicht erreicht hast.",
+      "Alle Themen und Tests abgeschlossen. Prüfe deine Ergebnisse."
+    ],
+    "sourceLine": "Eigene Fragen von Tigertest zum ISC2-Prüfungsplan für CCSP. Grundlage sind unter anderem Veröffentlichungen von NIST und OWASP, ISO-Normen und die DSGVO. Tigertest ist unabhängig von ISC2."
+  }
+}

@@ -1,0 +1,1602 @@
+{
+  "AI200-CON-001": {
+    "question": "Azure Container Registryでレジストリを別のリージョンにgeoレプリケーションするには、どのサービスレベルが必要ですか。",
+    "optionA": "Premium",
+    "optionB": "Standard",
+    "optionC": "Basic",
+    "optionD": "StandardまたはPremium",
+    "explanation": "geoレプリケーションはPremium専用です。StandardはBasicよりストレージとスループットが増えますが、レプリカは使えません。"
+  },
+  "AI200-CON-002": {
+    "question": "コンテナーレジストリにはプライベートエンドポイント経由でのみ接続する必要があります。対応するACRのレベルはどれですか。",
+    "optionA": "StandardとPremium",
+    "optionB": "Premiumのみ",
+    "optionC": "VNet内なら全レベル",
+    "optionD": "BasicとPremium",
+    "explanation": "レジストリのプライベートエンドポイントにはPremiumが必要です。StandardとBasicでは使えません。"
+  },
+  "AI200-CON-003": {
+    "question": "Azure Container Registryでイメージの匿名プルを許可できるレベルはどれですか。",
+    "optionA": "Premiumのみ",
+    "optionB": "Basic、Standard、Premium",
+    "optionC": "StandardとPremium",
+    "optionD": "BasicとStandard",
+    "explanation": "匿名プルはStandardとPremiumで利用できます。Basicでは利用できません。"
+  },
+  "AI200-CON-004": {
+    "question": "az acr buildは既定でソースコードをどう処理しますか。",
+    "optionA": "ローカルでビルドしてプッシュする",
+    "optionB": "Azureでビルドし、プッシュしない",
+    "optionC": "次のベースイメージ更新までキューに入れる",
+    "optionD": "Azureでビルドしてプッシュする",
+    "explanation": "az acr buildはクイックタスクを実行します。ローカルのDocker Engineを使わずにAzureでイメージをビルドし、既定でレジストリにプッシュします。"
+  },
+  "AI200-CON-005": {
+    "question": "GitHubリポジトリにACRタスクを作成し、トリガーのオプションを指定しませんでした。どのトリガーが有効ですか。",
+    "optionA": "コミットはオン、プル要求はオフ",
+    "optionB": "コミットはオフ、プル要求はオン",
+    "optionC": "コミットもプル要求もオン",
+    "optionD": "コミットもプル要求もオフ",
+    "explanation": "ACR Tasksの概要によると、既定ではコミットトリガーがオン、プル要求トリガーがオフです。プル要求トリガーは--pull-request-trigger-enabled trueで有効にします。"
+  },
+  "AI200-CON-006": {
+    "question": "ACRタスクにベースイメージ更新トリガーがあります。どの変更で起動しますか。",
+    "optionA": "node:9.1など新しいバージョンタグのプッシュ",
+    "optionB": "node:9-alpineの同じタグでの更新",
+    "optionC": "同一リポジトリへの任意の新規タグの追加",
+    "optionD": "タグのないマニフェストの削除",
+    "explanation": "固定タグのままベースイメージが更新されると起動します。新しいバージョンタグは別のイメージを示すため、タスクは起動しません。"
+  },
+  "AI200-CON-007": {
+    "question": "タスクのベースイメージはDocker Hubにあります。ACR Tasksが更新を検出するまでどのくらいかかりますか。",
+    "optionA": "プッシュ時に即座に検出",
+    "optionB": "24時間以内",
+    "optionC": "10～60分以内",
+    "optionD": "次のソースコミット時のみ",
+    "explanation": "Docker HubやMCRのベースイメージについては10～60分ごとに更新を確認します。即座にタスクが起動するのはAzureコンテナーレジストリにあるベースイメージだけです。"
+  },
+  "AI200-CON-008": {
+    "question": "ベースイメージトリガー付きのACRタスクを作成したばかりです。ベースイメージを更新してもまだ起動しないのはなぜですか。",
+    "optionA": "ベースイメージトリガーにはタイマーが必要だから",
+    "optionB": "プル要求トリガーがまだオフだから",
+    "optionC": "ベースイメージが固定タグを使うから",
+    "optionD": "依存関係を記録するビルドがまだ実行されていないから",
+    "explanation": "ACR Tasksがタスクのベースイメージへの依存関係を把握するのは、一度イメージをビルドした後です。それまでは監視対象がありません。"
+  },
+  "AI200-CON-009": {
+    "question": "マルチステージDockerfileでACR Tasksが追跡するベースイメージの更新はどれですか。",
+    "optionA": "ランタイムイメージ用のみ",
+    "optionB": "ビルドステージ用のみ",
+    "optionC": "すべてのFROMのイメージ",
+    "optionD": "マルチステージでは追跡しない",
+    "explanation": "ACR Tasksはランタイムイメージのベースイメージを追跡します。ビルドステージでのみ使用するイメージは追跡しません。"
+  },
+  "AI200-CON-010": {
+    "question": "各リリースが特定の1つのイメージを確実に参照するには、デプロイでどんなタグを使うべきですか。",
+    "optionA": "myapp:1などの固定タグ",
+    "optionB": "ビルドIDなどの一意のタグ",
+    "optionC": "latestタグ",
+    "optionD": "node:9などのベースイメージタグ",
+    "explanation": "Microsoftはリリースの内容が意図せず変わらないよう、デプロイに一意のタグを推奨しています。固定タグはパッチを取り込むベースイメージに適しています。"
+  },
+  "AI200-CON-011": {
+    "question": "myapp:1タグを付けて新しいイメージをプッシュします。以前そのタグが付いていた古いイメージはどうなりますか。",
+    "optionA": "タグの移動と同時に削除される",
+    "optionB": "7日間保持されてから削除される",
+    "optionC": "タグなしでレジストリに残る",
+    "optionD": "古いイメージにもmyapp:1タグが残る",
+    "explanation": "タグは新しいイメージに移ります。古いイメージはタグなしのマニフェストとしてレジストリに残り、消去するまでストレージを使用します。"
+  },
+  "AI200-CON-012": {
+    "question": "ACRでデプロイ済みのイメージタグの上書きや削除を防ぐにはどうしますか。",
+    "optionA": "read-enabledをfalseにする",
+    "optionB": "stableタグに付け替える",
+    "optionC": "geoレプリケーションを有効にする",
+    "optionD": "write-enabledをfalseにする",
+    "explanation": "write-enabledをfalseにするとイメージがロックされ、上書きや削除ができなくなります。read-enabledをfalseにするとプルが禁止されます。"
+  },
+  "AI200-CON-013": {
+    "question": "従来型のApp Serviceカスタムコンテナーがポート8080で待ち受けています。どのアプリ設定を構成しますか。",
+    "optionA": "WEBSITES_PORTを8080にする",
+    "optionB": "PORTを8080にする",
+    "optionC": "WEBSITES_PORTを80にする",
+    "optionD": "WEBSITE_PORTを8080にする",
+    "explanation": "このコンテナーモデルではApp Serviceはポート80を想定します。WEBSITES_PORTにコンテナーが実際に使うポートを指定します。"
+  },
+  "AI200-CON-014": {
+    "question": "App ServiceのカスタムコンテナーでHTTP要求用に公開できるポートはいくつですか。",
+    "optionA": "2つ",
+    "optionB": "1つ",
+    "optionC": "最大5つ",
+    "optionD": "任意の数",
+    "explanation": "App Serviceはカスタムコンテナーの1つのポートにHTTP要求を送ります。他のポートには外部から接続できません。"
+  },
+  "AI200-CON-015": {
+    "question": "App Serviceでシステム割り当てIDとRBACのみのレジストリを使います。アップロード権限を与えずにイメージを取得できる設定はどれですか。",
+    "optionA": "AcrPush, acrUseManagedIdentityCreds true",
+    "optionB": "AcrPull, acrUseManagedIdentityCreds false",
+    "optionC": "AcrPull, acrUseManagedIdentityCreds true",
+    "optionD": "AcrPush, acrUseManagedIdentityCreds false",
+    "explanation": "AcrPullは読み取りを許可し、AcrPushはアップロードも許可します。App ServiceがマネージドIDを使うようにacrUseManagedIdentityCredsをtrueにします。"
+  },
+  "AI200-CON-016": {
+    "question": "Linuxカスタムコンテナーが/homeに書いたファイルが再起動で失われます。保持する設定はどれですか。",
+    "optionA": "WEBSITES_ENABLE_APP_SERVICE_STORAGEをfalseにする",
+    "optionB": "acrUseManagedIdentityCredsをtrueにする",
+    "optionC": "WEBSITES_PORTを80にする",
+    "optionD": "WEBSITES_ENABLE_APP_SERVICE_STORAGEをtrueにする",
+    "explanation": "Linuxカスタムコンテナーでは永続ストレージが既定でオフです。WEBSITES_ENABLE_APP_SERVICE_STORAGEをtrueにすると再起動後も/homeが保持されます。"
+  },
+  "AI200-CON-017": {
+    "question": "App Serviceのバージョン指定なしのKey Vault参照が指すシークレットをローテーションしました。通常のキャッシュ更新間隔はどれですか。",
+    "optionA": "24時間",
+    "optionB": "30分",
+    "optionC": "48時間",
+    "optionD": "12時間",
+    "explanation": "App ServiceはKey Vault参照をキャッシュし、24時間ごとに再取得します。バージョンを指定しない参照は更新時に最新のシークレットを取得します。"
+  },
+  "AI200-CON-018": {
+    "question": "実行時のアプリ設定に@Microsoft.KeyVault(...)という文字列がそのまま入っています。何を意味しますか。",
+    "optionA": "過去1日以内にシークレットがローテーションされた",
+    "optionB": "参照を解決できなかった",
+    "optionC": "シークレット値が24時間キャッシュされている",
+    "optionD": "シークレットのURIにバージョンがない",
+    "explanation": "App ServiceはKey Vault参照を解決できないと、参照の文字列自体をアプリに渡します。ID、そのアクセス権、URIを確認します。"
+  },
+  "AI200-CON-019": {
+    "question": "特に指定しない限り、App ServiceはどのIDでKey Vault参照を解決しますか。",
+    "optionA": "任意のユーザー割り当てID",
+    "optionB": "デプロイユーザー",
+    "optionC": "システム割り当てID",
+    "optionD": "レジストリ管理者ユーザー",
+    "explanation": "App Serviceはシステム割り当てIDを使います。ユーザー割り当てIDを使うにはkeyVaultReferenceIdentityにそのIDを指定します。"
+  },
+  "AI200-CON-020": {
+    "question": "Key Vault参照を使うApp Serviceアプリでアプリ設定を1つ変更します。どうなりますか。",
+    "optionA": "その設定だけ再読み込みされる",
+    "optionB": "シークレットは24時間周期の更新まで待つ",
+    "optionC": "手動で再起動するまで何も起きない",
+    "optionD": "アプリ全体が再起動しシークレットが再取得される",
+    "explanation": "どの構成変更でもアプリは再起動します。再起動時に参照先の全シークレットが直ちに再取得されます。"
+  },
+  "AI200-ORC-001": {
+    "question": "単一リビジョンモードでコンテナーアプリの新しいリビジョンが起動に失敗しました。トラフィックはどうなりますか。",
+    "optionA": "旧リビジョンに流れ続ける",
+    "optionB": "失敗したリビジョンに移る",
+    "optionC": "新旧に均等に分散する",
+    "optionD": "ロールバックまで停止する",
+    "explanation": "既定の単一リビジョンモードでは、新しいリビジョンの準備が整うまで旧リビジョンが稼働します。更新が失敗するとトラフィックは旧リビジョンに流れ続けます。"
+  },
+  "AI200-ORC-002": {
+    "question": "コンテナーアプリに新しいリビジョンが作成される変更はどれですか。",
+    "optionA": "シークレット値の変更",
+    "optionB": "コンテナーイメージタグの変更",
+    "optionC": "外部イングレスの有効化",
+    "optionD": "レジストリパスワードの変更",
+    "explanation": "コンテナーイメージはproperties.template配下にあるため、変更するとリビジョンが作成されます。シークレット、イングレス、レジストリの資格情報はproperties.configuration配下です。"
+  },
+  "AI200-ORC-003": {
+    "question": "コンテナーアプリで新しいリビジョンが作成されない変更はどれですか。",
+    "optionA": "スケール規則の変更",
+    "optionB": "イメージの変更",
+    "optionC": "シークレットの追加",
+    "optionD": "最大レプリカ数の変更",
+    "explanation": "シークレットはproperties.configuration配下にあり、全リビジョンに適用されます。イメージとスケール設定はproperties.template配下にあり、変更するとリビジョンが作成されます。"
+  },
+  "AI200-ORC-004": {
+    "question": "コンテナーアプリのイングレス設定を更新します。リビジョンはどうなりますか。",
+    "optionA": "新しいリビジョンが作成される",
+    "optionB": "最新のリビジョンだけが変わる",
+    "optionC": "古いリビジョンが非アクティブになる",
+    "optionD": "すべてのリビジョンに変更が適用される",
+    "explanation": "イングレスはproperties.configuration配下にあり、新しいリビジョンを作成せず全リビジョンに適用されます。"
+  },
+  "AI200-ORC-005": {
+    "question": "Container Appsのシークレット値を変更しました。コンテナーに反映させるには何が必要ですか。",
+    "optionA": "再起動または再デプロイする",
+    "optionB": "何もしなくても即座に適用される",
+    "optionC": "24時間周期の更新を待つ",
+    "optionD": "イングレス設定を変更する",
+    "explanation": "シークレット変更ではリビジョンが作成されないため、稼働中のコンテナーは古い値を使い続けます。リビジョンを再起動するか、新しいリビジョンをデプロイします。"
+  },
+  "AI200-ORC-006": {
+    "question": "Container Appsのリビジョンにラベルを付ける目的は何ですか。",
+    "optionA": "1つのURLを複数のリビジョンに同時に固定する",
+    "optionB": "URLを変えずに対象リビジョンを移せるようにする",
+    "optionC": "パーセントの重みでトラフィックを分割する",
+    "optionD": "リビジョンのゼロへのスケールを防ぐ",
+    "explanation": "ラベルにより固定URLが得られます。別のリビジョンに移してもURLは同じですが、一度に付けられるのは1つのリビジョンだけです。"
+  },
+  "AI200-ORC-007": {
+    "question": "トラフィックの80%を一方のリビジョンに、20%をもう一方に送るには何が必要ですか。",
+    "optionA": "単一リビジョンモードで重みの合計を100にする",
+    "optionB": "複数リビジョンモードで重みの合計は任意",
+    "optionC": "複数リビジョンモードで重みの合計を100にする",
+    "optionD": "各リビジョンにラベルを付け、重みは設定しない",
+    "explanation": "トラフィックの分割には複数リビジョンモードが必要で、重みの合計を100%にする必要があります。"
+  },
+  "AI200-ORC-008": {
+    "question": "Container Appsが既定で保持する非アクティブなリビジョンはいくつですか。",
+    "optionA": "10",
+    "optionB": "30",
+    "optionC": "1,000",
+    "optionD": "100",
+    "explanation": "Container Appsは既定で非アクティブなリビジョンを100個保持します。1,000はレプリカ数の上限です。"
+  },
+  "AI200-ORC-009": {
+    "question": "コンテナーアプリにスケール規則が定義されていません。どのスケーリングが適用されますか。",
+    "optionA": "HTTP規則で0～10レプリカ",
+    "optionB": "HTTP規則で1～100レプリカ",
+    "optionC": "CPU規則で0～10レプリカ",
+    "optionD": "1レプリカに固定",
+    "explanation": "規則がない場合、Container Appsは最小0、最大10レプリカのHTTPスケール規則を適用します。"
+  },
+  "AI200-ORC-010": {
+    "question": "Container AppsのHTTPスケール規則でconcurrentRequestsの既定のしきい値はどれですか。",
+    "optionA": "100",
+    "optionB": "10",
+    "optionC": "50",
+    "optionD": "1",
+    "explanation": "別の値を指定しない場合、HTTPスケール規則は同時要求10件ごとにレプリカを1つ追加します。"
+  },
+  "AI200-ORC-011": {
+    "question": "Container AppsはカスタムKEDAスケール規則のイベントソースをどの間隔でポーリングしますか。",
+    "optionA": "10秒ごと",
+    "optionB": "300秒ごと",
+    "optionC": "30秒ごと",
+    "optionD": "60分ごと",
+    "explanation": "カスタムKEDA規則では30秒ごとにポーリングします。HTTP規則とTCP規則にはこの間隔は適用されません。"
+  },
+  "AI200-ORC-012": {
+    "question": "Container Appsのスケーリングで300秒のクールダウンが適用されるのはいつですか。",
+    "optionA": "スケールインの各段階",
+    "optionB": "スケールアウトの各段階",
+    "optionC": "カスタムKEDAソースのポーリングごと",
+    "optionD": "レプリカが1から0になる最終段階",
+    "explanation": "300秒のクールダウンはレプリカが1から0になる最終段階だけに適用されます。他のスケールイン段階ではこの時間を待ちません。"
+  },
+  "AI200-ORC-013": {
+    "question": "アプリのイングレスがオフでカスタムスケール規則がなく、minReplicasが0です。どうなりますか。",
+    "optionA": "0にスケールしたまま復帰しない",
+    "optionB": "レプリカを1つ稼働させ続ける",
+    "optionC": "代わりにCPUに応じてスケールする",
+    "optionD": "300秒ごとに再起動する",
+    "explanation": "イングレスとカスタム規則がないと、0にスケールしたアプリを起動する手段がありません。カスタム規則を設定するか、最小数を1にします。"
+  },
+  "AI200-ORC-014": {
+    "question": "Service Bus用のKEDAスケール規則に接続文字列を保持できません。何で認証できますか。",
+    "optionA": "規則のメタデータ内の平文キー",
+    "optionB": "マネージドID",
+    "optionC": "クライアント証明書",
+    "optionD": "レジストリ管理者ユーザー",
+    "explanation": "Service Bus、Event Hubs、Queue Storageのカスタムスケール規則ではマネージドIDを使えます。他のソースではsecretRefを使います。"
+  },
+  "AI200-ORC-015": {
+    "question": "ID認証に対応しないソースのKEDAスケール規則でパスワードが必要です。どう渡しますか。",
+    "optionA": "規則のメタデータに平文で設定",
+    "optionB": "イメージに変数として組み込む",
+    "optionC": "アプリのシークレットを指すsecretRefを使う",
+    "optionD": "アプリのリビジョンラベルを使う",
+    "explanation": "スケール規則の資格情報はコンテナーアプリのシークレットを指すsecretRefから取得します。"
+  },
+  "AI200-ORC-016": {
+    "question": "Container Appsのリビジョンに設定できる最大レプリカ数の上限はいくつですか。",
+    "optionA": "500",
+    "optionB": "100",
+    "optionC": "10",
+    "optionD": "1,000",
+    "explanation": "現在のContainer Appsのスケール制限では最大1,000レプリカまで指定できます。10は指定しない場合の既定の最大数です。"
+  },
+  "AI200-ORC-017": {
+    "question": "キュー規則の目標は1レプリカあたり5メッセージで、キューには23件あります。レプリカはいくつ必要ですか。",
+    "optionA": "5",
+    "optionB": "4",
+    "optionC": "6",
+    "optionD": "23",
+    "explanation": "必要なレプリカ数はメトリックを目標値で割り、端数を切り上げます。23 / 5 = 4.6なので5です。"
+  },
+  "AI200-ORC-018": {
+    "question": "HTTP規則の目標が同時要求10件で、41件の要求を処理中です。必要なレプリカはいくつですか。",
+    "optionA": "4",
+    "optionB": "5",
+    "optionC": "41",
+    "optionD": "10",
+    "explanation": "41 / 10 = 4.1で、Container Appsは切り上げるため5レプリカです。"
+  },
+  "AI200-ORC-019": {
+    "question": "コンテナーアプリでコンテナーイメージのプルエラーが記録されるログはどれですか。",
+    "optionA": "コンソールログ",
+    "optionB": "Kubernetesイベント",
+    "optionC": "システムログ",
+    "optionD": "アクセスログ",
+    "explanation": "システムログにはイメージのプルやプロビジョニングのエラーなどサービスのイベントが記録されます。コンソールログはコンテナーのstdoutとstderrのみです。"
+  },
+  "AI200-ORC-020": {
+    "question": "イメージのプルエラーなどコンテナーアプリのサービスイベントを確認し、新しいエントリも継続して表示するにはどのコマンドを使いますか。",
+    "optionA": "az containerapp logs show --type console --follow",
+    "optionB": "az containerapp logs show --type system --tail 300",
+    "optionC": "az containerapp logs show --type console --tail 300",
+    "optionD": "az containerapp logs show --type system --follow",
+    "explanation": "イメージのプルエラーなどのサービスイベントはシステムログです。logs showは--type systemを指定しないとコンソールログを配信します。--followでストリームを開いたままにできます。"
+  },
+  "AI200-ORC-021": {
+    "question": "az containerapp logs showが既定で返すログメッセージは何件ですか。",
+    "optionA": "直近20件",
+    "optionB": "直近300件",
+    "optionC": "直近100件",
+    "optionD": "直近50件",
+    "explanation": "既定では直近20件です。--tailで最大300件まで増やせます。"
+  },
+  "AI200-ORC-022": {
+    "question": "リビジョンがProvisioningのままで、レプリカの準備が完了しません。考えられる原因はどれですか。",
+    "optionA": "非アクティブなリビジョンが多すぎる",
+    "optionB": "正常性プローブの設定が誤っている",
+    "optionC": "リビジョンラベルがない",
+    "optionD": "スケール規則のポーリング頻度が高すぎる",
+    "explanation": "リビジョンがProvisioningから進まない場合や、Degradedでレプリカの準備が整わない場合は、正常性プローブが一度も成功していない可能性があります。"
+  },
+  "AI200-ORC-023": {
+    "question": "Container Appsのシークレットがバージョン指定なしでKey Vaultのシークレットを参照しています。新しいバージョンはいつ取得されますか。",
+    "optionA": "24時間以内",
+    "optionB": "手動で再起動した後のみ",
+    "optionC": "30分以内",
+    "optionD": "次のイメージプッシュ時",
+    "explanation": "Container Appsは30分以内に新しいバージョンを取得し、シークレットを環境変数に使うリビジョンを再起動します。24時間はApp Serviceの場合です。"
+  },
+  "AI200-ORC-024": {
+    "question": "Container AppsのシークレットがKey Vaultを参照しています。アプリのマネージドIDに必要なロールはどれですか。",
+    "optionA": "Key Vault Secrets Officer",
+    "optionB": "Key Vault Reader",
+    "optionC": "AcrPull",
+    "optionD": "Key Vault Secrets User",
+    "explanation": "シークレットの読み取りにはKey Vault Secrets Userが必要です。Officerにはアプリが必要としない作成権限や削除権限もあります。"
+  },
+  "AI200-ORC-025": {
+    "question": "az aks get-credentialsは何をしますか。",
+    "optionA": "kubectlの接続先をクラスターに設定する",
+    "optionB": "レジストリをクラスターにアタッチする",
+    "optionC": "クラスターのサービスプリンシパルを作成する",
+    "optionD": "レジストリへのアクセスをテストする",
+    "explanation": "クラスターの資格情報をダウンロードし、kubectlがそれを使うように設定します。"
+  },
+  "AI200-ORC-026": {
+    "question": "az aks update --attach-acrは何を付与しますか。",
+    "optionA": "kubelet IDにAcrPush",
+    "optionB": "kubelet IDにAcrPull",
+    "optionC": "自分のユーザーアカウントにAcrPull",
+    "optionD": "レジストリの所有者ロール",
+    "explanation": "--attach-acrはクラスターのkubeletマネージドIDにレジストリのAcrPullロールを付与します。これによりノードはイメージをプルできます。"
+  },
+  "AI200-ORC-027": {
+    "question": "Container insightsに保存しない場合、AKSはKubernetesイベントをどのくらい保持しますか。",
+    "optionA": "24時間",
+    "optionB": "30日間",
+    "optionC": "1時間",
+    "optionD": "7日間",
+    "explanation": "Kubernetesイベントの保持は1時間だけです。それより前のイベントも確認するにはContainer insightsで保存します。"
+  },
+  "AI200-ORC-028": {
+    "question": "az aks check-acrでレジストリへのアクセスをテストするとき、--acrにはどの値を渡しますか。",
+    "optionA": "レジストリのリソースID",
+    "optionB": "レジストリのリソース名のみ",
+    "optionC": "リポジトリとイメージタグ",
+    "optionD": "レジストリのホスト名",
+    "explanation": "チェックはAKSクラスターから実行されます。demo.azurecr.ioなど、レジストリの完全修飾ホスト名を指定します。"
+  },
+  "AI200-COS-001": {
+    "question": "Cosmos DBで1 KBの項目をポイント読み取りすると何要求ユニットかかりますか。",
+    "optionA": "1 RU",
+    "optionB": "2 RU",
+    "optionC": "5 RU",
+    "optionD": "10 RU",
+    "explanation": "1 KBの項目のポイント読み取りは1要求ユニットで、他の操作のコストを測る基準です。"
+  },
+  "AI200-COS-002": {
+    "question": "項目のidとパーティションキーが分かっています。最も低コストな読み取り方法はどれですか。",
+    "optionA": "idを条件とするSELECTクエリ",
+    "optionB": "ポイント読み取り",
+    "optionC": "パーティション間クエリ",
+    "optionD": "変更フィードの読み取り",
+    "explanation": "idとパーティションキーを指定したポイント読み取りは、同じ項目を返すどのクエリよりも消費RUが少なくなります。"
+  },
+  "AI200-COS-003": {
+    "question": "Cosmos DBのインデックスポリシーから未使用のパスを除外する利点はどれですか。",
+    "optionA": "そのパスを使うクエリのコストが下がる",
+    "optionB": "2つのプロパティでORDER BYが使える",
+    "optionC": "書き込みの消費RUと遅延が減る",
+    "optionD": "読み取りの整合性レベルが上がる",
+    "explanation": "インデックス対象のパスを減らすと書き込みごとのインデックス処理が減り、消費RUと所要時間が減ります。除外したパスのクエリコストは逆に上がります。"
+  },
+  "AI200-COS-004": {
+    "question": "クエリでORDER BY c.name, c.ageを使って並べ替えます。コンテナーのインデックスポリシーに必要なのはどれですか。",
+    "optionA": "各プロパティの範囲インデックス",
+    "optionB": "ageの空間インデックス",
+    "optionC": "nameのベクトルインデックス",
+    "optionD": "(name, age)の複合インデックス",
+    "explanation": "複数のプロパティでORDER BYを使うには複合インデックスが必要です。個々のプロパティの範囲インデックスだけでは足りません。"
+  },
+  "AI200-COS-005": {
+    "question": "複合インデックスが(name ASC, age ASC)です。どのORDER BYに対応できますか。",
+    "optionA": "name DESC, age DESC",
+    "optionB": "name ASC, age DESC",
+    "optionC": "name DESC, age ASC",
+    "optionD": "age ASC, name ASC",
+    "explanation": "複合インデックスは設定した順序か、すべてのパスで方向を反転した順序に対応します。方向が混在する場合やパスの並びが異なる場合は別のインデックスが必要です。"
+  },
+  "AI200-COS-006": {
+    "question": "Cosmos DBのクエリでage > 18、city = 'y'、name = 'x'を条件に絞り込みます。対応する複合インデックスの順序はどれですか。",
+    "optionA": "age, city, name",
+    "optionB": "city, name, age",
+    "optionC": "name, age, city",
+    "optionD": "age, name, city",
+    "explanation": "1つの複合インデックスが最適化できる範囲フィルターは1つで、そのプロパティは最後に置きます。範囲条件があるageは等値条件のプロパティの後に置きます。"
+  },
+  "AI200-COS-007": {
+    "question": "Cosmos DBで有界整合性制約（Bounded Staleness）と一貫性のあるプレフィックスの間にある整合性レベルはどれですか。",
+    "optionA": "結果整合性",
+    "optionB": "強固な整合性",
+    "optionC": "セッション",
+    "optionD": "スナップショット",
+    "explanation": "強い順に、強固な整合性、有界整合性制約、セッション、一貫性のあるプレフィックス、結果整合性です。"
+  },
+  "AI200-COS-008": {
+    "question": "同じRUでセッション整合性から強固な整合性にすると、読み取りスループットはどう変わりますか。",
+    "optionA": "2倍になる",
+    "optionB": "変わらない",
+    "optionC": "4分の1減る",
+    "optionD": "半分になる",
+    "explanation": "強固な整合性と有界整合性制約では読み取りに2つのレプリカを使うため、同じRUでの読み取りスループットは他のレベルの半分です。"
+  },
+  "AI200-COS-009": {
+    "question": "複数の書き込みリージョンを持つCosmos DBアカウントで使用できない整合性レベルはどれですか。",
+    "optionA": "強固な整合性",
+    "optionB": "セッション",
+    "optionC": "結果整合性",
+    "optionD": "一貫性のあるプレフィックス",
+    "explanation": "複数の書き込みリージョンを持つアカウントでは強固な整合性を使えません。"
+  },
+  "AI200-COS-010": {
+    "question": "ベクトル埋め込みポリシーで次元数と距離関数を指定しませんでした。既定値はどれですか。",
+    "optionA": "1,536次元、ユークリッド距離",
+    "optionB": "1,536次元、コサイン距離",
+    "optionC": "505次元、コサイン距離",
+    "optionD": "4,096次元、内積",
+    "explanation": "Cosmos DBのベクトル埋め込みポリシーの既定値は1,536次元で、距離関数はコサイン距離です。"
+  },
+  "AI200-COS-011": {
+    "question": "Cosmos DBのflatベクトルインデックスがサポートする最大次元数はいくつですか。",
+    "optionA": "1,536",
+    "optionB": "2,000",
+    "optionC": "505",
+    "optionD": "4,096",
+    "explanation": "flatインデックスは最大505次元に対応します。quantizedFlatとdiskANNは最大4,096次元に対応します。"
+  },
+  "AI200-COS-012": {
+    "question": "400個のベクトルを持つコンテナーにdiskANNインデックスがあります。ベクトルクエリはどう実行されますか。",
+    "optionA": "diskANNインデックスを使用する",
+    "optionB": "エラーで失敗する",
+    "optionC": "代わりにflatインデックスを使用する",
+    "optionD": "フルスキャンする",
+    "explanation": "quantizedFlatとdiskANNには最低1,000個のベクトルが必要です。それ未満ではフルスキャンになります。"
+  },
+  "AI200-COS-013": {
+    "question": "Cosmos DBのベクトル検索クエリで消費RUを抑えるにはどう書きますか。",
+    "optionA": "TOP NとORDER BY VectorDistanceを併用",
+    "optionB": "SELECT *でVectorDistanceにWHEREを指定",
+    "optionC": "TOP Nを指定しORDER BYは省略",
+    "optionD": "ORDER BY VectorDistanceを指定しTOPは省略",
+    "explanation": "TOP NとORDER BY VectorDistanceを指定します。指定しないと返される結果が多くなり、消費RUが増えます。"
+  },
+  "AI200-COS-014": {
+    "question": "Cosmos DBのベクトルインデックス作成と検索が使えないアカウント構成はどれですか。",
+    "optionA": "専用スループット",
+    "optionB": "データベースの共有スループット",
+    "optionC": "セッション整合性",
+    "optionD": "複数の読み取りリージョン",
+    "explanation": "共有スループットを使うアカウントではベクトルインデックス作成と検索はサポートされません。"
+  },
+  "AI200-COS-015": {
+    "question": "コンテナーのベクトルインデックスをquantizedFlatからdiskANNに変更するにはどうしますか。",
+    "optionA": "その場でインデックスの種類を編集する",
+    "optionB": "アカウント全体を作り直す",
+    "optionC": "インデックスを削除して追加し直す",
+    "optionD": "SDKでクエリごとに種類を指定する",
+    "explanation": "ベクトルインデックスや埋め込みポリシーの設定はその場で編集できません。インデックスを削除し、新しい種類で再度追加します。"
+  },
+  "AI200-COS-016": {
+    "question": "Cosmos DBの変更フィードプロセッサでリースコンテナーは何をしますか。",
+    "optionA": "削除された項目のコピーを保存する",
+    "optionB": "監視対象の項目を保持する",
+    "optionC": "最近のクエリ結果をキャッシュする",
+    "optionD": "ワーカー間の進捗を追跡する",
+    "explanation": "リースコンテナーは各プロセッサの進捗を保存し、コンピューティングインスタンス間で作業を調整します。"
+  },
+  "AI200-COS-017": {
+    "question": "変更フィードプロセッサのデリゲートが例外をスローしました。次にどうなりますか。",
+    "optionA": "最後のチェックポイントからバッチが再送される",
+    "optionB": "バッチがスキップされログに記録される",
+    "optionC": "再起動するまでプロセッサが停止する",
+    "optionD": "バッチが配信不能コンテナーに移る",
+    "explanation": "プロセッサは最後に保存したチェックポイントから再開し、同じバッチを再配信します。少なくとも1回の配信が保証されるため、ハンドラーにはべき等性が必要です。"
+  },
+  "AI200-COS-018": {
+    "question": "変更フィードの最新バージョンモードでは削除が記録されません。削除を捉えるにはどうしますか。",
+    "optionA": "リースコンテナーから読み取る",
+    "optionB": "論理削除フラグとTTLを使う",
+    "optionC": "変更フィードプロセッサに切り替える",
+    "optionD": "コンテナーの_deletedフィールドを照会する",
+    "explanation": "項目に論理削除フラグを設定すると変更フィードが更新として検出します。後で項目が削除されるようにTTLも設定します。"
+  },
+  "AI200-COS-019": {
+    "question": "新しい変更フィードプロセッサで過去の変更も読み取る必要があります。WithStartTimeが有効になるのはいつですか。",
+    "optionA": "プロセッサを再起動するたび",
+    "optionB": "最初のチェックポイントの保存後",
+    "optionC": "リースの初回作成時",
+    "optionD": "デリゲートが例外をスローするたび",
+    "explanation": "リースの初期化時にWithStartTimeを設定しないと、新しいプロセッサは過去の変更をスキップします。その後の再起動時はリースの記録から再開します。"
+  },
+  "AI200-COS-020": {
+    "question": "Pythonの同期クライアントでパーティションキーのないクエリが失敗します。解決する引数はどれですか。",
+    "optionA": "partition_key=None",
+    "optionB": "max_item_count=-1",
+    "optionC": "populate_query_metrics=True",
+    "optionD": "enable_cross_partition_query=True",
+    "explanation": "Pythonの同期クライアントでは、パーティションをまたぐクエリにenable_cross_partition_query=Trueが必要です。"
+  },
+  "AI200-PGS-001": {
+    "question": "Azure Database for PostgreSQLフレキシブルサーバーでpgvectorを使う最初の手順はどれですか。",
+    "optionA": "azure.extensionsの許可リストにvectorを追加する",
+    "optionB": "CREATE EXTENSION vectorを実行する",
+    "optionC": "pipでpgvectorをインストールする",
+    "optionD": "shared_preload_librariesにvectorを追加する",
+    "explanation": "まずサーバーパラメーターazure.extensionsの許可リストにvectorを追加し、次に使用する各データベースでCREATE EXTENSION vectorを実行します。"
+  },
+  "AI200-PGS-002": {
+    "question": "3次元の埋め込みを格納するpgvector列をどう宣言しますか。",
+    "optionA": "vector[3]",
+    "optionB": "vector(3)",
+    "optionC": "embedding(3)",
+    "optionD": "float4(3)",
+    "explanation": "pgvector列では次元数を丸かっこで囲んで指定するため、3次元ならvector(3)です。"
+  },
+  "AI200-PGS-003": {
+    "question": "構築に時間がかかる一方、速度と再現率のバランスが優れているpgvectorインデックスはどれですか。",
+    "optionA": "IVFFlat",
+    "optionB": "B-tree",
+    "optionC": "HNSW",
+    "optionD": "GIN",
+    "explanation": "IVFFlatは構築が速くメモリ消費も少ないですが、速度と再現率のバランスではHNSWが優れています。"
+  },
+  "AI200-PGS-004": {
+    "question": "テーブルにデータを読み込んでからIVFFlatインデックスを構築すべき理由は何ですか。",
+    "optionA": "空の間はテーブルをロックするため",
+    "optionB": "先にテーブルにHNSWが必要なため",
+    "optionC": "NULLベクトルのインデックスを作れないため",
+    "optionD": "学習段階でデータが必要なため",
+    "explanation": "IVFFlatは構築時に存在するデータを使ってリストを学習します。HNSWには学習段階がないので空のテーブルにも作成できます。"
+  },
+  "AI200-PGS-005": {
+    "question": "テーブルに500,000行あります。IVFFlatインデックスのlistsの初期設定にはどの値を使うべきですか。",
+    "optionA": "500",
+    "optionB": "707",
+    "optionC": "50",
+    "optionD": "5,000",
+    "explanation": "100万行以下ではlistsを行数の1,000分の1にします。500,000 / 1,000 = 500です。平方根を取る方法（707）は100万行を超えるテーブル向けです。"
+  },
+  "AI200-PGS-006": {
+    "question": "テーブルのlistsが500に設定されています。Azure PostgreSQLの指針ではivfflat.probesの初期設定をいくつにしますか。",
+    "optionA": "1",
+    "optionB": "50",
+    "optionC": "5",
+    "optionD": "500",
+    "explanation": "100万行以下ではprobesをlistsの10分の1から始めるため、500 / 10 = 50です。既定値の1では再現率が低くなります。"
+  },
+  "AI200-PGS-007": {
+    "question": "pgvectorのHNSWインデックスでmとef_constructionの既定値はどれですか。",
+    "optionA": "m 64, ef_construction 16",
+    "optionB": "m 16, ef_construction 40",
+    "optionC": "m 16, ef_construction 64",
+    "optionD": "m 32, ef_construction 100",
+    "explanation": "HNSWの既定値はmが16、ef_constructionが64です。40はクエリ時の設定hnsw.ef_searchの既定値です。"
+  },
+  "AI200-PGS-008": {
+    "question": "HNSWインデックスの再現率が低すぎます。クエリ時に値を上げる設定はどれですか。",
+    "optionA": "ivfflat.probes",
+    "optionB": "diskann.l_value_is",
+    "optionC": "hnsw.m",
+    "optionD": "hnsw.ef_search",
+    "explanation": "hnsw.ef_searchを上げると再現率は改善しますがクエリは遅くなります。ivfflat.probesとdiskann.l_value_isは他のインデックス用の設定です。"
+  },
+  "AI200-PGS-009": {
+    "question": "hnsw.ef_searchの既定値はいくつですか。",
+    "optionA": "40",
+    "optionB": "16",
+    "optionC": "64",
+    "optionD": "100",
+    "explanation": "hnsw.ef_searchの既定値は40です。16と64はHNSWの構築時の既定値で、100はDiskANNのl_value_isの既定値です。"
+  },
+  "AI200-PGS-010": {
+    "question": "vector_cosine_opsでHNSWインデックスを構築しました。プランナーがこのインデックスを使えるクエリ演算子はどれですか。",
+    "optionA": "<->",
+    "optionB": "<=>",
+    "optionC": "<#>",
+    "optionD": "=",
+    "explanation": "クエリ演算子がインデックスの演算子クラスと一致した場合のみインデックスが使われます。vector_cosine_opsにはコサイン距離演算子<=>が対応します。"
+  },
+  "AI200-PGS-011": {
+    "question": "埋め込みを長さ1に正規化しました。最も高速なpgvector演算子はどれですか。",
+    "optionA": "<=> コサイン距離",
+    "optionB": "<-> ユークリッド距離",
+    "optionC": "<#> 内積",
+    "optionD": "<~> ハミング距離",
+    "explanation": "長さ1のベクトルでは内積はコサインと同じ順位になり、最も高速です。"
+  },
+  "AI200-PGS-012": {
+    "question": "pgvectorのHNSWまたはIVFFlatインデックスが扱える最大次元数はいくつですか。",
+    "optionA": "1,536",
+    "optionB": "4,096",
+    "optionC": "505",
+    "optionD": "2,000",
+    "explanation": "pgvectorのHNSWとIVFFlatのインデックスは最大2,000次元の列に対応します。"
+  },
+  "AI200-PGS-013": {
+    "question": "クエリが同じテーブルの部分ベクトルインデックスを使いません。考えられる原因はどれですか。",
+    "optionA": "WHEREの条件を別の形式で記述した",
+    "optionB": "インデックスのlistsが小さすぎる",
+    "optionC": "shared_buffersが25%に設定されている",
+    "optionD": "LIMITの代わりにTOP Nを使っている",
+    "explanation": "クエリの条件がインデックスの条件と異なる形式で書かれていると、PostgreSQLは部分インデックスを使わない場合があります。"
+  },
+  "AI200-PGS-014": {
+    "question": "ベクトルクエリでインデックスの使用、並列実行、パーティションの除外が行われたかを確認できるコマンドはどれですか。",
+    "optionA": "テーブルに対するANALYZE VERBOSE",
+    "optionB": "EXPLAIN (ANALYZE, VERBOSE, BUFFERS)",
+    "optionC": "SHOW work_mem",
+    "optionD": "VACUUM (VERBOSE, ANALYZE)",
+    "explanation": "ANALYZE、VERBOSE、BUFFERSを指定したEXPLAINはクエリを実行し、インデックススキャンや並列ワーカー、パーティションの除外を含む実際の実行計画を表示します。"
+  },
+  "AI200-PGS-015": {
+    "question": "Azure Database for PostgreSQLでDiskANNを有効にするにはどうしますか。",
+    "optionA": "CREATE EXTENSION diskann",
+    "optionB": "SET diskann.enabled = on",
+    "optionC": "CREATE EXTENSION pg_diskann CASCADE",
+    "optionD": "CREATE EXTENSION vectorのみ",
+    "explanation": "CREATE EXTENSION pg_diskann CASCADEでDiskANNを有効にし、インデックスにはUSING diskannを指定します。"
+  },
+  "AI200-PGS-016": {
+    "question": "diskann.l_value_isの既定値と、値を上げたときの影響はどれですか。",
+    "optionA": "100で、高速化し再現率は下がる",
+    "optionB": "40で、再現率が上がり遅くなる",
+    "optionC": "40で、高速化し再現率は下がる",
+    "optionD": "100で、再現率が上がり遅くなる",
+    "explanation": "diskann.l_value_isの既定値は100です。値を上げると再現率は改善しますが、クエリが遅くなることがあります。"
+  },
+  "AI200-PGS-017": {
+    "question": "DiskANNインデックスの構築が遅い場合、PostgreSQLで構築に並列ワーカーを使えるようにする設定はどれですか。",
+    "optionA": "max_parallel_maintenance_workers",
+    "optionB": "max_parallel_workers_per_gather",
+    "optionC": "diskann.l_value_is",
+    "optionD": "セッションのwork_mem",
+    "explanation": "インデックスの構築は保守作業なので、max_parallel_maintenance_workersを増やすとDiskANNの構築を並列化できます。"
+  },
+  "AI200-PGS-018": {
+    "question": "Azure Database for PostgreSQLの組み込みPgBouncerが待ち受けるポートはどれですか。",
+    "optionA": "5432",
+    "optionB": "6432",
+    "optionC": "6380",
+    "optionD": "10000",
+    "explanation": "組み込みPgBouncerは同じホストのポート6432で待ち受けます。5432はPostgreSQLに直接接続します。"
+  },
+  "AI200-PGS-019": {
+    "question": "Azure PostgreSQLサーバーで組み込みPgBouncerを有効にするにはどうしますか。",
+    "optionA": "pgbouncer.enabledをtrueにして再起動する",
+    "optionB": "隣にPgBouncerコンテナーをデプロイする",
+    "optionC": "pgbouncer.enabledをtrueにし、再起動はしない",
+    "optionD": "azure.extensionsにpgbouncerを追加する",
+    "explanation": "組み込みPgBouncerはサーバーパラメーターpgbouncer.enabledで有効にでき、サーバーの再起動は不要です。"
+  },
+  "AI200-PGS-020": {
+    "question": "組み込みPgBouncerが既定で使うプールモードはどれですか。",
+    "optionA": "セッション",
+    "optionB": "ステートメント",
+    "optionC": "接続",
+    "optionD": "トランザクション",
+    "explanation": "組み込みPgBouncerの既定はトランザクションプールモードで、ユーザーとデータベースの組み合わせごとにサーバー接続は50です。"
+  },
+  "AI200-PGS-021": {
+    "question": "組み込みPgBouncerを利用できないコンピューティングレベルはどれですか。",
+    "optionA": "バースト可能",
+    "optionB": "汎用",
+    "optionC": "メモリ最適化",
+    "optionD": "高可用性を備えたすべてのレベル",
+    "explanation": "バースト可能レベルでは組み込みPgBouncerを利用できません。別のレベルを使うか、独自にプーラーを実行します。"
+  },
+  "AI200-PGS-022": {
+    "question": "PythonアプリがMicrosoft EntraでAzure Database for PostgreSQLに接続します。パスワードとして何を渡しますか。",
+    "optionA": "postgres.database.azure.com用のトークン",
+    "optionB": "ossrdbms-aad.database.windows.net用のトークン",
+    "optionC": "management.azure.com用のトークン",
+    "optionD": "database.windows.net用のトークン",
+    "explanation": "アプリはhttps://ossrdbms-aad.database.windows.net/.default用のアクセストークンを取得し、パスワードとして渡します。"
+  },
+  "AI200-PGS-023": {
+    "question": "psycopgでSQLクエリに値を安全に渡すには何を使いますか。",
+    "optionA": "SQL内のf文字列",
+    "optionB": "@nameプレースホルダーとリスト",
+    "optionC": "%sプレースホルダーとタプル",
+    "optionD": "?プレースホルダーと辞書",
+    "explanation": "psycopgは%sプレースホルダーを使い、値をタプルとして受け取って引用符の処理を行います。"
+  },
+  "AI200-PGS-024": {
+    "question": "ベクトル処理用のサーバーに64 GBのメモリがあります。shared_buffersはどの値から始めますか。",
+    "optionA": "約32 GB",
+    "optionB": "約4 GB",
+    "optionC": "約48 GB",
+    "optionD": "約16 GB",
+    "explanation": "shared_buffersはメモリの約25%から始めます。64 GBの25%は16 GBです。その後、ベクトルインデックスが収まるように調整します。"
+  },
+  "AI200-PGS-025": {
+    "question": "ベクトル処理が多いPostgreSQLワークロードのキャッシュヒット率は95%です。何が考えられますか。",
+    "optionA": "shared_buffersが小さすぎる",
+    "optionB": "maintenance_work_memが低すぎる",
+    "optionC": "hnsw.ef_searchが低すぎる",
+    "optionD": "IVFFlatのlistsが高すぎる",
+    "explanation": "ベクトル処理でキャッシュヒット率が99%未満なら、インデックスがshared_buffersに収まっていない可能性があります。"
+  },
+  "AI200-PGS-026": {
+    "question": "PostgreSQLの大規模なベクトル検索で、サーバーの既定値を変えずローカルでwork_memを増やすのはなぜですか。",
+    "optionA": "単一の共有キャッシュサイズを設定するため",
+    "optionB": "接続ごとに各操作がその量を使用できるため",
+    "optionC": "保存済みの各ベクトル用にメモリを確保するため",
+    "optionD": "インデックスの次元数を変更するため",
+    "explanation": "並べ替えやハッシュ結合はそれぞれwork_memを使えます。全体で増やすと同時実行クエリのメモリ消費が増え得るため、必要なセッションでSETを使います。"
+  },
+  "AI200-PGS-027": {
+    "question": "1,536次元のfloat4ベクトル100万個に必要な容量はどれくらいですか。",
+    "optionA": "約1.5 GB",
+    "optionB": "約12 GB",
+    "optionC": "約6 GB",
+    "optionD": "約600 MB",
+    "explanation": "float4は1要素4バイトなので、1ベクトルは1,536 × 4 = 6,144バイトです。100万個で約6 GBになります。"
+  },
+  "AI200-PGS-028": {
+    "question": "ベクトルテーブルをパーティション分割すると検索が速くなるのはどの場合ですか。",
+    "optionA": "各クエリが全パーティションをスキャンするとき",
+    "optionB": "テーブルが1,000行未満のとき",
+    "optionC": "インデックスがIVFFlatではなくHNSWのとき",
+    "optionD": "クエリが大部分のパーティションを除外するとき",
+    "explanation": "パーティション分割が有効なのは、クエリによって対象を一部のパーティションに絞り込み、他を除外できる場合だけです。"
+  },
+  "AI200-RED-001": {
+    "question": "クライアントがAzure Managed Redisへの接続に使うポートはどれですか。",
+    "optionA": "10000",
+    "optionB": "6380",
+    "optionC": "6379",
+    "optionD": "6432",
+    "explanation": "Azure Managed Redisはポート10000で待ち受けます。6380は従来のAzure Cache for RedisのTLSポートです。"
+  },
+  "AI200-RED-002": {
+    "question": "Azure Managed RedisでRediSearchモジュールが必要です。対応するクラスタリングポリシーはどれですか。",
+    "optionA": "OSSのみ",
+    "optionB": "EnterpriseまたはNon-clustered",
+    "optionC": "OSSまたはEnterprise",
+    "optionD": "3種類のどれでもよい",
+    "explanation": "RediSearchはEnterpriseまたはNon-clusteredポリシーで動作します。OSSクラスタリングポリシーではサポートされません。"
+  },
+  "AI200-RED-003": {
+    "question": "既定の削除ポリシーでメモリがいっぱいになり、TTL付きのキーが1つもありません。何が削除されますか。",
+    "optionA": "最後の使用から最も時間がたったキー",
+    "optionB": "古いキーから順に削除",
+    "optionC": "どのキーも削除されない",
+    "optionD": "ランダムなキー",
+    "explanation": "volatile-lruはTTL付きのキーだけを削除します。TTLがなければ削除対象がないため、書き込みが失敗し始めます。"
+  },
+  "AI200-RED-004": {
+    "question": "RedisのPythonクライアントで、\"status\"というキーに\"ready\"を60秒間、1回の操作で保存する呼び出しはどれですか。",
+    "optionA": "r.setex(\"status\", \"ready\", 60)",
+    "optionB": "r.psetex(\"status\", 60, \"ready\")",
+    "optionC": "r.psetex(\"status\", \"ready\", 60)",
+    "optionD": "r.setex(\"status\", 60, \"ready\")",
+    "explanation": "SETEXはキー、有効期間（秒）、文字列値の順に引数を取ります。PSETEXはミリ秒を使います。"
+  },
+  "AI200-RED-005": {
+    "question": "RedisのTTLコマンドがあるキーに対して-2を返しました。どういう意味ですか。",
+    "optionA": "キーが存在しない",
+    "optionB": "キーに有効期限がない",
+    "optionC": "キーが2秒後に期限切れになる",
+    "optionD": "キーが2つのシャードに保持されている",
+    "explanation": "TTLは存在しないキーに対して-2、有効期限のないキーに対して-1を返します。"
+  },
+  "AI200-RED-006": {
+    "question": "キャッシュアサイドパターンでデータが変わったときの正しい順序はどれですか。",
+    "optionA": "キャッシュの項目を削除してからストアを更新",
+    "optionB": "ストアを更新してからキャッシュの項目を削除",
+    "optionC": "キャッシュを更新してからストアを更新",
+    "optionD": "ストアを更新してからTTLの経過を待つ",
+    "explanation": "まずデータストアを更新し、次にキャッシュの項目を削除します。逆の順序だと、別の読み取り処理が古いデータを再度キャッシュに読み込む可能性があります。"
+  },
+  "AI200-RED-007": {
+    "question": "パターンに基づくキャッシュの無効化でKEYSよりSCANを使うべき理由はどれですか。",
+    "optionA": "SCANはアトミックな操作だから",
+    "optionB": "KEYSはTTL付きのキーを見落とすから",
+    "optionC": "KEYSはサーバーをブロックするから",
+    "optionD": "SCANは走査中に削除もするから",
+    "explanation": "KEYSは1回の呼び出しで全キー空間を走査し、Redisをブロックします。SCANは少量のバッチに分けてキーを返します。"
+  },
+  "AI200-RED-008": {
+    "question": "Redisのハイブリッドベクトルクエリでメタデータフィルターはどこに置きますか。",
+    "optionA": "=>の後",
+    "optionB": "別のFT.SEARCH呼び出し内",
+    "optionC": "DIALECT句の中",
+    "optionD": "=>の前",
+    "explanation": "フィルターを=>の前に置くと、Redisは先に絞り込み、その後ベクトル検索を実行します。ベクトルクエリにはdialect 2も必要です。"
+  },
+  "AI200-MSG-001": {
+    "question": "ordersというService Busキューの配信不能キューを読み取るパスはどれですか。",
+    "optionA": "orders/$deadletterqueue",
+    "optionB": "orders/deadletter",
+    "optionC": "$deadletterqueue/orders",
+    "optionD": "orders-dlq",
+    "explanation": "配信不能キューはサブキューで、<queue>/$deadletterqueueで読み取れます。"
+  },
+  "AI200-MSG-002": {
+    "question": "Service Busは既定で何回配信を試みた後にメッセージを配信不能にしますか。",
+    "optionA": "5",
+    "optionB": "10",
+    "optionC": "30",
+    "optionD": "100",
+    "explanation": "最大配信回数の既定値は10です。30はEvent Gridの再試行上限です。"
+  },
+  "AI200-MSG-003": {
+    "question": "Service Busの配信不能キューにメッセージはいつまで残りますか。",
+    "optionA": "有効期間が終了するまで",
+    "optionB": "14日が経過するまで",
+    "optionC": "受信側が完了処理をするまで",
+    "optionD": "7日が経過するまで",
+    "explanation": "配信不能メッセージは期限切れにならず自動削除もされません。受信側で読み取って完了処理を行う必要があります。"
+  },
+  "AI200-MSG-004": {
+    "question": "Service Busで期限切れ時の配信不能処理が有効です。アクティブなメッセージと遅延メッセージが期限切れになると、どれがDLQへ移りますか。",
+    "optionA": "アクティブなメッセージと遅延メッセージの両方",
+    "optionB": "遅延メッセージのみ",
+    "optionC": "どちらのメッセージも移らない",
+    "optionD": "アクティブなメッセージのみ",
+    "explanation": "この設定が有効な場合、期限切れになったアクティブなメッセージはDLQに移ります。遅延メッセージはこの期限切れ処理の対象外です。"
+  },
+  "AI200-MSG-005": {
+    "question": "既定のロック設定でPeek-Lockを使うメッセージの処理に3分かかります。受信側はどうする必要がありますか。",
+    "optionA": "ロックを更新する",
+    "optionB": "ロックは5分続くので何もしない",
+    "optionC": "Receive-and-Deleteに切り替える",
+    "optionD": "処理を放棄して再受信する",
+    "explanation": "Peek-Lockの期間は既定で1分、最大5分です。処理がロック期間を超える場合は更新しないとメッセージがキューに戻ります。"
+  },
+  "AI200-MSG-006": {
+    "question": "Receive-and-Deleteモードで、メッセージの処理中に受信側がクラッシュしました。メッセージはどうなりますか。",
+    "optionA": "再配信される",
+    "optionB": "失われる",
+    "optionC": "DLQに移る",
+    "optionD": "ロックの期限が切れて戻る",
+    "explanation": "Receive-and-Deleteでは受信側に送った時点でメッセージが削除されるため、処理中に障害が起きると失われます。"
+  },
+  "AI200-MSG-007": {
+    "question": "受信側がメッセージの完了処理をする前にPeek-Lockが期限切れになりました。どうなりますか。",
+    "optionA": "キューに戻り、配信回数は変わらない",
+    "optionB": "すぐにDLQに送られる",
+    "optionC": "キューに戻り、配信回数が増える",
+    "optionD": "キューから削除される",
+    "explanation": "ロックの期限切れは処理の放棄と同様に、再配信のためメッセージをキューに戻し、最大配信回数に対するカウントに含まれます。"
+  },
+  "AI200-MSG-008": {
+    "question": "Service Busのサブスクリプションフィルターでトピックのスループット低下が最も小さいのはどれですか。",
+    "optionA": "sys.Labelに対するSQLフィルター",
+    "optionB": "アクション付きSQLフィルター",
+    "optionC": "ユーザープロパティに対するSQLフィルター",
+    "optionD": "相関フィルター",
+    "explanation": "相関フィルターはSQLフィルターよりはるかに効率的で、サブスクリプションのスループット低下が小さくなります。"
+  },
+  "AI200-MSG-009": {
+    "question": "新しいService Busサブスクリプションがトピックに送信された全メッセージを受信します。なぜですか。",
+    "optionA": "既定の規則がtrueフィルターだから",
+    "optionB": "既定の規則が相関フィルターだから",
+    "optionC": "トピックは常に全サブスクリプションにコピーするから",
+    "optionD": "トピックのセッションがオフだから",
+    "explanation": "新しいサブスクリプションには全メッセージを選択するtrueフィルターが既定で設定されます。絞り込むにはこの規則を置き換えます。"
+  },
+  "AI200-MSG-010": {
+    "question": "Service BusのSQLフィルターはメッセージ本文の値と照合できますか。",
+    "optionA": "はい、sys.プレフィックスを使えばできる",
+    "optionB": "いいえ、プロパティのみが対象",
+    "optionC": "はい、Premiumレベルならできる",
+    "optionD": "本文がJSONのときだけできる",
+    "explanation": "SQLフィルターはメッセージのプロパティを読み取り、本文は読みません。sys.プレフィックスはsys.Labelなどのシステムプロパティ用です。"
+  },
+  "AI200-MSG-011": {
+    "question": "同一注文のメッセージを順番に処理する必要があります。各メッセージに何を設定しますか。",
+    "optionA": "同じMessageId",
+    "optionB": "同じ相関フィルター",
+    "optionC": "同じセッションID",
+    "optionD": "同じ配信回数",
+    "explanation": "Service Busが順序を保持するのは同一セッション内だけです。セッション受信側はそのセッションIDの全メッセージをロックします。"
+  },
+  "AI200-MSG-012": {
+    "question": "Service Busでセッションにも重複検出にも対応しないレベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Premium",
+    "optionC": "StandardとPremium",
+    "optionD": "Basic",
+    "explanation": "Basicはセッションにも重複検出にも対応しません。StandardとPremiumはどちらの機能もサポートします。"
+  },
+  "AI200-MSG-013": {
+    "question": "Service Busの重複検出で比較するものと既定の対象期間はどれですか。",
+    "optionA": "MessageId、10分",
+    "optionB": "MessageId、7日",
+    "optionC": "SessionId、10分",
+    "optionD": "本文のハッシュ、10分",
+    "explanation": "重複検出は既定で10分間のMessageIdを比較します。対象期間は最長7日間です。"
+  },
+  "AI200-MSG-014": {
+    "question": "Service Busで2 MBのメッセージを送る必要があります。対応できるレベルはどれですか。",
+    "optionA": "Standard",
+    "optionB": "Premium",
+    "optionC": "Basic",
+    "optionD": "バッチ処理を使うStandard",
+    "explanation": "Standardのメッセージは最大256 KBです。PremiumではAMQP経由で最大100 MBまで送れます。"
+  },
+  "AI200-MSG-015": {
+    "question": "Event Gridの配信再試行の既定の上限はどれですか。",
+    "optionA": "1,440分以内に10回",
+    "optionB": "60分以内に30回",
+    "optionC": "1,440分以内に30回",
+    "optionD": "7日以内なら回数無制限",
+    "explanation": "Event Gridは1,440分の有効期間内に最大30回再試行します。どちらかの上限に達するとイベントを破棄します。"
+  },
+  "AI200-MSG-016": {
+    "question": "Event Gridサブスクリプションで配信不能処理を使うには何を指定する必要がありますか。",
+    "optionA": "Service Busの配信不能キュー",
+    "optionB": "Event Hubs名前空間",
+    "optionC": "Log Analyticsワークスペース",
+    "optionD": "ストレージ内のBLOBコンテナー",
+    "explanation": "Event Gridの配信不能処理は既定でオフです。有効にすると未配信イベントをストレージアカウントのBLOBコンテナーに書き込みます。"
+  },
+  "AI200-MSG-017": {
+    "question": "Event Gridのエンドポイントが400 Bad Requestを返しました。Event Gridはどうしますか。",
+    "optionA": "再試行せず、設定済みなら配信不能処理を行う",
+    "optionB": "最大30回再試行する",
+    "optionC": "30秒後に1回再試行する",
+    "optionD": "サブスクリプションを削除する",
+    "explanation": "Event Gridは400または413の応答では再試行しません。配信不能処理が設定されていれば直ちにそちらへ送ります。"
+  },
+  "AI200-MSG-018": {
+    "question": "Event Gridはイベントを再試行キューに入れるまで、エンドポイントの応答をどのくらい待ちますか。",
+    "optionA": "10秒",
+    "optionB": "30秒",
+    "optionC": "60秒",
+    "optionD": "5分",
+    "explanation": "Event Gridは応答を30秒待ちます。その後は配信失敗と見なして再試行をキューに入れます。"
+  },
+  "AI200-MSG-019": {
+    "question": "WebhookエンドポイントはEvent GridのSubscriptionValidationEventにどう応答しますか。",
+    "optionA": "応答ヘッダーでvalidationCodeをそのまま返す",
+    "optionB": "validationUrlにGETを送る",
+    "optionC": "validationCodeをvalidationResponseとして返す",
+    "optionD": "空の本文でHTTP 202を返す",
+    "explanation": "エンドポイントは30秒以内にHTTP 200でvalidationCodeをvalidationResponseとして返します。validationUrlへのGETは手動検証の方法です。"
+  },
+  "AI200-MSG-020": {
+    "question": "Event GridのWebhookを手動で検証します。validationUrlへのGETはいつまでに送る必要がありますか。",
+    "optionA": "30秒以内",
+    "optionB": "24時間以内",
+    "optionC": "60分以内",
+    "optionD": "10分以内",
+    "explanation": "10分以内にvalidationUrlを呼び出さないとサブスクリプションが失敗します。"
+  },
+  "AI200-MSG-021": {
+    "question": "検証ハンドシェイクを自分のコードで処理する必要があるEvent Gridハンドラーはどれですか。",
+    "optionA": "HTTPトリガー関数",
+    "optionB": "Event Gridトリガー",
+    "optionC": "Service Busキュー",
+    "optionD": "ストレージキュー",
+    "explanation": "Event Gridトリガーは検証を自動処理します。HTTPトリガー関数は生の要求を受け取るため、自分で応答する必要があります。"
+  },
+  "AI200-MSG-022": {
+    "question": "高度なフィルターに値AとBを指定し、さらに2つ目のフィルターを追加しました。どのように組み合わせられますか。",
+    "optionA": "値はAND、フィルターはOR",
+    "optionB": "値はOR、フィルターはAND",
+    "optionC": "すべてAND",
+    "optionD": "すべてOR",
+    "explanation": "1つのフィルター内の複数の値はORで、異なる複数のフィルターはANDで結合されます。"
+  },
+  "AI200-MSG-023": {
+    "question": "アクセスキーを使ってEvent Gridのカスタムトピックに発行する方法はどれですか。",
+    "optionA": "単一のJSONオブジェクトとaeg-sas-keyヘッダー",
+    "optionB": "JSON配列とx-functions-keyヘッダー",
+    "optionC": "JSON配列とaeg-sas-keyヘッダー",
+    "optionD": "XMLバッチとAuthorizationヘッダー",
+    "explanation": "イベントはJSON配列として送信し、アクセスキーはaeg-sas-keyヘッダーに入れます。"
+  },
+  "AI200-MSG-024": {
+    "question": "150 KBのイベントをEvent Gridに発行します。何イベント分として数えられますか。",
+    "optionA": "1",
+    "optionB": "2",
+    "optionC": "150",
+    "optionD": "3",
+    "explanation": "64 KB単位で1イベントとして数えるため、150 KBは3つ分（64 + 64 + 22）です。"
+  },
+  "AI200-FUN-001": {
+    "question": "Azure Functionsの1つの関数が持てるトリガーはいくつですか。",
+    "optionA": "必ず1つ",
+    "optionB": "1つ以上",
+    "optionC": "0または1つ",
+    "optionD": "バインドごとに1つ",
+    "explanation": "各関数には必ず1つだけトリガーがあります。入力と出力のバインドは任意で、複数指定できます。"
+  },
+  "AI200-FUN-002": {
+    "question": "Python v2プログラミングモデルでトリガーとバインドはどのように宣言しますか。",
+    "optionA": "関数ごとのfunction.json",
+    "optionB": "function_app.pyのデコレーター",
+    "optionC": "host.jsonのBindingsセクション",
+    "optionD": "local.settings.jsonのエントリ",
+    "explanation": "v2モデルはfunction_app.py内の関数にデコレーターを使います。function.jsonはv1モデルで使います。"
+  },
+  "AI200-FUN-003": {
+    "question": "Python v2の関数を複数ファイルに分けるにはどうしますか。",
+    "optionA": "フォルダーごとにfunction_app.pyを1つ置く",
+    "optionB": "func.Moduleとapp.import_functionsを使う",
+    "optionC": "func.Blueprintとregister_functionsを使う",
+    "optionD": "各ファイルにfunction.jsonを含める",
+    "explanation": "別ファイルのfunc.Blueprintに関数を定義し、app.register_functionsでアプリに追加します。"
+  },
+  "AI200-FUN-004": {
+    "question": "Azure FunctionsのPython v2エンドポイントをproducts/{id}にマップしています。products/42?id=7から42を読み出す式はどれですか。",
+    "optionA": "req.params.get(\"id\")",
+    "optionB": "req.route_params.get(\"42\")",
+    "optionC": "req.params.get(\"42\")",
+    "optionD": "req.route_params.get(\"id\")",
+    "explanation": "パスのセグメントがroute_paramsのidキーに対応する値になります。キーには値ではなくプレースホルダー名を使います。"
+  },
+  "AI200-FUN-005": {
+    "question": "ローカルでは設定が有効ですが、関数アプリを発行すると設定がありません。なぜですか。",
+    "optionA": "local.settings.jsonはローカルに残るため",
+    "optionB": "Azureではhost.jsonが上書きするため",
+    "optionC": "設定の読み込みには再起動が必要なため",
+    "optionD": "FUNCTIONS_WORKER_RUNTIMEが未設定のため",
+    "explanation": "local.settings.jsonは手元のマシンに残ります。同じ値をAzureのアプリケーション設定に追加します。"
+  },
+  "AI200-FUN-006": {
+    "question": "新しいHTTPトリガー関数が既定で使用する承認レベルはどれですか。",
+    "optionA": "anonymous",
+    "optionB": "function",
+    "optionC": "admin",
+    "optionD": "system",
+    "explanation": "HTTPトリガーの既定値はfunctionで、関数キーが必要です。anonymousではキーは不要です。"
+  },
+  "AI200-FUN-007": {
+    "question": "HTTPトリガーでマスターキーが必要な承認レベルはどれですか。",
+    "optionA": "function",
+    "optionB": "anonymous",
+    "optionC": "admin",
+    "optionD": "user",
+    "explanation": "adminレベルはマスターキーのみ受け付けます。functionレベルは関数キーを受け付けます。"
+  },
+  "AI200-FUN-008": {
+    "question": "クライアントはHTTP要求に関数キーをどう含められますか。",
+    "optionA": "AuthorizationのBearerヘッダーのみ",
+    "optionB": "aeg-sas-keyヘッダーまたはkeyパラメーター",
+    "optionC": "api-keyクエリパラメーターのみ",
+    "optionD": "codeパラメーターまたはx-functions-keyヘッダー",
+    "explanation": "関数キーはクエリ文字列のcodeパラメーターまたはx-functions-keyヘッダーに入れます。"
+  },
+  "AI200-FUN-009": {
+    "question": "authLevelがfunctionの関数をローカルで実行すると、キーを送らない呼び出しも受け付けます。なぜですか。",
+    "optionA": "ローカル実行ではHTTP承認を省略するため",
+    "optionB": "functionレベルではキーが一切不要なため",
+    "optionC": "local.settings.jsonにキーがあるため",
+    "optionD": "キーがないとanonymousに切り替わるため",
+    "explanation": "ローカルで関数を実行するとauthLevelに関係なくHTTP承認が無効になります。Azureではキーが必須です。"
+  },
+  "AI200-FUN-010": {
+    "question": "すべてのHTTP関数のルート先頭から/apiを削除するにはどうしますか。",
+    "optionA": "各デコレーターのrouteを設定する",
+    "optionB": "host.jsonのroutePrefixを設定する",
+    "optionC": "local.settings.jsonに追加する",
+    "optionD": "WEBSITES_PORTを80にする",
+    "explanation": "ルートは既定で/apiから始まります。host.jsonのextensions.http.routePrefixで変更でき、空の値にすると削除されます。"
+  },
+  "AI200-FUN-011": {
+    "question": "タイムアウトが30分のプランでHTTP関数の処理に5分かかります。クライアントが受け取る応答はどれですか。",
+    "optionA": "300秒後にHTTP 200",
+    "optionB": "120秒後にHTTP 504",
+    "optionC": "230秒後にHTTP 502",
+    "optionD": "1,800秒後にHTTP 503",
+    "explanation": "関数のタイムアウトに関係なく、HTTP関数が230秒以内に応答しなければロードバランサーが502を返します。長時間の処理は非同期で実行します。"
+  },
+  "AI200-FUN-012": {
+    "question": "Flex従量課金プランで関数タイムアウトの既定値と上限はどれですか。",
+    "optionA": "既定5分、最大10分",
+    "optionB": "既定30分、最大60分",
+    "optionC": "既定10分、上限の強制なし",
+    "optionD": "既定30分、上限の強制なし",
+    "explanation": "Flex従量課金プランでは既定が30分で、上限は強制されません。5分と10分は従来の従量課金プランの値です。"
+  },
+  "AI200-FUN-013": {
+    "question": "従来の従量課金プランで関数のタイムアウトは最長どのくらいですか。",
+    "optionA": "10分",
+    "optionB": "5分",
+    "optionC": "30分",
+    "optionD": "230秒",
+    "explanation": "従来の従量課金プランでは既定が5分、最長10分です。"
+  },
+  "AI200-FUN-014": {
+    "question": "チームがWindows関数アプリのデプロイスロットを必要としています。Flex従量課金プランが適さない理由は何ですか。",
+    "optionA": "Windows専用でスロットがない",
+    "optionB": "Linux専用でスロットがない",
+    "optionC": "4,096 MBサイズでしかスロットが使えない",
+    "optionD": "スロットには常時準備完了インスタンスが必要",
+    "explanation": "Flex従量課金プランはLinuxでのみ実行され、デプロイスロットに対応していません。"
+  },
+  "AI200-FUN-015": {
+    "question": "Flex従量課金プランで推奨される既定のインスタンスメモリサイズはどれですか。",
+    "optionA": "512 MB",
+    "optionB": "4,096 MB",
+    "optionC": "2,048 MB",
+    "optionD": "1,536 MB",
+    "explanation": "Flex従量課金プランでは512、2,048、4,096 MBのインスタンスを選べ、推奨される既定値は2,048 MBです。"
+  },
+  "AI200-FUN-016": {
+    "question": "Flex従量課金プランで関数ごとではなくグループ単位でスケールするトリガーはどれですか。",
+    "optionA": "タイマー、キュー、Service Bus",
+    "optionB": "Event Hubs、Cosmos DB、Service Bus",
+    "optionC": "Service Bus、HTTP、キュー",
+    "optionD": "HTTP、BLOB（Event Grid）、Durable",
+    "explanation": "Flex従量課金プランでは関数ごとにスケールしますが、HTTP、BLOB（Event Grid）、Durableの各トリガーは例外でグループ単位でスケールします。"
+  },
+  "AI200-FUN-017": {
+    "question": "Flex従量課金プランのアプリで常時準備完了インスタンスの既定数はいくつですか。",
+    "optionA": "0",
+    "optionB": "1",
+    "optionC": "3",
+    "optionD": "10",
+    "explanation": "常時準備完了の数は既定で0なのでアプリは0までスケールできます。コールドスタートを避けるにはこの値を増やします。"
+  },
+  "AI200-FUN-018": {
+    "question": "Flex従量課金プランのアプリは最大何インスタンスまでスケールアウトできますか。",
+    "optionA": "100",
+    "optionB": "1,000",
+    "optionC": "200",
+    "optionD": "10",
+    "explanation": "Flex従量課金プランのアプリは1,000インスタンスまでスケールアウトできます。"
+  },
+  "AI200-FUN-019": {
+    "question": "関数から仮想ネットワーク内にのみ公開されているデータベースにアクセスする必要があります。対応できないプランはどれですか。",
+    "optionA": "Flex従量課金",
+    "optionB": "専用プラン",
+    "optionC": "従来の従量課金",
+    "optionD": "Elastic Premium",
+    "explanation": "従来の従量課金プランには仮想ネットワーク統合がありません。Flex従量課金プランは仮想ネットワーク統合とプライベートエンドポイントに対応します。"
+  },
+  "AI200-FUN-020": {
+    "question": "FunctionsランタイムがIDを使ってストレージアカウントに接続するためのアプリ設定はどれですか。",
+    "optionA": "AzureWebJobsStorage",
+    "optionB": "AzureWebJobsStorage:accountName",
+    "optionC": "WEBSITE_STORAGE_IDENTITY",
+    "optionD": "AzureWebJobsStorage__accountName",
+    "explanation": "AzureWebJobsStorageは接続文字列を保持します。AzureWebJobsStorage__accountNameは代わりにIDを使って接続するようランタイムに指示します。"
+  },
+  "AI200-FUN-021": {
+    "question": "Functionsのアプリ設定名でWindowsとLinuxのどちらでも使える階層区切り文字はどれですか。",
+    "optionA": "アンダースコア2個",
+    "optionB": "コロン",
+    "optionC": "ピリオド1個",
+    "optionD": "アンダースコア1個",
+    "explanation": "アンダースコア2個は両OSで使えます。コロンはWindowsでのみ使えます。"
+  },
+  "AI200-FUN-022": {
+    "question": "アプリ設定FUNCTIONS_WORKER_RUNTIMEで何を設定しますか。",
+    "optionA": "ランタイムホストのバージョン",
+    "optionB": "アプリの言語",
+    "optionC": "ストレージアカウント名",
+    "optionD": "Pythonのマイナーバージョン",
+    "explanation": "FUNCTIONS_WORKER_RUNTIMEは関数アプリが実行する1つの言語を設定します。ホストのバージョンはFUNCTIONS_EXTENSION_VERSION（~4）で設定します。"
+  },
+  "AI200-FUN-023": {
+    "question": "Flex従量課金プランでサポートされるBLOBストレージトリガーのソースはどれですか。",
+    "optionA": "ポーリングのみ",
+    "optionB": "ポーリングまたはEvent Grid",
+    "optionC": "Event Gridのみ",
+    "optionD": "キュー通知",
+    "explanation": "Flex従量課金プランのBLOBトリガーがサポートするソースはEvent Gridだけです。ポーリングは使えません。"
+  },
+  "AI200-FUN-024": {
+    "question": "バインド拡張機能を登録しなくても使えるFunctionsのバインドはどれですか。",
+    "optionA": "HTTPとBLOB",
+    "optionB": "タイマーとキュー",
+    "optionC": "Service BusとEvent Grid",
+    "optionD": "HTTPとタイマー",
+    "explanation": "HTTPとタイマー以外のすべてのバインドは対応する拡張機能の登録が必要です。"
+  },
+  "AI200-SEC-001": {
+    "question": "PythonのSecretClientに渡すvault_urlはどれですか。",
+    "optionA": "https://<name>.vault.azure.net",
+    "optionB": "https://<name>.azconfig.io",
+    "optionC": "https://vault.azure.net/<name>",
+    "optionD": "https://<name>.keyvault.windows.net",
+    "explanation": "SecretClientにはコンテナーのURL https://<vault-name>.vault.azure.net と、DefaultAzureCredentialなどの資格情報を渡します。"
+  },
+  "AI200-SEC-002": {
+    "question": "SecretClient.begin_delete_secretは何を返しますか。",
+    "optionA": "直ちに削除されたシークレット",
+    "optionB": "result()で完了を待てるポーラー",
+    "optionC": "削除は即時なので何も返さない",
+    "optionD": "シークレットの消去トークン",
+    "explanation": "begin_delete_secretは長時間実行される削除処理を開始し、ポーラーを返します。削除の完了を待つにはそのresultメソッドを呼び出します。"
+  },
+  "AI200-SEC-003": {
+    "question": "Key Vaultオブジェクトの論理削除後の既定の保持期間は何日ですか。",
+    "optionA": "7日間",
+    "optionB": "30日間",
+    "optionC": "90日間",
+    "optionD": "14日間",
+    "explanation": "削除したオブジェクトは設定した保持期間中は回復できます。既定の期間は90日間です。"
+  },
+  "AI200-SEC-004": {
+    "question": "キーコンテナーで論理削除が有効です。後から無効にできますか。",
+    "optionA": "はい、所有者ならできる",
+    "optionB": "はい、90日後にできる",
+    "optionC": "消去保護がオフの場合のみできる",
+    "optionD": "いいえ、有効なままになる",
+    "explanation": "論理削除は一度有効にすると無効にできません。"
+  },
+  "AI200-SEC-005": {
+    "question": "同名のシークレットを削除した直後で、シークレットの作成時にConflictが返されます。どう対処しますか。",
+    "optionA": "回復または消去する",
+    "optionB": "24時間待って再試行する",
+    "optionC": "新しいバージョンで作成する",
+    "optionD": "先に論理削除を無効にする",
+    "explanation": "論理削除された名前は予約されたままです。同名のシークレットを作成する前に元のシークレットを回復するか消去します。"
+  },
+  "AI200-SEC-006": {
+    "question": "キーコンテナーで消去保護が有効です。削除済みシークレットを消去できるのはいつですか。",
+    "optionA": "所有者ならすぐにできる",
+    "optionB": "保持期間が終わったとき",
+    "optionC": "24時間後",
+    "optionD": "消去保護を無効にした後",
+    "explanation": "消去保護が有効な場合、保持期間が終わるまで誰も消去できず、この設定は無効にできません。"
+  },
+  "AI200-SEC-007": {
+    "question": "Key VaultがSecretNearExpiryを発行するのはシークレットの有効期限の何日前ですか。",
+    "optionA": "7",
+    "optionB": "14",
+    "optionC": "30",
+    "optionD": "90",
+    "explanation": "Key Vaultは有効期限の30日前にSecretNearExpiryをEvent Gridへ送信します。"
+  },
+  "AI200-SEC-008": {
+    "question": "関数でKey Vaultのシークレットを期限の30日前にローテーションします。どのEvent Gridイベントをサブスクライブして起動すべきですか。",
+    "optionA": "Microsoft.KeyVault.KeyNearExpiry",
+    "optionB": "Microsoft.KeyVault.SecretExpired",
+    "optionC": "Microsoft.KeyVault.SecretNewVersionCreated",
+    "optionD": "Microsoft.KeyVault.SecretNearExpiry",
+    "explanation": "Key Vaultは有効期限の30日前にSecretNearExpiryをEvent Gridに発行します。KeyNearExpiryはシークレットではなくキーが対象です。"
+  },
+  "AI200-SEC-009": {
+    "question": "アプリはKey Vaultからシークレットを読み取るだけです。アプリのIDにどのロールを付与すべきですか。",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Administrator",
+    "optionD": "Key Vault Reader",
+    "explanation": "Key Vault Secrets Userはシークレットの値を読み取れます。Officerには読み取りだけなら不要な作成と削除の権限もあります。"
+  },
+  "AI200-SEC-010": {
+    "question": "ローテーションジョブがシークレットを作成、削除します。適切なKey Vaultロールはどれですか。",
+    "optionA": "Key Vault Secrets User",
+    "optionB": "Key Vault Secrets Officer",
+    "optionC": "Key Vault Reader",
+    "optionD": "App Configuration Data Owner",
+    "explanation": "シークレットの作成と削除にはKey Vault Secrets Officerが必要です。Secrets Userは読み取りだけができます。"
+  },
+  "AI200-SEC-011": {
+    "question": "App ConfigurationでApp:Colorとapp:colorは同じキーですか。",
+    "optionA": "はい、大文字と小文字は区別されない",
+    "optionB": "はい、ラベルが同じなら同じキーになる",
+    "optionC": "いいえ、大文字と小文字は区別される",
+    "optionD": "Pythonプロバイダーでのみ同じになる",
+    "explanation": "App Configurationのキーは大文字と小文字を区別するので、これらは異なる2つのキーです。"
+  },
+  "AI200-SEC-012": {
+    "question": "App Configurationの1つのキーと値のペアのサイズ上限はどれですか。",
+    "optionA": "値だけで10 KB",
+    "optionB": "キーと値で1 MB",
+    "optionC": "値だけで64 KB",
+    "optionD": "全要素の合計で10 KB",
+    "explanation": "各ペアはキー、値、属性の合計で10 KBまでです。"
+  },
+  "AI200-SEC-013": {
+    "question": "App Configurationでラベルのないキーだけに一致するラベルフィルターはどれですか。",
+    "optionA": "\\0",
+    "optionB": "*",
+    "optionC": "null",
+    "optionD": "default",
+    "explanation": "ラベルのないキーにはラベルフィルター\\0が一致します。*はすべてのラベルに一致します。"
+  },
+  "AI200-SEC-014": {
+    "question": "App Configurationの1つのキーに開発用と本番用の値を別々に保持するには何を使いますか。",
+    "optionA": "スナップショット",
+    "optionB": "キーのラベル",
+    "optionC": "機能フラグ",
+    "optionD": "センチネルキー",
+    "explanation": "ラベルを使うと、環境ごとなど、同じキーに複数のバージョンを作成できます。"
+  },
+  "AI200-SEC-015": {
+    "question": "Pythonプロバイダーのload()をselectsなしで呼び出します。どのキーと値が読み込まれますか。",
+    "optionA": "全キーの全ラベル",
+    "optionB": "Productionラベル付きのキー",
+    "optionC": "ラベルのないキー",
+    "optionD": "機能フラグのみ",
+    "explanation": "selectsでラベルを指定しない限り、loadはラベルのないキーと値だけを読み込みます。"
+  },
+  "AI200-SEC-016": {
+    "question": "Pythonプロバイダーで2つのセレクターが同じキーを読み込みます。どの値が優先されますか。",
+    "optionA": "先に記載されたセレクターの値",
+    "optionB": "ラベルのない値",
+    "optionC": "最後に変更された値",
+    "optionD": "後に記載されたセレクターの値",
+    "explanation": "セレクターの対象が重なる場合、最後に記載されたセレクターの値が優先されます。"
+  },
+  "AI200-SEC-017": {
+    "question": "App ConfigurationにKey Vault参照があります。シークレット値を取得するのは何ですか。",
+    "optionA": "アプリ内のプロバイダー",
+    "optionB": "App Configurationサービス自体",
+    "optionC": "アプリにプッシュするKey Vault",
+    "optionD": "変更のたびに動作するEvent Grid",
+    "explanation": "参照はアプリが解決します。プロバイダーにはkeyvault_credentialなど、Key Vault用の独自の資格情報が必要です。"
+  },
+  "AI200-SEC-018": {
+    "question": "Python用App Configurationプロバイダーの既定の最短更新間隔はどれですか。",
+    "optionA": "24時間ごと",
+    "optionB": "30秒ごと",
+    "optionC": "30分ごと",
+    "optionD": "100秒ごと",
+    "explanation": "既定の更新間隔は30秒です。100秒は起動時のタイムアウトです。"
+  },
+  "AI200-SEC-019": {
+    "question": "既定の設定で前回の更新から10秒後にrefresh()を呼び出します。どうなりますか。",
+    "optionA": "すべての設定が再読み込みされる",
+    "optionB": "センチネルキーだけ再読み込みされる",
+    "optionC": "まだ何も起きない",
+    "optionD": "プロバイダーがエラーを発生させる",
+    "explanation": "更新間隔の30秒が経過するまではrefreshを呼び出しても何も起きません。"
+  },
+  "AI200-SEC-020": {
+    "question": "refresh_onでセンチネルキーを1つ監視する目的はどれですか。",
+    "optionA": "各キーを固有のタイマーで再読み込みする",
+    "optionB": "デプロイ中にキーをロックする",
+    "optionC": "ラベルのないキーをスキップする",
+    "optionD": "そのキーが変わったときだけ全設定を再読み込みする",
+    "explanation": "センチネルキーを1つ監視すると、そのキーが変わったときだけ設定が再読み込みされるため、要求を減らせます。"
+  },
+  "AI200-SEC-021": {
+    "question": "Azure App ConfigurationのPythonプロバイダーでfeature_flag_enabled=Trueにし、フラグセレクターは指定しません。どのフラグが読み込まれますか。",
+    "optionA": "ラベルなしのフラグ",
+    "optionB": "ラベルの有無を問わず全フラグ",
+    "optionC": "Productionラベル付きのフラグのみ",
+    "optionD": "有効な状態のフラグのみ",
+    "explanation": "機能フラグを有効にすると既定ではラベルなしのフラグが読み込まれます。特定のラベルを指定するにはfeature_flag_selectorsを使います。"
+  },
+  "AI200-SEC-022": {
+    "question": "誤ったApp Configurationの変更がリリースされました。スナップショットを使ってロールバックするにはどうしますか。",
+    "optionA": "現在のスナップショットを直接編集する",
+    "optionB": "直近の正常なスナップショットを再デプロイする",
+    "optionC": "最新のラベルを削除する",
+    "optionD": "論理削除されたキーを回復する",
+    "explanation": "スナップショットは変更できないため、アプリの参照先を最後に正常と確認できたスナップショットに戻してロールバックします。"
+  },
+  "AI200-SEC-023": {
+    "question": "Python用App Configurationプロバイダーで起動時の読み込みに許される既定の時間はどれですか。",
+    "optionA": "30秒",
+    "optionB": "10秒",
+    "optionC": "100秒",
+    "optionD": "300秒",
+    "explanation": "startup_timeoutの既定値は100秒です。30秒は更新間隔です。"
+  },
+  "AI200-SEC-024": {
+    "question": "Azure App ConfigurationのキーはMyApp:Db:Hostです。PythonでDb:Hostとして読み取るためのtrim_prefixes設定はどれですか。",
+    "optionA": "[\"MyApp:*\"]",
+    "optionB": "[\"MyApp\"]",
+    "optionC": "[\"MyApp:Db:\"]",
+    "optionD": "[\"MyApp:\"]",
+    "explanation": "プロバイダーは末尾のコロンを含め、指定したプレフィックスを取り除き、キーの残りを保持します。"
+  },
+  "AI200-MON-001": {
+    "question": "azure-monitor-opentelemetryをインストールした後、PythonアプリのテレメトリをApplication Insightsに送るにはどの関数を使いますか。",
+    "optionA": "configure_azure_monitor",
+    "optionB": "setup_application_insights",
+    "optionC": "start_azure_exporter",
+    "optionD": "enable_azure_tracing",
+    "explanation": "azure-monitor-opentelemetryディストリビューションは起動時にconfigure_azure_monitorを1回呼び出して設定します。"
+  },
+  "AI200-MON-002": {
+    "question": "configure_azure_monitor()に引数を渡さない場合、Azure MonitorのPythonエクスポーターの送信先を指定する環境変数はどれですか。",
+    "optionA": "APPINSIGHTS_CONNECTION_STRING",
+    "optionB": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+    "optionC": "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "optionD": "APPLICATIONINSIGHTS_INSTRUMENTATIONKEY",
+    "explanation": "Pythonディストリビューションは呼び出しでconnection_stringが省略されるとAPPLICATIONINSIGHTS_CONNECTION_STRINGを使います。"
+  },
+  "AI200-MON-003": {
+    "question": "Application Insightsのクラウドロール名を構成するリソース属性はどれですか。",
+    "optionA": "service.instance.idのみ",
+    "optionB": "service.nameとservice.version",
+    "optionC": "service.namespaceとservice.name",
+    "optionD": "service.nameとservice.instance.id",
+    "explanation": "クラウドロール名はservice.namespaceとservice.nameから決まります。service.instance.idはロールインスタンスを設定します。"
+  },
+  "AI200-MON-004": {
+    "question": "OTEL_SERVICE_NAMEはapiで、OTEL_RESOURCE_ATTRIBUTESにはservice.name=webが設定されています。どの名前が使われますか。",
+    "optionA": "web",
+    "optionB": "web.api",
+    "optionC": "api.web",
+    "optionD": "api",
+    "explanation": "OTEL_SERVICE_NAMEはOTEL_RESOURCE_ATTRIBUTES内で設定したservice.nameより優先されます。"
+  },
+  "AI200-MON-005": {
+    "question": "サンプリング設定を上書きしない場合、Pythonのazure-monitor-opentelemetryディストリビューションの既定のトレースサンプラーはどれですか。",
+    "optionA": "レート制限方式で毎秒5トレース",
+    "optionB": "固定比率方式で50%",
+    "optionC": "固定比率方式で10%",
+    "optionD": "常にオフ",
+    "explanation": "既定は毎秒5.0トレースのレート制限サンプラーです。固定比率サンプラーを明示的に選択した場合は0から1のsampling_ratioを使います。"
+  },
+  "AI200-MON-006": {
+    "question": "configure_azure_monitorで1秒あたりにサンプリングするトレース数の上限を明示的に設定するオプションはどれですか。",
+    "optionA": "sampling_ratio",
+    "optionB": "traces_per_second",
+    "optionC": "OTEL_SERVICE_NAME",
+    "optionD": "logger_name",
+    "explanation": "traces_per_secondはレート上限を指定してレート制限サンプラーを選択します。sampling_ratioを使うと固定比率になります。"
+  },
+  "AI200-MON-007": {
+    "question": "KQLのフィルターで大文字と小文字を区別して値Errorに完全一致させます。最も高速な演算子はどれですか。",
+    "optionA": "=~",
+    "optionB": "in~",
+    "optionC": "==",
+    "optionD": "contains",
+    "explanation": "同じ処理ができる演算子なら大文字と小文字を区別する方が高速です。==は大文字と小文字を区別する等価比較です。=~とin~は区別せず、containsは任意の部分文字列に一致します。"
+  },
+  "AI200-MON-008": {
+    "question": "トレースのサンプリング比率を0.1に設定しました。アプリのカスタムメトリックはどうなりますか。",
+    "optionA": "10%が送信される",
+    "optionB": "トレースと一緒にサンプリングされる",
+    "optionC": "何も送信されない",
+    "optionD": "サンプリングされずすべて送信される",
+    "explanation": "Azure Monitorのサンプリング対象はトレースのみです。メトリックはサンプリングされません。"
+  },
+  "AI200-MON-009": {
+    "question": "アプリのネットワーク接続が6時間途切れました。テレメトリはどうなりますか。",
+    "optionA": "キャッシュされ、最長48時間再試行される",
+    "optionB": "送信失敗時にすぐ破棄される",
+    "optionC": "最長1時間再試行される",
+    "optionD": "再起動までメモリに保持される",
+    "explanation": "Azure Monitorエクスポーターはオフライン中のテレメトリをキャッシュし、最長48時間再試行します。"
+  },
+  "AI200-MON-010": {
+    "question": "外向きのHTTP呼び出しがCLIENTスパンとして記録されました。Application Insightsのどこに表示されますか。",
+    "optionA": "Requests",
+    "optionB": "Dependencies",
+    "optionC": "Traces",
+    "optionD": "Exceptions",
+    "explanation": "クライアント、プロデューサー、内部の各スパンは依存関係（Dependencies）になります。サーバーとコンシューマーのスパンは要求（Requests）になります。"
+  },
+  "AI200-MON-011": {
+    "question": "スパンにカスタム属性を追加しました。Application Insightsでそれらを保持するフィールドはどれですか。",
+    "optionA": "customMetrics",
+    "optionB": "operation_Name",
+    "optionC": "customDimensions",
+    "optionD": "cloud_RoleName",
+    "explanation": "スパン属性はApplication InsightsのテーブルのcustomDimensionsフィールドにエクスポートされます。"
+  },
+  "AI200-MON-012": {
+    "question": "Azure SDK自体のログがテレメトリに含まれています。これを防ぐために何を設定しますか。",
+    "optionA": "sampling_ratio",
+    "optionB": "instrumentation_options",
+    "optionC": "OTEL_LOG_LEVEL",
+    "optionD": "logger_name",
+    "explanation": "logger_nameにアプリのロガーを指定すると、アプリのログだけが収集され、SDK自体のログは除外されます。"
+  },
+  "AI200-MON-013": {
+    "question": "Azure MonitorのPythonディストリビューションでDjangoを有効なままFlaskのトレースを無効にするinstrumentation_optionsの値はどれですか。",
+    "optionA": "{\"flask\": {\"enabled\": False}}",
+    "optionB": "{\"flask\": False}",
+    "optionC": "{\"disabled\": [\"flask\"]}",
+    "optionD": "{\"enabled\": {\"flask\": False}}",
+    "explanation": "このオプションにはライブラリ名をキーとする入れ子の辞書を渡します。flaskエントリ内のenabledをFalseにします。Djangoは既定で有効なままです。"
+  },
+  "AI200-MON-014": {
+    "question": "Azure MonitorはOpenTelemetryヒストグラムの最小値、最大値、平均値を報告します。残り2つの集計はどれですか。",
+    "optionA": "合計と中央値",
+    "optionB": "合計と件数",
+    "optionC": "件数と分散",
+    "optionD": "中央値と分散",
+    "explanation": "Azure Monitorはヒストグラムを5つの集計値にまとめます。最小値、最大値、平均値に加えて合計と件数があります。"
+  },
+  "AI200-MON-015": {
+    "question": "ワークスペースベースのApplication Insightsで依存関係の呼び出しを保持するテーブルはどれですか。",
+    "optionA": "dependencies",
+    "optionB": "AppRequests",
+    "optionC": "AppDependencies",
+    "optionD": "AppTraces",
+    "explanation": "ワークスペースのテーブル名はAppRequests、AppDependencies、AppTraces、AppExceptionsです。dependenciesは従来の名前です。"
+  },
+  "AI200-MON-016": {
+    "question": "ワークスペースベースのテーブルで従来のtimestamp列に代わる列はどれですか。",
+    "optionA": "Timestamp",
+    "optionB": "EventTime",
+    "optionC": "DurationMs",
+    "optionD": "TimeGenerated",
+    "explanation": "timestampはTimeGenerated、operation_IdはOperationId、durationはDurationMsになります。"
+  },
+  "AI200-MON-017": {
+    "question": "requestsで始まる従来のクエリがLog Analyticsワークスペースで失敗します。どう修正しますか。",
+    "optionA": "AppRequestsテーブルを使う",
+    "optionB": "テーブル名をRequestsと書く",
+    "optionC": "itemTypeに対するwhereを追加する",
+    "optionD": "union *で包む",
+    "explanation": "KQLのテーブル名と列名は大文字と小文字を区別します。ワークスペースではテーブル名が変わるため、requestsはAppRequestsになります。"
+  },
+  "AI200-MON-018": {
+    "question": "KQLで大文字と小文字を区別しない等価比較の演算子はどれですか。",
+    "optionA": "==",
+    "optionB": "=~",
+    "optionC": "!~",
+    "optionD": "has",
+    "explanation": "==は大文字と小文字を区別して等価比較し、=~は区別しません。"
+  },
+  "AI200-MON-019": {
+    "question": "インデックスにある用語全体に一致し、高速に動作するKQL文字列演算子はどれですか。",
+    "optionA": "contains",
+    "optionB": "matches regex",
+    "optionC": "has",
+    "optionD": "endswith",
+    "explanation": "hasはインデックスの用語全体に一致します。containsは任意の部分文字列に一致し、より低速です。"
+  },
+  "AI200-MON-020": {
+    "question": "KQLがインデックスを作成する用語は最低何文字ですか。",
+    "optionA": "2",
+    "optionB": "4",
+    "optionC": "5",
+    "optionD": "3",
+    "explanation": "KQLは3文字以上の用語をインデックスに登録します。短い用語やcontainsによる検索では列をスキャンします。"
+  },
+  "AI200-MON-021": {
+    "question": "5分ごとのバケットに分けて行数を数えるKQLはどれですか。",
+    "optionA": "summarize count() by bin(TimeGenerated, 5m)",
+    "optionB": "summarize count() by TimeGenerated",
+    "optionC": "extend count() by bin(TimeGenerated, 5m)",
+    "optionD": "project count(), bin(TimeGenerated, 5m)",
+    "explanation": "summarizeにby bin(TimeGenerated, 5m)を指定すると行を5分単位のバケットにまとめ、各バケットの行数を数えられます。"
+  },
+  "AI200-MON-022": {
+    "question": "他の列を残したまま計算列を追加するKQL演算子はどれですか。",
+    "optionA": "project",
+    "optionB": "extend",
+    "optionC": "summarize",
+    "optionD": "where",
+    "explanation": "extendは計算列を追加します。projectは列挙した列だけを残します。"
+  },
+  "AI200-MON-023": {
+    "question": "AppRequestsで処理時間が長い順に10行を取得するKQLパイプラインはどれですか。",
+    "optionA": "top 10 by DurationMs asc",
+    "optionB": "take 10 | sort by DurationMs desc",
+    "optionC": "top 10 by DurationMs",
+    "optionD": "sort by DurationMs asc | take 10",
+    "explanation": "DurationMsは要求の所要時間です。top演算子は既定で降順です。並べ替えの前に10行を取ると最も遅い要求が抜ける場合があります。"
+  },
+  "AI200-MON-024": {
+    "question": "AppRequestsテーブルで失敗した要求を返すKQLフィルターはどれですか。",
+    "optionA": "where success == 'False'",
+    "optionB": "where Success == 'False'",
+    "optionC": "where success == false",
+    "optionD": "where Success == false",
+    "explanation": "ワークスペースのテーブルではSuccessは大文字のSで始まるブール型です。従来のsuccess列には文字列が入っていました。"
+  }
+}

@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/praxis-teaching-reading-elementary-practice-test";
 
-const title = "Free Praxis 5205 Practice Test 2026 - Teaching Reading: Elementary";
+const title = "Free Praxis 5205 Practice Test 2027 - Teaching Reading: Elementary";
 const metaDescription =
   "Practice the selected-response portion of Praxis Teaching Reading: Elementary (5205) with 200 original questions and explanations. Free to start.";
 const description =
@@ -153,7 +153,7 @@ export default function Praxis5205LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Praxis 5205 Practice Test 2026
+            Free Praxis 5205 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/praxis-teaching-reading-elementary/dashboard"

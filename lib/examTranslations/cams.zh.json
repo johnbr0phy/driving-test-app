@@ -1,0 +1,46 @@
+{
+  "landingPath": "/zh/moni-kaoshi/cams",
+  "name": "CAMS 简体中文模拟考试",
+  "shortName": "CAMS",
+  "examLabel": "CAMS 考试",
+  "fullName": "ACAMS 国际公认反洗钱师（CAMS）",
+  "trainingSets": {
+    "1": {
+      "name": "金融犯罪风险与手法",
+      "weightLabel": "每套 50 题中占 13 题"
+    },
+    "2": {
+      "name": "国际框架与监管规定",
+      "weightLabel": "每套 50 题中占 12 题"
+    },
+    "3": {
+      "name": "建立合规计划",
+      "weightLabel": "每套 50 题中占 13 题"
+    },
+    "4": {
+      "name": "筛查、监测与技术",
+      "weightLabel": "每套 50 题中占 12 题"
+    }
+  },
+  "categoryLabels": {
+    "camsRisks": "金融犯罪风险与手法",
+    "camsFrameworks": "全球反金融犯罪框架与监管规定",
+    "camsProgram": "建立反金融犯罪合规计划",
+    "camsTools": "工具与技术"
+  },
+  "copy": {
+    "guestPrompt": "以保存 CAMS 练习进度并跟踪每道错题",
+    "trainingHeading": "按领域练习",
+    "trainingSub": "四组练习对应 CAMS 的四个领域，涵盖洗钱手法、FATF 标准、合规计划的制定以及筛查和监测工具。错题会重复出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题，涵盖四个领域，备考参考线为 70%",
+    "heroSubs": [
+      "四组分领域练习，四套模拟试卷。先从“金融犯罪风险与手法”开始。",
+      "掌握各领域的内容后，做一套模拟试卷。",
+      "继续练习。每套模拟试卷都会考查这四个领域。",
+      "复习错题，再重做未达到参考线的试卷。",
+      "全部完成！祝你顺利通过 CAMS 考试。"
+    ],
+    "sourceLine": "Tigertest 原创试题依据 ACAMS 资料列出的四个 CAMS 领域、FATF 建议（2025 年 10 月版）、沃尔夫斯堡集团指引、FATF 与埃格蒙特集团及美国财政部的类型分析报告和美国《银行保密法》相关规定编写。各国规定有所不同。"
+  },
+  "locale": "zh-Hans"
+}

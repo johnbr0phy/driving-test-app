@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cfe-practice-test";
 
-const title = "Free CFE Practice Test 2026 - Certified Fraud Examiner Exam Prep";
+const title = "Free CFE Practice Test 2027 - Certified Fraud Examiner Exam Prep";
 const metaDescription =
   "CFE Exam practice: 200 original questions on fraud schemes, investigations, legal issues, fraud prevention and ethics, weighted like the ACFE outline. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CFE practice test, CFE exam questions, certified fraud examiner practice exam, ACFE CFE exam prep, fraud examiner exam 2026, CFE exam practice questions, fraud schemes and financial crimes, fraud prevention and deterrence",
+    "CFE practice test, CFE exam questions, certified fraud examiner practice exam, ACFE CFE exam prep, fraud examiner exam 2027, CFE exam practice questions, fraud schemes and financial crimes, fraud prevention and deterrence",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -142,7 +142,7 @@ export default function CfeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CFE Practice Test 2026
+            Free CFE Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cfe/dashboard"

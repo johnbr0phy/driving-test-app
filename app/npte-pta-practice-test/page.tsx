@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "NPTE-PTA Practice Test 2026 - Free PTA Board Exam Questions";
+const title = "NPTE-PTA Practice Test 2027 - Free PTA Board Exam Questions";
 const metaDescription =
   "Free NPTE-PTA practice test: 200 original physical therapist assistant board questions on the FSBPT content outline, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "npte pta practice test, npte-pta practice exam, pta board exam practice, physical therapist assistant exam questions, npte pta 2026, fsbpt pta exam, pta licensure exam practice, npte pta review questions",
+    "npte pta practice test, npte-pta practice exam, pta board exam practice, physical therapist assistant exam questions, npte pta 2027, fsbpt pta exam, pta licensure exam practice, npte pta review questions",
   alternates: {
     canonical: `${siteUrl}/npte-pta-practice-test`,
   },
@@ -73,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free NPTE-PTA Practice Test",
+      name: "Tigertest - Free NPTE-PTA Practice Test 2027",
       description,
       url: `${siteUrl}/npte-pta-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -123,7 +123,7 @@ export default function NptePtaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NPTE-PTA Practice Test 2026
+            Free NPTE-PTA Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/npte-pta/dashboard"

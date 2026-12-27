@@ -68,7 +68,8 @@ export function useQuestionBank(route?: ExamAppRoute, mode: "required" | "preloa
       load<ExamBankPayload>(request, res => installExamBank(v1.id, res.bank, res.fullAccess)).catch(fail);
     } else if (v2) {
       load<QuestionBank>(request, res => {
-        localized = localizeV2(v2, res.bank.spanishCopy);
+        const target = res.bank.localizedCopy;
+        localized = localizeV2(v2, target?.copy ?? res.bank.spanishCopy, target?.language);
         return installV2Bank(localized, res.bank, res.fullAccess);
       }).catch(fail);
     }

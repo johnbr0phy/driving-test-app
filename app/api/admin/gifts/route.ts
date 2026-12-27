@@ -1,3 +1,4 @@
+import { reportPayments } from "@/lib/server/paymentReports";
 import { NextRequest, NextResponse } from 'next/server';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { requireAdmin } from '@/lib/server/adminAuth';
@@ -15,7 +16,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: 'gifts-4',
+      key: 'gifts-4-usd',
       ttlMs: 2 * 60_000,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
@@ -28,7 +29,7 @@ export async function GET(request: NextRequest) {
           db.doc(GIFT_VISITS_DOC).get(),
         ]);
         const gifts = giftSnap.docs.map((d) => ({ id: d.id, ...d.data() }) as GiftAdminRecord);
-        const payments = paymentSnap.docs.map((d) => d.data() as GiftAdminPayment);
+        const payments = await reportPayments(paymentSnap.docs) as GiftAdminPayment[];
         return summarizeGifts(gifts, payments, internal, Date.now(), (visitsSnap.data() ?? {}) as GiftVisitsDoc);
       },
     });

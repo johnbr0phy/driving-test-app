@@ -1,0 +1,1602 @@
+{
+  "SC300-USR-001": {
+    "question": "支持人员只需为一家分支机构的员工重置密码。应将其角色的作用域设在哪里？",
+    "optionA": "管理单元",
+    "optionB": "命名位置",
+    "optionC": "访问包",
+    "optionD": "管理组",
+    "explanation": "应将角色的作用域限定在包含该分支机构用户的管理单元内。若在整个租户范围内分配角色，权限就会超出这批用户。"
+  },
+  "SC300-USR-002": {
+    "question": "一个管理单元中只有一个组，没有单独添加用户。管理员凭借该单元内的权限可以为谁重置密码？",
+    "optionA": "组的直接成员",
+    "optionB": "不能为任何组成员重置",
+    "optionC": "嵌套组的成员",
+    "optionD": "组所有者",
+    "explanation": "添加组只会委派对组本身的管理权限。重置密码要求相应用户本人在管理作用域内。"
+  },
+  "SC300-USR-003": {
+    "question": "区域管理员在 Entra 中能看到其他分支机构。哪项操作不受管理单元作用域的限制？",
+    "optionA": "通过委派权限重置密码",
+    "optionB": "通过委派权限管理组",
+    "optionC": "按默认权限浏览目录",
+    "optionD": "在指定范围内更改帐户",
+    "explanation": "管理单元对管理权限的范围加以限制，用户仍可按常规权限浏览目录。"
+  },
+  "SC300-USR-004": {
+    "question": "团队希望按地区委派管理权限。以下哪种对象可以加入管理单元？",
+    "optionA": "服务主体",
+    "optionB": "应用注册",
+    "optionC": "命名位置",
+    "optionD": "公司设备",
+    "explanation": "管理单元可以包含用户、组和设备。"
+  },
+  "SC300-USR-005": {
+    "question": "现有安全组不符合 Entra 角色分配条件。管理员应如何通过组分配这些角色？",
+    "optionA": "新建可分配角色的组",
+    "optionB": "改用 Microsoft 365 组成员身份",
+    "optionC": "更改现有组的标志",
+    "optionD": "在 PIM 中添加具有资格的所有者",
+    "explanation": "现有组无法转换。应创建新组，并在创建时启用 isAssignableToRole。"
+  },
+  "SC300-USR-006": {
+    "question": "新组将拥有 Entra 目录角色。应使用哪种成员身份类型？",
+    "optionA": "动态用户",
+    "optionB": "已分配",
+    "optionC": "动态设备",
+    "optionD": "使用 memberOf 的动态用户",
+    "explanation": "采用“已分配”成员身份，可避免动态规则自动授予目录角色。"
+  },
+  "SC300-USR-007": {
+    "question": "自动化程序负责管理可分配角色的组的成员身份。需要哪项 Graph 权限？",
+    "optionA": "Group.ReadWrite.All",
+    "optionB": "Directory.ReadWrite.All",
+    "optionC": "RoleManagement.ReadWrite.Directory",
+    "optionD": "GroupMember.ReadWrite.All",
+    "explanation": "Graph 要求具有 RoleManagement.ReadWrite.Directory 权限才能更改这些特权组。仅有 Group.ReadWrite.All 不够。"
+  },
+  "SC300-USR-008": {
+    "question": "要将两名分析师加入可分配角色的组，应采用哪种做法？",
+    "optionA": "嵌套他们所属的安全组",
+    "optionB": "嵌套他们所属的 Microsoft 365 组",
+    "optionC": "创建部门规则",
+    "optionD": "直接添加这两名用户",
+    "explanation": "可分配角色的组不能将其他组作为成员。"
+  },
+  "SC300-USR-009": {
+    "question": "技术人员要创建能获分配 Entra 角色的组，至少需要哪个目录角色？",
+    "optionA": "特权角色管理员",
+    "optionB": "组管理员",
+    "optionC": "特权身份验证管理员",
+    "optionD": "标识治理管理员",
+    "explanation": "创建可分配角色的组至少需要“特权角色管理员”角色。"
+  },
+  "SC300-USR-010": {
+    "question": "管理员正在验证新的根域。可任选以下哪一组中的一种 DNS 记录来完成验证？",
+    "optionA": "A 记录或 AAAA 记录",
+    "optionB": "TXT 记录或 MX 记录",
+    "optionC": "CNAME 记录或 SRV 记录",
+    "optionD": "PTR 记录或 NS 记录",
+    "explanation": "每个新根域都需要自己的 DNS TXT 或 MX 记录才能完成验证。"
+  },
+  "SC300-USR-011": {
+    "question": "某地区的管理单元只包含销售组。怎样才能让管理员在该单元内管理销售人员的个人帐户？",
+    "optionA": "再指定一名组所有者",
+    "optionB": "将该组嵌套在 Sales 组下",
+    "optionC": "逐一添加相关用户",
+    "optionD": "将销售组改为动态组",
+    "explanation": "组在作用域内时，管理权限仅涵盖组本身。要分别管理其中的用户，还需将这些用户添加到管理单元。"
+  },
+  "SC300-USR-012": {
+    "question": "某组已启用 isAssignableToRole。所有者在分配角色之前尝试清除此标志，会发生什么？",
+    "optionA": "Entra 会清除该标志",
+    "optionB": "同步后更改生效",
+    "optionC": "首次分配时清除标志",
+    "optionD": "Entra 会拒绝更改",
+    "explanation": "组一经创建，决定其能否获分配角色的标志就不能再更改。"
+  },
+  "SC300-USR-013": {
+    "question": "技术人员需要创建动态组来归集公司的笔记本电脑。应选择哪种组类型？",
+    "optionA": "安全组",
+    "optionB": "Microsoft 365 组",
+    "optionC": "通讯组列表",
+    "optionD": "邮件联系人列表",
+    "explanation": "动态设备成员身份要求使用安全组。Microsoft 365 组不支持这种成员身份。"
+  },
+  "SC300-USR-014": {
+    "question": "人力资源部要求经理按规则将员工和笔记本电脑分组。哪种方案可行？",
+    "optionA": "在同一安全组中使用不同子句",
+    "optionB": "分别创建用户组和设备组",
+    "optionC": "用一条用户规则涵盖两类对象",
+    "optionD": "用一条设备规则涵盖两类对象",
+    "explanation": "同一条动态规则不能同时包含用户和设备。"
+  },
+  "SC300-USR-015": {
+    "question": "人力资源部将一名员工调离财务部。Entra 重新评估财务部的部门规则时会发生什么？",
+    "optionA": "所有权转移",
+    "optionB": "成员身份改为“已分配”",
+    "optionC": "Entra 将该员工移出组",
+    "optionD": "访问权限等待所有者审核",
+    "explanation": "当成员不再符合动态组的规则时，Entra 会将其移出组。"
+  },
+  "SC300-USR-016": {
+    "question": "一台笔记本电脑仅加入了 Microsoft Entra。员工用哪种身份登录 Windows？",
+    "optionA": "个人 Microsoft 帐户",
+    "optionB": "设备注册证书",
+    "optionC": "托管服务帐户",
+    "optionD": "组织帐户",
+    "explanation": "加入 Entra 后，设备登录与工作帐户关联。若仅向 Entra 注册设备，则可以保留个人登录方式。"
+  },
+  "SC300-USR-017": {
+    "question": "IT 部门要为员工的设备添加工作场所标识，同时保留本地 Windows 登录方式。哪种状态符合要求？",
+    "optionA": "已注册到 Entra",
+    "optionB": "已加入 Entra",
+    "optionC": "已混合加入",
+    "optionD": "已加入 AD 域",
+    "explanation": "将设备注册到 Entra 后，用户仍可用个人身份登录设备，无需使用组织帐户。"
+  },
+  "SC300-USR-018": {
+    "question": "安装过程中无法将一台 Windows 11 电脑加入 Entra。哪个版本可以解释这个问题？",
+    "optionA": "专业版",
+    "optionB": "家庭版",
+    "optionC": "教育版",
+    "optionD": "企业版",
+    "explanation": "Windows 家庭版不支持加入 Microsoft Entra。"
+  },
+  "SC300-USR-019": {
+    "question": "设计人员需要为薪资新增属性，无需为其设置具体值。应使用哪个角色？",
+    "optionA": "属性分配管理员",
+    "optionB": "属性日志管理员",
+    "optionC": "属性定义管理员",
+    "optionD": "属性定义读取者",
+    "explanation": "属性定义管理员负责管理可用的属性集和字段。为属性设置实际值需要另一项权限。"
+  },
+  "SC300-USR-020": {
+    "question": "技术人员要在服务主体上设置某个项目属性的值。哪个角色允许这样做？",
+    "optionA": "属性定义管理员",
+    "optionB": "属性分配读取者",
+    "optionC": "云应用程序管理员",
+    "optionD": "属性分配管理员",
+    "explanation": "属性分配管理员能更新服务主体和用户的属性值。定义属性字段则是另一项工作。"
+  },
+  "SC300-USR-021": {
+    "question": "某用户仅担任全局管理员。默认情况下，该管理员对自定义安全属性有什么权限？",
+    "optionA": "没有权限",
+    "optionB": "读取属性值",
+    "optionC": "编辑属性定义",
+    "optionD": "分配属性值",
+    "explanation": "全局管理员对这些字段没有隐含的读写权限。访问权限由专门的角色控制。"
+  },
+  "SC300-USR-022": {
+    "question": "新员工尚未设置使用位置。基于组分配许可证时会采用哪个位置？",
+    "optionA": "经理所在的国家或地区",
+    "optionB": "租户所在的位置",
+    "optionC": "登录位置",
+    "optionD": "账单联系人的地址",
+    "explanation": "如果用户未设置使用位置，基于组的许可证分配会使用租户的位置。"
+  },
+  "SC300-USR-023": {
+    "question": "一个动态组用于跟踪部门员工。为何无法在规则中再加入设备条件？",
+    "optionA": "引用了空组",
+    "optionB": "需要邮件别名",
+    "optionC": "混用了不同的对象类型",
+    "optionD": "针对的是已注册的设备",
+    "explanation": "一条规则只能评估用户或设备中的一种对象，不支持再加入另一种对象类型。"
+  },
+  "SC300-USR-024": {
+    "question": "分析师需要更新员工某项已有的自定义安全属性值。哪个角色授予这项权限？",
+    "optionA": "属性定义读取者",
+    "optionB": "属性日志管理员",
+    "optionC": "属性定义管理员",
+    "optionD": "属性分配管理员",
+    "explanation": "更新用户的属性值属于属性分配操作。定义属性需要另一项权限。"
+  },
+  "SC300-USR-025": {
+    "question": "Contoso 要限制员工访问 Fabrikam 的应用。Contoso 应使用哪项设置？",
+    "optionA": "出站访问",
+    "optionB": "入站访问",
+    "optionC": "入站信任",
+    "optionD": "来宾邀请限制",
+    "explanation": "员工离开其所属目录去使用合作伙伴的资源，因此 Contoso 应控制出站访问。"
+  },
+  "SC300-USR-026": {
+    "question": "一所大学为合作院校的教师托管应用。校方应在哪里限制哪些合作院校用户可以访问该应用？",
+    "optionA": "出站访问",
+    "optionB": "入站访问",
+    "optionC": "同意工作流",
+    "optionD": "域联合",
+    "explanation": "大学是资源所有者，通过入站设置控制来自其他目录的访问。"
+  },
+  "SC300-USR-027": {
+    "question": "合作伙伴的用户已在所属租户完成多重身份验证 (MFA)。资源租户的哪项设置能让条件访问认可这一结果？",
+    "optionA": "出站应用程序范围",
+    "optionB": "自动兑换",
+    "optionC": "入站信任设置",
+    "optionD": "外部协作默认设置",
+    "explanation": "通过入站信任，条件访问可以接受合作伙伴的 MFA 声明或设备声明。"
+  },
+  "SC300-USR-028": {
+    "question": "Contoso 要与客户建立 B2B 直接连接。双方租户必须具备什么条件？",
+    "optionA": "单向联合",
+    "optionB": "合并目录",
+    "optionC": "共享域所有权",
+    "optionD": "相互信任",
+    "explanation": "建立直接连接需要双方相互信任。单向协议无法满足这一要求。"
+  },
+  "SC300-USR-029": {
+    "question": "源租户已为出站访问启用自动兑换，但 B2B 邀请仍提示用户同意。还需要启用哪一项？",
+    "optionA": "目标租户的入站自动兑换",
+    "optionB": "源租户的入站自动兑换",
+    "optionC": "目标租户的出站自动兑换",
+    "optionD": "源租户的设备信任",
+    "explanation": "只有所属租户的出站访问和资源租户的入站访问均启用自动兑换，才能跳过 B2B 邀请和同意提示。"
+  },
+  "SC300-USR-030": {
+    "question": "公司合并后，一个目录中的人员变动需要反映到另一个目录中的来宾帐户上。应使用哪项功能？",
+    "optionA": "跨租户访问设置",
+    "optionB": "跨租户同步",
+    "optionC": "权利管理",
+    "optionD": "外部协作设置",
+    "explanation": "跨租户同步可以管理 B2B 帐户的整个生命周期，包括删除帐户。"
+  },
+  "SC300-USR-031": {
+    "question": "源租户包含员工和外部来宾。跨租户同步可以将哪些人作为用户推送到目标租户？",
+    "optionA": "外部来宾",
+    "optionB": "两类人员都可以",
+    "optionC": "内部成员",
+    "optionD": "仅来宾的发起人",
+    "explanation": "源租户可以推送自己的内部成员。在该目录中已经属于外部用户的帐户不在同步范围内。"
+  },
+  "SC300-USR-032": {
+    "question": "人力资源部需要更改跨租户同步的属性映射。管理员应在哪里编辑？",
+    "optionA": "目标租户",
+    "optionB": "资源应用的清单",
+    "optionC": "接收方的目录清单",
+    "optionD": "源租户",
+    "explanation": "源租户负责控制同步范围和属性映射。"
+  },
+  "SC300-USR-033": {
+    "question": "来宾没有其他可用的标识提供者。Entra 可以发送什么作为备用验证方式？",
+    "optionA": "电子邮件一次性密码",
+    "optionB": "临时访问密码",
+    "optionC": "仅发送邀请兑换链接",
+    "optionD": "密码哈希同步",
+    "explanation": "没有其他可用的标识提供者时，B2B 来宾可以使用电子邮件一次性密码进行身份验证。"
+  },
+  "SC300-USR-034": {
+    "question": "来宾使用电子邮件一次性密码登录。应通过哪项条件访问授予控制要求使用第二个验证因素？",
+    "optionA": "要求无密码身份验证强度",
+    "optionB": "要求多重身份验证",
+    "optionC": "要求抗钓鱼身份验证强度",
+    "optionD": "要求自定义身份验证强度",
+    "explanation": "对于使用电子邮件一次性密码的来宾，应采用“要求多重身份验证”控制，不能用身份验证强度策略来强制执行 MFA。"
+  },
+  "SC300-USR-035": {
+    "question": "客户的受管笔记本电脑被重复检查合规性。哪项设置可让接收方接受设备所属租户出具的声明？",
+    "optionA": "出站资源范围",
+    "optionB": "邀请兑换规则",
+    "optionC": "入站信任",
+    "optionD": "联合域设置",
+    "explanation": "通过入站信任，接收租户可以接受合作伙伴提供的合规设备声明。"
+  },
+  "SC300-USR-036": {
+    "question": "Fabrikam 接收从 Contoso 同步过来的用户。由谁决定哪些员工在同步范围内？",
+    "optionA": "Fabrikam 的目录所有者",
+    "optionB": "Fabrikam 的同步管理员",
+    "optionC": "Contoso 的目录所有者",
+    "optionD": "Contoso 的同步管理员",
+    "explanation": "发送方租户决定其跨租户同步作业要推送哪些用户。"
+  },
+  "SC300-USR-037": {
+    "question": "某个联合域打算先试点，再将所有人迁移到云身份验证。哪项功能适用？",
+    "optionA": "分阶段推出",
+    "optionB": "范围筛选",
+    "optionC": "无缝单一登录",
+    "optionD": "刷新联合元数据",
+    "explanation": "分阶段推出可以让选定用户改用云身份验证，其余用户继续使用联合身份验证。"
+  },
+  "SC300-USR-038": {
+    "question": "公司需要一种能立即检查 AD 登录时段限制的云身份验证方式。应选哪一种？",
+    "optionA": "密码哈希同步",
+    "optionB": "直通身份验证",
+    "optionC": "无缝单一登录",
+    "optionD": "纯云密码",
+    "explanation": "直通身份验证代理在每次登录时都会检查本地 AD，因此 AD 能立即执行登录时段限制。"
+  },
+  "SC300-USR-039": {
+    "question": "Entra 将密码验证交给 AD FS。采用的是哪种登录模式？",
+    "optionA": "直通身份验证",
+    "optionB": "密码哈希同步",
+    "optionC": "联合登录",
+    "optionD": "云密码登录",
+    "explanation": "联合身份验证将密码验证委托给 AD FS 等受信任的服务。"
+  },
+  "SC300-USR-040": {
+    "question": "一家采用联合身份验证的公司需要获取同步用户的凭据泄露报告。应启用什么功能？",
+    "optionA": "密码写回",
+    "optionB": "无缝单一登录",
+    "optionC": "直通身份验证",
+    "optionD": "密码哈希同步",
+    "explanation": "即使登录由 AD FS 验证，凭据泄露报告也需要同步过来的密码哈希值。"
+  },
+  "SC300-USR-041": {
+    "question": "直通身份验证代理已能连接到域控制器。还必须开通哪条网络通路？",
+    "optionA": "出站 Internet 访问",
+    "optionB": "入站公共 HTTPS 访问",
+    "optionC": "入站联合身份验证流量",
+    "optionD": "出站邮件中继",
+    "explanation": "直通身份验证代理需要能向外访问 Internet，也需要能访问域控制器。"
+  },
+  "SC300-USR-042": {
+    "question": "Connect 服务器上已运行一个直通身份验证代理。为确保可用性，Microsoft 建议再部署几个？",
+    "optionA": "1 个",
+    "optionB": "2 个",
+    "optionC": "3 个",
+    "optionD": "4 个",
+    "explanation": "为确保可用性，Microsoft 建议在第一个直通身份验证代理之外再部署两个。"
+  },
+  "SC300-USR-043": {
+    "question": "所有直通身份验证代理均发生故障，已有密码哈希同步备用方案。怎样才能恢复云登录？",
+    "optionA": "等待自动故障转移",
+    "optionB": "启动完整目录同步",
+    "optionC": "手动切换验证方式",
+    "optionD": "启用密码写回",
+    "explanation": "直通身份验证代理发生故障时，需要人工干预才能切换到已配置的密码哈希同步备用方案。"
+  },
+  "SC300-USR-044": {
+    "question": "用户在线工作时，密码更改同步到了云端。仅此同步操作会对当前云会话产生什么影响？",
+    "optionA": "会话立即结束",
+    "optionB": "提示进行 MFA",
+    "optionC": "改用联合身份验证",
+    "optionD": "会话继续保持连接",
+    "explanation": "密码哈希同步不会中断已登录用户的当前云会话。"
+  },
+  "SC300-USR-045": {
+    "question": "公司收购后，需要将多个彼此断开连接的 AD 林同步到一个租户。哪项服务原生支持这种情况？",
+    "optionA": "Microsoft Entra 云同步",
+    "optionB": "应用程序代理",
+    "optionC": "跨租户同步",
+    "optionD": "直通身份验证",
+    "explanation": "云同步支持多个彼此断开连接的 AD 林。"
+  },
+  "SC300-USR-046": {
+    "question": "客户部署了 Entra 云同步。其网络内运行的是哪种代理或客户端？",
+    "optionA": "专用网络连接器",
+    "optionB": "Entra 预配代理",
+    "optionC": "身份验证代理",
+    "optionD": "全局安全访问客户端",
+    "explanation": "云同步通过预配代理同步目录数据。直通身份验证代理则用于验证密码。"
+  },
+  "SC300-USR-047": {
+    "question": "员工的本地 AD 帐户已被锁定。哪种云端方式会在验证密码时检查此状态？",
+    "optionA": "云密码验证",
+    "optionB": "密码哈希同步",
+    "optionC": "直通身份验证",
+    "optionD": "自助密码重置",
+    "explanation": "直通身份验证代理会在登录时检查 AD，因此会拒绝已锁定的帐户登录。"
+  },
+  "SC300-USR-048": {
+    "question": "直通身份验证部署使用密码哈希同步作为备用方案。服务中断时，什么会触发切换？",
+    "optionA": "第一次质询失败",
+    "optionB": "最后一个代理断开连接",
+    "optionC": "下一次计划的哈希同步",
+    "optionD": "管理员采取行动",
+    "explanation": "密码哈希同步提供了备用方案，但登录方式必须手动切换。"
+  },
+  "SC300-AUT-001": {
+    "question": "员工尚未注册任何验证因素。哪种 Entra 凭据可以帮助他开始设置无密码登录？",
+    "optionA": "临时访问密码",
+    "optionB": "电子邮件验证码",
+    "optionC": "ID 令牌",
+    "optionD": "B2B 邀请兑换码",
+    "explanation": "临时访问密码 (TAP) 允许用户在限定时间内登录并注册无密码验证方式。"
+  },
+  "SC300-AUT-002": {
+    "question": "IT 部门将一名员工排除在 TAP 登录的适用对象之外。管理员应在哪里调整适用范围？",
+    "optionA": "密码重置设置",
+    "optionB": "身份验证方法",
+    "optionC": "注册活动",
+    "optionD": "会话控制",
+    "explanation": "要使用 TAP 登录，必须在“身份验证方法”策略中启用 TAP，并指定适用的用户。"
+  },
+  "SC300-AUT-003": {
+    "question": "全局管理员丢失了安全密钥。同事需要哪个角色才能向这名管理员签发 TAP？",
+    "optionA": "身份验证管理员",
+    "optionB": "特权角色管理员",
+    "optionC": "特权身份验证管理员",
+    "optionD": "身份验证策略管理员",
+    "explanation": "特权身份验证管理员可以为其他管理员签发 TAP。普通的身份验证管理员负责为成员签发。"
+  },
+  "SC300-AUT-004": {
+    "question": "经理要求操作员修改 TAP 的适用范围。哪个角色可以执行此操作？",
+    "optionA": "特权身份验证管理员",
+    "optionB": "条件访问管理员",
+    "optionC": "身份验证管理员",
+    "optionD": "身份验证策略管理员",
+    "explanation": "身份验证策略管理员可以编辑 TAP 策略的适用对象。"
+  },
+  "SC300-AUT-005": {
+    "question": "管理员替换了一个仍然有效的 TAP。之后哪个 TAP 还能使用？",
+    "optionA": "新签发的 TAP",
+    "optionB": "原来的 TAP",
+    "optionC": "两个都能用",
+    "optionD": "两个都不能用",
+    "explanation": "创建新 TAP 后，新 TAP 将取代原来仍在有效期内的 TAP。"
+  },
+  "SC300-AUT-006": {
+    "question": "自助密码重置 (SSPR) 要求使用两种方法。员工注册了一种符合条件的方法和一种已禁用的方法。哪些方法可以计入要求？",
+    "optionA": "两种都算",
+    "optionB": "只有一种",
+    "optionC": "两种都不算",
+    "optionD": "只算已禁用的方法",
+    "explanation": "只有重置策略中已启用的方法才算数，因此这名员工未满足两种方法的要求。"
+  },
+  "SC300-AUT-007": {
+    "question": "已同步的员工在云端重置密码后，本地 AD 也必须更新。哪项功能必不可少？",
+    "optionA": "密码哈希同步",
+    "optionB": "云信任",
+    "optionC": "密码写回",
+    "optionD": "联合身份验证",
+    "explanation": "SSPR 需要借助写回功能，才能重置由本地系统管理的密码。"
+  },
+  "SC300-AUT-008": {
+    "question": "客户添加了自定义禁用密码列表。Microsoft 的内置列表会怎样？",
+    "optionA": "进入审核模式",
+    "optionB": "被自定义条目取代",
+    "optionC": "不再适用于已同步用户",
+    "optionD": "继续生效",
+    "explanation": "Microsoft 自动应用全局列表。租户自定义条目是对该列表的补充，不会取代它。"
+  },
+  "SC300-AUT-009": {
+    "question": "公司希望在更改密码时检查密码中是否含有自己的品牌名。应将品牌名放入哪个列表？",
+    "optionA": "自定义禁用密码列表",
+    "optionB": "全局禁用密码列表",
+    "optionC": "密码历史记录列表",
+    "optionD": "SSPR 排除列表",
+    "explanation": "公司可在自定义列表中添加品牌名等特有词语。全局列表仍然有效。"
+  },
+  "SC300-AUT-010": {
+    "question": "两个密码变体的区别在于字母大小写。哪一步会消除这个差异？",
+    "optionA": "分词",
+    "optionB": "规范化",
+    "optionC": "哈希处理",
+    "optionD": "评分",
+    "explanation": "密码规范化会把字母转换为小写，并处理常见的字符替换形式。"
+  },
+  "SC300-AUT-011": {
+    "question": "高管的 FIDO2 要求需要比普通员工更严格。哪种工具可以为不同的组设置不同规则？",
+    "optionA": "身份验证活动",
+    "optionB": "设备限制",
+    "optionC": "通行密钥配置文件",
+    "optionD": "凭据注册报告",
+    "explanation": "通行密钥配置文件允许针对不同的组设置不同的通行密钥要求。"
+  },
+  "SC300-AUT-012": {
+    "question": "供应商提供了一个 AAGUID。注册 FIDO2 时，它用于标识什么？",
+    "optionA": "具体员工",
+    "optionB": "密钥序列号",
+    "optionC": "租户目录",
+    "optionD": "身份验证器型号",
+    "explanation": "AAGUID 标识的是 FIDO2 密钥的类型，无法用来确定具体所有者。"
+  },
+  "SC300-AUT-013": {
+    "question": "员工丢失了无密码凭据，IT 部门正协助恢复。哪种恢复方式可让员工在有效期内反复登录？",
+    "optionA": "可多次使用的 TAP",
+    "optionB": "电子邮件邀请",
+    "optionC": "设备代码",
+    "optionD": "一次性 TAP",
+    "explanation": "可以将 TAP 配置为在限定的有效期内允许多次登录，方便用户恢复凭据。"
+  },
+  "SC300-AUT-014": {
+    "question": "Priya 和 Jo 都是特权身份验证管理员。Priya 需要一个 TAP。谁能为她签发？",
+    "optionA": "只有 Priya",
+    "optionB": "只有 Jo",
+    "optionC": "两人都可以",
+    "optionD": "两人都不可以",
+    "explanation": "特权身份验证管理员可以为其他管理员签发 TAP，但不能为自己签发。"
+  },
+  "SC300-AUT-015": {
+    "question": "密码由本地 AD 管理，且未启用 SSPR 写回。重置流程会引导用户找谁或前往哪里？",
+    "optionA": "我的访问权限",
+    "optionB": "Authenticator 设置页",
+    "optionC": "自己的管理员",
+    "optionD": "设备注册页",
+    "explanation": "未启用写回时，SSPR 会提示密码由本地管理的用户联系管理员。"
+  },
+  "SC300-AUT-016": {
+    "question": "供应商提供多款 FIDO2 密钥。哪个标识符可以区分产品型号？",
+    "optionA": "UPN",
+    "optionB": "设备 ID",
+    "optionC": "凭据 ID",
+    "optionD": "AAGUID",
+    "explanation": "AAGUID 表示身份验证器的类型，因此可用它识别不同用户使用的同一型号。"
+  },
+  "SC300-AUT-017": {
+    "question": "两项策略分别要求完成 MFA 和使用合规设备。两项策略都适用时，用户需要满足什么条件才能访问？",
+    "optionA": "同时满足两项控制要求",
+    "optionB": "满足任意一项控制要求",
+    "optionC": "满足较新的策略",
+    "optionD": "满足更具体的策略",
+    "explanation": "这两项控制分别属于两项强制执行的策略。满足其中一项后，另一项要求仍然有效。"
+  },
+  "SC300-AUT-018": {
+    "question": "已完成 MFA 的员工也在一项强制阻止策略的适用范围内。支持人员应预期什么结果？",
+    "optionA": "仅允许只读访问",
+    "optionB": "拒绝访问",
+    "optionC": "再次发起质询",
+    "optionD": "允许访问",
+    "explanation": "只要有适用且强制执行的阻止策略，即使另一项策略允许访问，访问也会被阻止。"
+  },
+  "SC300-AUT-019": {
+    "question": "应用需要先检查设备合规性，再限制会话。Entra 按什么顺序应用控制？",
+    "optionA": "先会话控制，再授予控制",
+    "optionB": "两者并行",
+    "optionC": "先授予控制，再会话控制",
+    "optionD": "先会话控制，再分配",
+    "explanation": "Entra 会在满足授予要求后应用会话控制。"
+  },
+  "SC300-AUT-020": {
+    "question": "授权时，完成 MFA 或设备合规即可。操作员应选择哪种逻辑？",
+    "optionA": "要求满足所有控制条件",
+    "optionB": "分别设置强制执行的策略",
+    "optionC": "分别设置仅限报告的策略",
+    "optionD": "要求满足任一控制条件",
+    "explanation": "选择“或”时，满足所选条件中的任意一项即可。默认的“与”要求两项都满足。"
+  },
+  "SC300-AUT-021": {
+    "question": "Entra 通过 Windows Hello 企业版验证员工身份。这能直接满足哪项授予要求？",
+    "optionA": "多重身份验证",
+    "optionB": "设备合规",
+    "optionC": "混合加入",
+    "optionD": "应用保护",
+    "explanation": "Windows Hello 企业版能满足条件访问的多重身份验证要求。"
+  },
+  "SC300-AUT-022": {
+    "question": "一台合规的 Windows 笔记本电脑在 Edge InPrivate 模式下未通过设备检查。条件访问会将它视为哪种状态？",
+    "optionA": "合规",
+    "optionB": "不合规",
+    "optionC": "仅混合加入",
+    "optionD": "仅已注册",
+    "explanation": "在 Windows 上使用 Edge InPrivate 时，设备合规性控制会将设备视为不合规。"
+  },
+  "SC300-AUT-023": {
+    "question": "经理希望应用利用 Entra 提供的设备详细信息限制访问。哪项会话控制适用？",
+    "optionA": "登录频率",
+    "optionB": "持久性浏览器会话",
+    "optionC": "应用强制实施的限制",
+    "optionD": "身份验证强度",
+    "explanation": "“应用强制实施的限制”会将设备信息传递给支持该功能的应用。"
+  },
+  "SC300-AUT-024": {
+    "question": "财务应用应在四小时后再次要求验证身份。哪项控制可以设置这一时间间隔？",
+    "optionA": "应用保护",
+    "optionB": "会话持久性",
+    "optionC": "设备筛选",
+    "optionD": "登录频率",
+    "explanation": "登录频率决定 Entra 何时要求重新验证身份。浏览器会话持久性控制的是重新打开浏览器时的行为。"
+  },
+  "SC300-AUT-025": {
+    "question": "员工关闭并重新打开浏览器后应保持登录。哪项浏览器设置可以做到这一点？",
+    "optionA": "持久性会话",
+    "optionB": "登录频率",
+    "optionC": "令牌保护",
+    "optionD": "应用限制",
+    "explanation": "持久性会话在浏览器重启后仍然有效。登录频率决定何时需要再次进行身份验证。"
+  },
+  "SC300-AUT-026": {
+    "question": "团队要用真实登录评估一项拟议的阻止策略，但暂时不拒绝访问。应选哪种状态？",
+    "optionA": "已禁用",
+    "optionB": "仅限报告",
+    "optionC": "已启用",
+    "optionD": "强制执行",
+    "explanation": "仅限报告模式会将策略评估结果记入登录详细信息，但不实际执行策略。"
+  },
+  "SC300-AUT-027": {
+    "question": "某员工符合一项模拟阻止策略的条件。该策略会显示哪种仅限报告结果？",
+    "optionA": "未应用",
+    "optionB": "成功",
+    "optionC": "失败",
+    "optionD": "需要用户操作",
+    "explanation": "匹配的阻止策略原本会拒绝访问，因此模拟结果记为“失败”，但并不会真的拒绝访问。"
+  },
+  "SC300-AUT-028": {
+    "question": "一项模拟策略原本会提示用户进行 MFA。哪种仅限报告结果表明还有这项质询未完成？",
+    "optionA": "未应用",
+    "optionB": "失败",
+    "optionC": "成功",
+    "optionD": "需要用户操作",
+    "explanation": "MFA 提示需要用户采取行动。仅限报告模式会记录这一结果，而不实际向用户发出质询。"
+  },
+  "SC300-AUT-029": {
+    "question": "某项策略明确排除了 Priya。她登录时，这项策略应显示哪种仅限报告结果？",
+    "optionA": "未应用",
+    "optionB": "失败",
+    "optionC": "成功",
+    "optionD": "已中断",
+    "explanation": "排除设置意味着该策略不会匹配这次登录。“成功”则意味着登录符合策略条件且满足控制要求。"
+  },
+  "SC300-AUT-030": {
+    "question": "管理员选择了设备合规和 MFA 两项要求，未更改授予控制的逻辑运算符。怎样才能满足策略？",
+    "optionA": "满足任意一项",
+    "optionB": "完成 MFA 且设备合规",
+    "optionC": "仅设备合规",
+    "optionD": "仅完成 MFA",
+    "explanation": "默认运算符要求满足所有选中的授予控制条件。"
+  },
+  "SC300-AUT-031": {
+    "question": "IT 部门让员工在模拟策略生效期间登录。分析师可以在哪里查看该策略的评估情况？",
+    "optionA": "预配历史记录",
+    "optionB": "审核日志详细信息",
+    "optionC": "登录日志详细信息",
+    "optionD": "访问评审结果",
+    "explanation": "登录详细信息中有“仅限报告”选项卡，其中显示未实际执行的策略的评估结果。"
+  },
+  "SC300-AUT-032": {
+    "question": "以下哪项授予控制一旦匹配，就会在发起其他质询之前结束条件访问评估？",
+    "optionA": "要求 MFA",
+    "optionB": "要求设备合规",
+    "optionC": "要求更改密码",
+    "optionD": "阻止访问",
+    "explanation": "强制执行的阻止策略会直接阻止访问，Entra 不会再要求满足其他授予控制条件。"
+  },
+  "SC300-AUT-033": {
+    "question": "分析师已确认某项警报为误报。能够消除用户风险的最低权限角色是哪个？",
+    "optionA": "安全操作员",
+    "optionB": "安全读取者",
+    "optionC": "安全管理员",
+    "optionD": "全局读取者",
+    "explanation": "能够消除用户风险的角色中，安全操作员的权限最低。"
+  },
+  "SC300-AUT-034": {
+    "question": "一次有风险的登录触发了 MFA 策略。登录期间哪项操作能够消除此次事件的风险？",
+    "optionA": "注册设备",
+    "optionB": "成功完成 MFA",
+    "optionC": "获得管理员同意",
+    "optionD": "解锁帐户",
+    "explanation": "在基于风险的 MFA 策略下，成功完成 MFA 可以修正登录风险。"
+  },
+  "SC300-AUT-035": {
+    "question": "被标记为有风险的用户知道当前密码。哪项授予控制能强制用户以安全的方式更新凭据？",
+    "optionA": "要求设备合规",
+    "optionB": "要求混合加入",
+    "optionC": "要求更改密码",
+    "optionD": "要求应用保护",
+    "explanation": "在用户风险策略中要求更改密码，会启动安全密码更改流程。"
+  },
+  "SC300-AUT-036": {
+    "question": "员工没有处理有风险的登录事件。这可能影响哪项帐户级评估？",
+    "optionA": "设备信任",
+    "optionB": "应用同意",
+    "optionC": "组成员资格",
+    "optionD": "用户风险",
+    "explanation": "未解决的登录风险会计入用户风险。"
+  },
+  "SC300-AUT-037": {
+    "question": "某个会话凭据的有效期过长，且似乎遭到重放。哪项警报符合这种情况？",
+    "optionA": "异常令牌",
+    "optionB": "不可能的旅行",
+    "optionC": "匿名 IP 地址",
+    "optionD": "恶意 IP 地址",
+    "explanation": "Entra 会检查会话令牌和刷新令牌的有效期等特征。即使没有异地活动，出乎预期的特征也可能表明发生了重放。"
+  },
+  "SC300-AUT-038": {
+    "question": "在一次已知的数据外泄事件中发现了仍然有效的帐户信息。分析师应调查哪种检测结果？",
+    "optionA": "非典型旅行",
+    "optionB": "凭据泄露",
+    "optionC": "异常令牌",
+    "optionD": "可疑浏览器",
+    "explanation": "这项检测以在泄露数据中找到有效凭据为依据。仅有一次可疑登录不足以证明凭据已泄露。"
+  },
+  "SC300-AUT-039": {
+    "question": "某次登录使用的设备和网络与该用户的历史记录不同。哪项检测会比较这些特征？",
+    "optionA": "凭据泄露",
+    "optionB": "密码喷射",
+    "optionC": "不熟悉的登录属性",
+    "optionD": "匿名 IP 地址",
+    "explanation": "Entra 会将设备、浏览器和网络与以往的登录记录比较。即使 IP 地址没有恶意，这种变化对于该用户也可能不寻常。"
+  },
+  "SC300-AUT-040": {
+    "question": "根据 2026 年 12 月的 Entra ID 保护检测表，哪项登录风险检测采用离线计算？",
+    "optionA": "非典型旅行",
+    "optionB": "匿名 IP 地址",
+    "optionC": "可疑的 MFA 身份验证批准",
+    "optionD": "不可能的旅行",
+    "explanation": "“不可能的旅行”采用离线检测，“非典型旅行”则采用实时检测。"
+  },
+  "SC300-AUT-041": {
+    "question": "恶意反向代理截获了登录会话。哪种风险检测专门描述这种情况？",
+    "optionA": "中间人攻击",
+    "optionB": "密码喷射",
+    "optionC": "凭据泄露",
+    "optionD": "不熟悉的登录属性",
+    "explanation": "恶意反向代理可以在身份验证期间截获凭据和已签发的令牌。Entra 将这种情况标记为中间人攻击。"
+  },
+  "SC300-AUT-042": {
+    "question": "安全读取者需要消除已确认无害的用户风险警报。应至少将其提升到哪个角色？",
+    "optionA": "安全管理员",
+    "optionB": "安全操作员",
+    "optionC": "全局管理员",
+    "optionD": "全局读取者",
+    "explanation": "安全操作员是有权消除用户风险的最低权限角色。"
+  },
+  "SC300-AUT-043": {
+    "question": "员工成功通过 MFA 质询，解决了此次登录的风险。随后风险状态会变为什么？",
+    "optionA": "已消除",
+    "optionB": "存在风险",
+    "optionC": "已修正",
+    "optionD": "已确认安全",
+    "explanation": "使用 MFA 解决有风险的登录后，该登录的风险状态会变为“已修正”。"
+  },
+  "SC300-AUT-044": {
+    "question": "安全团队需要实时收到异地活动警报。根据 2026 年 12 月的 Entra 风险检测表，应使用哪项检测？",
+    "optionA": "不可能的旅行",
+    "optionB": "新的国家或地区",
+    "optionC": "恶意 IP 地址",
+    "optionD": "非典型旅行",
+    "explanation": "Microsoft 将“非典型旅行”归为实时检测，将“不可能的旅行”归为离线检测。"
+  },
+  "SC300-AUT-045": {
+    "question": "某客户端同时匹配全局安全访问的三种流量类型。服务会先考虑哪种配置文件？",
+    "optionA": "Microsoft 流量",
+    "optionB": "专用访问",
+    "optionC": "Internet 访问",
+    "optionD": "优先级最低的配置文件",
+    "explanation": "服务先检查 Microsoft 流量，再检查专用访问，最后检查 Internet 访问，并不会从覆盖范围最广的配置文件开始。"
+  },
+  "SC300-AUT-046": {
+    "question": "同一类型的两个配置文件都匹配某台设备。客户端依据什么解决冲突？",
+    "optionA": "创建日期",
+    "optionB": "配置文件优先级",
+    "optionC": "合并后的规则",
+    "optionD": "分配日期",
+    "explanation": "同一流量类型有多个匹配的配置文件时，客户端使用其中优先级最高的一个。"
+  },
+  "SC300-AUT-047": {
+    "question": "管理员希望让 Exchange 流量走隧道，而让 Teams 流量绕过隧道。应在哪里配置？",
+    "optionA": "Internet 访问配置文件",
+    "optionB": "专用访问配置文件",
+    "optionC": "Microsoft 流量配置文件",
+    "optionD": "连接器组",
+    "explanation": "Microsoft 流量配置文件可以分别为 Teams、SharePoint Online 和 Exchange Online 等工作负载选择转发或绕过。"
+  },
+  "SC300-AUT-048": {
+    "question": "一家分支机构要保护 Microsoft 流量，又不想在桌面上安装代理。团队应配置哪一项？",
+    "optionA": "专用网络连接器",
+    "optionB": "站点联合信任",
+    "optionC": "应用程序代理连接器",
+    "optionD": "远程网络连接",
+    "explanation": "可以通过远程网络连接或客户端将 Microsoft 流量发送给服务。"
+  },
+  "SC300-AUT-049": {
+    "question": "公司在“快速访问”中定义了内部目标。哪种转发配置文件负责处理这些目标？",
+    "optionA": "专用访问",
+    "optionB": "Internet 访问",
+    "optionC": "Microsoft 流量",
+    "optionD": "公共 SaaS",
+    "explanation": "专用访问配置文件负责路由“快速访问”和“专用访问”企业应用中定义的资源流量。"
+  },
+  "SC300-AUT-050": {
+    "question": "外勤设备和办公室设备需要访问不同的一组内部应用。应使用哪种配置？",
+    "optionA": "自定义 Internet 访问配置文件",
+    "optionB": "自定义专用访问配置文件",
+    "optionC": "默认 Microsoft 流量配置文件",
+    "optionD": "默认 Internet 访问配置文件",
+    "explanation": "通过自定义专用访问配置文件，可以按用户或设备划分可访问的应用集合。"
+  },
+  "SC300-AUT-051": {
+    "question": "公共网站已纳入管理，但缺少 Exchange Online 流量。还应使用什么来补充 Internet 访问配置文件？",
+    "optionA": "专用访问配置文件",
+    "optionB": "快速访问",
+    "optionC": "Microsoft 流量配置文件",
+    "optionD": "应用程序段",
+    "explanation": "Internet 访问配置文件排除了由 Microsoft 流量配置文件覆盖的目标。"
+  },
+  "SC300-AUT-052": {
+    "question": "“快速访问”已配置转发配置文件。其连接器组中必须运行哪种代理或组件？",
+    "optionA": "预配代理",
+    "optionB": "直通身份验证代理",
+    "optionC": "全局安全访问客户端",
+    "optionD": "专用网络连接器",
+    "explanation": "“快速访问”需要专用访问配置文件和连接器组，该组中必须有正常运行的专用网络连接器。"
+  },
+  "SC300-AUT-053": {
+    "question": "公司通过“快速访问”发布内部主机。如何区分同一地址上的两项服务？",
+    "optionA": "端口和协议",
+    "optionB": "租户和用户",
+    "optionC": "子网和标识",
+    "optionD": "区域和设备",
+    "explanation": "“快速访问”的应用程序段可以使用完全限定域名或 IP 地址，结合端口和协议来指定目标。"
+  },
+  "SC300-AUT-054": {
+    "question": "流量未匹配 Microsoft 流量规则。全局安全访问接下来会评估哪种配置文件？",
+    "optionA": "Internet 访问",
+    "optionB": "专用访问",
+    "optionC": "Microsoft 回退",
+    "optionD": "全局绕过",
+    "explanation": "服务先检查 Microsoft 流量规则，再检查专用访问，最后检查 Internet 访问。"
+  },
+  "SC300-AUT-055": {
+    "question": "远程员工没有连接到分支机构网络。什么组件可以从其桌面转发 Microsoft 流量？",
+    "optionA": "AD FS 代理",
+    "optionB": "专用网络连接器",
+    "optionC": "全局安全访问客户端",
+    "optionD": "云同步代理",
+    "explanation": "全局安全访问客户端可以直接转发 Microsoft 流量，无需连接到分支机构网络。"
+  },
+  "SC300-AUT-056": {
+    "question": "一项内部服务的地址会改变，但 DNS 名称保持不变。“快速访问”应使用哪种目标？",
+    "optionA": "IPv4 地址",
+    "optionB": "IP 范围",
+    "optionC": "子网",
+    "optionD": "完全限定域名 (FQDN)",
+    "explanation": "“快速访问”支持完全限定域名，因此不需要固定 IP 地址。"
+  },
+  "SC300-APP-001": {
+    "question": "虚拟机需要访问存储资源，同时避免自行维护凭据。Azure 可以为该虚拟机分配什么？",
+    "optionA": "托管标识",
+    "optionB": "设备注册",
+    "optionC": "目录角色模板",
+    "optionD": "应用程序密码",
+    "explanation": "托管标识能让 Azure 计算资源访问下游资源，无需存储应用程序机密。"
+  },
+  "SC300-APP-002": {
+    "question": "删除一台使用系统分配的标识的虚拟机后，与其关联的服务主体会怎样？",
+    "optionA": "变为用户分配的标识",
+    "optionB": "被 Azure 删除",
+    "optionC": "保留但处于禁用状态",
+    "optionD": "由 Azure 重新分配",
+    "explanation": "Azure 将此服务主体的生命周期与虚拟机绑定。删除虚拟机时，其系统分配的标识也会被移除。"
+  },
+  "SC300-APP-003": {
+    "question": "三个副本需要共用一个独立于任何副本的 Azure 标识。应选择哪种类型？",
+    "optionA": "系统分配",
+    "optionB": "混合加入",
+    "optionC": "用户分配",
+    "optionD": "设备注册",
+    "explanation": "用户分配的标识独立于计算资源存在，多个副本可以共用同一个标识。"
+  },
+  "SC300-APP-004": {
+    "question": "部署虚拟机前必须先授予数据库访问权限。团队应先预配哪一项？",
+    "optionA": "系统分配的标识",
+    "optionB": "虚拟机扩展",
+    "optionC": "虚拟机设备注册",
+    "optionD": "用户分配的标识",
+    "explanation": "用户分配的标识可在部署之前创建并提前获分配角色。系统分配的标识则随虚拟机一起创建。"
+  },
+  "SC300-APP-005": {
+    "question": "某个资源池会在短时间内创建大量临时虚拟机。Microsoft 建议使用哪种标识？",
+    "optionA": "用户分配的标识",
+    "optionB": "系统分配的标识",
+    "optionC": "设备标识",
+    "optionD": "联合用户帐户",
+    "explanation": "重复使用用户分配的标识可以减少新建的目录对象。短时间内大量创建系统分配的标识可能会触及创建上限。"
+  },
+  "SC300-APP-006": {
+    "question": "审核人员需要根据日志中的标识区分各台服务器。Microsoft 建议采用哪种方案？",
+    "optionA": "每个区域一个用户分配的标识",
+    "optionB": "每台服务器一个系统分配的标识",
+    "optionC": "每个群集一个系统分配的标识",
+    "optionD": "每项服务一个用户分配的标识",
+    "explanation": "Microsoft 建议使用系统分配的标识，以便在审核日志中区分各个资源。"
+  },
+  "SC300-APP-007": {
+    "question": "某托管标识加入组数小时后，访问仍然失败。可能是什么原因？",
+    "optionA": "密码写回延迟",
+    "optionB": "浏览器会话 Cookie",
+    "optionC": "缓存的令牌",
+    "optionD": "用户分配过期",
+    "explanation": "Azure 会缓存托管标识令牌。旧令牌可能在数小时内仍反映过去的组成员身份。"
+  },
+  "SC300-APP-008": {
+    "question": "更改托管标识的组成员身份后，需要等待很久才生效。Microsoft 建议怎样处理？",
+    "optionA": "通过组向系统分配的标识授权",
+    "optionB": "为用户分配的标识使用嵌套组",
+    "optionC": "为系统分配的标识使用动态组",
+    "optionD": "直接向用户分配的标识授权",
+    "explanation": "直接向用户分配的标识授予权限，就不必等待组成员身份更新。"
+  },
+  "SC300-APP-009": {
+    "question": "托管标识具有服务主体，但缺少以下哪一项 Entra 对象或标识信息？",
+    "optionA": "应用程序对象",
+    "optionB": "主体对象 ID",
+    "optionC": "目录标识",
+    "optionD": "服务主体记录",
+    "explanation": "Entra 使用特殊的服务主体来表示托管标识。与已注册的应用程序不同，托管标识没有关联的应用程序对象。"
+  },
+  "SC300-APP-010": {
+    "question": "应用程序使用托管标识。开发人员应如何获取该标识的机密？",
+    "optionA": "从 Key Vault 导出",
+    "optionB": "无需获取",
+    "optionC": "从清单中读取",
+    "optionD": "在分配时复制",
+    "explanation": "开发人员无法访问托管标识的凭据。Azure 会为应用程序管理这些凭据。"
+  },
+  "SC300-APP-011": {
+    "question": "用户属于某个子组，其父组已经获分配应用。仅凭这一层组关系，用户能获得什么访问权限？",
+    "optionA": "获得直接分配的应用访问权限",
+    "optionB": "同步后获得访问权限",
+    "optionC": "不会通过嵌套获得访问权限",
+    "optionD": "继承默认角色",
+    "explanation": "分配给组的应用不会向下传递到嵌套组。仅凭子组成员身份，用户无法访问该应用。"
+  },
+  "SC300-APP-012": {
+    "question": "操作员需要向组分配企业应用程序。支持这项操作的最低 Entra ID 许可级别是什么？",
+    "optionA": "免费版",
+    "optionB": "P2",
+    "optionC": "仅治理附加许可证",
+    "optionD": "P1",
+    "explanation": "基于组的应用分配需要 Entra ID P1 或 P2。其中 P1 是满足要求的较低级别。"
+  },
+  "SC300-APP-013": {
+    "question": "远程员工需要通过 Entra 访问内部 Web 应用。可以使用哪项服务来发布它？",
+    "optionA": "Entra 应用程序代理",
+    "optionB": "直通身份验证",
+    "optionC": "跨租户同步",
+    "optionD": "无缝单一登录",
+    "explanation": "应用程序代理可为内部 Web 应用提供远程访问。"
+  },
+  "SC300-APP-014": {
+    "question": "应用程序代理采用了预身份验证。缺少有效令牌的请求会怎样？",
+    "optionA": "发送到本地进行验证",
+    "optionB": "在转发之前被阻止",
+    "optionC": "交给备用连接器",
+    "optionD": "路由到其他应用",
+    "explanation": "配置了预身份验证后，应用程序代理会在请求进入内部网络之前阻止缺少有效令牌的请求。"
+  },
+  "SC300-APP-015": {
+    "question": "防火墙阻止未经请求的入站流量。专用网络连接器如何与代理服务通信？",
+    "optionA": "通过入站连接",
+    "optionB": "通过入站管理隧道",
+    "optionC": "通过出站连接",
+    "optionD": "在每个应用上设置公共侦听器",
+    "explanation": "内部 Windows 服务器上的专用网络连接器会主动发起出站连接。"
+  },
+  "SC300-APP-016": {
+    "question": "两处办公室托管不同的应用。什么可以将每个应用映射到适合它的一组代理程序？",
+    "optionA": "管理单元",
+    "optionB": "流量转发配置文件",
+    "optionC": "命名网络位置",
+    "optionD": "连接器组",
+    "explanation": "连接器组可将特定应用的流量路由到选定的连接器，从而实现负载均衡并提高可用性。"
+  },
+  "SC300-APP-017": {
+    "question": "为了实现高可用性，Microsoft 建议每个应用程序代理组至少配置几个连接器？",
+    "optionA": "2 个",
+    "optionB": "1 个",
+    "optionC": "3 个",
+    "optionD": "4 个",
+    "explanation": "为了实现高可用性，Microsoft 建议每组至少配置两个连接器。"
+  },
+  "SC300-APP-018": {
+    "question": "员工无法授予应用请求的权限。哪项功能可以将审批请求转交给审核人员？",
+    "optionA": "访问包续订",
+    "optionB": "管理员同意工作流",
+    "optionC": "用户分配要求",
+    "optionD": "应用认证策略",
+    "explanation": "用户无法自行同意时，可以通过管理员同意工作流申请批准。"
+  },
+  "SC300-APP-019": {
+    "question": "被指定的审核人员无法授予所请求的权限。仅被指定为审核人员能带来什么权限变化？",
+    "optionA": "获得租户范围的同意权限",
+    "optionB": "获得应用程序所有权",
+    "optionC": "不增加任何特权",
+    "optionD": "获得临时目录角色",
+    "explanation": "即使在工作流中被指定为审核人员，也需要另行具备授予同意的权限。"
+  },
+  "SC300-APP-020": {
+    "question": "分析师要查看租户内服务主体的权限。应打开哪个页面？",
+    "optionA": "应用注册",
+    "optionB": "身份验证方法",
+    "optionC": "外部协作设置",
+    "optionD": "企业应用程序",
+    "explanation": "“企业应用程序”页面用于管理租户的服务主体及其权限。"
+  },
+  "SC300-APP-021": {
+    "question": "客户为多租户应用授予管理员同意后，客户目录中会出现什么？",
+    "optionA": "服务主体",
+    "optionB": "注册信息的副本",
+    "optionC": "托管标识",
+    "optionD": "联合凭据",
+    "explanation": "管理员授予同意后，使用多租户应用的每个租户都有自己的服务主体。"
+  },
+  "SC300-APP-022": {
+    "question": "连接器在为应用提供服务时发生故障。按设计，哪些连接器会分担负载？",
+    "optionA": "租户中的所有连接器",
+    "optionB": "同组的其他连接器",
+    "optionC": "同一子网中的代理",
+    "optionD": "所在区域的所有代理",
+    "explanation": "同组连接器协同工作，实现负载均衡并提高可用性。"
+  },
+  "SC300-APP-023": {
+    "question": "同意请求进入已配置的工作流后，审核人员如何收到通知？",
+    "optionA": "通过 PIM 警报",
+    "optionB": "通过短信",
+    "optionC": "通过电子邮件",
+    "optionD": "通过登录提示",
+    "explanation": "用户请求批准时，该工作流会向指定的审核人员发送电子邮件。"
+  },
+  "SC300-APP-024": {
+    "question": "两个客户租户都同意使用同一发布者的应用。两个租户中哪个对象各不相同？",
+    "optionA": "原始应用程序对象",
+    "optionB": "发布者的注册信息",
+    "optionC": "主目录中的对象",
+    "optionD": "本地服务主体",
+    "explanation": "每个使用该应用的目录都维护一个本地服务主体，用来表示该目录对应用的使用。"
+  },
+  "SC300-APP-025": {
+    "question": "一项多租户服务的客户遍布全球。哪个目录中保存着它最初的注册对象？",
+    "optionA": "主租户",
+    "optionB": "首个客户租户",
+    "optionC": "每个已同意的租户",
+    "optionD": "最近加入的客户租户",
+    "explanation": "应用程序对象位于应用的主租户中。"
+  },
+  "SC300-APP-026": {
+    "question": "自动化程序通过 Microsoft Graph 创建应用程序。还需要单独发送请求来创建哪个对象？",
+    "optionA": "应用程序定义",
+    "optionB": "服务主体",
+    "optionC": "应用注册对象",
+    "optionD": "发布者的目录",
+    "explanation": "在门户中注册应用时会同时创建本地服务主体，而用 Graph 创建应用程序对象时不会一并创建该主体。"
+  },
+  "SC300-APP-027": {
+    "question": "团队要暂停签发令牌，同时保留与应用相关的两个对象。应采取哪项操作？",
+    "optionA": "删除应用注册",
+    "optionB": "移除服务主体",
+    "optionC": "停用应用",
+    "optionD": "轮换客户端证书",
+    "explanation": "停用应用会阻止签发新令牌，同时保留应用程序对象和服务主体对象。"
+  },
+  "SC300-APP-028": {
+    "question": "员工授予应用 Files.Read.All 委派权限。应用可以代表这名员工读取哪些文档？",
+    "optionA": "租户中的所有文件",
+    "optionB": "归应用所有的文件",
+    "optionC": "员工创建的文件",
+    "optionD": "员工有权读取的文件",
+    "explanation": "委派权限只能在已登录用户的权限范围内使用。即使授予 Files.Read.All，应用也不能读取该用户无权读取的文件。"
+  },
+  "SC300-APP-029": {
+    "question": "计划作业需要在没有用户登录的情况下调用 API。哪种权限模型适用？",
+    "optionA": "应用程序权限",
+    "optionB": "委派权限",
+    "optionC": "目录角色分配",
+    "optionD": "用户模拟",
+    "explanation": "没有用户可以委派权限，因此必须向客户端本身授予应用程序权限。"
+  },
+  "SC300-APP-030": {
+    "question": "某守护程序拥有 Graph 的 Files.Read.All 应用程序权限。它能读取哪些文件？",
+    "optionA": "操作员的个人文件",
+    "optionB": "整个租户的文件",
+    "optionC": "应用创建的文件",
+    "optionD": "与应用所有者共享的文件",
+    "explanation": "有了 Files.Read.All 应用程序权限，应用无需用户登录即可通过 Graph 读取租户中的文件。"
+  },
+  "SC300-APP-031": {
+    "question": "开发人员为 API 设计了 Auditor 角色。应在哪里声明此角色？",
+    "optionA": "企业应用程序分配",
+    "optionB": "租户角色目录",
+    "optionC": "API 的应用注册",
+    "optionD": "客户端的设备设置",
+    "explanation": "应用角色在相应的应用注册中定义。"
+  },
+  "SC300-APP-032": {
+    "question": "服务主体通过组成员身份获分配应用角色。这项分配会使令牌中出现什么？",
+    "optionA": "作为角色的组名称",
+    "optionB": "所分配的角色值",
+    "optionC": "委派权限范围",
+    "optionD": "不会产生 roles 声明",
+    "explanation": "通过组向服务主体分配应用角色时，服务主体不会因这项分配而获得 roles 声明。"
+  },
+  "SC300-APP-033": {
+    "question": "应用角色需要能够分配给服务主体。哪个字段决定这一点？",
+    "optionA": "允许的成员类型",
+    "optionB": "角色显示名称",
+    "optionC": "应用程序 ID URI",
+    "optionD": "支持的帐户类型",
+    "explanation": "“允许的成员类型”决定该应用角色可以分配给用户还是应用程序。"
+  },
+  "SC300-APP-034": {
+    "question": "代码要求令牌中包含 Invoice.Read。应用角色的哪项属性必须与此字符串一致？",
+    "optionA": "说明",
+    "optionB": "值",
+    "optionC": "显示名称",
+    "optionD": "标识符",
+    "explanation": "应用角色的值必须与代码所期望的 roles 声明字符串一致。"
+  },
+  "SC300-APP-035": {
+    "question": "生产环境中，Web 回调使用公共域名。开发人员应指定哪种 URI 方案？",
+    "optionA": "HTTP",
+    "optionB": "FTP",
+    "optionC": "HTTPS",
+    "optionD": "MSAL",
+    "explanation": "生产环境中的 Web 重定向 URI 只要不是指向 localhost，就必须使用 HTTPS。"
+  },
+  "SC300-APP-036": {
+    "question": "更改回调路径中字母的大小写后，登录失败并报告 AADSTS50011。需要检查哪项设置？",
+    "optionA": "应用程序 ID URI",
+    "optionB": "发布者域",
+    "optionC": "委派权限范围",
+    "optionD": "重定向 URI",
+    "explanation": "Entra 会将回调路径的大小写与已注册的重定向 URI 进行比较。两者不一致可能引发 AADSTS50011。"
+  },
+  "SC300-APP-037": {
+    "question": "客户端已获同意使用范围广泛的委派读取权限。谁的权限仍会限制它对文档的访问？",
+    "optionA": "已登录用户的权限",
+    "optionB": "应用程序所有者的权限",
+    "optionC": "授予同意的管理员的权限",
+    "optionD": "发布者的权限",
+    "explanation": "即便所授予的委派权限范围很广，委派访问仍受用户自身权限的限制。"
+  },
+  "SC300-APP-038": {
+    "question": "开发人员在代码要使用的应用角色字段中输入了空格。哪个字段不允许这样做？",
+    "optionA": "说明",
+    "optionB": "值",
+    "optionC": "显示名称",
+    "optionD": "发布者名称",
+    "explanation": "角色值会出现在 roles 声明中，不能包含空格。"
+  },
+  "SC300-APP-039": {
+    "question": "分析师想通过代理日志评估 SaaS 应用的使用情况。应使用 Defender for Cloud Apps 的哪项功能？",
+    "optionA": "会话控制",
+    "optionB": "应用治理",
+    "optionC": "云发现",
+    "optionD": "条件访问见解",
+    "explanation": "云发现将流量日志与 Defender for Cloud Apps 目录进行比对，以评估应用风险。"
+  },
+  "SC300-APP-040": {
+    "question": "分析师手动上传了昨天的防火墙日志。哪种发现报告适用于这次任务？",
+    "optionA": "持续发现",
+    "optionB": "OAuth 权限",
+    "optionC": "配置评估",
+    "optionD": "快照发现",
+    "explanation": "快照报告分析一次性上传的日志。持续发现则接收持续转发的日志流。"
+  },
+  "SC300-APP-041": {
+    "question": "网关每天转发网络日志。哪种报告可以跟踪应用使用情况随时间的变化？",
+    "optionA": "持续发现",
+    "optionB": "快照发现",
+    "optionC": "一次性风险分析",
+    "optionD": "应用程序清单导出",
+    "explanation": "持续发现报告会分析一段时间内转发过来的网络日志。"
+  },
+  "SC300-APP-042": {
+    "question": "员工可以使用浏览器，但不能使用 Dropbox 原生客户端。应使用哪种 Defender 策略阻止该客户端？",
+    "optionA": "会话策略",
+    "optionB": "访问策略",
+    "optionC": "文件检查策略",
+    "optionD": "应用发现策略",
+    "explanation": "访问策略可以拒绝特定客户端访问应用。会话控制则管理获准访问后的操作。"
+  },
+  "SC300-APP-043": {
+    "question": "员工可以打开 OneDrive，但不得将敏感文件保存到本地。应使用哪种 Defender 控制？",
+    "optionA": "应用发现规则",
+    "optionB": "访问策略",
+    "optionC": "会话策略",
+    "optionD": "OAuth 应用策略",
+    "explanation": "会话控制可以在保持应用打开的同时阻止下载敏感文件。如果直接阻止访问，用户将完全无法进入应用。"
+  },
+  "SC300-APP-044": {
+    "question": "使用 Edge 以外的浏览器时，受保护应用的地址多出了 mcas.ms 后缀。什么组件正在处理该会话？",
+    "optionA": "本地设备代理",
+    "optionB": "直通身份验证代理",
+    "optionC": "联合身份验证服务",
+    "optionD": "反向代理",
+    "explanation": "Edge 支持直接在浏览器内提供保护。其他浏览器通过反向代理提供保护，地址会带有 mcas.ms 后缀。"
+  },
+  "SC300-APP-045": {
+    "question": "需要允许用户进入云应用，同时实时监视用户在应用内的活动。哪种策略能做到这一点？",
+    "optionA": "会话策略",
+    "optionB": "访问策略",
+    "optionC": "发现策略",
+    "optionD": "OAuth 同意策略",
+    "explanation": "会话策略可以在允许用户访问应用的同时监视并限制其活动。"
+  },
+  "SC300-APP-046": {
+    "question": "Teams 使用了 Defender 访问策略。通过 Teams 打开的 SharePoint 文件受什么策略或规则管理？",
+    "optionA": "继承的宿主应用策略",
+    "optionB": "单独的资源策略",
+    "optionC": "共享连接器规则",
+    "optionD": "Teams 同意设置",
+    "explanation": "Teams 的访问策略不会自动覆盖其使用的 SharePoint 资源。"
+  },
+  "SC300-APP-047": {
+    "question": "在 Edge 中打开受保护应用时，地址没有 mcas.ms 后缀。这可能是因为使用了哪种方式？",
+    "optionA": "正向代理路由",
+    "optionB": "设备身份验证",
+    "optionC": "浏览器内保护",
+    "optionD": "联合身份验证重定向",
+    "explanation": "Edge 可以直接在浏览器内提供保护，无需将会话重定向到反向代理。"
+  },
+  "SC300-APP-048": {
+    "question": "员工可以在线阅读 OneDrive 中的敏感文档，但不能留下下载副本。应选择哪种会话操作？",
+    "optionA": "审核符合条件的下载",
+    "optionB": "用标签保护下载的文件",
+    "optionC": "阻止符合条件的上传",
+    "optionD": "阻止符合条件的下载",
+    "explanation": "“阻止”会拦截符合筛选条件的下载。“审核”允许下载，“保护”会为下载的文件添加标签。"
+  },
+  "SC300-GOV-001": {
+    "question": "承包商需要通过一次请求获得组、应用和项目站点的访问权限。人力资源部门应发布什么？",
+    "optionA": "访问包",
+    "optionB": "目录角色",
+    "optionC": "访问评审",
+    "optionD": "动态组",
+    "explanation": "一个访问包可以包含一个组、一个应用程序和一个 SharePoint 站点。"
+  },
+  "SC300-GOV-002": {
+    "question": "一个访问包同时供供应商和员工使用。操作员应在哪里分别设置两者的审批流程？",
+    "optionA": "目录所有权",
+    "optionB": "分配策略",
+    "optionC": "资源角色",
+    "optionD": "评审计划",
+    "explanation": "每个分配策略都能定义自己的访问规则，因此同一组资源可以供这两类人使用。"
+  },
+  "SC300-GOV-003": {
+    "question": "一个项目将在 9 月结束。管理员可以在哪里设置所申请的访问权限的截止日期？",
+    "optionA": "目录资源列表",
+    "optionB": "评审重复周期",
+    "optionC": "访问包分配策略",
+    "optionD": "已连接的组织",
+    "explanation": "访问包策略可以指定访问权限的到期时间。"
+  },
+  "SC300-GOV-004": {
+    "question": "权利管理中的哪个对象将合作伙伴的域与协作请求关联起来？",
+    "optionA": "外部标识提供者",
+    "optionB": "已验证的域",
+    "optionC": "合作伙伴访问策略",
+    "optionD": "已连接的组织",
+    "explanation": "已连接的组织代表用于协作的外部目录或域。"
+  },
+  "SC300-GOV-005": {
+    "question": "可以将访问包直接分配给合作伙伴，但合作伙伴无法自行申请同一个访问包。哪项目录开关设置可能导致这种情况？",
+    "optionA": "为外部用户启用",
+    "optionB": "来宾发起人审批",
+    "optionC": "外部分配续期",
+    "optionD": "来宾邀请兑换",
+    "explanation": "外部用户开关控制自助请求。向外部用户直接分配访问包则取决于访问包策略。"
+  },
+  "SC300-GOV-006": {
+    "question": "IT 部门通过电子邮件向客户发送了申请项目资源的链接。哪个门户处理该请求？",
+    "optionA": "我的应用",
+    "optionB": "我的访问权限",
+    "optionC": "我的帐户",
+    "optionD": "公司门户",
+    "explanation": "外部请求者通过“我的访问权限”门户申请访问包。"
+  },
+  "SC300-GOV-007": {
+    "question": "一名来宾失去了最后一个访问包。现在哪些设置可以自动阻止其登录？",
+    "optionA": "外部请求审批",
+    "optionB": "来宾邀请设置",
+    "optionC": "外部用户生命周期",
+    "optionD": "外部域限制",
+    "explanation": "最后一个访问包的分配结束后，外部用户生命周期设置可以阻止该用户访问。"
+  },
+  "SC300-GOV-008": {
+    "question": "财务部门希望由同一位所有者管理相关的访问包和资源。哪种容器适合此需求？",
+    "optionA": "访问评审",
+    "optionB": "管理单元",
+    "optionC": "组集合",
+    "optionD": "目录",
+    "explanation": "目录可用于组织相关资源和访问包。"
+  },
+  "SC300-GOV-009": {
+    "question": "目录拒绝添加从 AD 同步的组。对于此组，无法在 Entra 中进行哪项操作？",
+    "optionA": "更改成员身份",
+    "optionB": "安排评审",
+    "optionC": "下载报告",
+    "optionD": "分析登录情况",
+    "explanation": "从 AD 同步的组的成员身份由源目录管理，因此目录无法将此组作为资源进行分配。"
+  },
+  "SC300-GOV-010": {
+    "question": "Nina 为 Omar 的资源创建了一个目录。Lee 负责审批请求。谁是该目录最初的所有者？",
+    "optionA": "Omar",
+    "optionB": "Nina",
+    "optionC": "Lee",
+    "optionD": "Nina 和 Omar",
+    "explanation": "创建者会成为目录的第一位所有者，并且可以通过添加其他所有者来委派管理工作。"
+  },
+  "SC300-GOV-011": {
+    "question": "一个团队同时为内部和外部请求者提供支持。在同一个访问包内，哪一项可以因请求者类型而异？",
+    "optionA": "主租户",
+    "optionB": "所属目录",
+    "optionC": "请求策略",
+    "optionD": "访问包标识符",
+    "explanation": "可以用不同的策略为同一组资源分别定义内部和外部请求流程。"
+  },
+  "SC300-GOV-012": {
+    "question": "目录创建者希望由一名副手管理整个目录。应向此人分配哪个角色？",
+    "optionA": "访问包管理员",
+    "optionB": "访问包审批者",
+    "optionC": "已连接的组织的发起人",
+    "optionD": "目录所有者",
+    "explanation": "首位所有者可以在同一目录中添加另一位所有者，从而委派管理工作。"
+  },
+  "SC300-GOV-013": {
+    "question": "人力资源部门要求经理评审一个包含子组的组。评审者会看到子组成员以什么形式显示？",
+    "optionA": "逐个用户显示",
+    "optionB": "作为一个子组显示",
+    "optionC": "显示为未知用户",
+    "optionD": "显示为间接所有者",
+    "explanation": "评审时，嵌套组中的用户会逐个显示。"
+  },
+  "SC300-GOV-014": {
+    "question": "由经理进行的评审包含一名没有经理的用户。哪项人员分配能处理这种情况？",
+    "optionA": "备用审批者",
+    "optionB": "后备评审者",
+    "optionC": "资源发起人",
+    "optionD": "受委派的所有者",
+    "explanation": "如果没有记录用户的经理，评审决定就交由后备评审者作出。"
+  },
+  "SC300-GOV-015": {
+    "question": "团队希望评审结束时无需管理员介入即可移除被拒绝的直接分配。应选择哪一项？",
+    "optionA": "采纳建议",
+    "optionB": "移除未响应者",
+    "optionC": "自动应用结果",
+    "optionD": "设置重复计划",
+    "explanation": "评审结束时，“自动应用结果”会移除被拒绝的直接访问权限。"
+  },
+  "SC300-GOV-016": {
+    "question": "对于未得到评审的用户，应遵循系统给出的处理意见。应选择哪项未响应处理选项？",
+    "optionA": "批准访问",
+    "optionB": "不作更改",
+    "optionC": "移除访问权限",
+    "optionD": "采纳建议",
+    "explanation": "未响应处理设置可以指定按系统建议执行。"
+  },
+  "SC300-GOV-017": {
+    "question": "评审已完成，但被拒绝的员工仍在云组中。哪项操作可以落实评审决定？",
+    "optionA": "应用",
+    "optionB": "重置",
+    "optionC": "下载",
+    "optionD": "停止",
+    "explanation": "完成评审会记录决定。未启用自动执行时，“应用”操作会移除被拒绝的直接组成员身份。"
+  },
+  "SC300-GOV-018": {
+    "question": "操作员在 Entra 中评审了从 AD 同步的组。应在哪里移除被拒绝的成员身份？",
+    "optionA": "评审实例",
+    "optionB": "本地 AD",
+    "optionC": "企业应用程序",
+    "optionD": "访问包目录",
+    "explanation": "必须在源目录中更改本地组的成员身份。"
+  },
+  "SC300-GOV-019": {
+    "question": "评审显示，经理拒绝了一名通过子组加入父组的用户。应用父组评审结果后会发生什么？",
+    "optionA": "移除与父组的关联",
+    "optionB": "子组成员身份终止",
+    "optionC": "子组成员身份保留",
+    "optionD": "访问权限变为直接授予",
+    "explanation": "应用父组的评审结果不会修改嵌套组。用户仍可能通过该子组的成员身份获得访问权限。"
+  },
+  "SC300-GOV-020": {
+    "question": "一名员工通过组访问应用，但在评审中被拒绝。结果生效时会发生什么？",
+    "optionA": "通过组获得的访问权限终止",
+    "optionB": "成员身份到期",
+    "optionC": "分配变为直接分配",
+    "optionD": "通过组获得的访问权限保留",
+    "explanation": "应用程序访问评审不会将用户从获分配该应用程序的组中移除。"
+  },
+  "SC300-GOV-021": {
+    "question": "被拒绝的用户仍符合动态组规则。什么决定该用户能否继续作为组成员？",
+    "optionA": "规则评估",
+    "optionB": "评审结果",
+    "optionC": "评审者的资历",
+    "optionD": "被拒绝的日期",
+    "explanation": "即使评审结果为拒绝，动态组规则仍会决定组成员身份。"
+  },
+  "SC300-GOV-022": {
+    "question": "团队选择组所有者作为评审者。后备评审者何时接手？",
+    "optionA": "所有者错过截止日期时",
+    "optionB": "组没有所有者时",
+    "optionC": "所有者拒绝请求时",
+    "optionD": "组有多位所有者时",
+    "explanation": "选择所有者或经理作为评审者时，如果缺少相应的所有者或经理，就由后备评审者接手。"
+  },
+  "SC300-GOV-023": {
+    "question": "经理批准从同步组中移除员工。操作员应如何将评审决定转到 AD 中执行？",
+    "optionA": "重置评审系列",
+    "optionB": "在评审中激活写回",
+    "optionC": "下载评审结果",
+    "optionD": "启用自动应用",
+    "explanation": "下载评审决定并在源目录中执行。Entra 无法更新该组的成员身份。"
+  },
+  "SC300-GOV-024": {
+    "question": "一名被拒绝的员工一再出现在按规则确定成员的组中。支持人员应调查什么？",
+    "optionA": "审批超时",
+    "optionB": "实例历史记录",
+    "optionC": "评审者是否有空",
+    "optionD": "成员资格条件",
+    "explanation": "评审决定无法替代成员身份规则。应检查此用户为何仍满足相关条件。"
+  },
+  "SC300-GOV-025": {
+    "question": "一名工程师需要永久保留申请提升权限的资格，但不应一直拥有特权。哪种 PIM 分配合适？",
+    "optionA": "永久符合条件",
+    "optionB": "永久处于活动状态",
+    "optionC": "限时处于活动状态",
+    "optionD": "限时符合条件",
+    "explanation": "具备角色资格后即可按需使用角色。工程师必须先激活角色才能使用特权。"
+  },
+  "SC300-GOV-026": {
+    "question": "一名技术人员在 PIM 中管理 Azure 资源的角色分配。该资源上的哪个角色允许执行此操作？",
+    "optionA": "安全管理员",
+    "optionB": "用户访问管理员",
+    "optionC": "组管理员",
+    "optionD": "特权角色管理员",
+    "explanation": "Azure 资源的所有者和用户访问管理员可以在 PIM 中管理资源角色分配。"
+  },
+  "SC300-GOV-027": {
+    "question": "技术人员要在 PIM 中编辑 Entra 目录角色的设置，最低需要哪个角色？",
+    "optionA": "用户管理员",
+    "optionB": "安全操作员",
+    "optionC": "特权角色管理员",
+    "optionD": "身份验证管理员",
+    "explanation": "在 PIM 中管理 Entra 角色设置最低需要特权角色管理员角色。"
+  },
+  "SC300-GOV-028": {
+    "question": "操作员编辑了某个目录角色的 PIM 设置。这些更改适用于哪些分配？",
+    "optionA": "仅编辑者自己的分配",
+    "optionB": "仅将来的分配",
+    "optionC": "租户中的所有角色",
+    "optionD": "该角色的所有分配",
+    "explanation": "Entra 角色的设置适用于该角色的所有分配。"
+  },
+  "SC300-GOV-029": {
+    "question": "团队希望提升的权限在两小时后失效。哪项 PIM 设置控制这一行为？",
+    "optionA": "激活的最长持续时间",
+    "optionB": "资格到期时间",
+    "optionC": "分配开始时间",
+    "optionD": "审批超时时间",
+    "explanation": "激活的最长持续时间限制角色激活后可以保持活动状态的时长。"
+  },
+  "SC300-GOV-030": {
+    "question": "操作员必须在 PIM 中输入工单号。提交后，系统会如何处理该号码？",
+    "optionA": "不查询，直接丢弃",
+    "optionB": "不查询，仅记录",
+    "optionC": "与请求者进行匹配",
+    "optionD": "检查工单是否仍处于打开状态",
+    "explanation": "PIM 会保留工单信息，但不会在支持系统中核对。"
+  },
+  "SC300-GOV-031": {
+    "question": "一名员工需要审批同事的 PIM 激活请求。审批者必须拥有什么管理角色？",
+    "optionA": "全局读取者",
+    "optionB": "特权角色管理员",
+    "optionC": "无需管理角色",
+    "optionD": "安全操作员",
+    "explanation": "无需为激活请求的审批者分配管理角色。"
+  },
+  "SC300-GOV-032": {
+    "question": "主管需要暂时拥有某个安全组的所有权。哪项功能支持该需求？",
+    "optionA": "访问评审",
+    "optionB": "动态成员身份",
+    "optionC": "自助加入组",
+    "optionD": "适用于组的 PIM",
+    "explanation": "适用于组的 PIM 支持即时获取组成员身份和所有权。"
+  },
+  "SC300-GOV-033": {
+    "question": "工程师激活了组所有者身份，随后另一位所有者退出。提升的权限到期时可能会发生什么？",
+    "optionA": "停用操作停滞",
+    "optionB": "组失去所有者",
+    "optionC": "转而让成员身份到期",
+    "optionD": "原所有者恢复身份",
+    "explanation": "PIM 不能让组在没有活动所有者的情况下运行。有另一位活动所有者时，才能完成停用。"
+  },
+  "SC300-GOV-034": {
+    "question": "服务中断期间联合身份验证失败。哪个紧急访问标识符合 Microsoft 的指导建议？",
+    "optionA": "使用 onmicrosoft.com 域的同步用户",
+    "optionB": "使用 onmicrosoft.com 域的纯云用户",
+    "optionC": "使用自定义域的联合用户",
+    "optionD": "来自合作伙伴的云来宾",
+    "explanation": "Microsoft 建议至少设置两个使用 onmicrosoft.com 域的纯云紧急访问帐户。"
+  },
+  "SC300-GOV-035": {
+    "question": "即使 PIM 激活失败，也必须能进行紧急访问。应如何分配全局管理员角色？",
+    "optionA": "永久符合条件",
+    "optionB": "限时符合条件",
+    "optionC": "永久处于活动状态",
+    "optionD": "需要审批",
+    "explanation": "紧急访问帐户的全局管理员角色分配应永久处于活动状态，而非仅具备激活资格。"
+  },
+  "SC300-GOV-036": {
+    "question": "应急人员必须能够直接开始工作，无需激活角色。哪种 PIM 分配能立即授予特权？",
+    "optionA": "符合条件",
+    "optionB": "等待审批",
+    "optionC": "等待激活",
+    "optionD": "处于活动状态",
+    "explanation": "处于活动状态的分配已经授予特权。仅具备资格时，还需另行激活。"
+  },
+  "SC300-GOV-037": {
+    "question": "组中唯一一位所有者的停用操作尚未完成。哪项更改可让 PIM 完成该操作？",
+    "optionA": "添加一位活动所有者",
+    "optionB": "添加一位符合条件的所有者",
+    "optionC": "添加一名活动成员",
+    "optionD": "添加一名符合条件的成员",
+    "explanation": "Entra 会保留最后一位活动所有者。添加第二位活动所有者后，第一位才能退出。"
+  },
+  "SC300-GOV-038": {
+    "question": "一个组织有一个纯云紧急访问帐户。Microsoft 建议此类帐户总共至少应有几个？",
+    "optionA": "一个",
+    "optionB": "两个",
+    "optionC": "三个",
+    "optionD": "四个",
+    "explanation": "Microsoft 建议设置两个或更多纯云紧急访问帐户，因此一个不够。"
+  },
+  "SC300-GOV-039": {
+    "question": "一名员工登录薪资系统时，Entra 显示错误。支持人员应从哪里开始排查？",
+    "optionA": "审核日志",
+    "optionB": "预配日志",
+    "optionC": "登录日志",
+    "optionD": "访问评审历史记录",
+    "explanation": "登录事件会记录身份验证失败情况，并有助于确定用户尝试访问的应用程序。"
+  },
+  "SC300-GOV-040": {
+    "question": "昨天有人更改了某个组的成员身份。哪类 Entra 记录会跟踪此更改？",
+    "optionA": "风险检测",
+    "optionB": "登录日志",
+    "optionC": "使用情况报告",
+    "optionD": "审核日志",
+    "explanation": "审核记录会记载目录更改，包括组的更新。登录记录侧重于身份验证。"
+  },
+  "SC300-GOV-041": {
+    "question": "一名新员工始终未出现在目标 SaaS 目录中。支持人员可在哪里检查创建帐户的每个步骤？",
+    "optionA": "预配日志",
+    "optionB": "服务主体登录记录",
+    "optionC": "身份验证详细信息",
+    "optionD": "评审历史记录",
+    "explanation": "预配记录会显示在目标应用中创建帐户的每个步骤，包括故障排除所需的详细信息。"
+  },
+  "SC300-GOV-042": {
+    "question": "某安全平台需要接收实时 Entra 事件流。应选择哪个诊断目标？",
+    "optionA": "存储帐户",
+    "optionB": "事件中心",
+    "optionC": "访问评审",
+    "optionD": "工作簿",
+    "explanation": "诊断设置可将 Entra 日志以流式方式发送到事件中心。"
+  },
+  "SC300-GOV-043": {
+    "question": "某租户需要将日志归档到 Azure Blob 中。管理员应使用哪个诊断目标？",
+    "optionA": "事件中心",
+    "optionB": "Log Analytics 工作区",
+    "optionC": "存储帐户",
+    "optionD": "Azure 工作簿",
+    "explanation": "诊断设置可以将日志归档到存储帐户。"
+  },
+  "SC300-GOV-044": {
+    "question": "审核员希望为自定义安全属性事件配置诊断设置。哪个角色可以进行此配置？",
+    "optionA": "属性定义管理员",
+    "optionB": "属性分配管理员",
+    "optionC": "属性日志读取者",
+    "optionD": "属性日志管理员",
+    "explanation": "配置自定义安全属性日志的诊断设置需要属性日志管理员权限。"
+  },
+  "SC300-GOV-045": {
+    "question": "报告团队需要使用 KQL 查询 Entra 活动。诊断设置应将这些事件发送到哪里？",
+    "optionA": "Log Analytics 工作区",
+    "optionB": "Azure 存储",
+    "optionC": "事件中心",
+    "optionD": "访问评审历史记录",
+    "explanation": "应先将活动记录发送到工作区，再进行查询。查询会读取发送到该工作区的数据。"
+  },
+  "SC300-GOV-046": {
+    "question": "一次交互式登录期间出现多个请求。哪个标识符可将它们关联起来？",
+    "optionA": "租户 ID",
+    "optionB": "相关性 ID",
+    "optionC": "应用程序 ID",
+    "optionD": "用户 ID",
+    "explanation": "同一次交互式登录产生的多个请求可以共用一个相关性 ID。"
+  },
+  "SC300-GOV-047": {
+    "question": "仪表板显示一个百分比，反映与 Microsoft 在标识方面所提建议的符合程度。这是哪项指标？",
+    "optionA": "用户风险级别",
+    "optionB": "登录风险级别",
+    "optionC": "标识安全分数",
+    "optionD": "访问评审完成率",
+    "explanation": "该百分比反映租户设置与建议安全措施的符合程度，不衡量某次登录的风险。"
+  },
+  "SC300-GOV-048": {
+    "question": "门户只显示一次登录，但 Log Analytics 显示多条相关记录。可能是什么原因？",
+    "optionA": "用户对象重复",
+    "optionB": "访问包重叠",
+    "optionC": "分配已到期",
+    "optionD": "一次登录包含多个请求",
+    "explanation": "对于一次交互式登录，Log Analytics 可以显示共用同一个相关性 ID 的多个请求。"
+  }
+}

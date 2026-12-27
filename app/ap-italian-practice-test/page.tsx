@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     q: "What score do I need?",
-    a: "AP scores run from 1 to 5, and the College Board sets the cut points for each score every year from a composite of all parts of the exam. It publishes no fixed percent, so the goals on Tigertest are practice targets, not official cutoffs.",
+    a: "AP scores run from 1 to 5, and the College Board sets the cut points for each score every year from a composite of all parts of the exam. There is no fixed percentage for each score. Tigertest shows the percentage you got right on the reading questions.",
   },
 ];
 

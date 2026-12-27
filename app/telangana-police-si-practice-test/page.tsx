@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Telangana Police SI Mock Test 2026 - Practice Test";
+const title = "Free Telangana Police SI Mock Test 2027 - Practice Test";
 const metaDescription =
   "Free Telangana Police SI mock tests: 236 original questions on arithmetic, reasoning and mental ability, and General Studies with the Telangana Movement, in 100-question tests at the real paper's pace, with an explanation on every answer.";
 const description =
@@ -76,7 +76,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Telangana Police SI Mock Test",
+      name: "Tigertest - Free Telangana Police SI Mock Test 2027",
       description,
       url: `${siteUrl}/telangana-police-si-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function TgsiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Telangana Police SI Mock Test 2026
+            Free Telangana Police SI Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/telangana-police-si/dashboard"

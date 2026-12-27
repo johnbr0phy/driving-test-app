@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/plab-1-practice-test";
 
-const title = "Free PLAB 1 Practice Test 2026 - GMC Single Best Answer Questions";
+const title = "Free PLAB 1 Practice Test 2027 - GMC Single Best Answer Questions";
 const metaDescription =
   "PLAB 1 practice: 200 original single best answer cases at F2 level on acute care, cardiology, respiratory, stroke, obstetrics, cancer referral and GMC ethics. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PLAB 1 practice test, PLAB 1 questions, PLAB 1 mock exam, GMC PLAB test, PLAB 2026, MLA AKT practice, international medical graduate UK exam, single best answer questions, IMG GMC registration",
+    "PLAB 1 practice test, PLAB 1 questions, PLAB 1 mock exam, GMC PLAB test, PLAB 2027, MLA AKT practice, international medical graduate UK exam, single best answer questions, IMG GMC registration",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -139,7 +139,7 @@ export default function Ukplab1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PLAB 1 Practice Test 2026
+            Free PLAB 1 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/plab-1/dashboard"

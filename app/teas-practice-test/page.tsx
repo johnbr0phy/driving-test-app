@@ -15,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free TEAS Practice Test 2026 - ATI TEAS 7 Exam Prep";
+const title = "Free TEAS Practice Test 2027 - ATI TEAS 7 Exam Prep";
 const metaDescription =
   "Free ATI TEAS 7 practice tests: 200 questions across reading, math, science and English, with worked math solutions and an explanation on every answer.";
 const description =
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "TEAS practice test, ATI TEAS 7 practice test, TEAS exam prep 2026, TEAS science practice questions, TEAS math practice, nursing school entrance exam practice, free TEAS practice test, TEAS reading practice",
+    "TEAS practice test, ATI TEAS 7 practice test, TEAS exam prep 2027, TEAS science practice questions, TEAS math practice, nursing school entrance exam practice, free TEAS practice test, TEAS reading practice",
   alternates: {
     canonical: `${siteUrl}/teas-practice-test`,
   },
@@ -137,7 +137,7 @@ export default function TeasLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free TEAS Practice Test 2026
+            Free TEAS Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/teas/dashboard"

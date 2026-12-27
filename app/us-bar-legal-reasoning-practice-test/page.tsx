@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/us-bar-legal-reasoning-practice-test";
 
-const title = "Free US Bar Legal Reasoning Practice Test 2026";
+const title = "Free US Bar Legal Reasoning Practice Test 2027";
 const metaDescription =
   "Try a free US bar legal reasoning test. Study eight subjects with 200 original single-answer questions and explanations. Standalone practice only.";
 const description =
@@ -136,7 +136,7 @@ export default function NextgenubeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free US Bar Legal Reasoning Practice Test 2026
+            Free US Bar Legal Reasoning Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/us-bar-legal-reasoning/dashboard"

@@ -1,0 +1,1602 @@
+{
+  "DEA-ING-001": {
+    "question": "Kinesisデータストリームに設定できる最長保持期間はどれですか。",
+    "optionA": "365日",
+    "optionB": "35日",
+    "optionC": "90日",
+    "optionD": "180日",
+    "explanation": "Kinesisデータストリームはデフォルトで24時間レコードを保持し、最長365日（8,760時間）まで延長できます。"
+  },
+  "DEA-ING-002": {
+    "question": "プロデューサーが毎秒200バイトのレコードを3,000件書き込みます。プロビジョニングされたKinesisシャードは最低いくつ必要ですか。",
+    "optionA": "1シャード",
+    "optionB": "3シャード",
+    "optionC": "2シャード",
+    "optionD": "6シャード",
+    "explanation": "各シャードは毎秒最大1,000件を受け付けるので、3,000件には3シャード必要です。データ量は毎秒0.6 MBにすぎず、1 MBの制限はここでは決め手になりません。"
+  },
+  "DEA-ING-003": {
+    "question": "プロビジョニングされたKinesisシャードごとの書き込み上限はどれですか。",
+    "optionA": "毎秒2 MBまたは2,000件",
+    "optionB": "毎秒1 MBまたは500件",
+    "optionC": "毎秒1 MBまたは1,000件",
+    "optionD": "毎秒5 MBまたは5,000件",
+    "explanation": "プロビジョニングされたシャードは毎秒最大1 MBまたは1,000件の書き込みを受け付けます。2 MBはシャードごとの共有読み取り上限です。"
+  },
+  "DEA-ING-004": {
+    "question": "共有スループットのコンシューマー3つが1つのKinesisシャードを読み取ります。読み取りスループットは合計でいくらですか。",
+    "optionA": "毎秒1 MB",
+    "optionB": "毎秒6 MB",
+    "optionC": "毎秒4 MB",
+    "optionD": "毎秒2 MB",
+    "explanation": "1シャードの共有スループットは全コンシューマー合計で毎秒最大2 MBです。各コンシューマーが専用の毎秒2 MBを得られるのは拡張ファンアウトです。"
+  },
+  "DEA-ING-005": {
+    "question": "共有スループットのコンシューマーは1つのKinesisシャードで毎秒何回GetRecordsを呼び出せますか。",
+    "optionA": "合計5回",
+    "optionB": "各コンシューマー5回",
+    "optionC": "合計10回",
+    "optionD": "合計1,000回",
+    "explanation": "1シャードで共有スループットを使うコンシューマーは合計で毎秒最大5回GetRecordsを呼び出せます。追加するほど他のコンシューマーの取り分が減ります。"
+  },
+  "DEA-ING-006": {
+    "question": "プロビジョニングモードのKinesisストリームに4つ目のコンシューマーを追加すると他の3つが遅くなりました。これを防ぐ機能はどれですか。",
+    "optionA": "オンデマンドキャパシティモード",
+    "optionB": "拡張ファンアウト",
+    "optionC": "並列化係数の引き上げ",
+    "optionD": "データ保持期間の延長",
+    "explanation": "拡張ファンアウトは登録済みの各コンシューマーに各シャードへの専用接続を提供するため、コンシューマーを追加しても他の読み取りスループットが低下しません。"
+  },
+  "DEA-ING-007": {
+    "question": "プロビジョニングモードのKinesisストリーム1つに登録できる拡張ファンアウトのコンシューマー数はどれですか。",
+    "optionA": "最大5",
+    "optionB": "最大10",
+    "optionC": "最大20",
+    "optionD": "最大100",
+    "explanation": "プロビジョニングモードまたは標準モードのKinesisストリームには拡張ファンアウトのコンシューマーを最大20個登録できます。"
+  },
+  "DEA-ING-008": {
+    "question": "PutRecordsの1回の呼び出しでKinesisストリームに書き込めるレコードの最大数はどれですか。",
+    "optionA": "100件",
+    "optionB": "1,000件",
+    "optionC": "10,000件",
+    "optionD": "500件",
+    "explanation": "PutRecordsは1回に最大500件を書き込めます。1,000件は1シャードあたり毎秒の書き込み上限です。"
+  },
+  "DEA-ING-009": {
+    "question": "オンデマンドのKinesisストリームの書き込みトラフィックが10分以内に3倍になりました。何が起こり得ますか。",
+    "optionA": "書き込みがスロットリングされる",
+    "optionB": "レコードが1日保留される",
+    "optionC": "プロビジョニングモードに切り替わる",
+    "optionD": "遅延なく新しいシャードが開く",
+    "explanation": "オンデマンドストリームは過去30日間の書き込みピークの2倍まで対応します。15分以内に2倍を超えるとスロットリングされる場合があります。"
+  },
+  "DEA-ING-010": {
+    "question": "顧客ごとにイベントを書き込み順に読み取る必要があります。Kinesisプロデューサーはどうすべきですか。",
+    "optionA": "イベントごとにランダムなパーティションキーを使う",
+    "optionB": "顧客IDをパーティションキーにする",
+    "optionC": "拡張ファンアウトを有効にする",
+    "optionD": "各イベントをPutRecordsで送る",
+    "explanation": "Kinesisはシャード内でレコードの順序を維持するため、順序を保ちたいレコードには同じパーティションキーが必要です。ランダムなキーでは同じ顧客のデータが複数のシャードに分散します。"
+  },
+  "DEA-ING-011": {
+    "question": "Firehoseで受信したJSONレコードをParquetに変換します。スキーマの取得元はどれですか。",
+    "optionA": "最初のレコードのフィールド",
+    "optionB": "Kinesisストリームのメタデータ",
+    "optionC": "Glue Data Catalogのテーブル",
+    "optionD": "S3バケットのタグ",
+    "explanation": "Firehoseのレコード形式変換はAWS Glue Data Catalogのテーブルのスキーマを使い、JSONをParquetまたはORCに変換します。"
+  },
+  "DEA-ING-012": {
+    "question": "FirehoseストリームでJSONレコードをParquetに変換します。対応する送信先はどれですか。",
+    "optionA": "Amazon Redshift",
+    "optionB": "Amazon OpenSearch Service",
+    "optionC": "HTTPエンドポイント",
+    "optionD": "Amazon S3",
+    "explanation": "Firehoseのレコード形式変換は送信先がAmazon S3の場合のみ利用できます。"
+  },
+  "DEA-ING-013": {
+    "question": "FirehoseでレコードをParquetに変換する場合、許容される最小バッファサイズはどれですか。",
+    "optionA": "64 MiB",
+    "optionB": "1 MiB",
+    "optionC": "5 MiB",
+    "optionD": "128 MiB",
+    "explanation": "FirehoseでParquetまたはORCに変換する場合、バッファは最低64 MiB必要です。通常のデフォルトは5 MiB、通常の最大値は128 MiBです。"
+  },
+  "DEA-ING-014": {
+    "question": "送信先がAmazon S3の場合、Firehoseのデフォルトのバッファ設定はどれですか。",
+    "optionA": "60秒と1 MiB",
+    "optionB": "300秒と5 MiB",
+    "optionC": "900秒と128 MiB",
+    "optionD": "300秒と64 MiB",
+    "explanation": "Firehoseのデフォルトは300秒と5 MiBです。64 MiBが最小値になるのはレコード形式変換を有効にした場合だけです。"
+  },
+  "DEA-ING-015": {
+    "question": "Firehoseストリームに設定できる最長のバッファ間隔はどれですか。",
+    "optionA": "300秒",
+    "optionB": "600秒",
+    "optionC": "900秒",
+    "optionD": "3,600秒",
+    "explanation": "Firehoseのバッファ間隔は0～900秒に設定できます。デフォルトは300秒です。"
+  },
+  "DEA-ING-016": {
+    "question": "Firehoseストリームのバッファ間隔は300秒、サイズは5 MiBです。40秒後に5 MiBに達しました。配信はいつですか。",
+    "optionA": "300秒後",
+    "optionB": "340秒後",
+    "optionC": "80秒後",
+    "optionD": "40秒後",
+    "explanation": "Firehoseはサイズか時間のどちらか先に達した時点でバッファの内容を配信します。ここでは40秒で5 MiBに達します。"
+  },
+  "DEA-ING-017": {
+    "question": "FirehoseはどのようにAmazon Redshiftにレコードをロードしますか。",
+    "optionA": "S3に書き込んでからCOPYを実行する",
+    "optionB": "バッチごとにINSERTを1回実行する",
+    "optionC": "S3に書き込んでからUNLOADを実行する",
+    "optionD": "マテリアライズドビューにストリーミングする",
+    "explanation": "Firehoseはまず中間のS3バケットにデータを書き込み、次にRedshiftのCOPYコマンドを実行します。UNLOADはRedshiftからデータを取り出す操作です。"
+  },
+  "DEA-ING-018": {
+    "question": "Firehoseで各レコードのcustomer_idフィールドから作ったS3プレフィックスの下にレコードを書き込みます。使う機能はどれですか。",
+    "optionA": "レコード形式変換",
+    "optionB": "動的パーティショニング",
+    "optionC": "エラー出力プレフィックス",
+    "optionD": "ソースレコードのバックアップ",
+    "explanation": "Firehoseの動的パーティショニングはjq式またはLambda関数で各レコードから抽出したキーを使ってS3プレフィックスを作ります。"
+  },
+  "DEA-ING-019": {
+    "question": "Firehoseは処理または配信に失敗したレコードをどこに書き込みますか。",
+    "optionA": "ストリームのSQSデッドレターキュー",
+    "optionB": "ストリームのCloudWatch Logsグループ",
+    "optionC": "S3バックアップのエラープレフィックス配下",
+    "optionD": "元のストリーム",
+    "explanation": "Firehoseで処理または配信に失敗したレコードはS3バックアップバケットのエラー出力プレフィックス配下に書き込まれます。"
+  },
+  "DEA-ING-020": {
+    "question": "Kinesis用Lambdaイベントソースマッピングのデフォルトのバッチサイズはどれですか。",
+    "optionA": "10件",
+    "optionB": "500件",
+    "optionC": "10,000件",
+    "optionD": "100件",
+    "explanation": "Kinesis用Lambdaイベントソースマッピングはデフォルトで1バッチ100件を読み取り、最大10,000件まで増やせます。"
+  },
+  "DEA-ING-021": {
+    "question": "デフォルト設定でLambda関数があるKinesisバッチの処理に失敗し続けています。Lambdaはそのシャードをどう扱いますか。",
+    "optionA": "レコードの期限が切れるまで再試行する",
+    "optionB": "すぐ次のバッチに進む",
+    "optionC": "バッチをSQSに送る",
+    "optionD": "2回再試行してバッチを破棄する",
+    "explanation": "デフォルトではLambdaはシャードの読み取りを止め、レコードの期限が切れるまで失敗したバッチを再試行します。"
+  },
+  "DEA-ING-022": {
+    "question": "Lambdaが処理に失敗したKinesisバッチを諦め、シャードの読み取りを続けられる設定はどれですか。",
+    "optionA": "バッチサイズとウィンドウの拡大",
+    "optionB": "再試行の上限と失敗時の送信先",
+    "optionC": "予約済み同時実行数をシャードごとに1に設定",
+    "optionD": "並列化係数の引き上げ",
+    "explanation": "レコードの最大経過時間または再試行回数と、失敗時のSQSまたはSNSの送信先を設定すると、Lambdaは失敗したKinesisバッチを破棄して先に進めます。"
+  },
+  "DEA-ING-023": {
+    "question": "100件のKinesisバッチで40件目と70件目が失敗しました。ReportBatchItemFailuresを使うとLambdaはどこから再試行しますか。",
+    "optionA": "70件目から",
+    "optionB": "1件目から",
+    "optionC": "40件目から",
+    "optionD": "40件目と70件目だけ",
+    "explanation": "ReportBatchItemFailuresではLambdaは関数が返す失敗したシーケンス番号の最小値にチェックポイントを設定し、そのレコード以降を再試行します。"
+  },
+  "DEA-ING-024": {
+    "question": "LambdaのKinesisイベントソースマッピングの最大並列化係数はどれですか。",
+    "optionA": "シャードあたり5バッチ",
+    "optionB": "シャードあたり20バッチ",
+    "optionC": "シャードあたり100バッチ",
+    "optionD": "シャードあたり10バッチ",
+    "explanation": "並列化係数によりLambdaは1シャードあたり1～10バッチを同時に実行できます。"
+  },
+  "DEA-ING-025": {
+    "question": "LambdaのKinesisマッピングの並列化係数は4です。Lambdaはどの単位で順序を維持しますか。",
+    "optionA": "パーティションキーごと",
+    "optionB": "シャードごと",
+    "optionC": "ストリーム全体",
+    "optionD": "順序を一切維持しない",
+    "explanation": "並列化係数が1を超えるとLambdaはシャードごとに複数バッチを実行しますが、パーティションキーごとのレコード順は維持します。"
+  },
+  "DEA-ING-026": {
+    "question": "LambdaのKinesisイベントソースマッピングの最長バッチウィンドウはどれですか。",
+    "optionA": "30秒",
+    "optionB": "300秒",
+    "optionC": "60秒",
+    "optionD": "900秒",
+    "explanation": "バッチウィンドウは最長300秒です。バッチが満杯になるか6 MBに達するとLambdaはそれより早く関数を呼び出します。"
+  },
+  "DEA-ING-027": {
+    "question": "Kinesis用のLambdaバッチウィンドウは300秒です。20秒でバッチが6 MBに達しました。関数の呼び出しはいつですか。",
+    "optionA": "300秒後",
+    "optionB": "320秒後",
+    "optionC": "20秒後",
+    "optionD": "40秒後",
+    "explanation": "Lambdaは最長でバッチウィンドウの時間まで待ちますが、バッチが満杯になるか6 MBに達すると早めに関数を呼び出します。"
+  },
+  "DEA-ING-028": {
+    "question": "LambdaイベントソースマッピングでKinesisを読み取る関数が同じレコードを2回受け取ることがあります。なぜですか。",
+    "optionA": "パーティションキーが衝突した",
+    "optionB": "拡張ファンアウトが再送する",
+    "optionC": "保持期間が長すぎる",
+    "optionD": "各レコードが少なくとも1回配信される",
+    "explanation": "LambdaイベントソースマッピングはKinesisの各レコードを少なくとも1回配信するため、関数に重複レコードが届くことがあります。"
+  },
+  "DEA-TRN-001": {
+    "question": "APIでブックマークオプションを指定せずにGlueジョブを作成し、毎晩1つのS3パスを読み取ります。毎回何を処理しますか。",
+    "optionA": "パス内の全ファイル",
+    "optionB": "前回実行後に追加されたファイルのみ",
+    "optionC": "前回実行後に変更されたファイルのみ",
+    "optionD": "過去24時間のファイル",
+    "explanation": "未指定時はデフォルトのDisableが使われ、Glueジョブは毎回データセット全体を再処理します。前回のチェックポイント以降の新しいデータに限定するのはEnableだけです。"
+  },
+  "DEA-TRN-002": {
+    "question": "ジョブブックマークが有効で、GlueジョブのS3ソースファイルが新しい内容で上書きされました。次回実行時にどうなりますか。",
+    "optionA": "読み取り済みとしてスキップされる",
+    "optionB": "ファイル全体が再度読み取られる",
+    "optionC": "新しい行だけが読み取られる",
+    "optionD": "変更されたファイルでジョブが失敗する",
+    "explanation": "Amazon S3ソースの場合、ブックマークはオブジェクトの最終更新時刻を追跡するため、変更されたファイルは再処理されます。"
+  },
+  "DEA-TRN-003": {
+    "question": "Glueジョブが増加するIDをブックマークキーとしてJDBCテーブルを読み取ります。取りこぼすのはどの行ですか。",
+    "optionA": "前回実行後に挿入された行",
+    "optionB": "IDが最も大きい行",
+    "optionC": "その場で更新された行",
+    "optionD": "NULL値を含む行",
+    "explanation": "選択されたJDBCブックマークキーはIDです。処理済みの行をIDを変えずに更新しても新しいキーは付きません。"
+  },
+  "DEA-TRN-004": {
+    "question": "挿入順に並べた次の主キーのうちAWS GlueのデフォルトのJDBCブックマークキーに使えるものはどれですか。",
+    "optionA": "41, 42, 44, 45",
+    "optionB": "41, 40, 38, 37",
+    "optionC": "41, 43, 42, 44",
+    "optionD": "41, 40, 39, 38",
+    "explanation": "主キーは欠番なしに連続して増加または減少する必要があります。41から38まで減少する並びは両条件を満たします。"
+  },
+  "DEA-TRN-005": {
+    "question": "ブックマークが有効で全ソースにtransformation_ctxがありますが、Glueジョブが毎回全データを再読込します。何が不足している可能性が最も高いですか。",
+    "optionA": "最後のjob.commit",
+    "optionB": "プッシュダウン述語",
+    "optionC": "groupFiles設定",
+    "optionD": "出力のパーティションキー",
+    "explanation": "Glueジョブがブックマークの状態を保存するのはスクリプトがjob.commitを呼び出したときだけです。各ソースにtransformation_ctxも必要です。"
+  },
+  "DEA-TRN-006": {
+    "question": "直近のブックマーク以降のデータでGlueジョブを実行し、ブックマークを更新しないオプションはどれですか。",
+    "optionA": "Disable",
+    "optionB": "Pause",
+    "optionC": "Enable",
+    "optionD": "Reset",
+    "explanation": "Pauseでは直近のブックマーク以降のデータでジョブを実行し、状態を更新しません。Enableではブックマークが先に進みます。"
+  },
+  "DEA-TRN-007": {
+    "question": "Glueジョブのブックマークをリセットすると、ジョブが出力先に書き込んだファイルはどうなりますか。",
+    "optionA": "実行前に削除される",
+    "optionB": "バックアップ用プレフィックスに移動する",
+    "optionC": "そのまま残る",
+    "optionD": "実行時に上書きされる",
+    "explanation": "リセットすると次回実行時に全データを再処理しますが、ジョブが出力先に書き込んだファイルは削除されません。"
+  },
+  "DEA-TRN-008": {
+    "question": "AWS Glueの1 DPUが提供する計算リソースはどれですか。",
+    "optionA": "2 vCPUと8 GB",
+    "optionB": "8 vCPUと32 GB",
+    "optionC": "4 vCPUと32 GB",
+    "optionD": "4 vCPUと16 GB",
+    "explanation": "AWS Glueの1 DPUは4 vCPUと16 GBのメモリを提供します。"
+  },
+  "DEA-TRN-009": {
+    "question": "Glueジョブに10 DPUを割り当てました。メモリの合計はどれですか。",
+    "optionA": "160 GB",
+    "optionB": "40 GB",
+    "optionC": "80 GB",
+    "optionD": "320 GB",
+    "explanation": "1 DPUのメモリは16 GBなので、10 DPUでは160 GBです。"
+  },
+  "DEA-TRN-010": {
+    "question": "少量のストリーミングジョブにAWS Glueが推奨するワーカータイプはどれですか。",
+    "optionA": "G.1X",
+    "optionB": "G.025X",
+    "optionC": "G.4X",
+    "optionD": "G.8X",
+    "explanation": "AWSは少量のストリーミングにG.025Xを推奨しています。Glue 3.0以降のストリーミングジョブで利用できます。"
+  },
+  "DEA-TRN-011": {
+    "question": "AWS GlueのG.025Xワーカー1台のCPUとメモリの割り当てはどれですか。",
+    "optionA": "1 vCPUと4 GB",
+    "optionB": "2 vCPUと8 GB",
+    "optionC": "2 vCPUと4 GB",
+    "optionD": "1 vCPUと8 GB",
+    "explanation": "G.025Xワーカー1台は仮想CPUを2個とメモリを4 GB提供します。"
+  },
+  "DEA-TRN-012": {
+    "question": "Flex実行クラスに適したGlueジョブはどれですか。",
+    "optionA": "リアルタイムダッシュボードへのデータ供給",
+    "optionB": "SLAで午前6時までに完了が必要なロード",
+    "optionC": "1時間ごとの不正スコア更新",
+    "optionD": "過去データの一度限りのバックフィル",
+    "explanation": "Flexはテストや一度限りのロードなど急がないジョブのコストを削減します。時間制約の厳しいジョブには向きません。"
+  },
+  "DEA-TRN-013": {
+    "question": "Glueが1つの大きなCSVファイルを分割して並列に読み取れる圧縮方式はどれですか。",
+    "optionA": "bzip2",
+    "optionB": "gzip",
+    "optionC": "zip",
+    "optionD": "deflate",
+    "explanation": "gzip圧縮ファイルは並列読み取り用に分割できませんが、bzip2圧縮ファイルは分割できます。"
+  },
+  "DEA-TRN-014": {
+    "question": "20 GBのgzip圧縮CSVファイル1つが単一のGlueタスクで読み取られます。なぜですか。",
+    "optionA": "ファイルにパーティションインデックスが必要なため",
+    "optionB": "gzipファイルは分割できないため",
+    "optionC": "CSVに並列リーダーがないため",
+    "optionD": "ブックマークがファイルをロックしているため",
+    "explanation": "gzip圧縮ファイルは並列読み取り用に分割できないため、大きなファイルでも1つのタスクで読み取ります。bzip2ファイルは分割できます。"
+  },
+  "DEA-TRN-015": {
+    "question": "AWS Glueのガイダンスが目安とする出力ファイルサイズはどれですか。",
+    "optionA": "約1～10 MB",
+    "optionB": "約5～10 GB",
+    "optionC": "約128 MB～1 GB",
+    "optionD": "約16～64 MB",
+    "explanation": "AWS Glueでは出力ファイル1つあたり約128 MB～1 GBを目安としています。"
+  },
+  "DEA-TRN-016": {
+    "question": "AWS GlueがParquet出力にデフォルトで使う圧縮方式はどれですか。",
+    "optionA": "GZIP",
+    "optionB": "ZLIB",
+    "optionC": "bzip2",
+    "optionD": "Snappy",
+    "explanation": "AWS Glueのデフォルトの圧縮方式はParquet出力ではSnappy、ORC出力ではZLIBです。"
+  },
+  "DEA-TRN-017": {
+    "question": "パーティションインデックスを使ってサーバー側でパーティションを絞り込むGlueオプションはどれですか。",
+    "optionA": "カタログパーティション述語",
+    "optionB": "プッシュダウン述語",
+    "optionC": "ジョブブックマークキー",
+    "optionD": "groupFilesオプション",
+    "explanation": "カタログパーティション述語はパーティションインデックスを使ってサーバー側で絞り込みます。プッシュダウン述語はカタログから一覧を取得した後に絞り込みます。"
+  },
+  "DEA-TRN-018": {
+    "question": "GlueジョブがpartitionKeysにyearとmonthを指定して書き込みます。S3のフォルダー構成はどうなりますか。",
+    "optionA": "2026/12/",
+    "optionB": "year=2026/month=12/",
+    "optionC": "year_2026/month_12/",
+    "optionD": "partition_0=2026/",
+    "explanation": "Glueの出力時にpartitionKeysを指定するとAmazon S3にHive形式のkey=valueフォルダーが作成されます。"
+  },
+  "DEA-TRN-019": {
+    "question": "売上イベントは数日遅れてS3に届くことがあります。レポートは通常1日分、時々1時間分の売上を照会します。絞り込み効果とパーティション数のバランスが良いGlueの分割方法はどれですか。",
+    "optionA": "到着の年、月、日",
+    "optionB": "売上の年、月、日、時",
+    "optionC": "売上の年、月、日",
+    "optionD": "売上の年、月",
+    "explanation": "売上日で分割すれば遅れて届いたイベントも指定日に絞り込めます。時折行う時間単位の照会では、そのパーティション内でタイムスタンプを使って絞り込めます。"
+  },
+  "DEA-TRN-020": {
+    "question": "2つのシステムの顧客レコードに共通キーがありません。重複を検出するGlue変換はどれですか。",
+    "optionA": "DropDuplicates",
+    "optionB": "Relationalize",
+    "optionC": "ResolveChoice",
+    "optionD": "FindMatches",
+    "explanation": "GlueのFindMatches変換は共通の一意キーがなくても重複や一致するレコードを検出します。"
+  },
+  "DEA-TRN-021": {
+    "question": "アナリストがコードを書かずにデータをクリーニングし、新しいファイルにも同じ手順を適用します。適したサービスはどれですか。",
+    "optionA": "AWS Glue DataBrew",
+    "optionB": "Amazon Athena",
+    "optionC": "Glue Studioノートブック",
+    "optionD": "Amazon EMR Studio",
+    "explanation": "AWS Glue DataBrewはコードなしでデータのクリーニングと正規化を行い、新しいデータに適用できるレシピとして手順を保存します。"
+  },
+  "DEA-TRN-022": {
+    "question": "AWS Glue DataBrewで新しいデータに適用するクリーニング手順を保存するのはどれですか。",
+    "optionA": "プロファイルジョブ",
+    "optionB": "レシピ",
+    "optionC": "ルールセット",
+    "optionD": "データセット",
+    "explanation": "DataBrewは新しいデータに適用できるレシピとしてクリーニング手順を保存します。"
+  },
+  "DEA-TRN-023": {
+    "question": "レコードごとにフィールドが異なるJSONにGlueのDynamicFrameが適しているのはなぜですか。",
+    "optionA": "最初にスキーマを1つに固定するため",
+    "optionB": "カタログにないフィールドを削除するため",
+    "optionC": "各レコードが独自のスキーマを持つため",
+    "optionD": "最初にJSONをCSVに変換するため",
+    "explanation": "DynamicFrameは自己記述型のレコードを保持するので、レコードごとにスキーマが異なる半構造化データをロードできます。"
+  },
+  "DEA-TRN-024": {
+    "question": "Glueジョブでpriceがレコードによって文字列または数値になるJSONを読み込みます。固定スキーマなしで読み込めるGlueの構造はどれですか。",
+    "optionA": "Spark DataFrame",
+    "optionB": "Athenaビュー",
+    "optionC": "Redshiftテーブル",
+    "optionD": "DynamicFrame",
+    "explanation": "GlueのDynamicFrameは自己記述型のレコードを保持するので、レコードごとにスキーマが異なるデータをロードできます。"
+  },
+  "DEA-STO-001": {
+    "question": "Redshiftの大規模テーブル2つをcustomer_idで結合します。どちらも複製せずに一致する行を同じ場所に配置する方法はどれですか。",
+    "optionA": "両テーブルでcustomer_idをKEYにする",
+    "optionB": "両テーブルでEVENを使う",
+    "optionC": "一方でcustomer_idをKEYにし、他方でEVENを使う",
+    "optionD": "一方でcustomer_id、他方でorder_idをKEYにする",
+    "explanation": "両方で結合キーを分散キーにすると一致する値が同じスライスに配置されます。EVENは列の値を考慮せず、ALLはテーブル全体を複製します。"
+  },
+  "DEA-STO-002": {
+    "question": "月次で変更される5,000行のRedshiftディメンションテーブルを多数のファクトテーブルと結合します。適した分散スタイルはどれですか。",
+    "optionA": "EVEN",
+    "optionB": "ALL",
+    "optionC": "ロード日をKEYにする",
+    "optionD": "ステータス列をKEYにする",
+    "explanation": "ALL分散はテーブル全体を各ノードにコピーするため、変更が少ない小規模なディメンションテーブルに適しています。"
+  },
+  "DEA-STO-003": {
+    "question": "毎時更新するRedshiftの大規模テーブルにALL分散が適さないのはなぜですか。",
+    "optionA": "行にソートキーを使えないため",
+    "optionB": "結合時にデータ移動が必須なため",
+    "optionC": "各ノードが完全なコピーを保持するため",
+    "optionD": "COPYではALLテーブルをロードできないため",
+    "explanation": "ALL分散はテーブル全体を各ノードにコピーするため、変更の少ない小さなテーブルに適し、頻繁に変更される大きなテーブルには不向きです。"
+  },
+  "DEA-STO-004": {
+    "question": "他のテーブルと結合しないRedshiftステージングテーブルに適した分散スタイルはどれですか。",
+    "optionA": "ALL",
+    "optionB": "先頭列をKEYにする",
+    "optionC": "タイムスタンプをKEYにする",
+    "optionD": "EVEN",
+    "explanation": "EVEN分散はラウンドロビン方式で行を分散し、結合しないテーブルに適しています。"
+  },
+  "DEA-STO-005": {
+    "question": "Redshiftの新しい小規模テーブルでDISTSTYLE AUTOを使います。最初に設定されるスタイルはどれですか。",
+    "optionA": "ALL",
+    "optionB": "EVEN",
+    "optionC": "KEY",
+    "optionD": "分析するまで設定されない",
+    "explanation": "DISTSTYLE AUTOでは小さなテーブルはALLで始まり、規模が大きくなるとKEYやEVENに変わる場合があります。"
+  },
+  "DEA-STO-006": {
+    "question": "Redshiftテーブルのソートキーはsale_dateです。DATE_TRUNC('month', sale_date)で絞り込むとどうなりますか。",
+    "optionA": "クエリがエラーで失敗する",
+    "optionB": "ソート順でブロックをスキップできない",
+    "optionC": "Redshiftが範囲条件に書き換える",
+    "optionD": "月単位のゾーンマップだけを読み取る",
+    "explanation": "ソートキー列を関数で囲んだフィルターでは、ソート順を使ったブロックのスキップができません。"
+  },
+  "DEA-STO-007": {
+    "question": "Redshiftのソートキーsale_dateを利用してブロックをスキップできるフィルターはどれですか。",
+    "optionA": "YEAR(sale_date) = 2026",
+    "optionB": "CAST(sale_date AS VARCHAR) LIKE '2026%'",
+    "optionC": "sale_date >= '2026-01-01'",
+    "optionD": "EXTRACT(month FROM sale_date) = 1",
+    "explanation": "ソートキー列をそのまま使うフィルターはソート順を利用できます。他の選択肢のように列を関数で囲むとブロックをスキップできません。"
+  },
+  "DEA-STO-008": {
+    "question": "行数が最多のスライスと最少のスライスの行数比を示すRedshiftシステムビューはどれですか。",
+    "optionA": "SVV_REDSHIFT_TABLES",
+    "optionB": "SVV_TABLE_PRIVILEGES",
+    "optionC": "SVV_COLUMNS",
+    "optionD": "SVV_TABLE_INFO",
+    "explanation": "SVV_TABLE_INFOのskew_rowsはスライスの最大行数を最小行数で割った値を示します。"
+  },
+  "DEA-STO-009": {
+    "question": "Redshiftテーブルでcountryを使ったKEY分散を設定し、ほとんどの行が'US'です。どんな問題が生じますか。",
+    "optionA": "少数のスライスに行が偏る",
+    "optionB": "ソートキーでブロックをスキップできない",
+    "optionC": "COPYがファイルを不均等に分割する",
+    "optionD": "テーブルがALLに切り替わる",
+    "explanation": "分散キーに特定の値が頻出すると、大部分の行が同じスライスに集中して偏りが生じます。"
+  },
+  "DEA-STO-010": {
+    "question": "Redshiftクラスターに16スライスあります。1回のCOPYを均等に分散できるファイル数はどれですか。",
+    "optionA": "20ファイル",
+    "optionB": "32ファイル",
+    "optionC": "24ファイル",
+    "optionD": "40ファイル",
+    "explanation": "多数のファイルからCOPYする場合、ファイル数はスライス数の倍数にします。32は16の倍数です。"
+  },
+  "DEA-STO-011": {
+    "question": "Redshiftにロードする各ファイルの圧縮後の推奨サイズはどれですか。",
+    "optionA": "100 KB未満",
+    "optionB": "約2～4 GB",
+    "optionC": "約1 MB～1 GB",
+    "optionD": "約5～10 GB",
+    "explanation": "Redshiftへのロードは圧縮後のファイルがそれぞれ約1 MB～1 GBの場合に最も効率的です。"
+  },
+  "DEA-STO-012": {
+    "question": "2 GBの単一ファイルのうち、RedshiftのCOPYが並列ロードのため自動分割するものはどれですか。",
+    "optionA": "gzip圧縮CSV",
+    "optionB": "JSONファイル",
+    "optionC": "gzip圧縮JSON",
+    "optionD": "非圧縮CSV",
+    "explanation": "Redshiftは128 MB以上の非圧縮CSV、Parquet、ORCファイルを自動分割します。JSONとgzip圧縮CSVは分割せずロードします。"
+  },
+  "DEA-STO-013": {
+    "question": "S3のファイルから5,000万行をRedshiftにロードする最も効率的な方法はどれですか。",
+    "optionA": "COPYコマンド",
+    "optionB": "バッチ化したINSERT文",
+    "optionC": "1行ずつのINSERTループ",
+    "optionD": "Data APIによるINSERT呼び出し",
+    "explanation": "RedshiftへのロードにはCOPYが最も効率的です。大規模なロードでの1行ずつのINSERTは非実用的なほど遅くなる場合があります。"
+  },
+  "DEA-STO-014": {
+    "question": "Redshiftのテーブルにある行を別のRedshiftテーブルにコピーします。AWSが推奨する方法はどれですか。",
+    "optionA": "S3にUNLOADしてからCOPYする",
+    "optionB": "INSERT INTO ... SELECT",
+    "optionC": "ソーステーブルからCOPYする",
+    "optionD": "1行ずつINSERTを呼び出す",
+    "explanation": "すでにRedshiftにあるデータのコピーには新たにCOPYを実行するよりINSERT INTO ... SELECTまたはCREATE TABLE ASが最適です。"
+  },
+  "DEA-STO-015": {
+    "question": "Redshiftのアップサートでステージングテーブルの行を使って行全体を置き換えます。手順はどれですか。",
+    "optionA": "すべて挿入して重複を削除する",
+    "optionB": "ターゲットを空にして挿入する",
+    "optionC": "一致する行を削除して挿入する",
+    "optionD": "VACUUM後にステージングデータをCOPYする",
+    "explanation": "行全体を置き換えるには、ステージングテーブルとの内部結合で一致するターゲット行を削除し、次にステージングテーブルから挿入します。"
+  },
+  "DEA-STO-016": {
+    "question": "ステージングテーブルから行をアップサートできるRedshiftの単一SQLコマンドはどれですか。",
+    "optionA": "UPSERT",
+    "optionB": "REPLACE INTO",
+    "optionC": "INSERT OR UPDATE",
+    "optionD": "MERGE",
+    "explanation": "RedshiftではMERGEまたはステージングテーブルを使った削除と挿入でアップサートします。UPSERTとREPLACE INTOはRedshiftのコマンドではありません。"
+  },
+  "DEA-STO-017": {
+    "question": "1つのS3パスに毎時新しいファイルが届きます。スケジューラーなしで新規ファイルを各1回ロードするRedshift機能はどれですか。",
+    "optionA": "COPY JOB（自動コピー）",
+    "optionB": "ストリーミング取り込み",
+    "optionC": "Spectrum外部テーブル",
+    "optionD": "スケジュールされたUNLOAD",
+    "explanation": "COPY JOBは追跡対象のS3パスに届く新規ファイルをロードし、ロード済みファイルをスキップします。"
+  },
+  "DEA-STO-018": {
+    "question": "Kinesisを使うRedshiftストリーミングマテリアライズドビューでAUTO REFRESHを省略しました。いつ追加のレコードを取り込みますか。",
+    "optionA": "各レコードの到着時",
+    "optionB": "手動更新時",
+    "optionC": "書き込み後の最初のクエリ時",
+    "optionD": "一定のバックグラウンドスケジュールで",
+    "explanation": "ストリーミング取り込みのデフォルトは手動更新です。自動更新を使うにはAUTO REFRESH YESを指定します。"
+  },
+  "DEA-STO-019": {
+    "question": "Redshiftのストリーミング取り込みはKinesis Data Streamsからのデータをどこに格納しますか。",
+    "optionA": "ステージングテーブル",
+    "optionB": "外部テーブル",
+    "optionC": "マテリアライズドビュー",
+    "optionD": "一時テーブル",
+    "explanation": "Redshiftのストリーミング取り込みはKinesis Data StreamsまたはAmazon MSKからマテリアライズドビューにデータを読み込みます。"
+  },
+  "DEA-STO-020": {
+    "question": "3つのRedshiftクラスターで同じS3ファイルをコピーせずにクエリします。適した機能はどれですか。",
+    "optionA": "COPY JOB",
+    "optionB": "ストリーミング取り込み",
+    "optionC": "各クラスターへのUNLOAD",
+    "optionD": "Redshift Spectrum",
+    "explanation": "Redshift SpectrumはAmazon S3内のファイルを直接クエリするため、複数クラスターが同じファイルをコピーせずにクエリできます。"
+  },
+  "DEA-STO-021": {
+    "question": "アナリストがRedshift Spectrumの外部テーブルにUPDATEを実行します。どうなりますか。",
+    "optionA": "エラーで失敗する",
+    "optionB": "S3ファイルを書き換える",
+    "optionC": "カタログだけを変更する",
+    "optionD": "差分ファイルを書き込む",
+    "explanation": "RedshiftはSpectrum外部テーブルにUPDATEやDELETEを実行できません。書き込みができるのはINSERT（外部テーブル）のみで、S3の保存場所にSELECT結果を追加します。"
+  },
+  "DEA-STO-022": {
+    "question": "外部テーブルの統計情報がなくSpectrumのクエリプランが非効率です。何を設定すべきですか。",
+    "optionA": "テーブルのANALYZE",
+    "optionB": "テーブルプロパティnumRows",
+    "optionC": "テーブルのソートキー",
+    "optionD": "DISTSTYLE ALL",
+    "explanation": "RedshiftはSpectrum外部テーブルでANALYZEを実行しないため、適切なクエリプランを得るにはテーブルプロパティnumRowsを設定します。"
+  },
+  "DEA-STO-023": {
+    "question": "Redshift SpectrumのクエリでSpectrum層にプッシュダウンされないものはどれですか。",
+    "optionA": "GROUP BY",
+    "optionB": "LIKEフィルター",
+    "optionC": "ORDER BY",
+    "optionD": "SUM集計",
+    "explanation": "SpectrumはGROUP BY、比較、LIKE、集計をSpectrum層にプッシュダウンしますが、DISTINCTやORDER BYは対象外です。"
+  },
+  "DEA-STO-024": {
+    "question": "Redshift Spectrumの性能が最も高くなるファイル構成はどれですか。",
+    "optionA": "1 MB未満の多数のファイル",
+    "optionB": "1 KB～10 GBのさまざまなサイズのファイル",
+    "optionC": "1日につき小さなファイル1つ",
+    "optionD": "64 MBを超える同程度のサイズのファイル",
+    "explanation": "Redshift Spectrumは64 MBを超える同程度のサイズのファイルで最高の性能を発揮します。"
+  },
+  "DEA-STO-025": {
+    "question": "AWSのSpectrum向けガイダンスでは20 TBのファクトテーブルと小規模なディメンションテーブルをどこに配置しますか。",
+    "optionA": "ファクトはS3、ディメンションはRedshift",
+    "optionB": "両方ともRedshiftのローカルストレージ",
+    "optionC": "ディメンションはS3、ファクトはRedshift",
+    "optionD": "両方ともS3の外部テーブル",
+    "explanation": "AWSはSpectrumで大規模ファクトテーブルをAmazon S3に、小規模ディメンションテーブルをRedshiftのローカルストレージに置くことを推奨しています。"
+  },
+  "DEA-STO-026": {
+    "question": "Redshift Spectrumの外部スキーマの参照先はどれですか。",
+    "optionA": "S3バケットのプレフィックス",
+    "optionB": "Glue Data Catalogのデータベース",
+    "optionC": "他のクラスターのデータ共有",
+    "optionD": "Lake Formationタグ",
+    "explanation": "Redshift Spectrumの外部スキーマはAWS Glue Data CatalogまたはHiveメタストアのデータベースを参照し、IAMロールを指定します。"
+  },
+  "DEA-STO-027": {
+    "question": "SpectrumのCREATE EXTERNAL SCHEMAにはカタログデータベースのほかに何を指定する必要がありますか。",
+    "optionA": "KMSキー",
+    "optionB": "VPCエンドポイント",
+    "optionC": "IAMロール",
+    "optionD": "S3バケット",
+    "explanation": "Redshift Spectrumの外部スキーマはカタログデータベースを参照し、IAMロールを指定します。"
+  },
+  "DEA-STO-028": {
+    "question": "1つのAWSアカウントが1リージョンに持つGlue Data Catalogはいくつですか。",
+    "optionA": "データベースごとに1つ",
+    "optionB": "クローラーごとに1つ",
+    "optionC": "最大10個",
+    "optionD": "1つ",
+    "explanation": "AWSアカウントごとに各リージョンにGlue Data Catalogが1つあります。テーブルには実データを格納せず、メタデータだけを保持します。"
+  },
+  "DEA-STO-029": {
+    "question": "クローラーがkey=value形式のフォルダーを含まないs3://logs/2026/12/11/を読み取ります。パーティション列の名前はどうなりますか。",
+    "optionA": "partition_0, partition_1, ...",
+    "optionB": "year, month, day",
+    "optionC": "col0, col1, col2",
+    "optionD": "p_2026, p_12, p_11",
+    "explanation": "S3フォルダーがkey=value形式でない場合、Glueクローラーはパーティション列にpartition_0、partition_1などの名前を付けます。"
+  },
+  "DEA-STO-030": {
+    "question": "KinesisストリームをソースとするGlue Data Catalogテーブルはどのように作成しますか。",
+    "optionA": "ストリームにクローラーを実行する",
+    "optionB": "手動で定義する",
+    "optionC": "Kinesisが自動作成する",
+    "optionD": "Firehoseが登録する",
+    "explanation": "Glueクローラーはストリーミングソースのテーブルを作成しないため、KinesisやKafkaのソーステーブルは手動で定義します。"
+  },
+  "DEA-STO-031": {
+    "question": "クローラーが独自のテキストログ形式を誤認識します。この形式用のカスタム分類子に何を使いますか。",
+    "optionA": "jq式",
+    "optionB": "SQLビュー",
+    "optionC": "Grokパターン",
+    "optionD": "Lambda関数",
+    "explanation": "クローラーは優先順位に従って分類子を試します。カスタム分類子にはGrokパターンやXML行タグを使います。"
+  },
+  "DEA-STO-032": {
+    "question": "Glue ETLジョブが同じスキーマで新しいS3パーティションを書き込みます。カタログのスキーマを上書きせずにパーティションを追加する設定はどれですか。",
+    "optionA": "enableUpdateCatalog=true、デフォルト動作",
+    "optionB": "enableUpdateCatalog=false, updateBehavior=LOG",
+    "optionC": "enableUpdateCatalog=false、デフォルト動作",
+    "optionD": "enableUpdateCatalog=true, updateBehavior=LOG",
+    "explanation": "カタログの更新を有効にしてupdateBehaviorをLOGに設定します。デフォルトではスキーマが上書きされ、カタログ更新を無効にするとパーティションを登録できません。"
+  },
+  "DEA-STO-033": {
+    "question": "GlueジョブでenableUpdateCatalogを使います。カタログを更新できる出力はどれですか。",
+    "optionA": "Amazon S3上のParquet",
+    "optionB": "Amazon S3上のORC",
+    "optionC": "Redshiftテーブル",
+    "optionD": "DynamoDBテーブル",
+    "explanation": "Glue ETLジョブからのカタログ更新はS3上のJSON、CSV、Avro、Parquetだけが対象です。ORCは含まれません。"
+  },
+  "DEA-STO-034": {
+    "question": "Glue Data Catalogのテーブル1つに設定できるパーティションインデックスはいくつですか。",
+    "optionA": "1つのみ",
+    "optionB": "最大3つ",
+    "optionC": "最大5つ",
+    "optionD": "最大10個",
+    "explanation": "Glue Data Catalogのテーブルには最大3つのパーティションインデックスを設定できます。"
+  },
+  "DEA-STO-035": {
+    "question": "Glueのパーティションインデックスは(year, month)です。利用できるフィルターはどれですか。",
+    "optionA": "year = '2026' OR month = '12'",
+    "optionB": "month = '12' AND region = 'eu'",
+    "optionC": "year = '2026' AND month = '12'",
+    "optionD": "month = '12' OR region = 'eu'",
+    "explanation": "インデックスを利用するには最初のキー（ここではyear）を指定し、複数の条件はANDで結ぶ必要があります。yearがない場合やORで結んだ場合は使われません。"
+  },
+  "DEA-STO-036": {
+    "question": "AthenaがテーブルのGlueパーティションインデックスを無視します。不足しているテーブルプロパティはどれですか。",
+    "optionA": "projection.enabled",
+    "optionB": "numRows",
+    "optionC": "has_encrypted_data",
+    "optionD": "partition_filtering.enabled",
+    "explanation": "Athenaはpartition_filtering.enabledがtrueの場合のみGlueパーティションインデックスを使います。Redshift Spectrum、EMR、Glueでは自動的に使われます。"
+  },
+  "DEA-STO-037": {
+    "question": "AthenaのCTASがデフォルトで書き込む形式と圧縮方式はどれですか。",
+    "optionA": "GZIP圧縮のParquet",
+    "optionB": "Snappy圧縮のParquet",
+    "optionC": "ZLIB圧縮のORC",
+    "optionD": "GZIP圧縮のCSV",
+    "explanation": "AthenaのCTASはデフォルトでGZIP圧縮のParquetを書き込みます。SnappyはAWS GlueでのParquetのデフォルトです。"
+  },
+  "DEA-STO-038": {
+    "question": "AthenaのCTAS文またはINSERT INTO文1つで書き込めるパーティションの最大数はどれですか。",
+    "optionA": "500",
+    "optionB": "100",
+    "optionC": "1,000",
+    "optionD": "10,000",
+    "explanation": "AthenaのCTAS文またはINSERT INTO文1つで書き込めるのは最大100パーティションです。"
+  },
+  "DEA-STO-039": {
+    "question": "数百万人のユーザーからuser_idの値を1つ指定して検索します。Athenaでuser_idに適した構成はどれですか。",
+    "optionA": "user_idでパーティション分割",
+    "optionB": "パーティション射影",
+    "optionC": "user_idでバケット分割",
+    "optionD": "Glueパーティションインデックス",
+    "explanation": "バケット分割はユーザーIDのように値の種類が多く、単一の値を指定して検索する列に適しています。"
+  },
+  "DEA-STO-040": {
+    "question": "AthenaでパーティションフィルターをGlue Data Catalogにプッシュダウンできるパーティションキーの型はどれですか。",
+    "optionA": "INT",
+    "optionB": "DATE",
+    "optionC": "TIMESTAMP",
+    "optionD": "STRING",
+    "explanation": "AthenaのパーティションキーをSTRING型にすると、パーティションフィルターをAWS Glue Data Catalogにプッシュダウンできます。"
+  },
+  "DEA-STO-041": {
+    "question": "S3ライフサイクルで許可されない移行はどれですか。",
+    "optionA": "Standard-IAからStandard",
+    "optionB": "StandardからStandard-IA",
+    "optionC": "Standard-IAからDeep Archive",
+    "optionD": "StandardからGlacier Flexible",
+    "explanation": "S3ライフサイクルでは低頻度アクセス向けのストレージクラスに向かってのみ移行でき、S3 Standardには戻せません。"
+  },
+  "DEA-STO-042": {
+    "question": "S3 Glacier Deep ArchiveのオブジェクトをS3 Standardに戻すには何が必要ですか。",
+    "optionA": "ライフサイクル移行ルール",
+    "optionB": "復元後にコピーする",
+    "optionC": "ストレージクラスタグを変更する",
+    "optionD": "バケットのバージョニングを無効にする",
+    "explanation": "Glacier Deep Archiveから取り出すS3ライフサイクルルールはありません。復元してからコピーする必要があります。"
+  },
+  "DEA-STO-043": {
+    "question": "S3 Standard-IAのオブジェクトを10日後に削除しました。何日分のストレージ料金がかかりますか。",
+    "optionA": "10日",
+    "optionB": "0日",
+    "optionC": "30日",
+    "optionD": "90日",
+    "explanation": "S3 Standard-IAとOne Zone-IAでは早く削除した場合も最低30日分のストレージ料金がかかります。"
+  },
+  "DEA-STO-044": {
+    "question": "S3 Glacier Deep Archiveで課金対象となる最低保存期間はどれですか。",
+    "optionA": "30日",
+    "optionB": "90日",
+    "optionC": "365日",
+    "optionD": "180日",
+    "explanation": "S3 Glacier Deep Archiveは最低180日分、Glacier Flexible Retrievalは最低90日分のストレージ料金がかかります。"
+  },
+  "DEA-STO-045": {
+    "question": "2024年9月以降、S3ライフサイクルでデフォルトでは移行しないオブジェクトはどれですか。",
+    "optionA": "128 KB未満のオブジェクト",
+    "optionB": "5 GBを超えるオブジェクト",
+    "optionC": "1 MB未満のオブジェクト",
+    "optionD": "現行以外のバージョン",
+    "explanation": "S3ライフサイクルはオブジェクトサイズフィルターやデフォルトの最小サイズ設定で許可しない限り、128 KB未満のオブジェクトを移行しません。"
+  },
+  "DEA-STO-046": {
+    "question": "バージョニングが有効なバケットで有効期限ルールが実行されてもストレージ使用量が減りません。なぜですか。",
+    "optionA": "期限切れまでさらに30日待つため",
+    "optionB": "現行以外のバージョンが残るため",
+    "optionC": "バケットポリシーが削除を拒否するため",
+    "optionD": "オブジェクトが128 KB未満のため",
+    "explanation": "バージョニングされたバケットでは期限切れで削除マーカーが追加されます。現行以外のバージョンはNoncurrentVersionExpirationアクションで削除するまで残ります。"
+  },
+  "DEA-STO-047": {
+    "question": "NoncurrentVersionExpirationルールで各オブジェクトの現行以外のバージョンを新しい順に保持します。最大いくつ保持できますか。",
+    "optionA": "10バージョン",
+    "optionB": "50バージョン",
+    "optionC": "100バージョン",
+    "optionD": "1,000バージョン",
+    "explanation": "NoncurrentVersionExpirationルールでは現行以外のバージョンをオブジェクトごとに新しい順に1～100個保持できます。"
+  },
+  "DEA-STO-048": {
+    "question": "バージョニングされていないバケットで、同じ日にあるライフサイクルルールがオブジェクトを期限切れにし、別のルールがGlacierに移行します。どうなりますか。",
+    "optionA": "Glacierに移行する",
+    "optionB": "どちらも実行されない",
+    "optionC": "新しいルールが優先される",
+    "optionD": "オブジェクトが削除される",
+    "explanation": "ライフサイクルルールが競合すると、永久削除が移行より優先されます。"
+  },
+  "DEA-STO-049": {
+    "question": "DynamoDBのTTL属性に文字列で'2026-12-01'を格納していますが、項目が期限切れになりません。なぜですか。",
+    "optionA": "TTLにはNumber型のエポック秒が必要",
+    "optionB": "TTLにはエポックミリ秒が必要",
+    "optionC": "TTLにはISO 8601の日付が必要",
+    "optionD": "TTL属性をソートキーにする必要がある",
+    "explanation": "DynamoDBのTTL属性はUnixエポック時刻を秒単位で保持するNumber型である必要があります。他の型の項目は無視されます。"
+  },
+  "DEA-STO-050": {
+    "question": "DynamoDBの項目のTTLが正午に切れます。いつ削除されますか。",
+    "optionA": "正午ちょうど",
+    "optionB": "数日以内",
+    "optionC": "1分以内",
+    "optionD": "30日後",
+    "explanation": "DynamoDBはTTLが切れた項目を期限の瞬間ではなく、期限切れから数日以内に削除します。"
+  },
+  "DEA-STO-051": {
+    "question": "DynamoDBのQuery結果に期限切れの項目が残っています。アプリケーションはどう除外すべきですか。",
+    "optionA": "強い整合性のある読み取りを使う",
+    "optionB": "セカンダリインデックスをクエリする",
+    "optionC": "TTL属性で絞り込む",
+    "optionD": "TTLの値を短くする",
+    "explanation": "期限切れでもTTLで削除されるまでは読み取れるため、ScanやQueryの結果から除外するにはフィルター式が必要です。"
+  },
+  "DEA-STO-052": {
+    "question": "DynamoDBのTTLによる削除はDynamoDB Streamsでどう表示されますか。",
+    "optionA": "ユーザーによる削除",
+    "optionB": "表示されない",
+    "optionC": "MODIFYイベント",
+    "optionD": "サービスによる削除",
+    "explanation": "DynamoDB TTLによる削除はDynamoDB Streamsではユーザーによる削除と区別され、サービスによる削除として表示されます。"
+  },
+  "DEA-ORC-001": {
+    "question": "Step FunctionsのExpressワークフローの最長実行時間はどれですか。",
+    "optionA": "5分",
+    "optionB": "15分",
+    "optionC": "1時間",
+    "optionD": "1年",
+    "explanation": "Expressワークフローは最長5分、Standardワークフローは最長1年実行できます。"
+  },
+  "DEA-ORC-002": {
+    "question": "非同期Expressワークフローで1つのステートは何回実行されますか。",
+    "optionA": "ちょうど1回",
+    "optionB": "少なくとも1回",
+    "optionC": "最大1回",
+    "optionD": "再試行ごとに1回のみ",
+    "explanation": "Standardでは各ステートをちょうど1回、非同期Expressでは少なくとも1回、同期Expressでは最大1回実行します。"
+  },
+  "DEA-ORC-003": {
+    "question": "ステートマシンが.syncパターンでGlueジョブを待ち、.waitForTaskTokenコールバックパターンで承認を待ちます。各パターンに対応するワークフロータイプはどれですか。",
+    "optionA": ".syncはStandardのみ、コールバックは両タイプ",
+    "optionB": ".syncは両タイプ、コールバックはStandardのみ",
+    "optionC": ".syncもコールバックもStandardのみ",
+    "optionD": ".syncもコールバックも両タイプ",
+    "explanation": ".syncジョブ実行パターンと.waitForTaskTokenコールバックパターンはStandardでのみ使えます。Expressはどちらにも対応しません。"
+  },
+  "DEA-ORC-004": {
+    "question": "Step FunctionsのExpressワークフローの実行履歴はどこで確認できますか。",
+    "optionA": "Step Functionsコンソールで90日間",
+    "optionB": "アカウントのCloudTrailデータイベント",
+    "optionC": "有効化した場合のS3バケット",
+    "optionD": "有効化した場合のCloudWatch Logs",
+    "explanation": "Standardの実行履歴は90日間保持されますが、Expressの履歴が残るのはログ記録を有効にした場合のCloudWatch Logsだけです。"
+  },
+  "DEA-ORC-005": {
+    "question": "Step FunctionsのStandardワークフローはどう課金されますか。",
+    "optionA": "ステート遷移ごと",
+    "optionB": "実行回数と実行時間に応じて",
+    "optionC": "ペイロードのGBごと",
+    "optionD": "稼働時間1時間ごと",
+    "explanation": "Standardはステート遷移ごとに課金されます。Expressは実行回数、実行時間、メモリに応じて課金されます。"
+  },
+  "DEA-ORC-006": {
+    "question": "既存のExpressステートマシンをStandardとして動かすには何が必要ですか。",
+    "optionA": "タイプ設定を編集する",
+    "optionB": "新しいステートマシンを作成する",
+    "optionC": "新しいバージョンを発行する",
+    "optionD": "エイリアスの参照先をStandardにする",
+    "explanation": "ステートマシンのタイプ（StandardまたはExpress）は作成後に変更できません。"
+  },
+  "DEA-ORC-007": {
+    "question": "Step FunctionsのあるステートがAmazon EMRクラスターを起動します。再実行すると2台目が起動します。適したワークフロータイプと理由はどれですか。",
+    "optionA": "Standardで少なくとも1回実行するため",
+    "optionB": "Expressでちょうど1回実行するため",
+    "optionC": "Standardでちょうど1回実行するため",
+    "optionD": "Expressで少なくとも1回実行するため",
+    "explanation": "EMRクラスターの起動のように冪等でない処理には各ステートをちょうど1回実行するStandardが適しています。非同期Expressは少なくとも1回、同期Expressは最大1回で、どちらも正確に1回の実行は保証しません。"
+  },
+  "DEA-ORC-008": {
+    "question": "Glueの条件付きトリガーが監視できるジョブの状態はどれですか。",
+    "optionA": "STARTING, RUNNING, SUCCEEDED, FAILED",
+    "optionB": "SUCCEEDEDとFAILEDのみ",
+    "optionC": "RUNNING, WAITING, STOPPED",
+    "optionD": "SUCCEEDED, STOPPED, FAILED, TIMEOUT",
+    "explanation": "Glueの条件付きトリガーは監視対象のジョブやクローラーの状態（SUCCEEDED、STOPPED、FAILED、TIMEOUT）に関する条件のいずれか、またはすべてが満たされると発動します。"
+  },
+  "DEA-ORC-009": {
+    "question": "Glueの条件付きトリガーが手動実行されたジョブAを監視しています。Aが成功してもジョブBが始まりません。なぜですか。",
+    "optionA": "ジョブAがトリガーで起動されなかったため",
+    "optionB": "トリガーにALL条件が必要なため",
+    "optionC": "ジョブBのブックマークが有効なため",
+    "optionD": "トリガーはFAILEDでしか発動しないため",
+    "explanation": "条件付きトリガーが依存ジョブを開始するのは、監視対象ジョブ自体もトリガーで起動されていた場合だけです。"
+  },
+  "DEA-ORC-010": {
+    "question": "EventBridgeで開始するGlueワークフローのBatchSizeは100、BatchWindowは600です。イベントが20件しか届かない場合、いつ開始しますか。",
+    "optionA": "100件目が届いたときのみ",
+    "optionB": "最初のイベントから600秒後",
+    "optionC": "最後のイベントから600秒後",
+    "optionD": "次の毎時スケジュール時",
+    "explanation": "EventBridgeで開始するワークフローはBatchSize件の到着か最初のイベントからBatchWindow秒の経過のうち、早い時点で始まります。"
+  },
+  "DEA-ORC-011": {
+    "question": "EventBridgeで開始するGlueワークフローの最長BatchWindowはどれですか。",
+    "optionA": "300秒",
+    "optionB": "3,600秒",
+    "optionC": "900秒",
+    "optionD": "86,400秒",
+    "explanation": "BatchWindowは最初のイベントから最大900秒です。"
+  },
+  "DEA-ORC-012": {
+    "question": "デフォルトで1アカウントの1リージョンあたりのLambda同時実行数はいくつですか。",
+    "optionA": "100",
+    "optionB": "500",
+    "optionC": "10,000",
+    "optionD": "1,000",
+    "explanation": "Lambdaのデフォルトの同時実行数はリージョンごとに1,000で、そのリージョンのアカウント内の全関数で共有します。"
+  },
+  "DEA-ORC-013": {
+    "question": "Lambda関数の予約済み同時実行数を50にするとどうなりますか。",
+    "optionA": "50を確保し上限も50にする",
+    "optionB": "50個の環境を初期化済みに保つ",
+    "optionC": "毎時50回の実行料金がかかる",
+    "optionD": "下限だけを50にする",
+    "explanation": "予約済み同時実行数は追加料金なしで指定した数を関数に確保し、上限も同じ値にします。環境を初期化済みに保つのはプロビジョニング済み同時実行です。"
+  },
+  "DEA-ORC-014": {
+    "question": "追加料金でコールドスタートを回避するLambda設定はどれですか。",
+    "optionA": "予約済み同時実行数",
+    "optionB": "プロビジョニング済み同時実行数",
+    "optionC": "最大同時実行数",
+    "optionD": "バッチウィンドウ",
+    "explanation": "プロビジョニング済み同時実行は環境を初期化済みに保ちコールドスタートを防ぎます。追加料金がかかり、予約済み同時実行数を超えられません。"
+  },
+  "DEA-ORC-015": {
+    "question": "アカウントのLambda同時実行数はデフォルトの1,000です。全関数で合計いくつまで予約できますか。",
+    "optionA": "1,000",
+    "optionB": "990",
+    "optionC": "900",
+    "optionD": "500",
+    "explanation": "Lambdaはアカウントの同時実行数のうち常に100を未予約で残すので、1,000のうち最大900まで予約できます。"
+  },
+  "DEA-ORC-016": {
+    "question": "Lambda関数が毎秒200件のリクエストを受け取り、各実行に0.5秒かかります。必要な同時実行数はいくつですか。",
+    "optionA": "50",
+    "optionB": "200",
+    "optionC": "400",
+    "optionD": "100",
+    "explanation": "同時実行数は毎秒の平均リクエスト数と平均実行秒数の積で、200×0.5＝100です。"
+  },
+  "DEA-OPS-001": {
+    "question": "Athenaの等価結合で2 TBと5 MBのテーブルを結合します。5 MBのテーブルはどこに配置しますか。",
+    "optionA": "結合の右側",
+    "optionB": "結合の左側",
+    "optionC": "先にWITH句内に置く",
+    "optionD": "どちら側でも速度は同じ",
+    "explanation": "Athenaの等価結合では小さいテーブルをハッシュテーブルの構築に使う右側に置きます。"
+  },
+  "DEA-OPS-002": {
+    "question": "AthenaでORDER BYにLIMITを付けるとORDER BYだけの場合より速くなるのはなぜですか。",
+    "optionA": "キャッシュされた結果を再利用するため",
+    "optionB": "上位N件のソートを行うため",
+    "optionC": "先にパーティションを絞り込むため",
+    "optionD": "1つのワーカーでソートするため",
+    "explanation": "AthenaはLIMIT付きのORDER BYを上位N件のソートとして実行し、結果全体のソートを避けます。"
+  },
+  "DEA-OPS-003": {
+    "question": "Athenaでユニーク訪問者を数えるダッシュボードは多少の誤差を許容できます。最も速い関数はどれですか。",
+    "optionA": "COUNT(DISTINCT)",
+    "optionB": "approx_percentile",
+    "optionC": "approx_distinct",
+    "optionD": "count_if",
+    "explanation": "approx_distinctは多少の誤差がありますが、COUNT(DISTINCT)よりはるかに高速に重複を除いた値の数を求めます。"
+  },
+  "DEA-OPS-004": {
+    "question": "Athenaダッシュボードで厳密な件数は不要です。通常、approx_distinctはCOUNT(DISTINCT)と比べてどうなりますか。",
+    "optionA": "メモリ使用量が多く実行が速い",
+    "optionB": "メモリ使用量が少なく実行が遅い",
+    "optionC": "メモリ使用量が多く実行が遅い",
+    "optionD": "メモリ使用量が少なく実行が速い",
+    "explanation": "Athenaのapprox_distinctは重複を除いた件数を推定します。厳密な結果が不要な場合、メモリを節約し実行も速くなります。"
+  },
+  "DEA-OPS-005": {
+    "question": "Athenaのクエリ結果500 GBを新しいテーブルを作らずParquet形式でS3に保存します。適した文はどれですか。",
+    "optionA": "UNLOAD",
+    "optionB": "CREATE TABLE AS SELECT",
+    "optionC": "結果バケットへのSELECT",
+    "optionD": "結果再利用を使うSELECT",
+    "explanation": "AthenaのUNLOADは大量のクエリ結果をParquetやJSONなどの形式でAmazon S3に並列書き込みします。CTASとINSERT INTOはテーブルデータを書き込みます。"
+  },
+  "DEA-OPS-006": {
+    "question": "CSVを圧縮Parquetに変換するとAthenaのクエリ費用が下がるのはなぜですか。",
+    "optionA": "クエリ実行ごとの課金だから",
+    "optionB": "スキャンしたバイト数に応じた課金だから",
+    "optionC": "Parquetのクエリは無料だから",
+    "optionD": "返された結果の行数に応じた課金だから",
+    "explanation": "Athenaは保存された状態でのスキャンバイト数に応じて課金するため、圧縮や列指向ファイルの利用で費用を削減できます。"
+  },
+  "DEA-OPS-007": {
+    "question": "Athenaが非圧縮時40 GBのgzipファイル10 GBをスキャンします。課金対象のデータ量はどれですか。",
+    "optionA": "30 GB",
+    "optionB": "40 GB",
+    "optionC": "10 GB",
+    "optionD": "50 GB",
+    "explanation": "Athenaは保存された状態でのスキャンバイト数に応じて課金するため、圧縮後の10 GBが対象です。"
+  },
+  "DEA-OPS-008": {
+    "question": "AthenaでクエリするParquetテーブルに多数の列があります。デフォルト128 MBの行グループサイズについてAthenaのガイダンスが認める変更はどれですか。",
+    "optionA": "128 MB未満に下げる",
+    "optionB": "ORCと同じ64 MBにする",
+    "optionC": "ファイルサイズに合わせる",
+    "optionD": "128 MBを超える値に上げる",
+    "explanation": "AthenaのガイダンスではParquetの行グループは128 MB、ORCのストライプは64 MBがデフォルトです。列数が多い場合は値を上げると性能が向上する場合があります。デフォルト未満に下げることは推奨されません。"
+  },
+  "DEA-OPS-009": {
+    "question": "Athenaテーブルに各10 KBのファイルが200万個あります。クエリ計画の作成が遅いのはなぜですか。",
+    "optionA": "S3の一覧取得が1回に1,000個ずつのため",
+    "optionB": "小さいファイルは圧縮を省略するため",
+    "optionC": "カタログが各ファイルを格納するため",
+    "optionD": "各ファイルがカタログのパーティションであるため",
+    "explanation": "Amazon S3が一覧取得1回で返すオブジェクトは最大1,000個なので、小さいファイルが多いとAthenaの計画作成が遅くなります。"
+  },
+  "DEA-OPS-010": {
+    "question": "Athenaのクエリ結果を再利用できる最大経過時間のデフォルトはどれですか。",
+    "optionA": "15分",
+    "optionB": "60分",
+    "optionC": "24時間",
+    "optionD": "7日",
+    "explanation": "Athenaのクエリ結果再利用の最大経過時間はデフォルト60分で、最長7日に設定できます。"
+  },
+  "DEA-OPS-011": {
+    "question": "Athenaのクエリ結果再利用に設定できる最大経過時間の上限はどれですか。",
+    "optionA": "24時間",
+    "optionB": "30日",
+    "optionC": "7日",
+    "optionD": "90日",
+    "explanation": "結果再利用のデフォルトは60分で、最長7日に設定できます。"
+  },
+  "DEA-OPS-012": {
+    "question": "2チームが異なるワークグループで同じAthenaクエリを実行し、どちらも再利用を有効にしています。2回目のクエリはどうなりますか。",
+    "optionA": "最初の結果を再利用する",
+    "optionB": "エラーで失敗する",
+    "optionC": "結果の一部を再利用する",
+    "optionD": "再利用せずに再実行する",
+    "explanation": "Athenaがクエリ結果を再利用するのは同じワークグループ内だけです。"
+  },
+  "DEA-OPS-013": {
+    "question": "Athenaの結果がキャッシュされた後、最大経過時間内にS3に新しいファイルが届きました。結果を再利用すると何が返りますか。",
+    "optionA": "新しいファイルを含まない以前の結果",
+    "optionB": "新しいファイルを含む最新の結果",
+    "optionC": "古いデータのエラーでクエリが失敗する",
+    "optionD": "以前と最新の結果を統合したもの",
+    "explanation": "Athenaの結果再利用では最大経過時間内ならソースデータが変更されたかどうかを確認しません。"
+  },
+  "DEA-OPS-014": {
+    "question": "CloudTrailログが/2026/12/11/のようなフォルダーに保存されています。パーティションを追加するAthenaコマンドはどれですか。",
+    "optionA": "MSCK REPAIR TABLE",
+    "optionB": "ALTER TABLE ADD PARTITION",
+    "optionC": "ANALYZE TABLE",
+    "optionD": "REFRESH TABLE",
+    "explanation": "MSCK REPAIR TABLEが追加するのはHive形式のkey=valueパーティションだけです。CloudTrailログなど他の構成にはALTER TABLE ADD PARTITIONが必要です。"
+  },
+  "DEA-OPS-015": {
+    "question": "s3://bucket/2026/12/11/に保存されたデータにMSCK REPAIR TABLEでパーティションが追加されないのはなぜですか。",
+    "optionA": "Glueがテーブルをクロールしていないため",
+    "optionB": "パーティション数が上限を超えたため",
+    "optionC": "フォルダーがkey=value形式でないため",
+    "optionD": "射影が無効なため",
+    "explanation": "MSCK REPAIR TABLEが追加するのはHive形式のkey=valueパーティションだけです。"
+  },
+  "DEA-OPS-016": {
+    "question": "S3からパーティションフォルダーを削除しました。該当パーティションをテーブルから削除するAthenaコマンドはどれですか。",
+    "optionA": "MSCK REPAIR TABLE",
+    "optionB": "VACUUM",
+    "optionC": "テーブルに対するDELETE FROM",
+    "optionD": "ALTER TABLE DROP PARTITION",
+    "explanation": "MSCK REPAIR TABLEはフォルダーが消えたパーティションを削除しません。ALTER TABLE DROP PARTITIONで削除できます。"
+  },
+  "DEA-OPS-017": {
+    "question": "新規パーティションが50,000個あるテーブルでMSCK REPAIR TABLEがタイムアウトしました。次に何をしますか。",
+    "optionA": "再実行する",
+    "optionB": "テーブルを削除して再作成する",
+    "optionC": "パーティション数の上限を上げる",
+    "optionD": "バケット分割に切り替える",
+    "explanation": "MSCK REPAIR TABLEはパーティションが多いとタイムアウトすることがあります。再実行すると残りの追加を続けられます。"
+  },
+  "DEA-OPS-018": {
+    "question": "カタログにもパーティションがあるAthenaテーブルでパーティション射影を有効にしました。Athenaはどちらを使いますか。",
+    "optionA": "カタログのパーティションのみ",
+    "optionB": "射影設定のみ",
+    "optionC": "両方を統合して使う",
+    "optionD": "新しい方",
+    "explanation": "パーティション射影が有効な場合、テーブルプロパティからパーティションを計算し、カタログのパーティションエントリは無視します。"
+  },
+  "DEA-OPS-019": {
+    "question": "Athenaのパーティション射影を使うテーブルをRedshift Spectrumからも照会します。Spectrumはどこからパーティションを取得しますか。",
+    "optionA": "射影用テーブルプロパティ",
+    "optionB": "Athena結果キャッシュ",
+    "optionC": "Glue Data Catalogのエントリ",
+    "optionD": "ワークグループ設定",
+    "explanation": "パーティション射影を使うのはAthenaのみです。Redshift SpectrumとAmazon EMRは引き続きカタログからパーティションを読み取ります。"
+  },
+  "DEA-OPS-020": {
+    "question": "AWSがパーティション射影より通常のカタログパーティションを推奨するのはいつですか。",
+    "optionA": "合計100パーティションを超える場合",
+    "optionB": "パーティションキーがSTRING型の場合",
+    "optionC": "何年分もの日別パーティションがある場合",
+    "optionD": "半数を超えるパーティションが空の場合",
+    "explanation": "射影したパーティションの半数超が空になる場合、AWSは射影より通常のカタログパーティションを推奨します。"
+  },
+  "DEA-OPS-021": {
+    "question": "射影の日付範囲は2025-12-31までです。2026-03-01を指定したクエリにAthenaは何を返しますか。",
+    "optionA": "0行",
+    "optionB": "範囲外エラー",
+    "optionC": "全パーティションのスキャン結果",
+    "optionD": "最も近いパーティション",
+    "explanation": "Athenaで設定範囲外の射影パーティション値を照会してもエラーにはならず、0行が返ります。"
+  },
+  "DEA-OPS-022": {
+    "question": "Glue SparkジョブがG.1Xワーカーでメモリ不足エラーになります。適したワーカータイプはどれですか。",
+    "optionA": "G.025X",
+    "optionB": "R.1X",
+    "optionC": "Standard",
+    "optionD": "G.1X Flex",
+    "explanation": "GlueのRワーカータイプはメモリ最適化型で、メモリ不足エラーで失敗するジョブに適しています。"
+  },
+  "DEA-OPS-023": {
+    "question": "再試行3回に設定したGlueジョブがタイムアウトしました。Glueは何回再試行しますか。",
+    "optionA": "1回",
+    "optionB": "3回",
+    "optionC": "0回",
+    "optionD": "10回",
+    "explanation": "Glueジョブの再試行回数は0～10回に設定できますが、タイムアウトしたジョブは再試行されません。"
+  },
+  "DEA-OPS-024": {
+    "question": "Glueジョブに設定できる最大再試行回数は何回ですか。",
+    "optionA": "3",
+    "optionB": "5",
+    "optionC": "100",
+    "optionD": "10",
+    "explanation": "Glueジョブの再試行回数は0～10回です。"
+  },
+  "DEA-OPS-025": {
+    "question": "Glueジョブに設定できる最長タイムアウトはどれですか。",
+    "optionA": "7日",
+    "optionB": "24時間",
+    "optionC": "48時間",
+    "optionD": "30日",
+    "explanation": "Glueジョブのタイムアウトは最長7日に設定できます。"
+  },
+  "DEA-OPS-026": {
+    "question": "Lake Formationのセルレベルフィルターがあるテーブルで使えないGlue機能はどれですか。",
+    "optionA": "DynamicFrames",
+    "optionB": "ジョブブックマーク",
+    "optionC": "Flex実行",
+    "optionD": "自動スケーリング",
+    "explanation": "Lake FormationのセルレベルフィルターがあるテーブルではGlueジョブはジョブブックマークもプッシュダウン述語も使えません。"
+  },
+  "DEA-OPS-027": {
+    "question": "Glueジョブの初回実行中に2回目の実行を開始できません。原因となる設定はどれですか。",
+    "optionA": "再試行回数が0",
+    "optionB": "ブックマークが有効",
+    "optionC": "最大同時実行数が1",
+    "optionD": "Flex実行クラス",
+    "explanation": "Glueジョブの最大同時実行数はデフォルトで1です。同じジョブを一度に1つだけ実行できます。"
+  },
+  "DEA-OPS-028": {
+    "question": "Redshiftテーブルから削除した行がまだディスク領域を占有しています。何が自動で領域を回収しますか。",
+    "optionA": "自動ANALYZE",
+    "optionB": "同時実行スケーリング",
+    "optionC": "伸縮自在なサイズ変更",
+    "optionD": "自動VACUUM DELETE",
+    "explanation": "Redshiftは行をすぐに取り除かず削除済みとマークします。負荷が低いときに自動VACUUM DELETEがバックグラウンドで領域を回収します。"
+  },
+  "DEA-OPS-029": {
+    "question": "Redshiftは行を削除した瞬間に何をしますか。",
+    "optionA": "削除済みとマークする",
+    "optionB": "ブロックを即座に解放する",
+    "optionC": "テーブルを書き換える",
+    "optionD": "S3に移動する",
+    "explanation": "Redshiftは行を取り除かず削除済みとマークします。後でVACUUMが領域を回収します。"
+  },
+  "DEA-OPS-030": {
+    "question": "デフォルトのVACUUMはRedshiftテーブルの何%の行がすでにソート済みならソート処理を省略しますか。",
+    "optionA": "50%超",
+    "optionB": "95%超",
+    "optionC": "80%超",
+    "optionD": "99%超",
+    "explanation": "デフォルトではテーブルの行の95%超がソート済みならVACUUMはソート処理を省略します。TO threshold PERCENTでしきい値を変更できます。"
+  },
+  "DEA-OPS-031": {
+    "question": "Redshiftテーブルの大部分を削除して再ロードしました。AWSが推奨するコマンドの順序はどれですか。",
+    "optionA": "ANALYZEの後にVACUUM",
+    "optionB": "VACUUMのみ",
+    "optionC": "VACUUMの後にANALYZE",
+    "optionD": "ANALYZEのみ",
+    "explanation": "Redshiftテーブルに大きな変更を加えた後は、先にVACUUM、次にANALYZEを実行します。"
+  },
+  "DEA-OPS-032": {
+    "question": "DQDLのColumnValuesルールで'with threshold > 0.9'は何を意味しますか。",
+    "optionA": "ルールの重みが0.9",
+    "optionB": "最大0.9%の行が不合格でもよい",
+    "optionC": "各行の一致スコアが0.9を超える",
+    "optionD": "90%を超える行が一致する必要がある",
+    "explanation": "DQDLの'with threshold'はColumnValues、ColumnDataType、CustomSqlルールに一致する必要がある行の割合を指定します。"
+  },
+  "DEA-OPS-033": {
+    "question": "1,000行に対するColumnValuesルールに'with threshold >= 0.95'があります。何行まで不合格でもルールを満たしますか。",
+    "optionA": "最大50行",
+    "optionB": "最大5行",
+    "optionC": "最大95行",
+    "optionD": "最大950行",
+    "explanation": "しきい値は一致が必要な行の割合を示します。1,000行の95%は950行なので、最大50行が不合格でも構いません。"
+  },
+  "DEA-OPS-034": {
+    "question": "DQDLで(A) and (B)のような複合ルールはデフォルトで各サブルールをどう評価しますか。",
+    "optionA": "1行ずつ評価する",
+    "optionB": "それぞれデータセット全体で評価する",
+    "optionC": "それぞれ10%の無作為標本で評価する",
+    "optionD": "Aに合格したときだけBを評価する",
+    "explanation": "DQDLの複合ルールはデフォルトで各サブルールをデータセット全体に対して評価します。ROW方式では行ごとに評価します。"
+  },
+  "DEA-OPS-035": {
+    "question": "ORで結んだ2つのDQDLチェックのいずれかに各レコードが合格します。全レコードが合格するチェックはありません。どの評価方式で合格になりますか。",
+    "optionA": "デフォルト方式のみ",
+    "optionB": "両方式で合格する",
+    "optionC": "ROW方式のみ",
+    "optionD": "どちらでも合格しない",
+    "explanation": "デフォルト方式はデータセット全体で不合格となった2つの結果を結合します。ROWは各レコードでORを評価するため、すべてのレコードが合格します。"
+  },
+  "DEA-OPS-036": {
+    "question": "Glue ETLルールのRowCount > avg(last(5))の5は何を表しますか。",
+    "optionA": "許容される最小行数",
+    "optionB": "対象期間の日数",
+    "optionC": "今回を含む実行回数",
+    "optionD": "過去の行数測定値の個数",
+    "explanation": "このルールは現在の行数を同じデータセットの過去5回の行数の平均と比較します。厳密な不等号なので等しい場合は不合格です。"
+  },
+  "DEA-OPS-037": {
+    "question": "データの合否を判定せず統計情報を収集するDQDLブロックはどれですか。",
+    "optionA": "Analyzers",
+    "optionB": "Rules",
+    "optionC": "動的ルール",
+    "optionD": "複合ルール",
+    "explanation": "DQDLのAnalyzersブロックはデータの合否を判定せずに統計情報を収集します。"
+  },
+  "DEA-OPS-038": {
+    "question": "Evaluate Data Quality変換を含むGlueジョブでルールが不合格になりました。デフォルト設定ではどうなりますか。",
+    "optionA": "ジョブが即座に失敗する",
+    "optionB": "ジョブはそのまま完了する",
+    "optionC": "不合格の行が削除される",
+    "optionD": "ジョブが1回再試行される",
+    "explanation": "デフォルトではEvaluate Data Quality変換を含むGlueジョブはデータ品質ルールが不合格でも完了します。"
+  },
+  "DEA-OPS-039": {
+    "question": "Glue Studioで「Fail job without loading to target data」を選択した状態でルールが不合格になりました。変換は何を書き込みますか。",
+    "optionA": "合格したレコードだけ",
+    "optionB": "品質評価結果だけ",
+    "optionC": "レコードも結果も書き込まない",
+    "optionD": "合格したレコードと品質評価結果",
+    "explanation": "このアクションはジョブを即座に止めます。データ品質変換の結果を含め、どの出力先にも書き込みません。"
+  },
+  "DEA-OPS-040": {
+    "question": "GlueルールセットでRowCountチェックのみが不合格です。個別チェックをすべて満たすレコードのDataQualityEvaluationResultはどう表示されますか。",
+    "optionA": "Failed",
+    "optionB": "Skipped",
+    "optionC": "結果なし",
+    "optionD": "Passed",
+    "explanation": "RowCountはデータセットを測定します。件数のチェックが不合格だと全体は不合格になりますが、個別チェックを満たすレコードはPassedになります。"
+  },
+  "DEA-OPS-041": {
+    "question": "行レベルの結果で個々のレコードにフラグを付けられないDQDLルールタイプはどれですか。",
+    "optionA": "RowCount",
+    "optionB": "ColumnValues",
+    "optionC": "IsComplete",
+    "optionD": "ColumnLength",
+    "explanation": "RowCount、CustomSql、Meanなどデータセットレベルのルールでは、行レベルの結果で個々のレコードにフラグを付けられません。"
+  },
+  "DEA-OPS-042": {
+    "question": "Glueのデータ品質メトリクスを公開してアラートを発生させられるのはCloudWatch以外ではどれですか。",
+    "optionA": "AWS Config",
+    "optionB": "Amazon EventBridge",
+    "optionC": "Amazon Macie",
+    "optionD": "AWS CloudTrail",
+    "explanation": "Glueのデータ品質メトリクスはCloudWatchとEventBridgeに公開でき、アラートのトリガーにできます。"
+  },
+  "DEA-OPS-043": {
+    "question": "ReferentialIntegrityルールで注文の顧客IDを顧客テーブルと照合します。変換には何が必要ですか。",
+    "optionA": "CustomSqlルール",
+    "optionB": "顧客IDのパーティションインデックス",
+    "optionC": "エイリアスを付けた2番目の入力",
+    "optionD": "両テーブルでのクローラー実行",
+    "explanation": "ReferentialIntegrityルールにはEvaluate Data Quality変換に対するエイリアス付きの2番目の入力が必要です。"
+  },
+  "DEA-OPS-044": {
+    "question": "DQDLルールにwhere句があり、Glueジョブに追加オプションはありません。where句で除外された行には行レベルの結果でどのラベルが付きますか。",
+    "optionA": "Failed",
+    "optionB": "SKIPPED",
+    "optionC": "ラベルなし",
+    "optionD": "Passed",
+    "explanation": "where句で除外された行のデフォルトはPassedです。ジョブの追加オプションでrowLevelConfiguration.filteredRowLabelをSKIPPEDに設定した場合のみSKIPPEDになります。"
+  },
+  "DEA-SEC-001": {
+    "question": "データフィルター付きで付与できるLake Formationの権限はどれですか。",
+    "optionA": "SELECTのみ",
+    "optionB": "SELECTとINSERT",
+    "optionC": "ALTERとDROP",
+    "optionD": "すべてのテーブル権限",
+    "explanation": "Lake Formationのデータフィルターは読み取りのみに適用されるため、フィルター付きで付与できるのはSELECTだけです。"
+  },
+  "DEA-SEC-002": {
+    "question": "Lake Formationでフランスからの注文の全フィールドをアナリストに公開します。このフィルターのセキュリティレベルはどれですか。",
+    "optionA": "セルレベル",
+    "optionB": "行レベル",
+    "optionC": "列レベル",
+    "optionD": "データベースレベル",
+    "explanation": "国の条件で表示するレコードを限定します。すべての列にアクセスできるので行レベルのセキュリティです。"
+  },
+  "DEA-SEC-003": {
+    "question": "Lake FormationフィルターでEUの取引の売上額だけにアクセスを許可します。Lake Formationではどう分類されますか。",
+    "optionA": "テーブルレベルのセキュリティ",
+    "optionB": "列レベルのセキュリティのみ",
+    "optionC": "セルレベルのセキュリティ",
+    "optionD": "行レベルのセキュリティのみ",
+    "explanation": "売上額という列を選び、EUという条件で行を制限しています。両者を組み合わせるとセルレベルのセキュリティになります。"
+  },
+  "DEA-SEC-004": {
+    "question": "Lake Formationデータフィルターを作成するにはプリンシパルに対象テーブルのどの権限が必要ですか。",
+    "optionA": "付与オプション付きDESCRIBE",
+    "optionB": "テーブルのALTER",
+    "optionC": "データロケーションへのアクセス",
+    "optionD": "付与オプション付きSELECT",
+    "explanation": "Lake Formationデータフィルターの作成には対象テーブルの付与オプション付きSELECTが必要です。"
+  },
+  "DEA-SEC-005": {
+    "question": "データベースのLF-Tagはlevel=publicで、その中のテーブルにlevel=restrictedが付いています。テーブルに適用される値はどれですか。",
+    "optionA": "level=restricted",
+    "optionB": "level=public",
+    "optionC": "両方の値",
+    "optionD": "levelの値なし",
+    "explanation": "テーブルはデータベースからLF-Tagを継承しますが、継承した値はテーブルで上書きできます。"
+  },
+  "DEA-SEC-006": {
+    "question": "カタログに50のプリンシパルと1,000のテーブルがあります。名前付きリソースへの権限付与よりLF-Tagによる付与の方が拡張しやすいのはなぜですか。",
+    "optionA": "付与数がプリンシパル数とリソース数の積に比例するため",
+    "optionB": "付与数がプリンシパル数とリソース数の和に比例するため",
+    "optionC": "すべてのIAMポリシーチェックを省略するため",
+    "optionD": "データベースだけに適用されるため",
+    "explanation": "名前付きリソースへの付与数はプリンシパル数とリソース数の積に比例し、LF-Tagによる付与数は和に比例します。"
+  },
+  "DEA-SEC-007": {
+    "question": "Lake Formationのアクセス制御のためGlueテーブルにIAMタグを追加しても変化がありません。なぜですか。",
+    "optionA": "タグにクローラーの実行が必要なため",
+    "optionB": "IAMタグにはハイブリッドモードが必要なため",
+    "optionC": "IAMタグとLF-Tagは別物のため",
+    "optionD": "Lake Formationは列タグしか読まないため",
+    "explanation": "IAMタグとLF-Tagに互換性はありません。LF-TagはLake Formation権限の付与に使い、IAMタグはIAMポリシーの定義に使います。"
+  },
+  "DEA-SEC-008": {
+    "question": "IAMユーザーのアクセスを維持しつつ、データレイクの一部テーブルにLake Formation権限を使います。適した機能はどれですか。",
+    "optionA": "LF-Tagの継承",
+    "optionB": "リソースリンク",
+    "optionC": "データセルフィルター",
+    "optionD": "ハイブリッドアクセスモード",
+    "explanation": "ハイブリッドアクセスモードでは既存のIAMとS3のユーザーのアクセスを維持しながら、選択したデータベースやテーブルでLake Formation権限を有効にできます。"
+  },
+  "DEA-SEC-009": {
+    "question": "Lake FormationがData Catalogリソースを他のアカウントと共有するために使うサービスはどれですか。",
+    "optionA": "AWS RAM",
+    "optionB": "AWS OrganizationsのSCP",
+    "optionC": "S3アクセスポイント",
+    "optionD": "AWS DataSync",
+    "explanation": "Lake FormationはAWS Resource Access Manager（RAM）を通じてData Catalogリソースを他のアカウントと共有します。"
+  },
+  "DEA-SEC-010": {
+    "question": "別のAWS組織のアカウントにLake Formationテーブルを共有しました。そのアカウントはいつ利用できますか。",
+    "optionA": "何もしなくてもすぐ利用できる",
+    "optionB": "管理者がRAMの招待を承諾した後",
+    "optionC": "AWSサポートが共有申請を承認した後",
+    "optionD": "次回クローラー実行後",
+    "explanation": "別組織への共有は相手アカウントのデータレイク管理者がRAMの招待を承諾するまで保留されます。"
+  },
+  "DEA-SEC-011": {
+    "question": "アカウントBのAthenaでアカウントAから共有されたData Catalogテーブルを照会します。Bで何を作成しますか。",
+    "optionA": "テーブルのコピー",
+    "optionB": "Aのバケット用のクローラー",
+    "optionC": "リソースリンク",
+    "optionD": "新しいバケットポリシー",
+    "explanation": "AthenaとRedshift Spectrumが他のアカウントから共有されたData Catalogテーブルを照会するにはリソースリンクが必要です。"
+  },
+  "DEA-SEC-012": {
+    "question": "IAMプリンシパルがLake Formationで別アカウントから直接共有を受けました。できない操作はどれですか。",
+    "optionA": "Athenaでクエリする",
+    "optionB": "テーブルの定義を確認する",
+    "optionC": "共有された列を読み取る",
+    "optionD": "他者と共有する",
+    "explanation": "別アカウントから直接共有を受けたIAMプリンシパルは、そのリソースを他者に共有できません。"
+  },
+  "DEA-SEC-013": {
+    "question": "カスタマー管理のKMSキーで期間を指定せず自動ローテーションを有効にしました。頻度はどれですか。",
+    "optionA": "365日ごと",
+    "optionB": "90日ごと",
+    "optionC": "180日ごと",
+    "optionD": "730日ごと",
+    "explanation": "カスタマー管理キーの自動ローテーションは任意です。期間を指定せず有効にすると365日ごとにローテーションされます。"
+  },
+  "DEA-SEC-014": {
+    "question": "AWS管理のKMSキーのローテーション頻度はどれですか。",
+    "optionA": "90日ごと",
+    "optionB": "毎年",
+    "optionC": "リクエスト時のみ",
+    "optionD": "2年ごと",
+    "explanation": "AWS管理のKMSキーは毎年ローテーションされます。無効化やスケジュール変更はできません。"
+  },
+  "DEA-SEC-015": {
+    "question": "ローテーションの無効化やスケジュール変更ができないKMSキーの種類はどれですか。",
+    "optionA": "カスタマー管理キー",
+    "optionB": "マルチリージョンキー",
+    "optionC": "AWS管理キー",
+    "optionD": "グラントで共有されたキー",
+    "explanation": "AWS管理のKMSキーは毎年ローテーションされます。無効化やスケジュール変更はできません。"
+  },
+  "DEA-SEC-016": {
+    "question": "KMSキーのローテーション後、キーIDはどうなりますか。",
+    "optionA": "新しいIDに変わる",
+    "optionB": "バージョンを示す接尾辞が付く",
+    "optionC": "新しいエイリアスに移る",
+    "optionD": "変わらない",
+    "explanation": "ローテーションで変わるのはキーマテリアルだけです。キーIDは変わらず、過去の暗号文も復号できるよう古いキーマテリアルが保持されます。"
+  },
+  "DEA-SEC-017": {
+    "question": "S3バケットのSSE-KMSに使うKMSキーをローテーションしました。以前に暗号化したオブジェクトはどうなりますか。",
+    "optionA": "再暗号化されない",
+    "optionB": "バックグラウンドで再暗号化される",
+    "optionC": "読み取れなくなる",
+    "optionD": "次回の読み取り時に再暗号化される",
+    "explanation": "KMSキーのローテーションでは既存データは再暗号化されず、生成済みのデータキーもローテーションされません。"
+  },
+  "DEA-SEC-018": {
+    "question": "非対称KMSキーはどのようにローテーションしますか。",
+    "optionA": "自動ローテーションを有効にする",
+    "optionB": "新しいキーを作成しエイリアスを移す",
+    "optionC": "オンデマンドローテーションを実行する",
+    "optionD": "新しいキーマテリアルを同じキーに再インポートする",
+    "explanation": "非対称キー、HMACキー、カスタムキーストアのキーは自動ローテーションできないため、新しいキーを作成してエイリアスを移します。"
+  },
+  "DEA-SEC-019": {
+    "question": "2026年のKMSの仕様では、インポートしたキーマテリアルを使う対称KMSキーはどのローテーションに対応しますか。",
+    "optionA": "自動のみ",
+    "optionB": "自動とオンデマンドの両方",
+    "optionC": "オンデマンドのみ",
+    "optionD": "どちらにも対応しない",
+    "explanation": "現行のKMSドキュメントによると、インポートしたキーマテリアルの対称キーは新しいマテリアルのインポート後にオンデマンドローテーションが可能です。自動ローテーションはKMSが生成したマテリアルのキーに限られます。"
+  },
+  "DEA-SEC-020": {
+    "question": "暗号化リソースを他のアカウントと共有します。暗号化にはどの種類のKMSキーが必要ですか。",
+    "optionA": "AWS管理キー",
+    "optionB": "AWS所有キー",
+    "optionC": "任意の対称キー",
+    "optionD": "カスタマー管理キー",
+    "explanation": "AWS管理キーで暗号化したリソースは他のアカウントと共有できないため、アカウント間共有にはカスタマー管理キーが必要です。"
+  },
+  "DEA-SEC-021": {
+    "question": "ユーザーのIAMポリシーがあるキーのkms:Decryptを許可しているのに呼び出しが拒否されます。考えられる原因はどれですか。",
+    "optionA": "キーポリシーがIAMポリシーの使用を許可していない",
+    "optionB": "キーのローテーションが有効である",
+    "optionC": "キーに有効なグラントがある",
+    "optionD": "CloudTrailのログ記録が無効である",
+    "explanation": "IAMポリシーでKMSキーへのアクセスを付与できるのは、キーポリシーがIAMポリシーの使用を許可しているかプリンシパルを指定している場合だけです。"
+  },
+  "DEA-SEC-022": {
+    "question": "アカウントBのロールがアカウントAのKMSキーを使います。キーポリシーはBを許可しています。他に何が必要ですか。",
+    "optionA": "追加の設定は不要",
+    "optionB": "アカウントBのIAMポリシー",
+    "optionC": "Aでのキーローテーションの有効化",
+    "optionD": "アカウントBでの同名のエイリアス",
+    "explanation": "別のアカウントからキーを使う場合、キーポリシーだけでは不十分で、呼び出し元のIAMポリシーでも呼び出しを許可する必要があります。"
+  },
+  "DEA-SEC-023": {
+    "question": "キーポリシーを編集せずにGlueジョブの1回の実行だけで1つのKMSキーを使います。適した方法はどれですか。",
+    "optionA": "新しいキーエイリアス",
+    "optionB": "キーローテーション",
+    "optionC": "KMSグラント",
+    "optionD": "キーのLF-Tag",
+    "explanation": "KMSグラントはキーポリシーを編集せずに、ジョブ1回分など一時的なキーの使用をプリンシパルやAWSサービスに許可します。"
+  },
+  "DEA-SEC-024": {
+    "question": "CloudTrail証跡ですべてのS3 GetObject呼び出しを記録するには何を有効にしますか。",
+    "optionA": "管理イベント",
+    "optionB": "CloudTrail Insights",
+    "optionC": "イベント履歴",
+    "optionD": "データイベント",
+    "explanation": "証跡はデフォルトで管理イベントを記録しますが、S3 GetObjectやLambda Invokeなどのデータイベントは設定した場合だけ記録します。"
+  },
+  "DEA-SEC-025": {
+    "question": "新しいCloudTrail証跡がデフォルトで記録するイベントはどれですか。",
+    "optionA": "管理イベント",
+    "optionB": "データイベント",
+    "optionC": "Insightsイベント",
+    "optionD": "すべてのイベントタイプ",
+    "explanation": "CloudTrail証跡はデフォルトで管理イベントを記録します。データイベントは設定した場合だけ記録します。"
+  },
+  "DEA-SEC-026": {
+    "question": "CloudTrailイベント履歴で管理イベントをどこまでさかのぼって確認できますか。",
+    "optionA": "30日",
+    "optionB": "90日",
+    "optionC": "1年",
+    "optionD": "7年",
+    "explanation": "CloudTrailイベント履歴では、証跡を作成せずにリージョン内の過去90日間の管理イベントを無料で確認できます。"
+  },
+  "DEA-SEC-027": {
+    "question": "監査担当者が証跡のないリージョンで先月のセキュリティグループの変更を調べます。無料で確認できる場所はどれですか。",
+    "optionA": "CloudTrail Lakeデータストア",
+    "optionB": "S3サーバーアクセスログ",
+    "optionC": "CloudTrailイベント履歴",
+    "optionD": "VPCフローログ",
+    "explanation": "イベント履歴では証跡なしでリージョン内の過去90日間の管理イベントを無料で確認できます。"
+  },
+  "DEA-SEC-028": {
+    "question": "セキュリティ部門が組織の全リージョンと全アカウントにわたるAPIアクティビティにSQLを実行します。適した機能はどれですか。",
+    "optionA": "CloudTrailイベント履歴",
+    "optionB": "CloudWatchメトリクス",
+    "optionC": "VPCフローログ",
+    "optionD": "CloudTrail Lake",
+    "explanation": "イベント履歴とは異なり、CloudTrail Lakeのイベントデータストアは属性、リージョン、組織のアカウントを横断してクエリできます。"
+  },
+  "DEA-SEC-029": {
+    "question": "CloudTrail Lakeで可能で、CloudTrailイベント履歴ではできない操作はどれですか。",
+    "optionA": "複数アカウントを横断してクエリする",
+    "optionB": "管理イベントを表示する",
+    "optionC": "過去90日間を対象とする",
+    "optionD": "イベント名で検索する",
+    "explanation": "CloudTrail Lakeはリージョンや組織のアカウントを横断してクエリできます。イベント履歴の対象は1リージョンの過去90日間です。"
+  },
+  "DEA-SEC-030": {
+    "question": "Amazon RDS内の顧客データをAmazon Macieでスキャンするにはまず何が必要ですか。",
+    "optionA": "RDS向けにMacieを有効にする",
+    "optionB": "データをS3にエクスポートする",
+    "optionC": "カスタム識別子を追加する",
+    "optionD": "Glueクローラーを実行する",
+    "explanation": "Macieが分析するのはS3汎用バケットのオブジェクトだけなので、RDSやDynamoDBのデータは先にS3へエクスポートする必要があります。"
+  },
+  "DEA-SEC-031": {
+    "question": "Amazon Macieが直接分析できるデータストアはどれですか。",
+    "optionA": "DynamoDBテーブル",
+    "optionB": "RDSデータベース",
+    "optionC": "S3汎用バケット",
+    "optionD": "Redshiftクラスター",
+    "explanation": "Amazon MacieはS3汎用バケットのオブジェクトだけを分析します。"
+  },
+  "DEA-SEC-032": {
+    "question": "Macieの検出ジョブをサンプリング深度10%で毎日実行します。Macieが分析のため無作為に選ぶ単位はどれですか。",
+    "optionA": "対象のS3バケット",
+    "optionB": "各オブジェクト内のレコード",
+    "optionC": "各オブジェクト内のバイト",
+    "optionD": "分析対象となるS3オブジェクト",
+    "explanation": "Macieは対象オブジェクトの最大10%を無作為に選び、選択した各オブジェクト内の全データを分析します。毎日というスケジュールはジョブの実行タイミングを決めます。"
+  },
+  "DEA-SEC-033": {
+    "question": "指定した3つのS3バケットを毎週Macieで全件スキャンします。適した機能はどれですか。",
+    "optionA": "スケジュールされた検出ジョブ",
+    "optionB": "自動検出",
+    "optionC": "許可リスト",
+    "optionD": "マネージド識別子",
+    "explanation": "Macieの検出ジョブは選択したバケットを1回またはスケジュールに従って分析します。自動検出はオブジェクトをサンプリングします。"
+  },
+  "DEA-SEC-034": {
+    "question": "従業員IDはEMP-123456のような形式です。Macieでどう検出できますか。",
+    "optionA": "マネージドデータ識別子",
+    "optionB": "カスタムデータ識別子",
+    "optionC": "許可リスト",
+    "optionD": "自動検出",
+    "explanation": "Macieのカスタムデータ識別子は正規表現を使い、必要に応じて文字列や近接ルールで条件を絞り込めます。"
+  },
+  "DEA-SEC-035": {
+    "question": "Macieのカスタムデータ識別子はテキストの照合に何を使いますか。",
+    "optionA": "Grokパターン",
+    "optionB": "jq式",
+    "optionC": "正規表現",
+    "optionD": "SQLクエリ",
+    "explanation": "Macieのカスタムデータ識別子は正規表現を使い、必要に応じて文字列や近接ルールで条件を絞り込めます。"
+  },
+  "DEA-SEC-036": {
+    "question": "Macieが既知の公開テスト用カード番号を繰り返し検出します。この検出を止めるにはどうしますか。",
+    "optionA": "サンプリング深度を下げる",
+    "optionB": "カスタム識別子を追加する",
+    "optionC": "自動検出を一時停止する",
+    "optionD": "許可リストに追加する",
+    "explanation": "Macieの許可リストに指定したテキストは、マネージドデータ識別子やカスタムデータ識別子に一致しても無視されます。"
+  }
+}

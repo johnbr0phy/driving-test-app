@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Malta Taxi Driver Theory Test Practice 2026 - Free Mock Tests (Transport Malta)";
+const title = "Malta Taxi Driver Theory Test Practice 2027 - Free Mock Tests (Transport Malta)";
 const metaDescription =
   "Free practice for the Malta taxi driver theory test: 200 original questions on the Taxi Services Regulations, passengers, safety and the places of Malta and Gozo, five 35-question mock tests with 30 to pass, every answer explained.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "malta taxi theory test, taxi driver theory test malta, tdakc, taxi driver and area knowledge certificate, malta taxi driver tag, transport malta taxi test, malta taxi licence, taxi driver permit malta, malta taxi course, gozo taxi driver test 2026",
+    "malta taxi theory test, taxi driver theory test malta, tdakc, taxi driver and area knowledge certificate, malta taxi driver tag, transport malta taxi test, malta taxi licence, taxi driver permit malta, malta taxi course, gozo taxi driver test 2027",
   alternates: {
     canonical: `${siteUrl}/malta-taxi-driver-theory-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Malta Taxi Driver Theory Test Practice",
+      name: "Tigertest - Free Malta Taxi Driver Theory Test Practice 2027",
       description,
       url: `${siteUrl}/malta-taxi-driver-theory-test`,
       applicationCategory: "EducationalApplication",
@@ -125,7 +125,7 @@ export default function MaltaTaxiDriverLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta Taxi Driver Theory Test Practice 2026
+            Free Malta Taxi Driver Theory Test Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-taxi-driver/dashboard"

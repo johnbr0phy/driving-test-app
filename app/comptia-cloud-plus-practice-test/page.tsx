@@ -1,3 +1,4 @@
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
 import "@/lib/v2/banks/cloudplus";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -14,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Cloud+ Practice Test 2026";
+const title = "Free CompTIA Cloud+ Practice Test 2027";
 const metaDescription =
   "Free CompTIA Cloud+ (CV0-004) practice tests: 220 original questions on cloud architecture, deployment, operations, security, DevOps and troubleshooting, all explained.";
 const description =
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CompTIA Cloud+ practice test, Cloud+ practice exam, CV0-004 practice test, free Cloud+ questions, cloud certification practice test, Cloud+ exam prep 2026",
+    "CompTIA Cloud+ practice test, Cloud+ practice exam, CV0-004 practice test, free Cloud+ questions, cloud certification practice test, Cloud+ exam prep 2027",
   alternates: {
     canonical: `${siteUrl}/comptia-cloud-plus-practice-test`,
   },
@@ -125,9 +126,10 @@ export default function CloudPlusLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="cloudplus" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Cloud+ Practice Test 2026
+            Free CompTIA Cloud+ Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-cloud-plus/dashboard"

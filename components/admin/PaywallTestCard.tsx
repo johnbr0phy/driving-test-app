@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd as fmtDollars } from "@/lib/costs";
+
 import { CARD, ROW, STICKY_COL, TableScroll } from "@/components/admin/AdminTabParts";
 import { Variations, VariationFrame } from "@/components/admin/Variations";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
@@ -11,7 +13,6 @@ import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 type PaywallTest = NonNullable<OpportunitiesPayload["paywallTest"]>;
 
 const fmtInt = (n: number) => n.toLocaleString("en-US");
-const fmtDollars = (cents: number) => `$${Math.round(cents / 100).toLocaleString("en-US")}`;
 const fmtDay = (key: string) =>
   new Date(key + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
@@ -63,7 +64,7 @@ export function PaywallTestCard({ t }: { t: PaywallTest }) {
                     <td className="py-2 px-2 text-right tabular-nums">
                       {v.browsers > 0 ? ((v.purchases / v.browsers) * 100).toFixed(2) : <span className="text-gray-400">·</span>}
                     </td>
-                    <td className="py-2 px-2 text-right tabular-nums">{v.revenueCents > 0 ? fmtDollars(v.revenueCents) : <span className="text-gray-400">·</span>}</td>
+                    <td className="py-2 px-2 text-right tabular-nums">{v.revenueCents !== 0 ? fmtDollars(v.revenueCents) : <span className="text-gray-400">·</span>}</td>
                   </tr>
                 ))}
               </tbody>
@@ -90,7 +91,7 @@ export function PaywallTestCard({ t }: { t: PaywallTest }) {
                       <td className="py-2 px-2 text-right tabular-nums">
                         {h.views > 0 ? ((h.purchases / h.views) * 100).toFixed(2) : <span className="text-gray-400">·</span>}
                       </td>
-                      <td className="py-2 px-2 text-right tabular-nums">{h.revenueCents > 0 ? fmtDollars(h.revenueCents) : <span className="text-gray-400">·</span>}</td>
+                      <td className="py-2 px-2 text-right tabular-nums">{h.revenueCents !== 0 ? fmtDollars(h.revenueCents) : <span className="text-gray-400">·</span>}</td>
                     </tr>
                   ))}
                 </tbody>

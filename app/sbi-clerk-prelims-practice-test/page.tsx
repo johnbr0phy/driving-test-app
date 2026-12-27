@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free SBI Clerk Prelims Mock Test 2026 - Sectional Timing";
+const title = "Free SBI Clerk Prelims Mock Test 2027 - Sectional Timing";
 const metaDescription =
   "Free SBI Clerk (Junior Associates) Prelims mock tests: 227 original questions in English, Numerical Ability and Reasoning, timed 20 minutes per section like the real exam.";
 const description =
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SBI Clerk mock test, SBI Clerk prelims mock test free, SBI Clerk practice test, SBI Clerk prelims 2026, SBI Junior Associate mock test, bank clerk mock test, SBI Clerk reasoning puzzles, SBI Clerk numerical ability, SBI Clerk English practice, SBI Clerk sectional timing",
+    "SBI Clerk mock test, SBI Clerk prelims mock test free, SBI Clerk practice test, SBI Clerk prelims 2027, SBI Junior Associate mock test, bank clerk mock test, SBI Clerk reasoning puzzles, SBI Clerk numerical ability, SBI Clerk English practice, SBI Clerk sectional timing",
   alternates: {
     canonical: `${siteUrl}/sbi-clerk-prelims-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free SBI Clerk Prelims Mock Test",
+      name: "Tigertest - Free SBI Clerk Prelims Mock Test 2027",
       description,
       url: `${siteUrl}/sbi-clerk-prelims-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function SbiClerkLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SBI Clerk Prelims Mock Test
+            Free SBI Clerk Prelims Mock Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/sbi-clerk/dashboard"

@@ -3,11 +3,11 @@ const assert = require("node:assert/strict");
 const { nextRelease, prepare } = require("../scripts/release-spanish.cjs");
 const { hiddenSpanishPaths } = require("./fixtures/spanish-switch.cjs");
 const committed = require("../lib/spanishRelease.json");
-// The schedule itself is tested running; the committed plan may be paused.
+// Exercise the running plan even when a future deployment is paused.
 const plan = { ...committed, paused: false };
 const site = "https://example.test";
 const empty = { releasedOn: [], published: [] };
-const first = nextRelease(plan, empty, "2027-01-01");
+const first = nextRelease({ ...plan, batches: plan.batches.slice(0, 1) }, empty, "2027-01-01");
 
 function read(record, paths, status = 200) {
   return async url => {
@@ -17,29 +17,21 @@ function read(record, paths, status = 200) {
   };
 }
 
-test("launch and weekly deployments advance once from the live record, including retries and missed weeks", async () => {
-  assert.equal(first.published.length, 1);
-  assert.deepEqual(await prepare(plan, site, "2027-01-01", read(null, [])), first);
-  for (const date of ["2027-01-01", "2027-01-07"]) {
-    assert.deepEqual(await prepare(plan, site, date, read(first, first.published.flat())), first);
-  }
-  const second = await prepare(plan, site, "2027-01-08", read(first, first.published.flat()));
-  assert.deepEqual(second.releasedOn, ["2027-01-01", "2027-01-08"]);
-  assert.deepEqual(second.published, plan.batches.slice(0, 2));
-  assert.deepEqual(nextRelease(plan, second, "2027-01-08"), second);
-  assert.deepEqual(nextRelease(plan, second, "2027-03-20").releasedOn, [...second.releasedOn, "2027-03-20"]);
-  assert.deepEqual(nextRelease({ ...plan, paused: true }, second, "2027-03-20"), second);
-});
-
-test("all batches finish without duplicates or extra releases", () => {
-  let state = empty;
-  for (let i = 0; i <= plan.batches.length; i++) {
-    const date = new Date(Date.UTC(2027, 0, 1 + i * plan.intervalDays)).toISOString().slice(0, 10);
-    state = nextRelease(plan, state, date);
-    assert.deepEqual(state.published, plan.batches.slice(0, i + 1));
-  }
-  assert.equal(new Set(state.published.flat()).size, 164);
-  assert.equal(state.releasedOn.length, 21);
+test("the next deployment publishes all reviewed paths once, preserving the live prefix", async () => {
+  const due = "2027-01-02";
+  const second = await prepare(plan, site, due, read(first, first.published.flat()));
+  assert.deepEqual(second.releasedOn, ["2027-01-01", due]);
+  assert.deepEqual(second.published, plan.batches);
+  assert.equal(new Set(second.published.flat()).size, 150);
+  assert.equal(second.published.flat().length, 150);
+  assert.equal(plan.held.length, 14);
+  assert.deepEqual(nextRelease(plan, second, due), second);
+  assert.deepEqual(nextRelease(plan, second, "2027-03-20"), second);
+  assert.deepEqual(nextRelease({ ...plan, paused: true }, first, due), first);
+  const fresh = await prepare(plan, site, due, read(null, []));
+  assert.deepEqual(fresh.releasedOn, [due, due]);
+  assert.deepEqual(nextRelease(plan, fresh, due), fresh);
+  await assert.rejects(prepare(plan, site, due, read(first, [...first.published.flat(), plan.held[0]])), /trails/);
 });
 
 test("missing pages pause release, corrupt history cannot roll back the live site", async () => {
@@ -67,7 +59,7 @@ test("an actual second build updates the same holds for headers, discovery and s
   const headers = await config.headers();
   const entries = new Map((await buildSegment("exams")).map(item => [item.url, item.lastModified]));
   const hidden = hiddenSpanishPaths();
-  for (const [n, paths] of plan.batches.slice(0, 3).entries()) {
+  for (const [n, paths] of [...plan.batches, plan.held].entries()) {
     for (const p of paths) {
       assert.equal(isHeld(p), n === 2);
       assert.equal(headers.some(h => h.source === p && h.headers.some(v => v.key === "X-Robots-Tag" && v.value.includes("noindex"))), n === 2, p);

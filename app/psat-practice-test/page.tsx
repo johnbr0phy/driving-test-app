@@ -14,7 +14,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PSAT Practice Test 2026 - Full-Length, Adaptive";
+const title = "Free PSAT Practice Test 2027 - Full-Length, Adaptive";
 const metaDescription =
   "Free full-length digital PSAT/NMSQT practice test: Reading and Writing plus Math in timed adaptive modules, a built-in calculator and a 320 to 1520 score estimate.";
 const description =
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PSAT practice test, free PSAT practice test, digital PSAT practice test, PSAT/NMSQT practice test, PSAT 10 practice test, PSAT math practice, PSAT reading and writing practice, National Merit selection index, PSAT prep 2026",
+    "PSAT practice test, free PSAT practice test, digital PSAT practice test, PSAT/NMSQT practice test, PSAT 10 practice test, PSAT math practice, PSAT reading and writing practice, National Merit selection index, PSAT prep 2027",
   alternates: {
     canonical: `${siteUrl}/psat-practice-test`,
   },
@@ -72,7 +72,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PSAT Practice Test",
+      name: "Tigertest - Free PSAT Practice Test 2027",
       description,
       url: `${siteUrl}/psat-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -124,7 +124,7 @@ export default function PsatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PSAT Practice Test 2026
+            Free PSAT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/psat/dashboard"

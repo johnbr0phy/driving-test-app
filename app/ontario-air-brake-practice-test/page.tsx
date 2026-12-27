@@ -10,11 +10,11 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free Ontario Air Brake Practice Test 2026 - Z Endorsement Questions";
+const title = "Free Ontario Air Brake Practice Test 2027 - Z Endorsement Questions";
 const metaDescription =
   "Free practice for Ontario's air brake (Z) endorsement knowledge test at DriveTest: 200 original questions from MTO's Official Air Brake Handbook on air supply, spring and trailer brakes, the daily air brake tests and pushrod adjustment limits. Four 50-question mock tests, every answer explained.";
 const description =
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
   keywords:
     "ontario air brake test, air brake practice test ontario, z endorsement test, ontario z endorsement, air brake endorsement ontario, mto air brake handbook, drivetest air brake test, az licence air brake, dz licence air brake, air brake knowledge test",
   alternates: {
+    languages: examLandingAlternates("caairbrake"),
     canonical: `${siteUrl}/ontario-air-brake-practice-test`,
   },
   openGraph: {
@@ -72,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Ontario Air Brake Practice Test",
+      name: "Tigertest - Free Ontario Air Brake Practice Test 2027",
       description,
       url: `${siteUrl}/ontario-air-brake-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -126,7 +127,7 @@ export default function OntarioAirBrakeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ontario Air Brake Practice Test 2026
+            Free Ontario Air Brake Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/ontario-air-brake/dashboard"

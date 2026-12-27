@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Nigeria Customs Recruitment CBT Practice Test 2026 - Free";
+const title = "Nigeria Customs Recruitment CBT Practice Test 2027 - Free";
 const metaDescription =
   "Free Nigeria Customs Service recruitment CBT practice: 200 original questions in English, maths, reasoning and customs and trade knowledge, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nigeria customs recruitment cbt, customs aptitude test, nigeria customs service exam practice, customs cbt questions, customs recruitment test 2026, customs superintendent cbt, customs inspectorate test, customs assistant exam, ncs recruitment practice, nigeria paramilitary aptitude test",
+    "nigeria customs recruitment cbt, customs aptitude test, nigeria customs service exam practice, customs cbt questions, customs recruitment test 2027, customs superintendent cbt, customs inspectorate test, customs assistant exam, ncs recruitment practice, nigeria paramilitary aptitude test",
   alternates: {
     canonical: `${siteUrl}/nigeria-customs-recruitment-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Nigeria Customs Recruitment Practice Test",
+      name: "Tigertest - Free Nigeria Customs Recruitment Practice Test 2027",
       description,
       url: `${siteUrl}/nigeria-customs-recruitment-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -121,7 +121,7 @@ export default function NigeriaCustomsRecruitmentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nigeria Customs Recruitment CBT Practice 2026
+            Free Nigeria Customs Recruitment CBT Practice 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/nigeria-customs-recruitment/dashboard"

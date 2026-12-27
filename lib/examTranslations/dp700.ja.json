@@ -1,0 +1,54 @@
+{
+  "landingPath": "/jp/dp-700",
+  "name": "Microsoft DP-700 日本語模擬試験",
+  "shortName": "Microsoft DP-700",
+  "examLabel": "DP-700 試験",
+  "fullName": "Microsoft DP-700 試験（Microsoft Fabric でのデータ エンジニアリング）",
+  "trainingSets": {
+    "1": {
+      "name": "ワークスペース、ライフサイクル、セキュリティ",
+      "weightLabel": "50問中14問"
+    },
+    "2": {
+      "name": "オーケストレーションとバッチ取り込み",
+      "weightLabel": "50問中10問"
+    },
+    "3": {
+      "name": "データ変換とストリーム処理",
+      "weightLabel": "50問中10問"
+    },
+    "4": {
+      "name": "監視とエラー対応",
+      "weightLabel": "50問中10問"
+    },
+    "5": {
+      "name": "パフォーマンスの最適化",
+      "weightLabel": "50問中6問"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "ワークスペースとライフサイクル",
+    "dp700Security": "セキュリティとガバナンス",
+    "dp700Orchestrate": "オーケストレーション",
+    "dp700Ingest": "データの読み込みとバッチ取り込み",
+    "dp700Transform": "バッチでのデータ変換",
+    "dp700Streaming": "ストリーム処理",
+    "dp700Monitor": "監視とアラート",
+    "dp700Errors": "エラーの診断と修正",
+    "dp700Optimize": "パフォーマンスの最適化"
+  },
+  "copy": {
+    "guestPrompt": "してDP-700の進捗を保存し、間違えた問題を復習しましょう。",
+    "trainingHeading": "分野別練習",
+    "trainingSub": "練習する分野を選び、1問解くごとに解説を確認しましょう。",
+    "testsHeading": "模擬試験（各50問）",
+    "heroSubs": [
+      "まずはワークスペースのロールとデータへのアクセス許可から始めましょう。",
+      "初回の全件読み込みと、その後の増分コピーの違いを確認しましょう。",
+      "KQLクエリによって返される行がどう変わるか比べてみましょう。",
+      "間違えた問題を解き直し、どの設定が結果を左右するか確かめましょう。",
+      "5分野の練習と模擬試験がすべて完了しました。結果を確認しましょう。"
+    ],
+    "sourceLine": "Microsoft Fabricでのデータエンジニアリングを扱うTigertest独自の問題です。結果は正答数で表示されます。"
+  }
+}

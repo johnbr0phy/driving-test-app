@@ -1,3 +1,4 @@
+import { RADIOLOGY_IMAGES } from "./radiologyImages";
 import fishPhotoCredits from "@/public/signs/hu/fish/photos/credits.json";
 
 // Maps a questionId to a sign asset id (file at /public/signs/<id>.svg).
@@ -588,12 +589,18 @@ export const SIGN_BY_QUESTION_ID: Record<string, string> = {
 };
 
 export function getSignIdForQuestion(questionId: string): string | null {
+  // Shared question and review cards also use this lookup for clinical figures.
+  if (RADIOLOGY_IMAGES[questionId]) return `radiology/${questionId}`;
   return SIGN_BY_QUESTION_ID[questionId] ?? null;
 }
 
 // Path of a picture under /public/signs. Ids without an extension are SVG signs;
 // raster pictures (fish illustrations) carry their extension in the id.
 export function signImagePath(signId: string): string {
+  if (signId.startsWith("radiology/")) {
+    const image = RADIOLOGY_IMAGES[signId.slice("radiology/".length)];
+    if (image) return image.src;
+  }
   return /\.(png|jpe?g|webp)$/.test(signId) ? `/signs/${signId}` : `/signs/${signId}.svg`;
 }
 

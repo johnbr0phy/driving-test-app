@@ -1,5 +1,7 @@
 "use client";
 
+import { fmtUsd as fmtDollars } from "@/lib/costs";
+
 import { useMemo, useState } from "react";
 import { Sparkles, ChevronDown, CheckCircle2, AlertTriangle, XCircle, DollarSign, TrendingUp, Repeat, Wrench } from "lucide-react";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
@@ -21,9 +23,6 @@ const COLORS = {
 };
 
 const fmtInt = (n: number) => n.toLocaleString("en-US");
-const fmtDollars = (cents: number) => `$${Math.round(cents / 100).toLocaleString("en-US")}`;
-const fmtDollarsExact = (cents: number) =>
-  (cents / 100).toLocaleString("en-US", { style: "currency", currency: "USD" });
 const fmtPct = (x: number | null, digits = 0) => (x === null ? "n/a" : `${(x * 100).toFixed(digits)}%`);
 const fmtDay = (key: string) =>
   new Date(key + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -151,7 +150,7 @@ function CountriesCard({ data, selected, onSelect }: {
                   <td className="py-2 px-2 text-right tabular-nums">{fmtInt(c.learners)}</td>
                   <td className="py-2 px-2 text-right tabular-nums">{c.visitors7d == null ? <span className="text-gray-400">·</span> : fmtInt(c.visitors7d)}</td>
                   <td className="py-2 px-2 text-right tabular-nums">{c.signups === null ? <span className="text-gray-400">·</span> : fmtInt(c.signups)}</td>
-                  <td className="py-2 px-2 text-right tabular-nums">{c.revenue7dCents > 0 ? fmtDollars(c.revenue7dCents) : <span className="text-gray-400">·</span>}</td>
+                  <td className="py-2 px-2 text-right tabular-nums">{c.revenue7dCents !== 0 ? fmtDollars(c.revenue7dCents) : <span className="text-gray-400">·</span>}</td>
                 </tr>
               );
             })}
@@ -382,7 +381,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
           />
           <Tile
             label="Revenue per 1,000 answers"
-            value={s.revenuePer1kAnswers30d === null ? "n/a" : fmtDollarsExact(s.revenuePer1kAnswers30d)}
+            value={s.revenuePer1kAnswers30d === null ? "n/a" : fmtDollars(s.revenuePer1kAnswers30d)}
             sub={<span className="text-gray-500 dark:text-gray-400">{fmtInt(s.answers.cur30)} answers in 30 days</span>}
           />
           <Tile
@@ -484,7 +483,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
                       {e.purchases7d > 0 && <p className="text-[11px] text-gray-500 dark:text-gray-400 whitespace-nowrap">{e.purchases7d} in 7 days</p>}
                     </td>
                     <td className="py-2 px-2 text-right">
-                      {e.revenueAllCents > 0 ? (
+                      {e.revenueAllCents !== 0 ? (
                         <Bar value={e.revenueAllCents} max={maxRevenue} color={COLORS.revenue} label={fmtDollars(e.revenueAllCents)} />
                       ) : (
                         <span className="text-gray-400">·</span>
@@ -536,7 +535,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
                     <td className="py-2 px-2 text-right tabular-nums">
                       {p.hitsAll > 0 ? (p.purchasesAll / p.hitsAll * 100).toFixed(1) : <span className="text-gray-400">·</span>}
                     </td>
-                    <td className="py-2 px-2 text-right tabular-nums">{p.revenueAllCents > 0 ? fmtDollars(p.revenueAllCents) : <span className="text-gray-400">·</span>}</td>
+                    <td className="py-2 px-2 text-right tabular-nums">{p.revenueAllCents !== 0 ? fmtDollars(p.revenueAllCents) : <span className="text-gray-400">·</span>}</td>
                   </tr>
                 ))}
               </tbody>
@@ -655,7 +654,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
                     <td className="py-2 px-2 text-right tabular-nums">{fmtInt(x.visits30d)}</td>
                     <td className="py-2 px-2 text-right tabular-nums">{data.sourceSignupsTracked > 0 ? fmtInt(x.signups) : <span className="text-gray-400">·</span>}</td>
                     <td className="py-2 px-2 text-right tabular-nums">{data.sourceSignupsTracked > 0 ? fmtInt(x.buyers) : <span className="text-gray-400">·</span>}</td>
-                    <td className="py-2 px-2 text-right tabular-nums">{x.revenueCents > 0 ? `$${(x.revenueCents / 100).toFixed(0)}` : <span className="text-gray-400">·</span>}</td>
+                    <td className="py-2 px-2 text-right tabular-nums">{x.revenueCents !== 0 ? fmtDollars(x.revenueCents) : <span className="text-gray-400">·</span>}</td>
                   </tr>
                 ))}
               </tbody>
@@ -670,7 +669,7 @@ export function OpportunitiesView({ data, onRefresh, refreshing, updating = fals
                   <li key={l.path} className="flex justify-between py-1.5">
                     <span className="font-mono text-xs text-gray-700 dark:text-gray-200 truncate">{l.path}</span>
                     <span className="tabular-nums text-xs text-gray-600 dark:text-gray-300 shrink-0 ml-3">
-                      {fmtInt(l.signups)} signups · {fmtInt(l.buyers)} buyers · ${(l.revenueCents / 100).toFixed(0)}
+                      {fmtInt(l.signups)} signups · {fmtInt(l.buyers)} buyers · {fmtDollars(l.revenueCents)}
                     </span>
                   </li>
                 ))}

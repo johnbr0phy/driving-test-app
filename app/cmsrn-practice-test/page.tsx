@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/cmsrn-practice-test";
 
-const title = "Free CMSRN Practice Test 2026 - Med-Surg Nurse Certification Prep";
+const title = "Free CMSRN Practice Test 2027 - Med-Surg Nurse Certification Prep";
 const metaDescription =
   "CMSRN practice: 200 original questions on patient safety, infection prevention, medications, holistic care, delegation and leadership. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CMSRN practice test, CMSRN practice questions, med surg certification practice exam, medical surgical nurse certification, MSNCB CMSRN exam prep, CMSRN exam 2026, med-surg nursing certification questions",
+    "CMSRN practice test, CMSRN practice questions, med surg certification practice exam, medical surgical nurse certification, MSNCB CMSRN exam prep, CMSRN exam 2027, med-surg nursing certification questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +137,7 @@ export default function CmsrnLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMSRN Practice Test 2026
+            Free CMSRN Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/cmsrn/dashboard"

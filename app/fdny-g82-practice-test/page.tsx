@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fdny-g82-practice-test";
 
-const title = "Free FDNY G-82 Practice Test 2026 - Carbon Dioxide Handling";
+const title = "Free FDNY G-82 Practice Test 2027 - Carbon Dioxide Handling";
 const metaDescription =
   "Get ready for the FDNY G-82 exam with 100 practice questions on CO2 systems, leak checks, alarms and inspections. Start a free 25-question test.";
 const description =
@@ -151,7 +151,7 @@ export default function Fdnyg82LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FDNY G-82 Practice Test 2026
+            Free FDNY G-82 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fdny-g82/dashboard"

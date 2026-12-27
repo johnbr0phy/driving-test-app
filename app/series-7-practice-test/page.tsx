@@ -13,7 +13,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Series 7 Practice Test 2026 - Free Questions with Explanations";
+const title = "Series 7 Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
   "Free Series 7 practice: 200 original questions on FINRA's content outline, four 50-question mock tests weighted like the real exam with its 72% pass line, every answer explained.";
 const description =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "series 7 practice test, series 7 exam practice, series 7 practice questions, finra series 7, general securities representative exam, series 7 options questions, series 7 mock exam, series 7 2026",
+    "series 7 practice test, series 7 exam practice, series 7 practice questions, finra series 7, general securities representative exam, series 7 options questions, series 7 mock exam, series 7 2027",
   alternates: {
     canonical: `${siteUrl}/series-7-practice-test`,
   },
@@ -71,7 +71,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free Series 7 Practice Test",
+      name: "Tigertest - Free Series 7 Practice Test 2027",
       description,
       url: `${siteUrl}/series-7-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -117,7 +117,7 @@ export default function Series7LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 7 Practice Test 2026
+            Free Series 7 Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/series-7/dashboard"

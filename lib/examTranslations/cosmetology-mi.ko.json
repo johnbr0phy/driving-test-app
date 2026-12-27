@@ -1,0 +1,52 @@
+{
+  "landingPath": "/ko/moui-gosa/cosmetology-mi",
+  "locale": "ko-KR",
+  "name": "미시간주 미용사 면허 한국어 모의고사",
+  "shortName": "미시간주 미용사",
+  "examLabel": "미시간주 미용사 면허 필기시험",
+  "fullName": "미시간주 미용사 면허 필기시험",
+  "trainingSets": {
+    "1": {
+      "name": "안전과 감염 관리",
+      "weightLabel": "전체 모의고사의 30%"
+    },
+    "2": {
+      "name": "고객 상담, 커트와 스타일링",
+      "weightLabel": "전체 모의고사의 24%"
+    },
+    "3": {
+      "name": "염색과 화학적 모발 시술",
+      "weightLabel": "전체 모의고사의 22%"
+    },
+    "4": {
+      "name": "피부, 속눈썹, 제모와 네일",
+      "weightLabel": "전체 모의고사의 24%"
+    }
+  },
+  "categoryLabels": {
+    "psiSafety": "안전과 감염 관리",
+    "psiConsult": "고객 상담과 모발, 피부 및 손발톱 분석",
+    "psiStyle": "헤어스타일링",
+    "psiCut": "헤어커트",
+    "psiColor": "염색",
+    "psiTexture": "화학적 모발 시술",
+    "psiSkin": "피부 관리",
+    "psiLash": "속눈썹과 눈썹",
+    "psiRemove": "제모",
+    "psiNails": "손발톱 관리"
+  },
+  "copy": {
+    "guestPrompt": "진행 상황을 저장하고 틀린 문제를 복습하려면",
+    "trainingHeading": "영역별 연습",
+    "trainingSub": "연습 세트를 선택하고 문제를 풀 때마다 해설을 읽어 보세요.",
+    "testsHeading": "단축 모의고사 3회와 전체 모의고사 1회",
+    "heroSubs": [
+      "안전과 감염 관리 영역부터 시작하세요.",
+      "네 영역의 문제를 풀며 해설을 확인하세요.",
+      "단축 모의고사로 이해도를 점검하세요.",
+      "총 100문항이 나오는 전체 모의고사를 풀어 보세요.",
+      "연습을 마쳤습니다. 결과를 확인하세요."
+    ],
+    "sourceLine": "Tigertest에서 만든 미시간주 미용사 면허 필기시험 연습 문제입니다."
+  }
+}

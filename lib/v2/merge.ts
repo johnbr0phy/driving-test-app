@@ -5,6 +5,11 @@ import type { PendingFirstAnswer, V2Data } from "@/store/useV2Store";
 // Pure merge of two copies of the v2 store (this device and the account),
 // kept free of Firebase imports so it can be tested in isolation.
 
+/** Keep only current progress fields when reading older account or device saves. */
+export function pickV2Data({ sessions, results, drills, basics, questionStats, firstQuestions }: V2Data): V2Data {
+  return { sessions, results, drills, basics, questionStats: questionStats ?? {}, firstQuestions: firstQuestions ?? {} };
+}
+
 function answeredCount(s: TestSessionV2) {
   return s.stages.reduce((n, st) => n + Object.keys(st.answers).length, 0);
 }
@@ -97,7 +102,6 @@ export function preserveRemoteFirstAnswers(local: V2Data, remote: Partial<V2Data
  * Combine this device's data with the account's. Nothing is lost:
  * results and mastered questions are unions, the further-along copy of an
  * in-progress test wins, and a test already finished elsewhere is dropped.
- * Goals prefer the account, since that is the last one set on any device.
  */
 export function mergeV2(local: V2Data, remote: V2Data): V2Data {
   const results: TestResultV2[] = [];
@@ -158,13 +162,11 @@ export function mergeV2(local: V2Data, remote: V2Data): V2Data {
     questionStats[examId] = merged;
   }
 
-  return { sessions, results, drills, basics, goals: { ...local.goals, ...remote.goals }, questionStats, firstQuestions: { ...local.firstQuestions, ...remote.firstQuestions } };
+  return { sessions, results, drills, basics, questionStats, firstQuestions: { ...local.firstQuestions, ...remote.firstQuestions } };
 }
 
-/** The same data with one exam's sessions, results, drills and goal removed. */
+/** The same data with one exam's progress removed. */
 export function withoutExamV2(data: V2Data, examId: string): V2Data {
-  const goals = { ...data.goals };
-  delete goals[examId];
   const questionStats = { ...(data.questionStats ?? {}) };
   delete questionStats[examId];
   return {
@@ -172,20 +174,19 @@ export function withoutExamV2(data: V2Data, examId: string): V2Data {
     results: data.results.filter((r) => r.examId !== examId),
     drills: Object.fromEntries(Object.entries(data.drills).filter(([k]) => !k.startsWith(`${examId}:`))),
     basics: Object.fromEntries(Object.entries(data.basics ?? {}).filter(([k]) => !k.startsWith(`${examId}:`))),
-    goals,
     questionStats,
     firstQuestions: withoutFirstQuestion(data.firstQuestions, examId),
   };
 }
 
-type MapKey = "sessions" | "drills" | "basics" | "goals" | "questionStats" | "firstQuestions";
-const MAP_KEYS: MapKey[] = ["sessions", "drills", "basics", "goals", "questionStats", "firstQuestions"];
+type MapKey = "sessions" | "drills" | "basics" | "questionStats" | "firstQuestions";
+const MAP_KEYS: MapKey[] = ["sessions", "drills", "basics", "questionStats", "firstQuestions"];
 
 /**
  * Re-apply what changed on this device while the account copy was loading.
  * V2Sync takes a snapshot (`before`), awaits the account, then writes the
  * merged copy back; anything done in between (a test started with Start
- * module, a drill answer, a goal) is in `after` but not in `before`, and
+ * module or a drill answer) is in `after` but not in `before`, and
  * would otherwise be overwritten: the test you just started vanished and the
  * start screen came back. Entries that changed win, entries removed during
  * the load are removed, and new results are added.

@@ -1,3 +1,4 @@
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
 import "@/lib/v2/banks/psm";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -14,7 +15,7 @@ import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
-const title = "Free PSM I (PSM1) Practice Test 2026 - Scrum Guide Questions";
+const title = "Free PSM I (PSM1) Practice Test 2027 - Scrum Guide Questions";
 const metaDescription =
   "Free PSM I practice exam: 200 original questions on the 2020 Scrum Guide, with two full 80-question tests in 60 minutes, multiple answer and true/false items, and explanations.";
 const description =
@@ -72,7 +73,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - Free PSM I Practice Test",
+      name: "Tigertest - Free PSM I Practice Test 2027",
       description,
       url: `${siteUrl}/psm-1-practice-test`,
       applicationCategory: "EducationalApplication",
@@ -122,9 +123,10 @@ export default function PsmLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="psm" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PSM I Practice Test 2026
+            Free PSM I Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/psm-1/dashboard"

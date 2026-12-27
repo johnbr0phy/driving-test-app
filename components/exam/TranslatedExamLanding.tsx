@@ -99,7 +99,7 @@ export function TranslatedExamLanding({
   examId: string;
   lang: TestLanguage;
   content: TranslatedLandingContent;
-  samples?: boolean;
+  samples?: boolean | "guest";
   related?: boolean;
 }) {
   const { exam, url } = urls(examId, lang);
@@ -144,7 +144,9 @@ export function TranslatedExamLanding({
     ],
   };
 
-  const dashboardHref = `${exam.slug}/dashboard`;
+  // A link can open before hydration or in another tab. useLocalizedExam
+  // consumes the explicit choice once, so later dashboard picks still win.
+  const dashboardHref = `${exam.slug}/dashboard` + (v1 && (lang === "ja" || lang === "ko" || lang === "de" || lang === "zh") && exam.translations?.[lang] ? "?lang=" + lang : "");
   // A state dashboard otherwise resolves to the family. Use the state's
   // own bank and exclude the playable question from its printed examples.
   const tryFrom = exam.jurisdiction ? {
@@ -161,7 +163,7 @@ export function TranslatedExamLanding({
   const shots = { mobile: `/landing/${examId}-mobile-${lang}.png`, desktop: `/landing/${examId}-desktop-${lang}.png` };
 
   return (
-    <div data-theme={exam.variantOf ?? examId} className="flex-1 bg-white dark:bg-gray-900">
+    <div dir={lang === "ar" ? "rtl" : undefined} data-theme={exam.variantOf ?? examId} className="flex-1 bg-white dark:bg-gray-900">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
 
@@ -267,7 +269,7 @@ export function TranslatedExamLanding({
         </div>
       </div>
 
-      {samples && (v1 ? <ExamSampleQuestions examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
+      {samples && (v1 ? <ExamSampleQuestions guestOnly={lang === "es" || samples === "guest"} examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
 
       {/* FAQ */}
       <div className="bg-gray-50 dark:bg-gray-950">

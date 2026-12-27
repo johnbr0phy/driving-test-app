@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/arrt-mammography-practice-test";
 
-const title = "Free ARRT Mammography Practice Test 2026 - Mammography Registry Prep";
+const title = "Free ARRT Mammography Practice Test 2027 - Mammography Registry Prep";
 const metaDescription =
   "ARRT Mammography practice: 200 original questions on patient care, MQSA quality control, BI-RADS, breast anatomy and CC and MLO positioning. Start free.";
 const description =
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ARRT mammography practice test, mammography registry practice questions, mammography exam prep, mammography boards practice, ARRT mammography exam 2026, mammography technologist certification, MQSA quality control questions, mammography positioning questions",
+    "ARRT mammography practice test, mammography registry practice questions, mammography exam prep, mammography boards practice, ARRT mammography exam 2027, mammography technologist certification, MQSA quality control questions, mammography positioning questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -144,7 +144,7 @@ export default function ArrtmammoLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ARRT Mammography Practice Test 2026
+            Free ARRT Mammography Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/arrt-mammography/dashboard"

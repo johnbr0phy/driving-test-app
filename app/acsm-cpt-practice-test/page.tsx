@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/acsm-cpt-practice-test";
 
-const title = "Free ACSM CPT Practice Test 2026 - ACSM Personal Trainer Exam Prep";
+const title = "Free ACSM CPT Practice Test 2027 - ACSM Personal Trainer Exam Prep";
 const metaDescription =
   "ACSM CPT practice: 200 original questions on screening, exercise science, FITT programming, behavior change and legal duties, weighted like the exam. Start free.";
 const description =
@@ -144,7 +144,7 @@ export default function AcsmcptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACSM CPT Practice Test 2026
+            Free ACSM CPT Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/acsm-cpt/dashboard"

@@ -1,0 +1,422 @@
+{
+  "bank": "data/notary-ca-questions.json",
+  "sources": "tools/next100/canotary/sources.md",
+  "items": {
+    "CANOT-FEE-001": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The $20 maximum for each signature acknowledged includes the certificate and seal.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For an acknowledgment or proof of a deed, or other instrument, including the seal and writing the certificate, $20 for each signature acknowledged."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a625c32d9aa11a88e65bad98bd17c2b92d90ce43e87bf9aa44045d65d19b938",
+        "reviewer": "finalsource",
+        "reason": "AB 1597 section 2 and the Secretary of State's 2027 workbook, page 54, set the January 1 ceiling at $20 for each acknowledged signature, including certificate and seal. Both per-document choices count the wrong unit. The $15 signature rate belongs to the previous schedule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-002": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The $20 maximum for each signature acknowledged includes the certificate and seal.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For an acknowledgment or proof of a deed, or other instrument, including the seal and writing the certificate, $20 for each signature acknowledged."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*20",
+          "result": "60",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "3*20",
+          "result": "60",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "bb92682b6813108f541a4d11fb2ccc36cb04d9fb0bb34f751827d6ab46b0d059",
+        "reviewer": "finalsource",
+        "reason": "Under amended Government Code 8211(a), effective January 1, 2027, each of three acknowledged signatures costs at most $20. The $60 total includes the certificate and seal. Counting the deed once gives $20, adding a fourth charge gives $80 and applying the former $15 rate gives $45.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-003": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The oath and jurat, including the seal, have a single $20 maximum per person.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, $20."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b521dcb4b068d025978f632de3ce6aa55079bced5a651772f0b3499b19855aa",
+        "reviewer": "finalsource",
+        "reason": "Section 8211(b) as amended by AB 1597 and the 2027 workbook group the oath, jurat and seal for one person under one $20 ceiling. The $12 rate applies to a deposition oath, $15 was the former limit, and $40 would bill the oath and jurat twice as separate services.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-004": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The deposition limit is $35, with separate $12 limits for the witness oath and certificate.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For all services in connection with the taking of any deposition, $35, and an additional $12 for administering the oath to the witness and $12 for the certificate to the deposition."
+        },
+        {
+          "claim": "The oath and jurat, including the seal, have a single $20 maximum per person.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, $20."
+        },
+        {
+          "claim": "The schedule sets no fee for a bank notary performing a protest at work.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, fourth rule",
+          "quote": "no fee is prescribed for notaries public employed by a financial institution who can perform a protest in the course and scope of their employment"
+        },
+        {
+          "claim": "The $20 maximum for each signature acknowledged includes the certificate and seal.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For an acknowledgment or proof of a deed, or other instrument, including the seal and writing the certificate, $20 for each signature acknowledged."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c274f30a42c60589f340f58c7cc01314fc88e0d1b124832df0caf7adddf28f3c",
+        "reviewer": "finalsource",
+        "reason": "Effective January 1, 2027, section 8211(c) sets $35 for taking the deposition and permits separate $12 charges for the oath and certificate. A jurat for one person and an acknowledgment of one signature each have a $20 limit. The workbook's fourth fee rule assigns no prescribed fee to a financial institution employee's protest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-005": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The deposition limit is $35, with separate $12 limits for the witness oath and certificate.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For all services in connection with the taking of any deposition, $35, and an additional $12 for administering the oath to the witness and $12 for the certificate to the deposition."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "35+12+12",
+          "result": "59",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "35+12+12",
+          "result": "59",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "21b8dd06c199db4e7a6d69dc1e7bbb17f3677d58d54e13a788e3e502db28e49f",
+        "reviewer": "finalsource",
+        "reason": "Under section 8211(c), the January 2027 maximum is $35 for taking the deposition plus $12 for one witness oath and $12 for the certificate. The exact total is $59. Using old rates throughout gives $44, retaining only the two former $7 charges gives $49 and charging a $20 jurat rate for the oath gives $67.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-006": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The deposition limit is $35, with separate $12 limits for the witness oath and certificate.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For all services in connection with the taking of any deposition, $35, and an additional $12 for administering the oath to the witness and $12 for the certificate to the deposition."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7cb2baeec0b17f7fa1276060d4ff3d935d165089640c05d0b385d6135a7ce3b9",
+        "reviewer": "finalsource",
+        "reason": "The January 2027 schedule under section 8211(c) lists the certificate separately at $12 beyond the $35 deposition service. The $20 jurat rate does not apply. The $24 figure would include the witness oath too and $7 is the superseded certificate rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-007": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "Certifying a power of attorney copy has a $20 limit.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For certifying a copy of a power of attorney under California Probate Code section 4307, $20."
+        },
+        {
+          "claim": "The oath and jurat, including the seal, have a single $20 maximum per person.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, $20."
+        },
+        {
+          "claim": "The deposition limit is $35, with separate $12 limits for the witness oath and certificate.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For all services in connection with the taking of any deposition, $35, and an additional $12 for administering the oath to the witness and $12 for the certificate to the deposition."
+        },
+        {
+          "claim": "A journal page copy has a 30-cent limit.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "$.30 per page copied from the notary public’s journal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0c6cb0b723fe6586eda7eed462ee437e23964d5e311a9ed96c809cee4625aff",
+        "reviewer": "finalsource",
+        "reason": "Section 8211(b) and (e), as amended for 2027, give the same $20 ceiling to one jurat and a certified power of attorney copy under Probate Code 4307. A deposition certificate and the witness oath each carry $12 under subsection (c). A journal copy costs at most $0.30 per page under section 8206(c).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-029": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The oath and jurat, including the seal, have a single $20 maximum per person.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, $20."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*20",
+          "result": "40",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "2*20",
+          "result": "40",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3f5f17fa2a176ca74515a34538ca233196f5277bf9e3d1f411cf15242345af16",
+        "reviewer": "finalsource",
+        "reason": "The workbook explains the jurat on an affidavit on page 37 and the 2027 fee per person on page 54. Two people swearing to one affidavit allow two $20 fees, totaling $40. A single $20 counts the paper once, $24 uses the deposition oath rate and $30 uses the former jurat rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    },
+    "CANOT-FEE-030": {
+      "author": "ca-notary-fees-editor",
+      "citations": [
+        {
+          "claim": "The schedule takes effect on January 1, 2027.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "The maximum fees a notary public may charge, effective January 1, 2027, are:"
+        },
+        {
+          "claim": "The $20 maximum for each signature acknowledged includes the certificate and seal.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For an acknowledgment or proof of a deed, or other instrument, including the seal and writing the certificate, $20 for each signature acknowledged."
+        },
+        {
+          "claim": "The oath and jurat, including the seal, have a single $20 maximum per person.",
+          "url": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54",
+          "edition": "California Secretary of State, Functions and Duties of a California Notary Public, 2027",
+          "locator": "p. 54, Part C, section 1",
+          "quote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, $20."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*20+2*20",
+          "result": "80",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "2*20+2*20",
+          "result": "80",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b8360b7147b980a1fa10a1eda6fb64c8ce3faea384d34729861abd96434c5cdb",
+        "reviewer": "finalsource",
+        "reason": "Amended section 8211(a) and (b) permit $20 for each signature acknowledged and $20 for each person's oath and jurat. Each signer receives both services, giving $40 each and $80 in all. The $40 option omits half the services, $60 uses the old rates and $70 mixes old and new limits.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf#page=54": "7f4e462f424f5e1bbf19cffd42f38dfec62d49df2db54e7a451f2930e66e40bb"
+      }
+    }
+  }
+}

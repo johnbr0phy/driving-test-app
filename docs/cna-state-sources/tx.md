@@ -11,6 +11,7 @@ From the official pages below, read 2026-12-12.
 | Fact | Value | Source |
 |---|---|---|
 | Exam provider | Prometric gives the Texas nurse aide exam; Texas HHSC runs the Nurse Aide Registry | Prometric "Texas Nurse Aide", https://www.prometric.com/exams/nurseaide-tx/ |
+| Before the exam | From January 16, 2027, applicants must submit fingerprints, pay for the criminal history check and get HHSC approval before taking the exam. | Texas HHSC PL 2026-19, issued December 2, 2026, checked 2026-12-26, https://www.hhs.texas.gov/sites/default/files/documents/pl2026-19.pdf |
 | Format | Written test of 60 multiple-choice questions in 90 minutes (or an oral version with a reading comprehension part), plus a skills test of 5 skills | Prometric Texas Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/TX-CNA-CIB.pdf |
 | Pass score | Each part is scored pass or fail; all 5 skills must be passed; no numeric passing score is published | Prometric Texas Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/TX-CNA-CIB.pdf |
 | Content areas | Role of the nurse aide 20%, safety 22%, promotion of function and health 20%, basic nursing care 24%, specialized care 14% | Prometric Texas Nurse Aide Candidate Information Bulletin, https://www.prometric.com/files/Nurse-Aide/TX-CNA-CIB.pdf |

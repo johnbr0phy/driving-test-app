@@ -160,22 +160,11 @@ export const EL: V2UiTranslation = {
 
   dashboard: {
     tigerAlt: "Η μασκότ τίγρης",
-
-    goalChangeTitle: "Άλλαξε τον στόχο σου",
-    goalPickHint: "Διάλεξε έναν στόχο. Το πλάνο σου ολοκληρώνεται όταν ένα πλήρες δοκιμαστικό τεστ τον πιάσει.",
-    keepGoal: (goal: number) => `Κράτα το ${goal}`,
-
-    goalLabel: "Στόχος",
     bestLabel: "Καλύτερο",
-    changeGoal: "Αλλαγή",
-    takeTestToSeeScore: "Κάνε το πλήρες τεστ για να δεις τη βαθμολογία σου",
-    goalHitShort: "Ο στόχος επιτεύχθηκε",
-    pointsToGo: (n: number) => `απομένουν ${n}`,
 
     stampComplete: "Ολοκληρώθηκε!",
     stampStartHere: "Ξεκίνα εδώ",
     stampKeepGoing: "Συνέχισε",
-    stampGoalHit: "Ο στόχος επιτεύχθηκε!",
     stampRetake: "Ξανακάν' το",
 
     phoneHeading: "Εξάσκηση ανά δεξιότητα · στο κινητό σου",
@@ -196,8 +185,6 @@ export const EL: V2UiTranslation = {
     testSubtitleLocked: (shape: string, length: string, heldOut: boolean) =>
       `Premium · ${shape} · ${length}${heldOut ? " · ποτέ στις εξασκήσεις" : ""}`,
     testInProgress: (sectionName: string, module: number) => `Σε εξέλιξη · ${sectionName}, ενότητα ${module}`,
-    testBestHit: (best: number, goal: number) => `Καλύτερο ${best} · ο στόχος ${goal} επιτεύχθηκε`,
-    testBestToGo: (best: number, goal: number) => `Καλύτερο ${best} · απομένουν ${goal - best} για τον στόχο ${goal}`,
     attempts: (n: number) => pl(n, "προσπάθεια", "προσπάθειες"),
     practiceTestN: (n: number) => `Δοκιμαστικό τεστ ${n}`,
 
@@ -245,16 +232,10 @@ export const EL: V2UiTranslation = {
     takeTheTest: "Κάνε το τεστ",
 
     eyebrow: (examShortName: string, testNumber: number) => `${examShortName} · Δοκιμαστικό τεστ ${testNumber}`,
-    goalReachedEyebrow: "Ο στόχος εξάσκησης επιτεύχθηκε",
     fullMarks: "Άριστα!",
-    hitYourGoal: "Έπιασες τον στόχο σου!",
-    testCompleteGreen: (testNumber: number) =>
-      `Το Δοκιμαστικό τεστ ${testNumber} ολοκληρώθηκε. Δες το να γίνεται πράσινο στον πίνακά σου.`,
+    testComplete: "Ολοκλήρωσες το δοκιμαστικό τεστ!",
     compositeEstimate: (compositeName: string) => `${compositeName} (εκτίμηση)`,
-    scoreLabelWithGoal: (scoreLabel: string, goal: number) => `${scoreLabel} · στόχος ${goal}`,
-    atYourGoal: "Στον στόχο σου",
     vsLastAttempt: (delta: number) => `${delta >= 0 ? "+" : ""}${delta} σε σχέση με την προηγούμενη προσπάθεια`,
-    toYourGoal: (n: number) => `απομένουν ${n} για τον στόχο σου`,
     seeYourProgress: "Δες την πρόοδό σου",
     reviewYourAnswers: "Δες τις απαντήσεις σου",
     untimedNote: "Εξάσκηση χωρίς χρονικό όριο. Αυτή η προσπάθεια δεν προσομοίωσε το χρονικό όριο της εξέτασης.",
@@ -302,9 +283,6 @@ export const EL: V2UiTranslation = {
     startADrill: "Ξεκίνα μια εξάσκηση",
 
     estimatedScore: (examShortName: string) => `Εκτιμώμενη βαθμολογία ${examShortName}`,
-    atYourGoalOf: (goal: string) => `Στον στόχο σου: ${goal}`,
-    goalToGo: (goal: string, gap: number, percent: boolean) =>
-      `Στόχος ${goal} · απομένουν ${percent ? pl(gap, "μονάδα", "μονάδες") : gap}`,
     sectionToGo: (n: number) => `απομένουν ${n}`,
     neededOne: (n: number) => `Ακόμα ${q(n)} για να δεις τη βαθμολογία σου.`,
     neededSections: (parts: { needed: number; sectionShortName: string }[]) =>

@@ -1,0 +1,57 @@
+{
+  "bank": "data/v2/ai901/questions.json",
+  "sources": "tools/next100/ai901/sources.md",
+  "items": {
+    "AI901-D-045": {
+      "author": "/root/spanish_repair_v2",
+      "citations": [
+        {
+          "claim": "The keyed URL is the documented Foundry project endpoint format.",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/quickstarts/get-started-code",
+          "edition": "Microsoft Learn current quickstart, read 2026-12-24",
+          "locator": "Quickstart variables: your_project_endpoint",
+          "quote": "Your project endpoint, in the format https://<resource-name>.services.ai.azure.com/api/projects/<project-name>."
+        },
+        {
+          "claim": "The Azure OpenAI deployment URL distractor refers to Azure OpenAI, not Blob Storage or the Foundry project endpoint.",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/reference",
+          "edition": "Microsoft Learn current REST reference, read 2026-12-24",
+          "locator": "Data plane inference request example",
+          "quote": "POST https://YOUR_RESOURCE_NAME.openai.azure.com/openai/deployments/YOUR_DEPLOYMENT_NAME/chat/completions?api-version=2024-06-01"
+        },
+        {
+          "claim": "The App Service address uses an azurewebsites.net host.",
+          "url": "https://learn.microsoft.com/en-us/azure/app-service/quickstart-nodejs",
+          "edition": "Microsoft Learn current Node.js Web App quickstart, read 2026-12-24",
+          "locator": "Deploy code; browse to app",
+          "quote": "Browse to https://<app-name>.azurewebsites.net to see the app."
+        },
+        {
+          "claim": "The portal.azure.com host refers to the Azure portal.",
+          "url": "https://learn.microsoft.com/en-us/azure/app-service/quickstart-nodejs",
+          "edition": "Microsoft Learn current Node.js Web App quickstart, read 2026-12-24",
+          "locator": "Create Azure resources",
+          "quote": "Sign in to the Azure portal. To start creating a Node.js app, browse to https://portal.azure.com/#create/Microsoft.WebSite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f6d8c685f4e620a3441e59935da4c760948bc79c97890e6dc45196cddbc5caf",
+        "reviewer": "/root/spanish_review_cna",
+        "reason": "Official Microsoft Learn Foundry SDK defines exactly the keyed project endpoint C; Azure OpenAI REST reference identifies D; App Service quickstart identifies portal.azure.com A and azurewebsites.net B; named host mapping is order-independent after shuffle, the source and explanation are accurate, and the key remains unchanged. Fresh independent packet identical with document hashes matching. Citation read-date metadata corrected and exact final revision independently reapproved.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/foundry/quickstarts/get-started-code": "c491cdfb0756dba5f6473fb8d261411038a3e69a53d6b65b65a2c41f5197e178",
+        "https://learn.microsoft.com/en-us/azure/foundry/openai/reference": "b47a64ce83f6532daaafcf09e364193ddb73d11e0513aee06ffab094b6b0b9e9",
+        "https://learn.microsoft.com/en-us/azure/app-service/quickstart-nodejs": "c2512166d3972f9187c1dad55c03d95ed7b7a8039de720d697b945a4f14c9987"
+      }
+    }
+  }
+}

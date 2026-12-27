@@ -1,0 +1,55 @@
+{
+  "landingPath": "/zh/moni-kaoshi/dp-700",
+  "name": "Microsoft DP-700 简体中文模拟考试",
+  "shortName": "Microsoft DP-700",
+  "examLabel": "Microsoft DP-700 考试",
+  "fullName": "Microsoft DP-700 使用 Microsoft Fabric 实现数据工程解决方案（Fabric 数据工程师助理级认证）",
+  "trainingSets": {
+    "1": {
+      "name": "工作区、生命周期和安全",
+      "weightLabel": "每套 50 题中占 14 题"
+    },
+    "2": {
+      "name": "业务流程编排与批量引入",
+      "weightLabel": "每套 50 题中占 10 题"
+    },
+    "3": {
+      "name": "数据转换和流式处理",
+      "weightLabel": "每套 50 题中占 10 题"
+    },
+    "4": {
+      "name": "监视和错误处理",
+      "weightLabel": "每套 50 题中占 10 题"
+    },
+    "5": {
+      "name": "性能优化",
+      "weightLabel": "每套 50 题中占 6 题"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "工作区设置和生命周期",
+    "dp700Security": "安全与治理",
+    "dp700Orchestrate": "业务流程编排",
+    "dp700Ingest": "加载模式和批量引入",
+    "dp700Transform": "批量转换",
+    "dp700Streaming": "流式数据",
+    "dp700Monitor": "监视和警报",
+    "dp700Errors": "识别并解决错误",
+    "dp700Optimize": "性能优化"
+  },
+  "copy": {
+    "guestPrompt": "以保存 DP-700 练习进度并跟踪每道错题",
+    "trainingHeading": "按主题练习",
+    "trainingSub": "五组练习覆盖 DP-700 学习指南的三大技能领域，包括 Spark 工作区设置、Git、部署管道、OneLake 安全性、数据管道、快捷方式、镜像、事件流、KQL、监视和性能调优。答错的题会再次出现，直到你掌握为止。",
+    "testsHeading": "模拟考试 · 每套 50 题，按 DP-700 各技能领域的比重分配，练习目标为 70%",
+    "heroSubs": [
+      "共有五组练习和四套模拟试卷。先从工作区、生命周期和安全开始。",
+      "逐项掌握各个技能领域，再参加模拟考试。",
+      "继续练习，每个技能领域都会在模拟考试中出现。",
+      "先复习错题，再重做未通过的模拟试卷。",
+      "已全部完成，可以预约 DP-700 考试了。"
+    ],
+    "sourceLine": "题目由 Tigertest 根据 Microsoft DP-700 学习指南和 Microsoft Learn 文档原创编写。Fabric 的功能和限制可能会变化，请查阅最新文档。"
+  },
+  "locale": "zh-Hans"
+}

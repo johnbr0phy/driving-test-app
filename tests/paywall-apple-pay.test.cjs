@@ -90,11 +90,17 @@ test("Google Pay uses the secure web capability check, skips native and supports
   const previousWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
   const previousNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator");
   const previousFlag = process.env.NEXT_PUBLIC_PAYWALL_GOOGLE_PAY;
-  const win = { isSecureContext: true, PaymentRequest: class {} };
+  const win = { isSecureContext: true };
   const nav = { userAgent: "Android Chrome" };
   try {
     Object.defineProperty(globalThis, "window", { configurable: true, value: win });
     Object.defineProperty(globalThis, "navigator", { configurable: true, value: nav });
+    assert.equal(canOfferWallet(), true, "Android lets Stripe check even without PaymentRequest");
+    nav.userAgent = "Desktop Chrome";
+    assert.equal(canOfferWallet(), false);
+    win.PaymentRequest = class {};
+    assert.equal(canOfferWallet(), true);
+    nav.userAgent = "Android Chrome";
     assert.equal(canOfferWallet(), true);
     win.isSecureContext = false;
     assert.equal(canOfferWallet(), false);
@@ -391,9 +397,10 @@ test("a device whose wallet Stripe reports unavailable never creates a Checkout 
   }
 });
 
-test("the session-free probe checks Google Pay, cleans up after load failure and caches a successful result", async () => {
+test("Android requests Google Pay setup in both the retryable probe and the live GBP checkout", async () => {
   const helper = require.resolve("../lib/paywallStripe.ts");
   const oldWindow = globalThis.window, oldDocument = globalThis.document;
+  const oldNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator");
   const events = {};
   const host = { setAttribute() {}, style: {}, remove: test.mock.fn() };
   const element = {
@@ -402,27 +409,48 @@ test("the session-free probe checks Google Pay, cleans up after load failure and
     destroy: test.mock.fn(),
   };
   const create = test.mock.fn(() => element);
-  const stripe = { elements: test.mock.fn(() => ({ create })) };
-  globalThis.window = { setTimeout, clearTimeout };
+  const f = fixture();
+  f.stripe.elements = test.mock.fn(() => ({ create }));
+  globalThis.window = { isSecureContext: true, setTimeout, clearTimeout };
   globalThis.document = { createElement: () => host, body: { appendChild() {} } };
   try {
+    Object.defineProperty(globalThis, "navigator", {
+      configurable: true, value: { userAgent: "Mozilla/5.0 (Linux; Android 14) Chrome/131.0 Mobile Safari/537.36" },
+    });
     const { probePaywallWallet } = require(helper);
-    const first = probePaywallWallet(stripe);
-    assert.match(host.style.cssText, /visibility:hidden/);
-    assert.equal(create.mock.calls[0].arguments[0], "expressCheckout");
-    assert.equal(create.mock.calls[0].arguments[1].paymentMethods.googlePay, "auto");
+    assert.equal(canOfferWallet(), true);
+    const first = probePaywallWallet(f.stripe);
     events.loaderror();
     assert.equal(await first, false);
     assert.equal(host.remove.mock.callCount(), 1);
-    const retry = probePaywallWallet(stripe);
+    assert.match(host.style.cssText, /visibility:hidden/);
+    assert.equal(create.mock.calls[0].arguments[0], "expressCheckout");
+    const methods = create.mock.calls[0].arguments[1].paymentMethods;
+    assert.equal(methods.googlePay, "always");
+    assert.equal(methods.applePay, "auto");
+    const retry = probePaywallWallet(f.stripe);
     events.ready({ availablePaymentMethods: { googlePay: true } });
     assert.equal(await retry, true);
-    assert.equal(await probePaywallWallet(stripe), true);
-    assert.equal(element.mount.mock.callCount(), 2);
+
+    f.view.available = probePaywallWallet;
+    f.payment.quote = { currency: "gbp", minorUnitsAmount: 799 };
+    f.session.currency = "gbp";
+    f.session.total.total = { amount: "£7.99", minorUnitsAmount: 799 };
+    const wallet = mountPaywallWallet({}, f.view, "light");
+    await nextTurn();
+    assert.equal(element.mount.mock.callCount(), 2, "the live checkout reuses the cached probe");
     assert.equal(element.destroy.mock.callCount(), 2);
     assert.equal(host.remove.mock.callCount(), 2);
+    assert.deepEqual(f.checkout.createExpressCheckoutElement.mock.calls[0].arguments[0].paymentMethods, methods);
+    f.events.ready({ availablePaymentMethods: null });
+    assert.deepEqual(f.totals, [null]);
+    f.events.ready({ availablePaymentMethods: { googlePay: true } });
+    assert.deepEqual(f.totals, [null, "£7.99"]);
+    wallet.destroy();
   } finally {
     delete require.cache[helper];
+    if (oldNavigator) Object.defineProperty(globalThis, "navigator", oldNavigator);
+    else delete globalThis.navigator;
     if (oldDocument === undefined) delete globalThis.document;
     else globalThis.document = oldDocument;
     if (oldWindow === undefined) delete globalThis.window;

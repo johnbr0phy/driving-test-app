@@ -10,11 +10,15 @@ function googlePayEnabled() {
   return process.env.NEXT_PUBLIC_PAYWALL_GOOGLE_PAY !== "off";
 }
 
+function isAndroid() {
+  return typeof navigator !== "undefined" && /\bAndroid\b/i.test(navigator.userAgent);
+}
+
 // Quick browser capability check only. Stripe decides whether a usable wallet exists.
 export function canOfferWallet(): boolean {
   if (typeof window === "undefined" || !window.isSecureContext || isNativeApp()) return false;
   try {
-    if (googlePayEnabled() && typeof window.PaymentRequest === "function") return true;
+    if (googlePayEnabled() && (isAndroid() || typeof window.PaymentRequest === "function")) return true;
     const applePay = (window as Window & {
       ApplePaySession?: { canMakePayments(): boolean };
     }).ApplePaySession;
@@ -29,6 +33,8 @@ export const WALLET_BUTTON_HEIGHT = 48;
 
 /** Match the live layout so the probe can also measure the space to reserve. */
 export function walletOptions() {
+  // On Android, let Google Pay offer card setup. Stripe still checks browser support.
+  const googlePay = !googlePayEnabled() ? "never" : isAndroid() ? "always" : "auto";
   return {
     buttonHeight: WALLET_BUTTON_HEIGHT,
     buttonTheme: undefined, // Inherit the Checkout appearance.
@@ -36,7 +42,7 @@ export function walletOptions() {
     buttonType: { applePay: "plain", googlePay: "plain" } as const,
     paymentMethodOrder: ["apple_pay", "google_pay"],
     paymentMethods: {
-      applePay: "auto", googlePay: googlePayEnabled() ? "auto" : "never",
+      applePay: "auto", googlePay,
       link: "never", paypal: "never", amazonPay: "never", klarna: "never",
     } as const,
   };
@@ -98,7 +104,7 @@ export function mountPaywallWallet(container: HTMLElement, view: WalletView, the
       view.show(null);
       return;
     }
-    // A browser wallet API alone doesn't establish that the buyer has a card.
+    // Only prepare a session if Stripe can offer a wallet here.
     if (!(await view.available(stripe))) {
       if (active) view.show(null);
       return;

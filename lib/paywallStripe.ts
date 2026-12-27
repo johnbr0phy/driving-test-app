@@ -27,7 +27,7 @@ export function walletPlaceholderHeight(): number {
 /**
  * Whether Stripe would show Apple Pay or Google Pay, asked with a
  * session-free Express Checkout Element (deferred amount, never confirmed) so
- * a device whose Wallet has no card never creates a Checkout Session. The
+ * a device with no available wallet never creates a Checkout Session. The
  * answer is kept for the page; a timeout or load error is asked again later.
  */
 export function probePaywallWallet(stripe: Stripe): Promise<boolean> {

@@ -321,3 +321,26 @@ class ConnectionTest(unittest.TestCase):
         dns.assert_called_once()
         connect.assert_called_once_with(("8.8.8.8", 443), 12)
         tls.assert_called_once_with(connect.return_value, server_hostname="manual.example.org")
+
+    @patch("passages.getproxies", return_value={"https": "http://proxy:8080"})
+    @patch("passages.Path.read_text")
+    @patch("passages._addresses")
+    def test_managed_connect_requires_exact_proxy_and_destination(self, addresses, config, proxies):
+        config.return_value = ('{"http_proxy":"http://proxy:8080","http_network_policy":'
+                               '{"type":"restricted","egress_rules":[{"host":"manual.example.org"}]}}')
+        addresses.side_effect = socket.gaierror(socket.EAI_AGAIN, "local DNS unavailable")
+        conn = passages._connection("manual.example.org")
+        self.assertEqual((conn.host, conn.port), ("proxy", 8080))
+        self.assertEqual((conn._tunnel_host, conn._tunnel_port), ("manual.example.org", 443))
+        with self.assertRaises(socket.gaierror):
+            passages._connection("other.example.org")
+        proxies.return_value = {"https": "http://another-proxy:8080"}
+        with self.assertRaises(socket.gaierror):
+            passages._connection("manual.example.org")
+        proxies.return_value = {"https": "http://proxy:8080"}
+        addresses.side_effect = ValueError("source address is not public")
+        with self.assertRaisesRegex(ValueError, "not public"):
+            passages._connection("manual.example.org")
+        addresses.side_effect = socket.gaierror(socket.EAI_NONAME, "no such name")
+        with self.assertRaises(socket.gaierror):
+            passages._connection("manual.example.org")

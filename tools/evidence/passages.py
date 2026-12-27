@@ -6,6 +6,8 @@ here confirms the words exist, not that they establish the answer.
 import hashlib
 import http.client
 import ipaddress
+import json
+from pathlib import Path
 import re
 import socket
 import subprocess
@@ -168,6 +170,19 @@ class _HTTPS(http.client.HTTPSConnection):
             self.sock = self._context.wrap_socket(raw, server_hostname=self.host)
 
 
+def _managed_destination(proxy, host):
+    """The restricted Cloud proxy resolves its approved public hosts remotely."""
+    if not re.fullmatch(r"[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}", host) or host.endswith(".localhost"):
+        return False
+    try:
+        policy = json.loads(Path("/etc/codex/network-policy.json").read_text())
+        network = policy["http_network_policy"]
+        return (proxy == policy["http_proxy"] and network["type"] == "restricted"
+                and {"host": host} in network["egress_rules"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
 def _connection(host):
     host = host.encode("idna").decode()
     proxy = getproxies().get("https")
@@ -178,7 +193,13 @@ def _connection(host):
     parsed = urlsplit(proxy)
     if parsed.scheme != "http" or not parsed.hostname or parsed.username is not None:
         raise ValueError("unsupported HTTPS proxy")
-    _addresses(host)
+    # On restricted Cloud runners DNS is available only through CONNECT.
+    # Keep the local address check for every other proxy and destination.
+    try:
+        _addresses(host)
+    except socket.gaierror as error:
+        if error.errno != socket.EAI_AGAIN or not _managed_destination(proxy, host):
+            raise
     conn = http.client.HTTPSConnection(parsed.hostname, parsed.port or 80, timeout=12)
     conn.set_tunnel(host, 443)
     return conn

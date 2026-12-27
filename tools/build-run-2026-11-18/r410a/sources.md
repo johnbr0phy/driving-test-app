@@ -8,29 +8,6 @@ provider is named. A fact-and-answer scan against `data/epa608-questions.json`,
 `data/journeyman-electrician-questions.json` and `data/red-seal-plumber-questions.json` was run
 and overlapping items rewritten. Checked 2026-11-18.
 
-## Residential and light commercial AC installation (REG-016, REG-021 and REG-022)
-
-- [40 CFR 84.54(c)(1) and (2), eCFR](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-84/subpart-B/section-84.54),
-  fetched 2026-12-27. The text through December 22, 2026 includes GWP 700 itself.
-  The latest amendment to this section took effect on July 27, 2026.
-- [EPA regulatory actions for Technology Transitions](https://www.epa.gov/hfcs/regulatory-actions-technology-transitions),
-  fetched 2026-12-27. Checked the rulemaking list for later changes. The May 2026
-  rule replaced the interim non-VRF installation deadline. The December 2024
-  VRF rule still applies. The full permit conditions below govern.
-- [EPA reconsideration rule, 91 FR 31300 and 31330](https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf),
-  fetched 2026-12-27. Section 84.54(c)(1) allows installation of non-VRF systems
-  using a regulated substance or blend with GWP 700 or more if every specified
-  component was made in the US or imported into the US before January 1, 2025.
-- [EPA VRF final rule, 89 FR 100382, 100387 and 100392](https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf),
-  fetched 2026-12-27. Section 84.54(c)(2) sets the VRF cutoff for the same GWP range.
-  All specified components must have been made in the US or imported into the US
-  before January 1, 2026. Installation must finish before January 1, 2027.
-  The extension to before January 1, 2028 requires an approved building permit
-  issued before October 5, 2023 that specifies the restricted substance or blend
-  for that system. The same component cutoff applies.
-- [EPA Technology Transitions GWP reference table](https://www.epa.gov/hfcs/technology-transitions-gwp-reference-table),
-  fetched 2026-12-27. The R-410A row confirms the blend's GWP of 2,088.
-
 ## Exam owner and format (official)
 - ESCO Institute, "Universal R-410A Safety & Training",
   https://www.escogroup.org/Training/R410A.aspx (fetched 2026-11-18). Gave: the R-410A Safety
@@ -55,6 +32,29 @@ and overlapping items rewritten. Checked 2026-11-18.
   "closed-book" for its A2L and A3 exams but says nothing for R-410A), passing score, fees,
   languages of the exam itself. The copy says so; Tigertest's 70% is a readiness line, not
   ESCO's pass mark. Format facts stay on the landing and in examFacts, never in the bank.
+
+## Residential and light commercial AC installation (REG-016, REG-021 and REG-022)
+
+- [40 CFR 84.54(c)(1) and (2), eCFR](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-84/subpart-B/section-84.54),
+  fetched 2026-12-27. The text through December 22, 2026 includes GWP 700 itself.
+  The latest amendment to this section took effect on July 27, 2026.
+- [EPA regulatory actions for Technology Transitions](https://www.epa.gov/hfcs/regulatory-actions-technology-transitions),
+  fetched 2026-12-27. Checked the rulemaking list for later changes. The May 2026
+  rule replaced the interim non-VRF installation deadline. The December 2024
+  VRF rule still applies. The full permit conditions below govern.
+- [EPA reconsideration rule, 91 FR 31300 and 31330](https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf),
+  fetched 2026-12-27. Section 84.54(c)(1) allows installation of non-VRF systems
+  using a regulated substance or blend with GWP 700 or more if every specified
+  component was made in the US or imported into the US before January 1, 2025.
+- [EPA VRF final rule, 89 FR 100382, 100387 and 100392](https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf),
+  fetched 2026-12-27. Section 84.54(c)(2) sets the VRF cutoff for the same GWP range.
+  All specified components must have been made in the US or imported into the US
+  before January 1, 2026. Installation must finish before January 1, 2027.
+  The extension to before January 1, 2028 requires an approved building permit
+  issued before October 5, 2023 that specifies the restricted substance or blend
+  for that system. The same component cutoff applies.
+- [EPA Technology Transitions GWP reference table](https://www.epa.gov/hfcs/technology-transitions-gwp-reference-table),
+  fetched 2026-12-27. The R-410A row confirms the blend's GWP of 2,088.
 
 ## Refrigerant pressures and classes (ESCO's own chart)
 - ESCO Institute, 2026 Pressure-Temperature Chart (PDF),

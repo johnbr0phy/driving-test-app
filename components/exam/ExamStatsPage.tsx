@@ -9,6 +9,7 @@
 // Common Mistakes tab joins it once the exam has enough answers
 // (lib/communityStats.ts); ?tab=community opens it, guests included.
 
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { useStatsView } from "@/lib/statsViews";
 import { DailyRankPanel, useRankReturnHref } from "@/components/DailyRank";
@@ -179,6 +180,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
             {answered && item.question.explanation && (
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed animate-in fade-in duration-300">
                 {item.question.explanation}
+                <UkFirstAidNotice question={item.question} />
                 <ExplanationDiagram questionId={item.question.questionId} />
               </p>
             )}

@@ -1,3 +1,4 @@
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import type { TestLanguage } from "@/i18n";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -121,7 +122,10 @@ export function TrainingCard({
           ))}
         </div>
 
-        <div role="status" aria-atomic="true" className="sr-only">{answered ? `${isCorrect ? t("trainingCard.correct") : t("trainingCard.incorrect")} ${question.correctAnswer}: ${options.find(o => o.letter === question.correctAnswer)?.text}. ${question.explanation}` : ""}</div>
+        <div role="status" aria-atomic="true" className="sr-only">
+          {answered ? `${isCorrect ? t("trainingCard.correct") : t("trainingCard.incorrect")} ${question.correctAnswer}: ${options.find(o => o.letter === question.correctAnswer)?.text}. ${question.explanation}` : ""}
+          {answered && <UkFirstAidNotice question={question} spoken />}
+        </div>
         {answered && (
           <div className="space-y-3 md:space-y-4">
             <div
@@ -138,6 +142,7 @@ export function TrainingCard({
               </div>
               <p className="text-gray-700 dark:text-gray-200 text-sm md:text-base">
                 {question.explanation}
+                <UkFirstAidNotice question={question} />
                 <ExplanationDiagram questionId={question.questionId} />
               </p>
             </div>

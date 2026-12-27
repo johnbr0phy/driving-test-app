@@ -7,6 +7,7 @@
 // premium-only tests (3 and 4) sit behind Premium; other exams decide via
 // their ExamRoutes. Shared by /drill (DMV) and /htl/drill.
 
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import type { TestLanguage } from "@/i18n";
 import { Fragment, useMemo, useState } from "react";
 import Link from "next/link";
@@ -297,6 +298,7 @@ export function MissDrill({ routes, translateQuestions, testLanguage }: {
                     {answered && q.explanation && (
                       <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed animate-in fade-in duration-300">
                         {q.explanation}
+                        <UkFirstAidNotice question={q} />
                       </p>
                     )}
                   </div>

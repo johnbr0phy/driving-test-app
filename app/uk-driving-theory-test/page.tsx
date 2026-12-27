@@ -1,3 +1,5 @@
+import { UkDrivingFirstAid } from "@/components/exam/UkDrivingFirstAid";
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -147,6 +149,9 @@ export default function UkDrivingTheoryTestLandingPage() {
       </div>
 
       <ExamFacts examId="ukcar" />
+      <div className="max-w-3xl mx-auto px-6">
+        <UkFirstAidNotice examId="ukcar" />
+      </div>
 
       {/* How it works */}
       <div id="how-it-works" className="max-w-5xl mx-auto px-6 pt-8 pb-16 md:pt-12 md:pb-24">
@@ -255,8 +260,9 @@ export default function UkDrivingTheoryTestLandingPage() {
                 Since 2022 the Highway Code puts the greatest responsibility on those who can do the most harm. Give way to pedestrians crossing or waiting to cross at junctions, do not cut across cyclists going ahead, leave 1.5 metres when passing a cyclist at up to 30 mph, and pass horses at no more than 10 mph with 2 metres to spare. Many questions turn on these rules.
               </p>
             </div>
+            <UkDrivingFirstAid />
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">5. Review your mistakes and try again</h3>
               <p>
                 Tigertest tracks your accuracy by topic. Aim to score 45 or more out of 50 on all four mock tests before you book, so you have room above the 43 pass mark. After each test, drill the questions you missed and retrain your weakest topic, and practise hazard perception clips alongside.
               </p>

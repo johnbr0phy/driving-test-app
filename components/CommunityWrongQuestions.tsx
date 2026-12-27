@@ -1,5 +1,6 @@
 "use client";
 
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import type { Question } from "@/types";
 import { Lock } from "lucide-react";
 import { QuizRow } from "@/components/QuizRow";
@@ -99,6 +100,7 @@ export function CommunityWrongQuestionsList({
                   {answered && q.explanation && (
                     <p className="text-xs text-gray-500 dark:text-gray-400 mt-1.5 leading-relaxed animate-in fade-in duration-300">
                       {q.explanation}
+                      <UkFirstAidNotice question={q} />
                     </p>
                   )}
                 </div>

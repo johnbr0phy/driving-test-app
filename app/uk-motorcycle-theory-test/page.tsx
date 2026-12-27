@@ -1,3 +1,4 @@
+import { UkDrivingFirstAid } from "@/components/exam/UkDrivingFirstAid";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -254,8 +255,9 @@ export default function UkMotoLandingPage() {
                 Circles give orders, triangles warn and rectangles inform. A red ring prohibits, a blue circle tells you what you must do, and blue, green, white and brown direction signs mean motorway, primary route, local route and tourist sign. Once the system clicks, an unfamiliar sign is easy to work out.
               </p>
             </div>
+            <UkDrivingFirstAid />
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">5. Review your mistakes and try again</h3>
               <p>
                 The pass mark is high: 43 of 50 leaves room for only seven mistakes. After each practice test, drill the questions you missed and retrain your weakest topic, aim to score well above 43 on all four tests, and practise hazard perception clips separately before you book.
               </p>

@@ -1,3 +1,4 @@
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import "@/lib/banks/ukefaw";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -152,6 +153,9 @@ export default function UkefawLandingPage() {
       </div>
 
       <ExamFacts examId="ukefaw" />
+      <div className="max-w-3xl mx-auto px-6">
+        <UkFirstAidNotice examId="ukefaw" />
+      </div>
       {/* How it works */}
       <div id="how-it-works" className="max-w-5xl mx-auto px-6 pt-8 pb-16 md:pt-12 md:pb-24">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-16">
@@ -246,13 +250,13 @@ export default function UkefawLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Learn the order of the primary survey</h3>
               <p>
-                Danger, response, catastrophic bleeding, airway, breathing, circulation, disability, exposure. Most theory questions test whether you know what comes first, so practise saying the sequence and what you do at each step.
+                Check for danger, a response and life-threatening bleeding. Call 999 immediately if an adult is unresponsive. Use the speaker on your phone and check their breathing while the call connects. Practise the ABCDE assessment of airway, breathing, circulation, disability and exposure.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Know the CPR numbers cold</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Know when to start adult CPR</h3>
               <p>
-                30 compressions to 2 breaths, 5 to 6 cm deep, 100 to 120 a minute, a breathing check of no more than 10 seconds, and an AED as soon as one arrives. These numbers come up again and again.
+                If an unresponsive adult is not breathing normally or is only gasping, start CPR immediately. Compress the chest 5 to 6 cm at a rate of 100 to 120 a minute. If trained to give rescue breaths, give 2 after every 30 compressions. Otherwise give continuous compressions. Use an AED as soon as it arrives and follow its prompts.
               </p>
             </div>
             <div>

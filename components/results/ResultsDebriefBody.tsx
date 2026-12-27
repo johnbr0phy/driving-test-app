@@ -1,5 +1,6 @@
 "use client";
 
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import type { TestLanguage } from "@/i18n";
 import { Fragment, useState } from "react";
 import Link from "next/link";
@@ -270,6 +271,7 @@ export function ResultsDebriefBody({ results, upgrade, testLanguage }: Props) {
                       {answered && question.explanation && (
                         <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed animate-in fade-in duration-300">
                           {question.explanation}
+                          <UkFirstAidNotice question={question} />
                           <ExplanationDiagram questionId={question.questionId} />
                         </p>
                       )}
@@ -353,6 +355,7 @@ export function ResultsDebriefBody({ results, upgrade, testLanguage }: Props) {
                       answered && question.explanation ? (
                         <p className="pt-1 px-1 text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
                           {question.explanation}
+                          <UkFirstAidNotice question={question} />
                           <ExplanationDiagram questionId={question.questionId} />
                         </p>
                       ) : null

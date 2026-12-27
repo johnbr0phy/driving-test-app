@@ -1,3 +1,4 @@
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -146,6 +147,9 @@ export default function LgvTheoryLandingPage() {
       </div>
 
       <ExamFacts examId="uklgv" />
+      <div className="max-w-3xl mx-auto px-6">
+        <UkFirstAidNotice examId="uklgv" />
+      </div>
 
       {/* How it works */}
       <div id="how-it-works" className="max-w-5xl mx-auto px-6 pt-8 pb-16 md:pt-12 md:pb-24">

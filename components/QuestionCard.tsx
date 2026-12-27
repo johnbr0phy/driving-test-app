@@ -1,5 +1,6 @@
 "use client";
 
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import type { TestLanguage } from "@/i18n";
 import { useId, useEffect, useRef } from "react";
 import { Question } from "@/types";
@@ -99,6 +100,7 @@ export function QuestionCard({
             <div className="font-semibold mb-2 text-brand-darker">{t("questionCard.explanation")}</div>
             <div className="text-brand-dark">
               {question.explanation}
+              <UkFirstAidNotice question={question} />
               <ExplanationDiagram questionId={question.questionId} />
             </div>
           </div>

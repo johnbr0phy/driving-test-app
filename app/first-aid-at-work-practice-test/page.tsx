@@ -1,3 +1,4 @@
+import { UkFirstAidNotice } from "@/components/exam/UkFirstAidNotice";
 import "@/lib/banks/ukfaw";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
@@ -97,7 +98,7 @@ const jsonLd = {
           name: "Do these questions follow the 2025 resuscitation guidelines?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. CPR, AED, choking and first aid answers follow the Resuscitation Council UK guidelines published in October 2025, such as calling 999 as soon as someone is unresponsive, compressions 5 to 6 cm deep at 100 to 120 a minute and tourniquets 5 to 7 cm above a wound. Workplace rules follow HSE guidance L74 and RIDDOR.",
+            text: "The practice questions draw on the 2025 Resuscitation Council UK guidelines. For example, if an adult is unresponsive, call 999 straight away and check their breathing while the call connects. Start CPR if they are not breathing normally. Workplace rules follow HSE guidance L74 and RIDDOR.",
           },
         },
         {
@@ -149,6 +150,9 @@ export default function FirstAidAtWorkLandingPage() {
       </div>
 
       <ExamFacts examId="ukfaw" />
+      <div className="max-w-3xl mx-auto px-6">
+        <UkFirstAidNotice examId="ukfaw" />
+      </div>
 
       {/* How it works */}
       <div id="how-it-works" className="max-w-5xl mx-auto px-6 pt-8 pb-16 md:pt-12 md:pb-24">
@@ -242,21 +246,21 @@ export default function FirstAidAtWorkLandingPage() {
           </h2>
           <div className="space-y-8 text-gray-600 dark:text-gray-300">
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Lock in the CPR numbers</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Know when to start adult CPR</h3>
               <p>
-                Call 999 as soon as someone is unresponsive, check breathing for no more than 10 seconds, then give compressions on the lower half of the breastbone, 5 to 6 cm deep at 100 to 120 a minute, with 30 compressions to 2 breaths. Drowning starts with 5 rescue breaths, and an AED goes on as soon as it arrives.
+                Check that it is safe to approach. If an adult is unresponsive, call 999 on speaker and check their breathing while the call connects. If they are not breathing normally, start CPR immediately. Gasping is abnormal. Press on the lower half of the breastbone, 5 to 6 cm deep, 100 to 120 times a minute. If trained to give rescue breaths, give 2 after every 30 compressions. Otherwise give continuous compressions. Use an AED as soon as it arrives and follow its prompts.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Learn each condition by its signs</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Recognise warning signs</h3>
               <p>
-                Pale, cold and clammy with a fast, weak pulse is shock. Crushing chest pain into the arm is a heart attack. A drooping face or weak arm is a stroke. Sweaty, shaky and confused in a person with diabetes is a hypo. Swollen lips, wheeze and hives are anaphylaxis. Most questions start from the signs.
+                Call 999 for signs of a stroke, such as sudden facial drooping, arm weakness or slurred speech. Call 999 for suspected anaphylaxis too. Help the person use their adrenaline auto-injector straight away, or give it yourself if trained. Give a second dose after 5 minutes if symptoms persist.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Know the treatment numbers</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Know when a treatment is safe</h3>
               <p>
-                Cool burns for at least 20 minutes, pinch a nosebleed for about 10 minutes, put a tourniquet 5 to 7 cm above the wound, give 300 mg of aspirin for a heart attack and 15 to 20 g of glucose for a hypo, repeat an adrenaline auto-injector after 5 minutes and call 999 for a seizure over 5 minutes.
+                For suspected low blood sugar, give 15 to 20 g of glucose by mouth only if the person is awake and able to swallow. If they are unresponsive, call 999 and give nothing by mouth. For life-threatening bleeding from a limb, call 999 and apply firm direct pressure. If the bleeding continues and you are trained to use a tourniquet, apply it 5 to 7 cm above the wound, clear of any joint.
               </p>
             </div>
             <div>
@@ -296,7 +300,7 @@ export default function FirstAidAtWorkLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Do these questions follow the 2025 resuscitation guidelines?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. CPR, AED, choking and first aid answers follow the Resuscitation Council UK guidelines published in October 2025, such as calling 999 as soon as someone is unresponsive, compressions 5 to 6 cm deep at 100 to 120 a minute and tourniquets 5 to 7 cm above a wound. Workplace rules follow HSE guidance L74 and RIDDOR.
+              The practice questions draw on the 2025 Resuscitation Council UK guidelines. For example, if an adult is unresponsive, call 999 straight away and check their breathing while the call connects. Start CPR if they are not breathing normally. Workplace rules follow HSE guidance L74 and RIDDOR.
             </p>
           </div>
           <div>

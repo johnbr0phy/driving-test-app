@@ -1,0 +1,147 @@
+{
+  "bank": "data/r410a-questions.json",
+  "sources": "tools/build-run-2026-11-18/r410a/sources.md",
+  "items": {
+    "R410A-REG-016": {
+      "author": "hvac-regulations-editor",
+      "citations": [
+        {
+          "claim": "The 700 threshold includes 700 and excludes VRF from this rule.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf",
+          "edition": "EPA final rule, Federal Register, 2026-05-26",
+          "locator": "91 FR 31330, 40 CFR 84.54(c)(1)",
+          "quote": "using a regulated substance, or a blend containing a regulated substance, with a global warming potential of 700 or greater, except for variable refrigerant flow air-conditioning and heat pump systems."
+        },
+        {
+          "claim": "The non-VRF exception covers new residential AC systems when all specified components meet the pre-2025 cutoff.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf",
+          "edition": "EPA final rule, Federal Register, 2026-05-26",
+          "locator": "91 FR 31330, 40 CFR 84.54(c)(1)",
+          "quote": "New residential and light commercial air-conditioning and heat pump systems using a regulated substance, or a blend containing a regulated substance, with a global warming potential of 700 or greater may continue to be installed where all specified components of that system are manufactured or imported prior to January 1, 2025."
+        },
+        {
+          "claim": "EPA removed the installation deadline for qualifying US inventory.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf",
+          "edition": "EPA final rule, Federal Register, 2026-05-26",
+          "locator": "91 FR 31300, Final Rule on residential and light commercial AC/HP systems",
+          "quote": "removal of the deadline for installing residential and light commercial AC/HP systems that use specified components that were domestically manufactured or imported into the United States before January 1, 2025."
+        },
+        {
+          "claim": "R-410A is a regulated HFC blend above the 700 threshold.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100387, VRF project example",
+          "quote": "R–410A, a refrigerant blend that has a GWP of 2,088 and consists of two HFCs regulated under the AIM Act"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c231de035ec46ae679971410f016cecd90ea33521d909197e298809fa7109486",
+        "reviewer": "finalsource",
+        "reason": "R-410A's GWP of 2,088 exceeds the 700 threshold. The rule effective July 27, 2026 removes the non-VRF installation deadline if every specified component was made in the US or imported before January 1, 2025. The 2024 choice excludes eligible stock made in 2024. Both 2026 and 2027 admit components made after the cutoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2026-05-26/pdf/2026-10387.pdf": "d312508a02b098fab0e0fdd9bba17adf65d159b8d8a2fc77f90c9eda74a83459",
+        "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf": "1bcfa9aa32df871c416514a9c6eb016bc415e4c567346bb033ada531eb18da3b"
+      }
+    },
+    "R410A-REG-021": {
+      "author": "hvac-regulations-editor",
+      "citations": [
+        {
+          "claim": "The VRF rule covers residential AC systems. Manufacture or import refers to the US.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100382, I.B, What action is the Agency taking?",
+          "quote": "new variable refrigerant flow (VRF) systems used for residential and light-commercial air-conditioning and heat pumps when using components that are manufactured in the United States or imported into the United States before January 1, 2026."
+        },
+        {
+          "claim": "For GWP 700 or greater, the regular VRF installation window closes on January 1, 2027. Every specified component must meet the earlier cutoff.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100392, 40 CFR 84.54(c)(2), second sentence",
+          "quote": "Such new variable refrigerant flow systems using a regulated substance, or a blend containing a regulated substance, with a global warming potential of 700 or greater may be installed prior to January 1, 2027, where all specified components of that system are manufactured or imported prior to January 1, 2026."
+        },
+        {
+          "claim": "The later VRF deadline requires both an approved permit from before October 5, 2023 specifying the restricted refrigerant for this system and the same component cutoff.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100392, 40 CFR 84.54(c)(2), last sentence",
+          "quote": "Such new variable refrigerant flow systems using a regulated substance, or a blend containing a regulated substance, with a global warming potential of 700 or greater may be installed prior to January 1, 2028, when an approved building permit issued prior to October 5, 2023, specifies the use of a restricted regulated substance, or blend containing a restricted regulated substance, in such system detailed in that building permit, and where all specified components of that system are manufactured or imported prior to January 1, 2026."
+        },
+        {
+          "claim": "R-410A is a regulated HFC blend above the 700 threshold.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100387, VRF project example",
+          "quote": "R–410A, a refrigerant blend that has a GWP of 2,088 and consists of two HFCs regulated under the AIM Act"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42764689e5c979f889a567189d6db30a08e2b364f91acd7a08736cbc13557524",
+        "reviewer": "finalsource",
+        "reason": "Under 40 CFR 84.54(c)(2), this residential VRF system uses a regulated blend above the GWP limit. Domestic parts from 2025 satisfy the January 1, 2026 component cutoff, allowing installation until the ban begins January 1, 2027. The later 2028 date requires the excluded permit. No VRF provision extends the period to 2030.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf": "1bcfa9aa32df871c416514a9c6eb016bc415e4c567346bb033ada531eb18da3b"
+      }
+    },
+    "R410A-REG-022": {
+      "author": "hvac-regulations-editor",
+      "citations": [
+        {
+          "claim": "The later VRF deadline requires both an approved permit from before October 5, 2023 specifying the restricted refrigerant for this system and the same component cutoff.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100392, 40 CFR 84.54(c)(2), last sentence",
+          "quote": "Such new variable refrigerant flow systems using a regulated substance, or a blend containing a regulated substance, with a global warming potential of 700 or greater may be installed prior to January 1, 2028, when an approved building permit issued prior to October 5, 2023, specifies the use of a restricted regulated substance, or blend containing a restricted regulated substance, in such system detailed in that building permit, and where all specified components of that system are manufactured or imported prior to January 1, 2026."
+        },
+        {
+          "claim": "The VRF rule covers residential AC systems. Manufacture or import refers to the US.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100382, I.B, What action is the Agency taking?",
+          "quote": "new variable refrigerant flow (VRF) systems used for residential and light-commercial air-conditioning and heat pumps when using components that are manufactured in the United States or imported into the United States before January 1, 2026."
+        },
+        {
+          "claim": "R-410A is a regulated HFC blend above the 700 threshold.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf",
+          "edition": "EPA final rule, Federal Register, 2024-12-12",
+          "locator": "89 FR 100387, VRF project example",
+          "quote": "R–410A, a refrigerant blend that has a GWP of 2,088 and consists of two HFCs regulated under the AIM Act"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6e3ffc8184191509a97ff602dbee3da9454507fbef4715ced8f3fe3ea625077",
+        "reviewer": "finalsource",
+        "reason": "Section 84.54(c)(2) allows the qualifying VRF installation only before January 1, 2028. The permit must have been issued before October 5, 2023 and specify a restricted substance or blend for the system. January 1, 2026 is the cutoff for domestic manufacture or import of the specified components. The normal allowance ends in 2027 and no permit year extends to 2029.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-26",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2024-12-12/pdf/2024-29243.pdf": "1bcfa9aa32df871c416514a9c6eb016bc415e4c567346bb033ada531eb18da3b"
+      }
+    }
+  }
+}

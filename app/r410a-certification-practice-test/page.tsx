@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "Which deadlines apply to new variable refrigerant flow (VRF) systems?",
-    a: "Under 40 CFR 84.54(c)(2), the limit includes refrigerants with a GWP of exactly 700 as well as those above it. For new VRF systems using these refrigerants, including R-410A, all specified components must have been manufactured or imported before January 1, 2026. Installation must be complete before January 1, 2027. The deadline extends to before January 1, 2028 only if an approved building permit issued before October 5, 2023 specified the restricted substance or blend for that system. The same component cutoff still applies.",
+    a: "Under 40 CFR 84.54(c)(2), the limit includes refrigerants with a GWP of exactly 700 as well as those above it. For new residential or light commercial VRF air conditioners and heat pumps using these refrigerants, including R-410A, all specified components must have been manufactured or imported before January 1, 2026. Installation must be complete before January 1, 2027. The deadline extends to before January 1, 2028 only if an approved building permit issued before October 5, 2023 specified the restricted substance or blend for that system. The same component cutoff still applies.",
   },
   {
     q: "Can new R-410A systems still be installed?",

@@ -2062,14 +2062,14 @@
     "state": "ALL",
     "questionId": "R410A-REG-016",
     "category": "r410Regs",
-    "question": "Can a new residential R-410A split system still be installed in 2026?",
-    "optionA": "No, banned since 2026",
-    "optionB": "Yes, with parts of any age",
-    "optionC": "Yes, if parts predate 2025",
-    "optionD": "Only with an EPA waiver",
+    "question": "EPA allows installation of new non-VRF residential R-410A split systems from old stock. What cutoff applies to each specified component?",
+    "optionA": "Made or imported before 2024",
+    "optionB": "Made or imported before 2026",
+    "optionC": "Made or imported before 2025",
+    "optionD": "Made or imported before 2027",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "40 CFR 84.54(c)(1) allows new systems above GWP 700 to be installed where all specified components were made or imported before January 1, 2025."
+    "explanation": "40 CFR 84.54(c)(1) covers regulated refrigerants and blends with a GWP of 700 or more, including R-410A. Every specified component must have been made in the US or imported into the US before January 1, 2025. EPA removed the installation deadline for that stock."
   },
   {
     "type": "R410A",
@@ -2132,28 +2132,28 @@
     "state": "ALL",
     "questionId": "R410A-REG-021",
     "category": "r410Regs",
-    "question": "New R-410A VRF systems built from pre-2026 components may be installed until:",
+    "question": "A new residential R-410A VRF system uses only US parts made in 2025. Without a permit extension, when does EPA ban installation?",
     "optionA": "January 1, 2026",
     "optionB": "January 1, 2028",
     "optionC": "January 1, 2027",
     "optionD": "January 1, 2030",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "84.54(c)(2): VRF systems above GWP 700 may be installed before January 1, 2027 when all components predate January 1, 2026."
+    "explanation": "40 CFR 84.54(c)(2) covers variable refrigerant flow (VRF) systems using regulated refrigerants or blends with a GWP of 700 or more. Without a qualifying building permit, installation must be complete before January 1, 2027. All specified components must have been made in the US or imported into the US before January 1, 2026."
   },
   {
     "type": "R410A",
     "state": "ALL",
     "questionId": "R410A-REG-022",
     "category": "r410Regs",
-    "question": "With a building permit issued before October 5, 2023, pre-2026 R-410A VRF components may be installed until:",
-    "optionA": "July 1, 2027",
+    "question": "A new residential R-410A VRF system qualifies for EPA's building permit extension. When does that extension expire?",
+    "optionA": "January 1, 2026",
     "optionB": "January 1, 2029",
-    "optionC": "December 31, 2026",
+    "optionC": "January 1, 2027",
     "optionD": "January 1, 2028",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "84.54(c)(2) extends VRF installation to before January 1, 2028 for projects with an approved permit issued before October 5, 2023."
+    "explanation": "Under 40 CFR 84.54(c)(2), installation must be complete before January 1, 2028. An approved building permit issued before October 5, 2023 must specify a restricted substance or blend for that system. Every specified component must still have been made in the US or imported into the US before January 1, 2026."
   },
   {
     "type": "R410A",

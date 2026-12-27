@@ -16,7 +16,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/fortianalyzer-analyst-practice-test";
 
-const title = "Free FortiAnalyzer Analyst Practice Test 2026 - NSE 5 Exam Prep";
+const title = "Free FortiAnalyzer Analyst Practice Test 2027 - NSE 5 Exam Prep";
 const metaDescription =
   "Practice for Fortinet NSE 5 FortiAnalyzer 7.6 Analyst with 200 original questions on logs, FortiView, incidents, playbooks and reports. Start free.";
 const description =
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FortiAnalyzer Analyst practice test, NSE 5 FortiAnalyzer practice exam, FortiAnalyzer 7.6 Analyst exam questions, Fortinet NSE 5 FortiAnalyzer Analyst 2026, FortiAnalyzer event handler and playbook questions",
+    "FortiAnalyzer Analyst practice test, NSE 5 FortiAnalyzer practice exam, FortiAnalyzer 7.6 Analyst exam questions, Fortinet NSE 5 FortiAnalyzer Analyst 2027, FortiAnalyzer event handler and playbook questions",
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -143,7 +143,7 @@ export default function FortianalyzerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FortiAnalyzer Analyst Practice Test 2026
+            Free FortiAnalyzer Analyst Practice Test 2027
           </h1>
           <ExamLandingHero
             dashboardHref="/fortianalyzer/dashboard"

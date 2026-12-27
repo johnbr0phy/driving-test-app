@@ -46,15 +46,19 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the New Zealand firearms licence theory test?",
-    a: "It is the written part of the Firearms Safety Course that you must pass before your vetting interview if you are applying for a firearms licence for the first time, or your licence expired more than a year ago. The course is run by Firearms Safety and Education New Zealand, the regulator that replaced Te Tari Pūreke (the Police Firearms Safety Authority) under the Arms Act 2026. You sit the theory test first, then a practical session where you show safe handling of a deactivated firearm.",
+    a: "First-time applicants and people whose licence expired more than a year ago normally need to pass the Firearms Safety Course before the vetting interview. If you have a Whakatūpato certificate issued less than a year ago, check the course exemption with the regulator. You sit the theory test first, then a practical session where you show safe handling of a deactivated firearm.",
+  },
+  {
+    q: "What changes for the Firearms Safety Course in 2027?",
+    a: "Approved volunteers will offer free Community Firearms Safety Courses in 2027. They will teach the same content to the same standard as the regular course. Passing either course counts towards your licence application in the same way.",
   },
   {
     q: "How many questions are on the firearms theory test and what score do you need?",
-    a: "The theory test is 30 multiple-choice questions in 30 minutes, offered in English, Simplified Chinese and te reo Māori, and you may bring a reader, writer or interpreter. The regulator does not publish a pass mark. Candidates report needing about 27 of 30, so Tigertest uses 90% as its target. If you fail the first attempt you get a second one after the practical session.",
+    a: "The theory test is 30 multiple-choice questions in 30 minutes, offered in English, Simplified Chinese and te reo Māori, and you may bring a reader, writer or interpreter. Tigertest uses 27 out of 30 as a practice target. The regulator does not list a pass mark on its course page. If you fail the first attempt you get a second one after the practical session.",
   },
   {
     q: "What should I study for the firearms theory test?",
-    a: "The regulator says everything you need is in the Firearms Safety Code: the seven basic rules of firearm safety, the LOAD, ACTION, INSTANT and UNLOAD states, target identification, firing zones, safe handling, storage and transport, and licence holder obligations. The code is being updated for the Arms Act 2026, which came into force on 23 September 2026, so these questions follow the new Act where it changed the rules.",
+    a: "The regulator says everything you need is in the Firearms Safety Code: the seven basic rules of firearm safety, the LOAD, ACTION, INSTANT and UNLOAD states, target identification, firing zones, safe handling, storage and transport, and licence holder obligations. The regulator is updating the code for the Arms Act 2026. Check the current guidance on licence conditions and the start date of each change.",
   },
   {
     q: "How are these practice tests different from the real test?",

@@ -31,7 +31,11 @@ const faqs = [
   },
   {
     q: "What is the course assessment like?",
-    a: "TasTAFE runs and assesses the course. Tasmania Police and TasTAFE do not publish a question count or pass mark, so the 50-question tests and the 80% line here are Tigertest's readiness targets, not the official format. The course covers Tasmanian firearms law, storage and safe handling.",
+    a: "TasTAFE runs and assesses the course. It covers Tasmanian firearms law, storage and safe handling. The 50 questions and 80% target apply only to the practice tests here. Ask TasTAFE about your assessment.",
+  },
+  {
+    q: "When do the 2026 changes to Tasmanian firearms licensing start?",
+    a: "The Firearms Amendment (Strengthening Firearms Security) Act 2026 received royal assent on 18 December 2026. Section 2 allows different provisions to start on different dates by proclamation. Check the rules in force on your application date with Tasmania Police Firearms Services.",
   },
   {
     q: "What else do I need for a first Tasmanian firearms licence?",
@@ -155,7 +159,7 @@ export default function TasFirearmsLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">50-Question Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four practice tests of 50 questions, each mixing Tasmanian law with safe handling. Aim for 80%, Tigertest&apos;s readiness line, since no official pass mark is published. No question appears in more than one test, and every one comes with an explanation.
+                Four practice tests of 50 questions, each mixing Tasmanian law with safe handling. Tigertest uses 80% as a practice target. No question appears in more than one test, and every one comes with an explanation.
               </p>
             </div>
           </div>

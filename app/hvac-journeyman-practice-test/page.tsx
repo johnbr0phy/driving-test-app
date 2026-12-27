@@ -47,15 +47,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the HVAC journeyman exam?",
-    a: "It is the written exam a state or city gives before it licenses a journeyman HVAC, HVACR or mechanical worker, who then works under a licensed contractor. There is no single national exam: each licensing board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code the board has adopted.",
+    a: "It is a licensing exam for HVAC, HVACR or mechanical work at the journeyman level. Check your state or city licensing board for the exam provider, topics and permitted references.",
   },
   {
     q: "How many questions are on the journeyman mechanical exam, and what is the passing score?",
-    a: "It varies by state. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes, open book, with 70% to pass, and it also covers electrical, refrigeration theory and safety. Check your own board's candidate bulletin for the count, time, pass mark and allowed books. The practice tests here use 70% as a readiness line.",
+    a: "It varies by state. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes, open book, with 70% to pass, and it also covers electrical, refrigeration theory and safety. Check your own board's candidate bulletin for the count, time, pass mark and allowed books. Tigertest uses a 70% practice target.",
   },
   {
     q: "Which edition of the Mechanical Code does my exam use?",
-    a: "The one your state or city has adopted, which is often older than the newest model code. ICC publishes a new International Mechanical Code every three years, and 2024 is the current one; many boards still test on the 2018 or 2021 edition, and some amend it. These questions follow the 2024 text, so check any number against the edition your bulletin names.",
+    a: "Use the edition listed in your exam bulletin. For example, the Maryland HVACR Journeyman bulletin lists the 2012 International Mechanical Code. These practice questions use the 2024 International Mechanical Code and International Fuel Gas Code.",
   },
   {
     q: "What does this practice test cover?",
@@ -162,7 +162,7 @@ export default function HvacJourneymanLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">50-Question Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four practice tests of 50 questions across the whole code, each with a 70% readiness line. No question appears in more than one test, and every answer comes with a short explanation.
+                Four practice tests of 50 questions across the whole code, each with a 70% practice target. No question appears in more than one test, and every answer comes with a short explanation.
               </p>
             </div>
           </div>
@@ -178,7 +178,7 @@ export default function HvacJourneymanLandingPage() {
                 Built on the 2024 Mechanical Code
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                No board publishes a per-chapter split, so each 50-question practice test spreads the code the way a journeyman meets it on the job: 8 on equipment location, 7 each on exhaust and ducts, 6 each on access, vents, fuel gas and hydronics, and 4 on refrigeration.
+                Each 50-question practice test uses this topic mix: 8 on equipment location, 7 each on exhaust and ducts, 6 each on access, vents, fuel gas and hydronics, and 4 on refrigeration.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -230,13 +230,13 @@ export default function HvacJourneymanLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Get your own code book</h3>
               <p>
-                Most journeyman exams are open book, so the edition your board names is your most important tool. Tab the chapters (3 general, 4 and 5 ventilation and exhaust, 6 ducts, 8 vents, 10 boilers, 11 refrigeration, 12 hydronics) and the Fuel Gas Code&apos;s combustion air and piping test sections.
+                Check which books and tabs your board allows. In the 2024 practice edition, locate the chapters (3 general, 4 and 5 ventilation and exhaust, 6 ducts, 8 vents, 10 boilers, 11 refrigeration, 12 hydronics) and the Fuel Gas Code&apos;s combustion air and piping test sections.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Learn the numbers that come up most</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Read the conditions for each limit</h3>
               <p>
-                18 inches to an ignition source in a garage, a 30 by 30 inch service space, 1/8 inch per foot for condensate, 35 feet for a dryer duct, 10 feet between intakes and exhaust, 50 cubic feet per 1,000 Btu/h for combustion air. Knowing them saves time for the look-ups.
+                Before choosing a duct length, check how the code accounts for fittings. For ventilation, identify the type of exhaust and the intake location. For combustion air, check which calculation method the question uses.
               </p>
             </div>
             <div>
@@ -248,7 +248,7 @@ export default function HvacJourneymanLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Check what else your state tests</h3>
               <p>
-                Many state outlines add electrical controls, refrigeration theory, load calculations and OSHA safety to the code. Read your bulletin, study those too, then take the 50-question tests here and aim for 85% before your exam.
+                Check your bulletin for topics such as electrical controls, refrigeration theory, load calculations and OSHA safety. Make a separate study list for any topics outside these practice tests.
               </p>
             </div>
           </div>

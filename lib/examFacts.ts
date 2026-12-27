@@ -3746,16 +3746,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hvacjourney: {
     answer:
-      "The HVAC or mechanical journeyman exam is the written exam a state or city gives before it licenses a journeyman to install and service heating, ventilation, air conditioning and refrigeration systems under a licensed contractor. There is no national exam: each board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code edition it has adopted, often with the Fuel Gas Code. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes with 70% to pass and covers electrical, piping, refrigeration, heating, air distribution and safety. ICC's current model code is the 2024 IMC; many boards still use the 2018 or 2021 edition.",
+      "HVAC journeyman exams vary by licensing board. Maryland's HVACR Journeyman exam allows four hours for 100 questions and requires 70% to pass. Its reference list includes the 2012 International Mechanical Code. These practice questions use the 2024 International Mechanical Code and International Fuel Gas Code. Check your exam bulletin for the books and editions you can bring.",
     rows: [
-      { label: "Questions", value: "Varies by state (Maryland HVACR Journeyman: 100)" },
-      { label: "Time", value: "Varies (Maryland: 240 minutes)" },
-      { label: "Passing score", value: "Varies, often 70%" },
-      { label: "Format", value: "Usually open book on the adopted IMC edition" },
-      { label: "Current model code", value: "2024 International Mechanical Code and Fuel Gas Code" },
-      { label: "Given by", value: "State and city licensing boards via PSI, Prometric or ICC" },
+      { label: "Questions", value: "Maryland HVACR Journeyman example, 100" },
+      { label: "Time", value: "Maryland, 240 minutes" },
+      { label: "Passing score", value: "Maryland, 70%" },
+      { label: "Format", value: "Maryland, open book with listed references" },
+      { label: "Practice editions", value: "2024 IMC and IFGC" },
     ],
-    basedOn: "The 2024 IMC and IFGC on ICC's free public-access site and Maryland's PSI HVACR candidate bulletin (updated 9/1/2024), checked November 2026",
+    basedOn: "the 2024 IMC and IFGC for practice and the Maryland HVACR Journeyman bulletin for the state example, checked December 2026",
     source: { name: "Maryland HVACR candidate information bulletin (PSI)", url: "https://dllr.state.md.us/LICENSE/hvacr/hvacrcandidateinfobulletin.pdf" },
   },
   plumberjourney: {
@@ -4616,7 +4615,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Permit to acquire", value: "Needed for each firearm, valid 90 days" },
       { label: "Licensing body", value: "Tasmania Police Firearms Services" },
     ],
-    basedOn: "The Firearms Act 1996 (Tas) authorised version of 2 December 2024, the Firearms Regulations 2026 and Tasmania Police Firearms Services pages and information sheets, checked November 2026",
+    basedOn: "Firearms Act 1996 (Tas) and Firearms Regulations 2026. Course approval and commencement provisions checked December 2026.",
     source: { name: "Tasmania Police Firearms Services: firearms safety training course enrolment", url: "https://fas.police.tas.gov.au/firearms-safety-training-course-enrolment/" },
   },
   aufirearmswa: {
@@ -5245,15 +5244,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cna: {
     answer:
-      "The CNA written exam (NNAAP, used by most states) has 70 multiple-choice questions, 60 scored, in about 90 minutes, and most states pass at roughly 70%. You must also pass a separate hands-on skills evaluation. Physical care skills are 61% of the exam, psychosocial care 13% and the role of the nurse aide 26%.",
+      "The NNAAP written exam has 70 multiple-choice questions. Of the 60 scored questions, 38 cover physical care, 6 cover psychosocial care and 16 cover the role of the nurse aide. You also take a hands-on skills evaluation. Check your state handbook for the provider, time limit and passing requirements.",
     rows: [
-      { label: "Questions", value: "70 (60 scored)" },
-      { label: "Time", value: "About 90 minutes" },
-      { label: "Passing score", value: "About 70% in most states" },
-      { label: "Also required", value: "Hands-on skills evaluation" },
+      { label: "NNAAP written exam", value: "70 questions (60 scored, 10 unscored)" },
+      { label: "Skills evaluation", value: "Separate hands-on test" },
+      { label: "Practice tests", value: "50 questions each, with a 70% practice target" },
     ],
-    basedOn: "the NNAAP written exam outline",
-    source: { name: "NCSBN (NNAAP)", url: "https://www.ncsbn.org" },
+    basedOn: "Credentia's 2024 NNAAP written exam outline, checked December 2026",
+    source: { name: "Credentia NNAAP written exam outline (Pennsylvania handbook)", url: "https://kb-pa.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap" },
   },
   ptcb: {
     answer:
@@ -5721,7 +5719,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Fee", value: "£23" },
       { label: "Minimum age", value: "16 for a moped, 17 for a motorcycle" },
       { label: "Certificate valid", value: "2 years" },
-      { label: "First aid", value: "DVSA also tests CPR and defibrillator use. Study these separately from this question bank." },
+      { label: "First aid", value: "Practice covers adult chest compression depth. Study CPR hand placement, compression rate and defibrillator use separately for the DVSA test." },
     ],
     basedOn: "the DVSA motorcycle theory test guidance and The Highway Code",
     source: { name: "GOV.UK: Motorcycle theory test", url: "https://www.gov.uk/motorcycle-theory-test" },
@@ -5782,7 +5780,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Minimum age", value: "17 (16 with higher-rate PIP mobility)" },
       { label: "Certificate valid", value: "2 years" },
       { label: "Given by", value: "DVSA, in England, Scotland and Wales" },
-      { label: "First aid", value: "DVSA also tests CPR and defibrillator use. Study these separately from this question bank." },
+      { label: "First aid", value: "Practice covers adult chest compression depth. Study CPR hand placement, compression rate and defibrillator use separately for the DVSA test." },
     ],
     basedOn: "The Highway Code and the DVSA theory test rules on GOV.UK",
     source: { name: "GOV.UK: Theory test", url: "https://www.gov.uk/theory-test" },
@@ -7179,17 +7177,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jelec: {
     answer:
-      "The journeyman electrician exam is a state or city licensing exam on the National Electrical Code, electrical theory and calculations, taken after a set amount of supervised work, often about 8,000 hours or a completed apprenticeship. There is no single national version: many places use the ICC national journeyman exam of about 80 multiple-choice questions in 4 hours, open book with the NEC, and 70 percent is the most common passing score. Most exams now test the 2023 NEC, but each state sets its own edition, eligibility and pass mark.",
+      "Journeyman electrician licensing exams vary by state and city. The ICC National Journeyman Electrician exam (R17) uses the 2023 National Electrical Code. It is open book and allows four hours for 80 questions. Check which passing score your jurisdiction requires before you register. Other exams may use different code editions.",
     rows: [
-      { label: "Questions", value: "About 80 multiple choice (varies by state)" },
-      { label: "Time", value: "About 4 hours" },
-      { label: "Passing score", value: "Usually 70% (some states 75%)" },
-      { label: "Format", value: "Open book with the NEC in most states" },
-      { label: "Code edition", value: "The edition your state adopted, often 2023 NEC" },
-      { label: "Given by", value: "State boards via ICC, PSI or Prometric" },
+      { label: "ICC R17 questions", value: "80 multiple choice" },
+      { label: "ICC R17 time", value: "4 hours" },
+      { label: "ICC R17 passing score", value: "70% or 75%, as required by your jurisdiction" },
+      { label: "ICC R17 format", value: "Open book" },
+      { label: "ICC R17 code edition", value: "2023 NEC" },
+      { label: "Practice tests", value: "50 questions each, with a 70% practice target" },
     ],
-    basedOn: "NFPA 70, National Electrical Code 2023, and state journeyman exam bulletins, checked October 2026",
-    source: { name: "NFPA 70: National Electrical Code", url: "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70" },
+    basedOn: "the 2023 NEC and ICC National Journeyman Electrician bulletin, checked December 2026",
+    source: { name: "ICC National Contractor/Trades bulletin (R17)", url: "https://www.iccsafe.org/wp-content/uploads/2024-National_Contractor_Bulletin.pdf" },
   },
   barber: {
     answer:
@@ -8379,7 +8377,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
 
   sscgd: {
     answer:
-      "The SSC GD Constable Computer Based Examination (CBE) is the first stage of the Staff Selection Commission's recruitment of Constables (GD) in the Central Armed Police Forces (BSF, CISF, CRPF, SSB, ITBP) and the SSF, and Riflemen (GD) in the Assam Rifles. It has 80 multiple-choice questions in 60 minutes, in four parts of 20: General Intelligence and Reasoning, General Knowledge and General Awareness, Elementary Mathematics, and English or Hindi, at matriculation level. Each right answer earns 2 marks (160 in all) and each wrong answer loses 0.25 marks. Candidates who qualify go on to the Physical Efficiency Test and Physical Standard Test, a medical examination and document verification.",
+      "The SSC GD Constable Computer Based Examination (CBE) is the first stage of the Staff Selection Commission's recruitment of Constables (GD) in the Central Armed Police Forces (BSF, CISF, CRPF, SSB, ITBP) and the SSF, and Riflemen (GD) in the Assam Rifles. The 2026 notice specifies 80 multiple-choice questions in 60 minutes, in four parts of 20: General Intelligence and Reasoning, General Knowledge and General Awareness, Elementary Mathematics, and English or Hindi, at matriculation level. Each right answer earns 2 marks (160 in all). A wrong answer scores −0.25 marks, which is 2.25 marks less than a right answer. Candidates who qualify go on to the Physical Efficiency Test and Physical Standard Test, a medical examination and document verification.",
     rows: [
       { label: "Questions", value: "80 (20 per part)" },
       { label: "Time", value: "60 minutes, no sectional timing" },
@@ -8392,7 +8390,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Given by", value: "Staff Selection Commission, computer-based, in English, Hindi and 13 regional languages" },
     ],
     basedOn: "the SSC Constable (GD) in CAPFs and SSF, and Rifleman (GD) in Assam Rifles Examination notice (2026 cycle, 1 December 2025)",
-    source: { name: "Staff Selection Commission", url: "https://ssc.gov.in" },
+    source: { name: "SSC 2026 examination notice", url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf" },
     tigertest:
       "Tigertest has two full SSC GD mock tests of 80 questions in 60 minutes and eight topic drills, two for each part. It is free to start with no account required; scores are percent correct, with negative marking explained rather than applied. Part D is practised in English.",
   },
@@ -9193,7 +9191,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   grinsure: {
     answer:
-      "Anyone who distributes insurance in Greece, as an insurance agent, coordinator of agents, broker or an insurer's distribution staff, needs a certificate of professional knowledge from the Bank of Greece. There are three certificates: insurance agent, insurance and reinsurance broker, and insurance-based investment products (IBIPs, such as unit-linked policies), the last needed on top of the first two to sell those products. The exams are written and multiple choice. Each exam has at least 60 questions drawn from a question bank that the Bank of Greece publishes with the correct answers, and you pass by answering 90% correctly. Only the list of successful candidates is published, not scores. The syllabus follows Annex XIII of Law 4583/2018, which transposed the EU Insurance Distribution Directive, with emphasis on distribution and conduct rules. Exams are held several times a year in Athens, Thessaloniki and other cities, in Greek.",
+      "The Bank of Greece issues three professional knowledge certificates for insurance distribution. Agents and brokers have separate certificates. Selling insurance-based investment products (IBIPs), such as unit-linked policies, requires an additional qualification. The Bank recognises certain equivalent qualifications. The exams are written and multiple choice. Each exam has at least 60 questions drawn from a question bank that the Bank of Greece publishes with the correct answers, and you pass by answering 90% correctly. Only the list of successful candidates is published, not scores. Separate updated syllabi for agents and brokers took effect on 16 December 2026. Check the syllabus for your certificate. The Tigertest mocks mix topics across certificates. Exams are held several times a year in Athens, Thessaloniki and other cities, in Greek.",
     rows: [
       { label: "Run by", value: "Bank of Greece (private insurance supervision)" },
       { label: "Certificates", value: "Insurance agent, broker, insurance-based investment products" },
@@ -9204,24 +9202,24 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Language", value: "Greek" },
       { label: "Tigertest mock tests", value: "3 x 60 questions in Greek, 54 to pass" },
     ],
-    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019 on the certification of professional knowledge for insurance distribution, Law 4583/2018 and the Bank's 2026 exam schedule as reported by the insurance press, checked November 2026",
-    source: { name: "Bank of Greece Act 153/2/2019 (text on taxheaven, in Greek)", url: "https://www.taxheaven.gr/circulars/30155/153-2-2019" },
+    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019, Law 4583/2018 and the Bank's syllabus notice of 16 December 2026",
+    source: { name: "Bank of Greece syllabus update (in Greek)", url: "https://www.bankofgreece.gr/enimerosi/grafeio-typoy/anazhthsh-enhmerwsewn/enhmerwseis?announcement=fba362c3-f619-4bda-bc48-16e2c8034bea" },
   },
   grsecurity: {
     answer:
-      "To work in private security in Greece you need a work permit (άδεια εργασίας) from the Hellenic Police under Law 2518/1997, and for a Category A permit (guarding, close protection, cash transport, events and port or airport screening) a vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. You first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. The exam has a theory part, a written test of 20 equivalent multiple-choice questions drawn electronically from the published list of topics, and a practical part, an oral test in groups of three before a three-member committee; both are compulsory. The final grade runs from 1 to 20 and 10 or more is a pass. The exam is in Greek. The work permit then lasts five years and is renewed at least one month before it expires.",
+      "When you apply to the Hellenic Police for a Category A private security work permit under Law 2518/1997, you can use one of several qualifications. One is the vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. To follow this route, you first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. Applications for the first 2027 session run from 15 to 22 January. Both parts are compulsory. The written test has 20 equally weighted multiple-choice questions in 60 minutes. Candidates attend the practical in groups of two or three. Two examiners assess each candidate in turn for 10 to 20 minutes. To pass, the average of the two final grades must reach 10 out of 20 after rounding to the nearest whole number, with halves rounded up. The exam is in Greek. The work permit lasts five years. Apply for renewal at least one month before it expires.",
     rows: [
       { label: "Certified by", value: "ΕΟΠΠΕΠ (Greece)" },
       { label: "Before the exam", value: "KEMEA Basic Training Programme, 105 hours" },
-      { label: "Theory part", value: "20 multiple-choice questions, drawn from the published list" },
-      { label: "Practical part", value: "Oral test in groups of three before a committee" },
+      { label: "Theory part", value: "20 multiple-choice questions in 60 minutes" },
+      { label: "Practical part", value: "Groups of two or three, two examiners" },
       { label: "Pass mark", value: "Final grade 10 of 20 or more" },
       { label: "Language", value: "Greek" },
       { label: "Work permit", value: "Hellenic Police, valid five years" },
       { label: "Tigertest mock tests", value: "8 x 20 theory questions in Greek, 14 as a target" },
     ],
-    basedOn: "ΕΟΠΠΕΠ certification exam notices and results for private security personnel (2022 to 2026, as published by alfavita.gr), the KEMEA programme description (ΕΟΠΠΕΠ decision ΔΠ/11556/2022) and Law 2518/1997 as amended, checked November 2026",
-    source: { name: "ΕΟΠΠΕΠ (in Greek)", url: "https://www.eoppep.gr/" },
+    basedOn: "the first 2027 ΕΟΠΠΕΠ and KEMEA call, decision ΔΠ/11556/2022 as amended (Articles 4, 7 and 13) and Law 2518/1997",
+    source: { name: "KEMEA, first 2027 call (in Greek)", url: "https://kemea.gr/1n-2027/" },
   },
   bemoto: {
     answer:
@@ -9542,7 +9540,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   detheorie: {
     answer:
-      "The German theory test (theoretische Fahrerlaubnisprüfung) for a first class B car licence has 30 questions, answered on screen at a TÜV or DEKRA test centre: 20 from the basic material that applies to every licence class (Grundstoff) and 10 class B questions (Zusatzstoff). Each question carries 2 to 5 error points depending on its importance for road safety, 110 in all. You pass with no more than 10 error points, but two wrong 5-point questions always fail. There is no fixed time limit; the guide time is 45 minutes. The test is in German and can also be taken in several foreign languages (the FeV now lists 14), including English, Turkish, Russian and Arabic. Questions come from the official catalogue published by TÜV | DEKRA arge tp 21, revised each April and October; some have several correct answers, some ask for a number, and up to three are short videos. A reform with a smaller catalogue and equal weighting is planned for 2027.",
+      "The German theory test (theoretische Fahrerlaubnisprüfung) for a first class B car licence has 30 questions, answered on screen at a TÜV or DEKRA test centre: 20 from the basic material that applies to every licence class (Grundstoff) and 10 class B questions (Zusatzstoff). Each question carries 2 to 5 error points depending on its importance for road safety, 110 in all. You pass with no more than 10 error points, but two wrong 5-point questions always fail. The suggested time is 45 minutes. There is no fixed time limit. You can take the test in German and several other languages, including English, Turkish, Russian and Arabic. From 1 April 2027, section 76a of the FeV also allows Kurmanji and Ukrainian. Questions come from the official catalogue published by TÜV | DEKRA arge tp 21, revised each April and October; some have several correct answers, some ask for a number, and up to three are short videos. A reform with a smaller catalogue and equal weighting is planned for 2027.",
     rows: [
       { label: "Run by", value: "TÜV and DEKRA test centres (official test bodies)" },
       { label: "Questions", value: "30 (20 basic, 10 class B)" },
@@ -9558,7 +9556,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   demotorrad: {
     answer:
-      "The German motorcycle theory test (theoretische Fahrerlaubnisprüfung for classes A, A1 and A2) is taken on screen at a TÜV or DEKRA test centre. For a first licence it has 30 questions, 20 from the basic material shared by every class (Grundstoff) and 10 motorcycle questions (Zusatzstoff), each worth 2 to 5 error points, 110 in all; you pass with no more than 10 error points, but two wrong 5-point questions always fail. If you already hold another licence, such as class B, the extension test has 20 questions, 72 points and at most 6 error points. There is no fixed time limit. Moving up from A1 to A2 or from A2 to A after two years needs only a practical test, and the B196 entitlement for light motorcycles needs a training course, not a test. The test is in German and can also be taken in several foreign languages, including English.",
+      "The German motorcycle theory test (theoretische Fahrerlaubnisprüfung for classes A, A1 and A2) is taken on screen at a TÜV or DEKRA test centre. For a first licence it has 30 questions, 20 from the basic material shared by every class (Grundstoff) and 10 motorcycle questions (Zusatzstoff), each worth 2 to 5 error points, 110 in all. You pass with no more than 10 error points, but two wrong 5-point questions always fail. If you already hold another licence, such as class B, the extension test has 20 questions, 72 points and at most 6 error points. There is no fixed time limit. Moving up from A1 to A2 or from A2 to A after two years needs only a practical test, and the B196 entitlement for light motorcycles needs a training course, not a test. You can take the test in German and several other languages, including English. From 1 April 2027, section 76a of the FeV also allows Kurmanji and Ukrainian.",
     rows: [
       { label: "Run by", value: "TÜV and DEKRA test centres (official test bodies)" },
       { label: "Questions, first licence", value: "30 (20 basic, 10 motorcycle)" },
@@ -9753,7 +9751,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   esvigilante: {
     answer:
-      "To work as a private security guard (vigilante de seguridad) in Spain you need a licence (habilitación) and the professional ID card (TIP) issued through the Ministry of the Interior, which means passing the selection tests the Secretaría de Estado de Seguridad calls each year and the Policía Nacional runs. In 2026 there are three calls (01, 02 and 03/2026) under rules published in the BOE on 14 January 2026. Candidates first need the diploma of a pre-licence training course of at least 180 hours at an accredited centre. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one and blank answers score nothing; the result is out of 10 and 5 is the pass mark. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
+      "The Secretaría de Estado de Seguridad announces the selection tests for private security guards (vigilantes de seguridad) in Spain. The Policía Nacional runs the tests. Applications for the three 2027 calls run from 4 to 18 January, 1 to 14 April and 1 to 14 September. By the application deadline, you need a diploma or certificate from a private security training centre confirming you completed a course of at least 180 hours over at least six teaching weeks. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one. Blanks score zero. To reach 5 out of 10 when answering all 100 questions, you need at least 67 correct answers. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
     rows: [
       { label: "Run by", value: "Ministry of the Interior (Secretaría de Estado de Seguridad), tests run by the Policía Nacional" },
       { label: "Questions", value: "100, three options, one correct" },
@@ -9761,13 +9759,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Marking", value: "Each wrong answer cancels half a right one; blanks score nothing" },
       { label: "Pass mark", value: "5 out of 10" },
       { label: "Other tests", value: "Physical tests, pass or fail" },
-      { label: "Before the test", value: "Training course of at least 180 hours" },
-      { label: "Calls (2026)", value: "Three: 01, 02 and 03/2026" },
+      { label: "Before the test", value: "Diploma or certificate for at least 180 hours and six teaching weeks" },
+      { label: "Calls (2027)", value: "01, 02 and 03/2027" },
       { label: "Language", value: "Spanish" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in Spanish, 34 to pass" },
     ],
-    basedOn: "Resolución de 9 de enero de 2026 of the Secretaría de Estado de Seguridad (BOE 14 January 2026), Ley 5/2014 de Seguridad Privada and the laws in the Anexo III programme as in force, checked November 2026",
-    source: { name: "BOE: rules for the 2026 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-813" },
+    basedOn: "the resolution of 21 December 2026 of the Secretaría de Estado de Seguridad (BOE 320, 26 December 2026), Anexos I and III",
+    source: { name: "BOE rules for the 2027 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301" },
   },
   sbipo: {
     answer:
@@ -11517,18 +11515,18 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   frm1: {
     answer:
-      "FRM Exam Part I is the first of two exams for GARP's Financial Risk Manager certification. It has 100 equally weighted multiple-choice questions in four hours, taken on computer at a test center in May, August or November. There is no penalty for wrong answers. Results are pass or fail with a percentile range against other candidates, and GARP does not publish a passing score. Under the 2026 FRM Study Guide the four topic areas are Foundations of Risk Management (20%), Quantitative Analysis (20%), Financial Markets and Products (30%) and Valuation and Risk Models (30%). Part I must be passed before Part II is graded.",
+      "FRM Exam Part I is the first of two exams for GARP's Financial Risk Manager certification. It has 100 equally weighted multiple-choice questions in four hours, taken on computer at a test center in May, August or November. There is no penalty for wrong answers. GARP reports a pass or fail result and compares your performance with other candidates by quartile. Under the 2026 FRM Study Guide the four topic areas are Foundations of Risk Management (20%), Quantitative Analysis (20%), Financial Markets and Products (30%) and Valuation and Risk Models (30%). Part I must be passed before Part II is graded.",
     rows: [
       { label: "Questions", value: "100 multiple choice, equally weighted" },
       { label: "Time", value: "4 hours" },
       { label: "Wrong answers", value: "No penalty" },
       { label: "Passing score", value: "Not published; pass or fail" },
-      { label: "Topics", value: "Foundations 20%, Quant 20%, Markets and Products 30%, Valuation and Risk Models 30%" },
+      { label: "2026 topic weights", value: "Foundations 20%, Quant 20%, Markets and Products 30%, Valuation and Risk Models 30%" },
       { label: "Windows", value: "May, August and November" },
       { label: "Calculators", value: "HP 12C, HP 10B II or II+, HP 20B, TI BA II Plus" },
       { label: "Run by", value: "GARP" },
     ],
-    basedOn: "GARP's 2026 FRM Study Guide and Candidate Guide and its FRM exams page, checked November 2026",
+    basedOn: "GARP's 2026 FRM Study Guide and Candidate Guide. Results checked against the FRM exams page in December 2026.",
     source: { name: "GARP: FRM Program Exams", url: "https://www.garp.org/frm/program-exams" },
   },
   cfal1: {
@@ -12314,17 +12312,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nzfirearms: {
     answer:
-      "Anyone applying for a New Zealand firearms licence for the first time, or whose licence expired more than a year ago, must pass the free Firearms Safety Course before the vetting interview. Its theory test is 30 multiple-choice questions in 30 minutes on the Firearms Safety Code, safe firearms practice and the law, offered in English, Simplified Chinese and te reo Māori, followed by a practical session handling a deactivated firearm. The regulator publishes no pass mark; candidates report needing about 27 of 30. A failed first attempt can be resat after the practical session.",
+      "First-time applicants and people whose New Zealand firearms licence expired more than a year ago normally need to pass the free Firearms Safety Course before the vetting interview. Its theory test is 30 multiple-choice questions in 30 minutes on the Firearms Safety Code, safe firearms practice and the law, offered in English, Simplified Chinese and te reo Māori, followed by a practical session handling a deactivated firearm. If you fail your first attempt, you can try again after the practical session.",
     rows: [
       { label: "Questions", value: "30 multiple choice" },
       { label: "Time", value: "30 minutes" },
-      { label: "Pass mark", value: "Not published; candidates report 27 of 30 (Tigertest's target)" },
+      { label: "Tigertest practice target", value: "27 of 30" },
       { label: "Languages", value: "English, Simplified Chinese, te reo Māori" },
       { label: "Study from", value: "Firearms Safety Code (being updated for the Arms Act 2026)" },
       { label: "Also on the course", value: "Practical safe handling session" },
       { label: "Run by", value: "Firearms Safety and Education New Zealand" },
     ],
-    basedOn: "Firearms Safety and Education New Zealand's firearms safety course pages, checked November 2026",
+    basedOn: "Firearms Safety and Education New Zealand course options and eligibility guidance, checked December 2026",
     source: { name: "Firearms Safety and Education NZ: Firearms safety course options", url: "https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options" },
   },
   nzlcq: {

@@ -17,9 +17,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free CNA Practice Test 2027 - Nurse Aide Exam Prep";
 const metaDescription =
-  "Free CNA practice tests: 200 questions on the NNAAP written exam outline, from daily living and basic nursing skills to client rights. Every answer explained.";
+  "Study NNAAP written exam topics with 200 CNA practice questions and explanations. The first two training sets and first practice test are free.";
 const description =
-  "Free CNA practice tests with 200 questions weighted to the NNAAP written exam outline: activities of daily living, basic nursing skills, restorative care, psychosocial needs, communication, client rights and the role of the nurse aide. Instant feedback with explanations.";
+  "Practice for the CNA written exam with 200 questions on daily living, basic nursing skills, restorative care, psychosocial needs, communication and client rights. Each answer includes an explanation.";
 
 export const metadata: Metadata = {
   title,
@@ -50,19 +50,19 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How many questions are on the CNA written exam?",
-    a: "On the NNAAP exam used by most states, the written test has 70 multiple-choice questions, 60 scored and 10 unscored, with about 90 minutes to finish. Most states pass at roughly 70 percent, and you must also pass a separate skills evaluation. States that use Prometric or Headmaster have a similar format.",
+    a: "The NNAAP written exam has 70 multiple-choice questions. Of those, 60 count toward your score and 10 are unscored. Check your state handbook for the exam provider, time limit and passing requirements.",
   },
   {
     q: "What topics does the CNA exam cover?",
-    a: "Physical care skills are 61 percent (basic nursing skills 39, activities of daily living 14, restorative skills 8), psychosocial care skills 13 percent, and the role of the nurse aide 26 percent (communication, client rights, legal and ethical behavior, and being a member of the health care team).",
+    a: "Of the 60 scored NNAAP written questions, 38 cover physical care, 6 cover psychosocial care and 16 cover the role of the nurse aide.",
   },
   {
     q: "Does this cover the skills test?",
-    a: "No. This prepares you for the written knowledge test. The skills evaluation is a hands-on demonstration of five randomly selected skills, always including handwashing, scored by an evaluator in person.",
+    a: "No. These questions prepare you for the written exam. The skills evaluation is a separate hands-on test. Check your state handbook for the tasks and scoring rules.",
   },
   {
     q: "Is the Tigertest CNA practice test free?",
-    a: "Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
+    a: "The first two training sets (124 questions) and the first practice test are free without an account. A one-time Tigertest Premium payment unlocks the other two sets and three tests. There is no subscription.",
   },
 ];
 
@@ -79,7 +79,7 @@ const jsonLd = {
       offers: examOffers("cna"),
       featureList: [
         "200 CNA practice questions",
-        "4 practice tests weighted to the NNAAP outline",
+        "4 practice tests of 50 questions each",
         "4 training sets by topic",
         "Instant feedback with explanations",
         "Auto-save progress",
@@ -102,15 +102,15 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Basic Nursing Skills", weight: "39%" },
-  { name: "Activities of Daily Living", weight: "14%" },
-  { name: "Emotional & Mental Health Needs", weight: "11%" },
-  { name: "Communication", weight: "8%" },
-  { name: "Member of the Health Care Team", weight: "8%" },
-  { name: "Restorative Skills", weight: "8%" },
-  { name: "Client Rights", weight: "7%" },
-  { name: "Legal & Ethical Behavior", weight: "3%" },
-  { name: "Spiritual & Cultural Needs", weight: "2%" },
+  { name: "Activities of Daily Living", weight: "13 of 60" },
+  { name: "Basic Nursing Skills", weight: "21 of 60" },
+  { name: "Self-Care and Independence", weight: "4 of 60" },
+  { name: "Emotional & Mental Health Needs", weight: "5 of 60" },
+  { name: "Spiritual & Cultural Needs", weight: "1 of 60" },
+  { name: "Communication", weight: "4 of 60" },
+  { name: "Client Rights", weight: "5 of 60" },
+  { name: "Legal & Ethical Behavior", weight: "3 of 60" },
+  { name: "Member of the Health Care Team", weight: "4 of 60" },
 ];
 
 export default function CnaLandingPage() {
@@ -131,7 +131,7 @@ export default function CnaLandingPage() {
           <ExamLandingHero
             dashboardHref="/cna/dashboard"
             shortName="CNA"
-            subtitle="200 CNA questions weighted to the NNAAP written exam outline. Free to start, no account needed."
+            subtitle="200 CNA questions covering NNAAP written exam topics. Free to start, no account needed."
             shots={{ mobile: "/landing/cna-mobile.png", desktop: "/landing/cna-desktop.png" }}
           />
         </div>
@@ -152,8 +152,7 @@ export default function CnaLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Train, Then Test</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four training sets, one per topic area, from Daily Living &amp; Restorative Skills to Client Rights, Ethics &amp; Teamwork. Master a topic, then take a test. Questions you miss come back until you
-                have mastered them.
+                Start with Daily Living &amp; Restorative Skills, the first of four training sets. Review the explanations, then try a practice test. Questions you miss come back until you master them.
               </p>
             </div>
           </div>
@@ -164,9 +163,8 @@ export default function CnaLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the real exam, written in its style: a resident
-                situation and the one thing the nurse aide should do. Basic nursing skills is nearly
-                40 percent of every test.
+                Each of the four practice tests has 50 questions, including 19 on basic nursing skills.
+                Read each resident scenario and choose the best action for the nurse aide.
               </p>
             </div>
           </div>
@@ -179,11 +177,11 @@ export default function CnaLandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on the NNAAP Written Exam Outline
+                What the NNAAP Written Exam Covers
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The National Nurse Aide Assessment Program publishes the weighting of its written
-                exam, and most states use it. Every practice test here follows that weighting.
+                Credentia divides the 60 scored questions on the National Nurse Aide Assessment Program
+                (NNAAP) written exam as shown below. Our 50-question practice tests use a different topic mix.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -235,33 +233,30 @@ export default function CnaLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Know your state&apos;s format</h3>
               <p>
-                Most states use the NNAAP exam from Pearson VUE: 70 multiple-choice questions, 60 scored,
-                about 90 minutes, roughly 70 percent to pass, plus a separate skills evaluation. Some
-                states use Prometric or Headmaster with a similar outline. Check your state registry.
+                Check your state registry for the exam provider and candidate handbook. Credentia manages
+                the NNAAP. If your state uses Headmaster or Prometric, follow that provider&apos;s instructions
+                for your state.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Think like the exam</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Identify the safest action</h3>
               <p>
-                Almost every question is a situation followed by &quot;the nurse aide should&quot;. The
-                right answer is nearly always the one that keeps the resident safe, respects their
-                rights and dignity, stays within your scope, and reports to the nurse.
+                In each scenario, look for the immediate risk to the resident. Consider what you can do
+                within your role, how to protect the resident&apos;s dignity and what to report to the nurse.
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Learn the numbers and the order of things</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Review the care plan</h3>
               <p>
-                Normal vital sign ranges, 20 seconds of handwashing, repositioning every 2 hours,
-                restraints checked every 15 minutes and released every 2 hours, bath water at 105 to 115
-                degrees, dressing the weak side first. The training sets drill every one.
+                When you practice a bathing or repositioning scenario, check what help the resident needs.
+                Follow the care plan and facility procedures. Ask the nurse if the instructions are unclear.
               </p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Drill your weak areas</h3>
               <p>
-                Tigertest tracks your accuracy by content area. After each practice test, drill the
-                questions you missed from the results, retrain your weakest topic, and retake until you clear
-                70 percent.
+                Review the questions you missed and practice your weakest topic. Aim for 35 correct answers
+                out of 50 on each practice test. Your state handbook explains how the official exam is scored.
               </p>
             </div>
           </div>
@@ -294,7 +289,7 @@ export default function CnaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass Your CNA Exam?</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across every content area.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with the first two training sets and the first practice test for free. No account required.</p>
           <ExamLandingCTA dashboardHref="/cna/dashboard" />
         </div>
       </div>

@@ -23,11 +23,11 @@ const description =
 const faqs = [
   {
     q: "What is the SSC GD Constable exam pattern?",
-    a: "The Computer Based Examination (CBE) has 80 multiple-choice questions in 60 minutes, in four parts of 20: General Intelligence and Reasoning, General Knowledge and General Awareness, Elementary Mathematics, and English or Hindi. Each question carries 2 marks, so the paper is out of 160, and there is no sectional time limit. The questions are at matriculation (Class 10) level. Candidates who qualify then take the Physical Efficiency Test and Physical Standard Test, a medical examination and document verification.",
+    a: "Under the 2026 notice, the Computer Based Examination (CBE) has 80 multiple-choice questions in 60 minutes, in four parts of 20: General Intelligence and Reasoning, General Knowledge and General Awareness, Elementary Mathematics, and English or Hindi. Each question carries 2 marks, so the paper is out of 160, and there is no sectional time limit. The questions are at matriculation (Class 10) level. Candidates who qualify then take the Physical Efficiency Test and Physical Standard Test, a medical examination and document verification.",
   },
   {
     q: "Is there negative marking in the SSC GD exam?",
-    a: "Yes. Each wrong answer costs 0.25 marks, an eighth of the 2 marks a right answer earns, and an unanswered question scores zero. With four options a blind guess still gains about 0.31 marks on average, so it usually pays to answer a question once you can rule out even one option. Tigertest mock tests score percent correct and do not deduct marks, so keep count of the questions you guessed.",
+    a: "The 2026 notice deducts 0.25 marks for each wrong answer, an eighth of the 2 marks a right answer earns, and an unanswered question scores zero. With four options a blind guess still gains about 0.31 marks on average, so it usually pays to answer a question once you can rule out even one option. Tigertest mock tests score percent correct and do not deduct marks, so keep count of the questions you guessed.",
   },
   {
     q: "What are the minimum qualifying marks in the SSC GD CBE?",
@@ -127,7 +127,7 @@ export default function SscGdLandingPage() {
           <ExamLandingHero
             dashboardHref="/ssc-gd-constable/dashboard"
             shortName="SSC GD"
-            subtitle="208 SSC GD Constable CBE questions on reasoning, GK, maths and English. Free to start, no account needed."
+            subtitle="208 questions based on the 2026 SSC GD notice. Check the 2027 notice for any changes. Free to start, no account needed."
             shots={{ mobile: "/landing/sscgd-mobile.png", desktop: "/landing/sscgd-desktop.png" }}
           />
         </div>
@@ -175,7 +175,7 @@ export default function SscGdLandingPage() {
                 Built on the CBE Pattern
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every mock test follows the Staff Selection Commission&apos;s CBE pattern: four parts of 20 questions, 2 marks each, 160 marks in 60 minutes, at matriculation level. The real exam takes 0.25 marks off for every wrong answer. Tigertest scores percent correct; to see your exam-style score, take twice your correct answers and subtract a quarter of your wrong ones. Part D is practised in English (the Hindi option is not modelled) and reasoning is text only, without the figure questions the notice says make up much of Part A. No calculator is allowed in the real exam, so work the maths here by hand too.
+                Each mock follows the 2026 SSC GD pattern with four parts of 20 questions, 2 marks each, 160 marks in 60 minutes, at matriculation level. The 2026 notice deducts 0.25 marks for every wrong answer. Tigertest shows the percentage you got right. To calculate your score under the 2026 rules, take twice your correct answers and subtract a quarter of your wrong ones. Part D is practised in English (the Hindi option is not modelled) and reasoning is text only, without the figure questions the notice says make up much of Part A. No calculator is allowed in the real exam, so work the maths here by hand too.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -233,7 +233,7 @@ export default function SscGdLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Respect the negative marking</h3>
               <p>
-                A wrong answer costs only 0.25 marks against 2 for a right one, so a guess among four options still gains about 0.31 marks on average. Answer every question you can narrow down, but do not rush the ones you know: a careless slip costs you the full 2 marks you should have had.
+                Under the 2026 rules, a correct answer earns 2 marks and a wrong answer scores −0.25. That makes a difference of 2.25 marks. A random guess among four options earns about 0.31 marks on average. Take time to check the answers you know.
               </p>
             </div>
             <div>

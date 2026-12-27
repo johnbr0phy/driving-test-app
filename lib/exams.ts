@@ -1040,9 +1040,7 @@ const cna: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // NNAAP outline: Physical Care 61% (ADL 14, basic nursing 39, restorative 8),
-  // Psychosocial 13% (emotional 11, spiritual/cultural 2), Role 26%
-  // (communication 8, rights 7, legal/ethical 3, team 8).
+  // Practice counts for 50 questions. The NNAAP outline covers 60 scored questions.
   blueprint: {
     activitiesDailyLiving: 8,
     basicNursingSkills: 19,
@@ -1074,8 +1072,8 @@ const cna: ExamConfig = {
   copy: {
     guestPrompt: "to save your CNA exam progress and track every question you miss",
     trainingHeading: "Train by content area",
-    trainingSub: "Four sets following the NNAAP written exam outline. Instant feedback, and missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions weighted like the real exam",
+    trainingSub: "Four sets covering NNAAP written exam topics. Instant feedback, and missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions each",
     heroSubs: [
       "Four training sets, four practice tests. Start with Daily Living & Restorative Skills.",
       "Master each topic, then test yourself.",
@@ -1083,7 +1081,7 @@ const cna: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your state's CNA exam.",
     ],
-    sourceLine: "Weighted to the NNAAP written exam content outline. Your state may use Prometric or Headmaster with a similar outline.",
+    sourceLine: "These practice tests cover NNAAP topics with a different question mix. Check your state handbook for the exam provider and format.",
     analyticsKey: "cna",
   },
   translations: {

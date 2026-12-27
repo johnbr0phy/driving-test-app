@@ -15,7 +15,7 @@ const siteUrl = SITE_URL;
 
 const title = "FRM Part I Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free FRM Part I practice: 200 original questions across all four Part I areas, weighted like GARP's outline, four 50-question tests and every calculation explained.";
+  "Practice with 200 original FRM Part I questions using GARP's 2026 topic weights. Four 50-question tests with worked calculations. Free to start.";
 const description =
   "Free practice for the GARP Financial Risk Manager (FRM) Exam Part I: 200 original multiple-choice questions written from GARP's 2026 FRM Study Guide and learning objectives. Four 50-question tests weighted like the Part I outline (Foundations of Risk Management 20%, Quantitative Analysis 20%, Financial Markets and Products 30%, Valuation and Risk Models 30%), and six training sets covering risk governance and CAPM, probability and regression, institutions, futures and FX, options, rates, bonds and swaps, VaR, credit and operational risk, and bond and option valuation.";
 
@@ -50,15 +50,15 @@ const faqs = [
   },
   {
     q: "How is FRM Part I structured?",
-    a: "Part I has 100 equally weighted multiple-choice questions in four hours, taken on computer at a test center in the May, August or November window. There is no penalty for wrong answers. Results are pass or fail with a percentile range against other candidates, and GARP does not publish a passing score or a numerical score.",
+    a: "Part I has 100 equally weighted multiple-choice questions in four hours, taken on computer at a test center in the May, August or November window. There is no penalty for wrong answers. GARP reports a pass or fail result and shows how your performance compares with other candidates by quartile.",
   },
   {
     q: "What are the Part I topic weights?",
-    a: "GARP's 2026 FRM Study Guide weights Foundations of Risk Management at 20%, Quantitative Analysis at 20%, Financial Markets and Products at 30% and Valuation and Risk Models at 30%. GARP reviews the topics and weights every year, so check the study guide for the year you sit.",
+    a: "GARP's 2026 FRM Study Guide weights Foundations of Risk Management at 20%, Quantitative Analysis at 20%, Financial Markets and Products at 30% and Valuation and Risk Models at 30%. These practice tests use the 2026 weights. For a 2027 sitting, check the 2027 FRM Study Guide and Learning Objectives for the readings and weights that apply to you.",
   },
   {
     q: "How do these practice questions differ from the real exam?",
-    a: "Each practice test has 50 questions instead of 100, weighted by area like the real exam, and every question has four choices. 70% is a readiness line set by Tigertest, not a GARP pass mark, since GARP does not publish one. The first three training sets and practice tests 1 and 2 are free; Premium adds sets 4 to 6 (options, rates and bonds, VaR and credit risk, valuation), tests 3 and 4 and full stats.",
+    a: "Each practice test has 50 questions with four choices each. Tigertest uses 70% as a practice target. GARP does not publish a passing score. The first three training sets and practice tests 1 and 2 are free. Premium adds sets 4 to 6 (options, rates and bonds, VaR and credit risk, valuation), tests 3 and 4 and full stats.",
   },
   {
     q: "Are these real FRM exam questions?",
@@ -79,7 +79,7 @@ const jsonLd = {
       offers: examOffers("frm1"),
       featureList: [
         "200 FRM Part I practice questions",
-        "4 tests of 50 questions weighted by the Part I outline",
+        "4 tests of 50 questions using the 2026 Part I weights",
         "6 training sets by topic",
         "Every calculation explained",
         "Auto-save progress",
@@ -154,7 +154,7 @@ export default function FrmPart1LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Topic-Weighted Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four tests of 50 questions in the Part I area weights, with a 70% readiness line. No question appears in more than one test, and every calculation is worked through step by step.
+                Four 50-question tests use the 2026 topic weights and a 70% practice target. No question appears in more than one test, and every calculation is worked through step by step.
               </p>
             </div>
           </div>

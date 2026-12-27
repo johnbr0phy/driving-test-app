@@ -81,7 +81,7 @@ const jsonLd = {
           name: "How many questions are on the exam and what is the passing score?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on where you test. Many states and the ICC national journeyman exam use about 80 multiple-choice questions in roughly four hours, and 70 percent is the most common passing score, though some states set 75 percent. Each mock test here has 50 questions and uses a 70 percent pass line.",
+            text: "The ICC National Journeyman Electrician exam (R17) has 80 multiple-choice questions and a four-hour limit. Ask your licensing board whether you need the 70% or 75% version. Other exams vary. Each practice test here has 50 questions and a 70% target.",
           },
         },
         {
@@ -89,7 +89,7 @@ const jsonLd = {
           name: "Which edition of the NEC is on the exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The edition your state or city has adopted. Many states now test on the 2023 NEC, but some areas still use the 2020 or 2017 edition and others have moved to the 2026 edition. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.",
+            text: "Check the reference list in your exam bulletin. ICC lists the 2023 NEC for R17, and these practice questions use that edition. Your licensing board may specify another edition.",
           },
         },
         {
@@ -192,7 +192,7 @@ export default function JourneymanElectricianLandingPage() {
                 Built on the 2023 NEC
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Licensing exams vary by state, and few publish exact counts by topic, so each mock test here follows the usual journeyman weighting: wiring methods and grounding get the most questions, then branch circuits, services, motors and theory. Electrical instructors and apprenticeship programs can set Tigertest as practice at{" "}
+                Licensing exams vary by state. On these practice tests, wiring methods and grounding get the most questions, then branch circuits, services, motors and theory. Electrical instructors and apprenticeship programs can set Tigertest as practice at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which topics the class misses most.
               </p>
@@ -264,7 +264,7 @@ export default function JourneymanElectricianLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest</h3>
               <p>
-                Tigertest tracks your accuracy by topic. Aim for 80 percent or more on every mock test before you sit the exam. After each test, drill the questions you missed and retrain the weakest set.
+                Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain the weakest set.
               </p>
             </div>
           </div>
@@ -286,13 +286,13 @@ export default function JourneymanElectricianLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the exam and what is the passing score?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It depends on where you test. Many states and the ICC national journeyman exam use about 80 multiple-choice questions in roughly four hours, and 70 percent is the most common passing score, though some states set 75 percent. Each mock test here has 50 questions and uses a 70 percent pass line.
+              The ICC National Journeyman Electrician exam (R17) has 80 multiple-choice questions and a four-hour limit. Ask your licensing board whether you need the 70% or 75% version. Other exams vary. Each practice test here has 50 questions and a 70% target.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which edition of the NEC is on the exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The edition your state or city has adopted. Many states now test on the 2023 NEC, but some areas still use the 2020 or 2017 edition and others have moved to the 2026 edition. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.
+              Check the reference list in your exam bulletin. ICC lists the 2023 NEC for R17, and these practice questions use that edition. Your licensing board may specify another edition.
             </p>
           </div>
           <div>

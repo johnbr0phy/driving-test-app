@@ -143,3 +143,30 @@ test("NZ motorcycle facts keep the car test time and licence changes separate", 
   assert.equal(rows.find(row => row.label === "Tigertest practice pass mark").value, "32 of 35");
   assert.match(source.url, /28-learning-to-ride\.pdf$/);
 });
+
+test("practice targets stay separate from official exam scores and editions", () => {
+  const fact = (id, label) => EXAM_FACTS[id].rows.find(row => row.label === label).value;
+  assert.match(fact("cna", "NNAAP written exam"), /70 questions.*60 scored.*10 unscored/);
+  assert.match(fact("cna", "Practice tests"), /50 questions/);
+  assert.match(fact("jelec", "ICC R17 passing score"), /70% or 75%/);
+  assert.match(fact("hvacjourney", "Practice editions"), /2024 IMC and IFGC/);
+  assert.equal(fact("nzfirearms", "Tigertest practice target"), "27 of 30");
+  assert.match(EXAM_FACTS.frm1.answer, /quartile/);
+  assert.match(fact("frm1", "2026 topic weights"), /20%.*20%.*30%.*30%/);
+  assert.match(fact("grsecurity", "Practical part"), /two or three.*two examiners/);
+});
+
+test("the January review queue tracks official notices and both DVSA coverage gaps", () => {
+  const { events } = require("../lib/examFreshness.json");
+  const sources = require("../lib/examSources.json");
+  const firstCall = events.find(e => e.exam === "esvigilante" && e.kind === "notice");
+  assert.equal(firstCall.date, "2027-01-04");
+  assert.match(firstCall.source, /BOE-A-2026-27301/);
+  for (const id of ["ukcar", "ukmoto"]) {
+    const review = events.find(e => e.exam === id && e.kind === "review" && e.date === "2026-12-27");
+    assert.match(review.action, /defibrillator/);
+    for (const url of [review.source, ...review.additionalSources]) {
+      assert.ok(sources[id].includes(url), id + " should monitor " + url);
+    }
+  }
+});

@@ -1,0 +1,58 @@
+Q = [
+    (
+        "Before today's outpatient spirometry, which 3 L syringe verification meets the ATS/ERS 2019 flow requirement?",
+        "Low, medium, and high flows",
+        ["Three medium-flow strokes", "Three rapid emptying strokes", "Single slow emptying stroke"],
+        "ATS/ERS requires at least daily verification across low, medium, and high flows. Repeating only a medium flow does not check performance across the required flow range.",
+        "F057 ATS/ERS Spirometry 2019 table 3 and Calibration Verification",
+    ),
+    (
+        "A spirometry referral notes suspected pulmonary tuberculosis. How does ATS/ERS 2019 classify this finding?",
+        "Relative contraindication to testing",
+        ["Absolute contraindication to testing", "Criterion for an unacceptable maneuver", "Indication for bronchodilator testing"],
+        "Suspected transmissible infection is a relative contraindication. The ordering clinician weighs risks and benefits, and testing requires extra precautions if it proceeds.",
+        "F061 ATS/ERS Spirometry 2019 table 2 and Hygiene and Infection Control",
+    ),
+    (
+        "Patient spirometry uses an in-line filter. Which configuration should the RT use for ATS/ERS 2019 calibration verification?",
+        "Same filter type in line",
+        ["Remove in-line filter", "Use lower-resistance filter", "Add filter after verification"],
+        "Verification must include the same type of in-line filter used for patient testing. Removing it tests a different configuration from the one used clinically.",
+        "F058 ATS/ERS Spirometry 2019 table 3",
+    ),
+    (
+        "Which same-patient feed arrangement does AARC specifically identify for retaining unused sterile water through a circuit change?",
+        "Closed automatic feed",
+        ["Closed manual refill", "Vented automatic feed", "Vented manual refill"],
+        "AARC identifies the closed automatic feed reservoir as the place where unused water remains sterile through a circuit change. The feed system is for one patient. Manual filling has separate instructions.",
+        "F204 AARC Humidification 2012 HMV 12.2",
+    ),
+    (
+        "A flow-based spirometer records 3.12 L from a 3 L syringe before patient testing. What follows under ATS/ERS 2019?",
+        "Correct the fault and reverify",
+        ["Accept a 5% tolerance", "Average the flow results", "Accept expiration alone"],
+        "The error is (3.12 - 3.00) / 3.00 x 100 = 4%, exceeding the 3% limit. Each flow must pass, so averaging with other results cannot validate this check.",
+        "F059 ATS/ERS Spirometry 2019, Calibration Verification",
+    ),
+    (
+        "What is AARC's 2024 recommendation on continuous cuff pressure assessment specifically for VAP prevention?",
+        "Strong recommendation against",
+        ["Conditional recommendation against", "Strong recommendation in favor", "Conditional recommendation in favor"],
+        "AARC strongly recommends against implementing continuous cuff pressure assessment to reduce VAP. The recommendation to assess cuff pressure with a manometer addresses a separate question.",
+        "F205 AARC Patient-Ventilator Assessment 2024 recommendation 14",
+    ),
+    (
+        "A spirometry syringe passes today's movement and piston-stop checks. Under ATS/ERS 2019, how often is leak testing required?",
+        "Every month",
+        ["Daily", "Every quarter", "Every six months"],
+        "The 3 L syringe requires monthly leak testing in addition to daily movement and piston-stop checks. Those daily checks do not replace the separate leak test.",
+        "F060 ATS/ERS Spirometry 2019 table 3, 3 L calibration syringe",
+    ),
+    (
+        "An adult requires open endotracheal suctioning, with full supplies available. Which catheter-handling technique does AARC 2022 recommend?",
+        "Use sterile gloves and catheter",
+        ["Use clean gloves and catheter", "Disinfect a used catheter", "Place catheter on a clean towel"],
+        "AARC recommends a sterile procedure for open suctioning to reduce cross-contamination. Clean handling does not provide the recommended sterile technique when sterile supplies are available.",
+        "F064 AARC Artificial Airway Suctioning 2022 recommendation 6",
+    ),
+]

@@ -1,0 +1,274 @@
+{
+  "id": "nbrcrt",
+  "stateCode": "NBRCRT",
+  "idBase": "auto",
+  "slug": "/nbrc-rt",
+  "landingPath": "/nbrc-respiratory-therapy-practice-test",
+  "bankFile": "data/nbrc-rt-questions.json",
+  "sourcesDir": "tools/next100/nbrcrt",
+  "name": "NBRC Respiratory Therapy Practice Test",
+  "shortName": "NBRC Respiratory Therapy",
+  "examLabel": "NBRC Respiratory Therapy Examination",
+  "fullName": "National Board for Respiratory Care Respiratory Therapy Examination (CRT and RRT)",
+  "questionIdPrefix": "NBRT-",
+  "icon": "heart",
+  "passPct": null,
+  "blueprintComment": "NBRC Respiratory Therapy Examination Detailed Content Outline for January 2027, pp. 22 to 24. The 160 scored items cover patient data (25), devices and safety (25), interventions (50) and clinical judgment (60). Scaled by largest remainder to 8, 8, 15 and 19. Judgment cases include 16 adult and 3 pediatric or neonatal items per form. Practice does not reproduce form assembly constraints on settings, cognitive levels, ethics or exact ages, pretest items, the four-hour clock or NBRC credential cut scores.",
+  "categories": [
+    {
+      "key": "nbrcrtData",
+      "label": "Patient data",
+      "perTest": 8,
+      "segment": "DAT"
+    },
+    {
+      "key": "nbrcrtDevices",
+      "label": "Respiratory equipment",
+      "perTest": 6,
+      "segment": "DEV"
+    },
+    {
+      "key": "nbrcrtSafety",
+      "label": "Safety and quality control",
+      "perTest": 2,
+      "segment": "SAF"
+    },
+    {
+      "key": "nbrcrtAirways",
+      "label": "Airways and secretion clearance",
+      "perTest": 4,
+      "segment": "AIR"
+    },
+    {
+      "key": "nbrcrtSupport",
+      "label": "Oxygen and ventilatory support",
+      "perTest": 6,
+      "segment": "SUP"
+    },
+    {
+      "key": "nbrcrtPlans",
+      "label": "Care plans and education",
+      "perTest": 5,
+      "segment": "PLN"
+    },
+    {
+      "key": "nbrcrtChronic",
+      "label": "Chronic lung disorders",
+      "perTest": 5,
+      "segment": "CHR"
+    },
+    {
+      "key": "nbrcrtPerioperative",
+      "label": "Trauma and surgical care",
+      "perTest": 3,
+      "segment": "PER"
+    },
+    {
+      "key": "nbrcrtCardiac",
+      "label": "Cardiac and neuromuscular care",
+      "perTest": 3,
+      "segment": "CVS"
+    },
+    {
+      "key": "nbrcrtAcute",
+      "label": "Acute medical disorders",
+      "perTest": 5,
+      "segment": "MED"
+    },
+    {
+      "key": "nbrcrtChildren",
+      "label": "Pediatric and neonatal care",
+      "perTest": 3,
+      "segment": "PED"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patient Data and Equipment",
+      "categories": [
+        "nbrcrtData",
+        "nbrcrtDevices"
+      ]
+    },
+    {
+      "name": "Safety, Airways and Support",
+      "categories": [
+        "nbrcrtSafety",
+        "nbrcrtAirways",
+        "nbrcrtSupport"
+      ]
+    },
+    {
+      "name": "Care Plans and Adult Cases",
+      "categories": [
+        "nbrcrtPlans",
+        "nbrcrtChronic",
+        "nbrcrtPerioperative"
+      ]
+    },
+    {
+      "name": "Critical and Pediatric Care",
+      "categories": [
+        "nbrcrtCardiac",
+        "nbrcrtAcute",
+        "nbrcrtChildren"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NBRC RT practice and revisit the questions you miss",
+    "trainingSub": "Interpret test results, check equipment and choose the next step in patient cases. Missed questions come back in training.",
+    "testsHeading": "Four 50-question respiratory therapy practice tests",
+    "heroSubs": [
+      "Start with Patient Data and Equipment, then try Test 1.",
+      "Compare your answers with the explanations.",
+      "Work through a new set of respiratory care cases.",
+      "Practice the topics you missed before your next test.",
+      "Review your answers by topic."
+    ],
+    "sourceLine": "Original practice for the NBRC Respiratory Therapy Examination starting in January 2027, based on the published outline and respiratory care guidelines."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 94,
+    "saturation": 100,
+    "lightness": 10,
+    "comment": "NBRC Respiratory Therapy, deep leaf green"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "Practice for the NBRC Respiratory Therapy Examination starting in January 2027. Interpret blood gases, troubleshoot respiratory equipment and choose care for adults, children and newborns.",
+    "org": "National Board for Respiratory Care",
+    "group": "Healthcare certification exams",
+    "aliases": "NBRC RT examination CRT RRT NBRC 2027",
+    "searchCases": [
+      [
+        "NBRC Respiratory Therapy",
+        "US"
+      ],
+      [
+        "RRT exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a respiratory therapy program",
+  "facts": {
+    "answer": "The NBRC Respiratory Therapy Examination starts January 4, 2027. Candidates take one four-hour exam with 185 multiple-choice questions. The lower cut score earns the CRT credential and the higher one earns the RRT credential.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "160 scored and 25 unscored pretest items"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Scored content",
+        "value": "100 breadth of knowledge and 60 clinical judgment questions"
+      },
+      {
+        "label": "Practice",
+        "value": "Four tests of 50 questions with raw scores"
+      }
+    ],
+    "basedOn": "the NBRC Respiratory Therapy Examination page and the January 2027 Detailed Content Outline, checked December 2026",
+    "source": {
+      "name": "NBRC Respiratory Therapy Examination",
+      "url": "https://www.nbrc.org/rt/"
+    }
+  },
+  "landing": {
+    "title": "Free NBRC Respiratory Therapy Practice Test 2027 - December 2026 Preview",
+    "metaDescription": "Prepare for the January 2027 NBRC Respiratory Therapy Examination with 200 original questions on data, equipment, interventions and clinical judgment.",
+    "description": "Study for the NBRC Respiratory Therapy Examination starting January 4, 2027. Work through four 50-question practice tests on patient data, respiratory equipment and safety, interventions and clinical decisions for adults, children and newborns.",
+    "keywords": "NBRC respiratory therapy practice test, NBRC RT exam 2027, CRT practice questions, RRT exam practice, respiratory therapist clinical judgment",
+    "currency": "USD",
+    "subtitle": "Prepare for the January 2027 NBRC exam with 200 original questions on respiratory care and clinical judgment. Free to start, no account needed.",
+    "featureList": [
+      "200 original respiratory therapy questions",
+      "Four topic sets",
+      "Four 50-question tests",
+      "19 clinical judgment cases on each test",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with patient data and equipment, then practice airway care and respiratory support. In the later sets, use patient findings to decide what to check or change.",
+    "howTest": "Each 50-question test includes 31 knowledge questions and 19 clinical judgment cases. Review your raw score and see why each answer fits the case.",
+    "blueprintHeading": "What the NBRC RT Exam Covers",
+    "blueprintIntro": "Of the 160 scored questions, 100 test breadth of knowledge and 60 test depth of clinical judgment. Tigertest rounds those proportions to fit a shorter practice test. The counts below are for the official exam.",
+    "contentAreas": [
+      {
+        "name": "Patient data",
+        "weight": "25 of 160"
+      },
+      {
+        "name": "Devices and patient safety",
+        "weight": "25 of 160"
+      },
+      {
+        "name": "Starting and modifying interventions",
+        "weight": "50 of 160"
+      },
+      {
+        "name": "Clinical judgment in adult cases",
+        "weight": "50 of 160"
+      },
+      {
+        "name": "Clinical judgment in pediatric and neonatal cases",
+        "weight": "10 of 160"
+      }
+    ],
+    "studyHeading": "How to Practice Respiratory Care Decisions",
+    "studyTips": [
+      {
+        "title": "Interpret the blood gas first",
+        "body": "Before looking at the choices, identify the direction of the pH change. Compare the carbon dioxide and bicarbonate values with the compensation you expect."
+      },
+      {
+        "title": "Trace the circuit",
+        "body": "Sketch the path from the ventilator to the airway. Mark where the device measures each value and which readings a leak or obstruction could change."
+      },
+      {
+        "title": "Name the decision",
+        "body": "Check whether the case asks for another measurement, an interpretation or a change in support. A useful treatment can be the wrong answer to an assessment question."
+      },
+      {
+        "title": "Change one finding",
+        "body": "After a missed case, identify the detail that ruled out your answer. Ask what would have to change for that answer to fit."
+      }
+    ],
+    "faqHeading": "NBRC Respiratory Therapy Exam Questions",
+    "faqs": [
+      {
+        "q": "Which NBRC exam does this practice cover?",
+        "a": "It covers the Respiratory Therapy Examination that starts January 4, 2027. The older Therapist Multiple-Choice Examination ends December 31, 2026. Check the NBRC transition rules if you already qualified for the Clinical Simulation Examination."
+      },
+      {
+        "q": "How many questions are on the NBRC RT exam?",
+        "a": "The four-hour exam has 185 multiple-choice questions. Of these, 160 count toward the score and 25 are unscored pretest items. Each Tigertest practice test has 50 scored questions."
+      },
+      {
+        "q": "Do CRT and RRT candidates take the same exam?",
+        "a": "Yes. The January 2027 exam uses two cut scores. The lower one earns the Certified Respiratory Therapist credential and the higher one earns the Registered Respiratory Therapist credential. Tigertest reports raw practice scores."
+      },
+      {
+        "q": "What does clinical judgment practice involve?",
+        "a": "You interpret patient information or decide what to assess, start, adjust or stop. Each practice test includes 16 adult cases and three cases involving children or newborns in this part."
+      },
+      {
+        "q": "Are these questions from the NBRC?",
+        "a": "Tigertest writes original questions using the published exam outline and clinical guidance. Tigertest is independent of the NBRC and does not reproduce its test items."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "You can try the first training set and Test 1 without an account. Premium gives you access to all 200 questions and full stats."
+      }
+    ],
+    "ctaHeading": "Practice for the NBRC RT Exam",
+    "ctaText": "Start with patient data and respiratory equipment, then try a 50-question test.",
+    "teachClass": "a respiratory therapy class",
+    "teachWhat": "respiratory care topics"
+  }
+}

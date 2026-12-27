@@ -13,7 +13,7 @@
   "questionIdPrefix": "FAZ-",
   "icon": "activity",
   "passPct": null,
-  "blueprintComment": "Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst, per the Fortinet Training Institute's FortiAnalyzer Analyst exam page (Status: Available, checked 2026-12-21): 30-35 questions, 65 minutes, pass or fail with no published cut score, English and Japanese, FortiAnalyzer 7.6. Weights: Features and components 15-25%, Log analysis 25-35%, SOC operation and automation 25-35%, Reports 20-30%. Midpoints 20, 30, 30, 25 (sum 105) scaled to 50 by largest remainder: 10, 14, 14, 12, each inside Fortinet's range. No cut score is published, so passPct is null and tests show raw scores.",
+  "blueprintComment": "Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst. The Fortinet Training Institute lists 30 to 35 questions in 65 minutes and pass or fail scoring, checked 2026-12-26. The topic ranges are 15-25%, 25-35%, 25-35% and 20-30%. Scaling their midpoints to 50 questions by largest remainder gives 10, 14, 14 and 12. Practice tests use raw scores and the 7.6.0 Administration Guide.",
   "categories": [
     {
       "key": "fazFeatures",
@@ -68,7 +68,7 @@
   ],
   "copy": {
     "guestPrompt": "to save your FortiAnalyzer Analyst progress and track every question you miss",
-    "trainingSub": "Four sets that follow the four topic areas of Fortinet's exam page, from operation modes, log phases and SIEM parsing to Log View searches, event handlers, playbooks and report caching. Missed questions come back until you master them.",
+    "trainingSub": "Trace a log from a device to a report, investigate events and incidents, and build playbooks. Work through four sets by exam topic. Questions you miss come back for more practice.",
     "testsHeading": "Practice tests · 50 questions in Fortinet's topic weights · raw scores",
     "heroSubs": [
       "Four training sets, four practice tests. Start with Features & Components.",
@@ -77,19 +77,19 @@
       "Review your mistakes, then retake the tests where you missed the most.",
       "All done. Book your FortiAnalyzer Analyst exam."
     ],
-    "sourceLine": "Based on Fortinet's FortiAnalyzer Analyst exam page and the FortiAnalyzer 7.6 Administration Guide. Original questions; product behaviour changes between releases, so check the 7.6 documentation."
+    "sourceLine": "Original questions based on Fortinet's Analyst exam outline and the FortiAnalyzer 7.6.0 Administration Guide. Some features vary by patch."
   },
   "region": "GLOBAL",
   "nonDriving": true,
   "theme": {
-    "hue": 250,
-    "saturation": 15,
-    "lightness": 12,
-    "comment": "FortiAnalyzer Analyst theme: dark slate indigo, a log console at night"
+    "hue": 267,
+    "saturation": 5,
+    "lightness": 47,
+    "comment": "FortiAnalyzer Analyst in slate violet"
   },
   "mascot": "secplus",
   "catalog": {
-    "blurb": "Practice for the Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam: Analyzer and Collector modes, Analytics and Archive logs, SIEM log parsers, Log View searches, FortiView and Indicators of Compromise, event handlers and correlation rules, incidents, indicators, playbooks and connectors, and reports with datasets, charts, auto-cache and output profiles, weighted like Fortinet's four exam topics.",
+    "blurb": "Prepare for Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst. Follow logs through the Security Fabric, use FortiView, investigate incidents, automate responses and troubleshoot reports.",
     "org": "Fortinet Training Institute · NSE 5 - FortiAnalyzer 7.6 Analyst exam topics",
     "group": "IT certifications",
     "aliases": "fortianalyzer faz fortianalyzer analyst fortianalyzer 7.6 analyst nse 5 fortianalyzer nse5 fortianalyzer nse5_faz fcp_faz_an-7.6 fcp_faz_an fcp fortianalyzer fortinet fortianalyzer fortianalyzer certification fortianalyzer exam",
@@ -116,7 +116,7 @@
     "description": "Original FortiAnalyzer 7.6 Analyst questions on log analysis, FortiView, event handlers, incidents, playbooks and reports, weighted like Fortinet's four exam topics."
   },
   "facts": {
-    "answer": "The Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam tests applied knowledge of FortiAnalyzer analytics: operational scenarios, incident analysis, integration with the Security Fabric and troubleshooting. It has 30 to 35 questions in 65 minutes and is scored pass or fail. Fortinet does not publish a passing score.",
+    "answer": "The Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam covers Security Fabric integration, log and incident analysis, automation and reporting. You have 65 minutes for 30 to 35 questions. Fortinet reports a pass or fail result and lists no passing percentage.",
     "rows": [
       {
         "label": "Questions",
@@ -143,17 +143,17 @@
         "value": "Pearson"
       }
     ],
-    "basedOn": "the Fortinet Training Institute's FortiAnalyzer Analyst exam page and the FortiAnalyzer 7.6 Administration Guide, checked December 2026",
+    "basedOn": "Fortinet's FortiAnalyzer Analyst exam page and the FortiAnalyzer 7.6.0 Administration Guide, checked December 2026",
     "source": {
-      "name": "Fortinet Training Institute: FortiAnalyzer Analyst exam",
+      "name": "Fortinet Training Institute, FortiAnalyzer Analyst exam",
       "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam"
     }
   },
   "landing": {
     "title": "Free FortiAnalyzer Analyst Practice Test 2026 - NSE 5 Exam Prep",
-    "metaDescription": "Fortinet NSE 5 FortiAnalyzer 7.6 Analyst practice: 200 original questions on log analysis, FortiView, event handlers, incidents, playbooks and reports. Start free.",
-    "description": "Practice for the Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam: 200 original questions across the four exam topics on Fortinet's exam page, from Analyzer and Collector modes, Analytics and Archive logs and SIEM log parsers to Log View searches, FortiView, Indicators of Compromise, basic and correlation event handlers, incidents, indicator enrichment, playbooks, connectors and reports with datasets, auto-cache and output profiles. Four 50-question tests in the exam's topic weights with an explanation on every question.",
-    "keywords": "FortiAnalyzer Analyst practice test, NSE 5 FortiAnalyzer practice exam, FortiAnalyzer 7.6 Analyst exam questions, Fortinet NSE 5 FortiAnalyzer Analyst 2026, FCP_FAZ_AN-7.6 practice questions, FortiAnalyzer event handler and playbook questions",
+    "metaDescription": "Practice for Fortinet NSE 5 FortiAnalyzer 7.6 Analyst with 200 original questions on logs, FortiView, incidents, playbooks and reports. Start free.",
+    "description": "Practice for the Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam with 200 original questions. Follow Security Fabric logs through collection and analysis, investigate incidents, build playbooks and troubleshoot reports. Each 50-question test follows Fortinet's topic weights and explains every answer.",
+    "keywords": "FortiAnalyzer Analyst practice test, NSE 5 FortiAnalyzer practice exam, FortiAnalyzer 7.6 Analyst exam questions, Fortinet NSE 5 FortiAnalyzer Analyst 2026, FortiAnalyzer event handler and playbook questions",
     "currency": "USD",
     "subtitle": "200 FortiAnalyzer 7.6 Analyst questions in the weights of Fortinet's four exam topics. Free to start, no account needed.",
     "featureList": [
@@ -164,9 +164,9 @@
       "Instant feedback with explanations"
     ],
     "howTrain": "Four training sets by topic area, from Features & Components to Reports. Master a set, then take a test. Questions you miss come back until you have mastered them.",
-    "howTest": "Four 50-question tests weighted like Fortinet's exam topics, with an explanation of the right answer on every question. Fortinet reports pass or fail and does not publish a passing score, so the tests show your number correct and percentage.",
+    "howTest": "Each of the four practice tests has 50 single-answer questions. Use the explanations to revisit missed topics. Fortinet reports pass or fail and lists no passing percentage, so Tigertest shows your number correct and percentage.",
     "blueprintHeading": "Built on Fortinet's FortiAnalyzer Analyst Exam Topics",
-    "blueprintIntro": "Fortinet publishes a weight range for each of the four exam topics, and the practice tests here keep a split inside those ranges in 50 questions. Log analysis and SOC operation and automation carry the most weight, then reports, then features and components.",
+    "blueprintIntro": "Fortinet gives a weight range for each topic. Each practice test uses 10 questions on features and components, 14 on log analysis, 14 on SOC operation and automation, and 12 on reports.",
     "contentAreas": [
       {
         "name": "Features and components",
@@ -189,7 +189,7 @@
     "studyTips": [
       {
         "title": "Follow one log from arrival to report",
-        "body": "Trace a log from the moment it arrives: the real-time file, the Archive copy, insertion into the SQL database as an Analytics log, and what the data policy removes first. Most features (FortiView, event handlers, reports) read Analytics logs only, and many questions turn on that."
+        "body": "Follow a log in Log View. Check where the live entry sits, when it becomes available to FortiView and what remains after Analytics retention expires. Compare what you can search in Analytics and Archive."
       },
       {
         "title": "Build event handlers by hand",
@@ -197,30 +197,30 @@
       },
       {
         "title": "Learn what each playbook piece needs",
-        "body": "For every trigger, know what starts it. For every connector, know what must exist first, such as an Incoming Webhook automation rule on the FortiGate or an API key for VirusTotal. Practise the two variable formats until you can write them from memory."
+        "body": "For each trigger, identify what starts the playbook. Check which credentials or settings each connector needs. Then trace a variable from a trigger to a task and pass that task's output to the next one."
       },
       {
         "title": "Fix your misses, then retest",
-        "body": "Tigertest tracks your accuracy by topic area. After each test, drill the questions you missed and retrain your weakest topic. Fortinet publishes no passing score, so leave yourself a wide margin on all four practice tests before you book."
+        "body": "After each test, review the explanations for missed questions and practise your weakest topic. Try a fresh test to check whether you can apply the same rules in a new situation."
       }
     ],
     "faqHeading": "FortiAnalyzer Analyst Exam Frequently Asked Questions",
     "faqs": [
       {
         "q": "How many questions are on the FortiAnalyzer Analyst exam and how long is it?",
-        "a": "Fortinet's exam page lists 30 to 35 questions and 65 minutes for the NSE 5 - FortiAnalyzer 7.6 Analyst exam. It is offered in English and Japanese and is delivered through Pearson."
+        "a": "Fortinet lists 30 to 35 questions in 65 minutes. The exam is available in English and Japanese through Pearson. Fortinet lists multiple choice and drag-and-drop for this certification track. Our practice tests use 50 single-answer questions each."
       },
       {
         "q": "What is the passing score for the FortiAnalyzer Analyst exam?",
-        "a": "Fortinet scores the exam pass or fail and does not publish a passing score. A score report is available from your Pearson account. The practice tests here show your number correct and percentage, not a pass or fail result."
+        "a": "Fortinet reports pass or fail and lists no passing percentage. You can get a score report through your Pearson account. Each practice test shows your number correct and percentage."
       },
       {
         "q": "What does the exam cover?",
-        "a": "Fortinet lists four exam topics with weight ranges: Features and components (15-25%), Log analysis (25-35%), SOC operation and automation (25-35%) and Reports (20-30%). They cover Security Fabric integration and log collection, log parsing and normalization, events and incidents, FortiView dashboards, event handlers, indicators, playbooks and Fabric automation, and building, scheduling and troubleshooting reports."
+        "a": "Fortinet assigns 15-25% to features and components, 25-35% to log analysis, 25-35% to SOC operation and automation, and 20-30% to reports. Expect to work with log collection and parsing, FortiView, event handlers, incidents, playbooks, charts and datasets."
       },
       {
         "q": "Which FortiAnalyzer version do these questions use?",
-        "a": "FortiAnalyzer 7.6, the product version named on Fortinet's exam page. The questions are written from the FortiAnalyzer 7.6 Administration Guide, which the exam page lists as a study resource. Behaviour can differ in other releases."
+        "a": "Fortinet lists FortiAnalyzer 7.6. We use version 7.6.0 of the Administration Guide as a reference for practice. Later patches change some features, including the event handler editor and log parsers."
       },
       {
         "q": "How much experience does Fortinet recommend?",
@@ -228,7 +228,7 @@
       },
       {
         "q": "Are these the real FortiAnalyzer Analyst exam questions?",
-        "a": "No. Every question here is written by Tigertest from Fortinet's published exam topics and the FortiAnalyzer 7.6 Administration Guide, so it covers the same subjects without copying the exam or Fortinet's sample questions. Tigertest is not affiliated with Fortinet."
+        "a": "No. Tigertest writes original questions from Fortinet's published topics and documentation. Tigertest is independent of Fortinet."
       }
     ],
     "ctaHeading": "Ready for the FortiAnalyzer Analyst Exam?",

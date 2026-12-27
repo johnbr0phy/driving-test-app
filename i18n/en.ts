@@ -183,6 +183,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fazFeatures: "Features & Components",
+    fazLogAnalysis: "Log Analysis",
+    fazSocAutomation: "SOC Operation & Automation",
+    fazReports: "Reports",
     abrBreast: "Breast Imaging",
     abrCardio: "Cardiovascular Imaging",
     abrChest: "Thoracic Imaging",

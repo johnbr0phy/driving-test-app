@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  fortianalyzer: { description: "Original FortiAnalyzer 7.6 Analyst questions on log analysis, FortiView, event handlers, incidents, playbooks and reports, weighted like Fortinet's four exam topics." },
   abrcore: { description: "Practice for the ABR Core Exam with original radiology cases, imaging physics and safety questions. Get explanations for every answer." },
   huvadasz: { title: "Hungarian State Hunting Exam", description: "Practise hunting law and seasons, weapons, hunting safety, species and game handling in Hungarian for the written vadászvizsga." },
   careco: { description: "Practice for the Ontario real estate salesperson course exams: TRESA, the Code of Ethics, offers, land titles, condos and leasing." },

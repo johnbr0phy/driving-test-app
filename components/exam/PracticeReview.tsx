@@ -31,7 +31,7 @@ export function PracticeReview({ examId, lang = "en" }: { examId?: string; lang?
   const status = labels[examId + ":" + lang];
   if (status !== "reviewed" && status !== "updated") return null;
   return (
-    <p lang={lang} className="mb-3 text-sm font-medium text-emerald-800 dark:text-emerald-300">
+    <p lang={lang} className="col-span-full mb-3 text-sm font-medium text-emerald-800 dark:text-emerald-300">
       <span aria-hidden="true">✓ </span>{copy[lang][status === "updated" ? 1 : 0]}
     </p>
   );

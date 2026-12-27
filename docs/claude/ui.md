@@ -18,6 +18,8 @@ State exam dashboards and results inherit their registered family tiger unless t
 
 On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title. Expression 03 portraits with unusually large transparent margins use the asset-family framing in `components/exam/landingTigerScale.ts`; the shared CSS scales the artwork, not its layout box, to avoid moving the heading or question. Review visible height and clipping when adding a new mascot.
 
+On question-first landings, `PracticeReview` spans both grid columns so the review label stays centered beneath the "Explore the full test" link on desktop and mobile.
+
 D (and C before it) grades the opening question normally. Its single "Keep going" button opens the full dashboard. A saved attempt, right or wrong, earns the green `FirstQuestionStep` at the head of the list. It shows “1/1 answered” without a price label. Only a correct answer counts toward mastery in the question's own topic. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
 
 Guests always get the Google and email save card at the top of both exam dashboards, also when the opening answer is their only progress. C hid it behind a small header link; D brought it back (Dec 22 2026, John).

@@ -1,0 +1,248 @@
+{
+  "id": "calcswle",
+  "stateCode": "CALCSWLE",
+  "idBase": "auto",
+  "slug": "/ca-lcsw-law-ethics",
+  "landingPath": "/california-lcsw-law-and-ethics-practice-test",
+  "bankFile": "data/ca-lcsw-law-ethics-questions.json",
+  "sourcesDir": "tools/next100/calcswle",
+  "name": "California LCSW Law and Ethics Practice Test",
+  "shortName": "LCSW Law and Ethics",
+  "examLabel": "California LCSW Law and Ethics Examination",
+  "fullName": "California Licensed Clinical Social Worker Law and Ethics Examination",
+  "questionIdPrefix": "CALCSWLE-",
+  "icon": "book",
+  "passPct": null,
+  "blueprintComment": "BBS LCSW Law and Ethics outline, January 2024 (Pearson 580501). Law 44% and ethics 56%. The six weights of 16%, 16%, 12%, 16%, 24% and 16% give 8, 8, 6, 8, 12 and 8 items per 50. Practice omits the 25 unscored items and reports raw scores.",
+  "categories": [
+    {
+      "key": "calcswleConsent",
+      "label": "Consent, Confidentiality & Privilege",
+      "perTest": 8,
+      "segment": "CON"
+    },
+    {
+      "key": "calcswleReporting",
+      "label": "Reporting & Exceptions",
+      "perTest": 8,
+      "segment": "REP"
+    },
+    {
+      "key": "calcswlePractice",
+      "label": "Legal Standards of Practice",
+      "perTest": 6,
+      "segment": "LAW"
+    },
+    {
+      "key": "calcswleIntegrity",
+      "label": "Competence & Integrity",
+      "perTest": 8,
+      "segment": "INT"
+    },
+    {
+      "key": "calcswleClients",
+      "label": "Client Relationships",
+      "perTest": 12,
+      "segment": "REL"
+    },
+    {
+      "key": "calcswlePolicies",
+      "label": "Professional Responsibilities",
+      "perTest": 8,
+      "segment": "PRC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Consent and Privacy",
+      "categories": [
+        "calcswleConsent"
+      ]
+    },
+    {
+      "name": "Reporting and Legal Standards",
+      "categories": [
+        "calcswleReporting",
+        "calcswlePractice"
+      ]
+    },
+    {
+      "name": "Competence and Integrity",
+      "categories": [
+        "calcswleIntegrity"
+      ]
+    },
+    {
+      "name": "Client Relationships",
+      "categories": [
+        "calcswleClients"
+      ]
+    },
+    {
+      "name": "Professional Responsibilities",
+      "categories": [
+        "calcswlePolicies"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your LCSW practice and review missed questions",
+    "trainingSub": "Work through California law and clinical social work ethics one topic at a time. Missed questions come back for review.",
+    "testsHeading": "Four 50-question practice tests",
+    "heroSubs": [
+      "Start with Consent and Privacy, then try Test 1.",
+      "Read the explanation for each case you missed.",
+      "Try a fresh set of legal and ethical decisions.",
+      "Revisit the topics you missed before your next test.",
+      "Review your results across all six areas."
+    ],
+    "sourceLine": "Original questions based on the California LCSW Law and Ethics outline, California law and the NASW Code of Ethics."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 294,
+    "saturation": 35,
+    "lightness": 10,
+    "comment": "California LCSW Law and Ethics"
+  },
+  "mascot": "aswb",
+  "catalog": {
+    "blurb": "Handle requests for records, coordinate care across agencies and work through reporting decisions in clinical social work.",
+    "org": "California Board of Behavioral Sciences",
+    "group": "Psychology, social work and counseling exams",
+    "aliases": "CA BBS ASW law ethics California LCSW law ethics",
+    "searchCases": [
+      [
+        "California LCSW Law and Ethics",
+        "US"
+      ],
+      [
+        "LCSW law ethics",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a clinical social work program",
+  "facts": {
+    "answer": "The California LCSW Law and Ethics Examination has 75 multiple-choice questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 scored and 25 unscored pretest questions"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Law",
+        "value": "44% of the scored questions"
+      },
+      {
+        "label": "Ethics",
+        "value": "56% of the scored questions"
+      }
+    ],
+    "basedOn": "the California BBS candidate handbook and the LCSW Law and Ethics outline, checked December 2026",
+    "source": {
+      "name": "California LCSW Law and Ethics Examination Outline",
+      "url": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580501.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free California LCSW Law and Ethics Practice Test 2027 - 2026 BBS Handbook",
+    "metaDescription": "Practice for the California LCSW Law and Ethics exam with 200 original questions. Review consent, reporting, client relationships and professional ethics.",
+    "description": "An agency, a family member and the person receiving services may all have a stake in a decision. Practice deciding who can authorize a release or claim privilege. Four 50-question tests follow the California LCSW Law and Ethics outline.",
+    "keywords": "California LCSW Law and Ethics practice test, CA BBS LCSW exam, ASW law and ethics practice, California clinical social work ethics",
+    "currency": "USD",
+    "subtitle": "Prepare for the California LCSW Law and Ethics exam with 200 original questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 questions for California LCSW candidates",
+      "Five training sets",
+      "Four 50-question practice tests",
+      "22 law and 28 ethics questions per test",
+      "An explanation for every question"
+    ],
+    "howTrain": "Start with Consent and Privacy. Move on to reporting rules, then practice the professional decisions you face in clinical social work.",
+    "howTest": "Each test draws 50 questions in the same proportions as the scored exam. Review your raw score and the explanations before trying the next test.",
+    "blueprintHeading": "What the LCSW Law and Ethics Exam Covers",
+    "blueprintIntro": "The first three areas cover California law. The last three cover ethics. The percentages apply to the 50 scored questions.",
+    "contentAreas": [
+      {
+        "name": "Consent, confidentiality and privilege",
+        "weight": "16%"
+      },
+      {
+        "name": "Limits to confidentiality and mandated reporting",
+        "weight": "16%"
+      },
+      {
+        "name": "Legal standards of practice",
+        "weight": "12%"
+      },
+      {
+        "name": "Professional competence and integrity",
+        "weight": "16%"
+      },
+      {
+        "name": "Responsibilities to clients",
+        "weight": "24%"
+      },
+      {
+        "name": "Practice policies and professional responsibilities",
+        "weight": "16%"
+      }
+    ],
+    "studyHeading": "How to Approach LCSW Cases",
+    "studyTips": [
+      {
+        "title": "Map the roles in a case",
+        "body": "List who receives services, who pays and who wants information. Try the case again with the client requesting the file directly."
+      },
+      {
+        "title": "Identify the source of the rule",
+        "body": "Check whether the question asks about a California law or the NASW Code of Ethics. Look for the difference between a duty and a permitted action."
+      },
+      {
+        "title": "Check the consultation request",
+        "body": "Ask what a second professional needs to know. Compare a consultation about a case with a formal transfer to another agency."
+      },
+      {
+        "title": "Revisit the closest choice",
+        "body": "For each missed question, write down what would have to change in the case for your choice to fit. Compare your reasoning with the explanation."
+      }
+    ],
+    "faqHeading": "California LCSW Law and Ethics Exam Questions",
+    "faqs": [
+      {
+        "q": "Which California exam does this cover?",
+        "a": "These questions follow the Licensed Clinical Social Worker Law and Ethics Examination outline from the California Board of Behavioral Sciences. The clinical exam has a separate outline."
+      },
+      {
+        "q": "How long is the LCSW Law and Ethics exam?",
+        "a": "You have 90 minutes for 75 questions. Fifty count toward your score and 25 are unscored pretest questions. Each practice test covers the 50 scored slots."
+      },
+      {
+        "q": "How much of the exam covers California law?",
+        "a": "Law accounts for 44% of the scored questions. Each practice test has eight questions on consent and privacy, eight on reporting and exceptions, and six on other legal standards."
+      },
+      {
+        "q": "What ethical guidance do the questions use?",
+        "a": "Cases use the NASW Code of Ethics. You might have to decide how to consult a colleague about a case or how to arrange a transfer when an agency closes."
+      },
+      {
+        "q": "What does my practice score mean?",
+        "a": "Your score shows how many practice questions you answered correctly. Use the breakdown by topic to decide what to review. Only the exam provider can determine your official result."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "You can try Consent and Privacy and Test 1 without an account. Premium gives you access to all 200 questions and full stats."
+      }
+    ],
+    "ctaHeading": "Practice for the LCSW Law and Ethics Exam",
+    "ctaText": "Start with consent and privacy, then work through a 50-question test.",
+    "teachClass": "a clinical social work class",
+    "teachWhat": "California LCSW law and ethics"
+  }
+}

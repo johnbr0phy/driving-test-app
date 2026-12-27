@@ -74,7 +74,7 @@ for (const [id, langs] of Object.entries(require("../lib/v2/translationIds.json"
       assert.equal(quiz.hasPart[i].acceptedAnswer.text, plain(item.options[item.correct[0]]));
       assert.equal(quiz.hasPart[i].comment.text, plain(item.explanation));
     }
-    for (const lang of ["en", "es", ...langs.filter(l => l !== "ja")]) {
+    for (const lang of require("../lib/v2/languages.ts").v2Languages(exam).filter(l => l !== "ja")) {
       const links = elements(LandingLanguageLink({ examId: exam.id, lang }));
       assert.ok(links.some(e => e.props.href === path && e.props.hrefLang === "ja"));
     }

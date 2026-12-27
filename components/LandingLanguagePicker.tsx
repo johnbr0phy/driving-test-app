@@ -21,7 +21,7 @@ export function landingLanguagePicker(
     <details key={`${lang}:${paths[lang]}`} lang={lang} dir={lang === "ar" ? "rtl" : "ltr"} className="group relative mx-auto w-full max-w-sm px-4 pt-3 text-sm text-gray-800 dark:text-gray-100">
       <summary className="mx-auto flex min-h-11 w-fit cursor-pointer list-none items-center justify-center gap-2 rounded-lg px-3 hover:bg-white/60 focus-visible:ring-2 focus-visible:ring-brand dark:hover:bg-gray-800 [&::-webkit-details-marker]:hidden">
         <Languages size={17} aria-hidden />
-        <span>{prompt} <strong className="font-semibold">{current.label}</strong></span>
+        <span>{prompt} <strong aria-current="page" className="font-semibold">{current.label}</strong></span>
         <ChevronDown size={16} aria-hidden className="group-open:rotate-180" />
       </summary>
       <div className="mt-1 grid grid-cols-2 gap-1 rounded-xl border border-gray-200 bg-white p-1 shadow-sm dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100">

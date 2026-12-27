@@ -13,7 +13,10 @@ test("the language button and its menu share a fixed id", () => {
 
 test("each place that can share a page with the footer names its own menu", () => {
   assert.match(read("components/Footer.tsx"), /<LanguageSwitcher[^>]* footer \/>/);
-  for (const p of ["components/SiteHeader.tsx", "app/settings/page.tsx"]) {
-    for (const use of read(p).match(/<LanguageSwitcher[^>]*/g)) assert.match(use, /menuId="/, p);
-  }
+  const header = read("components/SiteHeader.tsx");
+  assert.doesNotMatch(header, /<LanguageSwitcher/);
+  assert.match(header, /landingLanguagePicker\(/);
+  assert.match(read("components/LandingLanguagePicker.tsx"), /<details /);
+  const p = "app/settings/page.tsx";
+  for (const use of read(p).match(/<LanguageSwitcher[^>]*/g)) assert.match(use, /menuId="/, p);
 });

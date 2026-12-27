@@ -49,6 +49,7 @@ test("English and translated V2 pages use the picker even with only one alternat
     const translations = v2Translations(exam.id);
     if (!translations.length) continue;
     const codes = ["en", ...translations];
+    if (!codes.includes("es")) assert.equal(LandingLanguageLink({ examId: exam.id, lang: "es" }), null);
     const source = readFileSync("app" + exam.landingPath + "/page.tsx", "utf8");
     assert.ok(source.includes(`<LandingLanguageLink examId="${exam.id}" lang="en"`), exam.id);
     for (const lang of codes) {

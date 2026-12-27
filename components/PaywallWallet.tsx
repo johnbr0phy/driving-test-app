@@ -7,7 +7,7 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { loadPaywallStripe, probePaywallWallet, walletPlaceholderHeight } from "@/lib/paywallStripe";
 import { useStore } from "@/store/useStore";
 import type { WalletCheckout } from "@/lib/startCheckout";
-import { canOfferWallet, mountPaywallWallet } from "@/lib/paywallWallet";
+import { canOfferWallet, mountPaywallWallet, WALLET_BUTTON_HEIGHT } from "@/lib/paywallWallet";
 
 /** Choose the card label before first paint. Only Stripe can supply the final total. */
 export interface WalletDisplay {
@@ -88,17 +88,23 @@ export function PaywallWallet({ prepare, disabled = false, onBusyChange, onWalle
   }, [prepare, onBusyChange, onWalletChange]);
 
   return (
-    <div className={total || placeholderHeight ? "relative w-full" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"} aria-hidden={!total} inert={!total || disabled}>
+    <div
+      className={total || placeholderHeight ? "relative w-full min-w-0" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"}
+      style={{ minHeight: total ? WALLET_BUTTON_HEIGHT : placeholderHeight }}
+      aria-hidden={!total}
+      inert={!total || disabled}
+    >
       {placeholderHeight > 0 && (
-        <div className="flex items-center justify-center text-gray-400" style={{ height: placeholderHeight }}>
+        <div className="absolute inset-0 flex items-center justify-center text-gray-400">
           <LoaderCircle className="h-5 w-5 motion-safe:animate-spin" />
         </div>
       )}
+      {/* Keep the mount at its final width from the first measurement. Allow two wallet rows to grow. */}
       <div
         ref={container}
-        className={total
+        className={`w-full min-w-0 [&>div]:w-full [&_iframe]:min-h-12 [&_iframe]:min-w-full [&_iframe]:max-w-full ${total
           ? "opacity-100 motion-safe:transition-opacity motion-safe:duration-150 motion-safe:ease-out"
-          : "pointer-events-none absolute inset-x-0 top-0 opacity-0"}
+          : "pointer-events-none opacity-0"}`}
       />
       {error && total && <p className="mt-1 text-sm text-red-700 dark:text-red-300" role="alert">{error}</p>}
     </div>

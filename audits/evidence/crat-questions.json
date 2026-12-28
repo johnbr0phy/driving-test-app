@@ -2332,11 +2332,25 @@
       "author": "evidence-collector-crat",
       "citations": [
         {
-          "quote": "The ECG shows an early, wide QRS complex (≥0.12 s) without a preceding P-wave, with a T-wave in the opposite direction and usually a full compensatory pause.",
-          "claim": "A PVC is early and wide, has no preceding P wave and has an opposite T wave.",
-          "url": "https://ecgwaves.com/topic/premature-ventricular-contractions-complex-beats-ecg/",
-          "edition": "The Cardiovascular (ECG Waves), Premature ventricular contractions, updated December 27, 2026",
-          "locator": "Overview"
+          "claim": "A PVC is early and at least 0.12 s wide, with a discordant T wave.",
+          "url": "https://litfl.com/premature-ventricular-complex-pvc-ecg-library/",
+          "edition": "LITFL ECG Library, Premature Ventricular Complex (PVC)",
+          "locator": "ECG features of PVCs",
+          "quote": "Broad QRS complex (≥ 120 ms) with abnormal morphology Premature — i.e. occurs earlier than would be expected for the next sinus impulse Discordant ST segment and T wave changes."
+        },
+        {
+          "claim": "PVCs start in the ventricles and come early.",
+          "url": "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/",
+          "edition": "University of Arkansas, EKG Essentials: A Student Handbook, 2024, chapter 7",
+          "locator": "Premature Ventricular Contractions",
+          "quote": "Originating from the ventricles, below the AV node, PVCs are early heartbeats"
+        },
+        {
+          "claim": "A PVC need not have a P wave before it, because it does not start in the atria.",
+          "url": "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/",
+          "edition": "University of Arkansas, EKG Essentials: A Student Handbook, 2024, chapter 7",
+          "locator": "Characteristics of PVCs",
+          "quote": "PVCs may not have a preceding P wave, as the impulse does not originate from the atria."
         },
         {
           "quote": "Narrow QRS complex, either (1) without a preceding P wave or (2) with a retrograde P wave which may appear before, during, or after the QRS complex.",
@@ -2362,9 +2376,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "31a47db9c8e7ec99a948f9fc503f5ad0965e626521c6746bc060d72691ca08eb",
-        "reviewer": "independent-reader-crat-4",
-        "reason": "Beat 5 comes about 0.35 s after beat 4 against a 0.71 s cycle, is about 0.12 s wide, has no P before it and an upright T opposite its negative QRS, then a pause; ECGWaves lists exactly these PVC features. A PAC and an aberrant PAC need a preceding P (LITFL) and none is seen; a PJC is typically narrow (LITFL).",
+        "revision": "42e930d162e2667e4f4db197c9dec374e2ebc061482479f8dd1cf40ec1136f82",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: sinus beats every 0.71 s with a P before each; the fifth beat comes only 0.33 s after the fourth, its QRS is about 0.13 s wide and mainly negative, its T is upright, and the next sinus beat falls two full cycles after the last one. Only the slow start of the previous T wave precedes it, with no P. LITFL lists early, 120 ms or wider and discordant T for a PVC, and the Arkansas handbook (chapter 7) gives ventricular origin, early timing and no originating atrial impulse, so each part of the explanation is supported. A PAC fails because it needs an abnormal P and usually a QRS under 120 ms; an aberrant PAC would be wide but LITFL separates it from a PVC by a preceding P, which is absent; a PJC fails because its typical QRS is narrow and like the sinus beats, while this one is wide and opposite in direction. LITFL notes a PJC can occasionally conduct aberrantly, but nothing on the strip points to that, and the discordant T and full compensatory pause fit a PVC.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2374,7 +2388,8 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://ecgwaves.com/topic/premature-ventricular-contractions-complex-beats-ecg/": "9c74c70f09435fc42a876922267dd8d2661667b9c31712f98ebdd94aaca08207",
+        "https://litfl.com/premature-ventricular-complex-pvc-ecg-library/": "ef68748c41911960c3c03618dc573a40959aca936c3e27680a44ae2898cc8521",
+        "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/": "5b697f0babc4a4fbf9d5acae958990d3f9911633f047d20162d4bba84c8242ca",
         "https://litfl.com/premature-junctional-complex-pjc/": "fa52062134be71a5e2d02552f9546682bc66bd989bd8b0bdfcd2de405b445966",
         "https://litfl.com/premature-atrial-complex-pac/": "9f9c3c4ea8cbfca2b04c24431196db8bf7b4ff18d7a9f3d2561ac28114bf9332"
       }

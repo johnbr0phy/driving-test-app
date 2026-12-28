@@ -22,3 +22,14 @@ test('every drill and Basics screen scrolls through FocusScroll', () => {
     assert.doesNotMatch(src, /className="v2-scroll"/, `${f} has no bare scroll area without the footer`);
   }
 });
+
+// John, Dec 28 2026: Check, Next and the Basics buttons sit in the content.
+// A bar after FocusScroll puts the footer between the question and its button.
+test('no question screen has a button bar pinned under the footer', () => {
+  for (const f of ['DrillRunner', 'BasicsRunner']) {
+    const src = read(`components/v2/${f}.tsx`);
+    assert.doesNotMatch(src, /v2-safe-bottom shrink-0 border-t/, `${f} has no pinned bottom bar`);
+  }
+  const drill = read('components/v2/DrillRunner.tsx');
+  assert.ok(drill.indexOf('{t.check}</button>') > 0 && drill.indexOf('{t.check}</button>') < drill.indexOf('</CardContent>'), 'Check is inside the question card');
+});

@@ -293,6 +293,10 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
                   translationLang={study.language ?? undefined}
                   translationHeading={study.language ? STUDY_LANGUAGE_LABELS[study.language].heading : undefined}
                 />
+                {/* Guided drills also wait for Check on single-choice questions. */}
+                {!revealed && (study.guided || question.format !== "single") && (
+                  <button type="button" onClick={() => check()} disabled={!isComplete(question, answer)} className="v2-tap mt-4 md:mt-6 w-full rounded-xl bg-brand text-base font-bold text-white disabled:opacity-40">{t.check}</button>
+                )}
               </CardContent>
             </Card>
             </>
@@ -324,15 +328,6 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
           )}
         </div>
       </FocusScroll>
-
-      {/* Guided drills also wait for Check on single-choice questions. */}
-      {!done && question && !revealed && (study.guided || question.format !== "single") && !guestPrompt.showing && !sharePrompt.showing && (
-        <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
-          <div className="mx-auto flex max-w-2xl gap-2">
-            <button type="button" onClick={() => check()} disabled={!isComplete(question, answer)} className="v2-tap w-full rounded-xl bg-brand text-base font-bold text-white disabled:opacity-40">{t.check}</button>
-          </div>
-        </div>
-      )}
 
       <V2Paywall exam={exam} {...paywall.modalProps} />
 

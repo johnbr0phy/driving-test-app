@@ -185,6 +185,23 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    calcswleConsent: "Consent, Confidentiality & Privilege",
+    calcswleReporting: "Reporting & Exceptions",
+    calcswlePractice: "Legal Standards of Practice",
+    calcswleIntegrity: "Competence & Integrity",
+    calcswleClients: "Client Relationships",
+    calcswlePolicies: "Professional Responsibilities",
+    nbrcrtData: "Patient data",
+    nbrcrtDevices: "Respiratory equipment",
+    nbrcrtSafety: "Safety and quality control",
+    nbrcrtAirways: "Airways and secretion clearance",
+    nbrcrtSupport: "Oxygen and ventilatory support",
+    nbrcrtPlans: "Care plans and education",
+    nbrcrtChronic: "Chronic lung disorders",
+    nbrcrtPerioperative: "Trauma and surgical care",
+    nbrcrtCardiac: "Cardiac and neuromuscular care",
+    nbrcrtAcute: "Acute medical disorders",
+    nbrcrtChildren: "Pediatric and neonatal care",
     fazFeatures: "Features & Components",
     fazLogAnalysis: "Log Analysis",
     fazSocAutomation: "SOC Operation & Automation",

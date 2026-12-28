@@ -47,6 +47,30 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calcswle: {
+    answer:
+      "The California LCSW Law and Ethics Examination has 75 multiple-choice questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",
+    rows: [
+      { label: "Questions", value: "50 scored and 25 unscored pretest questions" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Law", value: "44% of the scored questions" },
+      { label: "Ethics", value: "56% of the scored questions" },
+    ],
+    basedOn: "the California BBS candidate handbook and the LCSW Law and Ethics outline, checked December 2026",
+    source: { name: "California LCSW Law and Ethics Examination Outline", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580501.pdf" },
+  },
+  nbrcrt: {
+    answer:
+      "The NBRC Respiratory Therapy Examination starts January 4, 2027. Candidates take one four-hour exam with 185 multiple-choice questions. The lower cut score earns the CRT credential and the higher one earns the RRT credential.",
+    rows: [
+      { label: "Questions", value: "160 scored and 25 unscored pretest items" },
+      { label: "Time", value: "4 hours" },
+      { label: "Scored content", value: "100 breadth of knowledge and 60 clinical judgment questions" },
+      { label: "Practice", value: "Four tests of 50 questions with raw scores" },
+    ],
+    basedOn: "the NBRC Respiratory Therapy Examination page and the January 2027 Detailed Content Outline, checked December 2026",
+    source: { name: "NBRC Respiratory Therapy Examination", url: "https://www.nbrc.org/rt/" },
+  },
   fortianalyzer: {
     answer:
       "The Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam covers Security Fabric integration, log and incident analysis, automation and reporting. You have 65 minutes for 30 to 35 questions. Fortinet reports a pass or fail result and lists no passing percentage.",

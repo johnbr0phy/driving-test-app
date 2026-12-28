@@ -237,8 +237,13 @@ verified. Run `verify` without a selection for the final decision.
   a timeout, a dropped connection, HTTP 403, 408, 425, 429 or 5xx, or the size or
   time limit, or a short bot-check page ("request is being verified") served in
   place of the document. These rows are not checked, so each one prints a warning. Checks
-  uses this flag on main only. Pull requests still need every source to load.
-  HTTP 404 and 410, an absent quotation, a stale review, changed hashes and
+  uses this flag on main only.
+- Without the flag, as on a pull request, a source that could not be fetched fails
+  every new or edited question. It only warns for a question whose text, evidence
+  record and source list are the same as in the base, and whose saved review still
+  passes every check against the document hashes it recorded (`settled()`). A site
+  that blocks GitHub no longer fails a change that did not touch its questions.
+- In both cases HTTP 404 and 410, an absent quotation, a stale review, changed hashes and
   missing evidence always fail.
 - The program checks passage presence, revisions and declared calculations.
   The independent reader is responsible for completeness, source authority,

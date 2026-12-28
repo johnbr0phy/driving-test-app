@@ -265,6 +265,66 @@ export const SIGN_DESCRIPTIONS: Record<string, string> = {
         v.write(self.log, book)
         self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
 
+    def test_unreachable_source_only_warns_for_a_question_the_change_left_alone(self):
+        self.src.write_text(URL + "\n" + current_manifest())
+        self.complete()
+        self.commit()
+        # Edit question one and review it again. Question two is as it was in the base.
+        self.rows["one"]["question"] = "How old must an applicant be?"
+        v.write(self.bank, list(self.rows.values()))
+        one = {"one": self.rows["one"]}
+        self.packet.unlink()
+        self.reviews(one)
+        v.record(self.root, BANK, one, self.packet)
+        self.assertTrue(gate(self.root, "HEAD"))
+        good = v.read(self.log)
+
+        # The site refuses the runner: the edited question still needs its source.
+        self.download.side_effect = ValueError("source returned HTTP 403")
+        out = io.StringIO()
+        with redirect_stdout(out):
+            self.assertFalse(gate(self.root, "HEAD"))
+        self.assertRegex(out.getvalue(), r"\n  one: unreachable")
+        self.assertRegex(out.getvalue(), r"::warning title=Source not checked::\S+ two: unreachable")
+        self.git("add", ".")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "edit")
+
+        # Both questions now match the base. A new one without evidence still fails.
+        v.write(self.bank, [*self.rows.values(), dict(self.rows["two"], questionId="three")])
+        self.assertFalse(gate(self.root, "HEAD"))
+        v.write(self.bank, list(self.rows.values()))
+        self.bank.write_text(self.bank.read_text() + "\n")
+        self.assertTrue(gate(self.root, "HEAD"))
+
+        # Changed evidence, an edited source list or an absent page always fails.
+        changed = v.read(self.log)
+        changed["items"]["two"]["review"]["reason"] = "A different reason."
+        v.write(self.log, changed)
+        self.assertFalse(gate(self.root, "HEAD"))
+        v.write(self.log, good)
+        text = self.src.read_text()
+        self.src.write_text(text + "\nAnother note.\n")
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.src.write_text(text)
+        self.download.side_effect = ValueError("source returned HTTP 404")
+        self.assertFalse(gate(self.root, "HEAD"))
+
+    def test_unreachable_source_never_excuses_an_unfinished_review_in_the_base(self):
+        self.src.write_text(URL + "\n" + current_manifest())
+        self.complete()
+        good = v.read(self.log)
+        self.download.side_effect = ValueError("source returned HTTP 403")
+        for field in ("review", "documents"):
+            with self.subTest(field=field):
+                book = v.read(self.log)
+                del book["items"]["two"][field]
+                v.write(self.log, book)
+                self.commit()
+                self.bank.write_text(self.bank.read_text() + "\n")
+                self.assertEqual(v.settled(self.root, BANK, self.rows), {"one"})
+                self.assertFalse(gate(self.root, "HEAD"))
+                v.write(self.log, good)
+
     def test_shared_handbook_is_live_once_per_run_and_each_bank_is_checked(self):
         self.src.write_text(URL + "\n" + current_manifest())
         self.complete()

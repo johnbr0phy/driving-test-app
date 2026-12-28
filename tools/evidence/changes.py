@@ -7,7 +7,7 @@ import subprocess
 import banks
 import build_review
 from passages import Sources
-from verify import LEDGERS, check, digest, ledger, load, require, summary
+from verify import LEDGERS, check, digest, ledger, load, require, settled, summary
 
 
 UNIVERSAL = "data/universal/"
@@ -161,5 +161,14 @@ def gate(root, base, allow_unreachable=False):
         if needed:
             results = check(root, path, {i: rows[i] for i in sorted(needed)}, full=False, live=live,
                             unreachable=True, new_bank=new_exam_bank(path, prior))
-            passed &= summary(path, results, allow_unreachable)
+            # A site that refuses this runner says nothing about a question this change left alone.
+            failed = [i for i, result in results.items() if result.startswith("unreachable")]
+            if failed and rel in prior and not allow_unreachable:
+                old = json.loads(git("cat-file", "blob", f"{base}:{rel}"))["items"]
+                same = {i: rows[i] for i in failed if i in before and i in old
+                        and digest(before[i]) == digest(rows[i]) and old[i] == entries.get(i)}
+                excused = settled(root, path, same)
+            else:
+                excused = set()
+            passed &= summary(path, results, allow_unreachable, excused)
     return passed

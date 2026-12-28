@@ -2066,12 +2066,20 @@
           "quote": "for all losses up to a specified limit for any single accident, whether the losses are property-related or bodily injury-related"
         }
       ],
-      "calculations": [],
+      "calculations": [
+        {
+          "expression": "40000+30000",
+          "format": "grouped-en",
+          "result": "70,000",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
       "review": {
-        "revision": "bc3615b5a580a6701d1191f98c40a01f0f288d5f93cf335b01da205dddaccc08",
-        "reviewer": "reader-adj-dec27-3",
-        "reason": "Saylor 14.3 describes split limits as two bodily injury limits (each person, then everyone hurt in the accident) plus a separate property damage limit, and prints them as '150/300/50', the same pattern as 50/100/25. A combined single limit is one figure for all liability, so B fails; stacking multiplies limits across vehicles or policies and an aggregate caps a period, neither of which is written as three slashed numbers.",
-        "math": "none",
+        "revision": "6aad8adc7274fac92f0b855fc388556d613254e035b9b7b4b477aad14963c8fb",
+        "reviewer": "reader-adj-dec28-6",
+        "reason": "The Saylor section says split limits put two limits on bodily injury (per person, then all persons injured) and one separate limit on property damage, and its worked example shows the third figure of 150/300/50 as property damage per accident. I also read PP 00 01 01 05 Part A Limit of Liability: the property damage limit is the maximum for all property damage from any one auto accident, regardless of vehicles involved. The stem fixes one crash, no injuries and two cars worth $40,000 + $30,000 = $70,000, so $50,000 is paid. $70,000 ignores the cap, $40,000 treats the limit as paying for one car, and $0 wrongly denies liability cover for others' property. The same rule holds under the Kentucky endorsement PP 01 53 09 18, which does not change the limit clause.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
@@ -3982,6 +3990,41 @@
       "verified_on": "2026-12-28",
       "documents": {
         "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s20-01-workers-compensation-laws-and-.html": "cb73d03aca1b92c7a6b2d8f41e31cdafab651fd6e93f7e9a4f203e3900f08692"
+      }
+    },
+    "ADJKY-WCPR-734": {
+      "author": "builder-adj-dec28",
+      "citations": [
+        {
+          "claim": "Trees are insured outdoors against the listed causes of loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Coverage Extension e, Outdoor Property",
+          "quote": "You may extend the insurance provided by this Coverage Form to apply to your outdoor fences"
+        },
+        {
+          "claim": "The extension pays up to $1,000 but no more than $250 for one tree.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Coverage Extension e, Outdoor Property",
+          "quote": "under this Extension is $1,000, but not more than $250 for any one tree, shrub or plant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33f85def523850f5c1548ec2d98041f2bbe55796518d4109bf59c87fee462d6e",
+        "reviewer": "reader-adj-dec28-6",
+        "reason": "Fetched CP 00 10 10 00. Property Not Covered 2.p(2) excludes outdoor trees 'except as provided in the Coverage Extensions', so the tree is not paid under the building limit at its $2,000 value. Extension 5.e lists trees, names Fire first among its five causes, and pays at most $1,000 per occurrence 'but not more than $250 for any one tree, shrub or plant'. One tree is lost, so $250 is the ceiling: $1,000 is the whole occurrence limit, and $500 is a homeowners figure that does not appear in this extension. The extensions need 80% coinsurance or a reporting symbol, but the stem asks for the most the form pays, so that does not change the key. Kentucky's CP 01 66 09 00 does not amend the extension.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
       }
     }
   }

@@ -1,8 +1,8 @@
 {
-  "author": "builder-adjuster-ky and shared-rewriter-adjuster-2026-12-24 and rewriter-adj-dec28",
-  "novice": "novice-adjuster-ky and shared-novice-adjuster-2026-12-24 and novice-adj-dec28",
-  "choices": "choices-adjuster-ky and shared-choices-adjuster-2026-12-24 and choices-adj-dec28",
-  "reviewer": "reader-adjuster-ky and shared-subject-adjuster-2026-12-24 and reader-adj-dec28-5",
+  "author": "builder-adjuster-ky and shared-rewriter-adjuster-2026-12-24 and rewriter-adj-dec28 and builder-adj-dec28",
+  "novice": "novice-adjuster-ky and shared-novice-adjuster-2026-12-24 and novice-adj-dec28 and novice-adj-dec28-2",
+  "choices": "choices-adjuster-ky and shared-choices-adjuster-2026-12-24 and choices-adj-dec28 and choices-adj-dec28-2",
+  "reviewer": "reader-adjuster-ky and shared-subject-adjuster-2026-12-24 and reader-adj-dec28-5 and reader-adj-dec28-6",
   "items": {
     "ADJKY-LAW-001": {
       "mistakes": {
@@ -708,15 +708,15 @@
     },
     "ADJKY-WAUT-273": {
       "mistakes": {
-        "1": "The learner sees one set of numbers and thinks it is one limit for the whole accident.",
-        "2": "The learner thinks that numbers written in a row are added together, as with stacked policies.",
-        "3": "The learner thinks the middle number caps all claims in the policy period, not one accident."
+        "1": "Believes liability coverage pays the full value of everything damaged, or that the $50,000 limit applies to each car separately, so adds $40,000 and $30,000 without applying a per-accident cap.",
+        "2": "Believes the property damage limit pays for only one damaged vehicle per accident, so takes the more valuable car alone.",
+        "3": "Believes liability limits respond only when someone is injured, so that damage to parked cars with no injuries is not covered."
       },
-      "defence": "",
-      "revision": "d2331b62f091d37426b4690934422fda858848949f37863cdda5cca22a6bfe46",
+      "defence": "The 50 in the stem does not settle the answer by itself: a reader must know that the third split limit is property damage, that it is stated in thousands, and that it caps all property damage in one accident instead of applying to each car. Someone without that knowledge can reach $70,000 by adding the two values, both of which are given, or $0 because nobody is hurt.",
+      "revision": "980a57de8467b5cbe8e0360789f518faf711a7207e86e483bd7e47ab7feef68e",
       "novice": "knowledge",
-      "rule": "Must know the term split limits; stacked limits also seems to fit three numbers.",
-      "pick": 1,
+      "rule": "Needs the split-limit rule: the third number (50) is the property damage limit in thousands, and it caps the whole accident, not each car. Without it, $70,000 is a strong pull: it is the full loss, it fits under the 100 or 300, and each car alone is under 50. Partial clue only: $50,000 is the one option that echoes a limit, and 'Nobody is hurt' hints that some limits do not apply, but neither tells a beginner whether 50 applies per car or per accident.",
+      "pick": 2,
       "why": "G"
     },
     "ADJKY-WAUT-274": {
@@ -1004,6 +1004,19 @@
       "rule": "Must know the special form excludes dishonest acts of employees, which belong under crime coverage, though theft by outsiders is covered.",
       "pick": 2,
       "why": "G"
+    },
+    "ADJKY-WCPR-734": {
+      "mistakes": {
+        "0": "Applies the outdoor property extension's $1,000 per occurrence limit to a single tree and overlooks the lower limit for each tree.",
+        "1": "Carries over the $500 per tree figure from the homeowners form to the commercial property form.",
+        "3": "Believes an ornamental tree is insured as part of the building, so its full value is paid within the building limit."
+      },
+      "defence": "Nothing in the stem points to $250. The only figure given is the tree's $2,000 value, which is a wrong option, and the other amounts are real limits from this form or the homeowners form. The reader must know that outdoor trees are covered only through the outdoor property extension and that it has a separate limit for each tree.",
+      "novice": "knowledge",
+      "rule": "Requires knowing the form's fixed dollar sublimit for any one tree under the outdoor property extension, as distinct from the larger total limit for all outdoor property. 'The most ... pays' hints at a cap, so a beginner can drop $2,000 (full value), but nothing in the stem separates $250, $500 and $1,000.",
+      "pick": 0,
+      "why": "G",
+      "revision": "8aa52deb02cb7045c4b36951b6bf413309feb8115d2b076b133ce1255af961bc"
     },
     "ADJKY-WHOM-253": {
       "mistakes": {

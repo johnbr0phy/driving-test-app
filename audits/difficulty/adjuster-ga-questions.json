@@ -1,8 +1,8 @@
 {
-  "author": "builder-adjuster-ga and shared-rewriter-adjuster-2026-12-24 and rewriter-adj-dec28",
-  "novice": "novice-adjuster-ga and shared-novice-adjuster-2026-12-24 and novice-adj-dec28",
-  "choices": "choices-adjuster-ga and shared-choices-adjuster-2026-12-24 and choices-adj-dec28",
-  "reviewer": "reader-adjuster-ga and shared-subject-adjuster-2026-12-24 and reader-adj-dec28-5",
+  "author": "builder-adjuster-ga and shared-rewriter-adjuster-2026-12-24 and rewriter-adj-dec28 and builder-adj-dec28",
+  "novice": "novice-adjuster-ga and shared-novice-adjuster-2026-12-24 and novice-adj-dec28 and novice-adj-dec28-2",
+  "choices": "choices-adjuster-ga and shared-choices-adjuster-2026-12-24 and choices-adj-dec28 and choices-adj-dec28-2",
+  "reviewer": "reader-adjuster-ga and shared-subject-adjuster-2026-12-24 and reader-adj-dec28-5 and reader-adj-dec28-6",
   "items": {
     "ADJGA-LAW-001": {
       "mistakes": {
@@ -869,9 +869,9 @@
         "2": "The learner thinks the policy covers only cars listed in the Declarations."
       },
       "defence": "The options-only reader marked its pick a guess: primary, shared and excess are all real ways that policies combine, so the non-owned vehicle clause must be known.",
-      "revision": "9c7e137d12ef0a539cb890dcfb553decadcfd3a1dab39787dedb9786448a1469",
+      "revision": "fff37b35b9355c47b6bbf38d7c2498f206d58408522b55caabab3b93dd222ac8",
       "novice": "knowledge",
-      "rule": "Must know that PAP liability on a non-owned auto, including a temporary substitute, is excess over the owner's insurance.",
+      "rule": "Needs the other-insurance rule: liability cover on a vehicle the insured does not own, including a temporary substitute, pays only after the owner's policy. A beginner can plausibly pick Primary (the borrowed car stands in for the covered auto), Excluded (not a listed car) or Shared equally (two policies apply). Nothing in the stem points to Excess.",
       "pick": 3,
       "why": "G"
     },

@@ -22,7 +22,20 @@ All questions are original. The California Board of Behavioral Sciences (BBS) an
 
 The six outline weights are 16%, 16%, 12%, 16%, 24% and 16% in order. A 50-item practice form therefore uses 8, 8, 6, 8, 12 and 8 items. Pearson includes a further 25 unscored questions in the real 90-minute sitting. Any practice target is local to the site.
 
-The December 2026 review excludes annual exam attempt rules, the future score age limit, changing continuing education and fee schedules, special institutional notice exceptions, videoconference supervision deadlines and prospective AI and gender-related laws. Recheck the January 2027 legislation and regulation changes before extending those topics.
+The December 2026 review excludes annual exam attempt rules, the future score age limit, changing continuing education and fee schedules, special institutional notice exceptions, videoconference supervision deadlines and prospective AI and gender-related laws. The recheck of December 28, 2026 is below.
+
+## Law in force from January 1, 2027
+
+All 200 questions were read against the code text as amended for January 1, 2027, taken from the Legislature's bulk files (`https://downloads.leginfo.legislature.ca.gov`). None of the keys, stems or explanations changes. No new outline and no date for testing the 2027 law was found: the outline is still the January 2024 one, and the October 2026 handbook does not mention 2027. Until the vendor says otherwise, do not state that the exam tests these rules. They are recorded here for a later build:
+
+- AB 1598 (Ch. 528): associates (BPC 4996.18(g)) and social work interns (4996.15(b)) also give the client the name of their employer or volunteer entity before services. The faith-based exemption has four conditions (4996.13(b)). The yearly exam attempt for renewal ends. The seven-year score age exempts applications received on or before January 1, 2030.
+- SB 993 (Ch. 668), BPC 4996.75: a safety exception to the client notice in acute psychiatric and correctional settings. The general rule stands.
+- SB 1445 (Ch. 237), BPC 4996.23.1(d): the 60-day check on video supervision runs from the start of video supervision.
+- AB 1979 (Ch. 854), BPC 22758.5: health facilities, clinics and physician or group offices may not use AI to perform licensed clinical functions independently. The duty is not on every LCSW.
+- SB 1276 (Ch. 192), PEN 11165.1: AI-generated sexual depictions of minors count as sexual exploitation.
+- AB 1930 (Ch. 468), CIV 1798.309: notice to the Attorney General before producing certain records.
+- Left out as unsettled: SB 934 (BPC 865), and 16 CCR 1887.1(b)(4), which still lists exam proof that AB 1598 removed from statute. SB 903 and AB 2575 were vetoed.
+- NASW still publishes the 2021 Code. No adopted text or effective date was found for the vote announced for November 2026.
 
 ## LCSW practice, supervision and business rules
 

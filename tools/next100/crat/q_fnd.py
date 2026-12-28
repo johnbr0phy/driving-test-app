@@ -30,7 +30,7 @@ Q = [
  "Missing transmissions are followed up so the patient can fix the device; a study cannot be called normal without data."),
 ("A patient's rhythm changes from sinus rhythm with first-degree block to Mobitz II. How is the change handled?",
  "Report the change promptly", ["Report it only if rate falls", "Chart it at shift end", "Wait for symptoms first"],
- "A worsening conduction defect is a change in condition and is reported promptly with saved strips."),
+ "A worsening conduction defect is a change in condition. It is reported promptly, and the strips are saved."),
 ("Which abbreviation habit protects accuracy in a monitoring report?",
  "Approved abbreviations only", ["Use symbols only", "Leave out units", "Invent short forms"],
  "Approved abbreviations and units prevent misreading; invented short forms cause errors."),

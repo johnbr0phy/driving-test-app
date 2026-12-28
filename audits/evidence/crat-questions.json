@@ -1863,39 +1863,39 @@
       "author": "evidence-collector-crat",
       "citations": [
         {
-          "quote": "All normal P waves are followed by QRS complexes, but the PR interval is longer than normal (> 0.20 second",
-          "claim": "First-degree block means every P conducts and the PR is over 0.20 second.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "First-degree AV block"
+          "claim": "First-degree block is a PR that is always over 0.20 second.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "First-degree heart block",
+          "quote": "In first-degree heart block, the PR interval is consistently greater than 0.20 seconds"
         },
         {
-          "quote": "When the PR interval is very long (> 0.3 second), exercise intolerance due to dyspnea or fatigue may occur due to loss of AV synchrony.",
-          "claim": "A PR above 0.3 second is still classed as first-degree block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "First-degree AV block"
+          "claim": "A PR above 200 ms is first-degree block, whatever its length.",
+          "url": "https://litfl.com/pr-interval-ecg-library/",
+          "edition": "LITFL ECG Library, PR Interval",
+          "locator": "PR interval",
+          "quote": "If the PR interval is > 200 ms, first degree heart block is said to be present."
         },
         {
-          "quote": "In classic Mobitz type I second-degree AV block, the PR interval progressively lengthens with each beat until the atrial impulse is not conducted and the QRS complex is dropped (Wenckebach phenomenon)",
-          "claim": "Type I needs PR lengthening and a dropped QRS.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
+          "claim": "A PR of 340 ms is still called first-degree block.",
+          "url": "https://litfl.com/pr-interval-ecg-library/",
+          "edition": "LITFL ECG Library, PR Interval",
+          "locator": "First degree AV block",
+          "quote": "Sinus rhythm with marked 1st degree heart block (PR interval 340ms)"
         },
         {
-          "quote": "In Mobitz type II second-degree AV block, the PR interval remains constant. Beats are intermittently nonconducted and QRS complexes dropped",
-          "claim": "Type II needs dropped QRS complexes.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "38bc05ccc51cb8d39aecdec1df614b6d94bcf46341e1b920af4031512d7f81cc",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P onset to QRS onset measures about 0.32 s on every beat, each P has a QRS, and the rate is about 71. Merck defines first-degree block as all P waves conducted with PR over 0.20 s, and still discusses PR over 0.3 s under first degree, which supports the however long wording. Mobitz I needs PR lengthening with a dropped QRS and Mobitz II needs dropped QRS complexes; neither occurs. Third degree fails because P and QRS keep a fixed relation.",
+        "revision": "9f9de0999c796a9eae71aca10eb38a95b752a72addeac78f2ee9d29104fe723e",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P onset to QRS onset is about 8 small boxes (0.32 s) on every beat, R-R 0.84 s (71 per minute), narrow QRS after every P. OpenStax defines first-degree block as a PR consistently above 0.20 s, and LITFL labels a 340 ms PR as marked first-degree block, so the length does not change the name. Third-degree fails because P and QRS keep a fixed 1:1 relation; type I fails because the PR does not lengthen and no QRS drops; type II fails because no P is blocked.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1905,19 +1905,13 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380"
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c",
+        "https://litfl.com/pr-interval-ecg-library/": "64c7994d5fa3374da0e2702aa041d14ccb14e06d49febe131e29187d3c989b4a"
       }
     },
     "CRAT-JAV-008": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "In classic Mobitz type I second-degree AV block, the PR interval progressively lengthens with each beat until the atrial impulse is not conducted and the QRS complex is dropped (Wenckebach phenomenon)",
-          "claim": "Progressive PR lengthening ending in a dropped QRS is Mobitz type I, or Wenckebach.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
         {
           "quote": "Mobitz I is usually due to reversible conduction block at the level of the AV node",
           "claim": "Mobitz I is usually a block at the AV node.",
@@ -1926,25 +1920,25 @@
           "locator": "Mechanism"
         },
         {
-          "quote": "In Mobitz type II second-degree AV block, the PR interval remains constant. Beats are intermittently nonconducted and QRS complexes dropped",
-          "claim": "In type II the PR stays constant.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
         },
         {
-          "quote": "There is no relationship between P waves and QRS complexes (AV dissociation) in third-degree AV block. The P wave rate is greater than the QRS rate.",
-          "claim": "In complete block P waves and QRS complexes have no relationship.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
+          "claim": "In third-degree block P waves and QRS complexes are unrelated and the ventricles use an escape rhythm.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Third-degree heart block",
+          "quote": "With third-degree heart block, the P waves are not related to the QRS complexes, showing that the atria are electrically disconnected from the ventricles. The QRS complexes represent an escape rhythm arising from the ventricle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8a8c1a49356f438291d2c1131adb9e10b5a1511790d75ad9cb92e5dd5c699e9a",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P waves march at about 0.74 s. PR measures about 0.18, 0.28 and 0.34 s, the fourth P has no QRS, and the next group restarts at 0.18 s. That is the Merck description of classic Mobitz I, and LITFL places the block usually at the AV node. Mobitz II needs a constant PR, first degree has no dropped beats, and complete block has no P to QRS relation, whereas here the sequence repeats exactly.",
+        "revision": "4be04f7725e193a418ddce56836529963af23b32110baa353c734240b73d74d9",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P-P steady at 0.74 s, PR 0.18, 0.28, 0.34 s, then a P at the end of the T wave with no QRS, and the group repeats. That is the OpenStax description of Mobitz I, and LITFL places it usually at the AV node. Type II fails because it needs a constant PR; first-degree fails because a QRS is dropped and the PR varies; complete block fails because the PR progression repeats identically in each group, so P and QRS are related.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1954,20 +1948,13 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
-        "https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/": "d9a379ac62f4afabe40a094ab7776ffa9e3fe4f45a71932d8b13455394ecb040"
+        "https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/": "d9a379ac62f4afabe40a094ab7776ffa9e3fe4f45a71932d8b13455394ecb040",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-010": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "In Mobitz type II second-degree AV block, the PR interval remains constant. Beats are intermittently nonconducted and QRS complexes dropped",
-          "claim": "Dropped beats with a constant PR are Mobitz type II.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
         {
           "quote": "Mobitz II is usually due to failure of conduction at the level of the His-Purkinje system (i.e. below the AV node)",
           "claim": "Type II is usually a block below the AV node.",
@@ -1983,18 +1970,25 @@
           "locator": "Aberrancy and blocked PACs"
         },
         {
-          "quote": "In classic Mobitz type I second-degree AV block, the PR interval progressively lengthens with each beat until the atrial impulse is not conducted and the QRS complex is dropped (Wenckebach phenomenon)",
-          "claim": "Type I would show progressive PR lengthening.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
+        },
+        {
+          "claim": "In type II the P waves stay on time and the conducted PR is constant.",
+          "url": "https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/",
+          "edition": "LITFL ECG Library, AV Block: 2nd degree, Mobitz II",
+          "locator": "Other features",
+          "quote": "The PR interval in the conducted beats remains constant The P waves ‘march through’ at a constant rate"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "839a8627a66a07368637eb2f67a4c5f3b0431fdb961ae27d6b5f722a9b433c7d",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P waves march at 0.72 s, the PR is 0.18 s on all conducted beats including two before and those after the pause, and the fourth P has no QRS. Merck defines Mobitz II by constant PR with intermittent dropped QRS, and LITFL places it usually below the AV node. Mobitz I fails because the PR neither lengthens before the drop nor shortens after it; the blocked P is exactly on time and of the same shape, so it is not a nonconducted PAC; first degree has no dropped beat and here the PR is normal.",
+        "revision": "4f9945d0e6c662dc9ec77a46f1ecfd6d652c4d4b3300f513ff51d5d460587604",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P waves every 0.72 s throughout; PR 0.18 s on all conducted beats before and after; the fourth P is on time with no QRS and the R-R around it is exactly double. LITFL Mobitz II gives constant conducted PR, P waves marching through and a level usually below the AV node. Type I fails because the PR does not grow or shorten after the pause; a nonconducted PAC fails because LITFL describes a very early abnormal P and this P is on time with the same shape; first-degree fails because the PR is under 0.20 s and a beat drops.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2004,9 +1998,9 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
         "https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/": "46407883592deecb78b71002c8f02c11259fe0085c0876f62d712a9c4ec61e0d",
-        "https://litfl.com/premature-atrial-complex-pac/": "9f9c3c4ea8cbfca2b04c24431196db8bf7b4ff18d7a9f3d2561ac28114bf9332"
+        "https://litfl.com/premature-atrial-complex-pac/": "9f9c3c4ea8cbfca2b04c24431196db8bf7b4ff18d7a9f3d2561ac28114bf9332",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-012": {
@@ -2020,13 +2014,6 @@
           "locator": "Definition"
         },
         {
-          "quote": "the physiologic distinction between Mobitz type I AV block and Mobitz type II AV block is difficult to make because 2 P waves are never conducted in a row.",
-          "claim": "With every second P wave blocked, two P waves are never conducted in a row, so type I and type II are hard to tell apart.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
-        {
           "quote": "It is not always possible to determine the type of conduction disturbance producing a fixed ratio block",
           "claim": "The mechanism of a fixed-ratio block often cannot be determined from the tracing.",
           "url": "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/",
@@ -2034,18 +2021,25 @@
           "locator": "Mobitz I or II?"
         },
         {
-          "quote": "There is no relationship between P waves and QRS complexes (AV dissociation) in third-degree AV block. The P wave rate is greater than the QRS rate.",
-          "claim": "Third-degree block has no relationship between P waves and QRS complexes.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
+        },
+        {
+          "claim": "In third-degree block P waves and QRS complexes are unrelated and the ventricles use an escape rhythm.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Third-degree heart block",
+          "quote": "With third-degree heart block, the P waves are not related to the QRS complexes, showing that the atria are electrically disconnected from the ventricles. The QRS complexes represent an escape rhythm arising from the ventricle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "983936370444b17d0348923d4af75613147b8dc2c08a395de107d466fd4ec573",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "On this recording P waves come about every 0.83 s and QRS complexes about every 1.66 s (36 per minute). Each conducted P has the same PR and every second P, just after the T wave, has no QRS. LITFL names fixed-ratio block by its P to QRS ratio, and Merck says type I and II are hard to separate because two P waves are never conducted in a row. LITFL mentions QRS width as a clue but calls it fallible and says longer observation is the only way to be certain, so neither Mobitz label is defensible from this strip. The constant PR excludes third degree.",
+        "revision": "b656eb3d3ba888d9eb8c9e49bc9897dffd329fade6b4e4c986d82119d5d46c14",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P waves about every 0.82 s, a QRS after every second P only, conducted PR about 0.16 s each time, R-R about 1.66 s (36 per minute). LITFL names this fixed ratio 2:1 and says it can come from Mobitz I or II and that the mechanism is not always determinable. QRS width here is borderline, about 0.11 s, so it gives no deciding clue. Type I and type II fail because no two consecutive conducted PR intervals exist to show lengthening or constancy; third-degree fails because each QRS keeps the same PR to its P.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2056,26 +2050,12 @@
       "verified_on": "2026-12-28",
       "documents": {
         "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": "b577afa927f68d1f369f57dca2690819e7005d9928679fa7b07255523cc2aabd",
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380"
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-015": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "There is no relationship between P waves and QRS complexes (AV dissociation) in third-degree AV block. The P wave rate is greater than the QRS rate.",
-          "claim": "Independent P waves and QRS complexes with a faster P rate are third-degree AV block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
-        },
-        {
-          "quote": "In Mobitz type II second-degree AV block, the PR interval remains constant. Beats are intermittently nonconducted and QRS complexes dropped",
-          "claim": "In type II the conducted PR is constant.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
         {
           "quote": "Second degree heart block with a fixed ratio of P waves: QRS complexes (e.g. 2:1, 3:1, 4:1).",
           "claim": "A 2:1 block has a fixed ratio of P waves to QRS complexes.",
@@ -2084,18 +2064,25 @@
           "locator": "Definition"
         },
         {
-          "quote": "Escape rhythms originating below the bifurcation produce wider QRS complexes, slower (20 to 40 beats/minute) and unreliable heart rates, and more severe symptoms (eg, presyncope, syncope, heart failure).",
-          "claim": "The slow wide QRS complexes are the ventricular escape rhythm that accompanies the block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
+          "claim": "In third-degree block P waves and QRS complexes are unrelated and the ventricles use an escape rhythm.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Third-degree heart block",
+          "quote": "With third-degree heart block, the P waves are not related to the QRS complexes, showing that the atria are electrically disconnected from the ventricles. The QRS complexes represent an escape rhythm arising from the ventricle."
+        },
+        {
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d64df4b92fbec8f436fae4c944a27c5cda412853ede84362d77a0e89c9882cd8",
-        "reviewer": "independent-reader-crat-5",
-        "reason": "P waves at 0.49, about 1.26 (inside the T), 2.03, about 2.80, 3.61, about 4.38, 5.15 and 5.89 s march at 77 a minute, while wide QRS complexes at 0.81, 2.54 and 4.27 s run at 35. The P before each QRS is 0.32, 0.50 and 0.66 s away, so there is no fixed PR. Merck defines third-degree block by this dissociation with P rate above QRS rate. Mobitz II needs a constant conducted PR; 2:1 block needs a fixed two to one relation, which 77 to 35 with drifting PR is not; idioventricular rhythm only ignores the independent regular P waves.",
+        "revision": "99068dee7e97a5f5901ff141bdda35dc81cee1af2da774f7c3b7ad6dec45e0c4",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P waves about every 0.78 s (77 per minute, one falling near the T wave), wide QRS of about 0.14 s every 1.73 s (35 per minute), and the PR before successive QRS complexes runs about 0.34, 0.50, 0.66 and 0.08 s. OpenStax describes third-degree block as P waves unrelated to the QRS with an escape rhythm. Type II and 2:1 fail because both need a constant conducted PR and a set P to QRS relation; idioventricular rhythm only fails because regular independent P waves are present, so the wide rhythm is the escape of a complete block.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2105,27 +2092,13 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
-        "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": "b577afa927f68d1f369f57dca2690819e7005d9928679fa7b07255523cc2aabd"
+        "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": "b577afa927f68d1f369f57dca2690819e7005d9928679fa7b07255523cc2aabd",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-016": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "Escape rhythms originating below the bifurcation produce wider QRS complexes, slower (20 to 40 beats/minute) and unreliable heart rates, and more severe symptoms (eg, presyncope, syncope, heart failure).",
-          "claim": "Wide escape complexes at 20 to 40 come from below the His bifurcation.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
-        },
-        {
-          "quote": "produce narrow QRS complexes, relatively rapid (35 to 50 beats/minute) and reliable heart rates",
-          "claim": "Escape rhythms from above the bifurcation are narrow and usually faster.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
-        },
         {
           "quote": "SA node (60-100 bpm) Atria (< 60 bpm) AV node (40-60 bpm) Ventricles (20-40 bpm)",
           "claim": "The usual intrinsic rates are 40 to 60 for the AV node and 20 to 40 for the ventricles.",
@@ -2143,9 +2116,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "01855031bfc24433e20738ecbaa87744270405477c57f0a797758e63d753b6d1",
-        "reviewer": "independent-reader-crat-5",
-        "reason": "P waves are 0.75 s apart (80 a minute, one notching the T wave after the first and third QRS) and unrelated to QRS complexes 1.875 s apart (32 a minute) that are about 0.18 to 0.20 s wide. Merck gives wide complexes at 20 to 40 for escape below the His bifurcation and LITFL gives ventricles 20 to 40 and AV node 40 to 60, supporting both halves of the explanation. A junctional focus would usually be narrow and faster; SA node or left atrial impulses are the ones being blocked, so neither can be the escape focus.",
+        "revision": "fc5e42ad69dfc3cee66bce6e9b6a799b61abbb8fd4eafe71db5acd3db5810b17",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: QRS about 0.18 s wide, regular every 1.88 s (32 per minute), with P waves marching at 0.75 s (80 per minute) independently. LITFL gives 20 to 40 for the ventricles and 40 to 60 for the AV node; Merck says a ventricular escape is wide and a junctional escape usually narrow. The junction fails on both rate and width; the SA node is driving the P waves at 80, not the QRS; a left atrial focus would sit above the block and could not drive the ventricles.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2155,7 +2128,6 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
         "https://litfl.com/ventricular-escape-rhythm-ecg-library/": "8d115bb556c073ea39eb25b650c41fc9bc95cd5a2e2f34d5be5286ab375bc801",
         "https://www.merckmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/overview-of-arrhythmias": "a2c4ef48fb6dded704a06812668fa20e0a14269b82f5216c4653ee757e603cbe"
       }
@@ -2178,11 +2150,11 @@
           "locator": "PR interval"
         },
         {
-          "quote": "All normal P waves are followed by QRS complexes, but the PR interval is longer than normal (> 0.20 second",
-          "claim": "First-degree block requires that every P wave is followed by a QRS.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "First-degree AV block"
+          "claim": "First-degree block is a PR that is always over 0.20 second.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "First-degree heart block",
+          "quote": "In first-degree heart block, the PR interval is consistently greater than 0.20 seconds"
         }
       ],
       "calculations": [
@@ -2200,9 +2172,9 @@
         }
       ],
       "review": {
-        "revision": "863f76ef2de0b39dded1b7115b724c46d413abba72e210b859cacfcd418b8c58",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P onset to QRS onset measures 7 small boxes on each beat; recomputed 7 x 0.04 = 0.28 s, with ECGpedia giving 0.04 s a small box at 25 mm/s. The other options would be 3.5, 5 and 8.75 boxes, none of which fits the strip. LITFL defines PR from P onset to QRS onset and calls over 200 ms first-degree block, and Merck adds that all P waves are followed by QRS complexes, which supports the condition in the explanation.",
+        "revision": "f8908825fbab81509ec4bf2c2ff15f9bc0e7c20562cca338ba0e97f7c1e4ca1f",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P onset to QRS onset is 7 small boxes on every beat, all beats 1:1. ECGpedia gives 0.04 s per small box at 25 mm/s, and I recomputed 7 x 0.04 = 0.28 s. The other options would need 3.5 boxes (0.14), 5 boxes (0.20) or 8.75 boxes (0.35), none of which matches the strip. Above 0.20 s with every P conducted is first-degree block per OpenStax and LITFL.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -2214,46 +2186,39 @@
       "documents": {
         "https://en.ecgpedia.org/wiki/Rate": "005b212bd3afbe2fa47e96a9805d9e4ddb054536d3ecb5e6e48ad3ad53f25fe3",
         "https://litfl.com/pr-interval-ecg-library/": "64c7994d5fa3374da0e2702aa041d14ccb14e06d49febe131e29187d3c989b4a",
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380"
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-021": {
       "author": "evidence-collector-crat",
       "citations": [
         {
-          "quote": "The QRS complexes show group beating with three QRS complexes for every 4 P waves.",
-          "claim": "Three QRS complexes for every four P waves is the grouping on this strip.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Classic 4:3 Mobitz Type I figure"
-        },
-        {
-          "quote": "Classic 4:3 Mobitz Type I Second-Degree Atrioventricular Block",
-          "claim": "That grouping is written 4:3, with P waves first.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Classic 4:3 Mobitz Type I figure"
-        },
-        {
-          "quote": "In classic Mobitz type I second-degree AV block, the PR interval progressively lengthens with each beat until the atrial impulse is not conducted and the QRS complex is dropped (Wenckebach phenomenon)",
-          "claim": "The growing PR interval and dropped QRS make this a type I pattern.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
-        {
           "quote": "Second degree heart block with a fixed ratio of P waves: QRS complexes (e.g. 2:1, 3:1, 4:1).",
           "claim": "Ratios are written P waves to QRS complexes; 4:1 or 3:1 would mean only one QRS per group.",
           "url": "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/",
           "edition": "LITFL ECG Library, AV Block 2nd degree, Fixed Ratio Blocks",
           "locator": "Definition"
+        },
+        {
+          "claim": "Grouped beating is written as a P to QRS ratio, and 4:3 is a usual one.",
+          "url": "https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/",
+          "edition": "LITFL ECG Library, AV Block: 2nd degree, Mobitz I",
+          "locator": "Other features",
+          "quote": "The Wenckebach pattern tends to repeat in P:QRS groups with ratios of 3:2, 4:3 or 5:4"
+        },
+        {
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2c74b0e4f74e43315f2ed23f8a972acf944f6b389ad6cb7b8b3082b01740c956",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P waves march at 0.70 s in groups of four: three conducted with PR growing from about 0.18 s, and the fourth, on the end of the T wave, without a QRS; the second group repeats this. Merck titles three QRS complexes for every four P waves Classic 4:3 Mobitz Type I. LITFL writes ratios as P waves to QRS complexes, so 3:4 is reversed, and 4:1 or 3:1 would leave a single QRS per group.",
+        "revision": "68751c2dede26d43c72e81c6fec83caba0c38d3aefe435022f7be9b868f031a9",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Counted on the strip: P waves every 0.70 s; PR 0.20, 0.30, 0.35 s, then a P on the T wave with no QRS, giving 4 P waves and 3 QRS complexes, and the next group is the same. LITFL writes Wenckebach groups as P:QRS with 4:3 as a listed example. 3:4 reverses the order and would mean more QRS than P waves; 4:1 and 3:1 would mean one QRS per group of four or three P waves.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2263,20 +2228,14 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
-        "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": "b577afa927f68d1f369f57dca2690819e7005d9928679fa7b07255523cc2aabd"
+        "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": "b577afa927f68d1f369f57dca2690819e7005d9928679fa7b07255523cc2aabd",
+        "https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/": "d9a379ac62f4afabe40a094ab7776ffa9e3fe4f45a71932d8b13455394ecb040",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-023": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "In Mobitz type II second-degree AV block, the PR interval remains constant. Beats are intermittently nonconducted and QRS complexes dropped",
-          "claim": "Dropped QRS complexes with a constant PR describe type II block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block"
-        },
         {
           "quote": "The PR interval in the conducted beats remains constant The P waves ‘march through’ at a constant rate",
           "claim": "P waves keep coming on time in type II block.",
@@ -2297,13 +2256,20 @@
           "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sinus-node-dysfunction",
           "edition": "Merck Manual Professional, Sinus Node Dysfunction, last updated Nov 2026",
           "locator": "Overview"
+        },
+        {
+          "claim": "Type I has a PR that lengthens until a QRS drops; type II has a constant PR with some QRS complexes blocked.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "With Mobitz I second-degree heart block, the classic features are a PR interval that gets longer with each beat until a QRS is dropped, and the pattern repeats. In contrast, in Mobitz II second-degree heart block, the PR interval is constant"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "199fe23ced3259eb5cc62aece212a6ae14f77497ba70efeae6d83023ff70d2af",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P waves march at 0.78 s without a break, the PR is 0.16 s before and after the pause, and the fifth P has no QRS. Merck and LITFL describe type II as constant PR with dropped QRS and P waves marching through. A nonconducted premature atrial beat would have an early abnormal P, but this one is on time and the same shape. In sinus arrest P waves disappear, and here one is present in the pause. The baseline is clean and the timing organized, so artifact fails.",
+        "revision": "77aac38dece90e63c39817b5c30be2a9ad07caee6ae879af4a7523787aaf5322",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P waves every 0.78 s without a break, PR 0.16 s before and after, and one on-time P with no QRS; the R-R around it is double. This matches LITFL Mobitz II (constant conducted PR, P waves march through; the quote sits under Other features within the definition section). A nonconducted PAC needs an early abnormal P; sinus arrest needs the P waves to disappear per Merck, yet the P is there; artifact fails because the baseline is clean and the pause contains a normal on-time P and equals exactly two cycles.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2313,29 +2279,15 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
         "https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/": "46407883592deecb78b71002c8f02c11259fe0085c0876f62d712a9c4ec61e0d",
         "https://litfl.com/premature-atrial-complex-pac/": "9f9c3c4ea8cbfca2b04c24431196db8bf7b4ff18d7a9f3d2561ac28114bf9332",
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sinus-node-dysfunction": "249abb12dcca608690bf0fe7d693f7dc793adea204c0b6ae42d7b5bd65ca1d4a"
+        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sinus-node-dysfunction": "249abb12dcca608690bf0fe7d693f7dc793adea204c0b6ae42d7b5bd65ca1d4a",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-JAV-026": {
       "author": "evidence-collector-crat",
       "citations": [
-        {
-          "quote": "There is no relationship between P waves and QRS complexes (AV dissociation) in third-degree AV block. The P wave rate is greater than the QRS rate.",
-          "claim": "P waves with no relation to the QRS complexes are third-degree AV block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
-        },
-        {
-          "quote": "Escape rhythms originating below the bifurcation produce wider QRS complexes, slower (20 to 40 beats/minute) and unreliable heart rates, and more severe symptoms (eg, presyncope, syncope, heart failure).",
-          "claim": "A slow wide escape rhythm is unreliable and causes more severe symptoms.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Third-degree AV block"
-        },
         {
           "quote": "The RN caring for the patient will be notified immediately by the RCMS Monitor Technician by phone for the following conditions:",
           "claim": "A hospital monitoring guideline has the monitor technician notify the nurse immediately for listed conditions.",
@@ -2349,13 +2301,20 @@
           "url": "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%205.pdf",
           "edition": "University of Toledo Medical Center, Guideline RCMS 5, reviewed 2/2025",
           "locator": "Procedure 1"
+        },
+        {
+          "claim": "In third-degree block P waves and QRS complexes are unrelated and the ventricles use an escape rhythm.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Third-degree heart block",
+          "quote": "With third-degree heart block, the P waves are not related to the QRS complexes, showing that the atria are electrically disconnected from the ventricles. The QRS complexes represent an escape rhythm arising from the ventricle."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bfd7eb7139f04e654d4f2d4e9ece913ab964be2585939533dcca33c610d4dd5b",
-        "reviewer": "independent-reader-crat-3",
-        "reason": "P waves march at 0.70 s (86 per minute), wide QRS complexes at 2.14 s (28 per minute), and the interval from the preceding P drifts longer from beat to beat, so they are dissociated. Merck calls such low escapes unreliable with more severe symptoms. The Toledo monitoring guideline (reviewed 2/2025, next review 2/2028) has the technician phone the nurse immediately for sustained new bradycardia under 30 or any rhythm change that may be an emergency. Charting at shift end, a one-hour recheck and waiting for under 20 all delay reporting a symptomatic patient already below 30; the explanation properly defers to facility protocol.",
+        "revision": "07f9e211d5a14d5c0650c5f6e857280ad945df1e5c824bfc23e8a14b63e30064",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: P waves every 0.70 s (86 per minute) independent of wide regular QRS complexes every 2.14 s (28 per minute), so complete block with a ventricular escape. The current UTMC guideline RCMS 5 (2/2025) has the technician phone the RN immediately for sustained new bradycardia under 30 and for any other significant change that may be an emergency; OpenStax says third-degree block requires quick intervention. Charting at shift end and rechecking in an hour delay that call, and waiting for a rate below 20 ignores that 28 is already under the threshold and the patient has symptoms.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2365,8 +2324,8 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
-        "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%205.pdf": "25e7b188eaefe1c347c886d5292c077747b8fe32cd10a47f4a5aeaafaf1bec68"
+        "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%205.pdf": "25e7b188eaefe1c347c886d5292c077747b8fe32cd10a47f4a5aeaafaf1bec68",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     },
     "CRAT-VEN-001": {
@@ -4129,25 +4088,25 @@
           "quote": "provides RNs and/or clinicians with immediate notification of any changes in cardiac rhythms"
         },
         {
-          "claim": "Mobitz II is a serious worsening from first-degree block.",
-          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block",
-          "edition": "Merck Manual Professional, Atrioventricular Block, full review Nov 2026",
-          "locator": "Second-degree AV block",
-          "quote": "Progression of Mobitz type II second-degree AV block to complete heart block is typical and may be sudden"
-        },
-        {
           "claim": "Strips of arrhythmias are kept and go into the record.",
           "url": "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%204.pdf",
           "edition": "University of Toledo Medical Center cardiac monitoring guideline RCMS 4",
           "locator": "Procedure, item 8",
           "quote": "All arrhythmia printouts will remain in RCMS until the patient is discharged or when monitoring is discontinued. The printouts will then be sent to Medical Records."
+        },
+        {
+          "claim": "Mobitz II is more serious and can worsen to complete block.",
+          "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+          "edition": "OpenStax, Medical-Surgical Nursing, 12.2 Dysrhythmia",
+          "locator": "Second-degree heart block",
+          "quote": "Mobitz II heart block is more serious and can potentially lead to third-degree heart block."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "30fe1e99174adddddf3fcbb912798495c78b0a61fe236a778223551b0b0e3956",
-        "reviewer": "independent-reader-crat-1",
-        "reason": "Duke's monitor technician role requires immediate notification of any change in rhythm, and Merck says Mobitz II typically progresses to complete block and may do so suddenly, so prompt reporting follows; the Toledo guideline supports keeping the arrhythmia strips. Shift end, waiting for a rate fall and waiting for symptoms all delay the notice, and Merck notes that patients may be asymptomatic.",
+        "revision": "7b5c51152270e4cd68aa20da8e7517511cbbc0bc08ccbcf95a470a5555033294",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Duke has monitor technicians give RNs or clinicians immediate notification of any change in cardiac rhythm, so a move from first-degree block to Mobitz II is reported promptly. OpenStax says most patients live with first-degree block without complication, while Mobitz II is more serious and can lead to third-degree block, which supports calling this a worsening conduction defect. UTMC RCMS 4 item 8 (2/2025) keeps all arrhythmia printouts until discharge and then sends them to Medical Records, which supports the reworded statement that the strips are saved; it no longer claims they accompany the report. Charting at shift end, waiting for a rate fall and waiting for symptoms each delay a notice that the rhythm change itself triggers.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4158,8 +4117,8 @@
       "verified_on": "2026-12-28",
       "documents": {
         "https://forms.hr.duke.edu/descriptions/duhs/select.php?ID=4015": "12fd4396357229ae7e14d776792ec266803ad4ce16a03abb503a8d9a0e16c993",
-        "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block": "d8ebc5183ffd23e0fc016d835612bfae6574f1109a855345388bf765e0e7f380",
-        "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%204.pdf": "2b6f139dff909731511ec038a6bb0e050fcc58ac37a06c3793c0cdc982ca0ee1"
+        "https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%204.pdf": "2b6f139dff909731511ec038a6bb0e050fcc58ac37a06c3793c0cdc982ca0ee1",
+        "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia": "1e54e320644bc18b30dc57b262d7454c751a0fe07b50252943e8b996d5dbc58c"
       }
     }
   }

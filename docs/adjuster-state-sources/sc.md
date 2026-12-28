@@ -58,3 +58,15 @@ The [source list](../../tools/adjuster/states/adjuster-sc/sources.md) names the 
 - The 5 unscored pretest questions.
 - The separate Commercial Lines (75), Personal Lines (80), Workers' Compensation (60), Crop Hail (50) and Public Adjuster (60) exams.
 - Outline topics with no question: farm forms, ocean marine hull and P&I, aviation, boatowners, difference in conditions, condominium and builders risk forms, fiduciary and judicial bonds, the federal terrorism program and the Wind and Hail Underwriting Association's own rules. No dated open source with the needed wording was found, or the topic gave only common sense questions.
+
+## The bank behind the form
+
+The full-length exam is the 100 questions above. The bank adds 100 general questions, so it holds 200. They
+feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.
+
+One of them is kept in this state's own file (id `ADJSC-W...`). The other 99 belong to the
+other adjuster state banks: `data/universal/adjuster-sc.json` lists them by ID, and they show here as
+`ADJSC-X...`. Each keeps the evidence and difficulty record of the bank it comes from. An independent reader
+compared every added question with this state's law, forms, outline and own questions. The result is in the
+list's `review` field.

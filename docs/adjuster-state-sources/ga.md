@@ -55,3 +55,15 @@ The [source list](../../tools/adjuster/states/adjuster-ga/sources.md) names the 
 - The 5 unscored pretest questions.
 - The Public Adjuster exam (12-GA-20), and the workers' compensation and crop hail adjuster licenses.
 - Outline topics with no question: ocean marine hull, freight and P&I, aviation, title insurance, errors and omissions, robbery and burglary definitions, third party administrators, the Automobile Insurance Plan, the FAIR Plan, the guaranty association and financial responsibility.
+
+## The bank behind the form
+
+The full-length exam is the 100 questions above. The bank adds 100 general questions, so it holds 200. They
+feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.
+
+7 of them are kept in this state's own file (ids `ADJGA-W...`). The other 93 belong to the
+other adjuster state banks: `data/universal/adjuster-ga.json` lists them by ID, and they show here as
+`ADJGA-X...`. Each keeps the evidence and difficulty record of the bank it comes from. An independent reader
+compared every added question with this state's law, forms, outline and own questions. The result is in the
+list's `review` field.

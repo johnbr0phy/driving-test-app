@@ -911,7 +911,7 @@
     "optionD": "Five years",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Part B pays only for services rendered within three years of the accident. The one-year limit belongs to medical payments under a commercial general liability policy.",
+    "explanation": "Part B pays only for services rendered within three years of the accident.",
     "sourceQuestionId": "ADJSC-AUT-009"
   },
   {
@@ -1256,7 +1256,7 @@
     "optionD": "$200,000",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The umbrella pays the full excess over the underlying limit. The retention applies only when the umbrella covers a loss that no underlying policy covers.",
+    "explanation": "The CGL policy pays its $1 million limit, and the umbrella pays the rest of the judgment. No retention comes off that amount.",
     "sourceQuestionId": "ADJSC-LIA-020"
   },
   {
@@ -1481,7 +1481,7 @@
     "optionD": "The appraisers",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "At the insured's option the property is returned. The insured must then give back the amount the insurer paid for it.",
+    "explanation": "The property is returned at the insured's option, even though the insurer has already paid for it.",
     "sourceQuestionId": "ADJSC-ADJ-045"
   },
   {
@@ -1498,5 +1498,20 @@
     "correctIndex": 2,
     "explanation": "A quarter of the roof's life is used, so its actual cash value is $12,000 - $3,000 = $9,000. Subtracting the $1,000 deductible leaves $8,000.",
     "sourceQuestionId": "ADJSC-ADJ-046"
+  },
+  {
+    "type": "ADJUSTER",
+    "state": "SC",
+    "questionId": "ADJSC-WCPR-332",
+    "category": "adjCommProperty",
+    "question": "A contractor's bulldozer is moved from job to job. It is best insured under:",
+    "optionA": "Building coverage",
+    "optionB": "Inland marine coverage",
+    "optionC": "Ocean marine coverage",
+    "optionD": "Boiler and machinery",
+    "correctAnswer": "B",
+    "correctIndex": 1,
+    "explanation": "Inland marine floaters insure mobile property and property in transit, such as contractors' equipment.",
+    "sourceQuestionId": "ADJ-CPR-018"
   }
 ]

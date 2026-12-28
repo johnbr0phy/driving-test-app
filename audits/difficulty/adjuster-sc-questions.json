@@ -1,8 +1,8 @@
 {
-  "author": "adjuster-sc-author",
-  "novice": "adjuster-sc-novice-reader",
-  "choices": "adjuster-sc-choices-reader",
-  "reviewer": "adjuster-sc-subject-reviewer",
+  "author": "adjuster-sc-author and shared-rewriter-adjuster-2026-12-24",
+  "novice": "adjuster-sc-novice-reader and shared-novice-adjuster-2026-12-24",
+  "choices": "adjuster-sc-choices-reader and shared-choices-adjuster-2026-12-24",
+  "reviewer": "adjuster-sc-subject-reviewer and shared-subject-adjuster-2026-12-24",
   "items": {
     "ADJSC-LIC-001": {
       "mistakes": {
@@ -1302,6 +1302,19 @@
       "novice": "knowledge",
       "rule": "One has to apply straight-line depreciation (three quarters of $12,000) and then subtract the deductible.",
       "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-WCPR-332": {
+      "mistakes": {
+        "0": "The learner thinks a contractor's property is insured with the contractor's building.",
+        "2": "The learner hears the word marine and thinks that moving property needs the ocean form.",
+        "3": "The learner takes boiler and machinery to cover any machine, not breakdown of fixed equipment."
+      },
+      "defence": "Nothing about a bulldozer on land suggests a marine line to a layperson, so the candidate must know what inland marine floaters are for.",
+      "revision": "efe2029f9ff0cb1c3f020842ee4a671392c26f920ef13a801d0c6ba0aa76df31",
+      "novice": "knowledge",
+      "rule": "Must know mobile equipment falls under inland marine, whose name does not suggest land equipment.",
+      "pick": 1,
       "why": "G"
     }
   }

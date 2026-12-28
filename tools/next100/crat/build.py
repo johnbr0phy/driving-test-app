@@ -7,24 +7,6 @@ ORDER = ["ini", "tst", "nrm", "atr", "jav", "ven", "pac", "fnd"]
 POOLS = {"cratInit": 20, "cratTests": 16, "cratNormal": 32, "cratAtrial": 36, "cratJunctAV": 28,
          "cratVent": 28, "cratPaced": 28, "cratFindings": 12}
 
-# Reworded stems keep the option order of the stem they replaced, so saved answers still match.
-SEED_STEMS = {
-    "From the sinus P before a PAC to the sinus P after it is shorter than two normal P-P intervals. What is this pause called?":
-        "After a PAC, the pause before the next sinus beat is shorter than twice the normal R-R. What is this pause called?",
-    "A patient in atrial fibrillation suddenly shows regular, slow R-R intervals at 42, still with no P waves. What should the technician suspect?":
-        "A patient in atrial fibrillation suddenly shows regular, slow R-R intervals at 42. What should the technician suspect?",
-    "A monitor is switched from the diagnostic filter to the narrow monitoring filter. What can this filter distort?":
-        "A monitor's display filter is set to remove muscle noise. What can this filter distort?",
-    "The 1 mV standardization mark on a monitor strip is 20 mm tall. What gain was used?":
-        "A standardization mark on a monitor strip is 20 mm tall. What gain was used?",
-    "Flutter waves are not visible, but the ventricular rhythm is regular at 150. Which change can bring the hidden waves into view?":
-        "Flutter waves are not visible, but the ventricular rhythm is regular at 75. Which change can bring the hidden waves into view?",
-    "The PR is fixed at 0.18 s, but now and then an on-time P wave has no QRS after it. What is this?":
-        "The PR is fixed at 0.18 s, but now and then a P wave is not followed by a QRS. What is this?",
-    "A VVI pacemaker's lower rate is 70, and the native ventricular rate is 82. What should the strip show?":
-        "A pacemaker's lower rate is 70, and the native sinus rate is 82. What should the strip show?",
-}
-
 def rate(boxes): return 1500 / boxes
 def pm(x): return f"{x:g} per minute"
 # Every computed key, recomputed here independently of the q_*.py files (stem fragment -> key).
@@ -88,7 +70,7 @@ for m in ORDER:
             k = opts.index(key)
         else:
             k = slots[i]
-            rng = random.Random(hashlib.sha1(SEED_STEMS.get(q, q).encode()).hexdigest())
+            rng = random.Random(hashlib.sha1(q.encode()).hexdigest())
             opts = list(wrong); rng.shuffle(opts); opts.insert(k, key)
         rows.append({"type": "CRAT", "state": "ALL", "questionId": f"CRAT-{mod.SEG}-{i+1:03d}",
             "category": mod.CAT, "question": q, "optionA": opts[0], "optionB": opts[1], "optionC": opts[2],

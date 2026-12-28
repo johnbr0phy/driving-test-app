@@ -874,9 +874,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c59d64891b279600ab80b06791877002531746f7914b3434a40c86f506a4b243",
-        "reviewer": "reader-adjuster-ga",
-        "reason": "WC 00 00 00 C Part Five E.2 says that if the insured cancels, final premium is more than pro rata under a short-rate table; E.1 and IL 00 17 A.5 give pro rata when the insurer cancels. Keeping more than pro rata excludes pro rata, and a flat cancellation keeps no earned premium. Retrospective cancellation is not a term in either form.",
+        "revision": "78f6560e599565b87d1ad991c8d5c771a2ced4b2399a33099a9f6ad9528c2e33",
+        "reviewer": "reader-adj-dec28-6",
+        "reason": "Fetched both forms. WC 00 00 00 C Part Five E.2 says that if the insured cancels, final premium is more than pro rata and increased by the short-rate table, which is the stem's case and the name of the key. Pro rata cancellation keeps only the earned share, a flat cancellation runs from inception with nothing kept, and retrospective is a rating term, not a cancellation. IL 00 17 11 98 A.5 gives a pro rata refund when the insurer cancels. 'Usually' is right for Georgia: IL 02 62 02 15 B.5.c, read in full, allows less than pro rata when the insurer cancels for nonpayment.",
         "math": "none",
         "official": true,
         "question": true,
@@ -884,7 +884,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-28",
       "documents": {
         "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050",
         "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf": "b157b4a3d67e763c7c77f1821965fb4eb626319f68fb4ad8f20d61f4eb5d9967"
@@ -2428,9 +2428,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d79bfa987740225771bc0652f266247153396ad300e2b5daa2e5a5dd0bdcd6ca",
-        "reviewer": "reader-adjuster-ga",
-        "reason": "The Part A Other Insurance clause makes insurance for a vehicle the insured does not own, including a temporary substitute, excess over any other collectible insurance. A car borrowed while the covered auto is being repaired is such a substitute under definition J.4, so it is not excluded. The pro rata sharing sentence is displaced by the word However, which defeats primary and shared equally.",
+        "revision": "31d4ad19fe72b24f52221975c9ee5581bb3b62e91d17188af823f24314b69df5",
+        "reviewer": "reader-adj-dec28-6",
+        "reason": "Fetched PP 00 01 01 05. Definition J.4 makes a car used while the covered auto is out for repair a temporary substitute, and Part A Other Insurance says insurance for a vehicle you do not own, substitutes included, 'shall be excess over any other collectible insurance'. That sentence starts with However and so displaces the sharing rule, which rules out Shared equally and Primary. No Part A exclusion reaches a neighbor's car borrowed for the repair period. I also read Kentucky's PP 01 53 09 18: coverage is primary only when the vehicle is loaned by a business selling, repairing and servicing motor vehicles, so a neighbor's car stays excess there too. Georgia's PP 01 57 text was not found and is not claimed as checked.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2438,7 +2438,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-28",
       "documents": {
         "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
       }

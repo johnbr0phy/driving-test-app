@@ -814,14 +814,14 @@
     "state": "KY",
     "questionId": "ADJKY-WAUT-273",
     "category": "adjPersonalAuto",
-    "question": "Limits shown as 50/100/25 on a personal auto policy are:",
-    "optionA": "Split limits",
-    "optionB": "A combined single limit",
-    "optionC": "Stacked limits",
-    "optionD": "An aggregate limit",
+    "question": "In one crash, an insured with 100/300/50 liability limits wrecks two parked cars worth $40,000 and $30,000. Nobody is hurt. The Personal Auto Policy pays:",
+    "optionA": "$50,000",
+    "optionB": "$70,000",
+    "optionC": "$40,000",
+    "optionD": "$0",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Split limits state separate amounts for bodily injury per person, bodily injury per accident and property damage per accident. A combined single limit is one amount for all three.",
+    "explanation": "The third figure is the most paid for all property damage in one accident, here $50,000. The two cars total $70,000. The first two figures apply to bodily injury, per person and per accident.",
     "sourceQuestionId": "ADJ-AUT-001"
   },
   {
@@ -1153,6 +1153,21 @@
     "correctIndex": 1,
     "explanation": "The special form does not cover employee dishonesty, so this is not paid as an ordinary theft. Employee theft is typically insured separately, under crime coverage.",
     "sourceQuestionId": "ADJ-CPR-021"
+  },
+  {
+    "type": "ADJUSTER",
+    "state": "KY",
+    "questionId": "ADJKY-WCPR-734",
+    "category": "adjCommProperty",
+    "question": "Fire destroys an ornamental tree worth $2,000 outside an insured office building. The most ISO's building and personal property form pays for the tree is:",
+    "optionA": "$1,000",
+    "optionB": "$500",
+    "optionC": "$250",
+    "optionD": "$2,000",
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "The outdoor property extension pays up to $1,000 per occurrence, but no more than $250 for any one tree, shrub or plant. Fire is one of its listed causes of loss.",
+    "sourceQuestionId": "ADJKY-WCPR-734"
   },
   {
     "type": "ADJUSTER",

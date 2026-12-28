@@ -185,6 +185,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gh900Basics: "Git and GitHub basics",
+    gh900Repositories: "Repositories",
+    gh900Collaboration: "Collaboration",
+    gh900Development: "Modern development",
+    gh900Projects: "Project management",
+    gh900Administration: "Privacy, security and administration",
+    gh900Community: "GitHub community",
     calcswleConsent: "Consent, Confidentiality & Privilege",
     calcswleReporting: "Reporting & Exceptions",
     calcswlePractice: "Legal Standards of Practice",

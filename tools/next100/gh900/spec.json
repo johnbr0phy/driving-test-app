@@ -1,0 +1,252 @@
+{
+  "id": "gh900",
+  "stateCode": "GH900",
+  "idBase": "auto",
+  "slug": "/github-foundations",
+  "landingPath": "/github-foundations-practice-test",
+  "bankFile": "data/github-foundations-questions.json",
+  "sourcesDir": "tools/next100/gh900",
+  "name": "GitHub Foundations Practice Test",
+  "shortName": "GitHub Foundations",
+  "examLabel": "GitHub Foundations (GH-900) exam",
+  "fullName": "GitHub Foundations (GH-900)",
+  "questionIdPrefix": "GH900-",
+  "icon": "cloud",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026. Each practice form uses 14, 7, 7, 7, 4, 7 and 4 items within the seven published ranges of 25-30%, 10-15%, 10-15%, 10-15%, 5-10%, 10-15% and 5-10%. The practice target is 70% under the site's scaled-exam convention. It cannot predict the official scaled score.",
+  "categories": [
+    {
+      "key": "gh900Basics",
+      "label": "Git and GitHub basics",
+      "perTest": 14,
+      "segment": "GIT"
+    },
+    {
+      "key": "gh900Repositories",
+      "label": "Repositories",
+      "perTest": 7,
+      "segment": "REP"
+    },
+    {
+      "key": "gh900Collaboration",
+      "label": "Collaboration",
+      "perTest": 7,
+      "segment": "COL"
+    },
+    {
+      "key": "gh900Development",
+      "label": "Modern development",
+      "perTest": 7,
+      "segment": "DEV"
+    },
+    {
+      "key": "gh900Projects",
+      "label": "Project management",
+      "perTest": 4,
+      "segment": "PRJ"
+    },
+    {
+      "key": "gh900Administration",
+      "label": "Privacy, security and administration",
+      "perTest": 7,
+      "segment": "ADM"
+    },
+    {
+      "key": "gh900Community",
+      "label": "GitHub community",
+      "perTest": 4,
+      "segment": "COM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Git and GitHub basics",
+      "categories": [
+        "gh900Basics"
+      ]
+    },
+    {
+      "name": "Repositories and collaboration",
+      "categories": [
+        "gh900Repositories",
+        "gh900Collaboration"
+      ]
+    },
+    {
+      "name": "Development and projects",
+      "categories": [
+        "gh900Development",
+        "gh900Projects"
+      ]
+    },
+    {
+      "name": "Administration and community",
+      "categories": [
+        "gh900Administration",
+        "gh900Community"
+      ]
+    }
+  ],
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 186,
+    "saturation": 5,
+    "lightness": 12,
+    "comment": "GitHub Foundations, charcoal"
+  },
+  "mascot": "aws",
+  "copy": {
+    "guestPrompt": "to save your GitHub Foundations progress and revisit missed questions",
+    "trainingSub": "Work through Git history, repository settings, collaboration and access decisions. Review the reason for each answer as you go.",
+    "testsHeading": "GitHub Foundations practice tests",
+    "heroSubs": [
+      "Start with Git and GitHub basics.",
+      "Try a topic set and check the explanations for missed questions.",
+      "Practice reviewing changes and choosing repository settings.",
+      "Finish the remaining sets and check your test results.",
+      "Review your missed questions across the seven domains."
+    ],
+    "sourceLine": "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026"
+  },
+  "catalog": {
+    "blurb": "Practice Git, repository workflows, project tracking and GitHub access decisions for GH-900.",
+    "org": "GitHub",
+    "group": "IT certifications",
+    "aliases": "github foundations gh-900 gh900 gh 900 github certification github actions basics",
+    "searchCases": [
+      [
+        "GH-900",
+        "GLOBAL"
+      ],
+      [
+        "github foundations",
+        "GLOBAL"
+      ]
+    ]
+  },
+  "shareCard": {
+    "description": "Study GitHub Foundations with practice questions on Git history, pull requests, project boards and repository permissions."
+  },
+  "facts": {
+    "answer": "GitHub Foundations covers everyday work with Git and GitHub. Microsoft allows 100 minutes for the assessment. The official passing score is 700 on a scaled test. The 70% practice target is a study aid. It cannot predict the scaled result.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "GH-900"
+      },
+      {
+        "label": "Exam time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on the 1 to 1,000 scale"
+      },
+      {
+        "label": "Practice format",
+        "value": "Four sets of 50 single-answer questions"
+      }
+    ],
+    "basedOn": "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026",
+    "source": {
+      "name": "Microsoft Learn GH-900 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900"
+    }
+  },
+  "landing": {
+    "title": "Free GitHub Foundations Practice Test 2026 - GH-900 Exam Prep",
+    "metaDescription": "Study for GitHub Foundations with practice questions on Git history, pull requests, Actions, project boards and access controls. Check each answer as you go.",
+    "description": "Practice the GitHub decisions that come up when a team starts a repository, reviews changes and tracks work through a release.",
+    "keywords": "GitHub Foundations practice test, GH-900 practice questions, GitHub certification",
+    "currency": "USD",
+    "subtitle": "Practice Git, pull requests and repository permissions with four 50-question tests. Free to start, no account needed.",
+    "featureList": [
+      "Four 50-question practice forms",
+      "Four topic sets",
+      "Seven exam domains",
+      "Explanations for each answer",
+      "Review of missed questions"
+    ],
+    "howTrain": "Choose a topic and check why each answer fits the situation.",
+    "howTest": "Complete 50 questions across all seven domains and review your raw score.",
+    "blueprintHeading": "How each practice form is divided",
+    "blueprintIntro": "The January 2026 study guide gives a range for each domain. Each practice form uses the same number of questions per domain within those ranges.",
+    "contentAreas": [
+      {
+        "name": "Git and GitHub basics",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Repositories",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Collaboration",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Modern development",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Project management",
+        "weight": "5-10%"
+      },
+      {
+        "name": "Privacy, security and administration",
+        "weight": "10-15%"
+      },
+      {
+        "name": "GitHub community",
+        "weight": "5-10%"
+      }
+    ],
+    "studyHeading": "Ways to practice for GH-900",
+    "studyTips": [
+      {
+        "title": "Trace a change",
+        "body": "Draw where your edits live before and after a commit. Mark when teammates can see them."
+      },
+      {
+        "title": "Choose the right tool",
+        "body": "Compare an issue, a discussion and a pull request for the same project decision."
+      },
+      {
+        "title": "Read repository files",
+        "body": "Identify where a contributor should look for instructions, ownership and reporting guidelines."
+      },
+      {
+        "title": "Compare roles",
+        "body": "List the tasks a teammate needs to perform. Look for the narrowest role that covers them."
+      }
+    ],
+    "faqHeading": "GitHub Foundations questions",
+    "faqs": [
+      {
+        "q": "How long is the exam?",
+        "a": "Microsoft allows 100 minutes for the assessment."
+      },
+      {
+        "q": "What score passes GH-900?",
+        "a": "The passing score is 700 on a 1 to 1,000 scale. Practice uses a 70% target. The exam's scaled result cannot be calculated from the raw percentage."
+      },
+      {
+        "q": "How many questions are in a practice form?",
+        "a": "Each form contains 50 questions. The practice length is a study choice."
+      },
+      {
+        "q": "Which topic has the most weight?",
+        "a": "Git and GitHub basics accounts for 25% to 30% of the outline and 14 questions here."
+      },
+      {
+        "q": "How should I use the results?",
+        "a": "Look for missed questions in the same domain. Review the corresponding documentation and repeat that topic set."
+      }
+    ],
+    "ctaHeading": "Practice the GitHub workflow",
+    "ctaText": "Start with the basics or try a mixed practice form."
+  }
+}

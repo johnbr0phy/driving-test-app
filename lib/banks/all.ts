@@ -695,3 +695,4 @@ import "./abrcore";
 import "./nbrcrt";
 import "./calcswle";
 import "./fortianalyzer";
+import "./gh900";

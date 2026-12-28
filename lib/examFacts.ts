@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh900: {
+    answer:
+      "GitHub Foundations covers everyday work with Git and GitHub. Microsoft allows 100 minutes for the assessment. The official passing score is 700 on a scaled test. The 70% practice target is a study aid. It cannot predict the scaled result.",
+    rows: [
+      { label: "Exam", value: "GH-900" },
+      { label: "Exam time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the 1 to 1,000 scale" },
+      { label: "Practice format", value: "Four sets of 50 single-answer questions" },
+    ],
+    basedOn: "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026",
+    source: { name: "Microsoft Learn GH-900 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900" },
+  },
   calcswle: {
     answer:
       "The California LCSW Law and Ethics Examination has 75 multiple-choice questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

@@ -3,6 +3,7 @@
 import type React from "react";
 import { useMemo, useState, useId, useRef, useEffect } from "react";
 import { Eye, EyeOff } from "lucide-react";
+import { QuizOption } from "@/components/question/QuizOption";
 import { AnswerOption, type AnswerOptionState } from "@/components/question/AnswerOption";
 import { AnswerFeedback } from "@/components/question/AnswerFeedback";
 import { AnswerValue, QuestionV2, Stimulus } from "@/lib/v2/types";
@@ -12,6 +13,11 @@ import { BowtieInput, MatrixInput, OrderInput, slotRenderer } from "./FormatInpu
 import { Figure } from "./Figure";
 import { useV2Language, useV2Ui } from "@/lib/v2/ui";
 import type { QuestionTranslation } from "@/lib/v2/studyTranslations";
+
+// MAP Language Usage tests English grammar even when the controls are in Spanish.
+export function questionTextLang(question: QuestionV2) {
+  return question.section === "language" && question.id.startsWith("MAP-") ? "en" : undefined;
+}
 
 interface Props {
   question: QuestionV2;
@@ -38,6 +44,8 @@ interface Props {
   footer?: React.ReactNode;
   /** List-sized text and choices (stats rows, results review), not the full training size. */
   compact?: boolean;
+  /** In Common Mistakes the row header already contains the stem unless it has inputs. */
+  quizRow?: { stemId?: string; footer: React.ReactNode };
   /** Study translation shown under the English, line by line (drills only; lib/v2/studyTranslations). */
   translation?: QuestionTranslation | null;
   /** BCP 47 code of `translation`, for the lang attribute. */
@@ -46,12 +54,11 @@ interface Props {
   translationHeading?: string;
 }
 
-export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer, eliminated = [], onToggleEliminate, eliminatorOn = false, reveal = false, layout = "split", disabled = false, label, focusOnChange = false, actions, footer, compact = false, translation = null, translationLang, translationHeading }: Props) {
+export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer, eliminated = [], onToggleEliminate, eliminatorOn = false, reveal = false, layout = "split", disabled = false, label, focusOnChange = false, actions, footer, compact = false, quizRow, translation = null, translationLang, translationHeading }: Props) {
   const id = useId();
   const t = useV2Ui().runner;
   const language = useV2Language();
-  // MAP Language Usage tests English grammar even when the controls are in Spanish.
-  const textLang = question.section === "language" && question.id.startsWith("MAP-") ? "en" : undefined;
+  const textLang = questionTextLang(question);
   const stem = useRef<HTMLDivElement>(null);
   useEffect(() => { if (focusOnChange) stem.current?.focus({ preventScroll: true }); }, [question.id, focusOnChange]);
   const [passageOpen, setPassageOpen] = useState(true);
@@ -114,10 +121,18 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
     </div>
   );
 
+  const choiceSpacing = quizRow
+    ? `space-y-1.5${question.figure ? " mt-3" : ""}`
+    : compact ? "mt-3 space-y-2" : "mt-4 md:mt-6 space-y-2 md:space-y-3";
+
   const questionBlock = (
     <div>
       {label && <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">{label}</div>}
-      <div id={`${id}-stem`} ref={stem} tabIndex={-1} lang={textLang}><RichText text={question.stem} className={compact ? "text-base font-semibold" : "text-lg md:text-2xl font-semibold"} renderSlot={renderSlot} /></div>
+      {!quizRow?.stemId && (
+        <div id={`${id}-stem`} ref={stem} tabIndex={-1} lang={textLang}>
+          <RichText text={question.stem} className={compact ? "text-base font-semibold" : "text-lg md:text-2xl font-semibold"} renderSlot={renderSlot} />
+        </div>
+      )}
       {tr?.stem && (
         <div lang={translationLang} className={trClass}>
           <RichText text={tr.stem} className={compact ? "text-sm" : "text-base md:text-lg"} />
@@ -145,7 +160,7 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
       ) : question.format === "bowtie" ? (
         <BowtieInput {...inputProps} />
       ) : question.format === "highlight" || question.format === "cloze" ? (
-        !reveal && (
+        !quizRow && !reveal && (
           <div className="mt-3 text-xs text-gray-500 dark:text-gray-400">
             {question.format === "highlight" ? t.highlightHint : t.clozeHint}
           </div>
@@ -188,8 +203,26 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
           )}
         </div>
       ) : (
-        <div role="group" aria-labelledby={`${id}-stem`} className={compact ? "mt-3 space-y-2" : "mt-4 md:mt-6 space-y-2 md:space-y-3"}>
+        <div role="group" aria-labelledby={quizRow?.stemId ?? `${id}-stem`} className={choiceSpacing}>
           {optionOrder.map((orig, pos) => {
+            if (quizRow) {
+              const isKey = !!question.correct?.includes(orig);
+              return (
+                <QuizOption
+                  key={orig}
+                  index={pos}
+                  expanded
+                  answered={reveal}
+                  isCorrect={isKey}
+                  isPicked={selected(orig)}
+                  disabled={disabled || (atCap && !selected(orig))}
+                  onPick={() => pick(orig)}
+                  srLabel={isKey ? t.srCorrectAnswer : selected(orig) ? t.srIncorrectAnswer : undefined}
+                >
+                  <RichText lang={textLang} text={question.options?.[orig] ?? ""} className="!leading-[inherit] break-words overflow-x-auto" />
+                </QuizOption>
+              );
+            }
             const struck = eliminated.includes(orig);
             return (
               <div key={orig} className="flex items-stretch gap-2">
@@ -234,7 +267,15 @@ export function QuestionView({ question, stimulus, optionOrder, answer, onAnswer
       )}
 
       <div role="status" aria-atomic="true" className="sr-only">{reveal && <>{correct ? t.srCorrect : t.srNotQuite}<span lang={textLang}>{relabelChoices(question.explanation, optionOrder)}</span></>}</div>
-      {reveal && (
+      {quizRow && (
+        <div className="mt-1.5 pt-1 px-1">
+          {quizRow.footer}
+          {reveal && question.format === "single" && (
+            <RichText lang={textLang} className="text-xs text-gray-500 dark:text-gray-400 mt-1.5" text={relabelChoices(question.explanation, optionOrder)} />
+          )}
+        </div>
+      )}
+      {reveal && !(quizRow && question.format === "single") && (
         <div className={compact ? "mt-3 space-y-3" : "mt-4 md:mt-6 space-y-3 md:space-y-4"}>
           <AnswerFeedback correct={correct} title={correct ? t.correct : t.notQuite}>
             <RichText lang={textLang} text={relabelChoices(question.explanation, optionOrder)} />

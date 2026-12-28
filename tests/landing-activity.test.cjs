@@ -64,7 +64,8 @@ function send(handler, body, headers = {}) {
 }
 
 test("D enrollment, questions, first set and returns use one new document without a dashboard impression", async t => {
-  const now = Date.now();
+  // Noon UTC: 25 hours later must stay on the next day, or the server refuses the cohort.
+  const now = new Date().setUTCHours(12, 0, 0, 0);
   t.mock.method(Date, "now", () => now);
   beginLandingComparison("d", false)();
   trackQuestionsAnswered(1, "cdl");

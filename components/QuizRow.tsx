@@ -3,7 +3,8 @@ import type { Language } from "@/i18n";
 import { useTranslation } from "@/contexts/LanguageContext";
 
 import { useState } from "react";
-import { Check, ChevronDown, X } from "lucide-react";
+import { Check, ChevronDown } from "lucide-react";
+import { QuizOption } from "@/components/question/QuizOption";
 
 // Counts are attached to individual options in the teacher's answer breakdown.
 const pickedCount: Record<Language, (n: number) => string> = {
@@ -104,10 +105,77 @@ export function QuizRow({
   };
 
   return (
+    <QuizRowFrame
+      chipValue={chipValue}
+      chipLabel={chipLabel}
+      chipColorClass={chipColorClass}
+      question={question}
+      subtitle={subtitle}
+      media={media}
+      className={className}
+      expanded={expanded}
+      toggle={toggle}
+      belowPanel={
+        <div role="status" aria-atomic="true" className="sr-only">
+          {picked !== null ? `${pickedCorrect ? t("trainingCard.correct") : t("trainingCard.incorrect")} ${correctAnswer}` : ""}
+        </div>
+      }
+    >
+      {hasOptions ? (
+        options.map((opt, idx) => {
+          const isCorrect = opt === correctAnswer;
+          const pickCount = isCorrect ? 0 : optionPicks?.[idx] ?? 0;
+          return (
+            <QuizOption
+              key={idx}
+              index={idx}
+              expanded={expanded}
+              answered={answered}
+              isCorrect={isCorrect}
+              isPicked={picked === idx}
+              pickLabel={pickCount > 0 ? pickedCount[language](pickCount) : undefined}
+              onPick={() => pickOption(idx)}
+              srLabel={isCorrect ? (picked !== null ? t("trainingCard.correct") : t("stats.correctAnswer")) : picked === idx ? t("trainingCard.incorrect") : ""}
+            >
+              {opt}
+            </QuizOption>
+          );
+        })
+      ) : (
+        // No option data, so show the answer.
+        <p className="text-sm font-medium text-green-700 dark:text-green-300 leading-snug flex items-start gap-1.5">
+          <Check className="h-4 w-4 mt-0.5 shrink-0" strokeWidth={3} aria-hidden="true" />
+          <span>{correctAnswer}</span>
+        </p>
+      )}
+
+      {renderFooter?.({ answered: answered || !hasOptions, correct: pickedCorrect })}
+    </QuizRowFrame>
+  );
+}
+
+/** Shared expandable card. Keep interactive controls outside the header button. */
+export function QuizRowFrame({
+  chipValue, chipLabel, chipColorClass, question, subtitle, media, className,
+  expanded, toggle, clamp, children, belowPanel,
+}: {
+  chipValue: string;
+  chipLabel: string;
+  chipColorClass: string;
+  question: React.ReactNode;
+  subtitle?: React.ReactNode;
+  media?: React.ReactNode;
+  className?: string;
+  expanded: boolean;
+  toggle: () => void;
+  clamp?: boolean;
+  children: React.ReactNode;
+  belowPanel?: React.ReactNode;
+}) {
+  return (
     <div
       className={`rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 px-4 py-3 hover:shadow-md transition-shadow ${className ?? ""}`}
     >
-      {/* Header row — toggles the quiz open/closed */}
       <div
         role="button"
         tabIndex={0}
@@ -130,11 +198,11 @@ export function QuizRow({
           </div>
         </div>
         <div className="flex-1 min-w-0">
-          <p
-            className={`text-sm leading-snug font-medium text-gray-900 dark:text-gray-50 ${expanded ? "" : "line-clamp-2"}`}
+          <div
+            className={`text-sm leading-snug font-medium text-gray-900 dark:text-gray-50 ${expanded && !clamp ? "" : "line-clamp-2"}`}
           >
             {question}
-          </p>
+          </div>
           {subtitle && <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{subtitle}</p>}
         </div>
         {media && <div className="shrink-0">{media}</div>}
@@ -146,7 +214,6 @@ export function QuizRow({
         />
       </div>
 
-      <div role="status" aria-atomic="true" className="sr-only">{picked !== null ? `${pickedCorrect ? t("trainingCard.correct") : t("trainingCard.incorrect")} ${correctAnswer}` : ""}</div>
       {/* Expanding quiz panel */}
       <div
         inert={!expanded}
@@ -157,78 +224,11 @@ export function QuizRow({
       >
         <div className="overflow-hidden">
           <div className="pt-3 space-y-1.5">
-            {hasOptions ? (
-              options.map((opt, idx) => {
-                const isCorrect = opt === correctAnswer;
-                const isPicked = picked === idx;
-                const pickCount = !isCorrect ? optionPicks?.[idx] ?? 0 : 0;
-                const letter = ["A", "B", "C", "D", "E", "F"][idx];
-
-                let optionStyle = "bg-gray-50 dark:bg-gray-950 border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-200";
-                if (answered) {
-                  if (isCorrect) {
-                    optionStyle = "bg-green-50 dark:bg-green-950 border-green-200 dark:border-green-800 text-green-900 dark:text-green-200";
-                  } else if (isPicked || pickCount > 0) {
-                    optionStyle = "bg-red-50 dark:bg-red-950 border-red-200 dark:border-red-800 text-red-700 dark:text-red-300";
-                  } else {
-                    optionStyle = "bg-gray-50 dark:bg-gray-950 border-gray-100 dark:border-gray-800 text-gray-500 dark:text-gray-400";
-                  }
-                }
-
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      pickOption(idx);
-                    }}
-                    aria-disabled={answered}
-                    aria-pressed={isPicked}
-                    style={{ transitionDelay: expanded && !answered ? `${idx * 50}ms` : "0ms" }}
-                    className={`w-full flex items-start gap-2 rounded-lg border px-3 py-2 text-sm text-left transition-all duration-300 motion-reduce:transition-none ${
-                      expanded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-1"
-                    } ${optionStyle} ${!answered ? "hover:border-brand-border hover:bg-white dark:hover:bg-gray-800 cursor-pointer" : "cursor-default"}`}
-                  >
-                    <span
-                      className={`font-semibold shrink-0 ${
-                        answered && isCorrect
-                          ? "text-green-700 dark:text-green-300"
-                          : answered && (isPicked || pickCount > 0)
-                            ? "text-red-700 dark:text-red-300"
-                            : "text-gray-500 dark:text-gray-400"
-                      }`}
-                    >
-                      {letter}
-                    </span>
-                    <span className="flex-1 min-w-0">{opt}</span>
-                    {pickCount > 0 && (
-                      <span className="max-w-[40%] break-words text-xs font-semibold tabular-nums text-red-600 dark:text-red-400">
-                        {pickedCount[language](pickCount)}
-                      </span>
-                    )}
-                    {answered && <span className="sr-only">{isCorrect ? (picked !== null ? t("trainingCard.correct") : t("stats.correctAnswer")) : isPicked ? t("trainingCard.incorrect") : ""}</span>}
-                    {answered && isCorrect && (
-                      <Check className="h-4 w-4 text-green-600 dark:text-green-400 shrink-0 mt-0.5" strokeWidth={3} aria-hidden="true" />
-                    )}
-                    {answered && isPicked && !isCorrect && (
-                      <X className="h-4 w-4 text-red-500 dark:text-red-400 shrink-0 mt-0.5" strokeWidth={3} aria-hidden="true" />
-                    )}
-                  </button>
-                );
-              })
-            ) : (
-              // No option data — fall back to showing the answer
-              <p className="text-sm font-medium text-green-700 dark:text-green-300 leading-snug flex items-start gap-1.5">
-                <Check className="h-4 w-4 mt-0.5 shrink-0" strokeWidth={3} aria-hidden="true" />
-                <span>{correctAnswer}</span>
-              </p>
-            )}
-
-            {renderFooter?.({ answered: answered || !hasOptions, correct: pickedCorrect })}
+            {children}
           </div>
         </div>
       </div>
+      {belowPanel}
     </div>
   );
 }

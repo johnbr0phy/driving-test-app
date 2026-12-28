@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    awsdopSdlc: "SDLC Automation",
+    awsdopIac: "Configuration Management and IaC",
+    awsdopResilience: "Resilient Cloud Solutions",
+    awsdopMonitoring: "Monitoring and Logging",
+    awsdopIncident: "Incident and Event Response",
+    awsdopSecurity: "Security and Compliance",
     dp600Security: "Security & Governance",
     dp600Lifecycle: "Analytics Development Lifecycle",
     dp600GetData: "Get Data",

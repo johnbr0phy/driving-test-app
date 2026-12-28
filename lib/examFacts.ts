@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  awsdop: {
+    answer:
+      "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions. AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
+    rows: [
+      { label: "Questions", value: "75 total, 65 scored" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "750 on a scale of 100 to 1,000" },
+    ],
+    basedOn: "the AWS DOP-C02 exam guide and certification page, checked December 2026",
+    source: { name: "AWS Certified DevOps Engineer - Professional exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html" },
+  },
   dp600: {
     answer:
       "Microsoft Exam DP-600, Implementing Analytics Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Analytics Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers maintaining a data analytics solution, preparing data, and implementing and managing semantic models, using SQL, KQL and DAX. Microsoft does not publish a fixed question count.",

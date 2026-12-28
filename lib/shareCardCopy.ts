@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  awsdop: { description: "Practice DOP-C02 decisions about releases and operations. Choose a deployment strategy, recover a failed stack rollback and troubleshoot a pipeline." },
   dp600: { description: "Original DP-600 practice questions on Fabric security, deployment pipelines, shortcuts, star schemas, SQL, KQL and DAX queries, storage modes, Direct Lake and incremental refresh, weighted like the three skill areas." },
   sc401: { description: "Original SC-401 practice questions on sensitivity labels, data classification, DLP, Endpoint DLP, retention, Insider Risk Management, audit, eDiscovery and DSPM for AI, weighted like the three skill areas." },
   gh900: { description: "Study GitHub Foundations with practice questions on Git history, pull requests, project boards and repository permissions." },

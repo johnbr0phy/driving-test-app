@@ -698,3 +698,4 @@ import "./fortianalyzer";
 import "./gh900";
 import "./sc401";
 import "./dp600";
+import "./awsdop";

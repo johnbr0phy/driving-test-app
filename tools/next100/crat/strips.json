@@ -1,0 +1,615 @@
+{
+ "CRAT-ATR-001": {
+  "file": "ecg/crat-atr-001",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "10154_hr",
+  "start": 2.7,
+  "lead": "II",
+  "label": "AFIB"
+ },
+ "CRAT-ATR-002": {
+  "file": "ecg/crat-atr-002",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "06735_hr",
+  "start": 2,
+  "lead": "II",
+  "label": "AFIB"
+ },
+ "CRAT-ATR-003": {
+  "file": "ecg/crat-atr-003",
+  "kind": "drawn",
+  "timing": {
+   "qrs": 16
+  }
+ },
+ "CRAT-ATR-004": {
+  "file": "ecg/crat-atr-004",
+  "kind": "drawn",
+  "timing": {
+   "rr": 1.4286
+  }
+ },
+ "CRAT-ATR-006": {
+  "file": "ecg/crat-atr-006",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "16401_hr",
+  "start": 1,
+  "lead": "II",
+  "label": "AFLT"
+ },
+ "CRAT-ATR-008": {
+  "file": "ecg/crat-atr-008",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "10752_hr",
+  "start": 1,
+  "lead": "II",
+  "label": "AFLT"
+ },
+ "CRAT-ATR-010": {
+  "file": "ecg/crat-atr-010",
+  "kind": "drawn",
+  "timing": {
+   "flutter": 240,
+   "rr": 0.75
+  }
+ },
+ "CRAT-ATR-011": {
+  "file": "ecg/crat-atr-011",
+  "kind": "drawn",
+  "timing": {
+   "early": 2.89
+  }
+ },
+ "CRAT-ATR-013": {
+  "file": "ecg/crat-atr-013",
+  "kind": "drawn",
+  "timing": {
+   "early_p": 2.38
+  }
+ },
+ "CRAT-ATR-014": {
+  "file": "ecg/crat-atr-014",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "222",
+  "start": 674.1,
+  "lead": "MLII",
+  "label": "A beats alternating, atrial bigeminy"
+ },
+ "CRAT-ATR-015": {
+  "file": "ecg/crat-atr-015",
+  "kind": "drawn",
+  "timing": {
+   "early": 2.59
+  }
+ },
+ "CRAT-ATR-016": {
+  "file": "ecg/crat-atr-016",
+  "kind": "drawn",
+  "timing": {
+   "rate": "about 74"
+  }
+ },
+ "CRAT-ATR-017": {
+  "file": "ecg/crat-atr-017",
+  "kind": "drawn",
+  "timing": {
+   "rate": "about 118"
+  }
+ },
+ "CRAT-ATR-019": {
+  "file": "ecg/crat-atr-019",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "13186_hr",
+  "start": 0.3,
+  "lead": "II",
+  "label": "PSVT"
+ },
+ "CRAT-ATR-022": {
+  "file": "ecg/crat-atr-022",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "230",
+  "start": 1475,
+  "lead": "MLII",
+  "label": "PREX, pre-excitation"
+ },
+ "CRAT-ATR-028": {
+  "file": "ecg/crat-atr-028",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "01773_hr",
+  "start": 1,
+  "lead": "II",
+  "label": "AFLT"
+ },
+ "CRAT-ATR-030": {
+  "file": "ecg/crat-atr-030",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "220",
+  "start": 413,
+  "lead": "MLII",
+  "label": "SVTA, A beats"
+ },
+ "CRAT-ATR-031": {
+  "file": "ecg/crat-atr-031",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "210",
+  "start": 706,
+  "lead": "MLII",
+  "label": "AFIB"
+ },
+ "CRAT-ATR-032": {
+  "file": "ecg/crat-atr-032",
+  "kind": "drawn",
+  "timing": {
+   "pr": 0.16,
+   "rr": 1.0345
+  }
+ },
+ "CRAT-ATR-036": {
+  "file": "ecg/crat-atr-036",
+  "kind": "drawn",
+  "timing": {
+   "early": [
+    1.77,
+    4.27
+   ]
+  }
+ },
+ "CRAT-JAV-001": {
+  "file": "ecg/crat-jav-001",
+  "kind": "drawn",
+  "timing": {
+   "rr": 1.3043
+  }
+ },
+ "CRAT-JAV-002": {
+  "file": "ecg/crat-jav-002",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.7692
+  }
+ },
+ "CRAT-JAV-003": {
+  "file": "ecg/crat-jav-003",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.4918
+  }
+ },
+ "CRAT-JAV-005": {
+  "file": "ecg/crat-jav-005",
+  "kind": "drawn",
+  "timing": {
+   "early": 2.6
+  }
+ },
+ "CRAT-JAV-006": {
+  "file": "ecg/crat-jav-006",
+  "kind": "drawn",
+  "timing": {
+   "pause": 2.4
+  }
+ },
+ "CRAT-JAV-007": {
+  "file": "ecg/crat-jav-007",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.84,
+   "pr": 0.32
+  }
+ },
+ "CRAT-JAV-008": {
+  "file": "ecg/crat-jav-008",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.74,
+   "prs": [
+    0.18,
+    0.28,
+    0.34
+   ]
+  }
+ },
+ "CRAT-JAV-010": {
+  "file": "ecg/crat-jav-010",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.72,
+   "pr": 0.18
+  }
+ },
+ "CRAT-JAV-012": {
+  "file": "ecg/crat-jav-012",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "231",
+  "start": 360,
+  "lead": "MLII",
+  "label": "BII, with the blocked P waves marked"
+ },
+ "CRAT-JAV-015": {
+  "file": "ecg/crat-jav-015",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "21533_hr",
+  "start": 2,
+  "lead": "II",
+  "label": "3AVB"
+ },
+ "CRAT-JAV-016": {
+  "file": "ecg/crat-jav-016",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.75,
+   "rr": 1.875
+  }
+ },
+ "CRAT-JAV-019": {
+  "file": "ecg/crat-jav-019",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.92,
+   "pr": 0.28
+  }
+ },
+ "CRAT-JAV-021": {
+  "file": "ecg/crat-jav-021",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.7,
+   "ratio": "4:3"
+  }
+ },
+ "CRAT-JAV-023": {
+  "file": "ecg/crat-jav-023",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.78,
+   "pr": 0.16
+  }
+ },
+ "CRAT-JAV-026": {
+  "file": "ecg/crat-jav-026",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.7,
+   "rr": 2.1429
+  }
+ },
+ "CRAT-NRM-013": {
+  "file": "ecg/crat-nrm-013",
+  "kind": "drawn",
+  "timing": {
+   "rr": 1.12
+  }
+ },
+ "CRAT-NRM-016": {
+  "file": "ecg/crat-nrm-016",
+  "kind": "drawn",
+  "timing": {
+   "rr": 1.2
+  }
+ },
+ "CRAT-NRM-018": {
+  "file": "ecg/crat-nrm-018",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.546
+  }
+ },
+ "CRAT-NRM-021": {
+  "file": "ecg/crat-nrm-021",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "103",
+  "start": 30,
+  "lead": "MLII",
+  "label": "N, normal sinus rhythm"
+ },
+ "CRAT-NRM-022": {
+  "file": "ecg/crat-nrm-022",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "117",
+  "start": 60,
+  "lead": "MLII",
+  "label": "N, sinus rhythm at 50"
+ },
+ "CRAT-NRM-023": {
+  "file": "ecg/crat-nrm-023",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "18295_hr",
+  "start": 2,
+  "lead": "II",
+  "label": "STACH"
+ },
+ "CRAT-NRM-024": {
+  "file": "ecg/crat-nrm-024",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "19081_hr",
+  "start": 2.2,
+  "lead": "II",
+  "label": "SARRH"
+ },
+ "CRAT-PAC-001": {
+  "file": "ecg/crat-pac-001",
+  "kind": "recording",
+  "database": "ptb-xl",
+  "record": "03990_hr",
+  "start": 1.4,
+  "lead": "II",
+  "label": "PACE"
+ },
+ "CRAT-PAC-002": {
+  "file": "ecg/crat-pac-002",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.8571
+  }
+ },
+ "CRAT-PAC-003": {
+  "file": "ecg/crat-pac-003",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.8571
+  }
+ },
+ "CRAT-PAC-006": {
+  "file": "ecg/crat-pac-006",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.8571
+  }
+ },
+ "CRAT-PAC-007": {
+  "file": "ecg/crat-pac-007",
+  "kind": "drawn",
+  "timing": {
+   "pause": 2.0
+  }
+ },
+ "CRAT-PAC-008": {
+  "file": "ecg/crat-pac-008",
+  "kind": "drawn",
+  "timing": {
+   "spike_after": 0.12
+  }
+ },
+ "CRAT-PAC-010": {
+  "file": "ecg/crat-pac-010",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.82
+  }
+ },
+ "CRAT-PAC-012": {
+  "file": "ecg/crat-pac-012",
+  "kind": "drawn",
+  "timing": {
+   "qrs": 8
+  }
+ },
+ "CRAT-PAC-019": {
+  "file": "ecg/crat-pac-019",
+  "kind": "drawn",
+  "timing": {
+   "hz": 60
+  }
+ },
+ "CRAT-PAC-020": {
+  "file": "ecg/crat-pac-020",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.8
+  }
+ },
+ "CRAT-PAC-021": {
+  "file": "ecg/crat-pac-021",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.86
+  }
+ },
+ "CRAT-PAC-022": {
+  "file": "ecg/crat-pac-022",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.78
+  }
+ },
+ "CRAT-PAC-023": {
+  "file": "ecg/crat-pac-023",
+  "kind": "drawn",
+  "timing": {
+   "gaps": 2
+  }
+ },
+ "CRAT-VEN-001": {
+  "file": "ecg/crat-ven-001",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "205",
+  "start": 1327.6,
+  "lead": "MLII",
+  "label": "V, premature ventricular contraction"
+ },
+ "CRAT-VEN-002": {
+  "file": "ecg/crat-ven-002",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "100",
+  "start": 1516.3,
+  "lead": "MLII",
+  "label": "V"
+ },
+ "CRAT-VEN-003": {
+  "file": "ecg/crat-ven-003",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "223",
+  "start": 1300,
+  "lead": "MLII",
+  "label": "B, ventricular bigeminy"
+ },
+ "CRAT-VEN-004": {
+  "file": "ecg/crat-ven-004",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "116",
+  "start": 1549.3,
+  "lead": "MLII",
+  "label": "V V"
+ },
+ "CRAT-VEN-005": {
+  "file": "ecg/crat-ven-005",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "228",
+  "start": 1770.4,
+  "lead": "MLII",
+  "label": "V, two forms"
+ },
+ "CRAT-VEN-006": {
+  "file": "ecg/crat-ven-006",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "123",
+  "start": 420.5,
+  "lead": "MLII",
+  "label": "V, interpolated"
+ },
+ "CRAT-VEN-007": {
+  "file": "ecg/crat-ven-007",
+  "kind": "drawn",
+  "timing": {
+   "early": 2.24
+  }
+ },
+ "CRAT-VEN-008": {
+  "file": "ecg/crat-ven-008",
+  "kind": "drawn",
+  "timing": {
+   "pvc": 1.72
+  }
+ },
+ "CRAT-VEN-009": {
+  "file": "ecg/crat-ven-009",
+  "kind": "drawn",
+  "timing": {
+   "rr": 1.6667
+  }
+ },
+ "CRAT-VEN-010": {
+  "file": "ecg/crat-ven-010",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "207",
+  "start": 1680,
+  "lead": "MLII",
+  "label": "IVR"
+ },
+ "CRAT-VEN-011": {
+  "file": "ecg/crat-ven-011",
+  "kind": "drawn",
+  "timing": {
+   "run": 5,
+   "rr": 0.36
+  }
+ },
+ "CRAT-VEN-013": {
+  "file": "ecg/crat-ven-013",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.3409
+  }
+ },
+ "CRAT-VEN-015": {
+  "file": "ecg/crat-ven-015",
+  "kind": "drawn",
+  "timing": {
+   "rate": 222
+  }
+ },
+ "CRAT-VEN-017": {
+  "file": "ecg/crat-ven-017",
+  "kind": "recording",
+  "database": "vfdb",
+  "record": "422",
+  "start": 1600,
+  "lead": "ECG",
+  "label": "VFIB"
+ },
+ "CRAT-VEN-018": {
+  "file": "ecg/crat-ven-018",
+  "kind": "recording",
+  "database": "vfdb",
+  "record": "430",
+  "start": 970.4,
+  "lead": "ECG",
+  "label": "VF"
+ },
+ "CRAT-VEN-019": {
+  "file": "ecg/crat-ven-019",
+  "kind": "recording",
+  "database": "vfdb",
+  "record": "430",
+  "start": 1248,
+  "lead": "ECG",
+  "label": "ASYS"
+ },
+ "CRAT-VEN-020": {
+  "file": "ecg/crat-ven-020",
+  "kind": "drawn",
+  "timing": {
+   "pp": 0.8
+  }
+ },
+ "CRAT-VEN-022": {
+  "file": "ecg/crat-ven-022",
+  "kind": "drawn",
+  "timing": {
+   "gap": 3.9
+  }
+ },
+ "CRAT-VEN-024": {
+  "file": "ecg/crat-ven-024",
+  "kind": "drawn",
+  "timing": {
+   "rr": 0.3158
+  }
+ },
+ "CRAT-VEN-025": {
+  "file": "ecg/crat-ven-025",
+  "kind": "recording",
+  "database": "mitdb",
+  "record": "208",
+  "start": 1130,
+  "lead": "MLII",
+  "label": "V, one form"
+ },
+ "CRAT-VEN-026": {
+  "file": "ecg/crat-ven-026",
+  "kind": "drawn",
+  "timing": {
+   "rate": 280
+  }
+ },
+ "CRAT-VEN-027": {
+  "file": "ecg/crat-ven-027",
+  "kind": "drawn",
+  "timing": {
+   "qrs": 17
+  }
+ }
+}

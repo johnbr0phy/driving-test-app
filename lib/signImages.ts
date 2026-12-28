@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/siteUrl";
 import { RADIOLOGY_IMAGES } from "./radiologyImages";
 import fishPhotoCredits from "@/public/signs/hu/fish/photos/credits.json";
 
@@ -586,6 +587,84 @@ export const SIGN_BY_QUESTION_ID: Record<string, string> = {
   "HUHORG-HAL-052": "hu/fish/selymes-durbincs.webp",
   "HUHORG-HAL-054": "hu/fish/kurta-baing.webp",
   "HUHORG-HAL-056": "hu/fish/buco.webp",
+  // CRAT rhythm strips.
+  "CRAT-NRM-013": "ecg/crat-nrm-013",
+  "CRAT-NRM-016": "ecg/crat-nrm-016",
+  "CRAT-NRM-018": "ecg/crat-nrm-018",
+  "CRAT-NRM-021": "ecg/crat-nrm-021",
+  "CRAT-NRM-022": "ecg/crat-nrm-022",
+  "CRAT-NRM-023": "ecg/crat-nrm-023",
+  "CRAT-NRM-024": "ecg/crat-nrm-024",
+  "CRAT-ATR-001": "ecg/crat-atr-001",
+  "CRAT-ATR-002": "ecg/crat-atr-002",
+  "CRAT-ATR-003": "ecg/crat-atr-003",
+  "CRAT-ATR-004": "ecg/crat-atr-004",
+  "CRAT-ATR-006": "ecg/crat-atr-006",
+  "CRAT-ATR-008": "ecg/crat-atr-008",
+  "CRAT-ATR-010": "ecg/crat-atr-010",
+  "CRAT-ATR-011": "ecg/crat-atr-011",
+  "CRAT-ATR-013": "ecg/crat-atr-013",
+  "CRAT-ATR-014": "ecg/crat-atr-014",
+  "CRAT-ATR-015": "ecg/crat-atr-015",
+  "CRAT-ATR-016": "ecg/crat-atr-016",
+  "CRAT-ATR-017": "ecg/crat-atr-017",
+  "CRAT-ATR-019": "ecg/crat-atr-019",
+  "CRAT-ATR-022": "ecg/crat-atr-022",
+  "CRAT-ATR-028": "ecg/crat-atr-028",
+  "CRAT-ATR-030": "ecg/crat-atr-030",
+  "CRAT-ATR-031": "ecg/crat-atr-031",
+  "CRAT-ATR-032": "ecg/crat-atr-032",
+  "CRAT-ATR-036": "ecg/crat-atr-036",
+  "CRAT-JAV-001": "ecg/crat-jav-001",
+  "CRAT-JAV-002": "ecg/crat-jav-002",
+  "CRAT-JAV-003": "ecg/crat-jav-003",
+  "CRAT-JAV-005": "ecg/crat-jav-005",
+  "CRAT-JAV-006": "ecg/crat-jav-006",
+  "CRAT-JAV-007": "ecg/crat-jav-007",
+  "CRAT-JAV-008": "ecg/crat-jav-008",
+  "CRAT-JAV-010": "ecg/crat-jav-010",
+  "CRAT-JAV-012": "ecg/crat-jav-012",
+  "CRAT-JAV-015": "ecg/crat-jav-015",
+  "CRAT-JAV-016": "ecg/crat-jav-016",
+  "CRAT-JAV-019": "ecg/crat-jav-019",
+  "CRAT-JAV-021": "ecg/crat-jav-021",
+  "CRAT-JAV-023": "ecg/crat-jav-023",
+  "CRAT-JAV-026": "ecg/crat-jav-026",
+  "CRAT-VEN-001": "ecg/crat-ven-001",
+  "CRAT-VEN-002": "ecg/crat-ven-002",
+  "CRAT-VEN-003": "ecg/crat-ven-003",
+  "CRAT-VEN-004": "ecg/crat-ven-004",
+  "CRAT-VEN-005": "ecg/crat-ven-005",
+  "CRAT-VEN-006": "ecg/crat-ven-006",
+  "CRAT-VEN-007": "ecg/crat-ven-007",
+  "CRAT-VEN-008": "ecg/crat-ven-008",
+  "CRAT-VEN-009": "ecg/crat-ven-009",
+  "CRAT-VEN-010": "ecg/crat-ven-010",
+  "CRAT-VEN-011": "ecg/crat-ven-011",
+  "CRAT-VEN-013": "ecg/crat-ven-013",
+  "CRAT-VEN-015": "ecg/crat-ven-015",
+  "CRAT-VEN-017": "ecg/crat-ven-017",
+  "CRAT-VEN-018": "ecg/crat-ven-018",
+  "CRAT-VEN-019": "ecg/crat-ven-019",
+  "CRAT-VEN-020": "ecg/crat-ven-020",
+  "CRAT-VEN-022": "ecg/crat-ven-022",
+  "CRAT-VEN-024": "ecg/crat-ven-024",
+  "CRAT-VEN-025": "ecg/crat-ven-025",
+  "CRAT-VEN-026": "ecg/crat-ven-026",
+  "CRAT-VEN-027": "ecg/crat-ven-027",
+  "CRAT-PAC-001": "ecg/crat-pac-001",
+  "CRAT-PAC-002": "ecg/crat-pac-002",
+  "CRAT-PAC-003": "ecg/crat-pac-003",
+  "CRAT-PAC-006": "ecg/crat-pac-006",
+  "CRAT-PAC-007": "ecg/crat-pac-007",
+  "CRAT-PAC-008": "ecg/crat-pac-008",
+  "CRAT-PAC-010": "ecg/crat-pac-010",
+  "CRAT-PAC-012": "ecg/crat-pac-012",
+  "CRAT-PAC-019": "ecg/crat-pac-019",
+  "CRAT-PAC-020": "ecg/crat-pac-020",
+  "CRAT-PAC-021": "ecg/crat-pac-021",
+  "CRAT-PAC-022": "ecg/crat-pac-022",
+  "CRAT-PAC-023": "ecg/crat-pac-023",
 };
 
 export function getSignIdForQuestion(questionId: string): string | null {
@@ -623,7 +702,25 @@ export interface SignCredit {
   changes?: string;
 }
 
+// CRAT strips cut from open PhysioNet recordings, by licence. The rest of the strips are our own
+// drawings and need no credit. tools/next100/crat/strips.json has each record; the landing page
+// names every database, so the credit under a question gives no hint about the rhythm.
+const ecgCredits = (ids: string, licence: string, licenceUrl: string) =>
+  Object.fromEntries(ids.split(" ").map((id): [string, SignCredit] => [`ecg/crat-${id.toLowerCase()}`, {
+    author: "PhysioNet databases",
+    licence,
+    licenceUrl,
+    sourceUrl: `${SITE_URL}/crat-practice-test#strip-credits`,
+    changes: "Cropped to 6 seconds and redrawn.",
+  }]));
+
 export const SIGN_CREDITS: Record<string, SignCredit> = {
+  ...ecgCredits(
+    "ATR-014 ATR-022 ATR-030 ATR-031 JAV-012 NRM-021 NRM-022 VEN-001 VEN-002 VEN-003 VEN-004 VEN-005 VEN-006 VEN-010 VEN-017 VEN-018 VEN-019 VEN-025",
+    "ODC-By 1.0", "https://opendatacommons.org/licenses/by/1-0/"),
+  ...ecgCredits(
+    "ATR-001 ATR-002 ATR-006 ATR-008 ATR-019 ATR-028 JAV-015 NRM-023 NRM-024 PAC-001",
+    "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
   ...Object.fromEntries(Object.entries(fishPhotoCredits)
     .filter(([, credit]) => credit.licence !== "Közkincs")
     .map(([file, credit]) => [`hu/fish/photos/${file}`, credit])),
@@ -635,9 +732,15 @@ export const SIGN_CREDITS: Record<string, SignCredit> = {
   },
 };
 
+// Rhythm strips are wide and have their own Enlarge button.
+export function isEcgStripQuestion(questionId: string | undefined): boolean {
+  return Boolean(questionId && getSignIdForQuestion(questionId)?.startsWith("ecg/"));
+}
+
 // One-line credit for clients that only get the picture URL (the MCP tools).
 export function signCreditText(signId: string): string | null {
   const c = SIGN_CREDITS[signId];
+  if (c && signId.startsWith("ecg/")) return `ECG recording: ${c.author}, ${c.licence} (${c.licenceUrl}). ${c.changes} Source: ${c.sourceUrl}`;
   return c ? `Photo: ${c.author}, ${c.licence} (${c.licenceUrl}), ${c.changes ? "resized and converted to WebP" : "cropped"}. Source: ${c.sourceUrl}` : null;
 }
 
@@ -1119,5 +1222,84 @@ export const SIGN_DESCRIPTIONS: Record<string, string> = {
   "bm/a43": "Red-bordered triangle with a steam locomotive.",
   "bm/d1-left": "Blue disc with a white arrow pointing down to the left.",
   "bm/f111": "Blue board with a cyclist in front of a red car and the words Zone cyclable.",
-  // End of sign pictures
+  // End of sign pictures,
+  // CRAT rhythm strips, drawn by tools/next100/crat/strips.py. The description gives what the
+  // strip shows without naming the rhythm, so the question still works with a screen reader.
+  "ecg/crat-nrm-013": "A regular narrow rhythm. Each beat has a P wave, a QRS, a T wave and then a small rounded wave. An arrow marks that last small wave.",
+  "ecg/crat-nrm-016": "A regular narrow rhythm with an upright P wave before each QRS. The R waves are exactly 6 large boxes apart.",
+  "ecg/crat-nrm-018": "A 6-second strip of a regular narrow rhythm with 11 QRS complexes.",
+  "ecg/crat-nrm-021": "A regular strip with an upright P wave before every narrow QRS, a constant normal PR and a rate of about 72.",
+  "ecg/crat-nrm-022": "A regular strip at about 50 per minute. An upright P wave comes before every narrow QRS, with a constant normal PR.",
+  "ecg/crat-nrm-023": "A regular strip at about 113 per minute. An upright P wave comes before every narrow QRS.",
+  "ecg/crat-nrm-024": "An upright P wave of the same shape comes before every narrow QRS with a constant PR. The R-R intervals shorten and then lengthen gradually, from about 0.63 s to 0.85 s.",
+  "ecg/crat-atr-001": "Narrow QRS complexes at irregularly irregular intervals, about 70 per minute. There are no P waves, only small uneven waves along the baseline.",
+  "ecg/crat-atr-002": "An irregularly irregular narrow rhythm with no P waves and 14 QRS complexes in 6 seconds.",
+  "ecg/crat-atr-003": "A 6-second strip with an uneven fibrillating baseline and 16 irregularly spaced narrow QRS complexes.",
+  "ecg/crat-atr-004": "An uneven fibrillating baseline with no P waves. The narrow QRS complexes are exactly regular at about 42 per minute.",
+  "ecg/crat-atr-006": "Regular identical sawtooth waves fill the baseline at about 260 per minute. Narrow QRS complexes are regular, one for every four waves.",
+  "ecg/crat-atr-008": "A regular narrow tachycardia at a fixed rate of about 150 per minute, with no clear P waves.",
+  "ecg/crat-atr-010": "Regular sawtooth waves with one narrow QRS for every three waves. The QRS complexes are 3.75 large boxes apart.",
+  "ecg/crat-atr-011": "A regular rhythm with a P wave before every narrow QRS. The fourth beat is early. It has its own early P wave, taller and more pointed than the others, and a QRS like the others.",
+  "ecg/crat-atr-013": "Three regular beats with P waves, then an early P wave that lands on and deforms the third T wave. No QRS follows it, and a pause comes before the regular beats resume.",
+  "ecg/crat-atr-014": "Beats come in pairs. In each pair a normal beat is followed by an early narrow beat with its own differently shaped P wave, then a pause.",
+  "ecg/crat-atr-015": "Three normal beats, then an early P wave on the end of the T wave, followed by a wide QRS with a bundle branch block shape. Normal beats then resume.",
+  "ecg/crat-atr-016": "A slightly irregular narrow rhythm at about 74 per minute. The P waves change among three shapes: tall upright, low upright and inverted. The PR intervals vary.",
+  "ecg/crat-atr-017": "An irregular narrow rhythm at about 118 per minute. A separate P wave comes before each QRS, with at least three different shapes and varying PR intervals.",
+  "ecg/crat-atr-019": "Two slower beats with P waves, then a sudden change to a regular narrow tachycardia at about 158 per minute with no clear sinus P wave before each QRS.",
+  "ecg/crat-atr-022": "A regular rhythm at about 82 per minute. The PR interval is short, and each QRS starts with a slow slurred upstroke that makes it wide.",
+  "ecg/crat-atr-028": "Regular sawtooth waves run without a break. Narrow QRS complexes follow a changing number of waves, so the R-R intervals vary from about 0.8 s to 1.5 s.",
+  "ecg/crat-atr-030": "Three regular beats, then four early narrow beats in a row at about 150 per minute, each with a P wave before it, then slower beats again.",
+  "ecg/crat-atr-031": "Narrow QRS complexes at irregularly irregular intervals, about 87 per minute. There are no P waves, and the baseline between beats is nearly flat.",
+  "ecg/crat-atr-032": "A regular narrow rhythm at 58 per minute. An inverted P wave comes before every QRS, with a PR interval of 0.16 s.",
+  "ecg/crat-atr-036": "Groups of three beats. Two normal beats are followed by an early beat with a taller, more pointed upright P wave and a normal QRS, then the pattern repeats.",
+  "ecg/crat-jav-001": "A regular narrow rhythm at 46 per minute. No P wave comes before any QRS, and a small inverted P wave follows each QRS.",
+  "ecg/crat-jav-002": "A regular narrow rhythm at 78 per minute. No P wave comes before any QRS, and a small inverted P wave follows each QRS.",
+  "ecg/crat-jav-003": "A regular narrow rhythm at 122 per minute. No P wave comes before any QRS, and a small inverted P wave follows each QRS.",
+  "ecg/crat-jav-005": "Three normal beats with P waves, then an early narrow beat with no P wave before it and a small inverted P wave right after its QRS. Normal beats then resume.",
+  "ecg/crat-jav-006": "Three normal beats with P waves, then a pause of 2.4 seconds. It ends with one narrow beat that has no P wave. The next beat has a normal P wave.",
+  "ecg/crat-jav-007": "A regular rhythm at about 71 per minute. Every P wave is followed by a narrow QRS, and every PR interval is 0.32 s.",
+  "ecg/crat-jav-008": "P waves come at regular intervals. The PR is 0.18 s, then 0.28 s, then 0.34 s, and the next P wave has no QRS. The pattern then repeats.",
+  "ecg/crat-jav-010": "P waves come at regular intervals. Every conducted beat has the same PR of 0.18 s, but one P wave in the middle of the strip arrives on time and has no QRS.",
+  "ecg/crat-jav-012": "P waves come at regular intervals. Every second P wave has no QRS after it, and each conducted beat has the same PR. The ventricular rate is about 36 per minute.",
+  "ecg/crat-jav-015": "Regular P waves at about 77 per minute and regular wide QRS complexes at about 35 per minute. The PR interval is different for every beat.",
+  "ecg/crat-jav-016": "Regular P waves at 80 per minute with no fixed relation to the QRS complexes. The QRS complexes are wide and regular at 32 per minute.",
+  "ecg/crat-jav-019": "A regular narrow rhythm with one P wave before each QRS. From the start of the P wave to the start of the QRS is 7 small boxes on every beat.",
+  "ecg/crat-jav-021": "Regular P waves in repeating groups. Each group has 4 P waves and 3 QRS complexes, with the PR growing until the fourth P wave has no QRS.",
+  "ecg/crat-jav-023": "P waves come at regular intervals. One P wave arrives on time but has no QRS after it. The PR intervals before and after the pause are equal, 0.16 s.",
+  "ecg/crat-jav-026": "Regular P waves at about 86 per minute with no fixed relation to the QRS complexes, which are wide and regular at 28 per minute.",
+  "ecg/crat-ven-001": "A regular narrow rhythm with P waves. One beat is early and wide, with no P wave before it and a T wave pointing the opposite way, followed by a pause.",
+  "ecg/crat-ven-002": "A regular rhythm with one early wide beat. The interval from the normal beat before it to the normal beat after it is about equal to two normal R-R intervals.",
+  "ecg/crat-ven-003": "Normal narrow beats with P waves alternate with early wide beats that have no P wave. Every other beat is wide.",
+  "ecg/crat-ven-004": "A narrow rhythm with P waves. After three normal beats come two tall, wide beats in a row, then a pause, and the normal rhythm resumes.",
+  "ecg/crat-ven-005": "A narrow rhythm with P waves and two early wide beats. The first wide beat points mostly down and the second is tall and points up, so they have different shapes.",
+  "ecg/crat-ven-006": "A narrow rhythm with P waves. One wide beat falls between two normal beats. The normal beats around it stay close to their usual spacing, with no pause.",
+  "ecg/crat-ven-007": "A regular narrow rhythm with P waves. One early wide beat begins right on the peak of the T wave of the beat before it.",
+  "ecg/crat-ven-008": "Sinus beats and one tall wide PVC. The marked beat arrives on time after a P wave with a short PR. Its QRS is wider than the sinus beats and narrower than the PVC, a mix of both shapes.",
+  "ecg/crat-ven-009": "Wide QRS complexes at a regular 36 per minute, with no P waves.",
+  "ecg/crat-ven-010": "Wide QRS complexes at a regular rate of about 64 per minute, with no P waves before them.",
+  "ecg/crat-ven-011": "Three normal beats with P waves, then five wide beats in a row with no P waves at about 167 per minute, then normal beats again.",
+  "ecg/crat-ven-013": "Wide complexes of identical shape at a regular 176 per minute, with no visible P waves.",
+  "ecg/crat-ven-015": "A fast wide rhythm at about 220 per minute. The complexes grow and shrink in height and twist from pointing mostly up to mostly down and back.",
+  "ecg/crat-ven-017": "A chaotic, irregular wavy line. The waves keep changing in height, width and timing, and no P waves or QRS complexes can be identified.",
+  "ecg/crat-ven-018": "A low, irregular wavy line with no QRS complexes. The waves are very small, mostly under 3 small boxes high.",
+  "ecg/crat-ven-019": "An almost flat line that drifts slightly, with no P waves and no QRS complexes.",
+  "ecg/crat-ven-020": "Small regular upright P waves at 75 per minute on a flat line, with no QRS complexes at all.",
+  "ecg/crat-ven-022": "Only two very wide, slurred complexes of different shapes in 6 seconds, with a flat line between them and no P waves.",
+  "ecg/crat-ven-024": "Wide complexes of identical shape at a regular 190 per minute, with no P waves, from one end of the strip to the other.",
+  "ecg/crat-ven-025": "A narrow rhythm with P waves and three early wide beats. The wide beats all have the same shape and are never next to each other.",
+  "ecg/crat-ven-026": "Large, smooth up-and-down waves of equal size at a regular 280 per minute, with no separate QRS, ST segment or T wave.",
+  "ecg/crat-ven-027": "A 6-second strip with 17 wide complexes of identical shape at regular intervals.",
+  "ecg/crat-pac-001": "A sharp vertical spike comes just before every QRS. Each QRS is wide, and the rhythm is regular at about 70 per minute.",
+  "ecg/crat-pac-002": "A sharp vertical spike comes just before every P wave. Each P wave is followed by a narrow QRS with no spike of its own.",
+  "ecg/crat-pac-003": "Two sharp spikes on every beat. One comes just before the P wave and the other just before a wide QRS.",
+  "ecg/crat-pac-006": "Regular vertical spikes. Most are followed by a wide QRS, but every third spike is followed only by a flat line.",
+  "ecg/crat-pac-007": "Spikes each followed by a wide QRS, 1 second apart. Then 2 seconds pass with no spike and no beat before pacing resumes.",
+  "ecg/crat-pac-008": "A regular native rhythm with P waves and narrow QRS complexes. Several spikes fall about 0.12 s after the start of a native QRS, and no paced beat follows them.",
+  "ecg/crat-pac-010": "A regular native rhythm with P waves. On three beats a spike falls inside the narrow QRS, and those QRS complexes keep the same shape as the others.",
+  "ecg/crat-pac-012": "A 6-second strip with 8 vertical spikes, each followed by a wide QRS, at regular intervals.",
+  "ecg/crat-pac-019": "A regular narrow rhythm with P waves. Fine, even vibrations, about 60 per second, thicken the whole baseline.",
+  "ecg/crat-pac-020": "A regular narrow rhythm whose whole baseline drifts slowly up and down over about 4 seconds.",
+  "ecg/crat-pac-021": "Regular QRS complexes on a baseline of irregular, jittery small waves throughout.",
+  "ecg/crat-pac-022": "Regular QRS complexes at 77 per minute. A burst of wide fast waves covers the middle of the strip, but QRS peaks still appear through it at the expected times.",
+  "ecg/crat-pac-023": "A regular rhythm interrupted twice by a cluster of sharp random spikes and then a flat gap.",
 };

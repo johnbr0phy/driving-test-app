@@ -61,6 +61,10 @@ v1's training card (`components/TrainingCard.tsx`) is the reference look and is 
 
 Raw-score registry exams (`passPct: null`) share a neutral practice-complete score card with the raw count and percentage. Their downloadable card does not assign a pass/fail label or a readiness tagline; training mastery cards retain their normal labels.
 
+### Rhythm strips
+
+A picture under `/public/signs/ecg/` is an ECG strip. `QuestionImage` renders it with `components/EcgStrip.tsx`: full card width under the question, with the paper scale, an Enlarge dialog that scrolls sideways on a phone, and a credit line for recordings. `QuestionCard` and `TrainingCard` wrap for it on desktop (`md:has-[[data-ecg-strip]]:flex-wrap`), and `QuizRow` shows it at the top of the open panel because Enlarge cannot sit inside the clickable header. The paper stays light in dark mode. Only CRAT uses strips so far (`docs/exams/crat.md`).
+
 ### Dropdowns
 
 Every native `<select>` gets its arrow, right padding and width cap from one rule in `app/globals.css` (the browser's own arrow sits against the border whatever the padding). Give a new one only its border, colours and left padding. Radix dropdowns (`components/ui/select.tsx`) draw the same chevron. The fill-in blanks of v2 cloze questions (`components/v2/FormatInputs.tsx`) lay an unseen native select over a box that wraps, because a select cannot show a long answer on two lines. `tests/dropdown-arrows.test.cjs` guards the shared rule and the wrapping blanks.

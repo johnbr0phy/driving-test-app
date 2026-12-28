@@ -107,6 +107,12 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
     if (turn > 0) promptRef.current?.focus({ preventScroll: true });
   }, [turn]);
 
+  // The buttons sit at the end of the scroll, so each new question or screen starts back at the top.
+  const scroller = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    scroller.current?.scrollTo({ top: 0 });
+  }, [turn, screen]);
+
   // Basics uses the same access decision as the drill.
   const premiumDrill = !!drill && !!exam.premium?.lockedDrills.includes(drill.key);
   const openable = hydrated && !!drill && !!skill && (!premiumDrill || premiumReady) && !isDrillLocked(exam, drill.key, isPremium);
@@ -212,7 +218,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
     return (
       <FocusMode className="v2-focus">
         <Header title={skill.name} sub={t.basicsSub(drill.name)} closeHref={overviewHref} closeLabel={t.backToDrillAria} />
-        <FocusScroll>
+        <FocusScroll ref={scroller}>
           <div className="mx-auto flex max-w-2xl flex-col gap-4 px-4 py-5">
             <div className="text-xs font-semibold uppercase tracking-wider text-brand-dark">{review ? t.oneMoreLook : t.learnIt}</div>
             <h1 className="text-2xl font-bold leading-tight text-gray-900 dark:text-gray-50">{skill.name}</h1>
@@ -220,15 +226,11 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
             {watchButton}
             <RuleCard skill={skill} />
             <Eli5Toggle skill={skill} open={another} onOpen={() => setAnother(true)} />
-          </div>
-        </FocusScroll>
-        <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
-          <div className="mx-auto max-w-2xl">
             <button type="button" onClick={start} className="v2-tap w-full rounded-xl bg-brand text-base font-bold text-white">
               {doneLabel}
             </button>
           </div>
-        </div>
+        </FocusScroll>
       </FocusMode>
     );
   }
@@ -255,7 +257,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
       <FocusMode className="v2-focus">
         {fireworks && <Fireworks duration={3000} onComplete={() => setFireworks(false)} />}
         {revisit && <Header title={skill.name} sub={t.basicsSub(drill.name)} closeHref={overviewHref} closeLabel={t.backToDrillAria} />}
-        <FocusScroll>
+        <FocusScroll ref={scroller}>
           <div className="px-4 py-6 sm:py-10">
             <AchievementCelebration
               examId={exam.id}
@@ -317,7 +319,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
         </div>
       </div>
 
-      <FocusScroll>
+      <FocusScroll ref={scroller}>
         <div className="mx-auto flex max-w-2xl flex-col gap-4 px-4 py-5">
           {run.retried.includes(current) && !revealed && <div className="text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-300">{t.backForAnother}</div>}
           {q.passage && <Passage text={q.passage} />}
@@ -371,11 +373,6 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
               </div>
             </div>
           )}
-        </div>
-      </FocusScroll>
-
-      <div className="v2-safe-bottom shrink-0 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 pt-3">
-        <div className="mx-auto max-w-2xl">
           {revealed ? (
             <button ref={nextRef} type="button" onClick={() => next(run)} className="v2-tap w-full rounded-xl bg-brand text-base font-bold text-white">
               {run.mastered.length === total ? t.finish : ui.common.next}
@@ -384,7 +381,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
             <div className="v2-tap flex items-center justify-center text-sm text-gray-500 dark:text-gray-400">{t.tapAnswer}</div>
           )}
         </div>
-      </div>
+      </FocusScroll>
 
       <BasicsRuleSheet exam={exam} skill={skill} open={ruleOpen} onClose={closeRule} />
       {overlay}

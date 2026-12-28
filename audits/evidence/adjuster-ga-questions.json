@@ -676,7 +676,22 @@
           "quote": "We will pay recovery expenses and the expenses to repair the recovered property"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "0f3cfb2cb0dfc3900608f70c9df308a976a3abf98191d3f2a3eb905f263ef645",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "Loss Condition E.5 returns recovered property at the insured's option on repayment of the amount the insurer paid. The measure is that payment, not present market value; the insurer bears recovery expenses, which defeats C; and the condition asks for no waiver of other claims.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
     },
     "ADJGA-PRV-103": {
       "author": "builder-adjuster-ga",
@@ -2116,7 +2131,22 @@
           "quote": "We will pay the necessary medical expenses that are incurred or medically ascertained within three years from the date of an accident causing \"bodily injury\"."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "81d2235eb27171f733370e9e4a3a7863e8bf6990a7c9d9cc663fb391c2e96ddb",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "Coverage F pays medical expenses incurred or medically ascertained within three years from the accident date, and a guest hurt on the premises is within its scope. One, two and five years do not appear in the provision. No arithmetic is involved.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
     },
     "ADJGA-HOM-021": {
       "author": "builder-adjuster-ga",
@@ -3663,9 +3693,31 @@
           "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
           "locator": "Definitions",
           "quote": "Any auto or \"trailer\" you do not own while used as a temporary substitute for any other vehicle described in this definition which is out of normal use because of its: a. Breakdown; b. Repair; c. Servicing; d. Loss; or e. Destruction."
+        },
+        {
+          "claim": "The temporary substitute provision does not extend to Part D.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions J.4",
+          "quote": "This Provision (J.4.) does not apply to Coverage For Damage To Your Auto."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "71560c45ab431cffb350a4bb4ef00523f99d2b0fcaa372c54f09a5c9f7169f89",
+        "reviewer": "reader-adj-dec28-5",
+        "reason": "PP 00 01 01 05 Definition J.4 makes a non-owned auto a covered auto while a temporary substitute for a covered vehicle out of normal use for breakdown, repair, servicing, loss or destruction, and says J.4 does not apply to Coverage for Damage to Your Auto; the explanation now says both. No part of J turns on the length of the loan, the friend's lack of insurance or permission, and the 14-day period belongs to newly acquired autos the insured owns.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
     },
     "ADJGA-WCAW-295": {
       "author": "builder-adjuster-ga",
@@ -3678,7 +3730,22 @@
           "quote": "Symbol 1 Any \"Auto\" 2 Owned \"Autos\" Only"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "3ec4482140dcb0195b283fd65624853afe639988d530191c7b0e84c0db5bad9f",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "The symbol table labels 1 as Any Auto, with no ownership or description limit. Owned only is symbol 2, specifically described is 7 and hired only is 8, so each distractor belongs to another number. The breadth stated in the explanation follows from the unrestricted label. 'Commercial fleet policy' is loose for the business auto form, but the key is not affected.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
+      }
     },
     "ADJGA-WCAW-297": {
       "author": "builder-adjuster-ga",
@@ -3698,7 +3765,22 @@
           "quote": "Symbol 1 Any \"Auto\" 2 Owned \"Autos\" Only"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "d69d1783f0e8b6ae75d0bec954349d5b98a08109b889bcbd55424b0313c3d4ab",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "The seventh description limits cover to autos described in Item Three with a premium charge shown, which is the listed-vehicles-only design in the stem. Symbol 1 is any auto, 2 is all owned autos including later acquisitions, and 9 is non-owned autos used in the business, so all three reach unlisted vehicles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
+      }
     },
     "ADJGA-WCAW-298": {
       "author": "builder-adjuster-ga",
@@ -3711,7 +3793,22 @@
           "quote": "Only those \"autos\" you lease, hire, rent or borrow. This does not include any \"auto\" you lease, hire, rent or borrow from any of your \"employees\", partners (if you are a partnership)"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "d25f30bb3799b7bd0d5783f4d8e6a27de8c7a825f25bf5a53889a5d9c1da8281",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "Hired autos are those the named insured leases, hires, rents or borrows, and the company itself rents this car. The non-owned description expressly leaves out rented autos, a trip rental does not transfer ownership, and an ordinary road car is not mobile equipment. The employee and partner exception is accurately given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
+      }
     },
     "ADJGA-WCAW-700": {
       "author": "builder-adjuster-ga",
@@ -3729,9 +3826,31 @@
           "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
           "locator": "Part Three, Other States Insurance",
           "quote": "all provisions of the policy will apply as though that state were listed in Item 3.A. of the Information Page"
+        },
+        {
+          "claim": "The provision applies only where the work is not otherwise insured.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Three, Other States Insurance, A.2",
+          "quote": "and are not insured or are not self-insured for such work"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "d5f76621ce16d6a97ed70983f0f2dda35e530c20f8b1a68be7f8dd50f0628455",
+        "reviewer": "reader-adj-dec28-5",
+        "reason": "WC 00 00 00 C Part Three A.1 and A.2: if a state is shown in Item 3.C and work begins there after the effective date without other insurance or self-insurance, all provisions apply as though it were listed in Item 3.A. The stem now carries the not-insured condition. The thirty-day rule in A.4 concerns work existing on the effective date in a state not in Item 3.A, 'all provisions' defeats the employers liability only option, and A.2 operates without an endorsement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050"
+      }
     },
     "ADJGA-WCON-627": {
       "author": "builder-adjuster-ga",
@@ -3758,7 +3877,24 @@
           "quote": "The replacement cost of that part of the building damaged with material of like kind and quality and for like use"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "9cee5fd3eda52d5e267ca3760833b4083f581b0c1839ffcad01c06e0afe51d5a",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "HO-8 Loss Settlement 2.a pays no more than common materials that are functionally equivalent to and cheaper than antique ones, which is drywall for ornate plaster, and the textbook recognises functional replacement cost as a separate basis. ACV would deduct depreciation from like material, replacement cost would pay for like kind and quality, and agreed value is a fixed sum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00081000.pdf": "759881478d1cea0df374b7bf0c3215202a66d2a3a659083062fbaa162ebcbb05",
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
     },
     "ADJGA-WLIA-309": {
       "author": "builder-adjuster-ga",
@@ -3778,7 +3914,22 @@
           "quote": "False arrest, detention or imprisonment; b. Malicious prosecution; c. The wrongful eviction from"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "a32c2b0c5cc381765a7ce7e6ad2900d356cd054c9b14a1c29b4e82864e355c28",
+        "reviewer": "reader-adj-dec27-4",
+        "reason": "Definition 14.d lists publication that slanders a person or organization as a personal and advertising injury offense. A broken arm is bodily injury and fire at a rented store is property damage, both Coverage A matters, while recall cost is Coverage A exclusion n and is no listed offense. Malicious prosecution in the explanation is definition 14.b.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
     }
   }
 }

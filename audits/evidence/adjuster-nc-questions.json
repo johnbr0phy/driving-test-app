@@ -1525,7 +1525,22 @@
           "quote": "We will pay the necessary medical expenses that are incurred or medically ascertained within three years from the date of an accident causing \"bodily injury\"."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "32c9d68b51309996642fc56e0dc17b2bce57c52acb39cdb9f62592c3744aeae6",
+        "reviewer": "reader-adj-dec27-1",
+        "reason": "Section II, Coverage F pays necessary medical expenses incurred or medically ascertained within three years from the accident date, so D; one, two and five years do not appear there. North Carolina's Rate Bureau still uses the ISO 2011 based program until its 2022 based replacement starts June 1, 2027, so the 05 11 form fits the state. The Bureau's HO 32 32 special provisions (circular P-13-8) amend an exclusion shared with Coverage F, not the three-year agreement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
     },
     "ADJNC-HOF-003": {
       "author": "builder-adjuster-nc",
@@ -3529,7 +3544,22 @@
           "unit": "$",
           "target": "answer"
         }
-      ]
+      ],
+      "review": {
+        "revision": "c99b206a2b716daf8031aec1f533a398e80a2ba37a39e4b11d20976c1b251ade",
+        "reviewer": "reader-adj-dec27-1",
+        "reason": "Valuation 7.c values stock sold but not delivered at selling price less discounts and expenses the insured would have had: 1,000 - 50 = 950. $600 is the store's cost basis, $550 takes delivery off cost, and $1,000 leaves out the avoided delivery expense. No discount is given in the stem, and the clause overrides the general actual cash value rule for this stock.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
     }
   }
 }

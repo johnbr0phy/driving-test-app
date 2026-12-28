@@ -2323,7 +2323,22 @@
           "quote": "We will pay only those expenses incurred for services rendered within 3 years from the date of the accident."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "8ed3cb2143c076a4da7acf4463146d127eee2855f0a957b25a80128895293f2f",
+        "reviewer": "reader-adj-dec27-2",
+        "reason": "Part B insuring agreement A of PP 00 01 limits payment to services rendered within 3 years from the date of the accident. One, two and five years are not in the form. I found no South Carolina amendment that changes this period; the state endorsements I could locate alter only recovery rights for medical payments.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
     },
     "ADJSC-AUT-014": {
       "author": "builder-adjuster-sc",
@@ -3222,7 +3237,22 @@
           "target": "answer",
           "format": "grouped-en"
         }
-      ]
+      ],
+      "review": {
+        "revision": "91f6ee19b62347ac3d9e487c1ee57e40c49e3bfdcb03479a6b92406c179ce83b",
+        "reviewer": "reader-adj-dec27-2",
+        "reason": "$1,200,000 less the $1,000,000 CGL limit leaves $200,000 for the umbrella. The textbook applies the $25,000 retention only when there is no underlying coverage, which is not the case here, so $175,000 is wrong. $225,000 adds the retention and $25,000 is the retention itself.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html": "8db472faaf45015cd9987f19ed21e92d1396f5af5dd075217f0670b56e393a28"
+      }
     },
     "ADJSC-LIA-041": {
       "author": "builder-adjuster-sc",
@@ -3703,7 +3733,22 @@
           "quote": "At your option, the property will be returned to you. You must then return to us the amount we paid to you for the property."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "9da2797ea21a07859d83da70527362a2b287275b65c565ddceac209b92acce84",
+        "reviewer": "reader-adj-dec27-2",
+        "reason": "CP 00 10 Loss Condition 5 says recovered property is returned at your option, and you means the insured, who then repays the claim payment. The insurer only gives notice and pays recovery expenses. The condition gives police and appraisers no say.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
     },
     "ADJSC-ADJ-046": {
       "author": "builder-adjuster-sc",
@@ -3795,7 +3840,22 @@
           "quote": "the BPP covers personal property while it is located at the described premises"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "531f080abf6d8539f2ddcbbc62b3668c88cdbd2e9cfac0b9658efa9143fca3ff",
+        "reviewer": "reader-adj-dec27-2",
+        "reason": "The textbook says businesses that move property between locations or have specialized equipment use inland marine, while the BPP covers property at the described premises. A bulldozer moved between jobs is that equipment. Building coverage is for structures, ocean marine is for waterborne transport, and boiler and machinery is for explosion or breakdown of equipment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-28",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
     }
   }
 }

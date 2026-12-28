@@ -829,14 +829,14 @@
       "state": "KY",
       "questionId": "ADJKY-LIA-015",
       "category": "adjLiability",
-      "question": "A roofer's faulty flashing lets rain ruin a homeowner's furniture. Under the roofer's CGL, the furniture damage is:",
-      "optionA": "Excluded as the roofer's own work",
-      "optionB": "Excluded as faulty workmanship",
-      "optionC": "Paid under medical payments",
-      "optionD": "Covered as property damage",
+      "question": "A finished roof leaks through the roofer's faulty flashing. The flashing repair costs $3,000 and the owner's ruined furniture $8,000. If the leak is an occurrence and the roofer is liable, the roofer's CGL pays, before any deductible:",
+      "optionA": "$0",
+      "optionB": "$3,000",
+      "optionC": "$11,000",
+      "optionD": "$8,000",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The CGL excludes property damage to the insured's own work. The furniture is other property.",
+      "explanation": "The CGL excludes property damage to the insured's own completed work, so the $3,000 flashing repair is left out. The furniture is other property, so its $8,000 is paid.",
       "sourceQuestionId": "ADJ-LIA-015"
     }
   },
@@ -979,6 +979,7 @@
       "state": "KY",
       "questionId": "ADJKY-WCAW-303",
       "category": "adjCommAutoWc",
+      "explanation": "Premium is a rate for each classification multiplied by the premium basis, usually remuneration, which includes payroll and other pay.",
       "sourceQuestionId": "ADJ-CAW-011"
     }
   },
@@ -1144,7 +1145,7 @@
       "state": "KY",
       "questionId": "ADJKY-WCPR-691",
       "category": "adjCommProperty",
-      "question": "In its second month closed by fire, a cafe loses $10,000 of net income. Rent and payroll of $6,000 continue; $4,000 of food costs stop. Its business income loss is:",
+      "question": "In its second month closed by fire, a cafe would have earned $10,000 of net income. Rent and payroll of $6,000 continue; $4,000 of food costs stop. Its business income loss is:",
       "optionA": "$14,000",
       "optionB": "$10,000",
       "optionC": "$20,000",
@@ -1328,6 +1329,11 @@
       "state": "KY",
       "questionId": "ADJKY-WLIA-311",
       "category": "adjLiability",
+      "question": "A shop owner uses reasonable force to stop an attack on a customer and injures the attacker. How does the CGL expected-or-intended exclusion apply?",
+      "optionA": "It excludes the injury because the force was deliberate",
+      "optionB": "It excludes the injury unless the owner is sued for negligence",
+      "optionC": "It does not apply to this injury",
+      "optionD": "It limits payment to medical expenses",
       "sourceQuestionId": "ADJ-LIA-011"
     }
   },

@@ -183,6 +183,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    dp600Security: "Security & Governance",
+    dp600Lifecycle: "Analytics Development Lifecycle",
+    dp600GetData: "Get Data",
+    dp600Model: "Model & Enrich Data",
+    dp600Clean: "Clean & Shape Data",
+    dp600Query: "Query & Analyze Data",
+    dp600Semantic: "Design & Build Semantic Models",
+    dp600Optimize: "Optimize Enterprise-Scale Models",
     sc401Classify: "Data Classification",
     sc401Labels: "Sensitivity Labels",
     sc401Protect: "Client, Scanner & Message Encryption",

@@ -6,7 +6,7 @@ Owner: Microsoft. Exam DP-600, Implementing Analytics Solutions Using Microsoft 
 
 ## Outline
 
-- Study guide for Exam DP-600: Implementing Analytics Solutions Using Microsoft Fabric. https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600 . Fetched 2026-12-22 (page updated 2026-11-30). Skills measured as of October 19, 2026: Maintain a data analytics solution 25-30%, Prepare data 45-50%, Implement and manage semantic models 25-30%, with the full list of skills under each. Change log against the previous version: "Query and analyze data" minor change, the rest no change. Pass mark: "A score of 700 or greater is required to pass." No newer outline is announced on the page.
+- Study guide for Exam DP-600: Implementing Analytics Solutions Using Microsoft Fabric. https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600 . Fetched 2026-12-22. Skills measured as of October 19, 2026: Maintain a data analytics solution 25-30%, Prepare data 45-50%, Implement and manage semantic models 25-30%, with the full list of skills under each. Change log against the previous version: "Query and analyze data" minor change, the rest no change. Pass mark: "A score of 700 or greater is required to pass." No newer outline is announced on the page.
 
 ## Format
 
@@ -94,6 +94,7 @@ The study guide's "Find documentation" row points to the Microsoft Fabric docume
 - T-SQL TRY_CAST. https://learn.microsoft.com/en-us/sql/t-sql/functions/try-cast-transact-sql . Fetched 2026-12-22. Gave: convert column data types.
 - Warehouse data types. https://learn.microsoft.com/en-us/fabric/data-warehouse/data-types . Fetched 2026-12-22. Gave: convert column data types.
 - Power Query data types. https://learn.microsoft.com/en-us/power-query/data-types . Fetched 2026-12-22. Gave: convert column data types.
+- Power Query Text/CSV connector. https://learn.microsoft.com/en-us/power-query/connectors/text-csv . Fetched 2026-12-28. Gave: alternate data type detection settings.
 - KQL toint function. https://learn.microsoft.com/en-us/kusto/query/toint-function . Fetched 2026-12-22. Gave: convert column data types.
 - KQL string operators. https://learn.microsoft.com/en-us/kusto/query/datatypes-string-operators . Fetched 2026-12-22. Gave: filter data.
 - KQL where operator. https://learn.microsoft.com/en-us/kusto/query/where-operator . Fetched 2026-12-22. Gave: filter data.
@@ -199,3 +200,154 @@ The study guide's "Find documentation" row points to the Microsoft Fabric docume
 - Plain-word rewrites, same fact and key: DP600-CLN-019, DP600-SEC-009, DP600-SEM-032.
 
 - Round 2 fix (2026-12-22): two items a new reader could still answer after an earlier rewording were moved to another approved fact of the same topic. DP600-CLN-008 moved from F403 to F404 (KQL dcount(), Introduction: "Calculates an estimate of the number of distinct values"). DP600-QRY-013 moved from F520 to F521 (KQL top operator, Tip: "top 5 by name is equivalent to the expression sort by name | take 5"; the same page gives desc as the default order).
+
+## December 28 edition review
+
+The original question sources and their supporting product pages were reopened on 2026-12-28. The product documentation is continuously maintained and has no single effective date. Use the feature-specific conditions below.
+
+- Microsoft exam retirement list. https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams . Fetched 2026-12-28. No replacement or end date listed for DP-600.
+- Release or scope check for Workspace access and security. https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new . Fetched 2026-12-28. Checked for changes to the applicable rules.
+- Release or scope check for OneLake shortcut placement. https://learn.microsoft.com/en-us/fabric/onelake/onelake-iceberg-tables . Fetched 2026-12-28. Checked for changes to the applicable rules.
+- Core mirroring and extended capabilities. https://learn.microsoft.com/en-us/fabric/mirroring/extended-capabilities . Fetched 2026-12-28. The troubleshooting page describes core table replication. The newer source-specific documentation supports views as an extended capability for Snowflake. Restrict the table question to core mirroring.
+- Release or scope check for Core mirroring and extended capabilities. https://learn.microsoft.com/en-us/fabric/mirroring/extended-capabilities-views . Fetched 2026-12-28. Checked for changes to the applicable rules.
+- Release or scope check for Semantic model design and storage modes. https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new . Fetched 2026-12-28. Checked for changes to the applicable rules.
+
+### Rechecked decisions on December 28
+
+- Microsoft Fabric Git and deployment permissions, fetched 2026-12-28. Both dated notices take effect on February 28, 2027. The examples distinguish workspace roles from item permissions.
+- [Delta Lake table replacement](https://learn.microsoft.com/en-us/fabric/data-engineering/delta-lake-replace), fetched 2026-12-28. The cold reload example assumes the old log is gone. INSERT OVERWRITE preserves the log.
+- [CALCULATETABLE](https://learn.microsoft.com/en-us/dax/calculatetable-function-dax), fetched 2026-12-28. REMOVEFILTERS can modify filter context for a table expression.
+- [DAX COUNT](https://learn.microsoft.com/en-us/dax/count-function-dax), fetched 2026-12-28. The comparison with COUNTROWS uses dates in the same context.
+- Reopened the other product references cited above on 2026-12-28. Checked security binding, lakehouse schemas, identity inserts, column folding, measure scope, model relationships, KQL indexing and Direct Lake fallback against the current sections cited in the fact sheet.
+
+### Independent reread, 2026-12-28
+
+Checked the report template prompts, direct children of data sources and the visual editor load setting against Microsoft Learn. Revised the role, permission and relationship scenarios to make the prerequisites explicit. Reviewed the Direct Lake limits by storage mode and removed clues between related questions.
+
+```source-review
+[
+  {
+    "kind": "exam",
+    "topic": "DP-600 objectives, scoring and assessment window",
+    "authority": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
+    "crossCheck": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-600",
+    "edition": "English skills measured from 2026-10-19",
+    "checked": "2026-12-28",
+    "effective": "2026-10-19",
+    "outcome": "confirmed",
+    "finding": "The study guide sets three skill areas and the scaled passing score of 700. The credential page confirms the 100-minute assessment. Practice uses raw scores and single answers."
+  },
+  {
+    "kind": "product",
+    "topic": "Workspace access and security",
+    "authority": "https://learn.microsoft.com/en-us/fabric/fundamentals/roles-workspaces",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "Workspace roles grant different access through T-SQL and Spark. Separate item grants can extend a role."
+  },
+  {
+    "kind": "product",
+    "topic": "Git integration and deployment pipelines",
+    "authority": "https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/understand-the-deployment-process",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "Both documents announce permission changes for February 28, 2027. Use ordinary workspaces and the current role requirements. Recheck before the transition."
+  },
+  {
+    "kind": "product",
+    "topic": "Ingestion and data movement",
+    "authority": "https://learn.microsoft.com/en-us/fabric/data-factory/decision-guide-data-movement",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "The guide distinguishes copying data from continuous replication, shortcuts and event ingestion."
+  },
+  {
+    "kind": "product",
+    "topic": "OneLake shortcut placement",
+    "authority": "https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/onelake/onelake-iceberg-tables",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "The top-level placement rule used in this bank applies to a lakehouse without schemas."
+  },
+  {
+    "kind": "product",
+    "topic": "Warehouse transformations and table loading",
+    "authority": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/data-warehouse/tsql-surface-area",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "System-generated identity values need not be sequential. Explicit inserts require separate handling and a reseed."
+  },
+  {
+    "kind": "product",
+    "topic": "Visual queries and SQL analytics",
+    "authority": "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "Visual transformations must translate into supported SQL operations."
+  },
+  {
+    "kind": "product",
+    "topic": "Direct Lake and model performance",
+    "authority": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+    "edition": "Fabric public documentation, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "resolved",
+    "finding": "Use the specific guardrails table in Direct Lake overview. It applies maximum on-disk model size across all queries and other listed limits per query. The general fallback page overstates the scope of a single table breach. Use its maintenance recommendation for file counts only.",
+    "conflict": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-how-it-works"
+  },
+  {
+    "kind": "product",
+    "topic": "Core mirroring and extended capabilities",
+    "authority": "https://learn.microsoft.com/en-us/fabric/mirroring/extended-capabilities",
+    "crossCheck": "https://learn.microsoft.com/en-us/fabric/mirroring/extended-capabilities-views",
+    "edition": "Fabric mirroring, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "resolved",
+    "finding": "The troubleshooting page describes core table replication. The newer source-specific documentation supports views as an extended capability for Snowflake. Restrict the table question to core mirroring.",
+    "conflict": "https://learn.microsoft.com/en-us/fabric/mirroring/troubleshooting"
+  },
+  {
+    "kind": "product",
+    "topic": "Semantic model design and storage modes",
+    "authority": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode",
+    "crossCheck": "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new",
+    "edition": "Power BI Desktop, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "Storage modes control when data are read and cached. Check the model type before applying a storage rule."
+  },
+  {
+    "kind": "product",
+    "topic": "T-SQL expressions and null handling",
+    "authority": "https://learn.microsoft.com/en-us/sql/t-sql/functions/isnull-transact-sql",
+    "crossCheck": "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/coalesce-transact-sql",
+    "edition": "Transact-SQL reference for Fabric, December 2026",
+    "checked": "2026-12-28",
+    "effective": null,
+    "outcome": "confirmed",
+    "finding": "ISNULL follows the first expression type except for a literal NULL. COALESCE uses type precedence."
+  }
+]
+```

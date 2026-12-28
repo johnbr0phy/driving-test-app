@@ -13,7 +13,7 @@
   "questionIdPrefix": "DP600-",
   "icon": "cpu",
   "passPct": 70,
-  "blueprintComment": "Microsoft study guide for Exam DP-600 (learn.microsoft.com, skills measured as of October 19, 2026, page updated 2026-11-30, no retirement notice; checked 2026-12-22): 100 minutes, 700 or greater to pass. Domains: Maintain a data analytics solution 25-30%; Prepare data 45-50%; Implement and manage semantic models 25-30%. Midpoints 27.5, 47.5 and 27.5 (sum 102.5) scaled to 50 give 13.41, 23.17 and 13.41; floors 13, 23, 13 and the spare seat goes to the first of the two tied domains in outline order: 14, 23, 13. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets (largest remainder): maintain 14 = security and governance 6 (5 bullets) + analytics development lifecycle 8 (6); prepare data 23 = get data 6 (5 bullets) + transform data 12 (9) + query and analyze data 5 (4), and transform data is split again by bullets into model and enrich 5 (views, functions and stored procedures, enrich, star schema, denormalize: 4 bullets) + clean and shape 7 (aggregate, merge or join, duplicates and nulls, convert types, filter: 5 bullets); semantic models 13 = design and build 8 (7 bullets) + optimize enterprise-scale models 5 (5). passPct 70 is 700 over the 1000 top of Microsoft's scaled score, a practice target only.",
+  "blueprintComment": "Microsoft study guide for Exam DP-600 (learn.microsoft.com, skills measured as of October 19, 2026, no retirement notice, checked 2026-12-28): 100 minutes, 700 or greater to pass. Domains: Maintain a data analytics solution 25-30%; Prepare data 45-50%; Implement and manage semantic models 25-30%. Midpoints 27.5, 47.5 and 27.5 (sum 102.5) scaled to 50 give 13.41, 23.17 and 13.41; floors 13, 23, 13 and the spare seat goes to the first of the two tied domains in outline order: 14, 23, 13. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets (largest remainder): maintain 14 = security and governance 6 (5 bullets) + analytics development lifecycle 8 (6); prepare data 23 = get data 6 (5 bullets) + transform data 12 (9) + query and analyze data 5 (4), and transform data is split again by bullets into model and enrich 5 (views, functions and stored procedures, enrich, star schema, denormalize: 4 bullets) + clean and shape 7 (aggregate, merge or join, duplicates and nulls, convert types, filter: 5 bullets); semantic models 13 = design and build 8 (7 bullets) + optimize enterprise-scale models 5 (5). passPct 70 is 700 over the 1000 top of Microsoft's scaled score, a practice target only.",
   "categories": [
     {
       "key": "dp600Security",
@@ -105,7 +105,7 @@
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your DP-600 exam."
     ],
-    "sourceLine": "Based on the Microsoft DP-600 study guide and Microsoft Learn documentation. Original questions; Fabric and Power BI features and limits change, so check the current docs."
+    "sourceLine": "Based on the Microsoft DP-600 study guide and Microsoft Learn documentation. These questions are original. Fabric and Power BI features and limits change, so check the current docs."
   },
   "region": "GLOBAL",
   "nonDriving": true,
@@ -117,7 +117,7 @@
   },
   "mascot": "aws",
   "catalog": {
-    "blurb": "Practice for Microsoft Exam DP-600 (Fabric Analytics Engineer Associate): workspace and item access, row-level and object-level security, Power BI Desktop projects, deployment pipelines, the XMLA endpoint, shortcuts and OneLake integration, star schemas, cleaning and shaping data, queries in SQL, KQL and DAX, storage modes, calculation groups, Direct Lake and incremental refresh, weighted like the three skill areas.",
+    "blurb": "Practice the skills on Microsoft DP-600. Secure a Fabric workspace, prepare data with SQL, KQL and DAX, and troubleshoot semantic models.",
     "org": "Microsoft · DP-600 study guide",
     "group": "IT certifications",
     "aliases": "dp-600 dp 600 dp600 microsoft fabric analytics engineer fabric analytics engineer associate implementing analytics solutions using microsoft fabric fabric analytics engineer",
@@ -174,10 +174,10 @@
   "landing": {
     "title": "Free DP-600 Practice Test 2026 - Fabric Analytics Engineer Exam Prep",
     "metaDescription": "DP-600 Fabric Analytics Engineer practice: 200 original questions on security, deployment, star schemas, SQL, KQL, DAX and Direct Lake. Start free.",
-    "description": "Practice for Microsoft Exam DP-600, Implementing Analytics Solutions Using Microsoft Fabric: 200 original questions across the three skill areas of the study guide, from access controls, sensitivity labels, Power BI Desktop projects, deployment pipelines and the XMLA endpoint to data connections, shortcuts, star schemas, cleaning and shaping data, queries in SQL, KQL and DAX, storage modes, calculation groups, composite models, Direct Lake and incremental refresh. Four 50-question tests in the exam's skill weights with a 70% practice target and an explanation on every question.",
+    "description": "Prepare for DP-600 with four 50-question tests. Practice securing Fabric workspaces, choosing data stores and building semantic models. Each question includes an explanation.",
     "keywords": "DP-600 practice test, DP-600 practice exam, Fabric Analytics Engineer Associate practice questions, Microsoft Fabric analytics engineer exam, DP-600 exam questions 2026, Implementing Analytics Solutions Using Microsoft Fabric, Microsoft Fabric certification practice",
     "currency": "USD",
-    "subtitle": "200 DP-600 questions in the exam's three skill weights. Free to start, no account needed.",
+    "subtitle": "Practice Fabric security, data preparation and semantic modeling with 200 questions. Free to start, no account needed.",
     "featureList": [
       "200 DP-600 Fabric Analytics Engineer practice questions",
       "4 practice tests of 50 questions with a 70% practice target",

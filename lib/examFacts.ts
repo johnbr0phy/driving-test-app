@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  dp600: {
+    answer:
+      "Microsoft Exam DP-600, Implementing Analytics Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Analytics Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers maintaining a data analytics solution, preparing data, and implementing and managing semantic models, using SQL, KQL and DAX. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after a failed attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft DP-600 study guide (skills measured as of October 19, 2026) and the DP-600 exam page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam DP-600", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600" },
+  },
   sc401: {
     answer:
       "Microsoft Exam SC-401, Administering Information Security in Microsoft 365, earns the Microsoft Certified: Information Security Administrator Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing information protection, implementing data loss prevention and retention, and managing risks, alerts and activities with Microsoft Purview. Microsoft does not publish a fixed question count.",

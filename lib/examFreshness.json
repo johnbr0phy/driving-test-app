@@ -3,6 +3,22 @@
   "reviewAfterDays": 365,
   "events": [
     {
+      "exam": "dp600",
+      "date": "2027-02-28",
+      "kind": "review",
+      "what": "Fabric Git integration starts requiring read-write access on workspace items.",
+      "action": "Check the Git integration guidance and review workspace permissions in the lifecycle questions.",
+      "source": "https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process"
+    },
+    {
+      "exam": "dp600",
+      "date": "2027-02-28",
+      "kind": "review",
+      "what": "Fabric deployment permissions change for workspaces containing items protected by sensitivity label policies.",
+      "action": "Recheck access to all workspace items for deployment and stage assignment scenarios.",
+      "source": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/understand-the-deployment-process"
+    },
+    {
       "exam": "sc401",
       "date": "2027-01-06",
       "kind": "review",

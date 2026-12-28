@@ -2780,18 +2780,25 @@
       "author": "evidence-collector-crat",
       "citations": [
         {
-          "quote": "The ventricular rate of AIVR is generally between 40 and 100-120 bpm.",
-          "claim": "AIVR generally runs from 40 to between 100 and 120 per minute, which includes 64.",
-          "url": "https://emedicine.medscape.com/article/150074-overview",
-          "edition": "Medscape, Accelerated Idioventricular Rhythm, updated Jul 20, 2026",
-          "locator": "Pathophysiology"
+          "claim": "AIVR is a ventricular rhythm faster than idioventricular rhythm and slower than VT.",
+          "url": "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/",
+          "edition": "University of Arkansas, EKG Essentials: A Student Handbook, 2024, chapter 7",
+          "locator": "Accelerated Idioventricular Rhythm",
+          "quote": "A ventricular rhythm characterized by a faster rate than typical idioventricular rhythm but slower than V-tach."
         },
         {
-          "quote": "which is faster than normal intrinsic ventricular escape rhythm (≤40 bpm), but slower than ventricular tachycardia (at least 100-120 bpm).",
-          "claim": "AIVR is faster than a ventricular escape rhythm and slower than VT.",
-          "url": "https://emedicine.medscape.com/article/150074-overview",
-          "edition": "Medscape, Accelerated Idioventricular Rhythm, updated Jul 20, 2026",
-          "locator": "Background"
+          "claim": "AIVR is regular and typically 50 to 120 per minute.",
+          "url": "https://litfl.com/accelerated-idioventricular-rhythm-aivr/",
+          "edition": "LITFL ECG Library, Accelerated Idioventricular Rhythm (AIVR), Aug 1, 2020",
+          "locator": "ECG Features of AIVR",
+          "quote": "Regular rhythm Rate typically 50-120 bpm"
+        },
+        {
+          "claim": "Below 50 per minute a wide ventricular rhythm is an escape rhythm, not AIVR.",
+          "url": "https://litfl.com/accelerated-idioventricular-rhythm-aivr/",
+          "edition": "LITFL ECG Library, Accelerated Idioventricular Rhythm (AIVR), Aug 1, 2020",
+          "locator": "Ventricular Rate",
+          "quote": "Rates < 50 bpm are consistent with a Ventricular Escape Rhythm"
         },
         {
           "quote": "Reperfusion phase of acute myocardial infarction (MI) — most common cause",
@@ -2810,9 +2817,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "076c17448c1f71a38498ff5bc142590e6b1429013eb07dfa8d45acb2de042452",
-        "reviewer": "independent-reader-crat-4",
-        "reason": "Wide complexes without P waves at about 64 a minute fall in Medscape's AIVR range of 40 to 100-120, and LITFL names reperfusion in acute MI as the most common cause, matching the stem. Plain idioventricular rhythm is at or below about 40, VT is at least 100, and junctional tachycardia is above 100.",
+        "revision": "42b73d0f808becea295e7e64b090c7f9c4a8bfe9510dda5f041d52400d27a18d",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: six wide QRS complexes (about 0.20 s) roughly every 0.93 s, about 64 per minute, essentially regular (R-R 0.90 to 0.97 s), no P waves, T waves opposite the QRS. The Arkansas handbook defines AIVR as a ventricular rhythm faster than idioventricular rhythm and slower than V-tach; LITFL gives 50 to 120 and names reperfusion of an acute MI as its most common cause, which supports the reworded explanation and fits the stem. Junctional tachycardia fails because LITFL puts it above 100; plain idioventricular rhythm fails because it is typically 20 to 40 and LITFL calls rates under 50 an escape rhythm; VT fails because 64 is well below the 100 threshold.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2822,7 +2829,7 @@
       },
       "verified_on": "2026-12-28",
       "documents": {
-        "https://emedicine.medscape.com/article/150074-overview": "132b477d7e80d66aadceaccb88f0e61650764eaf29c122c3fc514f136fe35ec5",
+        "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/": "5b697f0babc4a4fbf9d5acae958990d3f9911633f047d20162d4bba84c8242ca",
         "https://litfl.com/accelerated-idioventricular-rhythm-aivr/": "dc573a51318b87e80adee15e3dd4ad57da9f1e934d1ff52b41f3ff5170cdd43d",
         "https://litfl.com/junctional-escape-rhythm-ecg-library/": "32db1a208c76d9fc3756384448459fc97d1829b4816741b3ac4fa4ee1a492a0f"
       }
@@ -2845,11 +2852,11 @@
           "locator": "Couplets"
         },
         {
-          "quote": "which is faster than normal intrinsic ventricular escape rhythm (≤40 bpm), but slower than ventricular tachycardia (at least 100-120 bpm).",
-          "claim": "AIVR is slower than VT, so 167 per minute is too fast for it.",
-          "url": "https://emedicine.medscape.com/article/150074-overview",
-          "edition": "Medscape, Accelerated Idioventricular Rhythm, updated Jul 20, 2026",
-          "locator": "Background"
+          "claim": "Above 110 per minute it is VT, not AIVR.",
+          "url": "https://litfl.com/accelerated-idioventricular-rhythm-aivr/",
+          "edition": "LITFL ECG Library, Accelerated Idioventricular Rhythm (AIVR), Aug 1, 2020",
+          "locator": "Ventricular Rate",
+          "quote": "Rates > 110 bpm are consistent with Ventricular Tachycardia"
         },
         {
           "quote": "bigemini: every sinus beat is followed by a ventricular extrasystole. trigemini: every second sinus beat is follow by a ventricular extrasystole.",
@@ -2861,9 +2868,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "37ab8555f5b1cad7a319ae3b2ecefa7478c75dec167276d746468a8e1623fcec",
-        "reviewer": "independent-reader-crat-4",
-        "reason": "Five consecutive wide beats without P waves are 0.36 s apart, about 167 a minute, which meets Merck's definition of VT (at least 3 beats at 100 or more). A couplet has two beats, AIVR is slower than VT, and bigeminy alternates with sinus beats.",
+        "revision": "2bd5d9536a12e001d2b2049a06bd1ced6c03bcc6a7f9e141bd0b90724b879ea3",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: three sinus beats with P waves, then five consecutive wide complexes 0.36 s apart (167 per minute) with no P waves, then a pause and sinus beats. Merck defines VT as 3 or more consecutive ventricular beats at 100 or more per minute, which the explanation repeats exactly. A couplet fails because it is only two consecutive PVCs; AIVR fails because LITFL assigns rates over 110 to VT; bigeminy fails because ECGpedia requires each sinus beat to be followed by one ventricular beat, not five in a row.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2875,7 +2882,7 @@
       "documents": {
         "https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt": "2e9ff8de370ad467b8457729570b915183ed1937b4827930a08986add1c2f4c8",
         "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/": "5b697f0babc4a4fbf9d5acae958990d3f9911633f047d20162d4bba84c8242ca",
-        "https://emedicine.medscape.com/article/150074-overview": "132b477d7e80d66aadceaccb88f0e61650764eaf29c122c3fc514f136fe35ec5",
+        "https://litfl.com/accelerated-idioventricular-rhythm-aivr/": "dc573a51318b87e80adee15e3dd4ad57da9f1e934d1ff52b41f3ff5170cdd43d",
         "https://en.ecgpedia.org/wiki/Ventricular_Premature_Beats": "75f84dcce1046e4f7d216a2b74fc7cec053463fa0b3f4b3cfecef67f1c9fa4b1"
       }
     },
@@ -3199,11 +3206,11 @@
           "locator": "Can a person survive"
         },
         {
-          "quote": "which is faster than normal intrinsic ventricular escape rhythm (≤40 bpm), but slower than ventricular tachycardia (at least 100-120 bpm).",
-          "claim": "AIVR is faster than 40 per minute.",
-          "url": "https://emedicine.medscape.com/article/150074-overview",
-          "edition": "Medscape, Accelerated Idioventricular Rhythm, updated Jul 20, 2026",
-          "locator": "Background"
+          "claim": "Below 50 per minute a wide ventricular rhythm is an escape rhythm, not AIVR.",
+          "url": "https://litfl.com/accelerated-idioventricular-rhythm-aivr/",
+          "edition": "LITFL ECG Library, Accelerated Idioventricular Rhythm (AIVR), Aug 1, 2020",
+          "locator": "Ventricular Rate",
+          "quote": "Rates < 50 bpm are consistent with a Ventricular Escape Rhythm"
         },
         {
           "quote": "Junctional rhythm with a rate of 40-60 bpm QRS complexes are typically narrow (< 120 ms)",
@@ -3215,9 +3222,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "d43ed5fc27e722b8163c09a118778706dc95f31ee2a67544fe8f619804fd2d34",
-        "reviewer": "independent-reader-crat-4",
-        "reason": "Two very broad slurred complexes about 3.9 s apart (about 15 a minute), slightly different in shape and without P waves, match Resus Council UK's agonal rhythm; Cleveland Clinic places it just before asystole. AIVR is faster than 40, junctional escape is typically narrow at 40 to 60, and sinus bradycardia needs P waves.",
+        "revision": "aca5ef32f185fb7a1208bc6098d53d2f90da52bb3add5ee6008f708af9d7c77d",
+        "reviewer": "independent-reader-crat-6",
+        "reason": "Measured on the strip: two slurred complexes 3.9 s apart (about 15 per minute), each roughly 0.4 s wide, the first taller with a shoulder and the second lower and smoother, with a flat line and no P waves between them. Resuscitation Council UK describes agonal rhythm as slow, wide ventricular complexes often of varying morphology in dying patients, and Cleveland Clinic says it is the last rhythm before asystole and that a rate under 20 likely means agonal rhythm. AIVR fails because LITFL starts it at about 50 per minute; junctional escape fails because it runs 40 to 60 and is typically narrow; sinus bradycardia fails because there are no P waves and the complexes are very wide.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3229,7 +3236,7 @@
       "documents": {
         "https://lms.resus.org.uk/modules/m55-v2-bradycardia/10346/m55/t05/content/m55_t05_015.htm": "4f550b2a8bf0dff57fc9aa9a596281b640d1078f056dacc683ae83c9d308bc0e",
         "https://my.clevelandclinic.org/health/articles/22937-agonal-rhythm": "7ff4438fc08e12f0803aeb8ea05cc32c25cd6650c08ef7212e4a758a03b55e4d",
-        "https://emedicine.medscape.com/article/150074-overview": "132b477d7e80d66aadceaccb88f0e61650764eaf29c122c3fc514f136fe35ec5",
+        "https://litfl.com/accelerated-idioventricular-rhythm-aivr/": "dc573a51318b87e80adee15e3dd4ad57da9f1e934d1ff52b41f3ff5170cdd43d",
         "https://litfl.com/junctional-escape-rhythm-ecg-library/": "32db1a208c76d9fc3756384448459fc97d1829b4816741b3ac4fa4ee1a492a0f"
       }
     },

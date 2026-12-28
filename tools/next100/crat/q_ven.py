@@ -33,7 +33,7 @@ Q = [
  "A ventricular pacemaker firing at 20 to 40 gives slow, wide, regular complexes without P waves."),
 ("This rhythm appears after treatment for a heart attack. What is it?",
  "Accelerated idioventricular rhythm", ["Ventricular tachycardia", "Junctional tachycardia with aberrancy", "Idioventricular rhythm"],
- "A ventricular rhythm between about 40 and 100 is accelerated idioventricular rhythm, common after reperfusion."),
+ "A regular ventricular rhythm faster than an escape rhythm but slower than VT is accelerated idioventricular rhythm, common after reperfusion."),
 ("What are the five wide beats in the middle of this strip?",
  "Ventricular tachycardia", ["Ventricular bigeminy", "Accelerated idioventricular rhythm", "Ventricular couplet"],
  "VT is three or more consecutive ventricular beats at a rate of 100 or more."),

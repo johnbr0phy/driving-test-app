@@ -11706,6 +11706,20 @@
     --brand-gradient-to: 213 40% 96%;
   }
 
+  /* FortiAnalyzer Analyst in slate violet */
+  [data-theme="fortianalyzer"] {
+    --brand: 267 5% 47%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 40% 96%;
+    --brand-hover: 267 5% 43%;
+    --brand-dark: 267 5% 41%;
+    --brand-darker: 267 0% 38%;
+    --brand-muted: 267 30% 68%;
+    --brand-border: 267 30% 80%;
+    --brand-border-light: 267 25% 90%;
+    --brand-gradient-to: 257 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11752,6 +11766,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fortianalyzer"] {
+    --brand: 267 5% 47.4%;
+    --brand-hover: 267 5% 43%;
+    --brand-light: 267 40% 13%;
+    --brand-gradient-to: 257 40% 11%;
+    --brand-border-light: 267 25% 24%;
+    --brand-border: 267 30% 34%;
+    --brand-muted: 267 30% 45%;
+    --brand-dark: 267 5% 65%;
+    --brand-darker: 267 0% 78%;
   }
 
   .dark [data-theme="abrcore"] {

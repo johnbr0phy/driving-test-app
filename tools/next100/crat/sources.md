@@ -142,3 +142,33 @@ failure to capture, undersensing timing, paced rate from a 6-second count, RBBB 
 The 13 hits left are rate-calculation stems with different numbers and answers, or rhythm-name
 keys (atrial fibrillation, MAT, junctional escape, idioventricular, sinus arrhythmia, first-degree
 block) on differently described strips, which a rhythm exam cannot avoid.
+
+## Question review (2026-12-28)
+
+All 200 questions were read again and CCI's credential page was fetched again: format, weights,
+passing score and renewal unchanged. Eleven questions changed. A second reader
+answered all 200 without the key and matched every key. Sources, fetched 2026-12-28:
+
+- Merck Manual Professional, Atrial Flutter (2:1 block gives a regular ventricular rate of 150;
+  vagal maneuvers or adenosine increase AV block and expose flutter waves): CRAT-ATR-034 now uses
+  150, not 75. "Raising the paper speed to 50" was removed as a wrong option, since a faster
+  paper speed spreads the tracing and could be defended as a way to see hidden waves.
+  https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-flutter
+- Merck Manual Professional, Atrioventricular Block (Mobitz II: constant PR, intermittently
+  nonconducted beats), and LITFL, Mobitz II (P waves march through at a constant rate):
+  CRAT-JAV-010 now says the P wave is on time, which rules out the nonconducted PAC option.
+  https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block
+  https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/
+- Safavi-Naeini and Saeed (above), sensed R waves inhibit pacing: CRAT-PAC-026 now names a VVI
+  device and the ventricular rate, since a dual-chamber device could still pace the ventricle.
+- CRAT-TST-009, CRAT-TST-010, CRAT-JAV-026 and CRAT-FND-009 test the same facts with wrong options
+  that are plausible mistakes; the old ones gave the answer away.
+- EP Lab Digest, compensatory versus non-compensatory pauses (measure the P-P interval around the
+  PAC, not R-R): CRAT-ATR-012 now measures sinus P to sinus P across the PAC. The old stem
+  measured only from the PAC, which a compensatory pause would also meet. Read as a search excerpt.
+  https://www.hmpgloballearningnetwork.com/site/eplab/compensatory-versus-non-compensatory-pauses-its-all-about-p-waves
+- High-Bandpass Filters in Electrocardiography (2012), PMC3388307 (a 0.5 Hz high-pass filter causes
+  ST artifacts whatever the low-pass setting; 0.05 Hz for ST reading): CRAT-TST-014 now names the
+  monitoring filter instead of a muscle-noise filter. Read as a search excerpt.
+  https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3388307/
+- CRAT-ATR-004 now says no P waves have returned; CRAT-TST-012 now says the mark is 1 mV.

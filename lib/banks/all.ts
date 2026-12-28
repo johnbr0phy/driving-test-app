@@ -692,3 +692,4 @@ import "./praxis5165";
 import "./personallines";
 import "./mpje";
 import "./abrcore";
+import "./fortianalyzer";

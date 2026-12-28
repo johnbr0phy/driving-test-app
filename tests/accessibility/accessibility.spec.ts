@@ -99,6 +99,32 @@ test('figure: focus enters, Tab stays inside, Escape restores opener', async ({ 
     await expect(opener).toBeFocused();
 });
 test('paywall: named dialog and keyboard close', async ({ page }) => { await fixture(page, 'paywall'); await page.getByRole('button', { name: 'Open premium' }).click(); await expect(page.getByRole('dialog')).toHaveAccessibleName(/Study smart/i); await scan(page); await page.keyboard.press('Escape'); await expect(page.getByRole('dialog')).toHaveCount(0); });
+test('Common Mistakes preserves passages, interactive stems and multi-select grading', async ({ page }) => {
+    for (const mode of ['multi', 'numeric', 'cloze']) {
+        await fixture(page, 'community-' + mode);
+        const header = page.getByRole('button', { name: /55%.*misses/i });
+        await header.press('Enter');
+        await expect(page.getByText('Read this reference.', { exact: true })).toHaveCount(1);
+        const check = page.getByRole('button', { name: 'Check', exact: true });
+        await expect(check).toBeDisabled();
+        if (mode === 'multi') {
+            await page.getByRole('button', { name: /A First choice/ }).click();
+            await expect(check).toBeDisabled();
+            await page.getByRole('button', { name: /B Second choice/ }).click();
+        } else if (mode === 'numeric') {
+            await expect(page.locator('math')).toHaveCount(1);
+            await page.getByRole('textbox').fill('4');
+        } else {
+            await page.getByLabel('Blank 1').selectOption('1');
+            await page.getByLabel('Blank 2').selectOption('0');
+        }
+        await check.click();
+        await expect(page.getByLabel('Selections')).toHaveText('1');
+        await expect(page.locator('div[role=status]').last()).toContainText('Correct');
+        await page.getByRole('button', { name: 'Try it again' }).click();
+        await expect(check).toBeDisabled();
+    }
+});
 test('collapsed quiz removes hidden choices from Tab order', async ({ page }) => { await fixture(page, 'quiz'); await expect(page.getByRole('button', { name: /First choice/ })).toHaveCount(0); await page.getByRole('button', { name: /Which choice is safe/ }).press('Space'); await page.getByRole('button', { name: /Second choice/ }).press('Enter'); await expect(page.locator('div[role=status]')).toContainText('Correct'); });
 test('timer expiration fires once despite rerender and clock ticks', async ({ page }) => { await fixture(page, 'timer'); await page.waitForTimeout(1600); await expect(page.getByLabel('Expirations')).toHaveText('1'); await expect(page.locator('span[role=status]')).toHaveText('Time is up.'); });
 test('calculator result is announced', async ({ page }) => { await fixture(page, 'calculator'); await page.getByLabel('Calculator expression').fill('2+2'); await page.keyboard.press('Enter'); await expect(page.locator('div[role=status]')).toHaveText('4'); await scan(page); });

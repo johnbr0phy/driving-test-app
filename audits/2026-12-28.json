@@ -1,0 +1,50 @@
+{
+ "runId": "2026-12-28-ad31ad",
+ "at": "2026-12-28T16:50:45.532Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 86
+ },
+ "checked": 43,
+ "blindChecked": 43,
+ "disagreements": 24,
+ "adjudicated": 43,
+ "findings": [
+  {
+   "examId": "crat",
+   "questionId": "CRAT-VEN-006",
+   "file": "data/crat-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 16 answers, 44% correct, 43% among strong students; option A (bank order) is the most picked wrong answer at 31%. Flags: keySuspect. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "The question refers to a strip image that is not included, but the text description gives enough to answer. The phrase 'picture of a road sign' is an odd wording for an ECG strip."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "typo",
+    "confidence": "medium",
+    "correctAnswer": [
+     "D"
+    ],
+    "reason": "The key is right. A PVC that falls between two sinus beats, with the sinus beats keeping their usual spacing and no compensatory pause, is an interpolated PVC. Option A (compensatory PVC) is wrong by definition, since a compensatory pause would be present. The only defect is the image description, which calls the ECG strip 'a picture of a road sign', a labeling error the independent examiner also flagged.",
+    "fix": "Change the image description from 'The question shows a picture of a road sign:' to 'The question shows a rhythm strip:'. Leave the stem, options, key (D) and explanation unchanged."
+   },
+   "signalExamId": "crat",
+   "n": 16
+  }
+ ],
+ "signalsCleared": 42
+}

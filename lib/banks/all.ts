@@ -694,3 +694,4 @@ import "./mpje";
 import "./abrcore";
 import "./nbrcrt";
 import "./calcswle";
+import "./fortianalyzer";

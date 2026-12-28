@@ -71,6 +71,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the NBRC Respiratory Therapy Examination page and the January 2027 Detailed Content Outline, checked December 2026",
     source: { name: "NBRC Respiratory Therapy Examination", url: "https://www.nbrc.org/rt/" },
   },
+  fortianalyzer: {
+    answer:
+      "The Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst exam covers Security Fabric integration, log and incident analysis, automation and reporting. You have 65 minutes for 30 to 35 questions. Fortinet reports a pass or fail result and lists no passing percentage.",
+    rows: [
+      { label: "Questions", value: "30 to 35" },
+      { label: "Time", value: "65 minutes" },
+      { label: "Scoring", value: "Pass or fail, no published passing score" },
+      { label: "Languages", value: "English, Japanese" },
+      { label: "Product version", value: "FortiAnalyzer 7.6" },
+      { label: "Delivery", value: "Pearson" },
+    ],
+    basedOn: "Fortinet's FortiAnalyzer Analyst exam page and the FortiAnalyzer 7.6.0 Administration Guide, checked December 2026",
+    source: { name: "Fortinet Training Institute, FortiAnalyzer Analyst exam", url: "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam" },
+  },
   abrcore: {
     answer:
       "The American Board of Radiology (ABR) Qualifying (Core) Exam tests clinical judgment in diagnostic and interventional radiology. It covers imaging findings, procedures, physics and safety. Residents typically take it after 36 months of training.",

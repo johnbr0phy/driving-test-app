@@ -38,7 +38,8 @@ export function walletOptions() {
   return {
     buttonHeight: WALLET_BUTTON_HEIGHT,
     buttonTheme: undefined, // Inherit the Checkout appearance.
-    layout: { maxColumns: 1, maxRows: 2, overflow: "never" } as const,
+    // Stripe rejects "never" with a row limit, and its frame then never becomes ready.
+    layout: { maxColumns: 1, maxRows: 0, overflow: "never" } as const,
     buttonType: { applePay: "plain", googlePay: "plain" } as const,
     paymentMethodOrder: ["apple_pay", "google_pay"],
     paymentMethods: {

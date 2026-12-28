@@ -5,6 +5,7 @@ import type { TestLanguage } from "@/i18n";
 import { useState } from "react";
 import Image from "next/image";
 import { RADIOLOGY_IMAGES } from "@/lib/radiologyImages";
+import { EcgStrip } from "@/components/EcgStrip";
 import { RadiologyFigure } from "@/components/RadiologyFigure";
 import { getSignIdForQuestion, isFishPicture, signImagePath, SIGN_CREDITS, SIGN_DESCRIPTIONS } from "@/lib/signImages";
 
@@ -19,6 +20,7 @@ export function QuestionImage({ questionId, testLanguage }: QuestionImageProps) 
   if (scan) return <RadiologyFigure key={questionId} image={scan} />;
   const signId = getSignIdForQuestion(questionId);
   if (!signId) return null;
+  if (signId.startsWith("ecg/")) return <EcgStrip key={signId} signId={signId} />;
 
   if (signId.startsWith("engineering/")) {
     return (

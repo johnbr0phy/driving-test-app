@@ -44,8 +44,15 @@ const faqs = [
   },
   {
     q: "Are these the real CRAT exam questions?",
-    a: "No. Every question is original, written by Tigertest from CCI's published outline and task list and from primary clinical sources such as the AHA/ACC/HRS rhythm guidelines and the ISHNE-HRS ambulatory monitoring statement. Rhythm strips are described in words, so practice with real tracings too. Tigertest is not affiliated with Cardiovascular Credentialing International.",
+    a: "No. Every question is original, written by Tigertest from CCI's published outline and task list and from primary clinical sources such as the AHA/ACC/HRS rhythm guidelines and the ISHNE-HRS ambulatory monitoring statement. Of the 200 questions, 77 show a 6-second rhythm strip: 28 are cut from real patient recordings on PhysioNet and 49 are drawn to scale by Tigertest. Tigertest is not affiliated with Cardiovascular Credentialing International.",
   },
+];
+
+const odcBy = { licence: "Open Data Commons Attribution License v1.0", licenceUrl: "https://opendatacommons.org/licenses/by/1-0/" };
+const stripSources = [
+  { name: "MIT-BIH Arrhythmia Database", by: "Moody and Mark, 2001", url: "https://physionet.org/content/mitdb/1.0.0/", ...odcBy },
+  { name: "MIT-BIH Malignant Ventricular Ectopy Database", by: "Greenwald, 1986", url: "https://physionet.org/content/vfdb/1.0.0/", ...odcBy },
+  { name: "PTB-XL electrocardiography dataset 1.0.3", by: "Wagner et al., 2020", url: "https://physionet.org/content/ptb-xl/1.0.3/", licence: "Creative Commons Attribution 4.0 License", licenceUrl: "https://creativecommons.org/licenses/by/4.0/" },
 ];
 
 export const metadata: Metadata = {
@@ -234,7 +241,7 @@ export default function CratLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Read every strip the same way</h3>
               <p>
-                Abnormal rhythms are 60% of the exam and normal rhythms another 16%. Work every strip in the same order: rate, regularity, P waves, PR interval, QRS width and QT. A fixed routine catches the dropped beat or the hidden flutter wave that a quick look misses.
+                Abnormal rhythms are 60% of the exam and normal rhythms another 16%. Work every strip in the same order: rate, regularity, P waves, PR interval, QRS width and QT. A fixed routine catches the dropped beat or the hidden flutter wave that a quick look misses. In this practice test, 77 questions show a 6-second strip on standard ECG paper that you can enlarge to count boxes.
               </p>
             </div>
             <div>
@@ -252,7 +259,7 @@ export default function CratLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Practice the job around the strip</h3>
               <p>
-                The rest of the exam is starting monitoring, electrode placement and signal quality, and triaging and reporting findings. Know which rhythms need an immediate call and what a complete report and strip label include. Then drill the questions you missed and practice on real tracings as well.
+                The rest of the exam is starting monitoring, electrode placement and signal quality, and triaging and reporting findings. Know which rhythms need an immediate call and what a complete report and strip label include. Then drill the questions you missed.
               </p>
             </div>
           </div>
@@ -276,6 +283,22 @@ export default function CratLandingPage() {
       </div>
 
       <ExamSampleQuestions examId="crat" />
+
+      {/* Licence credits. The strips in the app link here, so a caption never hints at a rhythm. */}
+      <section id="strip-credits" className="max-w-3xl mx-auto px-6 pb-16 text-sm text-gray-600 dark:text-gray-300 scroll-mt-24">
+        <h2 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Rhythm strip credits</h2>
+        <p className="mb-3">
+          28 strips come from de-identified recordings that researchers share on PhysioNet. We cropped each one to 6 seconds and redrew it on standard ECG paper. The other 49 are drawn to scale by Tigertest.
+        </p>
+        <ul className="list-disc pl-5 space-y-1">
+          {stripSources.map((s) => (
+            <li key={s.url}>
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline">{s.name}</a>, {s.by}. Made available under the{" "}
+              <a href={s.licenceUrl} target="_blank" rel="noopener noreferrer license" className="underline">{s.licence}</a>.
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <ExamRelatedTests examId="crat" />
 

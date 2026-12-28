@@ -3,7 +3,7 @@
 All 200 questions are original, written for Tigertest from CCI's own CRAT task list and the
 clinical sources below. None is copied, adapted or reworded from CCI's sample questions (the five
 in the Examination Overview) or its self-assessment exams, or from any review book, course, app or
-prep site. Rhythm strips are described in words (rate, regularity, P waves, PR, QRS, QT); every rate
+prep site. 77 questions show a rhythm strip (see "Rhythm strips" below) and the rest describe one in words; every rate
 and interval calculation is recomputed and asserted in `build.py`.
 
 ## Outline and format (Cardiovascular Credentialing International)
@@ -172,3 +172,97 @@ answered all 200 without the key and matched every key. Sources, fetched 2026-12
   monitoring filter instead of a muscle-noise filter. Read as a search excerpt.
   https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3388307/
 - CRAT-ATR-004 now says no P waves have returned; CRAT-TST-012 now says the mark is 1 mV.
+
+## Rhythm strips (2026-12-28)
+
+`strips.py` cuts 28 strips from these open databases and draws the other 49 from exact timings.
+`strips.json` lists the record, start second and database label for each one. Nothing from a
+commercial strip library or another test was used. Licences read on each project page 2026-12-28.
+
+- MIT-BIH Arrhythmia Database 1.0.0 (mitdb), Open Data Commons Attribution License v1.0. Two
+  cardiologists labelled each record independently. https://physionet.org/content/mitdb/1.0.0/
+- MIT-BIH Malignant Ventricular Ectopy Database 1.0.0 (vfdb), Open Data Commons Attribution
+  License v1.0. https://physionet.org/content/vfdb/1.0.0/
+- PTB-XL 1.0.3 (ptb-xl), CC BY 4.0. Only records marked validated by a human were used.
+  https://physionet.org/content/ptb-xl/1.0.3/
+- Label codes (N, A, V, F, AFIB, IVR and so on): https://archive.physionet.org/physiobank/annotations.shtml
+
+Changes to the recordings: cropped to 6 seconds, resampled to 250 Hz, centered and redrawn on
+25 mm/s, 10 mm/mV paper. No wave was moved, added or removed.
+
+## Evidence read for the strip questions (2026-12-28)
+
+Each page below was opened and quoted for the changed questions; the quotes are in
+`audits/evidence/crat-questions.json`. No commercial exam prep page is used as evidence.
+
+- The Cardiovascular (ECG Waves), Premature ventricular contractions, updated December 27, 2026, fetched 2026-12-28 (1 question): https://ecgwaves.com/topic/premature-ventricular-contractions-complex-beats-ecg/
+- Medscape, Accelerated Idioventricular Rhythm, updated Jul 20, 2026, fetched 2026-12-28 (3 questions): https://emedicine.medscape.com/article/150074-overview
+- ECGpedia, Ectopic Complexes, last edited 26 September 2011, fetched 2026-12-28 (1 question): https://en.ecgpedia.org/wiki/Ectopic_Beats
+- ECGpedia, Pacemaker, last edited 12 November 2026, fetched 2026-12-28 (11 questions): https://en.ecgpedia.org/wiki/Pacemaker
+- ECGpedia, Rate, last edited 12 November 2026, fetched 2026-12-28 (7 questions): https://en.ecgpedia.org/wiki/Rate
+- ECGpedia, Technical Problems, last edited 25 November 2026, fetched 2026-12-28 (2 questions): https://en.ecgpedia.org/wiki/Technical_Problems
+- ECGpedia, Ventricular Flutter, last edited 2 February 2008, fetched 2026-12-28 (2 questions): https://en.ecgpedia.org/wiki/Ventricular_Flutter
+- ECGpedia, Ventricular Premature Beats, fetched 2026-12-28 (4 questions): https://en.ecgpedia.org/wiki/Ventricular_Premature_Beats
+- Duke University Health System job description, Monitor Technician, revised 11/24/2017, fetched 2026-12-28 (1 question): https://forms.hr.duke.edu/descriptions/duhs/select.php?ID=4015
+- UMedic Essential Electrocardiography, Standardization, fetched 2026-12-28 (1 question): https://ilearn.courses.med.fiu.edu/published/Essential_ECG/ECG_intro/std.html
+- LITFL ECG Library, Accelerated Idioventricular Rhythm (AIVR), fetched 2026-12-28 (3 questions): https://litfl.com/accelerated-idioventricular-rhythm-aivr/
+- LITFL ECG Library, Accelerated Junctional Rhythm, fetched 2026-12-28 (3 questions): https://litfl.com/accelerated-junctional-rhythm-ajr/
+- LITFL ECG Library, Atrial Fibrillation, fetched 2026-12-28 (4 questions): https://litfl.com/atrial-fibrillation-ecg-library/
+- LITFL ECG Library, Atrial Flutter, fetched 2026-12-28 (4 questions): https://litfl.com/atrial-flutter-ecg-library/
+- LITFL ECG Library, AV Block 2nd degree, Fixed Ratio Blocks, fetched 2026-12-28 (3 questions): https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/
+- LITFL ECG Library, AV Block 2nd degree, Mobitz I, fetched 2026-12-28 (1 question): https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/
+- LITFL ECG Library, AV Block: 2nd degree, Mobitz II (Hay block), fetched 2026-12-28 (3 questions): https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/
+- LITFL ECG Library, Junctional Escape Rhythm, fetched 2026-12-28 (11 questions): https://litfl.com/junctional-escape-rhythm-ecg-library/
+- LITFL ECG Library, Multifocal Atrial Tachycardia (MAT), fetched 2026-12-28 (1 question): https://litfl.com/multifocal-atrial-tachycardia-mat-ecg-library/
+- LITFL ECG Library, Normal Sinus Rhythm, fetched 2026-12-28 (9 questions): https://litfl.com/normal-sinus-rhythm-ecg-library/
+- LITFL ECG Library, Osborn Wave (J Wave), fetched 2026-12-28 (1 question): https://litfl.com/osborn-wave-j-wave-ecg-library/
+- LITFL ECG Library, Pacemaker Malfunction, fetched 2026-12-28 (4 questions): https://litfl.com/pacemaker-malfunction-ecg-library/
+- LITFL ECG Library, PR Interval, fetched 2026-12-28 (1 question): https://litfl.com/pr-interval-ecg-library/
+- LITFL ECG Library, Pre-excitation Syndromes, fetched 2026-12-28 (1 question): https://litfl.com/pre-excitation-syndromes-ecg-library/
+- LITFL ECG Library, Premature Atrial Complex (PAC), fetched 2026-12-28 (12 questions): https://litfl.com/premature-atrial-complex-pac/
+- LITFL ECG Library, Premature Junctional Complex (PJC), fetched 2026-12-28 (5 questions): https://litfl.com/premature-junctional-complex-pjc/
+- LITFL ECG Library, Premature Ventricular Complex, Aug 1, 2020, fetched 2026-12-28 (3 questions): https://litfl.com/premature-ventricular-complex-pvc-ecg-library/
+- LITFL ECG Library, Sinus Arrhythmia, fetched 2026-12-28 (3 questions): https://litfl.com/sinus-arrhythmia-ecg-library/
+- LITFL ECG Library, U Wave, fetched 2026-12-28 (1 question): https://litfl.com/u-wave-ecg-library/
+- LITFL ECG Library, Ventricular Escape Rhythm, Aug 1, 2018, fetched 2026-12-28 (1 question): https://litfl.com/ventricular-escape-rhythm-ecg-library/
+- LITFL ECG Library, Ventricular Fibrillation, fetched 2026-12-28 (3 questions): https://litfl.com/ventricular-fibrillation-vf-ecg-library/
+- LITFL ECG Library, Ventricular Flutter, fetched 2026-12-28 (2 questions): https://litfl.com/ventricular-flutter-ecg-library/
+- LITFL ECG Library, Monomorphic Ventricular Tachycardia, fetched 2026-12-28 (6 questions): https://litfl.com/ventricular-tachycardia-monomorphic-ecg-library/
+- Resuscitation Council UK, monitoring and rhythm recognition module, fetched 2026-12-28 (3 questions): https://lms.resus.org.uk/modules/m20-v2-monitoring-rhythm/10346/m20/t15/content/m20_t15_005.htm
+- Resuscitation Council UK e-learning, Escape and agonal rhythms, fetched 2026-12-28 (1 question): https://lms.resus.org.uk/modules/m55-v2-bradycardia/10346/m55/t05/content/m55_t05_015.htm
+- MedlinePlus Medical Encyclopedia, Cardiac event monitors, fetched 2026-12-28 (1 question): https://medlineplus.gov/ency/article/007700.htm
+- Cleveland Clinic, Agonal Rhythm, last updated 04/30/2022, fetched 2026-12-28 (1 question): https://my.clevelandclinic.org/health/articles/22937-agonal-rhythm
+- OpenStax Medical-Surgical Nursing, 12.2 Dysrhythmia, fetched 2026-12-28 (2 questions): https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia
+- PMC5642031, diagnostic approach to pauses on the ECG, fetched 2026-12-28 (3 questions): https://pmc-oa-opendata.s3.amazonaws.com/PMC5642031.1/PMC5642031.1.txt
+- EKG Essentials: A Student Handbook (University of Arkansas Pressbooks), chapter 5 Atrial Arrhythmias, fetched 2026-12-28 (9 questions): https://uark.pressbooks.pub/ekgmanual/chapter/atrial-arrhythmias/
+- EKG Essentials: A Student Handbook, University of Arkansas, 2024, fetched 2026-12-28 (1 question): https://uark.pressbooks.pub/ekgmanual/chapter/basic-cardiac-concepts/
+- University of Arkansas, EKG Essentials: A Student Handbook, 2024, chapter 6, fetched 2026-12-28 (1 question): https://uark.pressbooks.pub/ekgmanual/chapter/junctional-arrhythmias/
+- University of Arkansas, EKG Essentials: A Student Handbook, 2024, chapter 7, fetched 2026-12-28 (9 questions): https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/
+- Open RN Nursing Advanced Skills, 2023, 7.4 ECG Patterns and Dysrhythmias, fetched 2026-12-28 (3 questions): https://wtcs.pressbooks.pub/nursingadvancedskills/chapter/7-4-ecg-patterns-and-dysrhythmias/
+- ECGbook.com, Voltage Calibration of the ECG, fetched 2026-12-28 (1 question): https://www.ecgbook.com/ecg-calibration/
+- GE HealthCare Insights, A Guide to ECG Signal Filtering, fetched 2026-12-28 (1 question): https://www.gehealthcare.com/en-gb/insights/article/a-guide-to-ecg-signal-filtering
+- GE HealthCare, ECG Signal Quality: A Practical Guide for ECG Readings, Payal Kohli MD FACC, August 2023, fetched 2026-12-28 (3 questions): https://www.gehealthcare.com/en-gb/insights/article/ecg-signal-quality-a-practical-guide-for-ecg-readings
+- Merck Manual Professional, Electrocardiography, last updated Jun 2026, fetched 2026-12-28 (3 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography
+- Merck Manual Professional, Cardiac Pacemakers, last updated Feb 2025, fetched 2026-12-28 (1 question): https://www.merckmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/cardiac-pacemakers
+- Merck Manual Professional, Overview of Arrhythmias, fetched 2026-12-28 (7 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/overview-of-arrhythmias
+- Merck Manual Professional, Atrial Fibrillation, last updated Nov 2026, fetched 2026-12-28 (6 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation
+- Merck Manual Professional, Atrial Flutter, last updated Nov 2026, fetched 2026-12-28 (4 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-flutter
+- Merck Manual Professional, Atrioventricular Block, full review Nov 2026, fetched 2026-12-28 (11 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block
+- Merck Manual Professional, Bundle Branch Block and Fascicular Block, full review Nov 2026, fetched 2026-12-28 (1 question): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/bundle-branch-block-and-fascicular-block
+- Merck Manual Professional, Ectopic Supraventricular Arrhythmias, last updated Nov 2026, fetched 2026-12-28 (13 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ectopic-supraventricular-arrhythmias
+- Merck Manual Professional, Reentrant (Paroxysmal) Supraventricular Tachycardias, fetched 2026-12-28 (2 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/reentrant-paroxysmal-supraventricular-tachycardias-svt
+- Merck Manual Professional, Sinus Node Dysfunction, last updated Nov 2026, fetched 2026-12-28 (3 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sinus-node-dysfunction
+- Merck Manual Professional, Torsades de Pointes Ventricular Tachycardia, last updated Nov 2026, fetched 2026-12-28 (5 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/torsades-de-pointes-ventricular-tachycardia
+- Merck Manual Professional, Ventricular Premature Beats, last updated Nov 2026, fetched 2026-12-28 (5 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-premature-beats-vpb
+- Merck Manual Professional, Ventricular Tachycardia, last updated Nov 2026, fetched 2026-12-28 (8 questions): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt
+- Merck Manual Professional, Wolff-Parkinson-White (WPW) Syndrome, full review Nov 2026, fetched 2026-12-28 (1 question): https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/wolff-parkinson-white-wpw-syndrome
+- Merck Manual Professional, Palpitations, last updated May 2026, fetched 2026-12-28 (1 question): https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/palpitations
+- Merck Manual Professional, Cardiopulmonary Resuscitation (CPR) in Adults, fetched 2026-12-28 (2 questions): https://www.merckmanuals.com/professional/critical-care-medicine/cardiac-arrest-and-cpr/cardiopulmonary-resuscitation-cpr-in-adults
+- University of Toledo Medical Center cardiac monitoring guideline RCMS 4, fetched 2026-12-28 (1 question): https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%204.pdf
+- University of Toledo Medical Center, Guideline RCMS 5, reviewed 2/2025, fetched 2026-12-28 (2 questions): https://www.utoledo.edu/policies/utmc/nursing/guidelines/cardiac/pdfs/GL%205.pdf
+
+Where sources differ, the questions stay clear of the gap: wandering atrial pacemaker is 100 or
+less (Merck); VT is three or more beats at 100 or more (Merck; others say over 100, and the strips
+show about 165 to 175); sinus bradycardia is under 60 by the usual limit (ECGpedia cites 50);
+junctional rate bands follow LITFL and the Arkansas handbook (Merck puts nonparoxysmal junctional
+tachycardia at 60 to 120).

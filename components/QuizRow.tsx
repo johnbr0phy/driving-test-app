@@ -2,9 +2,10 @@
 import type { Language } from "@/i18n";
 import { useTranslation } from "@/contexts/LanguageContext";
 
-import { useState } from "react";
+import { isValidElement, useState } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import { QuizOption } from "@/components/question/QuizOption";
+import { isEcgStripQuestion } from "@/lib/signImages";
 
 // Counts are attached to individual options in the teacher's answer breakdown.
 const pickedCount: Record<Language, (n: number) => string> = {
@@ -104,6 +105,10 @@ export function QuizRow({
     onAnswer?.(options[idx] === correctAnswer);
   };
 
+  // A rhythm strip is too wide for the header row, and its Enlarge button cannot sit inside a
+  // button, so it goes at the top of the open panel.
+  const wideMedia = isValidElement<{ questionId?: string }>(media) && isEcgStripQuestion(media.props.questionId);
+
   return (
     <QuizRowFrame
       chipValue={chipValue}
@@ -111,7 +116,7 @@ export function QuizRow({
       chipColorClass={chipColorClass}
       question={question}
       subtitle={subtitle}
-      media={media}
+      media={wideMedia ? undefined : media}
       className={className}
       expanded={expanded}
       toggle={toggle}
@@ -121,6 +126,7 @@ export function QuizRow({
         </div>
       }
     >
+      {wideMedia && <div className="pb-2">{media}</div>}
       {hasOptions ? (
         options.map((opt, idx) => {
           const isCorrect = opt === correctAnswer;

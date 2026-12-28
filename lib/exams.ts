@@ -1455,7 +1455,7 @@ const crat: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All sets and tests done. Keep reviewing your weakest rhythms.",
     ],
-    sourceLine: "Based on CCI's CRAT content outline. Original questions; rhythm strips are described in words, so practice with real tracings too. Not affiliated with Cardiovascular Credentialing International.",
+    sourceLine: "Based on CCI's CRAT content outline. Original questions; 77 have a rhythm strip to read, cut from real recordings or drawn to scale. Not affiliated with Cardiovascular Credentialing International.",
     analyticsKey: "crat",
   },
 };

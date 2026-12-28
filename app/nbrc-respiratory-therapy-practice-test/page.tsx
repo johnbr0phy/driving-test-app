@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/nbrc-respiratory-therapy-practice-test";
 
-const title = "Free NBRC Respiratory Therapy Practice Test 2027 - December 2026 Preview";
+const title = "Free NBRC Respiratory Therapy Practice Test 2027 - CRT and RRT Prep";
 const metaDescription =
   "Prepare for the January 2027 NBRC Respiratory Therapy Examination with 200 original questions on data, equipment, interventions and clinical judgment.";
 const description =

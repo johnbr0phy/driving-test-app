@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/california-lcsw-law-and-ethics-practice-test";
 
-const title = "Free California LCSW Law and Ethics Practice Test 2027 - 2026 BBS Handbook";
+const title = "Free California LCSW Law and Ethics Practice Test 2027 - BBS Exam Prep";
 const metaDescription =
   "Practice for the California LCSW Law and Ethics exam with 200 original questions. Review consent, reporting, client relationships and professional ethics.";
 const description =

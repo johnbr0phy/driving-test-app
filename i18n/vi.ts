@@ -183,6 +183,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sc401Classify: "Data Classification",
+    sc401Labels: "Sensitivity Labels",
+    sc401Protect: "Client, Scanner & Message Encryption",
+    sc401Dlp: "DLP Policies",
+    sc401Endpoint: "Endpoint DLP",
+    sc401Retention: "Retention",
+    sc401InsiderRisk: "Insider Risk Management",
+    sc401Alerts: "Audit, Alerts & eDiscovery",
+    sc401Ai: "Data Used by AI Services",
     gh900Basics: "Git and GitHub basics",
     gh900Repositories: "Repositories",
     gh900Collaboration: "Collaboration",

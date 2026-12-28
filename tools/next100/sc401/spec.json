@@ -13,7 +13,7 @@
   "questionIdPrefix": "SC401-",
   "icon": "lock",
   "passPct": 70,
-  "blueprintComment": "Microsoft study guide for Exam SC-401 (learn.microsoft.com, skills measured as of October 28, 2026, page updated 2026-11-30, no retirement notice; checked 2026-12-22): 100 minutes, 700 or greater to pass. Domains: Implement information protection 30-35%; Implement data loss prevention and retention 30-35%; Manage risks, alerts, and activities 30-35%. Three equal midpoints of 32.5 scaled to 50 give 16.67 each; floors 16, 16, 16 and the two spare seats go to the first two domains in outline order: 17, 17, 16. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets (largest remainder): information protection 17 = data classification 7 (8 bullets) + sensitivity labels 6 (7) + client, scanner and message encryption 4 (5); DLP and retention 17 = DLP policies 5 (6 bullets) + Endpoint DLP 5 (5) + retention 7 (8); risks, alerts and activities 16 = Insider Risk Management 7 (11 bullets) + alerts and activities 5 (9) + data used by AI services 4 (6). passPct 70 is 700 over the 1000 top of Microsoft's scaled score, a practice target only.",
+  "blueprintComment": "Microsoft study guide for Exam SC-401 (learn.microsoft.com, skills measured as of October 28, 2026, no retirement notice, checked 2026-12-28): 100 minutes, 700 or greater to pass. Domains: Implement information protection 30-35%; Implement data loss prevention and retention 30-35%; Manage risks, alerts, and activities 30-35%. Three equal midpoints of 32.5 scaled to 50 give 16.67 each; floors 16, 16, 16 and the two spare seats go to the first two domains in outline order: 17, 17, 16. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets (largest remainder): information protection 17 = data classification 7 (8 bullets) + sensitivity labels 6 (7) + client, scanner and message encryption 4 (5); DLP and retention 17 = DLP policies 5 (6 bullets) + Endpoint DLP 5 (5) + retention 7 (8); risks, alerts and activities 16 = Insider Risk Management 7 (11 bullets) + alerts and activities 5 (9) + data used by AI services 4 (6). passPct 70 is 700 over the 1000 top of Microsoft's scaled score, a practice target only.",
   "categories": [
     {
       "key": "sc401Classify",
@@ -117,7 +117,7 @@
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your SC-401 exam."
     ],
-    "sourceLine": "Based on the Microsoft SC-401 study guide and Microsoft Learn documentation. Original questions; Microsoft Purview features and limits change, so check the current docs."
+    "sourceLine": "Based on the Microsoft SC-401 study guide and Microsoft Learn documentation. These questions are original. Microsoft Purview features and limits change, so check the current docs."
   },
   "region": "GLOBAL",
   "nonDriving": true,
@@ -129,7 +129,7 @@
   },
   "mascot": "secplus",
   "catalog": {
-    "blurb": "Practice for Microsoft Exam SC-401 (Information Security Administrator Associate): sensitive information types, exact data match and trainable classifiers, sensitivity labels and auto-labeling, the information protection scanner and message encryption, DLP policies and Endpoint DLP, retention labels and policies, Insider Risk Management, audit, eDiscovery and DSPM for AI, weighted like the three skill areas.",
+    "blurb": "Practice the skills on Microsoft SC-401. Classify sensitive data in Microsoft Purview, apply retention and data loss prevention policies, and investigate insider risks.",
     "org": "Microsoft · SC-401 study guide",
     "group": "IT certifications",
     "aliases": "sc-401 sc 401 sc401 sc-400 sc 400 sc400 microsoft information security administrator associate administering information security in microsoft 365",
@@ -186,10 +186,10 @@
   "landing": {
     "title": "Free SC-401 Practice Test 2026 - Information Security Administrator Prep",
     "metaDescription": "SC-401 practice: 200 original questions on sensitivity labels, DLP, Endpoint DLP, retention, Insider Risk Management, audit and DSPM for AI. Start free.",
-    "description": "Practice for Microsoft Exam SC-401, Administering Information Security in Microsoft 365: 200 original questions across the three skill areas of the study guide, from sensitive information types, exact data match, sensitivity labels, auto-labeling, the information protection scanner and message encryption to DLP policies, Endpoint DLP, retention, Insider Risk Management, audit, eDiscovery and protecting data used by AI services. Four 50-question tests in the exam's skill weights with a 70% practice target and an explanation on every question.",
+    "description": "Prepare for SC-401 with four 50-question tests. Practice applying sensitivity labels, setting retention rules and investigating alerts in Microsoft Purview. Each question includes an explanation.",
     "keywords": "SC-401 practice test, SC-401 practice exam, Information Security Administrator Associate practice questions, Microsoft Purview exam questions, SC-401 exam questions 2026, Administering Information Security in Microsoft 365, SC-400 replacement practice test",
     "currency": "USD",
-    "subtitle": "200 SC-401 questions in the exam's three skill weights. Free to start, no account needed.",
+    "subtitle": "Practice sensitivity labels, data loss prevention and insider risk with 200 questions. Free to start, no account needed.",
     "featureList": [
       "200 SC-401 Information Security Administrator practice questions",
       "4 practice tests of 50 questions with a 70% practice target",
@@ -250,7 +250,7 @@
       },
       {
         "q": "Is SC-401 the replacement for SC-400?",
-        "a": "SC-401 is the Microsoft Purview exam that followed the retired SC-400. It keeps information protection, data loss prevention, retention and Insider Risk Management, and adds skills on alerts, audit and protecting data used by AI services. Check the current study guide on Microsoft Learn for the exact skills measured."
+        "a": "SC-401 is the Microsoft Purview exam that followed the retired SC-400. Both exams cover information protection, data loss prevention, retention, alerts and audit. SC-401 also covers risks to data used by AI services. Check the current study guide on Microsoft Learn for the exact skills measured."
       },
       {
         "q": "Can I retake SC-401 if I fail?",

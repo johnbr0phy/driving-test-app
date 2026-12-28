@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sc401: {
+    answer:
+      "Microsoft Exam SC-401, Administering Information Security in Microsoft 365, earns the Microsoft Certified: Information Security Administrator Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing information protection, implementing data loss prevention and retention, and managing risks, alerts and activities with Microsoft Purview. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after the first attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft SC-401 study guide (skills measured as of October 28, 2026) and the SC-401 exam page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam SC-401", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401" },
+  },
   gh900: {
     answer:
       "GitHub Foundations covers everyday work with Git and GitHub. Microsoft allows 100 minutes for the assessment. The official passing score is 700 on a scaled test. The 70% practice target is a study aid. It cannot predict the scaled result.",

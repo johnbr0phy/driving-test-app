@@ -3,6 +3,22 @@
   "reviewAfterDays": 365,
   "events": [
     {
+      "exam": "sc401",
+      "date": "2027-01-06",
+      "kind": "review",
+      "what": "Microsoft retires Defender for Cloud Apps file policies for SharePoint and OneDrive.",
+      "action": "Recheck the SC-401 skills outline and Purview migration instructions before adding file policy scenarios.",
+      "source": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview"
+    },
+    {
+      "exam": "sc401",
+      "date": "2027-04-30",
+      "kind": "review",
+      "what": "Microsoft retires Defender for Cloud Apps file policies for non-Microsoft workloads.",
+      "action": "Recheck the SC-401 skills outline and Purview migration instructions before adding file policy scenarios.",
+      "source": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview"
+    },
+    {
       "exam": "nbrcrt",
       "date": "2027-01-01",
       "kind": "format",

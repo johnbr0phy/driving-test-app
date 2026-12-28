@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { AppRouterContext } from 'next/dist/shared/lib/app-router-context.shared-runtime';
 import { LanguageProvider } from '../../contexts/LanguageContext';
 import { TrainingCard } from '../../components/TrainingCard';
 import { QuestionCard } from '../../components/QuestionCard';
@@ -7,6 +8,7 @@ import { QuestionView } from '../../components/v2/QuestionView';
 import { Figure } from '../../components/v2/Figure';
 import { Calculator } from '../../components/v2/Calculator';
 import { Timer } from '../../components/v2/Timer';
+import { V2StatsRow } from '../../components/v2/V2StatsRow';
 import { QuizRow } from '../../components/QuizRow';
 import { PaywallModal } from '../../components/PaywallModal';
 import { QuestionV2, AnswerValue } from '../../lib/v2/types';
@@ -37,6 +39,8 @@ function Fixture() {
  {mode === 'figure' && <Figure figure={{ src: '/signs/warning-diamond.svg', alt: 'Yellow diamond with a black border.' }}/>}
  {mode === 'contrast' && <><button className="text-gray-500 dark:text-gray-400 hover:text-gray-700">Light surface action</button><div className="bg-gradient-to-b from-gray-950 to-green-950 p-4"><button className="text-gray-400 hover:text-white">Dark surface action</button><p className="text-gray-400">Training complete</p></div></>}
  {mode === 'calculator' && <Calculator />}
+ {mode.startsWith('community-') && <V2StatsRow community examId="fixture" chip={{value: '55%', label: 'misses', color: ''}}
+    question={{ ...questions[mode.slice('community-'.length)], passage: 'Read this reference.' }} onAnswer={() => setCount(n => n + 1)} />}
  {mode === 'quiz' && <QuizRow chipValue="10" chipLabel="misses" question={dmv.question} options={['First choice', 'Second choice']} correctAnswer="Second choice"/>}
  {mode === 'paywall' && <><button onClick={() => setOpen(true)}>Open premium</button><PaywallModal designPreview="classic" open={open} onOpenChange={setOpen} feature="fixture" onUpgrade={async () => { }} isGuest onSignUp={() => { }}/></>}
  {mode === 'timer' && <><Timer remaining={() => 0} onExpire={() => setExpires(n => n + 1)}/><output aria-label="Expirations">{expires}</output></>}
@@ -44,4 +48,8 @@ function Fixture() {
  <button>After fixture</button>
  </main></LanguageProvider>;
 }
-createRoot(document.getElementById('root')!).render(<Fixture />);
+// LanguageProvider calls useRouter even when the fixture never navigates.
+const router = { back() {}, forward() {}, refresh() {}, push() {}, replace() {}, prefetch() {} };
+createRoot(document.getElementById('root')!).render(
+    <AppRouterContext.Provider value={router}><Fixture /></AppRouterContext.Provider>
+);

@@ -29,7 +29,7 @@ import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useCommunityAvailable, useExamCommunityStats } from "@/hooks/useCommunityStats";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
-import { showsTestTakerCount } from "@/lib/communityStats";
+import { CommonMistakesList } from "@/components/stats/CommonMistakesList";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
 import { interfaceForTest } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
@@ -185,14 +185,23 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
         /* No Common Mistakes data for this exam yet: say it is coming. */
         <CommonMistakesSoon text={tr("stats.commonMistakesSoon")} />
       ) : showCommunity ? (
-        <CommunityList
-          exam={exam}
+        <CommonMistakesList
+          items={communityRows}
           loading={communityLoading || !statsAccessReady}
-          rows={communityRows}
           totalUsers={communityRaw?.totalUsers ?? 0}
-          unlocked={unlocked}
-          subtitle={subtitle}
+          isPremium={unlocked}
           onUnlock={() => openPaywall("community_wrong_questions", "Common Mistakes")}
+          previewText={item => plainStem(item.question)}
+          renderRow={(item, chip, footer) => (
+            <V2StatsRow
+              community
+              examId={exam.id}
+              question={item.question}
+              chip={chip}
+              footer={footer}
+              onAnswer={ok => trackDailyQuizAnswer(ok, `stats_community_${exam.id}`)}
+            />
+          )}
         />
       ) : (
         <>
@@ -244,59 +253,5 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
         </>
       )}
     </StatsPageShell>
-  );
-}
-
-function CommunityList({ exam, loading, rows, totalUsers, unlocked, subtitle, onUnlock }: {
-  exam: ExamV2Config;
-  loading: boolean;
-  rows: { questionId: string; question: QuestionV2; wrong: number; total: number; errorRate: number }[];
-  totalUsers: number;
-  unlocked: boolean;
-  subtitle: (q: QuestionV2) => string;
-  onUnlock: () => void;
-}) {
-  const t = useV2Ui().results;
-  if (loading) {
-    return (
-      <div className="space-y-3">
-        {[1, 2, 3].map((i) => <div key={i} className="h-16 bg-gray-100 dark:bg-gray-800 rounded-xl animate-pulse" />)}
-      </div>
-    );
-  }
-  if (rows.length === 0) return <p className="text-gray-500 dark:text-gray-400 text-sm text-center py-8">{t.notEnoughData}</p>;
-  const chip = (r: { errorRate: number }) => ({ value: `${r.errorRate}%`, label: t.getThisWrong, color: "text-red-500 dark:text-red-400" });
-  return (
-    <div className="space-y-4">
-      <p className="text-sm text-gray-500 dark:text-gray-400">
-        {t.communityIntro(exam.shortName)}
-        {showsTestTakerCount(totalUsers) && (
-          <>
-            {t.basedOnAnswersFrom}{" "}
-            <span className="font-medium text-gray-700 dark:text-gray-200">{t.realTestTakers(totalUsers.toLocaleString())}</span>
-          </>
-        )}
-      </p>
-      <GatedStatsList
-        items={rows}
-        isPremium={unlocked}
-        keyOf={(r) => r.questionId}
-        renderRow={(r) => (
-          <V2StatsRow
-            examId={exam.id}
-            question={r.question}
-            chip={chip(r)}
-            subtitle={subtitle(r.question)}
-            footer={<p className="text-xs text-gray-500 dark:text-gray-400">{t.peopleGotWrong(r.wrong, r.total)}</p>}
-            onAnswer={(ok) => trackDailyQuizAnswer(ok, `stats_community_${exam.id}`)}
-          />
-        )}
-        previewOf={(r) => ({ chip: chip(r), text: plainStem(r.question) })}
-        lockTitle={t.moreLocked}
-        lockSubtitle={t.upgradeFullList}
-        lockCta={t.unlockWithPremium}
-        onUnlock={onUnlock}
-      />
-    </div>
   );
 }

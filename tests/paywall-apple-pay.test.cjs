@@ -474,7 +474,7 @@ test("Android requests Google Pay setup in both the retryable probe and the live
     assert.equal(host.remove.mock.callCount(), 2);
     const options = f.checkout.createExpressCheckoutElement.mock.calls[0].arguments[0];
     assert.deepEqual(options, probeOptions);
-    assert.deepEqual(options.layout, { maxColumns: 1, maxRows: 2, overflow: "never" });
+    assert.deepEqual(options.layout, { maxColumns: 1, maxRows: 0, overflow: "never" });
     assert.equal(options.buttonHeight, 48);
     f.events.ready({ availablePaymentMethods: null });
     assert.deepEqual(f.totals, [null]);

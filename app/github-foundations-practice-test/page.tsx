@@ -98,7 +98,7 @@ const jsonLd = {
           name: "Which topic has the most weight?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Git and GitHub basics accounts for 25% to 30% of the outline and 14 questions here.",
+            text: "The Git and GitHub basics domain accounts for 25% to 30% of the outline and 14 questions per practice test.",
           },
         },
         {
@@ -294,7 +294,7 @@ export default function Gh900LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which topic has the most weight?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Git and GitHub basics accounts for 25% to 30% of the outline and 14 questions here.
+              The Git and GitHub basics domain accounts for 25% to 30% of the outline and 14 questions per practice test.
             </p>
           </div>
           <div>

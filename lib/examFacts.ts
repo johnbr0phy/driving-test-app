@@ -78,7 +78,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Exam", value: "GH-900" },
       { label: "Exam time", value: "100 minutes" },
       { label: "Passing score", value: "700 on the 1 to 1,000 scale" },
-      { label: "Practice format", value: "Four sets of 50 single-answer questions" },
+      { label: "Practice format", value: "Four tests of 50 single-answer questions" },
     ],
     basedOn: "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026",
     source: { name: "Microsoft Learn GH-900 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900" },

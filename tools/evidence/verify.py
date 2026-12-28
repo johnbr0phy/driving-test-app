@@ -253,10 +253,37 @@ def check(root, path, rows, *, full=True, live=None, unreachable=False, new_bank
     return _by_id(rows, verify_one)
 
 
-def summary(path, results, allow_unreachable=False):
+class Saved:
+    """Stands in for the live sites with the document hashes a finished review recorded."""
+
+    def __init__(self, documents):
+        self.documents = documents
+
+    def verify(self, url, quote):
+        require(url in self.documents, f"no recorded document for {url}")
+        return self.documents[url]
+
+
+def settled(root, path, rows):
+    """IDs whose saved review still matches the current question, citations and source
+    list, judged without the network. It does not show that a passage is still online."""
+    items = load(root, path)["items"]
+    done = set()
+    for qid, row in rows.items():
+        documents = items.get(qid, {}).get("documents")
+        if isinstance(documents, dict) and check(
+                root, path, {qid: row}, full=False, live=Saved(documents))[qid] == "verified":
+            done.add(qid)
+    return done
+
+
+def summary(path, results, allow_unreachable=False, excused=frozenset()):
     """Pass only if every row is verified. allow_unreachable also passes rows whose
-    source could not be fetched (timeout, block, rate limit, server error). Those
+    source could not be fetched (timeout, block, rate limit, server error), and
+    excused passes just those IDs. Neither covers a blocked or missing row. Those
     rows were not checked, so they print as warnings."""
+    excused = {qid for qid, reason in results.items()
+               if reason.startswith("unreachable") and (allow_unreachable or qid in excused)}
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
           f"{counts['blocked']} blocked, {counts['unreachable']} unreachable")
@@ -264,15 +291,14 @@ def summary(path, results, allow_unreachable=False):
     examples = {}
     for qid, reason in results.items():
         if reason.startswith(("blocked", "unreachable")):
-            examples.setdefault(reason, []).append(qid)
-    for reason, ids in list(examples.items())[:30]:
+            examples.setdefault((qid in excused, reason), []).append(qid)
+    for (warn, reason), ids in sorted(examples.items(), key=lambda e: e[0][0])[:30]:
         line = f"{', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}"
-        if allow_unreachable and reason.startswith("unreachable"):
+        if warn:
             print(f"::warning title=Source not checked::{path}: {line}")
         else:
             print(f"  {line}")
-    passed = counts["verified"] + (counts["unreachable"] if allow_unreachable else 0)
-    return passed == len(results)
+    return counts["verified"] + len(excused) == len(results)
 
 
 def audit(root, paths, folder):

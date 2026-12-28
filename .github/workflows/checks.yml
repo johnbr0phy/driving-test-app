@@ -36,7 +36,8 @@ jobs:
           base="${PR_BASE:-production}"
           git fetch --no-tags --depth=1 origin "$base"
           # On main, a source site that times out, blocks or rate limits only warns.
-          # A pull request already loaded every source. Missing or stale evidence still fails.
+          # A pull request must load every source of the questions it adds or edits, and
+          # only warns for the rest. Missing or stale evidence always fails.
           lenient=""
           if [ -z "$PR_BASE" ]; then lenient="--allow-unreachable"; fi
           python3 -I tools/evidence/verify.py changed --base FETCH_HEAD $lenient

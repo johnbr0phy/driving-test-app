@@ -1,0 +1,73 @@
+Q = [
+    ("A shelter employee joins the preparedness team. When is initial plan instruction due?",
+     "Upon assignment to the role",
+     ["At the next quarterly session", "After the first scheduled drill", "At the end of probation"],
+     "The assignment triggers initial training. A routine group session later in the quarter may come too late.",
+     "F029 FDNY F-80 6 p. 31, NYC FC 401.5.5.2.1 p. 11"),
+
+    ("Under FC 401.5.5.2.1, what determines the specific fire prevention measures taught in initial FEP training?",
+     "Occupancy of the building",
+     ["Height of the building", "Number of staff on duty", "Time of the first drill"],
+     "Initial training addresses the fire hazards of the actual occupancy. Generic measures alone can miss risks particular to a shelter.",
+     "F030 NYC FC 401.5.5.2.1(1)-(2) p. 11, FDNY F-80 6.1 pp. 31-32"),
+
+    ("Who can give the incoming coordinator a plan orientation on the owner's behalf under FDNY guidance?",
+     "On-site personnel responsible for the plan",
+     ["On-site personnel who schedule the shifts", "Off-site personnel who prepared the plan", "Off-site personnel who train coordinators"],
+     "FDNY recommends an orientation from the owner or people on site who know the plan and are responsible for it. Experience elsewhere cannot substitute for that knowledge.",
+     "F031 FDNY F-80 5 p. 28"),
+
+    ("Which situation does the F-80 guide specifically recommend discussing with staff before a drill?",
+     "A fire during the exercise",
+     ["A fire on the previous shift", "A service visit during the exercise", "A service visit on the previous shift"],
+     "Staff should know how to respond if an actual emergency interrupts a drill. Training should address both fire and non-fire events.",
+     "F032 FDNY F-80 6.1 p. 31 and 7 p. 33"),
+
+    ("Staff use the main entrance every day and a side exit only for exercises. Which routes deserve special emphasis in staff training?",
+     "Those seldom used in daily work",
+     ["Those with the heaviest daily traffic", "Those nearest the front desk", "Those used for routine deliveries"],
+     "Routes rarely used in everyday operations may be unfamiliar when needed. Give them particular attention even when staff know the main entrance well.",
+     "F033 FDNY F-80 6.1 p. 31 and 7 p. 33"),
+
+    ("Staff can name and locate each egress stair. What further detail should the coordinator teach for each one?",
+     "The point of discharge",
+     ["How many landings it has", "Who holds keys to each level", "Which doors have view panels"],
+     "Staff should know where a stair ends. A discharge into a lobby differs from one that leads directly outdoors.",
+     "F034 FDNY F-80 6.1 p. 32, 3 RCNY 401-07(e)(4)(D) p. 198"),
+
+    ("Along with each assembly location, what procedure should the coordinator include in staff instruction?",
+     "Guiding people to the meeting point",
+     ["Guiding people back into the shelter", "Marking the site for arriving crews", "Marking the site for arriving families"],
+     "Staff need both the location and the evacuation procedure for reaching it. Knowing the address alone gives no instructions for moving occupants.",
+     "F035 FDNY F-80 6.1 p. 31"),
+
+    ("Which feature should staff explain as making a convenience stair unsuitable for fire evacuation?",
+     "Open access between floors",
+     ["Access from two occupied rooms", "A turn at an intermediate landing", "A handrail along each side"],
+     "An unenclosed access stair links the floors without an enclosure. Fire drills should explain why occupants cannot rely on it as a fire escape route.",
+     "F036 FDNY F-80 7 p. 33, 3 RCNY 401-07(e)(4)(A) p. 198"),
+
+    ("Which order does the F-80 staff training model use for the stages of fire development?",
+     "Incipient, free burning, smoldering",
+     ["Incipient, smoldering, free burning", "Smoldering, free burning, incipient", "Free burning, incipient, smoldering"],
+     "The course uses three stages. It starts with ignition in the incipient stage, followed by free burning and then smoldering.",
+     "F037 FDNY F-80 2 pp. 18 and 20, 6.1 p. 32"),
+
+    ("Where should the approved shelter plan include instruction on proper use of extension cords?",
+     "Staff training and drills",
+     ["Staff training and shift briefings", "Drills and resident intake sessions", "Shift briefings and intake sessions"],
+     "The topic belongs in the fire prevention material for both staff instruction and drills. Covering it only with employees misses the drill component.",
+     "F038 NYC FC 401.5.3(7) and (7.4) pp. 8-9, FDNY F-80 6.1 p. 32"),
+
+    ("What use of the shelter's voice alarm should the coordinator demonstrate during staff training?",
+     "Giving directions to occupants",
+     ["Giving reports to the central station", "Collecting roll calls from occupants", "Collecting reports from fire guards"],
+     "The staff demonstration should show how to direct occupants clearly over the system.",
+     "F039 FDNY F-80 6.1 p. 32"),
+
+    ("A shelter occupies space above shops. What issue about the shops must the drill presenter discuss?",
+     "Whether patrons share egress paths",
+     ["Whether shops have separate wardens", "Who leads drills for shop employees", "Which shop supervises its own alarm"],
+     "People leaving other occupancies may share exits or otherwise interact with shelter residents. Explain what the building arrangement means for movement in an emergency.",
+     "F040 3 RCNY 401-07(e)(2)(B) p. 196, FDNY F-80 7 p. 33"),
+]

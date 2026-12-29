@@ -1,0 +1,73 @@
+Q = [
+    ("A shelter uses the general alarm method. Where do the audible and visual notification devices activate?",
+     "Throughout the building",
+     ["On the alarm floor and adjacent floors", "On the floor of origin", "On the floors above the alarm"],
+     "The general method activates notification devices building-wide. The method that covers the alarm floor and the floors immediately above and below is selective.",
+     "F129 FDNY F-80 section 10.10(A) p. 53"),
+
+    ("A shelter installs a vibrating pad linked to its fire alarm. How does the Fire Code classify the pad?",
+     "Alarm notification appliance",
+     ["Alarm initiating device", "Supervisory signaling device", "Remote alarm annunciator"],
+     "Vibration gives occupants a tactile warning. Notification appliances deliver warnings, while initiating devices send signals into the system.",
+     "F130 NYC FC 202 p. 2, Alarm Notification Appliance, FDNY F-80 section 10.10 p. 51"),
+
+    ("A connected subsystem goes into alarm and activates the building's alerts. Which company relays the alarm to FDNY?",
+     "Base building's central station company",
+     ["Subsystem's central station company", "Base building's maintenance contractor", "Subsystem's maintenance contractor"],
+     "The alarm activates the base building's audible and visual devices. Notification reaches FDNY through the base building's central station company.",
+     "F131 FDNY F-80 section 10.9 p. 51"),
+
+    ("Which component does F-80 list with the microphone and loudspeakers in a public address system?",
+     "Amplifier",
+     ["Transmitter", "Recorder", "Receiver"],
+     "The public address system combines a microphone, amplifier and loudspeakers. The amplifier boosts the sound for distribution through the speakers.",
+     "F132 FDNY F-80 section 2 p. 20, Public Address System, and section 10.11 p. 53"),
+
+    ("An alarm can send spoken instructions to occupants. What return voice link is needed for voice communication capability under FC 202?",
+     "None required",
+     ["A warden phone", "An entrance intercom", "A portable radio"],
+     "One-way voice communication through the alarm system is sufficient under this definition. Two-way communication is also possible.",
+     "F133 NYC FC 202 p. 52, Voice Communication Capability, FDNY F-80 section 2 p. 21"),
+
+    ("A voice system supports selective announcements. Which two areas does the F-80 guide specifically name for the coordinator's demonstration?",
+     "Individual floors and stairways",
+     ["Individual floors and elevator cars", "Meeting rooms and stairways", "Meeting rooms and elevator cars"],
+     "Where the system supports this, the coordinator must be able to address individual floors and stairways. A building-wide demonstration alone does not show that ability.",
+     "F134 FDNY F-80 section 4 item 3 p. 26 and Appendix A p. 80"),
+
+    ("A subscriber names a representative to receive central station status notices. What must that person have authority to do?",
+     "Act on the signaling system",
+     ["Act on the monitoring contract", "Approve changes to the system design", "Approve changes to the duty roster"],
+     "The designated representative must be able to act on the shelter's signaling system after receiving status notices.",
+     "F135 3 RCNY 901-01(b) p. 410, Designated representative"),
+
+    ("A shelter installed its alarm voluntarily. Which valid certificate must a central station company hold to monitor it?",
+     "Certificate of operation",
+     ["Certificate of approval", "Certificate of fitness", "Certificate of occupancy"],
+     "The company needs a valid certificate of operation to monitor either a voluntary or a required system. An individual operator's certificate of fitness does not cover the company.",
+     "F136 3 RCNY 901-01(c)(2) p. 411, FDNY F-80 section 10.12 p. 53"),
+
+    ("A coordinator reports a faulty transmitter to the approved central station company. Where must the coordinator record the malfunction?",
+     "Alarm log book",
+     ["Fire watch patrol log", "Smoke detector maintenance log", "Preparedness training log"],
+     "The coordinator must report the fault to the approved central station company and enter it in the alarm log. The detector book covers a different device.",
+     "F137 FDNY F-80 section 10.12 p. 53"),
+
+    ("Who is responsible for arranging repairs to the transmitter at a monitored shelter?",
+     "Central station company",
+     ["Original alarm installer", "Shelter coordinator", "Equipment manufacturer"],
+     "The central station company must arrange prompt repairs. The coordinator reports the fault and may not repair the transmitter.",
+     "F138 FDNY F-80 section 10.12 p. 54, 3 RCNY 901-01(f)(2)(A) p. 413"),
+
+    ("Four signals await processing at a central station. Under FDNY rules, which must the operator handle first?",
+     "Fire alarm received third",
+     ["Trouble signal received first", "Supervisory signal received second", "Restoration signal received fourth"],
+     "The operator gives fire alarms priority over other signals. An earlier trouble signal does not change that order.",
+     "F139 3 RCNY 901-01(f)(3)(B) p. 414"),
+
+    ("Which change requires notice to FDNY even when the shelter's central station service continues without interruption?",
+     "Changing monitoring providers",
+     ["Changing equipment suppliers", "Changing the operator on duty", "Changing the billing contact"],
+     "The Fire Code requires notice when the monitoring provider changes. Continuous coverage during the transfer does not remove the notice requirement.",
+     "F140 NYC FC 907.15.1 p. 38"),
+]

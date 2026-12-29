@@ -705,3 +705,4 @@ import "./faafia";
 import "./hazmatops";
 import "./fdnyg60";
 import "./fdnyf89";
+import "./fdnyf80";

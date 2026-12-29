@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf80: {
+    answer:
+      "The FDNY F-80 exam has 50 multiple-choice questions. You have 75 minutes and need 70% to pass. That means 35 correct answers.",
+    rows: [
+      { label: "Questions", value: "50" },
+      { label: "Time limit", value: "75 minutes" },
+      { label: "Pass mark", value: "70% (35 out of 50)" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY F-80 notice of examination, pages 6 and 13",
+    source: { name: "FDNY F-80 notice and study material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf" },
+  },
   fdnyf89: {
     answer:
       "FDNY gives two computer exams. N-85 has 120 fire questions in 186 minutes. Z-89 has 55 non-fire questions in 83 minutes. You need at least 70% on each. A separate on-site exam follows.",

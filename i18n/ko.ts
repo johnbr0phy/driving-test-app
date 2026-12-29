@@ -185,6 +185,21 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    f80Roles: "Coordinator and Staff Roles",
+    f80Planning: "Shelter Plans and Inspections",
+    f80Instruction: "Staff Instruction",
+    f80Drills: "Drills and Accountability",
+    f80Residents: "Resident Assistance and Communication",
+    f80Response: "Emergency Response and Handover",
+    f80Records: "Records and Corrective Action",
+    f80Alarms: "Alarm Signals and Equipment",
+    f80Devices: "Initiating and Supervisory Devices",
+    f80Notification: "Notification and Monitoring",
+    f80Water: "Sprinklers and Standpipes",
+    f80Outages: "System Impairments",
+    f80Prevention: "Housekeeping and Fire Prevention",
+    f80Extinguishers: "Extinguisher Readiness",
+    f80Temporary: "Temporary Emergency Shelters",
     f89Staff: "Fire Plans and Staff",
     f89Fire: "Fire Behavior and Containment",
     f89Alarms: "Detection and Alarms",

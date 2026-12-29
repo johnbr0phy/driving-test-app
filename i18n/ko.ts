@@ -185,6 +185,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mcnPrivileges: "Commercial Pilot Privileges and Limitations",
+    mcnAirTraffic: "Air Traffic Rules",
+    mcnOperations: "General Operating Rules",
+    mcnReporting: "Accident Reporting",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

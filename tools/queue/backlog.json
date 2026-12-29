@@ -2993,6 +2993,26 @@
       "trendsTerm": "fcc grol"
     },
     {
+      "id": "faamcn",
+      "name": "FAA Military Competence Non-Category",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faacax",
+        "faaifr",
+        "faapvt"
+      ],
+      "search": [
+        "MCN",
+        "FAA MCN",
+        "Military Competence",
+        "Military Competency",
+        "military pilot conversion"
+      ],
+      "notDuplicate": "The FAA MCN knowledge test under 14 CFR 61.73 is for civilian commercial pilot certification based on military pilot qualifications. The ordinary CAX airplane exam and the MCI instructor exam are separate tests."
+    },
+    {
       "id": "faaifr",
       "name": "FAA Instrument Rating Airplane knowledge test",
       "owner": "FAA",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faamcn: {
+    answer:
+      "The FAA Military Competence Non-Category knowledge test has 50 scored questions. You have two hours and need 70% to pass. The FAA may include extra unscored questions within that time.",
+    rows: [
+      { label: "FAA test code", value: "MCN" },
+      { label: "Scored questions", value: "50" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the Military Competence Airman Certification Standards (FAA-S-ACS-12)",
+    source: { name: "FAA Airman Knowledge Testing Matrix, Commercial Pilot and Military Competence", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

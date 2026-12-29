@@ -11846,6 +11846,20 @@
     --brand-gradient-to: 115 40% 96%;
   }
 
+  /* Pennsylvania HazMat Operations theme, forest green */
+  [data-theme="hazmatops"] {
+    --brand: 95 80% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 95 40% 96%;
+    --brand-hover: 95 80% 6%;
+    --brand-dark: 95 80% 5%;
+    --brand-darker: 95 75% 4%;
+    --brand-muted: 95 30% 68%;
+    --brand-border: 95 30% 80%;
+    --brand-border-light: 95 25% 90%;
+    --brand-gradient-to: 85 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11892,6 +11906,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="hazmatops"] {
+    --brand: 95 80% 28.9%;
+    --brand-hover: 95 80% 20.9%;
+    --brand-light: 95 40% 13%;
+    --brand-gradient-to: 85 40% 11%;
+    --brand-border-light: 95 25% 24%;
+    --brand-border: 95 30% 34%;
+    --brand-muted: 95 30% 45%;
+    --brand-dark: 95 80% 65%;
+    --brand-darker: 95 75% 78%;
   }
 
   .dark [data-theme="faafia"] {

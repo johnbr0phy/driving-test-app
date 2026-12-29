@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hazmatops: {
+    answer:
+      "Pennsylvania's Hazardous Materials Operations written test has 75 questions. You have 90 minutes and need 70% to pass. Candidates also take a separate skills test after the written test.",
+    rows: [
+      { label: "Questions", value: "75" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Skills test", value: "Required after the written test" },
+    ],
+    basedOn: "the Pennsylvania State Fire Academy's July 2026 Hazardous Materials Operations candidate handbook and skill sheets",
+    source: { name: "Pennsylvania Office of the State Fire Commissioner, Hazardous Materials Operations", url: "https://www.pa.gov/services/osfc/get-certified-hazardous-materials-operations" },
+  },
   faafia: {
     answer:
       "The FAA Flight Instructor Airplane knowledge test (FIA) has 100 questions. The FAA allows 2 hours and 30 minutes and sets a passing score of 70%. Each Tigertest practice test has 50 questions.",

@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hmoHazards: "Hazard Recognition",
+    hmoDocuments: "Shipping Papers & Safety Data",
+    hmoCommand: "Scene Size-Up & Command",
+    hmoProtection: "Protective Equipment",
+    hmoDecon: "Decontamination & Reporting",
+    hmoControl: "Defensive Product Control",
     fiaInstructor: "Instructor Responsibilities",
     fiaRegulations: "Flight Rules and Airworthiness",
     fiaAerodynamics: "Aerodynamics and Systems",

@@ -11874,6 +11874,20 @@
     --brand-gradient-to: 234 40% 96%;
   }
 
+  /* UK PPL flight theory theme */
+  [data-theme="ukpplflight"] {
+    --brand: 316 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 316 40% 96%;
+    --brand-hover: 316 5% 12%;
+    --brand-dark: 316 5% 10%;
+    --brand-darker: 316 0% 7%;
+    --brand-muted: 316 30% 68%;
+    --brand-border: 316 30% 80%;
+    --brand-border-light: 316 25% 90%;
+    --brand-gradient-to: 306 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11920,6 +11934,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukpplflight"] {
+    --brand: 316 5% 46.9%;
+    --brand-hover: 316 5% 38.9%;
+    --brand-light: 316 40% 13%;
+    --brand-gradient-to: 306 40% 11%;
+    --brand-border-light: 316 25% 24%;
+    --brand-border: 316 30% 34%;
+    --brand-muted: 316 30% 45%;
+    --brand-dark: 316 5% 65%;
+    --brand-darker: 316 0% 78%;
   }
 
   .dark [data-theme="auppla"] {

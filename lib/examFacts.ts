@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplflight: {
+    answer:
+      "The UK CAA Principles of Flight paper for aeroplane private pilots is subject 081. You need at least 75% of the marks on the paper. There is no penalty marking.",
+    rows: [
+      { label: "Subject", value: "081" },
+      { label: "Licence", value: "PPL(A)" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "UK Part-FCL, FCL.025(b)(1) and FCL.215(b), and the CAA syllabus CAP2090G",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
   auppla: {
     answer:
       "The Australian CASA Private Pilot Licence Aeroplane theory exam (PPLA) allows 3 hours and 30 minutes. The pass mark is 70%. Each Tigertest practice test has 50 questions.",

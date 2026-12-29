@@ -183,6 +183,16 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukpfAir: "Airflow and wing geometry",
+    ukpfLift: "Pressure, lift and drag coefficients",
+    ukpfDrag: "Vortices, drag and ground effect",
+    ukpfStall: "Stalls, spins and boundary layers",
+    ukpfHigh: "Flaps, slats and contamination",
+    ukpfStable: "Balance and stability",
+    ukpfControl: "Flight controls and trim",
+    ukpfLimits: "Flight limitations and loads",
+    ukpfProp: "Propeller aerodynamics",
+    ukpfMotion: "Flight mechanics",
     pplaLaw: "Australian flight rules",
     pplaOps: "Aerodrome and flight operations",
     pplaSystems: "Aeroplane systems",

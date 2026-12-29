@@ -1,0 +1,73 @@
+Q = [
+    ("A propeller has a geometric pitch of 1.8 m and advances 1.5 m per revolution. What is its slip per revolution?",
+     "0.30 m",
+     ["0.15 m", "1.65 m", "3.30 m"],
+     "Slip is the difference between geometric and actual advance. Subtracting 1.5 m from 1.8 m leaves 0.30 m per revolution.",
+     "F177 CAP2090G 081.24.01.01 and PHAK 5-28 to 5-29, Basic Propeller Principles and 5-30, Figure 5-45"),
+
+    ("At a propeller blade station, which reference forms the blade angle with the local chord?",
+     "Plane of rotation",
+     ["Local relative airflow", "Propeller shaft axis", "Direction of thrust"],
+     "Blade angle uses the plane in which the propeller rotates. Measuring from the local relative airflow gives the section's angle of attack.",
+     "F178 CAP2090G 081.24.01.01 and PHAK 5-28 to 5-29, Basic Propeller Principles"),
+
+    ("A blade section 0.4 m from the shaft moves tangentially at 90 m/s. What speed applies at 1.0 m on that blade?",
+     "225 m/s",
+     ["36 m/s", "180 m/s", "135 m/s"],
+     "Both sections turn through the same angle each second. The radius increases by a factor of 2.5, so the tangential speed is 90 times 2.5.",
+     "F179 CAP2090G 081.24.01.02 and PHAK 5-29 to 5-30, blade twist"),
+
+    ("Why is the blade angle usually smaller near the propeller tip during forward flight?",
+     "Keep section angles of attack similar",
+     ["Equalise section tangential speeds", "Increase the tip angle of attack sharply", "Make every section travel the same distance"],
+     "Outer sections have higher tangential speed, so their relative airflow has a different direction. Blade twist helps keep angles of attack similar.",
+     "F180 CAP2090G 081.24.01.02 and PHAK 5-29 to 5-30, blade twist"),
+
+    ("At unchanged engine power, how can ice on the propeller affect performance?",
+     "Thrust falls as blade shape changes",
+     ["Thrust rises as blade shape changes", "Thrust falls as blade length decreases", "Thrust rises as blade length decreases"],
+     "Ice spoils the blade profile and can reduce aerodynamic efficiency. Less thrust can result even when engine power is unchanged.",
+     "F181 CAP2090G 081.24.01.03 and UK CAA Safety Sense Leaflet 03 p 20, icing effects diagram"),
+
+    ("Which effect of propeller icing can produce severe vibration?",
+     "Uneven mass across the blades",
+     ["Greater mass at the hub centre", "Lower average propeller thrust", "Uniform loss of blade efficiency"],
+     "An uneven deposit or uneven shedding can leave the propeller out of balance. The resulting forces rotate with the blades and can produce severe vibration.",
+     "F182 CAP2090G 081.24.01.03 and PHAK 7-41, Propeller Anti-Ice, fig 7-50"),
+
+    ("An engine stops firing but the crankshaft keeps turning in flight. What supplies energy during windmilling?",
+     "Air flowing through the propeller",
+     ["Residual pressure in the cylinders", "Stored heat in the engine oil", "Electrical output of the alternator"],
+     "A windmilling propeller takes energy from the relative airflow. It can then drive the engine through the shaft, adding drag.",
+     "F183 CAP2090G 081.25.01.01 and AFH G-18, Windmilling and 12-9"),
+
+    ("Why does feathering help after one engine fails on a twin with feathering propellers?",
+     "Blades align more closely with airflow",
+     ["Blades turn towards the plane of rotation", "Windmilling speed increases", "Blade angle falls towards fine pitch"],
+     "Turning the blades nearly edge-on to the airflow reduces the drag associated with a low-pitch windmilling propeller.",
+     "F184 CAP2090G 081.25.01.01 and AFH 13-3 to 13-5, fig 13-2 and accompanying text"),
+
+    ("The propeller turns clockwise as seen from the cockpit. What is the direct torque reaction on the aeroplane under power?",
+     "Roll to the left",
+     ["Yaw to the left", "Roll to the right", "Yaw to the right"],
+     "The engine applies torque to the propeller. The opposite torque on the airframe tends to roll the aeroplane anticlockwise from the pilot's viewpoint.",
+     "F185 CAP2090G 081.26.01.01 and PHAK 5-30 to 5-31, Torque Reaction"),
+
+    ("On take-off, torque puts more weight on the left main wheel. Which effect follows on a uniform surface?",
+     "More resistance there, yaw left",
+     ["More resistance there, yaw right", "Less resistance there, yaw left", "Less resistance there, yaw right"],
+     "The more heavily loaded wheel tends to encounter greater rolling resistance. This retards the left side and yaws the nose left.",
+     "F186 CAP2090G 081.26.01.01 and PHAK 5-31, Torque Reaction"),
+
+    ("Spiralling slipstream hits the port face of the fin. What happens to the nose and which axis is involved?",
+     "Nose left, vertical axis",
+     ["Nose right, vertical axis", "Nose left, lateral axis", "Nose right, lateral axis"],
+     "The airflow pushes the fin to the right. Its position aft of the centre of gravity creates a yawing moment to the left about the vertical axis.",
+     "F187 CAP2090G 081.26.01.02 and PHAK 5-31 to 5-32, Corkscrew Effect"),
+
+    ("At high positive angle of attack, a tractor propeller turns clockwise from the cockpit. Where does asymmetric loading move the centre of thrust?",
+     "Right, towards the descending blade",
+     ["Left, towards the ascending blade", "Left, towards the descending blade", "Right, towards the ascending blade"],
+     "The descending blade on the right develops greater thrust under these conditions. The resultant thrust therefore acts to the right of the shaft.",
+     "F188 CAP2090G 081.26.01.03 and PHAK 5-32 to 5-33, Asymmetric Loading"),
+]

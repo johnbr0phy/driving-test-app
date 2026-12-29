@@ -47,6 +47,54 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cacte: {
+    answer:
+      "The CIRO Trader Exam has 100 multiple-choice questions in two hours. Candidates take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Trader Exam syllabus, page 2",
+    source: { name: "CIRO Trader Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/trader-exam" },
+  },
+  cade: {
+    answer:
+      "The CIRO Derivatives Exam has 120 multiple-choice questions in three hours. You take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time allowed", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Derivatives Exam syllabus, page 2",
+    source: { name: "CIRO Derivatives Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/derivatives-exam" },
+  },
+  caise: {
+    answer:
+      "CIRO gives you 150 minutes for 100 multiple-choice questions on one proctored exam. The passing grade can vary by exam form. CIRO does not publish it.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours 30 minutes" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Institutional Securities Exam syllabus, page 2",
+    source: { name: "CIRO Institutional Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/institutional-securities-exam" },
+  },
+  carse: {
+    answer:
+      "CIRO gives you three hours to answer 120 multiple-choice questions in one proctored exam. CIRO does not publish a fixed pass mark. Use your practice score to identify topics to review.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time limit", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Retail Securities Exam syllabus, page 2",
+    source: { name: "CIRO Retail Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/retail-securities-exam" },
+  },
   ukpplflight: {
     answer:
       "The UK CAA Principles of Flight paper for aeroplane private pilots is subject 081. You need at least 75% of the marks on the paper. There is no penalty marking.",

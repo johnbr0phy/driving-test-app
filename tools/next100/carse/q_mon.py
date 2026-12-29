@@ -1,0 +1,73 @@
+Q = [
+    ("A retail advisory client moves shares from another firm into an existing account. What must the dealer reassess within a reasonable time?",
+     "Suitability of the account and holdings",
+     ["Suitability of the incoming shares alone", "Suitability of advised account purchases", "Suitability of the next proposed purchase"],
+     "Receipt of transferred securities triggers a review of the account and its holdings in the client's interest. Looking at the new shares in isolation misses their effect on the portfolio.",
+     "F189 IDPC 3402(1)-(2)(i) and 3404(1)-(2)"),
+
+    ("A new representative verifies a reassigned advisory account's application with the client. Who must acknowledge the review in writing?",
+     "New representative and designated Supervisor",
+     ["New representative and departing representative", "Client and designated Supervisor", "Client and departing representative"],
+     "The incoming representative must check the details with the client as soon as practicable. The incoming representative and designated Supervisor then acknowledge the review and any necessary updates in writing.",
+     "F190 IDPC 3215(2)(i)-(ii)"),
+
+    ("Income lost after a layoff may make an advisory portfolio unsuitable. What must the dealer do within a reasonable time?",
+     "Update KYC and reassess existing holdings",
+     ["Update KYC and defer review until a trade", "Review new orders using the existing file", "Review holdings at the next annual meeting"],
+     "A major income change can alter the investor's ability to bear losses. The dealer must update the file and reassess existing holdings even if the client plans no new trades.",
+     "F191 IDPC 3209(3) and 3402(2)(iii), CSA/CIRO Staff Notice 31-368 A.3(b)"),
+
+    ("Absent earlier triggers, what are the maximum KYC review intervals for retail managed and ordinary non-discretionary advisory accounts, respectively?",
+     "12 months and 36 months",
+     ["12 months and 24 months", "24 months and 36 months", "24 months and 24 months"],
+     "Managed and discretionary accounts require review at least every 12 months. The usual non-discretionary advisory interval is 36 months, and each periodic KYC review triggers a suitability reassessment.",
+     "F192 IDPC 3208(1), 3209(4) and 3402(2)(v)"),
+
+    ("Which reporting year and delivery year apply to the first enhanced annual retail fee and charge reports?",
+     "2026 reporting, 2027 delivery",
+     ["2025 reporting, 2026 delivery", "2027 reporting, 2028 delivery", "2024 reporting, 2025 delivery"],
+     "The first reporting period ends December 31, 2026. Investors receive reports covering that year in 2027.",
+     "F193 CIRO Bulletin 25-0176 section 5, Implementation, and CIRO Total Cost Reporting for 2027, opening paragraph"),
+
+    ("A client holds 800 units of an established fund at $30 each. The daily expense ratio is 0.005%. With no adjustments, what is the daily expense?",
+     "$1.20",
+     ["$0.12", "$12.00", "$120.00"],
+     "The position is worth 800 × $30 = $24,000. Multiplying by 0.00005 gives $1.20. The supplied ratio already covers one day.",
+     "F194 IDPC 3802(1), fund expenses per security for the day and total amount of fund expenses, and 3811(2)(x)(a)"),
+
+    ("Annual operating charges are $100, transaction charges $250 and fund expenses $400. Of $90 in direct fund charges, $40 is already in transaction charges. What combined dealer and fund cost must the report show?",
+     "$800",
+     ["$750", "$760", "$840"],
+     "The four amounts sum to $840 before removing overlap. Subtract the $40 counted twice to get $800, keeping the other $50 of direct fund charges.",
+     "F195 IDPC 3811(2)(iii)-(vi) and (x)(a)-(d), CIRO Bulletin 25-0176 section 3"),
+
+    ("An advisory client contributes heavily before a downturn. Which annualized return must the retail performance report show?",
+     "Money-weighted, net of charges",
+     ["Time-weighted, net of charges", "Money-weighted, before charges", "Time-weighted, before charges"],
+     "Money weighting reflects the amount and timing of the contribution, so the downturn affects a larger invested balance. The annualized return must reflect charges paid.",
+     "F196 IDPC 3810(2)(v)-(vi) and CIRO Understanding Investment Performance / Returns, 1. Decoding Returns"),
+
+    ("An account starts the year at $125,000 and ends at $154,000. The client deposits $15,000 and transfers out $4,000. What dollar change reflects investment performance?",
+     "$18,000",
+     ["$14,000", "$10,000", "$29,000"],
+     "The balance grew by $29,000. Subtract the $15,000 deposit and add back the $4,000 transfer out to obtain $18,000.",
+     "F197 IDPC 3810(2)(i)-(iv), especially 3810(2)(iv)(b)"),
+
+    ("A portfolio averages 9% annually with a 12% annual standard deviation. The risk-free rate stays at 3%. What is its Sharpe ratio?",
+     "0.50",
+     ["0.25", "0.75", "1.00"],
+     "The average excess return is 9% minus 3%, or 6%. Dividing 6% by 12% gives 0.50. Using 9% in the numerator would leave in the risk-free return.",
+     "F198 OpenStax Principles of Finance 15.4, Sharpe Ratio, equation 15.14"),
+
+    ("A portfolio returns 11% for the year with beta 1.25. The annual risk-free rate is 3%. What is the Treynor ratio as a percentage?",
+     "6.4%",
+     ["5.8%", "8.8%", "8.0%"],
+     "The excess return is 11% minus 3%, or 8%. Dividing 8% by the portfolio's beta of 1.25 gives 6.4%. Using the full return instead would give 8.8%.",
+     "F199 OpenStax Principles of Finance 15.4, Treynor Measurement of Performance, equation 15.15"),
+
+    ("A portfolio with beta 0.75 earns 11% in a year. The market earns 9% and the risk-free rate is 1%. What is Jensen's alpha?",
+     "4.0%",
+     ["2.0%", "3.0%", "5.0%"],
+     "The market premium is 9% minus 1%, or 8%. The required return is 1% + 0.75 × 8% = 7%. Subtracting 7% from 11% gives an alpha of 4%.",
+     "F200 OpenStax Principles of Finance 15.4, Jensen's Alpha, equations 15.16-15.17"),
+]

@@ -1,0 +1,73 @@
+Q = [
+    ("CDS novates a CNS purchase for later settlement. Who owes delivery to the buying participant, and when?",
+     "CDS on the value date",
+     ["Seller on the value date", "CDS on the execution date", "Seller on the execution date"],
+     "Novation replaces rights between participants with rights against CDS. The securities are due on the trade's value date.",
+     "F173 CDS Participant Rules, June 26, 2026, 7.3.1 and 7.3.3, pp. 197-199"),
+
+    ("One CAD issue has CNS deliveries of 900 on Tuesday. Receipts are 650 for Tuesday and 100 for Wednesday. What is due on Tuesday?",
+     "250 shares",
+     ["150 shares", "350 shares", "900 shares"],
+     "The 100 shares due tomorrow have a different value date. Today's matching obligations leave 900 minus 650, or 250 shares to deliver to CDS.",
+     "F174 CDS Participant Rules, June 26, 2026, 7.3.4-7.3.5, p. 199, netting of like obligations"),
+
+    ("Two opposite trades enter real-time TFT settlement at CDS. How are the new obligations handled?",
+     "Processed individually without novation",
+     ["Netted bilaterally before settlement", "Novated separately to CDS", "Combined into one obligation to CDS"],
+     "Real-time trade-for-trade processing keeps the trades separate. It creates no new central counterparty obligation through novation or netting.",
+     "F175 CDS Participant Rules, June 26, 2026, 7.4.2, p. 204, Real Time TFT Process"),
+
+    ("Two brokers report a real-time TFT trade directly to CDS. The seller has only half the required shares. What happens at the settlement check?",
+     "Full amount stays pending",
+     ["Available half settles immediately", "Full amount returns for re-entry", "Available half moves to CNS"],
+     "The entire trade remains pending for reconsideration. The partial settlement exception concerns trades reported by a third-party clearing system.",
+     "F176 CDS Participant Rules, June 26, 2026, 7.4.2, pp. 204-205, and 7.2.7, p. 197, Third Party Clearing Systems"),
+
+    ("A CNS delivery is overdue. Who may request a buy-in from CDS, and what happens upon execution?",
+     "Receiver, with termination of the obligation",
+     ["Receiver, with the obligation still open", "Deliverer, with termination of the obligation", "Deliverer, with the obligation still open"],
+     "The participant due to receive the securities can request a buy-in. The buy-in terminates the affected CNS obligation.",
+     "F177 CDS Participant Rules, June 26, 2026, 7.4.6, p. 208, Buy-in, opening sentence and first item"),
+
+    ("A CNS delivery fails at $46,500. CDS buys in at $46,800 with $160 purchase expenses. What amount does the participant owe CDS immediately?",
+     "$46,960",
+     ["$46,500", "$46,660", "$46,800"],
+     "The participant that failed to deliver owes CDS the purchase price plus all related costs, so $46,800 plus $160 is due immediately.",
+     "F178 CDS Participant Rules, June 26, 2026, 7.4.6, p. 208, Buy-in, final item"),
+
+    ("A marketplace must promptly relay a trade correction to its data vendor. What starts that obligation under UMIR?",
+     "Amendment of the contract record",
+     ["Reconciliation by the clearing agency", "Receipt of the broker's first query", "Completion of the settlement cycle"],
+     "The marketplace must pass the change to the processor or vendor as soon as practicable after amending the contract record.",
+     "F179 CIRO UMIR, August 11, 2026, 7.4(2)-(3), contract record and marketplace updates"),
+
+    ("A venue corrects a trade price. Which item in the information processor's records must reflect the change under UMIR?",
+     "Official transaction record",
+     ["Original displayed order timestamp", "Opening order imbalance record", "Listing reference data"],
+     "The processor updates the transaction record used to determine the last sale price. The marketplace maintains the contract record.",
+     "F180 CIRO UMIR, August 11, 2026, 7.4(1)(c) and (3), official transaction record"),
+
+    ("A fund with DAP privileges trades domestic bonds. Which transaction does NI 24-101 exclude from matching?",
+     "Financing through a repo",
+     ["Purchase for later settlement", "Sale for later settlement", "Purchase for cash settlement"],
+     "A repurchase agreement finances the position through a sale and agreed buyback. Repurchase and reverse repurchase transactions are excluded even with delivery against payment privileges.",
+     "F181 NI 24-101, May 27, 2024, 1.1, institutional investor and DAP/RAP trade, 2.1(e) and 3.1(1)"),
+
+    ("Parties match an institutional DAP trade outside the clearing agency. What must they report to the agency?",
+     "Agreed details and settlement instructions",
+     ["Agreed details and trading authorizations", "Settlement instructions and account mandates", "Trading authorizations and account mandates"],
+     "External matching includes sending the agreed trade details and settlement instructions to the clearing agency for the covered DAP trade.",
+     "F182 NI 24-101, May 27, 2024, 1.1, DAP/RAP trade, and 1.2(1)(a)-(b), trade matching"),
+
+    ("How long must a buyer remain unfunded after intended settlement to trigger UMIR extended failure reporting?",
+     "10 trading days",
+     ["5 trading days", "15 trading days", "20 trading days"],
+     "The account's failure to supply funds for ten trading days after intended settlement triggers notice by the entering Participant or Access Person despite clearing agency settlement.",
+     "F183 CIRO UMIR, August 11, 2026, 1.1, failed trade, paragraph (c) and concluding proviso, and 7.10(1)(c)"),
+
+    ("A reported failed purchase remains unpaid. Which event triggers the next UMIR notice?",
+     "Account provides the required money",
+     ["Account confirms a borrowing limit", "Dealer records the debt as overdue", "Dealer receives a signed undertaking"],
+     "The Participant must report again when the account makes the required money available. A promise of future payment leaves the shortfall unresolved.",
+     "F184 CIRO UMIR, August 11, 2026, 7.10(1)-(2), subsequent notice"),
+]

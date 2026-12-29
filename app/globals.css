@@ -12000,6 +12000,62 @@
     --brand-gradient-to: 306 40% 96%;
   }
 
+  /* CIRO retail securities theme */
+  [data-theme="carse"] {
+    --brand: 100 5% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 100 40% 96%;
+    --brand-hover: 100 5% 20%;
+    --brand-dark: 100 5% 18%;
+    --brand-darker: 100 0% 15%;
+    --brand-muted: 100 30% 68%;
+    --brand-border: 100 30% 80%;
+    --brand-border-light: 100 25% 90%;
+    --brand-gradient-to: 90 40% 96%;
+  }
+
+  /* CIRO institutional securities theme */
+  [data-theme="caise"] {
+    --brand: 307 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 307 40% 96%;
+    --brand-hover: 307 5% 12%;
+    --brand-dark: 307 5% 10%;
+    --brand-darker: 307 0% 7%;
+    --brand-muted: 307 30% 68%;
+    --brand-border: 307 30% 80%;
+    --brand-border-light: 307 25% 90%;
+    --brand-gradient-to: 297 40% 96%;
+  }
+
+  /* CIRO derivatives theme */
+  [data-theme="cade"] {
+    --brand: 21 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 21 40% 96%;
+    --brand-hover: 21 40% 6%;
+    --brand-dark: 21 40% 5%;
+    --brand-darker: 21 35% 4%;
+    --brand-muted: 21 30% 68%;
+    --brand-border: 21 30% 80%;
+    --brand-border-light: 21 25% 90%;
+    --brand-gradient-to: 11 40% 96%;
+  }
+
+  /* CIRO trader theme */
+  [data-theme="cacte"] {
+    --brand: 55 5% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 55 40% 96%;
+    --brand-hover: 55 5% 14%;
+    --brand-dark: 55 5% 12%;
+    --brand-darker: 55 0% 9%;
+    --brand-muted: 55 30% 68%;
+    --brand-border: 55 30% 80%;
+    --brand-border-light: 55 25% 90%;
+    --brand-gradient-to: 45 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12046,6 +12102,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cacte"] {
+    --brand: 55 5% 44.2%;
+    --brand-hover: 55 5% 36.2%;
+    --brand-light: 55 40% 13%;
+    --brand-gradient-to: 45 40% 11%;
+    --brand-border-light: 55 25% 24%;
+    --brand-border: 55 30% 34%;
+    --brand-muted: 55 30% 45%;
+    --brand-dark: 55 5% 65%;
+    --brand-darker: 55 0% 78%;
+  }
+
+  .dark [data-theme="cade"] {
+    --brand: 21 40% 45.6%;
+    --brand-hover: 21 40% 37.6%;
+    --brand-light: 21 40% 13%;
+    --brand-gradient-to: 11 40% 11%;
+    --brand-border-light: 21 25% 24%;
+    --brand-border: 21 30% 34%;
+    --brand-muted: 21 30% 45%;
+    --brand-dark: 21 40% 65%;
+    --brand-darker: 21 35% 78%;
+  }
+
+  .dark [data-theme="caise"] {
+    --brand: 307 5% 46.9%;
+    --brand-hover: 307 5% 38.9%;
+    --brand-light: 307 40% 13%;
+    --brand-gradient-to: 297 40% 11%;
+    --brand-border-light: 307 25% 24%;
+    --brand-border: 307 30% 34%;
+    --brand-muted: 307 30% 45%;
+    --brand-dark: 307 5% 65%;
+    --brand-darker: 307 0% 78%;
+  }
+
+  .dark [data-theme="carse"] {
+    --brand: 100 5% 44.6%;
+    --brand-hover: 100 5% 36.6%;
+    --brand-light: 100 40% 13%;
+    --brand-gradient-to: 90 40% 11%;
+    --brand-border-light: 100 25% 24%;
+    --brand-border: 100 30% 34%;
+    --brand-muted: 100 30% 45%;
+    --brand-dark: 100 5% 65%;
+    --brand-darker: 100 0% 78%;
   }
 
   .dark [data-theme="ukpplflight"] {

@@ -11832,6 +11832,20 @@
     --brand-gradient-to: 307 40% 96%;
   }
 
+  /* Irish ADI theory theme */
+  [data-theme="ieadi"] {
+    --brand: 145 60% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 145 40% 96%;
+    --brand-hover: 145 60% 6%;
+    --brand-dark: 145 60% 5%;
+    --brand-darker: 145 55% 4%;
+    --brand-muted: 145 30% 68%;
+    --brand-border: 145 30% 80%;
+    --brand-border-light: 145 25% 90%;
+    --brand-gradient-to: 135 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11878,6 +11892,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ieadi"] {
+    --brand: 145 60% 32.7%;
+    --brand-hover: 145 60% 24.7%;
+    --brand-light: 145 40% 13%;
+    --brand-gradient-to: 135 40% 11%;
+    --brand-border-light: 145 25% 24%;
+    --brand-border: 145 30% 34%;
+    --brand-muted: 145 30% 45%;
+    --brand-dark: 145 60% 65%;
+    --brand-darker: 145 55% 78%;
   }
 
   .dark [data-theme="calmftle"] {

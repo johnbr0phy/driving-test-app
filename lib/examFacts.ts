@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ieadi: {
+    answer:
+      "For a first application in category B alone, the Irish ADI Stage 1 test has 80 common questions and 20 category B questions. The RSA publishes a separate pass mark for each of the five sections.",
+    rows: [
+      { label: "Driver Testing and Documentation", value: "14 out of 20" },
+      { label: "Road Safety", value: "18 out of 25" },
+      { label: "Teaching Ability", value: "9 out of 15" },
+      { label: "Mechanics and Maintenance", value: "14 out of 20" },
+      { label: "Category B Driving", value: "14 out of 20" },
+    ],
+    basedOn: "RSA Driving Instructor's Handbook, page 30, tables 2 and 3",
+    source: { name: "RSA Driving Instructor's Handbook", url: "https://www.rsa.ie/docs/default-source/services/s3.2-adi/adi-application-pack/26-driving-instructor-handbook-23.2.pdf?sfvrsn=c3970f29_3" },
+  },
   arrtnmt: {
     answer:
       "ARRT gives 230 questions in 230 minutes for Nuclear Medicine Technology. Of these, 200 count toward a scaled score and 30 are unscored. A scaled score of 75 passes. These shorter sets give raw scores and cover topics shared across the February 2027 change.",

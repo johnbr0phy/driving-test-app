@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieadiTesting: "Driver Testing and Documentation",
+    ieadiSafety: "Road Safety",
+    ieadiTeaching: "Teaching Ability",
+    ieadiMechanics: "Mechanics and Maintenance",
+    ieadiCategoryB: "Category B Driving",
     nmtPatient: "Patient Care",
     nmtSafety: "Safety",
     nmtImage: "Image Production",

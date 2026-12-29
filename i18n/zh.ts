@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    thrCare: "Patient Care",
+    thrRecords: "Records and Communication",
+    thrPhysics: "Radiation Physics and Biology",
+    thrSafety: "Safety, Equipment and Quality",
+    thrSites: "Tumors and Treatment Sites",
+    thrSetup: "Simulation and Localization",
+    thrDose: "Prescriptions and Dose Calculations",
+    thrDelivery: "Treatment Delivery",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

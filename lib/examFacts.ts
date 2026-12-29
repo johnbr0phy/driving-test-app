@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtthr: {
+    answer:
+      "The ARRT Radiation Therapy exam has 230 questions in 230 minutes, including 30 unscored items. The passing score is 75 on ARRT's scale. This practice covers shared topics across the February 1, 2027 change and gives raw scores.",
+    rows: [
+      { label: "Questions", value: "200 scored and 30 unscored" },
+      { label: "Test time", value: "3 hours 50 minutes" },
+      { label: "Passing score", value: "75 on the ARRT scale" },
+      { label: "Practice edition", value: "Shared topics across the 2027 update" },
+    ],
+    basedOn: "the ARRT Primary Eligibility Pathway Handbook and Radiation Therapy content specifications",
+    source: { name: "ARRT Radiation Therapy exam specifications", url: "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

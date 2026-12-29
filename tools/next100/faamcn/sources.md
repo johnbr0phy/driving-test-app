@@ -307,12 +307,13 @@ Limit reporting examples to civil aircraft. Preserve the difference between an a
     "kind": "guidance",
     "topic": "VFR sectional symbol meanings",
     "authority": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf",
-    "crossCheck": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "crossCheck": "https://www.faa.gov/air_traffic/flight_info/aeronav/safety_alerts/",
     "edition": "FAA Aeronautical Chart Users Guide, VFR section",
     "checked": "2026-12-29",
     "effective": "2026-07-09",
-    "outcome": "confirmed",
-    "finding": "The FAA guide register links the July 9 edition. Charting notices were checked. Exclude specific airport data, individual chart errors and changing operational notices."
+    "outcome": "resolved",
+    "finding": "The register heading says July 9 but one paragraph still says January 22, 2026. The linked PDF cover, effective statement and changes all specify July 9. Use that edition and the latest notices, excluding individual airport and chart changes.",
+    "conflict": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/"
   },
   {
     "kind": "law",

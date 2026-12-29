@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caise: {
+    answer:
+      "CIRO gives you 150 minutes for 100 multiple-choice questions on one proctored exam. The passing grade can vary by exam form. CIRO does not publish it.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours 30 minutes" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Institutional Securities Exam syllabus, page 2",
+    source: { name: "CIRO Institutional Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/institutional-securities-exam" },
+  },
   carse: {
     answer:
       "CIRO gives you three hours to answer 120 multiple-choice questions in one proctored exam. CIRO does not publish a fixed pass mark. Use your practice score to identify topics to review.",

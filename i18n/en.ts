@@ -183,6 +183,13 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caiseClients: "Institutional Client Relationships",
+    caiseConduct: "Conflicts and Conduct",
+    caiseDebt: "Fixed Income",
+    caiseEquity: "Equities",
+    caiseAnalysis: "Securities Analysis and Investment Theory",
+    caiseFunds: "Managed and Other Products",
+    caiseTrades: "Execution and Market Integrity",
     carseClients: "Know Your Client and Suitability",
     carseDebt: "Fixed Income",
     carseEquity: "Equities",

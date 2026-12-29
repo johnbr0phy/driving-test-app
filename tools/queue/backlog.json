@@ -2993,6 +2993,25 @@
       "trendsTerm": "fcc grol"
     },
     {
+      "id": "faaprh",
+      "name": "FAA Private Pilot Helicopter (PRH)",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faapvt",
+        "faaifr",
+        "faacax"
+      ],
+      "search": [
+        "FAA PRH",
+        "Private Pilot Helicopter",
+        "helicopter private pilot",
+        "FAA helicopter written"
+      ],
+      "notDuplicate": "The FAA lists PRH for the rotorcraft helicopter category and class separately from PAR for airplane candidates. The existing faapvt bank covers airplanes. PRH has a separate test code, rotorcraft standard and content outline covering hover, rotor and helicopter emergency knowledge."
+    },
+    {
       "id": "faamcn",
       "name": "FAA Military Competence Non-Category",
       "region": "US",

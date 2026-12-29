@@ -1,0 +1,73 @@
+Q = [
+    ("Where should the same helicopter gain the most hover efficiency from ground effect at the same height?",
+     "Smooth concrete apron",
+     ["Field of tall grass", "Rough rocky clearing", "Thick brush"],
+     "A smooth hard surface restricts the downward flow more effectively. Tall grass and uneven ground reduce the efficiency gain.",
+     "F073 FAA-H-8083-21B p. 2-12, In Ground Effect"),
+
+    ("A main rotor has a radius of 18 feet. Roughly how high above ground can the disk still benefit from ground effect?",
+     "36 feet",
+     ["27 feet", "54 feet", "72 feet"],
+     "The effect normally extends about one rotor diameter from the surface to the disk. Twice the 18-foot radius gives a 36-foot diameter.",
+     "F074 FAA-H-8083-21B p. 2-12, In Ground Effect"),
+
+    ("At constant weight, how does hovering near a hard surface compare with hovering out of ground effect?",
+     "Less induced drag, less power",
+     ["Less induced drag, more power", "More induced drag, less power", "More induced drag, more power"],
+     "Near the surface the rotor experiences less induced drag. The helicopter can support the same weight with less power.",
+     "F075 FAA-H-8083-21B p. 2-12, In Ground Effect"),
+
+    ("A student stares at the ground directly under the cabin while hovering. What control error is likely?",
+     "Excessive corrections",
+     ["Persistent rearward drift", "Uncommanded nose-up pitch", "Underuse of cyclic"],
+     "Looking directly down can lead to overcontrol in a hover. Use more distant references to judge small changes of position.",
+     "F076 FAA-H-8083-21B p. 9-7, Hovering"),
+
+    ("At a steady hover, which controls govern horizontal position and heading, in that order?",
+     "Cyclic and pedals",
+     ["Collective and pedals", "Cyclic and throttle", "Collective and throttle"],
+     "Cyclic changes the direction of rotor thrust to correct drift. The pedals control yaw so the nose can stay on heading.",
+     "F077 FAA-H-8083-21B p. 9-7, Hovering"),
+
+    ("ATC clears a hover taxi. Above what height AGL should a pilot request a higher hover taxi altitude?",
+     "25 feet",
+     ["10 feet", "50 feet", "75 feet"],
+     "The AIM calls for a specific request if the pilot needs to hover taxi above 25 feet AGL. Air taxi is a separate operation.",
+     "F078 FAA AIM 4-3-17, hover taxi"),
+
+    ("Under the AIM, a normal VFR air taxi at a towered airport stays below what height unless arranged otherwise?",
+     "100 feet AGL",
+     ["50 feet AGL", "150 feet AGL", "200 feet AGL"],
+     "Unless the pilot requests or ATC instructs otherwise, the AIM expects air taxi below 100 feet above the ground.",
+     "F079 FAA AIM 4-3-17, air taxi"),
+
+    ("You need an unusually fast air taxi at a controlled airport. When should you request it?",
+     "Before lifting off",
+     ["Once clear of the ramp", "When passing hover speed", "On reaching taxi altitude"],
+     "Ask ATC for a faster than normal air taxi before liftoff. Waiting until airborne leaves the initial request too late.",
+     "F080 FAA AIM 4-3-17, air taxi"),
+
+    ("Which risk drives the FAA's advice against surface taxiing a helicopter on skids?",
+     "Dynamic rollover",
+     ["Low rotor rpm", "Retreating blade stall", "Loss of tail rotor authority"],
+     "A skid can catch and become a pivot point. With rotor thrust acting about that point, a rolling motion can develop that cyclic alone cannot stop.",
+     "F081 FAA-H-8083-21B p. 9-11, Surface Taxi"),
+
+    ("Which combination of slope orientation and risk does the FAA helicopter handbook warn about?",
+     "Nose downhill, tail rotor strike",
+     ["Nose uphill, tail rotor strike", "Nose uphill, tail rotor overspeed", "Nose downhill, tail rotor overspeed"],
+     "With the nose downhill, the ground rises under the tail. The reduced clearance can let the tail rotor strike the slope.",
+     "F082 FAA-H-8083-21B p. 10-8, Slope Landing"),
+
+    ("In a normal landing across a slope, which part of the skid gear touches first?",
+     "Uphill skid",
+     ["Downhill skid", "Both rear ends together", "Both front ends together"],
+     "The higher side of the slope meets the uphill skid first. The pilot then lowers the other skid while maintaining position.",
+     "F083 FAA-H-8083-21B p. 10-8, Slope Landing"),
+
+    ("A helicopter cannot hold position as both skids settle across a steep slope. Which control limit can make the landing unsuitable?",
+     "Lateral cyclic travel",
+     ["Collective pitch range", "Pedal travel", "Longitudinal cyclic range"],
+     "The pilot needs lateral cyclic to hold position as the helicopter settles across the slope. Running out of that control makes the site unsuitable.",
+     "F084 FAA-H-8083-21B p. 10-8, Slope Landing"),
+]

@@ -183,6 +183,16 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    prhPrep: "Preflight Preparation",
+    prhCheck: "Preflight Procedures",
+    prhAirports: "Airport and Heliport Operations",
+    prhHover: "Hovering Maneuvers",
+    prhTakeoff: "Takeoffs, Landings and Go-Arounds",
+    prhPerformance: "Performance Maneuvers",
+    prhNavigation: "Navigation",
+    prhEmergency: "Emergency Operations",
+    prhNight: "Night Operations",
+    prhPostflight: "Postflight Procedures",
     mcnPrivileges: "Commercial Pilot Privileges and Limitations",
     mcnAirTraffic: "Air Traffic Rules",
     mcnOperations: "General Operating Rules",

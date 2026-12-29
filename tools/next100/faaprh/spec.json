@@ -1,0 +1,568 @@
+{
+  "id": "faaprh",
+  "stateCode": "FAAPRH",
+  "idBase": "auto",
+  "slug": "/faa-prh",
+  "landingPath": "/faa-prh-practice-test",
+  "bankFile": "data/faa-prh-questions.json",
+  "sourcesDir": "tools/next100/faaprh",
+  "name": "FAA Private Pilot Helicopter Practice Test",
+  "shortName": "FAA PRH",
+  "examLabel": "Private Pilot Helicopter (PRH)",
+  "fullName": "FAA Private Pilot Helicopter (PRH) Knowledge Test",
+  "questionIdPrefix": "PRH-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 3,
+  "questionsPerTest": 60,
+  "blueprintComment": "PSI Private Pilot Helicopter bulletin, October 2024, page 4. Areas I-X use 25%, 8%, 7%, 7%, 13%, 5%, 8%, 23%, 2% and 2%. Practice rounds to whole items and excludes the five unscored items. The FAA correction effective January 27, 2025 sets 120 minutes.",
+  "categories": [
+    {
+      "key": "prhPrep",
+      "label": "Preflight Preparation",
+      "perTest": 15,
+      "segment": "PRE"
+    },
+    {
+      "key": "prhCheck",
+      "label": "Preflight Procedures",
+      "perTest": 5,
+      "segment": "CHK"
+    },
+    {
+      "key": "prhAirports",
+      "label": "Airport and Heliport Operations",
+      "perTest": 4,
+      "segment": "APT"
+    },
+    {
+      "key": "prhHover",
+      "label": "Hovering Maneuvers",
+      "perTest": 4,
+      "segment": "HOV"
+    },
+    {
+      "key": "prhTakeoff",
+      "label": "Takeoffs, Landings and Go-Arounds",
+      "perTest": 8,
+      "segment": "OFF"
+    },
+    {
+      "key": "prhPerformance",
+      "label": "Performance Maneuvers",
+      "perTest": 3,
+      "segment": "MAN"
+    },
+    {
+      "key": "prhNavigation",
+      "label": "Navigation",
+      "perTest": 5,
+      "segment": "NAV"
+    },
+    {
+      "key": "prhEmergency",
+      "label": "Emergency Operations",
+      "perTest": 14,
+      "segment": "EMG"
+    },
+    {
+      "key": "prhNight",
+      "label": "Night Operations",
+      "perTest": 1,
+      "segment": "NGT"
+    },
+    {
+      "key": "prhPostflight",
+      "label": "Postflight Procedures",
+      "perTest": 1,
+      "segment": "END"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Flight Planning and Systems",
+      "categories": [
+        "prhPrep"
+      ]
+    },
+    {
+      "name": "Preflight, Airports and Postflight",
+      "categories": [
+        "prhCheck",
+        "prhAirports",
+        "prhPostflight"
+      ]
+    },
+    {
+      "name": "Hover, Takeoff and Landing",
+      "categories": [
+        "prhHover",
+        "prhTakeoff"
+      ]
+    },
+    {
+      "name": "Maneuvers, Navigation and Night",
+      "categories": [
+        "prhPerformance",
+        "prhNavigation",
+        "prhNight"
+      ]
+    },
+    {
+      "name": "Emergency Operations",
+      "categories": [
+        "prhEmergency"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your helicopter practice results and review missed questions",
+    "trainingSub": "Study rotorcraft systems, flight planning and helicopter hazards. Check the explanation after each answer.",
+    "testsHeading": "Three mixed tests · 60 questions each · 70% to pass",
+    "heroSubs": [
+      "Begin with the information a helicopter pilot needs before flight.",
+      "Review the explanations for any questions you missed.",
+      "Try a mixed test covering all ten areas.",
+      "Compare your results and revisit the subjects you found difficult.",
+      "All eight steps complete. Return to any set for another review."
+    ],
+    "sourceLine": "Based on the FAA helicopter certification standards, Helicopter Flying Handbook and the PSI Private Pilot Helicopter test outline."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 143,
+    "saturation": 10,
+    "lightness": 14,
+    "comment": "FAA private helicopter pilot theme"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Study for the FAA PRH knowledge test with helicopter systems, hover, landing, navigation and emergency scenarios.",
+    "org": "Federal Aviation Administration",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "faa prh private pilot helicopter rotorcraft knowledge written test helicopter private pilot certificate faa rotary wing",
+    "searchCases": [
+      [
+        "faa prh",
+        "US"
+      ],
+      [
+        "private pilot helicopter",
+        "US"
+      ],
+      [
+        "helicopter private pilot",
+        "US"
+      ]
+    ],
+    "related": [
+      "faapvt",
+      "faaifr",
+      "faacax"
+    ]
+  },
+  "facts": {
+    "answer": "The FAA Private Pilot Helicopter test has 60 scored questions and five unscored questions. The two-hour limit covers all 65 questions. The passing score is 70%.",
+    "rows": [
+      {
+        "label": "FAA test code",
+        "value": "PRH"
+      },
+      {
+        "label": "Scored questions",
+        "value": "60"
+      },
+      {
+        "label": "Unscored questions",
+        "value": "5"
+      },
+      {
+        "label": "Time limit",
+        "value": "2 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the FAA Airman Knowledge Testing Matrix and the PSI PRH bulletin, page 4",
+    "source": {
+      "name": "FAA Airman Knowledge Testing Matrix",
+      "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+    }
+  },
+  "landing": {
+    "title": "Free FAA PRH Practice Test 2027 - Private Pilot Helicopter",
+    "metaDescription": "Study for the FAA Private Pilot Helicopter knowledge test with 180 original questions on rotor systems, hover, navigation and emergencies. Start free.",
+    "description": "Prepare for the FAA Private Pilot Helicopter knowledge test. Review how rotor systems work, interpret weather and performance information, and recognize the risks in a flight scenario. Study by topic or try a mixed test.",
+    "keywords": "FAA PRH practice test, private pilot helicopter written test, helicopter knowledge test, private pilot rotorcraft questions",
+    "currency": "USD",
+    "subtitle": "Review helicopter systems, flight planning and emergencies for the FAA PRH knowledge test. Free to start, no account needed.",
+    "featureList": [
+      "180 original helicopter questions",
+      "Three mixed tests of 60 questions",
+      "Five training sets covering ten areas",
+      "Text-based scenarios with explanations",
+      "Review and retry missed questions"
+    ],
+    "howTrain": "Start with one training set. Identify any aircraft or weather assumptions in the question. After you answer, compare your reasoning with the explanation.",
+    "howTest": "Each practice test has 60 scored questions. Aim for 42 correct. The actual test includes five more questions in the same two hours, so leave time for those as you practice.",
+    "blueprintHeading": "What each helicopter practice test covers",
+    "blueprintIntro": "PSI lists percentages for ten areas. These counts show how Tigertest rounds the percentages to 60 practice questions. The real test can vary by topic.",
+    "contentAreas": [
+      {
+        "name": "Preflight Preparation",
+        "weight": "15 of 60"
+      },
+      {
+        "name": "Preflight Procedures",
+        "weight": "5 of 60"
+      },
+      {
+        "name": "Airport and Heliport Operations",
+        "weight": "4 of 60"
+      },
+      {
+        "name": "Hovering Maneuvers",
+        "weight": "4 of 60"
+      },
+      {
+        "name": "Takeoffs, Landings and Go-Arounds",
+        "weight": "8 of 60"
+      },
+      {
+        "name": "Performance Maneuvers",
+        "weight": "3 of 60"
+      },
+      {
+        "name": "Navigation",
+        "weight": "5 of 60"
+      },
+      {
+        "name": "Emergency Operations",
+        "weight": "14 of 60"
+      },
+      {
+        "name": "Night Operations",
+        "weight": "1 of 60"
+      },
+      {
+        "name": "Postflight Procedures",
+        "weight": "1 of 60"
+      }
+    ],
+    "studyHeading": "How to prepare for the PRH knowledge test",
+    "studyTips": [
+      {
+        "title": "Connect each control to the rotor",
+        "body": "Draw a simple rotor disk. Explain to your instructor how a change in blade pitch affects the helicopter."
+      },
+      {
+        "title": "Check the conditions",
+        "body": "Identify weight, wind and density altitude before comparing the performance of two helicopters. Use the correct manual for your aircraft."
+      },
+      {
+        "title": "Practice with the charts",
+        "body": "Use the current FAA testing supplement alongside these text questions. Check the units and the chart legend before reading a value."
+      },
+      {
+        "title": "Review emergency knowledge",
+        "body": "Group mistakes by the warning signs you missed. Review the approved procedures for your helicopter with a qualified flight instructor."
+      }
+    ],
+    "faqHeading": "FAA helicopter knowledge test questions",
+    "faqs": [
+      {
+        "q": "Which written test is PRH?",
+        "a": "PRH is the FAA Private Pilot Helicopter knowledge test for an initial private pilot certificate in a helicopter. PAR covers airplanes. If you already hold a pilot certificate, check the additional rating rules with your instructor."
+      },
+      {
+        "q": "How many questions are there?",
+        "a": "PSI lists 60 scored questions and five unscored validation questions. The three practice tests each cover the 60 scored questions."
+      },
+      {
+        "q": "Is the time limit two hours or two and a half?",
+        "a": "The FAA corrected the time to two hours effective January 27, 2025. The current testing matrix and PSI bulletin both give 120 minutes for all questions."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The FAA passing score is 70%. On a 60-question practice test that means 42 correct answers."
+      },
+      {
+        "q": "Which subjects get the most weight?",
+        "a": "PSI assigns 25% to preflight preparation and 23% to emergency operations. Each practice test has 15 questions on the first area and 14 on the second."
+      },
+      {
+        "q": "Does this include official charts and questions?",
+        "a": "These are original text questions. The FAA test can include images and references to a testing supplement. Study those materials separately with your instructor."
+      }
+    ],
+    "ctaHeading": "Start with helicopter flight planning",
+    "ctaText": "Try the first set on flight planning and systems.",
+    "teachClass": "a helicopter ground school",
+    "teachWhat": "private helicopter flying"
+  },
+  "cyclicTestPools": {
+    "prhPrep": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhCheck": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhAirports": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhHover": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhTakeoff": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhPerformance": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhNavigation": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhEmergency": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "prhNight": [
+      [
+        3,
+        1
+      ]
+    ],
+    "prhPostflight": [
+      [
+        3,
+        1
+      ]
+    ]
+  }
+}

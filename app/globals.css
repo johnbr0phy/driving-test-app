@@ -11846,6 +11846,20 @@
     --brand-gradient-to: 222 40% 96%;
   }
 
+  /* FAA private helicopter pilot theme */
+  [data-theme="faaprh"] {
+    --brand: 143 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 10% 10%;
+    --brand-dark: 143 10% 8%;
+    --brand-darker: 143 5% 5%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11892,6 +11906,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faaprh"] {
+    --brand: 143 10% 43.6%;
+    --brand-hover: 143 10% 35.6%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 10% 65%;
+    --brand-darker: 143 5% 78%;
   }
 
   .dark [data-theme="faamcn"] {

@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaprh: {
+    answer:
+      "The FAA Private Pilot Helicopter test has 60 scored questions and five unscored questions. The two-hour limit covers all 65 questions. The passing score is 70%.",
+    rows: [
+      { label: "FAA test code", value: "PRH" },
+      { label: "Scored questions", value: "60" },
+      { label: "Unscored questions", value: "5" },
+      { label: "Time limit", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the PSI PRH bulletin, page 4",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   faamcn: {
     answer:
       "The FAA Military Competence Non-Category knowledge test has 50 scored questions. You have two hours and need 70% to pass. The FAA may include extra unscored questions within that time.",

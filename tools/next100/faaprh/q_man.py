@@ -1,0 +1,55 @@
+Q = [
+    ("What is the normal endpoint of a quick stop from air taxi?",
+     "Stationary hover",
+     ["Slow forward flight", "Running touchdown", "Vertical climb"],
+     "A quick stop reduces forward speed rapidly and ends in a hover. It can be used to terminate an air taxi.",
+     "F109 FAA-H-8083-21B p. 10-4, Rapid Deceleration or Quick Stop"),
+
+    ("During a rapid deceleration, when is tail rotor clearance most critical at a given height?",
+     "At maximum nose-up pitch",
+     ["As the cabin returns to level", "At the lowest nose attitude", "Just before aft cyclic is applied"],
+     "The nose-up attitude lowers the tail toward the surface. At a given height the greatest pitch-up leaves the least clearance.",
+     "F110 FAA-H-8083-21B p. 10-4, Rapid Deceleration or Quick Stop"),
+
+    ("What upper limit does the FAA handbook give for altitude at the end of a quick stop?",
+     "Maximum safe hover height",
+     ["Hover ceiling in ground effect", "Maximum air taxi height", "Hover ceiling out of ground effect"],
+     "The maneuver ends in a hover at or below the manufacturer's maximum safe hover height. A performance ceiling describes different limits.",
+     "F111 FAA-H-8083-21B p. 10-4, Rapid Deceleration or Quick Stop"),
+
+    ("Which pair lets the pilot manage the rate of descent in a steady autorotation?",
+     "Airspeed and rotor rpm",
+     ["Airspeed and engine rpm", "Groundspeed and rotor rpm", "Groundspeed and engine rpm"],
+     "In autorotation, airspeed and rotor rpm are the main controls on descent rate. A change in wind can alter groundspeed without changing airspeed.",
+     "F112 FAA-H-8083-21B p. 11-2, Autorotation"),
+
+    ("As forward airspeed increases from zero in a steady autorotation, what happens to the descent rate?",
+     "Falls then rises",
+     ["Rises then falls", "Falls throughout", "Rises throughout"],
+     "The rate is high at zero airspeed. It drops to a minimum with forward speed, then increases again as the helicopter flies faster.",
+     "F113 FAA-H-8083-21B p. 11-2, Autorotation"),
+
+    ("With the engine disconnected, which energy reserve cushions touchdown as collective rises at the end of autorotation?",
+     "Kinetic energy of the main rotor",
+     ["Rotational energy of the engine", "Pressure in the hydraulic system", "Heat retained by the transmission"],
+     "The spinning rotor stores energy. Raising collective increases blade pitch to produce lift at the expense of rotor rpm.",
+     "F114 FAA-H-8083-21B p. 11-3, RPM Control"),
+
+    ("At unchanged airspeed, what happens to turn radius when the bank is reduced during autorotation?",
+     "Radius increases",
+     ["Radius decreases", "Radius stays fixed", "Radius initially decreases then grows"],
+     "A shallower bank reduces the rate of turn at the same speed. The helicopter follows a wider arc.",
+     "F115 FAA-H-8083-21B p. 11-6, Autorotation with Turns"),
+
+    ("A stronger headwind develops in straight autorotation at unchanged airspeed and sink rate. How does the ground path change?",
+     "Steeper with less range",
+     ["Steeper with more range", "Flatter with less range", "Flatter with more range"],
+     "The headwind reduces groundspeed. The helicopter covers less ground for the same height loss, making its path steeper relative to the surface.",
+     "F116 FAA-H-8083-21B p. 11-4, Straight-In Autorotation"),
+
+    ("In an autorotative turn, what can happen if rotor rpm moves outside the recommended range?",
+     "Higher sink rate and lower glide ratio",
+     ["Lower sink rate and lower glide ratio", "Higher sink rate and higher glide ratio", "Lower sink rate and higher glide ratio"],
+     "Departing from the recommended rotor speed can increase the descent rate. Less horizontal distance is then available for a given loss of height.",
+     "F117 FAA-H-8083-21B p. 11-6, Autorotation with Turns"),
+]

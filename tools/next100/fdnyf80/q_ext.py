@@ -1,0 +1,73 @@
+Q = [
+    ("According to F-80, how can certain dry chemicals control an ordinary combustible fire?",
+     "By coating the burning fuel",
+     ["By absorbing heat like water", "By releasing steam", "By displacing air with gas"],
+     "Certain dry chemicals form a coating on ordinary combustibles. Water controls this type of fire by absorbing heat.",
+     "F181 FDNY F-80 section 15.1 p. 60"),
+
+    ("A coordinator checks Class D protection for a particular metal. Which property must the agent have?",
+     "No chemical reaction with the fuel",
+     ["No electrical conductivity", "No residue after discharge", "No moisture absorption in storage"],
+     "The agent must not react with the burning metal. Electrical conductivity alone cannot establish that compatibility.",
+     "F182 FDNY F-80 section 15.1 p. 61"),
+
+    ("Which two agents does the F-80 guide name for BC dry chemical extinguishers?",
+     "Sodium and potassium bicarbonates",
+     ["Sodium and potassium chlorides", "Potassium and ammonium phosphates", "Sodium and ammonium sulfates"],
+     "The guide names sodium bicarbonate and potassium bicarbonate as agents in BC dry chemical units.",
+     "F183 FDNY F-80 section 15.1 p. 62"),
+
+    ("A commercial kitchen needs a Class K unit. What must the portable extinguisher be compatible with under FC 906.4?",
+     "Agent used in the fixed system",
+     ["Material of the cooking hood", "Type of appliance power supply", "Fuel used for cooking"],
+     "The portable extinguisher must be compatible with the extinguishing agent in the kitchen's fixed system. The Class K marking alone does not verify this match.",
+     "F184 NYC FC 906.4 p. 35 and 609.9 p. 33, FDNY F-80 section 15.1 p. 61"),
+
+    ("What maximum travel distance applies to Class A portable extinguishers in a Group R-1 shelter?",
+     "75 feet",
+     ["30 feet", "50 feet", "100 feet"],
+     "The Class A table allows up to 75 feet of travel to reach the extinguisher for ordinary combustible hazards.",
+     "F185 NYC FC 906.3.1 p. 33 and Table 906.3.1 p. 34, FDNY F-80 section 15.1 p. 60"),
+
+    ("A column unavoidably hides an accessible extinguisher from view. What must staff provide?",
+     "Signs or location markings",
+     ["Extra lighting on the cabinet", "A second unit across the room", "An entry on the service list"],
+     "Signs or other markings must identify the extinguisher's location when visual obstruction cannot be avoided. The extinguisher must remain accessible.",
+     "F186 NYC FC 906.5-906.6 p. 35, FDNY F-80 section 15 p. 60"),
+
+    ("A hand-held extinguisher will be mounted outside a cabinet. What support does the Fire Code specify?",
+     "Supplied hanger or bracket",
+     ["Adjustable wall shelf", "Standard cylinder strap", "Freestanding floor cradle"],
+     "Use the hanger or bracket supplied with the extinguisher. It must be securely anchored in line with the manufacturer's instructions.",
+     "F187 NYC FC 906.7 p. 35, FDNY F-80 section 15 pp. 59-60"),
+
+    ("No special exception applies. Who decides if a hazard warrants placing extinguishers away from normal travel paths?",
+     "Fire commissioner",
+     ["Equipment supplier", "Building engineer", "Shelter safety director"],
+     "The fire commissioner must determine that the hazard calls for another location. The usual placement is along normal paths of travel.",
+     "F188 NYC FC 906.5 p. 35, FDNY F-80 section 15 p. 60"),
+
+    ("Under F-80 guidance, who chooses the person to perform monthly checks of unmonitored portable extinguishers?",
+     "Business owner",
+     ["Service technician", "FDNY inspector", "Fire guard supervisor"],
+     "The owner selects the person for the monthly quick check. Selecting that person and performing the inspection are separate responsibilities.",
+     "F189 FDNY F-80 section 15.3 p. 64, NYC FC 906.2.1.1 pp. 32-33"),
+
+    ("A monthly extinguisher record lists the date, inspector and units checked. What else must it identify?",
+     "Units needing corrective action",
+     ["Units due for annual service", "Units moved since the last check", "Units supplied by each vendor"],
+     "The record must show which extinguishers need corrective action. A list of every unit inspected does not identify those findings.",
+     "F190 NYC FC 906.2.1.1 pp. 32-33, FDNY F-80 section 15.3 p. 64"),
+
+    ("A listed, approved monitor tracks a dry chemical extinguisher's location. What else must it continuously confirm for the inspection exception?",
+     "State of charge",
+     ["Condition of the seal", "Date of service", "Hose condition"],
+     "A listed and approved monitor must continuously confirm location and charge. These are two of the requirements for the inspection exception.",
+     "F191 NYC FC 906.2.1.1 exception item 1 p. 33"),
+
+    ("An approved company sends a trainee studying for the extinguisher servicing certificate. What supervision is required?",
+     "Personal supervision by a certified servicer",
+     ["General supervision by a certified servicer", "Personal supervision by a certified fire guard", "General supervision by a certified fire guard"],
+     "The trainee must be working toward the servicing certificate. A holder of that certificate must personally supervise the work.",
+     "F192 NYC FC 901.6.3.1 p. 4 and 906.2.1.2 p. 33"),
+]

@@ -1,0 +1,593 @@
+{
+  "id": "fdnyf80",
+  "stateCode": "FDNYF80",
+  "idBase": "auto",
+  "slug": "/fdny-f80",
+  "landingPath": "/fdny-f80-practice-test",
+  "bankFile": "data/fdny-f80-questions.json",
+  "sourcesDir": "tools/next100/fdnyf80",
+  "name": "FDNY F-80 Shelter Coordinator Practice Test",
+  "shortName": "FDNY F-80",
+  "examLabel": "FDNY F-80 exam",
+  "fullName": "FDNY F-80 Coordinator of Fire Safety and Alarm Systems in Homeless Shelters",
+  "questionIdPrefix": "F80-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The January 2026 FDNY F-80 booklet lists subjects on pages 2 and 3 and specifies 50 questions, 75 minutes and 70% on page 6. Tigertest selects the number of questions in each subject for practice.",
+  "categories": [
+    {
+      "key": "f80Roles",
+      "label": "Coordinator and Staff Roles",
+      "perTest": 3,
+      "segment": "ROL"
+    },
+    {
+      "key": "f80Planning",
+      "label": "Shelter Plans and Inspections",
+      "perTest": 4,
+      "segment": "PLN"
+    },
+    {
+      "key": "f80Instruction",
+      "label": "Staff Instruction",
+      "perTest": 3,
+      "segment": "EDU"
+    },
+    {
+      "key": "f80Drills",
+      "label": "Drills and Accountability",
+      "perTest": 4,
+      "segment": "DRL"
+    },
+    {
+      "key": "f80Residents",
+      "label": "Resident Assistance and Communication",
+      "perTest": 3,
+      "segment": "COM"
+    },
+    {
+      "key": "f80Response",
+      "label": "Emergency Response and Handover",
+      "perTest": 3,
+      "segment": "RSP"
+    },
+    {
+      "key": "f80Records",
+      "label": "Records and Corrective Action",
+      "perTest": 4,
+      "segment": "REC"
+    },
+    {
+      "key": "f80Alarms",
+      "label": "Alarm Signals and Equipment",
+      "perTest": 4,
+      "segment": "ALM"
+    },
+    {
+      "key": "f80Devices",
+      "label": "Initiating and Supervisory Devices",
+      "perTest": 4,
+      "segment": "DEV"
+    },
+    {
+      "key": "f80Notification",
+      "label": "Notification and Monitoring",
+      "perTest": 3,
+      "segment": "NTF"
+    },
+    {
+      "key": "f80Water",
+      "label": "Sprinklers and Standpipes",
+      "perTest": 3,
+      "segment": "WAT"
+    },
+    {
+      "key": "f80Outages",
+      "label": "System Impairments",
+      "perTest": 3,
+      "segment": "IMP"
+    },
+    {
+      "key": "f80Prevention",
+      "label": "Housekeeping and Fire Prevention",
+      "perTest": 4,
+      "segment": "PRE"
+    },
+    {
+      "key": "f80Extinguishers",
+      "label": "Extinguisher Readiness",
+      "perTest": 3,
+      "segment": "EXT"
+    },
+    {
+      "key": "f80Temporary",
+      "label": "Temporary Emergency Shelters",
+      "perTest": 2,
+      "segment": "TMP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Staff and Shelter Plans",
+      "categories": [
+        "f80Roles",
+        "f80Planning",
+        "f80Instruction"
+      ]
+    },
+    {
+      "name": "Drills and Emergency Response",
+      "categories": [
+        "f80Drills",
+        "f80Residents",
+        "f80Response"
+      ]
+    },
+    {
+      "name": "Records and Fire Alarms",
+      "categories": [
+        "f80Records",
+        "f80Alarms",
+        "f80Devices"
+      ]
+    },
+    {
+      "name": "Monitoring and System Outages",
+      "categories": [
+        "f80Notification",
+        "f80Water",
+        "f80Outages"
+      ]
+    },
+    {
+      "name": "Prevention and Temporary Shelters",
+      "categories": [
+        "f80Prevention",
+        "f80Extinguishers",
+        "f80Temporary"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your F-80 practice results and review missed questions",
+    "trainingSub": "Study shelter plans, drills, alarms and equipment. Read the explanation after each answer.",
+    "testsHeading": "Four practice tests · 50 questions each · 35 correct to pass",
+    "heroSubs": [
+      "Start with the shelter plan and the duties of each staff member.",
+      "Review the questions you missed before moving to the next topic.",
+      "Take a practice test to see which duties you know well.",
+      "Finish the remaining sets and return to any missed questions.",
+      "All nine steps complete. Check your scores and revisit difficult topics."
+    ],
+    "sourceLine": "Based on the FDNY F-80 notice of examination and study material, the New York City Fire Code and Fire Department rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 46,
+    "saturation": 5,
+    "lightness": 22,
+    "comment": "FDNY F-80 shelter coordinator theme"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Prepare for the FDNY F-80 exam with practice on shelter plans, resident assistance, fire drills, alarm signals and equipment records.",
+    "org": "New York City Fire Department",
+    "group": "Emergency services",
+    "aliases": "fdny f80 f-80 f 80 fdnyf80 nyc cof f80 shelter coordinator f80 fire safety and alarm systems in homeless shelters",
+    "searchCases": [
+      [
+        "fdny f80",
+        "US"
+      ],
+      [
+        "fdny f-80",
+        "US"
+      ],
+      [
+        "f-80",
+        "US"
+      ],
+      [
+        "f80 shelter coordinator",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf02",
+      "fdnyf01",
+      "fdnys12"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY F-80 exam has 50 multiple-choice questions. You have 75 minutes and need 70% to pass. That means 35 correct answers.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50"
+      },
+      {
+        "label": "Time limit",
+        "value": "75 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% (35 out of 50)"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice on a touch screen"
+      }
+    ],
+    "basedOn": "FDNY F-80 notice of examination, pages 6 and 13",
+    "source": {
+      "name": "FDNY F-80 notice and study material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-80 Practice Test 2027 - Shelter Coordinator",
+    "metaDescription": "Prepare for the FDNY F-80 exam with four 50-question practice tests on shelter plans, fire drills and alarm systems. Start free and review your answers.",
+    "description": "Study for the New York City Coordinator of Fire Safety and Alarm Systems in Homeless Shelters exam. Work through 200 original questions on the duties of an F-80 coordinator. Try a full practice test or focus on one part of the job, such as organizing drills or checking alarm records.",
+    "keywords": "FDNY F-80 practice test, F80, NYC Certificate of Fitness, shelter coordinator, fire safety and alarm systems in homeless shelters",
+    "currency": "USD",
+    "subtitle": "Practice for the FDNY F-80 shelter coordinator exam with questions on staff duties, resident safety and alarm systems. Free to start, no account needed.",
+    "featureList": [
+      "Four full-length practice tests",
+      "Five training sets by topic",
+      "Shelter plans and resident assistance",
+      "Alarm signals and equipment records",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Choose a topic. Read the explanation after each answer and check the relevant section of the FDNY study material when you miss a question.",
+    "howTest": "Allow 75 minutes for 50 questions. Aim for at least 35 correct answers, then review the topics where you lost marks.",
+    "blueprintHeading": "What each F-80 practice test covers",
+    "blueprintIntro": "FDNY lists the subjects in its study booklet. Tigertest chooses how many questions to include on each subject. The table shows the mix in each practice test.",
+    "contentAreas": [
+      {
+        "name": "Coordinator and Staff Roles",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Shelter Plans and Inspections",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Staff Instruction",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Drills and Accountability",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Resident Assistance and Communication",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Emergency Response and Handover",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Records and Corrective Action",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Alarm Signals and Equipment",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Initiating and Supervisory Devices",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Notification and Monitoring",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Sprinklers and Standpipes",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "System Impairments",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Housekeeping and Fire Prevention",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Extinguisher Readiness",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Temporary Emergency Shelters",
+        "weight": "2 of 50"
+      }
+    ],
+    "studyHeading": "How to study for the shelter coordinator exam",
+    "studyTips": [
+      {
+        "title": "Map the duties",
+        "body": "List the tasks of the coordinator, shelter staff and fire guards. For each inspection issue, write down who reports it and who follows up."
+      },
+      {
+        "title": "Walk through a drill",
+        "body": "Use the approved shelter plan to trace how staff notify residents, assist people who need help and account for everyone."
+      },
+      {
+        "title": "Compare alarm signals",
+        "body": "Make a table of alarm, supervisory and trouble signals. Give each one an example from the FDNY booklet."
+      },
+      {
+        "title": "Check the records",
+        "body": "Choose a drill or a system problem. List the details staff would need to document so the next shift can follow up."
+      }
+    ],
+    "faqHeading": "FDNY F-80 exam questions",
+    "faqs": [
+      {
+        "q": "What does F-80 cover?",
+        "a": "F-80 is the New York City Certificate of Fitness for a Coordinator of Fire Safety and Alarm Systems in Homeless Shelters. The role includes staff training, emergency planning and oversight of fire safety systems."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "You have 75 minutes to answer 50 questions. That gives you an average of 90 seconds per question."
+      },
+      {
+        "q": "How many questions can I miss?",
+        "a": "You need 35 correct answers out of 50. You can miss up to 15 and still reach 70%."
+      },
+      {
+        "q": "Do I also need a course?",
+        "a": "FDNY requires approved training and a school graduation test before the FDNY exam. Check the current notice for the application documents and experience requirements."
+      },
+      {
+        "q": "How does this differ from F-02?",
+        "a": "F-02 covers the citywide fire guard role in shelters. F-80 focuses on the coordinator who oversees fire safety at a particular shelter. Use the study booklet for the certificate you need."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest wrote these practice questions using the FDNY material and city rules. Use them alongside your course and the current FDNY booklet."
+      }
+    ],
+    "ctaHeading": "Start with shelter staff duties",
+    "ctaText": "Try the first topic set and read the explanation after each answer.",
+    "teachClass": "an F-80 prep class",
+    "teachWhat": "shelter fire safety"
+  },
+  "cyclicTestPools": {
+    "f80Roles": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Planning": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Instruction": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Drills": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Residents": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Response": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Records": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Alarms": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Devices": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Notification": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Water": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Outages": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Prevention": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Extinguishers": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f80Temporary": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

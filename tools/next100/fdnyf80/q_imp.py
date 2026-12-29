@@ -1,0 +1,73 @@
+Q = [
+    ("An F-80 holder will also coordinate system outages. What authorizes this additional role?",
+     "Designation by the owner",
+     ["Approval by the insurer", "Appointment by FDNY", "Selection by the service firm"],
+     "The owner designates the impairment coordinator. Holding an F-80 does not automatically give a person this additional assignment.",
+     "F153 FDNY F-80 section 14 p. 57, NYC FC 901.7.1 p. 5"),
+
+    ("The impairment coordinator knows the expected sprinkler downtime. What else must be determined before approval?",
+     "Extent of lost protection",
+     ["Time to test replacement parts", "Time for the next guard tour", "Number of guards on other floors"],
+     "The coordinator must determine the extent and expected duration of the outage.",
+     "F154 FDNY F-80 section 14.1 item 1 p. 58, NYC FC 901.7.3(2) p. 7"),
+
+    ("The impairment coordinator inspects affected areas and assesses added risks. Who must receive recommendations before a planned outage?",
+     "Owner of the building",
+     ["Fire watch supervisor", "Insurance adjuster", "Service contractor"],
+     "The coordinator must make recommendations to the owner before authorizing the outage. Inspecting the affected areas provides the basis for those recommendations.",
+     "F155 FDNY F-80 section 14.1 items 2-3 p. 58, NYC FC 901.7.3(3)-(4) p. 7"),
+
+    ("During planned maintenance, how long must the impairment coordinator keep the system in service?",
+     "Until work is ready to start",
+     ["Until the notice period begins", "Until the contractor arrives", "Until the owner approves the job"],
+     "The system stays in service until the work is ready to begin. A crew can arrive before it is ready to start.",
+     "F156 FDNY F-80 section 14.1 item 8 p. 58, NYC FC 901.7.3(10) p. 7"),
+
+    ("The owner names you impairment coordinator. Which hot work contact needs advance notice of a planned outage?",
+     "Person who issues authorizations",
+     ["Guard assigned to the work site", "Operator performing the work", "Supervisor of the welding crew"],
+     "Before approving the outage, the impairment coordinator must notify the person the owner designated to issue hot work authorizations. Performing the work carries a different role.",
+     "F157 FDNY F-80 section 14.1 item 4 p. 58, NYC FC 901.7.3(6) p. 7"),
+
+    ("Before approving a planned outage of monitored sprinklers, whom must the impairment coordinator notify besides the central station?",
+     "Insurance carrier",
+     ["Local water supplier", "Insurance broker", "Equipment distributor"],
+     "The central station and insurance carrier both receive advance notice. A broker's involvement in the policy does not replace the carrier's role.",
+     "F158 FDNY F-80 section 14.1 item 5 p. 58, NYC FC 901.7.3(7) p. 7"),
+
+    ("A required FDNY report gives the planned outage's reason, date and start time. Which estimate must it include?",
+     "Duration of lost service",
+     ["Time needed for final checks", "Length of each watch shift", "Time to issue occupant notices"],
+     "The report includes how long the system is expected to be out of service. An estimate for one part of the work does not cover the entire period.",
+     "F159 NYC FC 901.7.5.3(4)-(5) p. 8"),
+
+    ("A required FDNY outage report needs a contact. Whose details can be used instead of the owner's?",
+     "Designated impairment coordinator",
+     ["Repair crew supervisor", "Insurance representative", "Chief of the building's fire watch"],
+     "The report may give the name and contact information of either the building owner or the impairment coordinator. A contractor's details alone cannot fill that entry.",
+     "F160 NYC FC 901.7.5.3(1) p. 8"),
+
+    ("A sprinkler failure was unexpected. What procedures must the impairment coordinator apply while arranging prompt restoration?",
+     "Safeguards for planned outages",
+     ["Safeguards for a routine test", "Procedures for a temporary alarm", "Checks for a new installation"],
+     "The planned outage safeguards and applicable FDNY reporting rules also cover unexpected failures. The coordinator must protect occupants while arranging prompt restoration.",
+     "F161 FDNY F-80 section 14.2 p. 58, NYC FC 901.7.4 p. 7"),
+
+    ("A standpipe impairment is partial. Which location detail belongs on the out-of-service tag?",
+     "Affected section of the system",
+     ["Nearest available fire hydrant", "Fire watch reporting station", "Closest unaffected stairway"],
+     "For a partial impairment the tag must identify which portion of the system is unavailable.",
+     "F162 FDNY F-80 section 14 p. 57, NYC FC 901.7.3(9) and 901.7.4 p. 7"),
+
+    ("A crew restores the sprinkler system. Who is responsible for verifying operation through inspections and tests?",
+     "Impairment coordinator",
+     ["Central station operator", "Fire watch supervisor", "Insurance representative"],
+     "The impairment coordinator is responsible for verifying that the affected systems operate. A notice that repairs are complete does not provide that verification.",
+     "F163 FDNY F-80 section 14.4 item 1 p. 59, NYC FC 901.7.6(1) p. 8"),
+
+    ("An impairment coordinator reports restoration to the owner. Which shelter team must also receive notice?",
+     "Preparedness staff",
+     ["Resident services staff", "Maintenance staff", "Admissions staff"],
+     "Fire and emergency preparedness staff receive notice of restoration. The code also calls for FDNY, central station and insurer notifications. Notify affected occupants if they were told of the outage.",
+     "F164 NYC FC 901.7.6(3) p. 9"),
+]

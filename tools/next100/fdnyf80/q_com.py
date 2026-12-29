@@ -1,0 +1,73 @@
+Q = [
+    ("Section 8.1 names building occupants in the advance procedure for identifying people needing help. Which group does it also name?",
+     "Employees",
+     ["Visitors", "Delivery drivers", "Contractors"],
+     "The guide expressly names employees alongside building occupants. The procedure helps identify staff members as well as residents who need assistance.",
+     "F057 FDNY F-80 8.1 p. 39, NYC FC 401.5.3(6) p. 8"),
+
+    ("The plan assigns trained aides for relocation in real emergencies. What other activity calls for assigned assistance?",
+     "Evacuation exercises",
+     ["New resident orientation", "Staff training sessions", "Resident safety meetings"],
+     "The assignment extends to exercises. Occupants who need help must be able to participate in drills as well as respond to actual incidents.",
+     "F058 FDNY F-80 5.1 item 13 p. 30"),
+
+    ("During orientation, which detail about the roster of people needing evacuation help does FDNY specifically require the coordinator to know?",
+     "Location of the list",
+     ["Location of the consent forms", "Name of the list's author", "Name of the forms custodian"],
+     "The coordinator must know where to find the list so staff can identify the people who may need help.",
+     "F059 FDNY F-80 9.1 item 4 p. 40"),
+
+    ("A resident can evacuate alone but needs help relocating inside the building during emergencies. What should the drill presenter explain?",
+     "How to declare a need for assistance",
+     ["How to select a personal escort", "How to register at the refuge room", "How to report a change of address"],
+     "The procedure for declaring a need for assistance applies to movement within the building as well as evacuation.",
+     "F060 3 RCNY 401-07(d)(6)(A)(1) p. 195, FDNY F-80 8.1 p. 39"),
+
+    ("Many residents have difficulty with English. What drill announcement practice does FDNY suggest for a shelter with a voice system?",
+     "Use English and other languages",
+     ["Repeat slowly in English", "Shorten the English message", "Switch to the majority language"],
+     "FDNY suggests making announcements in multiple languages, including English. Repetition in one language may leave some residents unable to understand.",
+     "F061 FDNY F-80 8.2 p. 39"),
+
+    ("A resident has difficulty understanding English. Which pair does the F-80 guide suggest as alternatives to a translator?",
+     "Writing and nonverbal cues",
+     ["Hand signals and a louder voice", "A written message and slower speech", "Repeated directions and slower speech"],
+     "Written messages and nonverbal cues can help someone understand. A louder voice alone does not address a language difference.",
+     "F062 FDNY F-80 8.2 p. 39"),
+
+    ("What information does FDNY suggest a drill participant relay to a coworker with limited hearing?",
+     "The message on the floor PA",
+     ["The message from the roll call", "The dispatcher's radio report", "The fire guard's patrol report"],
+     "A participant can pass on the message to a coworker who is deaf or has limited hearing.",
+     "F063 3 RCNY 401-07(d)(6)(C) p. 195"),
+
+    ("Everyone seated in the room can hear the talk. What additional access does the drill rule require?",
+     "A clear view of the presenter",
+     ["A clear view of each exit", "A written set of talking points", "A copy of the building floor plan"],
+     "Arrange the drill so every participant can see and hear the person giving the presentation. Sound alone meets only part of the requirement.",
+     "F064 3 RCNY 401-07(c)(1) p. 192"),
+
+    ("What three details should drill presenters give about themselves when they introduce themselves to occupants?",
+     "Name, title and affiliation",
+     ["Name, title and certificate number", "Name, shift and certificate number", "Title, affiliation and shift"],
+     "The presenter introduces themselves by name, title and affiliation. Identifying the key preparedness personnel present is a separate part of the introduction.",
+     "F065 3 RCNY 401-07(d)(2) p. 194"),
+
+    ("Four FDNY certificate holders work at a shelter. Which assignment qualifies someone to announce a non-fire emergency over the PA?",
+     "Emergency preparedness team",
+     ["Alarm maintenance team", "Emergency lighting team", "Fire watch team"],
+     "This assignment requires a member of the preparedness staff who holds an FDNY Certificate of Fitness. Possessing a certificate without the staff assignment is insufficient.",
+     "F066 3 RCNY 401-07(f)(3)(A)(2) p. 201"),
+
+    ("A shelter uses text and email for non-fire emergencies. What does the drill rule require for these additional channels?",
+     "Describe both methods to occupants",
+     ["Demonstrate both methods to occupants", "Describe one method to occupants", "Demonstrate one method to occupants"],
+     "The presenter identifies and describes the additional notification methods. Occupants need to recognize how the shelter will contact them.",
+     "F067 3 RCNY 401-07(f)(3)(A)(3) p. 201"),
+
+    ("What must fire drill instruction cover about designated refuge areas for people unable to evacuate a floor?",
+     "Location and purpose",
+     ["Capacity and purpose", "Location and capacity", "Capacity and inspection date"],
+     "Occupants who cannot evacuate a floor or leave a stairwell need to know where the designated spaces are and how to use them.",
+     "F068 3 RCNY 401-07(e)(4)(E) p. 198"),
+]

@@ -185,6 +185,20 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    f89Staff: "Fire Plans and Staff",
+    f89Fire: "Fire Behavior and Containment",
+    f89Alarms: "Detection and Alarms",
+    f89Water: "Water Systems and Impairments",
+    f89Egress: "Exits and Building Systems",
+    f89Prevention: "Prevention and Extinguishers",
+    f89Records: "Records and Shift Changes",
+    f89Drills: "Fire Drills and Accessibility",
+    f89Response: "Fire Emergency Coordination",
+    f89Training: "Non-Fire Drills",
+    f89Actions: "Emergency Action Plans",
+    f89Communication: "Emergency Communications",
+    f89Weather: "Weather and Utility Disruptions",
+    f89Medical: "Medical Emergency Readiness",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

@@ -267,7 +267,9 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
       <TestSearchSheet open={searchOpen} onOpenChange={setSearchOpen} />
     </header>
   );
-  return <>{header}{languages}</>;
+  // Every landing hero fades from brand-light at its top edge, so the picker's
+  // row takes that color and reads as the start of the hero, not a strip above it.
+  return <>{header}{languages && <div data-landing-languages className="bg-brand-light">{languages}</div>}</>;
 }
 
 function ClassPill({ code }: { code: string }) {

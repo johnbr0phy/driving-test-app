@@ -1,0 +1,481 @@
+{
+  "id": "caise",
+  "stateCode": "CAISE",
+  "idBase": "auto",
+  "slug": "/ciro-ise",
+  "landingPath": "/ciro-ise-practice-test",
+  "bankFile": "data/ciro-ise-questions.json",
+  "sourcesDir": "tools/next100/caise",
+  "name": "CIRO Institutional Securities Exam Practice Test",
+  "shortName": "CIRO ISE",
+  "examLabel": "Institutional Securities Exam (ISE)",
+  "fullName": "Canadian Investment Regulatory Organization Institutional Securities Exam (ISE)",
+  "questionIdPrefix": "CAISE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CIRO Institutional Securities Exam syllabus, May 8, 2025, page 2. Indicative counts out of 100 are 16, 8, 12, 13, 31, 8 and 12. Each half-length practice set rounds equities up and analysis down by half a question. CIRO does not publish a fixed passing score.",
+  "categories": [
+    {
+      "key": "caiseClients",
+      "label": "Institutional Client Relationships",
+      "perTest": 8,
+      "segment": "REL"
+    },
+    {
+      "key": "caiseConduct",
+      "label": "Conflicts and Conduct",
+      "perTest": 4,
+      "segment": "CON"
+    },
+    {
+      "key": "caiseDebt",
+      "label": "Fixed Income",
+      "perTest": 6,
+      "segment": "BND"
+    },
+    {
+      "key": "caiseEquity",
+      "label": "Equities",
+      "perTest": 7,
+      "segment": "EQU"
+    },
+    {
+      "key": "caiseAnalysis",
+      "label": "Securities Analysis and Investment Theory",
+      "perTest": 15,
+      "segment": "ANA"
+    },
+    {
+      "key": "caiseFunds",
+      "label": "Managed and Other Products",
+      "perTest": 4,
+      "segment": "FND"
+    },
+    {
+      "key": "caiseTrades",
+      "label": "Execution and Market Integrity",
+      "perTest": 6,
+      "segment": "EXE"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Clients and Conduct",
+      "categories": [
+        "caiseClients",
+        "caiseConduct"
+      ]
+    },
+    {
+      "name": "Fixed Income and Equities",
+      "categories": [
+        "caiseDebt",
+        "caiseEquity"
+      ]
+    },
+    {
+      "name": "Analysis and Investment Theory",
+      "categories": [
+        "caiseAnalysis"
+      ]
+    },
+    {
+      "name": "Funds and Trading",
+      "categories": [
+        "caiseFunds",
+        "caiseTrades"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ISE results and review missed questions",
+    "trainingSub": "Work through client mandates, investment analysis and trading decisions. Check the explanation after each question.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · Raw scores",
+    "heroSubs": [
+      "Start with the duties a dealer owes an institutional client.",
+      "Review the explanation for each question you missed.",
+      "Compare your results across the seven syllabus areas.",
+      "Complete the remaining sets and revisit any missed questions.",
+      "All eight steps complete. Compare results by topic."
+    ],
+    "sourceLine": "Based on the CIRO Institutional Securities Exam syllabus, Canadian securities rules and public resources on investment analysis."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 307,
+    "saturation": 5,
+    "lightness": 16,
+    "comment": "CIRO institutional securities theme"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practise for the CIRO Institutional Securities Exam with Canadian trading rules, portfolio decisions and investment calculations.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro ise institutional securities exam canada canadian institutional registered representative investment dealer ise practice",
+    "searchCases": [
+      [
+        "ciro ise",
+        "CA"
+      ],
+      [
+        "institutional securities exam",
+        "CA"
+      ],
+      [
+        "ise",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacire",
+      "carse",
+      "cacsc2",
+      "cacsc1"
+    ]
+  },
+  "facts": {
+    "answer": "CIRO gives you 150 minutes for 100 multiple-choice questions on one proctored exam. The passing grade can vary by exam form. CIRO does not publish it.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100"
+      },
+      {
+        "label": "Time allowed",
+        "value": "2 hours 30 minutes"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by CIRO"
+      }
+    ],
+    "basedOn": "CIRO Institutional Securities Exam syllabus, page 2",
+    "source": {
+      "name": "CIRO Institutional Securities Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/institutional-securities-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO ISE Practice Test 2027 - Institutional Securities Exam",
+    "metaDescription": "Prepare for the CIRO Institutional Securities Exam in Canada with 200 original questions and explanations across all seven ISE syllabus areas. Start free.",
+    "description": "Prepare for the Canadian Investment Regulatory Organization's Institutional Securities Exam. Work through client mandates, interpret financial reports and decide how to handle orders. Study by topic or try one of four half-length tests.",
+    "keywords": "CIRO ISE practice test, Institutional Securities Exam Canada, institutional registered representative, institutional securities practice questions",
+    "currency": "CAD",
+    "subtitle": "Practise portfolio analysis, client mandates and Canadian trading rules for the Institutional Securities Exam. Free to start, no account needed.",
+    "featureList": [
+      "200 original practice questions",
+      "Four half-length mixed tests of 50 questions",
+      "Four training sets covering seven syllabus areas",
+      "Institutional client cases and calculations",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Choose a set. When a case involves a client mandate, write down the objective, the time horizon and any limits on the portfolio. Compare your decision with the explanation.",
+    "howTest": "Allow yourself 75 minutes for 50 questions to match the official average pace of 90 seconds per question. Your result shows how many you answered correctly.",
+    "blueprintHeading": "How the practice tests cover the ISE syllabus",
+    "blueprintIntro": "CIRO gives indicative counts for 100 questions. The table shows the mix in each 50-question practice set. Each set includes 7 equity questions and 15 on analysis and investment theory.",
+    "contentAreas": [
+      {
+        "name": "Institutional Client Relationships",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Conflicts and Conduct",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Fixed Income",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Equities",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Securities Analysis and Investment Theory",
+        "weight": "15 of 50"
+      },
+      {
+        "name": "Managed and Other Products",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Execution and Market Integrity",
+        "weight": "6 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the Institutional Securities Exam",
+    "studyTips": [
+      {
+        "title": "Identify the client",
+        "body": "Compare the investment needs of a pension fund with those of an insurer. Look for differences in when each client needs cash."
+      },
+      {
+        "title": "Check each calculation",
+        "body": "Write down the formula and the units. Check whether the figures refer to a full year or a shorter period before doing the arithmetic."
+      },
+      {
+        "title": "Read the trading instructions",
+        "body": "Identify who controls the order and which limits apply. Then decide what the dealer needs to check before sending it to a marketplace."
+      },
+      {
+        "title": "Use your results",
+        "body": "Group mistakes by syllabus area. For each one, identify the rule or assumption you missed before you try another set."
+      }
+    ],
+    "faqHeading": "CIRO Institutional Securities Exam questions",
+    "faqs": [
+      {
+        "q": "Who takes the ISE?",
+        "a": "CIRO lists it for Registered Representatives dealing in securities with institutional clients. Check your approval category and any exemptions with your dealer."
+      },
+      {
+        "q": "How long is the ISE?",
+        "a": "You have 150 minutes to answer 100 multiple-choice questions. The proctored exam is available remotely or in person."
+      },
+      {
+        "q": "Which syllabus area has the most questions?",
+        "a": "CIRO assigns an indicative 31 of 100 questions to securities analysis and investment theory. You will see 15 on that area in each half-length set."
+      },
+      {
+        "q": "What mark do I need?",
+        "a": "CIRO does not publish a fixed pass mark. A practice result out of 50 helps you decide what to review. It cannot predict your official result."
+      },
+      {
+        "q": "How do the ISE, RSE and CIRE differ?",
+        "a": "The ISE covers institutional work and the RSE covers retail work. CIRE is the Canadian Investment Regulatory Exam. A new institutional Registered Representative dealing in securities generally needs both CIRE and ISE."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest wrote the English practice questions independently. Use them alongside the current CIRO syllabus and study guide."
+      }
+    ],
+    "ctaHeading": "Start with an institutional mandate",
+    "ctaText": "Try the first set on clients and conduct.",
+    "teachClass": "an ISE prep class",
+    "teachWhat": "institutional securities"
+  },
+  "cyclicTestPools": {
+    "caiseClients": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseConduct": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseDebt": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseEquity": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseAnalysis": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseFunds": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "caiseTrades": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+Q = [
+    ("An occupant has called 911 for an ambulance. Which number should the occupant call next under FDNY guidance?",
+     "Building emergency line",
+     ["Local firehouse desk", "Patient's emergency contact", "Receiving hospital's main line"],
+     "After 911, the occupant should notify the building's preparedness staff or designated office. This alerts staff to help the crew on arrival.",
+     "F189 3 RCNY 401-07 Appendix A items 1-2, p. 204 and FDNY FLSD curriculum 14.6.5, p. 278"),
+
+    ("An occupant says an ambulance is coming. How must designated FLS staff confirm the city received the report?",
+     "Place a call to 911",
+     ["Call the EMS station", "Ask the initial caller", "Check the phone log"],
+     "The FLS director or designated staff must call 911 to ensure the city received the report. A record of an outgoing call cannot confirm receipt.",
+     "F190 FDNY FLSD curriculum 19.2, p. 418"),
+
+    ("A caller gives 911 the address where staff will meet an ambulance. Which nearby feature should the caller identify?",
+     "Nearest cross street",
+     ["Closest subway entrance", "Nearest firehouse", "Closest bus stop"],
+     "The location information includes the meeting address and nearest cross street. These identify the point where staff will meet the crew.",
+     "F191 3 RCNY 401-07 Appendix A item 1.2, p. 204"),
+
+    ("A medical caller gives 911 the exact location and describes symptoms. Which count belongs in the report?",
+     "Number of patients",
+     ["Number of people on the floor", "Number of first aid providers", "Number of people at the scene"],
+     "The dispatcher needs the number of patients along with their location and condition. A count of everyone present can include bystanders.",
+     "F192 3 RCNY 401-07 Appendix A items 1.3-1.4, p. 204 and FDNY FLSD curriculum 19.2, p. 418"),
+
+    ("After 911 notification, how far must the FLS staff member assigned to meet EMS escort the crew?",
+     "To the patient",
+     ["To the elevator bank", "To the correct floor", "To the command center"],
+     "The director assigns someone to meet responders and take them to the patient. Getting them to the right floor may still leave rooms to search.",
+     "F193 FDNY FLSD curriculum 19.2, p. 418"),
+
+    ("EMS is responding to a high-rise medical call. What should preparedness staff reserve for the crew under FDNY guidance?",
+     "An elevator",
+     ["A staging room", "A stair landing", "A loading bay"],
+     "Preparedness staff should hold an elevator for EMS. The crew can then reach the patient and use it to help with transport.",
+     "F194 3 RCNY 401-07 Appendix A item 2, p. 204"),
+
+    ("The director sends an FLS staff member to the patient's location. What duties go with that assignment?",
+     "Manage access and report findings",
+     ["Meet EMS and guide the crew in", "Hold a car and coordinate boarding", "Notify volunteers and meet EMS"],
+     "Staff at the scene manage access, investigate and report back to the director. Meeting responders is a separate assignment.",
+     "F195 FDNY FLSD curriculum 19.2, p. 418"),
+
+    ("A medical call comes in. With no alternate post designated, where does the FLS director coordinate the response?",
+     "At the fire command center",
+     ["At the ambulance entrance", "At the patient's location", "At the main elevator lobby"],
+     "The director reports to the fire command center or a designated alternative. The director's role is to coordinate the response, without a requirement to provide personal care.",
+     "F196 FDNY FLSD curriculum 19.1 and 19.2, pp. 417-418"),
+
+    ("A building installs defibrillators. Which detail must FLS staff know and should occupants learn during drills?",
+     "Where the devices are kept",
+     ["Who can grant access to each unit", "Which employee brings the equipment", "How each cabinet alarm sounds"],
+     "The readiness requirement concerns the location of defibrillators and other emergency medical equipment. Occupants should learn those locations too.",
+     "F197 FDNY FLSD curriculum 19.1, p. 417 and 3 RCNY 401-07 Appendix A item 3, p. 204"),
+
+    ("A CPR-trained tenant wants to volunteer for medical calls. Whom should the tenant notify under FDNY guidance?",
+     "Building preparedness staff",
+     ["The tenant's department manager", "The building's personnel office", "The tenant's first aid trainer"],
+     "The building's preparedness staff need to know who wishes to volunteer. The request concerns medical emergencies on those premises.",
+     "F198 3 RCNY 401-07 Appendix A item 5, p. 204"),
+
+    ("A director lists everyone with current CPR training. What else should the comprehensive plan establish about potential helpers?",
+     "Willingness to respond when called",
+     ["Membership on the fire brigade", "Assignment to a particular floor", "Availability throughout each shift"],
+     "The plan needs a way to identify qualified people willing to help when notified by the director. A list of trained people does not establish willingness.",
+     "F199 NYC FC 401.4.3 item 8, ch. 4 p. 4 and FDNY FLSD curriculum 19.1, p. 416"),
+
+    ("A drill presenter introduces ambulance transport and distributes one handout describing the procedures. What instruction must follow?",
+     "Read through the steps in the guide",
+     ["Submit a signed acknowledgment", "Rehearse the steps with a warden", "Complete a written exercise"],
+     "For a drill covering emergency ambulance transport, a presenter may give out a handout describing the procedures. The presenter must then advise participants to learn them.",
+     "F200 3 RCNY 401-07(f)(5)(C), p. 202 and FDNY FLSD curriculum 14.6.4 item 3, p. 277"),
+]

@@ -1,0 +1,73 @@
+Q = [
+    ("Both fire alarms have one-way voice capability. Neither site needs an FLSD. Which certificates cover supervision at a homeless shelter and an office, respectively?",
+     "F-80 and F-53",
+     ["F-80 and S-95", "F-02 and F-53", "F-02 and S-95"],
+     "The shelter assignment calls for F-80. A site with one-way voice announcements that requires neither an FLSD nor a shelter coordinator falls under F-53 in the FDNY table.",
+     "F001 FDNY F-80 1 pp. 14-15, FDNY S-95 p. 10"),
+
+    ("An F-80 holder supervises the alarm at the listed shelter. Which separate certificate does FDNY waive for that duty?",
+     "S-95",
+     ["S-12", "F-01", "S-13"],
+     "The exemption covers a separate S-95 for alarm supervision on those premises. It does not extend the F-80 to another building.",
+     "F002 FDNY F-80 1 p. 15, FDNY S-95 p. 4"),
+
+    ("A provider transfers its coordinator across the street. Which detail decides whether the former F-80 still covers that assignment?",
+     "The approved premises",
+     ["The name of the employer", "The responding fire company", "The payroll district"],
+     "The certificate applies to the approved premises. The same employer must still arrange authorization for the second site.",
+     "F003 FDNY F-80 1 p. 15 and special requirements p. 5, NYC FC 113.1.1 p. 35"),
+
+    ("Which arrangement for the certificate at the shelter meets the coordinator's duty during a shift?",
+     "Original in an accessible office",
+     ["Original in a safe with no key on duty", "Copy in an accessible office", "Copy attached to a staff badge"],
+     "FDNY may inspect the original during the shift. Carry it or keep it readily available at the shelter.",
+     "F004 FDNY F-80 1 p. 15, NYC FC 113.2(3) p. 36"),
+
+    ("Who designates the person to serve as certified coordinator under a shelter's emergency preparedness plan?",
+     "The owner of the premises",
+     ["The local fire officer", "The shelter's serving deputy", "The alarm service manager"],
+     "The owner designates a competent person for this role. The authority to issue a certificate and the responsibility to assign a person are separate.",
+     "F005 FDNY F-80 4 p. 27, NYC FC 401.5.5 p. 10"),
+
+    ("Four nonmanagers have the necessary certification. Which pair of conditions qualifies someone to coordinate the shelter plan?",
+     "Employment on site and FEP team membership",
+     ["Employment on site and a guard post", "Employment elsewhere and FEP team membership", "Employment elsewhere and a guard post"],
+     "A responsible person employed at the shelter and serving on its preparedness staff can fill this role. A management title is unnecessary.",
+     "F006 NYC FC 401.5.5.1 p. 10, FDNY F-80 4 p. 27"),
+
+    ("A shelter has qualified employees available for preparedness duties. How many additional hires does the code require solely for those duties?",
+     "None",
+     ["One per building", "One per shift", "Two per building"],
+     "The owner may assign preparedness duties to qualified staff already employed at the shelter. The code does not require additional hires just for this work.",
+     "F007 NYC FC 401.5.5 p. 10, FDNY F-80 4 p. 27"),
+
+    ("At an occupied shelter, who takes over under the F-80 coverage arrangement when the regular holder is absent?",
+     "Deputy coordinator",
+     ["Drill presenter", "Senior fire guard", "Deputy shelter director"],
+     "Under this arrangement the deputy takes over the coordinator's duties on site. Seniority in another role does not make someone the deputy.",
+     "F008 FDNY F-80 4 item 1 p. 26, 2014 NYC FC 405.4.4.1(1) p. 21"),
+
+    ("The main lobby and sleeping wing have separate alarm systems. Which must the coordinator know how to operate personally?",
+     "Lobby and sleeping wing",
+     ["Lobby alone", "Sleeping wing alone", "Neither installation"],
+     "The coordinator must know where every system is and how to operate it. Assigning one to another employee does not remove that responsibility.",
+     "F009 FDNY F-80 4 items 3 and 5 p. 26"),
+
+    ("Who directs and supervises a deputy's work on the duties assigned by the shelter plan?",
+     "Shelter coordinator",
+     ["Building owner", "Shelter director", "Fire guard supervisor"],
+     "The coordinator supervises the deputy's work under the plan. The owner assigns the coordinator and the coordinator directs the deputy.",
+     "F010 FDNY F-80 4 item 9 p. 27, NYC FC 401.5.5.1(2) p. 10"),
+
+    ("A guard can correct a violation during patrol. Which reporting deadline applies under the F-80 guide?",
+     "Upon discovery",
+     ["Upon completing the round", "At the start of the next round", "Before signing out"],
+     "The guard reports the violation to the supervising coordinator immediately, even if able to correct it during the patrol.",
+     "F011 FDNY F-80 4.1 p. 27, FDNY F-02 p. 17"),
+
+    ("A shelter needs a certified plan lead but no FLSD. Who provides general supervision for the certified drill conductor?",
+     "FEP coordinator",
+     ["FEP training officer", "Site fire guard supervisor", "Shelter director"],
+     "The designated fire and emergency preparedness coordinator supervises the conductor. The conductor's own certificate permits the assignment under that supervision.",
+     "F012 NYC FC 401.5.5.1(1) exception p. 10, 3 RCNY 401-07(a) and (b)(1) p. 192"),
+]

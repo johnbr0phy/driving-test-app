@@ -1,0 +1,666 @@
+{
+  "id": "casupe",
+  "stateCode": "CASUPE",
+  "idBase": "auto",
+  "slug": "/ciro-supervisor",
+  "landingPath": "/ciro-supervisor-practice-test",
+  "bankFile": "data/ciro-supervisor-questions.json",
+  "sourcesDir": "tools/next100/casupe",
+  "name": "CIRO Supervisor Exam Practice Test",
+  "shortName": "CIRO Supervisor",
+  "examLabel": "Supervisor Exam",
+  "fullName": "Canadian Investment Regulatory Organization Supervisor Exam",
+  "questionIdPrefix": "CASUPE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 2,
+  "questionsPerTest": 90,
+  "blueprintComment": "CIRO Supervisor Exam syllabus, May 29, 2025, p. 2. Each practice test covers the nine elements in the indicative split 10/10/9/20/15/8/6/7/5. The exam has 60 standard and 30 item-set questions. Practice cases stand alone and scores are raw.",
+  "categories": [
+    {
+      "key": "supeFramework",
+      "label": "General regulatory framework",
+      "perTest": 10,
+      "segment": "REG"
+    },
+    {
+      "key": "supeSupervision",
+      "label": "Dealer supervision and responsibilities",
+      "perTest": 10,
+      "segment": "ORG"
+    },
+    {
+      "key": "supeOperations",
+      "label": "Business and operations",
+      "perTest": 9,
+      "segment": "OPS"
+    },
+    {
+      "key": "supeApprovals",
+      "label": "Account approvals",
+      "perTest": 20,
+      "segment": "APR"
+    },
+    {
+      "key": "supeActivity",
+      "label": "Account activity",
+      "perTest": 15,
+      "segment": "ACT"
+    },
+    {
+      "key": "supePeople",
+      "label": "Activities of Approved Persons",
+      "perTest": 8,
+      "segment": "APV"
+    },
+    {
+      "key": "supeTrading",
+      "label": "Trading and market rules",
+      "perTest": 6,
+      "segment": "MKT"
+    },
+    {
+      "key": "supeCommunications",
+      "label": "Advertising, communications and research reports",
+      "perTest": 7,
+      "segment": "COM"
+    },
+    {
+      "key": "supeLocations",
+      "label": "Dealer activities and registered locations",
+      "perTest": 5,
+      "segment": "LOC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Rules and Supervision",
+      "categories": [
+        "supeFramework",
+        "supeSupervision"
+      ]
+    },
+    {
+      "name": "Dealer Operations",
+      "categories": [
+        "supeOperations"
+      ]
+    },
+    {
+      "name": "Approving Accounts",
+      "categories": [
+        "supeApprovals"
+      ]
+    },
+    {
+      "name": "Reviewing Account Activity",
+      "categories": [
+        "supeActivity"
+      ]
+    },
+    {
+      "name": "People and Trading",
+      "categories": [
+        "supePeople",
+        "supeTrading"
+      ]
+    },
+    {
+      "name": "Communications and Locations",
+      "categories": [
+        "supeCommunications",
+        "supeLocations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Supervisor Exam scores and review missed questions",
+    "trainingSub": "Work through a supervisory decision and check which facts matter under the Canadian rules.",
+    "testsHeading": "Two mixed tests · 90 questions each · Raw scores",
+    "heroSubs": [
+      "Begin with the role of the supervisor.",
+      "Choose an account review or trading topic.",
+      "Check the rule behind each missed decision.",
+      "Set aside time for a 90-question test.",
+      "All eight steps complete. Revisit a topic to practise again."
+    ],
+    "sourceLine": "Based on the CIRO Supervisor Exam syllabus, dealer rules and guidance."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 68,
+    "saturation": 80,
+    "lightness": 10,
+    "comment": "CIRO Supervisor theme"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practise for the Canadian CIRO Supervisor Exam. Review account approvals, trading supervision, communications and dealer controls.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro supervisor exam canada investment dealer supervision branch supervisor account approvals supervised representatives",
+    "searchCases": [
+      [
+        "ciro supervisor",
+        "CA"
+      ],
+      [
+        "ciro supervisor exam",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacire",
+      "cacsc1",
+      "cacsc2"
+    ]
+  },
+  "facts": {
+    "answer": "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "90"
+      },
+      {
+        "label": "Time allowed",
+        "value": "3 hours"
+      },
+      {
+        "label": "Format",
+        "value": "60 standard and 30 in item sets"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by CIRO"
+      }
+    ],
+    "basedOn": "CIRO Supervisor Exam syllabus, page 2",
+    "source": {
+      "name": "CIRO Supervisor Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/supervisor-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO Supervisor Exam Practice Test 2027 - Canada",
+    "metaDescription": "Prepare for the CIRO Supervisor Exam with two 90-question tests on Canadian investment dealer supervision, plus explanations. Try the first set free.",
+    "description": "Decide when to approve an account, what to do about unusual trading and who should review a communication. Each question includes an explanation of the rule that applies.",
+    "keywords": "CIRO Supervisor Exam practice test, Canada investment dealer supervision, CIRO account approval questions",
+    "currency": "CAD",
+    "subtitle": "Practise supervision decisions with 180 Canadian questions. Free to start, no account needed.",
+    "featureList": [
+      "180 original questions with explanations",
+      "Two mixed practice tests of 90 questions",
+      "Six topic sets covering all nine syllabus areas"
+    ],
+    "howTrain": "Choose a topic. Identify the account, product and person responsible for the next step before reading the choices.",
+    "howTest": "Allow three hours for 90 questions to practise at the exam pace. Each practice case gives all the facts needed for that decision. The real exam also groups questions around shared cases.",
+    "blueprintHeading": "What the Supervisor Exam covers",
+    "blueprintIntro": "The CIRO syllabus gives indicative counts for nine areas. Each practice test uses these counts. The two largest areas together cover 35 decisions about account approval and activity.",
+    "contentAreas": [
+      {
+        "name": "General regulatory framework",
+        "weight": "10 of 90"
+      },
+      {
+        "name": "Dealer supervision and responsibilities",
+        "weight": "10 of 90"
+      },
+      {
+        "name": "Business and operations",
+        "weight": "9 of 90"
+      },
+      {
+        "name": "Account approvals",
+        "weight": "20 of 90"
+      },
+      {
+        "name": "Account activity",
+        "weight": "15 of 90"
+      },
+      {
+        "name": "Activities of Approved Persons",
+        "weight": "8 of 90"
+      },
+      {
+        "name": "Trading and market rules",
+        "weight": "6 of 90"
+      },
+      {
+        "name": "Advertising, communications and research reports",
+        "weight": "7 of 90"
+      },
+      {
+        "name": "Dealer activities and registered locations",
+        "weight": "5 of 90"
+      }
+    ],
+    "studyHeading": "How to review a decision",
+    "studyTips": [
+      {
+        "title": "Identify the account",
+        "body": "Identify whether the client is retail or institutional and what service the dealer provides."
+      },
+      {
+        "title": "Name the decision maker",
+        "body": "Separate the duties of the representative, the designated supervisor and the compliance department."
+      },
+      {
+        "title": "Follow the dates",
+        "body": "Mark the day that starts a reporting period. Check whether the rule counts business days."
+      },
+      {
+        "title": "Check the explanation",
+        "body": "Find the controlling rule and try the question again with a different account or product."
+      }
+    ],
+    "faqHeading": "CIRO Supervisor Exam questions",
+    "faqs": [
+      {
+        "q": "How long is the CIRO Supervisor Exam?",
+        "a": "The exam gives you three hours for 90 multiple-choice questions. That works out to two minutes per question on average."
+      },
+      {
+        "q": "Are the practice cases grouped?",
+        "a": "Each practice case stands on its own. The official exam combines 60 standard questions with 30 questions in item sets that share information."
+      },
+      {
+        "q": "How is my score calculated?",
+        "a": "Your practice score counts correct answers. CIRO sets a passing standard for each exam version and does not publish a fixed percentage."
+      },
+      {
+        "q": "Who wrote these questions?",
+        "a": "Tigertest wrote these questions independently. Use the current CIRO syllabus and regulatory texts to check the topics and rules before your sitting."
+      },
+      {
+        "q": "How should I use the practice cases?",
+        "a": "Decide who needs to act, which facts matter and what record to keep. Each practice paper includes 60 standard questions and 30 standalone cases."
+      }
+    ],
+    "ctaHeading": "Review the rules for supervisors",
+    "ctaText": "Try the first topic set and check each explanation.",
+    "teachClass": "a supervisor preparation course",
+    "teachWhat": "investment dealer supervision"
+  },
+  "cyclicTestPools": {
+    "supeFramework": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeSupervision": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeOperations": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeApprovals": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeActivity": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supePeople": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeTrading": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeCommunications": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "supeLocations": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}

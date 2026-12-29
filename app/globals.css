@@ -11832,6 +11832,272 @@
     --brand-gradient-to: 307 40% 96%;
   }
 
+  /* FAA Flight Instructor Airplane theme, instrument green */
+  [data-theme="faafia"] {
+    --brand: 125 85% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 125 40% 96%;
+    --brand-hover: 125 85% 6%;
+    --brand-dark: 125 85% 5%;
+    --brand-darker: 125 80% 4%;
+    --brand-muted: 125 30% 68%;
+    --brand-border: 125 30% 80%;
+    --brand-border-light: 125 25% 90%;
+    --brand-gradient-to: 115 40% 96%;
+  }
+
+  /* Pennsylvania HazMat Operations theme, forest green */
+  [data-theme="hazmatops"] {
+    --brand: 95 80% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 95 40% 96%;
+    --brand-hover: 95 80% 6%;
+    --brand-dark: 95 80% 5%;
+    --brand-darker: 95 75% 4%;
+    --brand-muted: 95 30% 68%;
+    --brand-border: 95 30% 80%;
+    --brand-border-light: 95 25% 90%;
+    --brand-gradient-to: 85 40% 96%;
+  }
+
+  /* FDNY G-60 torch operator theme, charcoal */
+  [data-theme="fdnyg60"] {
+    --brand: 271 5% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 271 40% 96%;
+    --brand-hover: 271 5% 20%;
+    --brand-dark: 271 5% 18%;
+    --brand-darker: 271 0% 15%;
+    --brand-muted: 271 30% 68%;
+    --brand-border: 271 30% 80%;
+    --brand-border-light: 271 25% 90%;
+    --brand-gradient-to: 261 40% 96%;
+  }
+
+  /* FDNY F-89 fire and life safety theme */
+  [data-theme="fdnyf89"] {
+    --brand: 348 3% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 348 40% 96%;
+    --brand-hover: 348 3% 14%;
+    --brand-dark: 348 3% 12%;
+    --brand-darker: 348 0% 9%;
+    --brand-muted: 348 30% 68%;
+    --brand-border: 348 30% 80%;
+    --brand-border-light: 348 25% 90%;
+    --brand-gradient-to: 338 40% 96%;
+  }
+
+  /* FDNY F-80 shelter coordinator theme */
+  [data-theme="fdnyf80"] {
+    --brand: 46 5% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 46 40% 96%;
+    --brand-hover: 46 5% 18%;
+    --brand-dark: 46 5% 16%;
+    --brand-darker: 46 0% 13%;
+    --brand-muted: 46 30% 68%;
+    --brand-border: 46 30% 80%;
+    --brand-border-light: 46 25% 90%;
+    --brand-gradient-to: 36 40% 96%;
+  }
+
+  /* ARRT Radiation Therapy theme */
+  [data-theme="arrtthr"] {
+    --brand: 143 5% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 5% 18%;
+    --brand-dark: 143 5% 16%;
+    --brand-darker: 143 0% 13%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
+  }
+
+  /* ARRT Nuclear Medicine theme */
+  [data-theme="arrtnmt"] {
+    --brand: 259 5% 23%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 259 40% 96%;
+    --brand-hover: 259 5% 19%;
+    --brand-dark: 259 5% 17%;
+    --brand-darker: 259 0% 14%;
+    --brand-muted: 259 30% 68%;
+    --brand-border: 259 30% 80%;
+    --brand-border-light: 259 25% 90%;
+    --brand-gradient-to: 249 40% 96%;
+  }
+
+  /* Irish ADI theory theme */
+  [data-theme="ieadi"] {
+    --brand: 145 60% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 145 40% 96%;
+    --brand-hover: 145 60% 6%;
+    --brand-dark: 145 60% 5%;
+    --brand-darker: 145 55% 4%;
+    --brand-muted: 145 30% 68%;
+    --brand-border: 145 30% 80%;
+    --brand-border-light: 145 25% 90%;
+    --brand-gradient-to: 135 40% 96%;
+  }
+
+  /* FAA military competence theme */
+  [data-theme="faamcn"] {
+    --brand: 232 5% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 232 40% 96%;
+    --brand-hover: 232 5% 6%;
+    --brand-dark: 232 5% 5%;
+    --brand-darker: 232 0% 4%;
+    --brand-muted: 232 30% 68%;
+    --brand-border: 232 30% 80%;
+    --brand-border-light: 232 25% 90%;
+    --brand-gradient-to: 222 40% 96%;
+  }
+
+  /* FAA private helicopter pilot theme */
+  [data-theme="faaprh"] {
+    --brand: 143 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 143 40% 96%;
+    --brand-hover: 143 10% 10%;
+    --brand-dark: 143 10% 8%;
+    --brand-darker: 143 5% 5%;
+    --brand-muted: 143 30% 68%;
+    --brand-border: 143 30% 80%;
+    --brand-border-light: 143 25% 90%;
+    --brand-gradient-to: 133 40% 96%;
+  }
+
+  /* CASA private pilot aeroplane theme */
+  [data-theme="auppla"] {
+    --brand: 244 15% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 244 40% 96%;
+    --brand-hover: 244 15% 6%;
+    --brand-dark: 244 15% 5%;
+    --brand-darker: 244 10% 4%;
+    --brand-muted: 244 30% 68%;
+    --brand-border: 244 30% 80%;
+    --brand-border-light: 244 25% 90%;
+    --brand-gradient-to: 234 40% 96%;
+  }
+
+  /* UK PPL flight theory theme */
+  [data-theme="ukpplflight"] {
+    --brand: 316 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 316 40% 96%;
+    --brand-hover: 316 5% 12%;
+    --brand-dark: 316 5% 10%;
+    --brand-darker: 316 0% 7%;
+    --brand-muted: 316 30% 68%;
+    --brand-border: 316 30% 80%;
+    --brand-border-light: 316 25% 90%;
+    --brand-gradient-to: 306 40% 96%;
+  }
+
+  /* CIRO retail securities theme */
+  [data-theme="carse"] {
+    --brand: 100 5% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 100 40% 96%;
+    --brand-hover: 100 5% 20%;
+    --brand-dark: 100 5% 18%;
+    --brand-darker: 100 0% 15%;
+    --brand-muted: 100 30% 68%;
+    --brand-border: 100 30% 80%;
+    --brand-border-light: 100 25% 90%;
+    --brand-gradient-to: 90 40% 96%;
+  }
+
+  /* CIRO institutional securities theme */
+  [data-theme="caise"] {
+    --brand: 307 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 307 40% 96%;
+    --brand-hover: 307 5% 12%;
+    --brand-dark: 307 5% 10%;
+    --brand-darker: 307 0% 7%;
+    --brand-muted: 307 30% 68%;
+    --brand-border: 307 30% 80%;
+    --brand-border-light: 307 25% 90%;
+    --brand-gradient-to: 297 40% 96%;
+  }
+
+  /* CIRO derivatives theme */
+  [data-theme="cade"] {
+    --brand: 21 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 21 40% 96%;
+    --brand-hover: 21 40% 6%;
+    --brand-dark: 21 40% 5%;
+    --brand-darker: 21 35% 4%;
+    --brand-muted: 21 30% 68%;
+    --brand-border: 21 30% 80%;
+    --brand-border-light: 21 25% 90%;
+    --brand-gradient-to: 11 40% 96%;
+  }
+
+  /* CIRO trader theme */
+  [data-theme="cacte"] {
+    --brand: 55 5% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 55 40% 96%;
+    --brand-hover: 55 5% 14%;
+    --brand-dark: 55 5% 12%;
+    --brand-darker: 55 0% 9%;
+    --brand-muted: 55 30% 68%;
+    --brand-border: 55 30% 80%;
+    --brand-border-light: 55 25% 90%;
+    --brand-gradient-to: 45 40% 96%;
+  }
+
+  /* FDNY S-95 alarm supervision theme */
+  [data-theme="fdnys95"] {
+    --brand: 18 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 5% 12%;
+    --brand-dark: 18 5% 10%;
+    --brand-darker: 18 0% 7%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
+  /* Irish private pilot navigation theme */
+  [data-theme="iepplnav"] {
+    --brand: 127 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 127 40% 96%;
+    --brand-hover: 127 55% 6%;
+    --brand-dark: 127 55% 5%;
+    --brand-darker: 127 50% 4%;
+    --brand-muted: 127 30% 68%;
+    --brand-border: 127 30% 80%;
+    --brand-border-light: 127 25% 90%;
+    --brand-gradient-to: 117 40% 96%;
+  }
+
+  /* CIRO Supervisor theme */
+  [data-theme="casupe"] {
+    --brand: 68 80% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 68 40% 96%;
+    --brand-hover: 68 80% 6%;
+    --brand-dark: 68 80% 5%;
+    --brand-darker: 68 75% 4%;
+    --brand-muted: 68 30% 68%;
+    --brand-border: 68 30% 80%;
+    --brand-border-light: 68 25% 90%;
+    --brand-gradient-to: 58 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11878,6 +12144,234 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="casupe"] {
+    --brand: 68 80% 27%;
+    --brand-hover: 68 80% 19%;
+    --brand-light: 68 40% 13%;
+    --brand-gradient-to: 58 40% 11%;
+    --brand-border-light: 68 25% 24%;
+    --brand-border: 68 30% 34%;
+    --brand-muted: 68 30% 45%;
+    --brand-dark: 68 80% 65%;
+    --brand-darker: 68 75% 78%;
+  }
+
+  .dark [data-theme="iepplnav"] {
+    --brand: 127 55% 34%;
+    --brand-hover: 127 55% 26%;
+    --brand-light: 127 40% 13%;
+    --brand-gradient-to: 117 40% 11%;
+    --brand-border-light: 127 25% 24%;
+    --brand-border: 127 30% 34%;
+    --brand-muted: 127 30% 45%;
+    --brand-dark: 127 55% 65%;
+    --brand-darker: 127 50% 78%;
+  }
+
+  .dark [data-theme="fdnys95"] {
+    --brand: 18 5% 46.2%;
+    --brand-hover: 18 5% 38.2%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 5% 65%;
+    --brand-darker: 18 0% 78%;
+  }
+
+  .dark [data-theme="cacte"] {
+    --brand: 55 5% 44.2%;
+    --brand-hover: 55 5% 36.2%;
+    --brand-light: 55 40% 13%;
+    --brand-gradient-to: 45 40% 11%;
+    --brand-border-light: 55 25% 24%;
+    --brand-border: 55 30% 34%;
+    --brand-muted: 55 30% 45%;
+    --brand-dark: 55 5% 65%;
+    --brand-darker: 55 0% 78%;
+  }
+
+  .dark [data-theme="cade"] {
+    --brand: 21 40% 45.6%;
+    --brand-hover: 21 40% 37.6%;
+    --brand-light: 21 40% 13%;
+    --brand-gradient-to: 11 40% 11%;
+    --brand-border-light: 21 25% 24%;
+    --brand-border: 21 30% 34%;
+    --brand-muted: 21 30% 45%;
+    --brand-dark: 21 40% 65%;
+    --brand-darker: 21 35% 78%;
+  }
+
+  .dark [data-theme="caise"] {
+    --brand: 307 5% 46.9%;
+    --brand-hover: 307 5% 38.9%;
+    --brand-light: 307 40% 13%;
+    --brand-gradient-to: 297 40% 11%;
+    --brand-border-light: 307 25% 24%;
+    --brand-border: 307 30% 34%;
+    --brand-muted: 307 30% 45%;
+    --brand-dark: 307 5% 65%;
+    --brand-darker: 307 0% 78%;
+  }
+
+  .dark [data-theme="carse"] {
+    --brand: 100 5% 44.6%;
+    --brand-hover: 100 5% 36.6%;
+    --brand-light: 100 40% 13%;
+    --brand-gradient-to: 90 40% 11%;
+    --brand-border-light: 100 25% 24%;
+    --brand-border: 100 30% 34%;
+    --brand-muted: 100 30% 45%;
+    --brand-dark: 100 5% 65%;
+    --brand-darker: 100 0% 78%;
+  }
+
+  .dark [data-theme="ukpplflight"] {
+    --brand: 316 5% 46.9%;
+    --brand-hover: 316 5% 38.9%;
+    --brand-light: 316 40% 13%;
+    --brand-gradient-to: 306 40% 11%;
+    --brand-border-light: 316 25% 24%;
+    --brand-border: 316 30% 34%;
+    --brand-muted: 316 30% 45%;
+    --brand-dark: 316 5% 65%;
+    --brand-darker: 316 0% 78%;
+  }
+
+  .dark [data-theme="auppla"] {
+    --brand: 244 15% 50%;
+    --brand-hover: 244 15% 42%;
+    --brand-light: 244 40% 13%;
+    --brand-gradient-to: 234 40% 11%;
+    --brand-border-light: 244 25% 24%;
+    --brand-border: 244 30% 34%;
+    --brand-muted: 244 30% 45%;
+    --brand-dark: 244 15% 65%;
+    --brand-darker: 244 10% 78%;
+  }
+
+  .dark [data-theme="faaprh"] {
+    --brand: 143 10% 43.6%;
+    --brand-hover: 143 10% 35.6%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 10% 65%;
+    --brand-darker: 143 5% 78%;
+  }
+
+  .dark [data-theme="faamcn"] {
+    --brand: 232 5% 47.4%;
+    --brand-hover: 232 5% 39.4%;
+    --brand-light: 232 40% 13%;
+    --brand-gradient-to: 222 40% 11%;
+    --brand-border-light: 232 25% 24%;
+    --brand-border: 232 30% 34%;
+    --brand-muted: 232 30% 45%;
+    --brand-dark: 232 5% 65%;
+    --brand-darker: 232 0% 78%;
+  }
+
+  .dark [data-theme="ieadi"] {
+    --brand: 145 60% 32.7%;
+    --brand-hover: 145 60% 24.7%;
+    --brand-light: 145 40% 13%;
+    --brand-gradient-to: 135 40% 11%;
+    --brand-border-light: 145 25% 24%;
+    --brand-border: 145 30% 34%;
+    --brand-muted: 145 30% 45%;
+    --brand-dark: 145 60% 65%;
+    --brand-darker: 145 55% 78%;
+  }
+
+  .dark [data-theme="arrtnmt"] {
+    --brand: 259 5% 47.6%;
+    --brand-hover: 259 5% 39.6%;
+    --brand-light: 259 40% 13%;
+    --brand-gradient-to: 249 40% 11%;
+    --brand-border-light: 259 25% 24%;
+    --brand-border: 259 30% 34%;
+    --brand-muted: 259 30% 45%;
+    --brand-dark: 259 5% 65%;
+    --brand-darker: 259 0% 78%;
+  }
+
+  .dark [data-theme="arrtthr"] {
+    --brand: 143 5% 44.7%;
+    --brand-hover: 143 5% 36.7%;
+    --brand-light: 143 40% 13%;
+    --brand-gradient-to: 133 40% 11%;
+    --brand-border-light: 143 25% 24%;
+    --brand-border: 143 30% 34%;
+    --brand-muted: 143 30% 45%;
+    --brand-dark: 143 5% 65%;
+    --brand-darker: 143 0% 78%;
+  }
+
+  .dark [data-theme="fdnyf80"] {
+    --brand: 46 5% 44.7%;
+    --brand-hover: 46 5% 36.7%;
+    --brand-light: 46 40% 13%;
+    --brand-gradient-to: 36 40% 11%;
+    --brand-border-light: 46 25% 24%;
+    --brand-border: 46 30% 34%;
+    --brand-muted: 46 30% 45%;
+    --brand-dark: 46 5% 65%;
+    --brand-darker: 46 0% 78%;
+  }
+
+  .dark [data-theme="fdnyf89"] {
+    --brand: 348 3% 46.6%;
+    --brand-hover: 348 3% 38.6%;
+    --brand-light: 348 40% 13%;
+    --brand-gradient-to: 338 40% 11%;
+    --brand-border-light: 348 25% 24%;
+    --brand-border: 348 30% 34%;
+    --brand-muted: 348 30% 45%;
+    --brand-dark: 348 3% 65%;
+    --brand-darker: 348 0% 78%;
+  }
+
+  .dark [data-theme="fdnyg60"] {
+    --brand: 271 5% 47.4%;
+    --brand-hover: 271 5% 39.4%;
+    --brand-light: 271 40% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 271 25% 24%;
+    --brand-border: 271 30% 34%;
+    --brand-muted: 271 30% 45%;
+    --brand-dark: 271 5% 65%;
+    --brand-darker: 271 0% 78%;
+  }
+
+  .dark [data-theme="hazmatops"] {
+    --brand: 95 80% 28.9%;
+    --brand-hover: 95 80% 20.9%;
+    --brand-light: 95 40% 13%;
+    --brand-gradient-to: 85 40% 11%;
+    --brand-border-light: 95 25% 24%;
+    --brand-border: 95 30% 34%;
+    --brand-muted: 95 30% 45%;
+    --brand-dark: 95 80% 65%;
+    --brand-darker: 95 75% 78%;
+  }
+
+  .dark [data-theme="faafia"] {
+    --brand: 125 85% 28.8%;
+    --brand-hover: 125 85% 20.8%;
+    --brand-light: 125 40% 13%;
+    --brand-gradient-to: 115 40% 11%;
+    --brand-border-light: 125 25% 24%;
+    --brand-border: 125 30% 34%;
+    --brand-muted: 125 30% 45%;
+    --brand-dark: 125 85% 65%;
+    --brand-darker: 125 80% 78%;
   }
 
   .dark [data-theme="calmftle"] {

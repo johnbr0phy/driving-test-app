@@ -1,0 +1,466 @@
+{
+  "id": "ieadi",
+  "stateCode": "IEADI",
+  "idBase": "auto",
+  "slug": "/ireland-adi-stage-1",
+  "landingPath": "/ireland-adi-stage-1-practice-test",
+  "bankFile": "data/ireland-adi-stage-1-questions.json",
+  "sourcesDir": "tools/next100/ieadi",
+  "name": "Ireland ADI Stage 1 Practice Test",
+  "shortName": "Ireland ADI Stage 1",
+  "examLabel": "RSA ADI Stage 1 theory test",
+  "fullName": "Ireland Approved Driving Instructor Stage 1 theory test for category B",
+  "questionIdPrefix": "IEADI-",
+  "icon": "car",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "RSA Driving Instructor's Handbook, third edition, page 30, tables 2 and 3. The standard first-time category B test has 20, 25, 15, 20 and 20 questions, with individual pass marks of 14, 18, 9, 14 and 14. Half-length practice sets round to 10, 12, 8, 10 and 10 questions. Raw scores only.",
+  "categories": [
+    {
+      "key": "ieadiTesting",
+      "label": "Driver Testing and Documentation",
+      "perTest": 10,
+      "segment": "DOC"
+    },
+    {
+      "key": "ieadiSafety",
+      "label": "Road Safety",
+      "perTest": 12,
+      "segment": "SAF"
+    },
+    {
+      "key": "ieadiTeaching",
+      "label": "Teaching Ability",
+      "perTest": 8,
+      "segment": "PED"
+    },
+    {
+      "key": "ieadiMechanics",
+      "label": "Mechanics and Maintenance",
+      "perTest": 10,
+      "segment": "MEC"
+    },
+    {
+      "key": "ieadiCategoryB",
+      "label": "Category B Driving",
+      "perTest": 10,
+      "segment": "CAR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Driver Testing and Documentation",
+      "categories": [
+        "ieadiTesting"
+      ]
+    },
+    {
+      "name": "Road Safety",
+      "categories": [
+        "ieadiSafety"
+      ]
+    },
+    {
+      "name": "Teaching Ability",
+      "categories": [
+        "ieadiTeaching"
+      ]
+    },
+    {
+      "name": "Mechanics and Maintenance",
+      "categories": [
+        "ieadiMechanics"
+      ]
+    },
+    {
+      "name": "Category B Driving",
+      "categories": [
+        "ieadiCategoryB"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Irish ADI scores and revisit missed questions",
+    "trainingSub": "Practise one of the five RSA sections at a time. Check each explanation as you go.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · Raw scores",
+    "heroSubs": [
+      "Start with driver testing and the documents a learner needs.",
+      "Practise the sections that give you the most trouble.",
+      "Try a mixed test and note which questions you miss.",
+      "Finish the remaining sets and revisit the topics you missed.",
+      "All nine steps complete. Check your scores in each topic."
+    ],
+    "sourceLine": "Based on the RSA Driving Instructor's Handbook, Rules of the Road and category B training material for the Republic of Ireland."
+  },
+  "region": "IE",
+  "nonDriving": false,
+  "theme": {
+    "hue": 145,
+    "saturation": 60,
+    "lightness": 10,
+    "comment": "Irish ADI theory theme"
+  },
+  "mascot": "driving",
+  "catalog": {
+    "blurb": "Prepare for Ireland's RSA ADI Stage 1 theory test for category B. Practise teaching decisions, road safety, vehicle checks and test procedures.",
+    "org": "Road Safety Authority",
+    "group": "Ireland driving tests",
+    "aliases": "rsa adi ireland ieadi irish adi stage 1 stage one instructor category b adi ireland theory",
+    "searchCases": [
+      [
+        "rsa adi",
+        "IE"
+      ],
+      [
+        "adi ireland",
+        "IE"
+      ],
+      [
+        "irish adi",
+        "IE"
+      ],
+      [
+        "ireland adi stage 1",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iedtt",
+      "iespsv"
+    ]
+  },
+  "facts": {
+    "answer": "For a first application in category B alone, the Irish ADI Stage 1 test has 80 common questions and 20 category B questions. The RSA publishes a separate pass mark for each of the five sections.",
+    "rows": [
+      {
+        "label": "Driver Testing and Documentation",
+        "value": "14 out of 20"
+      },
+      {
+        "label": "Road Safety",
+        "value": "18 out of 25"
+      },
+      {
+        "label": "Teaching Ability",
+        "value": "9 out of 15"
+      },
+      {
+        "label": "Mechanics and Maintenance",
+        "value": "14 out of 20"
+      },
+      {
+        "label": "Category B Driving",
+        "value": "14 out of 20"
+      }
+    ],
+    "basedOn": "RSA Driving Instructor's Handbook, page 30, tables 2 and 3",
+    "source": {
+      "name": "RSA Driving Instructor's Handbook",
+      "url": "https://www.rsa.ie/docs/default-source/services/s3.2-adi/adi-application-pack/26-driving-instructor-handbook-23.2.pdf?sfvrsn=c3970f29_3"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland ADI Stage 1 Practice Test 2027 - RSA Category B",
+    "metaDescription": "Prepare for Ireland's RSA ADI Stage 1 theory test for category B. Try four 50-question practice tests or study one section at a time. Free to start.",
+    "description": "Study for the first stage of the Approved Driving Instructor qualification in the Republic of Ireland. These 200 original questions cover the standard route for new category B instructors. Practise decisions you will make when teaching someone to drive a car or light van, from checking the vehicle to giving feedback after a lesson.",
+    "keywords": "Ireland ADI Stage 1 theory test, RSA Approved Driving Instructor practice, Irish ADI, category B instructor theory, instructor training Ireland",
+    "currency": "EUR",
+    "subtitle": "Practise for the Irish instructor theory test for cars and light vans. Free to start, no account needed.",
+    "featureList": [
+      "Four untimed tests of 50 questions",
+      "One training set for each RSA section",
+      "Lesson planning and learner feedback",
+      "Car controls and safety checks",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Choose one of the five sections. For a teaching question, identify the skill the pupil is trying to learn before you choose a response.",
+    "howTest": "Answer 50 mixed questions and review the ones you miss. Use the score to guide your next study session. Each section has its own pass mark on the full RSA test.",
+    "blueprintHeading": "What the RSA asks in Stage 1",
+    "blueprintIntro": "These counts are for a first application in category B alone. Each Tigertest practice test has 10 questions on testing, 12 on safety, 8 on teaching, 10 on mechanics and 10 on category B driving.",
+    "contentAreas": [
+      {
+        "name": "Driver Testing and Documentation",
+        "weight": "20 of 100"
+      },
+      {
+        "name": "Road Safety",
+        "weight": "25 of 100"
+      },
+      {
+        "name": "Teaching Ability",
+        "weight": "15 of 100"
+      },
+      {
+        "name": "Mechanics and Maintenance",
+        "weight": "20 of 100"
+      },
+      {
+        "name": "Category B Driving",
+        "weight": "20 of 100"
+      }
+    ],
+    "studyHeading": "How to prepare for Stage 1",
+    "studyTips": [
+      {
+        "title": "Track all five sections",
+        "body": "Try each training set. Keep a list of missed topics in each section so a strong score in one area does not hide a gap in another."
+      },
+      {
+        "title": "Read the driving test report",
+        "body": "Use the RSA guidance to match an observed driving fault to the heading on the report. Then think about how you would explain it to a learner."
+      },
+      {
+        "title": "Plan a lesson",
+        "body": "Choose a skill from the category B syllabus. State a lesson goal, decide how the learner can practise it and describe what you would look for next."
+      },
+      {
+        "title": "Explain the vehicle checks",
+        "body": "For each routine check, describe what the driver should see and what a problem would mean. Use the vehicle handbook for model-specific details."
+      }
+    ],
+    "faqHeading": "Irish ADI theory test questions",
+    "faqs": [
+      {
+        "q": "Who should use this practice test?",
+        "a": "It covers the standard first application to teach category B in the Republic of Ireland. It assumes you are applying for cars and light vans alone. Other categories and exemptions can change the assessment."
+      },
+      {
+        "q": "How many questions are on Stage 1?",
+        "a": "The standard category B route has 100 multiple-choice questions on a computer. The first four sections account for 80 questions and the category B section accounts for 20."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The RSA lists 14 out of 20 for testing, 18 out of 25 for safety, 9 out of 15 for teaching, 14 out of 20 for mechanics and 14 out of 20 for category B. Check each section separately."
+      },
+      {
+        "q": "Does my practice score predict a pass?",
+        "a": "A mixed set gives your number correct out of 50. The RSA applies separate marks to the full sections, so a practice total cannot establish an official result."
+      },
+      {
+        "q": "How do I book Stage 1?",
+        "a": "Apply to the RSA first. After approval, use the eligibility number the RSA gives you to book the instructor theory test with Prometric."
+      },
+      {
+        "q": "What follows Stage 1?",
+        "a": "Stage 2 assesses your driving. Stage 3 assesses how you teach. Prepare for those practical assessments separately and check the current RSA requirements before you book."
+      }
+    ],
+    "ctaHeading": "Start with driver testing",
+    "ctaText": "Try a training set and check the explanation after each answer.",
+    "teachClass": "an Irish ADI course",
+    "teachWhat": "driving instruction"
+  },
+  "cyclicTestPools": {
+    "ieadiTesting": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ieadiSafety": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ieadiTeaching": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ieadiMechanics": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ieadiCategoryB": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

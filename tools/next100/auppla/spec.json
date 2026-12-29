@@ -1,0 +1,492 @@
+{
+  "id": "auppla",
+  "stateCode": "AUPPLA",
+  "idBase": "auto",
+  "slug": "/casa-ppla",
+  "landingPath": "/casa-ppla-practice-test",
+  "bankFile": "data/casa-ppla-questions.json",
+  "sourcesDir": "tools/next100/auppla",
+  "name": "CASA PPLA Practice Test",
+  "shortName": "CASA PPLA",
+  "examLabel": "Private Pilot Licence Aeroplane (PPLA)",
+  "fullName": "CASA Private Pilot Licence Aeroplane (PPLA) Theory Exam",
+  "questionIdPrefix": "AUPPLA-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CASA Part 61 Manual of Standards, Schedule 1 Appendix H.1, Schedule 3 Appendix 1 and Schedule 4 Appendix 1.1. The pass standard is 70% and the time limit is 3.5 hours. The eight groups, topic mix and 50-question length are editorial choices for practice.",
+  "categories": [
+    {
+      "key": "pplaLaw",
+      "label": "Australian flight rules",
+      "perTest": 7,
+      "segment": "LAW"
+    },
+    {
+      "key": "pplaOps",
+      "label": "Aerodrome and flight operations",
+      "perTest": 6,
+      "segment": "OPS"
+    },
+    {
+      "key": "pplaSystems",
+      "label": "Aeroplane systems",
+      "perTest": 6,
+      "segment": "SYS"
+    },
+    {
+      "key": "pplaAero",
+      "label": "Principles of flight",
+      "perTest": 5,
+      "segment": "AER"
+    },
+    {
+      "key": "pplaNav",
+      "label": "Navigation",
+      "perTest": 7,
+      "segment": "NAV"
+    },
+    {
+      "key": "pplaMet",
+      "label": "Aviation weather",
+      "perTest": 7,
+      "segment": "MET"
+    },
+    {
+      "key": "pplaPlan",
+      "label": "Performance and planning",
+      "perTest": 7,
+      "segment": "PLN"
+    },
+    {
+      "key": "pplaHuman",
+      "label": "Human factors",
+      "perTest": 5,
+      "segment": "HUM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Flight Rules and Operations",
+      "categories": [
+        "pplaLaw",
+        "pplaOps"
+      ]
+    },
+    {
+      "name": "Systems and Aerodynamics",
+      "categories": [
+        "pplaSystems",
+        "pplaAero"
+      ]
+    },
+    {
+      "name": "Navigation and Weather",
+      "categories": [
+        "pplaNav",
+        "pplaMet"
+      ]
+    },
+    {
+      "name": "Planning and Human Factors",
+      "categories": [
+        "pplaPlan",
+        "pplaHuman"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPLA practice results and review missed questions",
+    "trainingSub": "Practise Australian flight rules and day VFR planning. Work through the explanation after each question.",
+    "testsHeading": "Four mixed tests · 50 questions each · 70% target",
+    "heroSubs": [
+      "Begin with the rules for private flights in Australia.",
+      "Review your answers and make a note of the rules to check.",
+      "Try a mixed test across all eight subjects.",
+      "Compare your results and revisit your weakest subject.",
+      "All eight steps complete. Return to any set for another go."
+    ],
+    "sourceLine": "Based on the CASA Part 61 theory syllabus, Australian flight rules and Bureau of Meteorology guidance."
+  },
+  "region": "AU",
+  "nonDriving": true,
+  "theme": {
+    "hue": 244,
+    "saturation": 15,
+    "lightness": 10,
+    "comment": "CASA private pilot aeroplane theme"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise for the Australian CASA PPLA theory exam. Review day VFR flight rules, weather reports, navigation and aeroplane performance.",
+    "org": "Civil Aviation Safety Authority",
+    "group": "Australia work certificates",
+    "aliases": "casa ppla private pilot licence aeroplane theory australia australian ppl a casa ppl aeroplane written exam vfr",
+    "searchCases": [
+      [
+        "casa ppla",
+        "AU"
+      ],
+      [
+        "ppla",
+        "AU"
+      ],
+      [
+        "australian ppl",
+        "AU"
+      ],
+      [
+        "casa ppl",
+        "AU"
+      ]
+    ],
+    "related": [
+      "auham",
+      "aunsw"
+    ]
+  },
+  "facts": {
+    "answer": "The Australian CASA Private Pilot Licence Aeroplane theory exam (PPLA) allows 3 hours and 30 minutes. The pass mark is 70%. Each Tigertest practice test has 50 questions.",
+    "rows": [
+      {
+        "label": "Exam code",
+        "value": "PPLA"
+      },
+      {
+        "label": "Time limit",
+        "value": "3 hours 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the CASA Part 61 Manual of Standards, Schedule 4 Appendix 1.1, page 603",
+    "source": {
+      "name": "CASA Part 61 Manual of Standards",
+      "url": "https://www.legislation.gov.au/F2014L01102/latest/text"
+    }
+  },
+  "landing": {
+    "title": "Free CASA PPLA Practice Test 2027 - Private Pilot Licence",
+    "metaDescription": "Practise for the Australian CASA PPLA exam with 200 original questions on day VFR rules, aeroplane systems, navigation and weather. Start free.",
+    "description": "Prepare for the Australian private pilot aeroplane theory exam. Read weather reports, plan a flight and apply Australian rules to small single-engine piston aeroplanes flying by day under visual flight rules (VFR).",
+    "keywords": "CASA PPLA practice test, Australian private pilot licence, PPL aeroplane theory exam, CASA PPL questions",
+    "currency": "AUD",
+    "subtitle": "Practise Australian private pilot theory with day VFR scenarios and worked calculations. Free to start, no account needed.",
+    "featureList": [
+      "200 original aeroplane theory questions",
+      "Four mixed tests of 50 questions",
+      "Four training sets across eight subjects",
+      "Explanations and worked calculations",
+      "Review and retry missed questions"
+    ],
+    "howTrain": "Choose a subject. Before answering a planning question, write down the units and identify which values you need. Compare your working with the explanation.",
+    "howTest": "Aim for 35 correct answers out of 50 to meet the 70% practice target. These sets use a study length of 50 questions. Check current CASA instructions for exam conditions and permitted materials.",
+    "blueprintHeading": "What each PPLA practice test covers",
+    "blueprintIntro": "Tigertest groups the CASA syllabus into eight subjects. The counts below describe our study sets. CASA may vary the number and mix of questions.",
+    "contentAreas": [
+      {
+        "name": "Australian flight rules",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Aerodrome and flight operations",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Aeroplane systems",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Principles of flight",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Navigation",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Aviation weather",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Performance and planning",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Human factors",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the PPLA exam",
+    "studyTips": [
+      {
+        "title": "Check the conditions",
+        "body": "Identify the airspace, height and visibility in each scenario. Find the Australian rule that applies to that combination."
+      },
+      {
+        "title": "Sketch the flight",
+        "body": "Mark your departure point, track and destination. Add the wind direction and predict which way the aeroplane will drift."
+      },
+      {
+        "title": "Keep the units visible",
+        "body": "Write the units beside each figure. Convert minutes to hours before multiplying by a fuel flow in litres per hour."
+      },
+      {
+        "title": "Practise with current charts",
+        "body": "Work through chart and flight manual exercises with your instructor. These text questions cover only part of that preparation."
+      }
+    ],
+    "faqHeading": "CASA private pilot theory questions",
+    "faqs": [
+      {
+        "q": "What does PPLA mean?",
+        "a": "PPLA is the Australian theory exam code for the Private Pilot Licence in the aeroplane category. Helicopters have a separate exam."
+      },
+      {
+        "q": "How long is the CASA PPLA exam?",
+        "a": "The CASA Part 61 Manual of Standards sets a time limit of three and a half hours for PPLA."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The PPLA pass mark is 70%. On each of our 50-question practice tests, that means a target of 35 correct answers."
+      },
+      {
+        "q": "Do the practice tests match the official paper?",
+        "a": "The questions are original. We chose the 50-question length and topic mix for practice. Check the current CASA exam instructions before booking."
+      },
+      {
+        "q": "Which flights do the questions cover?",
+        "a": "The focus is private day VFR flying in small single-engine piston aeroplanes. Learn the procedures and limitations for your particular aeroplane with your instructor."
+      },
+      {
+        "q": "Is passing the theory exam enough for a licence?",
+        "a": "CASA also requires flight training, aeronautical experience and a flight test. Ask your training organisation about the requirements for your course."
+      }
+    ],
+    "ctaHeading": "Start with Australian flight rules",
+    "ctaText": "Try the first set on flight rules and operations.",
+    "teachClass": "a private pilot theory course",
+    "teachWhat": "private flying in Australia"
+  },
+  "cyclicTestPools": {
+    "pplaLaw": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaOps": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaSystems": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaAero": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaNav": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaMet": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaPlan": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "pplaHuman": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

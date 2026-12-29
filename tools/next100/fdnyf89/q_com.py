@@ -1,0 +1,73 @@
+Q = [
+    ("An alert tone sounds in an office. What distinction must the EAP announcement make for occupants?",
+     "Actual emergency or practice drill",
+     ["Initial notice or progress report", "Local alert or citywide alert", "Staff message or tenant message"],
+     "The announcement must tell occupants whether this is an emergency or an exercise. The tone alone does not make that distinction.",
+     "F165 3 RCNY 404-02(c)(8)(B)(1), pp. 325-326"),
+
+    ("An office announcement gives the incident, location and EAP instructions. What required detail is missing?",
+     "Why the measures are necessary",
+     ["Who approved the response", "When the next update is due", "How long the disruption will last"],
+     "The required announcement covers what occurred, where, the measures being taken and the reason for them. An estimate of duration cannot supply that reason.",
+     "F166 3 RCNY 404-02(c)(8)(B)(1)(a)-(d), p. 326"),
+
+    ("An office FLS director starts sheltering occupants and reports the incident to 911. What else must the director convey?",
+     "The plan is being implemented",
+     ["The wardens are on duty", "The plan is on file", "The brigade is available"],
+     "The director must report the emergency immediately and tell 911 that the office is putting the plan into effect. Sheltering occupants is one way to implement it.",
+     "F167 3 RCNY 404-02(c)(7), p. 325"),
+
+    ("An office EAP names the director's usual way to reach occupants. What else must it identify?",
+     "A backup communication method",
+     ["A second person to read messages", "A schedule for radio checks", "A channel for media inquiries"],
+     "The plan identifies both a primary and an alternative way to give occupants directions. A second speaker could still be using the same channel.",
+     "F168 3 RCNY 404-02(d)(4)(A), p. 328"),
+
+    ("Which service can meet the city's alert requirement for an on-duty FLS director using an office computer?",
+     "CorpNet email notifications",
+     ["Local news bulletins", "Utility service advisories", "Transit delay notifications"],
+     "The director needs access to an approved city emergency notification system. CorpNet is one qualifying service, and a readily available desktop can provide access.",
+     "F169 NYC FC 401.9, ch. 4 p. 14"),
+
+    ("Which office supplies information for the city's business email alerts about emergencies and planned events?",
+     "NYC Emergency Management Watch Command",
+     ["FDNY Bureau of Fire Prevention", "NYPD emergency services staff", "NYC Department of Transportation"],
+     "NYC Emergency Management's Watch Command supplies information for CorpNet. Its emails cover planned events as well as emergencies.",
+     "F170 NYC Emergency Management, CorpNet, opening paragraphs and NYC FC 401.9, ch. 4 p. 14"),
+
+    ("No emergency agency, commander or responder has issued directions. Whose official instructions must office EAP staff follow?",
+     "New York City's mayor",
+     ["Local community board chair", "Building owner's representative", "Borough business district director"],
+     "In the absence of directions from emergency agencies or responders, official instructions from the mayor or another lawful authority apply.",
+     "F171 3 RCNY 404-02(c)(6)(B), p. 325"),
+
+    ("After a non-fire incident, which announcement supports giving the all-clear under FDNY guidance?",
+     "Authorities say the threat has ended",
+     ["Authorities say the area is contained", "Management says the threat has ended", "Management says the area is contained"],
+     "Authorities must announce that the threat has passed. Containment can still leave a hazard in place.",
+     "F172 FDNY FLSD curriculum 15.1, p. 282"),
+
+    ("An emergency elsewhere poses no immediate danger to an office floor. Whom must its EAP warden contact for instructions?",
+     "Director of fire and life safety",
+     ["Emergency action brigade leader", "Tenant safety officer", "On-duty building manager"],
+     "The warden establishes contact with the FLS director and waits for instructions if possible. The absence of an immediate effect on the floor matters here.",
+     "F173 3 RCNY 404-02(h)(4)(B)(3), p. 335"),
+
+    ("An office EAP warden updates the FLS director on progress. Whose position must the message also give?",
+     "The sender's own location",
+     ["The nearest searcher's location", "The chief engineer's location", "The tenant manager's location"],
+     "The warden must keep the director informed of both the warden's own position and progress in carrying out the plan.",
+     "F174 3 RCNY 404-02(h)(4)(B)(4), p. 335"),
+
+    ("In FDNY's CIMS guidance, who selects the operations section chief in a single command response?",
+     "Incident commander",
+     ["Deputy commander", "Planning section chief", "Agency liaison officer"],
+     "The designated member of the primary agency serves as incident commander. That person appoints the operations section chief.",
+     "F175 FDNY FLSD curriculum 16.6.1, p. 320"),
+
+    ("Under FDNY's CIMS guidance, how do primary agencies set objectives when several incident commanders share responsibility?",
+     "Jointly at one command post",
+     ["Jointly from separate posts", "Separately at one command post", "Separately from different posts"],
+     "The primary agencies work from a shared incident command post and agree on objectives there. They do this even when several incident commanders take part.",
+     "F176 FDNY FLSD curriculum 16.6.1, p. 322"),
+]

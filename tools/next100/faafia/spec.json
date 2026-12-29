@@ -1,0 +1,264 @@
+{
+  "id": "faafia",
+  "stateCode": "FAAFIA",
+  "idBase": "auto",
+  "slug": "/faa-flight-instructor-airplane",
+  "landingPath": "/faa-flight-instructor-airplane-practice-test",
+  "bankFile": "data/faa-flight-instructor-airplane-questions.json",
+  "sourcesDir": "tools/next100/faafia",
+  "name": "FAA Flight Instructor Airplane Practice Test",
+  "shortName": "FAA FIA",
+  "examLabel": "FIA knowledge test",
+  "fullName": "FAA Flight Instructor Airplane (FIA) Knowledge Test",
+  "questionIdPrefix": "FAAFIA-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "FAA Flight Instructor Airplane (FIA), testing matrix dated September 25, 2026 and FAA-S-ACS-25. Each practice test has 50 questions, half the official length. The split of 8/7/9/8/10/8 is an editorial selection of aeronautical knowledge topics under 14 CFR 61.185(a)(2). FOI and FII are separate exams.",
+  "categories": [
+    {
+      "key": "fiaInstructor",
+      "label": "Instructor Responsibilities",
+      "perTest": 8,
+      "segment": "INS"
+    },
+    {
+      "key": "fiaRegulations",
+      "label": "Flight Rules and Airworthiness",
+      "perTest": 7,
+      "segment": "REG"
+    },
+    {
+      "key": "fiaAerodynamics",
+      "label": "Aerodynamics and Systems",
+      "perTest": 9,
+      "segment": "AER"
+    },
+    {
+      "key": "fiaPerformance",
+      "label": "Preflight and Performance",
+      "perTest": 8,
+      "segment": "PRE"
+    },
+    {
+      "key": "fiaManeuvers",
+      "label": "Maneuvers and Operations",
+      "perTest": 10,
+      "segment": "MAN"
+    },
+    {
+      "key": "fiaEmergencies",
+      "label": "Risk and Emergencies",
+      "perTest": 8,
+      "segment": "RSK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Instructor Responsibilities",
+      "categories": [
+        "fiaInstructor"
+      ]
+    },
+    {
+      "name": "Flight Rules and Airworthiness",
+      "categories": [
+        "fiaRegulations"
+      ]
+    },
+    {
+      "name": "Aerodynamics and Systems",
+      "categories": [
+        "fiaAerodynamics"
+      ]
+    },
+    {
+      "name": "Preflight and Performance",
+      "categories": [
+        "fiaPerformance"
+      ]
+    },
+    {
+      "name": "Maneuvers and Operations",
+      "categories": [
+        "fiaManeuvers"
+      ]
+    },
+    {
+      "name": "Risk and Emergencies",
+      "categories": [
+        "fiaEmergencies"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to keep your FAA FIA progress and review missed questions",
+    "trainingSub": "Work through airplane instructor topics at your own pace. Try missed questions again with explanations.",
+    "testsHeading": "Four half-length tests · 50 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with Instructor Responsibilities and review the rules for teaching in an airplane.",
+      "Practice one topic at a time and revisit the questions you missed.",
+      "Set aside 75 minutes for a mixed half-length test at FAA pace.",
+      "Finish your remaining topics, then check your practice scores.",
+      "All ten steps complete. Return to any set for a refresher."
+    ],
+    "sourceLine": "Original FIA practice based on FAA airplane instructor standards and handbooks. Each practice test is half the length of the FAA knowledge test."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 125,
+    "saturation": 85,
+    "lightness": 10,
+    "comment": "FAA Flight Instructor Airplane theme, instrument green"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Study for the FAA Flight Instructor Airplane knowledge test with flight maneuvers, aerodynamics, instructor endorsements, preflight planning and emergency decisions.",
+    "org": "Federal Aviation Administration",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "faa fia airplane cfi initial flight instructor airplane knowledge written exam faafia cfi-a",
+    "searchCases": [
+      [
+        "faa fia",
+        "US"
+      ],
+      [
+        "flight instructor airplane",
+        "US"
+      ],
+      [
+        "faa cfi airplane",
+        "US"
+      ]
+    ],
+    "related": [
+      "faafoi",
+      "faacax",
+      "faacfii"
+    ]
+  },
+  "teacherLed": "a flight instructor ground school",
+  "facts": {
+    "answer": "The FAA Flight Instructor Airplane knowledge test (FIA) has 100 questions. The FAA allows 2 hours and 30 minutes and sets a passing score of 70%. Each Tigertest practice test has 50 questions.",
+    "rows": [
+      {
+        "label": "FAA questions",
+        "value": "100"
+      },
+      {
+        "label": "Time allowed",
+        "value": "2 hours 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "FAA test code",
+        "value": "FIA"
+      }
+    ],
+    "basedOn": "the FAA Airman Knowledge Testing Matrix and the Flight Instructor for Airplane Category Airman Certification Standards (FAA-S-ACS-25)",
+    "source": {
+      "name": "FAA Airman Knowledge Testing Matrix, Flight Instructor",
+      "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+    }
+  },
+  "landing": {
+    "title": "Free FAA FIA Practice Test 2027 - Flight Instructor Airplane",
+    "metaDescription": "Study for the FAA Flight Instructor Airplane knowledge test with 200 original questions, six topic sets and four half-length practice tests. Free to start.",
+    "description": "Prepare for the FAA Flight Instructor Airplane knowledge test with questions about endorsements, airworthiness, aerodynamics, performance, flight maneuvers and managing risk. Practice explaining a student's error or identifying which rule applies to a flight. The four practice tests each have 50 questions, half the length of the FAA FIA test.",
+    "keywords": "FIA practice test, FAA flight instructor airplane written exam, CFI airplane test prep, instructor aeronautical knowledge",
+    "currency": "USD",
+    "subtitle": "Study airplane instructor knowledge with 200 original questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "Four half-length practice tests of 50 questions",
+      "Six training sets by topic",
+      "Instructor and student flight scenarios",
+      "Explanations after each question",
+      "Retries for questions you missed"
+    ],
+    "howTrain": "Choose one area, such as maneuvers or preflight planning. After answering, explain the rule or correction as if you were briefing a student.",
+    "howTest": "Answer 50 mixed questions. To match the official pace, allow yourself 75 minutes for each half-length test. Review your missed questions afterward.",
+    "blueprintHeading": "Flight instructor knowledge topics",
+    "blueprintIntro": "The FAA identifies the aeronautical knowledge an airplane instructor needs. Tigertest divides each half-length test among six topics. The counts are our practice mix and do not represent official FAA weightings.",
+    "contentAreas": [
+      {
+        "name": "Instructor Responsibilities",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Flight Rules and Airworthiness",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Aerodynamics and Systems",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Preflight and Performance",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Maneuvers and Operations",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "Risk and Emergencies",
+        "weight": "8 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the FIA knowledge test",
+    "studyTips": [
+      {
+        "title": "Check your test code",
+        "body": "Confirm which knowledge test your instructor recommends. FIA, FII and FOI have different purposes. Keep the FAA testing matrix handy when you plan your study sessions."
+      },
+      {
+        "title": "Teach the maneuver aloud",
+        "body": "Describe what a student should see, which control input is needed and how you would recognize a common error. Compare your explanation with the Airplane Flying Handbook."
+      },
+      {
+        "title": "Write down the units",
+        "body": "On performance questions, label each quantity before doing the arithmetic. Check whether the question asks for a distance, a rate or a time."
+      },
+      {
+        "title": "Review the applicable rule",
+        "body": "If you miss an endorsement question, find the student, flight and instructor requirements in Part 61. Read each exception before deciding which requirement applies."
+      }
+    ],
+    "faqHeading": "FAA FIA exam questions",
+    "faqs": [
+      {
+        "q": "How long is the FAA FIA knowledge test?",
+        "a": "The FAA testing matrix lists 100 questions and 150 minutes. That works out to an average of 90 seconds per question."
+      },
+      {
+        "q": "How long are these practice tests?",
+        "a": "Each of the four practice tests contains 50 questions. Each takes half the official test time if you practice at 90 seconds per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The FAA lists a passing score of 70%. On a Tigertest practice test, 35 correct answers out of 50 earn 70%."
+      },
+      {
+        "q": "How do FIA, FII and FOI differ?",
+        "a": "FIA covers airplane instructor aeronautical knowledge. FII covers instrument instructor knowledge. FOI covers the fundamentals of instructing. Check the FAA requirements for your specific certificate or rating."
+      },
+      {
+        "q": "Does this prepare me for the practical test?",
+        "a": "This practice focuses on the written knowledge test. Plan separate ground and flight training for the teaching demonstrations and maneuvers on the practical test."
+      },
+      {
+        "q": "Are these actual FAA questions?",
+        "a": "Tigertest writes original practice questions using FAA standards, regulations and publications. They are independent study material."
+      }
+    ],
+    "ctaHeading": "Start with instructor responsibilities",
+    "ctaText": "Try the first topic and read the explanation for each answer.",
+    "teachClass": "a flight instructor ground school",
+    "teachWhat": "airplane instructor knowledge"
+  }
+}

@@ -1,0 +1,73 @@
+Q = [
+    ("A lawful authority declares an emergency affecting the shelter. How does F-80 classify the declaration itself?",
+     "Non-fire emergency",
+     ["Fire emergency", "Supervisory condition", "Trouble condition"],
+     "F-80 includes a declaration by a lawful authority among non-fire emergencies. The declaration alone does not indicate a fire or a fault in the alarm system.",
+     "F069 FDNY F-80 section 2 p. 19, Non-Fire Emergency"),
+
+    ("A Group R-1 shelter's required lobby sign lists an internal emergency number. What instruction must accompany it?",
+     "Call 911 first for any emergency",
+     ["Call 911 first for fires alone", "Call the internal number before 911", "Call either number first in an emergency"],
+     "The Fire Code allows an internal number on the sign if it directs callers to report emergencies to 911 first. This applies to fires and other emergencies.",
+     "F070 NYC FC 401.2.2 p. 1"),
+
+    ("A required Group R-1 lobby sign lists a fire alarm box. How must it give the location?",
+     "Names of the intersecting streets",
+     ["Number and street of the nearest building", "Street name and distance from the lobby", "Box number and name of the street"],
+     "The sign names both streets at the intersection where the box is located. A box number cannot take the place of a cross street.",
+     "F071 FDNY F-80 section 9 p. 40, NYC FC 401.2.2 p. 1"),
+
+    ("Which two notifications must the shelter plan assign staff to ensure in an emergency?",
+     "Report to FDNY and warn occupants",
+     ["Warn occupants and call the owner", "Call the owner and the insurer", "Report to FDNY and notify the insurer"],
+     "The shelter plan identifies the staff responsible for ensuring that FDNY and occupants receive notice. Describing the procedures alone leaves those assignments unclear.",
+     "F072 FDNY F-80 section 5.1 items 8-9 p. 29, NYC FC 401.5.3 items 2-3 p. 8"),
+
+    ("The shelter plan lists primary and secondary contact methods. Which should the coordinator use with staff in FDNY's example evacuation drill?",
+     "Both during the exercise",
+     ["The primary method alone", "The secondary method alone", "Either at the coordinator's choice"],
+     "The coordinator should use both methods during the drill. This gives the staff practice keeping in contact through each channel in the plan.",
+     "F073 FDNY F-80 section 4 item 3 p. 26 and section 7.1 step 5 p. 35"),
+
+    ("Which required drawings belong at a shelter's fire command center for firefighting operations?",
+     "Floor plans for the building",
+     ["Elevator layout drawings", "Alarm circuit diagrams", "Electrical service plans"],
+     "Required floor plans belong at the fire command center for use by responders. Alarm installation drawings serve a separate purpose.",
+     "F074 FDNY F-80 section 9.1 item 2 p. 40, NYC FC 907.4.3 item 3 p. 37"),
+
+    ("Assigned staff give arriving fire and EMS crews the emergency location. What update must accompany it?",
+     "Steps taken by the shelter",
+     ["Requests received from residents", "Calls received from relatives", "Steps planned for the next shift"],
+     "The shelter plan assigns staff to tell responders the location and the response so far.",
+     "F075 FDNY F-80 section 5.1 item 10 p. 29, NYC FC 401.5.3 item 4 p. 8"),
+
+    ("Who must the on-duty coordinator specifically brief on the fire protection systems under FC 405.4.4.1?",
+     "Incident commander",
+     ["Central station supervisor", "Dispatch supervisor", "Battalion safety officer"],
+     "The coordinator briefs the incident commander as well as arriving emergency personnel. The central station's monitoring role does not replace this briefing.",
+     "F076 NYC FC 405.4.4.1 item 3 pp. 19-20"),
+
+    ("The plan lists CPR-qualified employees and their contact numbers. What else should it say about these employees?",
+     "Where they are stationed",
+     ["Where they trained", "When their shifts overlap", "When they last renewed"],
+     "Where the shelter has CPR-qualified staff, the plan should list their identities, locations and contact methods.",
+     "F077 FDNY F-80 section 5.1 item 12 p. 29"),
+
+    ("During a 911 report of a medical emergency, whose name and number should the coordinator give for follow-up?",
+     "Person placing the call",
+     ["Person needing help", "Person who found the patient", "Person assigned to meet EMS"],
+     "FDNY recommends giving the caller's name and a telephone number for a return call. The person needing help may be somewhere else.",
+     "F078 FDNY F-80 section 17.3 p. 72"),
+
+    ("A spill has injured a resident. What detail about the spill should the coordinator include when calling 911?",
+     "What hazards are present",
+     ["When staff discovered it", "Who first reported it", "What cleanup is planned"],
+     "FDNY asks callers to describe any hazards involved in a medical emergency. Naming the person who found the spill does not tell responders about the risk.",
+     "F079 FDNY F-80 section 17.3 pp. 72-73"),
+
+    ("A coordinator calls 911 about an injury. Which group does section 17.3 of the F-80 guide specifically say to alert under the plan?",
+     "Employees qualified in CPR",
+     ["Employees trained in first aid", "Emergency dispatch staff", "Evacuation team leaders"],
+     "FDNY recommends alerting CPR-qualified employees identified in the shelter plan. First aid training alone does not tell the coordinator who has the CPR qualification.",
+     "F080 FDNY F-80 section 17.3 p. 73"),
+]

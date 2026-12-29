@@ -47,6 +47,234 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  casupe: {
+    answer:
+      "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "90" },
+      { label: "Time allowed", value: "3 hours" },
+      { label: "Format", value: "60 standard and 30 in item sets" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Supervisor Exam syllabus, page 2",
+    source: { name: "CIRO Supervisor Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/supervisor-exam" },
+  },
+  iepplnav: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions and 60 minutes for P90 Navigation. Part-FCL sets a 75% pass mark for each paper. On an equally weighted practice test that means 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P90 Navigation" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  fdnys95: {
+    answer:
+      "The FDNY S-95 written exam has 35 multiple-choice questions. You have 53 minutes and need at least 70% to pass. Aim for 25 or more correct answers in practice.",
+    rows: [
+      { label: "Questions", value: "35" },
+      { label: "Time limit", value: "53 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY S-95 notice of examination, pages 5 and 8",
+    source: { name: "FDNY S-95 notice and study material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf" },
+  },
+  cacte: {
+    answer:
+      "The CIRO Trader Exam has 100 multiple-choice questions in two hours. Candidates take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Trader Exam syllabus, page 2",
+    source: { name: "CIRO Trader Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/trader-exam" },
+  },
+  cade: {
+    answer:
+      "The CIRO Derivatives Exam has 120 multiple-choice questions in three hours. You take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time allowed", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Derivatives Exam syllabus, page 2",
+    source: { name: "CIRO Derivatives Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/derivatives-exam" },
+  },
+  caise: {
+    answer:
+      "CIRO gives you 150 minutes for 100 multiple-choice questions on one proctored exam. The passing grade can vary by exam form. CIRO does not publish it.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours 30 minutes" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Institutional Securities Exam syllabus, page 2",
+    source: { name: "CIRO Institutional Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/institutional-securities-exam" },
+  },
+  carse: {
+    answer:
+      "CIRO gives you three hours to answer 120 multiple-choice questions in one proctored exam. CIRO does not publish a fixed pass mark. Use your practice score to identify topics to review.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time limit", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Retail Securities Exam syllabus, page 2",
+    source: { name: "CIRO Retail Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/retail-securities-exam" },
+  },
+  ukpplflight: {
+    answer:
+      "The UK CAA Principles of Flight paper for aeroplane private pilots is subject 081. You need at least 75% of the marks on the paper. There is no penalty marking.",
+    rows: [
+      { label: "Subject", value: "081" },
+      { label: "Licence", value: "PPL(A)" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "UK Part-FCL, FCL.025(b)(1) and FCL.215(b), and the CAA syllabus CAP2090G",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  auppla: {
+    answer:
+      "The Australian CASA Private Pilot Licence Aeroplane theory exam (PPLA) allows 3 hours and 30 minutes. The pass mark is 70%. Each Tigertest practice test has 50 questions.",
+    rows: [
+      { label: "Exam code", value: "PPLA" },
+      { label: "Time limit", value: "3 hours 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the CASA Part 61 Manual of Standards, Schedule 4 Appendix 1.1, page 603",
+    source: { name: "CASA Part 61 Manual of Standards", url: "https://www.legislation.gov.au/F2014L01102/latest/text" },
+  },
+  faaprh: {
+    answer:
+      "The FAA Private Pilot Helicopter test has 60 scored questions and five unscored questions. The two-hour limit covers all 65 questions. The passing score is 70%.",
+    rows: [
+      { label: "FAA test code", value: "PRH" },
+      { label: "Scored questions", value: "60" },
+      { label: "Unscored questions", value: "5" },
+      { label: "Time limit", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the PSI PRH bulletin, page 4",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  faamcn: {
+    answer:
+      "The FAA Military Competence Non-Category knowledge test has 50 scored questions. You have two hours and need 70% to pass. The FAA may include extra unscored questions within that time.",
+    rows: [
+      { label: "FAA test code", value: "MCN" },
+      { label: "Scored questions", value: "50" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the Military Competence Airman Certification Standards (FAA-S-ACS-12)",
+    source: { name: "FAA Airman Knowledge Testing Matrix, Commercial Pilot and Military Competence", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  ieadi: {
+    answer:
+      "For a first application in category B alone, the Irish ADI Stage 1 test has 80 common questions and 20 category B questions. The RSA publishes a separate pass mark for each of the five sections.",
+    rows: [
+      { label: "Driver Testing and Documentation", value: "14 out of 20" },
+      { label: "Road Safety", value: "18 out of 25" },
+      { label: "Teaching Ability", value: "9 out of 15" },
+      { label: "Mechanics and Maintenance", value: "14 out of 20" },
+      { label: "Category B Driving", value: "14 out of 20" },
+    ],
+    basedOn: "RSA Driving Instructor's Handbook, page 30, tables 2 and 3",
+    source: { name: "RSA Driving Instructor's Handbook", url: "https://www.rsa.ie/docs/default-source/services/s3.2-adi/adi-application-pack/26-driving-instructor-handbook-23.2.pdf?sfvrsn=c3970f29_3" },
+  },
+  arrtnmt: {
+    answer:
+      "ARRT gives 230 questions in 230 minutes for Nuclear Medicine Technology. Of these, 200 count toward a scaled score and 30 are unscored. A scaled score of 75 passes. These shorter sets give raw scores and cover topics shared across the February 2027 change.",
+    rows: [
+      { label: "Questions", value: "200 scored and 30 unscored" },
+      { label: "Exam time", value: "3 hours 50 minutes" },
+      { label: "Passing score", value: "75 on the ARRT scale" },
+      { label: "Practice scope", value: "Shared topics across the 2027 revision" },
+    ],
+    basedOn: "the ARRT Primary Eligibility Pathway Handbook and Nuclear Medicine Technology content specifications",
+    source: { name: "ARRT Nuclear Medicine Technology content specifications", url: "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications" },
+  },
+  arrtthr: {
+    answer:
+      "The ARRT Radiation Therapy exam has 230 questions in 230 minutes, including 30 unscored items. The passing score is 75 on ARRT's scale. This practice covers shared topics across the February 1, 2027 change and gives raw scores.",
+    rows: [
+      { label: "Questions", value: "200 scored and 30 unscored" },
+      { label: "Test time", value: "3 hours 50 minutes" },
+      { label: "Passing score", value: "75 on the ARRT scale" },
+      { label: "Practice edition", value: "Shared topics across the 2027 update" },
+    ],
+    basedOn: "the ARRT Primary Eligibility Pathway Handbook and Radiation Therapy content specifications",
+    source: { name: "ARRT Radiation Therapy exam specifications", url: "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications" },
+  },
+  fdnyf80: {
+    answer:
+      "The FDNY F-80 exam has 50 multiple-choice questions. You have 75 minutes and need 70% to pass. That means 35 correct answers.",
+    rows: [
+      { label: "Questions", value: "50" },
+      { label: "Time limit", value: "75 minutes" },
+      { label: "Pass mark", value: "70% (35 out of 50)" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY F-80 notice of examination, pages 6 and 13",
+    source: { name: "FDNY F-80 notice and study material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf" },
+  },
+  fdnyf89: {
+    answer:
+      "FDNY gives two computer exams. N-85 has 120 fire questions in 186 minutes. Z-89 has 55 non-fire questions in 83 minutes. You need at least 70% on each. A separate on-site exam follows.",
+    rows: [
+      { label: "N-85 fire", value: "120 questions in 186 minutes" },
+      { label: "Z-89 non-fire", value: "55 questions in 83 minutes" },
+      { label: "Pass mark", value: "70% on each exam" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY Fire and Life Safety Director notice of exam, page 12",
+    source: { name: "FDNY Fire and Life Safety Director notice of exam", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f89-t89-r59-noe.pdf" },
+  },
+  fdnyg60: {
+    answer:
+      "The FDNY G-60 exam has 35 multiple-choice questions. You have 53 minutes to finish and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "53 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "One best answer per question" },
+    ],
+    basedOn: "FDNY's January 2026 G-60 study material and exam notice",
+    source: { name: "FDNY G-60 study material and exam notice, pages II and III", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf" },
+  },
+  hazmatops: {
+    answer:
+      "Pennsylvania's Hazardous Materials Operations written test has 75 questions. You have 90 minutes and need 70% to pass. Candidates also take a separate skills test after the written test.",
+    rows: [
+      { label: "Questions", value: "75" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Skills test", value: "Required after the written test" },
+    ],
+    basedOn: "the Pennsylvania State Fire Academy's July 2026 Hazardous Materials Operations candidate handbook and skill sheets",
+    source: { name: "Pennsylvania Office of the State Fire Commissioner, Hazardous Materials Operations", url: "https://www.pa.gov/services/osfc/get-certified-hazardous-materials-operations" },
+  },
+  faafia: {
+    answer:
+      "The FAA Flight Instructor Airplane knowledge test (FIA) has 100 questions. The FAA allows 2 hours and 30 minutes and sets a passing score of 70%. Each Tigertest practice test has 50 questions.",
+    rows: [
+      { label: "FAA questions", value: "100" },
+      { label: "Time allowed", value: "2 hours 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "FAA test code", value: "FIA" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the Flight Instructor for Airplane Category Airman Certification Standards (FAA-S-ACS-25)",
+    source: { name: "FAA Airman Knowledge Testing Matrix, Flight Instructor", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

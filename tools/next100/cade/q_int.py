@@ -1,0 +1,55 @@
+Q = [
+    ("A Participant knowingly tries to force a stock's close to favour related options on a UMIR marketplace. The attempt fails. Which threshold applies to the bids?",
+     "Reasonably expected price distortion",
+     ["Actual price distortion", "Reasonably expected option profit", "Actual option profit"],
+     "UMIR covers orders that could reasonably be expected to create an artificial price when the Participant knows or should recognize the risk. Missing the target close does not excuse the attempt.",
+     "F163 UMIR 1.1, related derivative, 2.2(2)(b) and (3), and Policy 2.2 Part 2(e), closing prices and final paragraph"),
+
+    ("A Participant posts share bids on a UMIR marketplace with no intent to trade. The bids are likely to suggest false interest in related options. Which minimum knowledge test applies?",
+     "Should reasonably know at entry",
+     ["Must actually know at entry", "Should reasonably know at execution", "Must actually know at execution"],
+     "UMIR covers a false impression of interest in a related derivative if the Participant knows or reasonably ought to know of the likely effect at entry. The rule can apply even if the bids never fill.",
+     "F164 UMIR 1.1, related derivative, 2.2(2)(a) and (3), and Policy 2.2 Part 2(f), orders not intended for execution"),
+
+    ("Under UMIR, what determines whether a listed derivative's settlement reference price is artificial?",
+     "Support from genuine supply or demand",
+     ["Consistency with surrounding trades", "Recent depth of the order book", "Concentration of orders near the close"],
+     "The test is whether real supply or demand justifies the price. Timing, liquidity, motivation and nearby prices help assess that question.",
+     "F165 UMIR Policy 2.2 Part 3, Artificial Pricing, listed derivative settlement price and concluding paragraph"),
+
+    ("Which information meets UMIR's knowledge test for frontrunning a price-sensitive client program trade through index options?",
+     "Details of a basket awaiting entry",
+     ["Details of a basket already entered", "Rumours about a basket awaiting entry", "Rumours about a basket already entered"],
+     "UMIR requires specific knowledge of the client's order before entry. General market reports or speculation about likely trades fall short.",
+     "F166 UMIR 4.1(1)(a) and (2), Policy 4.1 Part 1, index options and program trades, and Part 2, Specific Knowledge Required"),
+
+    ("A Participant assumes $6 million of risk before learning of a price-sensitive $8 million client order. Which principal hedge fits UMIR's exception?",
+     "Usual method covering $6 million",
+     ["Usual method covering $8 million", "New method covering $6 million", "New method covering $8 million"],
+     "The hedge must be proportionate to the risk assumed before the Participant learned of the order and follow its ordinary practice. The client's larger order does not increase the risk covered by the exception.",
+     "F167 UMIR 4.1(2)(d)(i)-(ii)"),
+
+    ("At noon a Participant learns of a price-sensitive client order. Which commitment qualifies for UMIR's frontrunning exception?",
+     "Binding obligation made at 11:50 a.m.",
+     ["Binding obligation made at 12:10 p.m.", "Tentative arrangement at 11:50 a.m.", "Tentative arrangement at 12:10 p.m."],
+     "The principal order must fulfil a legally binding obligation made before the Participant actually knew of the client order. A preliminary arrangement creates no such obligation.",
+     "F168 UMIR 4.1(1)(a) and (2)(e)"),
+
+    ("A Participant suspects frontrunning in a registered dealer's principal account. Which dealer is a related entity for UMIR review without special designation?",
+     "Affiliated dealer operating in Canada",
+     ["Affiliated dealer operating solely abroad", "Unaffiliated dealer operating in Canada", "Unaffiliated dealer operating solely abroad"],
+     "An affiliated registered dealer doing business in Canada counts as a related entity. The Participant must review or investigate signs of possible frontrunning in that firm's principal account.",
+     "F169 UMIR 1.1, related entity, 10.16(1)(d) and Policy 10.16 Part 1, The Gatekeeper Obligation"),
+
+    ("A Participant's initial review of an employee alert suggests manipulation. Who must investigate and record findings under UMIR?",
+     "Supervisor or compliance department",
+     ["Supervisor or Market Regulator", "Marketplace or compliance department", "Marketplace or Market Regulator"],
+     "The supervisor or compliance department must document the report and initial review in writing. It must then investigate diligently and put its findings in writing.",
+     "F170 UMIR 10.16(1)(b), (3) and (4)(a)-(c)"),
+
+    ("For how long must a Participant keep UMIR gatekeeper records available for inspection and copying?",
+     "At least seven years from creation",
+     ["At least five years from creation", "At least seven years from case closure", "At least five years from case closure"],
+     "The seven-year minimum runs separately from the creation of each record. The Market Regulator may inspect and copy the records during ordinary business hours throughout that period.",
+     "F171 UMIR 10.16(4) and (5)(a)-(b)"),
+]

@@ -1,0 +1,73 @@
+Q = [
+    ("A certified drill conductor leads an office fire drill where an FLS director is required. What supervision applies?",
+     "Personal supervision by the director",
+     ["General supervision by the director", "Personal supervision by the owner", "General supervision by the coordinator"],
+     "A building requiring an FLS director needs that director's personal supervision of the drill conductor. General oversight by a coordinator applies in a different setting.",
+     "F109 NYC FC 401.4.5.1 exception, ch. 4 p. 7 and 3 RCNY 401-07(b)(1), p. 192"),
+
+    ("An office night shift regularly misses daytime fire drills. Which scheduling change does FC 401.7.3 allow?",
+     "Add a session outside business hours",
+     ["Rotate attendance by seniority", "Bring night supervisors to a noon briefing", "Combine both shifts at the daytime session"],
+     "Scheduling by shift or outside business hours can reach staff who otherwise miss instruction. Plan around the regular occupants who need to participate.",
+     "F110 NYC FC 401.7.3, ch. 4 p. 13"),
+
+    ("The owner requires employees to attend an office drill. Who shares that duty under FC 401.7.4?",
+     "The company employing them",
+     ["The drill conductor", "The certificate examiner", "The property insurer"],
+     "Owners and employers both have a duty to require participation. A company leasing space remains responsible for its employees.",
+     "F111 NYC FC 401.7.4, ch. 4 p. 13"),
+
+    ("All occupants must participate in an office fire drill. How should staff start it under FC 401.7.5?",
+     "Activate the alarm system",
+     ["Use the lobby paging system", "Send a building text alert", "Start a floor warden call tree"],
+     "Activation starts the drill and familiarizes occupants with the tones. The exception requires a setting where universal participation is not required and an alternative way to teach the tones.",
+     "F112 NYC FC 401.7.5 and exception, ch. 4 p. 13"),
+
+    ("Which drawing does 3 RCNY 401-07 give as an example of a visual aid during drills?",
+     "Floor plan",
+     ["Stair section", "Building elevation", "Site plan"],
+     "The rule gives the floor plan as an example. It can show both where the stairwells are and how people on that floor can reach them.",
+     "F113 3 RCNY 401-07(b)(3) and (c)(3)(B), pp. 192-193"),
+
+    ("Outside noise cannot be reduced enough for everyone at a drill to hear. What does the presentation rule specifically require?",
+     "Amplify the presenter's voice",
+     ["Provide a live text display", "Repeat the talk in smaller groups", "Broadcast a recorded summary"],
+     "Participants must have a chance to see and hear the presenter. Where noise cannot feasibly be eliminated, amplify the voice so the audience can hear clearly.",
+     "F114 3 RCNY 401-07(c)(1), p. 192"),
+
+    ("An office has conference rooms throughout the building. Where should staff deliver the in-person drill presentations?",
+     "On all normally occupied floors",
+     ["In the largest conference room", "On alternating levels at each session", "On the level with the most staff"],
+     "Hold the presentation on each normally occupied floor. A conference room can be used for visual aids without combining everyone into one central session.",
+     "F115 3 RCNY 401-07(c)(2), pp. 192-193"),
+
+    ("An office drill covers evacuation and internal relocation. Which require instruction on secondary routes?",
+     "Both movements",
+     ["Evacuation alone", "Internal relocation alone", "Neither movement"],
+     "Teach primary and secondary routes for both evacuation and relocation within the building. Covering one set of alternates leaves the other movement incomplete.",
+     "F116 NYC FC 401.7.1, ch. 4 p. 12"),
+
+    ("Lee reports difficulty using stairs. Why does 3 RCNY 401-07 specifically encourage Lee to take part in office drills?",
+     "To assess Lee's support needs",
+     ["To measure Lee's exit time", "To check Lee's route knowledge", "To evaluate Lee's floor assignment"],
+     "Encourage occupants to join drills, including those who may need help. Taking part lets staff address potential difficulties before an emergency.",
+     "F117 3 RCNY 401-07(c)(4), p. 193"),
+
+    ("An occupant who needs assistance cannot attend a drill. What should preparedness staff arrange promptly?",
+     "Review the material and assess support",
+     ["Send the slides and record attendance", "Schedule the next drill and notify the tenant", "Review the roster and confirm attendance"],
+     "Staff must communicate the information in a suitable way and evaluate how to meet the person's needs. Sending material alone misses that second task.",
+     "F118 3 RCNY 401-07(c)(4), p. 193"),
+
+    ("A drill presenter cannot resolve a visitor's concern about relocation help. Who should receive it for follow-up?",
+     "A preparedness staff member",
+     ["A tenant's human resources officer", "A training school supervisor", "A fire inspection officer"],
+     "The presenter should pass unresolved concerns to the FLS director or other preparedness staff. They can review the question and follow up with the occupant.",
+     "F119 3 RCNY 401-07(c)(4), p. 193"),
+
+    ("Sam normally evacuates unaided but has a temporary leg injury. Which part of the last drill anticipated this change?",
+     "Instruction on getting help",
+     ["Practice leading a floor search", "Training to escort visitors", "Instruction on reporting injuries"],
+     "A person who usually needs no help could need it temporarily. Teaching everyone how to get assistance prepares them for that possibility.",
+     "F120 3 RCNY 401-07(d)(6)(B), p. 195"),
+]

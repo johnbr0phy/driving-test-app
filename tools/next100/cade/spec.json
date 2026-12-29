@@ -1,0 +1,538 @@
+{
+  "id": "cade",
+  "stateCode": "CADE",
+  "idBase": "auto",
+  "slug": "/ciro-de",
+  "landingPath": "/ciro-de-practice-test",
+  "bankFile": "data/ciro-de-questions.json",
+  "sourcesDir": "tools/next100/cade",
+  "name": "CIRO Derivatives Exam Practice Test",
+  "shortName": "CIRO DE",
+  "examLabel": "Derivatives Exam (DE)",
+  "fullName": "Canadian Investment Regulatory Organization Derivatives Exam (DE)",
+  "questionIdPrefix": "CADE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 3,
+  "questionsPerTest": 60,
+  "blueprintComment": "CIRO Derivatives Exam syllabus, June 10, 2025, page 2. Indicative counts out of 120 are 8, 10, 22, 22, 20, 26, 6 and 6. Practice halves each count. CIRO does not publish a fixed pass mark.",
+  "categories": [
+    {
+      "key": "cadeClients",
+      "label": "The Client Relationship",
+      "perTest": 4,
+      "segment": "REL"
+    },
+    {
+      "key": "cadeDocuments",
+      "label": "Regulatory Documentation",
+      "perTest": 5,
+      "segment": "DOC"
+    },
+    {
+      "key": "cadeProducts",
+      "label": "Types and Features of Derivatives",
+      "perTest": 11,
+      "segment": "TYP"
+    },
+    {
+      "key": "cadePricing",
+      "label": "Derivative Pricing",
+      "perTest": 11,
+      "segment": "PRC"
+    },
+    {
+      "key": "cadeTrading",
+      "label": "Trading, Clearing and Settlement",
+      "perTest": 10,
+      "segment": "TRD"
+    },
+    {
+      "key": "cadeStrategies",
+      "label": "Speculation, Hedging and Other Strategies",
+      "perTest": 13,
+      "segment": "STR"
+    },
+    {
+      "key": "cadeIntegrity",
+      "label": "Market Integrity",
+      "perTest": 3,
+      "segment": "INT"
+    },
+    {
+      "key": "cadeConduct",
+      "label": "Conduct and Conflicts of Interest",
+      "perTest": 3,
+      "segment": "CON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Clients and Documentation",
+      "categories": [
+        "cadeClients",
+        "cadeDocuments"
+      ]
+    },
+    {
+      "name": "Derivative Products",
+      "categories": [
+        "cadeProducts"
+      ]
+    },
+    {
+      "name": "Pricing",
+      "categories": [
+        "cadePricing"
+      ]
+    },
+    {
+      "name": "Trade Processing and Conduct",
+      "categories": [
+        "cadeTrading",
+        "cadeIntegrity",
+        "cadeConduct"
+      ]
+    },
+    {
+      "name": "Trading Strategies",
+      "categories": [
+        "cadeStrategies"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your derivatives results and review missed questions",
+    "trainingSub": "Trace the cash flows of a contract or work through a client case. Check your reasoning against the explanation.",
+    "testsHeading": "Three mixed practice tests · 60 questions each · Raw scores",
+    "heroSubs": [
+      "Begin with client relationships and account documents.",
+      "Work through a pricing example before checking the answer.",
+      "Compare your results across the eight syllabus areas.",
+      "Revisit any missed questions before the next practice set.",
+      "All eight steps complete. Choose a topic for another review."
+    ],
+    "sourceLine": "Based on the CIRO Derivatives Exam syllabus, Canadian securities rules and public derivatives education materials."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 21,
+    "saturation": 40,
+    "lightness": 10,
+    "comment": "CIRO derivatives theme"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practise for the CIRO Derivatives Exam with questions on futures, options, pricing, hedging and Canadian dealer rules.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro de derivatives exam canada canadian options futures swaps investment dealer derivatives representative",
+    "searchCases": [
+      [
+        "ciro de",
+        "CA"
+      ],
+      [
+        "ciro derivatives",
+        "CA"
+      ],
+      [
+        "derivatives exam",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacire",
+      "carse",
+      "caise"
+    ]
+  },
+  "facts": {
+    "answer": "The CIRO Derivatives Exam has 120 multiple-choice questions in three hours. You take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120"
+      },
+      {
+        "label": "Time allowed",
+        "value": "3 hours"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by CIRO"
+      }
+    ],
+    "basedOn": "CIRO Derivatives Exam syllabus, page 2",
+    "source": {
+      "name": "CIRO Derivatives Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/derivatives-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO Derivatives Exam Practice Test 2027 - Canada DE",
+    "metaDescription": "Prepare for the CIRO Derivatives Exam with 180 original questions on options, futures, pricing, hedging and Canadian rules. Try a 60-question practice test.",
+    "description": "Practise the decisions you face when a Canadian client wants to trade derivatives. Compare contract payoffs, calculate prices and choose a hedge. Review the rules that apply from account approval through settlement.",
+    "keywords": "CIRO DE practice test, CIRO Derivatives Exam Canada, Canadian derivatives practice questions, futures and options hedging",
+    "currency": "CAD",
+    "subtitle": "Calculate option payoffs, compare hedges and check Canadian client rules. Free to start, no account needed.",
+    "featureList": [
+      "180 original practice questions",
+      "Three half-length tests of 60 questions",
+      "Five training sets covering eight syllabus areas",
+      "Pricing calculations and client cases",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Choose one of five training sets. For each contract, identify who holds the long position and who owes a payment. Write down the units before working with prices.",
+    "howTest": "Allow 90 minutes for 60 questions to practise at the official average pace. Check the raw score, then review any mistakes by topic.",
+    "blueprintHeading": "How the practice sets cover the derivatives syllabus",
+    "blueprintIntro": "CIRO lists indicative counts for 120 questions. Each practice set divides those counts by two. Strategies carry the largest share, with 13 of 60 questions.",
+    "contentAreas": [
+      {
+        "name": "The Client Relationship",
+        "weight": "4 of 60"
+      },
+      {
+        "name": "Regulatory Documentation",
+        "weight": "5 of 60"
+      },
+      {
+        "name": "Types and Features of Derivatives",
+        "weight": "11 of 60"
+      },
+      {
+        "name": "Derivative Pricing",
+        "weight": "11 of 60"
+      },
+      {
+        "name": "Trading, Clearing and Settlement",
+        "weight": "10 of 60"
+      },
+      {
+        "name": "Speculation, Hedging and Other Strategies",
+        "weight": "13 of 60"
+      },
+      {
+        "name": "Market Integrity",
+        "weight": "3 of 60"
+      },
+      {
+        "name": "Conduct and Conflicts of Interest",
+        "weight": "3 of 60"
+      }
+    ],
+    "studyHeading": "How to prepare for the CIRO Derivatives Exam",
+    "studyTips": [
+      {
+        "title": "Draw the payoff",
+        "body": "Label the strike, premium and price at expiry. Work out what each side receives before adding the cost of the trade."
+      },
+      {
+        "title": "Check contract units",
+        "body": "Distinguish a price per unit from the cash amount for a full contract. Write down the multiplier beside the quote."
+      },
+      {
+        "title": "Identify the exposure",
+        "body": "Before choosing a hedge, decide which market move would hurt the client and when the exposure ends."
+      },
+      {
+        "title": "Review order handling",
+        "body": "Trace an order from the instructions through clearing and settlement. Note which records the dealer needs at each stage."
+      }
+    ],
+    "faqHeading": "CIRO Derivatives Exam questions",
+    "faqs": [
+      {
+        "q": "Who takes the Derivatives Exam?",
+        "a": "CIRO lists this exam for several approval categories involving derivatives. Check the requirements for your role, clients and products with your investment dealer."
+      },
+      {
+        "q": "How much time do I have?",
+        "a": "The official exam allows three hours for 120 multiple-choice questions. That works out to 90 seconds per question."
+      },
+      {
+        "q": "Does the test cover more than options?",
+        "a": "Yes. The syllabus also covers forwards, futures, swaps, client obligations, clearing, trading strategies and conduct."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "CIRO does not publish a fixed pass mark. Your practice score shows how many of 60 questions you answered correctly."
+      },
+      {
+        "q": "Does the DE replace the securities exams?",
+        "a": "The DE tests derivatives. The RSE and ISE cover retail and institutional securities respectively. Your approval category determines which exams you need."
+      },
+      {
+        "q": "Are these official CIRO questions?",
+        "a": "Tigertest wrote these practice questions independently in English. Use them with the current CIRO syllabus and study guide."
+      }
+    ],
+    "ctaHeading": "Start with a client case",
+    "ctaText": "Check the account information and identify the next step.",
+    "teachClass": "a derivatives prep class",
+    "teachWhat": "Canadian derivatives"
+  },
+  "cyclicTestPools": {
+    "cadeClients": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeDocuments": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeProducts": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadePricing": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeTrading": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeStrategies": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeIntegrity": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "cadeConduct": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  }
+}

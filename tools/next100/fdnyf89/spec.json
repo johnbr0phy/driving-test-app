@@ -1,0 +1,585 @@
+{
+  "id": "fdnyf89",
+  "stateCode": "FDNYF89",
+  "idBase": "auto",
+  "slug": "/fdny-f89",
+  "landingPath": "/fdny-f89-practice-test",
+  "bankFile": "data/fdny-f89-questions.json",
+  "sourcesDir": "tools/next100/fdnyf89",
+  "name": "FDNY F-89 Fire and Life Safety Director (N-85 and Z-89) Practice Test",
+  "shortName": "FDNY F-89",
+  "examLabel": "FDNY F-89 computer exams",
+  "fullName": "FDNY Fire and Life Safety Director Certificate of Fitness computer exams",
+  "questionIdPrefix": "F89-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "FDNY FLSD notice p. 12 and curriculum pp. 21–22. The N-85 fire test has 120 questions and the Z-89 non-fire test has 55. Each requires 70%. Tigertest rounds their relative sizes to 34 and 16 per mixed practice set and chooses topic weights for study. The separate site exam is outside this bank.",
+  "categories": [
+    {
+      "key": "f89Staff",
+      "label": "Fire Plans and Staff",
+      "perTest": 4,
+      "segment": "PLN"
+    },
+    {
+      "key": "f89Fire",
+      "label": "Fire Behavior and Containment",
+      "perTest": 4,
+      "segment": "FIR"
+    },
+    {
+      "key": "f89Alarms",
+      "label": "Detection and Alarms",
+      "perTest": 4,
+      "segment": "ALM"
+    },
+    {
+      "key": "f89Water",
+      "label": "Water Systems and Impairments",
+      "perTest": 4,
+      "segment": "WAT"
+    },
+    {
+      "key": "f89Egress",
+      "label": "Exits and Building Systems",
+      "perTest": 4,
+      "segment": "EGR"
+    },
+    {
+      "key": "f89Prevention",
+      "label": "Prevention and Extinguishers",
+      "perTest": 4,
+      "segment": "PRE"
+    },
+    {
+      "key": "f89Records",
+      "label": "Records and Shift Changes",
+      "perTest": 3,
+      "segment": "REC"
+    },
+    {
+      "key": "f89Drills",
+      "label": "Fire Drills and Accessibility",
+      "perTest": 3,
+      "segment": "DRL"
+    },
+    {
+      "key": "f89Response",
+      "label": "Fire Emergency Coordination",
+      "perTest": 4,
+      "segment": "RES"
+    },
+    {
+      "key": "f89Training",
+      "label": "Non-Fire Drills",
+      "perTest": 3,
+      "segment": "TRN"
+    },
+    {
+      "key": "f89Actions",
+      "label": "Emergency Action Plans",
+      "perTest": 4,
+      "segment": "EAP"
+    },
+    {
+      "key": "f89Communication",
+      "label": "Emergency Communications",
+      "perTest": 3,
+      "segment": "COM"
+    },
+    {
+      "key": "f89Weather",
+      "label": "Weather and Utility Disruptions",
+      "perTest": 3,
+      "segment": "WTH"
+    },
+    {
+      "key": "f89Medical",
+      "label": "Medical Emergency Readiness",
+      "perTest": 3,
+      "segment": "MED"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Fire Plans, Drills and Records",
+      "categories": [
+        "f89Staff",
+        "f89Records",
+        "f89Drills"
+      ]
+    },
+    {
+      "name": "Fire Behavior and Protection",
+      "categories": [
+        "f89Fire",
+        "f89Alarms",
+        "f89Water"
+      ]
+    },
+    {
+      "name": "Exits, Prevention and Fire Response",
+      "categories": [
+        "f89Egress",
+        "f89Prevention",
+        "f89Response"
+      ]
+    },
+    {
+      "name": "Non-Fire Drills and Action Plans",
+      "categories": [
+        "f89Training",
+        "f89Actions"
+      ]
+    },
+    {
+      "name": "Communications and Readiness",
+      "categories": [
+        "f89Communication",
+        "f89Weather",
+        "f89Medical"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your F-89 study progress and review missed questions",
+    "trainingSub": "Study fire protection, drills and emergency plans. Review the explanation after each answer.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · 70% practice target",
+    "heroSubs": [
+      "Start with the fire plan and the responsibilities of each staff member.",
+      "Review any missed questions before moving on to the next topic.",
+      "Use a mixed test to check both fire and non-fire topics.",
+      "Finish the remaining sets, then review your scores.",
+      "All nine steps complete. Review the topics that gave you trouble."
+    ],
+    "sourceLine": "Based on the FDNY Fire and Life Safety Director curriculum, New York City Fire Code and Fire Department rules. Practice for the N-85 and Z-89 computer exams."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 348,
+    "saturation": 3,
+    "lightness": 18,
+    "comment": "FDNY F-89 fire and life safety theme"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Prepare for the FDNY Fire and Life Safety Director computer exams with practice on alarms, drills, fire protection and emergency action plans.",
+    "org": "New York City Fire Department",
+    "group": "Emergency services",
+    "aliases": "fdny f89 f-89 f 89 fdnyf89 flsd nyc cof fire and life safety director n-85 n85 z-89 z89 computer exams",
+    "searchCases": [
+      [
+        "fdny f89",
+        "US"
+      ],
+      [
+        "f-89",
+        "US"
+      ],
+      [
+        "flsd",
+        "US"
+      ],
+      [
+        "n-85",
+        "US"
+      ],
+      [
+        "z-89",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf01",
+      "fdnyf03",
+      "fdnys12",
+      "fdnys13"
+    ]
+  },
+  "facts": {
+    "answer": "FDNY gives two computer exams. N-85 has 120 fire questions in 186 minutes. Z-89 has 55 non-fire questions in 83 minutes. You need at least 70% on each. A separate on-site exam follows.",
+    "rows": [
+      {
+        "label": "N-85 fire",
+        "value": "120 questions in 186 minutes"
+      },
+      {
+        "label": "Z-89 non-fire",
+        "value": "55 questions in 83 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% on each exam"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice on a touch screen"
+      }
+    ],
+    "basedOn": "FDNY Fire and Life Safety Director notice of exam, page 12",
+    "source": {
+      "name": "FDNY Fire and Life Safety Director notice of exam",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f89-t89-r59-noe.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY F-89 Practice Test 2027 - FLSD",
+    "metaDescription": "Study for the FDNY Fire and Life Safety Director exams with four mixed practice tests. Review N-85 fire and Z-89 non-fire topics. Free to start.",
+    "description": "Practice for the New York City Fire and Life Safety Director computer exams. Work through 200 original questions on topics such as alarm signals, fire drills, staff assignments and emergency action plans. Choose a topic set or take a mixed test and read the explanations for any questions you miss.",
+    "keywords": "FDNY F-89 practice test, F89, Fire and Life Safety Director, FLSD, N-85 fire, Z-89 non-fire, NYC Certificate of Fitness",
+    "currency": "USD",
+    "subtitle": "Practice fire and non-fire topics for the FDNY Fire and Life Safety Director computer exams. Free to start, no account needed.",
+    "featureList": [
+      "Four mixed tests of 50 questions",
+      "Five training sets by topic",
+      "Fire drills and building systems",
+      "Non-fire plans and communications",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Pick a topic and read the explanation after each question. Repeat the questions you missed before moving to the next set.",
+    "howTest": "Answer 34 fire and 16 non-fire questions in one practice set. Aim for 35 correct answers, then review each component separately.",
+    "blueprintHeading": "What each F-89 practice test covers",
+    "blueprintIntro": "Tigertest combines 34 fire questions and 16 non-fire questions in each practice test. This split reflects the relative lengths of the two FDNY exams. The topic counts below are study targets chosen by Tigertest.",
+    "contentAreas": [
+      {
+        "name": "Fire Plans and Staff",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Fire Behavior and Containment",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Detection and Alarms",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Water Systems and Impairments",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Exits and Building Systems",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Prevention and Extinguishers",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Records and Shift Changes",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Fire Drills and Accessibility",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Fire Emergency Coordination",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Non-Fire Drills",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Emergency Action Plans",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Emergency Communications",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Weather and Utility Disruptions",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Medical Emergency Readiness",
+        "weight": "3 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the FLSD computer exams",
+    "studyTips": [
+      {
+        "title": "Separate the two components",
+        "body": "Start with N-85 fire topics. Keep a separate list of Z-89 questions to review because FDNY scores each component on its own."
+      },
+      {
+        "title": "Trace a signal",
+        "body": "Use the course material to follow an alarm from the device that starts it to the staff who receive the signal. Compare that path with a trouble signal."
+      },
+      {
+        "title": "Match duties to staff",
+        "body": "For each drill or emergency question, identify the person responsible for the decision and who needs to hear it."
+      },
+      {
+        "title": "Check your plan",
+        "body": "Compare the four emergency actions in your course material. For each one, note who moves, where they go and how staff account for them."
+      }
+    ],
+    "faqHeading": "FDNY F-89 exam questions",
+    "faqs": [
+      {
+        "q": "Which computer exam comes first?",
+        "a": "Take the N-85 Fire Component first. After passing it, you can move on to the Z-89 Non-Fire Component. Check the current FDNY notice for eligibility and deadlines."
+      },
+      {
+        "q": "How long are the FDNY exams?",
+        "a": "You have 186 minutes for 120 questions on N-85 and 83 minutes for 55 questions on Z-89. FDNY administers the tests separately."
+      },
+      {
+        "q": "How does scoring work?",
+        "a": "FDNY requires at least 70% on each computer exam. In a mixed Tigertest set, 35 correct answers out of 50 meets the practice target. Check your results in each topic too."
+      },
+      {
+        "q": "Does this cover the on-site exam?",
+        "a": "These questions focus on selected computer exam topics. The on-site exam assesses your work at a specific building. Prepare for it separately with the current FDNY instructions and building plan."
+      },
+      {
+        "q": "Can I use this instead of the required course?",
+        "a": "No. FDNY requires approved training and has experience and application requirements. Use the full course curriculum alongside these original practice questions."
+      },
+      {
+        "q": "Does passing both computer tests give me the F-89 certificate?",
+        "a": "You still need to meet the other FDNY requirements, including the on-site exam. The certificate applies to a specific work location."
+      }
+    ],
+    "ctaHeading": "Start with the fire plan",
+    "ctaText": "Try the first training set and check each answer as you go.",
+    "teachClass": "an FLSD prep class",
+    "teachWhat": "fire and life safety"
+  },
+  "cyclicTestPools": {
+    "f89Staff": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Fire": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Alarms": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Water": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Egress": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Prevention": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Records": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Drills": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Response": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Training": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Actions": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Communication": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Weather": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "f89Medical": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

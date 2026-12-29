@@ -2,6 +2,160 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "casupe",
+      "name": "CIRO Supervisor Exam",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire"
+      ],
+      "search": [
+        "CIRO Supervisor",
+        "CIRO supervision",
+        "Supervisor Exam Canada"
+      ],
+      "notDuplicate": "IDPC 2603(1)(i)(i) requires the Supervisor Exam for supervisory approval. Its trading oversight and account supervision syllabus is distinct from the CIRE, retail, institutional, derivatives, trader and executive exams."
+    },
+    {
+      "id": "cacte",
+      "name": "CIRO Trader Exam",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire",
+        "carse",
+        "caise",
+        "cade"
+      ],
+      "search": [
+        "CIRO Trader Exam",
+        "CIRO Trader",
+        "Canadian Trader Exam",
+        "CIRO trading exam"
+      ],
+      "notDuplicate": "IDPC 2603(1)(i)(n) identifies the Trader Exam as a distinct proficiency requirement. Its market structure, order handling and regulation syllabus differs from CIRE, CSC, the Retail and Institutional Securities Exams and the Derivatives Exam."
+    },
+    {
+      "id": "cade",
+      "name": "CIRO Derivatives Exam (DE)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire",
+        "carse",
+        "caise"
+      ],
+      "sells": 1.0,
+      "search": [
+        "CIRO DE",
+        "CIRO Derivatives Exam",
+        "derivatives registered representative"
+      ],
+      "notDuplicate": "CIRO lists a separate Derivatives Exam under IDPC 2603 for derivatives activities. CIRE and the securities exams are distinct papers with different syllabuses."
+    },
+    {
+      "id": "caise",
+      "name": "CIRO Institutional Securities Exam (ISE)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire",
+        "carse",
+        "cacsc2",
+        "cacsc1"
+      ],
+      "sells": 1.0,
+      "search": [
+        "CIRO ISE",
+        "Institutional Securities Exam",
+        "institutional registered representative"
+      ],
+      "notDuplicate": "CIRO lists a separate Institutional Securities Exam under IDPC 2603 for institutional Registered Representatives. CIRE and the retail RSE have different syllabuses. The Canadian Securities Course Exam 2 covers institutional clients as one topic on a separate CSI exam."
+    },
+    {
+      "id": "carse",
+      "name": "CIRO Retail Securities Exam (RSE)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire",
+        "cacsc2",
+        "cacsc1"
+      ],
+      "sells": 1.0,
+      "search": [
+        "CIRO RSE",
+        "Retail Securities Exam",
+        "retail registered representative"
+      ],
+      "notDuplicate": "CIRO lists a separate Retail Securities Exam in IDPC Rule 2603 for retail Registered Representatives. This is distinct from the Canadian Investment Regulatory Exam and the former CSI Canadian Securities Course, including CSC Exam 2."
+    },
+    {
+      "id": "arrtthr",
+      "name": "ARRT Radiation Therapy",
+      "owner": "American Registry of Radiologic Technologists",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "arrt",
+        "arrtct",
+        "arrtmri"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ARRT Radiation Therapy",
+        "radiation therapist registry",
+        "ARRT THR",
+        "RT(T)"
+      ],
+      "notDuplicate": "The ARRT Radiation Therapy exam covers treatment simulation and delivery. ARRT Radiography assesses diagnostic radiography. The RT(T) search result for NBRC Respiratory Therapy assesses respiratory care under another board."
+    },
+    {
+      "id": "fdnyg60",
+      "name": "FDNY G-60 Torch Operator",
+      "owner": "New York City Fire Department",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf60",
+        "fdnyg23",
+        "fdnyg82"
+      ],
+      "sells": 1.0,
+      "search": [
+        "fdny g60",
+        "fdny g-60",
+        "torch operator",
+        "g60 hot work"
+      ],
+      "notDuplicate": "FDNY issues G-60 for the person operating the torch and F-60 for the fire guard watching the work. Each has its own examination and study booklet."
+    },
+    {
+      "id": "faafia",
+      "name": "FAA Flight Instructor Airplane",
+      "owner": "Federal Aviation Administration",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "faacfii",
+        "faacax",
+        "faafoi"
+      ],
+      "sells": 1.0,
+      "search": [
+        "FAA flight instructor airplane",
+        "FAA FIA",
+        "airplane CFI",
+        "flight instructor airplane"
+      ],
+      "notDuplicate": "FIA tests airplane instructor aeronautical knowledge under 14 CFR 61.185(a)(2). The FII exam covers instrument instruction under 61.185(a)(3). They have distinct FAA test codes and standards."
+    },
+    {
       "id": "calmftle",
       "name": "California LMFT Law and Ethics Examination",
       "owner": "California Board of Behavioral Sciences",
@@ -95,6 +249,24 @@
       ]
     },
     {
+      "id": "ukpplflight",
+      "name": "UK CAA PPL Aeroplane Principles of Flight (081)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukham",
+        "ukcar"
+      ],
+      "search": [
+        "CAA PPL 081",
+        "UK principles of flight",
+        "PPL flight principles",
+        "UK PPL aeroplane theory"
+      ],
+      "notDuplicate": "The UK CAA lists the 081 Part-FCL aeroplane PPL paper separately from helicopter theory, NPPL bridging and other PPL subjects. It covers aerodynamics and flight mechanics. The UK car theory exam is a driving assessment. American and Australian pilot exams follow their own national syllabuses."
+    },
+    {
       "id": "ukif2",
       "name": "CII IF2 General Insurance Business",
       "owner": "Chartered Insurance Institute",
@@ -159,6 +331,69 @@
         "cslb b"
       ],
       "notDuplicate": "Trade paper for the B classification. The Law and Business paper is separate."
+    },
+    {
+      "id": "fdnys95",
+      "name": "FDNY S-95 Supervision of Fire Alarm Systems",
+      "region": "US",
+      "engine": "v1",
+      "owner": "New York City Fire Department",
+      "siblings": [
+        "fdnys12",
+        "fdnys13",
+        "fdnyf01"
+      ],
+      "sells": 1.0,
+      "search": [
+        "FDNY S95",
+        "S-95",
+        "s95",
+        "fire alarm systems"
+      ],
+      "notDuplicate": "FDNY lists S-95 separately from system-specific G-82, S-78 and F-40 qualifications. S-95 concerns visual alarm supervision and uses its own study materials and exam."
+    },
+    {
+      "id": "fdnyf80",
+      "name": "FDNY F-80 Coordinator of Fire Safety and Alarm Systems in Homeless Shelters",
+      "region": "US",
+      "engine": "v1",
+      "owner": "New York City Fire Department",
+      "siblings": [
+        "fdnyf02",
+        "fdnyf01",
+        "fdnys12"
+      ],
+      "sells": 1.0,
+      "search": [
+        "F-80",
+        "FDNY F80",
+        "Coordinator of Fire Safety"
+      ],
+      "notDuplicate": "F-80 is for a shelter coordinator at a designated location. F-02 is the citywide fire guard credential and F-89 is the separate director qualification."
+    },
+    {
+      "id": "fdnyf89",
+      "name": "FDNY F-89 Fire and Life Safety Director",
+      "owner": "New York City Fire Department",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf01",
+        "fdnyf03",
+        "fdnys12",
+        "fdnys13"
+      ],
+      "sells": 1.0,
+      "search": [
+        "F-89",
+        "FLSD",
+        "T-89",
+        "F-85",
+        "N-85",
+        "Z-89",
+        "Fire and Life Safety Director",
+        "FDNY fire safety director"
+      ]
     },
     {
       "id": "fdnys13",
@@ -941,6 +1176,26 @@
       "search": [
         "coc",
         "outpatient coder"
+      ]
+    },
+    {
+      "id": "arrtnmt",
+      "name": "ARRT Nuclear Medicine Technology",
+      "owner": "American Registry of Radiologic Technologists",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "arrt",
+        "arrtct",
+        "arrtmri"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nuclear medicine technology",
+        "nuclear medicine technologist",
+        "ARRT NMT",
+        "RT(N)",
+        "nuclear medicine registry"
       ]
     },
     {
@@ -2993,6 +3248,45 @@
       "trendsTerm": "fcc grol"
     },
     {
+      "id": "faaprh",
+      "name": "FAA Private Pilot Helicopter (PRH)",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faapvt",
+        "faaifr",
+        "faacax"
+      ],
+      "search": [
+        "FAA PRH",
+        "Private Pilot Helicopter",
+        "helicopter private pilot",
+        "FAA helicopter written"
+      ],
+      "notDuplicate": "The FAA lists PRH for the rotorcraft helicopter category and class separately from PAR for airplane candidates. The existing faapvt bank covers airplanes. PRH has a separate test code, rotorcraft standard and content outline covering hover, rotor and helicopter emergency knowledge."
+    },
+    {
+      "id": "faamcn",
+      "name": "FAA Military Competence Non-Category",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faacax",
+        "faaifr",
+        "faapvt"
+      ],
+      "search": [
+        "MCN",
+        "FAA MCN",
+        "Military Competence",
+        "Military Competency",
+        "military pilot conversion"
+      ],
+      "notDuplicate": "The FAA MCN knowledge test under 14 CFR 61.73 is for civilian commercial pilot certification based on military pilot qualifications. The ordinary CAX airplane exam and the MCI instructor exam are separate tests."
+    },
+    {
       "id": "faaifr",
       "name": "FAA Instrument Rating Airplane knowledge test",
       "owner": "FAA",
@@ -3368,6 +3662,24 @@
       ]
     },
     {
+      "id": "auppla",
+      "name": "CASA Private Pilot Licence Aeroplane (PPLA)",
+      "region": "AU",
+      "engine": "v1",
+      "owner": "Civil Aviation Safety Authority",
+      "siblings": [
+        "auham",
+        "aunsw"
+      ],
+      "search": [
+        "CASA PPLA",
+        "PPLA",
+        "private pilot licence aeroplane",
+        "Australian PPL"
+      ],
+      "notDuplicate": "CASA PPLA is the Australian aeroplane private pilot knowledge exam under Part 61. The existing FAA private pilot bank targets US rules. Australian radio and driving licence tests are separate qualifications."
+    },
+    {
       "id": "aufirearmsnsw",
       "name": "NSW Firearms Safety Awareness Test",
       "owner": "NSW Police Firearms Registry",
@@ -3459,6 +3771,42 @@
         "dsc1",
         "deer stalking"
       ]
+    },
+    {
+      "id": "iepplnav",
+      "name": "Ireland IAA PPL Navigation P90",
+      "region": "IE",
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iedtt"
+      ],
+      "search": [
+        "IAA PPL Navigation",
+        "Irish Private Pilot Navigation",
+        "IAA P90",
+        "PPL 090 Ireland"
+      ],
+      "notDuplicate": "The IAA lists P90 as a separately timed and marked Irish EASA private pilot navigation exam. Neither the US FAA airplane knowledge test nor UK CAA Principles of Flight covers this Irish navigation paper. The Irish driver theory test is for road users."
+    },
+    {
+      "id": "ieadi",
+      "name": "Ireland Approved Driving Instructor Stage 1 Category B",
+      "region": "IE",
+      "engine": "v1",
+      "owner": "Road Safety Authority",
+      "siblings": [
+        "iedtt",
+        "iespsv"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ADI Ireland",
+        "approved driving instructor",
+        "RSA ADI",
+        "instructor theory Ireland"
+      ],
+      "notDuplicate": "The RSA instructor theory exam tests professional instructor competencies in the Republic of Ireland. It is a separate application and exam from the Irish learner theory test and the UK DVSA instructor test."
     },
     {
       "id": "iehcap",

@@ -1,0 +1,479 @@
+{
+  "id": "arrtthr",
+  "stateCode": "ARRTTHR",
+  "idBase": "auto",
+  "slug": "/arrt-radiation-therapy",
+  "landingPath": "/arrt-radiation-therapy-practice-test",
+  "bankFile": "data/arrt-radiation-therapy-questions.json",
+  "sourcesDir": "tools/next100/arrtthr",
+  "name": "ARRT Radiation Therapy Practice Test",
+  "shortName": "ARRT Radiation Therapy",
+  "examLabel": "ARRT Radiation Therapy exam",
+  "fullName": "ARRT Radiation Therapy certification exam",
+  "questionIdPrefix": "THR-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "ARRT Radiation Therapy, January 2022 specifications, and April 2026 transition announcement. Counts change from 46/51/103 to 47/51/102 on February 1, 2027. This practice covers shared content. Each 50-question practice test has 12, 13 and 25. ARRT reports a scaled passing score of 75. Practice shows raw scores.",
+  "categories": [
+    {
+      "key": "thrCare",
+      "label": "Patient Care",
+      "perTest": 7,
+      "segment": "PAT"
+    },
+    {
+      "key": "thrRecords",
+      "label": "Records and Communication",
+      "perTest": 5,
+      "segment": "REC"
+    },
+    {
+      "key": "thrPhysics",
+      "label": "Radiation Physics and Biology",
+      "perTest": 6,
+      "segment": "PHY"
+    },
+    {
+      "key": "thrSafety",
+      "label": "Safety, Equipment and Quality",
+      "perTest": 7,
+      "segment": "SAF"
+    },
+    {
+      "key": "thrSites",
+      "label": "Tumors and Treatment Sites",
+      "perTest": 6,
+      "segment": "ONC"
+    },
+    {
+      "key": "thrSetup",
+      "label": "Simulation and Localization",
+      "perTest": 5,
+      "segment": "LOC"
+    },
+    {
+      "key": "thrDose",
+      "label": "Prescriptions and Dose Calculations",
+      "perTest": 5,
+      "segment": "DOS"
+    },
+    {
+      "key": "thrDelivery",
+      "label": "Treatment Delivery",
+      "perTest": 9,
+      "segment": "TXD"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patient Care and Records",
+      "categories": [
+        "thrCare",
+        "thrRecords"
+      ]
+    },
+    {
+      "name": "Physics and Radiation Safety",
+      "categories": [
+        "thrPhysics",
+        "thrSafety"
+      ]
+    },
+    {
+      "name": "Treatment Sites and Simulation",
+      "categories": [
+        "thrSites",
+        "thrSetup"
+      ]
+    },
+    {
+      "name": "Dose Calculations",
+      "categories": [
+        "thrDose"
+      ]
+    },
+    {
+      "name": "Treatment Delivery",
+      "categories": [
+        "thrDelivery"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your radiation therapy practice scores and review missed questions",
+    "trainingSub": "Study patient care, equipment safety, simulation, dose calculations and treatment delivery. Read the explanations, then retry missed questions.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · Raw scores",
+    "heroSubs": [
+      "Start with patient care and the treatment record.",
+      "Practice one topic at a time. Return to questions you missed.",
+      "Try a mixed test and check the steps in each calculation.",
+      "Review the topics you missed before your next test.",
+      "All nine steps complete. Revisit a set to review missed questions."
+    ],
+    "sourceLine": "Original practice for topics shared by the current ARRT Radiation Therapy exam and the February 2027 revision. Your score is the number correct out of 50."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 143,
+    "saturation": 5,
+    "lightness": 22,
+    "comment": "ARRT Radiation Therapy theme"
+  },
+  "mascot": "arrt",
+  "catalog": {
+    "blurb": "Prepare for the ARRT Radiation Therapy exam. Practice patient care, safety, treatment planning and delivery with original questions and explanations.",
+    "org": "American Registry of Radiologic Technologists",
+    "group": "Healthcare certification exams",
+    "aliases": "arrt radiation therapy radiation therapist registry radiation oncology arrt thr arrtthr rt(t) therapy boards",
+    "searchCases": [
+      [
+        "arrt radiation therapy",
+        "US"
+      ],
+      [
+        "radiation therapist registry",
+        "US"
+      ],
+      [
+        "arrt thr",
+        "US"
+      ]
+    ],
+    "related": [
+      "arrt",
+      "arrtct",
+      "arrtmri"
+    ]
+  },
+  "teacherLed": "a radiation therapy program",
+  "facts": {
+    "answer": "The ARRT Radiation Therapy exam has 230 questions in 230 minutes, including 30 unscored items. The passing score is 75 on ARRT's scale. This practice covers shared topics across the February 1, 2027 change and gives raw scores.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "200 scored and 30 unscored"
+      },
+      {
+        "label": "Test time",
+        "value": "3 hours 50 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "75 on the ARRT scale"
+      },
+      {
+        "label": "Practice edition",
+        "value": "Shared topics across the 2027 update"
+      }
+    ],
+    "basedOn": "the ARRT Primary Eligibility Pathway Handbook and Radiation Therapy content specifications",
+    "source": {
+      "name": "ARRT Radiation Therapy exam specifications",
+      "url": "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications"
+    }
+  },
+  "landing": {
+    "title": "Free ARRT Radiation Therapy Practice Test 2027 - Registry Prep",
+    "metaDescription": "Studying for ARRT Radiation Therapy? Try four 50-question practice tests and five topic sets with explanations. Free to start.",
+    "description": "Practice for the ARRT Radiation Therapy exam. Work through patient care, radiation safety, simulation, dose calculations and treatment delivery.",
+    "keywords": "ARRT radiation therapy practice test, radiation therapist registry exam, ARRT THR questions",
+    "currency": "USD",
+    "subtitle": "Study 200 original questions on topics shared by both sides of the February 2027 exam change. Free to start, no account needed.",
+    "featureList": [
+      "Four mixed practice tests with 50 questions each",
+      "Five training sets with explanations",
+      "Treatment planning and delivery scenarios",
+      "Worked dose calculations",
+      "Raw scores and missed questions to review"
+    ],
+    "howTrain": "Start with a topic you want to improve. For each question, identify the relevant measurement, treatment record or safety check before you choose an answer.",
+    "howTest": "Work through 50 mixed questions. Allow 50 minutes to match the average time per question on the real exam. Check how many you got right and review each missed topic.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Through January 31, 2027, ARRT assigns 46 of 200 scored questions to patient care, 51 to safety and 103 to procedures. These counts change to 47, 51 and 102 on February 1. Each practice test approximates both outlines.",
+    "contentAreas": [
+      {
+        "name": "Patient care",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Safety",
+        "weight": "13 of 50"
+      },
+      {
+        "name": "Procedures",
+        "weight": "25 of 50"
+      }
+    ],
+    "studyHeading": "How to study for the radiation therapy registry exam",
+    "studyTips": [
+      {
+        "title": "Check your appointment date",
+        "body": "Check your test date against the two outlines on the ARRT site. This practice covers material they share. Review changes specific to your version separately."
+      },
+      {
+        "title": "Trace the treatment record",
+        "body": "Identify the prescription, treatment site, fraction and cumulative dose. Decide which details need confirmation before the next step."
+      },
+      {
+        "title": "Write the units",
+        "body": "Keep the units beside each number. Convert grays to centigrays before combining quantities and check that your answer has the requested unit."
+      },
+      {
+        "title": "Separate setup from delivery",
+        "body": "When you miss a procedure question, identify whether the error began during simulation, planning, setup verification or delivery."
+      }
+    ],
+    "faqHeading": "ARRT Radiation Therapy exam questions",
+    "faqs": [
+      {
+        "q": "Which version is this for?",
+        "a": "Practice covers topics common to both versions. ARRT updates its content specifications and passing standard on February 1, 2027. The reported passing score remains 75."
+      },
+      {
+        "q": "How many questions are on the exam?",
+        "a": "ARRT gives 200 scored questions and 30 unscored pilot questions. A Tigertest practice test has 50 questions and counts all 50 toward your practice score."
+      },
+      {
+        "q": "How much time will I have?",
+        "a": "ARRT allows 230 minutes for the test. The 250-minute appointment also includes time for the tutorial, agreement and survey."
+      },
+      {
+        "q": "Does 75 percent pass?",
+        "a": "ARRT uses a scaled score of 75. A raw percentage cannot tell you whether you passed. Tigertest shows the number correct and your percentage for practice."
+      },
+      {
+        "q": "Does this cover the Radiography exam?",
+        "a": "Radiation Therapy focuses on treating patients with radiation. ARRT has separate examinations for diagnostic radiography and nuclear medicine technology."
+      },
+      {
+        "q": "Are these exam questions from ARRT?",
+        "a": "Tigertest writes independent practice questions. ARRT does not supply or endorse these questions. Your program also provides the clinical training needed for certification."
+      }
+    ],
+    "ctaHeading": "Start with patient care",
+    "ctaText": "Try the first training set and read the explanation for each answer.",
+    "teachClass": "a radiation therapy program",
+    "teachWhat": "radiation therapy principles"
+  },
+  "cyclicTestPools": {
+    "thrCare": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrRecords": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrPhysics": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrSafety": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrSites": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrSetup": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrDose": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "thrDelivery": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

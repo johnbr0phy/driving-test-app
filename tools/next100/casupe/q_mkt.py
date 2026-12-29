@@ -1,0 +1,73 @@
+Q = [
+    ("After initially reviewing another dealer's linked best execution disclosure, when must a non-executing dealer reassess it?",
+     "When the content changes materially",
+     ["When the annual attestation arrives", "When the service contract renews", "When the first order goes through"],
+     "The non-executing dealer must check the disclosure initially and after material changes. It needs reasonable assurance that the policies are complete and appropriate for its clients.",
+     "F145 CIRO IDPC, August 11, 2026, 3124(1)(i), reliance on the executing dealer's disclosure"),
+
+    ("A dealer links to its executing dealer's disclosure. What must that firm attest each year about its best execution policies?",
+     "It followed and tested them",
+     ["It tested and published them", "It followed and updated them", "It updated and published them"],
+     "The executing dealer must attest each year that it followed and tested its best execution policies and procedures. A statement that it published them leaves testing unconfirmed.",
+     "F146 CIRO IDPC, August 11, 2026, 3124(1)(ii), annual attestation"),
+
+    ("Lena has two accounts at one Participant. Whose account there must staff also include when checking for manipulation?",
+     "Company under her trading control",
+     ["Neighbour using the same adviser", "Former employer in her industry", "Sibling with separate investments"],
+     "The review extends to accounts in which Lena has an interest or exercises direction or control. She need not own the corporation to direct its trades.",
+     "F147 CIRO UMIR, August 11, 2026, Policy 7.1 Part 5, multiple accounts and related interests"),
+
+    ("A desk tracks orders in shares with listed options. Which date calls for extra checks for artificial pricing?",
+     "When the contracts expire",
+     ["When a new series starts trading", "When the premiums settle", "When the strike prices are set"],
+     "Orders affecting the underlying share price present a heightened risk on option expiry. A Participant's procedures must account for that timing.",
+     "F148 CIRO UMIR, August 11, 2026, Policy 7.1 Part 5, option expiry and artificial pricing"),
+
+    ("What's the longest routine interval between board reports on a corporate Participant's trading supervision and compliance reviews?",
+     "Twelve months",
+     ["Three months", "Six months", "One month"],
+     "The board must receive a summary of compliance reviews and the results of the supervision system review at least once a year. Significant issues require faster notice.",
+     "F149 CIRO UMIR, August 11, 2026, Policy 7.1 Part 2, item 10, routine reporting"),
+
+    ("The Market Regulator finds a serious gap in trading controls. When must a corporate Participant inform its board?",
+     "Immediately",
+     ["By day's end", "By the next business day", "Within two business days"],
+     "A significant problem with supervision or compliance procedures calls for immediate notice to the board. A finding by the Market Regulator triggers the same duty as an internal finding.",
+     "F150 CIRO UMIR, August 11, 2026, Policy 7.1 Part 2, item 10, significant issues"),
+
+    ("What minimum does UMIR Policy 7.1 itself set for retaining supervision and compliance review results?",
+     "Five years",
+     ["Seven years", "Three years", "Six years"],
+     "Policy 7.1 sets a five-year minimum for these results. The IDPC general retention period is seven years. A longer applicable requirement still governs disposal.",
+     "F151 CIRO UMIR, August 11, 2026, Policy 7.1 Part 2, item 9, review results. See also CIRO IDPC 3803(1), retention periods"),
+
+    ("How often must Participants test record retention across business lines using proportionate random samples?",
+     "At least once a year",
+     ["At least monthly", "At least quarterly", "At least semi-annually"],
+     "Participants must check record retention at least annually. The random sample must represent orders and trades across all business lines in proportion to their activity.",
+     "F152 CIRO UMIR, August 11, 2026, Policy 7.1 Part 10, last paragraph, record retention testing"),
+
+    ("How often must a Participant check samples of client trade confirmations for required disclosures at minimum?",
+     "Once per quarter",
+     ["Once per month", "Once per year", "Twice per year"],
+     "A Participant must check a sample of confirmations at least once each quarter. Checking twice a year would leave some quarters untested.",
+     "F153 CIRO UMIR, August 11, 2026, Policy 7.1 Part 13, final paragraph, client disclosures"),
+
+    ("A listed share purchase spans several marketplaces. With approved general wording on the confirmation, how can clients obtain execution details?",
+     "On request, free of charge",
+     ["On request, at copying cost", "On filing a complaint", "On ordering a paid duplicate"],
+     "Acceptable general marketplace wording may replace a list of venues on the confirmation. The dealer must supply the actual execution details on request at no cost.",
+     "F154 CIRO UMIR, August 11, 2026, Policy 7.1 Part 13, marketplace, IDPC 3816(2), and CIRO GN-3800-21-003, Executive Summary and Impact"),
+
+    ("An employee tells a Participant's supervisor of a possible best execution breach in a client account. Which procedures must the supervisor follow?",
+     "Firm's trading supervision rules",
+     ["Firm's client complaint process", "Market's trade cancellation rules", "Regulator's investigation process"],
+     "The supervisor must diligently review the report under the Participant's procedures adopted under UMIR 7.1. A staff report about execution does not require a client complaint.",
+     "F155 CIRO UMIR, August 11, 2026, 10.16(1)(e) and (3), Participant reports, and IDPC Rule 3100 Part C"),
+
+    ("An Access Person's employee flags possible improper orders by a related entity. Whose usual practices guide the compliance team's review?",
+     "Firm employing the reporter",
+     ["Entity placing the orders", "Dealer executing the trades", "Exchange listing the shares"],
+     "The compliance team must diligently review the matter under the Access Person's own practices. That duty stays with the employer even when a related entity placed the orders.",
+     "F156 CIRO UMIR, August 11, 2026, 10.16(2)(c) and (3), Access Person reports under Rule 2.3"),
+]

@@ -1,0 +1,73 @@
+Q = [
+    ("Sprinkler and standpipe records are ready. Which holders' expiration dates complete those F-80 checklist entries, in that order?",
+     "S-12 and S-13 holders",
+     ["S-13 and S-12 holders", "S-12 and S-95 holders", "S-95 and S-13 holders"],
+     "The checklist asks for the S-12 holder's name and expiration date for sprinklers. The corresponding standpipe entry covers the S-13 holder.",
+     "F141 FDNY F-80 Appendix A p. 80"),
+
+    ("The coordinator verifies a nonautomatic standpipe contractor's credentials. What should the shelter keep after service under F-80 guidance?",
+     "Written record of work performed",
+     ["Copy of the contractor's license", "Estimate for a follow-up visit", "List of approved firms"],
+     "The F-80 coordinator checks both the worker's qualifications and the written service record. This applies to automatic and nonautomatic standpipes.",
+     "F142 FDNY F-80 section 12 pp. 55-56, NYC FC 901.6.3(2) p. 4"),
+
+    ("Inspectors find two new sprinkler defects and three repeat defects. How many must the report identify?",
+     "Five",
+     ["Three", "Two", "Four"],
+     "The report includes every defect or violation found. The three repeat findings count along with the two new ones.",
+     "F143 NYC FC 901.6.2.1 p. 4, FDNY F-80 section 11-12 pp. 55-56"),
+
+    ("A sprinkler fitting is under voluntary federal recall. What action must the shelter document?",
+     "Replacement of the component",
+     ["Receipt of the recall notice", "Inspection of the shipment", "Return of the original fitting"],
+     "The Fire Code requires replacement with an approved, listed component and a record of that replacement. A voluntary federal recall carries the same duty.",
+     "F144 NYC FC 901.9 p. 9"),
+
+    ("A Group R-1 shelter follows the general sprinkler maintenance rule. What should its spare heads represent?",
+     "Types in service at the premises",
+     ["Types in stock at the supplier", "Types in the original design", "Types in the last delivery"],
+     "The spare stock must represent the heads installed at these premises. A recent order may include just one of several types now in service.",
+     "F145 FDNY F-80 Appendix A p. 81, NYC FC 903.5(3) p. 15"),
+
+    ("Under the general sprinkler maintenance rule, how many shelter employees must receive maintenance instruction at minimum?",
+     "One employee",
+     ["Two employees", "Three employees", "Four employees"],
+     "The general rule calls for one or more employees to receive instruction. It sets a minimum for the shelter as a whole.",
+     "F146 NYC FC 903.5(2) p. 15"),
+
+    ("Water may have damaged a standpipe that remains in service. What does FC 901.6.4 require?",
+     "Inspection to verify operation",
+     ["Replacement of exposed pipe", "Certification of water quality", "Review of design pressure"],
+     "An inspection must verify that the system operates. Possible damage from water is enough to require this check, even if service has continued.",
+     "F147 NYC FC 901.6.4 p. 5"),
+
+    ("A coordinator knows the fire pump's type and location. Which document does the F-80 checklist also request?",
+     "Record of maintenance work",
+     ["Record of pump purchase", "Original approval letter", "Manufacturer's parts list"],
+     "The checklist calls for the fire pump maintenance record on request. The coordinator must also know which pump the shelter has and where it is.",
+     "F148 FDNY F-80 Appendix A pp. 80-81"),
+
+    ("A sprinkler-only connection serves part of a shelter. What additional detail does FC 912.4.1 require on its sign?",
+     "Area protected by the system",
+     ["Distance to the nearest hydrant", "Location of the supply valve", "Number of sprinkler heads"],
+     "When the connection serves only sprinklers protecting part of a building, its sign also identifies the portion covered.",
+     "F149 FDNY F-80 Appendix A p. 81, NYC FC 912.4.1(2)-(3) p. 46"),
+
+    ("A fire department connection is hidden from street view. Without special approval, where must it be recognizable?",
+     "Nearest point of fire apparatus access",
+     ["Nearest building entrance used by staff", "Closest fire hydrant serving the site", "Closest point on the property line"],
+     "A fire department connection must be visible and recognizable from the street or the nearest point of fire apparatus access. A different arrangement needs the commissioner's approval.",
+     "F150 FDNY F-80 Appendix A p. 81, NYC FC 912.2.1 p. 45"),
+
+    ("A display leaves a standpipe cabinet accessible. What else does the cabinet rule require?",
+     "Clear view of the cabinet",
+     ["Light inside the cabinet", "View of the equipment inside", "Sign on the display"],
+     "A standpipe or hose cabinet must stay in view as well as remain usable. A sign on a display cannot replace visibility of the cabinet itself.",
+     "F151 NYC FC 905.7 p. 30"),
+
+    ("A fire department connection is near a loading bay. When is impact protection required?",
+     "Normal traffic could strike it",
+     ["Trucks exceed a weight limit", "A previous collision damaged it", "Deliveries exceed a daily limit"],
+     "The trigger is exposure to impact during normal vehicle movement. A prior collision is unnecessary.",
+     "F152 FDNY F-80 Appendix A p. 81, NYC FC 912.3.3 p. 46"),
+]

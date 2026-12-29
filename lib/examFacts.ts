@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtthr: {
+    answer:
+      "The ARRT Radiation Therapy exam has 230 questions in 230 minutes, including 30 unscored items. The passing score is 75 on ARRT's scale. This practice covers shared topics across the February 1, 2027 change and gives raw scores.",
+    rows: [
+      { label: "Questions", value: "200 scored and 30 unscored" },
+      { label: "Test time", value: "3 hours 50 minutes" },
+      { label: "Passing score", value: "75 on the ARRT scale" },
+      { label: "Practice edition", value: "Shared topics across the 2027 update" },
+    ],
+    basedOn: "the ARRT Primary Eligibility Pathway Handbook and Radiation Therapy content specifications",
+    source: { name: "ARRT Radiation Therapy exam specifications", url: "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications" },
+  },
   fdnyf80: {
     answer:
       "The FDNY F-80 exam has 50 multiple-choice questions. You have 75 minutes and need 70% to pass. That means 35 correct answers.",

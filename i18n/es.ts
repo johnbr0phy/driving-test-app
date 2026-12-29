@@ -183,6 +183,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    thrCare: "Patient Care",
+    thrRecords: "Records and Communication",
+    thrPhysics: "Radiation Physics and Biology",
+    thrSafety: "Safety, Equipment and Quality",
+    thrSites: "Tumors and Treatment Sites",
+    thrSetup: "Simulation and Localization",
+    thrDose: "Prescriptions and Dose Calculations",
+    thrDelivery: "Treatment Delivery",
     f80Roles: "Coordinator and Staff Roles",
     f80Planning: "Shelter Plans and Inspections",
     f80Instruction: "Staff Instruction",

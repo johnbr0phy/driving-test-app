@@ -11748,6 +11748,62 @@
     --brand-gradient-to: 257 40% 96%;
   }
 
+  /* GitHub Foundations, charcoal */
+  [data-theme="gh900"] {
+    --brand: 186 5% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 186 40% 96%;
+    --brand-hover: 186 5% 8%;
+    --brand-dark: 186 5% 6%;
+    --brand-darker: 186 0% 4%;
+    --brand-muted: 186 30% 68%;
+    --brand-border: 186 30% 80%;
+    --brand-border-light: 186 25% 90%;
+    --brand-gradient-to: 176 40% 96%;
+  }
+
+  /* SC-401 Information Security Administrator theme (global): midnight indigo */
+  [data-theme="sc401"] {
+    --brand: 252 75% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 252 40% 96%;
+    --brand-hover: 252 75% 5%;
+    --brand-dark: 252 75% 5%;
+    --brand-darker: 252 70% 4%;
+    --brand-muted: 252 30% 68%;
+    --brand-border: 252 30% 80%;
+    --brand-border-light: 252 25% 90%;
+    --brand-gradient-to: 242 40% 96%;
+  }
+
+  /* DP-600 Fabric Analytics Engineer theme (global): deep OneLake blue */
+  [data-theme="dp600"] {
+    --brand: 242 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 242 40% 96%;
+    --brand-hover: 242 85% 5%;
+    --brand-dark: 242 85% 5%;
+    --brand-darker: 242 80% 4%;
+    --brand-muted: 242 30% 68%;
+    --brand-border: 242 30% 80%;
+    --brand-border-light: 242 25% 90%;
+    --brand-gradient-to: 232 40% 96%;
+  }
+
+  /* AWS DevOps Professional dark bronze */
+  [data-theme="awsdop"] {
+    --brand: 39 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 39 40% 96%;
+    --brand-hover: 39 40% 6%;
+    --brand-dark: 39 40% 5%;
+    --brand-darker: 39 35% 4%;
+    --brand-muted: 39 30% 68%;
+    --brand-border: 39 30% 80%;
+    --brand-border-light: 39 25% 90%;
+    --brand-gradient-to: 29 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11794,6 +11850,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="awsdop"] {
+    --brand: 39 40% 39.5%;
+    --brand-hover: 39 40% 31.5%;
+    --brand-light: 39 40% 13%;
+    --brand-gradient-to: 29 40% 11%;
+    --brand-border-light: 39 25% 24%;
+    --brand-border: 39 30% 34%;
+    --brand-muted: 39 30% 45%;
+    --brand-dark: 39 40% 65%;
+    --brand-darker: 39 35% 78%;
+  }
+
+  .dark [data-theme="dp600"] {
+    --brand: 242 85% 50%;
+    --brand-hover: 242 85% 42%;
+    --brand-light: 242 40% 13%;
+    --brand-gradient-to: 232 40% 11%;
+    --brand-border-light: 242 25% 24%;
+    --brand-border: 242 30% 34%;
+    --brand-muted: 242 30% 45%;
+    --brand-dark: 242 85% 70%;
+    --brand-darker: 242 80% 78%;
+  }
+
+  .dark [data-theme="sc401"] {
+    --brand: 252 75% 50%;
+    --brand-hover: 252 75% 42%;
+    --brand-light: 252 40% 13%;
+    --brand-gradient-to: 242 40% 11%;
+    --brand-border-light: 252 25% 24%;
+    --brand-border: 252 30% 34%;
+    --brand-muted: 252 30% 45%;
+    --brand-dark: 252 75% 68%;
+    --brand-darker: 252 70% 78%;
+  }
+
+  .dark [data-theme="gh900"] {
+    --brand: 186 5% 44.9%;
+    --brand-hover: 186 5% 36.9%;
+    --brand-light: 186 40% 13%;
+    --brand-gradient-to: 176 40% 11%;
+    --brand-border-light: 186 25% 24%;
+    --brand-border: 186 30% 34%;
+    --brand-muted: 186 30% 45%;
+    --brand-dark: 186 5% 65%;
+    --brand-darker: 186 0% 78%;
   }
 
   .dark [data-theme="calcswle"] {

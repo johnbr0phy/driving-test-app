@@ -13,7 +13,7 @@
   "questionIdPrefix": "AWSDOP-",
   "icon": "cloud",
   "passPct": 75,
-  "blueprintComment": "AWS DOP-C02 exam guide checked 2026-12-21. SDLC Automation 22%, Configuration Management and IaC 17%, Resilient Cloud Solutions 15%, Monitoring and Logging 15%, Incident and Event Response 14%, Security and Compliance 17%. Scaled to 50: 11.0, 8.5, 7.5, 7.5, 7.0, 8.5. Floors give 48; the four domains tie on the remainder, so the two 17% domains take the two extra questions: 11, 9, 7, 7, 7, 9. AWS states the pass mark as a scaled 750 on 100 to 1,000; 75% is a practice target only (awsdea convention).",
+  "blueprintComment": "DOP-C02 exam guide checked 2026-12-28. Official shares in domain order are 22%, 17%, 15%, 15%, 14% and 17%. Rounding to 50 items gives 11, 9, 7, 7, 7 and 9, assigning the two extra items to the larger tied domains. AWS uses a scaled 750. The 75% practice target is separate.",
   "categories": [
     {
       "key": "awsdopSdlc",
@@ -93,7 +93,7 @@
   "copy": {
     "guestPrompt": "to save your AWS DevOps Professional progress and review missed questions",
     "trainingSub": "Start with SDLC Automation and work through all six DOP-C02 domains. Missed questions return until you master them.",
-    "testsHeading": "Practice tests · 50 questions each, weighted by DOP-C02 domain · 75% practice target",
+    "testsHeading": "Practice tests · 50 questions each across six domains · 75% practice target",
     "heroSubs": [
       "Six training sets, four practice tests. Start with SDLC Automation.",
       "Master each domain, then test yourself.",
@@ -113,7 +113,7 @@
   },
   "mascot": "aws",
   "catalog": {
-    "blurb": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline.",
+    "blurb": "Practice DOP-C02 decisions about releases and operations. Choose a deployment strategy, recover a failed stack rollback and troubleshoot a pipeline.",
     "org": "Amazon Web Services (AWS) · DOP-C02 exam guide",
     "group": "IT certifications",
     "aliases": "aws devops engineer professional dop-c02 dopc02 dop c02 aws certified devops engineer aws devops pro amazon web services devops",
@@ -134,7 +134,7 @@
     ]
   },
   "shareCard": {
-    "description": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline."
+    "description": "Practice DOP-C02 decisions about releases and operations. Choose a deployment strategy, recover a failed stack rollback and troubleshoot a pipeline."
   },
   "facts": {
     "answer": "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions. AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
@@ -161,7 +161,7 @@
   "landing": {
     "title": "Free AWS DevOps Engineer Professional Practice Test 2026 - DOP-C02",
     "metaDescription": "Try 200 original AWS DevOps Engineer Professional questions. Study CodePipeline, CodeDeploy, CloudFormation, monitoring and incident response. Start free.",
-    "description": "Practice the release and operations decisions of the DOP-C02 exam. Pick a CodeDeploy configuration, recover a failed CloudFormation rollback, choose a multi-Region failover and trace a failed pipeline. Each practice test follows the weighting in the AWS Certified DevOps Engineer - Professional exam guide. Review an explanation for every answer.",
+    "description": "Practice DOP-C02 decisions about releases and operations. Choose a deployment strategy, recover a failed stack rollback and troubleshoot a pipeline. Each 50-question test approximates the AWS domain weights and includes explanations for every answer.",
     "keywords": "AWS DevOps Engineer Professional practice test, DOP-C02 practice questions, AWS Certified DevOps Engineer Professional exam, AWS DevOps certification test",
     "currency": "USD",
     "subtitle": "200 original DOP-C02 questions across six domains. Free to start, no account needed.",
@@ -173,9 +173,9 @@
       "Missed questions come back for review"
     ],
     "howTrain": "Choose a domain and work through the scenarios. Missed questions return until you get them right.",
-    "howTest": "Take a 50-question test weighted like the DOP-C02 guide and compare your raw scores across four tests. Each item has one correct answer. Use 75% as a study goal only. AWS scores are scaled.",
+    "howTest": "Answer 50 single-choice questions and compare raw scores across four tests. Use 75% as a study goal only. AWS reports a scaled score.",
     "blueprintHeading": "The six DOP-C02 domains",
-    "blueprintIntro": "Each practice test uses the weights in the AWS exam guide. SDLC Automation accounts for 11 questions out of 50.",
+    "blueprintIntro": "AWS publishes the following shares of scored content. Each 50-question practice test rounds these weights to whole questions, including 11 on SDLC Automation.",
     "contentAreas": [
       {
         "name": "SDLC Automation",
@@ -206,7 +206,7 @@
     "studyTips": [
       {
         "title": "Read the constraint before the services",
-        "body": "Most scenarios offer several designs that work. Find the stated limit first, such as no downtime, least operational effort or a recovery time, and judge each option against it."
+        "body": "Check the service, deployment mode and permissions in the scenario. For example, a change that works for a rolling update may have a different effect during a replacement."
       },
       {
         "title": "Know how each deployment fails",
@@ -237,7 +237,7 @@
       },
       {
         "q": "How are the practice tests weighted?",
-        "a": "Each 50-question test follows the DOP-C02 domain weights: 11 questions on SDLC Automation, 9 each on Configuration Management and IaC and on Security and Compliance, and 7 each on Resilient Cloud Solutions, Monitoring and Logging, and Incident and Event Response."
+        "a": "Each test approximates the AWS weights with 11 questions on SDLC Automation, 9 each on Configuration Management and IaC and on Security and Compliance, and 7 each on Resilient Cloud Solutions, Monitoring and Logging, and Incident and Event Response."
       },
       {
         "q": "Is the practice test free?",

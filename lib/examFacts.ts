@@ -47,6 +47,53 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  awsdop: {
+    answer:
+      "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions. AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",
+    rows: [
+      { label: "Questions", value: "75 total, 65 scored" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "750 on a scale of 100 to 1,000" },
+    ],
+    basedOn: "the AWS DOP-C02 exam guide and certification page, checked December 2026",
+    source: { name: "AWS Certified DevOps Engineer - Professional exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html" },
+  },
+  dp600: {
+    answer:
+      "Microsoft Exam DP-600, Implementing Analytics Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Analytics Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers maintaining a data analytics solution, preparing data, and implementing and managing semantic models, using SQL, KQL and DAX. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after a failed attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft DP-600 study guide (skills measured as of October 19, 2026) and the DP-600 exam page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam DP-600", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600" },
+  },
+  sc401: {
+    answer:
+      "Microsoft Exam SC-401, Administering Information Security in Microsoft 365, earns the Microsoft Certified: Information Security Administrator Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing information protection, implementing data loss prevention and retention, and managing risks, alerts and activities with Microsoft Purview. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after the first attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft SC-401 study guide (skills measured as of October 28, 2026) and the SC-401 exam page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam SC-401", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401" },
+  },
+  gh900: {
+    answer:
+      "GitHub Foundations covers everyday work with Git and GitHub. Microsoft allows 100 minutes for the assessment. The official passing score is 700 on a scaled test. The 70% practice target is a study aid. It cannot predict the scaled result.",
+    rows: [
+      { label: "Exam", value: "GH-900" },
+      { label: "Exam time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the 1 to 1,000 scale" },
+      { label: "Practice format", value: "Four tests of 50 single-answer questions" },
+    ],
+    basedOn: "Microsoft Learn, GitHub Foundations GH-900 study guide, January 2026",
+    source: { name: "Microsoft Learn GH-900 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900" },
+  },
   calcswle: {
     answer:
       "The California LCSW Law and Ethics Examination has 75 multiple-choice questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

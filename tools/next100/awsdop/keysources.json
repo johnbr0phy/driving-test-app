@@ -12,7 +12,7 @@
  "AWSDOP-SDL-011": "F003 CodeDeploy UG / deployment configurations",
  "AWSDOP-SDL-012": "F004 CodeDeploy UG / deployment configurations",
  "AWSDOP-SDL-013": "F005 CodeDeploy UG / deployment configurations",
- "AWSDOP-SDL-014": "F006 CodeDeploy UG / deployment configurations",
+ "AWSDOP-SDL-014": "F006 CloudFormation UG / blue-green hook syntax",
  "AWSDOP-SDL-015": "F007 CodeDeploy UG / redeploy and roll back",
  "AWSDOP-SDL-016": "F009 CodeDeploy UG / Auto Scaling integration",
  "AWSDOP-SDL-017": "F010 CodeDeploy UG / Auto Scaling integration",
@@ -140,10 +140,10 @@
  "AWSDOP-INC-003": "F146 Lambda DG / SQS error handling",
  "AWSDOP-INC-004": "F154 Step Functions DG / service integration patterns",
  "AWSDOP-INC-005": "F060 CloudFormation UG / continue rolling back an update",
- "AWSDOP-INC-006": "F191 CodeDeploy UG / troubleshooting deployments",
+ "AWSDOP-INC-006": "F191 AWS Config API / RemediationConfiguration",
  "AWSDOP-INC-007": "F134 EventBridge UG / dead-letter queues",
  "AWSDOP-INC-008": "F136 EventBridge UG / archives",
- "AWSDOP-INC-009": "F137 AWS Health UG / monitoring with EventBridge",
+ "AWSDOP-INC-009": "F137 AWS Health UG / aggregating AWS Health events",
  "AWSDOP-INC-010": "F138 SQS DG / visibility timeout",
  "AWSDOP-INC-011": "F140 SQS DG / dead-letter queues",
  "AWSDOP-INC-012": "F141 SQS DG / FIFO exactly-once processing",
@@ -173,7 +173,7 @@
  "AWSDOP-SEC-008": "F184 GuardDuty UG / findings with EventBridge",
  "AWSDOP-SEC-009": "F160 Organizations UG / service control policies",
  "AWSDOP-SEC-010": "F161 Organizations UG / service control policies",
- "AWSDOP-SEC-011": "F163 Organizations UG / SCP evaluation",
+ "AWSDOP-SEC-011": "F163 Organizations API / DetachPolicy",
  "AWSDOP-SEC-012": "F179 KMS DG / deleting keys",
  "AWSDOP-SEC-013": "F165 IAM UG / permissions boundaries",
  "AWSDOP-SEC-014": "F166 IAM UG / policy evaluation logic",
@@ -198,5 +198,5 @@
  "AWSDOP-SEC-033": "F185 CloudTrail UG / organization trails",
  "AWSDOP-SEC-034": "F187 Security Hub UG / central configuration",
  "AWSDOP-SEC-035": "F187 Security Hub UG / central configuration",
- "AWSDOP-SEC-036": "F189 VPC UG / flow log limitations"
+ "AWSDOP-SEC-036": "F173 Secrets Manager UG / replicating secrets across Regions"
 }

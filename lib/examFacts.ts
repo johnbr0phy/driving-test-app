@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtnmt: {
+    answer:
+      "ARRT gives 230 questions in 230 minutes for Nuclear Medicine Technology. Of these, 200 count toward a scaled score and 30 are unscored. A scaled score of 75 passes. These shorter sets give raw scores and cover topics shared across the February 2027 change.",
+    rows: [
+      { label: "Questions", value: "200 scored and 30 unscored" },
+      { label: "Exam time", value: "3 hours 50 minutes" },
+      { label: "Passing score", value: "75 on the ARRT scale" },
+      { label: "Practice scope", value: "Shared topics across the 2027 revision" },
+    ],
+    basedOn: "the ARRT Primary Eligibility Pathway Handbook and Nuclear Medicine Technology content specifications",
+    source: { name: "ARRT Nuclear Medicine Technology content specifications", url: "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

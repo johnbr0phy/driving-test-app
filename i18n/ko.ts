@@ -185,6 +185,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nmtPatient: "Patient Care",
+    nmtSafety: "Safety",
+    nmtImage: "Image Production",
+    nmtTracers: "Radionuclides and Radiopharmaceuticals",
+    nmtHeart: "Cardiac Imaging",
+    nmtEndocrine: "Endocrine and Oncology",
+    nmtRenal: "Gastrointestinal and Genitourinary Imaging",
+    nmtOther: "Other Imaging Procedures",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

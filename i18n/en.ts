@@ -183,6 +183,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hmoHazards: "Hazard Recognition",
+    hmoDocuments: "Shipping Papers & Safety Data",
+    hmoCommand: "Scene Size-Up & Command",
+    hmoProtection: "Protective Equipment",
+    hmoDecon: "Decontamination & Reporting",
+    hmoControl: "Defensive Product Control",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

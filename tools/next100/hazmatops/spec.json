@@ -1,0 +1,264 @@
+{
+  "id": "hazmatops",
+  "stateCode": "HAZMATOPS",
+  "idBase": "auto",
+  "slug": "/hazmat-operations",
+  "landingPath": "/hazmat-operations-practice-test",
+  "bankFile": "data/hazmat-operations-questions.json",
+  "sourcesDir": "tools/next100/hazmatops",
+  "name": "PA HazMat Operations Practice Test",
+  "shortName": "PA HazMat Operations",
+  "examLabel": "Pennsylvania Hazardous Materials Operations written test",
+  "fullName": "Pennsylvania Hazardous Materials Operations written certification test",
+  "questionIdPrefix": "HMO-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 2,
+  "questionsPerTest": 75,
+  "blueprintComment": "Pennsylvania State Fire Academy, July 2026 candidate handbook and mandatory stations A to J under NFPA 470 (2022), chapters 7 and 9. Two written practice tests match the 75-question length. Tigertest assigns 13 questions to recognition, 12 to documents, 13 to scene management, 13 to PPE, 11 to decontamination and reporting and 13 to product control. The state does not publish these weights.",
+  "categories": [
+    {
+      "key": "hmoHazards",
+      "label": "Hazard Recognition",
+      "perTest": 13,
+      "segment": "HAZ"
+    },
+    {
+      "key": "hmoDocuments",
+      "label": "Shipping Papers & Safety Data",
+      "perTest": 12,
+      "segment": "DOC"
+    },
+    {
+      "key": "hmoCommand",
+      "label": "Scene Size-Up & Command",
+      "perTest": 13,
+      "segment": "ICS"
+    },
+    {
+      "key": "hmoProtection",
+      "label": "Protective Equipment",
+      "perTest": 13,
+      "segment": "PPE"
+    },
+    {
+      "key": "hmoDecon",
+      "label": "Decontamination & Reporting",
+      "perTest": 11,
+      "segment": "DEC"
+    },
+    {
+      "key": "hmoControl",
+      "label": "Defensive Product Control",
+      "perTest": 13,
+      "segment": "CTL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Hazard Recognition",
+      "categories": [
+        "hmoHazards"
+      ]
+    },
+    {
+      "name": "Shipping Papers & Safety Data",
+      "categories": [
+        "hmoDocuments"
+      ]
+    },
+    {
+      "name": "Scene Size-Up & Command",
+      "categories": [
+        "hmoCommand"
+      ]
+    },
+    {
+      "name": "Protective Equipment",
+      "categories": [
+        "hmoProtection"
+      ]
+    },
+    {
+      "name": "Decontamination & Reporting",
+      "categories": [
+        "hmoDecon"
+      ]
+    },
+    {
+      "name": "Defensive Product Control",
+      "categories": [
+        "hmoControl"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your HazMat Operations progress and review missed questions",
+    "trainingSub": "Practice recognizing hazards, reading shipping papers and choosing a defensive response. Missed questions come back for another try.",
+    "testsHeading": "Two practice tests · 75 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with Hazard Recognition, then work through the other five sets.",
+      "Use the explanation to check which detail changes your answer.",
+      "Try a full test, then review the topics you missed.",
+      "Finish your remaining sets and review missed questions.",
+      "All eight steps complete. Revisit a topic or try another test."
+    ],
+    "sourceLine": "Original questions based on the Pennsylvania State Fire Academy's July 2026 materials. Written practice only. Follow your instructor and department procedures during skills training."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 95,
+    "saturation": 80,
+    "lightness": 10,
+    "comment": "Pennsylvania HazMat Operations theme, forest green"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Study for Pennsylvania's Hazardous Materials Operations written test with questions on scene size-up, shipping papers, protective equipment, emergency decontamination and defensive spill control. Based on the mandatory skills in Pennsylvania's NFPA 470 program.",
+    "org": "Pennsylvania Office of the State Fire Commissioner",
+    "group": "Emergency services",
+    "aliases": "pennsylvania pa hazmat operations hmo haz mat ops hazardous materials operations firefighter PSFA NFPA 470 operations hazmat ops certification written exam",
+    "searchCases": [
+      [
+        "hazmat operations",
+        "US"
+      ],
+      [
+        "pa hazmat ops",
+        "US"
+      ],
+      [
+        "hazardous materials operations",
+        "US"
+      ]
+    ],
+    "related": [
+      "ffi",
+      "ffii",
+      "hazwoper"
+    ]
+  },
+  "teacherLed": "a HazMat Operations class",
+  "facts": {
+    "answer": "Pennsylvania's Hazardous Materials Operations written test has 75 questions. You have 90 minutes and need 70% to pass. Candidates also take a separate skills test after the written test.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Skills test",
+        "value": "Required after the written test"
+      }
+    ],
+    "basedOn": "the Pennsylvania State Fire Academy's July 2026 Hazardous Materials Operations candidate handbook and skill sheets",
+    "source": {
+      "name": "Pennsylvania Office of the State Fire Commissioner, Hazardous Materials Operations",
+      "url": "https://www.pa.gov/services/osfc/get-certified-hazardous-materials-operations"
+    }
+  },
+  "landing": {
+    "title": "Free PA HazMat Operations Practice Test 2027 - Written Exam",
+    "metaDescription": "Prepare for Pennsylvania's HazMat Operations written exam with two 75-question practice tests, six topic sets and explanations. Start for free.",
+    "description": "Study for the Pennsylvania Hazardous Materials Operations written test with 150 original questions. Practice identifying hazards, reading shipping papers, working within incident command and recognizing the limits of protective equipment. Review emergency decontamination and defensive product control. The two practice tests follow the length of the Pennsylvania written exam.",
+    "keywords": "PA HazMat Operations practice test, hazardous materials operations written exam, Pennsylvania fire academy, NFPA 470 operations, PA HMO",
+    "currency": "USD",
+    "subtitle": "Practice for Pennsylvania's written exam with 150 original questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "Two 75-question practice tests",
+      "Six topic sets for shorter study sessions",
+      "Practice reading shipping papers and safety data sheets",
+      "Scenarios drawn from the work of operations responders",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Pick one of six sets. Review a short explanation after each answer and retry the questions you missed.",
+    "howTest": "Answer 75 mixed questions. To practice the state time limit, set aside 90 minutes. Use your results to choose the next topic to review.",
+    "blueprintHeading": "What the two practice tests cover",
+    "blueprintIntro": "Pennsylvania lists required skills from hazard assessment through product control. We used those skills to choose six topics for written practice. The counts below are Tigertest's own split for each test.",
+    "contentAreas": [
+      {
+        "name": "Hazard Recognition",
+        "weight": "13 of 75"
+      },
+      {
+        "name": "Shipping Papers & Safety Data",
+        "weight": "12 of 75"
+      },
+      {
+        "name": "Scene Size-Up & Command",
+        "weight": "13 of 75"
+      },
+      {
+        "name": "Protective Equipment",
+        "weight": "13 of 75"
+      },
+      {
+        "name": "Decontamination & Reporting",
+        "weight": "11 of 75"
+      },
+      {
+        "name": "Defensive Product Control",
+        "weight": "13 of 75"
+      }
+    ],
+    "studyHeading": "How to study for HazMat Operations",
+    "studyTips": [
+      {
+        "title": "Identify the information source",
+        "body": "When you miss a question about a substance, note whether you needed a shipping description, a container label or a particular section of a safety data sheet."
+      },
+      {
+        "title": "Read the assignment twice",
+        "body": "Underline the responder's role in each scenario. Separate what the crew has been assigned to do from decisions that belong to incident command."
+      },
+      {
+        "title": "Compare two response choices",
+        "body": "For each spill scenario, explain what the proposed action would accomplish. Review the difference between directing flow, holding material in place and suppressing vapors."
+      },
+      {
+        "title": "Make time for skills practice",
+        "body": "Use the state skill sheets with your instructor. A written score cannot show how well you use equipment or work with your crew."
+      }
+    ],
+    "faqHeading": "Pennsylvania HazMat Operations questions",
+    "faqs": [
+      {
+        "q": "How long is the PA HazMat Operations written test?",
+        "a": "Pennsylvania gives candidates up to 90 minutes for 75 questions. That works out to about 72 seconds per question."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "The Pennsylvania State Fire Academy lists a 70% passing score for the written test. Both practice tests use that mark."
+      },
+      {
+        "q": "Which edition of NFPA 470 does this practice follow?",
+        "a": "Pennsylvania's July 2026 skill sheets cite the 2022 edition. This practice draws on the mandatory operations tasks in Chapter 7, plus personal protective equipment and product control in Chapter 9."
+      },
+      {
+        "q": "Does this cover the practical test?",
+        "a": "This is written practice. You still need hands-on training and a separate skills test. The optional stations for monitoring, mass decontamination and technical decontamination are outside this practice."
+      },
+      {
+        "q": "Can I use this in another state?",
+        "a": "Some topics overlap, but the test length, passing score and choice of skills here come from Pennsylvania. Check your own certifying agency's handbook before you sit an exam elsewhere."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest wrote all 150 questions independently. The Pennsylvania Office of the State Fire Commissioner administers the certification program. Tigertest does not issue certifications or provide official exam items."
+      }
+    ],
+    "ctaHeading": "Start with hazard recognition",
+    "ctaText": "Try the first set for free, then review the explanation for each answer.",
+    "teachClass": "a HazMat Operations class",
+    "teachWhat": "response skills"
+  }
+}

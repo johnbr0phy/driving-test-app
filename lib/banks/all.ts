@@ -703,3 +703,4 @@ import "./uscgrules";
 import "./calmftle";
 import "./faamcn";
 import "./faaprh";
+import "./auppla";

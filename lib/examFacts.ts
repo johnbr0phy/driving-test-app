@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  auppla: {
+    answer:
+      "The Australian CASA Private Pilot Licence Aeroplane theory exam (PPLA) allows 3 hours and 30 minutes. The pass mark is 70%. Each Tigertest practice test has 50 questions.",
+    rows: [
+      { label: "Exam code", value: "PPLA" },
+      { label: "Time limit", value: "3 hours 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the CASA Part 61 Manual of Standards, Schedule 4 Appendix 1.1, page 603",
+    source: { name: "CASA Part 61 Manual of Standards", url: "https://www.legislation.gov.au/F2014L01102/latest/text" },
+  },
   faaprh: {
     answer:
       "The FAA Private Pilot Helicopter test has 60 scored questions and five unscored questions. The two-hour limit covers all 65 questions. The passing score is 70%.",

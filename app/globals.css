@@ -11860,6 +11860,20 @@
     --brand-gradient-to: 133 40% 96%;
   }
 
+  /* CASA private pilot aeroplane theme */
+  [data-theme="auppla"] {
+    --brand: 244 15% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 244 40% 96%;
+    --brand-hover: 244 15% 6%;
+    --brand-dark: 244 15% 5%;
+    --brand-darker: 244 10% 4%;
+    --brand-muted: 244 30% 68%;
+    --brand-border: 244 30% 80%;
+    --brand-border-light: 244 25% 90%;
+    --brand-gradient-to: 234 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11906,6 +11920,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="auppla"] {
+    --brand: 244 15% 50%;
+    --brand-hover: 244 15% 42%;
+    --brand-light: 244 40% 13%;
+    --brand-gradient-to: 234 40% 11%;
+    --brand-border-light: 244 25% 24%;
+    --brand-border: 244 30% 34%;
+    --brand-muted: 244 30% 45%;
+    --brand-dark: 244 15% 65%;
+    --brand-darker: 244 10% 78%;
   }
 
   .dark [data-theme="faaprh"] {

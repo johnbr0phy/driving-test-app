@@ -183,6 +183,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pplaLaw: "Australian flight rules",
+    pplaOps: "Aerodrome and flight operations",
+    pplaSystems: "Aeroplane systems",
+    pplaAero: "Principles of flight",
+    pplaNav: "Navigation",
+    pplaMet: "Aviation weather",
+    pplaPlan: "Performance and planning",
+    pplaHuman: "Human factors",
     prhPrep: "Preflight Preparation",
     prhCheck: "Preflight Procedures",
     prhAirports: "Airport and Heliport Operations",

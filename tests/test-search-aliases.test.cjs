@@ -7,6 +7,8 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["ciro supervisor", "CA", "casupe"],
+  ["ciro supervisor exam", "CA", "casupe"],
   ["iaa ppl navigation", "IE", "iepplnav"],
   ["p90", "IE", "iepplnav"],
   ["ireland ppl navigation", "IE", "iepplnav"],

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  casupe: {
+    answer:
+      "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "90" },
+      { label: "Time allowed", value: "3 hours" },
+      { label: "Format", value: "60 standard and 30 in item sets" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Supervisor Exam syllabus, page 2",
+    source: { name: "CIRO Supervisor Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/supervisor-exam" },
+  },
   iepplnav: {
     answer:
       "The Irish Aviation Authority lists 20 questions and 60 minutes for P90 Navigation. Part-FCL sets a 75% pass mark for each paper. On an equally weighted practice test that means 15 correct answers.",

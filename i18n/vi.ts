@@ -183,6 +183,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    supeFramework: "General regulatory framework",
+    supeSupervision: "Dealer supervision and responsibilities",
+    supeOperations: "Business and operations",
+    supeApprovals: "Account approvals",
+    supeActivity: "Account activity",
+    supePeople: "Activities of Approved Persons",
+    supeTrading: "Trading and market rules",
+    supeCommunications: "Advertising, communications and research reports",
+    supeLocations: "Dealer activities and registered locations",
     ieNavEarth: "Time, direction and the Earth",
     ieNavCharts: "Compasses, projections and charts",
     ieNavPlanning: "Dead reckoning and flight logs",

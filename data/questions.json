@@ -4414,14 +4414,14 @@
     "state": "CA",
     "questionId": "CA-036",
     "category": "seatbeltChildRestraint",
-    "question": "Until what age must children in California ride in a car seat or booster seat?",
-    "optionA": "Under 6 years old",
-    "optionB": "Under 8 years old",
-    "optionC": "Under 10 years old",
-    "optionD": "Under 5 years old",
+    "question": "When may a California child aged 8 to 15 ride with only a seat belt?",
+    "optionA": "As soon as the child turns 8",
+    "optionB": "Once the belt passes a five-step fit test",
+    "optionC": "Once the child weighs 60 pounds",
+    "optionD": "Whenever a parent is the driver",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "California law requires all children under 8 years old to be secured in an appropriate car seat or booster seat in the back seat of the vehicle."
+    "explanation": "From January 1, 2027, the belt must fit: the child sits all the way back, knees bend over the seat edge, the shoulder belt crosses the chest and shoulder, the lap belt sits low on the thighs, and the child can stay that way for the whole trip. A child under 8 needs a car seat or booster, unless the child is at least 4 feet 9 inches tall and the belt fits."
   },
   {
     "type": "State-Specific",
@@ -4498,14 +4498,14 @@
     "state": "CO",
     "questionId": "CO-002",
     "category": "gdlLicensing",
-    "question": "What driver education requirement applies to Colorado teens aged 15 to 15½ years old?",
+    "question": "What driver education must a 15-year-old complete before getting a Colorado permit?",
     "optionA": "4-hour driver awareness class",
     "optionB": "30-hour driver education course",
     "optionC": "No formal requirement needed",
     "optionD": "12-hour online course option",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Colorado requires drivers aged 15 to 15½ to complete a 30-hour driver education course before applying for a learner's permit."
+    "explanation": "For applications from January 1, 2027, Colorado permit applicants aged 15 to 17 must first complete a 30-hour driver education course. They cannot choose the 4-hour class instead."
   },
   {
     "type": "State-Specific",
@@ -4554,14 +4554,14 @@
     "state": "CO",
     "questionId": "CO-006",
     "category": "gdlLicensing",
-    "question": "Who must supervise Colorado permit holders during their logged driving hours?",
-    "optionA": "Any currently licensed driver over age 21",
-    "optionB": "Parent/guardian who signed affidavit or alternate",
-    "optionC": "Any licensed adult driver over age 25 years",
-    "optionD": "Professional driving instructor only approved",
+    "question": "A Colorado teen's parent signed the affidavit of liability and lets another licensed driver supervise. How old must that driver be?",
+    "optionA": "At least 18",
+    "optionB": "At least 21",
+    "optionC": "At least 23",
+    "optionD": "At least 25",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The 50 hours must be supervised by the Colorado-licensed parent/legal guardian who signed the Affidavit of Liability or an alternate permit supervisor they appointed."
+    "explanation": "Colorado law (C.R.S. 42-2-106) lets the person who signed the affidavit of liability allow a teen permit holder to drive with another licensed driver, who must be 21 or older."
   },
   {
     "type": "State-Specific",
@@ -4582,14 +4582,14 @@
     "state": "CO",
     "questionId": "CO-008",
     "category": "gdlLicensing",
-    "question": "What education option can Colorado teens aged 15½ to 16 choose instead of the full driver education course?",
+    "question": "What can Colorado permit applicants aged 18 to 20 complete instead of the full driver education course?",
     "optionA": "Online practice tests option only",
     "optionB": "Parent-taught program alternative",
     "optionC": "No alternative option available",
     "optionD": "4-hour driver awareness class",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Teens between 15½ and 16 years old in Colorado can choose to complete either a 30-hour driver education course or a 4-hour driver awareness class."
+    "explanation": "For applications from January 1, 2027, Colorado permit applicants aged 18 to 20 must complete either a 30-hour driver education course or a 4-hour driver awareness class. Applicants under 18 must take the 30-hour course."
   },
   {
     "type": "State-Specific",
@@ -4638,14 +4638,14 @@
     "state": "CO",
     "questionId": "CO-012",
     "category": "gdlLicensing",
-    "question": "Starting January 1, 2027, what must Colorado permit applicants aged 15 to 17 complete?",
+    "question": "What must a 17-year-old complete before getting a Colorado permit?",
     "optionA": "A 4-hour driver awareness class",
     "optionB": "No course of any kind",
     "optionC": "A 6-hour online course",
     "optionD": "A 30-hour driver education course",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A 2024 Colorado law requires permit applicants aged 15 to 17 to complete a 30-hour driver education course starting January 1, 2027. Before then, applicants 16 and older needed no course."
+    "explanation": "Colorado permit applicants aged 15 to 17 must complete a 30-hour driver education course when they apply on or after January 1, 2027."
   },
   {
     "type": "State-Specific",
@@ -14299,13 +14299,13 @@
     "questionId": "MN-022",
     "category": "duiStateLaws",
     "question": "What is the consequence of refusing a chemical test for the first time in Minnesota?",
-    "optionA": "No penalty at all issued",
-    "optionB": "One year license suspension",
-    "optionC": "Automatic DUI conviction",
+    "optionA": "No penalty at all",
+    "optionB": "License revoked for at least a year",
+    "optionC": "Automatic DWI conviction",
     "optionD": "Warning only, no penalty",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Refusing a chemical test for the first time results in a one-year license suspension."
+    "explanation": "Refusing a required chemical test is a crime in Minnesota. If you have no impaired driving incident in the past 20 years, your license is also revoked for at least one year. A shorter period can apply if you are convicted for the same incident."
   },
   {
     "type": "State-Specific",
@@ -18220,26 +18220,26 @@
     "category": "duiStateLaws",
     "question": "What happens if you refuse a BAC test for the first time in New Hampshire?",
     "optionA": "No penalty until convicted",
-    "optionB": "180-day license suspension",
+    "optionB": "9-month license suspension",
     "optionC": "One-year license suspension",
     "optionD": "Mandatory jail time",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A first refusal to take a BAC test results in a 180-day license suspension."
+    "explanation": "With no prior DWI conviction, a first refusal to take a BAC test results in a 9-month license suspension. With a prior DWI conviction, it is three years. Before January 1, 2027, the 9-month period was 180 days."
   },
   {
     "type": "State-Specific",
     "state": "NH",
     "questionId": "NH-023",
     "category": "duiStateLaws",
-    "question": "How long can an under-21 driver lose their license for refusing a BAC test in New Hampshire?",
-    "optionA": "90 days suspension",
-    "optionB": "One year suspension",
-    "optionC": "Up to two years",
-    "optionD": "Six months suspension",
+    "question": "How long is the license suspension for refusing a BAC test a second time in New Hampshire?",
+    "optionA": "90-day suspension",
+    "optionB": "One-year suspension",
+    "optionC": "Three-year suspension",
+    "optionD": "Six-month suspension",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A driver under 21 who refuses a BAC test can lose their license for up to two years."
+    "explanation": "A driver who has refused a test before, or who has a prior DWI conviction, faces a three-year suspension for refusing a BAC test. Before January 1, 2027, the period was two years."
   },
   {
     "type": "State-Specific",
@@ -26450,14 +26450,14 @@
     "state": "VA",
     "questionId": "VA-010",
     "category": "gdlLicensing",
-    "question": "How long must an adult (18+) who has never held any license hold a learner's permit before applying for a driver's license?",
+    "question": "How long must a first-time applicant aged 18 to 20 hold a learner's permit before getting a Virginia driver's license?",
     "optionA": "30 days minimum",
-    "optionB": "60 days minimum",
-    "optionC": "90 days minimum",
+    "optionB": "90 days minimum",
+    "optionC": "60 days minimum",
     "optionD": "No permit required",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Adults 18 and older who have never held a license must hold a learner's permit for at least 60 days before applying for a driver's license."
+    "explanation": "From January 1, 2027, first-time applicants aged 18 to 20 must hold a learner's permit for at least 90 days and complete a state-approved driver education course. From age 21, either 60 days with a permit or the course is enough."
   },
   {
     "type": "State-Specific",

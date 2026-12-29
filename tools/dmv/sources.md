@@ -228,3 +228,21 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://www.dot.state.wy.us/chainlaw
 - Wyoming Legislature current compilation, read 2026-12-24 (WY-038).
   https://wyoleg.gov/statutes/compress/title31.pdf
+
+## Rules in force from January 1, 2027
+
+Read 2026-12-29 unless noted.
+
+- California Highway Patrol, HPM 100.68, chapter 5 (CA-036). Restates Vehicle Code 27360.5 and
+  27363 as amended by AB 435 (2025).
+  https://www.chp.ca.gov/siteassets/policy/hpm/hpm-100.68/hpm-100.68-ch-5-new.pdf
+- Colorado General Assembly, House Bill 24-1021, signed act, sections 2 and 5 (CO-002, CO-006,
+  CO-008, CO-012).
+  https://content.leg.colorado.gov/sites/default/files/2024a_1021_signed.pdf
+- New Hampshire RSA 265-A:14, versions before and from January 1, 2027 (NH-022, NH-023).
+  https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm
+- Code of Virginia 46.2-324.1, version effective January 1, 2027 (VA-010).
+  https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-324.1/
+- 2026 Minnesota Statutes, revocation periods and test refusal (MN-022). In force now.
+  https://www.revisor.mn.gov/statutes/cite/171.178
+  https://www.revisor.mn.gov/statutes/cite/169A.20

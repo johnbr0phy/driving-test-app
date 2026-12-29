@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    uscgrulesConduct: "Application, Safe Speed & Channels",
+    uscgrulesSteering: "Steering & Sailing Rules",
+    uscgrulesLights: "Running & Towing Lights",
+    uscgrulesSpecial: "Special Vessels: Lights & Shapes",
+    uscgrulesSignals: "Whistle, Fog & Distress Signals",
     awsdopSdlc: "SDLC Automation",
     awsdopIac: "Configuration Management and IaC",
     awsdopResilience: "Resilient Cloud Solutions",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uscgrules: {
+    answer:
+      "The US Coast Guard's Q100 module covers both International and Inland navigation rules. The National Maritime Center lists 50 questions, with 90% required to pass. That means at least 45 correct answers. Candidates take this module without reference materials.",
+    rows: [
+      { label: "Module", value: "Rules of the Road: International and Inland" },
+      { label: "Questions", value: "50 on module Q100" },
+      { label: "Pass mark", value: "90%" },
+      { label: "Subjects", value: "COLREGS and Inland Navigational Rules, 46 CFR 11.910" },
+    ],
+    basedOn: "46 CFR 11.910 and the National Maritime Center's Deck and Engineering Guide, section 2.1.1, checked December 2026",
+    source: { name: "National Maritime Center, Deck and Engineering Guide, Q100", url: "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/examinations/deck_engineering_guide_as_of_3_24_14.pdf#page=14" },
+  },
   awsdop: {
     answer:
       "The AWS Certified DevOps Engineer - Professional exam (DOP-C02) gives you 180 minutes for 75 questions. AWS scores 65 of them and does not identify the 10 unscored questions. AWS reports a scaled score from 100 to 1,000 and the minimum passing score is 750. Tigertest uses 75% as a practice benchmark only. It does not convert raw results to official scores or predict an exam result.",

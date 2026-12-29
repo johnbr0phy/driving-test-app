@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyg60: {
+    answer:
+      "The FDNY G-60 exam has 35 multiple-choice questions. You have 53 minutes to finish and need at least 70% to pass.",
+    rows: [
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "53 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "One best answer per question" },
+    ],
+    basedOn: "FDNY's January 2026 G-60 study material and exam notice",
+    source: { name: "FDNY G-60 study material and exam notice, pages II and III", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    g60Permits: "Permits and Work Areas",
+    g60Safety: "Hot Work Safety",
+    g60Torches: "Torch Equipment",
+    g60Cylinders: "Gas Cylinders",
+    g60Fire: "Extinguishers and Battery Safety",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

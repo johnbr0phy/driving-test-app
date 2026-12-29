@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nmtPatient: "Patient Care",
+    nmtSafety: "Safety",
+    nmtImage: "Image Production",
+    nmtTracers: "Radionuclides and Radiopharmaceuticals",
+    nmtHeart: "Cardiac Imaging",
+    nmtEndocrine: "Endocrine and Oncology",
+    nmtRenal: "Gastrointestinal and Genitourinary Imaging",
+    nmtOther: "Other Imaging Procedures",
     thrCare: "Patient Care",
     thrRecords: "Records and Communication",
     thrPhysics: "Radiation Physics and Biology",

@@ -1,0 +1,483 @@
+{
+  "id": "arrtnmt",
+  "stateCode": "ARRTNMT",
+  "idBase": "auto",
+  "slug": "/arrt-nuclear-medicine",
+  "landingPath": "/arrt-nuclear-medicine-practice-test",
+  "bankFile": "data/arrt-nuclear-medicine-questions.json",
+  "sourcesDir": "tools/next100/arrtnmt",
+  "name": "ARRT Nuclear Medicine Technology Practice Test",
+  "shortName": "ARRT Nuclear Medicine",
+  "examLabel": "ARRT Nuclear Medicine Technology exam",
+  "fullName": "ARRT Nuclear Medicine Technology certification exam",
+  "questionIdPrefix": "NMT-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "ARRT Nuclear Medicine Technology content specifications, January 2022 and February 2027. The four domains shift from 24/25/33/118 to 26/27/30/117 on February 1, 2027. Practice samples common topics with 6/7/8/29. ARRT uses a scaled passing score of 75. Practice gives raw scores.",
+  "categories": [
+    {
+      "key": "nmtPatient",
+      "label": "Patient Care",
+      "perTest": 6,
+      "segment": "PAT"
+    },
+    {
+      "key": "nmtSafety",
+      "label": "Safety",
+      "perTest": 7,
+      "segment": "SAF"
+    },
+    {
+      "key": "nmtImage",
+      "label": "Image Production",
+      "perTest": 8,
+      "segment": "IMG"
+    },
+    {
+      "key": "nmtTracers",
+      "label": "Radionuclides and Radiopharmaceuticals",
+      "perTest": 7,
+      "segment": "RPH"
+    },
+    {
+      "key": "nmtHeart",
+      "label": "Cardiac Imaging",
+      "perTest": 6,
+      "segment": "CAR"
+    },
+    {
+      "key": "nmtEndocrine",
+      "label": "Endocrine and Oncology",
+      "perTest": 6,
+      "segment": "END"
+    },
+    {
+      "key": "nmtRenal",
+      "label": "Gastrointestinal and Genitourinary Imaging",
+      "perTest": 5,
+      "segment": "GIU"
+    },
+    {
+      "key": "nmtOther",
+      "label": "Other Imaging Procedures",
+      "perTest": 5,
+      "segment": "OTH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patient Care and Safety",
+      "categories": [
+        "nmtPatient",
+        "nmtSafety"
+      ]
+    },
+    {
+      "name": "Image Production",
+      "categories": [
+        "nmtImage"
+      ]
+    },
+    {
+      "name": "Radionuclides and Radiopharmaceuticals",
+      "categories": [
+        "nmtTracers"
+      ]
+    },
+    {
+      "name": "Cardiac, Endocrine and Oncology Studies",
+      "categories": [
+        "nmtHeart",
+        "nmtEndocrine"
+      ]
+    },
+    {
+      "name": "Digestive, Renal and Other Studies",
+      "categories": [
+        "nmtRenal",
+        "nmtOther"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your nuclear medicine practice scores and return to missed questions",
+    "trainingSub": "Review patient care, safety and image production. Practice choosing tracers and spotting errors in imaging procedures.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · Raw scores",
+    "heroSubs": [
+      "Start with patient care and radiation safety.",
+      "Choose an imaging topic and review the explanations.",
+      "Try questions across all four exam areas.",
+      "Return to missed questions before your next mixed test.",
+      "All nine steps complete. Revisit a study set to check your progress."
+    ],
+    "sourceLine": "Original practice for topics shared by the current ARRT Nuclear Medicine Technology exam and the February 2027 revision. Each test shows your score out of 50."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 259,
+    "saturation": 5,
+    "lightness": 23,
+    "comment": "ARRT Nuclear Medicine theme"
+  },
+  "mascot": "arrt",
+  "catalog": {
+    "blurb": "Prepare for the ARRT Nuclear Medicine Technology exam with questions on patient care, radiation safety, tracers, imaging equipment and procedures.",
+    "org": "American Registry of Radiologic Technologists",
+    "group": "Healthcare certification exams",
+    "aliases": "arrt nuclear medicine technology technologist registry nmt arrtnmt rt(n) nuclear medicine boards",
+    "searchCases": [
+      [
+        "arrt nuclear medicine",
+        "US"
+      ],
+      [
+        "nuclear medicine technologist",
+        "US"
+      ],
+      [
+        "arrt nmt",
+        "US"
+      ]
+    ],
+    "related": [
+      "arrt",
+      "arrtct",
+      "arrtmri"
+    ]
+  },
+  "teacherLed": "a nuclear medicine program",
+  "facts": {
+    "answer": "ARRT gives 230 questions in 230 minutes for Nuclear Medicine Technology. Of these, 200 count toward a scaled score and 30 are unscored. A scaled score of 75 passes. These shorter sets give raw scores and cover topics shared across the February 2027 change.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "200 scored and 30 unscored"
+      },
+      {
+        "label": "Exam time",
+        "value": "3 hours 50 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "75 on the ARRT scale"
+      },
+      {
+        "label": "Practice scope",
+        "value": "Shared topics across the 2027 revision"
+      }
+    ],
+    "basedOn": "the ARRT Primary Eligibility Pathway Handbook and Nuclear Medicine Technology content specifications",
+    "source": {
+      "name": "ARRT Nuclear Medicine Technology content specifications",
+      "url": "https://www.arrt.org/pages/arrt-reference-documents/by-document-type/examination-content-specifications"
+    }
+  },
+  "landing": {
+    "title": "Free ARRT Nuclear Medicine Practice Test 2027 - NMT Prep",
+    "metaDescription": "Prepare for the ARRT Nuclear Medicine Technology exam. Try four 50-question practice tests and five study sets with answer explanations. Free to start.",
+    "description": "Study patient care, safety, image production and procedures for the ARRT Nuclear Medicine Technology exam. Check your answers and review the explanations.",
+    "keywords": "ARRT nuclear medicine practice test, nuclear medicine technology registry exam, ARRT NMT questions",
+    "currency": "USD",
+    "subtitle": "Practice 200 original questions across all four exam areas. Review tracers, equipment and imaging scenarios. Free to start, no account needed.",
+    "featureList": [
+      "Four mixed tests with 50 questions each",
+      "Five study sets by subject",
+      "Practice with tracer selection and image quality",
+      "Worked activity calculations",
+      "Raw scores with explanations for missed questions"
+    ],
+    "howTrain": "Choose a subject, then identify the purpose of each study and the information you need to complete it. Review the explanation after each answer.",
+    "howTest": "Take a mixed set of 50 questions. Allow about 50 minutes to match the average pace of the full exam. Check your raw score and revisit the subjects you missed.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Through January 31, 2027, ARRT assigns 24 scored questions to patient care, 25 to safety, 33 to image production and 118 to procedures. On February 1 the counts change to 26, 27, 30 and 117. Each shorter test samples topics common to both versions.",
+    "contentAreas": [
+      {
+        "name": "Patient care",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Safety",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Image production",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Procedures",
+        "weight": "29 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the nuclear medicine registry exam",
+    "studyTips": [
+      {
+        "title": "Find the outline for your test date",
+        "body": "Use the ARRT specifications that apply on your exam day. Check any added or removed tasks separately from the topics shared by both versions."
+      },
+      {
+        "title": "Follow the tracer",
+        "body": "Connect each tracer to its route through the body. Predict where activity normally appears before you review the images."
+      },
+      {
+        "title": "Keep track of time and units",
+        "body": "Mark the reference time beside each activity. Check the elapsed time and the half-life in the same units before calculating decay."
+      },
+      {
+        "title": "Look for the cause of an artifact",
+        "body": "For a poor image, consider patient movement, equipment performance, processing and tracer distribution. Work out which clue separates the causes."
+      }
+    ],
+    "faqHeading": "ARRT Nuclear Medicine Technology exam questions",
+    "faqs": [
+      {
+        "q": "When does ARRT change this exam?",
+        "a": "ARRT changes the content specifications and passing standard on February 1, 2027. Practice draws on material shared by the two outlines."
+      },
+      {
+        "q": "How many questions count?",
+        "a": "The full exam has 200 scored questions and 30 unscored pilot questions. All 50 questions in each practice test count toward the practice result."
+      },
+      {
+        "q": "How much time do I get?",
+        "a": "ARRT allows 230 minutes of testing within a 250-minute appointment. That averages one minute per question."
+      },
+      {
+        "q": "Is 75% a passing result?",
+        "a": "ARRT reports a passing score of 75 on its scale. A practice percentage cannot predict your scaled score. Review the explanations to identify topics to work on."
+      },
+      {
+        "q": "Is this for the NMTCB exam?",
+        "a": "This practice follows the ARRT Nuclear Medicine Technology outline. The Nuclear Medicine Technology Certification Board sets its own examination requirements."
+      },
+      {
+        "q": "Does ARRT provide these questions?",
+        "a": "Tigertest writes independent questions with one best answer. ARRT may also use other question types. This practice has no ARRT endorsement."
+      }
+    ],
+    "ctaHeading": "Start with patient care and safety",
+    "ctaText": "Try the first study set and read the explanations as you go.",
+    "teachClass": "a nuclear medicine technology program",
+    "teachWhat": "nuclear medicine technology"
+  },
+  "cyclicTestPools": {
+    "nmtPatient": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtSafety": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtImage": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtTracers": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtHeart": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtEndocrine": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtRenal": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "nmtOther": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

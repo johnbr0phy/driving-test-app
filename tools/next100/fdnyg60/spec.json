@@ -1,0 +1,243 @@
+{
+  "id": "fdnyg60",
+  "stateCode": "FDNYG60",
+  "idBase": "auto",
+  "slug": "/fdny-g60",
+  "landingPath": "/fdny-g60-practice-test",
+  "bankFile": "data/fdny-g60-questions.json",
+  "sourcesDir": "tools/next100/fdnyg60",
+  "name": "FDNY G-60 Torch Operator Practice Test",
+  "shortName": "FDNY G-60",
+  "examLabel": "FDNY G-60 torch operator exam",
+  "fullName": "FDNY G-60 Certificate of Fitness exam for citywide torch use",
+  "questionIdPrefix": "G60-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 35,
+  "blueprintComment": "FDNY G-60 study material, January 2026, pages II and III. The exam covers the whole booklet. Each practice test matches its length of 35 questions. Tigertest assigns 7 to permits and work areas, 6 to hot work safety, 8 to torch equipment, 9 to gas cylinders and 5 to fire protection and battery safety. FDNY does not give topic weights.",
+  "categories": [
+    {
+      "key": "g60Permits",
+      "label": "Permits and Work Areas",
+      "perTest": 7,
+      "segment": "AUT"
+    },
+    {
+      "key": "g60Safety",
+      "label": "Hot Work Safety",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "g60Torches",
+      "label": "Torch Equipment",
+      "perTest": 8,
+      "segment": "TOR"
+    },
+    {
+      "key": "g60Cylinders",
+      "label": "Gas Cylinders",
+      "perTest": 9,
+      "segment": "GAS"
+    },
+    {
+      "key": "g60Fire",
+      "label": "Extinguishers and Battery Safety",
+      "perTest": 5,
+      "segment": "FIR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Permits and Work Areas",
+      "categories": [
+        "g60Permits"
+      ]
+    },
+    {
+      "name": "Hot Work Safety",
+      "categories": [
+        "g60Safety"
+      ]
+    },
+    {
+      "name": "Torch Equipment",
+      "categories": [
+        "g60Torches"
+      ]
+    },
+    {
+      "name": "Gas and Fire Safety",
+      "categories": [
+        "g60Cylinders",
+        "g60Fire"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your G-60 progress and review missed questions",
+    "trainingSub": "Practice work permits, torch equipment and cylinder safety. Retry missed questions with explanations.",
+    "testsHeading": "Four practice tests · 35 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with Permits and Work Areas, then practice the equipment checks.",
+      "Review your missed questions before the next set.",
+      "Try a mixed practice test when you have 53 minutes to spare.",
+      "Finish your remaining sets and tests, then check your scores.",
+      "All eight steps complete. Try another round on the topic you found hardest."
+    ],
+    "sourceLine": "Based on the January 2026 FDNY G-60 study material, New York City Fire Code and Fire Department rules. Original study questions for torch operators."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 271,
+    "saturation": 5,
+    "lightness": 24,
+    "comment": "FDNY G-60 torch operator theme, charcoal"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY G-60 torch operator exam with questions on New York City hot work permits, torch equipment, gas cylinders and fire protection.",
+    "org": "New York City Fire Department",
+    "group": "Emergency services",
+    "aliases": "fdny g60 g-60 g 60 fdnyg60 nyc cof torch operator flammable gases oxygen citywide hot work lpg cng",
+    "searchCases": [
+      [
+        "fdny g60",
+        "US"
+      ],
+      [
+        "g-60",
+        "US"
+      ],
+      [
+        "fdny torch operator",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf60",
+      "fdnyg23",
+      "fdnyg82"
+    ]
+  },
+  "teacherLed": "a G-60 prep class",
+  "facts": {
+    "answer": "The FDNY G-60 exam has 35 multiple-choice questions. You have 53 minutes to finish and need at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time",
+        "value": "53 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "One best answer per question"
+      }
+    ],
+    "basedOn": "FDNY's January 2026 G-60 study material and exam notice",
+    "source": {
+      "name": "FDNY G-60 study material and exam notice, pages II and III",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY G-60 Practice Test 2027 - Torch Operator",
+    "metaDescription": "Study for the FDNY G-60 torch operator exam with four 35-question practice tests. Review hot work permits, cylinders and fire safety. Free to start.",
+    "description": "Prepare for the New York City G-60 Certificate of Fitness exam with 140 original questions. Practice deciding which hot work rules apply to a job, spotting problems with torch equipment and checking gas cylinder storage. Try a topic set or take a 35-question practice test and review the explanation for each answer.",
+    "keywords": "FDNY G-60 practice test, G60 torch operator, NYC Certificate of Fitness, torch use flammable gas, hot work",
+    "currency": "USD",
+    "subtitle": "Practice for the citywide torch operator exam with 140 questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "Four 35-question practice tests",
+      "Four training sets by topic",
+      "New York City permit and fire watch scenarios",
+      "Torch and cylinder safety questions",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Pick a set and answer one question at a time. Read the explanation, then try the questions you missed again.",
+    "howTest": "Set aside 53 minutes for 35 mixed questions. Compare your score with the 70% pass mark and revisit the rules you missed.",
+    "blueprintHeading": "What each G-60 practice test covers",
+    "blueprintIntro": "FDNY says the exam covers the entire study booklet. The question counts below show how Tigertest divides the topics for practice. FDNY does not publish a count for each topic.",
+    "contentAreas": [
+      {
+        "name": "Permits and Work Areas",
+        "weight": "7 of 35"
+      },
+      {
+        "name": "Hot Work Safety",
+        "weight": "6 of 35"
+      },
+      {
+        "name": "Torch Equipment",
+        "weight": "8 of 35"
+      },
+      {
+        "name": "Gas Cylinders",
+        "weight": "9 of 35"
+      },
+      {
+        "name": "Extinguishers and Battery Safety",
+        "weight": "5 of 35"
+      }
+    ],
+    "studyHeading": "How to study for G-60",
+    "studyTips": [
+      {
+        "title": "Identify the work and location",
+        "body": "For each permit question, note the type of hot work and where it takes place. Check whether the job is on a construction site or in a designated area."
+      },
+      {
+        "title": "Keep the job roles straight",
+        "body": "Track who authorizes the job, who operates the torch and who keeps watch. Check which person each question asks about."
+      },
+      {
+        "title": "Study the equipment diagrams",
+        "body": "Use the FDNY booklet to trace the path from cylinder to torch. Name each protective device and explain what it does."
+      },
+      {
+        "title": "Practice at exam pace",
+        "body": "Try a full set of 35 questions in 53 minutes. That gives you about a minute and a half per question."
+      }
+    ],
+    "faqHeading": "FDNY G-60 exam questions",
+    "faqs": [
+      {
+        "q": "Who is G-60 for?",
+        "a": "G-60 covers citywide torch use of flammable gases with oxygen or LPG or CNG for hot work. Check the current FDNY notice for the requirements that apply to your job."
+      },
+      {
+        "q": "How does G-60 differ from F-60?",
+        "a": "G-60 covers the person operating the torch. F-60 covers the fire guard who watches for fires during and after torch operations. FDNY has a separate exam for each certificate."
+      },
+      {
+        "q": "How long is the G-60 exam?",
+        "a": "FDNY allows 53 minutes to answer 35 multiple-choice questions on a touch screen. Select one answer for each question."
+      },
+      {
+        "q": "How many correct answers do I need in practice?",
+        "a": "You need 25 correct answers out of 35 to reach 70% on a Tigertest practice test. FDNY lists a passing score of at least 70% on the exam."
+      },
+      {
+        "q": "Can I use the booklet during the exam?",
+        "a": "FDNY does not allow study booklets during the test. If reference material is required, exam staff provide it."
+      },
+      {
+        "q": "Are these the questions FDNY uses?",
+        "a": "Tigertest writes original practice questions based on FDNY study material and city rules. Only FDNY can issue the Certificate of Fitness."
+      }
+    ],
+    "ctaHeading": "Start with hot work permits",
+    "ctaText": "Try the first training set and check each answer as you go.",
+    "teachClass": "a G-60 prep class",
+    "teachWhat": "hot work safety"
+  }
+}

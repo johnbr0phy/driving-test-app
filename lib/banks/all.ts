@@ -703,3 +703,4 @@ import "./uscgrules";
 import "./calmftle";
 import "./faafia";
 import "./hazmatops";
+import "./fdnyg60";

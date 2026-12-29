@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplnav: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions and 60 minutes for P90 Navigation. Part-FCL sets a 75% pass mark for each paper. On an equally weighted practice test that means 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P90 Navigation" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

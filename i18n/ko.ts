@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieNavEarth: "Time, direction and the Earth",
+    ieNavCharts: "Compasses, projections and charts",
+    ieNavPlanning: "Dead reckoning and flight logs",
+    ieNavRadio: "Radio principles and navigation aids",
+    ieNavSystems: "Radar, transponders and GNSS",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

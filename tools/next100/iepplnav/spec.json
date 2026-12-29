@@ -1,0 +1,333 @@
+{
+  "id": "iepplnav",
+  "stateCode": "IEPPLNAV",
+  "idBase": "auto",
+  "slug": "/ireland-ppl-navigation",
+  "landingPath": "/ireland-ppl-navigation-practice-test",
+  "bankFile": "data/ireland-ppl-navigation-questions.json",
+  "sourcesDir": "tools/next100/iepplnav",
+  "name": "Ireland PPL Navigation Practice Test",
+  "shortName": "Ireland PPL Navigation",
+  "examLabel": "PPL Navigation",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Navigation P90",
+  "questionIdPrefix": "IEPPLNAV-",
+  "icon": "book",
+  "passPct": 75,
+  "testCount": 6,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations, P90 Navigation and EASA AMC1 FCL.210 and FCL.215, section 9, aeroplane column. FCL.025 requires 75% per paper. The 20 questions and 60 minutes match the IAA paper. The 12 general and 8 radio questions per practice test are an editorial mix.",
+  "categories": [
+    {
+      "key": "ieNavEarth",
+      "label": "Time, direction and the Earth",
+      "perTest": 4,
+      "segment": "GEO"
+    },
+    {
+      "key": "ieNavCharts",
+      "label": "Compasses, projections and charts",
+      "perTest": 3,
+      "segment": "MAP"
+    },
+    {
+      "key": "ieNavPlanning",
+      "label": "Dead reckoning and flight logs",
+      "perTest": 5,
+      "segment": "DRN"
+    },
+    {
+      "key": "ieNavRadio",
+      "label": "Radio principles and navigation aids",
+      "perTest": 5,
+      "segment": "RAD"
+    },
+    {
+      "key": "ieNavSystems",
+      "label": "Radar, transponders and GNSS",
+      "perTest": 3,
+      "segment": "SUR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Time, direction and the Earth",
+      "categories": [
+        "ieNavEarth"
+      ]
+    },
+    {
+      "name": "Compasses, projections and charts",
+      "categories": [
+        "ieNavCharts"
+      ]
+    },
+    {
+      "name": "Dead reckoning and flight logs",
+      "categories": [
+        "ieNavPlanning"
+      ]
+    },
+    {
+      "name": "Radio principles and navigation aids",
+      "categories": [
+        "ieNavRadio"
+      ]
+    },
+    {
+      "name": "Radar, transponders and GNSS",
+      "categories": [
+        "ieNavSystems"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPL navigation scores and review missed questions",
+    "trainingSub": "Work through a navigation problem, then check the method in the explanation.",
+    "testsHeading": "Six practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with direction and time.",
+      "Practise chart scales and compass corrections.",
+      "Review each step of a flight log.",
+      "Try a full 20-question practice paper.",
+      "All eleven steps complete. Return to a calculation you found tricky."
+    ],
+    "sourceLine": "Based on the IAA P90 exam format and the EASA private pilot aeroplane navigation syllabus."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 127,
+    "saturation": 55,
+    "lightness": 10,
+    "comment": "Irish private pilot navigation theme"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise for the Irish PPL(A) Navigation exam. Work out headings, track and time en route, then check how to interpret radio navigation aids.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl navigation p90 090 private pilot licence aeroplane navigation easa dead reckoning private pilot license",
+    "searchCases": [
+      [
+        "iaa ppl navigation",
+        "IE"
+      ],
+      [
+        "p90",
+        "IE"
+      ],
+      [
+        "ireland ppl navigation",
+        "IE"
+      ]
+    ],
+    "related": [
+      "faapvt",
+      "iedtt",
+      "iedttcv"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority lists 20 questions and 60 minutes for P90 Navigation. Part-FCL sets a 75% pass mark for each paper. On an equally weighted practice test that means 15 correct answers.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P90 Navigation"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Navigation Practice Test 2027 - IAA P90",
+    "metaDescription": "Practise for Ireland's IAA P90 Navigation paper with six tests of 20 questions. Work through flight calculations and radio navigation with explanations.",
+    "description": "Work out your heading in a crosswind, estimate your arrival time and interpret a radio bearing. Each answer includes an explanation so you can check the calculation or rule.",
+    "keywords": "Ireland PPL navigation practice test, IAA P90 mock exam, Irish PPL(A) 090 navigation, EASA private pilot questions",
+    "currency": "EUR",
+    "subtitle": "Six 20-question navigation tests for the Irish private pilot aeroplane exam. Free to start, no account needed.",
+    "featureList": [
+      "120 original questions with explanations",
+      "Six practice tests with 20 questions each",
+      "Five topic sets for focused revision"
+    ],
+    "howTrain": "Pick a topic and work through each problem on paper. Use the explanation to check the direction of a correction, the units and the final result.",
+    "howTest": "Set aside 60 minutes for a 20-question paper. That gives you three minutes per question on average. Review any calculation that took longer.",
+    "blueprintHeading": "What P90 Navigation covers",
+    "blueprintIntro": "The EASA syllabus covers general navigation and radio navigation. These practice tests use the mix below. The IAA publishes the paper length and time limit. The topic counts are our study plan.",
+    "contentAreas": [
+      {
+        "name": "Time, direction and the Earth",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Compasses, projections and charts",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Dead reckoning and flight logs",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Radio principles and navigation aids",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Radar, transponders and GNSS",
+        "weight": "3 of 20"
+      }
+    ],
+    "studyHeading": "How to check your navigation work",
+    "studyTips": [
+      {
+        "title": "Mark the reference",
+        "body": "Identify true, magnetic and compass directions before applying corrections."
+      },
+      {
+        "title": "Check the units",
+        "body": "Convert minutes to hours when multiplying knots by time to get nautical miles."
+      },
+      {
+        "title": "Sketch the route",
+        "body": "Draw the intended track and the wind direction. Check whether the calculated heading points into wind."
+      },
+      {
+        "title": "Identify the aid",
+        "body": "Check what the instrument measures before using a bearing or distance."
+      }
+    ],
+    "faqHeading": "IAA P90 Navigation questions",
+    "faqs": [
+      {
+        "q": "How long is the Irish PPL Navigation exam?",
+        "a": "The IAA lists 20 questions in 60 minutes for P90 Navigation. It is one of the nine PPL theory papers."
+      },
+      {
+        "q": "What mark do I need?",
+        "a": "Part-FCL requires 75% in each paper. In these practice tests all 20 questions have equal weight, so 15 correct answers reach 75%."
+      },
+      {
+        "q": "Is this a complete PPL course?",
+        "a": "This bank covers Navigation for aeroplane candidates. You will also need to study the other eight theory subjects with your training organisation."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these practice questions independently using the published syllabus and technical sources. Check current arrangements with the IAA before booking."
+      },
+      {
+        "q": "Which navigation skills can I practise?",
+        "a": "Work through wind triangles, map scales and flight logs, then use bearings and distance readings to find a position. Each answer includes an explanation."
+      }
+    ],
+    "ctaHeading": "Start with time and direction",
+    "ctaText": "Try a navigation question and check your method.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL navigation"
+  },
+  "cyclicTestPools": {
+    "ieNavEarth": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "ieNavCharts": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "ieNavPlanning": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "ieNavRadio": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "ieNavSystems": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ]
+  }
+}

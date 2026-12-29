@@ -1,0 +1,61 @@
+Q = [
+    ("When should branch auditors check open complaints and monthly trade reviews held at head office?",
+     "During planning before the visit",
+     ["During interviews at the branch", "While drafting the audit report", "While reviewing the branch reply"],
+     "CIRO recommends checking head office records while planning the audit. That allows the reviewer to address concerns during the site visit.",
+     "F171 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Planning"),
+
+    ("What branch audit program does CIRO recommend when a dealer adds a business line?",
+     "Update a common program across locations",
+     ["Let each branch set its own audit scope", "Wait for the next regulatory change", "Use a separate program for each manager"],
+     "CIRO recommends a standard program across branches with periodic updates for new business lines and changes to rules or internal policies.",
+     "F172 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Audit Program and Training"),
+
+    ("A branch manager starts serving clients alongside supervising staff. Novices replace two experienced assistants. Which two staffing risk factors in CIRO guidance have changed?",
+     "Manager's sales work and team experience",
+     ["Manager's sales work and team size", "Manager's tenure and team size", "Manager's tenure and team experience"],
+     "A manager who produces business may have competing demands. CIRO also suggests looking at the experience of management, sales staff and support staff, including recent hires.",
+     "F173 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Risk Identification, first three factors"),
+
+    ("Two branches earn equal fees from different investments. What split does CIRO suggest for comparing their exposure?",
+     "Revenue by investment risk level",
+     ["Revenue by account balance", "Assets by client risk tolerance", "Assets by household income"],
+     "CIRO suggests looking at revenue by business line and the proportion earned from investments at different risk tolerance levels. The totals alone can hide a difference in risk.",
+     "F174 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Risk Identification, revenue factors"),
+
+    ("Who should weigh repeat branch findings with management and report serious issues to the board?",
+     "Chief Compliance Officer",
+     ["Chief Financial Officer", "Ultimate Designated Person", "Chief Operating Officer"],
+     "CIRO recommends that the Chief Compliance Officer assess the implications with management and bring serious issues and significant deficiencies to the board's attention.",
+     "F175 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Audit Report and Follow-up"),
+
+    ("A retail office shows signs of weak controls, with no proof of misconduct. Which audit step does CIRO suggest considering?",
+     "Surprise site visit",
+     ["Scheduled peer review", "Client confirmation survey", "External financial audit"],
+     "Signs of inadequate controls may warrant a surprise visit. CIRO's guidance does not require proof of misconduct before considering that step.",
+     "F176 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Audit Report and Follow-up, surprise examinations"),
+
+    ("A client authorizes an address change through an adviser. Who should enter it under CIRO guidance?",
+     "Employee independent of sales",
+     ["Adviser handling the account", "Another adviser on the team", "Sales manager at the branch"],
+     "CIRO recommends separating address entry from sales. An independent check should also confirm the address is valid and is not an employee's home.",
+     "F177 CIRO GN-3900-21-002, effective December 31, 2021, Common Concerns Identified in Business Location Reviews, Poor control of client address changes"),
+
+    ("A client requests statement delivery to a post office box. Which other address does CIRO recommend keeping?",
+     "Full residential address",
+     ["Local postal outlet address", "Employer's business address", "Previous mailing address"],
+     "A post office box may serve as the mailing destination if the dealer keeps the client's full residential address. The location of the postal outlet cannot substitute for it.",
+     "F178 CIRO GN-3900-21-002, effective December 31, 2021, Poor control of client address changes, final recommendation"),
+
+    ("An audit finds gaps at a branch. Which two deadlines should the dealer set in writing?",
+     "Reply and follow-up action",
+     ["Reply and next site visit", "Report draft and site visit", "Report draft and follow-up action"],
+     "The dealer should request a written response and set out when it expects the reply and follow-up work. A deadline for the report alone leaves corrective work unscheduled.",
+     "F179 CIRO GN-3900-21-002, effective December 31, 2021, Audit Report and Follow-up and Inadequate follow-up procedures, first recommendation"),
+
+    ("A branch reports correcting all audit findings. What follow-up does CIRO recommend?",
+     "Verify timely fixes and escalate open issues",
+     ["Review the reply and close documented items", "Check serious issues at the next inspection", "Sample fixes and defer review of minor items"],
+     "CIRO recommends checking that each deficiency was corrected on time. The dealer should have a process for escalating unresolved concerns after reviewing the branch's response.",
+     "F180 CIRO GN-3900-21-002, effective December 31, 2021, Inadequate follow-up procedures, follow-up reviews and escalation"),
+]

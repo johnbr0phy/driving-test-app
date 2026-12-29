@@ -2,6 +2,22 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "casupe",
+      "name": "CIRO Supervisor Exam",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire"
+      ],
+      "search": [
+        "CIRO Supervisor",
+        "CIRO supervision",
+        "Supervisor Exam Canada"
+      ],
+      "notDuplicate": "IDPC 2603(1)(i)(i) requires the Supervisor Exam for supervisory approval. Its trading oversight and account supervision syllabus is distinct from the CIRE, retail, institutional, derivatives, trader and executive exams."
+    },
+    {
       "id": "cacte",
       "name": "CIRO Trader Exam",
       "region": "CA",
@@ -3755,6 +3771,23 @@
         "dsc1",
         "deer stalking"
       ]
+    },
+    {
+      "id": "iepplnav",
+      "name": "Ireland IAA PPL Navigation P90",
+      "region": "IE",
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iedtt"
+      ],
+      "search": [
+        "IAA PPL Navigation",
+        "Irish Private Pilot Navigation",
+        "IAA P90",
+        "PPL 090 Ireland"
+      ],
+      "notDuplicate": "The IAA lists P90 as a separately timed and marked Irish EASA private pilot navigation exam. Neither the US FAA airplane knowledge test nor UK CAA Principles of Flight covers this Irish navigation paper. The Irish driver theory test is for road users."
     },
     {
       "id": "ieadi",

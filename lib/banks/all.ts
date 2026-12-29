@@ -718,3 +718,5 @@ import "./caise";
 import "./cade";
 import "./cacte";
 import "./fdnys95";
+import "./iepplnav";
+import "./casupe";

@@ -155,6 +155,24 @@
       ]
     },
     {
+      "id": "ukpplflight",
+      "name": "UK CAA PPL Aeroplane Principles of Flight (081)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukham",
+        "ukcar"
+      ],
+      "search": [
+        "CAA PPL 081",
+        "UK principles of flight",
+        "PPL flight principles",
+        "UK PPL aeroplane theory"
+      ],
+      "notDuplicate": "The UK CAA lists the 081 Part-FCL aeroplane PPL paper separately from helicopter theory, NPPL bridging and other PPL subjects. It covers aerodynamics and flight mechanics. The UK car theory exam is a driving assessment. American and Australian pilot exams follow their own national syllabuses."
+    },
+    {
       "id": "ukif2",
       "name": "CII IF2 General Insurance Business",
       "owner": "Chartered Insurance Institute",
@@ -3116,6 +3134,45 @@
       "trendsTerm": "fcc grol"
     },
     {
+      "id": "faaprh",
+      "name": "FAA Private Pilot Helicopter (PRH)",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faapvt",
+        "faaifr",
+        "faacax"
+      ],
+      "search": [
+        "FAA PRH",
+        "Private Pilot Helicopter",
+        "helicopter private pilot",
+        "FAA helicopter written"
+      ],
+      "notDuplicate": "The FAA lists PRH for the rotorcraft helicopter category and class separately from PAR for airplane candidates. The existing faapvt bank covers airplanes. PRH has a separate test code, rotorcraft standard and content outline covering hover, rotor and helicopter emergency knowledge."
+    },
+    {
+      "id": "faamcn",
+      "name": "FAA Military Competence Non-Category",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Federal Aviation Administration",
+      "siblings": [
+        "faacax",
+        "faaifr",
+        "faapvt"
+      ],
+      "search": [
+        "MCN",
+        "FAA MCN",
+        "Military Competence",
+        "Military Competency",
+        "military pilot conversion"
+      ],
+      "notDuplicate": "The FAA MCN knowledge test under 14 CFR 61.73 is for civilian commercial pilot certification based on military pilot qualifications. The ordinary CAX airplane exam and the MCI instructor exam are separate tests."
+    },
+    {
       "id": "faaifr",
       "name": "FAA Instrument Rating Airplane knowledge test",
       "owner": "FAA",
@@ -3489,6 +3546,24 @@
         "crfsc",
         "restricted"
       ]
+    },
+    {
+      "id": "auppla",
+      "name": "CASA Private Pilot Licence Aeroplane (PPLA)",
+      "region": "AU",
+      "engine": "v1",
+      "owner": "Civil Aviation Safety Authority",
+      "siblings": [
+        "auham",
+        "aunsw"
+      ],
+      "search": [
+        "CASA PPLA",
+        "PPLA",
+        "private pilot licence aeroplane",
+        "Australian PPL"
+      ],
+      "notDuplicate": "CASA PPLA is the Australian aeroplane private pilot knowledge exam under Part 61. The existing FAA private pilot bank targets US rules. Australian radio and driving licence tests are separate qualifications."
     },
     {
       "id": "aufirearmsnsw",

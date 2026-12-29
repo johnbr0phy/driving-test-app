@@ -1,0 +1,73 @@
+Q = [
+    ("In a steady straight climb with thrust along the path, which component of weight resists forward motion?",
+     "Parallel to the path, acting downhill",
+     ["Parallel to the path, acting uphill", "Normal to the path, acting downwards", "Normal to the path, acting upwards"],
+     "With thrust along the flight path, weight acts partly down the slope against thrust and partly normal to the path against lift. Drag acts along the path alone.",
+     "F189 CAP2090G 081.27.01.02 and NASA Forces in a Climb, component equations"),
+
+    ("In a steady straight climb with level wings and thrust along the path, how does lift compare with weight?",
+     "Less than weight",
+     ["Equal to weight", "Greater than weight", "Equal to weight plus drag"],
+     "Lift balances only the component of weight perpendicular to the flight path. In a climb this component is smaller than the full weight.",
+     "F190 CAP2090G 081.27.01.02 and NASA Forces in a Climb, force balance"),
+
+    ("In a steady climb the propulsive force along the path is 980 N, drag 380 N and weight 6,000 N. What is the sine of the climb angle?",
+     "0.10",
+     ["0.20", "0.30", "0.50"],
+     "Subtract drag from thrust to find 600 N of excess thrust. Dividing by 6,000 N gives a sine of 0.10.",
+     "F191 CAP2090G 081.27.01.02 and NASA Forces in a Climb, force components"),
+
+    ("In a steady powered descent drag is 900 N. Weight contributes 240 N forwards. What thrust acts along the path?",
+     "660 N",
+     ["1,140 N", "900 N", "240 N"],
+     "Thrust and the forward component of weight together balance drag. The thrust required is 900 minus 240, or 660 N.",
+     "F192 CAP2090G 081.27.01.03, PHAK 5-23 to 5-25 and NASA Forces in a Climb, negative flight path angle"),
+
+    ("In a steady straight glide with zero thrust, what balances the drag force?",
+     "Weight component along the glide path",
+     ["Lift component along the glide path", "Weight component normal to the glide path", "Full weight acting vertically"],
+     "Part of the weight acts down the slope and supplies the forward force equal to drag. Lift balances the component normal to the path.",
+     "F193 CAP2090G 081.27.01.04 and NASA Vector Balance of Forces-Glider, flight path components"),
+
+    ("In a steady straight glide in still air with zero thrust and level wings, lift is 13 times drag. How far horizontally does the aeroplane travel per 600 m lost?",
+     "7.8 km",
+     ["6.6 km", "8.4 km", "7.2 km"],
+     "With lift balancing the normal weight component and drag balancing the component along the flight path, glide ratio equals lift-to-drag ratio. Multiplying 600 m by 13 gives 7,800 m.",
+     "F194 CAP2090G 081.27.01.04 and AFH 3-21 to 3-23, Glide Ratio and NASA Vector Balance of Forces-Glider"),
+
+    ("At the same density and configuration, how does adding weight affect the best-distance glide in still air?",
+     "Higher speed, same angle",
+     ["Same speed, steeper angle", "Lower speed, same angle", "Higher speed, flatter angle"],
+     "Maximum lift-to-drag ratio gives the same best glide angle. A heavier aeroplane needs a higher speed to produce the required lift at that ratio.",
+     "F195 CAP2090G 081.27.01.04 and AFH 3-22 to 3-23, weight and glide angle"),
+
+    ("In still air, which speed relative to best glide gives the longest time aloft in a steady glide?",
+     "Lower, at minimum sink",
+     ["Higher, at minimum sink", "Equal, at maximum range", "Higher, at minimum drag"],
+     "Minimum sink minimises height lost per minute and therefore maximises time aloft. This occurs at a lower speed than maximum gliding distance.",
+     "F196 CAP2090G 081.27.01.04 and AFH 3-23, minimum sink speed"),
+
+    ("Which force component curves the flight path in a coordinated level turn?",
+     "Horizontal component of lift",
+     ["Vertical component of lift", "Horizontal component of drag", "Vertical component of thrust"],
+     "Bank inclines the lift vector. Its inward horizontal component changes the direction of flight while the vertical component balances weight.",
+     "F197 CAP2090G 081.27.01.05(a)-(b), NASA Banking Turns and PHAK 5-22 to 5-23"),
+
+    ("At constant bank a coordinated level turn has a radius of 200 m at 80 kt TAS. What radius applies at 120 kt TAS?",
+     "450 m",
+     ["300 m", "400 m", "500 m"],
+     "Radius varies with the square of true airspeed at fixed bank. Multiplying 200 m by the square of 1.5 gives 450 m.",
+     "F198 CAP2090G 081.27.01.05(c) and PHAK 5-38 to 5-40, Radius of Turn"),
+
+    ("A pilot increases true airspeed while maintaining a coordinated level turn at the same rate. What bank change is required?",
+     "Increase the bank angle",
+     ["Reduce the bank angle", "Keep the same bank angle", "Roll through wings level"],
+     "At the original bank angle a higher true airspeed would reduce the turn rate. A steeper bank restores the required rate.",
+     "F199 CAP2090G 081.27.01.05(a), (d) and PHAK 5-38 to 5-40, Rate of Turn"),
+
+    ("A rate one right turn starts on 335° and finishes on 080°. How long does the turn take?",
+     "35 seconds",
+     ["25 seconds", "45 seconds", "85 seconds"],
+     "The heading changes by 25° to north and a further 80° to the final heading. At three degrees per second, 105° takes 35 seconds.",
+     "F200 CAP2090G 081.27.01.05(d) and PHAK 5-23, standard-rate turn"),
+]

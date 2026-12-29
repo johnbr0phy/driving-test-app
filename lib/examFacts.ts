@@ -47,6 +47,53 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplflight: {
+    answer:
+      "The UK CAA Principles of Flight paper for aeroplane private pilots is subject 081. You need at least 75% of the marks on the paper. There is no penalty marking.",
+    rows: [
+      { label: "Subject", value: "081" },
+      { label: "Licence", value: "PPL(A)" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "UK Part-FCL, FCL.025(b)(1) and FCL.215(b), and the CAA syllabus CAP2090G",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  auppla: {
+    answer:
+      "The Australian CASA Private Pilot Licence Aeroplane theory exam (PPLA) allows 3 hours and 30 minutes. The pass mark is 70%. Each Tigertest practice test has 50 questions.",
+    rows: [
+      { label: "Exam code", value: "PPLA" },
+      { label: "Time limit", value: "3 hours 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the CASA Part 61 Manual of Standards, Schedule 4 Appendix 1.1, page 603",
+    source: { name: "CASA Part 61 Manual of Standards", url: "https://www.legislation.gov.au/F2014L01102/latest/text" },
+  },
+  faaprh: {
+    answer:
+      "The FAA Private Pilot Helicopter test has 60 scored questions and five unscored questions. The two-hour limit covers all 65 questions. The passing score is 70%.",
+    rows: [
+      { label: "FAA test code", value: "PRH" },
+      { label: "Scored questions", value: "60" },
+      { label: "Unscored questions", value: "5" },
+      { label: "Time limit", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the PSI PRH bulletin, page 4",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  faamcn: {
+    answer:
+      "The FAA Military Competence Non-Category knowledge test has 50 scored questions. You have two hours and need 70% to pass. The FAA may include extra unscored questions within that time.",
+    rows: [
+      { label: "FAA test code", value: "MCN" },
+      { label: "Scored questions", value: "50" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the Military Competence Airman Certification Standards (FAA-S-ACS-12)",
+    source: { name: "FAA Airman Knowledge Testing Matrix, Commercial Pilot and Military Competence", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   ieadi: {
     answer:
       "For a first application in category B alone, the Irish ADI Stage 1 test has 80 common questions and 20 category B questions. The RSA publishes a separate pass mark for each of the five sections.",

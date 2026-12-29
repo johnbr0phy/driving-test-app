@@ -1,0 +1,436 @@
+{
+  "id": "faamcn",
+  "stateCode": "FAAMCN",
+  "idBase": "auto",
+  "slug": "/faa-mcn",
+  "landingPath": "/faa-mcn-practice-test",
+  "bankFile": "data/faa-mcn-questions.json",
+  "sourcesDir": "tools/next100/faamcn",
+  "name": "FAA Military Competence Practice Test",
+  "shortName": "FAA MCN",
+  "examLabel": "Military Competence Non-Category (MCN)",
+  "fullName": "FAA Military Competence Non-Category (MCN) Knowledge Test",
+  "questionIdPrefix": "MCN-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "FAA-S-ACS-12 Appendix 1, page A-1, gives 30-35% each for commercial pilot privileges, air traffic and general operating rules, plus 10-20% for accident reporting. Each 50-question form has 15, 15, 15 and 5. The FAA may add unscored questions.",
+  "categories": [
+    {
+      "key": "mcnPrivileges",
+      "label": "Commercial Pilot Privileges and Limitations",
+      "perTest": 15,
+      "segment": "PRV"
+    },
+    {
+      "key": "mcnAirTraffic",
+      "label": "Air Traffic Rules",
+      "perTest": 15,
+      "segment": "ATC"
+    },
+    {
+      "key": "mcnOperations",
+      "label": "General Operating Rules",
+      "perTest": 15,
+      "segment": "OPS"
+    },
+    {
+      "key": "mcnReporting",
+      "label": "Accident Reporting",
+      "perTest": 5,
+      "segment": "NTS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Commercial Pilot Privileges and Limitations",
+      "categories": [
+        "mcnPrivileges"
+      ]
+    },
+    {
+      "name": "Air Traffic Rules",
+      "categories": [
+        "mcnAirTraffic"
+      ]
+    },
+    {
+      "name": "General Operating Rules",
+      "categories": [
+        "mcnOperations"
+      ]
+    },
+    {
+      "name": "Accident Reporting",
+      "categories": [
+        "mcnReporting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FAA MCN progress and review missed questions",
+    "trainingSub": "Review civilian pilot rules by subject. Each answer includes an explanation.",
+    "testsHeading": "Four full-length tests · 50 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with the civilian privileges and limits of a commercial pilot certificate.",
+      "Review the rules for each flight scenario before moving to the mixed tests.",
+      "Give yourself two hours for a full practice test.",
+      "Review the rules behind any missed answers and finish the remaining sets.",
+      "All eight steps complete. Return to a topic or retake a mixed test."
+    ],
+    "sourceLine": "Original questions based on FAA-S-ACS-12, the FAA testing matrix and current FAA and NTSB rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 232,
+    "saturation": 5,
+    "lightness": 10,
+    "comment": "FAA military competence theme"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Prepare for the FAA MCN knowledge test on civilian commercial pilot privileges, air traffic, flight rules and accident reporting.",
+    "org": "Federal Aviation Administration",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "faa mcn military competence non category military competency civilian pilot certificate conversion knowledge written test mil comp",
+    "searchCases": [
+      [
+        "faa mcn",
+        "US"
+      ],
+      [
+        "military competence",
+        "US"
+      ],
+      [
+        "military pilot conversion",
+        "US"
+      ]
+    ],
+    "related": [
+      "faacax",
+      "faaifr",
+      "faapvt"
+    ]
+  },
+  "facts": {
+    "answer": "The FAA Military Competence Non-Category knowledge test has 50 scored questions. You have two hours and need 70% to pass. The FAA may include extra unscored questions within that time.",
+    "rows": [
+      {
+        "label": "FAA test code",
+        "value": "MCN"
+      },
+      {
+        "label": "Scored questions",
+        "value": "50"
+      },
+      {
+        "label": "Time allowed",
+        "value": "2 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the FAA Airman Knowledge Testing Matrix and the Military Competence Airman Certification Standards (FAA-S-ACS-12)",
+    "source": {
+      "name": "FAA Airman Knowledge Testing Matrix, Commercial Pilot and Military Competence",
+      "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+    }
+  },
+  "landing": {
+    "title": "Free FAA MCN Practice Test 2027 - Military Competence",
+    "metaDescription": "Prepare for the FAA Military Competence Non-Category knowledge test with 200 original questions. Review civilian flight rules and NTSB reporting.",
+    "description": "Study for the FAA knowledge test for qualifying military pilots seeking civilian commercial pilot privileges. Review four subjects and practice with full-length tests.",
+    "keywords": "FAA MCN practice test, military competence non category, military competency written test, FAA military pilot conversion",
+    "currency": "USD",
+    "subtitle": "Practice the civilian flight rules that apply when you use a commercial pilot certificate. Free to start, no account needed.",
+    "featureList": [
+      "200 original practice questions",
+      "Four mixed tests with 50 questions each",
+      "Training by subject with explanations",
+      "Civilian scenarios covering FAA rules and NTSB reporting"
+    ],
+    "howTrain": "Start with one subject. Check which certificate and ratings the pilot holds, then identify the rules that apply to that flight. Use the explanation to review the rule.",
+    "howTest": "Allow two hours for 50 questions. Aim for at least 35 correct answers. The FAA may include extra unscored questions on the day.",
+    "blueprintHeading": "What the MCN knowledge test covers",
+    "blueprintIntro": "Each mixed test follows the subject ranges in Appendix 1 of the FAA Military Competence Airman Certification Standards. Air traffic questions focus on visual flight rules.",
+    "contentAreas": [
+      {
+        "name": "Commercial Pilot Privileges and Limitations",
+        "weight": "15 of 50"
+      },
+      {
+        "name": "Air Traffic Rules",
+        "weight": "15 of 50"
+      },
+      {
+        "name": "General Operating Rules",
+        "weight": "15 of 50"
+      },
+      {
+        "name": "Accident Reporting",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the MCN",
+    "studyTips": [
+      {
+        "title": "Check the privilege in use",
+        "body": "A pilot can hold a commercial certificate while flying for personal reasons. Identify the purpose of the flight before checking the medical and currency requirements."
+      },
+      {
+        "title": "Read the airspace details",
+        "body": "Note the airspace class, visibility and height above the surface. Keep elevation above sea level separate from height above the ground."
+      },
+      {
+        "title": "Work out the dates",
+        "body": "Write down the date of each check or inspection. Check whether the rule uses elapsed days or calendar months before you count forward."
+      },
+      {
+        "title": "Separate notification from a report",
+        "body": "Check whether the NTSB needs immediate notice, then look for any separate requirement to submit a written report."
+      }
+    ],
+    "faqHeading": "FAA Military Competence questions",
+    "faqs": [
+      {
+        "q": "Who takes the MCN test?",
+        "a": "It serves qualifying military pilots and former military pilots seeking civilian certification under 14 CFR 61.73. The FAA reviews the required records and qualifications separately."
+      },
+      {
+        "q": "How many questions are on the FAA MCN?",
+        "a": "The FAA lists 50 scored questions, two hours and a passing score of 70%. Additional validation questions may appear within that time."
+      },
+      {
+        "q": "Does passing the MCN issue a certificate?",
+        "a": "No. The test is one part of the application. Review the evidence required by 14 CFR 61.73 for the certificate and ratings you seek."
+      },
+      {
+        "q": "Is this the Military Competence Instructor test?",
+        "a": "No. The FAA uses MCN for this knowledge test and MCI for the separate instructor test."
+      },
+      {
+        "q": "Are these official FAA test questions?",
+        "a": "Tigertest wrote original English practice questions using the published standards and regulations. The FAA does not supply these practice items."
+      }
+    ],
+    "ctaHeading": "Start with commercial pilot privileges",
+    "ctaText": "Review civilian certificate and rating requirements in the first training set.",
+    "teachClass": "an FAA MCN prep course",
+    "teachWhat": "civilian flight rules for pilots applying through the military competence route"
+  },
+  "cyclicTestPools": {
+    "mcnPrivileges": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "mcnAirTraffic": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "mcnOperations": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "mcnReporting": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

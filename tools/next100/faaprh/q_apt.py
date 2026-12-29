@@ -1,0 +1,73 @@
+Q = [
+    ("Which marking identifies a hospital heliport in the United States?",
+     "Red H on a white cross",
+     ["White H on a red cross", "Red H in a white circle", "White H in a red circle"],
+     "A U.S. hospital heliport uses a red H on a white cross. The cross is part of the landing area marking.",
+     "F061 FAA AIM 2-3-2, Marking Colors"),
+
+    ("Which set of flashes identifies a lighted heliport beacon in the United States?",
+     "Green, yellow and white",
+     ["Green, red and white", "Blue, yellow and white", "Blue, red and white"],
+     "The heliport beacon combines green, yellow and white. A civil land airport normally shows white and green.",
+     "F062 FAA AIM 2-1-9, Airport/Heliport Beacons, colors"),
+
+    ("What flash rate should a pilot expect from a U.S. heliport beacon?",
+     "30 to 45 per minute",
+     ["20 to 29 per minute", "46 to 60 per minute", "12 to 18 per minute"],
+     "A heliport beacon flashes 30 to 45 times each minute. Check its color sequence as well as its flash rate.",
+     "F063 FAA AIM 2-1-9, Airport/Heliport Beacons, flash rates"),
+
+    ("Yellow dashes appear on both sides of a solid taxiway centerline. What is ahead?",
+     "Runway holding position",
+     ["Taxiway ending marker", "Nonmovement area boundary", "Vehicle crossing point"],
+     "The dashes enhance the taxiway centerline on approach to a runway holding position. At a towered airport, stop at the holding position unless cleared to proceed.",
+     "F064 FAA AIM 2-3-4, Enhanced Centerline"),
+
+    ("A tower tells you to hold short. In what order do the yellow runway holding lines appear from the taxiway?",
+     "Solid, solid, dashed, dashed",
+     ["Dashed, dashed, solid, solid", "Solid, dashed, solid, dashed", "Dashed, solid, dashed, solid"],
+     "The solid lines face traffic approaching the runway. Without clearance to enter, stop before any part of the helicopter crosses the first solid line.",
+     "F065 FAA AIM 2-3-5, Runway Holding Position Markings"),
+
+    ("Which color scheme identifies a taxiway direction sign painted on the pavement?",
+     "Black on yellow",
+     ["Yellow on black", "White on red", "Red on white"],
+     "Surface painted direction signs use black lettering on a yellow background. The reversed yellow on black marks a taxiway location.",
+     "F066 FAA AIM 2-3-4, Surface Painted Taxiway Direction Signs"),
+
+    ("Your helicopter is on the ground. What does a steady green light from the tower authorize?",
+     "Takeoff",
+     ["Taxi to parking", "Landing", "Return to the ramp"],
+     "Steady green clears an aircraft on the surface for takeoff. In flight the same signal clears the aircraft to land.",
+     "F067 14 CFR 91.125, steady green, surface column"),
+
+    ("You are inbound when the tower flashes a red light at you. What does it mean?",
+     "Airport unsafe, do not land",
+     ["Give way and keep circling", "Return for landing", "Use extreme caution"],
+     "Flashing red to an aircraft in flight means the airport is unsafe for landing. Steady red tells an airborne pilot to give way and continue circling.",
+     "F068 14 CFR 91.125, flashing red, aircraft in flight"),
+
+    ("A civil helicopter's turbine fails internally and ejects fragments through its casing. When must the operator notify the NTSB?",
+     "Immediately",
+     ["Within 12 hours", "Within 24 hours", "Within 10 days"],
+     "Debris escaped outside the exhaust path after an internal turbine failure. That event requires immediate notification. The deadline for a written report is a separate matter.",
+     "F069 49 CFR 830.5(a)(3)"),
+
+    ("At a Class G airport without an operating tower, what rule applies to a helicopter approaching among powered airplanes?",
+     "Avoid their traffic flow",
+     ["Join their downwind leg", "Enter their base leg", "Follow their left turns"],
+     "A helicopter approaching to land must avoid the flow of powered fixed-wing traffic. Joining the airplane pattern by default can put the helicopter in that flow.",
+     "F070 14 CFR 91.126(b)(1)-(2)"),
+
+    ("At a towered airport under VFR, who has final authority over the helicopter's airspeed and altitude combination?",
+     "Pilot in command",
+     ["Local controller", "Approach controller", "Tower supervisor"],
+     "The pilot decides which combinations are suitable for the helicopter. If a clearance would require an unsafe combination, tell ATC and request a change.",
+     "F071 FAA AIM 4-3-17, VFR Helicopter Operations at Controlled Airports"),
+
+    ("ATC wants to limit rotor downwash near parked aircraft. Which taxi method is preferred for a wheeled helicopter?",
+     "Surface taxi",
+     ["Hover taxi at walking pace", "Low air taxi", "Hover taxi in ground effect"],
+     "With suitable wheels and pavement, the helicopter can roll with its weight supported by the surface. This reduces the downwash needed to support it in a hover.",
+     "F072 FAA AIM 4-3-17, Taxi"),
+]

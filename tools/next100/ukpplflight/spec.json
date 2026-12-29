@@ -1,0 +1,523 @@
+{
+  "id": "ukpplflight",
+  "stateCode": "UKPPLFLIGHT",
+  "idBase": "auto",
+  "slug": "/uk-ppl-principles-of-flight",
+  "landingPath": "/uk-ppl-principles-of-flight-practice-test",
+  "bankFile": "data/uk-ppl-principles-of-flight-questions.json",
+  "sourcesDir": "tools/next100/ukpplflight",
+  "name": "UK PPL Principles of Flight Practice Test",
+  "shortName": "UK PPL 081",
+  "examLabel": "PPL(A) Principles of Flight (081)",
+  "fullName": "UK CAA Private Pilot Licence Aeroplane Principles of Flight (081)",
+  "questionIdPrefix": "UKPFL-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "UK CAA CAP2090G version 2, subject 081 for full Part-FCL PPL(A). Ten editorial groups cover the 27 sections. Each practice set has one item per topic. FCL.025 sets a 75% pass mark. The 50-question length and topic weights are for study.",
+  "categories": [
+    {
+      "key": "ukpfAir",
+      "label": "Airflow and wing geometry",
+      "perTest": 7,
+      "segment": "AIR"
+    },
+    {
+      "key": "ukpfLift",
+      "label": "Pressure, lift and drag coefficients",
+      "perTest": 5,
+      "segment": "LFT"
+    },
+    {
+      "key": "ukpfDrag",
+      "label": "Vortices, drag and ground effect",
+      "perTest": 6,
+      "segment": "DRG"
+    },
+    {
+      "key": "ukpfStall",
+      "label": "Stalls, spins and boundary layers",
+      "perTest": 7,
+      "segment": "STL"
+    },
+    {
+      "key": "ukpfHigh",
+      "label": "Flaps, slats and contamination",
+      "perTest": 4,
+      "segment": "HIL"
+    },
+    {
+      "key": "ukpfStable",
+      "label": "Balance and stability",
+      "perTest": 5,
+      "segment": "STA"
+    },
+    {
+      "key": "ukpfControl",
+      "label": "Flight controls and trim",
+      "perTest": 6,
+      "segment": "CTL"
+    },
+    {
+      "key": "ukpfLimits",
+      "label": "Flight limitations and loads",
+      "perTest": 4,
+      "segment": "ENV"
+    },
+    {
+      "key": "ukpfProp",
+      "label": "Propeller aerodynamics",
+      "perTest": 3,
+      "segment": "PRP"
+    },
+    {
+      "key": "ukpfMotion",
+      "label": "Flight mechanics",
+      "perTest": 3,
+      "segment": "MEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Airflow and Lift",
+      "categories": [
+        "ukpfAir",
+        "ukpfLift"
+      ]
+    },
+    {
+      "name": "Drag, Stalls and Spins",
+      "categories": [
+        "ukpfDrag",
+        "ukpfStall"
+      ]
+    },
+    {
+      "name": "High Lift and Stability",
+      "categories": [
+        "ukpfHigh",
+        "ukpfStable"
+      ]
+    },
+    {
+      "name": "Controls and Structural Limits",
+      "categories": [
+        "ukpfControl",
+        "ukpfLimits"
+      ]
+    },
+    {
+      "name": "Propellers and Flight Mechanics",
+      "categories": [
+        "ukpfProp",
+        "ukpfMotion"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Principles of Flight results and revisit missed questions",
+    "trainingSub": "Work through airflow, stability and aeroplane performance. Check your reasoning against the explanation after each answer.",
+    "testsHeading": "Four mixed tests · 50 questions each · 75% target",
+    "heroSubs": [
+      "Begin with airflow and lift.",
+      "Use the explanations to check your reasoning.",
+      "Try a test that mixes all ten subjects.",
+      "Compare your scores and return to the areas that need work.",
+      "All nine steps complete. Choose a set to practise again."
+    ],
+    "sourceLine": "Based on the UK CAA CAP2090G learning objectives for the PPL(A) Principles of Flight paper."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 316,
+    "saturation": 5,
+    "lightness": 16,
+    "comment": "UK PPL flight theory theme"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise the UK CAA PPL(A) Principles of Flight paper. Study airflow, drag, stalls, stability, controls and propellers with original questions.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk caa ppl principles of flight aeroplane ppl a 081 private pilot licence theory exam aerodynamics cap2090g ppl flight principles",
+    "searchCases": [
+      [
+        "ppl principles of flight",
+        "UK"
+      ],
+      [
+        "caa ppl 081",
+        "UK"
+      ],
+      [
+        "uk ppl aeroplane theory",
+        "UK"
+      ],
+      [
+        "ppl flight principles",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukham",
+      "ukcar"
+    ]
+  },
+  "facts": {
+    "answer": "The UK CAA Principles of Flight paper for aeroplane private pilots is subject 081. You need at least 75% of the marks on the paper. There is no penalty marking.",
+    "rows": [
+      {
+        "label": "Subject",
+        "value": "081"
+      },
+      {
+        "label": "Licence",
+        "value": "PPL(A)"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "UK Part-FCL, FCL.025(b)(1) and FCL.215(b), and the CAA syllabus CAP2090G",
+    "source": {
+      "name": "UK Part-FCL, FCL.025",
+      "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Principles of Flight Practice Test 2027 - 081",
+    "metaDescription": "Study UK CAA PPL(A) Principles of Flight with 200 original questions on lift, drag, stalls, stability and flight controls. Try a free practice set.",
+    "description": "Prepare for the UK private pilot aeroplane theory paper on Principles of Flight. See how airflow over the wing affects lift and drag, trace control inputs through a turn and work out how changes in speed affect the loads on the aeroplane.",
+    "keywords": "PPL principles of flight practice test, UK CAA 081, PPL aeroplane theory, CAP2090G, private pilot aerodynamics",
+    "currency": "GBP",
+    "subtitle": "Review lift, drag, stalls and flight controls for UK CAA subject 081. Free to start, no account needed.",
+    "featureList": [
+      "200 original aeroplane theory questions",
+      "Four mixed tests of 50 questions",
+      "Five training sets across ten topics",
+      "Explanations after every answer",
+      "Review and retry missed questions"
+    ],
+    "howTrain": "Pick a topic. Sketch the airflow or forces in the question, then predict the change before you read the choices. Check the explanation for anything you missed.",
+    "howTest": "Try 50 questions across all ten topics. Aim for 38 correct to reach the 75% practice target. The length and topic mix are our choices for study.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "We grouped the UK CAA learning objectives into ten topics for practice. These counts apply to each of our tests. Check with your training organisation for the current exam arrangements.",
+    "contentAreas": [
+      {
+        "name": "Airflow and wing geometry",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Pressure, lift and drag coefficients",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Vortices, drag and ground effect",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Stalls, spins and boundary layers",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Flaps, slats and contamination",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Balance and stability",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Flight controls and trim",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Flight limitations and loads",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Propeller aerodynamics",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Flight mechanics",
+        "weight": "3 of 50"
+      }
+    ],
+    "studyHeading": "How to study Principles of Flight",
+    "studyTips": [
+      {
+        "title": "Start with a sketch",
+        "body": "Draw the chord line and the relative airflow. Mark the angle of attack between them before comparing two flight conditions."
+      },
+      {
+        "title": "Check what stays constant",
+        "body": "Underline any fixed quantities, such as mass, air density and wing area. These determine which comparisons are valid."
+      },
+      {
+        "title": "Trace a control input",
+        "body": "Follow a movement of the control column to the surface it moves. Describe the first effect on the aeroplane, then any secondary effect."
+      },
+      {
+        "title": "Use the flight manual",
+        "body": "Ask your instructor to show you how the theory applies to the limits and procedures for your training aeroplane."
+      }
+    ],
+    "faqHeading": "UK PPL Principles of Flight questions",
+    "faqs": [
+      {
+        "q": "Which exam does this cover?",
+        "a": "This covers subject 081 for the full UK Part-FCL aeroplane PPL. The CAA publishes the learning objectives in CAP2090G. Helicopter candidates study a separate subject, 082."
+      },
+      {
+        "q": "What mark do I need?",
+        "a": "FCL.025 requires at least 75% of the marks on each theory paper. There is no penalty marking. You need 38 correct answers to reach that percentage on a 50-question practice test."
+      },
+      {
+        "q": "Is this the whole PPL theory course?",
+        "a": "Principles of Flight is one of the nine subjects on the standard UK PPL(A) route. These questions concentrate on that paper."
+      },
+      {
+        "q": "Does this cover the NPPL bridging syllabus?",
+        "a": "The CAA publishes a separate set of objectives for the NPPL to PPL route. Check with your training organisation which syllabus applies to you."
+      },
+      {
+        "q": "Are these official CAA exam questions?",
+        "a": "Tigertest wrote the questions for independent study. Each practice test contains 50 text questions. Your actual exam may differ in length and format."
+      },
+      {
+        "q": "How do I arrange the official exam?",
+        "a": "Register for the CAA e-Exam service and select your training organisation. Your organisation arranges the booking and an authorised ground examiner supervises the exam."
+      }
+    ],
+    "ctaHeading": "Start with airflow and lift",
+    "ctaText": "Try the first set on how air moves around a wing.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "aeroplane flight theory"
+  },
+  "cyclicTestPools": {
+    "ukpfAir": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfLift": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfDrag": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfStall": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfHigh": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfStable": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfControl": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfLimits": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfProp": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "ukpfMotion": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

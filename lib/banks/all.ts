@@ -709,3 +709,7 @@ import "./fdnyf80";
 import "./arrtthr";
 import "./arrtnmt";
 import "./ieadi";
+import "./faamcn";
+import "./faaprh";
+import "./auppla";
+import "./ukpplflight";

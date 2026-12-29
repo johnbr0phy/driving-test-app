@@ -183,6 +183,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    calmftleConsent: "Consent, Confidentiality & Privilege",
+    calmftleReporting: "Reporting & Exceptions",
+    calmftlePractice: "Legal Standards of Practice",
+    calmftleIntegrity: "Competence & Integrity",
+    calmftleClients: "Client Relationships",
+    calmftlePolicies: "Professional Responsibilities",
     uscgrulesConduct: "Application, Safe Speed & Channels",
     uscgrulesSteering: "Steering & Sailing Rules",
     uscgrulesLights: "Running & Towing Lights",

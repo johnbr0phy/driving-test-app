@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calmftle: {
+    answer:
+      "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",
+    rows: [
+      { label: "Questions", value: "50 scored and 25 unscored pretest questions" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Law", value: "44% of the scored questions" },
+      { label: "Ethics", value: "56% of the scored questions" },
+    ],
+    basedOn: "the California BBS candidate handbook and the LMFT Law and Ethics outline, checked December 2026",
+    source: { name: "California LMFT Law and Ethics Examination Outline", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580503.pdf" },
+  },
   uscgrules: {
     answer:
       "The US Coast Guard's Q100 module covers both International and Inland navigation rules. The National Maritime Center lists 50 questions, with 90% required to pass. That means at least 45 correct answers. Candidates take this module without reference materials.",

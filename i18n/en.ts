@@ -183,6 +183,17 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    calmftleConsent: "Consent, Confidentiality & Privilege",
+    calmftleReporting: "Reporting & Exceptions",
+    calmftlePractice: "Legal Standards of Practice",
+    calmftleIntegrity: "Competence & Integrity",
+    calmftleClients: "Client Relationships",
+    calmftlePolicies: "Professional Responsibilities",
+    uscgrulesConduct: "Application, Safe Speed & Channels",
+    uscgrulesSteering: "Steering & Sailing Rules",
+    uscgrulesLights: "Running & Towing Lights",
+    uscgrulesSpecial: "Special Vessels: Lights & Shapes",
+    uscgrulesSignals: "Whistle, Fog & Distress Signals",
     awsdopSdlc: "SDLC Automation",
     awsdopIac: "Configuration Management and IaC",
     awsdopResilience: "Resilient Cloud Solutions",

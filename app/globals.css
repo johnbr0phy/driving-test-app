@@ -11804,6 +11804,34 @@
     --brand-gradient-to: 29 40% 96%;
   }
 
+  /* USCG Rules of the Road theme (US): port sidelight deep red */
+  [data-theme="uscgrules"] {
+    --brand: 6 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 6 40% 96%;
+    --brand-hover: 6 85% 5%;
+    --brand-dark: 6 85% 5%;
+    --brand-darker: 6 80% 4%;
+    --brand-muted: 6 30% 68%;
+    --brand-border: 6 30% 80%;
+    --brand-border-light: 6 25% 90%;
+    --brand-gradient-to: 356 40% 96%;
+  }
+
+  /* California LMFT Law and Ethics */
+  [data-theme="calmftle"] {
+    --brand: 317 85% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 317 40% 96%;
+    --brand-hover: 317 85% 6%;
+    --brand-dark: 317 85% 5%;
+    --brand-darker: 317 80% 4%;
+    --brand-muted: 317 30% 68%;
+    --brand-border: 317 30% 80%;
+    --brand-border-light: 317 25% 90%;
+    --brand-gradient-to: 307 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11850,6 +11878,30 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="calmftle"] {
+    --brand: 317 85% 46.1%;
+    --brand-hover: 317 85% 38.1%;
+    --brand-light: 317 40% 13%;
+    --brand-gradient-to: 307 40% 11%;
+    --brand-border-light: 317 25% 24%;
+    --brand-border: 317 30% 34%;
+    --brand-muted: 317 30% 45%;
+    --brand-dark: 317 85% 65%;
+    --brand-darker: 317 80% 78%;
+  }
+
+  .dark [data-theme="uscgrules"] {
+    --brand: 6 85% 48%;
+    --brand-hover: 6 85% 40%;
+    --brand-light: 6 40% 13%;
+    --brand-gradient-to: 356 40% 11%;
+    --brand-border-light: 6 25% 24%;
+    --brand-border: 6 30% 34%;
+    --brand-muted: 6 30% 45%;
+    --brand-dark: 6 85% 65%;
+    --brand-darker: 6 80% 78%;
   }
 
   .dark [data-theme="awsdop"] {

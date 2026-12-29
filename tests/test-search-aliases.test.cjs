@@ -7,6 +7,10 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["California LMFT Law and Ethics", "US", "calmftle"],
+  ["LMFT law ethics", "US", "calmftle"],
+  ["coast guard rules of the road", "US", "uscgrules"],
+  ["uscg rules of the road", "US", "uscgrules"],
   ["dop-c02", "GLOBAL", "awsdop"],
   ["aws certified devops engineer professional", "US", "awsdop"],
   ["dp-600", "GLOBAL", "dp600"],

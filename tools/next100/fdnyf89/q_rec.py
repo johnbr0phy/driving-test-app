@@ -1,0 +1,73 @@
+Q = [
+    ("An office replaces its emergency preparedness binder with digital records. What does FC 401.8 require for that format?",
+     "Approval of the electronic system",
+     ["Daily paper copies", "A monthly PDF export", "A second copy at headquarters"],
+     "The code permits an approved electronic format. Making extra copies alone cannot establish that the format meets the rule.",
+     "F097 NYC FC 401.8.2, ch. 4 p. 14"),
+
+    ("Staff review the fire safety plan but make no changes. Which log must they update to document the review?",
+     "Emergency preparedness record",
+     ["Alarm activation record", "Equipment maintenance record", "Daily duty record"],
+     "Both reviews and amendments belong in the emergency preparedness log. Staff must record the review even when no revision follows.",
+     "F098 NYC FC 401.8.3, ch. 4 p. 14"),
+
+    ("An office has no special retention rule for required inspection reports. What minimum period applies under FC 107.7?",
+     "Three years",
+     ["One year", "Two years", "Five years"],
+     "The general minimum is three years. Keep the reports on site or at another approved location. A more specific period can apply to other records.",
+     "F099 NYC FC 107.7, ch. 1 p. 31"),
+
+    ("FDNY requests copies of required inspection reports. What can the owner charge the department?",
+     "No copying fee",
+     ["Actual paper cost", "A standard records fee", "The outside printer's rate"],
+     "FC 107.7 requires access for inspection and copies on request without charge. The rule also covers records stored at an approved location.",
+     "F100 NYC FC 107.7, ch. 1 p. 31"),
+
+    ("A certified outside conductor leads a drill. Which number belongs beside the presenter's name in the drill record?",
+     "Certificate of Fitness number",
+     ["Building identification number", "Employer registration number", "Fire alarm account number"],
+     "Staff record the names of those conducting the drill and their applicable certificate numbers. A building identifier does not establish who led the session.",
+     "F101 3 RCNY 401-07(g)(2) to (4), pp. 202-203"),
+
+    ("A visitor requests help relocating during a drill. Which detail about the response does 3 RCNY 401-07(g)(6) require in the record?",
+     "What staff did for the visitor",
+     ["When staff received the request", "Where staff met the visitor", "Who received the request"],
+     "The rule requires a record of what staff did to address the need. The time and recipient of a request alone leave the assistance given unclear.",
+     "F102 3 RCNY 401-07(g)(6), p. 203"),
+
+    ("A fire drill includes evacuation. Which additional pair belongs in the record under the evacuation provision?",
+     "Weather and time to clear",
+     ["Weather and scheduled starting time", "Wind direction and route length", "Time to clear and floor area"],
+     "The evacuation entry includes weather conditions and the time needed to evacuate. The scheduled start alone tells a reviewer little about elapsed time.",
+     "F103 3 RCNY 401-07(g)(9), p. 203"),
+
+    ("An outside drill leader has logged each problem and outlined the content. What else must the leader record about the presentations?",
+     "Where each talk took place",
+     ["How many questions came up", "How long each talk lasted", "Who distributed each handout"],
+     "A conductor outside the building's preparedness staff keeps a separate record of each drill. Include where each presentation occurred, the issues and a content outline.",
+     "F104 3 RCNY 401-07(g), final paragraph, p. 203"),
+
+    ("Which new paper alarm log meets the binding and page rules for a defined fire alarm system?",
+     "Sewn binding, ruled numbered pages",
+     ["Spiral binding, ruled numbered pages", "Sewn binding, plain numbered pages", "Spiral binding, ruled undated sheets"],
+     "Choose a bound book with lined, consecutively numbered pages. The rule excludes spiral binding. Date each entry and use ink.",
+     "F105 3 RCNY 907-01(d)(1) and (4), pp. 429-430"),
+
+    ("Staff finish a yearly alarm log in November. When does its three-year retention period begin?",
+     "On the final entry date",
+     ["On the following January 1", "On the date the book opened", "On the next annual inspection"],
+     "Use the last entry to start the three years. Using a separate book for each calendar year does not change that starting point.",
+     "F106 3 RCNY 907-01(d)(4), p. 430"),
+
+    ("A director enters her name and certificate number in the daily alarm log. What times must she also record?",
+     "Beginning and end of the tour",
+     ["First and last panel check", "First and last signal of the day", "Beginning and end of each patrol"],
+     "The daily columns include the name of the person making the entry, the director's certificate number where applicable and the actual start and end of each tour.",
+     "F107 3 RCNY 907-01(d)(5)(A), p. 430"),
+
+    ("An alarm entry already shows time, location, device and probable cause. Which responding parties must it identify?",
+     "FDNY unit and officer",
+     ["Dispatch center and operator", "Fire guard and floor warden", "Engine company and dispatcher"],
+     "Record the responding Department unit and officer with each activation. A dispatcher receiving the call serves a different role.",
+     "F108 3 RCNY 907-01(d)(5)(C), p. 431"),
+]

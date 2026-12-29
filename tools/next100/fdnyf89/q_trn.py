@@ -1,0 +1,73 @@
+Q = [
+    ("An office with an FDNY-accepted plan holds a fire drill Monday morning. When can it first hold an EAP drill?",
+     "The next day",
+     ["Later that afternoon", "Two days later", "A week later"],
+     "The fire and non-fire drills must fall on different dates. Even a different shift on Monday would fall on the same date.",
+     "F137 3 RCNY 401-07(d)(1), p. 194"),
+
+    ("A contractor prepares an instructional office EAP drill. Who approves the session?",
+     "The FLS director",
+     ["The building owner", "The floor warden", "The tenant manager"],
+     "The FLS director approves the information sessions. Hiring a presenter leaves that approval with the director.",
+     "F138 3 RCNY 404-02(l)(3)(B)(1)(a), p. 339 and FDNY FLSD curriculum 14.1.1, p. 274"),
+
+    ("An office EAP lesson covers normal business hours. Which other situation must the instructor cover?",
+     "Late work when wardens are absent",
+     ["Weekend work with extra visitors", "Early shifts with a new director", "Night shifts during staff training"],
+     "Instruction must also cover how the plan works outside normal hours when wardens and other staff may be absent.",
+     "F139 3 RCNY 404-02(l)(3)(B)(1)(a), p. 339 and FDNY FLSD curriculum 14.1.1, p. 274"),
+
+    ("A client visits an office floor during its EAP drill. Without an exemption, what must the client do?",
+     "Join the exercise",
+     ["Observe with the host", "Check out with reception", "Attend a separate briefing"],
+     "The participation rule covers visitors present on the floors taking part. An invitation to a future briefing does not meet that duty.",
+     "F140 3 RCNY 404-02(l)(3)(B)(4), (l)(5) and (n)(1)(C), pp. 340-341 and 343"),
+
+    ("An office stairwell familiarization drill starts on floor 10. Where can the escort stop after the minimum required descent?",
+     "Floor 6",
+     ["Floor 7", "Floor 5", "Floor 8"],
+     "The escort must lead the group down at least four floors from this starting point. Four floors below floor 10 is floor 6.",
+     "F141 3 RCNY 404-02(l)(3)(B)(1)(b), p. 339 and FDNY FLSD curriculum 14.1.2, p. 274"),
+
+    ("Which feature does FDNY single out for attention during an office stairwell familiarization drill?",
+     "Horizontal passage within the stair",
+     ["Numbering on each landing", "Lighting at each floor entrance", "Handrails on both sides of a flight"],
+     "FDNY calls for pointing out unusual features along the route. A level passage inside the stairwell is its example.",
+     "F142 FDNY FLSD curriculum 14.1.2, p. 274"),
+
+    ("An office worker risks injury during stairwell training. How should the worker request a drill exemption?",
+     "Apply to the FLS director",
+     ["Apply to the floor warden", "Ask the employer for approval", "Ask the drill presenter for approval"],
+     "An occupant facing injury or serious hardship must request an exemption from the FLS director. The director must grant it before the occupant is exempt.",
+     "F143 3 RCNY 404-02(n)(1)(C), p. 343 and (l)(3)(B)(1)(b), p. 339"),
+
+    ("A non-fire drill is limited to floor 14. Staff eat on floor 2 daily and visited floor 6 once. Which additional exits must the presenter identify?",
+     "Those serving level 2",
+     ["Those serving level 6", "Those serving level 13", "Those serving level 15"],
+     "The instruction covers the floor and other areas its occupants regularly use. The daily meal break brings the dining area into scope.",
+     "F144 3 RCNY 401-07(f)(4)(A), pp. 201-202 and FDNY FLSD curriculum 14.6.3, p. 277"),
+
+    ("An owner schedules a voluntary full-building office evacuation drill for Friday noon. When is notice to NYPD due at the latest?",
+     "Tuesday noon",
+     ["Monday noon", "Wednesday noon", "Thursday noon"],
+     "The rule calls for at least 72 hours of advance notice. Counting back three days from noon Friday gives noon Tuesday.",
+     "F145 3 RCNY 404-02(l)(4)(A)(1)-(3), pp. 340-341"),
+
+    ("Park Tower's owner receives notice of neighboring Hill Tower's full evacuation drill. Whom must Park's owner notify?",
+     "Occupants of Park Tower",
+     ["Tenant employers in Park Tower", "Occupants of both towers", "Preparedness teams in both towers"],
+     "The neighboring owner must alert the occupants of that owner's building. Here the people in Park Tower need advance warning of activity next door.",
+     "F146 3 RCNY 404-02(l)(4)(A)(2), p. 340"),
+
+    ("An office plan may be inadequate. Which city agency can order a full-building evacuation drill to evaluate it?",
+     "NYC Fire Department",
+     ["NYC Buildings Department", "NYC Police Department", "NYC Emergency Management"],
+     "FDNY can direct a full-building drill to evaluate the plan or check compliance. Other city agencies may receive advance notice of a drill.",
+     "F147 3 RCNY 404-02(l)(4)(B), p. 341"),
+
+    ("An office EAP log shows the date and time of required agency calls. Whose names complete those entries?",
+     "People who received the notices",
+     ["Staff who placed the calls", "Officials who approved the drill", "Wardens who heard the notices"],
+     "The log must identify who received each required notification as well as when it was made. The caller's name alone leaves the recipient unknown.",
+     "F148 3 RCNY 404-02(m)(3)(C)(3), p. 342"),
+]

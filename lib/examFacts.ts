@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnyf89: {
+    answer:
+      "FDNY gives two computer exams. N-85 has 120 fire questions in 186 minutes. Z-89 has 55 non-fire questions in 83 minutes. You need at least 70% on each. A separate on-site exam follows.",
+    rows: [
+      { label: "N-85 fire", value: "120 questions in 186 minutes" },
+      { label: "Z-89 non-fire", value: "55 questions in 83 minutes" },
+      { label: "Pass mark", value: "70% on each exam" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY Fire and Life Safety Director notice of exam, page 12",
+    source: { name: "FDNY Fire and Life Safety Director notice of exam", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f89-t89-r59-noe.pdf" },
+  },
   fdnyg60: {
     answer:
       "The FDNY G-60 exam has 35 multiple-choice questions. You have 53 minutes to finish and need at least 70% to pass.",

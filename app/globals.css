@@ -11874,6 +11874,20 @@
     --brand-gradient-to: 261 40% 96%;
   }
 
+  /* FDNY F-89 fire and life safety theme */
+  [data-theme="fdnyf89"] {
+    --brand: 348 3% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 348 40% 96%;
+    --brand-hover: 348 3% 14%;
+    --brand-dark: 348 3% 12%;
+    --brand-darker: 348 0% 9%;
+    --brand-muted: 348 30% 68%;
+    --brand-border: 348 30% 80%;
+    --brand-border-light: 348 25% 90%;
+    --brand-gradient-to: 338 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11920,6 +11934,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnyf89"] {
+    --brand: 348 3% 46.6%;
+    --brand-hover: 348 3% 38.6%;
+    --brand-light: 348 40% 13%;
+    --brand-gradient-to: 338 40% 11%;
+    --brand-border-light: 348 25% 24%;
+    --brand-border: 348 30% 34%;
+    --brand-muted: 348 30% 45%;
+    --brand-dark: 348 3% 65%;
+    --brand-darker: 348 0% 78%;
   }
 
   .dark [data-theme="fdnyg60"] {

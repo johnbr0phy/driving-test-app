@@ -1,0 +1,73 @@
+Q = [
+    ("A hurricane threatens the coast. Which source of flooding does the term storm surge describe?",
+     "Ocean water pushed ashore by winds",
+     ["Runoff backing up through drains", "Streams overflowing after heavy rain", "Seawater rising with a spring tide"],
+     "Storm winds push ocean water ashore. A high tide can also cause coastal flooding, but tidal flooding can occur without a storm.",
+     "F177 FDNY FLSD curriculum 16.3.1, p. 305 and NYC Emergency Management, Flooding, Types of Flooding and Causes"),
+
+    ("Which city resource should a director consult to interpret the areas named in a coastal storm order?",
+     "Hurricane Evacuation Zone Finder",
+     ["Flood Insurance Rate Map", "Emergency shelter locator", "Coastal Flood Hazard Map"],
+     "Look up the address in the Hurricane Evacuation Zone Finder. Compare the result with the zones listed in the current city order. Flood hazard maps serve a different purpose.",
+     "F178 FDNY FLSD curriculum 16.3.1, p. 307 and NYC Emergency Management, Coastal Storms and Hurricanes, What to Do Before a Hurricane"),
+
+    ("Tenants and building staff are meeting before a hurricane. Whom else does FDNY recommend including in advance planning?",
+     "Vendors providing key services",
+     ["Managers of nearby buildings", "Local utility inspectors", "Community board delegates"],
+     "FDNY includes key vendors in planning with building staff and tenants. The director should also arrange an emergency hotline with tenants.",
+     "F179 FDNY FLSD curriculum 16.3.1, p. 308"),
+
+    ("A flash flood warning covers a district. What must be true about rainfall at the office itself?",
+     "No visible rain is necessary",
+     ["Heavy rain must have just ended", "Steady rain must be falling", "Some rain must have fallen locally"],
+     "Flash flooding can develop in minutes even when no rain is visible nearby. The street's present appearance does not rule out imminent flooding.",
+     "F180 FDNY FLSD curriculum 16.3.2, p. 309 and NYC Emergency Management, Flooding, Know the Terms"),
+
+    ("A tornado warning applies. Without a basement, special shelter or flood risk, which space does FDNY recommend?",
+     "Small interior room on the lowest floor",
+     ["Small interior room midway up the building", "Large central hall on the lowest floor", "Large central hall midway up the building"],
+     "FDNY recommends a small interior room or hallway on the lowest floor when a basement is unavailable. An interior room halfway up the building misses the floor guidance.",
+     "F181 FDNY FLSD curriculum 16.3.3, pp. 310-311"),
+
+    ("For which event does FDNY advise people indoors to limit movement to a few steps toward safety?",
+     "Earthquake shaking",
+     ["Tornado warning", "Hurricane winds", "Flash flood warning"],
+     "During an earthquake, people inside should remain indoors until shaking stops. A nearby safe spot limits movement during the shaking.",
+     "F182 FDNY FLSD curriculum 16.3.4, p. 311"),
+
+    ("Storm damage could be minor or major. Which assumption does FDNY advise until the director can tell?",
+     "Structural failure with collapse possible",
+     ["Total loss of utility services", "Loss of all vertical transportation", "Failure of the alarm network"],
+     "When the director cannot classify the damage, FDNY advises treating it as major structural failure. The emergency response must allow for possible collapse.",
+     "F183 FDNY FLSD curriculum 17.9.2, p. 352"),
+
+    ("A storm causes confirmed minor damage without collapse risk. Where does FDNY recommend moving the affected occupants?",
+     "An assigned room in the same building",
+     ["An assigned room in the next building", "An assembly point outside the entrance", "An assembly point across the street"],
+     "FDNY recommends in-building relocation for people in the affected area. Keep the damaged area clear until the authorities give clearance.",
+     "F184 FDNY FLSD curriculum 17.9.2, p. 352"),
+
+    ("A blackout stops a tower's domestic booster pumps. Which change can result at upper-floor taps?",
+     "Reduced supply pressure",
+     ["Increased supply pressure", "Reversal of hot and cold supplies", "Loss of hot water alone"],
+     "Booster pumps help maintain pressure. If they lose power, water pressure can drop even when the building still has a supply.",
+     "F185 FDNY FLSD curriculum 16.4.1, pp. 312-313"),
+
+    ("A backup power plan lists equipment and required capacity. What timing details should it include?",
+     "Time to start and length of operation",
+     ["Time to start and inspection dates", "Test schedule and length of operation", "Test schedule and inspection dates"],
+     "The plan should state how quickly backup power must become available and how long it must last. Service schedules answer different questions.",
+     "F186 FDNY FLSD curriculum 16.4.1, p. 313"),
+
+    ("A tower's structure survives a flood. Which losses does FDNY cite as disabling high-rise operations?",
+     "Backup power and communications",
+     ["Office records and computing equipment", "Retail space and delivery bays", "Transit access and parking facilities"],
+     "Flood damage to essential building services can make a tower unusable even when the structure survives. A structural assessment alone cannot establish that those services work.",
+     "F187 FDNY FLSD curriculum 16.3.1, p. 305"),
+
+    ("Water seeps through a roadway without dangerous flooding or collapse. Where should a suspected main break be reported in NYC?",
+     "311",
+     ["911", "411", "511"],
+     "Use 311 for a routine suspected water main break. Dangerous conditions such as severe flooding or sidewalk collapse require 911.",
+     "F188 FDNY FLSD curriculum 16.4.4, p. 317 and NYC Emergency Management, Utility Disruptions, What to Do If There's a Water Supply Disruption"),
+]

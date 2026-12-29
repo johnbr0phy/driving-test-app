@@ -2,4 +2,4 @@
 
 Arabic practice at `/ar/nz-learner-licence-practice-test` uses the same 200 IDs, scoring and access rules. [NZ Transport Agency Waka Kotahi](https://nzta.govt.nz/driver-licences/sit-a-driving-test/theory-test-for-learner-licence) lists Arabic for this test. The landing remains on index hold.
 
-[Official exam languages](https://nzta.govt.nz/driver-licences/sit-a-driving-test/theory-test-for-learner-licence) include Korean. The Korean bank preserves the 200 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/nz-learner-licence` uses only guest questions and is held from search.
+[Official exam languages](https://nzta.govt.nz/driver-licences/sit-a-driving-test/theory-test-for-learner-licence) include Korean. The Korean bank preserves the 200 English IDs, original scoring, order and access. Its landing at `/ko/moui-gosa/nz-learner-licence` uses only guest questions and was released to search on Dec 29 2026.

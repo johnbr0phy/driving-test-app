@@ -115,15 +115,18 @@ export function examLandingAlternates(examId: string): Record<string, string> {
   const baseKey = base === "en" ? "en" : examLandingLocale(examId, base);
   const region = regionOfTest(examId);
   const countryTag = isRegion(region) && region !== "US" ? `-${region === "UK" ? "GB" : region}` : null;
+  // The country's main language (CA is "en", SA is "ar"). An Arabic page for a
+  // Canadian exam carries "ar-CA" and must not become everyone's default.
+  const countryLanguage = countryTag && new Intl.Locale(`und${countryTag}`).maximize().language;
   let xDefault = baseUrl;
   const translated: Record<string, string> = {};
   for (const [lang, tr] of translatedLandings(exam)) {
     if (isHeld(tr.landingPath)) continue;
     const url = `${siteUrl}${tr.landingPath}`;
     translated[tr.locale ?? lang] = url;
-    // Only an English-base exam hands x-default to its own country's translation (Spain's es-ES);
+    // Only an English-base exam hands x-default to its own country's main language (Spain's es-ES);
     // a native exam keeps it on its base landing (detheorie's en-DE is not x-default).
-    if (countryTag && base === "en" && xDefault === baseUrl && tr.locale?.endsWith(countryTag)) xDefault = url;
+    if (countryTag && base === "en" && xDefault === baseUrl && tr.locale?.endsWith(countryTag) && lang === countryLanguage) xDefault = url;
   }
   return { [baseKey]: baseUrl, ...translated, "x-default": xDefault };
 }

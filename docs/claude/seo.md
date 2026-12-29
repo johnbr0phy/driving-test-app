@@ -11,6 +11,14 @@ A full practice translation gets one stable URL. A translated menu, a PDF, a stu
 - **Hold incomplete translations.** Keep unfinished banks out of `ExamConfig.translations`. When a full test is ready but its new landing needs work, put that path in `HELD_FROM_INDEX`. It stays usable with noindex and is absent from hreflang, the sitemap and IndexNow. Keep published pages available. Avoid cosmetic date changes or automatic publication of generated drafts.
 - **Review a small release.** Run `node --test tests/translated-landings.test.cjs tests/translated-banks.test.cjs` and verify the rendered page and practice flow. After release, inspect representative URLs in Search Console. Check the selected canonical, index status, impressions and clicks by language and visits that lead to practice. Pause expansion if pages are treated as duplicates, point to the wrong language, or fail to help learners start practice. Check the Manual Actions report before expanding. No release cadence guarantees indexing.
 
+#### Translated releases
+
+The Korean, Japanese, Chinese, French, German and Arabic landings launched on index hold (Dec 26 2026). They leave it in small batches listed in `lib/translatedReleases.ts`. To release a batch: take the paths out of `HELD_FROM_INDEX`, add them with the date as a new batch there (never edit a released one), and update the "index hold" line in each `docs/exams/<id>.md`. The date is a floor for sitemap lastmod, so the deploy sends the pages to IndexNow without bumping `landingDates.json` for the English page. Pick exams officially offered in that language, and no more than one state per trade in the first batches. Batch 1 (Dec 29 2026) has 30 pages, five a language. Check it in Search Console before releasing more.
+
+Only v1 pages can be released this way. The v2 pages (PMP, AWS Cloud Practitioner, CISSP, AZ-900 and so on) outside Spanish still hard-code noindex and are missing from the sitemap and hreflang, so they need that wiring first.
+
+`x-default` moves to a translation only when it is in the exam country's main language (`examLandingAlternates`): Danish for Denmark, Arabic for Saudi Arabia, never Arabic or French for a Canadian exam.
+
 #### Spanish releases
 
 Keep the eight original URLs in batch 1 in their published order. Batch 2 adds 142 reviewed pages. The 14 unresolved paths in `held` remain outside the publication plan and redirect to the original exam while hidden. Restoring practice access requires the independent translation review in [v1-engine.md](v1-engine.md). Before moving a held URL to a new batch, check its landing, guest samples and dashboard in Spanish. Never edit an already published batch.

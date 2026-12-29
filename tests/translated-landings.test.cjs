@@ -102,6 +102,36 @@ test("each selectable registry translation has a matching, reciprocal landing", 
   }
 });
 
+test("released translated batches are listed with their release date, one state per trade", async () => {
+  const { TRANSLATED_RELEASES } = require("../lib/translatedReleases.ts");
+  const entries = new Map((await buildSegment("exams")).map(e => [e.url, e]));
+  const paths = TRANSLATED_RELEASES.flatMap(r => r.paths);
+  assert.equal(new Set(paths).size, paths.length);
+  for (const { date, paths } of TRANSLATED_RELEASES) {
+    for (const path of paths) {
+      const entry = entries.get(SITE_URL + path);
+      assert.ok(entry && !isHeld(path), path);
+      assert.ok(entry.lastModified >= date, path);
+    }
+  }
+  const trades = TRANSLATED_RELEASES[0].paths.flatMap(path => {
+    const exam = getExamByPath(path);
+    return exam.jurisdiction ? [path.split("/")[1] + (exam.variantOf ?? exam.id)] : [];
+  });
+  assert.equal(new Set(trades).size, trades.length);
+});
+
+// An "ar-CA" or "fr-CA" page is for some of Canada, not the default for everyone.
+test("x-default leaves the base landing only for the exam country's main language", () => {
+  const fallback = id => examLandingAlternates(id)["x-default"].slice(SITE_URL.length);
+  assert.equal(fallback("cabc"), "/icbc-practice-test");
+  assert.equal(fallback("aunsw"), "/nsw-dkt-practice-test");
+  assert.equal(fallback("nlvca"), "/vca-basic-safety-practice-test");
+  assert.equal(fallback("cacit"), "/canadian-citizenship-test");
+  assert.equal(fallback("sacme1b"), "/ar/saudi-cme-1b-practice-test");
+  assert.equal(fallback("dkteori"), "/da/teoriproeve-bil");
+});
+
 test("DMV has a localized landing for exactly the languages available in each state", async () => {
   const localized = (await buildSegment("dmv-es-vi-ko")).map(e => e.url);
   const endings = { es: "examen-practica-dmv", vi: "thi-thu-dmv", ko: "dmv-pilgi-siheom", zh: "dmv-bishi-lianxi" };
@@ -140,7 +170,6 @@ test("Canadian citizenship and Arabic practice samples and Quiz answers use gues
       const row = rows.find(q => q.questionId === opener.questionId);
       assert.ok(row?.question && row.explanation, opener.questionId);
       assert.ok(opener.practiceHref.startsWith(exam.slug + "/practice/"));
-      assert.ok(isHeld(path));
     }
     const visible = rows.filter(q => q.question);
     const section = ExamSampleQuestions(sample.props);
@@ -181,7 +210,6 @@ test("Chinese practice pages start the selected exam and expose only guest quest
   assert.ok(exams.length);
   for (const exam of exams) {
     const path = exam.jurisdiction ? exam.translations.zh.landingPath : landingIn(getCatalogEntry(exam.id), "zh");
-    assert.ok(isHeld(path), path);
     const page = require("../app" + path + "/page.tsx");
     if (exam.jurisdiction) {
       const { stateDashboardHref } = require("../lib/stateForward.ts");
@@ -195,7 +223,7 @@ test("Chinese practice pages start the selected exam and expose only guest quest
         assert.deepEqual(ids("zh"), ids("en"));
       }
     }
-    assert.equal(page.metadata.robots.index, false);
+    assert.equal(page.metadata.robots?.index === false, isHeld(path), path);
     const tree = TranslatedExamLanding(page.default().props);
     const hero = find(ExamLandingHero(find(tree, ExamLandingHero)), ExamLandingHeroClient);
     const cta = find(tree, ExamLandingCTA);

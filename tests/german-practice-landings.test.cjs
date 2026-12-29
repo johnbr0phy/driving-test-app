@@ -4,6 +4,7 @@ const { test } = require("node:test");
 const React = require("react");
 const { getExamById } = require("../lib/exams.ts");
 const { getExamRoutes } = require("../lib/examRoutes.ts");
+const { isHeld } = require("../lib/indexHold.ts");
 const { v1BankForAccess } = require("../lib/server/v1BankAccess.ts");
 
 function find(node, component) {
@@ -29,7 +30,7 @@ test("German practice pages use the right dashboard and guest questions for the 
     const exam = getExamById(id);
     const path = exam.translations.de.landingPath;
     const { default: Page, metadata } = require("../app" + path + "/page.tsx");
-    assert.equal(metadata.robots.index, false, path);
+    assert.equal(metadata.robots?.index === false, isHeld(path), path);
     const page = Page();
     assert.equal(page.props.examId, id);
     assert.equal(page.props.lang, "de");

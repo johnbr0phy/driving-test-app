@@ -3,6 +3,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { hiddenSpanishPaths } = require("./fixtures/spanish-switch.cjs");
 const hidden = hiddenSpanishPaths();
+const { TRANSLATED_RELEASES } = require("../lib/translatedReleases.ts");
 const { inspectionSample, liveTranslationTargets, translationReport, translationSection, translationTargets } = require("../lib/gscTranslations.ts");
 
 test("the NYC pilot has four translated pages, its English comparison and all prior registry translations", () => {
@@ -11,7 +12,7 @@ test("the NYC pilot has four translated pages, its English comparison and all pr
   assert.deepEqual(targets.filter(t => t.kind === "base"), [
     { kind: "base", examId: "nycfood", lang: "en", path: "/nyc-food-protection-practice-test" }
   ]);
-  assert.equal(targets.filter(t => t.kind === "existing").length, 23);
+  assert.equal(targets.filter(t => t.kind === "existing").length, 23 + TRANSLATED_RELEASES.flatMap(r => r.paths).length);
   assert.equal(new Set(targets.map(t => t.path)).size, targets.length);
   const held = targets[0].path;
   assert.ok(!translationTargets([held]).some(t => t.path === held));

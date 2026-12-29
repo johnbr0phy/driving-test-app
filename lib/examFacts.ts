@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys95: {
+    answer:
+      "The FDNY S-95 written exam has 35 multiple-choice questions. You have 53 minutes and need at least 70% to pass. Aim for 25 or more correct answers in practice.",
+    rows: [
+      { label: "Questions", value: "35" },
+      { label: "Time limit", value: "53 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Multiple choice on a touch screen" },
+    ],
+    basedOn: "FDNY S-95 notice of examination, pages 5 and 8",
+    source: { name: "FDNY S-95 notice and study material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf" },
+  },
   cacte: {
     answer:
       "The CIRO Trader Exam has 100 multiple-choice questions in two hours. Candidates take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",

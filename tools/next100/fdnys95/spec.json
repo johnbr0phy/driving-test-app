@@ -1,0 +1,403 @@
+{
+  "id": "fdnys95",
+  "stateCode": "FDNYS95",
+  "idBase": "auto",
+  "slug": "/fdny-s95",
+  "landingPath": "/fdny-s95-practice-test",
+  "bankFile": "data/fdny-s95-questions.json",
+  "sourcesDir": "tools/next100/fdnys95",
+  "name": "FDNY S-95 Fire Alarm Supervision Practice Test",
+  "shortName": "FDNY S-95",
+  "examLabel": "FDNY S-95 exam",
+  "fullName": "FDNY S-95 Supervision of Fire Alarm Systems",
+  "questionIdPrefix": "S95-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 3,
+  "questionsPerTest": 35,
+  "blueprintComment": "The October 2026 FDNY S-95 booklet lists subjects on pages 2 and 3 and specifies 35 questions, 53 minutes and 70% on page 5. Tigertest selects how many questions to include on each subject.",
+  "categories": [
+    {
+      "key": "s95Site",
+      "label": "Site Duties and System Components",
+      "perTest": 7,
+      "segment": "SIT"
+    },
+    {
+      "key": "s95Signals",
+      "label": "Signals and System Response",
+      "perTest": 7,
+      "segment": "SIG"
+    },
+    {
+      "key": "s95Devices",
+      "label": "Devices and Visual Findings",
+      "perTest": 8,
+      "segment": "DEV"
+    },
+    {
+      "key": "s95Records",
+      "label": "Records and Avoidable Alarms",
+      "perTest": 7,
+      "segment": "REC"
+    },
+    {
+      "key": "s95Outages",
+      "label": "System Impairments and Outage Support",
+      "perTest": 6,
+      "segment": "IMP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Site Duties and System Components",
+      "categories": [
+        "s95Site"
+      ]
+    },
+    {
+      "name": "Signals and System Response",
+      "categories": [
+        "s95Signals"
+      ]
+    },
+    {
+      "name": "Devices and Visual Findings",
+      "categories": [
+        "s95Devices"
+      ]
+    },
+    {
+      "name": "Records and Avoidable Alarms",
+      "categories": [
+        "s95Records"
+      ]
+    },
+    {
+      "name": "System Impairments and Outage Support",
+      "categories": [
+        "s95Outages"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your S-95 practice results and review missed questions",
+    "trainingSub": "Practice identifying signals and visual defects. Read the explanation after each answer.",
+    "testsHeading": "Three practice tests · 35 questions each · Aim for 25 correct",
+    "heroSubs": [
+      "Start with the duties of the person supervising the alarm system.",
+      "Check the explanation for each signal you missed.",
+      "Take a practice test to see which topics need more work.",
+      "Finish the remaining steps and review your missed questions.",
+      "All eight steps complete. Check your scores and revisit difficult topics."
+    ],
+    "sourceLine": "Based on the FDNY S-95 notice of examination and study material, the New York City Fire Code and Fire Department rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 18,
+    "saturation": 5,
+    "lightness": 16,
+    "comment": "FDNY S-95 alarm supervision theme"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Study for the FDNY S-95 written exam with questions on fire alarm panels, visual inspections, service records and system outages.",
+    "org": "New York City Fire Department",
+    "group": "Emergency services",
+    "aliases": "fdny s95 s-95 s 95 fdnys95 nyc cof s95 supervision of fire alarm systems visual inspection",
+    "searchCases": [
+      [
+        "fdny s95",
+        "US"
+      ],
+      [
+        "fdny s-95",
+        "US"
+      ],
+      [
+        "s-95",
+        "US"
+      ],
+      [
+        "s95",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnys12",
+      "fdnys13",
+      "fdnyf01"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY S-95 written exam has 35 multiple-choice questions. You have 53 minutes and need at least 70% to pass. Aim for 25 or more correct answers in practice.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time limit",
+        "value": "53 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice on a touch screen"
+      }
+    ],
+    "basedOn": "FDNY S-95 notice of examination, pages 5 and 8",
+    "source": {
+      "name": "FDNY S-95 notice and study material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY S-95 Practice Test 2027 - Fire Alarm Supervision",
+    "metaDescription": "Study for the FDNY S-95 exam with three 35-question practice tests on fire alarm signals, inspection duties, records and outages. Start free.",
+    "description": "Prepare for the New York City Supervision of Fire Alarm Systems written exam. Work through 105 original questions on what the certificate holder checks, which signals need attention and when to get a qualified technician involved.",
+    "keywords": "FDNY S-95 practice test, S95, NYC Certificate of Fitness, supervision of fire alarm systems, fire alarm inspection",
+    "currency": "USD",
+    "subtitle": "Practice reading alarm signals, spotting problems during visual inspections and keeping records for the FDNY S-95 exam. Free to start, no account needed.",
+    "featureList": [
+      "Three full-length practice tests",
+      "Five training sets by topic",
+      "Visual inspection scenarios",
+      "Alarm, supervisory and trouble signals",
+      "Answer explanations and retries"
+    ],
+    "howTrain": "Choose a topic and review the explanation after each question. If you confuse two devices, compare their illustrations in the FDNY booklet.",
+    "howTest": "Allow 53 minutes for 35 questions. Aim for at least 25 correct answers. Review any signals or inspection duties you mixed up.",
+    "blueprintHeading": "What each S-95 practice test covers",
+    "blueprintIntro": "FDNY lists the subjects in its study booklet. Tigertest chooses how many questions to include on each subject. The table shows the mix in each practice test.",
+    "contentAreas": [
+      {
+        "name": "Site Duties and System Components",
+        "weight": "7 of 35"
+      },
+      {
+        "name": "Signals and System Response",
+        "weight": "7 of 35"
+      },
+      {
+        "name": "Devices and Visual Findings",
+        "weight": "8 of 35"
+      },
+      {
+        "name": "Records and Avoidable Alarms",
+        "weight": "7 of 35"
+      },
+      {
+        "name": "System Impairments and Outage Support",
+        "weight": "6 of 35"
+      }
+    ],
+    "studyHeading": "How to study for the S-95 exam",
+    "studyTips": [
+      {
+        "title": "Trace a signal",
+        "body": "Pick a device from the study booklet. Identify what activates it, what the panel indicates and what the certificate holder should do next."
+      },
+      {
+        "title": "Separate inspection and service",
+        "body": "List what you can check by looking at a device. Next to it, write down which tasks need someone qualified to test or service it."
+      },
+      {
+        "title": "Review the logbook",
+        "body": "Use an example from the study guide to work out where an issue belongs in the records and how to document the resolution."
+      },
+      {
+        "title": "Plan for an outage",
+        "body": "Compare the role of the S-95 holder with the duties of the impairment coordinator and the fire guard."
+      }
+    ],
+    "faqHeading": "FDNY S-95 exam questions",
+    "faqs": [
+      {
+        "q": "What does S-95 cover?",
+        "a": "The certificate covers personal supervision of visual inspections at a specific site with an approved fire alarm system without voice communication. Check the FDNY requirements for the duties at your building."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "You have 53 minutes for 35 questions. That gives you about a minute and a half per question."
+      },
+      {
+        "q": "What score should I aim for?",
+        "a": "FDNY requires at least 70%. In practice, 25 correct out of 35 puts you above that mark. Answer every question because a blank counts as incorrect."
+      },
+      {
+        "q": "Does everyone have to sit the written test?",
+        "a": "Some applicants qualify for an exemption or an alternative application route. Check the current S-95 notice and FDNY forms for your credentials and location. These practice tests are for written exam candidates."
+      },
+      {
+        "q": "Can I service equipment with S-95?",
+        "a": "An S-95 certificate alone covers visual supervision. Testing, repairs and other service work require separate qualifications."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest wrote the practice questions using FDNY material and city rules. Use them alongside the current S-95 study booklet."
+      }
+    ],
+    "ctaHeading": "Start with site duties",
+    "ctaText": "Try the first topic set and review the explanation after each answer.",
+    "teachClass": "an S-95 prep class",
+    "teachWhat": "fire alarm supervision"
+  },
+  "cyclicTestPools": {
+    "s95Site": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "s95Signals": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "s95Devices": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "s95Records": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "s95Outages": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  }
+}

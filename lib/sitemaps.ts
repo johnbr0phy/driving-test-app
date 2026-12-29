@@ -1,3 +1,4 @@
+import { TRANSLATED_RELEASES } from "./translatedReleases";
 import { spanishV2Path } from "./v2/spanishLandings";
 import { translatedLandings, ALL_EXAMS, EXAMS, examLandingPath } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
@@ -48,9 +49,10 @@ import { examTopicsV2, topicExamsV2, topicPathV2 } from "./v2/topicPages";
 
 // Only the newly listed translations need a new lastmod for IndexNow.
 // Later content edits take precedence over the release date.
-const listedOn = new Map(spanishReleaseDates.flatMap((date, i) =>
-  spanishRelease.batches[i].map(path => [path, date] as const)
-));
+const listedOn = new Map([
+  ...spanishReleaseDates.flatMap((date, i) => spanishRelease.batches[i].map(path => [path, date] as const)),
+  ...TRANSLATED_RELEASES.flatMap(({ date, paths }) => paths.map(path => [path, date] as const)),
+]);
 function translatedLastModified(path: string, updated: string) {
   const released = listedOn.get(path);
   return released && released > updated ? released : updated;

@@ -4,4 +4,4 @@ V1 at `/google-generative-ai-leader/dashboard`, landing `/google-generative-ai-l
 
 Dec 1 2026: every stem, option and explanation rewritten in plain words (same concepts, keys and key slots, same sources) after learners found the wording abstract ("Which landscape component is that algorithm?"). Before the rewrite the bank had the highest grade level and abstract-filler rate of about 570 English banks.
 
-Japanese practice at `/jp/google-generative-ai-leader` uses the same 200 question IDs, scoring and access rules as English. The [exam owner](https://cloud.google.com/learn/certification/generative-ai-leader) lists Japanese. The landing remains on index hold.
+Japanese practice at `/jp/google-generative-ai-leader` uses the same 200 question IDs, scoring and access rules as English. The [exam owner](https://cloud.google.com/learn/certification/generative-ai-leader) lists Japanese. The landing was released to search on Dec 29 2026.

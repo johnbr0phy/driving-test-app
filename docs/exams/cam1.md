@@ -2,4 +2,4 @@
 
 Arabic practice at `/ar/ontario-m1-practice-test` uses the same 200 IDs, scoring and access rules. [DriveTest](https://drivetest.ca/tests/knowledge-tests/) lists Arabic for this test. The landing remains on index hold.
 
-French practice at `/fr/examen-moto-m1-ontario` uses the same 200 question IDs, scoring and access rules as English. [DriveTest](https://drivetest.ca/tests/knowledge-tests/) offers French on paper and computer. Its [motorcycle licence page](https://drivetest.ca/licences/drivers-licences-motorcycles/) confirms the three areas covered. The landing remains on index hold.
+French practice at `/fr/examen-moto-m1-ontario` uses the same 200 question IDs, scoring and access rules as English. [DriveTest](https://drivetest.ca/tests/knowledge-tests/) offers French on paper and computer. Its [motorcycle licence page](https://drivetest.ca/licences/drivers-licences-motorcycles/) confirms the three areas covered. The landing was released to search on Dec 29 2026.

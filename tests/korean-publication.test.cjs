@@ -22,7 +22,6 @@ for (const examId of ["caab", "camb", "aunsw", "nzheavy", "aumotonsw", "nzroad",
     assert.ok(plan.label.includes(exam.translations.ko.trainingSets[plan.setNumber].name));
     assert.match(plan.label, /복습하기/);
     assert.equal(pageLanguage(path, "en"), "ko");
-    assert.ok(isHeld(path));
     const css = require.extensions[".css"];
     require.extensions[".css"] = () => {};
     global.React = require("react");
@@ -47,7 +46,7 @@ for (const examId of ["caab", "camb", "aunsw", "nzheavy", "aumotonsw", "nzroad",
         assert.deepEqual(ids(examTestQuestions(exam, n, "ko")), ids(examTestQuestions(exam, n, "en")));
       }
     }
-    assert.equal(route.metadata.robots.index, false);
+    assert.equal(route.metadata.robots?.index === false, isHeld(path));
     const page = await route.default();
     const tree = await page.type(page.props);
     const props = type => elements(tree).find(node => node.type === type).props;

@@ -2,6 +2,25 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "carse",
+      "name": "CIRO Retail Securities Exam (RSE)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "cacire",
+        "cacsc2",
+        "cacsc1"
+      ],
+      "sells": 1.0,
+      "search": [
+        "CIRO RSE",
+        "Retail Securities Exam",
+        "retail registered representative"
+      ],
+      "notDuplicate": "CIRO lists a separate Retail Securities Exam in IDPC Rule 2603 for retail Registered Representatives. This is distinct from the Canadian Investment Regulatory Exam and the former CSI Canadian Securities Course, including CSC Exam 2."
+    },
+    {
       "id": "calmftle",
       "name": "California LMFT Law and Ethics Examination",
       "owner": "California Board of Behavioral Sciences",

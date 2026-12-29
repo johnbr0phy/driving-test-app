@@ -185,6 +185,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    carseClients: "Know Your Client and Suitability",
+    carseDebt: "Fixed Income",
+    carseEquity: "Equities",
+    carseAnalysis: "Securities Analysis",
+    carseFunds: "Managed Products and Other Investments",
+    carsePortfolio: "Portfolio Construction",
+    carseAdvice: "Investment Recommendations",
+    carseTrades: "Execution and Market Integrity",
+    carseReporting: "Monitoring, Reporting and Client Relationships",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

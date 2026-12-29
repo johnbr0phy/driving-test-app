@@ -1,0 +1,73 @@
+Q = [
+    ("A TSX sell limit is $42.50. Which pair of prices would both comply with the instruction?",
+     "$42.50 and $42.55",
+     ["$42.45 and $42.50", "$42.45 and $42.60", "$42.40 and $42.55"],
+     "The limit sets a floor for a sale. Both $42.50 and $42.55 meet it, while a fill even five cents below the limit would breach the instruction.",
+     "F177 TMX TSX and TSX Venture Exchange Order Types, Limit Order"),
+
+    ("A TSX board-lot order seeks 1,000 shares. Only 600 are immediately available within the limit. How many fill under immediate or cancel versus fill or kill?",
+     "600 versus 0",
+     ["600 versus 600", "0 versus 600", "0 versus 0"],
+     "Immediate or cancel takes the available 600 shares and cancels the remaining 400. Fill or kill cancels the entire order because 1,000 shares cannot be filled immediately.",
+     "F178 TMX TSX and TSX Venture Exchange Order Types, Duration Order, IOC and FOK"),
+
+    ("A TSX iceberg order for 3,200 shares hides 2,400. Before any replenishment, how many have original time priority?",
+     "800 shares",
+     ["400 shares", "2,400 shares", "3,200 shares"],
+     "The order displays 3,200 minus 2,400, or 800 shares. Only that visible quantity retains time priority at its price.",
+     "F179 TMX TSX and TSX Venture Exchange Order Types, Iceberg Order"),
+
+    ("A native on-stop sell order entered directly on TSX triggers at $35 as the stock falls to $34.50. What order results?",
+     "Sell limit at $35.00",
+     ["Sell limit at $34.50", "Market sell at the next bid", "Market sell at the next opening"],
+     "Trading through the trigger activates a regular limit order priced at $35. If buyers remain below $35 the order may go unfilled.",
+     "F180 TMX TSX and TSX Venture Exchange Order Types, On-Stop Order"),
+
+    ("A firm buys for itself ahead of a customer's marketable buy at the same price. No price impact is expected and no exception applies. Which UMIR rule governs that sequencing?",
+     "Client priority",
+     ["Frontrunning prohibition", "Order exposure", "Trading supervision"],
+     "A competing principal order cannot improperly take precedence over the client's marketable bid. The priority breach turns on the sequencing of competing orders even without an anticipated price move.",
+     "F181 UMIR 5.3(1)-(3) and Policy 5.3 Part 2, Prohibition on Intentional Trading Ahead"),
+
+    ("A Participant deliberately matches orders on a marketplace without changing beneficial or economic ownership. No Marketplace Trading Obligation applies. How does UMIR classify this trade?",
+     "Manipulative wash transaction",
+     ["Permitted account rebalancing", "Permitted liquidity provision", "Improper order exposure"],
+     "A deliberate wash trade can create misleading activity even when the price remains flat. A price change is unnecessary for this form of market manipulation.",
+     "F182 UMIR 2.2(1) and (3) and Policy 2.2 Part 1(b)"),
+
+    ("A dealer reasonably expects an unentered client order to lift a stock and buys related calls for speculative profit. What is this practice?",
+     "Frontrunning",
+     ["Order facilitation", "Index arbitrage", "Position hedging"],
+     "The dealer exploits advance knowledge of a specific order expected to move the share price. Using related options for its own speculative profit falls within frontrunning.",
+     "F183 UMIR 4.1(1)(a) and (2), Policy 4.1 Parts 1-2"),
+
+    ("A trader has reasonable grounds to suspect manipulation in a client account. What must the employee do under UMIR?",
+     "Alert compliance immediately",
+     ["Notify CIRO immediately", "Alert compliance after verification", "Notify CIRO after verification"],
+     "The employee must report the suspicion immediately to a supervisor or compliance. Investigation follows the internal report, so the employee should not wait for proof.",
+     "F184 UMIR 10.16(1)(b) and Policy 10.16 Part 1"),
+
+    ("A dealer passes trading costs to clients. Besides price and speed, which broad best execution factors apply to listed shares?",
+     "Fill certainty and transaction cost",
+     ["Fill certainty and dealer overhead", "Exchange market share and transaction cost", "Exchange market share and dealer overhead"],
+     "Best execution considers the likelihood of execution alongside price and speed. The dealer must also consider overall transaction cost when clients bear it.",
+     "F185 IDPC 3119(1), 3120(1) and 3121(1)(i)-(iv)"),
+
+    ("A client cancels a revised, unfilled order. Which records must the dealer keep?",
+     "Original order, changes and cancellation",
+     ["Revised order, market quote and cancellation", "Original order, changes and closing quote", "Revised order, closing quote and rejection"],
+     "IDPC order records must cover the original terms, changes and cancellation. A quote cannot replace the history of instructions.",
+     "F186 IDPC 3815(1)(i)-(iii)"),
+
+    ("A retail advisory client buys common shares. Which date and firm capacity belong on the written trade confirmation?",
+     "Settlement date and principal or agent",
+     ["Settlement date and adviser or custodian", "Ex-dividend date and principal or agent", "Ex-dividend date and adviser or custodian"],
+     "The client must be able to identify when the trade settles and whether the executing firm acted as principal or agent. Dividend dates serve another purpose.",
+     "F187 IDPC 3816(1) and (2)(i)(a)-(c)"),
+
+    ("Eligible Canadian listed shares trade Friday on regular terms. With weekends closed and no holidays, when does settlement occur?",
+     "Monday",
+     ["Friday", "Tuesday", "Wednesday"],
+     "Regular T+1 settlement counts one business day from the trade date. Monday is the next business day after Friday, with both weekend days excluded.",
+     "F188 CIRO Bulletin 23-0150 sections 3 and 5, CDS T+1 Overview"),
+]

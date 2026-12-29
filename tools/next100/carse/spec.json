@@ -1,0 +1,511 @@
+{
+  "id": "carse",
+  "stateCode": "CARSE",
+  "idBase": "auto",
+  "slug": "/ciro-rse",
+  "landingPath": "/ciro-rse-practice-test",
+  "bankFile": "data/ciro-rse-questions.json",
+  "sourcesDir": "tools/next100/carse",
+  "name": "CIRO Retail Securities Exam Practice Test",
+  "shortName": "CIRO RSE",
+  "examLabel": "Retail Securities Exam (RSE)",
+  "fullName": "Canadian Investment Regulatory Organization Retail Securities Exam (RSE)",
+  "questionIdPrefix": "CARSE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CIRO Retail Securities Exam syllabus, revised May 8, 2025, page 2. The indicative counts are 27, 10, 12, 14, 16, 13, 14, 7 and 7 out of 120. The shorter practice sets approximate these weights. CIRO does not publish a fixed passing score.",
+  "categories": [
+    {
+      "key": "carseClients",
+      "label": "Know Your Client and Suitability",
+      "perTest": 11,
+      "segment": "KYC"
+    },
+    {
+      "key": "carseDebt",
+      "label": "Fixed Income",
+      "perTest": 4,
+      "segment": "BND"
+    },
+    {
+      "key": "carseEquity",
+      "label": "Equities",
+      "perTest": 5,
+      "segment": "EQU"
+    },
+    {
+      "key": "carseAnalysis",
+      "label": "Securities Analysis",
+      "perTest": 6,
+      "segment": "ANA"
+    },
+    {
+      "key": "carseFunds",
+      "label": "Managed Products and Other Investments",
+      "perTest": 7,
+      "segment": "FND"
+    },
+    {
+      "key": "carsePortfolio",
+      "label": "Portfolio Construction",
+      "perTest": 5,
+      "segment": "PTF"
+    },
+    {
+      "key": "carseAdvice",
+      "label": "Investment Recommendations",
+      "perTest": 6,
+      "segment": "REC"
+    },
+    {
+      "key": "carseTrades",
+      "label": "Execution and Market Integrity",
+      "perTest": 3,
+      "segment": "EXE"
+    },
+    {
+      "key": "carseReporting",
+      "label": "Monitoring, Reporting and Client Relationships",
+      "perTest": 3,
+      "segment": "MON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Client Accounts and Suitability",
+      "categories": [
+        "carseClients"
+      ]
+    },
+    {
+      "name": "Bonds and Shares",
+      "categories": [
+        "carseDebt",
+        "carseEquity"
+      ]
+    },
+    {
+      "name": "Analysis and Managed Products",
+      "categories": [
+        "carseAnalysis",
+        "carseFunds"
+      ]
+    },
+    {
+      "name": "Portfolios and Recommendations",
+      "categories": [
+        "carsePortfolio",
+        "carseAdvice"
+      ]
+    },
+    {
+      "name": "Trading and Client Reporting",
+      "categories": [
+        "carseTrades",
+        "carseReporting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your RSE results and review missed questions",
+    "trainingSub": "Practise client decisions, investments and trading rules. Read the explanation after each answer.",
+    "testsHeading": "Four mixed practice tests · 50 questions each · Raw scores",
+    "heroSubs": [
+      "Start with the information you need about a new retail client.",
+      "Use the explanations to review the topics you missed.",
+      "Try a mixed set to see which decisions need more work.",
+      "Finish the remaining sets and review your answers.",
+      "All nine steps complete. Compare your results by topic."
+    ],
+    "sourceLine": "Based on the CIRO Retail Securities Exam syllabus, Canadian investment dealer rules and public guidance from Canadian regulators."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 100,
+    "saturation": 5,
+    "lightness": 24,
+    "comment": "CIRO retail securities theme"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practise for the CIRO Retail Securities Exam with client scenarios on suitability, investment products, portfolio choices and trade execution.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro rse retail securities exam canada canadian retail registered representative investment dealer rse practice",
+    "searchCases": [
+      [
+        "ciro rse",
+        "CA"
+      ],
+      [
+        "retail securities exam",
+        "CA"
+      ],
+      [
+        "rse",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacire",
+      "cacsc2",
+      "cacsc1"
+    ]
+  },
+  "facts": {
+    "answer": "CIRO gives you three hours to answer 120 multiple-choice questions in one proctored exam. CIRO does not publish a fixed pass mark. Use your practice score to identify topics to review.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120"
+      },
+      {
+        "label": "Time limit",
+        "value": "3 hours"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by CIRO"
+      }
+    ],
+    "basedOn": "CIRO Retail Securities Exam syllabus, page 2",
+    "source": {
+      "name": "CIRO Retail Securities Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/retail-securities-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO RSE Practice Test 2027 - Retail Securities Exam",
+    "metaDescription": "Prepare for the CIRO Retail Securities Exam in Canada. Practise 200 original questions across all nine RSE syllabus areas with explanations. Start free.",
+    "description": "Prepare for the Canadian Investment Regulatory Organization's Retail Securities Exam. Work through client cases, compare investment products and decide how a representative should handle orders. Choose a topic or try one of four shorter mixed tests.",
+    "keywords": "CIRO RSE practice test, Retail Securities Exam Canada, CIRO retail registered representative, retail securities practice questions",
+    "currency": "CAD",
+    "subtitle": "Practise client suitability, portfolio decisions and trading rules for the Canadian Retail Securities Exam. Free to start, no account needed.",
+    "featureList": [
+      "200 original practice questions",
+      "Four shorter mixed tests of 50 questions",
+      "Five training sets covering nine syllabus areas",
+      "Retail client scenarios",
+      "Explanations and retries for missed questions"
+    ],
+    "howTrain": "Choose a training set. On client cases, identify the investment objective, risks and time horizon before comparing answers. Review each missed item against the rules.",
+    "howTest": "Three hours for 120 questions averages 90 seconds each. Allow 75 minutes for a 50-question set at that pace. The score shows how many you answered correctly.",
+    "blueprintHeading": "How the practice tests cover the RSE syllabus",
+    "blueprintIntro": "CIRO publishes indicative counts for 120 questions. Each Tigertest set contains 50 questions and follows approximately the same mix. The counts below refer to one practice set.",
+    "contentAreas": [
+      {
+        "name": "Know Your Client and Suitability",
+        "weight": "11 of 50"
+      },
+      {
+        "name": "Fixed Income",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Equities",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Securities Analysis",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Managed Products and Other Investments",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Portfolio Construction",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Investment Recommendations",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Execution and Market Integrity",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Monitoring, Reporting and Client Relationships",
+        "weight": "3 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the Retail Securities Exam",
+    "studyTips": [
+      {
+        "title": "Start with the client",
+        "body": "Separate the amount a client can afford to lose from the amount of risk the client wants to take. Write down any missing information."
+      },
+      {
+        "title": "Compare similar products",
+        "body": "Take two funds with the same objective. Compare their costs, holdings and liquidity, then explain which differences matter to a client."
+      },
+      {
+        "title": "Trace an order",
+        "body": "Follow an order from client instructions to execution and reporting. Identify which terms control the price and which affect whether the order fills."
+      },
+      {
+        "title": "Review the weakest area",
+        "body": "Group missed questions by syllabus area. Revisit the relevant rule or product feature, then try another mixed set."
+      }
+    ],
+    "faqHeading": "CIRO Retail Securities Exam questions",
+    "faqs": [
+      {
+        "q": "What is the RSE?",
+        "a": "The Retail Securities Exam is a CIRO proficiency exam for retail Registered Representatives in the securities category. Your requirements depend on the approval you seek and any exemptions that apply."
+      },
+      {
+        "q": "How many questions are on the RSE?",
+        "a": "There are 120 multiple-choice questions on one proctored paper. You have three hours. CIRO lists remote and in-person options."
+      },
+      {
+        "q": "How much of the exam covers suitability?",
+        "a": "The syllabus assigns an indicative 27 questions to Know Your Client and suitability. It is the largest of the nine areas. Each practice set includes 11 questions in that area."
+      },
+      {
+        "q": "What mark do I need to pass?",
+        "a": "CIRO does not publish a fixed passing score. Your practice result is the number correct out of 50 and cannot predict an official result."
+      },
+      {
+        "q": "Is this the same exam as CIRE?",
+        "a": "CIRE covers the broader Canadian investment regulatory framework. RSE focuses on retail securities work. Many candidates need both. Check the current requirements for your role with your dealer and CIRO."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest wrote these questions independently in English. Use the current CIRO syllabus and official study resources alongside this practice bank."
+      }
+    ],
+    "ctaHeading": "Start with a retail client case",
+    "ctaText": "Try the first set on client accounts and suitability.",
+    "teachClass": "an RSE prep class",
+    "teachWhat": "retail securities"
+  },
+  "cyclicTestPools": {
+    "carseClients": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseDebt": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseEquity": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseAnalysis": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseFunds": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carsePortfolio": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseAdvice": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseTrades": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "carseReporting": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  }
+}

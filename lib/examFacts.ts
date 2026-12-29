@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carse: {
+    answer:
+      "CIRO gives you three hours to answer 120 multiple-choice questions in one proctored exam. CIRO does not publish a fixed pass mark. Use your practice score to identify topics to review.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time limit", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Retail Securities Exam syllabus, page 2",
+    source: { name: "CIRO Retail Securities Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/retail-securities-exam" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

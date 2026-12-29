@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fiaInstructor: "Instructor Responsibilities",
+    fiaRegulations: "Flight Rules and Airworthiness",
+    fiaAerodynamics: "Aerodynamics and Systems",
+    fiaPerformance: "Preflight and Performance",
+    fiaManeuvers: "Maneuvers and Operations",
+    fiaEmergencies: "Risk and Emergencies",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

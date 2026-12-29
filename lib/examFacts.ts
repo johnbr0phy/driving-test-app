@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faafia: {
+    answer:
+      "The FAA Flight Instructor Airplane knowledge test (FIA) has 100 questions. The FAA allows 2 hours and 30 minutes and sets a passing score of 70%. Each Tigertest practice test has 50 questions.",
+    rows: [
+      { label: "FAA questions", value: "100" },
+      { label: "Time allowed", value: "2 hours 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "FAA test code", value: "FIA" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix and the Flight Instructor for Airplane Category Airman Certification Standards (FAA-S-ACS-25)",
+    source: { name: "FAA Airman Knowledge Testing Matrix, Flight Instructor", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   calmftle: {
     answer:
       "The California LMFT Law and Ethics Examination has 75 questions in 90 minutes. Of the 50 questions that count toward your score, 22 cover law and 28 cover ethics.",

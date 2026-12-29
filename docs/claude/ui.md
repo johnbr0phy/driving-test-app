@@ -29,7 +29,7 @@ The top of every dashboard (DMV, v1, v2, quizzes) uses `components/dashboard/Pro
 
 The tiger, text and bar open the first unfinished step in display order. A step can be complete out of order. Use the row's route and access checks, including the state picker or paywall where needed. Language and state controls stay separate. Once every step is complete the banner has no action.
 
-The 72px tiger sits beside a progress line and a bar with one segment per step, green when done. The line and the tiger come from `lib/heroCopy.ts` in every test language: "Turn all 10 steps green", "First one's green! 9 to go", "3 green, 7 to go", "Halfway there! 5 to go", "Just one to go!", "All 10 green! Nice work." The tiger never looks worried: a calm smile at zero, a grin from the first green step, confetti from 75%, the crown at the end. The bar fills from the left by count, not by which row is done, and is a `progressbar` labelled by the line. A quiz keeps its title as the heading with the line under it. No line may promise a pass or readiness.
+The 72px tiger sits beside a progress line and a bar with one segment per step, green when done. The line and the tiger come from `lib/heroCopy.ts` in every test language: "Turn all 10 steps green", "First one's green! 9 steps to go", "3 green, 7 steps to go", "Halfway there! 5 steps to go", "Just one step to go!", "All 10 green! Nice work." The tiger never looks worried: a calm smile at zero, a grin from the first green step, confetti from 75%, the crown at the end. The bar fills from the left by count, not by which row is done, and is a `progressbar` labelled by the line. A quiz keeps its title as the heading with the line under it. No line may promise a pass or readiness.
 
 ### Stageshow demos
 

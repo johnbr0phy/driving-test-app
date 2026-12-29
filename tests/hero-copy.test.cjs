@@ -21,15 +21,15 @@ const render = (done, total, props = {}) => renderToStaticMarkup(
 test('the English line at every step of a ten step dashboard', () => {
   assert.deepEqual(Array.from({ length: 11 }, (_, done) => heroLine(done, 10)), [
     'Turn all 10 steps green',
-    "First one's green! 9 to go",
-    '2 green, 8 to go',
-    '3 green, 7 to go',
-    '4 green, 6 to go',
-    'Halfway there! 5 to go',
-    '6 green, 4 to go',
-    '7 green, 3 to go',
-    '8 green, 2 to go',
-    'Just one to go!',
+    "First one's green! 9 steps to go",
+    '2 green, 8 steps to go',
+    '3 green, 7 steps to go',
+    '4 green, 6 steps to go',
+    'Halfway there! 5 steps to go',
+    '6 green, 4 steps to go',
+    '7 green, 3 steps to go',
+    '8 green, 2 steps to go',
+    'Just one step to go!',
     'All 10 green! Nice work.',
   ]);
 });
@@ -97,7 +97,7 @@ test('the banner keeps its progress semantics alongside a link, a lock, or no ne
 
 test('a quiz keeps its title as the only heading, with the line under it', () => {
   const html = render(1, 4, { title: 'Chapter 3' });
-  assert.match(html, /<h1[^>]*>Chapter 3<\/h1><p id="[^"]+"[^>]*>First one&#x27;s green! 3 to go<\/p>/);
+  assert.match(html, /<h1[^>]*>Chapter 3<\/h1><p id="[^"]+"[^>]*>First one&#x27;s green! 3 steps to go<\/p>/);
   assert.equal((html.match(/<h1/g) ?? []).length, 1);
 });
 

@@ -11874,6 +11874,20 @@
     --brand-gradient-to: 11 40% 96%;
   }
 
+  /* CIRO trader theme */
+  [data-theme="cacte"] {
+    --brand: 55 5% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 55 40% 96%;
+    --brand-hover: 55 5% 14%;
+    --brand-dark: 55 5% 12%;
+    --brand-darker: 55 0% 9%;
+    --brand-muted: 55 30% 68%;
+    --brand-border: 55 30% 80%;
+    --brand-border-light: 55 25% 90%;
+    --brand-gradient-to: 45 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11920,6 +11934,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cacte"] {
+    --brand: 55 5% 44.2%;
+    --brand-hover: 55 5% 36.2%;
+    --brand-light: 55 40% 13%;
+    --brand-gradient-to: 45 40% 11%;
+    --brand-border-light: 55 25% 24%;
+    --brand-border: 55 30% 34%;
+    --brand-muted: 55 30% 45%;
+    --brand-dark: 55 5% 65%;
+    --brand-darker: 55 0% 78%;
   }
 
   .dark [data-theme="cade"] {

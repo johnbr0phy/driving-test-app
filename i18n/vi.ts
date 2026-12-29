@@ -183,6 +183,16 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cteRegulation: "The regulatory environment",
+    cteCapital: "Capital formation",
+    cteExecution: "Role of traders and trade execution",
+    cteVenues: "Marketplaces",
+    cteMethods: "Methods of trading",
+    cteRules: "Trading rules",
+    cteDesk: "Trade desk function, supervision and compliance",
+    cteDerivatives: "Specific requirements for derivatives",
+    cteSettlement: "Clearing and settlement",
+    cteEthics: "Ethics, conflicts of interest and confidentiality",
     cadeClients: "The Client Relationship",
     cadeDocuments: "Regulatory Documentation",
     cadeProducts: "Types and Features of Derivatives",

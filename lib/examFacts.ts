@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cacte: {
+    answer:
+      "The CIRO Trader Exam has 100 multiple-choice questions in two hours. Candidates take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "100" },
+      { label: "Time allowed", value: "2 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Trader Exam syllabus, page 2",
+    source: { name: "CIRO Trader Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/trader-exam" },
+  },
   cade: {
     answer:
       "The CIRO Derivatives Exam has 120 multiple-choice questions in three hours. You take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",

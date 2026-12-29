@@ -1,0 +1,735 @@
+{
+  "id": "cacte",
+  "stateCode": "CACTE",
+  "idBase": "auto",
+  "slug": "/ciro-trader",
+  "landingPath": "/ciro-trader-practice-test",
+  "bankFile": "data/ciro-trader-questions.json",
+  "sourcesDir": "tools/next100/cacte",
+  "name": "CIRO Trader Exam Practice Test",
+  "shortName": "CIRO Trader",
+  "examLabel": "Trader Exam",
+  "fullName": "Canadian Investment Regulatory Organization Trader Exam",
+  "questionIdPrefix": "CACTE-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 2,
+  "questionsPerTest": 100,
+  "blueprintComment": "CIRO Trader Exam syllabus, June 25, 2025, page 2. The two practice tests each use indicative counts of 4, 4, 10, 14, 16, 20, 9, 9, 6 and 8. CIRO sets the passing standard by exam version. Practice reports raw scores.",
+  "categories": [
+    {
+      "key": "cteRegulation",
+      "label": "The regulatory environment",
+      "perTest": 4,
+      "segment": "REG"
+    },
+    {
+      "key": "cteCapital",
+      "label": "Capital formation",
+      "perTest": 4,
+      "segment": "CAP"
+    },
+    {
+      "key": "cteExecution",
+      "label": "Role of traders and trade execution",
+      "perTest": 10,
+      "segment": "EXE"
+    },
+    {
+      "key": "cteVenues",
+      "label": "Marketplaces",
+      "perTest": 14,
+      "segment": "MKT"
+    },
+    {
+      "key": "cteMethods",
+      "label": "Methods of trading",
+      "perTest": 16,
+      "segment": "MET"
+    },
+    {
+      "key": "cteRules",
+      "label": "Trading rules",
+      "perTest": 20,
+      "segment": "TRD"
+    },
+    {
+      "key": "cteDesk",
+      "label": "Trade desk function, supervision and compliance",
+      "perTest": 9,
+      "segment": "DSK"
+    },
+    {
+      "key": "cteDerivatives",
+      "label": "Specific requirements for derivatives",
+      "perTest": 9,
+      "segment": "DRV"
+    },
+    {
+      "key": "cteSettlement",
+      "label": "Clearing and settlement",
+      "perTest": 6,
+      "segment": "SET"
+    },
+    {
+      "key": "cteEthics",
+      "label": "Ethics, conflicts of interest and confidentiality",
+      "perTest": 8,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Regulation and Capital Formation",
+      "categories": [
+        "cteRegulation",
+        "cteCapital"
+      ]
+    },
+    {
+      "name": "Traders and Marketplaces",
+      "categories": [
+        "cteExecution",
+        "cteVenues"
+      ]
+    },
+    {
+      "name": "Trading Methods",
+      "categories": [
+        "cteMethods"
+      ]
+    },
+    {
+      "name": "Trading Rules",
+      "categories": [
+        "cteRules"
+      ]
+    },
+    {
+      "name": "Trade Desk Oversight",
+      "categories": [
+        "cteDesk"
+      ]
+    },
+    {
+      "name": "Derivatives and Settlement",
+      "categories": [
+        "cteDerivatives",
+        "cteSettlement"
+      ]
+    },
+    {
+      "name": "Ethics and Confidentiality",
+      "categories": [
+        "cteEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Trader Exam results and review missed questions",
+    "trainingSub": "Work through Canadian order handling and trade desk decisions. Check the rule behind each answer.",
+    "testsHeading": "Two mixed tests · 100 questions each · Raw scores",
+    "heroSubs": [
+      "Start with regulation and capital formation.",
+      "Trace an order from the client to the marketplace.",
+      "Check the explanations for your missed questions.",
+      "Try a complete set of 100 questions.",
+      "All nine steps complete. Choose a topic to review again."
+    ],
+    "sourceLine": "Based on the CIRO Trader Exam syllabus, Universal Market Integrity Rules and Canadian securities regulations."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 55,
+    "saturation": 5,
+    "lightness": 18,
+    "comment": "CIRO trader theme"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Prepare for the Canadian CIRO Trader Exam. Practise trading rules, market structure, order handling, desk supervision and settlement.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro trader exam canadian trader trading desk execution canada umir market integrity order handling",
+    "searchCases": [
+      [
+        "ciro trader",
+        "CA"
+      ],
+      [
+        "ciro trader exam",
+        "CA"
+      ],
+      [
+        "canadian trader exam",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cacire",
+      "carse",
+      "caise",
+      "cade"
+    ]
+  },
+  "facts": {
+    "answer": "The CIRO Trader Exam has 100 multiple-choice questions in two hours. Candidates take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100"
+      },
+      {
+        "label": "Time allowed",
+        "value": "2 hours"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by CIRO"
+      }
+    ],
+    "basedOn": "CIRO Trader Exam syllabus, page 2",
+    "source": {
+      "name": "CIRO Trader Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/trader-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO Trader Exam Practice Test 2027 - Canada",
+    "metaDescription": "Study for the CIRO Trader Exam with 200 original Canadian trading questions, explanations and two 100-question tests. Try a practice set free.",
+    "description": "Study how orders reach a Canadian marketplace and how a dealer handles execution, supervision and settlement. Apply trading rules to client orders and check how a different price, time or instruction changes the result.",
+    "keywords": "CIRO Trader Exam practice test, Canadian trader questions, UMIR practice, trade desk supervision",
+    "currency": "CAD",
+    "subtitle": "Practise Canadian market rules and trade execution with two 100-question tests. Free to start, no account needed.",
+    "featureList": [
+      "200 original multiple-choice questions",
+      "Two practice tests of 100 questions",
+      "Seven training sets across ten syllabus areas",
+      "Canadian rules and trading scenarios",
+      "Answer explanations and mistake review"
+    ],
+    "howTrain": "Choose one of seven sets. Identify the client, the order terms and the trading venue. After answering, check which part of the case determined the result.",
+    "howTest": "Set aside two hours for 100 questions to practise at the official pace. Your result shows how many you got right. Revisit the explanations for any rules you missed.",
+    "blueprintHeading": "How the practice tests cover the syllabus",
+    "blueprintIntro": "Each practice test follows the indicative counts in the CIRO syllabus. Trading rules and methods of trading account for 36 of the 100 practice questions. The mix on your exam can vary.",
+    "contentAreas": [
+      {
+        "name": "The regulatory environment",
+        "weight": "4 of 100"
+      },
+      {
+        "name": "Capital formation",
+        "weight": "4 of 100"
+      },
+      {
+        "name": "Role of traders and trade execution",
+        "weight": "10 of 100"
+      },
+      {
+        "name": "Marketplaces",
+        "weight": "14 of 100"
+      },
+      {
+        "name": "Methods of trading",
+        "weight": "16 of 100"
+      },
+      {
+        "name": "Trading rules",
+        "weight": "20 of 100"
+      },
+      {
+        "name": "Trade desk function, supervision and compliance",
+        "weight": "9 of 100"
+      },
+      {
+        "name": "Specific requirements for derivatives",
+        "weight": "9 of 100"
+      },
+      {
+        "name": "Clearing and settlement",
+        "weight": "6 of 100"
+      },
+      {
+        "name": "Ethics, conflicts of interest and confidentiality",
+        "weight": "8 of 100"
+      }
+    ],
+    "studyHeading": "How to prepare for the CIRO Trader Exam",
+    "studyTips": [
+      {
+        "title": "Read the order twice",
+        "body": "Write down the side, quantity and price limit. Check for any special instructions before comparing quotes."
+      },
+      {
+        "title": "Follow the sequence",
+        "body": "List the events in time order. Mark when the trader first had each piece of information."
+      },
+      {
+        "title": "Separate the roles",
+        "body": "Identify who is acting as agent, who is trading as principal and who is responsible for supervision."
+      },
+      {
+        "title": "Look up the rule",
+        "body": "Compare each explanation with the current CIRO rule or guidance. Check the effective date of any announced amendment."
+      }
+    ],
+    "faqHeading": "CIRO Trader Exam questions",
+    "faqs": [
+      {
+        "q": "Who takes the Trader Exam?",
+        "a": "CIRO lists this exam for the Trader approval category at Canadian investment dealers. Other requirements can apply, including tests specified by a particular marketplace."
+      },
+      {
+        "q": "How many questions are on the exam?",
+        "a": "CIRO lists one paper of 100 multiple-choice questions. Each practice test contains the same number of questions."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "The official time limit is two hours. That gives an average of 72 seconds per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "CIRO sets a passing standard for each version of the exam. It does not publish a fixed percentage. Use the number correct on each practice test to track progress."
+      },
+      {
+        "q": "Can I take the official exam remotely?",
+        "a": "The CIRO syllabus lists remote and in-person proctoring. Check current booking instructions for the available appointments."
+      },
+      {
+        "q": "Are these official questions?",
+        "a": "Tigertest wrote these questions independently for practice. Use the current CIRO syllabus and rules alongside your results."
+      }
+    ],
+    "ctaHeading": "Start with regulation and capital formation",
+    "ctaText": "Try the first set and check each explanation.",
+    "teachClass": "a trader preparation course",
+    "teachWhat": "Canadian market rules"
+  },
+  "cyclicTestPools": {
+    "cteRegulation": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteCapital": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteExecution": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteVenues": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteMethods": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteRules": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteDesk": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteDerivatives": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteSettlement": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "cteEthics": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  }
+}

@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    s95Site: "Site Duties and System Components",
+    s95Signals: "Signals and System Response",
+    s95Devices: "Devices and Visual Findings",
+    s95Records: "Records and Avoidable Alarms",
+    s95Outages: "System Impairments and Outage Support",
     calmftleConsent: "Consent, Confidentiality & Privilege",
     calmftleReporting: "Reporting & Exceptions",
     calmftlePractice: "Legal Standards of Practice",

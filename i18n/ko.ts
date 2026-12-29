@@ -185,6 +185,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cadeClients: "The Client Relationship",
+    cadeDocuments: "Regulatory Documentation",
+    cadeProducts: "Types and Features of Derivatives",
+    cadePricing: "Derivative Pricing",
+    cadeTrading: "Trading, Clearing and Settlement",
+    cadeStrategies: "Speculation, Hedging and Other Strategies",
+    cadeIntegrity: "Market Integrity",
+    cadeConduct: "Conduct and Conflicts of Interest",
     caiseClients: "Institutional Client Relationships",
     caiseConduct: "Conflicts and Conduct",
     caiseDebt: "Fixed Income",

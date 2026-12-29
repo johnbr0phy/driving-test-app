@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cade: {
+    answer:
+      "The CIRO Derivatives Exam has 120 multiple-choice questions in three hours. You take one proctored exam remotely or in person. CIRO does not publish a fixed pass mark.",
+    rows: [
+      { label: "Questions", value: "120" },
+      { label: "Time allowed", value: "3 hours" },
+      { label: "Format", value: "Multiple choice" },
+      { label: "Pass mark", value: "Not published by CIRO" },
+    ],
+    basedOn: "CIRO Derivatives Exam syllabus, page 2",
+    source: { name: "CIRO Derivatives Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/derivatives-exam" },
+  },
   caise: {
     answer:
       "CIRO gives you 150 minutes for 100 multiple-choice questions on one proctored exam. The passing grade can vary by exam form. CIRO does not publish it.",

@@ -185,6 +185,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukNavEarth: "Earth, time and projections",
+    ukNavCompass: "Magnetism and compass headings",
+    ukNavCharts: "UK charts and plotting",
+    ukNavVectors: "Dead reckoning and the wind triangle",
+    ukNavFixes: "In-flight fixes and flight logs",
+    ukNavRadio: "Radio waves, direction finding and ADF",
+    ukNavBeacons: "VOR and DME",
+    ukNavPosition: "Radar, transponders and GNSS",
     iePlanMass: "Mass and balance",
     iePlanPerf: "Aeroplane performance",
     iePlanPrep: "Pre-flight checks and fuel",

@@ -1,0 +1,280 @@
+{
+  "id": "ukpplnav",
+  "stateCode": "UKPPLNAV",
+  "idBase": "auto",
+  "slug": "/uk-ppl-navigation",
+  "landingPath": "/uk-ppl-navigation-practice-test",
+  "bankFile": "data/uk-ppl-navigation-questions.json",
+  "sourcesDir": "tools/next100/ukpplnav",
+  "name": "UK PPL Navigation Practice Test",
+  "shortName": "UK PPL Navigation",
+  "examLabel": "PPL Navigation",
+  "fullName": "UK Civil Aviation Authority Private Pilot Licence Navigation (060)",
+  "questionIdPrefix": "UKPPLNAV-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 8,
+  "questionsPerTest": 20,
+  "blueprintComment": "CAA CAP2090E v1, PPL(A) and PPL(H), 061.01 to 061.10. Each practice test samples 20 study topics, with 12 general and eight radio navigation questions. Length and weighting are editorial. UK Part-FCL FCL.025 sets 75% per paper.",
+  "categories": [
+    {
+      "key": "ukNavEarth",
+      "label": "Earth, time and projections",
+      "perTest": 3,
+      "segment": "GEO"
+    },
+    {
+      "key": "ukNavCompass",
+      "label": "Magnetism and compass headings",
+      "perTest": 2,
+      "segment": "MAG"
+    },
+    {
+      "key": "ukNavCharts",
+      "label": "UK charts and plotting",
+      "perTest": 2,
+      "segment": "MAP"
+    },
+    {
+      "key": "ukNavVectors",
+      "label": "Dead reckoning and the wind triangle",
+      "perTest": 3,
+      "segment": "DRV"
+    },
+    {
+      "key": "ukNavFixes",
+      "label": "In-flight fixes and flight logs",
+      "perTest": 2,
+      "segment": "FIX"
+    },
+    {
+      "key": "ukNavRadio",
+      "label": "Radio waves, direction finding and ADF",
+      "perTest": 3,
+      "segment": "ADF"
+    },
+    {
+      "key": "ukNavBeacons",
+      "label": "VOR and DME",
+      "perTest": 2,
+      "segment": "VOR"
+    },
+    {
+      "key": "ukNavPosition",
+      "label": "Radar, transponders and GNSS",
+      "perTest": 3,
+      "segment": "SAT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Earth, charts and compasses",
+      "categories": [
+        "ukNavEarth",
+        "ukNavCompass"
+      ]
+    },
+    {
+      "name": "Plotting and dead reckoning",
+      "categories": [
+        "ukNavCharts",
+        "ukNavVectors"
+      ]
+    },
+    {
+      "name": "Fixes and direction finding",
+      "categories": [
+        "ukNavFixes",
+        "ukNavRadio"
+      ]
+    },
+    {
+      "name": "VOR, DME, radar and GNSS",
+      "categories": [
+        "ukNavBeacons",
+        "ukNavPosition"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPL Navigation scores and review missed questions",
+    "trainingSub": "Work through one navigation topic at a time. Check your working against each explanation.",
+    "testsHeading": "Eight practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with Earth, charts and compasses.",
+      "Work out a heading before checking the choices.",
+      "Try a leg with a crosswind and check your drift.",
+      "Review the radio bearings and fixes you missed.",
+      "All twelve steps complete. Revisit your trickiest calculations."
+    ],
+    "sourceLine": "Based on the UK CAA Navigation learning objectives in CAP2090E for aeroplane and helicopter private pilots."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 325,
+    "saturation": 5,
+    "lightness": 14,
+    "comment": "UK PPL Navigation"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise UK CAA PPL Navigation 060. Read UK chart symbols, calculate headings and arrival times, and interpret radio navigation aids.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk caa ppl navigation 060 cap2090e ukpplnav ppl nav",
+    "searchCases": [
+      [
+        "uk ppl navigation",
+        "UK"
+      ],
+      [
+        "caa ppl 060",
+        "UK"
+      ],
+      [
+        "cap2090e",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplflight",
+      "iepplnav",
+      "auppla"
+    ]
+  },
+  "teacherLed": "a private pilot ground school",
+  "facts": {
+    "answer": "Navigation is paper 060 for both UK Part-FCL aeroplane and helicopter private pilots. You need at least 75% of the marks on the paper. There is no penalty for a wrong answer.",
+    "rows": [
+      {
+        "label": "Subject",
+        "value": "060 Navigation"
+      },
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A) and PPL(H)"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online with a CAA ground examiner"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Eight tests of 20 questions"
+      }
+    ],
+    "basedOn": "UK CAA CAP2090E, Standards Document 11 and UK Part-FCL FCL.025 and FCL.215",
+    "source": {
+      "name": "UK CAA, GA Theoretical Knowledge e-Exams",
+      "url": "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Navigation Practice Test 2027 - CAA 060",
+    "metaDescription": "Prepare for UK CAA PPL Navigation 060 with 160 original questions on UK charts, compass headings, dead reckoning, VOR, DME and GNSS.",
+    "description": "Choose a heading in a crosswind, update your arrival time at a checkpoint and use bearings to fix your position. Each question includes an explanation.",
+    "keywords": "UK PPL Navigation practice test, CAA 060, CAP2090E, PPL Nav, PPL(A) navigation, PPL(H) navigation, UK VFR charts",
+    "currency": "GBP",
+    "subtitle": "Practise UK CAA paper 060 with 160 original questions for aeroplane and helicopter pilots. Free to start, no account needed.",
+    "featureList": [
+      "160 original questions with explanations",
+      "Four topic sets of 40 questions",
+      "Eight mixed practice tests",
+      "Wind triangles and flight log calculations",
+      "UK chart symbols and radio bearings"
+    ],
+    "howTrain": "Pick a 40-question set. Sketch the track or write out the calculation before you choose an answer. Check the explanation and try missed questions again.",
+    "howTest": "Answer 20 questions across all four sets. Each is worth one mark, so 15 correct answers reach 75% on a practice test.",
+    "blueprintHeading": "What UK PPL Navigation covers",
+    "blueprintIntro": "CAP2090E lists the CAA learning objectives for general and radio navigation. Each Tigertest practice test covers 20 study topics. The counts below show how we group them.",
+    "contentAreas": [
+      {
+        "name": "Earth, time and projections",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Magnetism and compass headings",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "UK charts and plotting",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Dead reckoning and the wind triangle",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "In-flight fixes and flight logs",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Radio waves, direction finding and ADF",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "VOR and DME",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Radar, transponders and GNSS",
+        "weight": "3 of 20"
+      }
+    ],
+    "studyHeading": "How to work through a navigation problem",
+    "studyTips": [
+      {
+        "title": "Label each direction",
+        "body": "Mark headings and bearings as true, magnetic or compass before applying variation and deviation."
+      },
+      {
+        "title": "Sketch the wind triangle",
+        "body": "Draw an arrow pointing where the wind blows. Decide which way the nose must point to hold the planned track."
+      },
+      {
+        "title": "Update your flight log",
+        "body": "Use the time between two fixes to check groundspeed. Apply the new speed to the remaining distance before revising your arrival time."
+      },
+      {
+        "title": "Draw the station",
+        "body": "Mark the beacon and the aircraft on paper. Check whether the bearing runs towards the beacon or away from it."
+      }
+    ],
+    "faqHeading": "UK PPL Navigation questions",
+    "faqs": [
+      {
+        "q": "Who studies Navigation 060?",
+        "a": "The UK CAA lists Navigation as a common subject for Part-FCL PPL(A) and PPL(H). These questions cover that paper. The NPPL bridging and balloon exams have separate objectives."
+      },
+      {
+        "q": "Do I need a chart for practice?",
+        "a": "Each Tigertest question includes the information you need. For the CAA sitting, check your booking confirmation. Where a paper VFR chart is required, the CAA specifies the current 1:500,000 Southern England and Wales chart."
+      },
+      {
+        "q": "How do I book the UK exam?",
+        "a": "Register on the CAA portal in advance. Your training organisation books the exam and an authorised ground examiner supervises the online sitting."
+      },
+      {
+        "q": "How many marks do I need?",
+        "a": "UK Part-FCL sets the pass mark at 75% of the marks on each paper, with no penalty marking. On a Tigertest practice test that means 15 out of 20."
+      },
+      {
+        "q": "Are these official CAA questions?",
+        "a": "Tigertest writes original questions using the published objectives. We chose the length and mix for practice. Your ground examiner confirms the time limit and question count for the actual paper."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "The first two topic sets and the first four tests are free. Premium unlocks the other two sets and four more tests."
+      }
+    ],
+    "ctaHeading": "Start with Earth, charts and compasses",
+    "ctaText": "Try a navigation question and check your working.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL Navigation"
+  }
+}

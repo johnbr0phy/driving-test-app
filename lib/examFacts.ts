@@ -47,6 +47,55 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fmcsame: {
+    answer:
+      "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",
+    rows: [
+      { label: "Questions", value: "120 total, 100 scored" },
+      { label: "Time", value: "2 hours" },
+      { label: "Scored topics", value: "70 on driver medical information and 30 on qualification and disposition" },
+      { label: "Format", value: "Four choices, one best response" },
+    ],
+    basedOn: "FMCSA's Complete Guide to Medical Examiner Certification and National Registry requirements, checked December 2026",
+    source: { name: "FMCSA Complete Guide to Medical Examiner Certification", url: "https://nationalregistry.fmcsa.dot.gov/assets/resource-center/Complete_Guide_to_ME_Certification.pdf" },
+  },
+  caexec: {
+    answer:
+      "The CIRO Director and Executive Exam gives you 2 hours and 30 minutes for 75 multiple-choice questions. It includes 50 standard questions and 25 questions grouped in item sets. Each exam version has its own passing grade.",
+    rows: [
+      { label: "Questions", value: "75" },
+      { label: "Time allowed", value: "2 hours and 30 minutes" },
+      { label: "Delivery", value: "Proctored online or in person" },
+      { label: "Pass mark", value: "CIRO does not publish a fixed percentage" },
+    ],
+    basedOn: "CIRO Director and Executive Exam syllabus, page 2, and CIRO guidance for new candidates",
+    source: { name: "CIRO Director and Executive Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/director-and-executive-exam" },
+  },
+  ccorig2: {
+    answer:
+      "CCO gives you 60 minutes for 50 questions on the Rigger Level II written exam. You may use a calculator. Choosing components accounts for about a third of the paper. The practical exam is separate.",
+    rows: [
+      { label: "Exam", value: "Rigger Level II written" },
+      { label: "Questions", value: "50" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Calculator", value: "Permitted" },
+    ],
+    basedOn: "CCO Rigger Level II written examination outline",
+    source: { name: "CCO Rigger certification", url: "https://ccocert.org/en/certifications/rigger/" },
+  },
+  ukpplmet: {
+    answer:
+      "Meteorology is paper 050 for both UK aeroplane and helicopter private pilot candidates. UK Part-FCL requires at least 75% of the marks on each paper, with no penalty for a wrong answer.",
+    rows: [
+      { label: "Subject", value: "050 Meteorology" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090D and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
   casupe: {
     answer:
       "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",

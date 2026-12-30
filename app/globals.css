@@ -12098,6 +12098,62 @@
     --brand-gradient-to: 58 40% 96%;
   }
 
+  /* UK PPL Meteorology */
+  [data-theme="ukpplmet"] {
+    --brand: 121 25% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 121 40% 96%;
+    --brand-hover: 121 25% 6%;
+    --brand-dark: 121 25% 5%;
+    --brand-darker: 121 20% 4%;
+    --brand-muted: 121 30% 68%;
+    --brand-border: 121 30% 80%;
+    --brand-border-light: 121 25% 90%;
+    --brand-gradient-to: 111 40% 96%;
+  }
+
+  /* CCO Rigger Level II warm steel */
+  [data-theme="ccorig2"] {
+    --brand: 36 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 36 40% 96%;
+    --brand-hover: 36 5% 12%;
+    --brand-dark: 36 5% 10%;
+    --brand-darker: 36 0% 7%;
+    --brand-muted: 36 30% 68%;
+    --brand-border: 36 30% 80%;
+    --brand-border-light: 36 25% 90%;
+    --brand-gradient-to: 26 40% 96%;
+  }
+
+  /* CIRO Director and Executive Exam, dark green */
+  [data-theme="caexec"] {
+    --brand: 119 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 119 40% 96%;
+    --brand-hover: 119 10% 12%;
+    --brand-dark: 119 10% 10%;
+    --brand-darker: 119 5% 7%;
+    --brand-muted: 119 30% 68%;
+    --brand-border: 119 30% 80%;
+    --brand-border-light: 119 25% 90%;
+    --brand-gradient-to: 109 40% 96%;
+  }
+
+  /* FMCSA Medical Examiner deep olive */
+  [data-theme="fmcsame"] {
+    --brand: 85 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 55% 6%;
+    --brand-dark: 85 55% 5%;
+    --brand-darker: 85 50% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12144,6 +12200,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fmcsame"] {
+    --brand: 85 55% 32.4%;
+    --brand-hover: 85 55% 24.4%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 55% 65%;
+    --brand-darker: 85 50% 78%;
+  }
+
+  .dark [data-theme="caexec"] {
+    --brand: 119 10% 43.8%;
+    --brand-hover: 119 10% 35.8%;
+    --brand-light: 119 40% 13%;
+    --brand-gradient-to: 109 40% 11%;
+    --brand-border-light: 119 25% 24%;
+    --brand-border: 119 30% 34%;
+    --brand-muted: 119 30% 45%;
+    --brand-dark: 119 10% 65%;
+    --brand-darker: 119 5% 78%;
+  }
+
+  .dark [data-theme="ccorig2"] {
+    --brand: 36 5% 45.2%;
+    --brand-hover: 36 5% 37.2%;
+    --brand-light: 36 40% 13%;
+    --brand-gradient-to: 26 40% 11%;
+    --brand-border-light: 36 25% 24%;
+    --brand-border: 36 30% 34%;
+    --brand-muted: 36 30% 45%;
+    --brand-dark: 36 5% 65%;
+    --brand-darker: 36 0% 78%;
+  }
+
+  .dark [data-theme="ukpplmet"] {
+    --brand: 121 25% 40.4%;
+    --brand-hover: 121 25% 32.4%;
+    --brand-light: 121 40% 13%;
+    --brand-gradient-to: 111 40% 11%;
+    --brand-border-light: 121 25% 24%;
+    --brand-border: 121 30% 34%;
+    --brand-muted: 121 30% 45%;
+    --brand-dark: 121 25% 65%;
+    --brand-darker: 121 20% 78%;
   }
 
   .dark [data-theme="casupe"] {

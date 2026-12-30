@@ -1,0 +1,287 @@
+{
+  "id": "caexec",
+  "stateCode": "CAEXEC",
+  "idBase": 4184000,
+  "slug": "/ciro-director-and-executive-exam",
+  "landingPath": "/ciro-director-and-executive-exam-practice-test",
+  "bankFile": "data/ciro-director-and-executive-exam-questions.json",
+  "sourcesDir": "tools/next100/caexec",
+  "name": "CIRO Director and Executive Exam Practice Test",
+  "shortName": "CIRO Director and Executive",
+  "examLabel": "Director and Executive Exam",
+  "fullName": "Canadian Investment Regulatory Organization Director and Executive Exam",
+  "questionIdPrefix": "CAEXEC-",
+  "icon": "book",
+  "passPct": null,
+  "testCount": 2,
+  "questionsPerTest": 75,
+  "blueprintComment": "CIRO Director and Executive Exam syllabus, June 23, 2025, p. 2. The two practice tests each follow the eight indicative counts of 7/9/7/12/8/12/10/10. Each has 50 individual questions and 25 independent cases. CIRO groups 25 questions into item sets. Practice scores are raw.",
+  "categories": [
+    {
+      "key": "caexecFramework",
+      "label": "General regulatory framework",
+      "perTest": 7,
+      "segment": "REG"
+    },
+    {
+      "key": "caexecModels",
+      "label": "Investment dealer business models",
+      "perTest": 9,
+      "segment": "BIZ"
+    },
+    {
+      "key": "caexecOfferings",
+      "label": "Offering and distribution of securities",
+      "perTest": 7,
+      "segment": "OFF"
+    },
+    {
+      "key": "caexecGovernance",
+      "label": "Corporate governance and ethics",
+      "perTest": 12,
+      "segment": "GOV"
+    },
+    {
+      "key": "caexecDuties",
+      "label": "Duties, liabilities and defences",
+      "perTest": 8,
+      "segment": "DUT"
+    },
+    {
+      "key": "caexecControls",
+      "label": "Risk management and internal controls",
+      "perTest": 12,
+      "segment": "CTL"
+    },
+    {
+      "key": "caexecRisks",
+      "label": "Significant areas of risk",
+      "perTest": 10,
+      "segment": "RSK"
+    },
+    {
+      "key": "caexecOversight",
+      "label": "Ultimate Designated Person responsibilities",
+      "perTest": 10,
+      "segment": "UDP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Regulation and Dealer Services",
+      "categories": [
+        "caexecFramework",
+        "caexecModels"
+      ]
+    },
+    {
+      "name": "Offerings and Director Liability",
+      "categories": [
+        "caexecOfferings",
+        "caexecDuties"
+      ]
+    },
+    {
+      "name": "Board Governance and Ethics",
+      "categories": [
+        "caexecGovernance"
+      ]
+    },
+    {
+      "name": "Risk Management and Controls",
+      "categories": [
+        "caexecControls"
+      ]
+    },
+    {
+      "name": "Significant Risks",
+      "categories": [
+        "caexecRisks"
+      ]
+    },
+    {
+      "name": "UDP Oversight",
+      "categories": [
+        "caexecOversight"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Director and Executive Exam scores and revisit missed questions",
+    "trainingSub": "Practise board decisions, risk controls and the duties of investment dealer executives.",
+    "testsHeading": "Two practice tests of 75 questions each",
+    "heroSubs": [
+      "Start with Regulation and Dealer Services.",
+      "Choose a topic and work through the dealer decisions.",
+      "Compare the duties of directors and executives.",
+      "Set aside time for a 75-question practice test.",
+      "You completed all eight steps. Revisit any topic to practise again."
+    ],
+    "sourceLine": "Based on the CIRO Director and Executive Exam syllabus and Canadian investment dealer rules."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 119,
+    "saturation": 10,
+    "lightness": 16,
+    "comment": "CIRO Director and Executive Exam, dark green"
+  },
+  "mascot": "sie",
+  "catalog": {
+    "blurb": "Practise for the Canadian CIRO Director and Executive Exam with decisions on board duties, underwriting, internal controls and dealer risk.",
+    "org": "Canadian Investment Regulatory Organization",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ciro director and executive exam ciro director ciro executive ciro udp canada ultimate designated person",
+    "searchCases": [
+      [
+        "ciro director",
+        "CA"
+      ],
+      [
+        "ciro executive exam",
+        "CA"
+      ],
+      [
+        "ciro director and executive exam",
+        "CA"
+      ]
+    ],
+    "related": [
+      "casupe",
+      "cacire",
+      "caise"
+    ]
+  },
+  "facts": {
+    "answer": "The CIRO Director and Executive Exam gives you 2 hours and 30 minutes for 75 multiple-choice questions. It includes 50 standard questions and 25 questions grouped in item sets. Each exam version has its own passing grade.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75"
+      },
+      {
+        "label": "Time allowed",
+        "value": "2 hours and 30 minutes"
+      },
+      {
+        "label": "Delivery",
+        "value": "Proctored online or in person"
+      },
+      {
+        "label": "Pass mark",
+        "value": "CIRO does not publish a fixed percentage"
+      }
+    ],
+    "basedOn": "CIRO Director and Executive Exam syllabus, page 2, and CIRO guidance for new candidates",
+    "source": {
+      "name": "CIRO Director and Executive Exam",
+      "url": "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/director-and-executive-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CIRO Director and Executive Exam Practice Test 2027 - Canada",
+    "metaDescription": "Practise for the CIRO Director and Executive Exam with two 75-question tests. Review board decisions, dealer risk and UDP duties with explanations.",
+    "description": "A dealer reports a capital shortfall. A director has an interest in a contract. Work out who must act and which rule applies to each decision.",
+    "keywords": "CIRO Director and Executive Exam practice test, CIRO director exam, Canadian investment dealer executive, CIRO UDP",
+    "currency": "CAD",
+    "subtitle": "Practise Canadian dealer oversight with 150 questions on governance, securities offerings and risk. Free to start, no account needed.",
+    "featureList": [
+      "150 original questions with explanations",
+      "Two practice tests of 75 questions",
+      "Six topic sets",
+      "All eight CIRO syllabus areas",
+      "A score and review after each test"
+    ],
+    "howTrain": "Pick a topic and decide who has authority to act. Read the explanation to check the conditions and exceptions.",
+    "howTest": "Allow 2 hours and 30 minutes for 75 questions. Each practice test includes 25 cases that stand alone. CIRO groups its case questions around shared information.",
+    "blueprintHeading": "What the Director and Executive Exam covers",
+    "blueprintIntro": "CIRO gives indicative counts for eight areas. Both practice tests follow this split. Corporate governance and internal controls together account for 24 questions per test.",
+    "contentAreas": [
+      {
+        "name": "General regulatory framework",
+        "weight": "7 of 75"
+      },
+      {
+        "name": "Investment dealer business models",
+        "weight": "9 of 75"
+      },
+      {
+        "name": "Offering and distribution of securities",
+        "weight": "7 of 75"
+      },
+      {
+        "name": "Corporate governance and ethics",
+        "weight": "12 of 75"
+      },
+      {
+        "name": "Duties, liabilities and defences",
+        "weight": "8 of 75"
+      },
+      {
+        "name": "Risk management and internal controls",
+        "weight": "12 of 75"
+      },
+      {
+        "name": "Significant areas of risk",
+        "weight": "10 of 75"
+      },
+      {
+        "name": "Ultimate Designated Person responsibilities",
+        "weight": "10 of 75"
+      }
+    ],
+    "studyHeading": "How to review a dealer decision",
+    "studyTips": [
+      {
+        "title": "Identify the role",
+        "body": "Separate the board, the executive assigned to the risk and the Ultimate Designated Person (UDP). Check who receives each report."
+      },
+      {
+        "title": "Check the company type",
+        "body": "For corporate decisions, look for the law that governs the company. A federal corporation may also have special terms in its articles or by-laws."
+      },
+      {
+        "title": "Follow the sequence",
+        "body": "Mark when the firm learns of a risk, who reviews it and when a report falls due. Distinguish business days from calendar days."
+      },
+      {
+        "title": "Review each exception",
+        "body": "After you check an answer, change one fact in the case. Decide whether it changes the approval, disclosure or reporting duty."
+      }
+    ],
+    "faqHeading": "CIRO Director and Executive Exam questions",
+    "faqs": [
+      {
+        "q": "Who takes the CIRO Director and Executive Exam?",
+        "a": "CIRO lists this exam for directors who need the proficiency, the Ultimate Designated Person and other covered executives at investment dealers. Chief compliance officers and chief financial officers have separate exam requirements. Check your role and any exemption with your dealer."
+      },
+      {
+        "q": "How long is the official exam?",
+        "a": "You have 150 minutes for 75 multiple-choice questions. That allows an average of two minutes per question."
+      },
+      {
+        "q": "How do the practice cases work?",
+        "a": "Each practice test has 50 individual questions and 25 cases. Each case gives you the information needed for one decision. On the official exam, the 25 item-set questions share information within each set."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "CIRO sets a passing grade for each exam version and reports a pass or fail. Tigertest shows your number correct and percentage so you can see what to review."
+      },
+      {
+        "q": "Do I need a preparatory course?",
+        "a": "CIRO allows self-study. Its Exam Hub provides the syllabus and study guide. Admission and approval requirements still apply."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. Start with the first topic set or Test 1 without an account. Premium adds more topic sets, Test 2 and full statistics."
+      },
+      {
+        "q": "Are these official CIRO questions?",
+        "a": "Tigertest wrote these questions independently from the published syllabus and regulatory sources. CIRO provides its own exam materials through the Exam Hub."
+      }
+    ],
+    "ctaHeading": "Practise your first dealer decision",
+    "ctaText": "Begin with regulation and dealer services, then check the rule behind your answer."
+  }
+}

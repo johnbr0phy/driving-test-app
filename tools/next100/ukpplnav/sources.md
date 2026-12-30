@@ -349,3 +349,8 @@ An international NM is exactly 1852 m. One minute of latitude per NM and the cos
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [FAA, Pilot's Handbook of Aeronautical Knowledge 8083-25C, chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).
+- [FAA, Aeronautical Information Manual, chapter 4 section 5, Surveillance Systems](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html) (fetched 2026-12-30).

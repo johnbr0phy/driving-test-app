@@ -1,7 +1,7 @@
 Q = [
     # Practice test 1
     ("A California LPCC is competent to counsel couples. Must the LPCC complete extra coursework or 500 supervised family hours?", "Neither training requirement", ["Extra coursework alone", "500 supervised hours alone", "Both coursework and hours"], "California eliminated the extra coursework and 500 supervised hours formerly required for couples and family work. LPCCs still refer clients when a case exceeds their competence.", "F085 BPC 4999.20(a),(d), 4999.90(s), BBS AB 462 FAQ p. 2"),
-    ("An associate's sister and former coworker both otherwise qualify as supervisors. Neither has treated the associate. Whose supervised hours count?",
+    ("An associate's sister and former coworker otherwise qualify as supervisors and can supervise effectively. Neither has treated the associate. Whose supervised hours count?",
      "Former coworker alone",
      ["Sister alone", "Sister and former coworker", "Neither supervisor"],
      "California excludes experience supervised by a relative even when supervision is effective. A prior work relationship disqualifies hours if it undermines the supervisor's authority or effectiveness.",
@@ -35,7 +35,7 @@ Q = [
      ["Two tests", "Four tests", "Five tests"],
      "California excludes batteries of three or more tests used to determine psychosis, dementia, amnesia, cognitive impairment or criminal behavior. A smaller set does not remove separate limits on neuropsychological testing or professional competence.",
      "F087 BPC 4999.20(c)"),
-    ("In nonexempt practice, a supervisor sees two associates together in one triad. How many more may receive individual supervision?",
+    ("In nonexempt practice, a supervisor sees only two associates, together in one triad. How many more may receive individual supervision?",
      "Four more associates",
      ["Two more associates", "Three more associates", "Five more associates"],
      "California limits a supervisor to six people in individual and triadic supervision combined across nonexempt clinical settings. The two associates in the triad each count, leaving four places.",

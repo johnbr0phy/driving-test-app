@@ -16,7 +16,7 @@ Q = [
      ["1°57′W", "0°27′W", "1°57′E"],
      "Eight years give 72 minutes east. The first 45 cancel the westerly variation and the remaining 27 minutes put magnetic north east of true north.",
      "F031 AP3456 9-1 paras 26-28 and BGS section 2.1"),
-    ("Which part of aircraft magnetism is hard iron?",
+    ("Once an external magnetising field is removed, which part of aircraft magnetism is hard iron?",
      "The field that remains in the structure",
      ["The field induced only while exposed", "The field from current in a cable", "The horizontal part of the Earth's field"],
      "Hard iron refers to magnetism retained by the aircraft. Temporary magnetism induced in its structure by the surrounding field is called soft iron.",

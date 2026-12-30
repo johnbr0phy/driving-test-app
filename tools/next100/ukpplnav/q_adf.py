@@ -84,7 +84,7 @@ Q = [
      ["Flight rules in the AIP", "Chart series in the AIP", "AIP radio failure procedures"],
      "The aerodrome entries in the UK AIP give the service details. Some stations exclude en-route use except in emergency. CAP 413 explains the calls but directs pilots to the AIP for stations.",
      "F125 CAP 413 para 6.36"),
-    ("Which two checks does the UK AIP recommend during ADF use to detect misleading bearings?",
+    ("Most ADFs have no failure flag. Which two things does the UK AIP say to monitor to confirm the system is working?",
      "Audio identification, pointer behaviour",
      ["Frequency selection, compass setting", "Pointer behaviour, compass setting", "Audio identification, frequency selection"],
      "An ADF can give a plausible indication after a failure and may have no warning flag. Listen for the correct identification and monitor how the pointer moves. The selected frequency alone cannot confirm reception.",

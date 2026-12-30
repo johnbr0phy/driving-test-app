@@ -12238,6 +12238,62 @@
     --brand-gradient-to: 246.5 40% 96%;
   }
 
+  /* WA Recreational Skipper's Ticket, deep navy */
+  [data-theme="warst"] {
+    --brand: 211 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 211 40% 96%;
+    --brand-hover: 211 100% 5%;
+    --brand-dark: 211 100% 5%;
+    --brand-darker: 211 95% 4%;
+    --brand-muted: 211 30% 68%;
+    --brand-border: 211 30% 80%;
+    --brand-border-light: 211 25% 90%;
+    --brand-gradient-to: 201 40% 96%;
+  }
+
+  /* FE Chemical, warm graphite */
+  [data-theme="fechem"] {
+    --brand: 331 5% 47%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 331 40% 96%;
+    --brand-hover: 331 5% 43%;
+    --brand-dark: 331 5% 41%;
+    --brand-darker: 331 0% 38%;
+    --brand-muted: 331 30% 68%;
+    --brand-border: 331 30% 80%;
+    --brand-border-light: 331 25% 90%;
+    --brand-gradient-to: 321 40% 96%;
+  }
+
+  /* FE Other Disciplines in dark violet */
+  [data-theme="feother"] {
+    --brand: 267 70% 4%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 40% 96%;
+    --brand-hover: 267 70% 5%;
+    --brand-dark: 267 70% 5%;
+    --brand-darker: 267 65% 4%;
+    --brand-muted: 267 30% 68%;
+    --brand-border: 267 30% 80%;
+    --brand-border-light: 267 25% 90%;
+    --brand-gradient-to: 257 40% 96%;
+  }
+
+  /* PE Mechanical HVAC and Refrigeration in dark spruce */
+  [data-theme="pehvac"] {
+    --brand: 101 20% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 101 40% 96%;
+    --brand-hover: 101 20% 6%;
+    --brand-dark: 101 20% 5%;
+    --brand-darker: 101 15% 4%;
+    --brand-muted: 101 30% 68%;
+    --brand-border: 101 30% 80%;
+    --brand-border-light: 101 25% 90%;
+    --brand-gradient-to: 91 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12284,6 +12340,52 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pehvac"] {
+    --brand: 101 20% 40.8%;
+    --brand-hover: 101 20% 32.8%;
+    --brand-light: 101 40% 13%;
+    --brand-gradient-to: 91 40% 11%;
+    --brand-border-light: 101 25% 24%;
+    --brand-border: 101 30% 34%;
+    --brand-muted: 101 30% 45%;
+    --brand-dark: 101 20% 65%;
+    --brand-darker: 101 15% 78%;
+  }
+
+  .dark [data-theme="feother"] {
+    --brand: 267 70% 50%;
+    --brand-hover: 267 70% 42%;
+    --brand-light: 267 40% 13%;
+    --brand-gradient-to: 257 40% 11%;
+    --brand-border-light: 267 25% 24%;
+    --brand-border: 267 30% 34%;
+    --brand-muted: 267 30% 45%;
+    --brand-dark: 267 70% 65%;
+    --brand-darker: 267 65% 78%;
+  }
+
+  .dark [data-theme="fechem"] {
+    --brand-light: 331 40% 13%;
+    --brand-gradient-to: 321 40% 11%;
+    --brand-border-light: 331 25% 24%;
+    --brand-border: 331 30% 34%;
+    --brand-muted: 331 30% 45%;
+    --brand-dark: 331 5% 65%;
+    --brand-darker: 331 0% 78%;
+  }
+
+  .dark [data-theme="warst"] {
+    --brand: 211 100% 45.9%;
+    --brand-hover: 211 100% 37.9%;
+    --brand-light: 211 40% 13%;
+    --brand-gradient-to: 201 40% 11%;
+    --brand-border-light: 211 25% 24%;
+    --brand-border: 211 30% 34%;
+    --brand-muted: 211 30% 45%;
+    --brand-dark: 211 100% 65%;
+    --brand-darker: 211 95% 78%;
   }
 
   .dark [data-theme="calpccle"] {

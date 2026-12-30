@@ -730,3 +730,7 @@ import "./ukpplhpl";
 import "./ukmott";
 import "./soafm";
 import "./calpccle";
+import "./warst";
+import "./fechem";
+import "./feother";
+import "./pehvac";

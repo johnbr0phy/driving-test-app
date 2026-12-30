@@ -1,0 +1,116 @@
+{
+  "id": "pehvac",
+  "stateCode": "PEHVAC",
+  "idBase": 7350000,
+  "slug": "/pe-mechanical-hvac",
+  "landingPath": "/pe-mechanical-hvac-practice-test",
+  "bankFile": "data/pehvac-questions.json",
+  "sourcesDir": "tools/next100/pehvac",
+  "name": "PE Mechanical HVAC and Refrigeration Practice Test",
+  "shortName": "PE Mechanical HVAC",
+  "examLabel": "PE Mechanical HVAC and Refrigeration exam",
+  "fullName": "NCEES Principles and Practice of Engineering exam in Mechanical Engineering, HVAC and Refrigeration",
+  "questionIdPrefix": "PEHVAC-",
+  "icon": "thermometer",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES PE Mechanical HVAC and Refrigeration CBT specifications effective October 2025. Normalize midpoints of the four ranges (18 to 27, 20 to 30, 24 to 36 and 8 to 12 of 80) to 50 by largest remainder for 13, 14, 17 and 6. US customary units. The exam has 80 questions in 8 hours, including alternative item types. Practice uses shorter single-answer forms without chart interaction, the electronic reference or scaled scoring. NCEES does not publish a passing score.",
+  "categories": [
+    {"key": "pehvacLoads", "label": "Heating & Cooling Loads", "perTest": 5, "segment": "LOD"},
+    {"key": "pehvacAir", "label": "Air Properties & Processes", "perTest": 4, "segment": "AIR"},
+    {"key": "pehvacMoisture", "label": "Humidity Control", "perTest": 4, "segment": "HUM"},
+    {"key": "pehvacDucts", "label": "Ducts & Ventilation", "perTest": 5, "segment": "DCT"},
+    {"key": "pehvacPiping", "label": "Fluid Distribution", "perTest": 3, "segment": "PIP"},
+    {"key": "pehvacSystems", "label": "Controls & Refrigeration", "perTest": 6, "segment": "SYS"},
+    {"key": "pehvacPlant", "label": "Cooling Towers & Boilers", "perTest": 4, "segment": "PLT"},
+    {"key": "pehvacExchangers", "label": "Heat Exchangers & Chillers", "perTest": 4, "segment": "HEX"},
+    {"key": "pehvacRotating", "label": "Pumps, Compressors & Fans", "perTest": 4, "segment": "ROT"},
+    {"key": "pehvacRecovery", "label": "Coils & Energy Recovery", "perTest": 5, "segment": "REC"},
+    {"key": "pehvacSupport", "label": "Supportive Knowledge", "perTest": 6, "segment": "SUP"}
+  ],
+  "trainingSets": [
+    {"name": "Loads & Psychrometrics", "categories": ["pehvacLoads", "pehvacAir", "pehvacMoisture"]},
+    {"name": "Distribution & Refrigeration", "categories": ["pehvacDucts", "pehvacPiping", "pehvacSystems"]},
+    {"name": "Plant Equipment & Fans", "categories": ["pehvacPlant", "pehvacExchangers", "pehvacRotating"]},
+    {"name": "Coils, Recovery & Support", "categories": ["pehvacRecovery", "pehvacSupport"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Mechanical HVAC practice and return to missed questions",
+    "trainingSub": "Practice in four sets, from estimating building loads to selecting equipment. Missed questions come back for another try.",
+    "testsHeading": "Four 50-question tests with a score by topic",
+    "heroSubs": [
+      "Start with Loads & Psychrometrics.",
+      "Build up to a mixed practice test.",
+      "Check your progress on each topic.",
+      "Review your calculations on missed questions.",
+      "Return to a set for more practice."
+    ],
+    "sourceLine": "Original practice based on the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {"hue": 101, "saturation": 20, "lightness": 10, "comment": "PE Mechanical HVAC and Refrigeration in dark spruce"},
+  "mascot": "epa608",
+  "catalog": {
+    "blurb": "Calculate cooling loads, trace refrigerant flow and select fans and pumps for the PE Mechanical HVAC and Refrigeration exam.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "pe mechanical hvac and refrigeration ncees pe hvac mechanical pe hvac pehvac",
+    "searchCases": [["pe mechanical hvac", "US"], ["ncees pe hvac", "US"], ["PE Mechanical HVAC and Refrigeration", "US"]]
+  },
+  "facts": {
+    "answer": "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",
+    "rows": [
+      {"label": "Questions", "value": "80, including multiple choice and alternative item types"},
+      {"label": "Time", "value": "8 hours of testing in a 9-hour appointment"},
+      {"label": "Units", "value": "U.S. customary units only"},
+      {"label": "Results", "value": "Pass or fail. NCEES does not publish a passing score."}
+    ],
+    "basedOn": "the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025 and the November 2026 Examinee Guide",
+    "source": {"name": "NCEES PE Mechanical", "url": "https://ncees.org/exams/pe-exam/mechanical/"}
+  },
+  "landing": {
+    "title": "Free PE Mechanical HVAC and Refrigeration Practice Test 2027 - NCEES Prep",
+    "metaDescription": "Practice for the PE Mechanical HVAC and Refrigeration exam with 200 original questions on loads, air properties, piping and equipment. Free to start.",
+    "description": "Work through HVAC design problems in U.S. customary units. Estimate loads, check air and water flow and compare equipment performance. Four 50-question tests draw on the four areas in the NCEES specifications. Each answer comes with an explanation.",
+    "keywords": "PE Mechanical HVAC practice test, PE HVAC and Refrigeration, NCEES Mechanical exam, HVAC psychrometrics, PE refrigeration questions",
+    "currency": "USD",
+    "subtitle": "Practice sizing equipment and solving air, water and refrigerant problems with 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original PE Mechanical HVAC and Refrigeration questions",
+      "Four 50-question practice tests",
+      "Four topic sets covering the NCEES outline",
+      "Calculations in U.S. customary units",
+      "Explanations and a review of missed questions"
+    ],
+    "howTrain": "Start with a topic such as loads and psychrometrics. Check your calculation against the explanation and try missed questions again.",
+    "howTest": "Take a 50-question test across all four areas. Check your raw score and review the topics that cost you points.",
+    "blueprintHeading": "What the PE Mechanical HVAC exam covers",
+    "blueprintIntro": "NCEES gives a range for each area of the 80-question exam. The practice tests use the midpoints of those ranges to divide 50 questions among loads, systems, equipment and supporting topics.",
+    "contentAreas": [
+      {"name": "HVAC loads and psychrometrics", "weight": "18 to 27 of 80"},
+      {"name": "HVAC and refrigeration distribution and systems", "weight": "20 to 30 of 80"},
+      {"name": "HVAC equipment and components", "weight": "24 to 36 of 80"},
+      {"name": "Supportive knowledge", "weight": "8 to 12 of 80"}
+    ],
+    "studyHeading": "How to work through HVAC design problems",
+    "studyTips": [
+      {"title": "Mark the air states", "body": "Label outdoor, return, mixed and supply air before you start. For a moisture balance, write the humidity ratio at each point and keep the flow on a dry-air basis."},
+      {"title": "Draw the refrigerant loop", "body": "Mark the high and low sides and write down the enthalpy at each device. Check that the heat leaving the condenser accounts for the cooling load and compressor work in a simple insulated cycle."},
+      {"title": "Read the system curve", "body": "Separate static lift from friction losses before predicting what a speed change will do. Locate the operating point where the pump curve meets the system curve."},
+      {"title": "Check the time units", "body": "Watch for flow per minute paired with a load per hour. Write the units next to every value so you can see where to convert."}
+    ],
+    "faqHeading": "PE Mechanical HVAC and Refrigeration questions",
+    "faqs": [
+      {"q": "How long is the PE Mechanical HVAC and Refrigeration exam?", "a": "The appointment lasts 9 hours. NCEES allows 8 hours to answer 80 questions, 2 minutes for the nondisclosure agreement, 8 minutes for the tutorial and 50 minutes for a scheduled break."},
+      {"q": "Which units should I use for HVAC problems?", "a": "The HVAC and Refrigeration specifications call for U.S. customary units. Assume sea level unless a question gives another condition, such as a site at 5,000 feet."},
+      {"q": "Can I bring my own handbook?", "a": "NCEES provides an electronic reference during the computer-based exam. Personal copies are not allowed in the exam room. You can access the reference handbook through MyNCEES before exam day."},
+      {"q": "What score do I need to pass?", "a": "NCEES scales scores to account for differences in difficulty and reports pass or fail. It does not publish a passing score. Tigertest shows how many questions you answered correctly and your percentage."},
+      {"q": "How do these questions compare with the official exam?", "a": "Tigertest writes original single-answer questions. Each practice test has 50 questions. The official exam also uses alternative item types. This practice leaves out interactive charts, the NCEES electronic reference and the official scoring system."},
+      {"q": "What can I try for free?", "a": "You can start without an account and take the first practice test for free. Premium unlocks the remaining practice steps and full statistics."}
+    ],
+    "ctaHeading": "Try a PE Mechanical HVAC problem",
+    "ctaText": "Start for free and check each step of your calculation against the explanation."
+  }
+}

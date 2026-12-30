@@ -47,6 +47,55 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pehvac: {
+    answer:
+      "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "U.S. customary units only" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+    ],
+    basedOn: "the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025 and the November 2026 Examinee Guide",
+    source: { name: "NCEES PE Mechanical", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
+  feother: {
+    answer:
+      "The FE Other Disciplines exam has 110 questions and 5 hours 20 minutes of exam time. NCEES reports pass or fail using a scaled score. Tigertest shows how many of the 50 practice questions you got right.",
+    rows: [
+      { label: "Exam", value: "110 questions" },
+      { label: "Exam time", value: "5 hours 20 minutes" },
+      { label: "Reference", value: "Electronic reference provided" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Other Disciplines specification effective July 2020 and the November 2026 Examinee Guide",
+    source: { name: "NCEES FE exam information", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  fechem: {
+    answer:
+      "FE Chemical is the chemical engineering discipline of the Fundamentals of Engineering exam. NCEES gives you 5 hours and 20 minutes to answer 110 questions on a computer. It reports a pass or fail result without publishing the passing score.",
+    rows: [
+      { label: "Questions", value: "110, including unscored pretest items" },
+      { label: "Testing time", value: "5 hours and 20 minutes" },
+      { label: "Format", value: "Multiple choice and alternative item types" },
+      { label: "Reference", value: "Electronic handbook supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a cut score." },
+    ],
+    basedOn: "the NCEES FE Chemical CBT specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam information and specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  warst: {
+    answer:
+      "The WA Recreational Skipper's Ticket (RST) theory assessment has 40 multiple-choice questions. You need 34 correct (85%) before you can take the practical assessment on the water.",
+    rows: [
+      { label: "Theory", value: "40 multiple-choice questions" },
+      { label: "Time", value: "Allow about 1 hour for theory" },
+      { label: "Pass mark", value: "34 out of 40 (85%)" },
+      { label: "Next stage", value: "A practical boating assessment with an authorised assessor" },
+    ],
+    basedOn: "the WA Department of Transport and Major Infrastructure assessment guide and July 2026 RST Workbook, checked December 2026",
+    source: { name: "Transport WA, Get a Recreational Skipper's Ticket", url: "https://www.transport.wa.gov.au/marine/recreational-boating/recreational-skippers-ticket/get-rst" },
+  },
   calpccle: {
     answer:
       "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",

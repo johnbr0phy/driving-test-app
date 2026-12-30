@@ -2,105 +2,6 @@
   "bank": "data/uk-ppl-principles-of-flight-questions.json",
   "sources": "tools/next100/ukpplflight/sources.md",
   "items": {
-    "UKPFL-AIR-006": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "Mass between streamlines is conserved, so at fixed density area times speed is constant. The area ratio follows by inference",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/streamlines/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Streamline",
-          "quote": "The mass contained between any two streamlines remains the same throughout the flow field."
-        }
-      ],
-      "calculations": [
-        {
-          "expression": "20 * 90 / 60",
-          "result": "30",
-          "unit": "m/s",
-          "target": "answer"
-        }
-      ],
-      "review": {
-        "revision": "d3dc882016bf9ca174232ca00f2a0fd253c33165db4aa8d969bfbac1be521345",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says the mass between two streamlines stays the same, so area times speed is constant at these low speeds. 20 x 90 / 60 = 30 m/s. 13.3 inverts the ratio, and 40 and 45 do not conserve flow (45 squares the ratio).",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/streamlines/": "fc18aadb865776bf77cacf37e5936ce7312b24bacb7f05879df5de3c685e5054"
-      }
-    },
-    "UKPFL-AIR-008": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "At constant density static plus dynamic pressure is constant, so one rises by what the other falls",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/dynamic-pressure/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Derivation",
-          "quote": "This equation looks exactly like the incompressible form of Bernoulli’s equation. Each term in this equation has the dimensions of a pressure (force/area); ps is the static pressure, the constant pt is called the total pressure"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "f8c49f66c11a55713fb4106fce3ac6395b7fe269f4291065b6265f8d2c8664a1",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA gives static plus dynamic pressure as a constant total, so a 180 Pa static fall is a 180 Pa dynamic rise. A and C have dynamic pressure falling too, and B accounts for only half.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/dynamic-pressure/": "6b0279f53c8a3976fe6e1cdf864ba2f20815728e652f3f6bae002521d55f80cd"
-      }
-    },
-    "UKPFL-AIR-015": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "Forces are the same in flight and in a tunnel",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/streamlines/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Aerodynamic Force",
-          "quote": "Whether the airplane moves through the air, or the air is pushed past the airplane, the forces are exactly the same."
-        },
-        {
-          "claim": "Lift also depends on air density, so the air must match",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Lift",
-          "quote": "Lift depends on the density of the air, the square of the velocity, the air’s viscosity and compressibility"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "72438a38d8c7590ee13056de5d5312f50864ffcc5c7561b8c29e0059f629b516",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says the forces are exactly the same whether the wing moves or the air is pushed past it, and lift depends on air density, which the stem matches. A, B and D each change a force without any change in flow.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/streamlines/": "fc18aadb865776bf77cacf37e5936ce7312b24bacb7f05879df5de3c685e5054",
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation/": "19359c9e671ffde3246cf0c2c7ac4a65db54b1d1f5846e77c46fb081bb5ffab8"
-      }
-    },
     "UKPFL-AIR-026": {
       "author": "collector-ukpplflight",
       "citations": [
@@ -112,11 +13,11 @@
           "quote": "Subtract the flight path angle from the pitch angle you get the angle of attack."
         },
         {
-          "claim": "The angle is between chord line and flight direction",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Angle of Attack",
-          "quote": "The angle between the chord line and the flight direction is called the angle of attack"
+          "claim": "Angle of attack is measured from the chord line to the relative wind, which comes from along the flight path. The question gives the chord angle directly",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The AOA is defined as the acute angle between the chord line of the airfoil and the direction of the relative wind."
         }
       ],
       "calculations": [
@@ -128,9 +29,9 @@
         }
       ],
       "review": {
-        "revision": "534616f9af3e9d802452daedf69cd9700897fb206a160195fc3cb22a539a3f81",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "CAP 1972 gives angle of attack as pitch angle minus flight path angle: 4 - (-3) = 7 degrees. 1 degree ignores the descent sign, and the minus values reverse the subtraction or sign.",
+        "revision": "6b63a2d3d0c72124ce1d1634f42e3ca798d76f4c729151ca93defbf942b4f53d",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "CAP 1972 p.1 gives angle of attack as pitch angle minus flight path angle and treats the flight path angle as the climb or descent angle, positive in a climb. PHAK p.5-2 measures it from the chord line, and the stem gives the chord angle itself, so 4 - (-3) = 7 degrees. 1 degree comes from subtracting 3 without its sign; minus 1 and minus 7 reverse the subtraction. Zero bank and sideslip make the plane-angle sum valid.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -141,178 +42,25 @@
       "verified_on": "2026-12-30",
       "documents": {
         "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf": "7535f98d7f3a4ccc3ca11f480029fb305e9777e8f2119bea26dfcc3bb814adcc",
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/": "aa70e5814b69235a6202f585c09768cb8daf467a982565ba8f6be868a5269d42"
-      }
-    },
-    "UKPFL-LFT-002": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "Upper surface air is faster than equal transit needs, so equal arrival is not required",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "What is the argument?",
-          "quote": "the velocity on the upper surface of a lifting wing is much higher than the velocity on the upper surface that produces an equal transit time"
-        }
-      ],
-      "calculations": [
-        {
-          "expression": "1.0 / 5 - 1.2 / 10",
-          "result": "0.08",
-          "unit": "s",
-          "target": "answer"
-        },
-        {
-          "expression": "1.2 / 10",
-          "result": "0.12",
-          "unit": "seconds",
-          "target": "explanation"
-        },
-        {
-          "expression": "1.0 / 5",
-          "result": "0.20",
-          "unit": "seconds",
-          "target": "explanation",
-          "places": 2
-        }
-      ],
-      "review": {
-        "revision": "70fc9b8b6ba06595b17bf05a6302790b4bd2db646532dd874187ba7c61a7f6ae",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "Upper 1.2/10 = 0.12 s and lower 1.0/5 = 0.20 s, so the upper arrives 0.08 s earlier. A and D name the slower tracer, and C gives the upper transit time, not the gap. NASA confirms equal transit is not required.",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/bernoulli-and-newton/": "34e72f241e606947ce0365275629286838e6b2d2a19b4142990335200f41433b"
-      }
-    },
-    "UKPFL-LFT-006": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "Centre of pressure moves with angle of attack",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/center-of-pressure/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Angle of Attack",
-          "quote": "As we change angle of attack, the pressure at every point on the airfoil changes. And, therefore, the location of the center of pressure changes as well."
-        },
-        {
-          "claim": "The movement depends on the aerofoil design",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/center-of-pressure/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Angle of Attack",
-          "quote": "the amount (and sometimes the direction) of the movement was different for different designs"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "6d19211e53769da9f392433b7b4092c8b5f7d7603d184e77ce44169da405e422",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says the centre of pressure moves with angle of attack and by amounts and directions that differed between aerofoil designs, so surface contour matters. Spar position, a datum choice and internal mass do not alter the pressure distribution of a rigid wing.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/center-of-pressure/": "85a3bcf0889a7effd83602cfb45b2ea6569301b0a7a79a620e52fbec9094a83f"
-      }
-    },
-    "UKPFL-LFT-009": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "Lift is nearly linear at low angles",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Plot",
-          "quote": "At low angles, the lift is nearly linear."
-        },
-        {
-          "claim": "The linear range covers 5 degrees",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Lift",
-          "quote": "For thin airfoils, the lift is directly proportional to the angle of attack for small angles (within +/- 10 degrees)."
-        }
-      ],
-      "calculations": [
-        {
-          "expression": "0.5 + (0.5 - 0.3)",
-          "result": "0.7",
-          "unit": "",
-          "target": "answer"
-        }
-      ],
-      "review": {
-        "revision": "4429444ce922a44c1633aca550440635f13a6318c3036d98ae875d264d69fc4b",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says thin aerofoil lift is linear within about 10 degrees. The slope is 0.2 per 2 degrees, so 0.5 + 0.2 = 0.7. 0.6 uses half the slope, and 0.8 and 1.0 exceed it.",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/": "aa70e5814b69235a6202f585c09768cb8daf467a982565ba8f6be868a5269d42"
-      }
-    },
-    "UKPFL-LFT-010": {
-      "author": "collector-ukpplflight",
-      "citations": [
-        {
-          "claim": "The cambered section gives lift at zero angle",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Plot",
-          "quote": "at zero angle a small amount of lift is generated because of the airfoil shape"
-        },
-        {
-          "claim": "A symmetrical section gives none",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Plot",
-          "quote": "If the airfoil had been symmetric, the lift would be zero at zero angle of attack."
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "f886422a83a80dec91b108c62264627b4fedb5bfdbe40885abd455fb4315c10c",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says a small amount of lift is generated at zero angle because of the aerofoil shape and a symmetric one has none. A and C give both the same result, and D reverses them.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/": "aa70e5814b69235a6202f585c09768cb8daf467a982565ba8f6be868a5269d42"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-LFT-017": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Drag coefficient is drag over dynamic pressure times area",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-coefficient/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Drag Coefficient",
-          "quote": "The drag coefficient then expresses the ratio of the drag force to the force produced by the dynamic pressure times the area."
+          "claim": "The drag coefficient is drag pressure over dynamic pressure. Taking drag pressure as drag divided by the reference area gives drag over dynamic pressure times area, a rearrangement of the drag equation printed beside this passage",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio and lift and drag equations",
+          "quote": "S = the area of the lifting body (in square feet); and CD = Ratio of drag pressure to dynamic pressure"
+        },
+        {
+          "claim": "The coefficient needs the stated reference area",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "is used to quantify the drag of an object in a fluid environment, such as air, and is always associated with a particular surface area"
         }
       ],
       "calculations": [
@@ -331,9 +79,9 @@
         }
       ],
       "review": {
-        "revision": "aa75e858c078021b9370e02fbb91fc0488aa188f27d23818c7d92e06f09e74be",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA defines the coefficient as drag over dynamic pressure times area: 360 / (500 x 12) = 0.06. 0.72 omits the area, and 0.12 and 0.03 are double and half the correct ratio.",
+        "revision": "8a68e3364003f04ae6f482af2b878f0def0557a01637b6018758c143b5f4b027",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-5 prints D = CD x rho x V squared x S / 2 with q = half rho V squared, so CD = D / (qS). 360 / (500 x 12) = 360 / 6,000 = 0.06. 0.72 omits the area; 0.12 and 0.03 are double and half the result. The coefficient is dimensionless, so SI inputs are valid although the handbook lists US units. The explanation's figures are right.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -343,32 +91,39 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-coefficient/": "05e77bd747a7b1f68f4df74378aeaf2484962d8fa27446460314084bfa71627c"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-LFT-018": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Both coefficients need the same area",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Reference Area",
-          "quote": "if we want to compare with the lift coefficient, we should use the same wing area used to derive the lift coefficient"
+          "claim": "Dividing the coefficients gives lift over drag only because everything else in the two equations cancels",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "The L/D ratio is determined by dividing the CL by the CD, which is the same as dividing the lift equation by the drag equation as all of the variables, aside from the coefficients, cancel out."
         },
         {
-          "claim": "A different area changes the coefficient by the area ratio",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Reference Area",
-          "quote": "the coefficients are related by the ratio of the areas"
+          "claim": "Area is one of those variables, so by inference it cancels only if both coefficients use the same one",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio and lift and drag equations",
+          "quote": "S = the area of the lifting body (in square feet)"
+        },
+        {
+          "claim": "A drag coefficient belongs to a particular area",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "is always associated with a particular surface area"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bce0eb14b433de2a8ae06d014eb3fc4103075c28bcc4a1a1d6c98bb702f0ac3d",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says the same wing area should be used when comparing with the lift coefficient, as coefficients differ by the area ratio. Lever arms and points of action concern moments, and lift and drag act along different axes by definition.",
+        "revision": "e7cd21dc7e2e5d1a0c54601fbb95eb620d5cb0b9001b6cf3e0e3d86f19e91326",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-5 says CL/CD equals the lift equation divided by the drag equation because every variable except the coefficients cancels, and both printed equations contain S. By direct algebra S cancels only if it is the same area; the page also ties a drag coefficient to a particular surface area. Lever arms and points of action (A, D) do not appear in either equation, and the axes in C differ by definition since lift and drag are perpendicular. The area-ratio example in the explanation is correct.",
         "math": "none",
         "official": true,
         "question": true,
@@ -378,39 +133,32 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation/": "b6cda18a6d86f40d681285ea0ecb4751c0c67458dba47d38cd86561aced4a06d"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-DRG-001": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Pressure is higher below a lifting wing",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Air Pressure",
-          "quote": "For a lifting wing, the air pressure on the top of the wing is lower than the pressure below the wing."
+          "claim": "Pressure drives air outwards underneath and round the tips",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Formation of Vortices",
+          "quote": "there is a spanwise movement of air from the bottom of the airfoil outward from the fuselage around the tips"
         },
         {
-          "claim": "Air moves round the tip from high to low pressure",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Air Pressure",
-          "quote": "Near the tips of the wing, the air is free to move from the region of high pressure into the region of low pressure."
-        },
-        {
-          "claim": "The flow is from the underside to the top",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-coefficient/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Flow Conditions",
-          "quote": "the air on the bottom of the wing is drawn onto the top near the wing tips"
+          "claim": "The flow goes up from high pressure below to low pressure above",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-7, Induced Drag",
+          "quote": "the air tends to flow from the high pressure area below the tip upward to the low pressure area on the upper surface"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "5d3fe6b46f8a1a53480be57e0be2c3788e72df4feaf1f67507c7081693506333",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says pressure is higher below, air is free to move to the low side near the tips and bottom air is drawn onto the top. B reverses this, C goes the wrong way underneath and D has no spanwise flow.",
+        "revision": "406f5a8ff64f56cdb4799c6e21426529ef5b16c901f8daaf27749d6dc619894b",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-8 describes spanwise movement from the bottom of the aerofoil outward round the tips, and p.5-7 says air goes from high pressure below the tip up to low pressure above. B reverses the pressure difference; C is wrong because p.5-8 puts the inward flow on the upper surface; D describes the general stream, not the pressure-driven flow at the tip. The explanation matches.",
         "math": "none",
         "official": true,
         "question": true,
@@ -420,8 +168,7 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/": "703b7ad152b70931405e418d7fc35eed9d1bd84343be5cfe2effa714391f2f39",
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-coefficient/": "05e77bd747a7b1f68f4df74378aeaf2484962d8fa27446460314084bfa71627c"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-DRG-006": {
@@ -491,32 +238,25 @@
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Downwash adds a rearward component",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Air Pressure",
-          "quote": "giving an additional, downstream-facing, component to the aerodynamic force acting over the entire wing"
+          "claim": "Lift is perpendicular to the local relative wind, which downwash turns downward",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-7, Induced Drag",
+          "quote": "Downwash points the relative wind downward, so the more downwash you have, the more your relative wind points downward. That's important for one very good reason: lift is always perpendicular to the relative wind."
         },
         {
-          "claim": "That component is induced drag",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Air Pressure",
-          "quote": "The downstream component of the force is called induced drag"
-        },
-        {
-          "claim": "Local lift is perpendicular to the local flow",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Air Pressure",
-          "quote": "The lift near the wing tips is defined to be perpendicular to the local flow."
+          "claim": "Downwash tilts lift rearward and the rearward part is induced drag",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Induced Drag",
+          "quote": "has the same effect as bending the lift vector rearward; therefore, the lift is slightly aft of perpendicular to the relative wind, creating a rearward lift component. This is induced drag."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e2cb1ef6a6fdad4879639ba7ac72320fe7f6862aeccf83088d9d456a449df6df",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says lift is perpendicular to the local flow, and downwash adds a downstream component called induced drag, so the force tilts aft. A tilts it the wrong way, C contradicts lift being perpendicular and D would give no drag component.",
+        "revision": "c1f27c9d9c19ae92aeffaf70aad65601e419c22300e1822d0e67bc44cac2e7c0",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-7 says downwash turns the relative wind down and lift stays perpendicular to it; p.5-8 says the lift vector is bent rearward, creating a rearward component which is induced drag. A gives the opposite tilt, C contradicts lift being perpendicular to the flow, and D denies the tilt that the passage describes. The explanation correctly separates local flow from the undisturbed airflow.",
         "math": "none",
         "official": true,
         "question": true,
@@ -526,32 +266,32 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/": "703b7ad152b70931405e418d7fc35eed9d1bd84343be5cfe2effa714391f2f39"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-STL-001": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Air at the surface sticks to it",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/boundary-layer/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Viscosity of a Fluid",
-          "quote": "the molecules right next to the surface stick to the surface"
+          "claim": "Air touching the wing does not move relative to it. The handbook says virtually motionless, and 0 is the only option that fits",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Skin Friction Drag",
+          "quote": "The air molecules, which come in direct contact with the surface of the wing, are virtually motionless."
         },
         {
-          "claim": "Speed rises from zero to the outside value",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/boundary-layer/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Viscosity of a Fluid",
-          "quote": "the velocity changes from zero at the surface to the free stream value away from the surface"
+          "claim": "Speed rises outwards to that of the surrounding flow",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Skin Friction Drag",
+          "quote": "Each layer of molecules above the surface moves slightly faster until the molecules are moving at the velocity of the air moving around the aircraft."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "aef70d009c23c1e2c541af1af0888923f459225aa5107eedfd1183f01d1726ec",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says molecules next to the surface stick to it and speed changes from zero there to the free stream value. 10 and 20 m/s occur within the layer, and 40 m/s is outside it.",
+        "revision": "8811267878a7ab22bde5c500f940f176eaa8637d7c0b8472a93fd8d1f1939c1b",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-6 says molecules in direct contact with the wing are virtually motionless and that speed rises through successive layers to the free-stream value. Relative to the wing that is the no-slip condition, 0 m/s. 10 and 20 m/s belong to layers away from the surface and 40 m/s to the external flow. The explanation says the same.",
         "math": "none",
         "official": true,
         "question": true,
@@ -561,18 +301,32 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/boundary-layer/": "d1b505d9fe19fa707a1fcf05bc9a35fe1fafd23a788e27c419ea459ebe479237"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-STL-006": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Lift goes with the square of speed times area. At fixed density and maximum coefficient, stall speed therefore goes with the square root of weight over area. This is an inference from the equation",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Lift Coefficient",
-          "quote": "lift L is equal to the lift coefficient Cl times the density rho (ρ) times half of the velocity V squared times the wing area A"
+          "claim": "Lift goes with the square of speed. At fixed density, wing area and maximum coefficient, the speed needed to carry a load therefore goes with the square root of that load. This is an inference from the lift equation",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-4, Lift",
+          "quote": "Lift is proportional to the square of the aircraft’s velocity."
+        },
+        {
+          "claim": "The stall comes at the same angle of attack, so more weight needs more lift from the same coefficient",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-4, Lift",
+          "quote": "Since an airfoil always stalls at the same AOA, if increasing weight, lift must also be increased."
+        },
+        {
+          "claim": "Higher wing loading raises the stall speed",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-44, Effect of Load Distribution",
+          "quote": "This is because the stalling AOA is reached at a higher speed due to increased wing loading."
         },
         {
           "claim": "CAA states the same square root rule for load factor, which raises lift demand in the same way",
@@ -599,9 +353,9 @@
         }
       ],
       "review": {
-        "revision": "be6459f0f28021f56db6b9de089c00d3a9871f20be0e69ea731695914f047bdf",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "From NASA's lift equation stall speed varies with the square root of wing loading: 50 x sqrt(1.44) = 60 kt. 72 scales directly with loading, and 61 and 55 are not the square root result.",
+        "revision": "7446f2d7797e4a78a1794a4315f519804816834ff893c589d3d348c3dfb91e96",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-4 gives L = CL x rho x V squared x S / 2 and says the aerofoil always stalls at the same angle, so with density and maximum CL fixed the one-g stall speed varies as the square root of W/S. PHAK p.5-44 links higher wing loading to a higher stall speed, and CAA Safety Sense 30 p.3 gives the same square-root law for load factor. 50 x sqrt(1.44) = 50 x 1.2 = 60 kt. 72 kt applies 44 percent directly; 55 and 61 kt do not equal the square-root result.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -611,7 +365,7 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation/": "19359c9e671ffde3246cf0c2c7ac4a65db54b1d1f5846e77c46fb081bb5ffab8",
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37",
         "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf": "6d231ee76e7484358ed937de82fa251903761a0f978e15eb80ae30a0fbfd4be0"
       }
     },
@@ -817,11 +571,11 @@
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Total lift is wing lift plus tail lift, so a tail download means more wing lift",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Vector Sum",
-          "quote": "The total lift of the aircraft is the vector sum of the wing lift and the tail lift. For the airliner, the total lift is less than the wing lift"
+          "claim": "Upward and downward forces balance, so wing lift equals weight plus the tail's down force",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The sum of all upward components of forces (not just lift) equals the sum of all downward components of forces (not just weight)"
         },
         {
           "claim": "The tailplane pushes down",
@@ -841,9 +595,9 @@
         }
       ],
       "review": {
-        "revision": "b48dac67687701f961c3212d033896730350b06798271293dc064f27f977f0bd",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "Safety Sense 09 says the tailplane pushes down, and NASA sums wing and tail lift to total lift. Wing lift = 8,500 + 350 = 8,850 N. 8,150 subtracts the download, 8,500 ignores it and 9,200 adds it twice.",
+        "revision": "8531eeb5bf430717ba44bd3f1bb010f4f025ba07cf85634494cb1b8c96d17190",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-2 requires upward components to equal downward components in steady flight, and Safety Sense 09 p.6 shows the tailplane force acting down. Wing lift = 8,500 + 350 = 8,850 N. 8,150 N subtracts the tail load as if it acted up, 8,500 N ignores it, and 9,200 N adds it twice. The explanation follows.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -853,7 +607,7 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/": "e5095739b98361f4f6a66c32a979ef38b5c9d692d38f4444e285377ec3754fda",
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37",
         "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
       }
     },
@@ -861,11 +615,18 @@
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Balanced forces keep speed constant in level flight, so thrust must match the new drag",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Four Forces",
-          "quote": "For an aircraft in cruise, the four forces are balanced, and the aircraft moves at a constant velocity and altitude."
+          "claim": "Holding speed needs thrust equal to drag, so thrust must rise by the same 75 N",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-3, Thrust",
+          "quote": "constant airspeed, thrust and drag must remain equal, just as lift and weight must be equal to maintain a constant altitude"
+        },
+        {
+          "claim": "Forward and backward forces balance in steady flight",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The sum of all forward components of forces (not just thrust) equals the sum of all backward components of forces (not just drag)"
         }
       ],
       "calculations": [
@@ -877,9 +638,9 @@
         }
       ],
       "review": {
-        "revision": "a1b762e3370398a0151e392c1d03ae02a8bbe9c0b48f8561a079251d60b5f3f4",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says forces balance at constant velocity, so thrust must equal the new drag: 640 + 75 = 715 N. 565 subtracts, 640 leaves a deficit and 790 adds the rise twice.",
+        "revision": "5095b2355a28fa4158990285d57603a843e84c776038021cebf0690aa264956c",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK, in the sentence running from p.5-2 to p.5-3, says thrust and drag must remain equal to hold a constant airspeed. Thrust and drag start at 640 N, so drag becomes 715 N and thrust must match it. 565 N subtracts the rise, 640 N leaves a deficit and the aircraft would slow, and 790 N adds the rise twice.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -889,25 +650,25 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/": "9bba48db612d527e14a7bebb115925c20b4985cbfc01269dd9a3d5aa61df0a0a"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-STA-003": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "No rotation about the centre of gravity means trimmed",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Center of Gravity (cg)",
-          "quote": "When there is no rotation about the cg the aircraft is said to be trimmed."
+          "claim": "A moment is the tendency to rotate about the centre of gravity. Zero net moment therefore means no pitching tendency, by inference",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-13, Moment and Moment Arm",
+          "quote": "the mathematical measure of an aircraft’s tendency to rotate about its CG is called a “moment.”"
         },
         {
-          "claim": "The torques must balance",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Center of Gravity (cg)",
-          "quote": "To trim the aircraft it is necessary to balance the torques"
+          "claim": "A nose-heavy aircraft needs an opposing nose-up effect to hold pitch. That the opposing moment must equal the 150 N m excess is an inference from balance",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-16, Longitudinal Stability (Pitching)",
+          "quote": "requires that there be a slight downward force on the horizontal stabilizer in order to balance the aircraft and keep the nose from continually pitching downward"
         }
       ],
       "calculations": [
@@ -919,9 +680,9 @@
         }
       ],
       "review": {
-        "revision": "c1b6c46847f6f1b5f70f68a459fc1b5b8cc6e1b45746624e3450a7a28fc8da21",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA says trim needs the torques to balance. 410 - 260 = 150 N m excess nose-down, so 150 nose-up is needed. A adds to the excess, and B and D sum the moments.",
+        "revision": "eb728c7ed35396c490197364550e06e48b6afa591b0248e40a3ed1b1677d9e61",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-13 defines a moment as the tendency to rotate about the CG, and p.5-16 describes an opposing tail force that balances the aircraft and stops the nose continually pitching down, using a lever in balance. Zero rotational tendency requires the moments to cancel, so the 410 - 260 = 150 N m nose-down excess needs 150 N m nose-up. A doubles the excess, B adds the two moments and acts the wrong way, and D adds the moments and would leave 520 N m nose-up.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -931,7 +692,7 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/": "e5095739b98361f4f6a66c32a979ef38b5c9d692d38f4444e285377ec3754fda"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-STA-008": {
@@ -1175,18 +936,18 @@
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Excess thrust is thrust minus drag",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Vector Quantities",
-          "quote": "We can simplify the equations a little by using the definition of the excess thrust Fex"
+          "claim": "Steady climb thrust is drag plus a share of weight set by the climb angle. The 10° example gives 17 percent, which is the sine of 10°. That the share is the sine in general is an inference from resolving weight along the path",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-24, Forces in Climbs",
+          "quote": "The thrust required for a stabilized climb equals drag plus a percentage of weight dependent on the angle of climb. For example, a 10° climb would require thrust to equal drag plus 17 percent of weight."
         },
         {
-          "claim": "Thrust and drag act along the path and weight acts vertically. In steady flight excess thrust balances the weight component, so the sine is excess thrust over weight, by inference",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Four Forces",
-          "quote": "The lift is perpendicular to the flight path and the drag is along the flight path."
+          "claim": "At 90° the share is all of the weight, as a sine requires",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-24, Forces in Climbs",
+          "quote": "To climb straight up would require thrust to equal all of weight and drag."
         }
       ],
       "calculations": [
@@ -1205,9 +966,9 @@
         }
       ],
       "review": {
-        "revision": "ee5398516f4796833b6ff16e92b08a5d2d834c0b778827e82960714aef3a71fc",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "From NASA's force diagram, in a steady climb excess thrust equals the weight component along the path: (980 - 380) / 6,000 = 0.10. 0.20, 0.30 and 0.50 do not match that ratio.",
+        "revision": "f33f46ff6391d03f9e5de8f38e789ea872fc697efaa218610585d1e25055782a",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-24 says steady-climb thrust equals drag plus a share of weight, from the weight component parallel to drag, and gives 17 percent at 10 degrees (sin 10 = 0.174) and all of the weight straight up. Resolving weight along the path gives sine = (980 - 380) / 6,000 = 0.10. The other options, 0.20, 0.30 and 0.50, do not satisfy that balance. 600 N in the explanation is right.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1217,25 +978,39 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/": "9bba48db612d527e14a7bebb115925c20b4985cbfc01269dd9a3d5aa61df0a0a"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-MEC-006": {
       "author": "collector-ukpplflight",
       "citations": [
         {
-          "claim": "Lift over drag equals the cotangent of the glide angle, which is distance over height",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-balance-of-forces-glider/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "Vector Component Equations",
-          "quote": "the lift divided by the drag is equal to the cosine of the glide angle divided by the sine of the glide angle"
+          "claim": "In a glide part of the weight acts along the path in place of thrust, so it balances drag",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "In glides, a portion of the weight vector is directed along the forward flight path and, therefore, acts as thrust."
         },
         {
-          "claim": "The glide angle sets distance per unit of height",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-balance-of-forces-glider/",
-          "edition": "NASA Glenn, page updated 15 December 2026",
-          "locator": "L/D Ratio",
-          "quote": "The glide angle determines how far a glider will fly horizontally for each vertical foot (or meter) that it falls."
+          "claim": "Steady flight balances these forces, including in a descent. Drag is then weight times the sine of the glide angle and lift is weight times its cosine, so lift over drag equals horizontal distance over height lost. The ratio is an inference by resolving forces, not stated in the handbook",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "In steady flight, the sum of these opposing forces is always zero."
+        },
+        {
+          "claim": "Lift acts at right angles to the path, which fixes the geometry used",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-1, Forces Acting on the Aircraft",
+          "quote": "acts perpendicular to the flight path through the center of lift (CL)"
+        },
+        {
+          "claim": "Drag acts along the relative wind, opposite to the path",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-1, Forces Acting on the Aircraft",
+          "quote": "drag opposes thrust and acts rearward parallel to the relative wind"
         }
       ],
       "calculations": [
@@ -1254,9 +1029,9 @@
         }
       ],
       "review": {
-        "revision": "ac485b1b87c8cedfb7b9c3c2f9bb74c0cc1f649570c1e7b3027bf8c9e48deff0",
-        "reviewer": "reader-ukpplflight-1",
-        "reason": "NASA shows lift over drag equals the cotangent of the glide angle, which is distance over height. 600 x 13 = 7,800 m = 7.8 km. 6.6, 7.2 and 8.4 correspond to ratios of 11, 12 and 14.",
+        "revision": "7ed841ef6d7aec21ef134d0517dee8d6ce185a2255cced68272745cae2376473",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "Every premise is on PHAK pp.5-1 to 5-2: forces sum to zero in steady flight including descents, weight acts vertically, part of it acts along the glide path as thrust, lift is perpendicular to the path and drag is parallel to the relative wind. Resolving weight gives D = W sin(angle) and L = W cos(angle), so L/D = cot(angle) = horizontal distance over height lost. That follows from the supplied premises with no further aerodynamic fact needed. 600 x 13 = 7,800 m = 7.8 km. 6.6, 7.2 and 8.4 km correspond to ratios 11, 12 and 14. Distance along the path instead would be 7.82 km, which also rounds to 7.8, so the wording causes no ambiguity.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1266,7 +1041,7 @@
       },
       "verified_on": "2026-12-30",
       "documents": {
-        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-balance-of-forces-glider/": "42cf3dcf079f917c20da75635d09416aaa141956d9b7395a2ff550c3a2e91fbe"
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
       }
     },
     "UKPFL-DRG-016": {

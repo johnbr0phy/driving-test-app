@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caexecFramework: "General regulatory framework",
+    caexecModels: "Investment dealer business models",
+    caexecOfferings: "Offering and distribution of securities",
+    caexecGovernance: "Corporate governance and ethics",
+    caexecDuties: "Duties, liabilities and defences",
+    caexecControls: "Risk management and internal controls",
+    caexecRisks: "Significant areas of risk",
+    caexecOversight: "Ultimate Designated Person responsibilities",
     rigTwoScope: "Load weight, balance and hazards",
     rigTwoPlan: "Lift plans, signals and leg tension",
     rigTwoParts: "Selecting slings and hardware",

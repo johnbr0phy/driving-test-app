@@ -12126,6 +12126,20 @@
     --brand-gradient-to: 26 40% 96%;
   }
 
+  /* CIRO Director and Executive Exam, dark green */
+  [data-theme="caexec"] {
+    --brand: 119 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 119 40% 96%;
+    --brand-hover: 119 10% 12%;
+    --brand-dark: 119 10% 10%;
+    --brand-darker: 119 5% 7%;
+    --brand-muted: 119 30% 68%;
+    --brand-border: 119 30% 80%;
+    --brand-border-light: 119 25% 90%;
+    --brand-gradient-to: 109 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12172,6 +12186,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="caexec"] {
+    --brand: 119 10% 43.8%;
+    --brand-hover: 119 10% 35.8%;
+    --brand-light: 119 40% 13%;
+    --brand-gradient-to: 109 40% 11%;
+    --brand-border-light: 119 25% 24%;
+    --brand-border: 119 30% 34%;
+    --brand-muted: 119 30% 45%;
+    --brand-dark: 119 10% 65%;
+    --brand-darker: 119 5% 78%;
   }
 
   .dark [data-theme="ccorig2"] {

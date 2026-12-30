@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caexec: {
+    answer:
+      "The CIRO Director and Executive Exam gives you 2 hours and 30 minutes for 75 multiple-choice questions. It includes 50 standard questions and 25 questions grouped in item sets. Each exam version has its own passing grade.",
+    rows: [
+      { label: "Questions", value: "75" },
+      { label: "Time allowed", value: "2 hours and 30 minutes" },
+      { label: "Delivery", value: "Proctored online or in person" },
+      { label: "Pass mark", value: "CIRO does not publish a fixed percentage" },
+    ],
+    basedOn: "CIRO Director and Executive Exam syllabus, page 2, and CIRO guidance for new candidates",
+    source: { name: "CIRO Director and Executive Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/director-and-executive-exam" },
+  },
   ccorig2: {
     answer:
       "CCO gives you 60 minutes for 50 questions on the Rigger Level II written exam. You may use a calculator. Choosing components accounts for about a third of the paper. The practical exam is separate.",

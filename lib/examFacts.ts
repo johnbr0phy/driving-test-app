@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  warst: {
+    answer:
+      "The WA Recreational Skipper's Ticket (RST) theory assessment has 40 multiple-choice questions. You need 34 correct (85%) before you can take the practical assessment on the water.",
+    rows: [
+      { label: "Theory", value: "40 multiple-choice questions" },
+      { label: "Time", value: "Allow about 1 hour for theory" },
+      { label: "Pass mark", value: "34 out of 40 (85%)" },
+      { label: "Next stage", value: "A practical boating assessment with an authorised assessor" },
+    ],
+    basedOn: "the WA Department of Transport and Major Infrastructure assessment guide and July 2026 RST Workbook, checked December 2026",
+    source: { name: "Transport WA, Get a Recreational Skipper's Ticket", url: "https://www.transport.wa.gov.au/marine/recreational-boating/recreational-skippers-ticket/get-rst" },
+  },
   calpccle: {
     answer:
       "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",

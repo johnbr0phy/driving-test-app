@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    warstRules: "WA Rules & Regulations",
+    warstCollision: "Collision Avoidance",
+    warstLights: "Navigation Lights",
+    warstBuoyage: "IALA Buoyage",
+    warstMaintenance: "Maintenance",
+    warstEquipment: "Safety Equipment",
+    warstOperations: "Safe Operations",
+    warstEmergencies: "Emergencies",
     calpccleConsent: "Consent, Confidentiality and Privilege",
     calpccleReporting: "Limits to Confidentiality and Mandated Reporting",
     calpcclePractice: "Legal Standards for Professional Practice",

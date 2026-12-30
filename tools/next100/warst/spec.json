@@ -1,0 +1,121 @@
+{
+  "id": "warst",
+  "stateCode": "WARST",
+  "idBase": 7822600,
+  "slug": "/wa-skippers-ticket",
+  "landingPath": "/wa-skippers-ticket-practice-test",
+  "bankFile": "data/wa-skippers-ticket-questions.json",
+  "sourcesDir": "tools/next100/warst",
+  "name": "WA Recreational Skipper's Ticket Practice Test",
+  "shortName": "WA Skipper's Ticket",
+  "examLabel": "WA RST theory assessment",
+  "fullName": "Western Australian Recreational Skipper's Ticket (RST) theory assessment",
+  "questionIdPrefix": "WARST-",
+  "icon": "sailboat",
+  "passPct": 85,
+  "testCount": 4,
+  "questionsPerTest": 40,
+  "blueprintComment": "WA DTMI Recreational Skipper's Ticket Workbook, eighth edition, July 2026, p. 6. Theory has 40 questions and requires 34 correct. DTMI lists eight topics without weights. The 6/5/5/4/4/7/5/4 split is Tigertest's practice mix, with extra space for the WA rules and equipment chapters.",
+  "categories": [
+    {"key": "warstRules", "label": "WA Rules & Regulations", "perTest": 6, "segment": "RUL"},
+    {"key": "warstCollision", "label": "Collision Avoidance", "perTest": 5, "segment": "COL"},
+    {"key": "warstLights", "label": "Navigation Lights", "perTest": 5, "segment": "LGT"},
+    {"key": "warstBuoyage", "label": "IALA Buoyage", "perTest": 4, "segment": "BUO"},
+    {"key": "warstMaintenance", "label": "Maintenance", "perTest": 4, "segment": "MNT"},
+    {"key": "warstEquipment", "label": "Safety Equipment", "perTest": 7, "segment": "EQU"},
+    {"key": "warstOperations", "label": "Safe Operations", "perTest": 5, "segment": "OPS"},
+    {"key": "warstEmergencies", "label": "Emergencies", "perTest": 4, "segment": "EMR"}
+  ],
+  "trainingSets": [
+    {"name": "WA Rules & Collision Avoidance", "categories": ["warstRules", "warstCollision"]},
+    {"name": "Navigation Lights & Buoyage", "categories": ["warstLights", "warstBuoyage"]},
+    {"name": "Maintenance & Safety Equipment", "categories": ["warstMaintenance", "warstEquipment"]},
+    {"name": "Safe Operations & Emergencies", "categories": ["warstOperations", "warstEmergencies"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your WA RST progress and revisit tricky questions",
+    "trainingSub": "Work through the eight WA theory topics in four sets. Each question you miss comes back for another try.",
+    "testsHeading": "Practice tests · 40 questions each, 34 correct to pass",
+    "heroSubs": [
+      "Start with WA Rules & Collision Avoidance.",
+      "Try the lights and marks you might see on the water.",
+      "Review the rules you missed before your next test.",
+      "Practise your remaining topics and revisit missed questions.",
+      "All four sets and four tests complete. Review any tricky questions."
+    ],
+    "sourceLine": "Original questions based on the WA Recreational Skipper's Ticket Workbook, eighth edition, and WA marine regulations. Theory practice only."
+  },
+  "region": "AU",
+  "nonDriving": true,
+  "theme": {"hue": 211, "saturation": 100, "lightness": 6, "comment": "WA Recreational Skipper's Ticket, deep navy"},
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practise for the WA Recreational Skipper's Ticket theory assessment. Work out who gives way, read lights and channel marks, and choose safety equipment for your trip.",
+    "org": "WA Department of Transport and Major Infrastructure",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "warst WA RST DTMI Western Australia Recreational Skippers Ticket RST theory",
+    "searchCases": [["WA RST", "AU"], ["WA Recreational Skippers Ticket", "AU"], ["Western Australia skipper's ticket", "AU"]]
+  },
+  "shareCard": {
+    "title": "WA Skipper's Ticket",
+    "description": "Practise WA boating theory with 40 questions and a pass mark of 34."
+  },
+  "facts": {
+    "answer": "The WA Recreational Skipper's Ticket (RST) theory assessment has 40 multiple-choice questions. You need 34 correct (85%) before you can take the practical assessment on the water.",
+    "rows": [
+      {"label": "Theory", "value": "40 multiple-choice questions"},
+      {"label": "Time", "value": "Allow about 1 hour for theory"},
+      {"label": "Pass mark", "value": "34 out of 40 (85%)"},
+      {"label": "Next stage", "value": "A practical boating assessment with an authorised assessor"}
+    ],
+    "basedOn": "the WA Department of Transport and Major Infrastructure assessment guide and July 2026 RST Workbook, checked December 2026",
+    "source": {"name": "Transport WA, Get a Recreational Skipper's Ticket", "url": "https://www.transport.wa.gov.au/marine/recreational-boating/recreational-skippers-ticket/get-rst"}
+  },
+  "landing": {
+    "title": "Free WA Recreational Skipper's Ticket Practice Test 2027 - RST Theory",
+    "metaDescription": "Practise WA Skipper's Ticket theory with 160 original questions on boating rules, navigation lights, buoys and safety gear. Aim for 34 out of 40. Start free.",
+    "description": "Prepare for Western Australia's Recreational Skipper's Ticket theory assessment with 160 original questions on the eight topics in the WA workbook. Each practice test has 40 questions, a pass mark of 34 and explanations for every answer.",
+    "keywords": "WA Recreational Skipper's Ticket practice test, WA RST theory, skippers ticket Western Australia, WA RST workbook, WA boating rules",
+    "currency": "AUD",
+    "subtitle": "Practise WA boating theory with 160 original questions. Each test takes 34 correct answers out of 40 to pass. Free to start, no account needed.",
+    "featureList": [
+      "160 original WA RST theory questions",
+      "Four 40-question practice tests",
+      "The WA theory pass mark of 34 out of 40",
+      "Four training sets covering all eight topics",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with local boating rules, then practise reading lights and marks, choosing safety equipment and responding to emergencies. The training sets bring back questions you miss.",
+    "howTest": "Answer 40 questions across all eight topics. Check your score against the WA theory pass mark of 34, then use the explanations to review mistakes.",
+    "blueprintHeading": "What the WA RST Theory Assessment Covers",
+    "blueprintIntro": "Transport WA lists eight theory topics. The numbers below show how Tigertest divides each practice test. The department does not publish fixed question counts by topic.",
+    "contentAreas": [
+      {"name": "WA rules and regulations", "weight": "6 of 40"},
+      {"name": "Collision avoidance", "weight": "5 of 40"},
+      {"name": "Navigation lights", "weight": "5 of 40"},
+      {"name": "IALA buoyage", "weight": "4 of 40"},
+      {"name": "Maintenance", "weight": "4 of 40"},
+      {"name": "Safety equipment", "weight": "7 of 40"},
+      {"name": "Safe operations", "weight": "5 of 40"},
+      {"name": "Emergencies", "weight": "4 of 40"}
+    ],
+    "studyHeading": "How to Prepare for WA Skipper's Ticket Theory",
+    "studyTips": [
+      {"title": "Sketch the encounter", "body": "Draw both boats and add arrows for their courses. Decide whether they are meeting, crossing or overtaking before you choose a manoeuvre."},
+      {"title": "Read a mark in both directions", "body": "Sketch a channel as you enter from sea. Turn the sketch around and check which side of your boat each mark will be on as you leave."},
+      {"title": "Pack for a particular trip", "body": "Pick a boat length, passengers and a route. Check which equipment you need to carry and who must wear a lifejacket as you move offshore."},
+      {"title": "Practise a radio call ashore", "body": "Write down a position and a problem on board. Rehearse the call out loud without transmitting, then check the order against the workbook."}
+    ],
+    "faqHeading": "WA Recreational Skipper's Ticket Questions",
+    "faqs": [
+      {"q": "How many questions do I need to get right?", "a": "You need at least 34 correct answers out of 40. That is 85%, so you can miss up to six questions."},
+      {"q": "How long does the theory assessment take?", "a": "Transport WA says to allow about an hour for the theory section. The practical assessment is separate."},
+      {"q": "Do I have to attend a training course?", "a": "You can study the WA workbook yourself or train with a provider. To practise driving with a supervising skipper, choose someone aged 18 or older who holds an RST."},
+      {"q": "Can I take theory and practical on different days?", "a": "Yes. Pass theory first, then take the practical section on the same day or another day. You can use different authorised providers for the two sections."},
+      {"q": "Does Tigertest issue the WA Skipper's Ticket?", "a": "Tigertest provides independent theory practice. An authorised assessor conducts the real assessment, including the trip on the water. The questions here are original and do not come from the official test."},
+      {"q": "What can I practise for free?", "a": "Start for free with no account. Test 1 is free. Premium unlocks the remaining locked steps, including more practice questions and tests."}
+    ],
+    "ctaHeading": "Try a WA Skipper's Ticket Practice Test",
+    "ctaText": "Start for free with 40 theory questions and review each answer."
+  }
+}

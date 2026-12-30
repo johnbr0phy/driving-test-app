@@ -12238,6 +12238,20 @@
     --brand-gradient-to: 246.5 40% 96%;
   }
 
+  /* WA Recreational Skipper's Ticket, deep navy */
+  [data-theme="warst"] {
+    --brand: 211 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 211 40% 96%;
+    --brand-hover: 211 100% 5%;
+    --brand-dark: 211 100% 5%;
+    --brand-darker: 211 95% 4%;
+    --brand-muted: 211 30% 68%;
+    --brand-border: 211 30% 80%;
+    --brand-border-light: 211 25% 90%;
+    --brand-gradient-to: 201 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12284,6 +12298,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="warst"] {
+    --brand: 211 100% 45.9%;
+    --brand-hover: 211 100% 37.9%;
+    --brand-light: 211 40% 13%;
+    --brand-gradient-to: 201 40% 11%;
+    --brand-border-light: 211 25% 24%;
+    --brand-border: 211 30% 34%;
+    --brand-muted: 211 30% 45%;
+    --brand-dark: 211 100% 65%;
+    --brand-darker: 211 95% 78%;
   }
 
   .dark [data-theme="calpccle"] {

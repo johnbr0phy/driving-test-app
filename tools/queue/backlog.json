@@ -2,6 +2,24 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "iepplperf",
+      "name": "Ireland PPL(A) Flight Performance and Planning P70",
+      "region": "IE",
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iepplnav",
+        "faapvt"
+      ],
+      "sells": 1,
+      "search": [
+        "Ireland PPL Performance",
+        "P70 IAA",
+        "PPL Flight Planning"
+      ],
+      "notDuplicate": "Ireland lists P70 Flight Performance and Planning as a separate examination from P90 Navigation. This paper tests loading, balance, runway and airborne performance, fuel and flight planning against Irish and EASA requirements."
+    },
+    {
       "id": "fmcsame",
       "name": "FMCSA National Registry Medical Examiner Certification Test",
       "owner": "Federal Motor Carrier Safety Administration (FMCSA)",

@@ -183,6 +183,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iePlanMass: "Mass and balance",
+    iePlanPerf: "Aeroplane performance",
+    iePlanPrep: "Pre-flight checks and fuel",
+    iePlanForm: "ATS flight plans",
     nrcmeHistory: "Identification and history",
     nrcmeExam: "Physical examination and evaluation",
     nrcmeTests: "Diagnostic tests and referrals",

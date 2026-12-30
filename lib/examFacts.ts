@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplperf: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P70 Flight Performance and Planning. The Part-FCL pass mark is 75% per paper. In these practice tests you need 15 correct answers out of 20.",
+    rows: [
+      { label: "Exam", value: "P70 Flight Performance and Planning" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-(eu-regulations)/examination-dates---multiple-choice-questions-(mcq)/ppl-examinations" },
+  },
   fmcsame: {
     answer:
       "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",

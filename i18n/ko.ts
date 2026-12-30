@@ -185,6 +185,23 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fechMath: "Mathematics",
+    fechStats: "Probability and Statistics",
+    fechSciences: "Engineering Sciences",
+    fechMaterials: "Materials Science",
+    fechChemistry: "Chemistry and Biology",
+    fechFlow: "Fluid Mechanics and Dynamics",
+    fechThermo: "Thermodynamics",
+    fechBalances: "Material and Energy Balances",
+    fechHeat: "Heat Transfer",
+    fechSeparation: "Mass Transfer and Separation",
+    fechSolids: "Solids Handling",
+    fechReaction: "Chemical Reaction Engineering",
+    fechEconomics: "Economics",
+    fechDesign: "Process Design",
+    fechControls: "Process Control",
+    fechSafety: "Safety, Health and Environment",
+    fechEthics: "Ethics and Professional Practice",
     warstRules: "WA Rules & Regulations",
     warstCollision: "Collision Avoidance",
     warstLights: "Navigation Lights",

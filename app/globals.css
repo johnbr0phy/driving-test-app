@@ -12252,6 +12252,20 @@
     --brand-gradient-to: 201 40% 96%;
   }
 
+  /* FE Chemical, warm graphite */
+  [data-theme="fechem"] {
+    --brand: 331 5% 47%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 331 40% 96%;
+    --brand-hover: 331 5% 43%;
+    --brand-dark: 331 5% 41%;
+    --brand-darker: 331 0% 38%;
+    --brand-muted: 331 30% 68%;
+    --brand-border: 331 30% 80%;
+    --brand-border-light: 331 25% 90%;
+    --brand-gradient-to: 321 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12298,6 +12312,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fechem"] {
+    --brand-light: 331 40% 13%;
+    --brand-gradient-to: 321 40% 11%;
+    --brand-border-light: 331 25% 24%;
+    --brand-border: 331 30% 34%;
+    --brand-muted: 331 30% 45%;
+    --brand-dark: 331 5% 65%;
+    --brand-darker: 331 0% 78%;
   }
 
   .dark [data-theme="warst"] {

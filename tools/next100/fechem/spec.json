@@ -1,0 +1,378 @@
+{
+  "id": "fechem",
+  "stateCode": "FECHEM",
+  "idBase": 3539300,
+  "slug": "/fe-chemical",
+  "landingPath": "/fe-chemical-practice-test",
+  "bankFile": "data/fe-chemical-questions.json",
+  "sourcesDir": "tools/next100/fechem",
+  "name": "FE Chemical Practice Test",
+  "shortName": "FE Chemical",
+  "examLabel": "FE Chemical exam",
+  "fullName": "Fundamentals of Engineering (FE) Chemical exam",
+  "questionIdPrefix": "FECHEM-",
+  "icon": "thermometer",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES FE Chemical CBT specifications, effective July 2020. In outline order, weights of 6-9, 4-6, 4-6, 4-6, 7-11, 8-12, 8-12, 10-15, 8-12, 8-12, 3-5, 7-11, 4-6, 7-11, 4-6, 5-8 and 3-5 questions. Normalize the range midpoints and allocate 50 by largest remainder. Raw scores only.",
+  "categories": [
+    {
+      "key": "fechMath",
+      "label": "Mathematics",
+      "perTest": 3,
+      "segment": "MTH"
+    },
+    {
+      "key": "fechStats",
+      "label": "Probability and Statistics",
+      "perTest": 2,
+      "segment": "STA"
+    },
+    {
+      "key": "fechSciences",
+      "label": "Engineering Sciences",
+      "perTest": 2,
+      "segment": "ENG"
+    },
+    {
+      "key": "fechMaterials",
+      "label": "Materials Science",
+      "perTest": 2,
+      "segment": "MAT"
+    },
+    {
+      "key": "fechChemistry",
+      "label": "Chemistry and Biology",
+      "perTest": 3,
+      "segment": "CHM"
+    },
+    {
+      "key": "fechFlow",
+      "label": "Fluid Mechanics and Dynamics",
+      "perTest": 4,
+      "segment": "FLU"
+    },
+    {
+      "key": "fechThermo",
+      "label": "Thermodynamics",
+      "perTest": 4,
+      "segment": "THM"
+    },
+    {
+      "key": "fechBalances",
+      "label": "Material and Energy Balances",
+      "perTest": 5,
+      "segment": "BAL"
+    },
+    {
+      "key": "fechHeat",
+      "label": "Heat Transfer",
+      "perTest": 4,
+      "segment": "HTR"
+    },
+    {
+      "key": "fechSeparation",
+      "label": "Mass Transfer and Separation",
+      "perTest": 4,
+      "segment": "SEP"
+    },
+    {
+      "key": "fechSolids",
+      "label": "Solids Handling",
+      "perTest": 2,
+      "segment": "SOL"
+    },
+    {
+      "key": "fechReaction",
+      "label": "Chemical Reaction Engineering",
+      "perTest": 3,
+      "segment": "RXN"
+    },
+    {
+      "key": "fechEconomics",
+      "label": "Economics",
+      "perTest": 2,
+      "segment": "ECO"
+    },
+    {
+      "key": "fechDesign",
+      "label": "Process Design",
+      "perTest": 3,
+      "segment": "DSG"
+    },
+    {
+      "key": "fechControls",
+      "label": "Process Control",
+      "perTest": 2,
+      "segment": "CTL"
+    },
+    {
+      "key": "fechSafety",
+      "label": "Safety, Health and Environment",
+      "perTest": 3,
+      "segment": "SAF"
+    },
+    {
+      "key": "fechEthics",
+      "label": "Ethics and Professional Practice",
+      "perTest": 2,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Math, Science and Materials",
+      "categories": [
+        "fechMath",
+        "fechStats",
+        "fechSciences",
+        "fechMaterials",
+        "fechChemistry"
+      ]
+    },
+    {
+      "name": "Flow, Thermodynamics and Balances",
+      "categories": [
+        "fechFlow",
+        "fechThermo",
+        "fechBalances"
+      ]
+    },
+    {
+      "name": "Transfer, Solids and Reactions",
+      "categories": [
+        "fechHeat",
+        "fechSeparation",
+        "fechSolids",
+        "fechReaction"
+      ]
+    },
+    {
+      "name": "Design, Controls and Practice",
+      "categories": [
+        "fechEconomics",
+        "fechDesign",
+        "fechControls",
+        "fechSafety",
+        "fechEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FE Chemical progress and revisit missed questions",
+    "trainingSub": "Practice each subject, from material balances to separation and process control. Missed questions come back for another try.",
+    "testsHeading": "Four FE Chemical practice tests of 50 questions each",
+    "heroSubs": [
+      "Start with Math, Science and Materials.",
+      "Try a test after each training set.",
+      "Check your balance equations before solving.",
+      "Use your missed questions to plan a review.",
+      "Revisit the topics you found hardest."
+    ],
+    "sourceLine": "Original questions based on the NCEES FE Chemical exam specifications. Scores show how many questions you got right."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 331,
+    "saturation": 5,
+    "lightness": 47,
+    "comment": "FE Chemical, warm graphite"
+  },
+  "catalog": {
+    "blurb": "Practice for FE Chemical with material balances, thermodynamics, flow, heat and mass transfer, reactors and process control.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "NCEES FE Chemical Fundamentals of Engineering Chemical FE Chem",
+    "searchCases": [
+      [
+        "FE Chemical",
+        "US"
+      ],
+      [
+        "NCEES FE Chemical",
+        "US"
+      ],
+      [
+        "Fundamentals of Engineering Chemical",
+        "US"
+      ]
+    ],
+    "related": [
+      "femech",
+      "fecivil",
+      "feee"
+    ]
+  },
+  "teacherLed": "a chemical engineering program",
+  "facts": {
+    "answer": "FE Chemical is the chemical engineering discipline of the Fundamentals of Engineering exam. NCEES gives you 5 hours and 20 minutes to answer 110 questions on a computer. It reports a pass or fail result without publishing the passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "110, including unscored pretest items"
+      },
+      {
+        "label": "Testing time",
+        "value": "5 hours and 20 minutes"
+      },
+      {
+        "label": "Format",
+        "value": "Multiple choice and alternative item types"
+      },
+      {
+        "label": "Reference",
+        "value": "Electronic handbook supplied during the exam"
+      },
+      {
+        "label": "Results",
+        "value": "Pass or fail. NCEES does not publish a cut score."
+      }
+    ],
+    "basedOn": "the NCEES FE Chemical CBT specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    "source": {
+      "name": "NCEES FE exam information and specifications",
+      "url": "https://ncees.org/exams/fe-exam/"
+    }
+  },
+  "landing": {
+    "title": "Free FE Chemical Practice Test 2027 - NCEES Exam Prep",
+    "metaDescription": "Try FE Chemical calculations on flow, heat transfer, reactors and more. Practice by topic or take a 50-question test with worked explanations.",
+    "description": "Practice for the Fundamentals of Engineering Chemical exam with 200 original questions. Use four training sets to work on individual topics, then try four mixed tests with 50 questions each.",
+    "keywords": "FE Chemical practice test, NCEES FE Chemical, Fundamentals of Engineering Chemical, chemical engineering FE exam, FE Chemical material balances",
+    "currency": "USD",
+    "subtitle": "Work through 200 original FE Chemical questions with explanations for each answer. Free to start, no account needed.",
+    "featureList": [
+      "200 original multiple-choice questions",
+      "Four training sets covering all 17 NCEES subject areas",
+      "Four mixed tests of 50 questions each",
+      "Worked calculations and explanations",
+      "Review of missed questions"
+    ],
+    "howTrain": "Choose a set to practice topics such as phase equilibrium, mass transfer and reactor design. Try missed questions again after you check the explanations.",
+    "howTest": "Each of the four tests draws 50 different questions from the training bank. You get a raw score and can review the reasoning behind each answer.",
+    "blueprintHeading": "What FE Chemical covers",
+    "blueprintIntro": "NCEES publishes question ranges for 17 subjects on its 110-question exam. Each shorter practice test uses the midpoints of those ranges to approximate the mix. The ranges below refer to the NCEES exam.",
+    "contentAreas": [
+      {
+        "name": "Mathematics",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Probability and Statistics",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Engineering Sciences",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Materials Science",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Chemistry and Biology",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Fluid Mechanics and Dynamics",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Thermodynamics",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Material and Energy Balances",
+        "weight": "10 to 15 questions"
+      },
+      {
+        "name": "Heat Transfer",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Mass Transfer and Separation",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Solids Handling",
+        "weight": "3 to 5 questions"
+      },
+      {
+        "name": "Chemical Reaction Engineering",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Economics",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Process Design",
+        "weight": "7 to 11 questions"
+      },
+      {
+        "name": "Process Control",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Safety, Health and Environment",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Ethics and Professional Practice",
+        "weight": "3 to 5 questions"
+      }
+    ],
+    "studyHeading": "How to study for FE Chemical",
+    "studyTips": [
+      {
+        "title": "Draw the boundary first",
+        "body": "Sketch the equipment and mark each stream that crosses the boundary. Count a recycle stream entering a mixer when you balance the mixer. Leave it out of the overall plant balance."
+      },
+      {
+        "title": "Write down the basis",
+        "body": "Label a composition as a mole fraction or a mass fraction before using it. If the feed rate is unspecified, choose a convenient basis such as 100 moles."
+      },
+      {
+        "title": "Check the units",
+        "body": "Use absolute pressure and temperature in the ideal gas law. Before you calculate heat duty, match the time units in flow rate and power."
+      },
+      {
+        "title": "Review the assumption",
+        "body": "When you miss a problem, identify the assumption that changed your answer. A steady tank and a filling tank need different accumulation terms."
+      }
+    ],
+    "faqHeading": "FE Chemical practice questions",
+    "faqs": [
+      {
+        "q": "How long is the FE Chemical exam?",
+        "a": "NCEES allows 5 hours and 20 minutes for 110 questions. The scheduled break, tutorial and nondisclosure agreement are separate from that testing time."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "NCEES adjusts for differences in difficulty between exam forms and does not publish a passing score. Tigertest shows how many questions you answered correctly and your percentage."
+      },
+      {
+        "q": "How does the practice format compare with the exam?",
+        "a": "Each practice test has 50 questions with four choices and one correct answer. NCEES also uses other formats, such as numerical entry and multiple correct answers. Tigertest does not simulate those formats, the full exam clock or the NCEES scoring scale."
+      },
+      {
+        "q": "Can I use a reference handbook?",
+        "a": "NCEES supplies an electronic reference handbook during the closed-book exam. Sign in to MyNCEES to get a copy for study. Tigertest does not include the handbook."
+      },
+      {
+        "q": "Does FE Chemical use SI or US customary units?",
+        "a": "The specification includes both. Check whether a quantity is a mass or a force and convert units before you combine terms."
+      },
+      {
+        "q": "Where do the practice questions come from?",
+        "a": "Tigertest writes original questions using the public NCEES subject outline and engineering references. These are independent study materials. Tigertest is unaffiliated with NCEES."
+      }
+    ],
+    "ctaHeading": "Try an FE Chemical problem",
+    "ctaText": "Start with a training set or take the first 50-question practice test.",
+    "teachClass": "a chemical engineering class",
+    "teachWhat": "engineering topics"
+  }
+}

@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fechem: {
+    answer:
+      "FE Chemical is the chemical engineering discipline of the Fundamentals of Engineering exam. NCEES gives you 5 hours and 20 minutes to answer 110 questions on a computer. It reports a pass or fail result without publishing the passing score.",
+    rows: [
+      { label: "Questions", value: "110, including unscored pretest items" },
+      { label: "Testing time", value: "5 hours and 20 minutes" },
+      { label: "Format", value: "Multiple choice and alternative item types" },
+      { label: "Reference", value: "Electronic handbook supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a cut score." },
+    ],
+    basedOn: "the NCEES FE Chemical CBT specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam information and specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
   warst: {
     answer:
       "The WA Recreational Skipper's Ticket (RST) theory assessment has 40 multiple-choice questions. You need 34 correct (85%) before you can take the practical assessment on the water.",

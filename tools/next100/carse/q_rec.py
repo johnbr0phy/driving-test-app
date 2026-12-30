@@ -119,7 +119,7 @@ Q = [
      "An FHSA supports buying or building a qualifying first home. A property acquired as a rental investment serves a different purpose.",
      "F172 CRA First Home Savings Account (FHSA), opening description of the plan objective"),
 
-    ("A client's two accounts hold $40,000 and $60,000. The client puts $18,000 of cash from the smaller one into their only mining shares. What are the exposures?",
+    ("A client's two accounts at one dealer hold $40,000 and $60,000. The client puts $18,000 of cash from the smaller one into their only mining shares. What are the exposures?",
      "45% in that account and 18% overall",
      ["30% in that account and 18% overall", "45% in that account and 9% overall", "30% in that account and 9% overall"],
      "The proposed position is 45% of $40,000 and 18% of the combined $100,000. The dealer must consider concentration and liquidity within the account and across the client's accounts at the firm.",

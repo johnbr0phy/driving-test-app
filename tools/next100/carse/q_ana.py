@@ -1,5 +1,5 @@
 Q = [
-    ("A retailer has $144 million in assets, $54 million in liabilities and six million common shares. What is book value per share?",
+    ("A retailer has $144 million in assets, $54 million in liabilities and only common shares, six million in all. What is book value per share?",
      "$15.00",
      ["$24.00", "$9.00", "$33.00"],
      "Subtracting liabilities from assets gives $90 million in common equity. Dividing by six million shares gives $15 per share. The $24 figure uses assets before deducting liabilities.",
@@ -20,7 +20,7 @@ Q = [
     ("A mill has $54 million in loans, $36 million in payables and $60 million in equity. What is debt-to-equity if all liabilities count?",
      "1.50",
      ["0.90", "0.60", "2.50"],
-     "The covenant includes $36 million of payables alongside $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90.",
+     "Counting all liabilities adds the $36 million of payables to the $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90.",
      "F084 OpenStax Principles of Finance 6.4, Debt-to-Equity Ratio, equation 6.23. OSC, 10 reasons to read the notes to financial statements, 8. Debt obligations & covenants."),
 
     ("Pre-tax earnings are $1.2 million after $300,000 in interest expense. What is the times interest earned ratio?",

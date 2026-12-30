@@ -233,7 +233,7 @@ Q = [
      "A higher-cost choice requires a client-specific reason showing how it puts the client's interest first. Meeting a purchase minimum establishes eligibility but does not justify paying more.",
      "F039 IDPC 3402(1)(i)(d)-(e) and (ii), CSA/CIRO Staff Notice 31-368 C.3(b) and C.4(b)"),
 
-    ("A client insists on an unsuitable order. The adviser advises against it and offers a suitable alternative. What else is needed before executing it?",
+    ("A client insists on an unsuitable order. The adviser explains why, advises against it and offers a suitable alternative. What else is needed before executing it?",
      "Recorded confirmation to proceed",
      ["Revised investment objectives", "Acceptance of the alternative", "A request for a new quote"],
      "The client must confirm the instruction despite the advice, and the dealer must record that confirmation. The dealer may still decline to execute.",

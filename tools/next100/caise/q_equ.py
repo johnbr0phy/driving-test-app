@@ -35,7 +35,7 @@ Q = [
      "NI 41-101 requires written approval by the issuer and lead underwriter before the dealer provides the marketing materials.",
      "F078 NI 41-101 ss. 13.0(1) and 13.7(1)(d)"),
 
-    ("An approved IPO template covers one subject on pages 1 to 3 and another on pages 4 to 6. Which extract may a fund receive under NI 41-101?",
+    ("An approved, filed IPO template covers one subject on pages 1 to 3 and another on pages 4 to 6. Which extract may a fund receive under NI 41-101?",
      "Pages 4 to 6",
      ["Pages 2 to 4", "Pages 2 to 3", "Pages 4 to 5"],
      "The dealer can select complete subject sections from the approved, filed template. Pages 4 to 6 contain the second subject in full. The other extracts cut through a section.",
@@ -65,7 +65,7 @@ Q = [
      "The non-individual buyer must pay at least $150,000 in cash at distribution as principal. Purchases from different issuers cannot be combined to reach the minimum.",
      "F083 NI 45-106 s. 2.10(1)(a)-(d) and (2)"),
 
-    ("A bank buys a company's shares as an accredited investor. Which concurrent sale excuses the company from an exempt distribution report?",
+    ("A Canadian bank buys a company's shares as an accredited investor. Which concurrent sale excuses the company from an exempt distribution report?",
      "Company notes to that bank",
      ["Company notes to a manufacturer", "Parent's notes to that bank", "Parent's notes to a manufacturer"],
      "NI 45-106 gives the company relief for this concurrent issue of its own debt and shares to the Canadian bank. A manufacturer is outside this financial institution provision.",
@@ -125,7 +125,7 @@ Q = [
      "Divide next year's free cash flow to the firm by the weighted average cost of capital less perpetual growth. The value is $12 million / (0.09 - 0.03) = $200 million.",
      "F093 CFA Institute 2026, Free Cash Flow Valuation, Summary, constant-growth FCFF formula and non-operating assets"),
 
-    ("Operations are worth $90 million, excess cash $8 million and debt $23 million. What is common equity worth?",
+    ("Operations are worth $90 million, excess cash $8 million and debt $23 million at market. What is common equity worth?",
      "$75 million",
      ["$59 million", "$67 million", "$105 million"],
      "Add the separately valued cash to operations, then deduct the market value of debt. In millions, $90 + $8 - $23 = $75.",

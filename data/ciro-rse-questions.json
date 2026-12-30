@@ -550,7 +550,7 @@
     "state": "ALL",
     "questionId": "CARSE-KYC-040",
     "category": "carseClients",
-    "question": "A client insists on an unsuitable order. The adviser advises against it and offers a suitable alternative. What else is needed before executing it?",
+    "question": "A client insists on an unsuitable order. The adviser explains why, advises against it and offers a suitable alternative. What else is needed before executing it?",
     "optionA": "Revised investment objectives",
     "optionB": "Acceptance of the alternative",
     "optionC": "A request for a new quote",
@@ -1124,7 +1124,7 @@
     "state": "ALL",
     "questionId": "CARSE-ANA-001",
     "category": "carseAnalysis",
-    "question": "A retailer has $144 million in assets, $54 million in liabilities and six million common shares. What is book value per share?",
+    "question": "A retailer has $144 million in assets, $54 million in liabilities and only common shares, six million in all. What is book value per share?",
     "optionA": "$15.00",
     "optionB": "$24.00",
     "optionC": "$9.00",
@@ -1173,7 +1173,7 @@
     "optionD": "1.50",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The covenant includes $36 million of payables alongside $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90."
+    "explanation": "Counting all liabilities adds the $36 million of payables to the $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90."
   },
   {
     "type": "CARSE",
@@ -2412,7 +2412,7 @@
     "state": "ALL",
     "questionId": "CARSE-REC-021",
     "category": "carseAdvice",
-    "question": "A client's two accounts hold $40,000 and $60,000. The client puts $18,000 of cash from the smaller one into their only mining shares. What are the exposures?",
+    "question": "A client's two accounts at one dealer hold $40,000 and $60,000. The client puts $18,000 of cash from the smaller one into their only mining shares. What are the exposures?",
     "optionA": "45% in that account and 18% overall",
     "optionB": "30% in that account and 18% overall",
     "optionC": "45% in that account and 9% overall",

@@ -1,0 +1,1853 @@
+{
+  "bank": "data/ciro-ise-questions.json",
+  "sources": "tools/next100/caise/sources.md",
+  "items": {
+    "CAISE-BND-015": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "A yield that averages lower early rates with the final rate sits below the final rate. The source supports the key through this inference.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/0c35d86c9526748cf02516deb8bbb450_1543313fixedincome1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Yield to Maturity section",
+          "quote": "the YTM for a T-year bond is a weighted average of all zero-coupon rate rt,t+n between n = 0 and n = T"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ed6c9d5ebbb0d645bc4c63be88a572f9435a338ddafbee492f398e0239fd7e0",
+        "reviewer": "reader-caise-1",
+        "reason": "The MIT notes call yield to maturity a weighted average of the zero rates up to and including the last one, so with rising rates it lies below the final rate. I priced a 5% four-year bond on 2, 3, 4 and 5% spot rates and got 4.88%. Equal needs no earlier coupons, above needs falling rates, and coupon size changes only how far below it sits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/0c35d86c9526748cf02516deb8bbb450_1543313fixedincome1.pdf": "e5c55ed0a599def0894794c3dac86dd46cf9ea511ebedc881d978d1de2362442"
+      }
+    },
+    "CAISE-BND-019": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The issuer calls when the remaining payments are worth more than the call price.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "will exercise the call option when the value of the bond’s future cash flows is higher than the call price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "104-101",
+          "result": "3",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "4f352b43b0af393193ea900c9a319349ddb4ed4f0f62c4f71e2e82123ed030b9",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says the issuer calls when the remaining payments are worth more than the call price, and 104 - 101 = 3. Continuing gives up that $3, and $1 in the other two options is the gap between $101 and $100 par, which does not measure the saving.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options": "df42a90e609d8fd12cd6486860000ebaf313e31f03cc61a8bee2978160c244ef"
+      }
+    },
+    "CAISE-BND-020": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The floor is the higher of conversion value and straight value.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, convertible bonds",
+          "quote": "sets a floor value for the convertible bond at the greater of the conversion value or the straight value"
+        },
+        {
+          "claim": "Conversion value uses the current share price.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, convertible bonds",
+          "quote": "The conversion value indicates the value of the bond if it is converted at the market price of the shares."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20*51.25",
+          "result": "1,025",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "38bcd57c68107937a863f7e1cabd12b4a3c98afcb4535f510f608cafc728848f",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA sets the floor at the greater of conversion value and straight value, and 20 x 51.25 = 1,025 beats 980. $1,000 is par, $980 is the lower of the two and $2,005 adds them together.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuation-analysis-bonds-embedded-options": "df42a90e609d8fd12cd6486860000ebaf313e31f03cc61a8bee2978160c244ef"
+      }
+    },
+    "CAISE-BND-023": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Modified duration times market value gives money duration.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "The money duration is the modified duration multiplied by the market value."
+        },
+        {
+          "claim": "Basis point value is money duration times 0.0001.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "calculated by multiplying the money duration by 0.0001"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.6*8400000*0.0001",
+          "result": "3,024",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1/10000",
+          "result": "0.0001",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ba0c7f44a84472ff400f696c6de7f85d875cd003b62bade2ebccc2037276118b",
+        "reviewer": "reader-caise-1",
+        "reason": "The CFA passages give duration times market value times 0.0001: 3.6 x 8,400,000 x 0.0001 = 3,024. $30,240 is ten times too large, $840 leaves out duration and $2,333 is what dividing by duration gives.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies": "44f199a9504b82161e898ed93b8b4223823661ec3317f4539ac6cc82fd10221c"
+      }
+    },
+    "CAISE-EQU-005": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The control person role removes the exemption.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.4(7)(a)",
+          "quote": "any of the issuer’s securities are held by a control person that is a public issuer"
+        },
+        {
+          "claim": "The IPO must also be material to that control person.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.4(7)(b)",
+          "quote": "the initial public offering of the issuer would be a material fact or material change with respect to the control person"
+        },
+        {
+          "claim": "This is the testing-the-waters exemption.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.4(2)",
+          "quote": "the prospectus requirement does not apply to a solicitation of an expression of interest in order to ascertain if there would be sufficient interest in an initial public offering"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30822df4049e0ce06d6a3295be357bfcd084fab7a37dda04d958e769591e7068",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 41-101 s. 13.4(7) removes the exemption when a control person that is a public issuer holds the securities and the IPO is material to it. The stem supplies public status, holding and materiality, so control is the missing fact. Selling shares, observing the board or guaranteeing loans is not named in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803": "96ab2cfff546a79d0122f04b3bc8924ae8e5054a09f0312910c5c6e926beb6ca"
+      }
+    },
+    "CAISE-EQU-007": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The template must be approved and filed.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.7(3)",
+          "quote": "If a template version of the marketing materials is divided into separate sections for separate subjects and is approved in writing by the issuer and lead underwriter under paragraph (1)(d), and that template version is filed under paragraph (1)(e)"
+        },
+        {
+          "claim": "Only whole subject sections may be used.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.7(3)",
+          "quote": "includes only one or more of those separate sections"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17e737d8bfe5e4b5f4a8241cb41a122b1cb4fb902682164071a86763e8d83d53",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 41-101 s. 13.7(3) allows a limited-use version with only one or more of the separate sections, so all of pages 4 to 6 works. Pages 2 to 4 cut both subjects, pages 2 to 3 cut the first and pages 4 to 5 cut the second. The stem states approval and filing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803": "96ab2cfff546a79d0122f04b3bc8924ae8e5054a09f0312910c5c6e926beb6ca"
+      }
+    },
+    "CAISE-EQU-008": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "One non-accredited investor triggers the duty.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.9(4)",
+          "quote": "other than an accredited investor, to attend a road show"
+        },
+        {
+          "claim": "The warning is oral and comes at the start.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.9(4)",
+          "quote": "the investment dealer must commence the road show with the oral reading of the following statement or a statement to the same effect"
+        },
+        {
+          "claim": "The warning explains the lack of full disclosure.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 13.9(4)",
+          "quote": "This presentation does not provide full disclosure of all material facts relating to the securities offered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f4926aafcda863e0cbcb42b1e300b39327a50db746d2c305967000b701d2967",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 41-101 s. 13.9(4) requires the dealer to commence the road show with an oral reading of the statement when any non-accredited investor attends. Written delivery fails the oral reading requirement and the close fails the commence requirement. The waiting period in the stem places it under 13.9.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803": "96ab2cfff546a79d0122f04b3bc8924ae8e5054a09f0312910c5c6e926beb6ca"
+      }
+    },
+    "CAISE-EQU-012": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The section excuses the report.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "Section 6.2(1)",
+          "quote": "An issuer is not required to file a report under section 6.1(1)(a)"
+        },
+        {
+          "claim": "The debt must be the issuer's own and go to the bank, so a parent's notes or a manufacturer do not qualify.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "Section 6.2(1)",
+          "quote": "for a distribution of a debt security of its own issue or, concurrently with the distribution of the debt security, an equity security of its own issue, to a Canadian financial institution or a Schedule III bank"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7cb5cabc76fd9f7791e51919b9bbeec1b8362731590d922a69c19d47ac9b46ea",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 45-106 s. 6.2(1) excuses the issuer for its own debt, and its own equity sold concurrently with that debt, to a Canadian financial institution. Only company notes to that bank fit. A parent's notes are not the issuer's own debt and a manufacturer is not a financial institution.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806": "810c2187063e9b14e4984c320e517b9f57f7c2817fc09b6f6d734a8733172ed0"
+      }
+    },
+    "CAISE-EQU-017": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "EPS is unchanged when the after-tax rate equals the earnings yield.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-dividends-and-share-repurchases",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "share repurchases made with borrowed funds can increase, decrease, or not affect earnings per share depending on the company’s after-tax borrowing rate and earnings yield"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.40/40*100",
+          "result": "6.0",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "2.40/40*100",
+          "result": "6",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f73fade57f18a95c5850f9c3c5dc5d038c3888602c773d7c804057fb030aa1e2",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says the EPS effect of a debt-funded buyback turns on the after-tax borrowing rate and the earnings yield, here 2.40/40 = 6%. I checked 100 shares with 10 bought at 6% and EPS stays 2.40. At 4% it rises, at 8% it falls, and 16.7% is the P/E of 40 / 2.40 misread as a rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-dividends-and-share-repurchases": "008828397fccaadf9c4f0d5f9318ca615c563a5d653e9afe2024b3215da611fc"
+      }
+    },
+    "CAISE-EQU-020": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Basic EPS uses a weighted average count.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-5-market-value-ratios",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "6.5 Market Value Ratios, Earnings per Share",
+          "quote": "The weighted average number of shares is used on the denominator because of this fluctuation."
+        },
+        {
+          "claim": "Each count is weighted by its part of the year.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-5-market-value-ratios",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "6.5 Market Value Ratios, Earnings per Share",
+          "quote": "To determine the weighted average shares, apply these fractional weights"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(6*9+8*3)/12",
+          "result": "6.5",
+          "unit": "million",
+          "target": "answer"
+        },
+        {
+          "expression": "6+2*3/12",
+          "result": "6.5",
+          "unit": "million",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "431332f13d827f34c5007c773b3c6fa43e6941a42e7ac87841551302c0437c7a",
+        "reviewer": "reader-caise-1",
+        "reason": "OpenStax weights each count by its part of the year: 6 x 9/12 + 8 x 3/12 = 6.5 million. 6.0 is the opening and closing count, 8.0 is the peak, and 7.5 reverses the nine and three month weights.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-5-market-value-ratios": "1231f029510fc2a511731188ccceb0f7877190862ff788656ae0fe813967919f"
+      }
+    },
+    "CAISE-EQU-022": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Excess cash is added to operating value.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Introduction",
+          "quote": "Analysts usually value operating assets and non-operating assets separately and then combine them to find the total value of the firm"
+        },
+        {
+          "claim": "Debt is deducted to reach equity.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Introduction",
+          "quote": "subtracting the value of non-common-stock capital (usually debt) to arrive at an estimate of the value of equity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90+8-23",
+          "result": "75",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "90+8-23",
+          "result": "75",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "efbfb42ae212862bb8b9e2ac0f83ee597707f7ad7164a7887bb1892e19c7e9f9",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA adds separately valued non-operating assets and subtracts debt: 90 + 8 - 23 = 75. $59 million deducts the cash, $67 million omits it and $105 million deducts cash and adds debt. With no other claims listed, the shorter stem is clear.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation": "dcb1ac75302fcaed0e95b24c111bdbfc6e3e707a22293a1306f653e875679e2f"
+      }
+    },
+    "CAISE-EQU-023": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "After-tax interest is deducted and net borrowing added.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "FCFE = FCFF – Int(1 – Tax rate) + Net borrowing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "48-7+4",
+          "result": "45",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "48-7+4",
+          "result": "45",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4b05552c61b54e01962b611140ddb62be2d5c997b269e1babadda3fb5f55436c",
+        "reviewer": "reader-caise-1",
+        "reason": "The CFA relation is FCFF less after-tax interest plus net borrowing: 48 - 7 + 4 = 45. $37 million subtracts the borrowing, $51 million reverses both signs and $59 million adds the interest.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation": "dcb1ac75302fcaed0e95b24c111bdbfc6e3e707a22293a1306f653e875679e2f"
+      }
+    },
+    "CAISE-EQU-024": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Both FCFE and terminal equity value are discounted at the cost of equity r, while the FCFF model uses WACC.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "A general expression for the two-stage FCFE valuation model is Equity value = ∑ t = 1 n FCFE t ( 1 + r ) t + ( FCFE n + 1 r − g ) [ 1 ( 1 + r ) n ]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "121/(1.10*1.10)",
+          "result": "100.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "121/(1.10*1.10)",
+          "result": "100",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "daa1d0e7457305a77df64de684eb5d1dc29e65b2fcc1c6b404ed77133afd8c69",
+        "reviewer": "reader-caise-1",
+        "reason": "The two-stage FCFE formula discounts at the return on equity: 121/1.10^2 = 100. $110.00 discounts one year, $103.74 uses WACC for two years and $112.04 uses WACC for one year.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation": "dcb1ac75302fcaed0e95b24c111bdbfc6e3e707a22293a1306f653e875679e2f"
+      }
+    },
+    "CAISE-EQU-026": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The average ROE is applied to the current book value of $24.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/market-based-valuation-price-enterprise-value-multiples",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "the method of average return on equity (EPS = average ROE multiplied by current book value per share)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.15*24",
+          "result": "3.60",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "6a8d06cc0c335f25ecf29a2e62d473f838ba66b9e3d126f104da58ae7baf241e",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA defines the method as average ROE times current book value per share: 0.15 x 24 = 3.60. $3.00 uses the old $20, $3.30 uses the $22 average and $4.00 is only the rise in book value.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/market-based-valuation-price-enterprise-value-multiples": "0f9cee1dfd25b91fcef3dcdb088c1d4fa3245ce5e8878daad7bd0924c1d7253a"
+      }
+    },
+    "CAISE-ANA-005": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "FCFF from net income deducts working capital investment and adds non-cash charges.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "FCFF = NI + NCC + Int(1 – Tax rate) – FCInv – WCInv"
+        },
+        {
+          "claim": "Setting the two formulas equal leaves CFO as net income plus non-cash charges less working capital investment. This is an inference from the two formulas.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "FCFF = CFO + Int(1 – Tax rate) – FCInv"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "54+8-6",
+          "result": "56",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "54+8-6",
+          "result": "56",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e8d08ffb85212ffc6793d3e724c67e027b78b66b75fdd096c21af6dd9af82012",
+        "reviewer": "reader-caise-1",
+        "reason": "Equating the two CFA formulas for FCFF leaves CFO as net income plus non-cash charges less working capital investment: 54 + 8 - 6 = 56. $40 million subtracts depreciation, $68 million adds the working capital rise and $52 million reverses both signs.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation": "dcb1ac75302fcaed0e95b24c111bdbfc6e3e707a22293a1306f653e875679e2f"
+      }
+    },
+    "CAISE-ANA-007": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "A revenue policy change can raise both profit and receivables.",
+          "url": "https://www.getsmarteraboutmoney.ca/learning-path/stocks/10-reasons-to-read-the-notes-to-financial-statements/",
+          "edition": "OSC GetSmarterAboutMoney live page, read December 2026",
+          "locator": "3. Accounting policies and changes",
+          "quote": "changing revenue recognition policies could increase or decrease the reported amounts for revenue, net income and accounts receivable"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c54788a136d3b9562aa557ea930b9642b3ad077148f1480d350b8c8daf1a6747",
+        "reviewer": "reader-caise-1",
+        "reason": "OSC says revenue recognition policies change revenue, net income and accounts receivable, and earlier recognition raises profit and receivables with cash flat. Longer equipment life and capitalized borrowing costs raise profit but not receivables, and larger bad debt reserves lower both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.getsmarteraboutmoney.ca/learning-path/stocks/10-reasons-to-read-the-notes-to-financial-statements/": "4a7bc3da230aad260c82d841879f8ca475c8f366382f944f4b44a9a73c9708f6"
+      }
+    },
+    "CAISE-ANA-011": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Closing inventory over cost of sales is multiplied by 365.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "6.2 Operating Efficiency Ratios, Days' Sales in Inventory",
+          "quote": "Days' Sales in Inventory=Ending InventoryCost of Goods Sold × 365"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60000/730000*365",
+          "result": "30",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "50000/730000*365",
+          "result": "25",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "abbe50021822a8a34bd658bfc8c4d1d86de6c8c3af7abc8fc91fde8cac353ca0",
+        "reviewer": "reader-caise-1",
+        "reason": "OpenStax uses ending inventory over cost of sales times 365: 60,000/730,000 x 365 = 30. 20 days uses the opening balance, 25 days the average and 50 days the two balances added.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios": "b2b7002fa9acf7f51212727cf5c79354bd9da801cbdb276b6fbb374e2f412476"
+      }
+    },
+    "CAISE-ANA-019": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Duration captures sensitivity to yields.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "The primary risk factors encountered by an investor tracking a bond index include decisions regarding duration"
+        },
+        {
+          "claim": "Credit quality is a separate risk factor to match.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "portfolio weights (assigned by sector, credit quality, maturity, coupon rate, and issuer)"
+        },
+        {
+          "claim": "A sample is used when full replication is impractical.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "fully replicating the index can be impractical"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f217dc78f338942aca578f60a8be40cb900e3b77a6189235c0318d32e69fe45c",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA lists duration decisions and credit quality weights among the main risk factors in tracking a bond index. Duration covers yields and ratings cover default risk. Every other pair contains trading volume or issue size, which measures neither, so it misses at least one of the two.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies": "44f199a9504b82161e898ed93b8b4223823661ec3317f4539ac6cc82fd10221c"
+      }
+    },
+    "CAISE-ANA-022": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The gap holds expected inflation and the premium.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/economics-and-investment-markets",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "The yield differential between default-free conventional government bonds and index-linked equivalents will be driven by inflation expectations and a risk premium."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.0-1.4-2.2",
+          "result": "0.4",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "4.0-1.4",
+          "result": "2.6",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8aea2a8efc875699bb129855c4e6785605b03b0b6959e86f1b73139c8eada91e",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says the nominal and index-linked gap reflects inflation expectations and a risk premium: 4.0 - 1.4 - 2.2 = 0.4%. -0.4% reverses the sign, 2.6% is the whole gap and 1.8% subtracts expected inflation from the nominal yield.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/economics-and-investment-markets": "79f50f1295f0da7bd9add68515a585bc4c613e52891492f632ab50bf357f246f"
+      }
+    },
+    "CAISE-ANA-023": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The spread widens, so corporate yields fall by less than government yields.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/economics-and-investment-markets",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, measured credit spread",
+          "quote": "It tends to rise in times of economic weakness, as the probability of default rises"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40-20",
+          "result": "20",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3993b260e7dd0e8a893a2920a0e8e5af92eb4725aacbc3a4a9d8a6c6a0f25bbd",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says the credit spread tends to rise in economic weakness, so corporate yields should fall by less than 40 basis points, and only 20 does. A fall of 40 leaves the spread unchanged, and falls of 50 or 60 narrow it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/economics-and-investment-markets": "79f50f1295f0da7bd9add68515a585bc4c613e52891492f632ab50bf357f246f"
+      }
+    },
+    "CAISE-ANA-025": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The fund mixes the risk-free rate with the risky portfolio.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/aaabe0fbbdfa71e72fe46853b289a34d_154333portfolio1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Portfolio Construction, equation 2",
+          "quote": "ry = (1 − y) · rf + y · rp"
+        },
+        {
+          "claim": "The worked example that follows sets the risk-free variance and covariance to zero, leaving the weight times the risky volatility.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/aaabe0fbbdfa71e72fe46853b289a34d_154333portfolio1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Equation 6",
+          "quote": "var (ry ) = var ((1 − y) · rf ) + var (y · rp ) +2 · cov ((1 − y) · rf , y · rp ) (6)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.25*16",
+          "result": "20.0",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "1.25*16",
+          "result": "20",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8cdff291f115f695a7cbaea332f09e9f3df702ccc106b1457b4d6af724730a53",
+        "reviewer": "reader-caise-1",
+        "reason": "In the MIT set-up the risk-free part has no variance or covariance, so volatility is 1.25 x 16 = 20%. 12.8% divides by 1.25, 16.0% ignores the leverage and 25.0% is the amount borrowed as a share of capital.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/aaabe0fbbdfa71e72fe46853b289a34d_154333portfolio1.pdf": "077d4d107cdba08b0b709a045646f2b2d9973d295805f11f1c47401d231a8706"
+      }
+    },
+    "CAISE-ANA-026": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The marginal change in variance is twice the covariance, so the most negative covariance cuts variance most.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Equation 10",
+          "quote": "∂var (r) = 2 · cov (rM , ri ) ∂wi (10)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*-0.018",
+          "result": "-0.036",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "062aa62430a26a2317aeae2dc36bf1dc4b832f3cad2f9efeb68adeff6b6070e1",
+        "reviewer": "reader-caise-1",
+        "reason": "MIT equation 10 makes the marginal change in variance twice the covariance, so -0.018 gives -0.036, the steepest fall. -0.006 gives a smaller fall and the positive covariances raise variance. Fixed-rate borrowing adds no variance.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf": "e825305a07445fd10565d48f8eea5c8c8115014de537e711c38d1cca62251135"
+      }
+    },
+    "CAISE-ANA-028": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Excess return per unit of marginal risk is equalized.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/principles-asset-allocation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, risk budgeting",
+          "quote": "A risk budget is optimal when the ratio of excess return to marginal contribution to total risk is the same for all assets in the portfolio."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5f83f7614a9b62ce704ba67e0904ff51288cd3ae404aba382514871f31103d9",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says a risk budget is optimal when the ratio of excess return to marginal contribution to total risk is the same for all assets. Total return ignores the risk-free rate, and standalone risk ignores how holdings combine, so the other three each miss one or both parts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/principles-asset-allocation": "634f8e51358fa32191163fb673631ae88971bd1c2e9201ff333d6747b7dfbca2"
+      }
+    },
+    "CAISE-ANA-037": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Expected excess return per unit of exposure is equal across assets.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Equation 19",
+          "quote": "E (rj − rf ) E (ri − rf ) = βj βi (19)"
+        },
+        {
+          "claim": "Only factor exposure is rewarded.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/0a57bf96038c4500fad61ab5afa41b00_154337capm2.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Predictions and Applications",
+          "quote": "In the absence of arbitrage, investors are only rewarded for bearing the factor risk"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4/0.8*1.2",
+          "result": "6.0",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "4/0.8",
+          "result": "5",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.2*5",
+          "result": "6",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e86eba478c023fe61f74065006ea90f65222dfc8e90cf989ee4d648bcb007da1",
+        "reviewer": "reader-caise-1",
+        "reason": "MIT equation 19 makes expected excess return proportional to factor exposure: 4/0.8 x 1.2 = 6%. 2.7% inverts the exposures, 4.8% multiplies 4% by 1.2 without dividing by 0.8 and 5.0% is the return at exposure 1.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf": "e825305a07445fd10565d48f8eea5c8c8115014de537e711c38d1cca62251135",
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/0a57bf96038c4500fad61ab5afa41b00_154337capm2.pdf": "c6e332d46f685a9fa573f74485b894d4ad97a0b42f512f0d493a597592321138"
+      }
+    },
+    "CAISE-ANA-038": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Size must reach 1 and value must reach 0.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/using-multifactor-models",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "A factor portfolio is a portfolio with unit sensitivity to a factor and zero sensitivity to other factors."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1-0.6",
+          "result": "0.4",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "1-0.6",
+          "result": "0.4",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "15d1e86228de5f0e6be2672ec4ccc50eae85cb01e82b2dd9e9ea48c22186bf42",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA defines a factor portfolio as unit sensitivity to one factor and zero to the others, so value falls 0.3 and size rises 0.4. Value +0.7 creates unit value exposure, and size -0.6 removes the size exposure that is wanted.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/using-multifactor-models": "92feea71fa8d06ade7ded9eac8aa6425ee9537c91911251cc3141ec299215dee"
+      }
+    },
+    "CAISE-ANA-048": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The surplus uses market values, not book values.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, contingent immunization",
+          "quote": "Contingent immunization adds active management of the surplus, which is the difference between the asset and liability market values"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72-58",
+          "result": "14",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "72-58",
+          "result": "14",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "398f4ce0a76c66781b968b277acb4cc86159bb3b4997334cf34883dd223ababb",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA defines the surplus as the difference between asset and liability market values: 72 - 58 = 14. $18 million uses both book values, $10 million mixes market assets with book liabilities and $22 million mixes book assets with market liabilities.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies": "44f199a9504b82161e898ed93b8b4223823661ec3317f4539ac6cc82fd10221c"
+      }
+    },
+    "CAISE-ANA-055": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The decision is due at least seven days before the scheduled initial expiry.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-6/62104-NI-September-19-2025.pdf?dt=20250915195858",
+          "edition": "NI 62-104, BCSC version September 19, 2025",
+          "locator": "Section 2.17(3)",
+          "quote": "at least 7 days before the scheduled expiry of the initial deposit period"
+        },
+        {
+          "claim": "It applies with reasons even if no recommendation is made.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-6/62104-NI-September-19-2025.pdf?dt=20250915195858",
+          "edition": "NI 62-104, BCSC version September 19, 2025",
+          "locator": "Section 2.17(3)",
+          "quote": "or the decision that it is unable to make, or is not making, a recommendation, together with the reasons for the recommendation or decision"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38cdf00a4374d00161849e57bb9e2fc1c6777617863ecbf3a6e05b80764238a5",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 62-104 s. 2.17(3) requires the recommendation or decision, with reasons, at least 7 days before the scheduled expiry of the initial deposit period. 5 days is too late. 10 and 15 days are more than the minimum, and 15 days is the separate limit for sending the circular after the bid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-6/62104-NI-September-19-2025.pdf?dt=20250915195858": "aa73be8b8cace0b44481be08fd9f62da7a07bb5dbd58bc0bfa4960d9f51b5ef3"
+      }
+    },
+    "CAISE-ANA-056": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Shares already taken up receive the increase.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-6/62104-NI-September-19-2025.pdf?dt=20250915195858",
+          "edition": "NI 62-104, BCSC version September 19, 2025",
+          "locator": "Section 2.23(3)",
+          "quote": "the offeror must pay that increased consideration to each person whose securities are taken up under the bid, whether or not the securities were taken up by the offeror before the variation of the bid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "28-24",
+          "result": "4.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "28-24",
+          "result": "4",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8cb62f7ceea28f5da92bd5c06925f3743e48e0d5a9ddb754d93bb99f675d20d0",
+        "reviewer": "reader-caise-1",
+        "reason": "NI 62-104 s. 2.23(3) requires the increased consideration for all shares taken up, including those taken up before the variation: 28 - 24 = 4. $0.00 denies the increase, $2.00 is half of it and $28.00 pays the full price again.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-6/62104-NI-September-19-2025.pdf?dt=20250915195858": "aa73be8b8cace0b44481be08fd9f62da7a07bb5dbd58bc0bfa4960d9f51b5ef3"
+      }
+    },
+    "CAISE-FND-001": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Creation is primary and an OTC sale to an investor is secondary.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "ETFs trade on both the primary market (directly between APs and issuers) and on the secondary markets (exchange-based or OTC trades"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14d5750c3bd9e20b4da8e59a33f1facdff73439758423d8f70657125192f6836",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA describes the primary market as direct dealing between authorized participants and issuers, and secondary trading as exchange-based or OTC. Creation is therefore primary and the OTC sale secondary. The other orders misplace one or both steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications": "bc0e6c8bce673f1eb37cf02569e46266a57ad852d443da9205633485c5adae8c"
+      }
+    },
+    "CAISE-FND-002": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Creation costs feed into the quoted spread.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, factors affecting spreads",
+          "quote": "Creation/redemption costs, brokerage and exchange fees"
+        },
+        {
+          "claim": "Basket spreads feed into the quoted spread.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, factors affecting spreads",
+          "quote": "spread of underlying securities held by the ETF"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400/20000*100+3",
+          "result": "5",
+          "unit": "cents",
+          "target": "answer"
+        },
+        {
+          "expression": "400/20000*100",
+          "result": "2",
+          "unit": "cents",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c42fd196bfd5fc0cf88aa004b6fe40d26ffaa368c31636c4e844d9685e9bc5ab",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA lists creation costs and the spread on underlying securities as parts of the ETF spread. 400/20,000 = 2 cents plus 3 cents is 5 cents. 2 and 3 cents each leave out one cost, and 7 cents counts the 2 cent fee twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications": "bc0e6c8bce673f1eb37cf02569e46266a57ad852d443da9205633485c5adae8c"
+      }
+    },
+    "CAISE-FND-003": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "A NAV built on older prices can create an apparent premium.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, premiums and discounts",
+          "quote": "Premiums and discounts can occur because NAVs are based on the last traded prices, which may be observed at a time lag to the ETF price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(41.25-40)-(41.25-41)",
+          "result": "1.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "41.25-40",
+          "result": "1.25",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "41.25-41",
+          "result": "0.25",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2a2c030a2b7f036d9a6995060a436622b6a1b3da6368034a1032d552cdcec9fc",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says premiums can arise because NAV uses prices observed at a time lag. Moving from 40 to 41 removes 1.25 - 0.25 = 1.00 of the premium. $0.25 is what remains, $1.25 is the whole published premium and $1.50 adds the two premiums.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications": "bc0e6c8bce673f1eb37cf02569e46266a57ad852d443da9205633485c5adae8c"
+      }
+    },
+    "CAISE-FND-004": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The tightest time is when the foreign market is open, which at the four times given is only 11:30.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "Spreads on ETFs holding international stocks are tightest when the underlying security markets are open for trading."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9db089bac3ba1b40f5727e0f929863113373aad1139de67769041b72221e657a",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says international ETF spreads are tightest when the underlying markets are open. Of the four times only 11:30 has the foreign market trading: 10:30 is in the pause, and 12:30 and 1:30 are after its close.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/exchange-traded-funds-mechanics-applications": "bc0e6c8bce673f1eb37cf02569e46266a57ad852d443da9205633485c5adae8c"
+      }
+    },
+    "CAISE-FND-005": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Exit equity value over the target multiple gives post-money value, then the investment is deducted.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/private-equity",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "The venture capital (VC) method uses the exit value of equity and ROI to determine firm value before new equity is sold"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "32/4-2",
+          "result": "6",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "32/4",
+          "result": "8",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "14f002b0c8d0444f941f0731373adac1f9ad1a9ef2d9cdd0337433cf7c1883e4",
+        "reviewer": "reader-caise-1",
+        "reason": "The CFA venture capital method uses exit equity value and target ROI: 32/4 = 8 post-money, less 2 invested, gives 6. $8 million is post-money, $10 million adds the investment and $7.5 million deducts it from the exit value before dividing.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/private-equity": "6ee48e8d1583012aadf9d80329f1a9f89cbb7f071c36c9c981805a558f8bd784"
+      }
+    },
+    "CAISE-FND-008": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Pacing models set annual commitments.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/asset-allocation-to-alternative-investments",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "Cash flow and commitment-pacing models enable investors in private alternatives to better manage their portfolio liquidity and set realistic annual commitment targets"
+        },
+        {
+          "claim": "The flows modelled are capital calls and distributions.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/asset-allocation-to-alternative-investments",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Private alternatives cash flow",
+          "quote": "their capital call and distribution schedule"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "420a5cbfae923db54f2f3392ddc5babda74c85254caee8a5f3964717aec1529b",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA ties commitment pacing to annual commitments and names the capital call and distribution schedule as the fund cash flows. Capital calls are the funding requests and distributions the proceeds. Management fees are only one use of cash, and exit multiples are valuation ratios rather than cash forecasts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/asset-allocation-to-alternative-investments": "fab80c58e2cb8eb0875a5cf1dff3c83153da17590964c0c279900f26d2a69194"
+      }
+    },
+    "CAISE-FND-009": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Both fees reduce the investor's gain.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/alternative-investment-performance-and-returns",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Overview",
+          "quote": "In addition to a base management fee, alternative investments often charge additional performance fees based on a percentage of periodic fund returns."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(100000-1000000*0.02)*0.80",
+          "result": "64,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1000000*0.02",
+          "result": "20,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000*0.20",
+          "result": "16,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "2a05dfcb81ad96eba6ae25ffde5f4ec941e391c876fc8f1eb38e05b028a7e60d",
+        "reviewer": "reader-caise-1",
+        "reason": "After the 20,000 base fee, 80,000 remains and 20% of it is 16,000, leaving 64,000. $60,000 charges 20% on the full gain, $80,000 omits the performance fee and $78,000 takes 2% and 20% of the gain rather than 2% of capital.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/alternative-investment-performance-and-returns": "dbfc12d8d142714020a804cb480980f4908535a552e0c58e1b3fbe9992387854"
+      }
+    },
+    "CAISE-FND-016": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "A swap needs less initial cash.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, total return swaps",
+          "quote": "it requires less initial cash outlay than direct investment in the bond portfolio for similar performance"
+        },
+        {
+          "claim": "A swap adds counterparty risk.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, total return swaps",
+          "quote": "A TRS also carries counterparty credit risk"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0552295d75c83df8fbe48c507bcda3e63cf3dc45994527e6dcf426bdee3d85cd",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA says a total return swap needs less initial cash than direct bond investment and carries counterparty credit risk. The two options with more cash contradict the first statement, and less counterparty risk contradicts the second.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/liability-driven-index-based-strategies": "44f199a9504b82161e898ed93b8b4223823661ec3317f4539ac6cc82fd10221c"
+      }
+    },
+    "CAISE-EXE-024": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The order size is measured against average daily volume.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/trade-strategy-execution",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "Percentage of average daily volume is a standardized measure used in trading that indicates what order size can realistically be traded."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150000/600000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "90000/600000*100",
+          "result": "15",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9ea795b4e6686899d5830bec37a8431ebc9f48b4ae5b3c12ce0143f961909d2f",
+        "reviewer": "reader-caise-1",
+        "reason": "CFA measures order size as a percentage of average daily volume: 150,000/600,000 = 25%. 15% uses the shares filled, 10% uses the unfilled 60,000 and 40% is the unfilled share of the order.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/trade-strategy-execution": "dd5468727ba4c36760a00b972ee85753a72729a5b0187613c93fbbb7701ff346"
+      }
+    },
+    "CAISE-REL-018": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Each listed charge must be the same or lower.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3212(4)(ii)",
+          "quote": "the following fees and charges associated with the account offering and investment products and services are the same or lower as those at the affiliate firm"
+        },
+        {
+          "claim": "Custody fees fall under holding charges.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3212(4)(ii)(b)",
+          "quote": "charges the client will or may incur in making, disposing and holding investment products"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e35866d8ae7ce28d04b2e3af340e8e79bb7d295065802af27b4af659ee19450f",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3212(4)(ii) requires the listed charges to be the same or lower, and (b) covers charges for holding investments, so higher custody fees defeat reliance. A change in totals is not the test, a lower total does not cure one higher charge, and a changed custody fee helps only if it is not higher. No later notice read amends 3212.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-REL-023": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "These are considerations, not requirements.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3403(2)",
+          "quote": "relevant considerations include"
+        },
+        {
+          "claim": "Currency risk is named.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3403(2)(vi)",
+          "quote": "the client’s ability to independently evaluate how market developments would affect the security, derivative or precious metals bullion and ancillary risks such as currency rate risk"
+        },
+        {
+          "claim": "General experience is separate from experience with the instrument.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3403(2)(v)-(vi)",
+          "quote": "the general level of experience of the client in financial markets, (vi) the specific experience of the client with the type of instrument under consideration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d788d7d2fa94ebbb776f7f7feb346d858666bb4dcdf2b892083cdf326fc60cda",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3403(2)(vi), 2024 text, names ancillary risks such as currency rate risk in assessing the client's ability. The euro bond is unhedged and the client's experience is in Canadian dollars. Credit and liquidity risk already exist in its bonds, and domestic rates are not what the euro holding adds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CAISE-REL-029": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The restriction starts when the switch can reasonably be expected.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3509(5)(ii)",
+          "quote": "will apply from the time it is reasonable to expect that a decision to abandon an exempt offering of equity securities in favor of a prospectus offering will be taken"
+        },
+        {
+          "claim": "This is the restriction on informed staff.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3509(2)",
+          "quote": "An informed person must not solicit expressions of interest from the public"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "868d3aa6f8f45b66fef0abb3ed44f326fca4c539df18c21dcdad7a614e252b5f",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3509(5)(ii) applies the 3509(2) restriction from when it is reasonable to expect a decision to abandon the exempt offering for a prospectus. Formal approval is later, first consideration may come before any such expectation, and an expected filing date is not the test. No later notice read amends 3509.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-REL-031": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Market making and other principal trading in those shares are both barred.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3509(4)",
+          "quote": "An informed person must not engage, direct, suggest or induce another informed person to engage in market making or other principal trading activities in securities that are the subject of distribution discussions."
+        },
+        {
+          "claim": "Both employees are informed persons.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3509(1)(i)",
+          "quote": "participated in or had actual knowledge of the distribution discussions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e91aedd397564b0694d7a5fe58e76a24289ad2da301f37ad8245da337ed7a4b",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3509(4) bars an informed person from inducing another to engage in market making or other principal trading in the securities under discussion, and knowledge makes both informed. An unsolicited agency sale is not principal trading, and unrelated shares are outside the clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-CON-010": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The client's prior written consent is needed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(2)",
+          "quote": "without the prior written consent of the client, knowingly allow a managed account to"
+        },
+        {
+          "claim": "Secondary offerings underwritten by the dealer are covered.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(2)(iii)",
+          "quote": "invest in new issues or secondary offerings underwritten by the Dealer Member"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bdf893e6fdb34b58cfccc7aaa79ed4f11f2a7bd091488534054b600354d16ff7",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3280(2)(iii) requires the client's prior written consent before a managed account invests in secondary offerings the dealer underwrites. Oral consent fails the form, and a supervisor is not the client. The 2024 text only cross-refers to 3280.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-CON-011": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Written approval is needed before the arrangement starts.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3115(2)(v)(a)(II)",
+          "quote": "is disclosed to and approved in writing by the Dealer Member, prior to entering into the arrangement"
+        },
+        {
+          "claim": "Acting as trustee is barred unless the exception is met.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3115(2)(v)(a)",
+          "quote": "Acting as a Power of Attorney, trustee, executor, or otherwise having full or partial control or authority over the financial affairs of a client, unless"
+        },
+        {
+          "claim": "The client must be a related person.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3115(2)(v)(a)(I)",
+          "quote": "the client is a Related Person as defined by the Income Tax Act (Canada)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c0dea97cdd69ce92fa65ef2b637a96216f1a2ff7cbf8937f0c3a7388b27440f",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 3115(2)(v)(a)(II) requires the arrangement to be disclosed to and approved in writing by the dealer before it is entered into. Verbal approval fails the writing requirement and approval afterwards fails the timing. The related person condition is in the stem, and no later notice read amends 3115.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-BND-004": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "Par value is disclosed for each holding.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7113(3)",
+          "quote": "the respective par value of each of its holdings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c8b09fb7ee1b510e994fb52ab836e871245778feef88eeb9142f2368410ed72",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 7113(3) requires the respective par value of each holding in the specified assets, known as a Net Position Report. Book value, market price and original cost are not in the section. No later notice read amends 7113.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-BND-007": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The coupon reduces the closing payment to the buyer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 4506(2)",
+          "quote": "can apply it to reduce the amount transferred to the repurchase agreement or reverse repurchase agreement buyer at the end of the transaction"
+        },
+        {
+          "claim": "This is the standard term.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 4506(2)",
+          "quote": "are priced this way, unless otherwise agreed"
+        },
+        {
+          "claim": "The seller keeps the coupon's benefit.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 4506(1)",
+          "quote": "of any income on the securities that the seller would have been entitled to"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1020000-8000",
+          "result": "1,012,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "6d245f3f61a77534f504d895b5fdf8333e47b427c638c9a9969c2a43b8f4dab6",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 4506(2) lets the buyer apply the income to reduce what it receives at the end, and says all repos are priced this way unless agreed otherwise: 1,020,000 - 8,000 = 1,012,000. $1,028,000 adds the coupon, $1,020,000 ignores it and $1,016,000 deducts half.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-BND-008": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The dealer reports its own trade and the ATS reports the client's.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7203(3)(iii)",
+          "quote": "in a transaction between a Dealer Member and an Alternative Trading System, the Dealer Member must report. In a transaction between an Alternative Trading System and a client, the Alternative Trading System reports."
+        },
+        {
+          "claim": "A direct dealer and client trade is reported by the dealer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7203(3)(i)",
+          "quote": "in a transaction between a Dealer Member and a client or non‐client, the Dealer Member reports"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d4a6a6c6e0f1395e6f7cce5cb7a559c0ba842f3c952c58532651e2bab73d565",
+        "reviewer": "reader-caise-1",
+        "reason": "IDPC 7203(3)(iii) has the Dealer Member report its trade with an ATS and the ATS report its trade with a client. A client never reports under the section, which rules out two options, and the ATS does not report the dealer's trade. No later notice read amends 7203.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAISE-EXE-016": {
+      "author": "collector-caise",
+      "citations": [
+        {
+          "claim": "The NAV is not yet published at agreement.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf",
+          "edition": "Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 1.1, Net Asset Value Order (a)",
+          "quote": "the net asset value was not published by the Exempt Exchange-traded Fund issuer at the time the commitment to execute the order was made"
+        },
+        {
+          "claim": "The entry quote may not set the price.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf",
+          "edition": "Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 1.1, Net Asset Value Order (b)",
+          "quote": "the price of the order is not based, directly or indirectly, on the quoted price of the Exempt Exchange-traded Fund at the time of order entry"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7765facd74b2216de2c59021cda7a7710132a9147f022122e3f9471f9b45e99d",
+        "reviewer": "reader-caise-1",
+        "reason": "The UMIR 1.1 definition requires that the NAV was not published when the commitment was made and that the price is not based directly or indirectly on the ETF's quoted price at order entry. Each other option breaks one or both limbs. Bulletin 25-0200 says the amendments were approved without change and take effect January 13, 2026, and later UMIR notices do not touch the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf": "fe4424e5d97ea90189a9b9dcd430b2ef9a878e801bb27c7491d3e7a3f8a7f248"
+      }
+    }
+  }
+}

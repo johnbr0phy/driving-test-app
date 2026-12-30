@@ -41,7 +41,7 @@ Q = [
      "The seller retains the economic benefit of the coupon unless the parties agree otherwise. Deduct it from the closing payment to the buyer, giving $1,020,000 minus $8,000 = $1,012,000.",
      "F055 IDPC 4506(1)-(2)"),
 
-    ("A dealer and a client each trade bonds on an alternative trading system (ATS). Who reports the trades?",
+    ("A dealer and a client each trade bonds with an alternative trading system (ATS). Who reports the trades?",
      "Dealer for its trade, ATS for the client's",
      ["Dealer for its trade, client for its own", "ATS for the dealer's trade, client for its own", "ATS for each of the two trades"],
      "The dealer reports its transaction with the alternative trading system (ATS). The ATS reports the separate trade it makes directly with the client.",

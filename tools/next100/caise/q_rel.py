@@ -131,7 +131,7 @@ Q = [
      "A pattern of accepting the dealer's recommendations matters when assessing reliance. It is one factor in the required suitability review.",
      "F022 IDPC 3403(2)(ii)"),
 
-    ("An institution that holds Canadian-dollar bonds considers an unhedged euro bond. Which added risk must it be able to assess?",
+    ("An institution that holds Canadian-dollar bonds considers an unhedged euro bond. Which added risk should its dealer check it can assess?",
      "Exchange rate movements",
      ["Issuer credit deterioration", "Domestic rate changes", "Bond market illiquidity"],
      "The dealer should consider whether the fund can assess currency risk on this instrument. Broad experience in domestic bonds does not establish that skill.",
@@ -181,7 +181,7 @@ Q = [
 
     ("Two dealer employees know about a planned share distribution. Which request between them breaks the premarketing rule?",
      "Make a market in those shares",
-     ["Fill an unsolicited sale of those shares", "Make a market in unrelated shares", "Fill an unsolicited sale of unrelated shares"],
+     ["Fill an unsolicited agency sale of those shares", "Make a market in unrelated shares", "Fill an unsolicited agency sale of unrelated shares"],
      "Actual knowledge of the talks makes the employees informed persons. One cannot induce the other to make a market in the securities being discussed.",
      "F031 IDPC 3509(1)(i) and (4)"),
 

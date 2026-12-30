@@ -29,7 +29,7 @@ Q = [
      "Before departure, a flight that may be subject to flow management measures needs at least three hours of notice. The one-hour provision for other flights covered by this filing rule does not apply here.",
      "F101 SERA.4001(d)(2)"),
 
-    ("In flight, a pilot expects to enter Irish Class C at 1524 UTC. By default, when must ATS receive the plan?",
+    ("In flight, a pilot expects to enter an Irish Class C control area at 1524 UTC. By default, when must ATS receive the plan?",
      "By 1514 UTC",
      ["By 1519 UTC", "By 1509 UTC", "By 1454 UTC"],
      "Allow at least ten minutes before estimated entry unless the competent authority sets a shorter period for domestic VFR. Subtract ten minutes from 1524 to get 1514 UTC.",
@@ -107,7 +107,7 @@ Q = [
      "The count covers passengers and crew. If the total is unknown at filing, enter TBN, meaning to be notified, instead of an estimate.",
      "F114 SERA Appendix 6 Item 19"),
 
-    ("A controlled VFR flight in Ireland has a filed off-block time of 1140 UTC. From when must a delay be notified under SERA?",
+    ("A controlled VFR flight in Ireland has a filed off-block time of 1140 UTC. From when must a delayed plan be amended or replaced under SERA?",
      "1210 UTC",
      ["1155 UTC", "1240 UTC", "1225 UTC"],
      "For controlled VFR, the delay threshold is 30 minutes beyond estimated off-block time, giving 1210 UTC. Amend the plan or cancel and replace it as applicable.",

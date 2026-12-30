@@ -1,0 +1,1256 @@
+{
+  "bank": "data/ireland-ppl-navigation-questions.json",
+  "sources": "tools/next100/iepplnav/sources.md",
+  "items": {
+    "IEPPLNAV-MAP-007": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "The Mercator graticule is straight lines at right angles.",
+          "url": "https://iho.int/uploads/user/pubs/cb/c-13/english/C-13_Chapter_2.pdf",
+          "edition": "IHO Manual on Hydrography C-13, chapter 2",
+          "locator": "2.5.3.1, p 46",
+          "quote": "presenting geographical grids transformed as straight lines orthogonal between them"
+        },
+        {
+          "claim": "Meridians and parallels both become straight lines at right angles, so meridians stay parallel to one another.",
+          "url": "https://iho.int/uploads/user/pubs/cb/c-13/english/C-13_Chapter_2.pdf",
+          "edition": "IHO Manual on Hydrography C-13, chapter 2",
+          "locator": "2.5.3.1, p 46",
+          "quote": "The meridian and parallel grid (graticule) transforms itself, from that cylinder, in a series of straight lines orthogonal between them."
+        },
+        {
+          "claim": "On the globe the meridians meet at the poles.",
+          "url": "https://oceanservice.noaa.gov/facts/longitude.html",
+          "edition": "NOAA National Ocean Service, What is longitude?, read 30 December 2026",
+          "locator": "What is longitude?",
+          "quote": "longitude lines are furthest from each other at the equator and meet at the poles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad6056fdae6b63244a7fc1d717e57fe73458bee1086ec9673b859eb2f0f67b1d",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "IHO C-13 section 2.5.3.1: on the direct cylindrical projection the graticule becomes 'a series of straight lines orthogonal between them', and the Mercator version keeps those meridians while adjusting parallel spacing. Straight meridians all at right angles to the same parallels are parallel to each other. A describes a conic chart such as Lambert, B curves the meridians, and D breaks the right angle. Direct Mercator is in the Part-FCL PPL syllabus, p 264.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://iho.int/uploads/user/pubs/cb/c-13/english/C-13_Chapter_2.pdf": "66e3e647d523b95d4db21899cbf6db4a192878486730b9099d6878a4bb9d0a7e",
+        "https://oceanservice.noaa.gov/facts/longitude.html": "91d2202755e8b78f68fb561cfb15da93ddf407b925f96f37a52895ae2974da69"
+      }
+    },
+    "IEPPLNAV-DRN-021": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "A feature due north shares the aircraft meridian.",
+          "url": "https://oceanservice.noaa.gov/facts/longitude.html",
+          "edition": "NOAA National Ocean Service, What is longitude?, read 30 December 2026",
+          "locator": "What is longitude?",
+          "quote": "They run north to south from pole to pole, but they measure the distance east or west."
+        },
+        {
+          "claim": "A feature due east shares the aircraft parallel.",
+          "url": "https://oceanservice.noaa.gov/facts/latitude.html",
+          "edition": "NOAA National Ocean Service, What is latitude?, read 30 December 2026",
+          "locator": "What is latitude?",
+          "quote": "They run east to west, but measure your distance north or south."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86d8f800007e2d700159c35c577c6e2b18b5074e828bbbcd95e51244ff4e31a0",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Bearings run from the aircraft. A mast at 000 T is due north, so the aircraft shares its easting, E8. A bridge at 090 T is due east, so the aircraft shares its northing, N3: E8 N3. From B (E10 N5) and D (E10 N3) the mast is not due north; from C (E8 N5) the bridge is not due east. NOAA supports the north-south and east-west line facts and the grid is self-contained.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://oceanservice.noaa.gov/facts/longitude.html": "91d2202755e8b78f68fb561cfb15da93ddf407b925f96f37a52895ae2974da69",
+        "https://oceanservice.noaa.gov/facts/latitude.html": "8994b557fdd00393b665b46001b3f10d9a4ea32e30bd31f8b23bc20018825083"
+      }
+    },
+    "IEPPLNAV-DRN-023": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Track error is one degree for each NM off in 60 along track.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 061 01 03 02",
+          "quote": "for every 60 NM along track from waypoint = 1° of track error angle (TKE)."
+        },
+        {
+          "claim": "Closing angle uses the distance left.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 061 01 03 02",
+          "quote": "1 NM of XTE for every 60 NM along track to waypoint = 1° of closing angle (CA)."
+        },
+        {
+          "claim": "The change to reach the next waypoint is the two angles added.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 061 01 03 02",
+          "quote": "Change of heading required to reach next waypoint from position off track = TKE + CA."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60*2/30+60*2/(50-30)",
+          "result": "10",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "60*2/30",
+          "result": "4",
+          "unit": "°",
+          "target": "explanation"
+        },
+        {
+          "expression": "50-30",
+          "result": "20",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "60*2/20",
+          "result": "6",
+          "unit": "°",
+          "target": "explanation"
+        },
+        {
+          "expression": "60*2/30+60*2/20",
+          "result": "10",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6966d4f3a6b7cf55e91c14044de4a073ac85c2525a37d6677710c56d00d2475f",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). P 705 gives TKE from distance flown, CA from distance to go, and 'change of heading required to reach next waypoint ... = TKE + CA'. 60 x 2 / 30 = 4 and 60 x 2 / 20 = 6, so 10 degrees; being left of track means turning right. A is track error only, B is closing angle only, and D (2 x TKE) regains track after another 30 NM, beyond the destination.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-DRN-028": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Time gained or lost on a leg comes from comparing the updated log with the plan.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 061 01 05 05(01)",
+          "quote": "updated wind and GS and correspondingly losses or gains in time and fuel consumption"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6-2",
+          "result": "Four",
+          "unit": "minutes",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "6-2",
+          "result": "four",
+          "unit": "minutes",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "be599d23d40dbec9a2501df163d39c935b859d65d8d30bfb430d0e91c121a24b",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Recomputed: leg time = planned time + (2 - 6) = 4 minutes less. A late departure with a smaller late arrival means time gained in the leg. A has the wrong sign, and B and C add the two delays instead of taking the difference. The Aircrew learning objective 061 01 05 05 covers comparing gains and losses with the plan.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-002": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Polarisation is the plane of the electrical component.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 01 02 02(01)",
+          "quote": "the polarisation of an electromagnetic wave describes the orientation of the plane of oscillation of the electrical component of the wave with regard to its direction of propagation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abdb14dfe01a72e2bf48defb292cff5bc6c4505305a9bd77d8393a1d0c4e1e00",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 01 02 02(01) defines polarisation by the plane of oscillation of the electrical component. The electric field here is vertical, so the wave is vertically polarised. A and D use the magnetic field, and C gives the electric field the wrong direction. The explanation's horizontal travel follows, because a wave travels at right angles to a vertical electric and a horizontal magnetic field.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-006": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "VHF range adds the horizon of each aerial.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 01 03(01)",
+          "quote": "Use the formula: 1.23 × √transmitter height in feet + 1.23 × √receiver height in feet to calculate the range in NM."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.23*(sqrt(2500)+sqrt(100))",
+          "result": "74",
+          "unit": "NM",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1.23*(sqrt(2500)+sqrt(100))",
+          "result": "73.8",
+          "unit": "NM",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "004c86d18e8246f0a0b20c27459d9ed41a31790674665c7ad2626700a5af6ca6",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 02 01 03(01) gives range = 1.23 x root(transmitter ft) + 1.23 x root(receiver ft). 1.23 x (50 + 10) = 73.8, rounded to 74 NM. A (61.5) uses the high aerial only, D (12.3) the low one only, and C (49.2) subtracts the roots.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-016": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Night or twilight effect is sky and ground waves arriving out of phase, which causes bearing errors.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 02 04(02)",
+          "quote": "the influence of sky waves and ground waves arriving at the ADF receiver with a difference of phase and polarisation which introduce bearing errors."
+        },
+        {
+          "claim": "A shoreline causes a different error, coastal refraction.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 02 04(01)",
+          "quote": "as a radio wave travelling over land crosses the coast, the wave speeds up over water and the wave front bends."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d45e458f9556e1ce245a74416625148bad01a91560bf989c3e3161a1562f016",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 02 02 04(02) defines night or twilight effect as sky and ground waves reaching the ADF 'with a difference of phase and polarisation which introduce bearing errors'; twilight and a distant NDB match. A is coastal refraction, B is mountain effect (the land is flat), and C is static from storms (the weather is clear).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-021": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "The VOR display shows angular displacement from the chosen radial.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 03 02(02)",
+          "quote": "Read off the angular displacement in relation to a preselected radial on a horizontal situation indicator (HSI) or omnibearing indicator (OBI)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.5*2",
+          "result": "5",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "2.5*2",
+          "result": "5",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3d6321179a0dabec7df10aac06adc491c776d5de770d5f37bd656024a7daa624",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Recomputed from the figures given: 2.5 dots x 2 degrees = 5 degrees. B divides instead of multiplying, C adds the two numbers, and D reads dots as degrees. Aircrew LO 062 02 03 02(02) covers reading angular displacement on the indicator.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-024": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "A change in the TO/FROM flag shows station passage.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-3, VOR",
+          "quote": "use the “to/from” indicator to determine positive station passage."
+        },
+        {
+          "claim": "Station passage is one of the VOR procedures.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 03 02(05)",
+          "quote": "determining station passage and the abeam point."
+        },
+        {
+          "claim": "At the station the needle fluctuates, settles, and the flag changes to FROM.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-26, Tracking With VOR",
+          "quote": "As the VOR station is passed, the course deviation needle fluctuates, then settles down, and the “TO” indication changes to “FROM.”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8732cebc5952c7699062a813b27c30ec9a9fe2b0df7b6f72b3ab2e1bf782fcd8",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "FAA-H-8083-25C p 16-26: passing the station the needle fluctuates, settles, and TO changes to FROM; the AIM says to use the TO/FROM indicator for positive station passage. VOR display behaviour is the same in Ireland and Aircrew LO 062 02 03 02(05) lists it. A would show a warning flag rather than a settled FROM, B does not affect the flag, and C is excluded because the course is unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html": "bd3c2091df355373ce29f8e54263e58ec0d6a7af644c8a7601b5d35ac8860ca1",
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352",
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-RAD-025": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "The aircraft sends the interrogation.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "paired pulses at a specific spacing are sent out from the aircraft (this is the interrogation) and are received at the ground station."
+        },
+        {
+          "claim": "The round-trip time gives the distance.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "The time required for the round trip of this signal exchange is measured in the airborne DME unit and is translated into distance"
+        },
+        {
+          "claim": "The reply is on another frequency.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "back to the aircraft at the same pulse spacing but on a different frequency."
+        },
+        {
+          "claim": "The set allows for the ground unit reply delay.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7 (UK Ministry of Defence)",
+          "locator": "7-7, reply delay time",
+          "quote": "The airborne equipment takes this delay into account when calculating slant range."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31b7e9a00c23e8b98baeae0626ea4d6b563026834b03bef658b5ac693f2e75db",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "FAA AIM 1-1-7: the aircraft sends paired pulses, the ground station replies on a different frequency, and the round-trip time is turned into distance; Aircrew LO 062 02 04 01(03) describes the same timed interrogation and reply. The reply-delay claim is supported: AP3456 volume 7, chapter 7-7 para 31b (a source added for this item) gives the beacon a reply delay and says 'the airborne equipment takes this delay into account when calculating slant range', in a passage covering DME as well as TACAN beacons. That is how the equipment works, not UK military procedure. B is VOR phase comparison, C is radar and D is a hyperbolic system.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html": "bd3c2091df355373ce29f8e54263e58ec0d6a7af644c8a7601b5d35ac8860ca1",
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "IEPPLNAV-RAD-026": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "DME shows slant range, not horizontal distance.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "Distance information received from DME equipment is SLANT RANGE distance and not actual horizontal distance."
+        },
+        {
+          "claim": "Ground distance is worked out from slant range and altitude.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 04 02(02)",
+          "quote": "Calculate ground distance from given slant range and altitude."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(5*5-1.4*1.4)",
+          "result": "4.8",
+          "unit": "NM",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "5*5-1.4*1.4",
+          "result": "23.04",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(5*5-1.4*1.4)",
+          "result": "4.8",
+          "unit": "NM",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "e201d162b438fca209dc852a28dda9d1f510647676a4e0e1812673173c426d08",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "AIM 1-1-7 says DME gives slant range, and Aircrew LO 062 02 04 02(02) asks for ground distance from it. root(25 - 1.96) = root(23.04) = 4.8 NM. A (5.19) adds the squares, C subtracts 1.4 directly, and D adds it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html": "bd3c2091df355373ce29f8e54263e58ec0d6a7af644c8a7601b5d35ac8860ca1",
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-027": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "DME shows slant range.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "Distance information received from DME equipment is SLANT RANGE distance and not actual horizontal distance."
+        },
+        {
+          "claim": "A nautical mile is 1.852 km, about 6,076 ft.",
+          "url": "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html",
+          "edition": "NOAA National Ocean Service, nautical mile and knot, read 30 December 2026",
+          "locator": "Nautical miles",
+          "quote": "The measurement was officially set at exactly 1.852 kilometers"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3038/6076",
+          "result": "0.5",
+          "unit": "NM",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "1852/0.3048",
+          "result": "6,076",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b79e1a0d63bb3f5a2aee2b5270eabbc906f276172be1ed50d2208b9b31f184b4",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "DME shows slant range (AIM 1-1-7), so directly overhead it equals the vertical separation. 1,852 / 0.3048 = 6,076 ft, and 3,038 / 6,076 = 0.5 NM. A treats the reading as horizontal distance, B would need 6,076 ft, and D reads thousands of feet as miles.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html": "bd3c2091df355373ce29f8e54263e58ec0d6a7af644c8a7601b5d35ac8860ca1",
+        "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html": "f98ddecd5c6e1988911a2420bb8ab27d04b80e9c5df25140c1d7620441107ef2"
+      }
+    },
+    "IEPPLNAV-RAD-028": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "A DME groundspeed readout is zero on an arc.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 04 05(01)",
+          "quote": "Explain why the GS read-out from a DME can be less than the actual GS, and is zero when flying a DME arc."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb83c247a93175eee954a5ec499ad271be38723053e31868823cc76e261f66c1",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 02 04 05(01) states the DME groundspeed read-out 'is zero when flying a DME arc'. With constant radius and height, slant range does not change, so the display settles at 0. A halves, B repeats and C doubles the true groundspeed, none of which is a rate of change of range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-RAD-029": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "A DME position line is a circle round the station.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 04 01(05)",
+          "quote": "Illustrate that a position line using DME is a circle with the station at its centre."
+        },
+        {
+          "claim": "Slant range is first turned into ground distance.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 02 04 02(02)",
+          "quote": "Calculate ground distance from given slant range and altitude."
+        },
+        {
+          "claim": "Distance fixes the aircraft on its radial.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-28, DME",
+          "quote": "With DME, a pilot may precisely locate the aircraft on a given line (radial)."
+        },
+        {
+          "claim": "The radial runs outward from the station.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-22, VOR",
+          "quote": "a radial is defined as a line of magnetic bearing extending outward from the VOR station."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5efee611482a9895157903fa83aba8f9fe74e338888f096a0bc1576d80466be",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 02 04 01(05) makes a DME position line a circle round the station, 02(02) has slant range converted to ground distance, and FAA-H-8083-25C says a radial runs outward from the station. One outward radial meets the circle at one point. B centres the circle in the wrong place, C puts the aircraft on the opposite side, and D uses heading, which gives no bearing from the station.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352",
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-RAD-030": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "DME needs line of sight.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-7, DME",
+          "quote": "Operating on the line-of-sight principle, DME furnishes distance information"
+        },
+        {
+          "claim": "The same section says of VOR, another line-of-sight aid, that range falls with receiver height.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 1 section 1, read 30 December 2026",
+          "locator": "1-1-3, VOR",
+          "quote": "They are subject to line-of-sight restrictions, and the range varies proportionally to the altitude of the receiving equipment."
+        },
+        {
+          "claim": "VHF and higher bands have no reflected or surface wave to reach beyond the horizon.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 01 03 06(04)",
+          "quote": "radio waves in the VHF band and above are limited in range as they are not reflected by the ionosphere and do not have a surface wave."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a665418cf0e1cfae20a83b396239b98aa0f4a5e3e7ad72e7f2add35c0ea4dc4e",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "AIM 1-1-7 has DME working on line of sight, and Aircrew LO 062 01 03 06(04) says bands from VHF up lack the waves that would reach past the horizon. Descending lowers the horizon distance, so a far station can drop out. A is excluded because the station is distant, C does not affect DME reception, and D changes only the groundspeed read-out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html": "bd3c2091df355373ce29f8e54263e58ec0d6a7af644c8a7601b5d35ac8860ca1",
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-SUR-005": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Reflective area sets the size of the return.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 4 section 5, read 30 December 2026",
+          "locator": "4-5-1, Limitations",
+          "quote": "The amount of reflective surface of an aircraft will determine the size of the radar return."
+        },
+        {
+          "claim": "Smaller aircraft are harder to see on primary radar.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html",
+          "edition": "FAA Aeronautical Information Manual, chapter 4 section 5, read 30 December 2026",
+          "locator": "4-5-1, Limitations",
+          "quote": "a small light airplane or a sleek jet fighter will be more difficult to see on primary radar than a large commercial jet or military bomber."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7f6fc4d88b031904ac362a5e2f75e3862114c6bc8eb28f022d9d87dff65994e",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "AIM 4-5-1: 'The amount of reflective surface of an aircraft will determine the size of the radar return', which is radar physics with no Irish difference. Less area means less returned power, option A, and C is the reverse. B and D fail because equal range gives equal travel time.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html": "a8437990774f942e44312ce71c32bb64cfb01a62d214854b5f630c35535197c2"
+      }
+    },
+    "IEPPLNAV-SUR-012": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Emergency is 7700 unless ATC has already directed a code.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.13005(a)(1)",
+          "quote": "select Code 7700 to indicate a state of emergency unless ATC has previously directed the pilot to operate the transponder on a specified code."
+        },
+        {
+          "claim": "7600 is communication failure.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.13005(a)(2)",
+          "quote": "select Code 7600 to indicate a state of radio-communication failure"
+        },
+        {
+          "claim": "7500 is unlawful interference.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.13005(a)(3)",
+          "quote": "attempt to select Code 7500 to indicate a state of unlawful interference."
+        },
+        {
+          "claim": "2000 is for flight without ATS instructions, not an emergency.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.13005(b)(2)",
+          "quote": "in the absence of ATS instructions related to code setting, select code 2000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a77a44566069f7da471910b91c472b81be82f50630bb2458846a69b8a829d1f",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "SERA.13005(a)(1) requires 7700 for an emergency unless ATC has already directed a code, and the stem says none was assigned. I found no SERA amendment after the consolidation of 1 May 2025 in the EU Publications Office record, so the August 2025 text is current and applies in Ireland. 7600 (A) is radio failure, 7500 (C) unlawful interference, and 2000 (B) is for no code instruction outside those contingencies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLNAV-SUR-013": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "The first distance is a pseudo-range because of the clock difference.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 06 01 02(16), p 752",
+          "quote": "the initial distance calculated to the satellites is called pseudo-range because the difference between the GNSS receiver and the satellite time references initially creates an erroneous range."
+        },
+        {
+          "claim": "It comes from the transmission and reception times.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 06 01 02(15), p 752",
+          "quote": "the time of transmission by the satellite and the time of reception."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bdaffded202ca6bf6e890d06c9d8dc5b52a01ca7c0427a2116b001633575de40",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LOs 062 06 01 02(15) and (16), p 752: distance comes from transmission and reception times, and the first figure is called pseudo-range because the receiver and satellite clocks differ. B and C need a position and velocity solution. D fails because one time comparison gives a range containing an offset, not a drift rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-SUR-015": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Satellite geometry affects precision.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 06 01 03(05), p 754",
+          "quote": "dilution of precision arises from the geometry and number of satellites in view."
+        },
+        {
+          "claim": "Ranging error and geometry together set position accuracy.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 06 01 03(06), p 754",
+          "quote": "the UERE in combination with the geometric dilution of precision (GDOP) allows for an estimation of position accuracy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ec470b5d7fe974780235af73fbcb529ff92aef8e9b103af086cc26ff2ba4a86",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 06 01 03(05) and (06), p 754: dilution of precision arises from the geometry and number of satellites, and ranging error combined with it sets position accuracy. With six satellites in both cases, clustering worsens geometry and raises uncertainty. A is the reverse, and B and D confuse geometry with the individual range measurement or the travel time.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-SUR-016": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Multipath is one signal arriving by more than one path after reflection.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 01 03 06(06)",
+          "quote": "multipath is when the signal arrives at the receiver via more than one path (the signal being reflected from surfaces near the receiver)."
+        },
+        {
+          "claim": "Multipath is a listed GNSS error, separate from clock, geometry and propagation.",
+          "url": "https://www.easa.europa.eu/en/downloads/115485/en",
+          "edition": "EASA Easy Access Rules for Aircrew, November 2026",
+          "locator": "AMC1 FCL.310; FCL.515(b); FCL.615(b) learning objective 062 06 01 03(01)",
+          "quote": "— ionospheric propagation delay; — dilution of precision; — satellite clock error; — satellite orbital variations; — multipath."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8ad62775b8b3fe654cb2398fc1707666a505d3ac6de677a01902dc58d1d2b68",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "EASA Easy Access Rules for Aircrew, November 2026 (current consolidation). LO 062 01 03 06(06) defines multipath as a signal arriving by more than one path after reflection near the receiver, which is the hangar case. LO 062 06 01 03(01) lists clock error, dilution of precision and ionospheric delay as separate errors, which rules out A, B and C.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/115485/en": "03d9a030c060a5bf26acd0fded68ece9c7e734b26d195589a8d6272d087b7352"
+      }
+    },
+    "IEPPLNAV-SUR-017": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Jamming is intentional interference.",
+          "url": "https://www.iaa.ie/docs/default-source/publications/advisory-memoranda/aeronautical-services-advisory-memoranda-%28asam%29/asam-50-issue-2.pdf?sfvrsn=6facd889_12",
+          "edition": "IAA ASAM 050 issue 2",
+          "locator": "p 1",
+          "quote": "GNSS Jamming is an intentional radio frequency interference (RFI) with GNSS signals."
+        },
+        {
+          "claim": "It stops receivers locking on.",
+          "url": "https://www.iaa.ie/docs/default-source/publications/advisory-memoranda/aeronautical-services-advisory-memoranda-%28asam%29/asam-50-issue-2.pdf?sfvrsn=6facd889_12",
+          "edition": "IAA ASAM 050 issue 2",
+          "locator": "p 1",
+          "quote": "This interference prevents receivers from locking onto satellite signals"
+        },
+        {
+          "claim": "Spoofing instead gives false positions.",
+          "url": "https://www.iaa.ie/docs/default-source/publications/advisory-memoranda/aeronautical-services-advisory-memoranda-%28asam%29/asam-50-issue-2.pdf?sfvrsn=6facd889_12",
+          "edition": "IAA ASAM 050 issue 2",
+          "locator": "p 1",
+          "quote": "GNSS Spoofing involves broadcasting counterfeit satellite signals to deceive GNSS receivers, causing them to compute incorrect position"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "203dcf326bfa2707b2ea6b5ba19b2b6bc2bb005780931caaf6fac4911e9465cf",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "IAA ASAM 050 issue 2 (3 September 2026), p 1: jamming is intentional interference that 'prevents receivers from locking onto satellite signals'. Spoofing (B) sends counterfeit signals and gives a false position. Masking (C) is terrain or structure blocking, and scalloping (D) is a VOR fault from reflections. The Irish authority's own text settles this.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.iaa.ie/docs/default-source/publications/advisory-memoranda/aeronautical-services-advisory-memoranda-%28asam%29/asam-50-issue-2.pdf?sfvrsn=6facd889_12": "25996a807214bb6be4683c81a69ba38f1d9a241e8943812c2905c3f1044e2f04"
+      }
+    },
+    "IEPPLNAV-MAP-016": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Chart obstacle elevations are heights above mean sea level, so these are the figures to compare.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-6, True altitude",
+          "quote": "Airport, terrain, and obstacle elevations on aeronautical charts are true altitudes."
+        },
+        {
+          "claim": "True altitude is measured from mean sea level.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-6, True altitude",
+          "quote": "True altitude—the vertical distance of the aircraft above sea level—the actual altitude."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "960-910",
+          "result": "50",
+          "unit": "ft",
+          "target": "answer"
+        },
+        {
+          "expression": "960-910",
+          "result": "50",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9003cd007daf0e0f9697ae7eab8991446ede1cfefd29799b403c6fffe2c345a7",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "The stem defines the label as elevation AMSL (height AGL), so 960 and 910 are compared: 50 ft, with 960 higher. FAA-H-8083-25C p 8-6 supports charted obstacle elevations being above sea level. A uses the 60 ft difference in AGL heights, and B and C name the wrong top or the wrong amount. Site elevations 710 and 600 ft confirm the lower-ground remark.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "IEPPLNAV-MAP-017": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Direction is measured clockwise from true north.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-5, Measurement of Direction",
+          "quote": "direction from one point to another can be measured in degrees, in a clockwise direction from true north."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "360-45",
+          "result": "315",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "360-45",
+          "result": "315",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "cff03c8d073975d6c2f21c90a306e568db3bf02a1b94a166f31aded36b3be935",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Equal north and west offsets give atan(12/12) = 45 degrees west of north, and direction is measured clockwise from true north (FAA-H-8083-25C p 16-5): 360 - 45 = 315. B is north-east, C south-west and D the reciprocal, south-east.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-DRN-004": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "In colder air true altitude is below the indication, so the error is subtracted.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-5, Effect of nonstandard temperature",
+          "quote": "when operating in temperatures that are colder than standard, the altitude is lower than the altimeter indication."
+        },
+        {
+          "claim": "True altitude is above mean sea level.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-6, True altitude",
+          "quote": "True altitude—the vertical distance of the aircraft above sea level—the actual altitude."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3400-240",
+          "result": "3,160",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3400-240",
+          "result": "3,160",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "18b75518ddf7f8d3678711242186b14042917732ffcc0561a141b25b722fb95b",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "FAA-H-8083-25C p 8-5: in air colder than standard 'the altitude is lower than the altimeter indication'. This is physics and applies in Ireland. 3,400 - 240 = 3,160 ft. A corrects the wrong way, B ignores the error, and C applies half of it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "IEPPLNAV-DRN-012": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Air velocity plus wind gives ground velocity, so wind is ground velocity less air velocity.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation (UK Ministry of Defence)",
+          "locator": "9-4 para 9",
+          "quote": "such that their sense arrows follow each other, then the resultant velocity vector is the third side."
+        },
+        {
+          "claim": "Wind is named by the true direction it blows from.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation (UK Ministry of Defence)",
+          "locator": "9-4 para 6",
+          "quote": "the first three figures refer to wind direction (the true direction from which it blows)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d62b1b1ff910d906a8d8240963c4d1dbfc1f18babe3fe770754581e032810f40",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "AP3456 chapter 9-4: air vector plus wind vector gives the ground vector, and wind is named by the true direction it blows from. (90 E, 14 S) minus (90 E, 0) = 14 kt towards the south, so it blows from 360. A names the direction it blows towards. B and C would change the eastward speed and give no southward drift. General vector geometry and the ICAO wind convention.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "IEPPLNAV-DRN-019": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Distance is groundspeed multiplied by time.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-11, Distance",
+          "quote": "To find the distance flown in a given time, multiply GS by time."
+        },
+        {
+          "claim": "Dead reckoning uses time, speed, distance and direction.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-12 to 16-13, Dead Reckoning",
+          "quote": "Dead reckoning is navigation solely by means of computations based on time, airspeed, distance, and direction."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "110*18/60",
+          "result": "33",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "110*18/60",
+          "result": "33",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "18/60",
+          "result": "0.3",
+          "unit": "hours",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d8a1f07b48ddbc0e5d84d78d61992fae6065e2f67d3cceed4968ee8b7f1fb35c",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Recomputed: 18 / 60 = 0.3 h and 110 x 0.3 = 33 NM along 270 true, which is due west. A and D plot the reciprocal, and 20 NM (B, D) would need about 67 kt. FAA-H-8083-25C p 16-11 gives distance as groundspeed times time.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-DRN-024": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "With wind from the left the nose is held left of track by the wind correction angle.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-9, Wind correction",
+          "quote": "if the wind is from the left, the correction is made by pointing the aircraft to the left a certain number of degrees, therefore correcting for wind drift."
+        },
+        {
+          "claim": "That correction alone keeps track and course together, so the intercept angle is removed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-11, WCA",
+          "quote": "correction applied to the course to establish a heading so that track coincides with course."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90-4",
+          "result": "086",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "90-4",
+          "result": "086",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "97aa1664c93991a22be11220d23e86e2d03f34f403947c90174b766029593563",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "FAA-H-8083-25C pp 16-9 to 16-11: the wind correction is held so that track coincides with course; the intercept angle is removed on reaching track. 90 - 4 = 086. A (077) keeps both corrections, B (081) removes the wind correction and keeps the intercept, and C (090) removes both and would drift right.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-RAD-015": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "A fixed-card needle points to the station relative to the nose.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-31, ADF",
+          "quote": "Keep in mind that the needle of fixed azimuth points to the station in relation to the nose of the aircraft."
+        },
+        {
+          "claim": "Flying away from a beacon puts the needle at 180.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-31, ADF",
+          "quote": "the ADF needle points toward the tail of the aircraft or the 180° position on the azimuth dial."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6348e38e1ffe8da4028b989f35472c72531b5190263ad6cde50e7ea678b9c924",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "FAA-H-8083-25C p 16-31: a fixed-card needle shows the station relative to the nose, and flying away it points to the tail, 180. In calm air on a straight line this lasting reversal means the beacon is behind. D would keep the needle near 000, B would read about 090, and A is unrelated to a settled 180 reading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLNAV-RAD-022": {
+      "author": "collector-iepplnav",
+      "citations": [
+        {
+          "claim": "Radials are magnetic bearings outward from each station.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-22, VOR",
+          "quote": "a radial is defined as a line of magnetic bearing extending outward from the VOR station."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20/2",
+          "result": "10",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "20/2*tan(45)",
+          "result": "10",
+          "unit": "NM",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "efaa5de5748925921bac827bc69b474dbadae567947cafdd248ffd3a021f79f3",
+        "reviewer": "reader-iepplnav-1",
+        "reason": "Radials are magnetic bearings outward from the station (FAA-H-8083-25C p 16-22). West station at (-10, 0) on 045 and east station at (10, 0) on 315 meet at (0, 10): 10 NM north of the midpoint. A and D put it south, against both bearings. 14 NM (C, D) is the 14.1 NM distance from each station, not from the midpoint.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    }
+  }
+}

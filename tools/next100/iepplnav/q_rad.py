@@ -83,7 +83,7 @@ Q = [
      "Add relative bearing to heading and subtract a full turn if necessary. Here 325° plus 52° gives 377°, equivalent to 017°.",
      "F086 Part-FCL AMC1 §9.2 p 266, NDB and ADF interpretation, EASA Aircrew 062 02 02 02(02)-(05) and PHAK 16-30, magnetic bearing to station"),
 
-    ("An aircraft flies towards an NDB in calm air. The fixed-card needle swings from ahead to 180°. What has happened?",
+    ("An aircraft flies straight towards an NDB in calm air. The fixed-card needle swings from ahead and settles at 180°. What has happened?",
      "The aircraft has passed the beacon",
      ["The aircraft has reached the coast", "The station lies abeam to the right", "The aircraft is still approaching the beacon"],
      "A fixed-card reading near 180° puts the transmitter behind the aircraft. The lasting reversal during a straight overflight marks station passage.",

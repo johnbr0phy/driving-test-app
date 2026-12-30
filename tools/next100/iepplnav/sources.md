@@ -179,3 +179,10 @@ No 2027 change to P90 was identified in the official registers checked. The IAA 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8](https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).
+- [AP3456 Central Flying School Manual of Flying, volume 9, Navigation (UK Ministry of Defence)](https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf) (fetched 2026-12-30).
+- [AP3456 Central Flying School Manual of Flying, volume 7 (UK Ministry of Defence)](https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf) (fetched 2026-12-30).

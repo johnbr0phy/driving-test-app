@@ -128,3 +128,9 @@ The IAA timetable remains provisional. Recheck the dedicated PPL listing and EAS
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10](https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11](https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).

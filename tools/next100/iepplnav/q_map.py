@@ -89,7 +89,7 @@ Q = [
      "Each contour interval represents the same change in elevation. The smallest horizontal gap puts that change over the shortest distance and gives the steepest slope.",
      "F039 Part-FCL AMC1 §9.1 p 264, Relief, EASA Aircrew 061 02 02 01(11)-(13) p 716 and PHAK 12-12, contour spacing"),
 
-    ("Mast labels give elevation AMSL (height AGL) in feet. Which top is higher, 960 (250) or 910 (310), and by how much?",
+    ("Mast labels give elevation AMSL (height AGL) in feet. Which top is higher above sea level, 960 (250) or 910 (310), and by how much?",
      "960 (250) by 50 ft",
      ["910 (310) by 60 ft", "960 (250) by 110 ft", "910 (310) by 10 ft"],
      "The figures outside brackets use the same sea-level datum, so the tops differ by 960 minus 910, or 50 ft. The 310 ft mast is taller above its own site but stands on lower ground.",

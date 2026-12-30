@@ -107,7 +107,7 @@ Q = [
      "The protected reserve should not double as normal contingency fuel. Keep the 14 L already included and add the separate 9 L allowance to get 81 L.",
      "F084 EASA Air Ops Part-NCO p. 2087 AMC3 NCO.OP.125(b)"),
 
-    ("Under day VFR, which flight qualifies for the ten-minute final reserve in the Part-NCO AMC?",
+    ("Under day VFR, which aeroplane flight qualifies for the ten-minute final reserve in the Part-NCO AMC?",
      "Return to base, base always in sight",
      ["Return to base, base briefly out of sight", "Land elsewhere, base always in sight", "Land elsewhere, base briefly out of sight"],
      "The aeroplane must take off and land at the same site and remain within sight of it throughout. Losing sight even briefly takes the flight outside that local provision.",
@@ -119,7 +119,7 @@ Q = [
      "The ten-minute provision uses maximum continuous cruise power at 1,500 ft above the destination. Holding speed applies to the ordinary day VFR cross-country reserve.",
      "F086 EASA Air Ops Part-NCO p. 2087 AMC1 NCO.OP.125(b)(a)(1)"),
 
-    ("An aeroplane flies day VFR to another field. Holding flow at 1,500 ft is 22 L/h. What final reserve does the Part-NCO AMC suggest?",
+    ("An aeroplane flies day VFR to another field. Holding flow 1,500 ft above it is 22 L/h. What final reserve does the Part-NCO AMC suggest?",
      "11 L",
      ["16.5 L", "22 L", "7.3 L"],
      "The cross-country day VFR criterion is 30 minutes at holding speed at that height. Half of 22 L is 11 L. The 45-minute criterion belongs to night VFR or IFR.",

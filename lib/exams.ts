@@ -30452,7 +30452,7 @@ const ccorig2: ExamConfig = {
   icon: "hardhat",
   testCount: 3,
   questionsPerTest: 50,
-  passPct: undefined,
+  passPct: null,
   // CCO Rigger Level II written outline, Rigger Candidate Handbook DOC 50016-102 pp. 6-7. Scope 15%,
   // planning 15%, selection 34%, technical knowledge 13%, inspection 10%, execution 13%. Practice
   // rounds to 8, 7, 17, 6, 5 and 7 for 50 questions in 60 minutes. Calculator permitted. Original

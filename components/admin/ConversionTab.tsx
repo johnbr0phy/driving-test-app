@@ -174,7 +174,7 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
       {/* Latest payers */}
       <div className={`${CARD} mb-3 sm:mb-4`}>
         <h2 className={H2}>The last {data.recentPayers.length} payers</h2>
-        <p className={SUB}>Newest first. Languages reflect current account settings for the site and the listed test.</p>
+        <p className={SUB}>Newest first. Languages reflect current account settings for the site and the listed test. Default means the buyer never picked a site language, so this is the one the site showed.</p>
         {data.recentPayers.length === 0 ? (
           <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">No purchases yet.</p>
         ) : (
@@ -208,7 +208,7 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
                       {p.currency !== "usd" && <span className="block text-[11px] text-gray-500 dark:text-gray-400">{p.usdCents == null ? "USD unavailable" : fmtUsd(p.usdCents)}</span>}
                       {STATUS_NOTE[p.status] && <span className="block text-[11px]" style={{ color: DOWN }}>{STATUS_NOTE[p.status]}</span>}
                     </td>
-                    <td className={TDL}>{p.siteLanguage ?? "Unknown"}</td>
+                    <td className={TDL}>{p.siteLanguage ? `${p.siteLanguage}${p.siteLanguageIsDefault ? " (default)" : ""}` : "Unknown"}</td>
                     <td className={TDL}>{p.testLanguage ?? "Unknown"}</td>
                     <td className={TDL}>
                       {p.account === "guest_new" || p.account === "guest_existing" ? "Guest" : "Had account"}

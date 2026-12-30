@@ -2,6 +2,47 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ukpplhpl",
+      "name": "UK CAA PPL Human Performance (040)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "faapvt",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Human Performance",
+        "CAA PPL 040",
+        "PPL HPL",
+        "Human Performance and Limitations",
+        "UK PPL Human Factors"
+      ],
+      "notDuplicate": "The CAA lists Human Performance 040 under CAP2090C as a separate paper for UK aeroplane and helicopter PPL candidates. UK PPL 081 covers Principles of Flight and 050 covers Meteorology. UK car theory tests drivers. Ireland's IAA P90 covers Navigation, and US FAA and Australian CASA private pilot knowledge tests follow their own national syllabuses."
+    },
+    {
+      "id": "ukpplnav",
+      "name": "UK CAA PPL Navigation (060)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Navigation",
+        "CAA PPL 060",
+        "CAP2090E",
+        "UK private pilot navigation",
+        "UK PPL theory"
+      ],
+      "notDuplicate": "UK Part-FCL FCL.215 and CAA CAP2090E specify the separate 060 Navigation paper for aeroplane and helicopter private pilots. The IAA sets Irish P90 under a different authority and syllabus. UK 081 Principles of Flight and 050 Meteorology test different subjects. UK car theory covers driving, and the CASA and FAA private pilot exams are Australian and US qualifications."
+    },
+    {
       "id": "iepplperf",
       "name": "Ireland PPL(A) Flight Performance and Planning P70",
       "region": "IE",

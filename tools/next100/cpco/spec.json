@@ -1,0 +1,274 @@
+{
+  "id": "cpco",
+  "stateCode": "CPCO",
+  "idBase": 4739200,
+  "slug": "/cpco",
+  "landingPath": "/cpco-practice-test",
+  "bankFile": "data/cpco-questions.json",
+  "sourcesDir": "tools/next100/cpco",
+  "name": "CPCO Practice Test",
+  "shortName": "CPCO",
+  "examLabel": "AAPC CPCO exam",
+  "fullName": "AAPC Certified Professional Compliance Officer (CPCO) exam",
+  "questionIdPrefix": "CPCO-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "AAPC, Taking the CPCO exam, checked 2026-12-30. The 100-question breakdown assigns 5 to history, 22 to physician guidance, 3 to labs and billers, 3 to hospitals, 19 to risk, 12 to fraud, 24 to other laws, 9 to investigations and 3 to resources. Group history with resources and the two smaller industry domains together. Scale to 50 by largest remainder, breaking the tie in favor of risk. Short practice forms omit the live clock and reference interface.",
+  "categories": [
+    {
+      "key": "cpcoFoundation",
+      "label": "Compliance History & Resources",
+      "perTest": 4,
+      "segment": "FND"
+    },
+    {
+      "key": "cpcoPractice",
+      "label": "Practice Compliance Programs",
+      "perTest": 11,
+      "segment": "PRG"
+    },
+    {
+      "key": "cpcoIndustry",
+      "label": "Labs, Billing Companies & Hospitals",
+      "perTest": 3,
+      "segment": "IND"
+    },
+    {
+      "key": "cpcoRisk",
+      "label": "Billing & Referral Risks",
+      "perTest": 10,
+      "segment": "RSK"
+    },
+    {
+      "key": "cpcoFraud",
+      "label": "Fraud & Abuse Laws",
+      "perTest": 6,
+      "segment": "FRA"
+    },
+    {
+      "key": "cpcoLaw",
+      "label": "Other Laws & Regulations",
+      "perTest": 12,
+      "segment": "LAW"
+    },
+    {
+      "key": "cpcoInquiry",
+      "label": "Investigations & Audits",
+      "perTest": 4,
+      "segment": "INV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Practice Compliance Programs",
+      "categories": [
+        "cpcoFoundation",
+        "cpcoPractice"
+      ]
+    },
+    {
+      "name": "Billing & Referral Risks",
+      "categories": [
+        "cpcoIndustry",
+        "cpcoRisk"
+      ]
+    },
+    {
+      "name": "Privacy, Safety & Other Laws",
+      "categories": [
+        "cpcoLaw"
+      ]
+    },
+    {
+      "name": "Fraud & Investigations",
+      "categories": [
+        "cpcoFraud",
+        "cpcoInquiry"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CPCO progress and review the questions you miss",
+    "trainingSub": "Work through four sets on compliance programs, billing risks, federal law and investigations. Missed questions come back for another try.",
+    "testsHeading": "CPCO practice tests with 50 questions each and a 70% pass mark",
+    "heroSubs": [
+      "Start with Practice Compliance Programs, then try the first test.",
+      "Review the rules behind each missed question.",
+      "Use your results to choose a topic to revisit.",
+      "Try the remaining sets and tests.",
+      "Review your CPCO results by topic."
+    ],
+    "sourceLine": "Original practice questions based on AAPC's CPCO outline, federal rules and OIG guidance. Tigertest is independent of AAPC."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 298,
+    "saturation": 10,
+    "lightness": 10,
+    "comment": "CPCO practice theme in dark plum"
+  },
+  "mascot": "cehrs",
+  "catalog": {
+    "blurb": "Practice for the AAPC Certified Professional Compliance Officer exam with cases on OIG guidance, Medicare billing, HIPAA, referrals and audits.",
+    "org": "AAPC",
+    "group": "Healthcare certification exams",
+    "aliases": "aapc cpco cpco certification cpco compliance officer certified professional compliance officer",
+    "searchCases": [
+      [
+        "cpco",
+        "US"
+      ],
+      [
+        "aapc cpco",
+        "US"
+      ],
+      [
+        "certified professional compliance officer",
+        "US"
+      ]
+    ],
+    "related": [
+      "cpc",
+      "cpb",
+      "cca",
+      "cehrs"
+    ]
+  },
+  "teacherLed": "a healthcare compliance course",
+  "facts": {
+    "answer": "The AAPC Certified Professional Compliance Officer (CPCO) exam tests how you run a healthcare compliance program and apply federal rules to practice decisions. You have four hours to answer 100 multiple-choice questions and need 70 correct to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours in one sitting"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% overall"
+      },
+      {
+        "label": "Delivery",
+        "value": "Live remote proctor or testing center"
+      }
+    ],
+    "basedOn": "AAPC's CPCO exam breakdown and test-day instructions, checked December 2026",
+    "source": {
+      "name": "AAPC, Taking the CPCO exam",
+      "url": "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam"
+    }
+  },
+  "landing": {
+    "title": "Free CPCO Practice Test 2027 - AAPC Compliance Officer Prep",
+    "metaDescription": "Prepare for the AAPC CPCO exam with 200 original questions on healthcare compliance, billing, HIPAA and fraud. Try four 50-question tests. Free to start.",
+    "description": "A clinic discovers an overpayment. A patient asks to restrict a disclosure. A physician refers someone to a lab owned by a relative. Practice the decisions behind the Certified Professional Compliance Officer credential with 200 original questions and explanations.",
+    "keywords": "CPCO practice test, AAPC CPCO exam prep, Certified Professional Compliance Officer practice questions, healthcare compliance exam",
+    "currency": "USD",
+    "subtitle": "Practice healthcare compliance decisions with 200 original CPCO questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 original CPCO practice questions",
+      "Four 50-question practice tests",
+      "Four topic training sets",
+      "70% practice pass mark",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Choose a topic, from practice oversight to fraud investigations. Each answer comes with an explanation. Missed questions return for review.",
+    "howTest": "Take a 50-question test and check your results by topic. The 70% pass mark works out to 35 correct answers on each practice test.",
+    "blueprintHeading": "What the CPCO exam covers",
+    "blueprintIntro": "AAPC assigns 46 of the 100 questions to physician practice guidance and the domain called Other laws and regulations. The counts below describe the certification exam. Each shorter practice test combines related domains and rounds their weights to fit 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Healthcare compliance history",
+        "weight": "5 of 100"
+      },
+      {
+        "name": "OIG guidance for physician practices",
+        "weight": "22 of 100"
+      },
+      {
+        "name": "Billing companies and clinical labs",
+        "weight": "3 of 100"
+      },
+      {
+        "name": "OIG guidance for hospitals",
+        "weight": "3 of 100"
+      },
+      {
+        "name": "Key and other risk areas",
+        "weight": "19 of 100"
+      },
+      {
+        "name": "Fraud and abuse laws",
+        "weight": "12 of 100"
+      },
+      {
+        "name": "Other laws and regulations",
+        "weight": "24 of 100"
+      },
+      {
+        "name": "Investigations and audits",
+        "weight": "9 of 100"
+      },
+      {
+        "name": "References and resources",
+        "weight": "3 of 100"
+      }
+    ],
+    "studyHeading": "How to study for the CPCO exam",
+    "studyTips": [
+      {
+        "title": "Separate rules from guidance",
+        "body": "Mark each study note as a federal requirement or an OIG recommendation. Check which source the question names before applying a suggested audit interval."
+      },
+      {
+        "title": "Follow one claim",
+        "body": "Trace a service from the order through documentation, billing and payment. At each step, ask which record an auditor could use to verify what happened."
+      },
+      {
+        "title": "Draw the financial relationships",
+        "body": "For referral cases, list who paid whom, who ordered the service and which program covers it. Then check the conditions of any exception or safe harbor."
+      },
+      {
+        "title": "Make a timeline",
+        "body": "When a question gives several dates, label the event at each one. Discovery of a breach, the end of a calendar year and the date a patient requests a record can start different clocks."
+      }
+    ],
+    "faqHeading": "CPCO exam questions",
+    "faqs": [
+      {
+        "q": "How long is the CPCO exam?",
+        "a": "AAPC gives you four hours in one sitting for 100 multiple-choice questions. That averages 2 minutes and 24 seconds per question."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "AAPC requires 70 correct answers out of 100. Tigertest uses the same 70% threshold on shorter tests, or 35 out of 50."
+      },
+      {
+        "q": "Can I bring books to the CPCO exam?",
+        "a": "AAPC's CPCO instructions say physical references are not allowed. The exam provides the materials you need and an online calculator."
+      },
+      {
+        "q": "Can I take the CPCO exam at home?",
+        "a": "AAPC offers a live remote proctor for at-home testing. You can also take the exam on a computer at a testing center."
+      },
+      {
+        "q": "What do the practice tests include?",
+        "a": "Tigertest uses 200 original questions across four shorter tests, with topic training and explanations. The practice tests cover all nine AAPC domains. They do not reproduce the four-hour exam or its reference tools."
+      },
+      {
+        "q": "Are these official AAPC questions?",
+        "a": "No. Tigertest writes its own questions using the published outline, federal laws and guidance. Tigertest is independent of AAPC."
+      }
+    ],
+    "ctaHeading": "Try a CPCO practice test",
+    "ctaText": "Start with a topic or take a 50-question test. Free to start, no account needed.",
+    "teachClass": "a healthcare compliance course",
+    "teachWhat": "compliance topics"
+  }
+}

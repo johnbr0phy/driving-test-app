@@ -47,6 +47,53 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series27: {
+    answer:
+      "FINRA's Series 27 qualifies financial and operations principals. The exam has 145 scored multiple-choice questions and 10 unmarked, unscored questions. You have 3 hours and 45 minutes to answer all 155. The passing score is 69%.",
+    rows: [
+      { label: "Questions", value: "155 total, including 145 scored" },
+      { label: "Time limit", value: "3 hours and 45 minutes" },
+      { label: "Passing score", value: "69%" },
+    ],
+    basedOn: "FINRA's Series 27 exam page and linked content outline, checked December 2026",
+    source: { name: "FINRA Series 27 exam and content outline", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series27" },
+  },
+  cpco: {
+    answer:
+      "The AAPC Certified Professional Compliance Officer (CPCO) exam tests how you run a healthcare compliance program and apply federal rules to practice decisions. You have four hours to answer 100 multiple-choice questions and need 70 correct to pass.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "4 hours in one sitting" },
+      { label: "Pass mark", value: "70% overall" },
+      { label: "Delivery", value: "Live remote proctor or testing center" },
+    ],
+    basedOn: "AAPC's CPCO exam breakdown and test-day instructions, checked December 2026",
+    source: { name: "AAPC, Taking the CPCO exam", url: "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam" },
+  },
+  ukpplperf: {
+    answer:
+      "Flight Performance and Planning is UK CAA PPL subject 030. For aeroplanes, it covers mass and balance, aircraft performance and planning and monitoring a VFR flight. The pass mark for each theory paper is 75%.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "030 Flight Performance and Planning" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "8 tests of 20 questions, 15 correct to pass each one" },
+    ],
+    basedOn: "UK CAA CAP2090B, Standards Document 11 and UK Part-FCL, checked 30 December 2026",
+    source: { name: "UK CAA CAP2090B learning objectives", url: "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap2090b/" },
+  },
+  ciilm1: {
+    answer:
+      "The Chartered Insurance Institute gives you one hour to answer 50 multiple-choice questions in London Market Insurance Essentials (LM1). Choose one answer from four. The standard pass mark is 70%, which the CII can adjust for differences in paper difficulty.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice, 4 options each" },
+      { label: "Time", value: "1 hour" },
+      { label: "Standard pass mark", value: "70%" },
+      { label: "Legal basis", value: "English law and practice unless stated otherwise" },
+    ],
+    basedOn: "the CII LM1 unit page, 2027 syllabus and examination guide, checked December 2026",
+    source: { name: "CII London Market Insurance Essentials (LM1)", url: "https://www.cii.co.uk/learning/qualifications/unit-london-market-insurance-essentials-lm1/" },
+  },
   apmpfq: {
     answer:
       "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",

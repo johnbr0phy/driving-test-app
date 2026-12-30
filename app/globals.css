@@ -12336,6 +12336,62 @@
     --brand-gradient-to: 204 40% 96%;
   }
 
+  /* CII LM1 London Market Insurance Essentials (UK), dark green */
+  [data-theme="ciilm1"] {
+    --brand: 85 95% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 95% 5%;
+    --brand-dark: 85 95% 5%;
+    --brand-darker: 85 90% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
+  /* UK PPL Flight Performance and Planning */
+  [data-theme="ukpplperf"] {
+    --brand: 214 10% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 214 40% 96%;
+    --brand-hover: 214 10% 5%;
+    --brand-dark: 214 10% 5%;
+    --brand-darker: 214 5% 4%;
+    --brand-muted: 214 30% 68%;
+    --brand-border: 214 30% 80%;
+    --brand-border-light: 214 25% 90%;
+    --brand-gradient-to: 204 40% 96%;
+  }
+
+  /* CPCO practice theme in dark plum */
+  [data-theme="cpco"] {
+    --brand: 298 10% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 298 40% 96%;
+    --brand-hover: 298 10% 6%;
+    --brand-dark: 298 10% 5%;
+    --brand-darker: 298 5% 4%;
+    --brand-muted: 298 30% 68%;
+    --brand-border: 298 30% 80%;
+    --brand-border-light: 298 25% 90%;
+    --brand-gradient-to: 288 40% 96%;
+  }
+
+  /* Series 27 FINOP, midnight indigo */
+  [data-theme="series27"] {
+    --brand: 250 60% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 250 40% 96%;
+    --brand-hover: 250 60% 5%;
+    --brand-dark: 250 60% 5%;
+    --brand-darker: 250 55% 4%;
+    --brand-muted: 250 30% 68%;
+    --brand-border: 250 30% 80%;
+    --brand-border-light: 250 25% 90%;
+    --brand-gradient-to: 240 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12382,6 +12438,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="series27"] {
+    --brand: 250 60% 50%;
+    --brand-hover: 250 60% 42%;
+    --brand-light: 250 40% 13%;
+    --brand-gradient-to: 240 40% 11%;
+    --brand-border-light: 250 25% 24%;
+    --brand-border: 250 30% 34%;
+    --brand-muted: 250 30% 45%;
+    --brand-dark: 250 60% 66%;
+    --brand-darker: 250 55% 78%;
+  }
+
+  .dark [data-theme="cpco"] {
+    --brand: 298 10% 47.8%;
+    --brand-hover: 298 10% 39.8%;
+    --brand-light: 298 40% 13%;
+    --brand-gradient-to: 288 40% 11%;
+    --brand-border-light: 298 25% 24%;
+    --brand-border: 298 30% 34%;
+    --brand-muted: 298 30% 45%;
+    --brand-dark: 298 10% 65%;
+    --brand-darker: 298 5% 78%;
+  }
+
+  .dark [data-theme="ukpplperf"] {
+    --brand: 214 10% 46.9%;
+    --brand-hover: 214 10% 38.9%;
+    --brand-light: 214 40% 13%;
+    --brand-gradient-to: 204 40% 11%;
+    --brand-border-light: 214 25% 24%;
+    --brand-border: 214 30% 34%;
+    --brand-muted: 214 30% 45%;
+    --brand-dark: 214 10% 65%;
+    --brand-darker: 214 5% 78%;
+  }
+
+  .dark [data-theme="ciilm1"] {
+    --brand: 85 95% 26.3%;
+    --brand-hover: 85 95% 18.3%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 95% 65%;
+    --brand-darker: 85 90% 78%;
   }
 
   .dark [data-theme="apmpfq"] {

@@ -1,0 +1,1008 @@
+{
+  "bank": "data/sc-401-questions.json",
+  "sources": "tools/next100/sc401/sources.md",
+  "items": {
+    "SC401-CLS-001": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Minimum 500 with maximum Any matches items with 500 or more unique instances, so no other maximum setting fits.",
+          "url": "https://learn.microsoft.com/en-us/purview/sit-limits",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Instance count",
+          "quote": "if you want the rule to trigger a match when at least 500 unique instances of a SIT are found in a single item, set the min value to 500 and the max value to Any."
+        },
+        {
+          "claim": "Any leaves the upper end open, so only the minimum has to be met.",
+          "url": "https://learn.microsoft.com/en-us/purview/sit-limits",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Instance count",
+          "quote": "the unique instance count criteria are met as long as the min value is met."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73b6f4331cd1d6453eb28a971003c6eccc92e4d029b7d83716bf72f560e47c41",
+        "reviewer": "reader-sc401-1",
+        "reason": "SIT limits page says to match at least 500 unique instances set min 500 and max Any, since Any leaves the upper end undefined. None, Auto and All are not values the page gives for the maximum, so none is defensible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/sit-limits": "4a656b80c150620dc5cae2107e48c9adbf38a4af16f2f3053270ef999cdd4abb"
+      }
+    },
+    "SC401-CLS-009": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "A bundled SIT in an Endpoint DLP policy depends on Advanced classification scanning and protection, not on the other settings listed.",
+          "url": "https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Endpoint DLP and SITs",
+          "quote": "using a bundled SIT in an endpoint DLP policy requires Advanced classification scanning and protection"
+        },
+        {
+          "claim": "The requirement belongs to this exact combination.",
+          "url": "https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Named entity SITs, bundled, Tip",
+          "quote": "This requirement is specific to the combination of bundled SITS andendpoint DLP policies."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "490907441662f9fc8f19fc01f4250d5591814225175ad5a8bfb313c1fadf6fd8",
+        "reviewer": "reader-sc401-1",
+        "reason": "Learn about SITs states that a bundled SIT in an Endpoint DLP policy requires Advanced classification scanning and protection. Always audit file activity, JIT protection and OCR are separate Purview settings that the requirement never mentions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-learn-about": "dd79b06cfc07c14668c2b8729c4cb98a44123847226a5303891d9b7988ca47b1"
+      }
+    },
+    "SC401-LBL-003": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "The upload is not blocked, which rules out both blocked options.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Auditing sensitivity label activities",
+          "quote": "their document has a higher priority sensitivity label than the sensitivity label applied to the site, this action isn't blocked."
+        },
+        {
+          "claim": "The mismatch produces an audit event and an email.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Document mismatch",
+          "quote": "an audit event and email are automatically generated when the document has a higher priority sensitivity label than the site's label"
+        },
+        {
+          "claim": "The email goes to the uploader automatically.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Auditing sensitivity label activities",
+          "quote": "it automatically generates an email that's sent to the person who uploaded the document"
+        },
+        {
+          "claim": "The logged event records the mismatch between the two labels, which stay different.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Auditing sensitivity label activities",
+          "quote": "look for Detected document sensitivity mismatch from the File and page activities category."
+        },
+        {
+          "claim": "An administrator can stop the emails with Set-SPOTenant.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Auditing sensitivity label activities",
+          "quote": "you can prevent them from being sent when you use the following PowerShell command from Set-SPOTenant: Set-SPOTenant -BlockSendLabelMismatchEmail $True"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f93c8ff1d9d5fdd989e80230be6648d3ac62c970b7be300436a7ad280e045cf4",
+        "reviewer": "reader-sc401-1",
+        "reason": "Teams/groups/sites page: uploading a higher-priority document to a labeled site 'isn't blocked' and raises the Detected document sensitivity mismatch audit event plus email. A and D assume a block; B is wrong because the mismatch remains and the file keeps its own label. Set-SPOTenant -BlockSendLabelMismatchEmail supports the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites": "6f3e57c8e5c2f443c5013002ad6bc2b2e4dd86c6af11a9b8398173b583d2d516"
+      }
+    },
+    "SC401-LBL-018": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Shared channels inherit the label settings of the parent team, and the label can be neither removed nor replaced.",
+          "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Sensitivity labels for Microsoft Teams, shared channels",
+          "quote": "If a team has any shared channels, they automatically inherit sensitivity label settings from their parent team, and that label can't be removed or replaced with a different label."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddd887a1b4bf992645820e062e8267c3e238694cddb0a23c8da58e1ecf20cab4",
+        "reviewer": "reader-sc401-1",
+        "reason": "Same page: shared channels inherit the parent team's label settings and the label 'can't be removed or replaced with a different label', which directly rules out each option allowing removal, replacement or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites": "6f3e57c8e5c2f443c5013002ad6bc2b2e4dd86c6af11a9b8398173b583d2d516"
+      }
+    },
+    "SC401-LBL-022": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "For OneDrive the label must use Assign permissions now and never expire, which excludes a 30-day expiry and user-assigned permissions.",
+          "url": "https://learn.microsoft.com/en-us/purview/apply-sensitivity-label-automatically",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Considerations for label configurations",
+          "quote": "When the auto-labeling policy includes locations for SharePoint or OneDrive, the label must be configured for the Assign permissions now setting, and User access to content expires must be set to Never."
+        },
+        {
+          "claim": "User-assigned permissions are allowed only for Exchange-only policies.",
+          "url": "https://learn.microsoft.com/en-us/purview/apply-sensitivity-label-automatically",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Prerequisites for auto-labeling policies",
+          "quote": "When the auto-labeling policy is just for Exchange, the label can be configured for either Assign permissions now or Let users assign permissions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cbd32969c35ed4a1f5b5786cf411f5f1063f17bb636f02568d0918de031acf4",
+        "reviewer": "reader-sc401-1",
+        "reason": "Auto-labeling page: with SharePoint or OneDrive locations an encrypting label must use Assign permissions now and expiry Never. A and D have an expiry; C and D use user-assigned permissions, which are allowed only for Exchange-only policies. The general encryption page allows expiry for labels but not for this policy case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/apply-sensitivity-label-automatically": "4f04132b88679c90c9421c5fceeeff324030289806f1ce3b3bad8db435d92771"
+      }
+    },
+    "SC401-INF-002": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "With Sysadmin, setup creates the configuration database and grants db_owner, not another role, to the scanner service account.",
+          "url": "https://learn.microsoft.com/en-us/purview/deploy-scanner-prereqs",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "SQL server requirements",
+          "quote": "The Sysadmin role enables the installation process to automatically create the scanner configuration database and grant the required db_owner role to the service account that runs the scanner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "803f15d8e1bd22f752a9dea13c023c9dee926461f223be01e941a221dda82e7d",
+        "reviewer": "reader-sc401-1",
+        "reason": "Scanner prerequisites: Sysadmin lets setup create the configuration database and grant 'the required db_owner role' to the service account. db_ddladmin and db_datawriter are lesser database roles and dbcreator is a server role; none is what setup grants.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/deploy-scanner-prereqs": "a76597567421a5382d53fe1186f9690e1fec8141e256763ae99ef1f389e9c265"
+      }
+    },
+    "SC401-INF-004": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "The client replaces the AIP unified labeling client and runs on Windows only.",
+          "url": "https://learn.microsoft.com/en-us/purview/information-protection-client",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "This client runs on Windows only and replaces the Azure Information Protection (AIP) unified labeling client."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ceda0d1d2624888598f28d4ec6c1ac462bcc5cc3b68e8e20e2f0b86c225e538",
+        "reviewer": "reader-sc401-1",
+        "reason": "Client page: it 'replaces the Azure Information Protection (AIP) unified labeling client' and runs on Windows only. The classic client was the earlier generation, and the RMS sharing app and compliance extension are not named as replaced.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/information-protection-client": "ef909cc19307b3ad6189f091a8d17c127a9772f90f5102b03eff3b66fee3b4e5"
+      }
+    },
+    "SC401-INF-010": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "The next step after installation is a Microsoft Entra token for the scanner service account, so it can run unattended.",
+          "url": "https://learn.microsoft.com/en-us/purview/deploy-scanner-configure-install",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Install the scanner",
+          "quote": "Now that you've installed the scanner, you need to get a Microsoft Entra token for the scanner service account to authenticate, so that the scanner can run unattended."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c3be28baf33836f5f720b00e3cc44561822231db5b644bbcf325e1e3f73d13a",
+        "reviewer": "reader-sc401-1",
+        "reason": "Install page: straight after Install-Scanner the service account needs a Microsoft Entra token so the scanner can run unattended. Sysadmin and local admin rights belong to the installing account beforehand, and no server TLS certificate step exists for this.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/deploy-scanner-configure-install": "b6102a79476532ff72d3e03aa527ca47dcad73b4e63bb4e9bfa490509f569da5"
+      }
+    },
+    "SC401-INF-011": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Discovery under one URL needs Site Collector Auditor rights at farm level.",
+          "url": "https://learn.microsoft.com/en-us/purview/deploy-scanner-prereqs",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Specific URL level scanning",
+          "quote": "To scan and discover sites and subsites under a specific URL, grant Site Collector Auditor rights to the scanner account on the farm level."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a75192eb0ebdc141130380fbcef29280a47e4bbd091951f69e0d5353e783f5ba",
+        "reviewer": "reader-sc401-1",
+        "reason": "Prerequisites page: to discover sites and subsites under a specific URL grant Site Collector Auditor rights at farm level; the configure page repeats it. Site Collection Administrator, Farm Administrator and Full Read are not the right named for this.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/deploy-scanner-prereqs": "a76597567421a5382d53fe1186f9690e1fec8141e256763ae99ef1f389e9c265"
+      }
+    },
+    "SC401-INF-013": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Revocation and expiration work only for external recipients who read through the web portal, which excludes internal recipients and reading in Outlook.",
+          "url": "https://learn.microsoft.com/en-us/purview/ome",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Advanced Message Encryption",
+          "quote": "Message revocation and expiration only work for emails that your users send to recipients outside your organization. In addition, the recipients must access the email through the web portal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c08a21b6214dc19fb600c826e13101b0bbe2ddcd440cfd06d9ba86e8498a5ae",
+        "reviewer": "reader-sc401-1",
+        "reason": "OME page: revocation and expiration only work for mail to recipients outside the organization who access it through the web portal; the expiration page also limits it to external recipients using the portal. Both conditions exclude internal recipients (C, D) and reading in Outlook (B, D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/ome": "f12904284c46999d4bebb99f055673de1eaa8416438b41f60727f37801133a4a"
+      }
+    },
+    "SC401-DLP-002": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Endpoint DLP combines the most restrictive actions instead of applying one rule.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "For endpoints",
+          "quote": "Endpoint DLP applies the aggregate or sum of most restrictive actions."
+        },
+        {
+          "claim": "In hosted locations one most restrictive rule is enforced instead.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Hosted service locations",
+          "quote": "If content matches multiple rules, the first rule evaluated that has the most restrictive action is enforced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c32f37b9e0c18e62abe8effd63e91885884a9007304e47c7ae2caff5d405f78",
+        "reviewer": "reader-sc401-1",
+        "reason": "DLP policy reference, For endpoints: Endpoint DLP applies the aggregate of the most restrictive actions. A describes hosted locations; C misstates priority, which only breaks ties between identical actions; D has no basis since rule age is not a factor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/dlp-policy-reference": "1e0cebe9eab71e2ae1fd46a95a28bd499c52f6d437399af5192d71cd0f1f4a76"
+      }
+    },
+    "SC401-DLP-005": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "The first evaluated rule with the most restrictive action is enforced. Rule 2 is the first of the two blocking rules.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Hosted service locations",
+          "quote": "If content matches multiple rules, the first rule evaluated that has the most restrictive action is enforced."
+        },
+        {
+          "claim": "SharePoint is a hosted location where priority follows rule order.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Hosted service locations",
+          "quote": "When content is evaluated against rules, the rules are processed in priority order."
+        },
+        {
+          "claim": "Only one rule is applied, so a later rule or a combination is not.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Hosted service locations",
+          "quote": "even though only the most restrictive rule is applied."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00ccab9dc3624b8f6a1f578b79bc62d8fac88b516087cde7c5235df111364fad",
+        "reviewer": "reader-sc401-1",
+        "reason": "For hosted locations including SharePoint, the first rule evaluated with the most restrictive action is enforced. Rules 2 and 3 tie on blocking and rule 2 is evaluated first. Rule 1 only notifies, rule 3 comes later, and only one rule is applied so D fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/dlp-policy-reference": "1e0cebe9eab71e2ae1fd46a95a28bd499c52f6d437399af5192d71cd0f1f4a76"
+      }
+    },
+    "SC401-EDP-001": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Real-time protection and Behavior monitor must be enabled. No other Windows Security component has to be active.",
+          "url": "https://learn.microsoft.com/en-us/purview/device-onboarding-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Prepare your Windows devices",
+          "quote": "None of Windows Security components need to be active, but the Real-time protection and Behavior monitor must be enabled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0ee515fcfb0f8d8517b308dd47e79247a0b5e7caf044698421778010ebcf2e9",
+        "reviewer": "reader-sc401-1",
+        "reason": "Device onboarding page: no Windows Security component need be active, but Real-time protection and Behavior monitor must be enabled. The other pairs each include Tamper Protection or Cloud-delivered protection, which are not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/device-onboarding-overview": "651b5a797da3f837a2a28a5603ce4cbeb0f230cdd74c8aa18b4e62237131e3ae"
+      }
+    },
+    "SC401-EDP-004": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "JIT setting changes, including disabling JIT, are allowed at least an hour.",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-get-started-jit",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Best practice",
+          "quote": "Allow at least an hour for JIT setting updates, including disabling JIT, to be pushed to client devices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3092ce1ebae2e795a3104b18cfbcc3a37ae1669e290bfd9078366b82769264cf",
+        "reviewer": "reader-sc401-1",
+        "reason": "JIT get-started page: allow at least an hour for JIT setting updates, including disabling JIT, to reach client devices. The 10-minute, 24-hour and 48-hour figures are not given for this change.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/endpoint-dlp-get-started-jit": "a9f3eb26d2a97aa889efb6a147c63459cc93f187247b974648370107c26f8068"
+      }
+    },
+    "SC401-EDP-005": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Endpoint DLP is off by default on onboarded servers and must be turned on before events show in Activity explorer.",
+          "url": "https://learn.microsoft.com/en-us/purview/device-onboarding-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Windows servers",
+          "quote": "By default, Endpoint DLP isn't enabled for Windows servers when they're initially onboarded. Before you can see Endpoint DLP events for your servers in Activity Explorer, you must first turn on Endpoint DLP support for onboarded servers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4a3ef97a937e8b177409024fbb94bb8f1dda916d12daeadda4b01f0d7558ebd",
+        "reviewer": "reader-sc401-1",
+        "reason": "Onboarding page: Endpoint DLP is not enabled by default on onboarded servers and must be turned on before events show in Activity explorer; the endpoint settings page also has a separate step to enable it for servers. The other three settings do not gate server events.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/device-onboarding-overview": "651b5a797da3f837a2a28a5603ce4cbeb0f230cdd74c8aa18b4e62237131e3ae"
+      }
+    },
+    "SC401-EDP-010": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Data never saved to a local file cannot be scanned or classified, at any later time.",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Endpoint DLP and Unsaved Files",
+          "quote": "If data is never saved to a file on the local device, Endpoint DLP cannot scan or classify it."
+        },
+        {
+          "claim": "The Word to USB case is the documented example, and the action cannot be blocked either.",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Endpoint DLP and Unsaved Files",
+          "quote": "if a user opens a document in Word and saves it directly to a USB device without first storing it locally, Endpoint DLP cannot inspect or block that action"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f51179017e2eb4c60963da03f9ea8c04b4eac97690004d6832ecbd07ff06c84",
+        "reviewer": "reader-sc401-1",
+        "reason": "Endpoint DLP page: data never saved to a local file cannot be scanned or classified, with Word saved directly to USB as its example. That excludes later scans (A, C), and the page adds that DLP cannot block the action, so D fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about": "4da4db4a849491e643a38401f46748bd59e5fcdf2a40008f5d8d604a09764524"
+      }
+    },
+    "SC401-EDP-015": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Past the limit DLP stops sending user content to the cloud.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-configure-endpoint-settings",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Advanced classification scanning and protection",
+          "quote": "If you set a bandwidth usage limit and that usage limit is exceeded, DLP stops sending the user content to the cloud."
+        },
+        {
+          "claim": "Sending resumes when usage drops below the limit.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-configure-endpoint-settings",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Advanced classification scanning and protection",
+          "quote": "When the cumulative bandwidth usage drops below the rolling 24-hour limit, communication with the cloud services resumes."
+        },
+        {
+          "claim": "Files are still classified locally, so they are not blocked for that reason.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-configure-endpoint-settings",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Advanced classification scanning and protection",
+          "quote": "At that point, data classification continues locally on the device"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca6cb15558b34a473b7c88f804ac7612512eaa768ce7a02eb225b0e4f4e88585",
+        "reviewer": "reader-sc401-1",
+        "reason": "Endpoint settings page: past the limit DLP stops sending user content to the cloud and resumes when rolling usage drops below it. No reduced rate or hash fallback is described, and local classification continues, so files are not blocked for this reason.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/dlp-configure-endpoint-settings": "b2f018fd792cf894aac5d83f909de332f0f51ad2af9315fe18c71b0b2b661614"
+      }
+    },
+    "SC401-RET-001": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Between equally scoped delete policies the shortest deletion period wins.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "The principles of retention",
+          "quote": "The shortest deletion period wins."
+        },
+        {
+          "claim": "Content is deleted at the end of the shortest period, 3 years here.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "The principles of retention",
+          "quote": "Content is permanently deleted at the end of the shortest retention period for the item."
+        },
+        {
+          "claim": "The official example has two delete policies with the same scope type and the same start.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "The principles of retention, fourth principle example",
+          "quote": "This document will be permanently deleted after seven years because that's the shortest retention period for the item from these two scoped retention policies."
+        },
+        {
+          "claim": "Reaching the end of the period does not mean immediate cleanup: for SharePoint and OneDrive a periodic job acts later. Supports the eligibility statement by inference.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "How retention works for SharePoint and OneDrive",
+          "quote": "The timer job can take up to seven days to run."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf1fa1062aa857097a362df7f27c4e70d3fe0376422e160205cb7638d96833a7",
+        "reviewer": "reader-sc401-1",
+        "reason": "Retention principles: no retain action or label separates these, scope is equal, so the shortest deletion period wins; the 10-year and 7-year example is the same case. Both start at creation so 3 years ends first. Periods are never summed and one always applies. The timer job supports the eligibility remark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/retention": "512f534d276a7dfd72249e3aeb5ed508a59f528fb5d7de3a422a949371170a89",
+        "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint": "3b0ec32264e07c77c2f75c0c17516b00267270beb847e7bfef45a3d5f45e94ac"
+      }
+    },
+    "SC401-RET-006": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Teams policies always start from when items were created, even if last modified is selected.",
+          "url": "https://learn.microsoft.com/en-us/purview/create-retention-policies",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Known configuration issues for Teams retention policies",
+          "quote": "Although you can select the option to start the retention period when items were last modified, the value of When items were created is always used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "161ec0a7bd865058bc9a3724a90c1058a8a81294452356bedc83560e666760ec",
+        "reviewer": "reader-sc401-1",
+        "reason": "Create retention policies page: in Teams policies the last-modified option can be selected but When items were created is always used. This excludes last modified directly; labeling and policy activation dates are not start points used here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/create-retention-policies": "e37a5bc61241441f0af402e80a436b4b57b314222c6702bdb52fb9e84aba06e0"
+      }
+    },
+    "SC401-RET-014": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Unlabeled content deleted by elevated-risk users gets a retention label automatically.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Dynamically mitigate the risk of accidental or malicious deletes",
+          "quote": "retention labels are automatically applied to unlabeled content if it's deleted by users who have been identified as an elevated risk"
+        },
+        {
+          "claim": "The label keeps content deleted from SharePoint, OneDrive or Exchange for 120 days.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Dynamically mitigate the risk of accidental or malicious deletes",
+          "quote": "If these users delete content from SharePoint, OneDrive, or Exchange, a retention label is automatically applied to that content to retain it for 120 days."
+        },
+        {
+          "claim": "The period cannot be set to another value.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Dynamically mitigate the risk of accidental or malicious deletes",
+          "quote": "At this time, you can't change the retention period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ae92ff5e9ee39c118e78d441c14878fc1ab35698f773b810da71af63af3cb18",
+        "reviewer": "reader-sc401-1",
+        "reason": "Retention page and the Adaptive Protection page both give 120 days for SharePoint, OneDrive or Exchange content deleted by elevated-risk users, and the retention page still calls the integration preview and the period unchangeable. 30, 93 and 365 days are therefore wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/retention": "512f534d276a7dfd72249e3aeb5ed508a59f528fb5d7de3a422a949371170a89"
+      }
+    },
+    "SC401-RET-024": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Items moved from the Preservation Hold library to the second-stage Recycle Bin are permanently deleted at the end of 93 days.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "How retention works for SharePoint and OneDrive",
+          "quote": "Those items are moved to the second-stage Recycle Bin, where they're permanently deleted at the end of 93 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9184e0b412628e424e90bdafac01642c9b28c64badf83f28bc846ba027a35e36",
+        "reviewer": "reader-sc401-1",
+        "reason": "SharePoint retention page: expired items go from the Preservation Hold library to the second-stage Recycle Bin and are permanently deleted at the end of 93 days. 14, 37 and 180 days are not this period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint": "3b0ec32264e07c77c2f75c0c17516b00267270beb847e7bfef45a3d5f45e94ac"
+      }
+    },
+    "SC401-RET-026": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "With labels that do not mark items as records, edits create no copy but deletion does.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "How retention works for SharePoint and OneDrive",
+          "quote": "Items that are modified with retention labels that don't mark items as records don't create copies in the Preservation Hold library, but do when items are deleted."
+        },
+        {
+          "claim": "The table gives No for edits and Yes for deletion under a standard label.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "How retention works, retention item table",
+          "quote": "Edit item Delete item No Yes"
+        },
+        {
+          "claim": "Under a retaining policy an edit also creates a copy.",
+          "url": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "How retention works for SharePoint and OneDrive",
+          "quote": "When a user changes an item that's subject to retention from a retention policy or a retention label that marks items as a record, or deletes any item subject to retention, the original content is copied to the Preservation Hold library."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f97f69d08c5e03850f15c48395150ca8e73e5cb942cf0c06acc4802c37767a1f",
+        "reviewer": "reader-sc401-1",
+        "reason": "SharePoint retention page: labels that do not mark records create no copy on edit but do on deletion, and its table shows Edit No, Delete Yes. That excludes A and C; applying a label is not a copying event. A general passage on the page says modified or deleted, but the label-specific sentence and table govern this case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint": "3b0ec32264e07c77c2f75c0c17516b00267270beb847e7bfef45a3d5f45e94ac"
+      }
+    },
+    "SC401-IRM-002": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Only High triggers alerts. Rules at Low or Medium do not.",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Data leaks",
+          "quote": "The High severity level is the triggering events and Insider Risk Management alerts aren't generated from rules in DLP policies with the Incident reports field set at Low or Medium."
+        },
+        {
+          "claim": "The rule setting that matters is Incident reports at High, not the rule action.",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Data leaks policy guidelines",
+          "quote": "Make sure the Incident reports rule setting in the DLP policy used for this Insider Risk Management template is configured for High severity level alerts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4b7eab7a68a23283dbefbfb0ed307ab9171d47f5b6fe5b43350549788d8eb7b",
+        "reviewer": "reader-sc401-1",
+        "reason": "Policy templates page: High severity is the trigger, and rules with Incident reports at Low or Medium generate no alerts; the configure and policies pages agree. A includes Medium, and Block or override actions are not the qualifying setting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates": "32c7d103d8a597e39ffe14564e422b9a63ba4aadd10728e79c3eff578d4ac811"
+      }
+    },
+    "SC401-IRM-008": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Users reached through security groups are invisible to restricted administrators. Only unrestricted administrators see their alerts.",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-permissions",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Administrative units",
+          "quote": "Restricted administrators can't access alerts for the users assigned to them through security groups or distribution groups added in administrative units. Such user alerts are visible only to unrestricted administrators."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48a27eef171c8c4fae5ec0f39efc52f16f171e2ba0ee773d67254d4c6da35fca",
+        "reviewer": "reader-sc401-1",
+        "reason": "Permissions page: alerts for users assigned through security groups in administrative units are visible only to unrestricted administrators. Every other option gives access to restricted administrators.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/insider-risk-management-permissions": "b0587b2f50a60f60c3e5276aa10892d73811ffaa7555ee0c9c92a081e738ed69"
+      }
+    },
+    "SC401-IRM-011": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Without the HR connector the trigger is User account deleted from Microsoft Entra.",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Data theft by departing users",
+          "quote": "If you choose not to use the HR connector, select the User account deleted from Microsoft Entra option when configuring trigger events in the policy workflow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6711cd2cfbff56184c243295d2c9b16c19a1c21913459862b39bc74162208503",
+        "reviewer": "reader-sc401-1",
+        "reason": "Templates page: without the HR connector select User account deleted from Microsoft Entra as the trigger for departing-user theft. Disabling, license removal and inactive mailboxes are not the option it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates": "32c7d103d8a597e39ffe14564e422b9a63ba4aadd10728e79c3eff578d4ac811"
+      }
+    },
+    "SC401-IRM-022": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Devices need onboarding and the Microsoft Purview Client.",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-forensic-evidence-configure",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Configure supported devices",
+          "quote": "To capture forensic evidence, eligible user devices must be onboarded to the Microsoft Purview portal and have the Microsoft Purview Client installed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30bf8ed36aca4ce47115f3b93a8376ad42e77bb2ef1d07ba85ba9d28da5cd08c",
+        "reviewer": "reader-sc401-1",
+        "reason": "Forensic evidence configuration and overview pages both require onboarding and the Microsoft Purview Client. The browser extensions and the Information Protection client serve other features and are not the stated requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/insider-risk-management-forensic-evidence-configure": "639dc4996f6651aedeb973a1cc120a9c48780521ea80e58418145be1b29a0c62"
+      }
+    },
+    "SC401-ALR-001": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "A lower value means higher priority.",
+          "url": "https://learn.microsoft.com/en-us/purview/audit-log-retention-policies",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Create an audit log retention policy, Priority",
+          "quote": "A lower value indicates a higher priority."
+        },
+        {
+          "claim": "1 is the highest and 10000 the lowest.",
+          "url": "https://learn.microsoft.com/en-us/purview/audit-log-retention-policies",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Create an audit log retention policy, Priority",
+          "quote": "A value of 1 is the highest priority, and a value of 10000 is the lowest priority."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "310548792dd196ce800dbcc801a7d1538fdcc095438b0a0a28fd7e8acfb6ed94",
+        "reviewer": "reader-sc401-1",
+        "reason": "Audit retention page: lower value means higher priority, with 1 highest and 10000 lowest, so 100, 5000 and 10000 all rank below 1.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/audit-log-retention-policies": "b8298d599c346be405434cfbc1ba7b2567d518da4f6653172e177d0ece4f6259"
+      }
+    },
+    "SC401-ALR-012": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "Compliance Management and Organization Management hold the Audit Logs role by default.",
+          "url": "https://learn.microsoft.com/en-us/purview/audit-log-enable-disable",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Before you turn auditing on or off",
+          "quote": "You must be assigned the Audit Logs role in Exchange Online to turn auditing on or off. By default, the Compliance Management and Organization Management role groups on the Permissions page in the Exchange admin center have this role."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83b13f116702e33fce022d9e04d08b8356f97383911fdf23cb658a86d0bb830e",
+        "reviewer": "reader-sc401-1",
+        "reason": "Enable/disable page: the Audit Logs role needed is held by default by Compliance Management and Organization Management. Audit get-started confirms Exchange admin center permissions still control this. Discovery Management and Records Management are not listed, so A, B and C fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/audit-log-enable-disable": "9118b3e4fcceee9379c1bb82b7929b5ad3451d5d522c4980b6fdafc05d429d3d"
+      }
+    },
+    "SC401-ALR-015": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "The tab shows up to the past 120 days once insider risk sharing is on.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-alerts-dashboard-get-started",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Standard view",
+          "quote": "The User activity summary tab requires that sharing be turned On in the insider risk management settings Once enabled, the User activity summary tab provides all the exfiltration activities the user has engaged in (up to the past 120 days)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fefaf481b908d6dd1b44de61d415c789e819b890ece7b3fed6955b27fe1e9096",
+        "reviewer": "reader-sc401-1",
+        "reason": "DLP alerts page: once sharing is on, the User activity summary tab shows exfiltration activities for up to the past 120 days; the data-sharing page gives 90 to 120 days, consistent with that maximum. 30, 60 and 365 do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/dlp-alerts-dashboard-get-started": "2323be8dea4dde922ec202714a212d6bbdc13eaba6aed6fdeea4141cc98dd1e7"
+      }
+    },
+    "SC401-AIS-008": {
+      "author": "collector-sc401",
+      "citations": [
+        {
+          "claim": "A prompt with the configured SITs is kept from web search and answered from allowed internal data.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Block sensitive information types in web search",
+          "quote": "When a user prompt contains the configured SITs, Copilot and Cowork block external web search as a grounding source and continue to generate the response using allowed internal Microsoft 365 data sources."
+        },
+        {
+          "claim": "The rule checks for the SITs chosen in it.",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Block sensitive information types in web search",
+          "quote": "choose the SITs you want to detect."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f5eb4f3c709b29831103dee6120349606870b60f8f417f3485dedf87f013eb3",
+        "reviewer": "reader-sc401-1",
+        "reason": "DLP for Copilot page: with this action a matching prompt blocks external web search but Copilot still responds from allowed internal data. That excludes A and B; no answer-then-redact behaviour is described. Refusing to answer belongs to the separate block-prompt action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about": "3da4234d6525adb1144827c2ca3f0d1680750c7ead73ed2d8fc5b1c9f9256f06"
+      }
+    }
+  }
+}

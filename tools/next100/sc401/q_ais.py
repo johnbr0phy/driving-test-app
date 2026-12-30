@@ -35,7 +35,7 @@ Q = [
  ['After the user enters the password once', 'When the user holds the EXTRACT right', 'When the file also has a label'],
  'AI apps can access a password-protected document only when the user already has it open in the same app.',
  'F906 Purview for Microsoft 365 Copilot, Password-protected documents'),
-("A DLP rule for Microsoft 365 Copilot uses the Performing Web Searches action. A prompt holds sensitive info. What does Copilot do?",
+("A DLP rule for Microsoft 365 Copilot uses the Performing Web Searches action. A prompt holds a configured sensitive info type. What does Copilot do?",
  "Answers without web search",
  ["Answers without internal data", "Does not answer", "Answers, then removes the sensitive text"],
  'The prompt is kept from external web search, while Copilot still answers from allowed internal Microsoft 365 data.',

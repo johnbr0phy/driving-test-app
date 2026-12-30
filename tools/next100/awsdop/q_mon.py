@@ -50,7 +50,7 @@ Q = [
  ["1 variation", "2 variations", "100 variations"],
  "Each unique dimension name and value pair added to a metric creates a new variation of that metric: 50 instance IDs give 50 variations.",
  "F108 CloudWatch UG / concepts"),
-("Two alarms are in ALARM when their metric stops. One treats missing data as ignore, the other as missing. What does each show next?",
+("Two alarms are in ALARM when their metric stops for the whole evaluation range. One treats missing data as ignore, the other as missing. What does each show next?",
  "ALARM; INSUFFICIENT_DATA",
  ["ALARM; ALARM", "INSUFFICIENT_DATA; INSUFFICIENT_DATA", "INSUFFICIENT_DATA; ALARM"],
  "With ignore the alarm keeps its current state. With missing it moves to INSUFFICIENT_DATA when every data point in the evaluation range is missing.",

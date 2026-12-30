@@ -488,3 +488,9 @@ Rechecked fleet-wide CodeDeploy batch limits, linear deployment increments, the 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [Amazon SQS API Reference: SetQueueAttributes](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SetQueueAttributes.html) (fetched 2026-12-30).
+- [CodeArtifact User Guide: Copy packages between repositories](https://docs.aws.amazon.com/codeartifact/latest/ug/copy-package.html) (fetched 2026-12-30).
+- [CodeArtifact User Guide: Domain policies](https://docs.aws.amazon.com/codeartifact/latest/ug/domain-policies.html) (fetched 2026-12-30).

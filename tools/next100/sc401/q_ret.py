@@ -125,7 +125,7 @@ Q = [
  ['Site members', 'Whoever deleted the item', 'eDiscovery Managers'],
  'The second-stage Recycle Bin is not visible to end users, but site collection admins can view and restore content from it.',
  'F635 Retention for SharePoint and OneDrive, How retention works'),
-("A SharePoint file has a standard retention label that permits deletion. What creates a Preservation Hold library copy?",
+("A SharePoint file has only a standard retention label that retains content and permits deletion. What creates a Preservation Hold library copy?",
  'Deleting the file',
  ['Editing the file', 'Editing or deleting the file', 'Applying the label'],
  'A standard label retains the item without marking it as a record. Deletion creates a preserved copy. Edits alone do not, unlike edits under a retaining policy.',

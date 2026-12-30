@@ -183,6 +183,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukMetAir: "Atmosphere and altimetry",
+    ukMetWind: "Wind and terrain",
+    ukMetWater: "Humidity and stability",
+    ukMetClouds: "Cloud, fog and precipitation",
+    ukMetSystems: "Air masses and fronts",
+    ukMetHazards: "Flight hazards",
+    ukMetCharts: "Observations and surface charts",
+    ukMetReports: "Aviation reports and forecasts",
     supeFramework: "General regulatory framework",
     supeSupervision: "Dealer supervision and responsibilities",
     supeOperations: "Business and operations",

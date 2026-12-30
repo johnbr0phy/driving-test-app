@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplmet: {
+    answer:
+      "Meteorology is paper 050 for both UK aeroplane and helicopter private pilot candidates. UK Part-FCL requires at least 75% of the marks on each paper, with no penalty for a wrong answer.",
+    rows: [
+      { label: "Subject", value: "050 Meteorology" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090D and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
   casupe: {
     answer:
       "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",

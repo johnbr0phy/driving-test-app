@@ -47,6 +47,43 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  apmpfq: {
+    answer:
+      "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",
+    rows: [
+      { label: "Questions", value: "60, with four choices each" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "36 out of 60 (60%)" },
+      { label: "Experience", value: "No prior experience required" },
+    ],
+    basedOn: "the APM Project Fundamentals Qualification handbook, sections 2, 6, 11 and 12",
+    source: { name: "APM Project Fundamentals Qualification handbook", url: "https://www.apm.org.uk/media/kcjbezhz/apm-project-fundamentals-qualification-handbook.pdf" },
+  },
+  feenv: {
+    answer:
+      "FE Environmental is the environmental discipline of the Fundamentals of Engineering exam from NCEES. The computer-based exam gives you 5 hours 20 minutes to answer 110 questions. NCEES reports a pass or fail result and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "110, including unscored items" },
+      { label: "Test time", value: "5 hours 20 minutes" },
+      { label: "Units", value: "SI and US customary" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Environmental specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam and discipline specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  petfs: {
+    answer:
+      "The NCEES PE Mechanical Thermal and Fluid Systems exam has 80 questions and eight hours of testing in a nine-hour appointment. NCEES reports pass or fail and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "80, including unscored pretest questions" },
+      { label: "Format", value: "Computer based, multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "SI and US Customary" },
+      { label: "Scoring", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Mechanical specifications effective October 2025 and the November 2026 NCEES Examinee Guide",
+    source: { name: "NCEES PE Mechanical exam information", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
   pehvac: {
     answer:
       "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",

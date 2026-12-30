@@ -2,6 +2,56 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "feenv",
+      "name": "FE Environmental",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "fecivil",
+        "pecivilwr",
+        "wastewaterop"
+      ],
+      "search": [
+        "FE Environmental",
+        "NCEES FE Environmental",
+        "Fundamentals of Engineering Environmental"
+      ]
+    },
+    {
+      "id": "petfs",
+      "name": "PE Mechanical Thermal and Fluid Systems",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "femech",
+        "peciviltr"
+      ],
+      "search": [
+        "NCEES Thermal and Fluid Systems",
+        "Mechanical PE Thermal",
+        "PE TFS"
+      ]
+    },
+    {
+      "id": "apmpfq",
+      "name": "APM Project Fundamentals Qualification",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Association for Project Management",
+      "siblings": [
+        "prince2",
+        "capm",
+        "pmp"
+      ],
+      "search": [
+        "APM PFQ",
+        "Project Fundamentals Qualification",
+        "APM Project Fundamentals"
+      ]
+    },
+    {
       "id": "feother",
       "name": "FE Other Disciplines",
       "region": "US",

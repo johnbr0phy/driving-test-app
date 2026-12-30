@@ -12280,6 +12280,20 @@
     --brand-gradient-to: 257 40% 96%;
   }
 
+  /* PE Mechanical HVAC and Refrigeration in dark spruce */
+  [data-theme="pehvac"] {
+    --brand: 101 20% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 101 40% 96%;
+    --brand-hover: 101 20% 6%;
+    --brand-dark: 101 20% 5%;
+    --brand-darker: 101 15% 4%;
+    --brand-muted: 101 30% 68%;
+    --brand-border: 101 30% 80%;
+    --brand-border-light: 101 25% 90%;
+    --brand-gradient-to: 91 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12326,6 +12340,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pehvac"] {
+    --brand: 101 20% 40.8%;
+    --brand-hover: 101 20% 32.8%;
+    --brand-light: 101 40% 13%;
+    --brand-gradient-to: 91 40% 11%;
+    --brand-border-light: 101 25% 24%;
+    --brand-border: 101 30% 34%;
+    --brand-muted: 101 30% 45%;
+    --brand-dark: 101 20% 65%;
+    --brand-darker: 101 15% 78%;
   }
 
   .dark [data-theme="feother"] {

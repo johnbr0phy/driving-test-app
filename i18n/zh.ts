@@ -185,6 +185,17 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pehvacLoads: "Heating & Cooling Loads",
+    pehvacAir: "Air Properties & Processes",
+    pehvacMoisture: "Humidity Control",
+    pehvacDucts: "Ducts & Ventilation",
+    pehvacPiping: "Fluid Distribution",
+    pehvacSystems: "Controls & Refrigeration",
+    pehvacPlant: "Cooling Towers & Boilers",
+    pehvacExchangers: "Heat Exchangers & Chillers",
+    pehvacRotating: "Pumps, Compressors & Fans",
+    pehvacRecovery: "Coils & Energy Recovery",
+    pehvacSupport: "Supportive Knowledge",
     feotherMth: "Mathematics",
     feotherPrb: "Probability and Statistics",
     feotherChm: "Chemistry",

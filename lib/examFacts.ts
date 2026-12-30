@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pehvac: {
+    answer:
+      "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "U.S. customary units only" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+    ],
+    basedOn: "the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025 and the November 2026 Examinee Guide",
+    source: { name: "NCEES PE Mechanical", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
   feother: {
     answer:
       "The FE Other Disciplines exam has 110 questions and 5 hours 20 minutes of exam time. NCEES reports pass or fail using a scaled score. Tigertest shows how many of the 50 practice questions you got right.",

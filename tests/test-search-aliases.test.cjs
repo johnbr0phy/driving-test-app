@@ -7,6 +7,19 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["uk ppl human performance", "UK", "ukpplhpl"],
+  ["caa ppl 040", "UK", "ukpplhpl"],
+  ["cap2090c", "UK", "ukpplhpl"],
+  ["UK private pilot navigation", "UK", "ukpplnav"],
+  ["CAA helicopter navigation", "UK", "ukpplnav"],
+  ["UK aeroplane meteorology", "UK", "ukpplmet"],
+  ["UK helicopter weather", "UK", "ukpplmet"],
+  ["uk ppl navigation", "UK", "ukpplnav"],
+  ["caa ppl 060", "UK", "ukpplnav"],
+  ["cap2090e", "UK", "ukpplnav"],
+  ["iaa ppl performance", "IE", "iepplperf"],
+  ["p70", "IE", "iepplperf"],
+  ["ireland ppl flight planning", "IE", "iepplperf"],
   ["nrcme", "US", "fmcsame"],
   ["fmcsa medical examiner", "US", "fmcsame"],
   ["dot medical examiner", "US", "fmcsame"],
@@ -1649,5 +1662,14 @@ test("individual paper names open the matching state dashboard", () => {
     const result = searchAllTests(query, "US");
     assert.equal(result.hits[0]?.key, key, query);
     assert.ok(!result.partial, query);
+  }
+});
+
+test("UK PPL theory finds all four UK private pilot papers", () => {
+  const result = searchAllTests("UK PPL theory", "UK");
+  assert.ok(!result.partial);
+  const ids = new Set(result.hits.map(({ test }) => test.id));
+  for (const id of ["ukpplflight", "ukpplmet", "ukpplnav", "ukpplhpl"]) {
+    assert.ok(ids.has(id), `missing UK PPL paper ${id}`);
   }
 });

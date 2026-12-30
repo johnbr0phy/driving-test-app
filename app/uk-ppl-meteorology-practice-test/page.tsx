@@ -194,7 +194,7 @@ export default function UkpplmetLandingPage() {
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 The CAA lists the learning objectives in CAP2090D. Tigertest gives each of the 20 study topics one place on every practice test. The counts below show our choice of topic mix. Instructors running a private pilot ground school can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
-                {" "}and see which PPL Meteorology the class misses most.
+                {" "}and see which meteorology questions the class misses most.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

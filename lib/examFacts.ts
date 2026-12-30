@@ -47,6 +47,44 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplhpl: {
+    answer:
+      "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Subject", value: "040 Human Performance" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090C and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
+  ukpplnav: {
+    answer:
+      "Navigation is paper 060 for both UK Part-FCL aeroplane and helicopter private pilots. You need at least 75% of the marks on the paper. There is no penalty for a wrong answer.",
+    rows: [
+      { label: "Subject", value: "060 Navigation" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online with a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090E, Standards Document 11 and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA Theoretical Knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
+  iepplperf: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P70 Flight Performance and Planning. The Part-FCL pass mark is 75% per paper. In these practice tests you need 15 correct answers out of 20.",
+    rows: [
+      { label: "Exam", value: "P70 Flight Performance and Planning" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-(eu-regulations)/examination-dates---multiple-choice-questions-(mcq)/ppl-examinations" },
+  },
   fmcsame: {
     answer:
       "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",

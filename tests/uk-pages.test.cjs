@@ -15,10 +15,11 @@ test("UK page inventory includes every UK exam from both registries", () => {
     .map((e) => e.id)
     .sort();
   assert.deepEqual(m.exams.map((e) => e.id).sort(), expected);
-  assert.equal(m.exams.length, 59);
+  assert.equal(m.exams.length, 60);
   assert.ok(m.exams.some((e) => e.id === "ukpplflight"));
   assert.ok(m.exams.some((e) => e.id === "ukpplmet"));
   assert.ok(m.exams.some((e) => e.id === "ukpplnav"));
+  assert.ok(m.exams.some((e) => e.id === "ukpplhpl"));
   assert.equal(new Set(m.routes.map((r) => r.path)).size, m.routes.length);
 });
 test("every UK exam has a landing, root, dashboard, stats, practice, test and results route", () => {

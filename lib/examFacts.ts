@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplhpl: {
+    answer:
+      "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Subject", value: "040 Human Performance" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090C and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
   ukpplnav: {
     answer:
       "Navigation is paper 060 for both UK Part-FCL aeroplane and helicopter private pilots. You need at least 75% of the marks on the paper. There is no penalty for a wrong answer.",

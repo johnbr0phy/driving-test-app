@@ -183,6 +183,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukHplAltitude: "Oxygen and pressure",
+    ukHplFitness: "Circulation and pilot health",
+    ukHplVision: "Vision and lookout",
+    ukHplOrientation: "Hearing and balance",
+    ukHplIllusions: "Disorientation and approach cues",
+    ukHplSubstances: "Medicines and fatigue",
+    ukHplAttention: "Attention and errors",
+    ukHplDecisions: "Decisions and workload",
     ukNavEarth: "Earth, time and projections",
     ukNavCompass: "Magnetism and compass headings",
     ukNavCharts: "UK charts and plotting",

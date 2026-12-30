@@ -2,6 +2,78 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ciilm1",
+      "name": "CII London Market Insurance Essentials LM1",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Chartered Insurance Institute",
+      "siblings": [
+        "ukcemap2",
+        "pnc",
+        "insurance"
+      ],
+      "search": [
+        "CII LM1",
+        "London Market Insurance Essentials",
+        "CII London Market"
+      ]
+    },
+    {
+      "id": "cpco",
+      "name": "Certified Professional Compliance Officer CPCO",
+      "region": "US",
+      "engine": "v1",
+      "owner": "AAPC",
+      "siblings": [
+        "cpc",
+        "cca",
+        "cams"
+      ],
+      "search": [
+        "AAPC CPCO",
+        "Certified Professional Compliance Officer",
+        "CPCO"
+      ]
+    },
+    {
+      "id": "series27",
+      "name": "FINRA Series 27 Financial and Operations Principal",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Financial Industry Regulatory Authority",
+      "siblings": [
+        "series24",
+        "series7",
+        "series26"
+      ],
+      "search": [
+        "FINRA Series 27",
+        "Series 27 FINOP",
+        "Financial and Operations Principal"
+      ],
+      "notDuplicate": "The separate FINRA Series 27 outline covers broker-dealer financial responsibility, capital and reporting. Series 24 and 26 are different principal qualifications. Series 7 is a representative qualification."
+    },
+    {
+      "id": "ukpplperf",
+      "name": "UK PPL Flight Performance and Planning",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplnav",
+        "ukpplmet",
+        "ukpplflight",
+        "iepplperf"
+      ],
+      "search": [
+        "UK PPL 030",
+        "UK CAA Flight Performance and Planning",
+        "UK PPL flight planning",
+        "CAP2090B"
+      ],
+      "notDuplicate": "UK CAA CAP2090B identifies UK PPL 030 Flight Performance and Planning as a standalone pilot theory paper. The road theory test covers motorists. Papers 060 and 081 cover navigation and principles of flight respectively. Ireland's IAA P70 is a separate regulator's examination."
+    },
+    {
       "id": "feenv",
       "name": "FE Environmental",
       "region": "US",

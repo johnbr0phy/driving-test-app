@@ -23,19 +23,19 @@ Q = [
      "Trading through the trigger activates a regular limit order priced at $35. If buyers remain below $35 the order may go unfilled.",
      "F180 TMX TSX and TSX Venture Exchange Order Types, On-Stop Order"),
 
-    ("A firm buys for itself ahead of a customer's marketable buy at the same price, with no price impact expected. Which UMIR rule does this breach?",
+    ("A firm buys for itself ahead of a customer's marketable buy at the same price. No price impact is expected and no exception applies. Which UMIR rule governs that sequencing?",
      "Client priority",
      ["Frontrunning prohibition", "Order exposure", "Trading supervision"],
      "A competing principal order cannot improperly take precedence over the client's marketable bid. The priority breach turns on the sequencing of competing orders even without an anticipated price move.",
      "F181 UMIR 5.3(1)-(3) and Policy 5.3 Part 2, Prohibition on Intentional Trading Ahead"),
 
-    ("A Participant deliberately matches orders with no change in beneficial or economic ownership. Absent an exemption, how does UMIR classify the trade?",
+    ("A Participant deliberately matches orders on a marketplace without changing beneficial or economic ownership. No Marketplace Trading Obligation applies. How does UMIR classify this trade?",
      "Manipulative wash transaction",
      ["Permitted account rebalancing", "Permitted liquidity provision", "Improper order exposure"],
      "A deliberate wash trade can create misleading activity even when the price remains flat. A price change is unnecessary for this form of market manipulation.",
      "F182 UMIR 2.2(1) and (3) and Policy 2.2 Part 1(b)"),
 
-    ("A dealer expects a client order not yet entered to lift a stock, and buys calls to profit. What is this practice?",
+    ("A dealer reasonably expects an unentered client order to lift a stock and buys related calls for speculative profit. What is this practice?",
      "Frontrunning",
      ["Order facilitation", "Index arbitrage", "Position hedging"],
      "The dealer exploits advance knowledge of a specific order expected to move the share price. Using related options for its own speculative profit falls within frontrunning.",

@@ -5,15 +5,15 @@ Q = [
      "The parking brake should hold the car and the gearbox should be in neutral before starting. First gear is for moving off.",
      "F161 RSA Category B LDT syllabus p. 37, unit 2.1, Pre-start routine, Handbrake and Gears"),
 
-    ("A learner sets the seat and head restraint in an unfamiliar car. What else directly affects reach to the controls?",
+    ("A learner sets the seat and head restraint in an unfamiliar car. What other adjustment directly affects the reach to the controls?",
      "Steering wheel position",
      ["Rear-view mirror position", "Shoulder belt height", "Exterior mirror angle"],
      "The pre-start routine includes checking the steering wheel adjustment. A suitable seat setting alone does not establish that the wheel is correctly positioned.",
      "F162 RSA Category B LDT syllabus p. 37, unit 2.1, Pre-start routine, and RSA Rules of the Road rev 9 p. 51"),
 
-    ("A learner changes cars and turns on the wipers when trying to signal. What could explain this?",
-     "Indicator stalk is on the other side",
-     ["Wiper switch is on the dashboard", "Hazard switch is on the centre console", "Indicator warning light is lower"],
+    ("A learner changes cars and operates the wipers when trying to signal. What layout change could explain this?",
+     "Indicator stalk moved to the other side",
+     ["Wiper speed switch moved to the dashboard", "Hazard switch moved to the centre console", "Indicator warning light moved lower"],
      "The indicator stalk may be on the other side in the practice car. A familiar hand movement can then operate the wrong control.",
      "F163 RSA Driving Instructor's Handbook 3rd ed p. 139, section 8.1.1.1, and RSA Category B LDT syllabus pp. 22 and 40, Indicators"),
 
@@ -61,7 +61,7 @@ Q = [
 
     ("A windscreen pillar hides part of a junction. How should a learner check for cyclists there?",
      "Look around the pillar before turning",
-     ["Use the door mirror by the pillar", "Watch the rear-view mirror", "Watch for gaps between approaching cars"],
+     ["Use the door mirror beside the pillar", "Look for movement in the rear-view mirror", "Watch for gaps between approaching cars"],
      "The pillar can conceal another road user. The learner needs a view of the area it hides before committing to the turn.",
      "F171 RSA Category B LDT syllabus pp. 26 and 58, units 1.6 and 3.2, Blind spots"),
 
@@ -101,8 +101,8 @@ Q = [
      "Ask for assistance when a restricted view makes it difficult to judge the space behind. The driver remains responsible for ensuring it is safe to reverse.",
      "F177 RSA Rules of the Road rev 9 p. 58, How to reverse safely, and SI 182/1997 as amended, art 12(1)"),
 
-    ("A U-turn is permitted and the view is clear. When must the driver wait for pedestrians?",
-     "If the U-turn would delay them",
+    ("A U-turn is permitted and the driver can see clearly. When does the presence of pedestrians mean the driver should wait?",
+     "When the manoeuvre would delay them",
      ["Once they reach the centre line", "Once they step into the lane", "When they signal to the driver"],
      "Leave enough room to turn without delaying pedestrians. A person may need to wait because of your turn before stepping into the road.",
      "F178 RSA Rules of the Road rev 9 pp. 58-59, U-turns"),
@@ -137,9 +137,9 @@ Q = [
      "The RSA advises selecting Park as well as applying the parking brake. Neutral leaves out part of the routine for securing an automatic car.",
      "F183 RSA Rules of the Road rev 9 p. 139, Parking, General rules"),
 
-    ("A parked car has a footpath on its right and traffic on its left. Which doors should passengers use?",
-     "The right-hand doors",
-     ["The left-hand doors", "The nearest door", "Either rear door"],
+    ("A parked car has a footpath on its right and traffic on its left. Which doors should passengers use once safe?",
+     "Through the right-hand doors",
+     ["Through the left-hand doors", "Through the nearest door", "Through either rear door"],
      "Passengers should check for other road users and get out on the kerbside. Here the footpath is on the right.",
      "F184 RSA Rules of the Road rev 9 p. 139, Parking, General rules"),
 
@@ -167,8 +167,8 @@ Q = [
      "Taking a central position can improve the cyclist's view and make them easier to see. Their position is no invitation to pass.",
      "F188 RSA Rules of the Road rev 9 p. 54, Sharing the road with cyclists"),
 
-    ("The car ahead pulls out to overtake. What tells a learner it is safe to follow?",
-     "Their own view of the road",
+    ("The car ahead pulls out to overtake. What can establish that the way ahead is clear for the learner's own pass?",
+     "Their independent view of the road",
      ["The other driver's choice of gap", "A flash of the leading car's lights", "An indicator on the leading car"],
      "Never follow another vehicle directly when it overtakes. Wait until you can see enough clear road for your own manoeuvre and a safe return.",
      "F189 RSA Rules of the Road rev 9 p. 56, How to overtake safely, and SI 182/1997 as amended, art 10(2)"),
@@ -185,7 +185,7 @@ Q = [
      "Keep as far left as is safe and maintain a steady speed unless that becomes unsafe. Watch for the overtaking car cutting back in unexpectedly.",
      "F191 RSA Rules of the Road rev 9 p. 57, What to do when somebody overtakes you"),
 
-    ("A light van carries a heavy load on the return trip. Which distance should the learner rethink at the same speed?",
+    ("A light van carries a heavy load on the return trip. Which distance should the learner reconsider at the same speed?",
      "Distance needed to stop",
      ["Distance covered in a second", "Distance shown on the odometer", "Distance to the next junction"],
      "Extra weight can change the vehicle's braking performance and stopping distance. At the same speed, distance travelled in a given second stays the same.",
@@ -203,9 +203,9 @@ Q = [
      "Session 5 includes positioning during a turnabout and when stopping in a confined space. Independent route choice is a focus of the more complex session on changing direction.",
      "F194 RSA EDT learner booklet p. 17, Session 5, minimum coverage, and SI 173/2011 Schedule, lesson 5"),
 
-    ("EDT Session 6 covers anticipation, but the route has no roadworks. How should the ADI cover them?",
-     "Ask the learner how to handle them",
-     ["Give the learner material to read", "Ask the sponsor to assess it later", "Use poor visibility as the example instead"],
+    ("EDT Session 6 covers anticipation, but the route has no roadworks. How should the ADI cover that hazard?",
+     "Ask the learner how to handle roadworks",
+     ["Give the learner roadworks material to read", "Ask the sponsor to assess it later", "Substitute a different example of poor visibility"],
      "Where a listed hazard cannot be covered while driving, the ADI should check understanding through questions. Another hazard leaves the learner's response to roadworks untested.",
      "F195 RSA EDT learner booklet p. 19, Session 6, potential hazards, and SI 173/2011 Schedule, lesson 6"),
 

@@ -47,7 +47,7 @@ Q = [
      "The dealer reports its transaction with the alternative trading system (ATS). The ATS reports the separate trade it makes directly with the client.",
      "F056 IDPC 7203(1)-(2) and (3)(iii)"),
 
-    ("A $10,000 Government of Canada Treasury bill costs $9,800 with 182 days left. What is its quoted annual yield?",
+    ("A $10,000 Government of Canada Treasury bill costs $9,800 with 182 days left. What's its quoted annual yield to two decimals?",
      "4.09%",
      ["4.04%", "4.01%", "3.96%"],
      "The discount is $200. Divide by the purchase price and annualize on a 365-day basis, giving ($200 / $9,800) × (365 / 182) = 4.09% rounded.",
@@ -137,7 +137,7 @@ Q = [
      "One basis point is 0.0001 in decimal form. The estimated magnitude is 3.6 × $8,400,000 × 0.0001 = $3,024.",
      "F071 MIT Investments class 13, pp. 14 and 16, equations 12-14, and CFA Institute 2026, Liability-Driven and Index-Based Strategies, Summary, money duration and BPV"),
 
-    ("A one-basis-point move each way changes price per $100 by $0.06 for the old bond and $0.08 for the new. What par of the new bond replaces $12 million, duration-neutral?",
+    ("Each yield moves from one basis point below to one above its current level. Prices per $100 change by $0.06 for the old bond and $0.08 for the new. What par replaces $12 million in a duration-neutral Bank of Canada switch before rounding?",
      "$9 million",
      ["$16 million", "$12 million", "$3 million"],
      "Subtract the price one basis point above yield from the price one basis point below it for each bond. The old bond's sensitivity divided by the new bond's is $0.06 / $0.08 = 0.75. Replacement par is $12 million × 0.75 = $9 million.",

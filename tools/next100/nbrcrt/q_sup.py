@@ -70,7 +70,7 @@ Q = [
         "F089 AARC Patient-Ventilator Assessment 2024 table 2, Driving pressure",
     ),
     (
-        "An alert adult with acute hypercapnic failure has pH 7.23 and protects the airway. What does ATS 2026 strongly recommend?",
+        "An alert adult with acute hypercapnic failure has pH 7.23 and can protect the airway. Which support does ATS 2026 strongly recommend?",
         "Noninvasive ventilation",
         ["High-flow nasal oxygen", "Conventional oxygen by mask", "Continuous positive airway pressure"],
         "ATS 2026 strongly recommends NIV for suitable adults with acute hypercapnic respiratory failure. Its conditional high-flow option is limited to less severe hypercapnia with mild acidemia and does not fit this presentation.",

@@ -95,7 +95,7 @@ Q = [
      "The bank retains 62.5% of earnings. Multiplying 16% by 62.5% gives 10% sustainable growth. Using the distributed share of earnings instead would give 6%.",
      "F096 CFA Institute, Discounted Dividend Valuation, Summary, sustainable growth rate and DuPont formula."),
 
-    ("A float-adjusted capitalization index has two stocks: eight million float shares at $12 and six million at $24. What is the first stock's weight?",
+    ("An uncapped float-adjusted capitalization index has two stocks. One trades at $12 with eight million float-adjusted shares, the other at $24 with six million. What is the first stock's weight?",
      "40.0%",
      ["33.3%", "57.1%", "60.0%"],
      "The two float-adjusted market values are $96 million and $144 million. The first stock represents $96 million ÷ $240 million = 40%. Comparing prices alone gives 33.3% rounded.",
@@ -107,13 +107,13 @@ Q = [
      "The adjusted sum of prices divided by the new divisor must still equal 60. Dividing 150 by 60 gives 2.50. A divisor of 3 would show an artificial fall to 50.",
      "F098 S&P Dow Jones Indices, Index Mathematics Methodology, September 2026, pp. 5 and 15, The Index Divisor and Price Weighted Indices."),
 
-    ("An equal-weighted fund holds positions of $240,000, $180,000 and $180,000. How much of the first should it sell to rebalance?",
+    ("An equal-weighted index fund's three holdings are worth $240,000, $180,000 and $180,000 respectively. Ignoring costs, how much of the first holding should it sell at rebalancing?",
      "$40,000",
      ["$60,000", "$20,000", "$30,000"],
      "The holdings total $600,000, so each target is $200,000 at rebalancing. Selling $40,000 of the overweight holding supplies $20,000 for each of the other two.",
      "F099 S&P Dow Jones Indices, Index Mathematics Methodology, September 2026, p. 16, Equal Weighted Indices, Definition."),
 
-    ("A price index falls from 2,500 to 2,480 with five dividend points. What is its daily gross total return?",
+    ("A Canadian price index falls from 2,500 to 2,480 with five ordinary dividend points. What is its daily gross total return?",
      "−0.60%",
      ["−0.80%", "−1.00%", "−0.20%"],
      "Add dividend points to the closing level before measuring the change. The calculation is (2,480 + 5) ÷ 2,500 − 1 = −0.60%. The price return alone is −0.80%.",

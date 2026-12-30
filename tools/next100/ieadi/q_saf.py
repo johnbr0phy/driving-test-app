@@ -215,9 +215,9 @@ Q = [
      "Light pressure on the footbrake shows the brake lights as the car slows. The RSA pairs this warning with a mirror check on entering fog.",
      "F076 RSA Rules of the Road rev 9 p. 160, Driving in fog"),
 
-    ("Junior school wardens have stopped traffic. When may drivers move off?",
+    ("Junior school wardens have stopped traffic. When does the requirement to wait end?",
      "When the whole team is back on the path",
-     ["When the last pupil reaches the kerb", "When the nearest warden leaves the lane", "When the far side of the road clears"],
+     ["When the last pupil has reached the kerb", "When the nearest warden leaves the lane", "When the far side of the road clears"],
      "Drivers must remain stopped until all the junior wardens are back on the footpath. The pupils may have finished crossing while wardens are still in the road.",
      "F077 RSA Rules of the Road rev 9 p. 224, Junior school wardens"),
 

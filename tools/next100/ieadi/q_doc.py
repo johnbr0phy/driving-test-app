@@ -95,7 +95,7 @@ Q = [
      "Seven or more years on permits in that category brings the learner back to the first application process when the permit expires.",
      "F016 SI 543/2026 reg 2(c)(ii), SI 537/2006 reg 19(3)(c), RSA Multiple learner permits, An overview of the new rules"),
 
-    ("A valid digital insurance certificate names the applicant as a driver. What else must the tester see to confirm cover?",
+    ("A valid digital insurance certificate names the applicant as a driver of the private car. What else must the tester see to confirm cover?",
      "No further evidence",
      ["A printout of that certificate", "A letter from the vehicle owner", "An email from the insurer"],
      "Under the interim procedure the digital certificate suffices for a driver named on it. The later check of the insurance disc on the vehicle still applies.",
@@ -107,7 +107,7 @@ Q = [
      "The insurer can confirm by email that this applicant is covered to drive the car. A statement from the owner alone does not give that confirmation.",
      "F018 RSA Standard procedures 4 November 2026 p. 11, Insurance Verification, and RSA Insurance requirements for the driving test, unnamed applicant, items 1-2"),
 
-    ("An ADI's car insurance covers teaching. What else should the documents show for an RSA practical assessment?",
+    ("An ADI supplies a car for an RSA practical assessment. The policy covers teaching. What further use should the documents show?",
      "Taking a driving test",
      ["Practising with a sponsor", "Travelling to a test centre", "Hiring the car to the public"],
      "The evidence should establish cover for driving tests. Permission to use the car for lessons alone does not establish cover for an assessment.",
@@ -137,9 +137,9 @@ Q = [
      "A left-hand drive car can be used for the test if registered in Ireland. The position of its steering wheel alone does not rule it out.",
      "F023 RSA Standard procedures 4 November 2026 p. 14, Representative vehicles"),
 
-    ("A test vehicle uses cameras instead of external mirrors. What makes this acceptable?",
-     "Correct operation, adequate coverage",
-     ["Correct operation, a separate recorder", "A second screen, a separate recorder", "A second screen, a spare camera"],
+    ("A test vehicle uses cameras in place of its external mirrors. What determines whether this arrangement is acceptable?",
+     "Correct operation and adequate coverage",
+     ["Correct operation and a separate recorder", "A second screen and a separate recorder", "A second screen and a spare camera"],
      "The system must work correctly and allow observation of every required area. A recording function cannot make up for a missing view.",
      "F024 RSA Standard procedures 4 November 2026 p. 14, External Camera Mirrors"),
 
@@ -167,13 +167,13 @@ Q = [
      "The applicant may choose reverse parking. The tester allows that choice but does not request the manoeuvre.",
      "F028 RSA Standard procedures 4 November 2026 p. 18, Parking"),
 
-    ("A car test report shows one Grade 3 fault. How many extra Grade 2 faults make it a fail?",
+    ("A car test report shows one Grade 3 fault. How many additional Grade 2 faults are needed for an unsuccessful result?",
      "None",
      ["One", "Two", "Four"],
      "One Grade 3 fault is sufficient for an unsuccessful result. There is no need to accumulate Grade 2 faults as well.",
      "F029 RSA Driving Test Marking Guidelines August 2026 p. 5, Introduction, failure criteria"),
 
-    ("How many Grade 2 faults of the same kind on one aspect fail a learner's drive?",
+    ("When marking a learner's drive, how many Grade 2 faults of the same kind on one aspect reach the failure threshold?",
      "Four",
      ["Three", "Six", "Nine"],
      "Four instances of the same fault on one aspect meet the limit. Counting all the faults under a heading is a separate check.",

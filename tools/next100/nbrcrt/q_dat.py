@@ -77,7 +77,7 @@ Q = [
         "F010 ATS Interpretation of ABGs table 4, gastrointestinal losses",
     ),
     (
-        "An adult's two best acceptable FEV1 readings are 2.36 and 2.20 L, and the FVC pair differs by 90 mL. Which meets ATS/ERS repeatability?",
+        "An adult's two highest acceptable FEV1 readings are 2.36 and 2.20 L. The FVC pair differs by 90 mL. Which index meets ATS/ERS repeatability?",
         "FVC only",
         ["FEV1 only", "Both indices", "Neither index"],
         "Each pair must agree within 150 mL. The FEV1 difference is 160 mL, whereas the FVC difference is 90 mL.",

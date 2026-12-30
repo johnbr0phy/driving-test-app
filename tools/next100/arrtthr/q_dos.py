@@ -29,7 +29,7 @@ Q = [
      "The radiation oncologist is responsible for tumor contours. A planner may generate planning target volumes under written instructions, with the oncologist reviewing and approving the contours.",
      "F149 AAPM MPPG 11.a section 3.1.2, Prescription and treatment volume delineations"),
 
-    ("A patient will receive 25 fractions of 180 cGy at one point. What total dose should the chart show?",
+    ("A patient will receive 25 equal fractions of 180 cGy at one point. What total dose in Gy should the chart show?",
      "45 Gy",
      ["50 Gy", "4.5 Gy", "450 Gy"],
      "Multiply 25 by 180 cGy to get 4,500 cGy. Divide by 100 cGy per Gy to obtain 45 Gy. A total of 50 Gy would require 200 cGy per fraction.",

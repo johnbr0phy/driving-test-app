@@ -18,8 +18,8 @@ Q = [
         "F087 SNMMI Thyroid Cancer Scintigraphy (2020), III Definitions, Radioactive iodine",
     ),
     (
-        "A patient's blood-brain barrier is intact. How can Tc-99m HMPAO collect in the brain?",
-        "Diffusion, then tissue trapping", ["Receptor binding, then diffusion", "Capillary blockade, then filtration", "Active transport, then secretion"],
+        "A patient's blood-brain barrier is intact. How can Tc-99m HMPAO accumulate within the brain?",
+        "Diffusion followed by tissue trapping", ["Receptor binding followed by diffusion", "Capillary blockade followed by filtration", "Active transport followed by secretion"],
         "Lipophilic HMPAO diffuses through an intact blood-brain barrier. The tracer then becomes trapped in the brain parenchyma.",
         "F088 SNMMI/EANM Brain Perfusion Scintigraphy 3.0 (2025), III Definitions and VI.C.2 Lipophilic radiopharmaceuticals",
     ),

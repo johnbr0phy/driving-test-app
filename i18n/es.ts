@@ -183,6 +183,17 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ciilm1Terms: "Insurance terms",
+    ciilm1Risk: "Risk and insurance",
+    ciilm1Classes: "Classes of business",
+    ciilm1Cycle: "Insurance cycle",
+    ciilm1Reinsurance: "Reinsurance",
+    ciilm1Market: "London Market structure",
+    ciilm1Regulation: "Regulation and law",
+    ciilm1Controls: "Systems and controls",
+    ciilm1Data: "Data and money laundering",
+    ciilm1Broking: "Insurance brokers",
+    ciilm1Underwriting: "Underwriting",
     apmpfqEnv: "Projects and their Environment",
     apmpfqLif: "Project Life Cycles",
     apmpfqRol: "Project Roles",

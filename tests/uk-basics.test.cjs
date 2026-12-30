@@ -72,8 +72,9 @@ test('all UK question banks are checked for American spelling regressions', () =
   const path = require('node:path');
   const { EXAMS } = require('../lib/exams.ts');
   const exams = [...EXAMS, ...EXAMS_V2].filter((exam) => regionOfTest(exam.id) === 'UK');
-  assert.equal(exams.length, 62);
+  assert.equal(exams.length, 63);
   assert.ok(exams.some((exam) => exam.id === 'ukmott'));
+  assert.ok(exams.some((exam) => exam.id === 'ciilm1'));
   assert.ok(exams.some((exam) => exam.id === 'apmpfq'));
   const american = /\b(?:harmonized|colors?|colored|coloring|behaviors?|honors?|favorites?|centers?|centered|centering|analyz(?:e|es|ed|ing)|organ(?:ize|izes|ized|izing)|recogniz(?:e|es|ed|ing)|prioritiz(?:e|es|ed|ing)|customiz(?:e|es|ed|ing)|aluminum|sidewalks?|gasoline|windshields?|gray|canceled|canceling|traveled|traveling|labeled|labeling|practicing|practiced)\b/i;
   let questionCount = 0;

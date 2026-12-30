@@ -12336,6 +12336,20 @@
     --brand-gradient-to: 204 40% 96%;
   }
 
+  /* CII LM1 London Market Insurance Essentials (UK), dark green */
+  [data-theme="ciilm1"] {
+    --brand: 85 95% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 95% 5%;
+    --brand-dark: 85 95% 5%;
+    --brand-darker: 85 90% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12382,6 +12396,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ciilm1"] {
+    --brand: 85 95% 26.3%;
+    --brand-hover: 85 95% 18.3%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 95% 65%;
+    --brand-darker: 85 90% 78%;
   }
 
   .dark [data-theme="apmpfq"] {

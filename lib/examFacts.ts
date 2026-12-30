@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ciilm1: {
+    answer:
+      "The Chartered Insurance Institute gives you one hour to answer 50 multiple-choice questions in London Market Insurance Essentials (LM1). Choose one answer from four. The standard pass mark is 70%, which the CII can adjust for differences in paper difficulty.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice, 4 options each" },
+      { label: "Time", value: "1 hour" },
+      { label: "Standard pass mark", value: "70%" },
+      { label: "Legal basis", value: "English law and practice unless stated otherwise" },
+    ],
+    basedOn: "the CII LM1 unit page, 2027 syllabus and examination guide, checked December 2026",
+    source: { name: "CII London Market Insurance Essentials (LM1)", url: "https://www.cii.co.uk/learning/qualifications/unit-london-market-insurance-essentials-lm1/" },
+  },
   apmpfq: {
     answer:
       "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",

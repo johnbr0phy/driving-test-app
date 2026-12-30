@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  soafm: {
+    answer:
+      "The Society of Actuaries gives you 2 hours and 30 minutes for 30 questions on Exam FM. Each question has five choices and one correct answer. You calculate the value of payments over time and apply it to loans, bonds and portfolios.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice, including unscored pilot questions" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Choices", value: "5 per question on Exam FM, 4 in practice here" },
+      { label: "Scoring", value: "The SOA scales exam forms. An unanswered scored question counts as incorrect." },
+      { label: "Background", value: "The syllabus assumes basic calculus." },
+    ],
+    basedOn: "the Society of Actuaries Exam FM syllabuses for December 2026, February 2027 and April 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam FM syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-fm-detail/study/" },
+  },
   ukmott: {
     answer:
       "The 2026/27 DVSA MOT tester annual assessment for Group B has 30 multiple-choice questions. You need 24 correct answers (80%) to pass. It covers testers of classes 3, 4, 5 and 7 in England, Scotland and Wales.",

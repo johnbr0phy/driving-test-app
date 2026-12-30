@@ -728,3 +728,4 @@ import "./iepplperf";
 import "./ukpplnav";
 import "./ukpplhpl";
 import "./ukmott";
+import "./soafm";

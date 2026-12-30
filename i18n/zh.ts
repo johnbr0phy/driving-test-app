@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    soafmTime: "Time Value of Money",
+    soafmAnnuities: "Annuities and Cash Flows",
+    soafmLoans: "Loans",
+    soafmBonds: "Bonds",
+    soafmPortfolio: "Portfolios and Asset Liability Management",
     ukmottLamps: "Lamps, reflectors and electrics",
     ukmottGuide: "MOT testing guide",
     ukmottBrakes: "Braking requirements",

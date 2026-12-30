@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["soa exam fm", "US", "soafm"],
+  ["actuarial fm", "US", "soafm"],
+  ["exam fm", "CA", "soafm"],
   ["mot tester annual assessment", "UK", "ukmott"],
   ["dvsa mot group b", "UK", "ukmott"],
   ["mot annual assessment", "UK", "ukmott"],

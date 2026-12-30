@@ -183,6 +183,13 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cpcoFoundation: "Compliance History & Resources",
+    cpcoPractice: "Practice Compliance Programs",
+    cpcoIndustry: "Labs, Billing Companies & Hospitals",
+    cpcoRisk: "Billing & Referral Risks",
+    cpcoFraud: "Fraud & Abuse Laws",
+    cpcoLaw: "Other Laws & Regulations",
+    cpcoInquiry: "Investigations & Audits",
     ukPerfMass: "Mass and balance",
     ukPerfRunway: "Take-off and landing",
     ukPerfClimb: "Climb and cruise",

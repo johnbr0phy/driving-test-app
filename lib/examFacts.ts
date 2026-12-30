@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cpco: {
+    answer:
+      "The AAPC Certified Professional Compliance Officer (CPCO) exam tests how you run a healthcare compliance program and apply federal rules to practice decisions. You have four hours to answer 100 multiple-choice questions and need 70 correct to pass.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "4 hours in one sitting" },
+      { label: "Pass mark", value: "70% overall" },
+      { label: "Delivery", value: "Live remote proctor or testing center" },
+    ],
+    basedOn: "AAPC's CPCO exam breakdown and test-day instructions, checked December 2026",
+    source: { name: "AAPC, Taking the CPCO exam", url: "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam" },
+  },
   ukpplperf: {
     answer:
       "Flight Performance and Planning is UK CAA PPL subject 030. For aeroplanes, it covers mass and balance, aircraft performance and planning and monitoring a VFR flight. The pass mark for each theory paper is 75%.",

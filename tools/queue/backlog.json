@@ -2,6 +2,66 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "fmcsame",
+      "name": "FMCSA National Registry Medical Examiner Certification Test",
+      "owner": "Federal Motor Carrier Safety Administration (FMCSA)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fnp",
+        "pance"
+      ],
+      "search": [
+        "NRCME",
+        "FMCSA medical examiner",
+        "DOT medical examiner",
+        "National Registry of Certified Medical Examiners"
+      ],
+      "notDuplicate": "FMCSA certifies clinicians to assess interstate commercial drivers. The CDL and school bus tests assess drivers. The FNP and PANCE examinations test general clinical practice, and NREMT certifies emergency medical personnel."
+    },
+    {
+      "id": "caexec",
+      "name": "CIRO Director and Executive Exam",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "casupe",
+        "cacire",
+        "cacte",
+        "carse",
+        "caise",
+        "cade"
+      ],
+      "search": [
+        "CIRO Director and Executive",
+        "CIRO Director Exam",
+        "CIRO Executive Exam",
+        "CIRO UDP"
+      ],
+      "notDuplicate": "IDPC 2603(1)(i)(j) and (k) specify the Director and Executive Exam for qualifying directors, the Ultimate Designated Person and other covered executives. Its governance and risk syllabus is distinct from the Supervisor, CIRE, Trader, Retail, Institutional, Derivatives and chief officer exams."
+    },
+    {
+      "id": "ukpplmet",
+      "name": "UK CAA PPL Meteorology (050)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Meteorology",
+        "CAA PPL 050",
+        "PPL Met",
+        "UK private pilot weather",
+        "UK PPL theory"
+      ],
+      "notDuplicate": "The UK CAA lists 050 Meteorology for Part-FCL PPL aeroplane and helicopter candidates as its own paper under CAP2090D. UK PPL 081 tests aeroplane Principles of Flight under CAP2090G. UK car theory is a driving exam. The Irish Navigation paper and Australian and US private pilot exams use other national syllabuses."
+    },
+    {
       "id": "casupe",
       "name": "CIRO Supervisor Exam",
       "region": "CA",
@@ -6360,6 +6420,24 @@
         "nicet fire alarm"
       ],
       "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ccorig2",
+      "name": "CCO Rigger Level II written exam",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Commission for the Certification of Crane Operators",
+      "siblings": [
+        "ncccorigger",
+        "nccco"
+      ],
+      "sells": 1.0,
+      "search": [
+        "rigger level 2",
+        "NCCCO RIG II",
+        "CCO Rigger Level II"
+      ],
+      "notDuplicate": "The Level II written credential has its own 50-question paper that tests planning, center of gravity and component selection. The existing ncccorigger bank prepares for Rigger Level I and Signalperson. Mobile Crane Core tests the operator."
     },
     {
       "id": "ncccorigger",

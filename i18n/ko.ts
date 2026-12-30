@@ -185,6 +185,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    bcspcspSafety: "Advanced Application of Safety Principles",
+    bcspcspProgram: "Program Management",
+    bcspcspRisk: "Risk Management",
+    bcspcspEmergency: "Emergency Management",
+    bcspcspEnvironment: "Environmental Management",
+    bcspcspHealth: "Occupational Health and Applied Science",
+    bcspcspTraining: "Training",
     feenvMath: "Mathematics",
     feenvStats: "Probability and Statistics",
     feenvEthics: "Ethics and Professional Practice",

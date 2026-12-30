@@ -1,0 +1,123 @@
+"""BCSP CSP practice. Training."""
+
+Q = [
+    # Practice form 1
+    ("An objective requires workers to reject every damaged sling using an inspection guide. Which element of the objective does access to the guide define?",
+     "Condition of performance",
+     ["Criterion for acceptance", "Observable behavior", "Target population"],
+     "A permitted reference or tool defines the conditions of performance. Identifying every defect sets the criterion, while rejecting a sling describes the action.",
+     "F704 FAA-H-8083-9B ch 5 Performance-Based Objectives"),
+    (
+        'A forklift operator presents a prior course record. Under OSHA, what supports credit for an individual topic?',
+        'Relevant content and verified competence', ['Recent issue date and verified competence', 'Relevant content and minimum seat time', 'Recent issue date and minimum seat time'],
+        'The earlier topic must suit the truck and working conditions. An evaluation must also show competence. A recent certificate or logged hours cannot replace those tests.',
+        'F701 29 CFR 1910.178(l)(5)',
+    ),
+    ("Workers practise three distinct inspection skills labelled A, B and C. The trainer shuffles their order before each round. Which practice pattern is this?",
+     "Random practice",
+     ["Blocked practice", "Part-task practice", "Mental practice"],
+     "Workers practise all three skills in a changing order. Blocked practice would group repeated trials of the same skill before moving on.",
+     "F712 FAA-H-8083-9B ch 3 Blocked Practice and Random Practice"),
+    (
+        'A supervisor gives immediate recognition after accurate hazard reports. Reporting increases. Which learning theory explains the change?',
+        'Operant conditioning', ['Classical conditioning', 'Observational learning', 'Negative transfer'],
+        'Recognition follows a behavior and increases its frequency. Operant conditioning links action with consequence. Classical conditioning pairs stimuli.',
+        'F714 FAA-H-8083-9B ch 3 Learning Theory pp 3-2 to 3-3',
+    ),
+    (
+        'High and low performers answer a quiz item correctly at nearly identical rates. Which item quality is weak?',
+        'Discrimination', ['Scoring objectivity', 'Reading clarity', 'Content coverage'],
+        'An item with little difference between achievement groups has poor discrimination. Its answer could still be easy to score consistently.',
+        'F723 FAA-H-8083-9B ch 6 Characteristics of a Good Written Assessment',
+    ),
+    # Practice form 2
+    (
+        "Trainees combine separate safeguards into an original line design. Which level of Bloom's original cognitive taxonomy fits?",
+        'Synthesis', ['Analysis', 'Evaluation', 'Comprehension'],
+        'Synthesis brings elements together into a new design. Analysis separates elements and examines how they relate, while evaluation judges merit.',
+        'F705 FAA-H-8083-9B ch 3 Cognitive Domain pp 3-15 to 3-16',
+    ),
+    (
+        "OSHA forklift training includes classroom work and practical exercises. Where must the operator's performance be evaluated?",
+        "At the employee's workplace", ["On a vendor's standard course", 'At a certification center', 'In a desktop simulation'],
+        'The evaluation checks performance in the workplace. A vendor demonstration or simulation can support instruction without evaluating operation under actual work conditions.',
+        'F703 29 CFR 1910.178(l)(2)(ii)',
+    ),
+    (
+        'Experienced operators keep using an old switch sequence on a redesigned console. What interferes with learning the new sequence?',
+        'Negative transfer', ['Learning plateau', 'Classical conditioning', 'Blocked practice'],
+        'A previously learned response interferes with the new one. A plateau describes stalled progress without identifying an earlier skill as the cause.',
+        'F713 FAA-H-8083-9B ch 3 Transfer of Learning p 3-40',
+    ),
+    ("An instructor uses a mid-course skills check to adapt the next lesson. What assessment purpose does this serve?",
+     "Formative",
+     ["Placement", "Summative", "Certification"],
+     "Formative assessment adjusts instruction while learning continues. A diagnostic check establishes entry skills and a summative assessment judges overall achievement.",
+     "F720 FAA-H-8083-9B ch 6 Assessment Terminology"),
+    (
+        'Repeated quizzes give consistent scores but measure recall when the objective is equipment operation. Which conclusion fits?',
+        'High reliability, low validity', ['Low reliability, high validity', 'High reliability, high validity', 'Low reliability, low validity'],
+        'Consistency supports reliability. The mismatch between recall questions and the intended operating skill weakens validity.',
+        'F721 FAA-H-8083-9B ch 6 Characteristics of a Good Written Assessment',
+    ),
+    # Practice form 3
+    (
+        "An OSHA PSM training log gives each operator's name and training date. What additional detail does OSHA require?",
+        'How understanding was verified', ['Which instructor led the session', 'What content the lesson covered', 'How long the lesson lasted'],
+        'The record must include the method used to verify understanding. Course duration describes attendance without showing how the employer checked learning.',
+        'F708 29 CFR 1910.119(g)(3)',
+    ),
+    (
+        "A course aims to increase workers' willingness to stop unsafe work. Which learning domain does that objective target?",
+        'Affective', ['Cognitive', 'Psychomotor', 'Spatial'],
+        'Willingness concerns attitudes and values, which belong to the affective domain. Knowing the stop-work procedure is a separate cognitive objective.',
+        'F706 FAA-H-8083-9B ch 3 Affective Domain and Psychomotor Domain',
+    ),
+    (
+        'A coach isolates one recurring rigging error, sets a target and gives feedback after focused trials. Which method fits?',
+        'Deliberate practice', ['Random practice', 'Guided discussion', 'Cooperative learning'],
+        'Deliberate practice concentrates effort and feedback on a specific gap. Random practice varies the order of different skills.',
+        'F715 FAA-H-8083-9B ch 3 Deliberate Practice',
+    ),
+    (
+        'An instructor invites workers to explain near misses, then asks probing questions about their assumptions. Which method fits?',
+        'Guided discussion', ['Demonstration-performance', 'Independent study', 'Programmed instruction'],
+        "The instructor draws out experience and develops the group's reasoning through follow-up questions. Demonstration-performance would include a model followed by skill practice.",
+        'F717 FAA-H-8083-9B ch 5 Guided Discussion Method',
+    ),
+    (
+        'A refinery is setting shorter refresher intervals for process crews. Whom must it consult under OSHA PSM?',
+        'Employees who operate the unit', ['Emergency response coordinators', 'Contractor safety managers', 'Third-party compliance auditors'],
+        'The employer consults employees involved in operating the process to determine the appropriate frequency. More frequent training may be needed within the three-year maximum interval.',
+        'F727 29 CFR 1910.119(g)(2)',
+    ),
+    # Practice form 4
+    (
+        'A forklift operator has had no incidents or triggering changes. Under OSHA, what is the longest interval between performance evaluations?',
+        'Three years', ['One year', 'Two years', 'Five years'],
+        'OSHA requires an evaluation at least every three years even without an event that calls for refresher training. The evaluation schedule is distinct from event-driven refresher training.',
+        'F707 29 CFR 1910.178(l)(4)',
+    ),
+    (
+        'A trainer models a hoist check, coaches attempts and observes an independent run. Which instructional method fits?',
+        'Demonstration-performance', ['Cooperative group learning', 'Guided case discussion', 'Self-paced programmed learning'],
+        'This method moves from a model through coached practice to independent performance. A group discussion can explore decisions without testing execution of the task.',
+        'F711 FAA-H-8083-9B ch 5 Demonstration-Performance Method',
+    ),
+    ("After early progress, a learner records identical inspection scores for several sessions, then improves again. What best describes the intervening period?",
+     "Temporary plateau",
+     ["Negative transfer", "Classical conditioning", "Random practice"],
+     "A plateau is a period of little visible progress after early improvement. Overpractice can contribute and a switch of tasks may help. Negative transfer involves interference from an earlier skill.",
+     "F718 FAA-H-8083-9B ch 3 Learning Plateaus"),
+    (
+        'A trainer lists skill dimensions and assigns a rating scale to each. What completes the analytic rubric?',
+        'Performance standards by level', ['Time limits for each station', 'Model responses to written questions', 'Attendance targets by group'],
+        'Each rating level needs a description of performance that merits that rating. A station time limit may be one condition but cannot define the scale for each skill.',
+        'F722 FAA-H-8083-9B ch 6 Assessment Terminology',
+    ),
+    ("Two trainers give different marks for identical answers based on personal preferences. Which quality would a precise scoring key improve most directly?",
+     "Objectivity",
+     ["Discrimination", "Comprehensiveness", "Usability"],
+     "Objectivity keeps marks from depending on the scorer's preferences. Discrimination concerns differences between learners at different achievement levels.",
+     "F726 FAA-H-8083-9B ch 6 Characteristics of a Good Written Assessment"),
+]

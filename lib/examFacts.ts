@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukmott: {
+    answer:
+      "The 2026/27 DVSA MOT tester annual assessment for Group B has 30 multiple-choice questions. You need 24 correct answers (80%) to pass. It covers testers of classes 3, 4, 5 and 7 in England, Scotland and Wales.",
+    rows: [
+      { label: "Training year", value: "1 April 2026 to 31 March 2027" },
+      { label: "Format", value: "30 multiple-choice questions online" },
+      { label: "Time", value: "Usually about 1 hour" },
+      { label: "Pass mark", value: "80% (24 out of 30)" },
+      { label: "Materials allowed", value: "Your notes and the MOT inspection manual" },
+    ],
+    basedOn: "DVSA's Group B training topics and assessment guidance for 2026/27, checked 30 December 2026",
+    source: { name: "GOV.UK, Taking your annual MOT tester assessment", url: "https://www.gov.uk/mot-tester-training-assessments/taking-your-assessment" },
+  },
   ukpplhpl: {
     answer:
       "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",

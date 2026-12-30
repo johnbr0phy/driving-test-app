@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukmottLamps: "Lamps, reflectors and electrics",
+    ukmottGuide: "MOT testing guide",
+    ukmottBrakes: "Braking requirements",
+    ukmottManual: "MOT inspection manual",
+    ukmottReview: "Previous training topics",
     ukHplAltitude: "Oxygen and pressure",
     ukHplFitness: "Circulation and pilot health",
     ukHplVision: "Vision and lookout",

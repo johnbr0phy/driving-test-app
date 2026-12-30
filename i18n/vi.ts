@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukPerfMass: "Mass and balance",
+    ukPerfRunway: "Take-off and landing",
+    ukPerfClimb: "Climb and cruise",
+    ukPerfFuel: "Fuel planning and monitoring",
+    ukPerfPlan: "VFR planning and replanning",
     ciilm1Terms: "Insurance terms",
     ciilm1Risk: "Risk and insurance",
     ciilm1Classes: "Classes of business",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplperf: {
+    answer:
+      "Flight Performance and Planning is UK CAA PPL subject 030. For aeroplanes, it covers mass and balance, aircraft performance and planning and monitoring a VFR flight. The pass mark for each theory paper is 75%.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "030 Flight Performance and Planning" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "8 tests of 20 questions, 15 correct to pass each one" },
+    ],
+    basedOn: "UK CAA CAP2090B, Standards Document 11 and UK Part-FCL, checked 30 December 2026",
+    source: { name: "UK CAA CAP2090B learning objectives", url: "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap2090b/" },
+  },
   ciilm1: {
     answer:
       "The Chartered Insurance Institute gives you one hour to answer 50 multiple-choice questions in London Market Insurance Essentials (LM1). Choose one answer from four. The standard pass mark is 70%, which the CII can adjust for differences in paper difficulty.",

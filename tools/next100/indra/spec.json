@@ -1,0 +1,127 @@
+{
+  "id": "indra",
+  "stateCode": "INDRA",
+  "idBase": 9814300,
+  "slug": "/iibf-dra",
+  "landingPath": "/iibf-dra-practice-test",
+  "bankFile": "data/indra-questions.json",
+  "sourcesDir": "tools/next100/indra",
+  "questionIdPrefix": "INDRA-",
+  "icon": "building",
+  "passPct": 50,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "name": "IIBF DRA Practice Test",
+  "shortName": "IIBF DRA",
+  "examLabel": "IIBF DRA exam",
+  "fullName": "IIBF Certificate Examination for Debt Recovery Agents",
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {
+    "hue": 58,
+    "saturation": 95,
+    "lightness": 8,
+    "comment": "Dark olive for IIBF Debt Recovery Agents"
+  },
+  "mascot": "ibpspo",
+  "blueprintComment": "IIBF Certificate Examination for Debt Recovery Agents, Rules and Syllabus 2024, pages 2 to 4, checked 30 December 2026 for the January and February 2027 sittings. The four modules have no published weights. Each shorter practice test gives 11 questions to banking, 15 each to lending and recovery law and to agent conduct, and 9 to NBFCs. The study target scales 50 out of 100 to 25 out of 50.",
+  "categories": [
+    {"key": "indraBanking", "segment": "BNK", "label": "Banking basics", "perTest": 11},
+    {"key": "indraLoans", "segment": "LON", "label": "Loan products and recovery law", "perTest": 15},
+    {"key": "indraRecovery", "segment": "REC", "label": "Agent conduct and communication", "perTest": 15},
+    {"key": "indraNbfcs", "segment": "NBC", "label": "NBFCs and fair practices", "perTest": 9}
+  ],
+  "trainingSets": [
+    {"name": "Banking basics", "categories": ["indraBanking"]},
+    {"name": "Loan products and recovery law", "categories": ["indraLoans"]},
+    {"name": "Agent conduct and communication", "categories": ["indraRecovery"]},
+    {"name": "NBFCs and fair practices", "categories": ["indraNbfcs"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your IIBF DRA practice and return to your results",
+    "trainingSub": "Choose a module to practise checking account records, interpreting loan terms or handling a difficult collection call.",
+    "testsHeading": "Four mixed tests of 50 questions",
+    "heroSubs": [
+      "Start with Banking basics, then try a test covering all four modules.",
+      "Read each loan case closely. Who borrowed the money and which lender made the loan?",
+      "Review missed questions and check which detail changed the answer.",
+      "Try the remaining tests and revisit any unfamiliar recovery procedures.",
+      "All eight steps complete. Review your results or retake a test."
+    ],
+    "sourceLine": "Based on the IIBF DRA Rules and Syllabus and Reserve Bank of India directions. Practice is separate from the required training and official examination."
+  },
+  "teacherLed": "a debt recovery agent training programme",
+  "catalog": {
+    "blurb": "Prepare in English for India's IIBF Debt Recovery Agents certificate. Practise loan recovery decisions, borrower communication, banking and NBFC rules.",
+    "org": "Indian Institute of Banking and Finance",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "dra iibf dra debt recovery agent debt recovery agents certificate examination for debt recovery agents iibf debt recovery indian institute of banking and finance debt collection agent",
+    "searchCases": [
+      ["iibf dra", "IN"],
+      ["debt recovery agent", "IN"],
+      ["debt recovery agents", "IN"]
+    ]
+  },
+  "facts": {
+    "answer": "The IIBF Debt Recovery Agents exam has 100 multiple-choice questions worth 100 marks. You have two hours online and need 50 marks to pass. Wrong answers carry no penalty.",
+    "rows": [
+      {"label": "Format", "value": "100 online multiple-choice questions"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Pass mark", "value": "50 out of 100"},
+      {"label": "Marking", "value": "No negative marks for wrong answers"},
+      {"label": "Language", "value": "IIBF offers English, Hindi and other Indian languages. This practice is in English."}
+    ],
+    "basedOn": "the IIBF DRA Rules and Syllabus 2024, checked 30 December 2026 for the January and February 2027 exams",
+    "source": {
+      "name": "IIBF Debt Recovery Agents examination and syllabus",
+      "url": "https://www.iibf.org.in/certificate-examination-for-DRA?from=exam-courses"
+    }
+  },
+  "landing": {
+    "title": "Free IIBF DRA Practice Test 2027-2027 - Debt Recovery Agents",
+    "metaDescription": "Start a free IIBF DRA practice test in English. Review borrower rights, loan terms and agent conduct with 200 original questions across four modules.",
+    "description": "Prepare for the IIBF Certificate Examination for Debt Recovery Agents in India. Read account records, choose how to handle repayment problems and check each decision against the explanation.",
+    "keywords": "IIBF DRA practice test, debt recovery agent exam, DRA mock test in English, debt recovery agents certificate, IIBF DRA syllabus",
+    "currency": "INR",
+    "subtitle": "Work through collection calls, overdue accounts and disputes with 200 original questions in English. Each answer comes with an explanation. Free to start, no account needed.",
+    "featureList": [
+      "Four study sets in IIBF syllabus order",
+      "Four mixed practice tests of 50 questions each",
+      "200 original questions in English",
+      "Explanations for banking rules and recovery decisions",
+      "Review of missed questions"
+    ],
+    "howTrain": "Choose one module. For each case, decide what the agent can do and what the lender must handle. Check the explanation before moving on.",
+    "howTest": "Each practice test mixes all four modules. Aim for at least 25 correct out of 50. The official exam is twice as long and your practice result has no effect on certification.",
+    "teachClass": "a debt recovery agent training programme",
+    "teachWhat": "banking and recovery topics",
+    "blueprintHeading": "What does the IIBF DRA exam cover?",
+    "blueprintIntro": "IIBF lists four modules without assigning question counts. The practice mix below gives extra space to lending and the decisions agents make when contacting borrowers.",
+    "contentAreas": [
+      {"name": "Banking basics", "weight": "11 of 50"},
+      {"name": "Loan products and recovery law", "weight": "15 of 50"},
+      {"name": "Agent conduct and communication", "weight": "15 of 50"},
+      {"name": "Non-banking financial companies (NBFCs)", "weight": "9 of 50"}
+    ],
+    "studyHeading": "How to prepare for the DRA exam",
+    "studyTips": [
+      {"title": "Identify the account holder", "body": "Check who can sign, who owes the money and who is entitled to receive information. A joint deposit mandate and a loan guarantee serve different purposes."},
+      {"title": "Mark the relevant dates", "body": "Write down the payment due date, the amount still outstanding and the review date. Check whether the rule uses calendar days, working days or crop seasons."},
+      {"title": "Listen for the cause of the dispute", "body": "Separate a complaint about a missing payment from a request for more time. Practise summarising what the borrower said before choosing the next step."},
+      {"title": "Check the lender and the loan", "body": "Identify whether a bank or an NBFC made the loan. Look for details such as a microfinance arrangement, a pledge of jewellery or a floating rate before applying a rule."}
+    ],
+    "faqHeading": "IIBF DRA exam and practice questions",
+    "faqs": [
+      {"q": "Who takes the DRA exam?", "a": "The Indian Institute of Banking and Finance offers the certificate to people working in debt recovery and those preparing for that work. Check the current IIBF eligibility and training requirements before applying."},
+      {"q": "Does practice count towards DRA training?", "a": "No. Under the usual IIBF route, graduates complete 50 hours of training and undergraduates complete 100 hours. You need to arrange the required training and examination separately."},
+      {"q": "How many marks do I need to pass?", "a": "IIBF requires 50 marks out of 100 and does not deduct marks for wrong answers. The equivalent practice target is 25 correct answers out of 50."},
+      {"q": "How long is the official exam?", "a": "You get two hours for 100 online multiple-choice questions. The shorter practice tests each have 50 questions."},
+      {"q": "Can I take the exam in English?", "a": "Yes. English is one of the languages IIBF offers. All the questions and explanations here are in English."},
+      {"q": "Are these past IIBF questions?", "a": "No. These are original questions for independent practice. IIBF owns its exam questions and does not release its question bank."},
+      {"q": "Which exam dates does this practice cover?", "a": "The material was checked for the January and February 2027 sittings. IIBF uses a 30 June 2026 cutoff for developments in that exam window. For a later sitting, check the latest IIBF notice and syllabus."},
+      {"q": "What can I use for free?", "a": "You can use the first two study sets and the first two mixed tests for free. Premium unlocks sets 3 and 4 and tests 3 and 4."}
+    ],
+    "ctaHeading": "Start your IIBF DRA practice",
+    "ctaText": "Try Banking basics or take the first mixed test to find out which module to review."
+  }
+}

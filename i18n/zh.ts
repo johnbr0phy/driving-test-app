@@ -185,6 +185,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    indraBanking: "Banking basics",
+    indraLoans: "Loan products and recovery law",
+    indraRecovery: "Agent conduct and communication",
+    indraNbfcs: "NBFCs and fair practices",
     series27Reporting: "Financial Reporting",
     series27Operations: "Operations, Regulation and Records",
     series27Protection: "Customer Protection",

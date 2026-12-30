@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  indra: {
+    answer:
+      "The IIBF Debt Recovery Agents exam has 100 multiple-choice questions worth 100 marks. You have two hours online and need 50 marks to pass. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Format", value: "100 online multiple-choice questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50 out of 100" },
+      { label: "Marking", value: "No negative marks for wrong answers" },
+      { label: "Language", value: "IIBF offers English, Hindi and other Indian languages. This practice is in English." },
+    ],
+    basedOn: "the IIBF DRA Rules and Syllabus 2024, checked 30 December 2026 for the January and February 2027 exams",
+    source: { name: "IIBF Debt Recovery Agents examination and syllabus", url: "https://www.iibf.org.in/certificate-examination-for-DRA?from=exam-courses" },
+  },
   series27: {
     answer:
       "FINRA's Series 27 qualifies financial and operations principals. The exam has 145 scored multiple-choice questions and 10 unmarked, unscored questions. You have 3 hours and 45 minutes to answer all 155. The passing score is 69%.",

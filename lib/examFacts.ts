@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  feother: {
+    answer:
+      "The FE Other Disciplines exam has 110 questions and 5 hours 20 minutes of exam time. NCEES reports pass or fail using a scaled score. Tigertest shows how many of the 50 practice questions you got right.",
+    rows: [
+      { label: "Exam", value: "110 questions" },
+      { label: "Exam time", value: "5 hours 20 minutes" },
+      { label: "Reference", value: "Electronic reference provided" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Other Disciplines specification effective July 2020 and the November 2026 Examinee Guide",
+    source: { name: "NCEES FE exam information", url: "https://ncees.org/exams/fe-exam/" },
+  },
   fechem: {
     answer:
       "FE Chemical is the chemical engineering discipline of the Fundamentals of Engineering exam. NCEES gives you 5 hours and 20 minutes to answer 110 questions on a computer. It reports a pass or fail result without publishing the passing score.",

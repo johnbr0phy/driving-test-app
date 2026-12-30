@@ -732,3 +732,4 @@ import "./soafm";
 import "./calpccle";
 import "./warst";
 import "./fechem";
+import "./feother";

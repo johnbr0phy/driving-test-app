@@ -12266,6 +12266,20 @@
     --brand-gradient-to: 321 40% 96%;
   }
 
+  /* FE Other Disciplines in dark violet */
+  [data-theme="feother"] {
+    --brand: 267 70% 4%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 40% 96%;
+    --brand-hover: 267 70% 5%;
+    --brand-dark: 267 70% 5%;
+    --brand-darker: 267 65% 4%;
+    --brand-muted: 267 30% 68%;
+    --brand-border: 267 30% 80%;
+    --brand-border-light: 267 25% 90%;
+    --brand-gradient-to: 257 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12312,6 +12326,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="feother"] {
+    --brand: 267 70% 50%;
+    --brand-hover: 267 70% 42%;
+    --brand-light: 267 40% 13%;
+    --brand-gradient-to: 257 40% 11%;
+    --brand-border-light: 267 25% 24%;
+    --brand-border: 267 30% 34%;
+    --brand-muted: 267 30% 45%;
+    --brand-dark: 267 70% 65%;
+    --brand-darker: 267 65% 78%;
   }
 
   .dark [data-theme="fechem"] {

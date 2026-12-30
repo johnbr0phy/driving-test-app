@@ -185,6 +185,20 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    feotherMth: "Mathematics",
+    feotherPrb: "Probability and Statistics",
+    feotherChm: "Chemistry",
+    feotherIns: "Instrumentation and Controls",
+    feotherEth: "Engineering Ethics and Societal Impacts",
+    feotherShe: "Safety, Health, and Environment",
+    feotherEco: "Engineering Economics",
+    feotherSta: "Statics",
+    feotherDyn: "Dynamics",
+    feotherStr: "Strength of Materials",
+    feotherMat: "Materials",
+    feotherFlu: "Fluid Mechanics",
+    feotherEle: "Basic Electrical Engineering",
+    feotherThm: "Thermodynamics and Heat Transfer",
     fechMath: "Mathematics",
     fechStats: "Probability and Statistics",
     fechSciences: "Engineering Sciences",

@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["apm pfq", "UK", "apmpfq"],
+  ["apm project fundamentals qualification", "UK", "apmpfq"],
+  ["apmpfq", "UK", "apmpfq"],
   ["CSP11", "US", "bcspcsp"],
   ["BCSP Certified Safety Professional", "US", "bcspcsp"],
   ["BCSP CSP", "US", "bcspcsp"],

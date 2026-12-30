@@ -185,6 +185,16 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    apmpfqEnv: "Projects and their Environment",
+    apmpfqLif: "Project Life Cycles",
+    apmpfqRol: "Project Roles",
+    apmpfqPln: "Project Planning",
+    apmpfqScp: "Scope and Change",
+    apmpfqSch: "Resources and Scheduling",
+    apmpfqRsk: "Risk and Issues",
+    apmpfqQlt: "Quality and Reviews",
+    apmpfqCom: "Project Communication",
+    apmpfqTea: "Leadership and Teamwork",
     bcspcspSafety: "Advanced Application of Safety Principles",
     bcspcspProgram: "Program Management",
     bcspcspRisk: "Risk Management",

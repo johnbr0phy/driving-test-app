@@ -12336,6 +12336,20 @@
     --brand-gradient-to: 50 40% 96%;
   }
 
+  /* APM PFQ in dark blue */
+  [data-theme="apmpfq"] {
+    --brand: 214 70% 4%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 214 40% 96%;
+    --brand-hover: 214 70% 5%;
+    --brand-dark: 214 70% 5%;
+    --brand-darker: 214 65% 4%;
+    --brand-muted: 214 30% 68%;
+    --brand-border: 214 30% 80%;
+    --brand-border-light: 214 25% 90%;
+    --brand-gradient-to: 204 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12382,6 +12396,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="apmpfq"] {
+    --brand: 214 70% 50%;
+    --brand-hover: 214 70% 42%;
+    --brand-light: 214 40% 13%;
+    --brand-gradient-to: 204 40% 11%;
+    --brand-border-light: 214 25% 24%;
+    --brand-border: 214 30% 34%;
+    --brand-muted: 214 30% 45%;
+    --brand-dark: 214 70% 65%;
+    --brand-darker: 214 65% 78%;
   }
 
   .dark [data-theme="bcspcsp"] {

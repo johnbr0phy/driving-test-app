@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  apmpfq: {
+    answer:
+      "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",
+    rows: [
+      { label: "Questions", value: "60, with four choices each" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "36 out of 60 (60%)" },
+      { label: "Experience", value: "No prior experience required" },
+    ],
+    basedOn: "the APM Project Fundamentals Qualification handbook, sections 2, 6, 11 and 12",
+    source: { name: "APM Project Fundamentals Qualification handbook", url: "https://www.apm.org.uk/media/kcjbezhz/apm-project-fundamentals-qualification-handbook.pdf" },
+  },
   bcspcsp: {
     answer:
       "The Board of Certified Safety Professionals gives candidates 5.5 hours to answer 200 multiple-choice questions on the Certified Safety Professional exam. Each question has four choices and one correct answer. Applied safety and program management together account for half of the CSP11 blueprint.",

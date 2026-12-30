@@ -201,7 +201,7 @@ export default function FmcsameLandingPage() {
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 FMCSA assigns 70 of the 100 scored items to driver medical information and 30 to qualification and disposition. The percentages below are for the official test. Each short practice test rounds physical examination to 13 questions and supporting records to three. Instructors running a medical examiner training course can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
-                {" "}and see which commercial driver medical examinations the class misses most.
+                {" "}and see which medical examiner questions the class misses most.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

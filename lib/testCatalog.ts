@@ -1130,12 +1130,12 @@ export const TEST_GROUPS: { title: string; tests: TestCatalogEntry[] }[] = [
 
 /** Extra words people type that do not appear in the name, org or blurb. */
 const SEARCH_ALIASES: Record<string, string> = {
-  ukpplnav: "uk caa ppl navigation 060 cap2090e ukpplnav ppl nav",
+  ukpplnav: "uk caa ppl navigation 060 cap2090e ukpplnav ppl nav theory",
   iepplperf: "ireland iaa irish ppl performance planning flight performance and planning p70 070 private pilot licence aeroplane mass balance fuel endurance flight plan",
   fmcsame: "nrcme nrcme exam fmcsa medical examiner dot medical examiner national registry of certified medical examiners",
   caexec: "ciro director and executive exam ciro director ciro executive ciro udp canada ultimate designated person",
   ccorig2: "cco rigger level ii rigger level 2 rigger 2 rgrii rig ii advanced rigger nccco",
-  ukpplmet: "uk caa ppl meteorology 050 cap2090d ppl met private pilot licence weather ppl a ppl h",
+  ukpplmet: "uk caa ppl meteorology 050 cap2090d ppl met private pilot licence weather ppl a ppl h theory",
   casupe: "ciro supervisor exam canada investment dealer supervision branch supervisor account approvals supervised representatives",
   iepplnav: "ireland irish iaa ppl navigation p90 090 private pilot licence aeroplane navigation easa dead reckoning private pilot license",
   fdnys95: "fdny s95 s-95 s 95 fdnys95 nyc cof s95 supervision of fire alarm systems visual inspection",

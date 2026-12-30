@@ -202,7 +202,7 @@ export default function UkpplnavLandingPage() {
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 CAP2090E lists the CAA learning objectives for general and radio navigation. Each Tigertest practice test covers 20 study topics. The counts below show how we group them. Instructors running a private pilot ground school can assign Tigertest at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
-                {" "}and see which PPL Navigation the class misses most.
+                {" "}and see which navigation questions the class misses most.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

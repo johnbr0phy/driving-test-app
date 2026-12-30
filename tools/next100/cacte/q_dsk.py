@@ -1,7 +1,7 @@
 Q = [
     ("A pension fund requests direct electronic access. Which financial standard must the Participant assess?",
      "Ability to cover resulting obligations",
-     ["Ability to meet the member capital test", "Ability to post the clearing deposit", "Ability to fund a guarantee reserve"],
+     ["Ability to meet the exchange member capital test", "Ability to post the clearing member deposit", "Ability to fund a dealer guarantee reserve"],
      "The institutional client must have the resources to cover obligations arising from its direct access. The Participant assesses and documents this capacity.",
      "F137 CIRO UMIR, August 11, 2026, 7.13(1)(a)(i)-(ii) and (2)(a), Policy 7.1 Part 9, initial screening"),
 
@@ -53,7 +53,7 @@ Q = [
      "Quarterly audit trail testing requires random samples covering orders and trades proportionately across all business lines.",
      "F145 CIRO UMIR, August 11, 2026, Policy 7.1 Part 10, final paragraph on sample selection and review intervals"),
 
-    ("A desk enters an order at 0902, gets a size change at 0910 and resubmits at 0913. What must its audit trail capture for the later entry?",
+    ("A desk enters an order at 0902, receives a size change at 0910 and resubmits at 0913. Which pair must its audit trail capture under the subsequent entry rule?",
      "Revised size and 0913",
      ["Revised size and 0910", "Original size and 0913", "Original size and 0910"],
      "The original receipt, original entry and revision times do not supply the time of re-entry. Capture the subsequent entry at 0913 along with the price or quantity changes.",

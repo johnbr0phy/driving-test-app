@@ -23,7 +23,7 @@ Q = [
      "Count four business days after signing. Wednesday, Thursday and Friday account for three. Monday is the fourth business day.",
      "F012 NI 44-101 s. 7.3(3)"),
 
-    ("An issuer has 46 individual owners plus a vehicle holding solely for six others. How many owners count toward private issuer status?",
+    ("An issuer has 46 individual owners plus a vehicle used solely to hold its shares for six others. None has ever worked for the issuer or an affiliate. How many owners count toward private issuer status?",
      "52",
      ["47", "53", "46"],
      "Look through a vehicle used solely to hold these shares. Count the six beneficiaries once each in place of the vehicle, giving 46 plus six.",

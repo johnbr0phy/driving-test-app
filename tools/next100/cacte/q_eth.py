@@ -5,7 +5,7 @@ Q = [
      "A pattern of proprietary trades with knowledge of client interest in that security can breach UMIR before the client sends an order.",
      "F185 CIRO UMIR, August 11, 2026, 2.1(2)(b), pattern of trading with knowledge of a client's interest"),
 
-    ("A desk splits a same-day order on one venue to trigger mandatory market maker fills. Which alternative must it compare?",
+    ("A desk splits a same-day order on one venue to trigger mandatory market maker fills. Which alternative execution must it compare?",
      "One order or simultaneous entries",
      ["One order or sequential entries", "Opening cross or closing cross", "Separate orders across venues"],
      "UMIR prohibits splitting orders to impose an execution duty that a combined order or simultaneous entries would avoid.",

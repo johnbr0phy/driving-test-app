@@ -59,7 +59,7 @@ Q = [
      "A sell above the MOC Reference Price keeps its higher limit. The closing price falls 8 - 5 = 3 cents short.",
      "F074 TMX Order Types and Functionality Guide v1.77, section 2.6.2, p. 15, item 2, and TSX Order Types, MOC Orders"),
 
-    ("In 100-share TSX lots, Cedar offers 400 Long Life shares, then Pine offers 300 at the same price. All are displayed and attributed. In continuous trading, Pine buys 500 for another client. How many does Cedar sell?",
+    ("In 100-share TSX lots, Cedar offers 400 Long Life shares, then Pine offers 300 at the same price. All are displayed, attributed and non-jitney. In continuous trading, Pine buys 500 for another client. How many does Cedar sell?",
      "200 shares",
      ["100 shares", "300 shares", "400 shares"],
      "Broker preference comes before Long Life priority. Pine's offer fills first, leaving 500 - 300 = 200 shares for Cedar.",
@@ -131,25 +131,25 @@ Q = [
      "In the extended session, this cross must print at the last sale price when that price is a valid trading increment.",
      "F086 TSX Cross Facilities, Special Trading Session (STS) Cross and Using the Specialty Cross Types"),
 
-    ("Cedar enters a jitney for Maple. Elm clears for Cedar and Birch for Maple. Which two Participant IDs does UMIR require?",
+    ("Cedar enters a listed-share jitney for Maple. Elm clears for Cedar and Birch clears for Maple. Which two Participant IDs accompany the venue code under UMIR?",
      "Cedar and Maple",
      ["Elm and Maple", "Cedar and Birch", "Elm and Birch"],
      "The order identifies Cedar as the entering Participant and Maple as the Participant for whom Cedar acts. The clearing arrangements do not determine these two identifiers.",
      "F087 UMIR 1.1, jitney order, and 6.2(1)(a)(i)-(iii) and (b)(xii)"),
 
-    ("One advised retail client supplies the unbundled jitney side of an intentional cross, with no electronic access or routing arrangement. Which client identifier does UMIR require?",
+    ("One advised retail client supplies the unbundled jitney side of an intentional cross in listed shares. No direct electronic access, routing arrangement or institutional supervision applies. Which client identifier does UMIR require?",
      "Account number",
      ["Legal Entity Identifier", "Trading desk code", "Clearing number"],
      "The client's account number applies to this listed-share order because it falls outside the Legal Entity Identifier categories. Jitney execution preserves that requirement.",
      "F088 UMIR 6.2(1)(a)(iv), (b)(vii), (b)(xii) and (c), and CIRO Bulletin 25-0200, sections 1.2 and 2, client identifiers"),
 
-    ("Two investors combine voting stakes under UMIR. One holds 8%. What minimum whole percentage must the other hold to make them significant shareholders?",
+    ("Two investors combine voting stakes under UMIR. One holds 8%. What minimum whole percentage must the other hold for significant shareholder status?",
      "13%",
      ["12%", "11%", "14%"],
      "UMIR counts holdings in combination and requires more than 20%. Adding 12% gives exactly 20%, while adding 13% gives 21% and triggers the mark.",
      "F089 UMIR 1.1, significant shareholder, and 6.2(1)(b)(xv)"),
 
-    ("An insider alone owns exactly 20% of an issuer's voting shares. Which UMIR ownership marks apply to that person's order?",
+    ("An insider owns exactly 20% of an issuer's voting shares with no joint holdings. Which UMIR ownership marks apply to that person's order for the listed shares?",
      "Insider alone",
      ["Significant shareholder alone", "Insider and significant shareholder", "Neither ownership mark"],
      "The insider designation follows the person's status under securities law. Exactly 20% falls short of the separate requirement to hold more than 20% for the significant shareholder mark.",

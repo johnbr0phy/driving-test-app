@@ -17,7 +17,7 @@ Q = [
      "An indirect interest held by a related entity is enough for principal status. An interest confined to the commission would not have that effect.",
      "F019 UMIR 1.1, principal account and principal order"),
 
-    ("An employee of a Participant's related entity holds exchange approval. How does UMIR classify that employee's own order?",
+    ("An employee of a Participant's related entity holds exchange approval. How does UMIR classify that employee's personal order without any firm interest?",
      "Non-client order",
      ["Principal order", "Client order", "Mixed order"],
      "A personal account for an approved employee of a related entity falls within the non-client definition. The stated facts exclude a principal account.",
@@ -41,9 +41,9 @@ Q = [
      "Responsibility follows operation or control of the system used to access trading. The absence of permission for the particular entry does not release the Participant.",
      "F023 UMIR 7.3(2)"),
 
-    ("An Access Person's terminal sends an unauthorized bid to an ATS. Who is responsible under UMIR 7.3(3)?",
-     "ATS, and the user's duties continue",
-     ["ATS, in place of the user", "User, in place of the ATS", "ATS, but only for approved bids"],
+    ("An Access Person controls a terminal sending an unauthorized bid to an ATS. Which obligation applies under UMIR 7.3(3)?",
+     "ATS responsibility with continuing user duties",
+     ["ATS responsibility replacing user duties", "User responsibility replacing venue duties", "Venue responsibility only for approved bids"],
      "The ATS bears responsibility for offers originating on a terminal controlled by its Access Person. The Access Person retains its own compliance duties.",
      "F024 UMIR 7.3(3)"),
 
@@ -59,13 +59,13 @@ Q = [
      "Sampling can detect undisclosed sales. Separately, supervisors must review all known control block sales for compliance.",
      "F026 UMIR Policy 7.1 Part 14, sales from control blocks"),
 
-    ("A TSX share has an $18 prospectus price. The best independent bid was $17.90 when restrictions began and is $18.20 now. What is the stabilization ceiling?",
+    ("A TSX-traded share has an $18 prospectus price. Best independent bids are $17.90 at restriction start and $18.20 now. What stabilization ceiling applies?",
      "$18.00",
      ["$17.90", "$18.20", "$18.10"],
      "For a priced prospectus distribution of a share previously traded on a marketplace, use the lower of issue price and best independent bid at entry. The opening bid does not replace the known issue price.",
      "F027 UMIR 7.7(4)(a)(i), offered security"),
 
-    ("A TSX connected security has a best independent bid of $24.55, up $0.40 since the restricted period began. What is the stabilization cap?",
+    ("A previously traded TSX connected security has a best independent bid of $24.55, up $0.40 since the restricted period began. Which stabilization cap applies?",
      "$24.15",
      ["$24.35", "$24.55", "$24.65"],
      "For a connected security previously traded on a marketplace, compare the two best independent bids. The lower is the initial $24.15 rather than the current $24.55.",
@@ -77,7 +77,7 @@ Q = [
      "A marketplace rule can require a member to guarantee a continuous or reasonably continuous two-sided market. A voluntary target is different from that duty.",
      "F029 UMIR 1.1, Marketplace Trading Obligations (a)(i)"),
 
-    ("UMIR caps the threshold for a contractual small-order guarantee with automatic orders. For a 100-share trading unit, which threshold qualifies?",
+    ("UMIR limits the threshold itself for a contractual small-order guarantee with automatic orders. For a 100-share trading unit, which threshold qualifies?",
      "80 shares",
      ["100 shares", "120 shares", "140 shares"],
      "For this contractual branch the threshold itself must be less than one standard trading unit. An automatic guarantee for orders below 100 has a threshold of exactly one unit.",
@@ -107,9 +107,9 @@ Q = [
      "Self Trade Management allows execution but suppresses the trade message. The public last sale price stays at $31.20.",
      "F034 TMX Order Types and Features, Self Trade Management, and TMX Order Types and Functionality Guide s. 3.7.2"),
 
-    ("A venue corrects a price after a matching engine failure under the UMIR exception. What must it get from or give the Market Regulator?",
-     "Consent before the correction",
-     ["Consent after the correction", "Notice before the correction", "Notice after the correction"],
+    ("A venue corrects a price under the UMIR exception for a matching engine failure. What action by the Market Regulator is required?",
+     "Consent before correction",
+     ["Consent after correction", "Receipt of notice before correction", "Receipt of notice after correction"],
      "The special route for an error caused by venue technology requires the Market Regulator's consent before correction. The separate post-change notice procedure has its own conditions.",
      "F035 UMIR 7.11(b)(i) and (d), marketplace systems malfunction exception"),
 

@@ -89,7 +89,7 @@ Q = [
      "Both accounts must be non-Canadian for an agency trade under this exception. Reporting to a marketplace or foreign organized regulated market is also required.",
      "F051 UMIR 6.4(2)(e)"),
 
-    ("A prearranged foreign trade avoids a better protected Canadian quote. Which order loses the UMIR 6.4(3) foreign market exception?",
+    ("A prearranged transaction abroad avoids a better protected Canadian quote. Which individual order loses the foreign market exception under UMIR 6.4(3)?",
      "Canadian account in Canadian dollars",
      ["Canadian account in US dollars", "US account in Canadian dollars", "US account in US dollars"],
      "The restriction here requires a Canadian account, Canadian currency and a qualifying order such as a pre-arranged trade that would avoid the better protected price.",

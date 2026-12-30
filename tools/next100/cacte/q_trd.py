@@ -5,7 +5,7 @@ Q = [
      "The Participant must arrange to borrow enough securities to settle any resulting trade. Exempt marking leaves the pre-borrow requirement in force.",
      "F097 UMIR 1.1, Pre-Borrow Security, and 3.2(1)(a), (c) and (2)"),
 
-    ("A derivatives market maker shorts a Short Sale Ineligible Security to meet its obligations. Which hedge fits the UMIR market maker exception?",
+    ("A derivatives market maker proposes shorting a Short Sale Ineligible Security to meet its market making obligations. Which hedge of a related security qualifies under the UMIR market maker exception?",
      "Maker's account, existing position",
      ["Maker's account, anticipated position", "Client account, existing position", "Client account, anticipated position"],
      "The order must be for the derivatives market maker's account and hedge a position already held in the security or a related security. The sale must also meet the seller's market making obligations.",
@@ -17,7 +17,7 @@ Q = [
      "The seller must reasonably expect to deliver enough securities in the required form as soon as all delivery restrictions lift. The outside limit is 35 consecutive calendar days after the trade date.",
      "F099 UMIR 3.3(1)-(2)(a)(i)-(ii) and CIRO Bulletin 26-0067, section 3.2"),
 
-    ("A seller exercises enough warrants to cover a sale, but the shares will arrive after settlement. None are held or borrowed. How does UMIR classify the sale?",
+    ("A seller exercises enough warrants to cover a sale, but the shares will arrive after settlement. None are held or borrowed. With no marking exemption, how does UMIR classify the sale?",
      "As a short sale",
      ["As a sale of owned shares", "As a Special Terms Order", "As a short-marking exempt order"],
      "The warrant exercise can establish deemed ownership for settlement relief. CIRO still requires the short sale mark because the shares are due after the sale settles.",
@@ -41,7 +41,7 @@ Q = [
      "An order within the 50-unit and $100,000 limits normally requires immediate display. The client must initiate the withholding request for that particular order.",
      "F103 UMIR 6.3(1)(a) and (f), and Policy 6.3, Parts 1 and 3"),
 
-    ("A Participant justifiably withholds a client buy from display, then sells to the client as principal. What price must it guarantee under UMIR?",
+    ("Market conditions justify withholding a client buy subject to UMIR's display rule. If the Participant later sells as principal, what price must it guarantee?",
      "Better than execution on receipt",
      ["Equal to execution on receipt", "Better than the midpoint at the later fill", "Equal to the midpoint at the later fill"],
      "A principal or non-client fill must improve on what immediate execution would have delivered when the Participant received the order. Merely matching that price fails this test.",
@@ -53,15 +53,15 @@ Q = [
      "The Participant must amend the order already on the marketplace to include the short sale designation.",
      "F105 UMIR 6.2(1)(b)(viii)-(ix) and (4)"),
 
-    ("How much must a Participant know about a venue's improper order display before UMIR bars it from entering an order?",
+    ("What minimum knowledge about a venue's order display practices bars a Participant from entering an order under UMIR?",
      "Should reasonably know of a possible breach",
      ["Must actually know of a possible breach", "Should reasonably know a breach is certain", "Must actually know a breach is certain"],
      "A Participant that knows or reasonably should know the system may cause a display or execution breach must keep the order off that venue. Actual failure need not have occurred.",
      "F106 UMIR 7.12, Inability to Rely on Marketplace Functionality"),
 
     ("Which electronic record sets the official best bid and last sale under UMIR?",
-     "Venue data sent to the information processor",
-     ["Venue data sent to the clearing agency", "Dealer data sent to the information processor", "Dealer data sent to the clearing agency"],
+     "Venue data supplied to the information processor",
+     ["Venue data supplied to the clearing agency", "Dealer data supplied to the information processor", "Dealer data supplied to the clearing agency"],
      "The official transaction record comes from orders and trades the marketplace reports to the information processor or information vendor. It determines the best bid, best ask and last sale.",
      "F107 UMIR 7.4(1)(a)-(c), official transaction record"),
 
@@ -71,13 +71,13 @@ Q = [
      "The electronic record maintained by the marketplace where the trade occurred controls the contract when clearing records disagree.",
      "F108 UMIR 7.4(2), record of the contract"),
 
-    ("Two agency purchases print at $21.80. After all charges and rebates, Kai pays $21.83 and Ali $21.78 per share. Whose print breaches UMIR?",
+    ("Two agency purchases print at $21.80. Net costs after all charges and rebates are $21.83 per share for Kai and $21.78 for Ali. Whose print breaches UMIR?",
      "Ali's alone",
      ["Kai's alone", "Ali's and Kai's", "Neither purchase"],
      "An agency purchase cannot be recorded above the client's net cost. The $21.80 print exceeds Ali's $21.78 by two cents but falls below Kai's $21.83.",
      "F109 UMIR 7.5(1)(a), agency purchase"),
 
-    ("A Participant buys 800 shares from a client as principal. The client nets $16,400 and normally pays $32 commission. What is UMIR's maximum recorded price?",
+    ("A Participant buys 800 shares from a client as principal. The client nets $16,400 and normally pays $32 agency commission for that size. What is UMIR's maximum recorded price per share?",
      "$20.54",
      ["$20.50", "$20.46", "$20.58"],
      "Add the usual same-size agency commission to the client's net proceeds to find the ceiling. The maximum is ($16,400 + $32) / 800 = $20.54 per share.",
@@ -113,7 +113,7 @@ Q = [
      "The official can refuse to let an unreasonable bid or ask enter the record. That power also covers quotations that breach UMIR or a policy.",
      "F115 UMIR 10.9(1)(b) and (2)"),
 
-    ("A 700-share principal fill at $24.16 violates priority over a 1,000-share client buy limited to $24.20. What maximum fill can a Market Integrity Official require?",
+    ("A 700-share principal fill at $24.16 violates priority over an unfilled 1,000-share client buy limited at $24.20. What maximum fill can a Market Integrity Official require under UMIR?",
      "700 shares at $24.16",
      ["700 shares at $24.20", "1,000 shares at $24.16", "1,000 shares at $24.20"],
      "The remedy uses the offending trade's price and caps the quantity at that trade's volume. The Participant can be required to fill 700 shares at $24.16.",
@@ -137,19 +137,19 @@ Q = [
      "Participants and marketplaces synchronize the clocks used for required event records to the Market Regulator's clock.",
      "F119 UMIR 10.14, Synchronization of Clocks"),
 
-    ("How long must a Participant keep UMIR order records and beneficial ownership information?",
-     "Seven years, first two readily accessible",
-     ["Seven years, first three readily accessible", "Six years, first two readily accessible", "Six years, first three readily accessible"],
+    ("What minimum retention and accessibility periods apply to a Participant's UMIR order records and beneficial ownership information?",
+     "Seven years kept, first two readily accessible",
+     ["Seven years kept, first three readily accessible", "Six years kept, first two readily accessible", "Six years kept, first three readily accessible"],
      "The seven-year minimum runs from creation of the order record. Both the record and the information identifying the account's beneficial owner must be readily accessible for the first two years.",
      "F120 UMIR 10.12(1)(a)-(b) and retention proviso"),
 
-    ("Pine's controls contractor is not independent of client Elm. What status for Elm and written limit on the contractor satisfy UMIR?",
+    ("Pine's controls contractor lacks independence from client Elm. Which status for Elm and written restriction on the contractor satisfy UMIR?",
      "Pine affiliate, no further transfer of control",
-     ["Pine affiliate, control may be passed on", "Unrelated to Pine, no further transfer of control", "Unrelated to Pine, control may be passed on"],
+     ["Pine affiliate, provider may pass on control", "Unrelated to Pine, no further transfer of control", "Unrelated to Pine, provider may pass on control"],
      "The independence exception covers a client affiliated with Pine. The written agreement must prevent the third party from giving anyone else control over any part of the specified risk controls.",
      "F121 UMIR 7.1(7)(b) and (8)(a) and (c)"),
 
-    ("At 11:10 a Participant has grounds to believe a provider failed to fix a known defect. Its manager confirms at 11:45. When must the Market Regulator be alerted?",
+    ("At 11:10 a Participant has grounds to believe a provider failed to remedy a defect the Participant identified. Its manager confirms at 11:45. When must the Market Regulator be alerted?",
      "At 11:10",
      ["At 11:45", "At the close", "At the next opening"],
      "The Participant reports immediately to the Market Regulator if it has reason to believe the provider failed to remedy a deficiency promptly. The rule covers deficiencies identified by the Participant.",
@@ -167,13 +167,13 @@ Q = [
      "The same person must direct both managed accounts. Equitable allocation under the Participant's established practices is the other condition for this exception.",
      "F124 UMIR 1.1, non-client order, and 5.3(1) and (2)(b)(iii), subject to 4.1"),
 
-    ("A dealer's restrictions start Wednesday. Which Friday purchase fits UMIR's solicitation exception?",
-     "Solicited Tuesday, unrestricted client",
-     ["Solicited Tuesday, issuer-restricted client", "Solicited Thursday, unrestricted client", "Solicited Thursday, issuer-restricted client"],
+    ("A dealer's restrictions start Wednesday. Which Friday purchase of restricted shares qualifies under UMIR's solicitation exception?",
+     "Solicited Tuesday for an unrestricted client",
+     ["Solicited Tuesday for an issuer-restricted client", "Solicited Thursday for an unrestricted client", "Solicited Thursday for an issuer-restricted client"],
      "The dealer must have solicited the order before its restricted period began. Tuesday qualifies for an unrestricted client. The exception excludes a client the dealer knows or should reasonably know is issuer-restricted.",
      "F125 UMIR 1.1, dealer-restricted person and restricted period, and 7.7(1)-(2) and (4)(c)(ii)"),
 
-    ("An underwriter wants to cover its own short in restricted shares. Absent issuer restrictions, what must predate the restricted period under UMIR?",
+    ("An underwriter wants to cover a short in restricted shares for its own account. Absent issuer restrictions, what must predate the restricted period under UMIR?",
      "Original sale establishing the position",
      ["Entry of the repurchase order", "Execution of the covering purchase", "Settlement of the covering purchase"],
      "The exception allows a dealer-restricted person to buy during the restricted period to cover a short position established before it started.",
@@ -185,7 +185,7 @@ Q = [
      "The non-executing dealer must ask the executing dealer about the discrepancy and record the outcome. The annual attestation is a separate requirement.",
      "F127 IDPC 3124(1)(i)-(iii), especially (iii)"),
 
-    ("What must a dealer consider before routing client orders abroad in bulk through a foreign intermediary?",
+    ("What must a dealer consider before routing listed-share client orders abroad in bulk through a foreign intermediary?",
      "Other liquidity sources, including Canada",
      ["Other liquidity in the destination country", "Domestic and foreign custody", "Domestic and foreign clearing"],
      "Best execution procedures must consider other sources of liquidity, including those in Canada, before allowing this bulk routing practice.",
@@ -203,7 +203,7 @@ Q = [
      "The review process must identify the information used and who receives the results. It must also cover governance, reviewers, procedures, extra review triggers and how the dealer evaluates effectiveness.",
      "F130 IDPC 3126(2)(i)-(vi)"),
 
-    ("Two better protected offers display 300 and 500 shares, with 200 more hidden. Under NI 23-101, how many shares must directed-action orders target?",
+    ("Two better protected offers display 300 and 500 shares, with 200 more hidden. Under NI 23-101, how many shares must directed-action orders target to trade through both?",
      "800 shares",
      ["1,000 shares", "500 shares", "300 shares"],
      "The venue must target all displayed shares in both protected offers. That totals 300 + 500 = 800 shares, excluding the hidden reserve.",

@@ -1,5 +1,5 @@
 Q = [
-    ("An exchange subject to UMIR requires daily reports of a listed option position. Where does the Participant send them?",
+    ("An exchange subject to UMIR requires a listed option position to be reported. Where does the Participant send the daily filing?",
      "Market regulator",
      ["Clearing corporation", "Trade repository", "Exchange listing department"],
      "The Participant reports daily to the Market Regulator, covering positions specified by the exchange subject to any regulatory changes to the limits.",
@@ -17,9 +17,9 @@ Q = [
      "The relevant relationship for an equity call is with the company issuing the shares underlying the option. An order for its insider needs the designation.",
      "F157 CIRO UMIR, August 11, 2026, 6.2(2)(b)(iv), and IIROC Notice 22-0140, Executive Summary, scope"),
 
-    ("An exchange subject to UMIR receives a closing option order. By default, who sees the closing designation?",
-     "Each Market Regulator alone",
-     ["Each Market Regulator and the public display", "Public display users alone", "Clearing and settlement agents alone"],
+    ("An exchange subject to UMIR receives a closing option order. Absent regulatory permission or direction, who sees the closing designation?",
+     "Each Market Regulator, off the consolidated display",
+     ["Each Market Regulator and the consolidated display", "Users of the consolidated display alone", "Clearing and settlement agents alone"],
      "The designation goes to every Market Regulator. The exchange withholds it from consolidated display unless the regulator allows or directs publication.",
      "F158 CIRO UMIR, August 11, 2026, 6.2(2)(b)(vi), (5) and (7)(b)(ii), and IIROC Notice 22-0140, Executive Summary, scope"),
 
@@ -41,7 +41,7 @@ Q = [
      "A qualified reporting counterparty must submit creation data as soon as practicable and by the end of the business day following execution.",
      "F161 BC MI 96-101, July 25, 2025, 1, 31(1)-(2) and Part 5, and 96-101CP Part 3, s. 31, pp. 34-35"),
 
-    ("A BC reporting counterparty can report a Friday lifecycle change on an uncleared swap the same day. When is the deadline?",
+    ("A qualified BC reporting counterparty can report a Friday lifecycle change on an uncleared swap the same day. When is the deadline?",
      "Friday at close of business",
      ["Friday at start of business", "Monday at start of business", "Monday at close of business"],
      "When same-day reporting is practicable, all lifecycle event data for the reportable bilateral swap are due by the end of the event's business day.",
@@ -95,7 +95,7 @@ Q = [
      "The supplement must define both parties' rights and obligations for OTC options. A risk disclosure on its own does not establish those terms.",
      "F170 CIRO IDPC, August 11, 2026, 5710(3)(i)-(ii), OTC option agreements"),
 
-    ("A client has written calls on two unrelated shares. One call's margin falls because its price is away from the strike. How much of that reduction transfers to the other?",
+    ("A client has written calls on two unrelated shares. One call's margin falls because its share price is away from the strike. How much of that reduction transfers to the other?",
      "None of it",
      ["Half of it", "All of it", "Any unused part"],
      "Each option has its own margin calculation. The difference between a share price and a strike has value only for that contract.",

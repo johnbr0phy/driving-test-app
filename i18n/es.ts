@@ -183,6 +183,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rigTwoScope: "Load weight, balance and hazards",
+    rigTwoPlan: "Lift plans, signals and leg tension",
+    rigTwoParts: "Selecting slings and hardware",
+    rigTwoRules: "Technical rules and proof tests",
+    rigTwoChecks: "Inspection and removal limits",
+    rigTwoUse: "Hitches, jacks and load movement",
     ukMetAir: "Atmosphere and altimetry",
     ukMetWind: "Wind and terrain",
     ukMetWater: "Humidity and stability",

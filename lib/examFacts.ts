@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ccorig2: {
+    answer:
+      "CCO gives you 60 minutes for 50 questions on the Rigger Level II written exam. You may use a calculator. Choosing components accounts for about a third of the paper. The practical exam is separate.",
+    rows: [
+      { label: "Exam", value: "Rigger Level II written" },
+      { label: "Questions", value: "50" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Calculator", value: "Permitted" },
+    ],
+    basedOn: "CCO Rigger Level II written examination outline",
+    source: { name: "CCO Rigger certification", url: "https://ccocert.org/en/certifications/rigger/" },
+  },
   ukpplmet: {
     answer:
       "Meteorology is paper 050 for both UK aeroplane and helicopter private pilot candidates. UK Part-FCL requires at least 75% of the marks on each paper, with no penalty for a wrong answer.",

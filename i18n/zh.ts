@@ -185,6 +185,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nrcmeHistory: "Identification and history",
+    nrcmeExam: "Physical examination and evaluation",
+    nrcmeTests: "Diagnostic tests and referrals",
+    nrcmeRecords: "Supporting reports and records",
+    nrcmeCounseling: "Driver counseling",
+    nrcmeRisk: "Risk assessment",
+    nrcmeDecisions: "Certification decisions and intervals",
     caexecFramework: "General regulatory framework",
     caexecModels: "Investment dealer business models",
     caexecOfferings: "Offering and distribution of securities",

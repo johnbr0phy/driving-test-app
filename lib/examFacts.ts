@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fmcsame: {
+    answer:
+      "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",
+    rows: [
+      { label: "Questions", value: "120 total, 100 scored" },
+      { label: "Time", value: "2 hours" },
+      { label: "Scored topics", value: "70 on driver medical information and 30 on qualification and disposition" },
+      { label: "Format", value: "Four choices, one best response" },
+    ],
+    basedOn: "FMCSA's Complete Guide to Medical Examiner Certification and National Registry requirements, checked December 2026",
+    source: { name: "FMCSA Complete Guide to Medical Examiner Certification", url: "https://nationalregistry.fmcsa.dot.gov/assets/resource-center/Complete_Guide_to_ME_Certification.pdf" },
+  },
   caexec: {
     answer:
       "The CIRO Director and Executive Exam gives you 2 hours and 30 minutes for 75 multiple-choice questions. It includes 50 standard questions and 25 questions grouped in item sets. Each exam version has its own passing grade.",

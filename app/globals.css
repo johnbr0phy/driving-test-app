@@ -12140,6 +12140,20 @@
     --brand-gradient-to: 109 40% 96%;
   }
 
+  /* FMCSA Medical Examiner deep olive */
+  [data-theme="fmcsame"] {
+    --brand: 85 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 55% 6%;
+    --brand-dark: 85 55% 5%;
+    --brand-darker: 85 50% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12186,6 +12200,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fmcsame"] {
+    --brand: 85 55% 32.4%;
+    --brand-hover: 85 55% 24.4%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 55% 65%;
+    --brand-darker: 85 50% 78%;
   }
 
   .dark [data-theme="caexec"] {

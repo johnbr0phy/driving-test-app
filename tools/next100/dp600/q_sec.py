@@ -105,7 +105,7 @@ Q = [
      ['Power BI reports', 'Semantic models', 'Lakehouses'],
      'Promoted and Certified apply to all Fabric and Power BI items except Power BI dashboards.',
      'F041 Product documentation (Microsoft Learn): Endorsement overview, Types of items that can be endorsed'),
-    ("Mandatory labeling applies in the Fabric service, with no default label. Which new items need a label to save?",
+    ("Mandatory labeling applies in the Fabric service, with no default label or additional rules. Which new items need a label to save?",
      'Power BI report only',
      ['Data Factory pipeline only', 'Both report and pipeline', 'Neither report nor pipeline'],
      'Fabric enforces this policy for Power BI items such as reports. Other services can impose their own requirements on items such as pipelines.',

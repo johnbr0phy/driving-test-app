@@ -1,0 +1,3494 @@
+{
+  "bank": "data/ciro-de-questions.json",
+  "sources": "tools/next100/cade/sources.md",
+  "items": {
+    "CADE-TYP-001": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The quantity and grade are fixed when the contract is made.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Forward Contract",
+          "quote": "a commercial buyer and seller agree upon delivery of a specified quality and quantity of goods at a specified future date"
+        },
+        {
+          "claim": "The buyer must take the wheat.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Long, meaning 2",
+          "quote": "a market position that obligates the holder to take delivery"
+        },
+        {
+          "claim": "The agreed price is paid even after spot falls.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/forward-commitment-contingent-claim-features-instruments",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Introduction, firm commitment",
+          "quote": "a firm commitment in which a predetermined amount is agreed to be exchanged between counterparties at settlement"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60*310",
+          "result": "18,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "60*310",
+          "result": "18,600",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c5f3dc0a4b7382a3c4ef11b3c441f6c2f2d4f4101d90ebc9589896546f1af366",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC glossary: a forward fixes quantity, quality and terms, and a long must take delivery. 60 x $310 = $18,600. B prices at the new $290 spot (17,400), C and D make the buyer deliver, which is the short's duty.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/forward-commitment-contingent-claim-features-instruments": "2d1b5725fcb70c41e7c345b9eb90fba6f28dfbdbd5d4251f1fbf04b8ba3e42be"
+      }
+    },
+    "CADE-TYP-005": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The invoice formula, with accrued interest added last.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Conversion Factors",
+          "quote": "Invoice price = Contract Size X Futures Settlement Price X Conversion Factor + Accrued Interest"
+        },
+        {
+          "claim": "The futures price is converted by the factor.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Relationship between cash and futures prices",
+          "quote": "Cash equivalent price = Futures price × Conversion factor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "110*0.92/100*100000+500",
+          "result": "101,700",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "110*0.92",
+          "result": "101.20",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "110*0.92/100*100000",
+          "result": "101,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b3bfa82f5f604e94dd52204eace2ba3eec09d7b8176e24f43f3754ead237d86f",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC invoice formula is size x settlement price x conversion factor + accrued interest: 1.10 x 0.92 x 100,000 = 101,200, + 500 = 101,700. B subtracts accrual, C omits it, D applies the factor to the accrual as well.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f"
+      }
+    },
+    "CADE-TYP-006": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Rank by implied repo rate, not coupon.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Identifying the CTD",
+          "quote": "The bond that has greatest implied repo rate is cheapest-to deliver."
+        },
+        {
+          "claim": "A second official statement of the test.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Cheapest-to-Deliver",
+          "quote": "The bond or note that has the highest implied repo rate is considered cheapest to deliver."
+        },
+        {
+          "claim": "The implied repo rate is the return on the delivery trade.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Identifying the CTD",
+          "quote": "the effective rate earned by purchasing a cash bond and selling the futures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e81e87658b03d297b3bf586ecd8ea9ced8d815123476e3fc8b68572122e0cfc0",
+        "reviewer": "reader-cade-1",
+        "reason": "Both the MX manual and the CFTC glossary define cheapest to deliver as the highest implied repo rate. 4.65% beats 4.10%, 4.25% and 4.35%, so B; D is the highest coupon and C the lowest, neither of which is the test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f",
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-TYP-008": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Each assigned written put creates one long future.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Appendix 2, option on bond futures, Exercise",
+          "quote": "assuming a position in one Government of Canada Bond Futures contract (short if the option is a call and long if the option is a put)"
+        },
+        {
+          "claim": "The put writer buys the future.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Assignment",
+          "quote": "an option writer who will be required to buy (in the case of a put) or sell (in the case of a call) the underlying futures contract"
+        },
+        {
+          "claim": "An opposite trade in the same contract offsets a position.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 5, closing a position",
+          "quote": "can close their position by selling, before the expiration date"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5-2",
+          "result": "three",
+          "unit": "contracts",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "1+1",
+          "result": "two",
+          "unit": "futures",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "5e119c8a9bfeab767f68c6b0582f3881abdd1bc7bcb7e2d2357e3f1cfc4f0947",
+        "reviewer": "reader-cade-1",
+        "reason": "MX appendix: exercise of a put option on the future gives its writer a long future. -5 + 2 = -3, so short three. B adds the assignments as shorts (the call result); A and C have the wrong sign for a position that started five short.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f",
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-TYP-009": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The assigned call writer is short the future at the strike.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Appendix 2, option on bond futures, Exercise",
+          "quote": "assuming a position in one Government of Canada Bond Futures contract (short if the option is a call and long if the option is a put)"
+        },
+        {
+          "claim": "Selling at 111 and buying at 114 loses three points.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Profit / loss",
+          "quote": "this is equal to the sale price minus the purchase price"
+        },
+        {
+          "claim": "The premium is in the same points as the future.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Appendix 2, Premium quotation",
+          "quote": "Quoted in points where each 0.005 point"
+        },
+        {
+          "claim": "The writer keeps the premium, which reduces the loss.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Introduction, premium",
+          "quote": "the buyer of the option (holder) pays a premium"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(114-111-1.4)*100",
+          "result": "160",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "114-111",
+          "result": "three",
+          "unit": "points",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "114-111-1.4",
+          "result": "1.6",
+          "unit": "points",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4fe47515f7989b0f79d62f56e49d3a2ea9f1592eb5db902dc161cc6af2628bb8",
+        "reviewer": "reader-cade-1",
+        "reason": "An assigned call writer is short at the 111 strike. 1.4 + 111 - 114 = -1.6 points, or -$160 at $100. B has the wrong sign; C and D (440) add the premium to the 3 point loss instead of offsetting it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f",
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-TYP-011": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The average replaces the final price.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Asian Option",
+          "quote": "An exotic option whose payoff depends on the average price of the underlying asset during some portion of the life of the option."
+        },
+        {
+          "claim": "Subtract the strike from the average.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Intrinsic value of options",
+          "quote": "The intrinsic value of a call option is the difference between the price of the underlying stock and the option strike price."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(42+47+55)/3-46",
+          "result": "2",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "(42+47+55)/3",
+          "result": "48",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "dd49d89174a40b4298827628203a069ab7dde1fc2b3eb050c53b0b53ad0ed610",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC defines the Asian payoff on the average price. (42+47+55)/3 = 48, less 46 = 2. A uses the middle price 47, D uses the last price 55, and B is no average payoff.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-TYP-016": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Only the net amount changes hands.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, interest rate swaps",
+          "quote": "Both rates are applied to the swap’s notional value to determine the size of the payments, which are typically netted."
+        },
+        {
+          "claim": "The fixed payer receives floating, so it gains when floating is higher.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Interest Rate Swap",
+          "quote": "one party agrees to pay a fixed rate on a specified series of payment dates and the other party pays a floating rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2000000*(0.0485-0.0425)/4",
+          "result": "3,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4.85-4.25",
+          "result": "0.60",
+          "unit": "percentage point",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4.85-4.25)/100",
+          "result": "0.006",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "95fcac29256fd9296bfbf556753a40b54ccecc0468b93e049b1c5fbe52b7a6ef",
+        "reviewer": "reader-cade-1",
+        "reason": "The fixed payer receives floating. 2,000,000 x (4.85% - 4.25%) x 1/4 = 3,000 received. A reverses the direction; B and C (12,000) are a full year.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies": "a585f6786ad53601e531760e293b5d92843e1048d5d35f45c887df8429f404b4",
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-TYP-019": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Dividends count in the equity leg, so they offset part of the price fall.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, total return swaps",
+          "quote": "it also includes in the performance any dividends paid by the underlying stocks or index during the period"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.75-1.50",
+          "result": "1.25",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "2.75-1.50",
+          "result": "1.25",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e0a3ccd6eb44068a0334c10be1c0c39852c36791cde908ac4a4c4bb141b7edf6",
+        "reviewer": "reader-cade-1",
+        "reason": "CFA: the total return leg includes dividends. -2.75% + 1.50% = -1.25%. A has the wrong sign; B and D add the two magnitudes.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies": "a585f6786ad53601e531760e293b5d92843e1048d5d35f45c887df8429f404b4"
+      }
+    },
+    "CADE-TYP-020": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The firm hands over its borrowed local currency and receives the foreign currency.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, currency swaps",
+          "quote": "swap the local currency for the required foreign currency using a cross-currency basis swap"
+        },
+        {
+          "claim": "The principals are exchanged.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Currency Swap",
+          "quote": "A swap that involves the exchange of one currency (e.g., U.S. dollars) for another"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.6*1.50",
+          "result": "5.4",
+          "unit": "million",
+          "target": "answer"
+        },
+        {
+          "expression": "3.6*1.50",
+          "result": "5.4",
+          "unit": "million",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "db0d0db629a4f26e312a778a95738ba143ddef8d6acae8bbddb5b7bee9e144b4",
+        "reviewer": "reader-cade-1",
+        "reason": "The CFA reading describes swapping borrowed local currency for the foreign currency needed. EUR 3.6m x 1.50 = CAD 5.4m delivered. A divides by the rate, B and C name euros, which the firm receives.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies": "a585f6786ad53601e531760e293b5d92843e1048d5d35f45c887df8429f404b4",
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-TYP-021": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Indexes differ in how they roll, so between rolls they hold different maturities.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-commodities-commodity-derivatives",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, commodity indexes",
+          "quote": "the methodology and frequency for rolling the individual futures contracts"
+        },
+        {
+          "claim": "The index return passes to the swap holder.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Commodity Index Swap",
+          "quote": "A swap whose cash flows are intended to replicate a commodity index."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2-(0-1)",
+          "result": "3",
+          "unit": "percentage points",
+          "target": "answer"
+        },
+        {
+          "expression": "2-(0-1)",
+          "result": "3",
+          "unit": "percentage points",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7a678aef923e123f3ba8b73746f3743b962a1872f8b00629551cf93a34978ca9",
+        "reviewer": "reader-cade-1",
+        "reason": "The later roller still holds the nearby future (+2%), the earlier roller holds the next one (-1%), so the later roll leads by 2-(-1) = 3 points. B reverses the holdings; C and D net the magnitudes to 1. Percent returns do not depend on notional.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-commodities-commodity-derivatives": "b3aa0932173c98a4004afe714e64ea6ed3b2acf8f2b019e6fd26bcc75e8194a2",
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-TYP-026": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The order is live once 82 trades.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Stop Limit Order",
+          "quote": "A stop limit order is an order that goes into force as soon as there is a trade at the specified price."
+        },
+        {
+          "claim": "It cannot fill at 79; for a sale, 81 or higher is needed.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Stop Limit Order",
+          "quote": "The order, however, can only be filled at the stop limit price or better."
+        },
+        {
+          "claim": "The sell limit is a minimum price, so the order waits rather than being cancelled by a lower bid.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Limit Order",
+          "quote": "An order in which the customer specifies a minimum sale price or maximum purchase price"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "091edbc88325364906abcdd5d6bab97d6d2aebc611425475866dd411ab607e1a",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC: a stop limit goes live when the stop trades and fills only at the limit or better. For a sale that is 81 or higher. A confuses the trigger with the limit, C ignores the limit, D invents an automatic cancellation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-TYP-027": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A bilateral forward gain depends on the other party paying.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Counterparty Risk",
+          "quote": "Forward contracts impose upon each party the risk that the counterparty will default"
+        },
+        {
+          "claim": "Only central clearing would move that risk away.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, central clearing",
+          "quote": "a central counterparty (CCP) assumes the counterparty credit risk of the derivative counterparties"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18000-18000*0.25",
+          "result": "13,500",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "18000*0.25",
+          "result": "4,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "18000-18000*0.25",
+          "result": "13,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7315ccf285a8da09b1d60bcd01480d6e7340ffe9d53a00e9beb7821c3c3ac274",
+        "reviewer": "reader-cade-1",
+        "reason": "An uncleared forward carries counterparty default risk. 18,000 - 25% x 18,000 = 13,500. A is the recovery itself, B assumes no recovery, D adds the recovery to the loss.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features": "5c34e73e22df53811747dcc33f907a304b422ca8447ff8b7de87c87c6a9862d1"
+      }
+    },
+    "CADE-TYP-029": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A call can earn less in dollars but far more in percent on its smaller outlay.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Buying calls versus shares, results table",
+          "quote": "Net profit $450.00 $800.00 Return on investment 300% 25%"
+        },
+        {
+          "claim": "The percentage return is measured on the amount paid.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Buying calls versus shares",
+          "quote": "quite different due to the difference in original capital outlays"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "((3-2)/2)/((35-30)/30)",
+          "result": "three",
+          "unit": "times",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "(3-2)/2*100",
+          "result": "50",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "((3-2)/2)/((35-30)/30)",
+          "result": "three",
+          "unit": "times",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "aa98b22df5f9b8dfebf61c9cc5fae070bd5c17743651d7608a201476364b9e0c",
+        "reviewer": "reader-cade-1",
+        "reason": "Call: 1/2 = 50%. Shares: 5/30 = 16.67%. Ratio 3, so A. B and D reverse the ranking; C uses the 5 to 1 dollar gains, not the percentages.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-TYP-030": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The 3% fall applies to $45,000.",
+          "url": "https://moneysmart.gov.au/complex-investment-products/contracts-for-difference-cfds",
+          "edition": "ASIC Moneysmart, September 4, 2026",
+          "locator": "How CFD trading works",
+          "quote": "Gains and losses are based on the full value of the position – not your margin."
+        },
+        {
+          "claim": "Measured on the deposit, the change is larger than 3%.",
+          "url": "https://www.investright.org/news-and-insights/investing-articles/contracts-for-difference/",
+          "edition": "BCSC InvestRight live page, read December 2026",
+          "locator": "How CFDs work",
+          "quote": "a small change in market value can result in a relatively large change in the value of a position, particularly considering the amount required to be deposited upfront"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45000*0.03/7500*100",
+          "result": "18",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "45000/7500",
+          "result": "six",
+          "unit": "times",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "45000*0.03",
+          "result": "1,350",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "45000*0.03/7500*100",
+          "result": "18",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "5918faa250f0f0444f084fe1d730922b461830109de2f230b3c95c788ba16eeb",
+        "reviewer": "reader-cade-1",
+        "reason": "Moneysmart: gains and losses apply to the full position. 45,000 x 3% = 1,350; /7,500 = 18% loss. A and D have the wrong sign for a long in a falling market; C ignores leverage of six.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://moneysmart.gov.au/complex-investment-products/contracts-for-difference-cfds": "572a162db4f43d3e1072024466cde56d08669096d93f304356d9d8d0160e426f",
+        "https://www.investright.org/news-and-insights/investing-articles/contracts-for-difference/": "87b6c00a1fdd3eefacb1c0a8c2b4316e9c34055b7a25e4a61e7b78cba9631464"
+      }
+    },
+    "CADE-TYP-032": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Early exit can cost a fee and the guarantee.",
+          "url": "https://www.getsmarteraboutmoney.ca/learning-path/more-complex-investments/principal-protected-notes-ppns/",
+          "edition": "OSC GetSmarterAboutMoney, September 26, 2023",
+          "locator": "4 disadvantages of PPNs, Your money is locked in",
+          "quote": "If you want to get your money out sooner, you could pay a penalty and you could lose the guarantee on your principal."
+        },
+        {
+          "claim": "A second regulator page says the same.",
+          "url": "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/",
+          "edition": "BCSC InvestRight, July 7, 2006",
+          "locator": "Some PPNs Lock Up Your Money for Several Years",
+          "quote": "if you take your money out early, you can lose the guarantee on your principal and be charged a fee"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10000-(9400-125)",
+          "result": "725",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "9400-125",
+          "result": "9,275",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10000-(9400-125)",
+          "result": "725",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4a8e9cfa5688c872dd4e1b6ed505c38dfb7c4c765a81ff40a63586935eae9eae",
+        "reviewer": "reader-cade-1",
+        "reason": "Regulator pages confirm that early exit can forfeit the guarantee and incur a fee. 10,000 - (9,400 - 125) = 725. A adds the fee to proceeds, B omits it, C counts the fee alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.getsmarteraboutmoney.ca/learning-path/more-complex-investments/principal-protected-notes-ppns/": "5476bd9118e2d1decde7d165e0af3fcd0e8423a4087df71750bcb49d046b7724",
+        "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/": "86067c6431e3ea5861a53b4ba5fca6ab8cde561f3e739c0e60dfef7fd50c8db8"
+      }
+    },
+    "CADE-TYP-033": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Part of the proceeds funds the guarantee.",
+          "url": "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/",
+          "edition": "BCSC InvestRight, July 7, 2006",
+          "locator": "You Might Receive Little or No Profit on Your Investment",
+          "quote": "will use $70 of your money to buy a guaranteed investment that provides at least $100 after 10 years"
+        },
+        {
+          "claim": "Commissions also come out before the market investment.",
+          "url": "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/",
+          "edition": "BCSC InvestRight, July 7, 2006",
+          "locator": "You Might Receive Little or No Profit on Your Investment",
+          "quote": "That leaves $30 (minus any sales commission) to generate the profit"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000-16800-20000*0.03",
+          "result": "2,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*0.03",
+          "result": "600",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000-16800-20000*0.03",
+          "result": "2,600",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "74177ff9b7f7ecf511c6dae8614401935168dbec5a1f19805932b7ad0ac004b9",
+        "reviewer": "reader-cade-1",
+        "reason": "BCSC describes the two-part structure with commission taken from the remainder. 20,000 - 16,800 - 600 = 2,600. B omits commission, C adds it, D takes 3% of the 16,800 funding cost rather than of proceeds.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/": "86067c6431e3ea5861a53b4ba5fca6ab8cde561f3e739c0e60dfef7fd50c8db8"
+      }
+    },
+    "CADE-PRC-002": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The long is worth spot less the discounted delivery payment.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, value before expiration",
+          "quote": "For an underlying asset that does not generate cash flows, the value of a long forward commitment before expiration is equal to the current spot price of the underlying asset minus the present value of the forward price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "57-52",
+          "result": "5",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "57-52",
+          "result": "5",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a86b07db2a3e213af31302ccaab0c4382bb6cdafde3b04457410f2bd5281d8ad",
+        "reviewer": "reader-cade-1",
+        "reason": "CFA: long value before expiry is spot less the present value of the forward price, 57 - 52 = 5. D is the short side; A and C add the two amounts.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities": "0e81a7e0ecb0384af1692b042065b8bb394394fc9d909d6c9d34324289bebc3d"
+      }
+    },
+    "CADE-PRC-003": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The dividend's present value adjusts the forward value.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, additional costs and benefits",
+          "quote": "the forward contract mark-to-market (MTM) value is adjusted by the sum of the present values of all additional cash flows through maturity"
+        },
+        {
+          "claim": "Cash flows on the asset belong to its holder, not to the forward party, so a dividend is missed by the forward buyer.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "Class 23, storage costs as negative dividends",
+          "quote": "storage costs over the life of the forward contract are a disbenefit borne by the spot asset holder and not the forward contract party"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9-1.40",
+          "result": "7.60",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "fce70b73550b2954d3c99da7e90c25394f7823d7676499cd1f2f309028254242",
+        "reviewer": "reader-cade-1",
+        "reason": "CFA: value adjusts by the present value of cash flows on the asset, and the forward buyer misses the dividend. 9 - 1.40 = 7.60. A adds the dividend; B and D apply half of it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities": "0e81a7e0ecb0384af1692b042065b8bb394394fc9d909d6c9d34324289bebc3d",
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf": "3b6bb141f0108a132cf5954c15759de1438d3e00b66ce502f3ca01dcfaac0c3b"
+      }
+    },
+    "CADE-PRC-005": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Fair value rises with the financing rate, less dividends, over actual/365 days.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, What Is an Index Futures Contract?",
+          "quote": "F = S 1 + (i – d) x t 365"
+        },
+        {
+          "claim": "The terms of the formula.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, formula terms",
+          "quote": "i = interest rate reflecting the cost of funds; d = dividend rate; t = number of days remaining"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3650*0.005*40/365",
+          "result": "2",
+          "unit": "points",
+          "target": "answer"
+        },
+        {
+          "expression": "50/10000",
+          "result": "0.005",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "3650*0.005*40/365",
+          "result": "2",
+          "unit": "points",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c4493e5692cd824d9b0c6b825160dd47173d2b8e9528b199bccb8ed312f84ffb",
+        "reviewer": "reader-cade-1",
+        "reason": "MX formula F = S[1+(i-d)t/365]. Change = 3,650 x 0.005 x 40/365 = 2.00 up. B and D reverse the effect of dearer funding; C and D misplace the decimal.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-PRC-006": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The futures premium equals the rate less the dividend yield, times the time.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, What Is an Index Futures Contract?",
+          "quote": "F = S 1 + (i – d) x t 365"
+        },
+        {
+          "claim": "The terms of the formula.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, formula terms",
+          "quote": "i = interest rate reflecting the cost of funds; d = dividend rate; t = number of days remaining"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5-(1260-1250)/1250*4*100",
+          "result": "1.8",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "(1260-1250)/1250*100",
+          "result": "0.8",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1260-1250)/1250*4*100",
+          "result": "3.2",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "5-(1260-1250)/1250*4*100",
+          "result": "1.8",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "de09dc836929e853c8a02ffcb66f4660443f65a971ce38e091374a471b09edfd",
+        "reviewer": "reader-cade-1",
+        "reason": "MX simple carry: 10/1,250 = 0.8% a quarter, 3.2% a year; 5 - 3.2 = 1.8%. A stops at net carry, C subtracts the unannualised 0.8%, D adds 0.8%.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-PRC-007": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Storage adds its present value to spot, and a charge paid now is already a present value.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "pp. 3-6, Known Storage Costs",
+          "quote": "replace the present value of dividends in the cost of carry relation with the present value of storage costs, with the appropriate adjustment in sign"
+        },
+        {
+          "claim": "Spot plus present value of storage is then carried forward to maturity.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "pp. 3-6, Known Storage Costs",
+          "quote": "is the present value of the total storage costs associated with the underlying asset over the remaining life of the forward contract"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(70+4)*1.05",
+          "result": "77.70",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "(70+4)*1.05",
+          "result": "77.70",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7a2eba55f65b8b1393c7270500b6b13180e3699d728e97ed874bd1b6d21b9835",
+        "reviewer": "reader-cade-1",
+        "reason": "MIT notes add the present value of storage to spot, then carry forward. (70+4) x 1.05 = 77.70. A does not finance the storage, B omits storage, D (70 + 0.20) finances only the storage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf": "3b6bb141f0108a132cf5954c15759de1438d3e00b66ce502f3ca01dcfaac0c3b"
+      }
+    },
+    "CADE-PRC-008": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A charge due at delivery is discounted and then carried forward, which leaves it at face amount.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "p. 6, Time-varying, Known Dollar Storage Payouts",
+          "quote": "is the present value of the total storage costs associated with the underlying asset over the remaining life of the forward contract"
+        },
+        {
+          "claim": "Storage enters the forward price with the opposite sign to a dividend.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "pp. 3-6, Known Storage Costs",
+          "quote": "replace the present value of dividends in the cost of carry relation with the present value of storage costs"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200*1.06+5",
+          "result": "217.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "200*1.06",
+          "result": "212",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "49e849ed535d459ef33ff7ddef6c2c4007aabba628d7ee62fd8ae176d89e48c2",
+        "reviewer": "reader-cade-1",
+        "reason": "Storage due at delivery is discounted then carried forward, so it enters at face value: 212 + 5 = 217. A finances the fee, B finances only the fee's 0.30 on top of 212, C omits storage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf": "3b6bb141f0108a132cf5954c15759de1438d3e00b66ce502f3ca01dcfaac0c3b"
+      }
+    },
+    "CADE-PRC-009": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The benefit goes to the holder of inventory.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "p. 7, Convenience Value of Commodities",
+          "quote": "Convenience is the benefit from storage of the physical commodity, but not from holding the forward contract on the physical commodity."
+        },
+        {
+          "claim": "A high convenience yield puts forward prices below spot.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "p. 7, Convenience Value of Commodities",
+          "quote": "When the convenience is high, the spot-forward curve goes into „backwardation” mode"
+        },
+        {
+          "claim": "A shortage also lifts spot itself.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
+          "locator": "p. 7, Convenience Value of Commodities",
+          "quote": "When shortages occur, the spot price for the commodity is high, generating a convenience yield."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "272e802d0aa5cf8d930aee89d38cad3e5cb597ccfe9d0530601c66897278c298",
+        "reviewer": "reader-cade-1",
+        "reason": "MIT notes: convenience accrues to the holder of the physical commodity, and a high one puts forwards below spot. With spot unchanged the forward falls. B reverses it; C and D name insurance, a carrying cost, not the holding benefit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf": "3b6bb141f0108a132cf5954c15759de1438d3e00b66ce502f3ca01dcfaac0c3b"
+      }
+    },
+    "CADE-PRC-010": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The basis is cash minus futures, so its change is the cash change less the futures change.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Basis",
+          "quote": "typically calculated as cash minus futures"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.19-0.12",
+          "result": "0.07",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "8a80fc435d1873c1188af27b8a6889ea417e20f3945e62f06ed692182e985380",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC basis is cash minus futures, so the change is 0.12 - 0.19 = -0.07. A reverses the sign; C and D add the two rises.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-PRC-013": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Exercise and resale captures $4.60 before costs.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Intrinsic value of options",
+          "quote": "The intrinsic value of a call option is the difference between the price of the underlying stock and the option strike price."
+        },
+        {
+          "claim": "A sale also collects the $0.20 above intrinsic value.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Time value of options",
+          "quote": "Time value is the difference between the option premium and its intrinsic value."
+        },
+        {
+          "claim": "Costs must be deducted from each route.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Broker commissions",
+          "quote": "these fees may have a material effect on the profitability of a strategy"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(4.80-0.10)-(4.60-0.25)",
+          "result": "0.35",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "4.80-0.10",
+          "result": "4.70",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "4.60-0.25",
+          "result": "4.35",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4.80-0.10)-(4.60-0.25)",
+          "result": "0.35",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "21cf2d2a6da7833d0a601c8d65bf2f26e25d15a32a8a0eb921c0b9fa95b71c46",
+        "reviewer": "reader-cade-1",
+        "reason": "Sale: 4.80 - 0.10 = 4.70. Exercise and resale: 4.60 - 0.25 = 4.35. Sale wins by 0.35. B and D pick the lower route; C reverses the cost difference, giving 0.20 - 0.15 = 0.05.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-TRD-004": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A 97.25 bid accepts 97.20 but not 97.30.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Limit Order",
+          "quote": "An order in which the customer specifies a minimum sale price or maximum purchase price"
+        },
+        {
+          "claim": "A match fills only the smaller quantity, here six.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 5, final paragraph",
+          "quote": "Orders will then be matched and both orders will be filled at the specific price for the smallest quantity posted."
+        },
+        {
+          "claim": "The balance stays unfilled while the order is live.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Good Till Canceled Order",
+          "quote": "unfilled orders expire at the end of the trading day"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "14-6",
+          "result": "8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "14-6",
+          "result": "eight",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "2b9e53160a8cb1aaf0ddd4f9def9424122e00c67f7d4446c3af50ecb4dce47a6",
+        "reviewer": "reader-cade-1",
+        "reason": "A buy limit accepts 97.25 or lower, so only the six at 97.20 fill: 14 - 6 = 8. A and B need the ten at 97.30 as well; C is the filled quantity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-TRD-006": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Orders that keep coming after the target is met are a runaway algorithm.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/trading-costs-and-electronic-markets",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, systemic risks",
+          "quote": "runaway algorithms that produce streams of unintended orders caused by programming mistakes"
+        },
+        {
+          "claim": "A manual quantity error is a different risk.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/trading-costs-and-electronic-markets",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, systemic risks",
+          "quote": "fat finger errors that occur when a manual trader submits a larger order than intended"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "278ebc411b5131a3519d5f9e61d018a8d885e4670daa8dd520a1403f541589ac",
+        "reviewer": "reader-cade-1",
+        "reason": "CFA lists runaway algorithms as streams of unintended orders from programming mistakes, separately from fat finger errors. An engine that keeps sending orders past its target is that. A is manual; C and D would not create orders past the target.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/trading-costs-and-electronic-markets": "06f910eef50a71400d048221f1a65d61b1ac77a48f2f156fab07f3174b090a3c"
+      }
+    },
+    "CADE-TRD-029": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Net within each scenario first, then take the largest loss.",
+          "url": "https://www.cdcc.ca/f_rules_en/cdcc_operations_manual_en.pdf",
+          "edition": "CDCC Operations Manual with Risk Manual, November 30, 2026",
+          "locator": "Risk Manual 7.1.1, Scanning Risk",
+          "quote": "the Risk Array results are added up for all contracts under the same scenario. The highest loss represents the Scanning Risk."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600-100",
+          "result": "500",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "700-400",
+          "result": "300",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "600-100",
+          "result": "500",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a858a0247b4b43ba83518946ef532e204dff4662f52aca143e4da6eba03a3e83",
+        "reviewer": "reader-cade-1",
+        "reason": "CDCC Risk Manual 7.1: results are summed for contracts in one combined commodity under the same scenario and the highest loss is the scanning risk. -300 and -500, so 500. B is the smaller scenario loss, C one leg only, D 700+600 across scenarios.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cdcc.ca/f_rules_en/cdcc_operations_manual_en.pdf": "aaa2f6d8a27502ae1c74067bf1d0373415966e55c53cf70f2938408703f00241"
+      }
+    },
+    "CADE-TRD-030": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "No share of either requirement can be offset across the two regimes.",
+          "url": "https://www.cdcc.ca/f_rules_en/cdcc_operations_manual_en.pdf",
+          "edition": "CDCC Operations Manual with Risk Manual, November 30, 2026",
+          "locator": "Risk Manual 7.1, footnote 13",
+          "quote": "Margin relief between GCM Regime and Non-GCM Regime positions is not permitted."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2eeeed8344e0dfe087b8029bab8c4d6c05d54e177dba978710baeb015c25cad",
+        "reviewer": "reader-cade-1",
+        "reason": "CDCC Risk Manual footnote in 7.1: margin relief between GCM and Non-GCM regime positions is not permitted. That is 0%; A, C and D each allow relief.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cdcc.ca/f_rules_en/cdcc_operations_manual_en.pdf": "aaa2f6d8a27502ae1c74067bf1d0373415966e55c53cf70f2938408703f00241"
+      }
+    },
+    "CADE-STR-002": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The interim rise does not change the final result.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Profit / loss",
+          "quote": "this is equal to the sale price minus the purchase price"
+        },
+        {
+          "claim": "Points convert to dollars through the multiplier and contract count.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, variation margin",
+          "quote": "multiplying the daily price change of the futures contract by the contract multiplier"
+        },
+        {
+          "claim": "A short profits when it is closed lower.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 12, Bearish view",
+          "quote": "they can simply sell two futures contracts at 3,255.00 and reverse this position when the anticipated plunge occurs"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1462-1451)*25*3",
+          "result": "825",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1462-1451",
+          "result": "11",
+          "unit": "points",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1462-1451)*25*3",
+          "result": "825",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "cbc0938fa1bf8e2a2cbad541228daa5f58d30b16550166422790a0f6a9ee0b1b",
+        "reviewer": "reader-cade-1",
+        "reason": "Short profit is sale less buyback: 1,462 - 1,451 = 11 x 25 x 3 = 825 gain. A reverses the sign; C and D (23 points) measure from the interim high of 1,474.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f",
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-003": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Return on capital is profit over the margin deposit.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 16, Strategy 1",
+          "quote": "the spread strategy resulted in a profit of $1,010 on a margin deposit of $17,271 (check Page 16 for details) for a return on capital of 5.8%"
+        },
+        {
+          "claim": "Commissions are a trading cost.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, transaction costs",
+          "quote": "the cost of trading includes both commissions and bid/offer spreads"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(667.20-2*12.80)/8000*100",
+          "result": "8.02",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "2*12.80",
+          "result": "25.60",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "(667.20-2*12.80)/8000*100",
+          "result": "8.02",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "da35f2aba95720941d1c9d69e64854da8ef03270b94e511832ec214a75fb04bb",
+        "reviewer": "reader-cade-1",
+        "reason": "(667.20 - 25.60)/8,000 = 8.02%. A deducts one commission (8.18%), B none (8.34%), D deducts four (7.70%).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-007": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The futures DV01 comes from the cheapest bond's DV01 and its factor.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, bond futures",
+          "quote": "the basis point value of the futures, which itself is determined by the basis point value of the cheapest-to-deliver bond and its conversion factor"
+        },
+        {
+          "claim": "A worked case: 89.84 over 0.8148 gives about 110, so the bond DV01 is divided by the factor, not multiplied.",
+          "url": "https://www.m-x.ca/f_publications_en/strat4_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Bond portfolio duration adjustment, data table",
+          "quote": "DV01 of the CTD bond (per $100,000 notional) 89.84 Conversion factor 0.8148 DV01 of the CGB contract 109.65"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72/0.90",
+          "result": "80.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "72/0.90",
+          "result": "80",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6d78dcb2631926cf7d788ba4f0135f4d37aeefc84a54168bcdba5e6d05d7e7ba",
+        "reviewer": "reader-cade-1",
+        "reason": "The MX sheet's worked figures (89.84, 0.8148, about 110) show the CTD DV01 divided by the factor. 72/0.90 = 80. A multiplies, B adds 10%, D ignores the factor.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies": "a585f6786ad53601e531760e293b5d92843e1048d5d35f45c887df8429f404b4",
+        "https://www.m-x.ca/f_publications_en/strat4_bondfutures_en.pdf": "5b62a11f03e09b7fc2afc95f854ddb6e3432bbaf98e94da7b465c140cb57c2bc"
+      }
+    },
+    "CADE-STR-008": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Futures are sold to cut duration, by the DV01 gap over the contract DV01.",
+          "url": "https://www.m-x.ca/f_publications_en/strat4_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Bond portfolio duration adjustment",
+          "quote": "the number of contracts that must be sold to obtain the desired duration is calculated as follows"
+        },
+        {
+          "claim": "The gap is current less target DV01.",
+          "url": "https://www.m-x.ca/f_publications_en/strat4_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Bond portfolio duration adjustment",
+          "quote": "Difference between the actual DV01 and the targeted DV01 of the portfolio"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(7560-5040)/84",
+          "result": "30",
+          "unit": "futures",
+          "target": "answer"
+        },
+        {
+          "expression": "7560-5040",
+          "result": "2,520",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(7560-5040)/84",
+          "result": "30",
+          "unit": "bond futures",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "74907a2a3d0326f57fe0f69aa6b4db8ce35e9e71b1ed8a980235d8d53c31b5df",
+        "reviewer": "reader-cade-1",
+        "reason": "MX sheet: contracts sold = (current - target DV01)/contract DV01 = 2,520/84 = 30. A and C buy, adding exposure; B hedges down to the 5,040 target amount (60), not by the reduction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strat4_bondfutures_en.pdf": "5b62a11f03e09b7fc2afc95f854ddb6e3432bbaf98e94da7b465c140cb57c2bc"
+      }
+    },
+    "CADE-STR-009": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The hedged bond's value goes on top and the cheapest bond's below, times the cheapest bond's factor.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Hedge ratio, basis point value",
+          "quote": "Hedge ratioBPV = BPVHedged bond × Conversion factorCTD BPVCTD"
+        },
+        {
+          "claim": "The futures follow the cheapest bond.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Hedge ratio, conversion factor method",
+          "quote": "the futures price tracks and converges towards the price of the CTD"
+        },
+        {
+          "claim": "After a switch the new bond's figures apply.",
+          "url": "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf",
+          "edition": "MX Bond Futures Reference Manual, 2026",
+          "locator": "Evolution of the cheapest-to-deliver bond",
+          "quote": "the CTD can change during the life of the contract"
+        },
+        {
+          "claim": "The futures DV01 already includes the factor, so it cannot also be the divisor here.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, bond futures",
+          "quote": "is determined by the basis point value of the cheapest-to-deliver bond and its conversion factor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24d3f605a3f9b72944613187d0efed2db89de65424c50f50e2638256c191d287",
+        "reviewer": "reader-cade-1",
+        "reason": "MX formula: hedge ratio = BPV of hedged bond x CTD conversion factor / BPV of CTD. After a switch the new CTD's figures apply. B and D invert the ratio; C uses the futures BPV, which already includes the factor, so multiplying again double counts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/bond_futures_manual_en.pdf": "e81a74b79b3af3e89a27c1005eae3382221937f6a67303c37bd61c4b8068193f",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/swaps-forwards-futures-strategies": "a585f6786ad53601e531760e293b5d92843e1048d5d35f45c887df8429f404b4"
+      }
+    },
+    "CADE-STR-011": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Strike plus premium is the break-even level of a long US dollar call.",
+          "url": "https://www.m-x.ca/f_publications_en/currency_options.pdf",
+          "edition": "MX Currency Options Reference Manual, June 2019",
+          "locator": "p. 7, Hedging",
+          "quote": "the strategy delivers a profit if the reference rate is above the strike price plus the premium paid"
+        },
+        {
+          "claim": "The premium is the only added cost if the dollar falls.",
+          "url": "https://www.m-x.ca/f_publications_en/currency_options.pdf",
+          "edition": "MX Currency Options Reference Manual, June 2019",
+          "locator": "p. 7, long call",
+          "quote": "the holder’s loss is always limited to the premium paid"
+        },
+        {
+          "claim": "The premium is per US dollar, so it adds to the strike.",
+          "url": "https://www.m-x.ca/en/markets/currency-derivatives/usx",
+          "edition": "MX contract page, read December 2026",
+          "locator": "Premium quotation",
+          "quote": "Option premiums are quoted in Canadian cents per unit of foreign currency."
+        },
+        {
+          "claim": "The payoff is set by the fixing, not by the importer's own rate.",
+          "url": "https://www.m-x.ca/en/markets/currency-derivatives/usx",
+          "edition": "MX contract page, read December 2026",
+          "locator": "Final settlement price",
+          "quote": "the exchange rate fixed by Bloomberg FX Fixings (BFIX)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17e8a62c8199817778755137507ad9d69566f50c7bba4a62b011b3c1d571a092",
+        "reviewer": "reader-cade-1",
+        "reason": "Packet has no calculation entry, so I computed it: C$1.36 + C$0.024 = C$1.384. MX pages confirm premiums are per US dollar in Canadian cents and settlement pays fixing less strike, so conversion at the fixing nets to the strike. A subtracts the premium, B omits it, D (1.408) adds it twice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/currency_options.pdf": "abe17089a268ea71597b5b9b1f9f2a34d73dd98a3d40124167adabd54ce1e199",
+        "https://www.m-x.ca/en/markets/currency-derivatives/usx": "c0cab1bf2e838842ca518dc5bdcdaaa59f0da8206e2334bb21f5a60af952a33e"
+      }
+    },
+    "CADE-STR-013": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Futures above fair value are sold and the basket is bought.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, arbitrage",
+          "quote": "simultaneously buying whichever is cheaper (i.e., futures or the underlying) and selling whichever is more expensive"
+        },
+        {
+          "claim": "The test is fair value; in the manual's case the futures also trade below spot.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "pp. 13-14, Using futures contracts for arbitraging",
+          "quote": "the SXM contract is trading 0.27 point above its theoretical fair value price"
+        },
+        {
+          "claim": "The basket purchase is financed.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "pp. 13-14, Using futures contracts for arbitraging",
+          "quote": "To profit from the overpriced futures contract, the trader borrows funds to finance an investment in the underlying stocks"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1642-1640",
+          "result": "two",
+          "unit": "points",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "93a59352eac15d4c2d1ee798b6e811f0faf8886dcbe3737c82174b18ec84734b",
+        "reviewer": "reader-cade-1",
+        "reason": "MX arbitrage passage: compare the futures with fair value, not spot; borrow, buy the basket and sell rich futures. 1,642 - 1,640 = 2, less 1 cost = 1 locked in. B is the trade for cheap futures; C and D are not hedged.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-014": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Futures at $42,500 are cheap against $42,900, so buy them and short the basket.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, arbitrage",
+          "quote": "simultaneously buying whichever is cheaper (i.e., futures or the underlying) and selling whichever is more expensive"
+        },
+        {
+          "claim": "The short sale proceeds are invested until expiry.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-and-valuation-of-forward-commitments",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, carry assumptions",
+          "quote": "Short selling is allowed with full use of proceeds. Borrowing and lending are available at a known risk-free rate."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "42900-42500",
+          "result": "400",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "42900-42500",
+          "result": "400",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6b976dca4b12d25779acb287e8ec65d991eb27df486a363471f8d32a98c532fb",
+        "reviewer": "reader-cade-1",
+        "reason": "The proceeds grow to 42,900 and the futures are bought at 42,500, leaving 400. The short basket must be paired with long futures, so C and D fail; A and D use the 500 gap between futures and the starting proceeds.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-and-valuation-of-forward-commitments": "250dc3c3779c5c0d5d3cb3fa2317997dada039bb969dc90edd28da6b449fdac0"
+      }
+    },
+    "CADE-STR-015": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The outlay includes accrued interest and financing.",
+          "url": "https://www.m-x.ca/f_publications_en/strat2_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Steps 1-2",
+          "quote": "Pay for the purchase of the CTD bond (bond price + accrued interest). 2. Finance the bond purchase"
+        },
+        {
+          "claim": "Receipts are the coupon, its reinvestment income and the invoice.",
+          "url": "https://www.m-x.ca/f_publications_en/strat2_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Steps 3-4",
+          "quote": "Receive any intervening coupon plus reinvestment income during the life of the futures contract. 4. Receive the futures invoice price"
+        },
+        {
+          "claim": "Profit is receipts less total costs.",
+          "url": "https://www.m-x.ca/f_publications_en/strat2_bondfutures_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "Table, last row",
+          "quote": "Delivery price of the deliverable bond - Total costs of the bond position"
+        },
+        {
+          "claim": "Fees are a cost of the trade.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 6, transaction costs",
+          "quote": "the cost of trading includes both commissions and bid/offer spreads"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "98160+840+16-98440-410-38",
+          "result": "128",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "98160+840+16",
+          "result": "99,016",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "98440+410+38",
+          "result": "98,888",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "98160+840+16-98440-410-38",
+          "result": "128",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c728cff3b02efd9b1703c23d737e546f471831b2f8aafaa3ade1d2ed896770bd",
+        "reviewer": "reader-cade-1",
+        "reason": "MX cash-and-carry steps: receipts 98,160+840+16 = 99,016; costs 98,440+410+38 = 98,888; net 128. A omits the 16 reinvestment income, B omits the 38 fees, D adds fees instead of deducting them (166+38).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strat2_bondfutures_en.pdf": "822eaa189ef040a2cfaac01e7c75f39cad88c450e3b6fc402e6c3e5755969fd3",
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-016": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "This is a spread between two delivery months.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Spread (or Straddle)",
+          "quote": "The purchase of one futures delivery month against the sale of another futures delivery month of the same commodity"
+        },
+        {
+          "claim": "The May long loses and the September short gains.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 5, daily cash adjustment",
+          "quote": "With falling prices, long position holders pay and short position holders receive."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.26-0.18",
+          "result": "0.08",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "0.26-0.18",
+          "result": "0.08",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b2a038a76ebe605ca698870c257247a2eda18414d500573fefc6f9f7b178b824",
+        "reviewer": "reader-cade-1",
+        "reason": "Long May -0.18, short September +0.26, net +0.08. A reverses the sign; B and C add the two moves.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697",
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-017": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Crude is bought and products are sold.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Crack Spread, meaning 1",
+          "quote": "the simultaneous purchase of crude oil futures and the sale of petroleum product futures to establish a refining margin"
+        },
+        {
+          "claim": "The 3-2-1 mix.",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm",
+          "edition": "CFTC Futures Glossary, live page read December 2026",
+          "locator": "Crack Spread, meaning 1",
+          "quote": "three crude oil futures contracts spread against two gasoline futures contracts and one heating oil futures contract"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8bacaff00c57270d78022bb13977d2fc0a2216aa9809b5392656985fc85f3bc",
+        "reviewer": "reader-cade-1",
+        "reason": "CFTC: a crack spread buys crude and sells products, 3-2-1 being three crude, two gasoline, one heating oil. C and D swap the product mix; B and D buy products, which does not lock a refining margin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm": "57a0db6412216fc10d993ce7508ead973e3e9a80c3a38499c2f5ee1c9b00f697"
+      }
+    },
+    "CADE-STR-018": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The long loses 1.2% and the short gains 1.8%.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 5, daily cash adjustment",
+          "quote": "With falling prices, long position holders pay and short position holders receive."
+        },
+        {
+          "claim": "Equal opening values let the percentage difference apply to one notional.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 17, dollar neutral spread",
+          "quote": "structured at the outset as dollar neutral"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450000*(0.018-0.012)",
+          "result": "2,700",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "450000*(0.018-0.012)",
+          "result": "2,700",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "1721a402de23b892322c869f9466938820e2191ccd21255fd900cff0c83d0868",
+        "reviewer": "reader-cade-1",
+        "reason": "Long -1.2%, short +1.8% on 450,000 each: +0.6% = 2,700. A has the wrong sign; C and D (5,400) double it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-019": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Profit at expiry is price less strike less premium, compared for each call.",
+          "url": "https://www.m-x.ca/f_publications_en/index_manual_en.pdf",
+          "edition": "MX Index Derivatives Reference Manual, 2021",
+          "locator": "p. 21, Table 9",
+          "quote": "the profit would be equal to the final intrinsic value of the option (i.e. the difference between the index level and the strike price), less the original premium"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(65-58-4.40)-(65-62-2.10)",
+          "result": "1.70",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "65-58-4.40",
+          "result": "2.60",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "65-62-2.10",
+          "result": "0.90",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "(65-58-4.40)-(65-62-2.10)",
+          "result": "1.70",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a6774139331c95acb84cac1b53d272bd076b87d6ddc1874e1b48e2da6da2e345",
+        "reviewer": "reader-cade-1",
+        "reason": "58 call: 65-58-4.40 = 2.60. 62 call: 65-62-2.10 = 0.90. Difference 1.70 for the lower strike. A and D pick the lower profit; B is only the premium difference.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/index_manual_en.pdf": "d71a19ac8e1a1ce37529e642dfe974209f2f43fb6bc360ae51e5899a2a771cb6"
+      }
+    },
+    "CADE-STR-020": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The manual's trader buys the put and later sells it.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "p. 31, Buying put options, table",
+          "quote": "April 28: buy 1 ABC AUG 35 put at $2.75"
+        },
+        {
+          "claim": "Profit is the resale premium less the purchase premium, $475.00 on 100 shares.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "p. 31, Buying put options, table",
+          "quote": "July 21: sell 1 ABC AUG 35 put at $7.50"
+        },
+        {
+          "claim": "Time value is already inside the resale price and is not added again.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Time value of options",
+          "quote": "Time value is the difference between the option premium and its intrinsic value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(3.10-1.85)*400",
+          "result": "500",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "(3.10-1.85)*400",
+          "result": "500",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6464512d6b3e1d39f6bd3f8e0eac5120e2086476b63e77978981789177db3514",
+        "reviewer": "reader-cade-1",
+        "reason": "(3.10 - 1.85) x 400 = 500; the resale price already contains time value. A strips the 0.30 out (380), B adds it again (620), C is the original premium outlay (740).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-STR-021": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The effective cost is the strike less the premium received.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "p. 34, Writing put options, Scenario 1",
+          "quote": "the investor acquires 1,000 shares of XYZ at a net effective price of $25.85"
+        },
+        {
+          "claim": "The premium reduces the cost.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "p. 34, Writing put options, Scenario 1",
+          "quote": "minus the previously received revenue of $1,150.00"
+        },
+        {
+          "claim": "Charges must be added to the cost.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "Broker commissions",
+          "quote": "these fees may have a material effect on the profitability of a strategy"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "46-2.35+0.08+0.12",
+          "result": "43.85",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "46-2.35+0.08+0.12",
+          "result": "43.85",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3442acf2d3ea37ed51849a6a8315dd784098d4141f8a351d625c929de939c8e9",
+        "reviewer": "reader-cade-1",
+        "reason": "MX manual: assigned writer's cost is strike less premium; charges add. 46 - 2.35 + 0.20 = 43.85. B subtracts the charges, C omits them, D adds the premium.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-STR-022": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Written calls carry negative delta, so shares are bought.",
+          "url": "https://www.optionseducation.org/advancedconcepts/delta",
+          "edition": "Options Industry Council live page, read December 2026",
+          "locator": "Delta, position deltas",
+          "quote": "long calls have positive Delta; conversely short calls have negative Delta"
+        },
+        {
+          "claim": "The number of shares to buy is delta times the shares covered.",
+          "url": "https://www.m-x.ca/f_publications_en/en.guide.options.pdf",
+          "edition": "MX Equity Options Reference Manual, May 2018",
+          "locator": "p. 17, Delta as a hedge ratio",
+          "quote": "the trader who sold a call option could create a riskless portfolio over the next period by simultaneously buying D shares of the underlying stock"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900*0.60",
+          "result": "540",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "0-900*0.60",
+          "result": "-540",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "dc6bf93cefd6c009c248c23c7abf22d531837138162cda8ae74fd1cdd300bf56",
+        "reviewer": "reader-cade-1",
+        "reason": "Short calls have negative delta: -900 x 0.60 = -540, offset by buying 540 shares. A and D sell, deepening the exposure; C divides by delta.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.optionseducation.org/advancedconcepts/delta": "e12526ba4c40ad53dc1bf9bf2eefed4d7a8cd15722040801be6ac3cac79df3b8",
+        "https://www.m-x.ca/f_publications_en/en.guide.options.pdf": "e3b3db6ee7403b92f0cdb4c92805e946edc338b72c1416c1e9b57000f0a70aac"
+      }
+    },
+    "CADE-STR-025": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Buy the put and write the call.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Description",
+          "quote": "An investor writes a call option and buys a put option with the same expiration as a means to hedge a long position in the underlying stock."
+        },
+        {
+          "claim": "The put strike is the lower one.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Description",
+          "quote": "the investor will select a call strike above and a long put strike below the starting stock price"
+        },
+        {
+          "claim": "Floor and cap.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/options-strategies",
+          "edition": "CFA Institute 2026 refresher reading, summary page",
+          "locator": "Summary, collar",
+          "quote": "A collar limits the range of investment outcomes by sacrificing upside gain in exchange for providing downside protection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fee0c7ff3dc860dd41019c913542de0565626d0b2f15ce52460db715a8dda1c",
+        "reviewer": "reader-cade-1",
+        "reason": "MX collar sheet: holder buys the lower-strike put and writes the higher-strike call with the same expiry; equal premiums net to zero. B is the reverse position; C and D pair a long and short in the wrong option types and give no floor and cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf": "aa9c671f362f2a1a4ec19579931900682b1658c3970208d8c06f42b657be524f",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/options-strategies": "f889e4b36a21794f0588a25132d15ff87e4c14682d4ea434510dd85ad31cad53"
+      }
+    },
+    "CADE-STR-026": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The formula for a collar opened at a credit.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Maximum gain",
+          "quote": "Call strike - stock purchase price + net credit received"
+        },
+        {
+          "claim": "A finish at $79 earns no more than one at $75.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Max Gain",
+          "quote": "The net profit remains the same no matter how much higher the stock might close"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "75-68+0.45",
+          "result": "7.45",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "75-68+0.45",
+          "result": "7.45",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7b4cf7fbd63af8baf97310f5b6c4f7a36aa0d38a2609370788b66b6842d74d75",
+        "reviewer": "reader-cade-1",
+        "reason": "MX maximum gain: call strike - purchase price + net credit = 75-68+0.45 = 7.45. A deducts the credit; C and D use the uncapped 79 price.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf": "aa9c671f362f2a1a4ec19579931900682b1658c3970208d8c06f42b657be524f"
+      }
+    },
+    "CADE-STR-027": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The put strike is the lowest sale price.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Max Loss",
+          "quote": "which prompts the investor to exercise the put and sell the stock at the ‘floor’ price: the put strike"
+        },
+        {
+          "claim": "The net debit is a further cost, so it comes off the floor.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Maximum loss",
+          "quote": "Stock purchase price - put strike + net premium paid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "53-0.35",
+          "result": "52.65",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "53-0.35",
+          "result": "52.65",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "25c2f42503ae9d7eb5f6e976fb31c34234f6cda274f24cbdedc62a77bcc9dd6d",
+        "reviewer": "reader-cade-1",
+        "reason": "The put lets the holder sell at 53, less the 0.35 debit = 52.65. A adds the debit; B and D use the call strike, which gives the maximum side.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_collar_en.pdf": "aa9c671f362f2a1a4ec19579931900682b1658c3970208d8c06f42b657be524f"
+      }
+    },
+    "CADE-STR-028": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Stock plus put less call should equal the discounted strike; any excess is locked in.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/8a208eb589a86bf1bc8d4bffda560900_1543310equityoption1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Equity Options Part 1",
+          "locator": "Put/Call Parity, equation 33",
+          "quote": "The value of the call minus the value for the put is equal to the value for the stock minus the present value of K."
+        },
+        {
+          "claim": "The position repays the loan at expiry in either case.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/8a208eb589a86bf1bc8d4bffda560900_1543310equityoption1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Equity Options Part 1",
+          "locator": "Put/Call Parity, equation 33",
+          "quote": "Both investments have the same value at time T"
+        },
+        {
+          "claim": "A conversion sells the call and buys the put and the stock.",
+          "url": "https://www.m-x.ca/en/options-education/glossary",
+          "edition": "MX options glossary live page, read December 2026",
+          "locator": "Conversion",
+          "quote": "a long put and a short call with the same strike price and expiration combine with long stock to lock in a nearly riskless profit"
+        },
+        {
+          "claim": "Costs come out of the locked-in amount.",
+          "url": "https://www.optionseducation.org/advancedconcepts/put-call-parity",
+          "edition": "Options Industry Council live page, read December 2026",
+          "locator": "Put/Call Parity, trading costs",
+          "quote": "Bid/ask spreads and other transaction costs impact the ability of investors to implement the above trades."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.35+39.10-39.60-1.40-0.08",
+          "result": "0.37",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "2.35+39.10",
+          "result": "41.45",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "39.60+1.40+0.08",
+          "result": "41.08",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.35+39.10-39.60-1.40-0.08",
+          "result": "0.37",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6c2c450d2459695d3c57adc4c04e5992a033e50bfc4ec7669853401913d7311d",
+        "reviewer": "reader-cade-1",
+        "reason": "Parity: raise 2.35 + 39.10 = 41.45, pay 39.60 + 1.40 + 0.08 = 41.08, surplus 0.37. The combined position delivers the strike at expiry and repays the loan. A ignores costs, B adds them, C deducts them twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/8a208eb589a86bf1bc8d4bffda560900_1543310equityoption1.pdf": "a997ea39923339becb7886c23ef7a077e0947115cda1a76a147f607ede25569d",
+        "https://www.m-x.ca/en/options-education/glossary": "bf97d516e5872582bfcd96db3c6c0cc26b1a344a96087ceba53298c91a058875",
+        "https://www.optionseducation.org/advancedconcepts/put-call-parity": "9dcc7b166d4d698e40e0cface9cef60f6b340f4f7a2f9bbec8bccc3c05e6578e"
+      }
+    },
+    "CADE-STR-030": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A reversal as described in the stem.",
+          "url": "https://www.m-x.ca/en/options-education/glossary",
+          "edition": "MX options glossary live page, read December 2026",
+          "locator": "Reversal",
+          "quote": "a short put and long call with the same strike price and expiration combine with short stock to lock in a nearly riskless profit"
+        },
+        {
+          "claim": "One option always delivers the share at the strike, so the short is covered at $77.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/8a208eb589a86bf1bc8d4bffda560900_1543310equityoption1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003, Equity Options Part 1",
+          "locator": "Put/Call Parity, maturity payoffs",
+          "quote": "at expiration either the call will be in the money or the put will be in the money - but never both"
+        },
+        {
+          "claim": "The reversal earns the gap between the share price and the synthetic price.",
+          "url": "https://www.optionseducation.org/advancedconcepts/put-call-parity",
+          "edition": "Options Industry Council live page, read December 2026",
+          "locator": "Put/Call Parity, example",
+          "quote": "Rational investors would buy calls and sell puts instead of purchasing stock (and maybe even short the stock to offset the position completely"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "78.35+1.45-2.25-77-0.15",
+          "result": "0.40",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "78.35+1.45-2.25-77-0.15",
+          "result": "0.40",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e43de76a40fc1c3ed19f7394a229e16d248953be1d267a9ae293cac2e5aa5496",
+        "reviewer": "reader-cade-1",
+        "reason": "MX glossary defines the reversal; one option always delivers the share at 77. 78.35+1.45-2.25-77-0.15 = 0.40. A ignores costs, C adds them (0.55+0.15), D does not match the cash flows.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/en/options-education/glossary": "bf97d516e5872582bfcd96db3c6c0cc26b1a344a96087ceba53298c91a058875",
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/8a208eb589a86bf1bc8d4bffda560900_1543310equityoption1.pdf": "a997ea39923339becb7886c23ef7a077e0947115cda1a76a147f607ede25569d",
+        "https://www.optionseducation.org/advancedconcepts/put-call-parity": "9dcc7b166d4d698e40e0cface9cef60f6b340f4f7a2f9bbec8bccc3c05e6578e"
+      }
+    },
+    "CADE-STR-035": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Lower premium, larger move.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_strangle_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Variations",
+          "quote": "Strangles are less expensive than straddles, but a larger move in the underlying stock is generally required to reach breakeven."
+        },
+        {
+          "claim": "The upper break-even formula.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_strangle_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Breakeven",
+          "quote": "Upside breakeven = call strike + premiums paid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50+6",
+          "result": "56",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "55+3",
+          "result": "58",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "55+3-50",
+          "result": "8",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "bdea0ed9508741fecdde94801c1de331945d483b0187c1e2a2c2ed2eec6f9d19",
+        "reviewer": "reader-cade-1",
+        "reason": "MX strangle sheet: strangles cost less than straddles but need a larger move. Upper breakevens 56 and 58, so from any one starting price the move is larger. A and D misstate the premium change; B and D the move.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_long_strangle_en.pdf": "228055992d7fcea81ce8170f7b952d0434e76257cedde2fc6036765a4c0003d2"
+      }
+    },
+    "CADE-STR-036": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The position is a short strangle.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_short_strangle_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Description",
+          "quote": "Selling a call and selling a put with the same expiration, but where the call strike price is above the put strike price"
+        },
+        {
+          "claim": "Both premiums reduce the loss.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_short_strangle_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Max Loss",
+          "quote": "In both cases the loss is reduced by the amount of premium received for selling the options."
+        },
+        {
+          "claim": "Losses start above the call strike plus both premiums.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_short_strangle_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Breakeven",
+          "quote": "Upside breakeven = call strike + premiums received"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "46-39-1.10-1.70",
+          "result": "4.20",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "46-39",
+          "result": "7",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "46-39-1.10-1.70",
+          "result": "4.20",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3de52adecf66c5ae09d700754709793728a2c8c88371244a3e37056e0517f3b4",
+        "reviewer": "reader-cade-1",
+        "reason": "Put worthless; call costs 46-39 = 7, less premiums 2.80 = 4.20. A deducts only the call premium (5.30), B only the put premium (5.90), C is the premium total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_short_strangle_en.pdf": "33308d45968578a2e8a009ebcfb459290213211de3f902326bd8bc4c53d2f7eb"
+      }
+    },
+    "CADE-STR-037": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Sell the June call and buy the September call.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Description",
+          "quote": "Short one call option and long a second call option with a more distant expiration is an example of a long call calendar spread."
+        },
+        {
+          "claim": "It fits flat prices followed by a rally.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 1, Outlook",
+          "quote": "Looking for either a steady to slightly declining stock price during the life of the near-term option and then a move higher during the life of the far-term option"
+        },
+        {
+          "claim": "The upside is then uncapped; puts would not gain from a rally.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Max Gain",
+          "quote": "Once the near-term option has expired worthless, the investor is left with simply a long call position, which has no upper limit on its potential profit."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7478f54c982e0983078a362ebdec8110dc5ea98b634290da593a647704cb878",
+        "reviewer": "reader-cade-1",
+        "reason": "MX calendar sheet: short near call, long far call; once the near one lapses the holder has a long call with no cap. B leaves a short call after June. C leaves a long put, which does not gain in a rally. D leaves a short put, whose gain is capped at premium.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf": "0b35b969aa6f843df0e06e34b1c7e2be3c48c951d1f1cacf51eb53fc808eb1da"
+      }
+    },
+    "CADE-STR-038": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Only the longer call remains to be sold.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Max Gain",
+          "quote": "Once the near-term option has expired worthless, the investor is left with simply a long call position"
+        },
+        {
+          "claim": "The opening debit is the cost of the trade.",
+          "url": "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf",
+          "edition": "Montréal Exchange strategy sheet, read December 2026",
+          "locator": "p. 2, Profit/Loss",
+          "quote": "The potential loss is limited to the premium paid to initiate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.40-1.95",
+          "result": "1.45",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "3.40-1.95",
+          "result": "1.45",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "74640711b499df4dd9e618d8afc7b29f34b23176b4fbd496cc7ee7213bdfd926",
+        "reviewer": "reader-cade-1",
+        "reason": "3.40 - 1.95 = 1.45. A is the opening cost, C ignores that cost, D adds it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.m-x.ca/f_publications_en/strategy_long_call_calendar_spread_en.pdf": "0b35b969aa6f843df0e06e34b1c7e2be3c48c951d1f1cacf51eb53fc808eb1da"
+      }
+    },
+    "CADE-CON-001": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The exemption covers a corporate eligible party that is not a commercial hedger.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525",
+          "edition": "NI 93-101, BCSC version September 28, 2024",
+          "locator": "s. 8(1)",
+          "quote": "is an eligible derivatives party, and (b) is not an individual or an eligible commercial hedger"
+        },
+        {
+          "claim": "Fair dealing and conflict duties stay. Suitability is not among the core requirements.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101CP-CP-September-28-2024.pdf?dt=20241001215727",
+          "edition": "Companion Policy 93-101CP, BCSC version September 28, 2024",
+          "locator": "Section 8, core requirements",
+          "quote": "all of the requirements in Division 1 [General obligations towards all derivatives parties]: o section 9 [Fair dealing]; o section 10 [Conflicts of interest]"
+        },
+        {
+          "claim": "Suitability is a separate requirement in section 15.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525",
+          "edition": "NI 93-101, BCSC version September 28, 2024",
+          "locator": "s. 15(1)",
+          "quote": "that the derivative and the transaction are suitable for the derivatives party"
+        },
+        {
+          "claim": "Conflict disclosure is part of section 10, which stays.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525",
+          "edition": "NI 93-101, BCSC version September 28, 2024",
+          "locator": "s. 10(3)",
+          "quote": "the derivatives firm must disclose, in a timely manner, the nature and extent of the conflict of interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5df2d4b8a372996de97a3e39edcd127096da9b478e63296c2c919bfe8b344750",
+        "reviewer": "reader-cade-1",
+        "reason": "NI 93-101 s. 8(1) exempts dealings with an eligible party that is not an individual or eligible commercial hedger; 8(3)(a) keeps all of Division 1, which holds ss. 9 and 10. Suitability (s. 15) is outside Division 1, so it falls away. B, C and D are ss. 9, 10(1) and 10(3), which stay. OSC's February 2025 consolidation has the same text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525": "4bedb51c8e9ed1d9368d5e282e8f37c1609d4c84af314288fac7a54648232960",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101CP-CP-September-28-2024.pdf?dt=20241001215727": "4fc5b3d24611a97989a2abb271000ed05d6c721795595c0dac5e512516f5298c"
+      }
+    },
+    "CADE-CON-003": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The guidance covers disclosure made at account opening.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101CP-CP-September-28-2024.pdf?dt=20241001215727",
+          "edition": "Companion Policy 93-101CP, BCSC version September 28, 2024",
+          "locator": "Section 10, Timing of disclosure",
+          "quote": "if it was initially provided with the derivatives party’s account-opening documentation months or years previously"
+        },
+        {
+          "claim": "The reminder comes at the recommendation or shortly before the trade, not at confirmation or settlement.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101CP-CP-September-28-2024.pdf?dt=20241001215727",
+          "edition": "Companion Policy 93-101CP, BCSC version September 28, 2024",
+          "locator": "Section 10, Timing of disclosure",
+          "quote": "also disclose this conflict to the derivatives party shortly before the transaction or at the time the transaction is recommended"
+        },
+        {
+          "claim": "The duty turns on what a reasonable party would expect.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525",
+          "edition": "NI 93-101, BCSC version September 28, 2024",
+          "locator": "s. 10(3)",
+          "quote": "If a reasonable derivatives party would expect to be informed of a conflict of interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e8b0011412365a47835682712eef58dd0c83b549823b2bff3283b747d0c7bc6",
+        "reviewer": "reader-cade-1",
+        "reason": "93-101CP s. 10, Timing of disclosure: where disclosure came with account opening months or years earlier, repeat it shortly before the transaction or when it is recommended. A and D use confirmation, which follows the trade; B and D use settlement, too late to decide. OSC's 2025 consolidated policy has identical wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101CP-CP-September-28-2024.pdf?dt=20241001215727": "4fc5b3d24611a97989a2abb271000ed05d6c721795595c0dac5e512516f5298c",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/93101-NI-September-28-2024.pdf?dt=20250325165525": "4bedb51c8e9ed1d9368d5e282e8f37c1609d4c84af314288fac7a54648232960"
+      }
+    },
+    "CADE-REL-002": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Interest on the borrowed money is owed whatever the position does, so it comes out of the gain.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf",
+          "edition": "GN-3200-24-001 as published January 18, 2024, effective September 28, 2024",
+          "locator": "Attachment A, Using borrowed funds carries greater risk",
+          "quote": "If you borrow money, your responsibility to repay the loan and pay interest as required by its terms remains the same even if the value of the derivative declines."
+        },
+        {
+          "claim": "The dealer must weigh how costs affect the client's return.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(1)(i)(d)",
+          "quote": "the potential and actual impact of costs on the retail client’s returns"
+        },
+        {
+          "claim": "Costs reduce net profit.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf",
+          "edition": "GN-3200-24-001 as published January 18, 2024, effective September 28, 2024",
+          "locator": "Attachment A, Commission and other charges",
+          "quote": "These charges will affect your net profit (if any) or increase your loss."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "640-10000*0.07/4",
+          "result": "465",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "10000*0.07",
+          "result": "700",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "10000*0.07/4",
+          "result": "175",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f8a5e53777b46e0c69a2c6f075bde63d4f682a6870521ca53391ce1259b704f2",
+        "reviewer": "reader-cade-1",
+        "reason": "3402(1)(i)(d) requires weighing the impact of costs on returns, and the risk disclosure guidance says borrowed money must be repaid with interest. 10,000 x 7% / 4 = 175; 640 - 175 = 465. A ignores interest, C adds it, D is the interest itself. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf": "0c4cd45192c92324a77405a17123bd48245ddc9ace13b0d2ead142ba3fb2b730",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-REL-005": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The limit is on aggregate currency risk, not on the new currency, a maturity band or an invoice.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1201(2), hedger, (ii)(b)(II)",
+          "quote": "provided the aggregate amount of currency risk to which the hedger is exposed is not increased by the substitution"
+        },
+        {
+          "claim": "A full or material offset must reasonably be expected.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1201(2), hedger, (ii)(c)",
+          "quote": "there are reasonable grounds to believe that the market value changes in the positions resulting from the transactions will completely or materially offset market value changes"
+        },
+        {
+          "claim": "A related currency can be used.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1201(2), hedger, (ii)(a)",
+          "quote": "the same as or materially related to the underlying interest for the risk"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f47cd821ac692b5c139dc448e4fe4f3505e4fdb3a50320739bb6a6da79217720",
+        "reviewer": "reader-cade-1",
+        "reason": "1201(2) hedger (ii)(b)(II): one currency risk may replace another provided the aggregate amount of currency risk is not increased, and (ii)(c) requires reasonable grounds for a complete or material offset. B must rise when a currency is substituted; C and D are not tests in the definition. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-REL-007": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Any one of these four categories meets the rule; a trading supervisor is not among them.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3964(1)",
+          "quote": "that derivatives clients have access, during normal business hours, to a Registered Representative, Investment Representative, Portfolio Manager or Associate Portfolio Manager qualified to deal in, where applicable"
+        },
+        {
+          "claim": "Futures options sit in the futures group, apart from ordinary options.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3964(1)(ii)-(iii)",
+          "quote": "futures contracts, forward contracts, contracts for difference, futures contract options or similar derivatives, or (iii) all derivatives"
+        },
+        {
+          "claim": "Equity options are a separate group.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3964(1)(i)",
+          "quote": "options contracts and similar derivatives"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "096116d7fa78c79cd5d9ea555cbbe88843cde69e6d02d03e3420ec7ddf3b7409",
+        "reviewer": "reader-cade-1",
+        "reason": "3964(1) lists RR, IR, PM and APM qualified in the relevant group, and (ii) puts futures contract options with futures. A and D are qualified for options, group (i); B and D are supervisors, who are not on the list. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-REL-008": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The transfer is mandatory once a trigger is met, and part of the workload is enough.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3960(4)",
+          "quote": "An alternate Supervisor must assume all or part of the designated Supervisor’s responsibilities if"
+        },
+        {
+          "claim": "The trigger is a need for more qualified supervisors, not growth in volume by itself.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3960(4)(ii)",
+          "quote": "a Dealer Member’s trading activity requires additional qualified individuals to supervise the Dealer Member's derivatives-related activities"
+        },
+        {
+          "claim": "Absence is a separate trigger, so the second applies even when the supervisor stays.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3960(4)(i)",
+          "quote": "the relevant designated Supervisor is absent or unable to carry out their duties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d080d765b2cdf3291820b8d53147154f9e955d47b4d8f500913df21eb2b0bb2",
+        "reviewer": "reader-cade-1",
+        "reason": "3960(4): an alternate must assume all or part of the responsibilities if (i) the supervisor is absent or (ii) activity requires additional qualified individuals. Trigger (ii) applies while the supervisor works. B and C call it optional against 'must'; A and C reject the part transfer that 'all or part' allows. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-REL-012": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The notification duty sits in the section on retail accounts.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3962 heading and (4)",
+          "quote": "Supervision of retail derivatives accounts"
+        },
+        {
+          "claim": "The dealer needs procedures for notifying clients.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3962(4)",
+          "quote": "The Dealer Member must have policies and procedures that specifically address notifying clients of"
+        },
+        {
+          "claim": "Derivative changes must be significant; business policy changes are covered whatever their size.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3962(4)(ii)-(iii)",
+          "quote": "significant changes in derivatives resulting from changes in the underlying interest, (iii) any changes in the Dealer Member’s business policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7c0f870c7660164c2af5d306a1c5e1a18f9aa63a9a184b1fbc1d8d5cafc2db6",
+        "reviewer": "reader-cade-1",
+        "reason": "3962(4)(ii) covers significant changes in derivatives resulting from the underlying; (iii) covers any changes in business policy. A overstates option changes, B reverses both qualifiers, C adds 'significant' to policy changes. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-DOC-001": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The undertaking is for institutional clients.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3253(1)",
+          "quote": "a Dealer Member may obtain a letter of undertaking for accounts where the client is classified as an institutional client"
+        },
+        {
+          "claim": "The terms may be left out only if the client acknowledges them in another document. Verbal acknowledgement or a dealer or clearing firm file does not do it.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3253(2)(ii)",
+          "quote": "if the client has an account that is charged interest on a debit balance, the conditions under which transfers of the client’s funds, securities or other property may be made between accounts, unless these conditions are acknowledged by the client in another document"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "707d8eaaba925a3c3fc72b721bdc1dfc3a5c916b5564c407140e4c52fec57963",
+        "reviewer": "reader-cade-1",
+        "reason": "3253(2)(ii) requires the inter-account transfer conditions unless the client acknowledges them in another document. C is not a document; B and D are dealer steps without any client acknowledgement. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-DOC-002": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Consent comes before the trade, and the dealer records whether or not it is given.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3252(1)(v)(b)",
+          "quote": "obtain client consent before the Dealer Member may take the other side to the client’s transaction, and document whether the client provides such consent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed170379edad12c216326477358b1f50d8da0143457fb932893bc0dbb258ed7e",
+        "reviewer": "reader-cade-1",
+        "reason": "3252(1)(v)(b): obtain client consent before taking the other side and document whether consent is provided. A and D record refusals only; C and D move consent to settlement, after the trade. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-DOC-003": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "For exercise notices the agreement gives the deadline.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3252(1)(xi)(a)",
+          "quote": "the Dealer Member’s deadlines for a client to submit an exercise notice"
+        },
+        {
+          "claim": "For assignment notices it gives the allocation method.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3252(1)(xi)(b)",
+          "quote": "the method the Dealer Member will use to distribute assignment notices"
+        },
+        {
+          "claim": "The terms apply to options on futures.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3252(1)(xi)",
+          "quote": "for options, futures contract options and similar derivatives"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69cce27be236e66762b687249d7db652050a54b7ddcef870e9bd1094f41ab000",
+        "reviewer": "reader-cade-1",
+        "reason": "3252(1)(xi)(a) deadlines for submitting an exercise notice and (b) the method used to distribute assignment notices. A and D replace the exercise deadline with a method; A and B replace the assignment method with a deadline. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-DOC-013": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "Premium, strike and declaration date are shown.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3816(2)(iii)(d)-(f)",
+          "quote": "the contract premium, (e) the contract exercise or striking price, (f) the contract declaration date"
+        },
+        {
+          "claim": "The underlying future and its date must also be shown. Assignment, notice and roll dates are not in the list.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3816(2)(iii)(g)",
+          "quote": "the futures contract that is the subject of the futures contract option, (II) the date of the futures contract that is the subject of the futures contract option"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c15c984e47aadd2390eb9b8957ed627b00071776ee30a176a8889415283e4a37",
+        "reviewer": "reader-cade-1",
+        "reason": "3816(2)(iii)(g)(II) requires the date of the futures contract that is the subject of the option, beside premium, strike and declaration date in (d) to (f). B, C and D are not in the confirmation list. The T+1 amendments touch only 3816(2)(iv)(g) and (x)(b)(VI). Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-TYP-031": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A 90% floor still leaves part of the investment at risk.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Margin-Requirements-for-Structured-Products-Appendix-B-IDPC-and-Form-1Clean-February-22-2024.pdf",
+          "edition": "Final IDPC structured product text published and effective February 22, 2024 (Bulletin 24-0077); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5130(8), principal at risk note",
+          "quote": "the investor carries a risk of losing part or all of the initial amount invested"
+        },
+        {
+          "claim": "A 100% floor makes the other note principal protected.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Margin-Requirements-for-Structured-Products-Appendix-B-IDPC-and-Form-1Clean-February-22-2024.pdf",
+          "edition": "Final IDPC structured product text published and effective February 22, 2024 (Bulletin 24-0077); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5130(8), principal protected note",
+          "quote": "at maturity the investor receives as a minimum, the initial amount invested"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-90",
+          "result": "10",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "280e36da3a84215cf90ce43d5e06b995b5a2bb0565ea750421becea8d3fe9adb",
+        "reviewer": "reader-cade-1",
+        "reason": "5130(8): a principal at risk note exposes the investor to losing part or all of the amount invested; a principal protected note returns at least the initial amount at maturity. The 90% floor is at risk, the 100% floor protected, so A, B and D fail. Text is Bulletin 24-0077, February 22, 2024; the 2026 financing amendments change only 5130(6).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Margin-Requirements-for-Structured-Products-Appendix-B-IDPC-and-Form-1Clean-February-22-2024.pdf": "1e6b186c681eb2b5254ae44e214f4191a30efaf0b7e3ea6aefe1b3c85a0e1fc2"
+      }
+    },
+    "CADE-TRD-016": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The time required where feasible is the cancellation time.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)(v)",
+          "quote": "to the extent feasible, the time of execution or cancellation"
+        },
+        {
+          "claim": "Entry time is a separate record.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)(iii)",
+          "quote": "of entry of the order, transaction or instruction"
+        },
+        {
+          "claim": "A report time is also listed separately.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)(vii)",
+          "quote": "the time of report of execution"
+        },
+        {
+          "claim": "The duty covers unexecuted orders.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)",
+          "quote": "whether executed or unexecuted, showing at a minimum the following"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "deb119a07a79f2479900c4ddab21ab666c52aa7425a7917a68050f05da9bc278",
+        "reviewer": "reader-cade-2",
+        "reason": "IDPC 3815(1) requires a record of each order or other instruction, executed or unexecuted. Item (v) lists, to the extent feasible, 'the time of execution or cancellation'. The stem repeats the feasibility qualifier and says the venue cancels at 09:29, so D is the cancellation time. 09:13 is the order's entry time under (iii). 09:28 is when the client asked: at most the entry time of a separate instruction under (iii), with its terms under (i), not when the order was cancelled. 09:31 is the venue's confirmation of a cancellation already made; (vii) covers only the time of report of execution. The rule text is the January 2024 derivatives text effective September 28, 2024. None of the later amended texts I read covers 3815: the June 2024 clarifying text, the July 2025 cost reporting text (3802, 3808 to 3811, 3835 and 3846 to 3848 in Rule 3800) and the lending text. The OSC list ends at October 29, 2026 with a proposal, and June 22, 2026 is its latest entry that is not a proposal or market update, as the edition line says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-TRD-017": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The record names the component accounts and the intended allocation, not clearing accounts or a final split.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)(iv)",
+          "quote": "the component accounts within the omnibus account on whose behalf it is to be executed, and the allocation among the component accounts intended on execution"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac31ac7cc6443a42499ff1cac372c5b3aaa1052e2b6c3bb0501e449c8d1b694a",
+        "reviewer": "reader-cade-1",
+        "reason": "3815(1)(iv): the component accounts within the omnibus account and the allocation among them intended on execution. B and D use the final split, not known at entry; C and D name clearing accounts, which the clause does not mention. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CADE-CON-005": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "A managed account may not buy from a Portfolio Manager's account.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(3)(i)",
+          "quote": "purchase or sell a security or derivative of a security of an issuer from or to the account of a Portfolio Manager, an Associate Portfolio Manager"
+        },
+        {
+          "claim": "This ban has no consent exception.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(3)",
+          "quote": "A responsible person or a Dealer Member must not knowingly cause any managed account to"
+        },
+        {
+          "claim": "Consent works only for the separate list of issuer conflicts, which includes an issuer's officers and directors.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(2)",
+          "quote": "must not, without the prior written consent of the client, knowingly allow a managed account to"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f86f93be66dbc2078757b28ce2ce81682f32295ac6f7c81f95773e097016844",
+        "reviewer": "reader-cade-1",
+        "reason": "3280(3)(i) bars knowingly causing a managed account to buy a security or derivative of a security from the account of a Portfolio Manager, with no consent exception, unlike 3280(2). B is in no listed class; C and D are issuer insiders, not named in 3280(3). November 2022 copy; the Stage 1 blackline and later approved amendments leave 3280 alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CADE-CON-006": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "An employee who picks holdings is a responsible person.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3270(1), responsible person (ii)",
+          "quote": "participates in the formulation of, or has prior access information regarding investment decisions made on behalf of or advice given to a managed account but does not include a sub‐adviser"
+        },
+        {
+          "claim": "The account may not sell options to a fund the employee advises. Processing subscriptions is not advising.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3280(3)(ii)",
+          "quote": "purchase or sell a security or derivative of a security of an issuer from or to an investment fund for which a responsible person acts as an adviser"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "632c752fcef4faf7fb81ceff45b9c072f67c071b0f7d0ebbf2eeac3615c4488e",
+        "reviewer": "reader-cade-1",
+        "reason": "3270(1)(ii): an employee who takes part in a managed account's investment decisions is a responsible person. 3280(3)(ii) bars selling to a fund for which that person acts as adviser, so Fund A is out. Processing subscriptions is not advising, so Fund B is open. A, C and D each contradict one of those. Sections unchanged since the November 2022 copy per the later approval notices.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CADE-CON-009": {
+      "author": "collector-cade",
+      "citations": [
+        {
+          "claim": "The test is likely loss of confidence in market integrity, not proof and not returns.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1402(2)(iv)",
+          "quote": "is likely to diminish investor confidence in the integrity of securities or derivatives markets"
+        },
+        {
+          "claim": "Negligence and other breaches are separate grounds.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1402(2)(i)-(ii)",
+          "quote": "is negligent, (ii) fails to comply with a legal, regulatory, contractual or other obligation"
+        },
+        {
+          "claim": "The standards apply to dealers.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1402(1)",
+          "quote": "in the transaction of business must observe high standards of ethics and conduct"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e1596cbe1b72a3cde5098490f33dfe31f7f5e2d27c09b0ce3006aebf63bdb53c",
+        "reviewer": "reader-cade-1",
+        "reason": "1402(2)(iv) covers conduct likely to diminish investor confidence in the integrity of securities or derivatives markets, joined to negligence and other breaches by 'or'. B and D need proof, but the test is 'likely'; C and D refer to returns, but the clause says integrity. Currency: final Stage 1 text (Bulletin 24-0014, effective Sept 28, 2024); the later approved changes listed by the OSC and BCSC through October 2026 (24-0077, 24-0199, 24-0289, 25-0110, 25-0176, 26-0061 and others) do not amend this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    }
+  }
+}

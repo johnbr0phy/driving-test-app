@@ -47,7 +47,7 @@ Q = [
      "The metal costs $200 × 1.06 = $212 at maturity. Add $5 for storage. Since payment is due at delivery, there is no financing charge on that fee.",
      "F068 MIT 15.433 Class 23, Commodities p. 6, Time-varying, Known Dollar Storage Payouts"),
 
-    ("Scarce copper keeps a factory running. How does a greater benefit from holding inventory affect the forward price?",
+    ("Scarce copper keeps a factory running. With spot unchanged, how does a greater benefit from holding inventory affect the forward price?",
      "Lower it through convenience yield",
      ["Raise it through convenience yield", "Lower it through insurance costs", "Raise it through insurance costs"],
      "Immediate access to inventory can keep the plant running. A larger convenience yield makes future delivery less valuable relative to holding copper now.",
@@ -71,7 +71,7 @@ Q = [
      "Daily settlement moves $780 into the margin account. The contract starts the next interval with zero value at that price.",
      "F072 CFA Institute, Pricing and Valuation of Futures Contracts, Summary, daily settlement"),
 
-    ("An American call has $4.60 intrinsic value and a $4.80 bid. Exercise costs $0.25 per share and selling costs $0.10. Which nets more?",
+    ("An American call has $4.60 intrinsic value and a $4.80 bid. Exercise and resale cost $0.25 per share; selling the call costs $0.10. Which nets more?",
      "Sell by $0.35",
      ["Exercise by $0.35", "Sell by $0.05", "Exercise by $0.05"],
      "Selling nets $4.70 per share. Exercise and immediate resale net $4.35. The sale leaves $0.35 more.",

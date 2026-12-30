@@ -89,7 +89,7 @@ Q = [
      "Availability and the expense of arranging the transaction matter when assessing the charge. The dealer acts for the client in this trade.",
      "F108 IDPC 3122(4)(i)-(ii)"),
 
-    ("An order enters at 09:13. The client asks to cancel at 09:28, the venue cancels at 09:29 and confirms at 09:31. Which time must the dealer record where feasible?",
+    ("An order enters at 09:13. The client asks to cancel at 09:28, the venue cancels at 09:29 and confirms at 09:31. Where feasible, which must the dealer record as the cancellation time?",
      "09:29",
      ["09:13", "09:28", "09:31"],
      "The time of cancellation is 09:29. The request comes earlier and the confirmation arrives later. The entry time is a separate record.",

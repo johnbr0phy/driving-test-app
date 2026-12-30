@@ -1,11 +1,11 @@
 Q = [
-    ("A Participant tries to force a stock's close to favour related options, but fails. Which UMIR threshold applies to the bids?",
+    ("A Participant knowingly tries to force a stock's close to favour related options on a UMIR marketplace. The attempt fails. Which threshold applies to the bids?",
      "Reasonably expected price distortion",
      ["Actual price distortion", "Reasonably expected option profit", "Actual option profit"],
      "UMIR covers orders that could reasonably be expected to create an artificial price when the Participant knows or should recognize the risk. Missing the target close does not excuse the attempt.",
      "F163 UMIR 1.1, related derivative, 2.2(2)(b) and (3), and Policy 2.2 Part 2(e), closing prices and final paragraph"),
 
-    ("A Participant posts share bids it never intends to trade, suggesting false interest in related options. Which minimum UMIR knowledge test applies?",
+    ("A Participant posts share bids on a UMIR marketplace with no intent to trade. The bids are likely to suggest false interest in related options. Which minimum knowledge test applies?",
      "Should reasonably know at entry",
      ["Must actually know at entry", "Should reasonably know at execution", "Must actually know at execution"],
      "UMIR covers a false impression of interest in a related derivative if the Participant knows or reasonably ought to know of the likely effect at entry. The rule can apply even if the bids never fill.",
@@ -23,7 +23,7 @@ Q = [
      "UMIR requires specific knowledge of the client's order before entry. General market reports or speculation about likely trades fall short.",
      "F166 UMIR 4.1(1)(a) and (2), Policy 4.1 Part 1, index options and program trades, and Part 2, Specific Knowledge Required"),
 
-    ("A Participant takes on $6 million of risk, then learns of a price-sensitive $8 million client order. Which principal hedge fits UMIR's exception?",
+    ("A Participant assumes $6 million of risk before learning of a price-sensitive $8 million client order. Which principal hedge fits UMIR's exception?",
      "Usual method covering $6 million",
      ["Usual method covering $8 million", "New method covering $6 million", "New method covering $8 million"],
      "The hedge must be proportionate to the risk assumed before the Participant learned of the order and follow its ordinary practice. The client's larger order does not increase the risk covered by the exception.",
@@ -35,9 +35,9 @@ Q = [
      "The principal order must fulfil a legally binding obligation made before the Participant actually knew of the client order. A preliminary arrangement creates no such obligation.",
      "F168 UMIR 4.1(1)(a) and (2)(e)"),
 
-    ("Which dealer is a Participant's related entity for UMIR frontrunning review without special designation?",
-     "Affiliate operating in Canada",
-     ["Affiliate operating solely abroad", "Unaffiliated dealer in Canada", "Unaffiliated dealer solely abroad"],
+    ("A Participant suspects frontrunning in a registered dealer's principal account. Which dealer is a related entity for UMIR review without special designation?",
+     "Affiliated dealer operating in Canada",
+     ["Affiliated dealer operating solely abroad", "Unaffiliated dealer operating in Canada", "Unaffiliated dealer operating solely abroad"],
      "An affiliated registered dealer doing business in Canada counts as a related entity. The Participant must review or investigate signs of possible frontrunning in that firm's principal account.",
      "F169 UMIR 1.1, related entity, 10.16(1)(d) and Policy 10.16 Part 1, The Gatekeeper Obligation"),
 

@@ -59,7 +59,7 @@ Q = [
      "A put pays when the US dollar falls below the strike. Above the strike, the exporter benefits from the higher conversion rate, less the premium paid.",
      "F133 MX Currency Options Reference Manual 2019, pp. 7-8, Hedging and Hedging an overseas cash flow, Canadian exporter, and MX Options on the US Dollar, Final settlement price"),
 
-    ("An importer hedges with US dollar calls struck at C$1.36 that cost C$0.024 per US dollar. What is the maximum cost per US dollar before fees?",
+    ("An importer hedges with US dollar calls struck at C$1.36 that cost C$0.024 per US dollar. Converting at the expiry fixing, what is the maximum cost per US dollar before fees?",
      "C$1.384",
      ["C$1.336", "C$1.360", "C$1.408"],
      "When conversion matches the fixing, the call offsets any excess over the strike. The cap including the premium is C$1.36 + C$0.024 = C$1.384 per US dollar.",

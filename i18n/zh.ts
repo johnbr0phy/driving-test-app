@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    calpccleConsent: "Consent, Confidentiality and Privilege",
+    calpccleReporting: "Limits to Confidentiality and Mandated Reporting",
+    calpcclePractice: "Legal Standards for Professional Practice",
+    calpccleIntegrity: "Professional Competence and Integrity",
+    calpccleClients: "Responsibility to Clients and Counseling Relationships",
+    calpcclePolicies: "Practice Policies and Professional Responsibilities",
     soafmTime: "Time Value of Money",
     soafmAnnuities: "Annuities and Cash Flows",
     soafmLoans: "Loans",

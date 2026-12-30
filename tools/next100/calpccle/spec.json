@@ -1,0 +1,259 @@
+{
+  "id": "calpccle",
+  "stateCode": "CALPCCLE",
+  "idBase": 5504000,
+  "slug": "/ca-lpcc-law-ethics",
+  "landingPath": "/california-lpcc-law-and-ethics-practice-test",
+  "bankFile": "data/ca-lpcc-law-ethics-questions.json",
+  "sourcesDir": "tools/next100/calpccle",
+  "name": "California LPCC Law and Ethics Practice Test",
+  "shortName": "California LPCC Law and Ethics",
+  "examLabel": "California LPCC Law and Ethics exam",
+  "fullName": "California Licensed Professional Clinical Counselor Law and Ethics Examination",
+  "questionIdPrefix": "CALPCCLE-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "BBS LPCC Law and Ethics outline effective February 1, 2024 (Pearson 580502, pp. 1-19). Law 44% and ethics 56%. Six weights of 16%, 16%, 12%, 16%, 24% and 16% give 8, 8, 6, 8, 12 and 8 questions per 50. Practice omits the 25 unscored items and shows raw scores.",
+  "categories": [
+    {
+      "key": "calpccleConsent",
+      "label": "Consent, Confidentiality and Privilege",
+      "perTest": 8,
+      "segment": "CON"
+    },
+    {
+      "key": "calpccleReporting",
+      "label": "Limits to Confidentiality and Mandated Reporting",
+      "perTest": 8,
+      "segment": "REP"
+    },
+    {
+      "key": "calpcclePractice",
+      "label": "Legal Standards for Professional Practice",
+      "perTest": 6,
+      "segment": "LAW"
+    },
+    {
+      "key": "calpccleIntegrity",
+      "label": "Professional Competence and Integrity",
+      "perTest": 8,
+      "segment": "INT"
+    },
+    {
+      "key": "calpccleClients",
+      "label": "Responsibility to Clients and Counseling Relationships",
+      "perTest": 12,
+      "segment": "CLI"
+    },
+    {
+      "key": "calpcclePolicies",
+      "label": "Practice Policies and Professional Responsibilities",
+      "perTest": 8,
+      "segment": "POL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Consent and Privacy",
+      "categories": [
+        "calpccleConsent"
+      ]
+    },
+    {
+      "name": "Reporting and Legal Standards",
+      "categories": [
+        "calpccleReporting",
+        "calpcclePractice"
+      ]
+    },
+    {
+      "name": "Competence and Integrity",
+      "categories": [
+        "calpccleIntegrity"
+      ]
+    },
+    {
+      "name": "Counseling Relationships",
+      "categories": [
+        "calpccleClients"
+      ]
+    },
+    {
+      "name": "Practice Policies",
+      "categories": [
+        "calpcclePolicies"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your California LPCC practice scores and review missed questions",
+    "trainingSub": "Five sets cover the six sections of the LPCC outline. Work through clinical situations from a first visit to a transfer of care. Missed questions come back for review.",
+    "testsHeading": "Practice tests · 22 law and 28 ethics questions each",
+    "heroSubs": [
+      "Start with Consent and Privacy, the first of five training sets.",
+      "Check who can consent and who can see the record in each case.",
+      "Look for the fact that changes the counselor's next step.",
+      "Review your missed questions before trying another test.",
+      "All steps complete. Revisit the topics you found hardest."
+    ],
+    "sourceLine": "Original practice based on the California BBS LPCC outline. Ethics questions identify American Counseling Association (ACA) guidance. Scores show the number correct."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 256.5,
+    "saturation": 85,
+    "lightness": 28,
+    "comment": "California LPCC Law and Ethics theme in deep violet"
+  },
+  "mascot": "aswb",
+  "catalog": {
+    "blurb": "Practice California LPCC counseling decisions on minor consent, abuse reports, client records, assessment and supervision.",
+    "org": "California Board of Behavioral Sciences",
+    "group": "Psychology, social work and counseling exams",
+    "aliases": "CA BBS APCC law ethics California LPCC law ethics",
+    "searchCases": [
+      [
+        "California LPCC Law and Ethics",
+        "US"
+      ],
+      [
+        "LPCC law ethics",
+        "US"
+      ],
+      [
+        "APCC law ethics",
+        "US"
+      ],
+      [
+        "BBS LPCC",
+        "US"
+      ]
+    ],
+    "related": [
+      "ncmhce",
+      "calmftle",
+      "calcswle"
+    ]
+  },
+  "teacherLed": "a professional clinical counseling program",
+  "facts": {
+    "answer": "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 scored and 25 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Coverage",
+        "value": "44% law and 56% ethics"
+      },
+      {
+        "label": "Results",
+        "value": "Pass or fail, with a numeric score on a failing report"
+      }
+    ],
+    "basedOn": "the October 2026 California Board of Behavioral Sciences candidate handbook and the LPCC outline effective February 2024, checked December 2026",
+    "source": {
+      "name": "California BBS candidate handbook at Pearson",
+      "url": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580500.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free California LPCC Law and Ethics Practice Test 2027 - BBS Prep",
+    "metaDescription": "Study for California LPCC Law and Ethics with 200 original questions. Take four 50-question tests on consent, reporting, assessment and more. Start free.",
+    "description": "Prepare for the California Licensed Professional Clinical Counselor Law and Ethics Examination with 200 original questions. Decide when to involve a parent, what belongs in a report and how to handle a request for records. Each practice test follows the six sections in the California Board of Behavioral Sciences (BBS) outline.",
+    "keywords": "California LPCC Law and Ethics practice test, BBS LPCC exam, APCC law and ethics exam, California professional clinical counselor practice questions",
+    "currency": "USD",
+    "subtitle": "Practice 200 California LPCC law and ethics questions with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 original California LPCC law and ethics questions",
+      "4 practice tests of 50 questions each",
+      "22 law and 28 ethics questions per test",
+      "5 training sets with review of missed questions",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Begin with consent and privacy. Then work through reporting, practice rules, professional boundaries, counseling relationships and office policies. Questions you miss come back for another try.",
+    "howTest": "Each of the four tests matches the length of the scored portion of the LPCC exam. You see how many you got right out of 50 and can review the explanation for each question.",
+    "blueprintHeading": "What the California LPCC exam covers",
+    "blueprintIntro": "The BBS gives the most weight to client responsibilities and counseling relationships. That section contributes 12 questions to each practice test. The three law sections together contribute 22.",
+    "contentAreas": [
+      {
+        "name": "Consent, Confidentiality and Privilege",
+        "weight": "16%"
+      },
+      {
+        "name": "Limits to Confidentiality and Mandated Reporting",
+        "weight": "16%"
+      },
+      {
+        "name": "Legal Standards for Professional Practice",
+        "weight": "12%"
+      },
+      {
+        "name": "Professional Competence and Integrity",
+        "weight": "16%"
+      },
+      {
+        "name": "Responsibility to Clients and Counseling Relationships",
+        "weight": "24%"
+      },
+      {
+        "name": "Practice Policies and Professional Responsibilities",
+        "weight": "16%"
+      }
+    ],
+    "studyHeading": "How to study for California LPCC Law and Ethics",
+    "studyTips": [
+      {
+        "title": "Identify the decision maker",
+        "body": "In a case involving a minor, note who authorized the service. Then consider who can request records and whether the counselor should involve a parent."
+      },
+      {
+        "title": "Trace the reporting steps",
+        "body": "For each case, name the person at risk and the setting. Write down the reporting threshold, the receiving agency and the deadline for each step."
+      },
+      {
+        "title": "Read the source named in the question",
+        "body": "A California statute and an ethical standard can address the same interaction. When a question names the American Counseling Association (ACA), apply its professional guidance to the facts given."
+      },
+      {
+        "title": "Change one detail",
+        "body": "After a missed question, identify the clue that made your answer wrong. Try changing the client's age, the counselor's role or the type of request and see how the answer changes."
+      }
+    ],
+    "faqHeading": "California LPCC Law and Ethics exam questions",
+    "faqs": [
+      {
+        "q": "How long is the California LPCC Law and Ethics exam?",
+        "a": "You have 90 minutes for 75 questions. The 25 unscored questions are mixed in with the 50 scored questions. Answer every question. Each Tigertest practice test covers the 50 scored questions in the proportions published by the BBS."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "The BBS candidate handbook explains how the Board adjusts for difficulty across exam versions. It gives no fixed passing percentage. Candidates who fail receive a numeric score and diagnostic information. Tigertest shows how many of the 50 practice questions you answered correctly."
+      },
+      {
+        "q": "Is this the LPCC clinical exam?",
+        "a": "No. California has a separate Law and Ethics Examination for LPCC candidates. Passing it is one of the requirements for eligibility to take the National Clinical Mental Health Counseling Examination (NCMHCE)."
+      },
+      {
+        "q": "How soon can I retake California LPCC Law and Ethics?",
+        "a": "The BBS candidate handbook lists a 90-day waiting period between attempts. You can submit a reexamination application through BreEZe before the waiting period ends. Approval must wait until the period has passed."
+      },
+      {
+        "q": "Where do the practice questions come from?",
+        "a": "Tigertest writes original questions using the BBS outline, applicable laws and professional standards. The ethics cases refer to the ACA Code of Ethics. Tigertest is independent of the BBS, Pearson and ACA. Check current official guidance for your exam date."
+      }
+    ],
+    "ctaHeading": "Ready to practice LPCC law and ethics?",
+    "ctaText": "Start free with a case about consent or confidentiality. No account required.",
+    "teachClass": "a professional clinical counseling class",
+    "teachWhat": "counseling decisions"
+  }
+}

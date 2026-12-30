@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calpccle: {
+    answer:
+      "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",
+    rows: [
+      { label: "Questions", value: "50 scored and 25 unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Coverage", value: "44% law and 56% ethics" },
+      { label: "Results", value: "Pass or fail, with a numeric score on a failing report" },
+    ],
+    basedOn: "the October 2026 California Board of Behavioral Sciences candidate handbook and the LPCC outline effective February 2024, checked December 2026",
+    source: { name: "California BBS candidate handbook at Pearson", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580500.pdf" },
+  },
   soafm: {
     answer:
       "The Society of Actuaries gives you 2 hours and 30 minutes for 30 questions on Exam FM. Each question has five choices and one correct answer. You calculate the value of payments over time and apply it to loans, bonds and portfolios.",

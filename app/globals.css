@@ -12322,20 +12322,6 @@
     --brand-gradient-to: 106 40% 96%;
   }
 
-  /* BCSP Certified Safety Professional (US), dark olive */
-  [data-theme="bcspcsp"] {
-    --brand: 60 98% 8%;
-    --brand-foreground: 0 0% 100%;
-    --brand-light: 60 40% 96%;
-    --brand-hover: 60 98% 5%;
-    --brand-dark: 60 98% 5%;
-    --brand-darker: 60 93% 4%;
-    --brand-muted: 60 30% 68%;
-    --brand-border: 60 30% 80%;
-    --brand-border-light: 60 25% 90%;
-    --brand-gradient-to: 50 40% 96%;
-  }
-
   /* APM PFQ in dark blue */
   [data-theme="apmpfq"] {
     --brand: 214 70% 4%;
@@ -12408,18 +12394,6 @@
     --brand-muted: 214 30% 45%;
     --brand-dark: 214 70% 65%;
     --brand-darker: 214 65% 78%;
-  }
-
-  .dark [data-theme="bcspcsp"] {
-    --brand: 60 98% 24%;
-    --brand-hover: 60 98% 16%;
-    --brand-light: 60 40% 13%;
-    --brand-gradient-to: 50 40% 11%;
-    --brand-border-light: 60 25% 24%;
-    --brand-border: 60 30% 34%;
-    --brand-muted: 60 30% 45%;
-    --brand-dark: 60 98% 65%;
-    --brand-darker: 60 93% 78%;
   }
 
   .dark [data-theme="feenv"] {

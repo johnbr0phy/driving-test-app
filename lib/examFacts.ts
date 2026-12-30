@@ -59,18 +59,6 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the APM Project Fundamentals Qualification handbook, sections 2, 6, 11 and 12",
     source: { name: "APM Project Fundamentals Qualification handbook", url: "https://www.apm.org.uk/media/kcjbezhz/apm-project-fundamentals-qualification-handbook.pdf" },
   },
-  bcspcsp: {
-    answer:
-      "The Board of Certified Safety Professionals gives candidates 5.5 hours to answer 200 multiple-choice questions on the Certified Safety Professional exam. Each question has four choices and one correct answer. Applied safety and program management together account for half of the CSP11 blueprint.",
-    rows: [
-      { label: "Questions", value: "200 multiple choice with four options each" },
-      { label: "Exam time", value: "5 hours 30 minutes, including breaks" },
-      { label: "Blueprint", value: "CSP11, seven domains" },
-      { label: "Practice score", value: "Number correct out of 50" },
-    ],
-    basedOn: "BCSP's CSP11 Examination Blueprint and A Complete Guide to Safety Certification, June 2026 edition, checked December 2026",
-    source: { name: "BCSP Certified Safety Professional", url: "https://www.bcsp.org/certified-safety-professional-csp" },
-  },
   feenv: {
     answer:
       "FE Environmental is the environmental discipline of the Fundamentals of Engineering exam from NCEES. The computer-based exam gives you 5 hours 20 minutes to answer 110 questions. NCEES reports a pass or fail result and does not publish a passing percentage.",

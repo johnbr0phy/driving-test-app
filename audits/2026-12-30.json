@@ -1,0 +1,76 @@
+{
+ "runId": "2026-12-30-d137b0",
+ "at": "2026-12-30T12:20:51.599Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 3,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "hklesfi1",
+   "questionId": "HKLE1-LIC-008",
+   "file": "data/hk-le-paper-1-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 29 answers, 45% correct, 53% among strong students; option A (bank order) is the most picked wrong answer at 45%. Flags: keySuspect. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "low",
+    "defensibleOthers": [
+     "A"
+    ],
+    "problem": "The question appears to be from the Hong Kong SFC regime (Licensed Representative under the Securities and Futures Ordinance), where a licensed representative carries on regulated activities on behalf of a licensed corporation (or registered institution) to which they are accredited. The option 'Their accredited principal' is not the standard terminology; the correct concept is the licensed corporation they are accredited to. The question is ambiguous and poorly worded, so the keyed answer D is doubtful. Option A ('any licensed corporation they choose') is wrong in practice because a representative can only act for the corporation they are accredited to, but the wording is closer to the real rule than D is. The question should be rewritten to say 'the licensed corporation to which they are accredited'."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "medium",
+    "correctAnswer": [
+     "D"
+    ],
+    "reason": "Key D is correct. SFO Part V (s.113 definitions, s.120) uses the term 'principal' for the licensed corporation to which a licensed representative is accredited, and the representative may act only for that principal. Option A is wrong because a representative cannot act for a corporation to which they are not accredited. However, the explanation wrongly says an individual licence is accredited to only one principal: the SFO and the SFC Licensing Handbook allow a licensed representative to be accredited to more than one licensed corporation at the same time.",
+    "fix": "Keep key D. Replace the explanation with: \"Under the SFO, a licensed representative is accredited to a licensed corporation, called their 'principal', and may carry on regulated activities only on behalf of a principal to which they are accredited. A representative can be accredited to more than one principal, but cannot simply act for any licensed corporation they choose.\" Optionally reword D to: \"The licensed corporation(s) to which they are accredited (their principal)\"."
+   },
+   "signalExamId": "hklesfi1",
+   "n": 29
+  },
+  {
+   "examId": "crat",
+   "questionId": "CRAT-VEN-006",
+   "verdict": "typo",
+   "confidence": "medium",
+   "reason": "The key is right. A PVC that falls between two sinus beats, with the sinus beats keeping their usual spacing and no compensatory pause, is an interpolated PVC. Option A (compensatory PVC) is wrong by definition, since a compensatory pause would be present. The only defect is the image description, which calls the ECG strip 'a picture of a road sign', a labeling error the independent examiner also flagged.",
+   "fix": "Change the image description from 'The question shows a picture of a road sign:' to 'The question shows a rhythm strip:'. Leave the stem, options, key (D) and explanation unchanged.",
+   "correctAnswer": [
+    "D"
+   ],
+   "modelAnswer": "D",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "crat",
+   "runId": "2026-12-28-ad31ad",
+   "status": "open",
+   "createdAt": "2026-12-28T16:50:45.532Z",
+   "attempts": 2,
+   "id": "crat__CRAT-VEN-006",
+   "file": "data/crat-questions.json",
+   "question": "The question shows a picture of a road sign: A narrow rhythm with P waves. One wide beat falls between two normal beats. The normal beats around it stay close to their usual spacing, with no pause.\n\nQuestion: Look at the timing of the sinus beats around the wide beat on this strip. What is the wide beat?\nA) Compensatory PVC\nB) Ventricular fusion beat\nC) Escape beat\nD) Interpolated PVC\n\nAnswer key: D\nExplanation: An interpolated PVC is sandwiched between two normally timed sinus beats with no pause after it.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 9
+}

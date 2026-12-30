@@ -11,7 +11,7 @@ Q = [
      "Initial training addresses the fire hazards of the actual occupancy. Generic measures alone can miss risks particular to a shelter.",
      "F030 NYC FC 401.5.5.2.1(1)-(2) p. 11, FDNY F-80 6.1 pp. 31-32"),
 
-    ("Who may give a new coordinator a plan orientation for the owner under FDNY guidance?",
+    ("Under FDNY guidance, who may give a new coordinator a plan orientation on the owner's behalf?",
      "On-site staff responsible for the plan",
      ["On-site staff who schedule shifts", "Off-site staff who prepared the plan", "Off-site staff who train coordinators"],
      "FDNY recommends an orientation from the owner or people on site who know the plan and are responsible for it. Experience elsewhere cannot substitute for that knowledge.",

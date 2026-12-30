@@ -5,7 +5,7 @@ Q = [
      "The crane setup must be uniformly within one percent of level. A qualified person must determine that the footing is firm and stable.",
      "F097 29 CFR 1926.1431(c)(1)"),
 
-    ("A crane is rated 8,000 lb at working radius. Rigging weighs 600 lb. What weight is left for a personnel platform, people and contents?",
+    ("A crane is rated 8,000 lb at working radius. Hook, line and rigging weigh 600 lb. What weight is left for a personnel platform, people and contents?",
      "3,400 lb",
      ["4,000 lb", "3,700 lb", "7,400 lb"],
      "Half the crane rating is 4,000 lb. Subtract 600 lb for the listed gear, leaving 3,400 lb for platform and contents together. The platform rating also applies.",

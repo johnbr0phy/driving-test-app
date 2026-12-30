@@ -29,7 +29,7 @@ Q = [
      "The operator must verify that the load falls within equipment capacity. Someone else may supply the weight data.",
      "F029 29 CFR 1926.1417(o)(3)"),
 
-    ("A construction crane lift checks weight by indicator. Capacity at the longest radius is 20,000 lb. Above what reading is separate verification required?",
+    ("A construction crane lift checks weight by indicator. Capacity at the longest planned radius is 20,000 lb. Above what reading is separate verification required?",
      "15,000 lb",
      ["16,000 lb", "18,000 lb", "14,000 lb"],
      "The threshold is 75% of capacity at the longest planned radius, or 15,000 lb here. Above it, verify weight by a recognized or equally reliable method before continuing.",
@@ -83,7 +83,7 @@ Q = [
      "Start with the 2,400 lb vertical share. Multiply by 1.155 to get 2,772 lb per leg.",
      "F038 Brookhaven Basic Rigging Workbook p. 16"),
 
-    ("Two 6,000 lb legs share a 7,000 lb load at 45 degrees. Using a factor of 1.414, what margin remains per leg?",
+    ("Two legs rated 6,000 lb each share 7,000 lb equally at 45 degrees. Using a factor of 1.414, what margin remains per leg?",
      "1,051 lb",
      ["2,500 lb", "1,959 lb", "2,465 lb"],
      "Each leg supports 3,500 lb vertically. Multiply by 1.414 for 4,949 lb tension. Subtract that from the 6,000 lb leg limit to get 1,051 lb.",

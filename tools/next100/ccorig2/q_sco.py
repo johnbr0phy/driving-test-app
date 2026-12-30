@@ -72,7 +72,7 @@ Q = [
      "F012 Brookhaven Basic Rigging Workbook p. 13"),
 
     ("A pump and motor on a skid have known weights. What else is needed to find their balance point?",
-     "Distance to each center of gravity",
+     "Distance from one end to each center of gravity",
      ["Distance between the outer bolts", "Distance from each lug to its end", "Distance between the ends of the skid"],
      "Locate each component's own center of gravity from a common reference. Those positions and the weights determine the combined center.",
      "F013 Brookhaven Basic Rigging Workbook p. 12"),

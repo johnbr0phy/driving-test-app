@@ -47,7 +47,7 @@ Q = [
      "The contractor uses this record to confirm that the installation follows the approved design, documents and specifications. A monitoring contract covers a different issue.",
      "F008 NYC FC 907.18 p. 38"),
 
-    ("When does the Fire Code ban a device that looks like alarm equipment but does nothing?",
+    ("When does the Fire Code ban a device that looks like alarm equipment but offers no protection?",
      "When it could be mistaken for a real unit",
      ["When it is near a working alarm panel", "When a tenant owns it", "When the building must have an alarm"],
      "The ban applies where people could mistake a device for actual fire protection equipment. Ownership of the device does not decide the issue.",
@@ -72,8 +72,8 @@ Q = [
      "F012 FDNY S-95 section 8.2 p. 33"),
 
     ("Several linked units sense smoke and sound together. What makes them smoke alarms under FDNY terms?",
-     "They are not tied to the building system",
-     ["They share a building system zone", "They send one signal to the panel", "They send separate signals to the panel"],
+     "They are not tied to the building alarm",
+     ["They share a zone on the building alarm", "They send one signal to the panel", "They send separate signals to the panel"],
      "A smoke alarm can serve one or several stations. Interconnected smoke alarms remain separate from the building fire alarm system.",
      "F013 FDNY S-95 section 1.1 p. 14, NYC FC 202 Smoke Alarm p. 47"),
 

@@ -35,7 +35,7 @@ Q = [
      "People unfamiliar with a building need information to make decisions. Withholding facts can delay protective action.",
      "F126 FDNY FLSD curriculum 11.2, pp. 253-254"),
 
-    ("Drew handles sign-in, Chen guest escorts, Alex searches and Noor exits. Whom should the director alert for a visitor needing help?",
+    ("The fire plan assigns Drew sign-in, Chen guest escorts, Alex searches and Noor exits. Whom should the director alert for a visitor needing help?",
      "Chen",
      ["Drew", "Alex", "Noor"],
      "The director alerts the people assigned to assist the guest during a fire. The person registering the guest holds a different assignment.",

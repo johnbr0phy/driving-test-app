@@ -71,7 +71,7 @@ Q = [
      "A driver must be able to clear the entire yellow box without stopping before entering any part of it. The signal does not remove this condition.",
      "F052 SI 182/1997 as amended, art 31(3), RRM 020"),
 
-    ("At a T-junction with no signals or markings, a car is on the road that ends. Who has priority on the through road?",
+    ("At a T-junction with no signs, signals or markings, a car is on the road that ends. Who has priority on the through road?",
      "Traffic and pedestrians from both sides",
      ["Traffic and pedestrians from the right only", "Traffic from both sides, not pedestrians", "Traffic from the right, not pedestrians"],
      "The driver on the terminating road must give way to traffic and pedestrians on the through road from either direction. Looking just to the right misses part of that duty.",

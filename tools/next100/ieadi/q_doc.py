@@ -89,7 +89,7 @@ Q = [
      "The applicant needs evidence of taking the category B driving test in the two years before applying. A booking alone does not show attendance.",
      "F015 SI 527/2025 reg 2(b), SI 537/2006 reg 19(1)(a)-(b), SI 543/2026 reg 2(c), RSA Multiple learner permits, An overview of the new rules"),
 
-    ("A learner's category B permit expires after seven years on permits. How is the next request treated?",
+    ("A learner's category B permit expires after seven years on permits in that category. How is the next request treated?",
      "As a first application",
      ["As a one-year renewal", "As a two-year renewal", "As a replacement request"],
      "Seven or more years on permits in that category brings the learner back to the first application process when the permit expires.",

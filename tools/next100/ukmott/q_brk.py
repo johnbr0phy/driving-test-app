@@ -8,7 +8,7 @@ Q = [
     ),
     (
         "You have depleted a conventional servo's vacuum. What do you do with the pedal as the engine starts?",
-        "Hold it applied at steady pressure",
+        "Hold it fully applied at steady pressure",
         ["Release it and wait for idle", "Press harder as the engine fires", "Pump it several times"],
         "Keep constant pressure on the fully applied brake as the engine starts. Further pedal travel then indicates assistance. Pumping is for depleting vacuum with the engine off.",
         "F061 IM 1.1.10 Vacuum servo procedure",
@@ -46,7 +46,7 @@ Q = [
         "A loss of one third is enough for rejection. If you cannot tell whether deterioration has reached that point, give the benefit of the doubt.",
         "F058 IM 1.1.11 Rigid brake pipes",
     ),
-    ("A car falls below the required service brake efficiency with both non-ATL rollers running together. What should you try next?",
+    ("A car of known test weight falls below the required service brake efficiency with both non-ATL rollers running. What should you try next?",
      "Run each roller separately",
      ["Repeat at a higher roller speed", "Repeat with the rollers paired", "Switch to a decelerometer"],
      "On a non-ATL test, repeat with the rollers running individually. A shortfall on the paired run does not by itself justify switching to a road test.",
@@ -74,7 +74,7 @@ Q = [
         "F059 IM 1.1.12(a) and (b)",
     ),
     (
-        "An unladen two-axle class 7 van locks both front wheels on the rollers. What minimum effort at each rear wheel meets the alternative rule?",
+        "An unladen two-axle class 7 van locks both front wheels on the service brake. What minimum effort at each rear wheel meets the alternative rule?",
         "100 kg",
         ["50 kg", "75 kg", "150 kg"],
         "Each rear wheel needs 100 kg force on a two-axle vehicle under this rule. The 50 kg value belongs to the three-axle case.",

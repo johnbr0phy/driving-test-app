@@ -29,15 +29,15 @@ Q = [
      "The first estimate still shapes the client's judgement despite new valuation evidence. Anchoring gives the initial figure undue influence.",
      "F157 OSC Anchoring effect, What is anchoring? and How does anchoring affect your financial decisions?"),
 
-    ("Which research habit signals confirmation bias in a client who already favours a stock?",
+    ("Which research habit most clearly signals confirmation bias in a client who already favours a stock?",
      "Dismissing reports that contradict the thesis",
-     ["Relying on the original target price", "Expecting to beat professional analysts", "Dwelling on the pain of a past decline"],
+     ["Relying on the original target price", "Expecting to outperform professional analysts", "Dwelling on the pain of a past decline"],
      "Confirmation bias favours information that supports a prior belief and discounts evidence against it. Fixing on an initial price instead suggests anchoring.",
      "F158 OSC Confirmation bias, What is confirmation bias?"),
 
-    ("A client faces equal chances of a $2,000 gain or loss. Which comment shows loss aversion?",
-     "A loss would hurt more than a gain would please",
-     ["My last loss is my best guess of the next one", "My wins show I can time the market", "I seek out reports that support my view"],
+    ("A client faces equal chances of a $2,000 gain or a $2,000 loss. Which comment illustrates loss aversion?",
+     "A setback would hurt more than success would please me",
+     ["My last setback is my best estimate of the next one", "My successes show I can time the market reliably", "I seek out reports supporting my original view"],
      "The dollar amounts are equal, yet the client gives greater emotional weight to the downside. This imbalance can influence the investment decision.",
      "F159 OSC Loss aversion, What is loss aversion?"),
 

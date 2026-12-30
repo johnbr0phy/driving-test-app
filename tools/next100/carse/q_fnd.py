@@ -155,7 +155,7 @@ Q = [
      "A small net position can conceal substantial exposure on both sides of the portfolio. Borrowing and derivatives can magnify the effect of adverse moves.",
      "F130 CIRO Types of Investments and Types of Accounts, Alternative Investments, opening paragraph and Hedge fund"),
 
-    ("A segregated fund guarantees 75% of a $20,000 deposit at maturity. The units are then worth $13,000. What top-up is due?",
+    ("A segregated fund guarantees 75% of a $20,000 deposit at maturity. Units are then worth $13,000. With no withdrawals or resets, what top-up is due?",
      "$2,000",
      ["$5,000", "$7,000", "$15,000"],
      "At maturity the guaranteed floor is 75% of $20,000, or $15,000. The insurer adds $2,000 to the $13,000 market value to reach that floor.",

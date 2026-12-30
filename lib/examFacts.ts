@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series27: {
+    answer:
+      "FINRA's Series 27 qualifies financial and operations principals. The exam has 145 scored multiple-choice questions and 10 unmarked, unscored questions. You have 3 hours and 45 minutes to answer all 155. The passing score is 69%.",
+    rows: [
+      { label: "Questions", value: "155 total, including 145 scored" },
+      { label: "Time limit", value: "3 hours and 45 minutes" },
+      { label: "Passing score", value: "69%" },
+    ],
+    basedOn: "FINRA's Series 27 exam page and linked content outline, checked December 2026",
+    source: { name: "FINRA Series 27 exam and content outline", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series27" },
+  },
   cpco: {
     answer:
       "The AAPC Certified Professional Compliance Officer (CPCO) exam tests how you run a healthcare compliance program and apply federal rules to practice decisions. You have four hours to answer 100 multiple-choice questions and need 70 correct to pass.",

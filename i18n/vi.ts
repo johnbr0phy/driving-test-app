@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    series27Reporting: "Financial Reporting",
+    series27Operations: "Operations, Regulation and Records",
+    series27Protection: "Customer Protection",
+    series27Capital: "Net Capital",
+    series27Funding: "Funding and Cash Management",
     cpcoFoundation: "Compliance History & Resources",
     cpcoPractice: "Practice Compliance Programs",
     cpcoIndustry: "Labs, Billing Companies & Hospitals",

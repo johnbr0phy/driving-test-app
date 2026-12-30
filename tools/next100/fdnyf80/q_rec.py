@@ -11,7 +11,7 @@ Q = [
      "Using the plan in a real incident requires a preparedness entry. An alarm record covers signals and does not replace the entry about using the plan.",
      "F082 FDNY F-80 section 16 item 11 p. 68, NYC FC 401.8.3 p. 14"),
 
-    ("Staff teach one FEP lesson on two shifts and a different lesson once. How many sessions belong in the training record?",
+    ("Staff teach one FEP lesson on two shifts and another lesson once. How many sessions go in the training record?",
      "Three",
      ["One", "Two", "Four"],
      "Each session must be documented. The repeated lesson accounts for two sessions and the other lesson adds one, giving three in all.",

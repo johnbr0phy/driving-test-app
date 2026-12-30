@@ -5,7 +5,7 @@ Q = [
      "A commercial pilot may be paid for serving as PIC. That privilege also covers moving an empty airplane for its owner.",
      "F001 14 CFR 61.133(a)(1)(ii)"),
 
-    ("A commercial pilot rated for light singles holds a solo endorsement for a light twin. What else is needed to command that twin on paid cargo flights?",
+    ("A commercial pilot rated for light singles has a solo endorsement for a light twin. What else is needed to fly it on paid cargo flights?",
      "Multiengine class rating",
      ["Multiengine solo endorsement renewal", "Instrument proficiency check", "Flight instructor qualification"],
      "A solo endorsement allows practice within its terms. Carrying cargo for hire as PIC requires a rating for the airplane class.",
@@ -35,9 +35,9 @@ Q = [
      "The distance restriction applies to flights exceeding 50 nautical miles. A daytime trip of exactly 50 nautical miles stays within that limit.",
      "F006 14 CFR 61.133(b)(1)"),
 
-    ("What removes the noninstrument passenger limitation on a commercial certificate for single-engine land airplanes?",
-     "Qualifying for the matching airplane instrument rating",
-     ["Passing an instrument proficiency check in the same class", "Qualifying for a helicopter instrument rating", "Passing a commercial multiengine airplane practical test"],
+    ("What removes the noninstrument passenger limit on a commercial single-engine land certificate?",
+     "Earning the matching airplane instrument rating",
+     ["Passing an instrument proficiency check", "Earning a helicopter instrument rating", "Passing a commercial multiengine practical test"],
      "The pilot must meet the instrument rating requirements for the same category and class. An instrument qualification in a different category leaves the restriction in place.",
      "F007 14 CFR 61.133(b)(1) and 61.65"),
 
@@ -47,7 +47,7 @@ Q = [
      "The FAA pairs the glider category rating with an airplane instrument rating for IFR command. A helicopter instrument rating does not cover this case.",
      "F008 14 CFR 61.3(e)(3)"),
 
-    ("A pilot leaves the original FAA certificate in a flight bag beside the seat on a domestic flight. What does Part 61 require?",
+    ("A pilot's FAA certificate is in a flight bag beside the seat on a domestic flight. What does Part 61 require?",
      "Ready access in the airplane",
      ["Carrying it on the pilot's person", "Storage in an aircraft document holder", "A copy in the aircraft logbook"],
      "The certificate may be in personal possession or readily accessible in the airplane. A bag within reach of the pilot meets that requirement.",
@@ -65,7 +65,7 @@ Q = [
      "The replacement document provides up to 60 days of authority while the duplicate is pending. Notice of suspension or revocation ends that authority sooner.",
      "F011 14 CFR 61.3(c)(1) and 61.29(e)(1)"),
 
-    ("A temporary pilot certificate lists May 20 as its expiration date. Its permanent replacement arrives April 9. When does temporary authority expire?",
+    ("A temporary certificate expires May 20. The permanent one arrives April 9. When does the temporary authority end?",
      "April 9",
      ["April 20", "May 9", "May 20"],
      "Receipt of the permanent certificate ends temporary authority immediately. The later date printed on the temporary certificate no longer controls.",
@@ -107,9 +107,9 @@ Q = [
      "A flight entry must identify the required safety pilot by name. Recording a certificate number alone leaves that entry incomplete.",
      "F018 14 CFR 61.51(b)(1)(v) and 91.109(c)"),
 
-    ("You fly solely by instruments for 18 minutes in cloud and 24 minutes under a hood in clear air. What should you log?",
+    ("You fly solely by instruments for 18 minutes in cloud and 24 minutes under a hood in clear air. What do you log?",
      "18 minutes actual, 24 simulated",
-     ["24 minutes actual, 18 simulated", "42 minutes actual, zero simulated", "Zero minutes actual, 42 simulated"],
+     ["24 minutes actual, 18 simulated", "42 minutes actual", "42 minutes simulated"],
      "Time in cloud counts as actual instrument time here. The hood creates simulated conditions. Record those 24 minutes as simulated instrument time.",
      "F019 14 CFR 61.51(b)(3)(ii)-(iii), (g)(1)"),
 
@@ -119,19 +119,19 @@ Q = [
      "Local law enforcement officers may inspect pilot logbooks on reasonable request. Managing the airport alone confers no such Part 61 authority.",
      "F020 14 CFR 61.51(i)(1)(iii)"),
 
-    ("A commercial pilot flies 80 minutes in an airplane, alone except for a passenger on the final 35-minute leg. How much solo time qualifies?",
+    ("A pilot flies 80 minutes, alone except for a passenger on the final 35-minute leg. How much counts as solo time?",
      "45 minutes",
      ["35 minutes", "80 minutes", "Zero minutes"],
      "Solo time requires being the only person aboard. Subtract the 35 minutes with a passenger from the 80-minute total to get 45 minutes.",
      "F021 14 CFR 61.51(d)"),
 
-    ("Another pilot commands a single-pilot airplane under Part 91 without giving instruction. What may you log as sole manipulator if rated for it?",
+    ("Another pilot commands a single-pilot airplane under Part 91, without instructing. As rated sole manipulator, what may you log?",
      "PIC time",
      ["SIC time", "Solo time", "Dual instruction"],
      "A rated commercial pilot may log PIC time as sole manipulator of the controls. The pilot who accepts command responsibility can be a different person.",
      "F022 14 CFR 61.51(e)(1)(i)"),
 
-    ("As commercial PIC of an airplane requiring two pilots, you fly 45 minutes and the copilot flies 55. What PIC time may you log?",
+    ("As commercial PIC of an airplane requiring two pilots, you fly 45 minutes and the copilot 55. How much PIC time may you log?",
      "100 minutes",
      ["55 minutes", "45 minutes", "10 minutes"],
      "The airplane requires two pilots, so acting as PIC supports logging both portions. Adding 45 and 55 gives 100 minutes of PIC time.",
@@ -161,15 +161,15 @@ Q = [
      "The instructor must review current Part 91 rules. The choice of maneuvers and procedures depends on what the pilot needs to demonstrate safe flying.",
      "F027 14 CFR 61.56(a)(1)-(2)"),
 
-    ("What evidence must a pilot retain after satisfactorily completing a standard flight review?",
-     "Logbook endorsement by the reviewing instructor",
-     ["Training record countersigned by a school manager", "Flight record signed by the aircraft owner", "Logbook certification by the pilot reviewed"],
+    ("What proof must a pilot keep after passing a flight review?",
+     "Logbook endorsement by the instructor",
+     ["Training record signed by a school manager", "Flight record signed by the aircraft owner", "Logbook certification by the pilot"],
      "The authorized instructor who conducted the review must endorse the pilot's logbook. A record of attendance alone does not certify satisfactory completion.",
      "F028 14 CFR 61.56(c)(1)-(2)"),
 
-    ("Which recent U.S. Armed Forces qualification can satisfy the FAA flight review requirement for civilian PIC duties?",
-     "Passing a pilot proficiency check for an operating privilege",
-     ["Completing a checkout flight with a squadron colleague", "Completing ground training on operating limitations", "Logging a supervised aircraft familiarization flight"],
+    ("Which recent U.S. Armed Forces event can satisfy the FAA flight review requirement?",
+     "Proficiency check for an operating privilege",
+     ["Checkout flight with a squadron colleague", "Ground training on operating limitations", "Supervised familiarization flight"],
      "A passed pilot proficiency check for an operating privilege counts when it falls within the review period. Attending training by itself lacks the qualifying check.",
      "F029 14 CFR 61.56(c), (d)(1)"),
 
@@ -185,7 +185,7 @@ Q = [
      "The FAA accepts satisfactory completion of a phase. Individual credits toward an unfinished phase are insufficient.",
      "F031 14 CFR 61.56(c), (e)"),
 
-    ("A CFI meets instructor recency requirements within the review period. What may the CFI omit from an otherwise required airplane flight review?",
+    ("A CFI has met instructor recency requirements within the review period. What may be left out of the CFI's own flight review?",
      "One hour of ground training",
      ["One hour of flight training", "The instructor's logbook endorsement", "The review of flight rules"],
      "Meeting instructor recency requirements within the review period waives the hour of ground training. The flight training and satisfactory completion endorsement still apply.",
@@ -221,7 +221,7 @@ Q = [
      "Add an hour to sunset and subtract an hour from sunrise. The resulting window opens at 7:40 p.m. and closes at 5:15 a.m.",
      "F037 14 CFR 61.57(b)(1), (e)"),
 
-    ("During qualifying night hours, a pilot makes two touch-and-goes and a full-stop landing in a nosewheel airplane. How many landings count for night passenger currency?",
+    ("During qualifying night hours, a pilot makes two touch-and-goes and one full-stop landing. How many count for night passenger currency?",
      "One",
      ["Two", "Three", "Zero"],
      "Each landing used for ordinary night passenger currency must be to a full stop. A nosewheel airplane receives no credit for the two touch-and-goes here.",
@@ -233,9 +233,9 @@ Q = [
      "Night currency depends on the same aircraft category and class here. Two airplane models from different manufacturers can belong to the same class.",
      "F039 14 CFR 61.57(b)(1)(ii), (e)"),
 
-    ("A full flight simulator meets FAA takeoff and landing requirements. Which session qualifies for ordinary night passenger currency?",
-     "Night visuals in an approved Part 142 course",
-     ["Day visuals in an approved Part 142 course", "Night visuals during independent practice", "Day visuals during independent practice"],
+    ("Which session in an FAA-qualified full flight simulator counts for night passenger currency?",
+     "Night visuals, approved Part 142 course",
+     ["Day visuals, approved Part 142 course", "Night visuals, independent practice", "Day visuals, independent practice"],
      "The simulator must represent the qualifying night period and be used in an approved Part 142 training center course. Independent practice lacks the course requirement.",
      "F040 14 CFR 61.57(b)(2)(i)-(ii), (e)"),
 
@@ -245,9 +245,9 @@ Q = [
      "Ordinary commercial airplane privileges require at least a second-class medical. A first-class certificate can meet the requirement but exceeds the minimum.",
      "F041 14 CFR 61.23(a)(2)(ii), (b)-(c)"),
 
-    ("A commercial airplane pilot holds a current third-class medical. Which level of pilot privileges can that medical support in ordinary operations?",
-     "Private but not commercial",
-     ["Commercial but not private", "Both commercial and private", "Neither commercial nor private"],
+    ("A commercial airplane pilot holds a third-class medical. Which privileges can it support?",
+     "Private only",
+     ["Commercial only", "Both commercial and private", "Neither"],
      "A third-class medical supports private privileges. A commercial certificate holder can use those privileges on a personal trip, while exercising commercial airplane privileges normally calls for at least a second-class medical.",
      "F042 14 CFR 61.23(a)(2)(ii), (a)(3)(i), (b)-(c)"),
 
@@ -263,7 +263,7 @@ Q = [
      "The medical exception covers flight training given under the commercial balloon rating. A paid sightseeing trip serves a different purpose.",
      "F044 14 CFR 61.23(a)(2)(iii), (b)(5) and 61.133(a)(2)(ii)"),
 
-    ("A 46-year-old passes an unrestricted first-class medical exam in March 2026. When do ATP command and commercial airplane privileges respectively expire under that medical?",
+    ("A 46-year-old passes a first-class medical exam in March 2026. When do ATP command and commercial privileges expire, respectively?",
      "September 2026 and March 2027",
      ["September 2026 and March 2028", "March 2027 and March 2027", "March 2027 and March 2028"],
      "At age 46 the ATP command period ends six months after the exam month, on September 30. Commercial privileges last 12 months after the exam month, through March 31, 2027.",
@@ -275,13 +275,13 @@ Q = [
      "The commercial period runs through the last day of the twelfth month after the examination month. That gives the pilot the whole of May 2027.",
      "F046 14 CFR 61.23(d)(2)(i)"),
 
-    ("A pilot turns 40 just after an unrestricted third-class medical exam. How long does private airplane coverage last after the exam month?",
+    ("A pilot turns 40 just after a third-class medical exam. How long does private airplane coverage last after the exam month?",
      "60 calendar months",
      ["24 calendar months", "36 calendar months", "48 calendar months"],
      "Age on the examination date controls. The pilot qualifies for 60 calendar months of private privileges, and the next birthday leaves that period intact.",
      "F047 14 CFR 61.23(d)(3)(i)"),
 
-    ("At age 52 a pilot passes an unrestricted second-class medical exam on February 10, 2025. When does private airplane coverage end?",
+    ("A 52-year-old pilot passes a second-class medical exam on February 10, 2025. When does private airplane coverage end?",
      "February 28, 2027",
      ["February 10, 2027", "February 10, 2030", "February 28, 2030"],
      "Private airplane privileges run through the 24th month after the examination month for this age group. The last day of February 2027 is February 28.",
@@ -293,9 +293,9 @@ Q = [
      "The inspection rule pairs the requested medical certificate with photo identification. A flight review record cannot establish identity for this purpose.",
      "F049 14 CFR 61.3(l)(4)"),
 
-    ("A pilot holds an unexpired medical. When does a new condition bar command of a flight requiring that medical?",
-     "When the pilot has reason to know of disqualification",
-     ["When a physician documents the condition in writing", "When the FAA issues a formal suspension notice", "When the pilot fails a subsequent FAA medical examination"],
+    ("A pilot holds an unexpired medical. When does a new condition bar command of a flight that requires it?",
+     "When the pilot has reason to know of it",
+     ["When a physician documents it", "When the FAA issues a suspension notice", "When the pilot fails a later FAA exam"],
      "The duty begins when the pilot knows or has reason to know the condition prevents meeting the required standards. Waiting for written FAA action could leave a pilot flying while disqualified.",
      "F050 14 CFR 61.53(a)(1)"),
 
@@ -305,27 +305,27 @@ Q = [
      "The medical restriction applies to command and to other required pilot crew positions. A required copilot remains subject to the standard during treatment.",
      "F051 14 CFR 61.53(a)(2)"),
 
-    ("A glider pilot plans a solo flight. What medical threshold prohibits acting as PIC?",
-     "Reason to know a condition prevents safe operation",
-     ["Failure to meet a third-class vision standard", "Failure to meet a second-class hearing standard", "Expiration of a previous medical certificate"],
+    ("What medical threshold bars a glider pilot from acting as PIC?",
+     "Reason to know a condition is unsafe",
+     ["Failing a third-class vision standard", "Failing a second-class hearing standard", "Expiration of a past medical certificate"],
      "On this exempt flight, the test is whether a condition the pilot knows or has reason to know about prevents safe operation. A medical certificate's expiration alone does not settle that question.",
      "F052 14 CFR 61.23(b)(3) and 61.53(b)"),
 
-    ("Which status must a pilot hold to use the military medical exception on a qualifying civilian flight?",
-     "Current U.S. military pilot flight status",
-     ["Former U.S. military pilot flight status", "Current U.S. military nonpilot aircrew status", "Former U.S. military nonpilot aircrew status"],
+    ("Which status lets a pilot use the military medical exception on a qualifying civilian flight?",
+     "Current military pilot flight status",
+     ["Former military pilot flight status", "Current military nonpilot aircrew status", "Former military nonpilot aircrew status"],
      "Eligibility depends on holding pilot flight status with the U.S. Armed Forces. Prior service as a pilot cannot establish current status.",
      "F053 14 CFR 61.3(c)(2)(xii) and 61.23(b)(11)"),
 
-    ("What medical evidence supports the military exception for an otherwise eligible civilian flight?",
-     "Current Armed Forces exam clearing pilot flight status",
-     ["Current Armed Forces exam clearing nonpilot flight duties", "Current civilian exam clearing pilot flight status", "Current civilian exam clearing nonpilot flight duties"],
+    ("What medical evidence supports the military exception on an eligible civilian flight?",
+     "Current military exam, pilot flight status",
+     ["Current military exam, nonpilot flight duties", "Current civilian exam, pilot flight status", "Current civilian exam, nonpilot flight duties"],
      "The evidence must show a current U.S. Armed Forces medical examination authorizing pilot flight status. A clearance limited to nonpilot duties does not qualify.",
      "F054 14 CFR 61.23(b)(11)"),
 
-    ("Which civilian route meets the geographic condition for relying on a U.S. military medical examination?",
-     "Domestic flight entirely in U.S. airspace",
-     ["Domestic flight crossing Canadian airspace", "International flight departing the United States", "International flight arriving in the United States"],
+    ("On which civilian flight may a pilot rely on a U.S. military medical exam?",
+     "Domestic, entirely in U.S. airspace",
+     ["Domestic, crossing Canadian airspace", "International, departing the U.S.", "International, arriving in the U.S."],
      "The operation must be domestic and remain within U.S. airspace. Two U.S. endpoints alone are insufficient when the route crosses foreign airspace.",
      "F055 14 CFR 61.23(b)(11)(ii)"),
 
@@ -335,15 +335,15 @@ Q = [
      "The exception reaches flights requiring no higher than a third-class medical. A flight requiring a second-class medical exceeds that limit.",
      "F056 14 CFR 61.23(b)(11)(i)"),
 
-    ("A commercial pilot using BasicMed alone plans a private airplane trip and an aircraft delivery for hire. Both airplanes and routes qualify. Which flights are allowed?",
-     "Personal travel alone",
-     ["The delivery alone", "Both flights", "Neither flight"],
+    ("A commercial pilot has only BasicMed. Which qualifying flights are allowed, a personal trip or an aircraft delivery for hire?",
+     "The personal trip alone",
+     ["The delivery alone", "Both", "Neither"],
      "BasicMed can support a qualifying private flight even when the pilot holds a commercial certificate. Exercising commercial airplane privileges requires the appropriate FAA medical.",
      "F057 14 CFR 61.23(a)(2)(ii), (c)(1)(v), (c)(3) and 61.113(i)"),
 
-    ("For a BasicMed airplane with a 12,000-pound maximum takeoff weight, what are the current occupant authorization and passenger limits?",
-     "Seven authorized occupants, six passengers",
-     ["Six authorized occupants, five passengers", "Eight authorized occupants, seven passengers", "Five authorized occupants, four passengers"],
+    ("For a 12,000-pound BasicMed airplane, what are the current limits on authorized occupants and passengers carried?",
+     "Seven occupants, six passengers",
+     ["Six occupants, five passengers", "Eight occupants, seven passengers", "Five occupants, four passengers"],
      "Current BasicMed allows an airplane authorized for up to seven occupants and carrying up to six passengers. A maximum takeoff weight of 12,000 pounds falls within the 12,500-pound limit.",
      "F058 14 CFR 61.113(i)(1)"),
 

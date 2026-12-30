@@ -1,5 +1,5 @@
 Q = [
-    ("A retailer has $144 million in assets, $54 million in liabilities and six million identical common shares as its sole equity. What is book value per share?",
+    ("A retailer has $144 million in assets, $54 million in liabilities and six million common shares. What is book value per share?",
      "$15.00",
      ["$24.00", "$9.00", "$33.00"],
      "Subtracting liabilities from assets gives $90 million in common equity. Dividing by six million shares gives $15 per share. The $24 figure uses assets before deducting liabilities.",
@@ -11,13 +11,13 @@ Q = [
      "The payment reduces current assets to $500,000 and current liabilities to $300,000. Dividing gives 1.67 rounded, up from 1.50 despite the cash outflow.",
      "F082 OpenStax Principles of Finance 6.3, Current Ratio, equation 6.15, current assets divided by current liabilities."),
 
-    ("Cash and net current receivables total $100,000, inventory $40,000 and prepayments $10,000. Using liquid assets and $80,000 in current liabilities, what is the quick ratio?",
+    ("A firm has $100,000 in cash and receivables, $40,000 in inventory, $10,000 in prepayments and $80,000 in current liabilities. What is the quick ratio?",
      "1.25",
      ["1.38", "1.75", "1.88"],
      "Exclude both inventory and prepayments. The remaining $100,000 divided by $80,000 gives 1.25. Including prepayments would raise the rounded result to 1.38.",
      "F083 OpenStax Principles of Finance 6.3, Quick Ratio, equation 6.17."),
 
-    ("A mill's liabilities comprise $54 million in loans and $36 million in payables. With $60 million in equity, what debt-to-equity ratio applies under a covenant counting all liabilities?",
+    ("A mill has $54 million in loans, $36 million in payables and $60 million in equity. What is debt-to-equity if all liabilities count?",
      "1.50",
      ["0.90", "0.60", "2.50"],
      "The covenant includes $36 million of payables alongside $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90.",
@@ -29,9 +29,9 @@ Q = [
      "Add the interest expense back to pre-tax earnings to get EBIT of $1.5 million. Dividing by $300,000 gives interest coverage of 5.0 times.",
      "F085 OpenStax Principles of Finance 6.4, Times Interest Earned (TIE) Ratio, equation 6.25."),
 
-    ("A supplier records a profitable December credit sale collected in February. How does it affect December results?",
+    ("A supplier makes a profitable credit sale in December and collects in February. How does it affect December results?",
      "Income rises, customer receipts unchanged",
-     ["Income rises, customer receipts rise", "Income unchanged, customer receipts rise", "Income unchanged, customer receipts unchanged"],
+     ["Income rises, customer receipts rise", "Income unchanged, customer receipts rise", "Income and customer receipts unchanged"],
      "The sale increases income and creates a receivable in December. Operating cash from the customer arrives in February when the invoice is paid.",
      "F086 OSC, 10 reasons to read the notes to financial statements, 1. Revenue. OSC, Financial statement basics, Statement of Cash Flows."),
 
@@ -41,7 +41,7 @@ Q = [
      "Selling equipment held for production generates an investing inflow equal to the cash proceeds. The $15,000 accounting loss is separate from the $70,000 received.",
      "F087 OSC, Financial statement basics, Statement of Cash Flows, investing activities. OSC, 10 reasons to read the notes to financial statements, 6. Distinct items."),
 
-    ("A builder raises $8 million issuing shares and $3 million issuing bonds, then repays $5 million of loan principal. What net financing cash flow results?",
+    ("A builder issues $8 million in shares and $3 million in bonds, then repays $5 million of loan principal. What is net financing cash flow?",
      "$6 million inflow",
      ["$3 million inflow", "$2 million outflow", "$11 million inflow"],
      "Both security issues supply financing cash, while principal repayment uses it. The net inflow is $8 million + $3 million − $5 million = $6 million.",
@@ -59,7 +59,7 @@ Q = [
      "The average asset base is ($80 million + $120 million) ÷ 2 = $100 million. Dividing $6 million by that base gives 6.00%. Using closing assets alone would give 5.00%.",
      "F090 OpenStax Principles of Finance 6.6, Return on Total Assets, equations 6.37 and 6.38."),
 
-    ("A stock trades at $42. EPS was $3 over the past 12 months and is forecast at $3.50 for the next 12. What are the trailing and forward P/E ratios?",
+    ("A stock trades at $42. EPS was $3 last year and is forecast at $3.50 next year. What are the trailing and forward P/E ratios?",
      "Trailing 14, forward 12",
      ["Trailing 12, forward 14", "Trailing 14, forward 14", "Trailing 12, forward 12"],
      "The trailing multiple uses reported earnings, so $42 ÷ $3 = 14. The forward multiple uses forecast earnings, so $42 ÷ $3.50 = 12.",
@@ -71,7 +71,7 @@ Q = [
      "Annual common dividends total $1.60 per share. Dividing $1.60 by $4 earnings per share gives 40%. The company retains the remaining 60%.",
      "F092 OSC, How to monitor stock performance, What financial indicators are used to assess stocks?, Dividend payout ratio (DPR)."),
 
-    ("An investor expects a $2 dividend and a $53 ex-dividend sale price in one year. At a 10% required return, what is today's value?",
+    ("An investor expects a $2 dividend and a $53 sale price in one year. At a 10% required return, what is today's value?",
      "$50.00",
      ["$48.18", "$50.18", "$55.00"],
      "Both cash flows arrive at year-end. Discount their sum by dividing $55 by 1.10 to get $50. Discounting the sale proceeds alone gives $48.18 rounded.",
@@ -95,7 +95,7 @@ Q = [
      "The bank retains 62.5% of earnings. Multiplying 16% by 62.5% gives 10% sustainable growth. Using the distributed share of earnings instead would give 6%.",
      "F096 CFA Institute, Discounted Dividend Valuation, Summary, sustainable growth rate and DuPont formula."),
 
-    ("An uncapped float-adjusted capitalization index has two stocks. One trades at $12 with eight million float-adjusted shares, the other at $24 with six million. What is the first stock's weight?",
+    ("A float-adjusted capitalization index has two stocks: eight million float shares at $12 and six million at $24. What is the first stock's weight?",
      "40.0%",
      ["33.3%", "57.1%", "60.0%"],
      "The two float-adjusted market values are $96 million and $144 million. The first stock represents $96 million ÷ $240 million = 40%. Comparing prices alone gives 33.3% rounded.",
@@ -107,13 +107,13 @@ Q = [
      "The adjusted sum of prices divided by the new divisor must still equal 60. Dividing 150 by 60 gives 2.50. A divisor of 3 would show an artificial fall to 50.",
      "F098 S&P Dow Jones Indices, Index Mathematics Methodology, September 2026, pp. 5 and 15, The Index Divisor and Price Weighted Indices."),
 
-    ("An equal-weighted index fund's three holdings are worth $240,000, $180,000 and $180,000 respectively. Ignoring costs, how much of the first holding should it sell at rebalancing?",
+    ("An equal-weighted fund holds positions of $240,000, $180,000 and $180,000. How much of the first should it sell to rebalance?",
      "$40,000",
      ["$60,000", "$20,000", "$30,000"],
      "The holdings total $600,000, so each target is $200,000 at rebalancing. Selling $40,000 of the overweight holding supplies $20,000 for each of the other two.",
      "F099 S&P Dow Jones Indices, Index Mathematics Methodology, September 2026, p. 16, Equal Weighted Indices, Definition."),
 
-    ("A Canadian price index falls from 2,500 to 2,480 with five ordinary dividend points. What is its daily gross total return?",
+    ("A price index falls from 2,500 to 2,480 with five dividend points. What is its daily gross total return?",
      "−0.60%",
      ["−0.80%", "−1.00%", "−0.20%"],
      "Add dividend points to the closing level before measuring the change. The calculation is (2,480 + 5) ÷ 2,500 − 1 = −0.60%. The price return alone is −0.80%.",
@@ -131,7 +131,7 @@ Q = [
      "Annual interest rises from $1.2 million to $1.95 million. The $750,000 increase in expense reduces pre-tax earnings by that amount.",
      "F102 OSC, Factors that can affect stock prices, 4. Economic factors, Interest rates."),
 
-    ("A Canadian exporter keeps its price at C$80,000. One Canadian dollar rises from US$0.72 to US$0.76. How does the US buyer's cost change?",
+    ("An exporter keeps its price at C$80,000 while the Canadian dollar rises from US$0.72 to US$0.76. How does the US buyer's cost change?",
      "Rises by US$3,200",
      ["Falls by US$3,200", "Rises by US$5,848", "Falls by US$5,848"],
      "The buyer's cost rises from 80,000 × US$0.72 = US$57,600 to 80,000 × US$0.76 = US$60,800. The stronger Canadian dollar adds US$3,200 at the unchanged Canadian price.",

@@ -1,7 +1,7 @@
 Q = [
     ("A pension fund requests direct electronic access. Which financial standard must the Participant assess?",
      "Ability to cover resulting obligations",
-     ["Ability to meet the exchange member capital test", "Ability to post the clearing member deposit", "Ability to fund a dealer guarantee reserve"],
+     ["Ability to meet the member capital test", "Ability to post the clearing deposit", "Ability to fund a guarantee reserve"],
      "The institutional client must have the resources to cover obligations arising from its direct access. The Participant assesses and documents this capacity.",
      "F137 CIRO UMIR, August 11, 2026, 7.13(1)(a)(i)-(ii) and (2)(a), Policy 7.1 Part 9, initial screening"),
 
@@ -53,7 +53,7 @@ Q = [
      "Quarterly audit trail testing requires random samples covering orders and trades proportionately across all business lines.",
      "F145 CIRO UMIR, August 11, 2026, Policy 7.1 Part 10, final paragraph on sample selection and review intervals"),
 
-    ("A desk enters an order at 0902, receives a size change at 0910 and resubmits at 0913. Which pair must its audit trail capture under the subsequent entry rule?",
+    ("A desk enters an order at 0902, gets a size change at 0910 and resubmits at 0913. What must its audit trail capture for the later entry?",
      "Revised size and 0913",
      ["Revised size and 0910", "Original size and 0913", "Original size and 0910"],
      "The original receipt, original entry and revision times do not supply the time of re-entry. Capture the subsequent entry at 0913 along with the price or quantity changes.",
@@ -71,31 +71,31 @@ Q = [
      "Birch maintains the account, so it calculates the short position and submits the report to the Market Regulator.",
      "F148 CIRO UMIR, August 11, 2026, 10.10(1)-(3), Access Person exception"),
 
-    ("A venue sends CIRO the required NI 23-101 data for an exchange-listed bond execution. What goes in the dealer's debt report?",
+    ("A venue sends CIRO the required NI 23-101 data for an exchange-listed bond trade. What goes in the dealer's debt report?",
      "No entry for that transaction",
      ["A matched trade record", "A price-only entry", "A separate dealer-side record"],
      "Execution on a reporting marketplace excludes an exchange-listed debt transaction from the dealer's own debt transaction report.",
      "F149 CIRO IDPC, August 11, 2026, 7203(1) and (2)(ii), exchange-listed debt securities"),
 
-    ("Monday's reportable new bond trade lacked identifiers. The first ISIN is assigned at 3 p.m. Eastern the next business day, Tuesday. When is filing due?",
+    ("A new bond traded Monday without identifiers. Its first ISIN is assigned at 3 p.m. Eastern on Tuesday, a business day. When is the report due?",
      "Tuesday at 10 p.m. Eastern",
      ["Tuesday at 4 p.m. Eastern", "Wednesday at 4 p.m. Eastern", "Wednesday at 10 p.m. Eastern"],
      "For a reportable new issue traded without an ISIN or CUSIP, assignment before 4 p.m. Eastern makes the complete report due by 10 p.m. that business day.",
      "F150 CIRO IDPC, August 11, 2026, 1102(2), 7203(2)(i) and 7204(1)(ii)(a)"),
 
     ("A bond dealer tacitly backs a misleading issuer rumour. What minimum knowledge standard applies?",
-     "Reasonably should have known of the error",
-     ["Received documentary proof of the error", "Had actual knowledge of the error", "Had independent confirmation of the error"],
+     "Reasonably should have known it was wrong",
+     ["Had documentary proof it was wrong", "Actually knew it was wrong", "Had independent confirmation it was wrong"],
      "A dealer's tacit consent counts if it knew or reasonably should have known the rumour was misleading. Actual knowledge is a higher threshold.",
      "F151 CIRO IDPC, August 11, 2026, 7109(1) and (2)(iii), issuer information"),
 
-    ("A dealer knows its bond notice falsely implies government approval of trading. Which event suffices for a breach without further action?",
-     "Circulation of the message",
+    ("A dealer knows its bond notice falsely implies government approval of trading. Which event is enough for a breach?",
+     "Circulation of the notice",
      ["Completion of a draft", "Approval by a manager", "Scheduling of publication"],
      "Distributing a message that falsely implies government approval of trading is enough, even without an explicit promise or a resulting trade.",
      "F152 CIRO IDPC, August 11, 2026, 7109(1) and (2)(iv), implied governmental approval"),
 
-    ("A retail client files a written complaint against a representative for unauthorized trading. The representative moves firms. When may cooperation with the former dealer end?",
+    ("A retail client files a written complaint of unauthorized trading. The representative changes firms. When may cooperation with the former dealer end?",
      "Upon resolution of the matter",
      ["Upon termination of registration", "Upon expiry of the notice period", "Upon completion of the transfer"],
      "The duty to help the former firm follows the Approved Person through resolution of the internal complaint, even after a move.",

@@ -17,13 +17,13 @@ Q = [
      "The fund uses the next net asset value it calculates after receiving the order. It applies the value for the series being purchased.",
      "F107 NI 81-102, sections 9.0.1 and 9.3(1), issue price and NI 81-102 s. 9.1(5)-(6)"),
 
-    ("A fund's prospectus reserves rejection under NI 81-102. It receives payment and the order before Monday's cutoff. Without holidays, which schedule complies?",
+    ("A fund that may reject orders under NI 81-102 receives an order and payment before Monday's cutoff. Which schedule complies?",
      "Reject Tuesday and refund immediately",
      ["Reject Wednesday and refund immediately", "Reject Tuesday and refund the next day", "Reject Wednesday and refund the next day"],
      "The fund has until one business day after receipt to reject the order. On rejection it must refund the full payment immediately.",
      "F108 NI 81-102, section 9.2(a) to (c), acceptance of purchase orders and NI 81-102 s. 9.1(5)-(6)"),
 
-    ("A buyer holds outdated Fund Facts. No delivery exception applies. Which event sets the deadline for providing the current Fund Facts?",
+    ("A buyer holds outdated Fund Facts, and no delivery exception applies. Before which event must the current version be provided?",
      "Accepting purchase instructions",
      ["Sending the confirmation", "Settling the purchase", "Issuing the first statement"],
      "The dealer must deliver the most recently filed Fund Facts for the series before accepting the purchase instruction. An earlier edition leaves that obligation outstanding.",
@@ -35,7 +35,7 @@ Q = [
      "The table shows each position's share of net asset value and the combined share on the stated date. Using gross assets would ignore liabilities.",
      "F110 Form 81-101F3, Part I, Item 3(3) to (5), Top 10 investments"),
 
-    ("Fund Facts reports 6.4% after a year with fund expenses of 1.4%. What did $25,000 earn before personal fees and taxes?",
+    ("Fund Facts reports a 6.4% one-year return with fund expenses of 1.4%. What did $25,000 earn before personal fees and taxes?",
      "$1,600",
      ["$1,250", "$1,950", "$1,350"],
      "The published series return already reflects fund expenses. Multiplying $25,000 by 0.064 gives $1,600. Deducting expenses again would understate the gain.",
@@ -59,7 +59,7 @@ Q = [
      "The manager pays the trailing commission from the management fee, which forms part of the MER. Adding it as a separate dealer charge would count it twice.",
      "F114 Form 81-101F3, Part II, Item 1.3(2) and (6), fund expense table and trailing commissions"),
 
-    ("Series A costs 1.85% annually. Series F costs 0.95% plus a 0.75% advice fee. On a constant $40,000 balance with no other charges, which costs less and by how much?",
+    ("Series A costs 1.85% a year. Series F costs 0.95% plus a 0.75% advice fee. On $40,000, which costs less and by how much?",
      "Series F by $60",
      ["Series A by $60", "Series F by $360", "Series A by $360"],
      "Series F costs 1.70% including advice. The 0.15 percentage point saving against Series A equals $40,000 times 0.0015, or $60.",
@@ -77,7 +77,7 @@ Q = [
      "An exchange trade takes place at the price available when it executes. The market price can change throughout the session.",
      "F117 Form 41-101F4, Part I, Item 6, Trading ETFs, Market price"),
 
-    ("An ETF displays bids of $31.42 and $31.38 and asks of $31.49 and $31.53. What is the quoted spread per unit?",
+    ("An ETF shows bids of $31.42 and $31.38, and asks of $31.49 and $31.53. What is the quoted spread?",
      "$0.07",
      ["$0.11", "$0.15", "$0.04"],
      "Subtract the highest bid of $31.42 from the lowest ask of $31.49. The spread is $0.07 per unit.",
@@ -107,7 +107,7 @@ Q = [
      "The Canadian investment risk table assigns medium to standard deviations from 11% up to, but excluding, 16%. A reasonable upward adjustment is a separate decision.",
      "F122 NI 81-102, Appendix F, Item 1(1) to (2), standard deviation table"),
 
-    ("An index gains 15% then loses 10% the next day. What does an ETF earning exactly twice each day's return gain over both days?",
+    ("An index gains 15%, then loses 10% the next day. What does an ETF earning exactly twice each day's return gain overall?",
      "4.0%",
      ["7.0%", "3.5%", "10.0%"],
      "The ETF gains 30% and then loses 20% on its new value. Starting at $100, it rises to $130 and finishes at $104, a 4% gain.",
@@ -155,13 +155,13 @@ Q = [
      "A small net position can conceal substantial exposure on both sides of the portfolio. Borrowing and derivatives can magnify the effect of adverse moves.",
      "F130 CIRO Types of Investments and Types of Accounts, Alternative Investments, opening paragraph and Hedge fund"),
 
-    ("A segregated fund guarantees 75% of a $20,000 deposit at maturity. Units are then worth $13,000. With no withdrawals or resets, what top-up is due?",
+    ("A segregated fund guarantees 75% of a $20,000 deposit at maturity. The units are then worth $13,000. What top-up is due?",
      "$2,000",
      ["$5,000", "$7,000", "$15,000"],
      "At maturity the guaranteed floor is 75% of $20,000, or $15,000. The insurer adds $2,000 to the $13,000 market value to reach that floor.",
      "F131 CIRO Types of Investments and Types of Accounts, Segregated Funds"),
 
-    ("Two $6,000 GICs protect principal with no minimum interest and pay half any positive index gain. The index falls 8%. What is their combined maturity value?",
+    ("Two $6,000 GICs protect principal and pay half of any index gain, with no minimum interest. The index falls 8%. What do they pay at maturity together?",
      "$12,000",
      ["$11,520", "$12,480", "$11,040"],
      "The negative index return produces no interest under these terms. Each GIC returns $6,000 of principal at maturity, for a total of $12,000.",

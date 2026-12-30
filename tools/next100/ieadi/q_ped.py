@@ -11,9 +11,9 @@ Q = [
      "The gap between current skills and syllabus outcomes guides the choice of training objectives. It does not tell the instructor exactly how many lessons the learner will need.",
      "F090 RSA Driving Instructor's Handbook 3rd ed p. 90, section 5.2.1 and Diagram 2"),
 
-    ("A learner is building an English driving vocabulary. Which approach does the handbook recommend?",
-     "Use a few terms and keep them consistent",
-     ["Use a few terms and rotate them by route", "Teach several synonyms in a fixed order", "Teach several synonyms and vary their order"],
+    ("A learner is building an English driving vocabulary. What does the handbook recommend?",
+     "Few terms, used consistently",
+     ["Few terms, changed by route", "Several synonyms in a fixed order", "Several synonyms in varied order"],
      "A small, consistent set of words helps the learner connect each direction with the intended action. Switching between expressions for the same action can weaken that link.",
      "F091 RSA Driving Instructor's Handbook 3rd ed pp. 78-79, section 4.3.8"),
 
@@ -42,8 +42,8 @@ Q = [
      "F095 RSA Driving Instructor's Handbook 3rd ed p. 102, section 5.5.3.1"),
 
     ("A pupil now manages normal traffic. Which features fit the RSA's intermediate route guidance?",
-     "Uphill yield junctions and basic roundabouts",
-     ["Long quiet straights and gentle left turns", "Dual carriageways and urban one-way systems", "Multi-lane approaches and railway crossings"],
+     "Uphill yield junctions, basic roundabouts",
+     ["Long quiet straights, gentle left turns", "Dual carriageways, urban one-way systems", "Multi-lane approaches, railway crossings"],
      "An intermediate route can include junctions on a rising gradient where the learner must yield and straightforward roundabouts. Those features build on control in normal traffic.",
      "F096 RSA Driving Instructor's Handbook 3rd ed p. 102, section 5.5.3.2"),
 
@@ -119,9 +119,9 @@ Q = [
      "As the learner gains experience the sponsor should reduce verbal cues. The aim is for the learner to take responsibility for scanning and checking blind spots.",
      "F108 RSA Driving Instructor's Handbook 3rd ed p. 120, section 6.3.4"),
 
-    ("Which standard should an ADI use to judge a pupil's competence on the road?",
-     "Outcomes in the learner driver syllabus",
-     ["Typical results at that training stage", "Performance during the previous lesson", "Average marks from local driving tests"],
+    ("What should an ADI measure a pupil's on-road competence against?",
+     "Learner driver syllabus outcomes",
+     ["Typical results at that stage", "The previous lesson", "Average marks in local tests"],
      "The ADI judges the skills demonstrated against the learner syllabus. Comparing pupils with each other can rank the group without showing whether the required standard has been met.",
      "F109 RSA Driving Instructor's Handbook 3rd ed p. 126, section 7.1.1"),
 
@@ -131,9 +131,9 @@ Q = [
      "Using the same planned route helps the instructor compare similar assessments. The handbook makes an exception for independent driving.",
      "F110 RSA Driving Instructor's Handbook 3rd ed p. 128, section 7.2.1.1"),
 
-    ("How could an ADI make a short quiz part of formative assessment?",
-     "Discuss mistakes and offer another attempt",
-     ["Set a pass mark and share the result", "Rank results and explain the class average", "Add the score to the final assessment"],
+    ("How could an ADI use a short quiz as formative assessment?",
+     "Discuss mistakes, offer another attempt",
+     ["Set a pass mark, share the result", "Rank results, explain the average", "Add the score to the final assessment"],
      "Review and a further attempt let the learner use the result to improve understanding. A final score alone gives no opportunity to apply that learning in the quiz.",
      "F111 RSA Driving Instructor's Handbook 3rd ed p. 128, section 7.2.1.3"),
 
@@ -185,9 +185,9 @@ Q = [
      "Inviting the learner to comment on the teaching gives the instructor evidence for reviewing their own work. Asking about the learner's driving serves a different purpose.",
      "F119 RSA Driving Instructor's Handbook 3rd ed p. 81, section 4.4.2.2"),
 
-    ("A learner writes up supervised practice. What should the instructor look for in the account?",
+    ("A learner writes up supervised practice. What should the instructor look for?",
      "Skills to revisit in the next lesson",
-     ["A score for the learner's progress chart", "A grade for the sponsor's instructions", "Hours to credit towards required lessons"],
+     ["A score for the progress chart", "A grade for the sponsor", "Hours to credit towards lessons"],
      "A written account can reveal tasks the learner found difficult during practice. The instructor can use those details to decide which skills to revisit.",
      "F120 RSA Driving Instructor's Handbook 3rd ed p. 128, section 7.2.1.4"),
 ]

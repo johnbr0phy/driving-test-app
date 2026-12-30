@@ -2,7 +2,7 @@ Q = [
     (
         "An intubated adult develops thick, copious secretions with unchanged peak pressure. What does AARC recommend for the HME?",
         "Switch to heated humidification now",
-        ["Switch to heated humidification if peak pressure rises", "Change the exchanger more frequently", "Select an exchanger with lower resistance"],
+        ["Switch only if peak pressure rises", "Change the exchanger more often", "Use an exchanger with lower resistance"],
         "Thick, copious secretions contraindicate an HME. AARC recommends replacing it with a heated humidifier at this point. Secretions can increase airflow resistance through the exchanger, but a rise in peak pressure is not required.",
         "F035 AARC Humidification 2012 HMV 4.1, 10.5 and 10.6",
     ),

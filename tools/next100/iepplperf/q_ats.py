@@ -17,19 +17,19 @@ Q = [
      "The night provision applies when the flight is planned at night and leaves the vicinity of an aerodrome. A local circuit may still require a plan under a different provision.",
      "F099 SERA.4001(b)(6)"),
 
-    ("An international flight from Ireland has an estimated off-block time of 1400 UTC on 18 June. When does SERA first allow filing?",
+    ("An international flight from Ireland is due off blocks at 1400 UTC on 18 June. When does SERA first allow filing?",
      "1400 UTC on 13 June",
      ["1400 UTC on 12 June", "1400 UTC on 14 June", "1400 UTC on 15 June"],
      "SERA permits submission up to 120 hours before estimated off-block time. Counting back five full days from 18 June gives 13 June at 1400 UTC.",
      "F100 SERA.4001(d)(1)"),
 
-    ("An international flight from Ireland may face flow management measures. Under SERA, how early must the pilot file before estimated off-block time?",
+    ("An international flight from Ireland may face flow management. How long before estimated off-block time must it file under SERA?",
      "At least 3 hours",
      ["At least 1 hour", "At least 2 hours", "At least 4 hours"],
      "Before departure, a flight that may be subject to flow management measures needs at least three hours of notice. The one-hour provision for other flights covered by this filing rule does not apply here.",
      "F101 SERA.4001(d)(2)"),
 
-    ("An airborne pilot expects to enter an Irish Class C control area at 1524 UTC. Unless a shorter period applies, when must ATS receive the plan?",
+    ("In flight, a pilot expects to enter Irish Class C at 1524 UTC. By default, when must ATS receive the plan?",
      "By 1514 UTC",
      ["By 1519 UTC", "By 1509 UTC", "By 1454 UTC"],
      "Allow at least ten minutes before estimated entry unless the competent authority sets a shorter period for domestic VFR. Subtract ten minutes from 1524 to get 1514 UTC.",
@@ -107,7 +107,7 @@ Q = [
      "The count covers passengers and crew. If the total is unknown at filing, enter TBN, meaning to be notified, instead of an estimate.",
      "F114 SERA Appendix 6 Item 19"),
 
-    ("A controlled VFR flight in Ireland has a filed off-block time of 1140 UTC. When does SERA's delay threshold for amendment or replacement fall?",
+    ("A controlled VFR flight in Ireland has a filed off-block time of 1140 UTC. From when must a delay be notified under SERA?",
      "1210 UTC",
      ["1155 UTC", "1240 UTC", "1225 UTC"],
      "For controlled VFR, the delay threshold is 30 minutes beyond estimated off-block time, giving 1210 UTC. Amend the plan or cancel and replace it as applicable.",
@@ -125,9 +125,9 @@ Q = [
      "An incorrect fuel endurance or total number of people on board at departure is a significant change and must be reported. Changed fuel flow alone need not change the filed endurance.",
      "F117 SERA.4015(d)"),
 
-    ("A flight plan covers the whole route. When may a pilot omit the SERA arrival report at an aerodrome with ATS?",
+    ("A flight plan covers the whole route. When may a pilot omit the SERA arrival report?",
      "Tower confirms observing touchdown",
-     ["Tower confirms the arrival runway", "Ground confirms the assigned stand", "Approach confirms the landing sequence"],
+     ["Tower confirms the arrival runway", "Ground confirms the stand", "Approach confirms the sequence"],
      "Radio communication or visual signals must indicate that ATS observed the landing. Runway, stand or sequence information can be issued before the aircraft lands.",
      "F118 SERA.4020(a)(1)"),
 

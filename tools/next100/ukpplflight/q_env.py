@@ -5,15 +5,15 @@ Q = [
      "Moving the centre of mass nearer the hinge reduces the tendency of the aileron to lag behind an accelerating wing. This is mass balancing.",
      "F161 CAP2090G 081.19, PHAK 6-6 to 6-7 and AC 90-89C 6.8.3 to 6.8.4"),
 
-    ("A wing jumps upwards. An unbalanced aileron has its mass behind the hinge. How does it initially move relative to the wing?",
+    ("A wing jumps upwards. Its unbalanced aileron has its mass behind the hinge. How does the aileron first move relative to the wing?",
      "Trailing edge moves down",
      ["Trailing edge moves up", "Stays in line with the wing", "Moves forward along its chord"],
      "Inertia makes the mass aft of the hinge lag behind the rising wing. The trailing edge therefore drops relative to the wing.",
      "F162 CAP2090G 081.21.01.01 and AC 90-89C 6.8.2 to 6.8.4"),
 
-    ("Which condition makes a flexible structure's oscillations grow into dangerous flutter?",
+    ("When do a flexible structure's oscillations grow into dangerous flutter?",
      "Airflow adds more energy than damping removes",
-     ["Damping removes more energy than airflow adds", "Airflow replaces exactly the energy lost", "Damping removes the entire motion in one cycle"],
+     ["Damping removes more energy than airflow adds", "Airflow replaces exactly the energy lost", "Damping stops the motion in one cycle"],
      "When the airflow supplies more energy each cycle than damping dissipates, the oscillations grow. Structural limits can be exceeded very quickly.",
      "F163 CAP2090G 081.21.01.01 and AC 90-89C 6.8.6 to 6.8.7"),
 
@@ -54,18 +54,18 @@ Q = [
      "F169 CAP2090G 081.22.01.01(a) and PHAK 5-33, Load Factors and AFH G-10, Load factor"),
 
     ("Why can a wing stall above its one-g stall speed in a pull-up?",
-     "Greater lift demand brings it to critical angle",
-     ["Greater lift demand raises the critical angle", "Lower lift demand reduces the critical angle", "Lower lift demand brings it to critical angle"],
+     "More lift demand reaches the critical angle",
+     ["More lift demand raises the critical angle", "Less lift demand lowers the critical angle", "Less lift demand reaches the critical angle"],
      "A pull-up can demand much more lift than steady level flight. The wing may reach its critical angle of attack even at a relatively high speed.",
      "F170 CAP2090G 081.22.01.01(b) and PHAK 5-35 to 5-36, Load Factors and Stalling Speeds"),
 
-    ("On a simple manoeuvring envelope, which lines meet at the positive corner speed?",
-     "Maximum lift curve and positive load limit",
-     ["Maximum lift curve and zero load line", "Negative load limit and dive speed line", "One-g line and positive stall curve"],
+    ("On a manoeuvring envelope, which lines meet at the positive corner speed?",
+     "Maximum lift curve, positive load limit",
+     ["Maximum lift curve, zero load line", "Negative load limit, dive speed line", "One-g line, positive stall curve"],
      "At the corner, maximum available lift just reaches the positive limit load. Both mass and configuration must match the envelope in use.",
      "F171 CAP2090G 081.22.01.01(c)-(d) and PHAK 5-37 to 5-38, Vg Diagram"),
 
-    ("The normal mass limit is 950 kg and the utility limit is 820 kg. At 860 kg, which category may weight permit?",
+    ("The normal mass limit is 950 kg and the utility limit 820 kg. Which category does 860 kg permit?",
      "Normal only",
      ["Utility only", "Normal and utility", "Neither category"],
      "At 860 kg the aeroplane meets the normal mass limit but exceeds the utility limit by 40 kg. Check the applicable centre of gravity limits as well.",
@@ -77,7 +77,7 @@ Q = [
      "The gust changes the direction of the local relative airflow. Air arriving from below increases the angle of attack even at unchanged pitch.",
      "F173 CAP2090G 081.23.01.02, UK CAA CAP1972 pp 1-2 and PHAK 5-37, Rough Air and AFH G-12, Relative wind"),
 
-    ("At constant density, mass and configuration, which speed produces most extra load from a given upward gust in the linear lift range?",
+    ("At the same mass, density and configuration, at which speed does a given upward gust add most load?",
      "135 kt",
      ["110 kt", "95 kt", "120 kt"],
      "For a given gust, the load increment normally grows with forward speed while lift varies linearly with angle of attack. The highest speed here gives the largest increment.",

@@ -5,7 +5,7 @@ Q = [
      "Air comes to rest relative to the section at this point. Its dynamic pressure falls to zero, so its static pressure equals the local total pressure.",
      "F029 CAP2090G 081.02.01.01 to 081.02.01.02, PHAK 4-8, High Pressure Below, and NASA Dynamic Pressure, Derivation"),
 
-    ("Two tracers split at the leading edge. The upper path is 1.2 m at 10 m/s, the lower 1.0 m at 5 m/s. Which arrives first and by how much?",
+    ("Two tracers split at the leading edge. The upper travels 1.2 m at 10 m/s, the lower 1.0 m at 5 m/s. Which arrives first, and by how much?",
      "Upper tracer by 0.08 s",
      ["Lower tracer by 0.08 s", "Upper tracer by 0.12 s", "Lower tracer by 0.12 s"],
      "At the given mean speeds the upper transit takes 0.12 seconds and the lower one takes 0.20 seconds. The longer upper path can take less time. Equal transit times are not required.",
@@ -29,7 +29,7 @@ Q = [
      "The normal loads are pressure forces. Their resultant acts through the centre of pressure, while weight acts through the centre of gravity.",
      "F033 CAP2090G 081.02.01.04 and NASA Center of Pressure, Velocity"),
 
-    ("On a rigid wing, what influences how the centre of pressure shifts with angle of attack at fixed Mach and Reynolds numbers?",
+    ("On a rigid wing at fixed Mach and Reynolds numbers, what affects how the centre of pressure moves with angle of attack?",
      "Contour of the upper and lower surfaces",
      ["Position of the main internal spar", "Location of the chordwise datum", "Distribution of mass inside the wing"],
      "Section shape affects how pressure redistributes as angle of attack changes. Chord length alone tells us nothing about the contours of the two surfaces.",
@@ -47,15 +47,15 @@ Q = [
      "Raising a point behind the centre of gravity tends to lower the nose. The force acts on the centreline, so it has no sideways lever arm for roll.",
      "F036 CAP2090G 081.02.01.04 and NASA Trimmed Aircraft, Center of Gravity"),
 
-    ("A thin aerofoil in attached flow gives lift coefficients of 0.3 at 1° and 0.5 at 3°. What is likely at 5°?",
+    ("In attached flow, a thin aerofoil has lift coefficients of 0.3 at 1° and 0.5 at 3°. What is likely at 5°?",
      "0.7",
      ["0.6", "0.8", "1.0"],
      "The lift curve is nearly straight at these small angles. A 2° increase added 0.2 to the coefficient, so the next 2° should bring it to about 0.7.",
      "F037 CAP2090G 081.02.01.07 and NASA Fluid Dynamics, Plot and Lift Coefficient"),
 
-    ("At zero angle of attack with attached flow, how do conventional positively cambered and symmetrical sections compare?",
-     "Cambered gives lift, symmetrical gives none",
-     ["Cambered and symmetrical both give lift", "Cambered and symmetrical give no lift", "Symmetrical gives lift, cambered gives none"],
+    ("At zero angle of attack, how do positively cambered and symmetrical sections compare for lift?",
+     "Cambered gives lift, symmetrical none",
+     ["Both give lift", "Neither gives lift", "Symmetrical gives lift, cambered none"],
      "At zero angle a symmetrical section has no net lift. Positive camber can still give a pressure difference and positive lift with the chord aligned with the flow.",
      "F038 CAP2090G 081.02.01.07 and NASA Fluid Dynamics, Plot"),
 
@@ -95,13 +95,13 @@ Q = [
      "Multiplying 600 by 0.80 gives 480 N of lift per square metre. Dividing 8640 by 480 gives 18 m². Omitting the coefficient would give 14.4 m².",
      "F044 CAP2090G 081.03.01.01 and NASA Lift Equation, Lift Coefficient and Density"),
 
-    ("Drag measures 360 N at 500 Pa dynamic pressure over a reference area of 12 m². What is the drag coefficient?",
+    ("Drag is 360 N at 500 Pa dynamic pressure over a 12 m² reference area. What is the drag coefficient?",
      "0.06",
      ["0.12", "0.72", "0.03"],
      "Divide the drag by dynamic pressure times area. The denominator is 500 times 12, or 6,000 N, giving 0.06. Dividing by pressure alone omits the reference area.",
      "F045 CAP2090G 081.03.01.02 and NASA Drag Coefficient, Determining Value for Drag Coefficient"),
 
-    ("A pilot divides lift coefficient by drag coefficient for one flight condition. What must match for this to give lift-to-drag ratio?",
+    ("Dividing lift coefficient by drag coefficient gives the lift-to-drag ratio only if what matches?",
      "Reference area used for each force",
      ["Lever arm used for each force", "Axis along which each force acts", "Point where each force acts"],
      "The dynamic pressure and reference area must cancel when the coefficients are divided. Using wing area for lift and frontal area for drag would leave an extra area ratio.",

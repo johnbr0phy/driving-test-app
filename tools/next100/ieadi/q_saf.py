@@ -11,7 +11,7 @@ Q = [
      "The arrow directs traffic into the adjacent lane on the left. On a road with several lanes, that can still leave another lane further left.",
      "F042 SI 433/2025 reg 37(2)(c)(i), SI 182/1997 as amended, art 8(8), and RSA Rules of the Road rev 9 p. 106"),
 
-    ("An amber turn arrow flashes at a stop line. Which riders on the adjacent cycle track must the driver yield to?",
+    ("An amber turn arrow flashes at a stop line. Which cyclists on the adjacent track must the driver yield to?",
      "All riders approaching the junction",
      ["Only riders past the stop line", "Only riders level with the car", "All riders turning with the car"],
      "The duty covers everyone approaching the junction in a vehicle on the adjacent cycle track. A rider can still be behind the car as the driver prepares to turn.",
@@ -71,9 +71,9 @@ Q = [
      "A driver must be able to clear the entire yellow box without stopping before entering any part of it. The signal does not remove this condition.",
      "F052 SI 182/1997 as amended, art 31(3), RRM 020"),
 
-    ("At an uncontrolled T-junction without priority markings, a car approaches on the road that ends. Who has priority on the through road?",
+    ("At a T-junction with no signals or markings, a car is on the road that ends. Who has priority on the through road?",
      "Traffic and pedestrians from both sides",
-     ["Traffic and pedestrians from the right alone", "Traffic from both sides but no pedestrians", "Traffic from the right but no pedestrians"],
+     ["Traffic and pedestrians from the right only", "Traffic from both sides, not pedestrians", "Traffic from the right, not pedestrians"],
      "The driver on the terminating road must give way to traffic and pedestrians on the through road from either direction. Looking just to the right misses part of that duty.",
      "F053 SI 182/1997 as amended, art 8(1) and (5)(a), RSA Rules of the Road rev 9 p. 127"),
 
@@ -96,14 +96,14 @@ Q = [
      "F056 SI 182/1997 as amended, arts 11(c) and 27(2)-(3), RSA Rules of the Road rev 9 p. 130"),
 
     ("Two queues crawl side by side. Without an overtaking ban, when may a car safely pass on the left?",
-     "While traffic on its right moves more slowly",
-     ["Only once traffic on its right stops", "Only where a junction separates the queues", "Once the traffic lanes start to merge"],
+     "When traffic on its right moves more slowly",
+     ["Only once traffic on its right stops", "Only where a junction separates the queues", "Once the lanes start to merge"],
      "In slow-moving traffic the left lane may pass vehicles moving more slowly on its right. The queue on the right need not come to a standstill.",
      "F057 SI 182/1997 as amended, art 10(1)-(3) and (5)(a)(iii)"),
 
-    ("Which two reasons for stopping are both exceptions to the rule allowing cyclists to pass stationary vehicles on the left?",
-     "Taking on passengers and unloading goods",
-     ["Taking on passengers and waiting for traffic", "Waiting for traffic and stopping at lights", "Unloading goods and stopping at lights"],
+    ("Cyclists may usually pass stationary vehicles on the left. Which two reasons for stopping are both exceptions?",
+     "Taking on passengers, unloading goods",
+     ["Taking on passengers, waiting for traffic", "Waiting for traffic, stopping at lights", "Unloading goods, stopping at lights"],
      "The rule excludes vehicles stopped to let passengers board or alight, and vehicles stopped to load or unload. Check for other legal restrictions and hazards before passing.",
      "F058 SI 182/1997 as amended, art 10(5)(b)(ii)(I) and (II)"),
 
@@ -131,7 +131,7 @@ Q = [
      "The sign permits contra-flow cycling. Check for cyclists approaching from the direction that would normally be clear of oncoming motor traffic.",
      "F062 SI 182/1997 as amended, art 14A, SI 433/2025 reg 9"),
 
-    ("A signed shared zone has no signals, nearby marked crossing or Garda directing traffic. Where must drivers yield to pedestrians crossing?",
+    ("A signed shared zone has no signals, marked crossing nearby or Garda. Where must drivers yield to pedestrians crossing?",
      "Anywhere in the zone",
      ["Only at the zone entrances", "Anywhere on marked routes", "Only at road junctions"],
      "In this zone pedestrians may cross anywhere. Drivers must give way even where there is no marked crossing.",
@@ -149,7 +149,7 @@ Q = [
      "Keep the approach clear for 15 metres and the far side clear for five. The longer distance applies on the side from which traffic approaches.",
      "F065 SI 182/1997 as amended, art 36(1) and (2)(h)(i)-(ia)"),
 
-    ("A car leaves a signed restricted parking place. While the restriction lasts, what is the minimum wait before parking there again?",
+    ("A car leaves a time-restricted parking place. While the restriction lasts, how long before it may park there again?",
      "One hour",
      ["Half an hour", "Two hours", "Fifteen minutes"],
      "For ordinary parking the same car must stay out of that place for an hour from removal. The clock runs from when the car left.",
@@ -215,9 +215,9 @@ Q = [
      "Light pressure on the footbrake shows the brake lights as the car slows. The RSA pairs this warning with a mirror check on entering fog.",
      "F076 RSA Rules of the Road rev 9 p. 160, Driving in fog"),
 
-    ("Junior school wardens have stopped traffic. When does the requirement to wait end?",
+    ("Junior school wardens have stopped traffic. When may drivers move off?",
      "When the whole team is back on the path",
-     ["When the last pupil has reached the kerb", "When the nearest warden leaves the lane", "When the far side of the road clears"],
+     ["When the last pupil reaches the kerb", "When the nearest warden leaves the lane", "When the far side of the road clears"],
      "Drivers must remain stopped until all the junior wardens are back on the footpath. The pupils may have finished crossing while wardens are still in the road.",
      "F077 RSA Rules of the Road rev 9 p. 224, Junior school wardens"),
 

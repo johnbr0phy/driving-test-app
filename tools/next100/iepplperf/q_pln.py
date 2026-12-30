@@ -65,7 +65,7 @@ Q = [
      "Climb uses 36 x 12 / 60 = 7.2 L, and cruise uses 24 x 39 / 60 = 15.6 L. Together they use 22.8 L. Applying cruise flow throughout would give 20.4 L.",
      "F077 FAA-H-8083-25C p. 16-12"),
 
-    ("At 120 kt TAS and 25 L/h, how much extra fuel does a direct 20 kt headwind cost over 240 NM compared with still air?",
+    ("At 120 kt TAS and 25 L/h, how much extra fuel does a 20 kt headwind cost over 240 NM?",
      "10 L",
      ["5 L", "12 L", "8 L"],
      "Still air gives a two-hour trip using 50 L. With 100 kt ground speed the trip takes 2.4 hours and uses 60 L. The difference is 10 L.",
@@ -89,7 +89,7 @@ Q = [
      "Part-NCO asks first about harm to people or property from an emergency landing after fuel starvation. This includes the risk of running out of fuel. Then consider how likely unexpected events are to erode the reserve.",
      "F081 EASA Air Ops Part-NCO p. 2086 NCO.OP.125(b)(1)-(2)"),
 
-    ("No destination alternate is required. The Part-NCO plan allows 38 L to landing and 12 L final reserve. With 43 L usable, what is the shortfall?",
+    ("A Part-NCO plan needs 38 L to landing plus 12 L final reserve, with no alternate. With 43 L usable, what is the shortfall?",
      "7 L",
      ["5 L", "12 L", "17 L"],
      "The fuel must cover the intended landing site plus the protected reserve. The total is 38 + 12 = 50 L, so another 50 - 43 = 7 L is needed.",
@@ -101,15 +101,15 @@ Q = [
      "Allow for reaching the intended landing site and flying on from there to the required alternate, plus final reserve. The direct route from departure to the alternate can miss the diversion leg.",
      "F083 EASA Air Ops Part-NCO p. 2086 NCO.OP.125(c)(2)"),
 
-    ("A 72 L plan includes 14 L of final reserve. Normal contingencies require 9 L more. What total follows the Part-NCO AMC?",
+    ("A 72 L plan includes 14 L of final reserve. Contingencies need 9 L more. What total follows the Part-NCO AMC?",
      "81 L",
      ["72 L", "67 L", "95 L"],
      "The protected reserve should not double as normal contingency fuel. Keep the 14 L already included and add the separate 9 L allowance to get 81 L.",
      "F084 EASA Air Ops Part-NCO p. 2087 AMC3 NCO.OP.125(b)"),
 
-    ("An aeroplane leaves its base under day VFR. Which flight qualifies for the ten-minute final reserve provision in Part-NCO AMC?",
-     "Return to base, base in sight throughout",
-     ["Return to base, base briefly out of sight", "Land elsewhere, base in sight throughout", "Land elsewhere, base briefly out of sight"],
+    ("Under day VFR, which flight qualifies for the ten-minute final reserve in the Part-NCO AMC?",
+     "Return to base, base always in sight",
+     ["Return to base, base briefly out of sight", "Land elsewhere, base always in sight", "Land elsewhere, base briefly out of sight"],
      "The aeroplane must take off and land at the same site and remain within sight of it throughout. Losing sight even briefly takes the flight outside that local provision.",
      "F085 EASA Air Ops Part-NCO p. 2087 AMC1 NCO.OP.125(b)(a)(1)"),
 
@@ -119,7 +119,7 @@ Q = [
      "The ten-minute provision uses maximum continuous cruise power at 1,500 ft above the destination. Holding speed applies to the ordinary day VFR cross-country reserve.",
      "F086 EASA Air Ops Part-NCO p. 2087 AMC1 NCO.OP.125(b)(a)(1)"),
 
-    ("A VFR aeroplane flies by day to another field. Holding flow is 22 L/h at 1,500 ft above destination. What minimum final reserve does Part-NCO AMC suggest?",
+    ("An aeroplane flies day VFR to another field. Holding flow at 1,500 ft is 22 L/h. What final reserve does the Part-NCO AMC suggest?",
      "11 L",
      ["16.5 L", "22 L", "7.3 L"],
      "The cross-country day VFR criterion is 30 minutes at holding speed at that height. Half of 22 L is 11 L. The 45-minute criterion belongs to night VFR or IFR.",
@@ -149,13 +149,13 @@ Q = [
      "Only usable fuel can supply the engine for the remaining flight. The pilot-in-command must monitor that amount against the requirement to reach a safe landing site.",
      "F091 EASA Air Ops Part-NCO p. 2097 NCO.OP.185(a)"),
 
-    ("A controlled flight is committed to one field. Only further ATC delay would put landing fuel below final reserve. What declaration does Part-NCO require?",
+    ("A controlled flight is committed to one field, and any further ATC delay would cut into final reserve. What must it declare?",
      "MINIMUM FUEL",
      ["FUEL EMERGENCY", "RESERVE FUEL", "FUEL PRIORITY"],
      "Declare MINIMUM FUEL to ATC once committed if a clearance change or delay may cause landing below planned final reserve. The present prediction still protects it, so this is not yet the fuel emergency threshold.",
      "F092 EASA Air Ops Part-NCO p. 2098 NCO.OP.185(b)"),
 
-    ("A controlled flight has 25 L usable and 14 L final reserve. Which burn to the nearest safe field triggers a Part-NCO emergency declaration?",
+    ("A controlled flight has 25 L usable and 14 L final reserve. Which burn to the nearest safe field triggers an emergency declaration?",
      "12 L to touchdown",
      ["11 L to touchdown", "10 L to touchdown", "9 L to touchdown"],
      "Using 12 L would leave 13 L on landing at the nearest safe site, below the 14 L reserve. Using 11 L would leave exactly the reserve, which does not meet the below-reserve test.",
@@ -167,15 +167,15 @@ Q = [
      "The distress call is MAYDAY three times followed by FUEL. MINIMUM FUEL advises ATC of a possible loss of reserve from further delay and is a different declaration.",
      "F094 EASA Air Ops Part-NCO p. 2098 NCO.OP.185(c)"),
 
-    ("With 41 L usable, 13 L protected and a steady flow of 24 L/h, how long until the reserve is reached?",
+    ("With 41 L usable, 13 L protected and 24 L/h flow, how long until the reserve is reached?",
      "70 minutes",
      ["65 minutes", "75 minutes", "102.5 minutes"],
      "The fuel available above reserve is 41 - 13 = 28 L. Dividing by 24 and multiplying by 60 gives 70 minutes. The full 41 L would include the protected fuel.",
      "F095 FAA-H-8083-25C p. 16-12"),
 
-    ("Final reserve is still on board but can no longer be protected. What does Part-NCO AMC recommend?",
-     "Declare an emergency and assess landing options",
-     ["Report minimum fuel and assess landing options", "Declare an emergency and await the planned approach", "Report minimum fuel and await the planned approach"],
+    ("Final reserve can no longer be protected. What does the Part-NCO AMC recommend?",
+     "Declare an emergency, assess landing options",
+     ["Report minimum fuel, assess landing options", "Declare an emergency, await the approach", "Report minimum fuel, await the approach"],
      "Declare a fuel emergency and explore all options for landing when protection of the reserve is no longer possible. The pilot should not wait for the onboard fuel to fall below the reserve.",
      "F096 EASA Air Ops Part-NCO p. 2087 AMC3 NCO.OP.125(b)"),
 ]

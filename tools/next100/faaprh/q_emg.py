@@ -1,5 +1,5 @@
 Q = [
-    ("Power fails in a hover. The single main rotor turns counterclockwise viewed from above. Which drift can reduced tail thrust allow?",
+    ("Power fails in a hover. The main rotor turns counterclockwise from above. Which drift can reduced tail thrust allow?",
      "Leftward drift",
      ["Rightward drift", "Forward drift", "Rearward drift"],
      "With this direction of main rotor rotation, the loss of tail rotor thrust can let the helicopter drift left.",
@@ -17,9 +17,9 @@ Q = [
      "As the rotor slows, a given movement of the cyclic has less effect on the helicopter.",
      "F135 FAA-H-8083-21B p 11-9, Practicing Power Failure in a Hover"),
 
-    ("Power fails in the left shaded region of a typical single-engine height/velocity diagram. What can be difficult to achieve in time?",
-     "Gain speed for a safe autorotative landing",
-     ["Reduce speed after a cruise power loss", "Recover from a high-speed landing flare", "Gain speed for a maximum range climb"],
+    ("Power fails in the left shaded region of a height/velocity diagram. What can be hard to do in time?",
+     "Gain speed for a safe autorotation",
+     ["Reduce speed after a cruise power loss", "Recover from a high-speed flare", "Gain speed for a maximum range climb"],
      "At low airspeed in the left shaded region, the height available may leave too little time to accelerate after power loss.",
      "F136 FAA-H-8083-21B pp 7-2 to 7-3, Height/Velocity Diagram"),
 
@@ -35,9 +35,9 @@ Q = [
      "When the flight manual pairs the diagram with a gross weight versus density altitude chart, the diagram applies within the conditions that chart specifies.",
      "F138 FAA-H-8083-21B pp 7-3 to 7-4, The Effect of Weight Versus Density Altitude"),
 
-    ("A twin loses an engine. For its actual weight and airspeed, which altitude and power data help predict level flight?",
-     "Density altitude and one-engine capability",
-     ["Density altitude and combined capability", "Indicated altitude and one-engine capability", "Indicated altitude and combined capability"],
+    ("A twin loses an engine. At its actual weight and airspeed, which data help predict level flight?",
+     "Density altitude, one-engine power",
+     ["Density altitude, combined power", "Indicated altitude, one-engine power", "Indicated altitude, combined power"],
      "The remaining engine's capability at the actual aircraft weight and density altitude helps determine whether the helicopter can maintain both altitude and airspeed.",
      "F139 FAA-H-8083-21B p 11-23, Multiengine Emergency Operations, Single-Engine Failure"),
 
@@ -47,7 +47,7 @@ Q = [
      "Unlike the familiar asymmetric thrust cue in many airplanes, helicopter yaw does not reliably identify which engine failed.",
      "F140 FAA-H-8083-21B p 11-23, Multiengine Emergency Operations, Single-Engine Failure"),
 
-    ("A twin can safely hover and fly after losing an engine. Which normally shaded region of a single-engine height/velocity diagram does the FAA say is omitted?",
+    ("A twin can safely hover and fly on one engine. Which shaded region of a height/velocity diagram does the FAA say is omitted?",
      "Lower right",
      ["Upper left", "Lower left", "Upper right"],
      "The FAA handbook describes the lower-right shaded area as absent when the helicopter can safely hover and fly with one engine inoperative.",
@@ -108,20 +108,20 @@ Q = [
      "F150 FAA-H-8083-21B pp 11-9 to 11-10, Vortex Ring State"),
 
     ("Where can a second ring develop on the rotor disk in vortex ring state?",
-     "At the boundary between upward and downward flow",
-     ["Around the outside of the blade tip vortices", "Along the circular path of the blade grips", "At the outer edge of the main rotor wake"],
+     "Where upward and downward flow meet",
+     ["Around the blade tip vortices", "Along the path of the blade grips", "At the outer edge of the wake"],
      "Air can flow in opposite directions through the inner and outer parts of the disk. A second ring can develop at the boundary between those flows.",
      "F151 FAA-H-8083-21B p 11-9, Vortex Ring State"),
 
-    ("What combination can signal fully developed vortex ring state?",
-     "Pitch and roll oscillations, little collective response",
-     ["Pitch and roll oscillations, normal collective response", "Steady pitch and roll, little collective response", "Steady pitch and roll, normal collective response"],
+    ("What can signal fully developed vortex ring state?",
+     "Pitch and roll oscillations, weak collective",
+     ["Pitch and roll oscillations, normal collective", "Steady attitude, weak collective", "Steady attitude, normal collective"],
      "Uncommanded pitch and roll oscillations can accompany a severe loss of collective authority in fully developed vortex ring state.",
      "F152 FAA-H-8083-21B p 11-9, Vortex Ring State"),
 
     ("What can raising collective alone do in established vortex ring state?",
-     "Enlarge the stalled area and increase sink rate",
-     ["Shrink the stalled area and increase sink rate", "Enlarge the stalled area and reduce sink rate", "Shrink the stalled area and reduce sink rate"],
+     "Enlarge the stalled area, sink faster",
+     ["Shrink the stalled area, sink faster", "Enlarge the stalled area, sink slower", "Shrink the stalled area, sink slower"],
      "The stalled part of the rotor can grow as collective pitch increases. The helicopter may then descend even faster.",
      "F153 FAA-H-8083-21B p 11-10, Vortex Ring State"),
 
@@ -161,7 +161,7 @@ Q = [
      "Yaw tends to be more severe in slow, high-power flight than in fast flight at low power.",
      "F159 FAA-H-8083-21B pp 11-16 to 11-17, Antitorque System Failure"),
 
-    ("During a sideways hover a skid catches on a post. Rotor thrust starts turning the helicopter about that point. What hazard is developing?",
+    ("In a sideways hover a skid catches on a post, and rotor thrust starts rolling the helicopter over it. What hazard is this?",
      "Dynamic rollover",
      ["Ground resonance", "Mast bumping", "Loss of tail rotor effectiveness"],
      "The caught skid can become the point about which the helicopter rolls while the other side continues to move.",
@@ -185,9 +185,9 @@ Q = [
      "A hard impact on one corner of the gear can disturb the spacing between blades as they move about the drag hinges.",
      "F163 FAA-H-8083-21B p 11-11, Ground Resonance and Figure 11-4"),
 
-    ("What can make vibration from an unbalanced powered rotor build rapidly during ground resonance?",
+    ("What makes vibration from an unbalanced rotor build quickly in ground resonance?",
      "Exciting the airframe's natural frequency",
-     ["Matching engine and main rotor rpm", "Matching main and tail rotor tip speeds", "Reaching the normal governed rotor speed"],
+     ["Matching engine and main rotor rpm", "Matching main and tail rotor tip speeds", "Reaching normal governed rotor speed"],
      "Vibration can grow rapidly when the rotor excites the airframe at its natural frequency or a multiple of that frequency.",
      "F164 FAA-H-8083-21B p 11-11, Ground Resonance"),
 

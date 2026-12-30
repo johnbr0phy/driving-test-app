@@ -14,7 +14,7 @@ Q = [
         "F111 GINA Summary Guide 2026 table 1 notes c and g",
     ),
     (
-        "A stable adult with COPD repeatedly has resting room-air PaO2 52 mm Hg. What minimum daily oxygen duration does ATS 2020 recommend?",
+        "A stable adult with COPD repeatedly has a resting room-air PaO2 of 52 mm Hg. How much daily oxygen does ATS 2020 recommend?",
         "At least 15 hours",
         ["At least 8 hours nightly", "At least 12 hours", "At least 18 hours each day"],
         "ATS 2020 recommends at least 15 hours daily for severe chronic resting hypoxemia in COPD. Twelve hours falls short of that recommendation, while 18 hours exceeds the minimum asked for.",
@@ -42,7 +42,7 @@ Q = [
         "F208 GINA Summary Guide 2026 p. 34, written action plan and oral corticosteroids",
     ),
     (
-        "A stable adult with COPD has chronic resting room-air PaO2 58 mm Hg. Which additional finding meets ATS 2020 severe-hypoxemia criteria?",
+        "A stable adult with COPD has a chronic resting room-air PaO2 of 58 mm Hg. What else meets ATS 2020 severe hypoxemia criteria?",
         "Hematocrit of 57%",
         ["Hemoglobin of 12 g/dL", "Resting respiratory rate of 24/min", "FEV1 of 40% predicted"],
         "For PaO2 of 56 to 59 mm Hg, ATS 2020 includes hematocrit at least 55%, edema or P pulmonale on ECG as qualifying findings. Reduced FEV1 does not substitute for those additional criteria.",

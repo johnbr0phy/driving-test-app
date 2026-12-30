@@ -1,7 +1,7 @@
 Q = [
-    ("A dealer sends an inflation forecast as a market letter with no stock picks. It also sends routine account reminders. Which needs prior approval?",
-     "Economic outlook alone",
-     ["Service notices alone", "Both types of message", "Neither type of message"],
+    ("A dealer sends an inflation forecast as a market letter, and routine account reminders. Which needs prior approval?",
+     "The market letter alone",
+     ["The reminders alone", "Both messages", "Neither message"],
      "A market letter requires approval before publication even without recommendations. Routine correspondence such as appointment reminders can qualify for appropriate sampling after use.",
      "F157 CIRO IDPC, August 11, 2026, 3602(3)(ii) and (4), and CIRO GN-3600-21-002, Market letters and Post-use or sampling"),
 
@@ -47,15 +47,15 @@ Q = [
      "Electronic distribution permits a direct link to the required information. A general homepage reference gives no assurance that the reader can reach the valuation method.",
      "F164 CIRO IDPC, August 11, 2026, 3612(1)(ii) and 3616(1), electronic access"),
 
-    ("A dealer routinely mails unsolicited research under an independent publisher's name. The publisher has neither FINRA membership nor another CIRO-approved regulator. Which disclosures apply?",
+    ("A dealer routinely mails unsolicited research by a publisher outside FINRA and any other CIRO-approved regulator. Which disclosures apply?",
      "Conflicts and ratings",
      ["Conflicts alone", "Ratings alone", "Neither disclosure"],
      "Unsolicited distribution under the publisher's name ordinarily requires both sets of disclosures. The exemption for FINRA members or firms governed by another CIRO-approved regulator does not apply here.",
      "F165 CIRO IDPC, August 11, 2026, 3611(1)-(2), 3608 and 3609, independent third-party reports"),
 
-    ("A dealer supplies independent research only at a client's request. Which notice allows the dealer to omit its conflict and rating disclosures?",
-     "The report did not follow Canadian disclosure rules",
-     ["The analyst did not apply Canadian rating scales", "The author did not assess Canadian tax effects", "The dealer did not audit the issuer's disclosure"],
+    ("A dealer supplies independent research only on request. Which notice lets it omit conflict and rating disclosures?",
+     "Canadian disclosure rules were not followed",
+     ["Canadian rating scales were not applied", "Canadian tax effects were not assessed", "The issuer's disclosure was not audited"],
      "The client must learn that the report was not prepared under Canadian research disclosure requirements. A warning about tax treatment or a different rating scale does not convey that information.",
      "F166 CIRO IDPC, August 11, 2026, 3611(2)(ii)-(iii), client-requested research"),
 
@@ -65,7 +65,7 @@ Q = [
      "Bankers may help correct factual errors but must receive no advance notice of a new or changed rating on a covered issuer.",
      "F167 CIRO IDPC, August 11, 2026, 3621(2)(ii)-(iii), limits on advance notice"),
 
-    ("A dealer controls and records contact between analysts and investment bankers. When must these controls first apply to exchanges about an issuer?",
+    ("A dealer controls contact between analysts and investment bankers. When must the controls first apply to talks about an issuer?",
      "When analysts consider coverage",
      ["When analysts draft the report", "When bankers check the facts", "When the firm sets a rating"],
      "The controls must cover exchanges about possible research as well as current reports. They apply even before an analyst writes a draft.",
@@ -77,7 +77,7 @@ Q = [
      "The ten-day quiet period begins on May 4 and includes May 13. With no exception, the manager may first publish on May 14.",
      "F169 CIRO IDPC, August 11, 2026, 3622(1)(i) and (2)-(3), and CIRO GN-3600-20-001, Date of the offering, count of quiet periods"),
 
-    ("Without a stabilization exemption, what equity research may a co-manager publish two days after a secondary equity offering?",
+    ("Without a stabilization exemption, what research may a co-manager publish two days after a secondary equity offering?",
      "Impact of a fire at the issuer's main plant",
      ["Impact of the issuer's regular price update", "Effect of a rival adding a sales office", "Effect of a peer changing its auditor"],
      "The three-day quiet period allows research on how significant news or an event affects the issuer. A major fire can justify that analysis while a routine valuation update cannot.",

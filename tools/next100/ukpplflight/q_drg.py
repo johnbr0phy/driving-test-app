@@ -1,7 +1,7 @@
 Q = [
-    ("On a wing producing positive lift, which way does the pressure difference drive air near the tip?",
+    ("On a wing producing lift, which way does pressure drive air near the tip?",
      "Outwards underneath and up round the edge",
-     ["Outwards on top and down round the edge", "Inwards underneath towards the root", "Rearwards along the chord on both faces"],
+     ["Outwards on top and down round the edge", "Inwards underneath towards the root", "Rearwards along both surfaces"],
      "Higher pressure on the underside pushes air out towards the tip and round to the lower pressure above. Reversing that path reverses the usual pressure difference.",
      "F049 CAP2090G 081.04.01.01(a), PHAK 5-7, Induced Drag, and NASA Downwash Effects on Lift, Air Pressure"),
 
@@ -29,9 +29,9 @@ Q = [
      "A trailing vortex normally sinks after it forms. The aeroplane's continuing climb does not carry the vortex upwards with it.",
      "F053 CAP2090G 081.04.01.01(d) and CAA Safety Sense 15c, section 1(c), p 2"),
 
-    ("A light crosswind blows from the left across a runway. Which vortex can linger near touchdown, and why?",
-     "Left, as wind opposes its outward drift",
-     ["Right, as wind opposes its outward drift", "Left, as wind adds to its outward drift", "Right, as wind adds to its outward drift"],
+    ("A light crosswind blows from the left. Which wake vortex can linger near touchdown, and why?",
+     "Left, as wind opposes its drift",
+     ["Right, as wind opposes its drift", "Left, as wind adds to its drift", "Right, as wind adds to its drift"],
      "Near the ground the left vortex tends to travel left. Wind from that side pushes it back towards the runway and assists the right vortex on its way out.",
      "F054 CAP2090G 081.04.01.01(d), CAA Safety Sense 15c, section 1(c), and PHAK 5-10, Figure 5-15"),
 
@@ -41,9 +41,9 @@ Q = [
      "In calm air the wake usually takes longer to break up. Wind tends to disperse it, although a light crosswind can hold one vortex near the runway.",
      "F055 CAP2090G 081.04.01.01(d) and CAA Safety Sense 15c, section 1(c), p 2"),
 
-    ("A light aeroplane crosses a wake vortex at right angles to its axis. Which response is most likely?",
-     "Rapid vertical movement and a pitch change",
-     ["Sustained roll with little pitch change", "Steady sideslip and a change in heading", "Gradual speed loss with wings level"],
+    ("A light aeroplane crosses a wake vortex at right angles. Which response is most likely?",
+     "Rapid vertical movement, pitch change",
+     ["Sustained roll, little pitch change", "Steady sideslip, heading change", "Gradual speed loss, wings level"],
      "Crossing the rotating air exposes the aeroplane to rapid changes in vertical flow. A prolonged rolling upset is more typical of travelling along a vortex.",
      "F056 CAP2090G 081.04.01.01(d) and CAA Safety Sense 15c, section 2(b), p 2"),
 
@@ -53,9 +53,9 @@ Q = [
      "Downwash reduces the angle between the chord and the local flow. Subtract 3° from 8° to get 5°, since adding would tilt the flow the wrong way.",
      "F057 CAP2090G 081.04.01.02(a)-(b) and NASA Downwash Effects on Lift, Air Pressure"),
 
-    ("Why does a wing's local lift contribute to induced drag when downwash deflects the airflow?",
-     "It tilts aft and gains a rearward component",
-     ["It tilts forwards and adds to thrust", "It turns to act along the local airflow", "It stays normal to the undisturbed airflow"],
+    ("Why does downwash make a wing's local lift contribute to induced drag?",
+     "Lift tilts aft, giving a rearward part",
+     ["Lift tilts forwards, adding to thrust", "Lift turns to act along the airflow", "Lift stays normal to the free stream"],
      "Local lift is perpendicular to the deflected flow. Its rearward tilt gives a component along the undisturbed airflow, which appears as induced drag.",
      "F058 CAP2090G 081.04.01.02(c), PHAK 5-7 to 5-8, Figure 5-11, and NASA Downwash Effects on Lift, Air Pressure"),
 
@@ -89,15 +89,15 @@ Q = [
      "Flush fasteners and a smooth finish reduce the surface irregularities that contribute to skin friction. They do not change the junction shape that causes interference drag.",
      "F063 CAP2090G 081.05.01.01(c) and PHAK 5-6 to 5-7, Skin Friction Drag"),
 
-    ("A fixed undercarriage leg has a tapered rear fairing. How does it reduce form drag?",
-     "Helps the air rejoin smoothly downstream",
-     ["Shrinks the area exposed to skin friction", "Brings the separation point farther forwards", "Creates a wider turbulent wake behind it"],
+    ("How does a tapered rear fairing on a fixed undercarriage leg reduce form drag?",
+     "Helps the air rejoin smoothly",
+     ["Cuts the area exposed to friction", "Moves separation farther forwards", "Creates a wider turbulent wake"],
      "A streamlined rear shape helps the air come together with less disturbance. The extra skin of a fairing can increase wetted area even as form drag falls.",
      "F064 CAP2090G 081.05.01.01(a) and PHAK 5-6, Form Drag and Figure 5-7"),
 
-    ("At high subsonic cruising speeds in level flight, how do the drag components change as speed increases?",
-     "Parasite drag rises more than induced drag falls",
-     ["Parasite drag rises less than induced drag falls", "Induced drag rises more than parasite drag falls", "Induced drag rises less than parasite drag falls"],
+    ("At high subsonic cruise in level flight, how do drag components change as speed rises?",
+     "Parasite rises more than induced falls",
+     ["Parasite rises less than induced falls", "Induced rises more than parasite falls", "Induced rises less than parasite falls"],
      "On the fast side of the drag curve, the rise in parasite drag outweighs the fall in induced drag. A smaller rise would cause total drag to decrease.",
      "F065 CAP2090G 081.05.01.02 to 081.05.01.04 and PHAK 5-5, Figure 5-6, and 5-8, Induced Drag"),
 
@@ -125,9 +125,9 @@ Q = [
      "Ground effect strengthens as the ratio of wing height to span decreases. One metre is just one tenth of this span, whereas ten metres is a full span.",
      "F069 CAP2090G 081.06.01.01, PHAK 5-11, Ground Effect, and AFH 6-10, Figure 6-7"),
 
-    ("A wing moves close to a lake at constant angle of attack. How does the surface affect its wake?",
-     "It weakens the downwash behind the wing",
-     ["It strengthens the downwash behind the wing", "It leaves the downward airflow unchanged", "It reverses the downward flow into upwash"],
+    ("A wing at constant angle of attack moves close to a lake. How does the surface affect its wake?",
+     "It weakens the downwash",
+     ["It strengthens the downwash", "It leaves the downwash unchanged", "It turns the downwash into upwash"],
      "The surface restricts vertical movement of the air, reducing downwash. Ground effect occurs over water as well as land and does not require the flow to reverse.",
      "F070 CAP2090G 081.06.01.01 and PHAK 5-11, Ground Effect and Figure 5-16"),
 
@@ -137,9 +137,9 @@ Q = [
      "Leaving ground effect allows stronger downwash, which reduces the effective angle of attack. A greater angle to the undisturbed air restores the original lift coefficient.",
      "F071 CAP2090G 081.06.01.01 and PHAK 5-11 to 5-12, Figure 5-17 and aircraft leaving ground effect"),
 
-    ("Two approaches differ only in airspeed entering the flare. How does extra speed normally affect the time spent in ground effect?",
-     "Float time increases",
-     ["Float time decreases", "Float time stays the same", "Float ends as power closes"],
+    ("Two approaches differ only in speed entering the flare. How does extra speed affect the float in ground effect?",
+     "It lasts longer",
+     ["It is shorter", "It is the same", "It ends as power closes"],
      "Excess speed can keep the aeroplane floating for longer in ground effect, carrying it farther along the runway before touchdown.",
      "F072 CAP2090G 081.06.01.01 and AFH 9-23 to 9-24, excess approach speed and float in ground effect"),
 ]

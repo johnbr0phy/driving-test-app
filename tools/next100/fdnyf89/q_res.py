@@ -35,7 +35,7 @@ Q = [
      "People unfamiliar with a building need information to make decisions. Withholding facts can delay protective action.",
      "F126 FDNY FLSD curriculum 11.2, pp. 253-254"),
 
-    ("The fire plan assigns Drew to sign-in, Chen to guest escorts, Alex to searches and Noor to exits. Whom should the director alert for a visitor needing help?",
+    ("Drew handles sign-in, Chen guest escorts, Alex searches and Noor exits. Whom should the director alert for a visitor needing help?",
      "Chen",
      ["Drew", "Alex", "Noor"],
      "The director alerts the people assigned to assist the guest during a fire. The person registering the guest holds a different assignment.",
@@ -59,9 +59,9 @@ Q = [
      "FDNY expects the engineer to be available for technical assistance. Firefighters may ask the building staff for help with systems under their direction.",
      "F130 FDNY FLSD curriculum 11.5, p. 258"),
 
-    ("Crews know where and what the fire is. Which other information does FC 401.4.5.1 item 2 require in the director's report?",
-     "Protective actions already taken",
-     ["Protective actions under consideration", "Repairs requested by the staff", "Relocation proposals awaiting approval"],
+    ("Crews know where and what the fire is. What else must the director report under FC 401.4.5.1 item 2?",
+     "Protective actions taken",
+     ["Protective actions being considered", "Repairs staff have requested", "Relocation proposals awaiting approval"],
      "The code calls for a report of the incident and the response so far. Planned actions alone cannot tell crews what has already happened.",
      "F131 NYC FC 401.4.5.1 item 2, ch. 4 p. 6 and FDNY FLSD curriculum 11.5, p. 258"),
 

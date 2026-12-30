@@ -17,9 +17,9 @@ Q = [
      "The solo route must include landings at three points. One leg must cover more than 25 nautical miles measured straight from takeoff to landing.",
      "F003 14 CFR 61.109(c)(4)(ii), (k) and 61.111"),
 
-    ("When can a small piston helicopter's 100-hour inspection satisfy its regular Part 91 annual requirement?",
-     "Annual authority and an annual entry",
-     ["100-hour authority alone and an annual entry", "Annual authority and a 100-hour entry", "100-hour authority alone and a 100-hour entry"],
+    ("When can a small piston helicopter's 100-hour inspection count as its Part 91 annual?",
+     "Annual authority, annual entry",
+     ["100-hour authority only, annual entry", "Annual authority, 100-hour entry", "100-hour authority only, 100-hour entry"],
      "The inspector must be authorized to perform annuals and the record must identify the inspection as an annual. The inspector's authority alone is insufficient.",
      "F004 14 CFR 91.401(a)-(b) and 91.409(a)-(c)"),
 
@@ -29,9 +29,9 @@ Q = [
      "The maintenance record follows each rotor's full time in service. Time on the current helicopter can leave out earlier use.",
      "F005 14 CFR 91.401(a)-(b) and 91.417(a)(2)(i)"),
 
-    ("A helicopter built in 2010 has a standard U.S. airworthiness certificate. What day VFR shoulder harness rule applies?",
-     "Every seat, FAA-approved equivalents allowed",
-     ["Occupied seats, FAA-approved equivalents allowed", "Every seat, no equivalents allowed", "Occupied seats, no equivalents allowed"],
+    ("A helicopter built in 2010 has a standard U.S. airworthiness certificate. Which seats need a shoulder harness for day VFR?",
+     "Every seat, approved equivalents allowed",
+     ["Occupied seats, approved equivalents allowed", "Every seat, no equivalents", "Occupied seats, no equivalents"],
      "For helicopters manufactured after September 16, 1992, each seat needs an operable shoulder harness or FAA-approved equivalent. Vacant seats count too.",
      "F006 14 CFR 91.205(a), (b)(17)"),
 
@@ -65,13 +65,13 @@ Q = [
      "Five miles is still within the marginal VFR range of 3 through 5 miles. The higher ceiling does not lift the visibility restriction.",
      "F011 FAA AIM 7-1-7, Categorical Ceiling and Visibility Conditions, and 7-1-28, Fig. 7-1-22"),
 
-    ("In a contiguous U.S. AIRMET sequence, icing appears at 15Z but is absent at 12Z and 18Z. Without finer timing, about how long should a pilot allow for icing?",
+    ("A contiguous U.S. AIRMET sequence shows icing at 15Z but not at 12Z or 18Z. How long should a pilot allow for icing?",
      "6 hours",
      ["3 hours", "9 hours", "12 hours"],
      "Plan for possible icing from just after 12Z to just before 18Z. The adjacent graphics bracket a period of almost six hours when the exact start and end are unknown.",
      "F012 FAA AIM 7-1-6, AIRMETs over the Contiguous U.S., Interpolation of time periods"),
 
-    ("A Part 91 VFR helicopter burns 12 gallons per hour at normal cruise. What minimum reserve must it have at departure?",
+    ("A Part 91 VFR helicopter burns 12 gallons per hour at normal cruise. What minimum reserve does it need at departure?",
      "4 gallons",
      ["3 gallons", "6 gallons", "9 gallons"],
      "Allow for wind and forecast weather to the first intended landing, then add 20 minutes at normal cruise. One-third of an hour at 12 gallons per hour takes 4 gallons.",
@@ -89,21 +89,21 @@ Q = [
      "The pilot in command must notify an FAA Flight Service Station or ATC when completing or canceling the flight. A call to the airport office alone does not close the plan.",
      "F015 14 CFR 91.153(b)"),
 
-    ("A helicopter is clear of clouds in daylight Class G at 1,200 feet AGL. What minimum flight visibility permits basic VFR?",
+    ("A helicopter is clear of clouds by day in Class G at 1,200 feet AGL. What minimum visibility allows basic VFR?",
      "1/2 statute mile",
      ["1 statute mile", "1/4 statute mile", "3 statute miles"],
      "The daytime helicopter minimum is half a statute mile with flight clear of clouds. The Class G rule includes exactly 1,200 feet above the surface.",
      "F016 14 CFR 91.155(a), Class G table, helicopters by day"),
 
-    ("At night a helicopter flies clear of clouds at 700 feet AGL in a Class G airport pattern. With 3/4 SM flight visibility, how near must it stay to the intended helipad?",
+    ("At night a helicopter is clear of clouds at 700 feet AGL in a Class G pattern with 3/4 SM visibility. How near must it stay to the helipad?",
      "Within 1/2 mile",
      ["Within 1 mile", "Within 1/4 mile", "Within 2 miles"],
      "Below 1,200 feet AGL, this nighttime helicopter exception requires at least half a mile of flight visibility and flight within half a mile of the intended helipad. The helicopter must also remain in the airport traffic pattern and clear of clouds.",
      "F017 14 CFR 91.155(a), Class G table, and (b)(1)"),
 
     ("For helicopter special VFR at night, which conditions still apply under Part 91?",
-     "ATC clearance and flight clear of clouds",
-     ["ATC clearance and an instrument rating", "Instrument equipment and flight clear of clouds", "Instrument equipment and an instrument rating"],
+     "ATC clearance, clear of clouds",
+     ["ATC clearance, instrument rating", "Instrument equipment, clear of clouds", "Instrument equipment, instrument rating"],
      "Helicopters are exempt from the special VFR rule's nighttime instrument qualification and equipment conditions. ATC clearance and flight clear of clouds are still required.",
      "F018 14 CFR 91.157(a), (b)(1)-(2) and (b)(4)(i)-(ii)"),
 
@@ -137,7 +137,7 @@ Q = [
      "An aft load can leave the tail low. Excessive forward cyclic is then needed to hold the hover in calm air.",
      "F023 FAA-H-8083-21B p. 6-3, CG Aft of Aft Limit"),
 
-    ("A heavy pilot sits above a full fuel tank on the same side of a helicopter. Which limit is especially important to verify?",
+    ("A heavy pilot sits on the same side of a helicopter as a full fuel tank. Which limit especially needs checking?",
      "Lateral center of gravity",
      ["Longitudinal trim limit", "Maximum fuel pressure", "Forward center of gravity"],
      "Concentrating weight on one side can upset lateral balance. Check the lateral center of gravity against the helicopter's loading envelope.",
@@ -186,8 +186,8 @@ Q = [
      "F031 FAA-H-8083-21B p. 3-2, Collective Pitch Control"),
 
     ("What happens when a pilot moves the cyclic to the right?",
-     "Pitch varies with position, disk tilts right",
-     ["Pitch varies with position, disk tilts left", "Pitch increases uniformly, disk tilts left", "Pitch increases uniformly, disk tilts right"],
+     "Pitch varies by position, disk tilts right",
+     ["Pitch varies by position, disk tilts left", "Pitch rises evenly, disk tilts left", "Pitch rises evenly, disk tilts right"],
      "The cyclic varies pitch as each blade travels around the disk. The resulting tilt follows the direction of the input.",
      "F032 FAA-H-8083-21B pp. 3-3 to 3-4, Cyclic Pitch Control"),
 
@@ -210,12 +210,12 @@ Q = [
      "F035 FAA-H-8083-21B pp. 4-8 to 4-9, Antitorque Drive Systems and Fig. 4-16"),
 
     ("What makes the tailboom act like a wing in a NOTAR hover?",
-     "Air from slots interacting with rotor downwash",
-     ["Air from the end nozzle deflecting off the fin", "Exhaust passing over the stabilizers", "Downwash moving through a ducted fan"],
+     "Slot air interacting with rotor downwash",
+     ["End nozzle air deflecting off the fin", "Exhaust passing over the stabilizers", "Downwash moving through a ducted fan"],
      "Air leaves slots along the boom and interacts with rotor downwash. The resulting aerodynamic force supplies part of the antitorque needed in a hover.",
      "F036 FAA-H-8083-21B p. 4-8, NOTAR and Fig. 4-15"),
 
-    ("The engine turns at 2,400 rpm and the main rotor at 400 rpm with the clutch engaged. What provides this reduction?",
+    ("The engine turns at 2,400 rpm and the main rotor at 400 rpm with the clutch engaged. What makes this reduction?",
      "Transmission",
      ["Centrifugal clutch", "Engine governor", "Freewheeling unit"],
      "The transmission uses reduction gearing to bring engine output down to rotor speed. Here the ratio is 2,400 divided by 400, or 6 to 1.",

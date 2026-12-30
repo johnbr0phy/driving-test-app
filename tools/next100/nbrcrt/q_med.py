@@ -49,9 +49,9 @@ Q = [
         "F173 IDSA CAP Clinical Pathway table 2, minor criteria and footnote",
     ),
     (
-        "An intubated adult with moderate ARDS remains hypoxemic on low PEEP. Which strategy does ATS conditionally favor?",
-        "Higher PEEP without recruitment maneuvers",
-        ["Higher PEEP with prolonged recruitment", "Continue lower PEEP without recruitment", "Lower PEEP after sustained inflation"],
+        "An intubated adult with moderate ARDS is still hypoxemic on low PEEP. Which strategy does ATS conditionally favor?",
+        "Higher PEEP, no recruitment maneuvers",
+        ["Higher PEEP, prolonged recruitment", "Lower PEEP, no recruitment maneuvers", "Lower PEEP, sustained inflation first"],
         "For moderate to severe ARDS, ATS conditionally favors higher PEEP without recruitment maneuvers over lower PEEP. Patient response and tolerance require monitoring. ATS recommends against prolonged recruitment maneuvers.",
         "F177 ATS ARDS 2024 question 4, PEEP",
     ),

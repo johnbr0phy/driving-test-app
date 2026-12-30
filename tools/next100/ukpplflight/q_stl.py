@@ -1,5 +1,5 @@
 Q = [
-    ("Flow outside an attached boundary layer is 40 m/s. How fast does air touching the wing move relative to its skin?",
+    ("Air outside an attached boundary layer flows at 40 m/s. How fast does air touching the wing move relative to it?",
      "0 m/s",
      ["20 m/s", "40 m/s", "10 m/s"],
      "At the surface the air moves with the skin. Its relative speed increases outwards towards that of the local external flow.",
@@ -17,7 +17,7 @@ Q = [
      "A laminar boundary layer gives less skin friction drag than a comparable turbulent one.",
      "F075 CAP2090G 081.09.01.01(a)-(b) and PHAK 5-46, Laminar Boundary Layer Flow"),
 
-    ("Separation begins near the trailing edge. As angle of attack increases towards the stall, which way does the separation point move?",
+    ("Separation begins near the trailing edge. Which way does it move as angle of attack nears the stall?",
      "Towards the leading edge",
      ["Towards the wingtip", "Towards the trailing edge", "Towards the wing root"],
      "On this type of aerofoil the separated region spreads forwards over the section as the angle of attack rises.",
@@ -29,7 +29,7 @@ Q = [
      "The quoted figure assumes balanced flight without acceleration at the specified weight, centre of gravity and configuration.",
      "F077 CAP2090G 081.07.01.02(b), AFH 5-9 and 5-13, Stall Recognition, and PHAK 5-27, published 1G stall speed"),
 
-    ("At unchanged density and maximum lift coefficient, wing loading rises by 44%. What does a 50 kt one-g stall speed become?",
+    ("Wing loading rises by 44% with nothing else changed. What does a 50 kt one-g stall speed become?",
      "60 kt",
      ["72 kt", "61 kt", "55 kt"],
      "Stall speed varies with the square root of wing loading. The square root of 1.44 is 1.2, so 50 times 1.2 gives 60 kt.",
@@ -65,7 +65,7 @@ Q = [
      "An accelerated stall can give less warning. The higher load can bring the wing to its critical angle at a greater indicated airspeed.",
      "F083 CAP2090G 081.07.01.04 and CAA Safety Sense 30 p 6, Symptoms of the approaching stall"),
 
-    ("In a sustained stall, which instrument readings can show increasing sink despite a high nose attitude?",
+    ("Which readings show increasing sink despite a high nose attitude in a sustained stall?",
      "Pitch +6°, VSI from −300 to −800 ft/min",
      ["Pitch +6°, VSI from −800 to −300 ft/min", "Pitch −6°, VSI from −300 to −800 ft/min", "Pitch −6°, VSI from −800 to −300 ft/min"],
      "A positive pitch attitude puts the nose above the horizon. A more negative vertical speed shows an increasing descent rate. Both can occur in a developed stall.",
@@ -101,13 +101,13 @@ Q = [
      "An excessive pitch attitude can let airspeed decay and the wing reach its critical angle of attack even at full power.",
      "F089 CAP2090G 081.07.01.05(a) and CAA Safety Sense 30 p 5, Go around"),
 
-    ("Power drops during a slow initial climb. If pitch attitude is unchanged, what can happen to speed and angle of attack?",
-     "Speed falls and the angle increases",
-     ["Speed rises and the angle increases", "Speed rises and the angle decreases", "Speed falls and the angle decreases"],
+    ("Power drops during a slow initial climb and pitch attitude is held. What happens to speed and angle of attack?",
+     "Speed falls, angle increases",
+     ["Speed rises, angle increases", "Speed rises, angle decreases", "Speed falls, angle decreases"],
      "A partial power loss can quickly slow the aeroplane. As the flight path falls below its previous angle, the angle of attack increases.",
      "F090 CAP2090G 081.07.01.05(a), CAA Safety Sense 30 p 5, Engine failure on takeoff, and CAP3034 p 2"),
 
-    ("A pilot uses crossed controls to tighten a descending left turn onto final. Which combination can lead to a skidding stall?",
+    ("A pilot uses crossed controls to tighten a left turn onto final. Which combination can cause a skidding stall?",
      "Excess left rudder and right stick",
      ["Excess right rudder and left stick", "Centred rudder and left stick", "Centred rudder and right stick"],
      "Excess inside rudder yaws the nose into the turn. Opposing aileron restrains the bank and this combination can lead to a skidding stall with little warning.",
@@ -137,9 +137,9 @@ Q = [
      "As the spin develops fully, these quantities settle into a broadly steady or repeating pattern.",
      "F095 CAP2090G 081.07.01.05(d)(2) and AFH 5-24, Incipient Phase and Developed Phase"),
 
-    ("Which risk during spin recovery is associated with loading beyond the aft centre of gravity limit?",
-     "Rotation may persist despite control inputs",
-     ["Increasing pitch stability may raise stick forces", "The nose may drop too readily into a steep dive", "Excessive elevator authority may cause a pitch-up"],
+    ("Which risk in spin recovery comes from loading beyond the aft centre of gravity limit?",
+     "The spin may continue despite controls",
+     ["Greater stability may raise stick forces", "The nose may drop into a steep dive", "Elevator may be too strong and pitch up"],
      "An excessively rearward centre of gravity can make spin recovery very slow or prevent it altogether.",
      "F096 CAP2090G 081.07.01.05(d)(3), CAA Safety Sense 09 p 7, Exceeding the aft limit, and PHAK 5-43"),
 

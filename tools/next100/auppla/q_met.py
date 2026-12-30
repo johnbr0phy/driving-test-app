@@ -35,7 +35,7 @@ Q = [
      "TEMPO covers each variation lasting at least 30 minutes but less than an hour. INTER is for periods shorter than 30 minutes.",
      "F130 BoM TAF and TAF3 26 November 2026 p 4, TEMPO and INTER"),
 
-    ("A TAF shows 15010KT followed later by FM041230 21015KT. With no later changes, what wind applies at 12:45 UTC on day four?",
+    ("A TAF shows 15010KT, then FM041230 21015KT with no later changes. What wind applies at 12:45 UTC on day four?",
      "210° true at 15 kt",
      ["150° true at 10 kt", "210° true at 10 kt", "150° true at 15 kt"],
      "The new prevailing conditions begin at 12:30 UTC on the fourth. The full wind group after FM now applies.",
@@ -47,13 +47,13 @@ Q = [
      "The scheduled review takes place each hour. The regular issue interval is three hours. An amendment can appear between routine issues.",
      "F132 BoM TAF and TAF3 26 November 2026 p 2, TAF3"),
 
-    ("On a GAF, area B has 8 km visibility and cloud base 3,000 ft AMSL. B1 lists only visibility of 5 km. Which forecast applies in B1?",
+    ("On a GAF, area B has 8 km visibility and cloud base 3,000 ft AMSL. B1 lists only 5 km visibility. What applies in B1?",
      "5 km, 3,000 ft AMSL",
      ["8 km, 3,000 ft AMSL", "5 km, no cloud forecast", "8 km, no cloud forecast"],
      "A subarea replaces only the conditions it lists. B1 changes the visibility but retains the cloud base for area B.",
      "F133 BoM Graphical Area Forecast p 4, Sub Areas"),
 
-    ("A GAF gives cloud base at 5,500 ft over a plateau at 3,200 ft elevation. How far above the plateau is the base?",
+    ("A GAF gives a cloud base of 5,500 ft over a plateau at 3,200 ft. How far above the plateau is the base?",
      "2,300 ft",
      ["3,200 ft", "5,500 ft", "8,700 ft"],
      "GAF bases are in feet above mean sea level. Subtract 3,200 ft of terrain elevation from 5,500 ft to get 2,300 ft.",
@@ -65,7 +65,7 @@ Q = [
      "The first two digits give direction in tens of degrees true. The next three give speed in knots. The final signed figures give temperature.",
      "F135 BoM Grid Point Wind and Temperature forecasts p 1, ddffftTT format"),
 
-    ("A GPWT square shows 18024+03 at 5,000 ft and 20032-02 at 7,000 ft. What temperature is forecast at its centre at 7,000 ft?",
+    ("A GPWT square shows 18024+03 at 5,000 ft and 20032-02 at 7,000 ft. What temperature is forecast at 7,000 ft?",
      "−2 °C",
      ["+2 °C", "+3 °C", "−3 °C"],
      "Read the last sign and two digits in the group for the selected altitude. The higher level shows two degrees below zero.",
@@ -107,15 +107,15 @@ Q = [
      "The moving air cools against the colder surface until it becomes saturated. Continued movement supplies more moisture even after sunrise.",
      "F142 BoM Fog 15 July 2025 p 2, Advection fog"),
 
-    ("At minus 6 °C an aeroplane encounters visible moisture. Which particles present the clearest risk of impact icing on the airframe?",
+    ("At minus 6 °C an aeroplane meets visible moisture. Which particles pose the clearest risk of airframe icing?",
      "Liquid droplets below freezing",
      ["Loose dry snow crystals", "Small solid ice pellets", "Water vapour without droplets"],
      "Supercooled droplets remain liquid below zero. They can freeze as they strike the aeroplane and build up on exposed surfaces.",
      "F143 BoM Icing 4 June 2025 pp 1-2, Airframe icing"),
 
-    ("A thin rough ice deposit forms on a wing. At the same speed and angle of attack, which change is likely?",
-     "Less lift and more drag",
-     ["Less lift and less drag", "More lift and more drag", "More lift and less drag"],
+    ("A thin, rough layer of ice forms on a wing. What changes at the same speed and angle of attack?",
+     "Less lift, more drag",
+     ["Less lift, less drag", "More lift, more drag", "More lift, less drag"],
      "Rough ice disrupts the airflow over the wing. Lift can fall and drag can rise even when the extra weight is small.",
      "F144 BoM Icing 4 June 2025 p 1, Effects of icing"),
 
@@ -155,7 +155,7 @@ Q = [
      "A westerly blows towards the east. The buildings disturb the flow and create eddies on the downwind side.",
      "F150 BoM Turbulence 4 June 2025 p 2, Mechanical turbulence"),
 
-    ("Moderate turbulence develops at 6,000 ft outside convective cloud. It was missing from the GAF. Which Australian en route advisory can cover it?",
+    ("Moderate turbulence missing from the GAF develops at 6,000 ft outside convective cloud. Which en route advisory can cover it?",
      "AIRMET",
      ["SIGMET", "SPECI", "TAF3"],
      "An AIRMET can cover specified hazards missing from the GAF below 10,000 ft AMSL, including moderate turbulence. A SPECI reports aerodrome observations.",

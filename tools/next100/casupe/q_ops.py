@@ -1,5 +1,5 @@
 Q = [
-    ("A client trades equities and derivatives. Two qualified Supervisors each review one product line. Besides clear assignments, what must the dealer preserve?",
+    ("Two Supervisors each review one product line for the same client. Besides clear assignments, what must the dealer keep?",
      "Communication and an overall client view",
      ["Separation of the two client profiles", "Separate reporting of unrelated balances", "Identical product limits for both desks"],
      "Specialists can split the work if they communicate and maintain a complete picture of the client's circumstances and activity across products.",
@@ -23,13 +23,13 @@ Q = [
      "The dealer certifies compliance with the applicable requirements. CIRO can seek a legal opinion to clarify whether the contract meets the minimum terms.",
      "F044 CIRO IDPC, August 11, 2026, 2304(4)-(5) and (7), and CIRO GN-2300-21-001, Agreements between Dealers and agents"),
 
-    ("A securities regulator informs a dealer that it has begun investigating alleged misconduct by an agent. How soon may the dealer take over the affected client?",
+    ("A regulator tells a dealer it is investigating alleged misconduct by an agent. How soon may the dealer take over the client?",
      "Immediately without prior notice",
      ["On giving the agent written notice", "Once formal charges are laid", "After a finding of misconduct"],
      "Notice of the investigation allows the dealer to assume responsibility immediately without notifying the agent. It need not await a decision on the allegations.",
      "F045 CIRO IDPC, August 11, 2026, 2304(7)(vii)(a)(I)-(II), assuming responsibility for clients"),
 
-    ("A dealer takes over a client under its agency agreement. Which service plan can it use while it has exclusive responsibility?",
+    ("A dealer takes over a client under its agency agreement. How can the client be served while the dealer has exclusive responsibility?",
      "New appointee serves, no agent contact",
      ["New appointee serves, agent may call", "Only the agent serves and takes calls", "Agent serves, no contact by the firm"],
      "The dealer can assign a qualified person. The displaced agent must refrain from dealings and communications with the client, even for routine service.",
@@ -47,13 +47,13 @@ Q = [
      "Where local safeguards fall short of equivalence, the agreement can bind the sub-advisor to the applicable CIRO conflict provisions.",
      "F048 CIRO IDPC, August 11, 2026, 3279(2)(ii) and 3280, sub-advisor conflict safeguards"),
 
-    ("An execution-only platform repeatedly sends every user alerts promoting one fund. Which factor can turn the alerts into a prohibited recommendation?",
+    ("An execution-only platform keeps sending every user alerts promoting one fund. What can make these a prohibited recommendation?",
      "A reasonable perception of endorsement",
      ["The size of the distribution list", "A change in the fund's daily price", "The cost of issuing the message"],
      "An ordinary client could reasonably see repeated prompts as endorsing a specific investment decision. Sending them to everyone does not rule out a recommendation.",
      "F049 CIRO IDPC, August 11, 2026, 3955(1)(ii), and CIRO GN-3200-26-001, sections 2.1 and 3.1.1, alerts and notifications"),
 
-    ("An execution-only dealer adds a fund ranking tool to its platform. Beyond launch, what should the firm keep monitoring in line with CIRO guidance?",
+    ("An execution-only dealer adds a fund ranking tool. What should it keep monitoring after launch, under CIRO guidance?",
      "Changes affecting client understanding",
      ["Changes in the provider's staffing", "Changes to the dealer's sales targets", "Changes in the issuer's ownership"],
      "A tool's design can evolve after launch. Look for significant changes affecting how clients interpret the output or experience the service.",
@@ -83,15 +83,15 @@ Q = [
      "Daily resets compound gains and losses along the path taken by prices. Both the variation in returns and the time invested affect the result.",
      "F054 CIRO GN-3400-21-001, effective December 31, 2021, Executive Summary and sections 2 and 5, suitability and training"),
 
-    ("A dealer notifies retail clients of a higher administration fee on 1 March. Counting elapsed calendar days, what is the earliest charge date?",
+    ("A dealer notifies retail clients of a fee increase on 1 March. In elapsed calendar days, what is the earliest charge date?",
      "30 April",
      ["31 March", "29 April", "1 May"],
      "The dealer needs at least 60 days' notice. Thirty days elapse by 31 March and another thirty by 30 April.",
      "F055 CIRO IDPC, August 11, 2026, 3504(1)(ii)-(iii) and (2)-(3), notice of fee increases"),
 
     ("Which pair falls outside the IDPC fee schedule and increase notice requirements?",
-     "Institutional fees and debit interest",
-     ["Retail service fees and debit interest", "Institutional fees and retail service fees", "Retail transfer and maintenance fees"],
+     "Institutional fees, debit interest",
+     ["Retail service fees, debit interest", "Institutional fees, retail service fees", "Retail transfer and maintenance fees"],
      "Institutional client accounts fall outside these requirements. The provisions also exclude interest charged on an account.",
      "F056 CIRO IDPC, August 11, 2026, 3504(1)-(4), exemptions for institutional accounts and interest"),
 
@@ -101,7 +101,7 @@ Q = [
      "The rule limits sharing to specified registered roles. An unregistered support employee falls outside that list, even if they helped process the transaction.",
      "F057 CIRO IDPC, August 11, 2026, 3505(1), eligible commission and fee recipients"),
 
-    ("A retail account has a flat annual fee and no trade commissions. How should the dealer select activity for supervisory review?",
+    ("A retail account pays a flat annual fee and no commissions. How should the dealer select activity to review?",
      "Use measures such as trading volume",
      ["Use a standard commission threshold", "Treat the annual fee as one trade charge", "Limit the review to the annual fee"],
      "The dealer still needs effective activity supervision when trading generates no commissions. It must use other selection criteria that meet the review requirements.",

@@ -23,9 +23,9 @@ Q = [
      "The American Hospital Association includes whether the proposed treatment is experimental or part of a research study. Brand names and the care setting do not establish that status.",
      "F004 AHA Patient Care Partnership, Discussing your medical condition and information about medically appropriate treatment choices"),
 
-    ("A patient's identity and consent match the order. Which two criteria does ASRT use to check whether the request is appropriate?",
-     "Clinical indication and protocol",
-     ["Clinical indication and signature", "Accession number and protocol", "Accession number and signature"],
+    ("A patient's identity and consent match the order. What else does ASRT check to see whether the request is appropriate?",
+     "Clinical indication, protocol",
+     ["Clinical indication, signature", "Accession number, protocol", "Accession number, signature"],
      "Check the request against the clinical indication and protocol. Matching identifiers can confirm whose study it is while missing a study ordered for the wrong reason.",
      "F005 ASRT 2026 PS 17, Standard One, General Criteria, appropriateness and identification"),
 
@@ -71,7 +71,7 @@ Q = [
      "Record how the radiopharmaceutical was given along with the dose and adverse effects. Instrument and stock records serve different purposes.",
      "F012 ASRT 2026 PS 40, Standard Eight, Nuclear Medicine, documentation"),
 
-    ("Hands are visibly clean after routine patient contact. How long does WHO describe for rubbing with an alcohol product until dry?",
+    ("Hands are visibly clean after patient contact. How long does WHO say to rub with an alcohol product?",
      "20 to 30 seconds",
      ["10 to 15 seconds", "40 to 60 seconds", "60 to 90 seconds"],
      "Cover all surfaces and rub until dry, normally 20 to 30 seconds. The longer 40 to 60 second technique concerns soap and water.",
@@ -119,7 +119,7 @@ Q = [
      "ASRT specifies minimal sedation in this nuclear medicine criterion. It does not by itself authorize the technologist to manage a deeper level of sedation.",
      "F020 ASRT 2026 PS 29, Standard Four, Nuclear Medicine, minimal sedation"),
 
-    ("An insulin-dependent adult has a solid-meal gastric emptying study. Which blood glucose value does the adult guideline require for the report?",
+    ("An insulin-dependent adult has a solid-meal gastric emptying study. Which blood glucose value must be in the report?",
      "At the start of the meal",
      ["One hour after the meal", "Two hours after the meal", "Immediately before the final image"],
      "The guideline specifies the glucose level at meal ingestion for the report. Later readings may reflect a different metabolic state.",

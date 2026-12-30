@@ -71,7 +71,7 @@ Q = [
      "The authorization must be available during the work and for 48 hours afterward. Two days from noon Monday is noon Wednesday.",
      "F022 NYC FC 3503.3"),
 
-    ("Under the dental lab exception for oxygen and piped natural gas, what must the certificate holder regulate for both gases at each torch?",
+    ("Under the dental lab exception for oxygen and piped natural gas, what must the certificate holder regulate at each torch?",
      "Pressure and flow",
      ["Temperature and flow", "Pressure and purity", "Temperature and purity"],
      "The certificate holder must personally supervise the work and regulate both pressure and flow of oxygen and natural gas to each torch.",

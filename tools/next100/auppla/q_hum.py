@@ -17,9 +17,9 @@ Q = [
      "Some antihistamines cause drowsiness and impair thinking even when sold without a prescription.",
      "F183 FAA-H-8083-25C p. 17-16, Drugs, antihistamines and decongestants"),
 
-    ("A tired pilot is choosing between two diversion sites. Which error best illustrates how fatigue can impair concentration?",
+    ("Which error by a tired pilot best shows impaired concentration?",
      "Missing a new wind warning in a forecast",
-     ["Favouring a route requested by passengers", "Rejecting a report that contradicts a hunch", "Choosing a familiar strip despite a delay"],
+     ["Favouring a route passengers asked for", "Rejecting a report that contradicts a hunch", "Choosing a familiar strip despite a delay"],
      "Fatigue can make it hard to sustain attention. A warning can escape notice even when the pilot understands the forecast.",
      "F184 FAA-H-8083-25C p. 17-13, Fatigue"),
 
@@ -47,9 +47,9 @@ Q = [
      "Excessive ventilation removes carbon dioxide from the blood faster than normal.",
      "F188 FAA-H-8083-25C p. 17-4, Hyperventilation"),
 
-    ("As an unpressurised aeroplane climbs, what happens to the oxygen percentage and its partial pressure?",
-     "Percentage steady, partial pressure lower",
-     ["Percentage lower, partial pressure steady", "Percentage lower, partial pressure lower", "Percentage steady, partial pressure steady"],
+    ("As an unpressurised aeroplane climbs, what happens to oxygen percentage and partial pressure?",
+     "Percentage steady, pressure lower",
+     ["Percentage lower, pressure steady", "Both lower", "Both steady"],
      "Oxygen makes up much the same fraction of the air. Its partial pressure falls with total atmospheric pressure.",
      "F189 FAA-H-8083-25C p. 17-3, Hypoxic Hypoxia"),
 
@@ -59,9 +59,9 @@ Q = [
      "Oxygen shortage can produce euphoria early on, even as judgement deteriorates.",
      "F190 Part 61 MOS Schedule 3 PHFC 2.12.1(b) and FAA-H-8083-25C p. 17-4, Symptoms of Hypoxia"),
 
-    ("Exhaust enters the cockpit. How can carbon monoxide reduce the oxygen delivered to body tissues?",
-     "Binding to haemoglobin more readily than oxygen",
-     ["Slowing air exchange across the lungs", "Lowering the partial pressure of cabin oxygen", "Preventing carbon dioxide leaving the lungs"],
+    ("How does carbon monoxide reduce the oxygen reaching body tissues?",
+     "It binds haemoglobin more readily",
+     ["It slows air exchange in the lungs", "It lowers cabin oxygen pressure", "It traps carbon dioxide in the lungs"],
      "Carbon monoxide binds to haemoglobin more readily than oxygen, reducing the blood's oxygen-carrying capacity.",
      "F191 FAA-H-8083-25C p. 17-12, Carbon Monoxide (CO) Poisoning"),
 
@@ -101,7 +101,7 @@ Q = [
      "Preparing passengers for a possible cancellation can ease the pressure on the pilot to get them there.",
      "F197 FAA-H-8083-2A p. 5-2, Mitigating External Pressure Risks, Local Versus Transportation Flights"),
 
-    ("Your schedule shows a radio call at 10:12, level cruise at 10:18, descent checks at 10:24 and circuit joining at 10:30. When is workload lowest for studying an unfamiliar arrival chart?",
+    ("You expect a radio call at 10:12, level cruise at 10:18, descent checks at 10:24 and the circuit at 10:30. When should you study an unfamiliar arrival chart?",
      "10:18",
      ["10:12", "10:24", "10:30"],
      "Review the layout during the quiet cruise interval. Calls, descent checks and lookout near the circuit compete for attention at the other times.",

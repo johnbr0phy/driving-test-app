@@ -1,6 +1,6 @@
 CAT = "sc401Classify"; SEG = "CLS"
 Q = [
-('A DLP rule targets at least 500 unique instances of a sensitive information type. With 500 as the minimum, which maximum should you select?',
+("A DLP rule targets 500 or more unique instances of a sensitive information type. With 500 as the minimum, which maximum do you select?",
  'Any',
  ['None', 'Auto', 'All'],
  'A minimum of 500 with a maximum of Any matches items with at least 500 unique instances.',
@@ -40,9 +40,9 @@ Q = [
  ['Copy it, but not edit it', 'Edit it, but not copy it', 'Edit it and copy it'],
  'Named entity sensitive information types cannot be edited or copied.',
  'F102 Learn about SITs, Named entity sensitive information types'),
-('A bundled sensitive information type is added to an Endpoint DLP policy. Which setting must be on for the policy to use it?',
- 'Advanced classification scanning and protection',
- ['Always audit file activity for devices', 'Just-in-time protection for endpoints', 'Optical character recognition for the tenant'],
+("A bundled sensitive information type is added to an Endpoint DLP policy. Which setting must be on for it to work?",
+ "Advanced classification scanning",
+ ["Always audit file activity", "Just-in-time protection", "Optical character recognition"],
  'Using a bundled sensitive information type in an Endpoint DLP policy needs Advanced classification scanning and protection to be on.',
  'F103 Learn about SITs, bundled SITs in Endpoint DLP'),
 ('What does a tenant need before an admin can test a custom sensitive information type?',

@@ -23,7 +23,7 @@ Q = [
      "A below-grade recreation room must have sprinkler protection throughout. Protecting individual sections would leave this condition unmet.",
      "F196 3 RCNY 901-04(d)(7) p. 421, FDNY F-80 section 17.1 p. 71"),
 
-    ("A covered temporary shelter has a 20-person dining room and a 100-person dormitory. What minimum total of containers for combustible waste do they need?",
+    ("A temporary shelter has a 20-person dining room and a 100-person dormitory. How many containers for combustible waste are needed?",
      "Four containers",
      ["Three containers", "Six containers", "Five containers"],
      "Each area needs one container per 50 people, with a minimum of two per dining or sleeping area. The dining room and dormitory each need two.",

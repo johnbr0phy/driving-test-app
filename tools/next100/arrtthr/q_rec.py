@@ -40,7 +40,7 @@ Q = [
      ["New plan report and routine weekly review", "Chart amendment and routine weekly review", "Chart amendment and initial review"],
      "A change in dose per fraction affects dosimetry and calls for a new report and initial review. The documentation exception concerns a physician changing the fraction count alone.",
      "F045 AAPM MPPG 11.a section 3.1.6, Weekly chart review for EBRT, paragraph on dosimetric changes"),
-    ("An unexpected patient response suggests a data transfer error during a course of treatment. Which original records does IAEA TECDOC-2138 cite for comparison?",
+    ("A patient's unexpected response suggests a data transfer error. Which original records does IAEA TECDOC-2138 cite for comparison?",
      "Signed prescription and planning CT",
      ["Signed setup note and daily image", "Treatment calendar and portal image", "Signed consent and console field list"],
      "Compare with primary records because a transferred copy may already contain the error. If unintended exposure is suspected, suspend treatment and notify the radiation oncologist immediately.",

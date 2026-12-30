@@ -5,7 +5,7 @@ Q = [
      "The crane setup must be uniformly within one percent of level. A qualified person must determine that the footing is firm and stable.",
      "F097 29 CFR 1926.1431(c)(1)"),
 
-    ("A crane rates 8,000 lb at working radius. Hook, line and rigging weigh 600 lb. What combined weight is left for platform, personnel and contents?",
+    ("A crane is rated 8,000 lb at working radius. Rigging weighs 600 lb. What weight is left for a personnel platform, people and contents?",
      "3,400 lb",
      ["4,000 lb", "3,700 lb", "7,400 lb"],
      "Half the crane rating is 4,000 lb. Subtract 600 lb for the listed gear, leaving 3,400 lb for platform and contents together. The platform rating also applies.",
@@ -41,7 +41,7 @@ Q = [
      "Use five times the maximum intended force through this component. The result is a strength requirement, not permission to raise its working limit.",
      "F103 29 CFR 1926.1431(g)(3)"),
 
-    ("A personnel platform sling uses rotation resistant rope. Its maximum intended load is 850 lb. What minimum strength prevents failure under OSHA's rule?",
+    ("A personnel platform sling uses rotation resistant rope. Its maximum intended load is 850 lb. What minimum strength does OSHA require?",
      "8,500 lb",
      ["4,250 lb", "5,100 lb", "6,800 lb"],
      "For construction personnel platforms the special sling rule requires ten times the maximum intended load when rotation resistant rope is used.",

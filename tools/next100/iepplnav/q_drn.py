@@ -17,7 +17,7 @@ Q = [
      "The heading vector represents motion through the air, so its length comes from true airspeed. Adding the wind vector gives motion over the ground.",
      "F045 Part-FCL AMC1 §9.1 p 265, Triangle of velocities, and PHAK 16-13 to 16-14, Figures 16-19 and 16-20"),
 
-    ("The altimeter shows 3,400 ft with correct local QNH. In much colder than standard air, the temperature error is 240 ft. What is true altitude?",
+    ("The altimeter shows 3,400 ft on correct local QNH. In very cold air the temperature error is 240 ft. What is true altitude?",
      "3,160 ft",
      ["3,640 ft", "3,400 ft", "3,280 ft"],
      "In colder air the pressure levels lie closer together. The altimeter reads high. Subtract the 240 ft error to get 3,160 ft above mean sea level.",
@@ -65,7 +65,7 @@ Q = [
      "The wind comes from 30° left of track. Multiply 24 kt by the sine of 30° to get 12 kt across the track. The cosine gives the headwind component of about 21 kt.",
      "F053 Part-FCL AMC1 §9.1 p 265, Wind velocity, EASA Aircrew 061 01 03 02(01), trigonometric crosswind component, and PHAK 16-14, wind triangle"),
 
-    ("Heading is 090°T at 90 kt TAS. Ground velocity is 90 kt east plus 14 kt south. What is the true wind?",
+    ("Heading is 090°T at 90 kt TAS. Ground velocity is 90 kt east and 14 kt south. What is the wind?",
      "From 360° at 14 kt",
      ["From 180° at 14 kt", "From 090° at 14 kt", "From 270° at 14 kt"],
      "Subtract the air vector from the ground vector. The eastward motion cancels, leaving 14 kt towards the south, so the wind comes from true north.",
@@ -107,7 +107,7 @@ Q = [
      "The leg takes 60 divided by 80, or 0.75 hours. At 28 litres per hour the aeroplane uses 21 litres during those 45 minutes.",
      "F060 Part-FCL AMC1 §9.1 p 265, Fuel consumption, and PHAK 16-11 to 16-12, time and Fuel Consumption"),
 
-    ("A pilot maintains track 270° true at 110 kt groundspeed for 18 minutes. Where is the dead-reckoning position relative to the last fix?",
+    ("A pilot tracks 270° true at 110 kt groundspeed for 18 minutes. Where is the dead-reckoning position from the last fix?",
      "33 NM west of the fix",
      ["33 NM east of the fix", "20 NM west of the fix", "20 NM east of the fix"],
      "Eighteen minutes is 0.3 hours, so the distance is 110 times 0.3, or 33 NM. Plot it due west from the fix along 270° true.",
@@ -119,7 +119,7 @@ Q = [
      "A recognisable lake outline and the road crossing identify a specific point together. A long stretch of road can be easy to see yet leave the position along it uncertain.",
      "F062 Part-FCL AMC1 §9.1 p 265, Visual observations, PHAK 16-12, Pilotage, and EASA Aircrew 061 02 02 01(03)"),
 
-    ("On a true-north grid, a mast at E8 N7 bears 000°T and a bridge at E12 N3 bears 090°T. Where is the aircraft?",
+    ("On a true-north grid, a mast at E8 N7 bears 000°T and a bridge at E12 N3 bears 090°T. Where are you?",
      "E8 N3",
      ["E10 N5", "E8 N5", "E10 N3"],
      "A mast due north puts the aircraft on the mast's meridian, E8. The bridge due east puts it on the bridge's parallel, N3. The lines meet at E8 N3.",
@@ -131,13 +131,13 @@ Q = [
      "Multiply the 3 NM displacement by 60 and divide by 45 NM flown along the leg. The error is about 4° right. A turn to correct that error would be to the left.",
      "F064 Part-FCL AMC1 §9.1 p 265, Off-track corrections, and EASA Aircrew 061 01 03 02(05)-(06), one-in-sixty rule"),
 
-    ("A fix 30 NM along a 50 NM leg lies 2 NM left of track. With steady drift, what one-in-sixty heading change reaches the destination?",
+    ("A fix 30 NM along a 50 NM leg is 2 NM left of track. By the one-in-sixty rule, what heading change reaches the destination?",
      "10° right",
      ["4° right", "6° right", "8° right"],
      "The track error is 60 times 2 divided by 30, or 4°. With 20 NM left, the closing angle is 60 times 2 divided by 20, or 6°. Add the two angles and turn 10° right.",
      "F065 Part-FCL AMC1 §9.1 p 265, Off-track corrections, and EASA Aircrew 061 01 03 02(05), one-in-sixty track error plus closing angle"),
 
-    ("Track 090°T needs 4° left for wind plus 9° left to intercept. With unchanged wind and TAS, which heading holds track afterwards?",
+    ("Track 090°T needs 4° left for wind, plus 9° left to intercept. Which heading holds track afterwards?",
      "086° true",
      ["077° true", "081° true", "090° true"],
      "Remove the extra 9° at interception. The 4° left wind correction still applies, so hold 086° true to stay on track 090° true.",
@@ -161,7 +161,7 @@ Q = [
      "Divide 42 by 105 to get 0.4 hours, or 24 minutes. Adding 24 minutes to 14:17 gives 14:41 UTC.",
      "F069 Part-FCL AMC1 §9.1 p 265, ETA revisions, EASA Aircrew 061 02 02 01(14) and PHAK 16-11, time formula"),
 
-    ("Departure was six minutes late. The first fix was two minutes behind the original schedule. How did leg time compare with plan?",
+    ("Departure was six minutes late, but the first fix was only two minutes late. How did the leg time compare with plan?",
      "Four minutes shorter",
      ["Four minutes longer", "Eight minutes longer", "Eight minutes shorter"],
      "The delay shrank from six minutes to two. The aeroplane gained four minutes on the leg even though it crossed the fix behind schedule.",

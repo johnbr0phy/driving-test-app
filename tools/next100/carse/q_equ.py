@@ -5,7 +5,7 @@ Q = [
      "Voting common shareholders elect directors. Appointing an officer or assigning a committee chair involves a separate decision.",
      "F061 CIRO Glossary, Common share. OSC, How stocks and dividends work, What is a stock?, Common stock, Vote at shareholders meetings."),
 
-    ("Class A has 80,000 shares with one vote each. Class B has 20,000 with six votes each. What percentage of the combined voting rights belongs to Class B?",
+    ("Class A has 80,000 one-vote shares. Class B has 20,000 six-vote shares. What percentage of the votes does Class B hold?",
      "60%",
      ["20%", "40%", "86%"],
      "Class B controls 120,000 votes out of 200,000 total votes, or 60%. Its 20% share of the outstanding shares understates its voting power.",
@@ -23,19 +23,19 @@ Q = [
      "Léa enjoys the benefits of ownership while the nominee appears on the register. Registration in another name leaves her beneficial interest intact.",
      "F064 CIRO Glossary, Beneficial owner."),
 
-    ("Two quarterly dividends are in arrears on 500 cumulative preferred shares paying $0.60 quarterly. Including this quarter, how much takes priority over common dividends?",
+    ("Two quarterly dividends are in arrears on 500 cumulative preferred shares paying $0.60 a quarter. Including this quarter, how much ranks ahead of common dividends?",
      "$900",
      ["$600", "$300", "$1,200"],
      "The two missed dividends accumulate and the current dividend ranks ahead of common dividends too. Three payments of $0.60 on 500 shares total $900.",
      "F065 OpenStax Principles of Finance 11.4, Features of Preferred Stock, cumulative dividends. OSC, How stocks and dividends work, Preferred stock."),
 
-    ("Today each preferred share can convert into two $18 common shares. Compared with selling 300 preferred at $34 each, how does converting and selling change proceeds before costs?",
+    ("Each preferred share converts into two $18 common shares or sells for $34. For 300 shares, how does converting and selling change proceeds?",
      "Increases proceeds by $600",
      ["Reduces proceeds by $600", "Increases proceeds by $300", "Reduces proceeds by $300"],
      "The conversion delivers 600 common shares worth $10,800. Selling the preferred shares directly gives $10,200. Taking up the conversion right adds $600 before costs.",
      "F066 OSC, How stocks and dividends work, Preferred stock. Form 41-101F1, p. 25, item 10.1(e). OpenStax Principles of Finance 11.4, Features of Preferred Stock, conversion."),
 
-    ("A non-callable, non-convertible perpetual preferred share pays $1.80 annually starting in one year. What is its value at a 7.5% required return?",
+    ("A non-callable perpetual preferred share pays $1.80 annually, starting in one year. What is it worth at a 7.5% required return?",
      "$24.00",
      ["$22.33", "$25.80", "$23.87"],
      "For a level perpetuity, divide the annual dividend by the required return. The result is $1.80 ÷ 0.075 = $24.00. Discounting this again would delay the first payment by a year.",
@@ -71,9 +71,9 @@ Q = [
      "Four quarterly dividends give $1.80 annually. Dividing by the current $40 price gives 4.50%. Using $32 would measure yield on cost.",
      "F072 OSC, How stocks and dividends work, What is dividend investing?, Dividend yield. CIRO Glossary, Dividend Yield."),
 
-    ("What disclosure standard does a corporation certify in its final long form prospectus for a Canadian share offering?",
-     "Full, true and plain disclosure of all material facts",
-     ["Fair presentation of all audited financial results", "Reasonable assurance over projected cash flows", "Balanced disclosure of management's forecasts"],
+    ("What disclosure standard does an issuer certify in a final long form prospectus?",
+     "Full, true and plain disclosure",
+     ["Fair presentation of audited results", "Reasonable assurance over projections", "Balanced disclosure of forecasts"],
      "The certificate covers all material facts about the offered securities so investors can make informed decisions. Financial statements alone cover a narrower subject.",
      "F073 Form 41-101F1, p. 1, General Instructions (1) and (3), and p. 77, item 37.2. NI 41-101, section 3.1."),
 
@@ -83,13 +83,13 @@ Q = [
      "The issuer needs a receipt before selling under the prospectus. Obtaining it conveys no regulatory opinion about the securities' investment merits.",
      "F074 Form 41-101F1, p. 3, items 1.1 and 1.2, required cover statements."),
 
-    ("A Canadian corporation needs $6 million to close, targets $8 million and expects $9 million against a $10 million cap. Which amounts require use-of-proceeds disclosure in its final long form prospectus?",
+    ("An issuer needs $6 million to close, targets $8 million, expects $9 million and caps the offering at $10 million. Which amounts need use-of-proceeds disclosure?",
      "$6 million and $10 million",
      ["$6 million and $9 million", "$8 million and $10 million", "$8 million and $9 million"],
      "When a minimum is necessary to close, the issuer explains its planned uses at the minimum and maximum. The target and projected proceeds leave those endpoints unchanged.",
      "F075 Form 41-101F1, p. 15, items 6.3(1) and (2), Principal purposes."),
 
-    ("A Canadian company's final long form prospectus prices new shares at $15 each with a 6% underwriting commission. What proceeds per share go to the issuer before other expenses?",
+    ("A final long form prospectus prices shares at $15 with a 6% underwriting commission. What does the issuer receive per share before other expenses?",
      "$14.10",
      ["$15.00", "$15.90", "$14.15"],
      "The public pays $15 and the underwriter receives 6% × $15 = $0.90. The issuer's separate proceeds figure is $15 − $0.90 = $14.10.",
@@ -107,7 +107,7 @@ Q = [
      "Dealers trading unlisted shares with one another outside an exchange form an over-the-counter market. These transactions are resales of existing shares.",
      "F078 OSC, Factors that can affect stock prices, Where are stocks traded?, 2. Other marketplaces, Over-the-counter markets."),
 
-    ("Jules buys 350 shares at $28 and sells at $31. With commissions of $15 and $25 respectively and no other cash flows, what is the pre-tax gain?",
+    ("Jules buys 350 shares at $28 and sells at $31, paying commissions of $15 and $25. What is the pre-tax gain?",
      "$1,010",
      ["$1,025", "$1,035", "$1,050"],
      "The gross price gain is 350 × $3 = $1,050. Both commissions reduce that amount, leaving $1,050 − $15 − $25 = $1,010.",

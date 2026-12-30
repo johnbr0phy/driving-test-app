@@ -77,9 +77,9 @@ Q = [
         "F071 AARC Artificial Airway Suctioning 2022 recommendation 7",
     ),
     (
-        "An inpatient with COPD but no cystic fibrosis has symptomatic mucus retention. Which factors guide clearance therapy under AARC 2013?",
-        "Preference, tolerance and treatment response",
-        ["Preference, cough frequency and sputum color", "Tolerance, exacerbation history and airflow grade", "Treatment response, sputum volume and cough strength"],
+        "An inpatient with COPD, not cystic fibrosis, has symptomatic mucus retention. What guides clearance therapy under AARC 2013?",
+        "Preference, tolerance, response",
+        ["Preference, cough frequency, sputum color", "Tolerance, exacerbations, airflow grade", "Response, sputum volume, cough strength"],
         "AARC suggests considering airway clearance for symptomatic retention based on patient preference, tolerance and effectiveness. Cough strength can help assess a patient but does not replace preference or tolerance in that decision.",
         "F079 AARC Nonpharmacologic Airway Clearance 2013, non-CF recommendations 2 and 3",
     ),
@@ -99,8 +99,8 @@ Q = [
     ),
     (
         "An intubated adult retains mucus despite suctioning to the end of the tube. Which change does AARC support?",
-        "Advance the catheter beyond the tube tip",
-        ["Instill saline before each additional pass", "Extend applied suction to 20 seconds", "Use bronchoscopy for routine clearance"],
+        "Advance the catheter past the tube tip",
+        ["Instill saline before each pass", "Suction for up to 20 seconds", "Use bronchoscopy routinely"],
         "A failed shallow pass can justify deep suctioning. AARC generally discourages saline instillation, limits applied suction to 15 seconds and advises against routine bronchoscopy for secretion removal.",
         "F073 AARC Artificial Airway Suctioning 2022 recommendations 5 and 8 to 10 and shallow versus deep discussion",
     ),

@@ -29,7 +29,7 @@ Q = [
      "Every section carries the same mass per second. The rate is 3 kg per second, so two seconds account for 6 kg.",
      "F005 CAP2090G 081.01.01.01(c) and PHAK 4-6, venturi tube and Figure 4-4"),
 
-    ("A venturi narrows from 90 to 60 cm². With steady incompressible inflow at 20 m/s, what is the mean throat speed?",
+    ("A venturi narrows from 90 to 60 cm². Air enters steadily at 20 m/s. What is the mean throat speed?",
      "30 m/s",
      ["13.3 m/s", "40 m/s", "45 m/s"],
      "Area times mean speed stays constant because the density is fixed. Multiply 20 by 90 divided by 60 to obtain 30 m/s. Inverting that area ratio would slow the air in the narrower passage.",
@@ -41,7 +41,7 @@ Q = [
      "The lower speed reduces dynamic pressure. In a gradual expansion with attached flow, some of that pressure is recovered as static pressure.",
      "F007 CAP2090G 081.01.01.01(c)-(d) and PHAK 4-6, venturi outlet and Figure 4-4"),
 
-    ("Along a horizontal streamline in steady incompressible flow, static pressure drops by 180 Pa. Without losses or added energy, what happens to dynamic pressure?",
+    ("In steady, incompressible, level flow with no losses, static pressure drops by 180 Pa. What happens to dynamic pressure?",
      "It rises by 180 Pa",
      ["It falls by 180 Pa", "It rises by 90 Pa", "It falls by 90 Pa"],
      "The sum of static and dynamic pressure remains constant here. An equal rise in dynamic pressure offsets the whole static pressure drop.",
@@ -83,7 +83,7 @@ Q = [
      "In steady flow an air particle follows a streamline. The streamlines draw closer together without letting air escape across either side.",
      "F014 CAP2090G 081.01.01.02(a)-(b) and NASA Definition of Streamlines, Streamline"),
 
-    ("A wing produces 60 N drag in flight. In a tunnel with identical relative flow and air properties, what lift and drag changes result?",
+    ("A wing makes 60 N drag in flight. In a tunnel with the same relative airflow, how do lift and drag change?",
      "Both forces unchanged",
      ["Lift unchanged, drag doubles", "Lift halves, drag unchanged", "Both forces halve"],
      "The wing responds to relative airflow. Fixing it in the tunnel leaves both forces the same, including the 60 N drag, when the airflow and air properties match.",
@@ -149,7 +149,7 @@ Q = [
      "The relative airflow travels opposite to the flight path through the air. It comes from 4° below the horizon even though the nose points 2° above it.",
      "F025 CAP2090G 081.01.01.03(d), CAP1972 p 1, flight path angle, and AFH G-12, Relative wind"),
 
-    ("With no bank or sideslip, the chord points 4° above horizontal and the air-relative flight path 3° below. What is the angle of attack?",
+    ("With no bank or sideslip, the chord points 4° above horizontal and the flight path 3° below. What is the angle of attack?",
      "7°",
      ["1°", "Minus 1°", "Minus 7°"],
      "Subtract the signed flight path angle from the chord angle. The descent makes the flight path angle negative, so 4° minus negative 3° gives 7°.",

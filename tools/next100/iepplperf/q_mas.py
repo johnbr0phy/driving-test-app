@@ -41,13 +41,13 @@ Q = [
      "GAMA counts occupants, baggage and cargo as payload. That includes the pilot, but not usable fuel. Check which definition the aircraft manual uses.",
      "F007 FAA-H-8083-25C p. 10-5"),
 
-    ("Maximum gross mass is 1,120 kg, basic empty mass 690 kg and standard empty mass 665 kg. What is the useful load?",
+    ("Maximum gross mass is 1,120 kg, basic empty mass 690 kg and standard empty mass 665 kg. What is useful load?",
      "430 kg",
      ["455 kg", "405 kg", "480 kg"],
      "Subtract basic empty mass from maximum gross mass to get 1,120 - 690 = 430 kg. Using the standard empty figure would omit installed extras.",
      "F008 FAA-H-8083-25C p. 10-5"),
 
-    ("Loaded mass is 945 kg with 85 kg of fuel including 5 kg unusable. With no special tank provisions, what is zero fuel mass?",
+    ("Loaded mass is 945 kg with 85 kg of fuel, 5 kg of it unusable. What is zero fuel mass?",
      "865 kg",
      ["860 kg", "855 kg", "940 kg"],
      "Usable fuel weighs 85 - 5 = 80 kg. Subtract it to get 945 - 80 = 865 kg. Include fuel in particular tanks if the aircraft flight manual specifically says to do so.",
@@ -77,7 +77,7 @@ Q = [
      "The manufacturer chooses the datum from which arms are measured. A wheel axle or a CG position need not coincide with that reference.",
      "F013 FAA-H-8083-25C p. 10-5"),
 
-    ("Arms increase aft. A locker is 0.7 m ahead of a seat at arm +0.4 m. What is the locker arm?",
+    ("Arms increase aft. A locker is 0.7 m ahead of a seat at +0.4 m. What is its arm?",
      "-0.3 m",
      ["+0.3 m", "-1.1 m", "+1.1 m"],
      "Moving forward subtracts from the arm, giving +0.4 - 0.7 = -0.3 m. The locker is forward of the datum.",
@@ -125,7 +125,7 @@ Q = [
      "The required change in moment is 800 x 0.03 = 24 kg m. Divide by the available travel of 1.6 m to find the 15 kg to move.",
      "F021 FAA-H-8083-25C p. 10-11"),
 
-    ("An aeroplane weighs 760 kg at arm 2.0 m. Add 40 kg at arm 3.0 m. What is the new CG arm?",
+    ("An aeroplane weighs 760 kg at arm 2.0 m. You add 40 kg at arm 3.0 m. What is the new CG arm?",
      "2.05 m",
      ["2.16 m", "1.90 m", "2.50 m"],
      "The new moment is 760 x 2.0 + 40 x 3.0 = 1,640 kg m. Divide by the new mass of 800 kg to get 2.05 m. Using the old mass would give about 2.16 m.",
@@ -143,9 +143,9 @@ Q = [
      "Divide each moment by its mass. At 900 kg, 1,170 kg m gives a CG arm of 1.30 m and 1,350 kg m gives 1.50 m, too far aft. At 960 kg the mass alone exceeds the limit.",
      "F024 FAA-H-8083-25C p. 10-7"),
 
-    ("Which take-off difficulty is typical of a CG beyond the forward limit?",
-     "Insufficient elevator authority to rotate",
-     ["Excessive pitch response at rotation", "Insufficient rudder authority in the roll", "Excessive roll response at lift-off"],
+    ("Which take-off problem is typical of a CG beyond the forward limit?",
+     "Too little elevator to rotate",
+     ["Too much pitch at rotation", "Too little rudder in the roll", "Too much roll at lift-off"],
      "A forward CG increases the nose-down moment that the elevator must overcome. This can make raising the nose difficult even with a large control input.",
      "F025 FAA-H-8083-25C p. 10-3"),
 

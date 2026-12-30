@@ -101,7 +101,7 @@ Q = [
      "Extra touchdown speed increases kinetic energy. The wings also carry more lift initially, leaving less load on the wheels for braking and increasing the distance needed.",
      "F047 FAA-H-8083-25C p. 11-17"),
 
-    ("Landing data give 295 m ground roll and 510 m over 50 ft. Crossing the threshold at 50 ft, how much of 850 m remains after stopping?",
+    ("Landing data give 295 m ground roll and 510 m over 50 ft. If you cross the threshold at 50 ft, how much of 850 m remains?",
      "340 m",
      ["555 m", "45 m", "635 m"],
      "The obstacle figure includes the airborne part and the roll, so 850 - 510 = 340 m remains. Subtracting only the roll would overstate the margin by 215 m.",

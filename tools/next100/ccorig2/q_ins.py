@@ -12,8 +12,8 @@ Q = [
      "F116 29 CFR 1910.184(d)"),
 
     ("A shop sling's attached tag cannot be read. What is required before another lift?",
-     "Restore verified markings on the sling",
-     ["Post its purchase record at the crane", "Check the sling color against the rack chart", "Record its dimensions in the shift log"],
+     "Restore the sling's markings",
+     ["Post its purchase record at the crane", "Check its color on the rack chart", "Record its dimensions in the shift log"],
      "Keep the sling out of use until its identity and ratings can be verified and legible identification restored. Color or a purchase record alone cannot establish a safe rating.",
      "F117 29 CFR 1910.184(c)(14)"),
 
@@ -47,7 +47,7 @@ Q = [
      "Five breaks in one strand within a single lay require immediate removal. Count the breaks in that strand separately from scattered damage.",
      "F122 29 CFR 1910.184(f)(5)(i)"),
 
-    ("An outer wire in a general industry wire rope sling was originally 0.060 inch across. What worn diameter first reaches OSHA's removal limit?",
+    ("An outer wire in a general industry sling was originally 0.060 inch across. At what worn diameter must OSHA removal begin?",
      "0.040 inch",
      ["0.020 inch", "0.030 inch", "0.045 inch"],
      "One third of 0.060 inch is 0.020 inch of wear. Subtract that loss to get a remaining diameter of 0.040 inch.",

@@ -23,7 +23,7 @@ Q = [
      "Participating terms can entitle preferred shareholders to part of the profits above a set threshold in addition to their regular dividend.",
      "F076 CFA Institute 2026, Overview of Equity Securities, Summary, participating preference shares"),
 
-    ("A Canadian manufacturer's IPO is material to a public company that owns its shares. Which role of that company rules out testing the waters under NI 41-101?",
+    ("A manufacturer's IPO is material to a public company that owns its shares. Which role of that company rules out testing the waters under NI 41-101?",
      "Control person",
      ["Selling shareholder", "Board observer", "Loan guarantor"],
      "The exemption is unavailable when a public issuer holds securities as a control person and the IPO is material to it. A public shareholding alone does not meet both conditions.",
@@ -35,13 +35,13 @@ Q = [
      "NI 41-101 requires written approval by the issuer and lead underwriter before the dealer provides the marketing materials.",
      "F078 NI 41-101 ss. 13.0(1) and 13.7(1)(d)"),
 
-    ("A manufacturer's approved, filed IPO template has one subject on pages 1 to 3 and another on pages 4 to 6. If other conditions hold, which extract can a fund receive under NI 41-101?",
+    ("An approved IPO template covers one subject on pages 1 to 3 and another on pages 4 to 6. Which extract may a fund receive under NI 41-101?",
      "Pages 4 to 6",
      ["Pages 2 to 4", "Pages 2 to 3", "Pages 4 to 5"],
      "The dealer can select complete subject sections from the approved, filed template. Pages 4 to 6 contain the second subject in full. The other extracts cut through a section.",
      "F079 NI 41-101 ss. 13.7(1)(d)-(e), 13.7(3) and 13.9(2)"),
 
-    ("During a Canadian corporate IPO's waiting period, a road show for funds admits one non-accredited investor. How must the dealer deliver the extra warning?",
+    ("An IPO road show for funds admits one non-accredited investor during the waiting period. How must the dealer give the extra warning?",
      "Orally at the opening",
      ["In writing at the opening", "Orally at the close", "In writing at the close"],
      "NI 41-101 requires the dealer to open with the prescribed oral warning or its equivalent once any non-accredited investor is admitted. The warning explains that the presentation lacks full disclosure.",
@@ -65,7 +65,7 @@ Q = [
      "The non-individual buyer must pay at least $150,000 in cash at distribution as principal. Purchases from different issuers cannot be combined to reach the minimum.",
      "F083 NI 45-106 s. 2.10(1)(a)-(d) and (2)"),
 
-    ("A Canadian bank buys a company's shares under the accredited investor exemption. Which concurrent sale excuses the company from filing a report of exempt distribution?",
+    ("A bank buys a company's shares as an accredited investor. Which concurrent sale excuses the company from an exempt distribution report?",
      "Company notes to that bank",
      ["Company notes to a manufacturer", "Parent's notes to that bank", "Parent's notes to a manufacturer"],
      "NI 45-106 gives the company relief for this concurrent issue of its own debt and shares to the Canadian bank. A manufacturer is outside this financial institution provision.",
@@ -95,7 +95,7 @@ Q = [
      "A gap between Canadian and foreign short-term interest rates can affect the hedge. The CDR can therefore earn a different return from the underlying share.",
      "F088 Cboe Canada, Canadian Depositary Receipts, p. 1, tracking discrepancies, and CIBC CDR FAQ, notional currency hedge and tracking performance"),
 
-    ("Annual EPS is $2.40. A company borrows to repurchase shares at $40 each. What annual after-tax interest rate leaves EPS unchanged, all else equal?",
+    ("EPS is $2.40. A company borrows to buy back shares at $40. What after-tax interest rate leaves EPS unchanged?",
      "6.0%",
      ["4.0%", "8.0%", "16.7%"],
      "The earnings yield at the repurchase price is $2.40 / $40 = 6%. Below that cost, debt financing raises EPS. At 6%, the interest cost offsets the smaller share count.",
@@ -113,7 +113,7 @@ Q = [
      "In this class, 10 million minus 2 million leaves 8 million shares outstanding. The fund's interest is 800,000 / 8,000,000 = 10%.",
      "F091 CFA Institute 2026, Analysis of Dividends and Share Repurchases, Summary, tender offers and relative positions"),
 
-    ("Common shares rise from 6 million to 8 million for three months before a buyback restores the original count. What annual count enters basic EPS?",
+    ("Shares outstanding rise from 6 million to 8 million for three months, then return to 6 million. What count is used in annual basic EPS?",
      "6.5 million",
      ["6.0 million", "7.5 million", "8.0 million"],
      "The additional shares count for three months. The weighted average is 6 million + 2 million × 3/12 = 6.5 million, even though the closing count is 6 million.",
@@ -125,19 +125,19 @@ Q = [
      "Divide next year's free cash flow to the firm by the weighted average cost of capital less perpetual growth. The value is $12 million / (0.09 - 0.03) = $200 million.",
      "F093 CFA Institute 2026, Free Cash Flow Valuation, Summary, constant-growth FCFF formula and non-operating assets"),
 
-    ("Operations are worth $90 million, excess cash $8 million and debt $23 million at market. What's common equity worth absent other claims?",
+    ("Operations are worth $90 million, excess cash $8 million and debt $23 million. What is common equity worth?",
      "$75 million",
      ["$59 million", "$67 million", "$105 million"],
      "Add the separately valued cash to operations, then deduct the market value of debt. In millions, $90 + $8 - $23 = $75.",
      "F094 CFA Institute 2026, Free Cash Flow Valuation, Summary, equity value bridge and non-operating assets"),
 
-    ("A firm has debt and common shares only. FCFF is $48 million, after-tax interest $7 million and net borrowing $4 million. What's FCFE?",
+    ("FCFF is $48 million, after-tax interest $7 million and net borrowing $4 million. With only debt and common shares, what is FCFE?",
      "$45 million",
      ["$37 million", "$51 million", "$59 million"],
      "Subtract after-tax interest from cash flow to the firm and add net borrowing. In millions, $48 - $7 + $4 = $45 for common shareholders.",
      "F095 CFA Institute 2026, Free Cash Flow Valuation, Summary, relation between FCFF and FCFE"),
 
-    ("FCFE and terminal equity value total $121 in two years. Annual equity cost is 10% and annual WACC is 8%. What's their present value?",
+    ("FCFE plus terminal equity value totals $121 in two years. Cost of equity is 10% and WACC is 8%. What is the present value?",
      "$100.00",
      ["$110.00", "$103.74", "$112.04"],
      "Both amounts belong to equity holders and arrive in two years. Discount at 10% for both years to get $121 / (1.10 × 1.10) = $100.",
@@ -149,7 +149,7 @@ Q = [
      "Divide the P/E multiple by the growth forecast in percentage points. Using 18 / 12 gives 1.50, while using 0.12 would overstate PEG a hundredfold.",
      "F097 CFA Institute 2026, Market-Based Valuation, Price and Enterprise Value Multiples, Summary, PEG ratio"),
 
-    ("A cyclical firm's book value per share rose from $20 to $24. Using the average ROE method with a cycle average of 15%, what is normalized EPS?",
+    ("A cyclical firm's book value per share rose from $20 to $24. Its cycle-average ROE is 15%. What is normalized EPS using average ROE?",
      "$3.60",
      ["$3.00", "$3.30", "$4.00"],
      "Apply the full-cycle average return on equity to current book value per share. The estimate is 0.15 × $24 = $3.60.",

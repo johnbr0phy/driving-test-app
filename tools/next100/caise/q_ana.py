@@ -23,7 +23,7 @@ Q = [
      "Depreciation and amortization can help estimate the cost of maintaining existing capacity. The analyst models new capacity using separate growth plans.",
      "F104 CFA Institute 2026, Company Analysis, Forecasting, Overview, maintenance and growth capital expenditures"),
 
-    ("Net income is $54 million and depreciation is $8 million. Operating working capital rises $6 million. With no interest or other adjustments, what's operating cash flow?",
+    ("Net income is $54 million, depreciation is $8 million and operating working capital rises $6 million. What is operating cash flow?",
      "$56 million",
      ["$40 million", "$68 million", "$52 million"],
      "Add back depreciation and subtract the cash invested in working capital. In millions, $54 + $8 - $6 = $56.",
@@ -35,7 +35,7 @@ Q = [
      "Slower collections tie up cash in receivables. EBITDA includes the credit sales but leaves out the cash absorbed by the increase in working capital.",
      "F106 CFA Institute 2026, Market-Based Valuation, Price and Enterprise Value Multiples, Summary, limitations of CF and EBITDA"),
 
-    ("Deliveries and orders are stable. Reported profit and receivables both rise, but cash collections are unchanged. Which policy change could raise both reported figures?",
+    ("Deliveries, orders and cash collections are flat, but reported profit and receivables both rise. Which policy change could explain it?",
      "Recognize revenue sooner",
      ["Extend equipment life", "Increase bad debt reserves", "Capitalize more borrowing costs"],
      "Recognizing revenue earlier can raise sales, income and receivables for the period without changing the underlying transactions. A change in depreciation alone would not shift reported sales.",
@@ -59,7 +59,7 @@ Q = [
      "Inventory turnover uses cost of goods sold. Dividing $6 million by 8 gives $750,000, while using sales would give $1 million.",
      "F110 OpenStax Principles of Finance 6.2, Inventory Turnover, equations 6.9 and 6.10, and CFA Institute 2026, Company Analysis, Forecasting, Overview, working capital forecasts"),
 
-    ("Inventory rises from $40,000 to $60,000. Annual cost of sales is $730,000. Using closing inventory and 365 days, how many inventory days are there?",
+    ("Inventory rises from $40,000 to $60,000 and annual cost of sales is $730,000. Using closing inventory, how many inventory days are there?",
      "30 days",
      ["20 days", "25 days", "50 days"],
      "Use the closing balance of $60,000. The calculation is $60,000 / $730,000 × 365 = 30 days. Averaging the two balances would give 25 days.",
@@ -107,7 +107,7 @@ Q = [
      "As the bonds age, their remaining terms shorten. The benchmark's duration can drift down even when yields stay flat.",
      "F118 CFA Institute 2026, Liability-Driven and Index-Based Strategies, Introduction, benchmark selection, and Summary, bond index duration drift"),
 
-    ("A manager samples an illiquid bond index and matches sector weights. Which pair best captures sensitivity to yields and default risk?",
+    ("A manager samples an illiquid bond index by sector. Which pair best captures sensitivity to yields and default risk?",
      "Duration and credit ratings",
      ["Duration and trading volume", "Issue size and credit ratings", "Issue size and trading volume"],
      "Matching the benchmark's duration and credit ratings helps a sample reproduce its main interest rate and credit exposures. Matching trading volume alone leaves credit quality uncertain.",
@@ -125,13 +125,13 @@ Q = [
      "Subtract the forecast from the actual rate. The surprise is 2.6% - 3.1% = -0.5 percentage points, even though inflation rose 0.2 points from the prior period.",
      "F121 CFA Institute 2026, Using Multifactor Models, Summary, surprises in macroeconomic variables"),
 
-    ("Matched default-free bonds yield 4.0% nominal and 1.4% inflation-linked. Expected inflation is 2.2%. In an additive two-component model, what's the inflation risk premium?",
+    ("Matched default-free bonds yield 4.0% nominal and 1.4% inflation-linked. Expected inflation is 2.2%. What is the inflation risk premium?",
      "0.4%",
      ["-0.4%", "2.6%", "1.8%"],
      "The yield gap of 4.0% - 1.4% = 2.6% reflects expected inflation and the premium for inflation risk. Subtract 2.2% to obtain 0.4%.",
      "F122 CFA Institute 2026, Economics and Investment Markets, Summary, conventional and index-linked government bonds"),
 
-    ("A recession raises expected defaults. Matched government yields fall 40 basis points. Which corporate yield change fits the usual spread response?",
+    ("A recession raises expected defaults, and government yields fall 40 basis points. Which corporate yield change is most typical?",
      "Down 20 basis points",
      ["Down 40 basis points", "Down 50 basis points", "Down 60 basis points"],
      "Credit spreads tend to widen as expected defaults rise. If corporate yields fall 20 basis points while government yields fall 40, the spread widens by 20.",
@@ -143,13 +143,13 @@ Q = [
      "A lower required premium reduces the return investors demand on stocks. That can raise the price they pay for a given level of earnings.",
      "F124 CFA Institute 2026, Economics and Investment Markets, Summary, cyclical influences on the P/E multiple"),
 
-    ("A fund borrows at the risk-free rate to invest 125% of capital in a portfolio with 16% volatility. What's fund volatility?",
+    ("A fund borrows at the risk-free rate to invest 125% of capital in a portfolio with 16% volatility. What is its volatility?",
      "20.0%",
      ["12.8%", "16.0%", "25.0%"],
      "The risk-free borrowing adds no return volatility of its own. Multiply the risky weight by its volatility to get 1.25 × 16% = 20%.",
      "F125 MIT Investments class 3, pp. 8-9, Portfolio Construction and The Risk Return Combinations, equations 6-11"),
 
-    ("A manager funds additional purchases at a fixed risk-free rate. Which return covariance with the current portfolio gives the greatest marginal reduction in variance?",
+    ("A manager borrows at a fixed rate to buy more assets. Which covariance with the portfolio reduces variance most at the margin?",
      "-0.018",
      ["-0.006", "+0.006", "+0.018"],
      "At current weights the marginal change in variance per unit of weight is twice the covariance. The most negative value gives 2 × (-0.018) = -0.036, the steepest reduction.",
@@ -161,7 +161,7 @@ Q = [
      "With zero correlation, add the variances to get 0.03 × 0.03 + 0.04 × 0.04 = 0.0025. The square root is 0.05, or 5%.",
      "F127 CFA Institute 2026, Using Multifactor Models, Summary, active risk squared, and MIT Investments class 3, p. 8, equation 6"),
 
-    ("A manager maximizes the Sharpe ratio without constraints. All marginal risk contributions are positive. What does the optimal risk budget equalize?",
+    ("A manager maximizes the Sharpe ratio without constraints. What does the optimal risk budget equalize?",
      "Excess return per unit of marginal risk",
      ["Total return per unit of marginal risk", "Excess return per unit of standalone risk", "Total return per unit of standalone risk"],
      "Compare expected excess return with each holding's marginal contribution to total portfolio risk. The optimal ratios match across holdings even if the holdings' own volatilities differ.",
@@ -215,13 +215,13 @@ Q = [
      "A normal population distribution is symmetric and has zero skewness. A finite simulated sample can still show negative skewness by chance.",
      "F136 CFA Institute 2026, Backtesting and Simulation, Summary, multivariate normal return drivers"),
 
-    ("Two well-diversified funds follow frictionless one-factor pricing without arbitrage. At exposure 0.8, expected excess return is 4%. What does 1.2 imply?",
+    ("Two well-diversified funds follow one-factor pricing without arbitrage. A 0.8 exposure earns a 4% expected excess return. What does 1.2 earn?",
      "6.0%",
      ["2.7%", "4.8%", "5.0%"],
      "Without arbitrage, expected excess return per unit of factor exposure is the same. The factor premium is 4% / 0.8 = 5%, so 1.2 × 5% = 6%.",
      "F137 MIT Investments class 6, p. 13, The Arbitrage Pricing Theory, equation 19, and class 7, p. 2, Predictions and Applications"),
 
-    ("A portfolio has exposure of 0.3 to value and 0.6 to size. What adjustments to these exposures turn it into a pure size factor portfolio with unit exposure?",
+    ("A portfolio has exposures of 0.3 to value and 0.6 to size. What adjustments make it a pure size portfolio with unit exposure?",
      "Value -0.3, size +0.4",
      ["Value +0.7, size -0.6", "Value -0.3, size -0.6", "Value +0.7, size +0.4"],
      "A pure size factor portfolio has zero value exposure and unit size exposure. Reduce value by 0.3 and add 1 - 0.6 = 0.4 to size.",
@@ -281,7 +281,7 @@ Q = [
      "Immunization can hold if the portfolio's cash flow yield changes by the same amount as the yield of a zero-coupon bond maturing when the liability is due.",
      "F147 CFA Institute 2026, Liability-Driven and Index-Based Strategies, Summary, sufficient condition for immunization"),
 
-    ("A fund records assets at $80 million and liabilities at $62 million. Their market values are $72 million and $58 million respectively. What is the initial surplus for contingent immunization?",
+    ("A fund's assets are booked at $80 million and worth $72 million. Its liabilities are booked at $62 million and worth $58 million. What surplus applies for contingent immunization?",
      "$14 million",
      ["$18 million", "$10 million", "$22 million"],
      "The surplus is the market value of assets less the market value of liabilities. Here, $72 million minus $58 million leaves $14 million.",
@@ -323,13 +323,13 @@ Q = [
      "The expert's written consent to use the valuation must be filed at the same time as the circular it accompanies.",
      "F154 NI 62-104 (19 September 2025), s. 2.15(1)-(2), consent of expert"),
 
-    ("A target board defers its recommendation in its circular. At least how many days before scheduled initial expiry must it send its decision and reasons?",
+    ("A target board defers its recommendation in its circular. How many days before the bid's initial expiry must it send its decision, at minimum?",
      "7 days",
      ["5 days", "10 days", "15 days"],
      "The board must communicate its decision and reasons at least seven days before the initial deposit period is scheduled to end. This also applies if it decides against recommending either course.",
      "F155 NI 62-104 (19 September 2025), s. 2.17(2)(c) and (3), deferred recommendation"),
 
-    ("A formal bid rises lawfully from $24 to $28 before expiry. Under NI 62-104, what extra amount is due per share already taken up?",
+    ("A formal bid rises from $24 to $28 before expiry. Under NI 62-104, what extra is due on shares already taken up?",
      "$4.00",
      ["$0.00", "$2.00", "$28.00"],
      "The higher price also applies to shares already taken up. The additional amount per share is $28 minus $24, or $4.",

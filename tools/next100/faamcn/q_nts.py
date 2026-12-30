@@ -1,19 +1,19 @@
 Q = [
-    ("What interval governs NTSB accident classification for an operationally related serious injury aboard a crewed airplane?",
-     "Boarding for flight through final disembarkation",
-     ["Boarding for flight through final engine shutdown", "Initial engine start through final disembarkation", "Initial engine start through final engine shutdown"],
+    ("What period counts for an NTSB accident with a serious injury aboard a crewed airplane?",
+     "Boarding through final disembarkation",
+     ["Boarding through engine shutdown", "Engine start through disembarkation", "Engine start through engine shutdown"],
      "The interval begins when someone boards intending to fly and ends when everyone who boarded for flight has left. A serious injury related to operation can qualify even before engine start.",
      "F181 49 CFR 830.2, Aircraft accident"),
 
-    ("Which required hospital stay meets the NTSB serious injury criterion based on hospitalization alone?",
-     "50 hours starting six days after injury",
-     ["48 hours starting six days after injury", "50 hours starting eight days after injury", "48 hours starting eight days after injury"],
+    ("Which required hospital stay alone meets the NTSB definition of serious injury?",
+     "50 hours, starting on day six",
+     ["48 hours, starting on day six", "50 hours, starting on day eight", "48 hours, starting on day eight"],
      "Hospitalization must exceed 48 hours and begin within seven days of the injury. Exactly 48 hours fails the duration test even when admission is timely.",
      "F182 49 CFR 830.2, Serious injury (1)"),
 
-    ("Landing gear alone needs replacement. How does the NTSB treat this under its substantial damage definition?",
-     "Exclude it despite the repair expense",
-     ["Include it because new parts are needed", "Include it when repairs exceed $25,000", "Exclude it if repairs take under 48 hours"],
+    ("Only the landing gear needs replacement. Is this substantial damage under the NTSB definition?",
+     "No, whatever the repair costs",
+     ["Yes, because new parts are needed", "Yes, if repairs exceed $25,000", "No, if repairs take under 48 hours"],
      "Landing gear damage alone falls outside substantial damage. Replacement cost cannot override that specific exclusion.",
      "F183 49 CFR 830.2, Substantial damage"),
 
@@ -29,9 +29,9 @@ Q = [
      "A flight control system malfunction is a listed serious incident. The operator must reach the nearest NTSB office immediately by the fastest available means.",
      "F185 49 CFR 830.5(a)(1)"),
 
-    ("A required copilot becomes ill. What condition triggers immediate NTSB notification under the crewmember illness rule?",
-     "Inability to perform normal flight duties",
-     ["Admission to hospital for observation", "A physician's decision to suspend flying", "A diversion to obtain medical treatment"],
+    ("A required copilot becomes ill. What triggers immediate NTSB notification?",
+     "Inability to perform normal duties",
+     ["Admission to hospital for observation", "A physician's decision to stop flying", "A diversion for medical treatment"],
      "The trigger is the required crewmember's inability to carry out normal duties because of illness. A diversion or hospital admission is unnecessary for this reporting requirement.",
      "F186 49 CFR 830.5(a)(2)"),
 
@@ -83,15 +83,15 @@ Q = [
      "The preservation duty continues until the Board takes custody or grants a release. Filing a report alone leaves that duty in place.",
      "F194 49 CFR 830.1(b) and 830.10(a)"),
 
-    ("Flooding threatens two airplanes and their cargo at a U.S. crash site. Nobody is at risk. What justifies moving wreckage before NTSB custody?",
+    ("Flooding threatens two airplanes and their cargo at a crash site. No one is at risk. What justifies moving wreckage before NTSB custody?",
      "Protecting the crashed airplane's engine",
      ["Protecting the parked airplane's engine", "Protecting the crashed airplane's cargo", "Protecting the parked airplane's cargo"],
      "The engine forms part of the wreckage. Preventing further damage to that wreckage permits necessary movement. Protecting cargo alone or saving an uninvolved airplane does not. Separate exceptions cover rescuing people and protecting the public from injury.",
      "F195 49 CFR 830.10(b)(1)-(3)"),
 
-    ("Wreckage must be moved at a U.S. accident scene. What must sketches, notes and photographs document if possible?",
-     "Original positions, condition and significant impact marks",
-     ["Final storage positions, condition and significant impact marks", "Original positions, repair costs and recovery expenses", "Final storage positions, repair costs and recovery expenses"],
+    ("Wreckage must be moved at an accident scene. What should sketches, notes and photographs record?",
+     "Original positions, condition, impact marks",
+     ["Final storage positions, condition, impact marks", "Original positions, repair costs", "Final storage positions, repair costs"],
      "When possible, document the wreckage as it originally lay, including its condition and significant impact marks. Storage locations cannot establish those details.",
      "F196 49 CFR 830.10(c)"),
 
@@ -107,9 +107,9 @@ Q = [
      "The operator must file if the airplane is still missing after seven days. The 10-day accident reporting period addresses a different situation.",
      "F198 49 CFR 830.15(a)"),
 
-    ("A listed incident required immediate notice but fell short of an accident. What triggers a written report?",
+    ("A listed incident required immediate notice but was not an accident. What triggers a written report?",
      "Request from an authorized NTSB representative",
-     ["Request from the airport's operations manager", "Passage of seven days since the incident", "Passage of ten days since the incident"],
+     ["Request from the airport manager", "Seven days after the incident", "Ten days after the incident"],
      "A written report for a listed incident is required only on request by an authorized Board representative. Immediate notification and written reporting have separate triggers.",
      "F199 49 CFR 830.5(a) and 830.15(a)"),
 

@@ -6,12 +6,12 @@ Q = [
      "F171 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Planning"),
 
     ("What branch audit program does CIRO recommend when a dealer adds a business line?",
-     "Update a common program across locations",
-     ["Let each branch set its own audit scope", "Wait for the next regulatory change", "Use a separate program for each manager"],
+     "Update a common program for all branches",
+     ["Let each branch set its audit scope", "Wait for the next regulatory change", "Use a separate program per manager"],
      "CIRO recommends a standard program across branches with periodic updates for new business lines and changes to rules or internal policies.",
      "F172 CIRO GN-3900-21-002, effective December 31, 2021, Guidelines for Business Location Supervision, Audit Program and Training"),
 
-    ("A branch manager starts serving clients alongside supervising staff. Novices replace two experienced assistants. Which two staffing risk factors in CIRO guidance have changed?",
+    ("A branch manager starts serving clients, and novices replace two experienced assistants. Which two CIRO staffing risk factors changed?",
      "Manager's sales work and team experience",
      ["Manager's sales work and team size", "Manager's tenure and team size", "Manager's tenure and team experience"],
      "A manager who produces business may have competing demands. CIRO also suggests looking at the experience of management, sales staff and support staff, including recent hires.",
@@ -53,9 +53,9 @@ Q = [
      "The dealer should request a written response and set out when it expects the reply and follow-up work. A deadline for the report alone leaves corrective work unscheduled.",
      "F179 CIRO GN-3900-21-002, effective December 31, 2021, Audit Report and Follow-up and Inadequate follow-up procedures, first recommendation"),
 
-    ("A branch reports correcting all audit findings. What follow-up does CIRO recommend?",
-     "Verify timely fixes and escalate open issues",
-     ["Review the reply and close documented items", "Check serious issues at the next inspection", "Sample fixes and defer review of minor items"],
+    ("A branch says it has corrected all audit findings. What follow-up does CIRO recommend?",
+     "Verify fixes, escalate open issues",
+     ["Review the reply, close documented items", "Check serious issues at the next inspection", "Sample fixes, defer minor items"],
      "CIRO recommends checking that each deficiency was corrected on time. The dealer should have a process for escalating unresolved concerns after reviewing the branch's response.",
      "F180 CIRO GN-3900-21-002, effective December 31, 2021, Inadequate follow-up procedures, follow-up reviews and escalation"),
 ]

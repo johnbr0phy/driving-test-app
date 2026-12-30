@@ -29,7 +29,7 @@ Q = [
      "The operator must verify that the load falls within equipment capacity. Someone else may supply the weight data.",
      "F029 29 CFR 1926.1417(o)(3)"),
 
-    ("An initial construction crane lift checks weight by indicator. Capacity at the longest planned radius is 20,000 lb. Above what reading is separate verification required?",
+    ("A construction crane lift checks weight by indicator. Capacity at the longest radius is 20,000 lb. Above what reading is separate verification required?",
      "15,000 lb",
      ["16,000 lb", "18,000 lb", "14,000 lb"],
      "The threshold is 75% of capacity at the longest planned radius, or 15,000 lb here. Above it, verify weight by a recognized or equally reliable method before continuing.",
@@ -77,19 +77,19 @@ Q = [
      "Vertical legs have an angle factor of one. Each supports its half of the weight without extra tension from an angle.",
      "F037 Brookhaven Basic Rigging Workbook p. 16"),
 
-    ("A 4,800 lb load hangs equally from two legs at 60 degrees above horizontal. Using factor 1.155, what tension acts in each?",
+    ("A 4,800 lb load hangs equally from two legs at 60 degrees. Using a factor of 1.155, what is the tension in each?",
      "2,772 lb",
      ["2,400 lb", "5,544 lb", "2,078 lb"],
      "Start with the 2,400 lb vertical share. Multiply by 1.155 to get 2,772 lb per leg.",
      "F038 Brookhaven Basic Rigging Workbook p. 16"),
 
-    ("Two legs rated 6,000 lb each share 7,000 lb equally at 45 degrees above horizontal. Using factor 1.414, what tension margin remains per leg?",
+    ("Two 6,000 lb legs share a 7,000 lb load at 45 degrees. Using a factor of 1.414, what margin remains per leg?",
      "1,051 lb",
      ["2,500 lb", "1,959 lb", "2,465 lb"],
      "Each leg supports 3,500 lb vertically. Multiply by 1.414 for 4,949 lb tension. Subtract that from the 6,000 lb leg limit to get 1,051 lb.",
      "F039 Brookhaven Basic Rigging Workbook p. 16"),
 
-    ("Both legs of a symmetric bridle move from 60 to 45 degrees above horizontal. What changes under the same centered load?",
+    ("Both legs of a symmetric bridle move from 60 to 45 degrees above horizontal. What changes under the same load?",
      "Tension rises in both legs",
      ["Tension falls in both legs", "Vertical force rises in both legs", "Vertical force falls in both legs"],
      "A flatter leg needs more tension to supply the same upward force. The vertical shares stay equal to half the weight.",
@@ -107,9 +107,9 @@ Q = [
      "Divide the tension limit by the factor to reverse the angle calculation. The result is the ideal vertical share for this leg alone.",
      "F042 Brookhaven Basic Rigging Workbook p. 16"),
 
-    ("A machine now rests on its slings. When may the crew pull them free?",
-     "Once separate supports carry the weight clear of the slings",
-     ["Once lowering the hook releases all visible tension", "Once the upper sling eyes are detached from the hook", "Once both slings are aligned with the direction of pull"],
+    ("A machine now rests on its slings. When may the crew pull them out?",
+     "Once separate supports lift it clear",
+     ["Once lowering the hook slackens them", "Once the upper eyes are off the hook", "Once they line up with the pull"],
      "The load must no longer rest on the slings. Removing hook tension alone does not release a sling pinched under the machine.",
      "F043 29 CFR 1910.184(c)(12)"),
 

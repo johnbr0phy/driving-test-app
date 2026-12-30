@@ -28,7 +28,7 @@ Q = [
         "F222 CHEST Neuromuscular Weakness 2023, Use and Timing of Pulmonary Function Testing, recommendation 2, pp. 395 and 401",
     ),
     (
-        "An adult needs synchronized cardioversion for atrial fibrillation. What minimum initial setting does AHA 2025 suggest on a US-approved biphasic defibrillator?",
+        "An adult needs synchronized cardioversion for atrial fibrillation. What minimum first setting does AHA 2025 suggest on a US-approved biphasic defibrillator?",
         "200 J",
         ["100 J", "150 J", "250 J"],
         "For this rhythm and device, AHA considers starting at 200 J or higher reasonable. A setting of 150 J falls below that starting range.",
@@ -63,7 +63,7 @@ Q = [
         "F168 CHEST Neuromuscular Weakness 2023, key recommendations, sialorrhea",
     ),
     (
-        "A critically ill adult has rapid atrial fibrillation without preexcitation and decompensated systolic heart failure. Which IV drug can control rate per AHA?",
+        "A critically ill adult has rapid atrial fibrillation without preexcitation and decompensated systolic heart failure. Which IV drug can control the rate, per AHA?",
         "Amiodarone",
         ["Diltiazem", "Metoprolol", "Verapamil"],
         "AHA identifies IV amiodarone as an option in critically ill adults without preexcitation. Diltiazem and beta blockers pose concerns in decompensated systolic heart failure.",

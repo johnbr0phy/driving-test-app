@@ -1,5 +1,5 @@
 Q = [
-    ("An exchange subject to UMIR requires a listed option position to be reported. Where does the Participant send the daily filing?",
+    ("An exchange subject to UMIR requires daily reports of a listed option position. Where does the Participant send them?",
      "Market regulator",
      ["Clearing corporation", "Trade repository", "Exchange listing department"],
      "The Participant reports daily to the Market Regulator, covering positions specified by the exchange subject to any regulatory changes to the limits.",
@@ -17,9 +17,9 @@ Q = [
      "The relevant relationship for an equity call is with the company issuing the shares underlying the option. An order for its insider needs the designation.",
      "F157 CIRO UMIR, August 11, 2026, 6.2(2)(b)(iv), and IIROC Notice 22-0140, Executive Summary, scope"),
 
-    ("An exchange subject to UMIR receives a closing option order. Absent regulatory permission or direction, who sees the closing designation?",
-     "Each Market Regulator, off the consolidated display",
-     ["Each Market Regulator and the consolidated display", "Users of the consolidated display alone", "Clearing and settlement agents alone"],
+    ("An exchange subject to UMIR receives a closing option order. By default, who sees the closing designation?",
+     "Each Market Regulator alone",
+     ["Each Market Regulator and the public display", "Public display users alone", "Clearing and settlement agents alone"],
      "The designation goes to every Market Regulator. The exchange withholds it from consolidated display unless the regulator allows or directs publication.",
      "F158 CIRO UMIR, August 11, 2026, 6.2(2)(b)(vi), (5) and (7)(b)(ii), and IIROC Notice 22-0140, Executive Summary, scope"),
 
@@ -29,7 +29,7 @@ Q = [
      "The agency reports each cleared derivative as a new contract with a link to the bilateral trade it replaced.",
      "F159 BC MI 96-101, July 25, 2025, 1, 25(1)(a), 26(1) and Part 5, and 96-101CP Part 3, s. 25, Cleared derivative, pp. 24-25"),
 
-    ("BC derivatives dealer Oak and local non-dealer Pine name Pine in writing to report a covered bilateral uncleared swap. Who has the statutory duty?",
+    ("BC derivatives dealer Oak and local non-dealer Pine name Pine in writing to report a bilateral uncleared swap. Who has the statutory duty?",
      "Oak alone",
      ["Pine alone", "Oak and Pine jointly", "Each firm separately"],
      "The dealer takes priority when the other party is a non-dealer. The written allocation cannot reverse that order for this bilateral trade.",
@@ -41,13 +41,13 @@ Q = [
      "A qualified reporting counterparty must submit creation data as soon as practicable and by the end of the business day following execution.",
      "F161 BC MI 96-101, July 25, 2025, 1, 31(1)-(2) and Part 5, and 96-101CP Part 3, s. 31, pp. 34-35"),
 
-    ("A qualified BC reporting counterparty can report a Friday lifecycle change on a covered uncleared swap that day. When is the deadline?",
+    ("A BC reporting counterparty can report a Friday lifecycle change on an uncleared swap the same day. When is the deadline?",
      "Friday at close of business",
      ["Friday at start of business", "Monday at start of business", "Monday at close of business"],
      "When same-day reporting is practicable, all lifecycle event data for the reportable bilateral swap are due by the end of the event's business day.",
      "F162 BC MI 96-101, July 25, 2025, 1, 32(1)-(2) and Part 5, and 96-101CP Part 3, s. 32, p. 35"),
 
-    ("A BC derivatives dealer reports open swaps and does not qualify as a notional amount threshold dealer. How often must it verify the data at minimum?",
+    ("A BC derivatives dealer is not a notional amount threshold dealer. How often must it verify reported open swap data?",
      "Every 30 days",
      ["Every 15 days", "Every 60 days", "Every 90 days"],
      "The dealer must reconcile reported data on each open derivative with its own records at intervals of no more than 30 days.",
@@ -59,13 +59,13 @@ Q = [
      "The local party must alert the reporting counterparty as soon as practicable, with the next business day as the outside limit.",
      "F164 BC MI 96-101, July 25, 2025, 26.3(1), and 96-101CP Part 3, s. 26.3(1), Reporting of errors and omissions by the non-reporting counterparty"),
 
-    ("A dealer prices a client OTC swap as principal. How should it treat expenses and entitlement to profit when checking fairness?",
+    ("A dealer prices a client OTC swap as principal. How should its expenses and profit figure in a fairness check?",
      "Consider expenses and profit",
-     ["Consider expenses alone", "Consider profit alone", "Leave both out of the review"],
+     ["Consider expenses alone", "Consider profit alone", "Leave both out"],
      "The dealer assesses the total price including any markup or markdown. Expenses and the dealer's entitlement to profit both enter the fairness review.",
      "F165 CIRO IDPC, August 11, 2026, 3122(2)(iii) and (3)(iii)-(iv), principal pricing"),
 
-    ("A client writes an OTC put to a dealer acting as principal. Which risk measure belongs in the pricing review even when the premium is small?",
+    ("A client writes an OTC put to a dealer acting as principal. Which risk belongs in the pricing review even if the premium is small?",
      "Client's potential loss on exercise",
      ["Client's forecast loss on financing", "Dealer's potential loss on hedging", "Dealer's projected loss on funding"],
      "Consider the full amount at risk on the transaction. An option writer can face losses much larger than the premium received.",
@@ -83,21 +83,21 @@ Q = [
      "The registered account agreement must set out the rights and obligations of the client and dealer for exchange-traded options.",
      "F168 CIRO IDPC, August 11, 2026, 5710(1)(ii), registered accounts"),
 
-    ("A dealer acts for a client writing an OTC option without issuing or guaranteeing it. When does the margin account requirement begin?",
+    ("A dealer acts for a client writing an OTC option but does not issue or guarantee it. When does the margin account requirement begin?",
      "When opening the contract",
      ["When collateral is first called", "When the holder requests exercise", "When the price first moves adversely"],
      "The margin account requirement applies to writing the option itself. Issuing or guaranteeing it raises a separate agreement question.",
      "F169 CIRO IDPC, August 11, 2026, 5710(2)-(3), writing over-the-counter options"),
 
-    ("A dealer guarantees a bilateral option it writes for a client outside an exchange. What can replace a separate written margin agreement?",
+    ("A dealer guarantees an off-exchange option written for a client. What can replace a separate written margin agreement?",
      "Supplementary OTC options agreement",
      ["Supplementary OTC risk disclosure", "Supplementary funding agreement", "Supplementary guarantee notice"],
      "The supplement must define both parties' rights and obligations for OTC options. A risk disclosure on its own does not establish those terms.",
      "F170 CIRO IDPC, August 11, 2026, 5710(3)(i)-(ii), OTC option agreements"),
 
-    ("A client has written calls on two unrelated shares. A price difference from the strike reduces margin on one call. How much transfers to the other?",
-     "None of the difference",
-     ["Half of the difference", "The entire difference", "Any unused difference"],
+    ("A client has written calls on two unrelated shares. One call's margin falls because its price is away from the strike. How much of that reduction transfers to the other?",
+     "None of it",
+     ["Half of it", "All of it", "Any unused part"],
      "Each option has its own margin calculation. The difference between a share price and a strike has value only for that contract.",
      "F171 CIRO IDPC, August 11, 2026, 5711(1)(ii)(a) and concluding text, individual option margin"),
 

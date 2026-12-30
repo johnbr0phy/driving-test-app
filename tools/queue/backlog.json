@@ -2,6 +2,59 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "calpccle",
+      "name": "California LPCC Law and Ethics Examination",
+      "region": "US",
+      "engine": "v1",
+      "owner": "California Board of Behavioral Sciences",
+      "siblings": [
+        "calmftle",
+        "calcswle",
+        "ncmhce"
+      ],
+      "search": [
+        "California APCC law and ethics",
+        "California LPCC Law and Ethics",
+        "LPCC law ethics",
+        "580502"
+      ],
+      "notDuplicate": "Pearson VUE lists 580502 specifically for professional clinical counselors. The LMFT and LCSW law and ethics examinations serve different professions and the NCMHCE is a separate clinical exam."
+    },
+    {
+      "id": "ukmott",
+      "name": "DVSA MOT Tester Annual Assessment Group B",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Driver and Vehicle Standards Agency",
+      "siblings": [
+        "ukadi",
+        "ukcpc2"
+      ],
+      "search": [
+        "MOT tester assessment",
+        "MOT annual training",
+        "Group B MOT assessment",
+        "DVSA annual assessment"
+      ]
+    },
+    {
+      "id": "soafm",
+      "name": "SOA Exam FM Financial Mathematics",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "owner": "Society of Actuaries",
+      "siblings": [
+        "soap",
+        "cfal1"
+      ],
+      "search": [
+        "SOA Exam FM",
+        "actuarial FM",
+        "financial mathematics exam",
+        "Exam FM"
+      ]
+    },
+    {
       "id": "ukpplhpl",
       "name": "UK CAA PPL Human Performance (040)",
       "region": "UK",

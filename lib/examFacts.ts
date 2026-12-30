@@ -47,6 +47,44 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  calpccle: {
+    answer:
+      "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",
+    rows: [
+      { label: "Questions", value: "50 scored and 25 unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Coverage", value: "44% law and 56% ethics" },
+      { label: "Results", value: "Pass or fail, with a numeric score on a failing report" },
+    ],
+    basedOn: "the October 2026 California Board of Behavioral Sciences candidate handbook and the LPCC outline effective February 2024, checked December 2026",
+    source: { name: "California BBS candidate handbook at Pearson", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580500.pdf" },
+  },
+  soafm: {
+    answer:
+      "The Society of Actuaries gives you 2 hours and 30 minutes for 30 questions on Exam FM. Each question has five choices and one correct answer. You calculate the value of payments over time and apply it to loans, bonds and portfolios.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice, including unscored pilot questions" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Choices", value: "5 per question on Exam FM, 4 in practice here" },
+      { label: "Scoring", value: "The SOA scales exam forms. An unanswered scored question counts as incorrect." },
+      { label: "Background", value: "The syllabus assumes basic calculus." },
+    ],
+    basedOn: "the Society of Actuaries Exam FM syllabuses for December 2026, February 2027 and April 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam FM syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-fm-detail/study/" },
+  },
+  ukmott: {
+    answer:
+      "The 2026/27 DVSA MOT tester annual assessment for Group B has 30 multiple-choice questions. You need 24 correct answers (80%) to pass. It covers testers of classes 3, 4, 5 and 7 in England, Scotland and Wales.",
+    rows: [
+      { label: "Training year", value: "1 April 2026 to 31 March 2027" },
+      { label: "Format", value: "30 multiple-choice questions online" },
+      { label: "Time", value: "Usually about 1 hour" },
+      { label: "Pass mark", value: "80% (24 out of 30)" },
+      { label: "Materials allowed", value: "Your notes and the MOT inspection manual" },
+    ],
+    basedOn: "DVSA's Group B training topics and assessment guidance for 2026/27, checked 30 December 2026",
+    source: { name: "GOV.UK, Taking your annual MOT tester assessment", url: "https://www.gov.uk/mot-tester-training-assessments/taking-your-assessment" },
+  },
   ukpplhpl: {
     answer:
       "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",

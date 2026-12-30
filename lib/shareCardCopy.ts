@@ -1,4 +1,6 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  soafm: { title: "SOA Exam FM", description: "Work through 30 financial mathematics questions on interest, annuities, loans, bonds and portfolios." },
+  ukmott: { title: "MOT Tester Annual Assessment Group B", description: "Practise for the 2026/27 Group B assessment with four 30-question tests and explanations of each inspection decision." },
   uscgrules: { description: "Practice for the Coast Guard Rules of the Road exam: International and Inland Rules, lights, shapes, whistle and fog signals, 90% to pass." },
   awsdop: { description: "Practice DOP-C02 decisions about releases and operations. Choose a deployment strategy, recover a failed stack rollback and troubleshoot a pipeline." },
   dp600: { description: "Original DP-600 practice questions on Fabric security, deployment pipelines, shortcuts, star schemas, SQL, KQL and DAX queries, storage modes, Direct Lake and incremental refresh, weighted like the three skill areas." },

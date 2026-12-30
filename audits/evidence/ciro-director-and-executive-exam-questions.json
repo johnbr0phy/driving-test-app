@@ -1,0 +1,2157 @@
+{
+  "bank": "data/ciro-director-and-executive-exam-questions.json",
+  "sources": "tools/next100/caexec/sources.md",
+  "items": {
+    "CAEXEC-REG-014": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "An entity's written AML policies need senior officer approval.",
+          "url": "https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/Guide4/4-eng",
+          "edition": "FINTRAC Compliance program requirements, read 2026-12-30",
+          "locator": "Compliance program requirements, policies and procedures",
+          "quote": "in the case of an entity, are approved by a senior officer"
+        },
+        {
+          "claim": "The regulation itself requires senior officer approval.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-184.xml",
+          "edition": "PCMLTFR, SOR/2002-184, Justice Canada XML current to March 31, 2026",
+          "locator": "156(1)(b)",
+          "quote": "in the case of an entity, are approved by a senior officer"
+        },
+        {
+          "claim": "A director counts only if a full-time employee, so an independent director fails.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-184.xml",
+          "edition": "PCMLTFR, SOR/2002-184, Justice Canada XML current to March 31, 2026",
+          "locator": "1(2), senior officer, para (a)",
+          "quote": "a director of the entity who is one of its full-time employees"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6087d782867d469aec4076098389d183d3915e1106ad13191d751928325a2f98",
+        "reviewer": "reader-caexec-2",
+        "reason": "PCMLTFR 156(1)(b) and FINTRAC guidance require an entity's written policies to be approved by a senior officer. The senior officer definition covers a director only if a full-time employee, so an independent director fails; an external auditor and the program administrator as such are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://fintrac-canafe.canada.ca/guidance-directives/compliance-conformite/Guide4/4-eng": "629ee7bf8558ae15ca6a770f70b38a7bc36fc2a66fc86aa82286d02da0e3aa0f",
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-184.xml": "148f7dc88987663de54f3e2ea771d4eb6d506d0584a55ef5448a6c7e1150232a"
+      }
+    },
+    "CAEXEC-OFF-003": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The release is immediate, filed and authorized by an executive officer.",
+          "url": "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf",
+          "edition": "NI 51-102, OSC unofficial consolidation, June 9, 2023",
+          "locator": "7.1(1)(a)",
+          "quote": "immediately issue and file a news release authorized by an executive officer disclosing the nature and substance of the change"
+        },
+        {
+          "claim": "The report is due as soon as practicable, at most 10 days from the change.",
+          "url": "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf",
+          "edition": "NI 51-102, OSC unofficial consolidation, June 9, 2023",
+          "locator": "7.1(1)(b)",
+          "quote": "as soon as practicable, and in any event within 10 days of the date on which the change occurs, file a Form 51-102F3 Material Change Report"
+        },
+        {
+          "claim": "The confidentiality exception displaces the ordinary timing.",
+          "url": "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf",
+          "edition": "NI 51-102, OSC unofficial consolidation, June 9, 2023",
+          "locator": "7.1(2)(a)",
+          "quote": "the disclosure required by subsection (1) would be unduly detrimental to the interests of the reporting issuer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cea85daad19e129c1f8d27ff84d38f7b65f463fa5222483b05a8f9bc3b01ab23",
+        "reviewer": "reader-caexec-2",
+        "reason": "NI 51-102 7.1(1)(a) requires the release immediately and (b) the report as soon as practicable and within 10 days of the change. Next-day release and 15-day report options fail, and the stem excludes 7.1(2).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf": "0cfe8b96d862deefaa55a97d756ff8f85b8614cd8f01def2c301a07b1ca08b86"
+      }
+    },
+    "CAEXEC-OFF-007": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The agreement must already fix the terms before solicitation.",
+          "url": "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf",
+          "edition": "NI 44-101, OSC unofficial consolidation, April 16, 2024",
+          "locator": "7.2(a)(i)-(ii)",
+          "quote": "the bought deal agreement has fixed the terms of the distribution"
+        },
+        {
+          "claim": "A news release must be issued and filed immediately on signing, before solicitation.",
+          "url": "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf",
+          "edition": "NI 44-101, OSC unofficial consolidation, April 16, 2024",
+          "locator": "7.2(a)(iii)",
+          "quote": "immediately upon entering into the bought deal agreement, the issuer issued and filed a news release announcing the agreement"
+        },
+        {
+          "claim": "Solicitation may precede the preliminary receipt, so option B fails.",
+          "url": "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf",
+          "edition": "NI 44-101, OSC unofficial consolidation, April 16, 2024",
+          "locator": "7.2 opening words",
+          "quote": "the prospectus requirement does not apply to a solicitation of an expression of interest made before the issuance of a receipt for a preliminary short form prospectus"
+        },
+        {
+          "claim": "The preliminary prospectus may follow within four business days, so option A is not the precondition.",
+          "url": "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf",
+          "edition": "NI 44-101, OSC unofficial consolidation, April 16, 2024",
+          "locator": "7.2(b)",
+          "quote": "within four business days after the date that the bought deal agreement was entered into"
+        },
+        {
+          "claim": "A fuller underwriting agreement is optional, so option D fails.",
+          "url": "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf",
+          "edition": "NI 44-101, OSC unofficial consolidation, April 16, 2024",
+          "locator": "7.3(6)",
+          "quote": "may replace the bought deal agreement with a more extended form of underwriting agreement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57293531b8e12260e068e46da16ebd783d30ac9e1ce0a28c4339ed63ac40414a",
+        "reviewer": "reader-caexec-2",
+        "reason": "NI 44-101 7.2(a)(iii): before solicitation, the issuer must have issued and filed a news release immediately on entering the bought deal agreement. The preliminary prospectus may follow within four business days, solicitation precedes the receipt, and a fuller underwriting agreement is optional under 7.3(6). No confirmation clause means 7.4(2) does not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-01/ni_20240416_44-101_unofficial-consolidation.pdf": "056d6f2f215f19ee7f82459c119188353e7d6f94afbd1e840d1981925ae17339"
+      }
+    },
+    "CAEXEC-OFF-008": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The cap is 50 and excludes employees and former employees.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/ni_20251204_45-106_unofficial-consolidation.pdf",
+          "edition": "NI 45-106, OSC unofficial consolidation, December 4, 2025",
+          "locator": "2.4(1)(b)(ii)",
+          "quote": "are beneficially owned by not more than 50 persons, not including employees and former employees of the issuer or its affiliates"
+        },
+        {
+          "claim": "A vehicle used solely to hold the issuer's securities is looked through to each owner.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/ni_20251204_45-106_unofficial-consolidation.pdf",
+          "edition": "NI 45-106, OSC unofficial consolidation, December 4, 2025",
+          "locator": "2.4(1)(b)(ii)",
+          "quote": "unless the person is created or used solely to purchase or hold securities of the issuer in which case each beneficial owner or each beneficiary of the person, as the case may be, must be counted as a separate beneficial owner"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "44+4",
+          "result": "48",
+          "unit": "owners",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "bc6d0ceab1bf156fe0583f5b251d20b9115f13ec750f765364a1625641c1b3c2",
+        "reviewer": "reader-caexec-1b",
+        "reason": "NI 45-106 2.4(1)(b)(ii) caps beneficial owners at 50, leaves out employees and former employees, and looks through a vehicle used solely to hold the issuer's securities. The six former employees drop out and the vehicle counts as its four owners: 44 + 4 = 48, which is D. A (45) counts the vehicle as one; B (51) counts the six and the vehicle as one; C (54) counts the six.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-12/ni_20251204_45-106_unofficial-consolidation.pdf": "c7f9f7c36b51bfbf8032e800de84779788efd71b1bbbd2854aa6d9ccfad46cf8"
+      }
+    },
+    "CAEXEC-OFF-010": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "A confidential filer must promptly disclose the change.",
+          "url": "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf",
+          "edition": "NI 51-102, OSC unofficial consolidation, June 9, 2023",
+          "locator": "7.1(7)",
+          "quote": "If a report has been filed under subsection (2), the reporting issuer must promptly generally disclose the material change"
+        },
+        {
+          "claim": "The trigger is awareness or reasonable grounds to believe informed trading, without proof or a finding.",
+          "url": "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf",
+          "edition": "NI 51-102, OSC unofficial consolidation, June 9, 2023",
+          "locator": "7.1(7)",
+          "quote": "upon the reporting issuer becoming aware, or having reasonable grounds to believe, that persons or companies are purchasing or selling securities of the reporting issuer with knowledge of the material change that has not been generally disclosed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "492f56671b6ab169b0ab3f767f00cded741df50321730305f4c83461542cca4b",
+        "reviewer": "reader-caexec-1b",
+        "reason": "NI 51-102 7.1(7) requires prompt general disclosure once a confidential filer is aware, or has reasonable grounds to believe, that people are trading with knowledge of the undisclosed change, which is B. A confirmed profit (A), proof that an officer traded (C) and a finding of selective disclosure (D) all ask for more than the rule does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-08/ni_20230609_51-102_unofficial-consolidation.pdf": "0cfe8b96d862deefaa55a97d756ff8f85b8614cd8f01def2c301a07b1ca08b86"
+      }
+    },
+    "CAEXEC-GOV-009": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "An independent lead director is appointed when an independent chair is not appropriate.",
+          "url": "https://www.osc.ca/sites/default/files/2020-10/rule_20050630_58-201_unofficial-consolidation.pdf",
+          "edition": "NP 58-201, OSC unofficial consolidation, June 30, 2005",
+          "locator": "3.2",
+          "quote": "Where this is not appropriate, an independent director should be appointed to act as \"lead director\"."
+        },
+        {
+          "claim": "The lead director then leads the board.",
+          "url": "https://www.osc.ca/sites/default/files/2020-10/rule_20050630_58-201_unofficial-consolidation.pdf",
+          "edition": "NP 58-201, OSC unofficial consolidation, June 30, 2005",
+          "locator": "3.2",
+          "quote": "either an independent chair or an independent lead director should act as the effective leader of the board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a56412862174e31ba77747515bd8295971ef5ea2e9955359c278abbb6f734b5b",
+        "reviewer": "reader-caexec-1b",
+        "reason": "NP 58-201 3.2 says that where an independent chair is not appropriate, an independent director should be appointed to act as lead director, which is A. The guideline names no audit chair (B), executive vice-chair (C, not independent) or rotating committee chair (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2020-10/rule_20050630_58-201_unofficial-consolidation.pdf": "3f751c32e0f0164ee8aa9b95962f48015a2f0598b3b747a24539db182cc42d3d"
+      }
+    },
+    "CAEXEC-REG-001": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Jurisdiction lasts six years from ceasing the role.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8107(1)(v)",
+          "quote": "A Regulated Person remains subject to Rule 8100 for six years following the date on which they cease to be"
+        },
+        {
+          "claim": "It covers directors of a dealer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8107(1)(v)",
+          "quote": "an employee, partner, Director, officer or any other representative designated in the Corporation requirements of a Dealer Member"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6-2",
+          "result": "Four",
+          "unit": "years",
+          "target": "answer",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "1d4560dcf099f81452984b39e2f25c579554584943ebfc11658163aa8097d00d",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 8107(1)(v) keeps a director of a Dealer Member subject to Rule 8100 for six years after ceasing the role. Two years have passed, so 6 - 2 = 4 years remain, which is A. Three and five are miscounts and six ignores the two years already gone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-REG-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Securities dealers are covered.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/P-24.501.xml",
+          "edition": "PCMLTFA, Justice Canada XML current to March 31, 2026",
+          "locator": "5(g)",
+          "quote": "persons and entities authorized under provincial legislation to engage in the business of dealing in securities"
+        },
+        {
+          "claim": "Attempted transactions are reportable on reasonable grounds to suspect.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/P-24.501.xml",
+          "edition": "PCMLTFA, Justice Canada XML current to March 31, 2026",
+          "locator": "7",
+          "quote": "every financial transaction that occurs or that is attempted in the course of their activities and in respect of which there are reasonable grounds to suspect that"
+        },
+        {
+          "claim": "Sanctions evasion, committed or attempted, is covered.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/P-24.501.xml",
+          "edition": "PCMLTFA, Justice Canada XML current to March 31, 2026",
+          "locator": "7(c)",
+          "quote": "the transaction is related to the commission or the attempted commission of a sanctions evasion offence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fcb8e35dd21d43427c792550a3b9443e9c78fd885f1d37c9a1dc92228417d004",
+        "reviewer": "reader-caexec-1b",
+        "reason": "PCMLTFA s. 7 requires a report of every transaction that occurs or is attempted where there are reasonable grounds to suspect a link to a listed offence, and 7(c) covers sanctions evasion, committed or attempted. That is B. Grounds to believe (A), proof on a balance of probabilities (C) and a confirmed listed party (D) are all higher tests than the section sets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/P-24.501.xml": "b33309c16df7c0c0ebd5309d666211f41331b7c57338097e0deb841f984d2370"
+      }
+    },
+    "CAEXEC-REG-011": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Enforcement Staff decide whether the employee is acceptable, weighing position and knowledge.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8104(2)",
+          "quote": "compliance with the request may be fulfilled by an employee of the corporation, partnership or organization who is acceptable to Enforcement Staff, taking into account the employee’s position and knowledge"
+        },
+        {
+          "claim": "Staff may request a written report.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8103(1)(i)",
+          "quote": "provide a written report with respect to any matter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "15d962374060a4744679a848aa952d0715c2dad7c4d879fcc561159a38d219cd",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 8104(2) lets a firm answer a request through an employee who is acceptable to Enforcement Staff, taking into account position and knowledge, and 8103(1)(i) covers written reports. That is C. A hearing panel (A), the board (B) and the CCO (D) have no part in that test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-002": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The carrier must provide all four services, including cash and securities custody.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2402(1), introducing broker / carrying broker arrangement",
+          "quote": "trade settlement, (ii) custody of client cash, (iii) custody of client security positions, and (iv) client account bookkeeping"
+        },
+        {
+          "claim": "Execution and financing are optional.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2402(1), introducing broker / carrying broker arrangement",
+          "quote": "Trade execution and trade financing or account financing services may or may not be provided as part of this arrangement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91e0b759bc966f61532b8eb4412f550a4c8e1318dfa39ac606b8b187e9b6c2f9",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 2402(1) makes the carrying broker provide all of settlement, custody of client cash, custody of client securities and client bookkeeping. The stem names settlement and records, so the two custody services remain, which is B. Execution and financing are expressly optional, which rules out A, C and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-003": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Monitoring for significant changes is part of product due diligence.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3301(1)(iii)",
+          "quote": "monitor the securities or derivatives for significant changes"
+        },
+        {
+          "claim": "The duty is one of reasonable steps, with no set calendar.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3301(1)",
+          "quote": "A Dealer Member must not make securities or derivatives available to clients unless the Dealer Member has taken reasonable steps to"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b69d3f3f519cd3882b0a001f92fde25befecb71346aefd81e74cb36651bac374",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3301(1)(iii), in the 2024 derivatives text, requires reasonable steps to monitor securities made available to clients for significant changes, which is C. The section contains no consent to prospectus amendments (A), no issuer holding targets (B) and no fixed renewal calendar (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CAEXEC-BIZ-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Leveraged funds have a daily target, so multi-day returns differ.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540",
+          "edition": "Form 41-101F4, BCSC consolidation, March 3, 2025",
+          "locator": "General Instructions/Item 1, alternative ETF textbox for daily leverage",
+          "quote": "If you hold this ETF for more than one day, your return could vary considerably from the ETF’s daily target return"
+        },
+        {
+          "claim": "Losses can compound.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540",
+          "edition": "Form 41-101F4, BCSC consolidation, March 3, 2025",
+          "locator": "Same textbox",
+          "quote": "Any losses may be compounded"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-100*(1+2*0.25)*(1-2*0.18)",
+          "result": "4",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "2*25",
+          "result": "50",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*18",
+          "result": "36",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "150*(1-0.36)",
+          "result": "96",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4c84f30eccc4499bc852a623c286ed66090384891abefafaf805b20e8cce853a",
+        "reviewer": "reader-caexec-1b",
+        "reason": "Recomputed: day one 2 x 25% = +50%, so 100 becomes 150; day two 2 x 18% = -36%, so 150 x 0.64 = 96, a 4% loss, which is B. Form 41-101F4 confirms the target is daily and that returns over more than one day can differ. A doubles the index's 2.5% net gain, D doubles the simple 7% sum, and C matches no correct compounding.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540": "37888687c23d812a2e4d2ee3efe4c765c080d72bf32c2ab627293ae0a95f24c9"
+      }
+    },
+    "CAEXEC-BIZ-007": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The client receives the fair allocation policy.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3277(1)(vi)",
+          "quote": "the Dealer Member must provide the client with a copy of its policy ensuring fair allocation of investment opportunities"
+        },
+        {
+          "claim": "Supervisor approval is an internal record.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3277(1)(iv)-(v)",
+          "quote": "the designated Supervisor must approve each managed account in writing, (v) the Dealer Member must retain a record of the designated Supervisor’s approval"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0efbe56cc38ad0bc349d41353405e51f35c94d93f8b9e1e7043700ae49a5611",
+        "reviewer": "reader-caexec-3",
+        "reason": "IDPC 3277(1)(vi), under 'Opening a managed account', requires the dealer to provide the client with a copy of its policy ensuring fair allocation of investment opportunities. It is the only policy that section requires the client to receive. A: 3277(1)(ii) and 3971 require policies on supervising managed accounts, but as internal policies with no delivery duty. B: 3279 limits who may manage the account and requires no selection policy to be delivered. D: performance reporting is a separate reporting matter, and 3277 and 3278 require no performance review policy to be delivered. The explanation matches 3277(1)(vi) and the 3280 duty to allocate fairly among managed accounts. I checked the OSC CIRO rule review list (latest entry October 29, 2026, a proposal) and the approval bulletins from March 2023 on. 3277 is absent from the 2024 derivatives and clarifying texts, and no later approved bulletin I read covers it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-008": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Performance fees are barred by default.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3281(1)(ii)",
+          "quote": "contingent upon profit or performance of the client’s account"
+        },
+        {
+          "claim": "A written client agreement setting out the manner of charging lifts the bar.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3281(1)",
+          "quote": "unless the client has provided the Dealer Member with a written agreement which sets out the manner in which the fees may be charged"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "570c3440dc5b1d73d23951be785246c309faf97a7e605a8f2a12a0d26f620b9f",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3281(1)(ii) bars a direct charge contingent on profit or performance of a managed account unless the client has provided a written agreement setting out how it is charged, which is D. Supervisor approval in writing or orally (A, C) is not the exception, and an oral client agreement (B) is not written.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-010": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Clients may not use their own automated system to generate orders for the dealer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3241(1)(ii)(a)",
+          "quote": "use their own automated order system, as defined in securities laws, to generate orders to be sent to the Dealer Member or send orders to the Dealer Member on a pre‐determined basis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd67424ee0520b38bd6b84139541751ed2607b6eeef0782635105f9b4c1b0722",
+        "reviewer": "reader-caexec-2",
+        "reason": "3241(1)(ii)(a) forbids letting order execution only clients use their own automated order system to generate orders for the dealer. Matching fills, calculating limits and back-testing do not generate or send orders.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-013": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Without equivalent local conflict rules the sub-adviser agrees to follow section 3280.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3279(2)(ii)",
+          "quote": "subject to legislation or regulations containing conflict of interest provisions at least equivalent to those set out in section 3280 or has entered into an agreement with the Dealer Member that it will comply with section 3280"
+        },
+        {
+          "claim": "The licensing condition is separate.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3279(2)(i)",
+          "quote": "registered or licensed, or operating under an exemption from registration or licensing, under securities laws of the jurisdiction in which its head office or principal place of business is located"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebb9d8d3b7205ee6cce1a61b5d837cfc86288ee7361bd8a217a1f48e5cd89dc2",
+        "reviewer": "reader-caexec-2",
+        "reason": "3279(2)(ii) requires equivalent local conflict provisions or an agreement with the dealer to comply with section 3280, the managed account conflict section. Home rules are the ones that fall short; annual notices and quarterly certifications are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-014": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Type 1 minimum capital is $75,000.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2410(1)(i)",
+          "quote": "The introducing broker must maintain at all times minimum capital of $75,000 for the purposes of calculating risk adjusted capital"
+        },
+        {
+          "claim": "Type 2 minimum capital is $250,000.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2415(1)(i)",
+          "quote": "The introducing broker must maintain at all times minimum capital of $250,000 for the purposes of calculating risk adjusted capital"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250000-75000",
+          "result": "175,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "614db729a301c75d516c494a91df0ad46280c62d3d263b154d80e0cb5e67b905",
+        "reviewer": "reader-caexec-2",
+        "reason": "2410(1)(i) sets $75,000 for Type 1 and 2415(1)(i) sets $250,000 for Type 2. 250,000 - 75,000 = 175,000. C is the new total, D is the sum, A matches nothing.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-BIZ-018": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "It may be impossible to liquidate a listed position.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf",
+          "edition": "GN-3200-24-001, effective September 28, 2024, as published with Bulletin 24-0014, Appendix F",
+          "locator": "Attachment A, Listed derivatives",
+          "quote": "Under certain market conditions, you may find it difficult or impossible to liquidate or offset an existing position on a marketplace"
+        },
+        {
+          "claim": "A daily price limit is the example given.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf",
+          "edition": "GN-3200-24-001, effective September 28, 2024, as published with Bulletin 24-0014, Appendix F",
+          "locator": "Attachment A, Listed derivatives",
+          "quote": "when the market reaches a daily price fluctuation limit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7dafe3782e2c2908ea03c99a51cb84068e567e76f2e9496f76389771fc216423",
+        "reviewer": "reader-caexec-1b",
+        "reason": "The derivatives risk disclosure says it may be impossible to liquidate or offset a listed position, for example when the market reaches a daily price limit. Being unable to exit is market liquidity risk, B. The clearing member has not failed (A), no currency settlement is involved (C) and margin funding does not block the trade (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf": "0c4cd45192c92324a77405a17123bd48245ddc9ace13b0d2ead142ba3fb2b730"
+      }
+    },
+    "CAEXEC-OFF-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "No vote without written instructions from the beneficial owner.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "153(2)",
+          "quote": "unless the intermediary or proxyholder, as the case may be, receives written voting instructions from the beneficial owner"
+        },
+        {
+          "claim": "The intermediary must follow them.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "153(4)",
+          "quote": "in accordance with any written voting instructions received from the beneficial owner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fcb60d992d6c4d77099d404201fdfc9f6d843e1e5612d10c378e523181b31e9",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 153(2) bars an intermediary from voting nominee-held shares it does not beneficially own unless it receives written voting instructions from the beneficial owner, and 153(4) makes it follow them. That is B. Oral instructions (A, D) are not written, and the nominee (C, D) is not the beneficial owner.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-GOV-002": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Disclosure covers the nature and extent of an interest in a material contract.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "120(1)",
+          "quote": "the nature and extent of any interest that he or she has in a material contract or material transaction, whether made or proposed, with the corporation"
+        },
+        {
+          "claim": "An already interested director discloses when the contract is first considered.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "120(2)(a)",
+          "quote": "at the meeting at which a proposed contract or transaction is first considered"
+        },
+        {
+          "claim": "A director who becomes interested later has a different date.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "120(2)(b)",
+          "quote": "at the first meeting after he or she becomes so interested"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "feb1874fd49e7f15966df90ba54ed9ff58030086ec072a2412edb7a9ebfbed1d",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 120(2)(a) requires a director to disclose at the meeting at which a proposed contract is first considered. The stem says the director is already interested, so 120(2)(b) does not move the date, and Monday's first discussion (B) is right. The vote (A), signing (C) and the shareholders' meeting (D) all come later.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-GOV-010": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "An interested director may not vote unless an exception applies.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "120(5)",
+          "quote": "shall not vote on any resolution to approve the contract or transaction unless the contract or transaction"
+        },
+        {
+          "claim": "A contract with an affiliate is an exception.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "120(5)(c)",
+          "quote": "is with an affiliate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "902bf47fc27c82c6d226989c60cb77d733f36d61584f1d62d515b0ebc704bc3c",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 120(5) bars an interested director from voting unless the contract relates to remuneration, is for indemnity or insurance, or under (c) is with an affiliate. A supplier affiliated with the buying corporation fits (c), so B. The director's own firm (A), a long relationship (C) and a shared director (D) are not exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-GOV-012": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Someone acting on a deal for a reporting issuer may disclose only in the necessary course of business.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3508(3)",
+          "quote": "A representative of a Dealer Member acting in an underwriting or advisory capacity to a reporting issuer is a person in a special relationship with the reporting issuer and must not disclose any material non‐public information about the reporting issuer"
+        },
+        {
+          "claim": "The colleague then enters a special relationship too.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3508(4)",
+          "quote": "those persons also become persons in a special relationship with the reporting issuer"
+        },
+        {
+          "claim": "Directors get no exception by rank.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3508(3)-(4)",
+          "quote": "to anyone including any Directors, Executives, employees or clients, or research or trading departments of the Dealer Member unless in the necessary course of business"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25e0c06d0d04f4248a6aa1e10f2c9b546c8a40570d9ee7c2aefa50c792b6938b",
+        "reviewer": "reader-caexec-2",
+        "reason": "3508(2)-(4) bar disclosure of material non-public information to anyone in the firm, expressly including Directors, unless in the necessary course of business. Rank, a pledge or a list entry is not the test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-GOV-016": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The grey list is highly confidential and covers issuers with inside information.",
+          "url": "https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf",
+          "edition": "OSC Policy 33-601, unofficial consolidation, January 27, 1998",
+          "locator": "1.1, grey list",
+          "quote": "a highly confidential list, compiled by a registrant, of issuers about which the registrant has inside information"
+        },
+        {
+          "claim": "An issuer moves to the restricted list once the transaction is generally disclosed.",
+          "url": "https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf",
+          "edition": "OSC Policy 33-601, unofficial consolidation, January 27, 1998",
+          "locator": "2.6(1)",
+          "quote": "the transaction in which the registrant is acting has been generally disclosed but the registrant is still in possession of or may gain access to inside information"
+        },
+        {
+          "claim": "The restricted list limits trading and research.",
+          "url": "https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf",
+          "edition": "OSC Policy 33-601, unofficial consolidation, January 27, 1998",
+          "locator": "2.6(2)",
+          "quote": "should cease and the dissemination of research materials should be restricted or stopped for securities of issuers on the restricted list"
+        },
+        {
+          "claim": "The grey list supports monitoring.",
+          "url": "https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf",
+          "edition": "OSC Policy 33-601, unofficial consolidation, January 27, 1998",
+          "locator": "2.5(2)",
+          "quote": "employees who require the list to monitor unusual principal or agent trading"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abeb615ff750ebafd580010011286bfebfc7614de4dddc441b68ac331a771afc",
+        "reviewer": "reader-caexec-1b",
+        "reason": "OSC Policy 33-601 1.1 and 2.5 describe the grey list as a highly confidential list of issuers on which the registrant has inside information, used for monitoring; 2.6 puts an issuer on the restricted list once the transaction is generally disclosed, with trading and research limited. So A is grey and B restricted, which is D. The other options reverse the lists or give both issuers the same one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf": "fa30330b3c6315f0b81d0b52b2ea406d77dbf172f20fcdea514de70b0a083f61"
+      }
+    },
+    "CAEXEC-GOV-018": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Disclosure is written, where a reasonable client would expect it.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3113(1)",
+          "quote": "A Dealer Member must disclose in writing all material conflicts of interest identified under subsections 3110(1) and 3110(2) to the client whose interests are affected by the conflicts of interest if a reasonable client would expect to be informed"
+        },
+        {
+          "claim": "A conflict known at that time is disclosed before opening.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3113(2)(iii)(a)",
+          "quote": "before opening an account for the client if the conflict has been identified at that time"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "550a55d13b2c74c60dd42f59cbb20b307659b24a1938c8415ddd2b60f7070b44",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3113(1) requires disclosure in writing where a reasonable client would expect it, and 3113(2)(iii)(a) requires it before opening the account if the conflict has been identified by then. That is B. Oral disclosure (A, D) is not in writing, and waiting for the first trade (C, D) is after opening.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-GOV-023": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The policy must cover continuous service and potential conflicts.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2554(2)(iii)",
+          "quote": "policies and procedures specifically address: (a) continuous service to clients, and (b) potential conflicts of interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f914f1126273135e405e3a41c0424bfb4450ef9c9b03acc30ba6749b1d4380d8",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 2554(2)(iii) says the dealer's policies must specifically address (a) continuous service to clients and (b) potential conflicts. With conflicts given in the stem, continuity of service remains, which is C. Call pay (A), referral fees (B) and income reviews (D) are not listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-GOV-024": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Pay based on banking revenue in the prior 12 months is disclosed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3620(1)",
+          "quote": "received compensation within the prior 12 months that was based upon the Dealer Member’s investment banking revenues"
+        },
+        {
+          "claim": "Pay tied to a specific deal is prohibited.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3620(2)",
+          "quote": "must not pay any bonus, salary or other compensation to an analyst that is directly based upon a specific investment banking transaction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "288797658c3577a8d9ab155b710cabe22abcb7f7b426b2290f00e7afc702ff9b",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3620(1) requires a research report to disclose analyst compensation in the prior 12 months based on investment banking revenues, and 3620(2) prohibits pay directly based on a specific banking transaction. So disclose the first and prohibit the second, D. A reverses them, and B and C treat both alike.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-DUT-001": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Loyalty is directed at the corporation's best interests.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "122(1)(a)",
+          "quote": "act honestly and in good faith with a view to the best interests of the corporation"
+        },
+        {
+          "claim": "Other groups' interests may be considered, not served as the beneficiary.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "122(1.1)",
+          "quote": "the directors and officers of the corporation may consider, but are not limited to, the following factors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67f1b455f1bbc6eca0f9ca3e077ec7b3e8a27abcbbc4230f6cbf5c8c8851db25",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 122(1)(a) requires directors to act with a view to the best interests of the corporation, which is A. Under 122(1.1) the interests of shareholders, employees and creditors are factors they may consider, so B, C and D are not the ones to whom the duty is owed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-005": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Unlawful dividends create liability.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "118(2)(c)",
+          "quote": "a payment of a dividend contrary to section 42"
+        },
+        {
+          "claim": "Contribution comes from directors who voted for or consented.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "118(3)",
+          "quote": "is entitled to contribution from the other directors who voted for or consented to the unlawful act on which the judgment was founded"
+        },
+        {
+          "claim": "Recovery from recipients is a separate court route.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "118(4)",
+          "quote": "apply to a court for an order compelling a shareholder or other recipient to pay or deliver to the director any money or property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0b487b11ba06f6571aaeb5960307efc2f44216432608e330e995c2f9584bec86",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 118(3) gives a director who has satisfied a judgment contribution from the other directors who voted for or consented to the unlawful act, which is A. Recipients (B) are reached separately by court application under 118(4). Being present on the payment date (C) or preparing accounts (D) is neither voting nor consenting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Good-faith reliance satisfies the 122(1) duties.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "123(5)",
+          "quote": "A director has complied with his or her duties under subsection 122(1) if the director relied in good faith on"
+        },
+        {
+          "claim": "The author's profession must lend credibility to the statement.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "123(5)(b)",
+          "quote": "a report of a person whose profession lends credibility to a statement made by the professional person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b15c697edb93bcf75961ef1aac56ff0bc143181a38130275bd3a0bc6e2d70cdd",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 123(5)(b) covers good-faith reliance on a report of a person whose profession lends credibility to a statement made by that person, which is B. Who appointed the author (A), an earlier retainer (C) and past work for the target (D) are not part of the test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-011": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Advances are repayable if the 124(3) conditions fail, with no carve-out.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "124(2)",
+          "quote": "The individual shall repay the moneys if the individual does not fulfil the conditions of subsection (3)"
+        },
+        {
+          "claim": "Good faith is one of those conditions.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "124(3)(a)",
+          "quote": "acted honestly and in good faith with a view to the best interests of the corporation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f9a2eaf81b0455d4d25b1e6a299729035ed40e3e43ecab9a64cd400d0c8c24f",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 124(2) says the individual shall repay the moneys if the conditions of subsection (3) are not met, and good faith is condition (3)(a). There is no carve-out, so the full amount is repaid, C. Partial repayment (A), an insurance offset (B) and the corporation absorbing reasonable fees (D) have no basis in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-012": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "A substantially similar by-law waits for shareholder confirmation.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "103(4)",
+          "quote": "no subsequent resolution of the directors to make, amend or repeal a by-law having substantially the same purpose or effect is effective until it is confirmed or confirmed as amended by the shareholders"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "528c12261e649ef53be90a75c491b95305e8e9e8ab50112626676f20157a684d",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 103(4) says that after shareholders reject a by-law, no later board resolution with substantially the same purpose or effect is effective until confirmed, or confirmed as amended, by the shareholders. That is D. A second board resolution (A), meeting notices (B) and signed minutes (C) are not confirmation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-014": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Honesty and good faith are required.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "124(3)(a)",
+          "quote": "acted honestly and in good faith with a view to the best interests of the corporation"
+        },
+        {
+          "claim": "Reasonable grounds to believe the conduct lawful are also required.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "124(3)(b)",
+          "quote": "in the case of a criminal or administrative action or proceeding that is enforced by a monetary penalty, the individual had reasonable grounds for believing that the individual’s conduct was lawful"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2994cf5169b701d2dee51ce610779964d41d423687201954722e9511080c194",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 124(3)(b) adds, for criminal or administrative proceedings enforced by a monetary penalty, that the individual had reasonable grounds for believing the conduct was lawful, which is B. A concerns the chance of prosecution, and neither counsel's approval (C) nor independent directors' approval (D) is a condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-DUT-016": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Liability arises when the consideration is worth less than the cash equivalent.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "118(1)",
+          "quote": "liable to the corporation to make good any amount by which the consideration received is less than the fair equivalent of the money that the corporation would have received"
+        },
+        {
+          "claim": "The defence needs both no knowledge and no reasonable means of knowing.",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml",
+          "edition": "CBCA, Justice Canada XML current to March 31, 2026",
+          "locator": "118(6)",
+          "quote": "did not know and could not reasonably have known that the share was issued for a consideration less than the fair equivalent of the money"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e41f3864ee8f2b45027f76e7c9b6754a090ad858538225699d56903da540281e",
+        "reviewer": "reader-caexec-1b",
+        "reason": "CBCA 118(6) frees a director who proves they did not know and could not reasonably have known the shares were issued for less than the fair equivalent in money, which is D. A fails the second half because the records showed it, and B and C admit knowledge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml": "8647c3ea6ffc2cce61a1ee4f89600d0684243ffb5fcdbeb53f627392f32a4ac8"
+      }
+    },
+    "CAEXEC-CTL-001": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Detective controls find errors.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4221(1), detective controls",
+          "quote": "Controls that discover, or increase the chances of finding, fraud or error, so the Dealer Member can take prompt corrective action"
+        },
+        {
+          "claim": "Preventive controls stop them.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4221(1), preventive controls",
+          "quote": "Controls that prevent, or minimize the chances of, fraud and error"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "110a0dd67f105c21c44d510ec7bd0e7e49d1fd0307e33924661509f5f7ed5a92",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4221(1) defines detective controls as those that discover error and preventive controls as those that prevent or minimize it. The duplicate entry already exists and is found, while the payment is stopped before it leaves, so A. B reverses the stages, and C and D ignore one of them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-004": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "All legal actions go to an appropriate Executive, with no size limit.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3780(1)",
+          "quote": "All legal actions against the Dealer Member must be reported to an appropriate Executive of the Dealer Member"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7f1f145673e740330cc1982a592994f3cf025431815bd7ab86b40dbe269bb2b",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3780(1) requires all legal actions against the dealer to be reported to an appropriate Executive, with no size test, so the lawsuit itself is the trigger, D. A reserve shortfall (A), an adverse ruling (B) and materiality (C) are thresholds the rule does not contain.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-005": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Executives review controls at least annually.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4225(1)",
+          "quote": "internal controls for adequacy and suitability at least annually and more frequently as necessary or stipulated by Corporation requirements"
+        },
+        {
+          "claim": "Written approval follows each review.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4225(1)",
+          "quote": "internal controls in writing after each review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0366dc3818bd09afa98bd73a60435b0596b19d5a4243f2d37ced1ccbd05fc60",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4225(1) requires Executives to review internal controls at least annually and to approve them in writing after each review, which is A. B limits approval to changes, and C and D use a quarterly cycle the rule does not set.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The review covers service bureau processing.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4175(1)(i)",
+          "quote": "cover any in‐house or service bureau electronic data processing operations"
+        },
+        {
+          "claim": "Substantive work is as at the fiscal year-end.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4175(2)",
+          "quote": "substantive audit procedures must be performed as at the fiscal year‐end audit date and not as of an earlier date"
+        },
+        {
+          "claim": "The review includes asset-safeguarding controls.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4175(1)",
+          "quote": "must include a review of the accounting system and the internal controls for safeguarding assets"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebd77405ae1fd16d72d08e8703a149dc046b9078c5a97297c9980073afd5aa6d",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4175(1)(i) makes the audit review cover in-house or service bureau processing, and 4175(2) requires substantive procedures as at the fiscal year-end and not an earlier date. An outsourced ledger with a December year-end gives B. A and D leave out the service bureau, and C and D use the interim date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-008": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The duty covers former Approved Persons, conduct while employed, in or outside Canada.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)",
+          "quote": "A Dealer Member must conduct an internal investigation if it appears that the Dealer Member or a current or former Approved Person while employed by the Dealer Member engaged in any of the following types of activities in any jurisdiction inside or outside of Canada"
+        },
+        {
+          "claim": "Misrepresentation is a listed activity.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)(viii)",
+          "quote": "(viii) misrepresentation, or (ix) unauthorized trading"
+        },
+        {
+          "claim": "A misleading omission counts.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(2)(ii)",
+          "quote": "an omission to state a fact that is required to be stated or that is necessary to make a statement not misleading in light of the circumstances in which it was made"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d58bd92d5ab2484f26e6554794224b4c56a41a1c7d488671e7dc219ca660ff8",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3706(1) requires an internal investigation if it appears that a current or former Approved Person, while employed by the dealer, engaged in misrepresentation, inside or outside Canada, and does not depend on a complaint. That is D. A sworn declaration (A), arbitration (B) and calculating the loss first (C) are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-010": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The custody of securities is a listed subject.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4192(1)(ii)",
+          "quote": "handling and custody of securities and precious metals bullion"
+        },
+        {
+          "claim": "The auditor reports the material breach to CIRO.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4192(1)",
+          "quote": "auditor must report that breach to the Corporation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c8af3f053041b8fb4f503f05a84caa38c615f4c71b99c99d4442c4c9b44a46a",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4192(1) says an auditor who observes a material breach on handling and custody of securities must report it to the Corporation, which is CIRO, B. CIPF (A), FINTRAC (C) and OSFI (D) are not named as recipients of that report.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CAEXEC-CTL-017": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Executives use their judgment on adequacy.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4222(3)",
+          "quote": "The Dealer Member’s Executives must use best judgment in determining whether internal controls are adequate"
+        },
+        {
+          "claim": "Preventive controls follow Executives' view of loss risk and cost-benefit.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4223(1)",
+          "quote": "view of the risk of loss and the cost‐benefit relationship of controlling that risk"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd84cf7605f2765f1c37279abaa066c1aefe1c7ef3ff562a981fb551b46a8bdb",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4223(1) bases preventive controls on the Executives' view of the risk of loss and the cost-benefit relationship of controlling it, and 4222(3) leaves adequacy to their best judgment. That is A. The auditor (B, D) does not decide, and audit materiality (C, D) is a different test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-018": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Both measures must be considered for materiality.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4175(3)",
+          "quote": "risk adjusted capital and early warning reserve levels must be considered when determining materiality for the Dealer Member’s audit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6353c6eac162e6490030125776d00588ab53282e97eb2398b9681ab5fe05b5af",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4175(3) requires risk adjusted capital and early warning reserve levels to be considered when setting audit materiality, which is B. Net commission income (A, D) and net assets (C, D) are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-020": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "All pending legal actions must be disclosed to the dealer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3702(2)",
+          "quote": "An Approved Person must inform the Dealer Member of all pending legal actions against the Approved Person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef210a0923a8ee2438db95ab54a2ab7b58db03b10b7cae6e54e4dd62d0fc0c69",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3702(2) requires an Approved Person to inform the dealer of all pending legal actions against them, with no limit to securities matters, so both suits, D. A and B drop one suit, and C waits for judgment although the duty covers pending actions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-CTL-022": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Material issues on fairness of the statements go in a representation letter from Executives.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4189(1)",
+          "quote": "that relate to the fairness of the regulatory financial statements, in a representation letter from the Dealer Member’s appropriate Executives to the Dealer Member's auditor"
+        },
+        {
+          "claim": "Record access is a separate duty.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4189(2)",
+          "quote": "must provide its auditor with unrestricted access to all of the Dealer Member’s records"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc9911b4699181a07fe397305b423bf8e328995c7dfd4aa6a22c8a3e10e9010e",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4189(1) requires material issues on the fairness of the regulatory statements to be disclosed in a representation letter from appropriate Executives to the auditor, which is B. A compliance report (A), committee minutes (C) and management recommendations (D) are not the document named. Record access is a separate duty in 4189(2).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-RSK-001": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Potential material harm to operational capabilities is enough, and solvency is only one alternative.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1201(2), significant area of risk",
+          "quote": "a failure to mitigate or control its risk could lead to material harm to the Dealer Member’s liquidity, solvency, operational capabilities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cf0aeb1a857e708f02d658cb0b94809f34a7116aab51c9b1a9ea02aace1246d",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 1201(2) defines a significant area of risk as one where a failure to control risk could lead to material harm to, among other things, operational capabilities, so potential material harm is enough, A. B asks for harm that has happened, C is not material harm and D asks for recorded losses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-RSK-005": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The Executive responsible for the risk area approves its policies.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1502(3)",
+          "quote": "Executives are responsible for the review and approval of any policies and procedures relating to their significant area of risk"
+        },
+        {
+          "claim": "Outsourcing leaves the firm responsible.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC consolidation, January 30, 2026",
+          "locator": "Part 11, General business practices, outsourcing",
+          "quote": "Registered firms are responsible and accountable for all functions that they outsource to a service provider"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4af9c8795230c9f397ec7c75e163cc8a804e62aab8c45b3f581412a9610fa916",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 1502(3) makes Executives responsible for approving policies for their own significant area of risk, and 31-103CP Part 11 keeps the firm accountable for outsourced functions. So the assigned dealer Executive, A. Signing the contract (B) is not the assignment, and supplier staff (C, D) are not the dealer's Executives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CAEXEC-RSK-008": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The plan is reviewed, tested and approved by an Executive every year.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4715(1) (printed with column text from 4714-4716)",
+          "quote": "Every year: (i) a Dealer Member must review and test, and (ii) an appropriate Executive must approve, its business continuity plan"
+        },
+        {
+          "claim": "A significant change also requires an update.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4714(1)",
+          "quote": "must update its business continuity plan to reflect any significant change in any of its operations, structure, business, or locations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a824e422a4d00896c407aa4df1eb1532c97650e305218c7211fcbc2138034e7",
+        "reviewer": "reader-caexec-1b",
+        "reason": "The rule requires that every year the dealer review and test its business continuity plan and an appropriate Executive approve it, with no exception for a quiet year, so D. A and C are too long, and B is more often than required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CAEXEC-RSK-009": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The default is seven years from creation.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3803(1)",
+          "quote": "for a minimum of seven years from the date the record is created unless Corporation requirements or securities laws relating to the specific type of record require a different retention period"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+7",
+          "result": "2033",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "2028+7",
+          "result": "2035",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "278301ca0a5917a5f44b353d1cf090b851f7a86021d13913b84f67a37e9b56a4",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3803(1) sets a default minimum of seven years from the date the record is created. 2026 + 7 = 2033, which is A. C (2035) counts from closing the account, 2028 + 7; B and D match no seven-year count from creation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-RSK-012": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The calculation is at least twice weekly.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4319(1)",
+          "quote": "At least twice weekly, a Dealer Member must determine the securities or precious metals bullion required to be segregated"
+        },
+        {
+          "claim": "Deficiencies are checked daily.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4319(2)",
+          "quote": "must conduct a daily review of securities or precious metals bullion segregated for clients to identify any deficiencies"
+        },
+        {
+          "claim": "A daily supervisory review is required.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4332(1)",
+          "quote": "must do a daily supervisory review of the most recent segregation report produced to identify and correct segregation deficiencies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca9139d295f0fbe326772b7e52066de9f062fdeabf945fa55e3453f5cd347ad7",
+        "reviewer": "reader-caexec-3",
+        "reason": "IDPC 4319(1), as amended January 2024, requires the bulk segregation determination at least twice weekly. 4319(2) requires a daily review of segregated holdings to identify deficiencies against that determination, and 4332(1) requires a daily supervisory review of the most recent segregation report. D states both minimums. A reverses the two frequencies, B understates the daily check, and C overstates the minimum calculation frequency. I checked the OSC CIRO rule review list (latest entry October 29, 2026, a proposal) and the approval bulletins from March 2023 on. The derivatives text reproduces 4319 but skips from 4331 to 4340, so 4332 is unchanged. The fully paid lending amendments effective April 27, 2026 touch 4312 and 4318 in Rule 4300, not 4319 or 4332.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-RSK-015": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The dealer keeps a list of Executives and their risk areas.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1502(2)",
+          "quote": "must document and maintain a list of Executives and the significant areas of risk each Executive is responsible for managing"
+        },
+        {
+          "claim": "Records are given to CIRO on request.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3804(4)",
+          "quote": "A Dealer Member must make its records available to the Corporation on request, in the manner requested by the Corporation"
+        },
+        {
+          "claim": "Filing applies to the governance document.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3916(1)(i)",
+          "quote": "a copy of a current governance document that sets out the organizational structure and reporting relationships required under Rule 3900"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f96c3427bfbc6f4f25c8b41c12019684d04b24f0c32dfd45825cf18d37f8798",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 1502(2) requires the dealer to document and maintain the list, and 3804(4) requires records to be made available to CIRO on request, so C. Filing under 3916(1) is for the governance document, which the stem says does not hold the list, so A is wrong; nothing cited ties the list to Form 1 (B) or monthly reports (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-RSK-017": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "A material market change that may affect best execution triggers a review.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3126(1)",
+          "quote": "whenever there is a material change to the trading environment or market structure that may impact a Dealer Member’s ability to achieve best execution for its clients"
+        },
+        {
+          "claim": "Review records are kept.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3126(3)",
+          "quote": "must retain records of its reviews of its policies and procedures on best execution"
+        },
+        {
+          "claim": "Deficiencies are corrected promptly.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3126(4)",
+          "quote": "must promptly correct any deficiencies identified in the course of its review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de2baaaf51eb0d2387b92a2f38288a9505d83739fdd5db41220dea508d1496bd",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3126(1) requires a review at least annually and whenever a material change to the trading environment or market structure may impact best execution, which is A. Contact details (B), a member list (C) and report format (D) are not changes of that kind.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-001": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The UDP answers to CIRO for conduct and supervision.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3910(1)",
+          "quote": "The Ultimate Designated Person is responsible to the Corporation for the conduct of the Dealer Member and the supervision of its employees and Approved Persons"
+        },
+        {
+          "claim": "The UDP promotes compliance.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3910(2)(ii)",
+          "quote": "promote compliance by the Dealer Member, and each individual acting on its behalf, with Corporation requirements and securities laws"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59691df71ed97a3ce7b687734bc24d1746243c08d78ee3658405c6746767d7d8",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3910(1) makes the Ultimate Designated Person responsible to CIRO for the dealer's conduct and the supervision of its employees and Approved Persons, which is A. The CCO (B) monitors and reports under 3912, the CFO (D) covers financial rules under 3913, and a lead director (C) has no such duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-002": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The CCO reports to the UDP as soon as possible.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3912(1)(iii)",
+          "quote": "report to the Ultimate Designated Person as soon as possible if there is any indication that the Dealer Member or any individual acting on its behalf may be in non‐compliance"
+        },
+        {
+          "claim": "A pattern is an independent trigger.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3912(1)(iii)(c)",
+          "quote": "the non‐compliance creates a reasonable risk of harm to the capital markets, or (c) the non‐compliance is part of a pattern of non‐compliance"
+        },
+        {
+          "claim": "The CCO's annual board report is separate.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3915(1)",
+          "quote": "At least annually, the Chief Compliance Officer must provide a written report to the Dealer Member’s board of directors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddc498e6edabd8fb51e4a434166d5b86d5228b4b2941f5297a7401e6ce57d478",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3912(1)(iii)(c) requires the CCO to report to the UDP as soon as possible where non-compliance is part of a pattern, listed as an alternative to client or market harm. That is B. A is too late, and the board (C, D) receives the separate annual report under 3915(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-005": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "All registrable activity must sit in the division, plus significant other business.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2507(2)(iii)",
+          "quote": "the Executive in charge of a division of the Dealer Member, if the activity that requires the Dealer Member to register occurs only within the division and the Dealer Member has significant other business activities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02ce38a6602d07b6d9b25c68787fd241eacbb74194056b28394d85683c759a87",
+        "reviewer": "reader-caexec-2",
+        "reason": "2507(2)(iii) permits a division head as UDP only if the registrable activity occurs only within the division and the dealer has significant other business activities. \"Most\" and \"incidental\" each fail one limb. The 2024 and 2025 amendments changed 2507(1), (2)(i) and (4), not (2)(iii).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-006": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The CFO identifies and reports breaches of capital usage limits.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3913(1)(iii)",
+          "quote": "identify any breaches of approved capital usage limits and report them in accordance with section 4116"
+        },
+        {
+          "claim": "The report goes to appropriate Executives.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4116(1)(ii)(d)",
+          "quote": "The Chief Financial Officer is responsible for identifying any breaches and reporting them to the Dealer Member’s appropriate Executives"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "297c8c4e67ed0ed9b81b2c19613f313aa4fcb247a9cc80c9a40bd11c267fdff2",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3913(1)(iii) and 4116(1)(ii)(d) make the Chief Financial Officer responsible for identifying breaches of approved capital usage limits and reporting them to appropriate Executives, which is B. No such task is given to the CCO (A), the UDP (C) or a chief risk officer (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-007": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Level 1 is risk adjusted capital under 5% of margin required.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4132(1), Capital test",
+          "quote": "risk adjusted capital is less than five per cent of its total margin required"
+        },
+        {
+          "claim": "Level 2 is under 2%.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4132(1), Capital test",
+          "quote": "risk adjusted capital is less than two per cent of its total margin required"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600000/20000000*100",
+          "result": "3",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "398aa6e14c2e24776efd5919085aa325e85c4b7457b827d6350782a4c9421992",
+        "reviewer": "reader-caexec-1b",
+        "reason": "600,000 / 20,000,000 = 3%. The capital test in IDPC 4132(1) puts a dealer in level 1 below 5% of total margin required and in level 2 below 2%, so 3% is level 1, C. A needs under 2%, B needs 5% or more, and D is not an outcome of this test.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-015": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "Extra UDPs need prior approval from CIRO and any other applicable securities regulator.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2507(3)",
+          "quote": "may designate additional Ultimate Designated Persons to be responsible for separate business units, with the prior approval of the Corporation and any other applicable securities regulatory authority"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a1a1d4574ea0e4ab76afc3ee0b912e24cdf4aee9ac5fcc55057cecb5c22fb42",
+        "reviewer": "reader-caexec-2",
+        "reason": "2507(3) requires prior approval of CIRO and any other applicable securities regulatory authority, here the provincial regulator. CIPF and the auditor have no approval role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-016": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The CCO has access to both.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3912(2)",
+          "quote": "The Chief Compliance Officer must have access to the Ultimate Designated Person and the Dealer Member’s board of directors as necessary to carry out their responsibilities"
+        },
+        {
+          "claim": "The CFO has access to both.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3913(2)",
+          "quote": "The Chief Financial Officer must have access to the Ultimate Designated Person and the Dealer Member’s board of directors as necessary to carry out their responsibilities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6b70c723fae517ec9298feaef02d4e26c7c1a55f102e0feb613753d4d4c627b5",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 3912(2) and 3913(2) say, in matching words, that the CCO and the CFO must each have access to the UDP and the board as necessary, so D. A and B name only one officer and C names none.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CAEXEC-UDP-020": {
+      "author": "collector-caexec",
+      "citations": [
+        {
+          "claim": "The designation stays until CIRO confirms in writing.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4138(1)",
+          "quote": "will remain designated as being in early warning level 1 or 2 until the Corporation confirms in writing that the early warning designation has been lifted"
+        },
+        {
+          "claim": "The report is only evidence.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "4138(1)",
+          "quote": "files a monthly financial report, or submits such other evidence or assurances, that satisfies the Corporation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95d84b6cb9d8cbd2a493418e40f62e2975b7c4d94b9d66bacbc45c13e4ff627b",
+        "reviewer": "reader-caexec-1b",
+        "reason": "IDPC 4138(1) keeps the designation in place until CIRO confirms in writing that it has been lifted, which is D. A satisfactory monthly report (A) is evidence CIRO considers, not the lifting itself. Auditor certification (B) and board approval (C) are not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    }
+  }
+}

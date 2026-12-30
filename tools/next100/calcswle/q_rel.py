@@ -49,8 +49,8 @@ Q = [
         "F138 NASW Code 2021 1.03(c)",
     ),
     (
-        "A teen in agency counseling seeks another clinician. Under NASW, what should they discuss first?",
-        "Current care and effects of a second provider",
+        "A teen in agency counseling asks an LCSW for services too. Under NASW, what should the LCSW discuss before accepting?",
+        "Current care and effects of a new provider",
         ["Current care and conditions for a transfer", "Referral timing and transfer of records", "The new clinician's fees and discharge"],
         "The worker should explore the existing relationship and the benefits and risks of adding a provider. A discussion of transfer terms presumes the teenager will leave the current service.",
         "F143 NASW Code 2021 3.06(a)",

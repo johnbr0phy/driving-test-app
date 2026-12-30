@@ -112,10 +112,10 @@ Q = [
         "F133 NASW/ASWB Best Practice Standards in Social Work Supervision 2013 Standard 2, Self-Care, and Standard 4, Boundaries",
     ),
     (
-        "An LCSW employs licensed therapists in a group practice. How does NASW divide responsibility for competent care?",
-        "Employer oversees competence, therapists keep clinical duties",
-        ["Employer checks licenses, therapists are solely responsible", "Employer takes over therapists' clinical responsibility", "Employer oversees shared cases, therapists their own"],
-        "NASW Clinical Standard 9 makes the employing clinical social worker responsible for competence and clinical and ethical standards across all services. Checking credentials or overseeing joint cases alone falls short. This employer responsibility coexists with the treating clinicians' duties for their own work.",
+        "An LCSW employs licensed therapists in a group practice. Under NASW Clinical Standard 9, what is the LCSW responsible for?",
+        "Competence of all services provided",
+        ["License checks for each therapist only", "Competence in jointly treated cases only", "Billing accuracy for all services only"],
+        "NASW Clinical Standard 9 makes the employing clinical social worker responsible for competence and clinical and ethical standards across all services. Checking credentials or overseeing joint cases alone falls short.",
         "F125 NASW Practice Standards for Clinical Social Workers 2025 Standard 9, Independent Practice",
     ),
     (

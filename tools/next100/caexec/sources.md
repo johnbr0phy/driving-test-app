@@ -402,3 +402,23 @@ Federal work uses the English and French legislative XML published by Justice Ca
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [Canada Business Corporations Act, Justice Canada XML (plain file)](https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/C-44.xml) (fetched 2026-12-30).
+- [PCMLTFA, Justice Canada XML (plain file)](https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/P-24.501.xml) (fetched 2026-12-30).
+- [PCMLTFR SOR/2002-184, Justice Canada XML (plain file)](https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-184.xml) (fetched 2026-12-30).
+- [IDPC Rules, clean copy, November 24, 2022 (CSA)](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 24-0014 Appendix A, clean copy of the approved derivatives amendments (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 24-0199 Appendix A, clean copy of the clarifying amendments (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf) (fetched 2026-12-30).
+- [UMIR housekeeping amendments, clean copy, July 10, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/CIRO--Housekeeping-Amendments-to-UMIR-Clean-copy-of-Amendments--Appendix-2-July-10-2025.pdf) (fetched 2026-12-30).
+- [GN-3200-24-001 Derivatives Risk Disclosure Statement (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-F--Derivatives-Risk-Disclosure-Statement-Draft-Guidance-Note-January-18-2024.pdf) (fetched 2026-12-30).
+- [OSC Policy 33-601, Guidelines for Policies and Procedures Concerning Inside Information](https://www.osc.ca/sites/default/files/2020-09/pol_19980127_33-601_unofficial-consolidation.pdf) (fetched 2026-12-30).
+- [Companion Policy 31-103CP (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800) (fetched 2026-12-30).
+- [Form 41-101F4, ETF Facts (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540) (fetched 2026-12-30).
+- [OSC CIRO rule review page](https://www.osc.ca/en/industry/market-regulation/self-regulatory-organizations-sro/canadian-investment-regulatory-organization-ciro/ciro-rule-review) (fetched 2026-12-30).
+- [Enhanced cost reporting, amended text, July 3, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 26-0061, fully paid lending, March 26, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-03/ciro_20260326_bulletin-26-0061.pdf) (fetched 2026-12-30).
+- [Fully paid lending, revised text, October 16, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/CIRO--Revised-Proposed-Amendments-to-IDPC-Rules-Clean-copy--Appendix-A-October-16-2025.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 26-0067, short sale settlement, April 2, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-04/ciro_20260402_bulletin-amendments-respecting-reasonable-expectations-to-settle-short-sales.pdf) (fetched 2026-12-30).
+- [Continuing education amendments, phase 1, January 8, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-01/ciro_20260108_implementation-bulletin.pdf) (fetched 2026-12-30).

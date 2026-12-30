@@ -59,7 +59,7 @@ Q = [
      "Acceptable general marketplace wording may replace a list of venues on the confirmation. The dealer must supply the actual execution details on request at no cost.",
      "F154 CIRO UMIR, August 11, 2026, Policy 7.1 Part 13, marketplace, IDPC 3816(2), and CIRO GN-3800-21-003, Executive Summary and Impact"),
 
-    ("An employee reports a possible best execution breach to a Participant's supervisor. Which procedures must the supervisor follow?",
+    ("An employee tells a Participant's supervisor of a possible best execution breach in a client account. Which procedures must the supervisor follow?",
      "Firm's trading supervision rules",
      ["Firm's client complaint process", "Market's trade cancellation rules", "Regulator's investigation process"],
      "The supervisor must diligently review the report under the Participant's procedures adopted under UMIR 7.1. A staff report about execution does not require a client complaint.",

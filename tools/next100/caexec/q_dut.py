@@ -88,7 +88,7 @@ Q = [
         'F085 NP 58-201 3.4(b)',
     ),
     (
-        "A CBCA director approved shares for undervalued machinery. What must the director prove about the shortfall to avoid liability?",
+        "A CBCA director approved shares for machinery worth less than their cash price. What finding on the shortfall supports the specific statutory defence?",
         "Unknown and not reasonably discoverable", ["Unknown but apparent from the records", "Known but disclosed to other directors", "Known but immaterial to the vote"],
         'The director must prove both lack of knowledge and inability reasonably to have known of the shortfall. Missing a gap that available records would have revealed fails the second test.',
         'F086 CBCA 118(1), 118(6)',

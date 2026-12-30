@@ -77,8 +77,8 @@ Q = [
         'F100 IDPC 3915(1)-(2)',
     ),
     (
-        "A board delegates review of major lending losses to a committee. Under CIRO guidance, what should it still approve?",
-        "Credit policies each year", ["Credit files each quarter", "Loan values each month", "Credit exceptions each year"],
+        "A dealer's board delegates review of major potential lending losses to a committee reporting directly to it. Under CIRO credit guidance, what approval should the board retain?",
+        "Annual credit policy approval", ["Quarterly credit file approvals", "Monthly approval of loan values", "Annual credit exception approval"],
         'The board should approve credit policies and procedures annually. It may delegate review of significant exposures to a committee that reports directly to it.',
         'F101 GN-4200-21-001 Active oversight of the board',
     ),

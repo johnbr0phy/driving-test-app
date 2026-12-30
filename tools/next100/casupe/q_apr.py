@@ -38,7 +38,7 @@ Q = [
     ("An advisory application was approved 30 months ago. How long from approval can staff keep using a copy with initialled updates?",
      "36 months",
      ["12 months", "24 months", "48 months"],
-     "The dealer can use the copy if it approved the current advisory application within the last 36 months. At 30 months, the application qualifies if both people initial each change.",
+     "The dealer can use the copy if it approved the current advisory application within the last 36 months. At 30 months, the application qualifies if the Registered Representative and Supervisor initial each change.",
      "F065 CIRO IDPC, August 11, 2026, 3215(3)-(4), advisory account updates"),
 
     ("A dealer approved two managed account applications 8 and 15 months ago. Which copies may be updated by initialling changes?",
@@ -173,7 +173,7 @@ Q = [
      "The dealer cannot knowingly arrange an associate's trade in reliance on information about managed account trades. This covers completed purchases as well as planned orders.",
      "F087 CIRO IDPC, August 11, 2026, 3280(1), reliance on trade information"),
 
-    ("A managed account's Portfolio Manager has an undisclosed seat on a retailer's board. What is needed before buying the retailer's shares?",
+    ("A dealer knows a managed account's Portfolio Manager sits on a retailer's board. The client has not been told. What is needed before buying the retailer's shares?",
      "Client's written consent",
      ["Issuer's written clearance", "Client's verbal consent", "Dealer board's approval"],
      "With the directorship undisclosed, the dealer cannot knowingly allow the purchase without prior written client consent. An internal approval does not supply that consent.",

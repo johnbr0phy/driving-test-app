@@ -41,7 +41,7 @@ Q = [
      "Cruise trim leaves a continuing need for back pressure at the slower speed. A momentary pull would leave that sustained force uncorrected.",
      "F083 Part 61 MOS Sch 3 RBKA 3.2.2 to 3.2.3 and AFH 5-11, slow flight trim"),
 
-    ("At low speed under power, a T-tail sits above the slipstream. Compared with a tail in the slipstream, what elevator raises the nose equally?",
+    ("At low speed under power, a T-tail sits above the slipstream. Compared with a similar tail in the slipstream, what elevator deflection raises the nose equally?",
      "More upward deflection",
      ["Less upward deflection", "More downward deflection", "Less downward deflection"],
      "In a conventional tail layout the elevator moves up to raise the nose. The T-tail gets less airflow from the propeller and usually needs a larger deflection.",

@@ -95,21 +95,21 @@ Q = [
      "Responsibility stays with the Supervisor. The dealer must preserve a record showing how the Supervisor followed up and reviewed the delegated work.",
      "F036 CIRO IDPC, August 11, 2026, 1103(2) and 3907(1), (4)-(5), written instructions and oversight"),
 
-    ("A rules-based system cannot resolve inconsistent facts on an execution-only application. Who should decide on approval?",
-     "A Supervisor, by manual review",
-     ["A sales agent, by clearance", "The system's vendor", "The client, by confirmation"],
+    ("A dealer's rules-based system cannot resolve inconsistent information on an execution-only application for a share account. Where should the file go for an approval decision?",
+     "To a Supervisor for manual review",
+     ["To a sales agent for clearance", "To the vendor for a decision", "To the client for automatic approval"],
      "The system must route unresolved exceptions to the appropriate Supervisor for a manual decision. Software cannot grant its own exception.",
      "F037 CIRO GN-3900-21-001, Scope, Automation process and Compensating controls, and CIRO IDPC, August 11, 2026, 3214(3) and 3907(1)"),
 
-    ("An insider opening an execution-only share account names a trading agent. How does CIRO guidance treat these facts in a rules-based process?",
+    ("An insider seeks a basic execution-only share account and names a trading agent. What does CIRO guidance say about these facts in a rules-based process?",
      "Possible review flags",
      ["Compulsory review flags", "Possible exemptions from approval", "Compulsory exemptions from approval"],
      "Insider status and a trading authorization can both justify human review. Neither is a direction to reject an otherwise eligible account automatically.",
      "F038 CIRO GN-3900-21-001, effective December 31, 2021, Scope and Automation process, factors for manual review"),
 
-    ("How should a dealer test rules-based approvals of basic execution-only share accounts?",
+    ("Which test should a dealer use for rules-based approvals of basic execution-only share accounts?",
      "Compare machine and manual decisions",
-     ["Compare actual and target approval rates", "Compare decisions across versions", "Compare initial and renewal rates"],
+     ["Compare actual and target approval rates", "Compare decisions across system versions", "Compare initial and renewal approval rates"],
      "The dealer tests whether applications cleared automatically would qualify under a manual assessment. Similar volumes can conceal very different decisions.",
      "F039 CIRO GN-3900-21-001, effective December 31, 2021, Scope and Compensating controls, periodic testing and audits"),
 

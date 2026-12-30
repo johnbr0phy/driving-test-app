@@ -72,7 +72,7 @@ Q = [
     (
         "A patient's cousin attends a private session. What keeps it confidential under California Evidence Code 1012?",
         "Patient needs her help to respond",
-        ["Cousin is a certified medical interpreter", "Clinic employs her as an interpreter", "Cousin signed a confidentiality pledge"],
+        ["Cousin is a certified medical interpreter", "Clinic employs her in its language program", "Cousin signed a confidentiality pledge"],
         "A person reasonably necessary to transmit the patient's information may be present without defeating confidentiality. Credentials, employment or a signed pledge alone do not establish a role in this particular consultation.",
         "F020 California Evidence Code 1012",
     ),

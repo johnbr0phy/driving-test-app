@@ -101,7 +101,7 @@ Q = [
      "The client must authorize the hold in writing. The ordinary limit is six months in any 12-month period, so two months used leave four.",
      "F115 CIRO IDPC, August 11, 2026, 3219(1)(i)-(iii) and (2), ordinary hold-mail period"),
 
-    ("A client asks to extend a retail mail hold to eight months, as dealer procedures allow. What else is needed?",
+    ("A client asks to extend a retail mail hold to eight months. Dealer procedures allow this and specify close supervision. What else is needed?",
      "Prior approval by the right Supervisor",
      ["Supervisor approval at the next review", "Advance consent from the representative", "Written confirmation from the branch manager"],
      "The appropriate Supervisor must approve the longer period in advance. A policy permitting extensions and setting out close supervision cannot replace that decision.",
@@ -161,13 +161,13 @@ Q = [
      "Individual investment decisions require a quarterly review of every managed account. A sample across the manager's book would leave some accounts unchecked.",
      "F125 CIRO IDPC, August 11, 2026, 3971(1)(i), 3973(1)(i)-(ii) and (2), individual review"),
 
-    ("A central team manages 40 accounts with only minor differences between them. How may the dealer conduct quarterly reviews?",
+    ("A central team makes decisions for 40 managed accounts that differ only through client restrictions and deposit dates. How may the dealer conduct quarterly reviews?",
      "Review all accounts together",
      ["Review a sample of accounts", "Review only new deposits", "Rotate through groups of ten"],
      "A combined review is allowed when central decisions apply across the accounts. Minor variations for client-directed restrictions and the timing of cash inflows are permitted.",
      "F126 CIRO IDPC, August 11, 2026, 3973(1)-(2), aggregate review"),
 
-    ("A Portfolio Manager at another dealer is under close supervision. When may this manager supervise an associate exercising discretion on managed accounts?",
+    ("A Portfolio Manager at another dealer has discretionary authority but is under close supervision. When may this manager supervise an associate exercising discretion on managed accounts?",
      "Once close supervision ends",
      ["As close supervision begins", "After one portfolio review", "After the first client renewal"],
      "The outside Portfolio Manager must be authorized to manage accounts on a discretionary basis and be outside the period of close supervision. Completing one review does not end that period.",

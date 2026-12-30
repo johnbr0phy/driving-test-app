@@ -175,7 +175,7 @@ Q = [
         "F198 NASW Practice Standards for Clinical Social Workers 2025 Standard 7, Professional Environment and Procedures",
     ),
     (
-        "A parent awaits an LCSW's housing recommendation. May the LCSW solicit private therapy under NASW?",
+        "A parent awaits an LCSW's housing recommendation. May the LCSW solicit private therapy uninvited under NASW?",
         "No, the pending decision creates pressure",
         ["Yes, after saying therapy is voluntary", "Not until the agency authorizes it", "Yes, if the records are kept separate"],
         "NASW Code 4.07(a) bars uninvited solicitation of people vulnerable to undue influence, manipulation or coercion. The parent's dependence on this worker's recommendation creates that vulnerability. Agency permission, separate records and acknowledging that therapy is optional do not remove it.",
@@ -184,8 +184,8 @@ Q = [
     (
         "A patient requests a chart that includes a sibling's private disclosures. What does NASW support?",
         "Masking the sibling's information",
-        ["Supervised viewing of the full chart", "Getting the sibling's permission first", "A signed nondisclosure pledge"],
-        "NASW Code 1.08(c) calls for protecting the privacy of other people identified or discussed in a client's records. Masking the sibling's confidential information preserves access to the remaining material. Supervision and promises against redisclosure still expose private information. A release from the sibling for unrelated entries goes beyond that safeguard.",
+        ["Supervised viewing of the full chart", "Sibling's consent before releasing the patient's own entries", "A signed nondisclosure pledge"],
+        "NASW Code 1.08(c) calls for protecting the privacy of other people identified or discussed in a client's records. Masking the sibling's confidential information preserves access to the remaining material. Supervision and promises against redisclosure still expose private information. The patient's own entries do not depend on the sibling's consent.",
         "F188 NASW Code 2021 1.08(c)",
     ),
     (

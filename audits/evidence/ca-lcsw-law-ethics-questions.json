@@ -1,0 +1,1828 @@
+{
+  "bank": "data/ca-lcsw-law-ethics-questions.json",
+  "sources": "tools/next100/calcswle/sources.md",
+  "items": {
+    "CALCSWLE-CON-012": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The duty arises when telehealth starts and covers registrants such as an ASW",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "16 CCR 1815.5(c)",
+          "quote": "Upon initiation of telehealth services, a licensee or registrant shall do the following"
+        },
+        {
+          "claim": "The treating registrant gives their own registration number and type, not the supervisor's",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "16 CCR 1815.5(c)(3)",
+          "quote": "Provide the client with their license or registration number and the type of license or registration."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aa956112d1dd1a0a8165f50512df65f8e079786ae0dbab4b449fced370b4a9c",
+        "reviewer": "reader-calcswle-2",
+        "reason": "16 CCR 1815.5(c) puts the duty on 'a licensee or registrant' when telehealth starts, and (c)(3) requires 'their' registration number and type. The ASW is the registrant giving the service, so D holds. A gives only the supervisor's details, and B and C each swap one of the two items for the supervisor's. Round 2 check: the state manual's telehealth section covers privacy safeguards and says nothing on license details, so nothing conflicts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-CON-017": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Jo needs no second notice after the renewal",
+          "url": "https://www.bbs.ca.gov/pdf/required_notice_to_consumers_sb_1024.pdf",
+          "edition": "BBS SB 1024 notice FAQ, read live December 30, 2026",
+          "locator": "Notice FAQ, renewal question",
+          "quote": "Once you have provided the required notice to a client, you do not need to re-issue it to them when your license or registration expiration date is renewed or updated."
+        },
+        {
+          "claim": "Sam, a new client, needs the notice",
+          "url": "https://www.bbs.ca.gov/pdf/required_notice_to_consumers_sb_1024.pdf",
+          "edition": "BBS SB 1024 notice FAQ, read live December 30, 2026",
+          "locator": "Notice FAQ, timing question",
+          "quote": "prior to initiating psychotherapy services with a new client, or as soon as practicably possible thereafter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6fb5f59944ef2e3c27869fbe0a62429b72ac7d4c09fe367564951f0e69e96103",
+        "reviewer": "reader-calcswle-2",
+        "reason": "The Board FAQ says the notice goes to new clients before psychotherapy starts or as soon as practicable, so Sam needs one in June. It also says no reissue is needed when the license expiration date is renewed, so Jo does not. That defeats B and C, and Sam's new-client status defeats D. Round 2 check: none of the added sources discusses the Board's patient notice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/required_notice_to_consumers_sb_1024.pdf": "7babf50e9cdc9fcc3d754be0a8519053dc4655b004d655211511162521f03782"
+      }
+    },
+    "CALCSWLE-CON-031": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Exactly one companion, whom the patient chooses. That no legal authority is needed follows by inference from the free choice",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "HSC 123110(a)",
+          "quote": "The inspection shall be conducted by the patient or patient’s personal representative requesting the inspection, who may be accompanied by one other person of their choosing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c811309f253ac38583c2d6f2b705377a7537a43e55a82bfdd12a8d42ae771ba",
+        "reviewer": "reader-calcswle-2",
+        "reason": "HSC 123110(a) says the patient inspecting records 'may be accompanied by one other person of their choosing', which is exactly one. None, two and three all contradict that number. 'Of their choosing' supports the remark that no legal authority is needed. Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book. The state manual does not set a different number of companions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-REP-001": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The 36 hours run from receiving the information, so the call, case number and form do not start them",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "PEN 11166(a)",
+          "quote": "shall prepare and send, fax, or electronically transmit a written followup report within 36 hours of receiving the information concerning the incident"
+        },
+        {
+          "claim": "Timing of the phone report",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "PEN 11166(a)",
+          "quote": "shall make an initial report by telephone to the agency immediately or as soon as is practicably possible"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "411392eb098221faf89f62eccbcf52e5bee5de43e9c9b4c23fec9916b13be021",
+        "reviewer": "reader-calcswle-2",
+        "reason": "PEN 11166(a) requires the written follow-up 'within 36 hours of receiving the information concerning the incident'. The phone call is a separate, earlier duty, so B does not start the clock. A case number (C) and a finished form (D) appear nowhere as triggers. Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-REP-002": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Self-neglect is a negligent failure of the elder's own reasonable self-care. Repeated dosing errors despite clear instructions fit. The pharmacy closure, informed refusal and aide's failure are excluded by inference, because none is the elder's negligent failure",
+          "url": "https://cdss.ca.gov/MandatedReporting/story_content/external_files/SOC341.pdf",
+          "edition": "Form SOC 341, February 2024",
+          "locator": "General instructions, definition of neglect",
+          "quote": "Neglect means the negligent failure of an elder or dependent adult or of any person having the care or custody of an elder or a dependent adult to exercise that degree of self-care or care that a reasonable person in a like position would exercise."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46f261d8190a6d24b98a4bee51a4a2a1ca8721d690f73e5d86189ecabec4a48d",
+        "reviewer": "reader-calcswle-2",
+        "reason": "SOC 341 defines neglect to include an elder's own negligent failure to use reasonable self-care. A person who manages her own medication and repeatedly misdoses despite clear instructions fits. A is a supply failure, C is an informed choice, and D is the aide's failure, so none shows the elder's own negligence. Age 79 is above the form's age-60 threshold. Round 2 check: WIC 15610.57(a)(2) in the 2026 law book includes an elder's own negligent failure of self-care, which supports B. That book defines elder as 65 or older, not 60, and age 79 meets both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://cdss.ca.gov/MandatedReporting/story_content/external_files/SOC341.pdf": "c010bb5b46626be03963510292c39e313237ac228289764ffa66f9d2ca069685"
+      }
+    },
+    "CALCSWLE-REP-018": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The special rule needs a licensed physician's dementia diagnosis in the resident who caused the abuse, and no serious bodily injury. It sets 24-hour written reports to two agencies",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "WIC 15630(b)(1)(A)(i)",
+          "quote": "If the abuse was allegedly caused by another resident of the facility with dementia diagnosed by a licensed physician and there was no serious bodily injury, the reporter shall submit a written report of the known, suspected, or alleged instance of abuse to both of the following agencies within 24 hours: (I) The long-term care ombudsman. (II) The local law enforcement agency."
+        },
+        {
+          "claim": "When the clock starts",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "WIC 15630(b)(1)(A)(iii)",
+          "quote": "the time limit for reporting begins when the mandated reporter observes, obtains knowledge of, or suspects the abuse or neglect"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0bb893e590a42664c19831d7bb813aa3abb831bd866c51b8329033a08e870a4",
+        "reviewer": "reader-calcswle-2",
+        "reason": "WIC 15630(b)(1)(A)(i) applies when abuse was allegedly caused by another resident 'with dementia diagnosed by a licensed physician' and there was no serious bodily injury. That needs a physician and the aggressor, so B. A and D use a psychologist, and C and D diagnose the victim. The 24-hour reports to the ombudsman and police and the clause (iii) clock are stated as in the text. Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book. The 2023 edition has older wording from before the 2024 amendment, so it is not a conflict.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-REP-028": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Intellectual disability alone is not grave disability",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002",
+          "quote": "The term “gravely disabled” does not include persons with intellectual disabilities by reason of the disability alone."
+        },
+        {
+          "claim": "A listed cause is needed, so a second opinion on the same diagnosis, adulthood or a first hold does not fill the gap",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002",
+          "quote": "unable to provide for the person’s basic needs for food, clothing, shelter, personal safety, or necessary medical care because of [a mental health disorder/a severe substance use disorder"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a364b34902098f8d5f1e8c4b3465747555a605b83f47c32fcf92ff35779e5bcf",
+        "reviewer": "reader-calcswle-2",
+        "reason": "CACI 4002, which names section 5008(h) as its source, says gravely disabled 'does not include persons with intellectual disabilities by reason of the disability alone' and lists the qualifying causes. So another basis is needed (D). A second opinion on the same diagnosis (A) adds no cause, and nothing makes the diagnosis enough by age (B) or for a first hold (C). Round 2 check: the 2024 Senate analysis and the 2025 POST workbook list the same qualifying causes and do not add intellectual disability. The 2023 book does not print section 5008.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "CALCSWLE-REP-029": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The threshold is objectively reasonable suspicion in light of training and experience",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "PEN 11166(a)(1)",
+          "quote": "it is objectively reasonable for a person to entertain a suspicion, based upon facts that could cause a reasonable person in a like position, drawing, when appropriate, on the person’s training and experience, to suspect child abuse or neglect"
+        },
+        {
+          "claim": "No confirmation or clinical finding is needed",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "PEN 11166(a)(1)",
+          "quote": "does not require certainty that child abuse or neglect has occurred nor does it require a specific medical indication of child abuse or neglect"
+        },
+        {
+          "claim": "Knowledge gained at work is enough. That direct treatment is unnecessary follows by inference",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "PEN 11166(a)",
+          "quote": "in the mandated reporter’s professional capacity or within the scope of the mandated reporter’s employment, has knowledge of or observes a child"
+        },
+        {
+          "claim": "LCSWs are bound by the child abuse reporting duty",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 4992.3(x)",
+          "quote": "Failure to comply with the child abuse reporting requirements of Section 11166 of the Penal Code."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eea360e293f8a4357bc439890e47f80d0de7384086146b6a88a0a57a07d07038",
+        "reviewer": "reader-calcswle-2",
+        "reason": "PEN 11166(a) covers knowledge gained in a professional capacity or within the scope of employment, and (a)(1) sets objectively reasonable suspicion with no certainty or medical indication needed. BPC 4992.3(x), confirmed in the LCSW article, ties LCSWs to that duty. This gives A and rules out waiting for a second source (B) or clinical findings (D). Nothing requires a personal assessment (C). Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book. Section 11166 changed only in later parts on missing children.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-004": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The client's allegation about a previous psychotherapist triggers the duty to provide the brochure",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 728(a)",
+          "quote": "who becomes aware through a client that the client had alleged sexual intercourse or alleged sexual behavior or sexual contact with a previous psychotherapist during the course of a prior treatment shall provide to the client a brochure developed pursuant to Section 337 that delineates the rights of, and remedies for, clients"
+        },
+        {
+          "claim": "The brochure must also be discussed",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 728(a)",
+          "quote": "the psychotherapist or employer shall discuss the brochure with the client"
+        },
+        {
+          "claim": "An ASW is covered",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 728(c)(1)(K)",
+          "quote": "An associate clinical social worker"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fe1beb8a055fe0be546745a3484c9141dadb2bb8dc76fed1a5a88247b2f7ccc",
+        "reviewer": "reader-calcswle-2",
+        "reason": "BPC 728(a) requires a psychotherapist told by a client of sexual contact with a previous psychotherapist during treatment to provide the state brochure on rights and remedies and discuss it. 728(c)(1)(K) lists an associate clinical social worker. The complaint form, agency guide and hearing instructions are not the document the section names. Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-005": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Community organizing for health services is within clinical social work, with no public agency limit. It is listed separately from psychotherapy",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 4996.9, paragraph 2",
+          "quote": "helping communities to organize, to provide, or to improve social or health services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac2160e4c057fc0328ed53e9349a154af1bac6acf2fab2013656d5373d23f7eb",
+        "reviewer": "reader-calcswle-2",
+        "reason": "BPC 4996.9 lists 'helping communities to organize, to provide, or to improve social or health services' among the applications of social work principles and methods in clinical social work. It states no public agency condition (B). Inclusion defeats C, and the separate definition of psychotherapy defeats D. Round 2 check: none of the added sources prints or describes section 4996.9.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-007": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The exact full title that must appear with ASW",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "16 CCR 1811(a)(2)(E), operative April 1, 2026",
+          "quote": "The abbreviation “ASW” shall not be used in an advertisement unless the title “Registered Associate Clinical Social Worker” appears in the advertisement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "586310abc6ee30c863cc36ca46248ef36485006a03a27c2e475233f6eb6b1712",
+        "reviewer": "reader-calcswle-2",
+        "reason": "16 CCR 1811(a)(2)(E) bars 'ASW' in an advertisement unless 'Registered Associate Clinical Social Worker' appears. C is that exact title. A omits Registered, B reorders the title, and D replaces Registered with Supervised. Round 2 check: none of the added sources covers this advertising rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-012": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Occurrence is settled by the record",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 4992.3(a)",
+          "quote": "The record of conviction shall be conclusive evidence only of the fact that the conviction occurred."
+        },
+        {
+          "claim": "Discipline and professional relevance stay open",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 4992.3(a)",
+          "quote": "The board may inquire into the circumstances surrounding the commission of the crime in order to fix the degree of discipline or to determine if the conviction is substantially related to the qualifications, functions, or duties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c7e5480a0132bf6f395bb70b13935f0a89918ea672c4f70f279faa55d410781",
+        "reviewer": "reader-calcswle-2",
+        "reason": "BPC 4992.3(a) makes the record conclusive only that the conviction occurred, and lets the Board inquire to fix discipline or decide substantial relation to the profession. Both stay open, so D. A and B reopen whether it occurred, and C drops discipline. Round 2 check: none of the added sources prints section 4992.3.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-022": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Thirty days run from issuance of the new photo ID, not from the court order",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 4992.8",
+          "quote": "The written notice shall be submitted to the board within 30 days of the issuance of a new government-issued photographic identification."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20+30-30",
+          "result": "20",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "30-20",
+          "result": "Ten",
+          "unit": "days",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "30-10",
+          "result": "20",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "7+30-30",
+          "result": "7",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "babfe21f9ef1add6f70a8492d764d2141c9197a969e73bba89311f8a1a881221",
+        "reviewer": "reader-calcswle-2",
+        "reason": "BPC 4992.8 requires written notice within 30 days of issuance of the new government photo ID. I recomputed April 20 plus 30 days: 10 days left in April and 20 in May gives May 20. A counts from the court order (April 7 plus 30 is May 7), and C and D match no statutory period. Round 2 check: none of the added sources prints section 4992.8.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-LAW-023": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A superiority claim needs relevance and objective scientific evidence, so peer opinion, competitor agreement or client improvement is not the test",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2026",
+          "locator": "BPC 651(b)(6)",
+          "quote": "Makes a claim either of professional superiority or of performing services in a superior manner, unless that claim is relevant to the service being performed and can be substantiated with objective scientific evidence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2674215d35681128c265dbffa7b023b60eebf81febf51a18d6ac954cb2f8641a",
+        "reviewer": "reader-calcswle-2",
+        "reason": "BPC 651(b)(6) bars a superiority claim unless it is relevant to the service and 'can be substantiated with objective scientific evidence'. 'Better results than nearby clinics' is such a claim, so C is the remaining condition. Peer reviews, competitor agreement and one practice's own client improvement are not that evidence. Round 2 check: the quoted text is the same in the Board of Psychology 2026 law book.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "15716d810ec3414c9d9a374fbf14914af007357b25c12a3bfed6e198a7323a56"
+      }
+    },
+    "CALCSWLE-INT-006": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The duty applies once colleagues anticipate a sexual relationship, so it does not wait for contact, a complaint or a disruption",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Colleagues",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "2.06(b)",
+          "quote": "Social workers who become involved in, or anticipate becoming involved in, a sexual relationship with a colleague have a duty to transfer professional responsibilities, when necessary, to avoid a conflict of interest."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0f5c6cdbdfa0134656d77d022e3ac98484d2cf69a04c02e5b924c45ba36093d",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 2.06(b) applies to those who 'become involved in, or anticipate becoming involved in' a sexual relationship with a colleague. These two are planning one, so any conflicting duties must move before it starts (B). A, C and D all wait for a later event the text does not require. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Colleagues": "7b87aa4d97a82af7f8026dd61fc9d4e48f83bd83d64948ffb985564eed39f784"
+      }
+    },
+    "CALCSWLE-INT-013": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Proficiency must match the interaction, and psychotherapy differs from everyday conversation. That exploring feelings is the relevant skill follows by inference",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice",
+          "edition": "NASW Standards and Indicators for Cultural Competence, 2015",
+          "locator": "Standard 9, interpretation",
+          "quote": "speaks the client’s preferred language with the proficiency required for specific interaction one is having (for example, the language skill is different for casual conversation as compared with psychotherapy)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0925f3aee5df0ae2866a8ee6544c42acd7a2fe71ff1fe59115248c821225fd33",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW Cultural Competence Standard 9 asks for the proficiency 'required for specific interaction' and contrasts casual conversation with psychotherapy. Exploring complex feelings is the option that matches psychotherapy. B is the casual skill the text contrasts, C is a medication review task and D is written translation. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice": "15040c8d9125af04e547af2cdce6c942389b954c669362d5825786ce80173cfa"
+      }
+    },
+    "CALCSWLE-INT-017": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The employer is responsible for competence across all services. That the therapists keep their own clinical duties is supported only by inference",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 9, interpretation",
+          "quote": "When clinical social workers employ staff, they, as employers, bear responsibility for the competency of all services provided, maintaining clinical and ethical standards."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d938d4fabdbcfbce3299ac18080ed69aeafe740fbde949c25b9fe6ba9d47768",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Fresh reading of the new wording. NASW Clinical Standard 9 says social workers who employ staff 'bear responsibility for the competency of all services provided, maintaining clinical and ethical standards'. The stem now asks what the LCSW is responsible for, and A repeats that. B, C and D each limit the duty with 'only' to licenses, joint cases or billing, which contradicts 'all services'. The explanation stays within the standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers": "513dfa70919f457ab4075728a89ae37a352c201d2231b1c4f60f462f439c9650"
+      }
+    },
+    "CALCSWLE-INT-021": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A second supervisor working closely with the first is the suggested arrangement",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Best-Practice-Standards-in-Social-Work-Supervision",
+          "edition": "NASW/ASWB Best Practice Standards in Social Work Supervision, 2013",
+          "locator": "Standard 4, Alternative Practice",
+          "quote": "In situations in which the supervisor does not have the skills to provide the alternative practice, it may be necessary to involve a second supervisor. In such cases, the two supervisors should work closely together"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33ade87193496ef2e58cde27846dbd1b6c74ef41cbc10919956173072b91df82",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Supervision Standard 4, Alternative Practice, says that when the supervisor lacks the skills a second supervisor may be necessary and 'the two supervisors should work closely together'. That is A. Separate plans (B) lack the coordination, and occasional specialist advice (C) or peer review (D) is not a second supervisor. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Best-Practice-Standards-in-Social-Work-Supervision": "01d067295b29a9581d869f01ef639e6c316814870186783bae6f9d10bfc5dbab"
+      }
+    },
+    "CALCSWLE-INT-025": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "All four kinds of preparation come before use, from people competent in the method",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.04(b)",
+          "quote": "use intervention techniques or approaches that are new to them only after engaging in appropriate study, training, consultation, and supervision from people who are competent in those interventions or techniques"
+        },
+        {
+          "claim": "Intention to gain competence relates to accepting work",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "4.01(a)",
+          "quote": "only on the basis of existing competence or the intention to acquire the necessary competence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49b307d26f9853c12876258485b543e7bd0b4982dda15bb7e052292a9567e5d9",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.04(b) allows new techniques 'only after engaging in appropriate study, training, consultation, and supervision' from competent people. A lists all four. B, C and D each omit required elements and add outcome review, client approval or agency monitoring, which the section does not list. 4.01(a) supports the remark about accepting employment. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2",
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals": "99e7298ee533fb61f015b999a7b9612a18993d20789d9865dc5518f82fd5dc73"
+      }
+    },
+    "CALCSWLE-REL-002": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Client status is clarified with everyone receiving the joint service, so payment or who applied does not limit it",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.06(d)",
+          "quote": "should clarify with all parties which individuals will be considered clients"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1edea81aefce0cecca95fac9d72ee66805484861ef71770e73bb4cd49764047",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.06(d) says workers serving related people 'should clarify with all parties which individuals will be considered clients'. Mother and son are the parties in joint counseling, so B. Payer, applicant and named insured each cover only one person. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-REL-007": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The check is on the client's wishes and interests",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.03(c)",
+          "quote": "social workers should seek to ensure that the third party acts in a manner consistent with clients’ wishes and interests"
+        },
+        {
+          "claim": "Permission comes from an appropriate third party and the client still gets an explanation",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.03(c)",
+          "quote": "seeking permission from an appropriate third party, informing clients consistent with their level of understanding"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b66f2c1526fbc5c4d31dbf9812413b73a16c0ab42e0edb7d90c11812a52cf48c",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.03(c) says the worker should seek to ensure the third party 'acts in a manner consistent with clients' wishes and interests'. That is C. Family priorities, the referrer's goals and the agency plan are not the test. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-REL-008": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Discuss the current relationship and the effects of adding a provider before agreeing to serve",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-in-Practice-Settings",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "3.06(a)",
+          "quote": "should discuss with potential clients the nature of the clients’ current relationship with other service providers and the implications, including possible benefits or risks, of entering into a relationship with a new service provider"
+        },
+        {
+          "claim": "The discussion comes before acceptance",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-in-Practice-Settings",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "3.06(a)",
+          "quote": "should carefully consider the client’s needs before agreeing to provide services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b288cdcfedc038c936405d637aa07d38609e5d67cd67c3a27eb7043512afb92b",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Fresh reading of the new wording. NASW 3.06(a) says to discuss with potential clients 'the nature of the clients' current relationship with other service providers and the implications, including possible benefits or risks, of entering into a relationship with a new service provider'. D is that pair. 'Services too' makes clear the teen is adding a worker, so the transfer terms in A and B do not fit, and fees and discharge (C) leave out the current care.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-in-Practice-Settings": "0fa7b985aaa3adc3a2bce505c743ce6e1183bfecbf8714e8931feddb7804a12a"
+      }
+    },
+    "CALCSWLE-REL-044": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Responsibilities of other parties belong in the plan. The standard does not name renewal criteria, staff qualifications or substitutions, so those options fail by inference",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-Social-Work-Case-Management",
+          "edition": "NASW Standards for Social Work Case Management, 2013",
+          "locator": "Standard 6, interpretation",
+          "quote": "Delineation of the responsibilities of the social work case manager, the client, and other involved parties is integral to service planning and successful implementation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f094a8bc945ff413ec694f8c43532506ffc0b7d569c7ac43ec21bfabb409c980",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Case Management Standard 6 says setting out the responsibilities of the case manager, the client 'and other involved parties is integral to service planning'. The agency's agreed duties are such responsibilities, so D. Renewal criteria, aide qualifications and substitution procedures are agency policies, not responsibilities under the plan. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-Social-Work-Case-Management": "278193b8855d7c117495c14218fe6068891b443504b6ec4020524596867eea36"
+      }
+    },
+    "CALCSWLE-REL-045": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The distinction is normative behavior from symptoms",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice",
+          "edition": "NASW Standards and Indicators for Cultural Competence, 2015",
+          "locator": "Standard 4, indicators",
+          "quote": "conducting a comprehensive assessment of clients in which culturally normative behavior is differentiated from potentially problematic or symptomatic behavior"
+        },
+        {
+          "claim": "Strengths and challenges inform the plan",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice",
+          "edition": "NASW Standards and Indicators for Cultural Competence, 2015",
+          "locator": "Standard 4, indicators",
+          "quote": "assess cultural strengths and challenges and their impact on individual and group functioning, and integrate this understanding into intervention plans"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "16d2f87bcf078514b059b672c6ad910c045e5192bc55bc98c21eff5de0ccbe87",
+        "reviewer": "reader-calcswle-2",
+        "reason": "The Standard 4 indicators call for an assessment in which 'culturally normative behavior is differentiated from potentially problematic or symptomatic behavior'. A restates that for eye contact. B, C and D name distinctions the indicator does not make. The strengths and challenges sentence matches the next indicator. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice": "15040c8d9125af04e547af2cdce6c942389b954c669362d5825786ce80173cfa"
+      }
+    },
+    "CALCSWLE-REL-046": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The stated risk is that members may not keep the agreement",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.07(f)",
+          "quote": "Social workers should inform participants in family, couples, or group counseling that social workers cannot guarantee that all participants will honor such agreements."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9df5bea40f84388c8a542755c6af1ce135b3d58f200415a788ac3ee5c5200736",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.07(f) says to inform group participants that workers 'cannot guarantee that all participants will honor such agreements' on confidentiality. That is the risk in B. Different views of privacy, reluctance and peer pressure are group issues the section does not name. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-REL-047": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Orientation covers the setting",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice",
+          "edition": "NASW Standards and Indicators for Cultural Competence, 2015",
+          "locator": "Standard 9, interpretation",
+          "quote": "offered orientation and training for the type of setting and services that are being provided (for example, health, legal, mental health, child welfare)"
+        },
+        {
+          "claim": "It covers terms, confidentiality, relationships and ethics, not diagnosis, eligibility or filing",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice",
+          "edition": "NASW Standards and Indicators for Cultural Competence, 2015",
+          "locator": "Standard 9, interpretation",
+          "quote": "guidelines regarding specialized terms and concepts, confidentiality, interpreter–client relationships, and social work ethics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5dd8ffd5f68ca0dfd6eb96822b71a50c62a55969d5ac7236a94f76a2483751c",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Cultural Competence Standard 9 says interpreter orientation includes 'specialized terms and concepts, confidentiality, interpreter-client relationships, and social work ethics'. C combines those. Diagnosis (A), eligibility and placement (B) and filing (D) are staff tasks the standard does not list. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-and-Indicators-for-Cultural-Competence-in-Social-Work-Practice": "15040c8d9125af04e547af2cdce6c942389b954c669362d5825786ce80173cfa"
+      }
+    },
+    "CALCSWLE-PRC-002": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Current clients may not be asked, including for reuse of a prior statement. Others are barred only when vulnerable to undue influence",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "4.07(b)",
+          "quote": "should not engage in solicitation of testimonial endorsements (including solicitation of consent to use a client’s prior statement as a testimonial endorsement) from current clients or from other people who, because of their particular circumstances, are vulnerable to undue influence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4eb02e3502eb5e90445571fa47268f78582d17046ed5f3b266c46140f0d339cc",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 4.07(b) bars soliciting testimonials from current clients, expressly including consent to reuse a prior statement, so B violates it. It bars others only if vulnerable to undue influence. A rules that out, and C and D describe people with no stated vulnerability. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals": "99e7298ee533fb61f015b999a7b9612a18993d20789d9865dc5518f82fd5dc73"
+      }
+    },
+    "CALCSWLE-PRC-005": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Both entitlement and availability through the agency are needed",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.13(c)",
+          "quote": "Social workers should not solicit a private fee or other remuneration for providing services to clients who are entitled to such available services through the social workers’ employer or agency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "964d9340b67866b70d25abeb43c06b705c3e409113bf738d8a63fba0a04b025e",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.13(c) bars a private fee for clients 'entitled to such available services' through the worker's employer or agency. Both entitlement and availability are needed, so A. B lacks availability, C lacks entitlement and D lacks both. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-PRC-006": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Advertising needs training to provide the electronic service itself. That assessment or crisis training alone is too narrow follows by inference",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 1.02, interpretation",
+          "quote": "They should advertise only those electronic services they are licensed or certified and trained to provide in their areas of competence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ccc588509462df8e3e9f1e4acea1a90e93f062a9eeac91f4bdd3162507a37d0",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Technology Standard 1.02 limits advertising to electronic services the worker is 'trained to provide'. The service advertised is video treatment, so training to conduct those sessions fits (B). Assessment (A) and crisis work (D) are only parts of it, and more in-person training (C) is not electronic. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice": "087b871fb1d45f7f3ecdfc6e2ae3f9bf49f316bdefbc7e6a593bf07debe2aae3"
+      }
+    },
+    "CALCSWLE-PRC-007": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Progress notes on response to treatment are required in the record",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8, interpretation",
+          "quote": "Progress notes document the client’s response to treatment and are required in the clinical record."
+        },
+        {
+          "claim": "The separate analyses may be psychotherapy notes",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8, interpretation",
+          "quote": "documenting or analyzing the contents of conversation during a private counseling session or a group, joint, or family counseling session and that are separated from the rest of the patient’s medical record"
+        },
+        {
+          "claim": "What psychotherapy notes leave out, so they cannot replace progress notes",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8, interpretation",
+          "quote": "counseling session start and stop times, the modalities and frequencies of treatment furnished, or results of clinical tests; nor do they include summaries of diagnosis, functional status, treatment plan, symptoms, prognosis, and progress to date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b92e42ba4fe86dce74cac50a1054a7598ea5e8177219fab2cd0726097cf47ffb",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Clinical Standard 8 says progress notes 'document the client's response to treatment and are required in the clinical record', and separates them from psychotherapy notes kept in a secure file. That gives C. Redacted analyses (A), a pointer (B) and dates alone (D) do not record treatment response. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers": "513dfa70919f457ab4075728a89ae37a352c201d2231b1c4f60f462f439c9650"
+      }
+    },
+    "CALCSWLE-PRC-008": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Both a value finding and no feasible equally effective consent alternative are needed after rigorous review. Agency support and extra cost are not listed",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-the-Social-Work-Profession",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "5.02(h)",
+          "quote": "unless rigorous and responsible review of the research has found it to be justified because of its prospective scientific, educational, or applied value and unless equally effective alternative procedures that do not involve waiver of consent are not feasible"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "361c9997378f62d3c3a4306997709f7b2bfdfb66d0fc350b73a9277b84adabb1",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 5.02(h) needs review finding prospective value and that equally effective alternatives without a waiver 'are not feasible'. D has both. A fails because a higher cost is not infeasibility, B because agency support is not value, and C fails on both. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-the-Social-Work-Profession": "33ce8937e59cb228047324d8a4358f5498f5ebc0ef158d127719d420191f622d"
+      }
+    },
+    "CALCSWLE-PRC-009": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The trigger is that the referrer provides no professional service, not the pay structure or funding",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.16(c)",
+          "quote": "Social workers are prohibited from giving or receiving payment for a referral when no professional service is provided by the referring social worker."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7da66a17438b07546131f76dd39aafe5c63e80fbcab4b94e10e0372785b43691",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.16(c) bars giving or receiving payment for a referral 'when no professional service is provided by the referring social worker'. That is A. The clinician's salary, a fixed amount and the funding source are not part of the rule. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-PRC-010": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Reasonable efforts to correct are expected",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 1.02, interpretation",
+          "quote": "Social workers should make reasonable effort to correct inaccuracies."
+        },
+        {
+          "claim": "This reaches information posted by others",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 1.02, interpretation",
+          "quote": "periodically review information posted online by themselves or other parties to ensure that their professional credentials and other information are accurately portrayed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34677f58685ca202ebc7f2077adcd31df2c1ab7a48a1b2bc2240bbe994ac0124",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Technology Standard 1.02 says to review information posted by oneself or others and 'make reasonable effort to correct inaccuracies'. B states that. A, C and D leave the false directory entry uncorrected. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice": "087b871fb1d45f7f3ecdfc6e2ae3f9bf49f316bdefbc7e6a593bf07debe2aae3"
+      }
+    },
+    "CALCSWLE-PRC-011": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The harm exception covers the client or others and needs serious, foreseeable and imminent harm. Other compelling reasons are a separate exception",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.03(i)",
+          "quote": "Exceptions may arise when the search is for purposes of protecting the client or others from serious, foreseeable, and imminent harm, or for other compelling professional reasons."
+        },
+        {
+          "claim": "Consent is the default",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.03(i)",
+          "quote": "Social workers should obtain client consent before conducting an electronic search on the client."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a72ff0778a715461cb7e6984109a6b889c781b2f84c0918a16581839ad07f8a",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.03(i) allows a search without consent to protect 'the client or others from serious, foreseeable, and imminent harm'. C has the right people and all three qualities. A and D replace imminent with persistent, and B and D leave out others. The explanation correctly notes the separate compelling reasons exception. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-PRC-012": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Explanation, assent and written proxy consent are all needed",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-the-Social-Work-Profession",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "5.02(g)",
+          "quote": "social workers should provide an appropriate explanation to the participants, obtain the participants’ assent to the extent they are able, and obtain written consent from an appropriate proxy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "546f6a5834c16d08e1b27e9df25626e89227ca9c49de7f08909afa66235072f6",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 5.02(g) requires explanation, assent as able and 'written consent from an appropriate proxy'. The stem supplies the first two, leaving D. A is oral, and B and C come from the project director, who is not a proxy. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-the-Social-Work-Profession": "33ce8937e59cb228047324d8a4358f5498f5ebc0ef158d127719d420191f622d"
+      }
+    },
+    "CALCSWLE-PRC-013": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The three conditions, including discussion of the clinical and other consequences of nonpayment",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.17(c)",
+          "quote": "if the financial contractual arrangements have been made clear to the client, if the client does not pose an imminent danger to self or others, and if the clinical and other consequences of the current nonpayment have been addressed and discussed with the client"
+        },
+        {
+          "claim": "The rule applies to fee-for-service work",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.17(c)",
+          "quote": "Social workers in fee-for-service settings may terminate services to clients who are not paying an overdue balance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae3b03612d2ab8c4b794ccb661496c2c073b645f28e3d4e1dcc1921d217aea6a",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 1.17(c) allows termination for an overdue balance if terms are clear, there is no imminent danger and 'the clinical and other consequences of the current nonpayment' were discussed. The stem supplies the first two, leaving A. Revised goals, repayment plans and record transfer are not that condition. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-PRC-014": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Awareness and feasibility are the only conditions. Tracking every reuse is not expected",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 2.24, interpretation",
+          "quote": "Although it would be unreasonable to expect social workers to keep track of all uses of their postings, when feasible social workers should try to correct misuses of their postings when such misuses come to their attention."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9103afdd66f0fb97c5bee5e5b42497bcab782cfed567625bb56be80cf1fe8698",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Technology Standard 2.24 says 'when feasible social workers should try to correct misuses' that 'come to their attention'. B has both conditions. Public harm (A, D) and deliberate distortion (C, D) are not required. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice": "087b871fb1d45f7f3ecdfc6e2ae3f9bf49f316bdefbc7e6a593bf07debe2aae3"
+      }
+    },
+    "CALCSWLE-PRC-015": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Documentation follows each encounter, whether or not the plan changes or the time is billable",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8",
+          "quote": "Documentation shall be recorded after each encounter"
+        },
+        {
+          "claim": "Services on the client's behalf, such as a collateral call, go in the client's record",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8",
+          "quote": "Documentation of services provided to, or on behalf of, the client shall be recorded in the client’s file or clinical record."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "127572df5a1be138ed2d7670d2237ebdd1aa77f371fcd9313fe7436f1f620583",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Clinical Standard 8 requires recording services 'provided to, or on behalf of, the client' and documenting after each encounter, and it mentions phone calls. Both contacts are recorded, so C. A leaves the call out of the record, B depends on a plan change and D on billing, and none of those is a condition. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers": "513dfa70919f457ab4075728a89ae37a352c201d2231b1c4f60f462f439c9650"
+      }
+    },
+    "CALCSWLE-PRC-016": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Each person documents each session separately",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Best-Practice-Standards-in-Social-Work-Supervision",
+          "edition": "NASW/ASWB Best Practice Standards in Social Work Supervision, 2013",
+          "locator": "Standard 3, Documentation",
+          "quote": "Each supervisory session should be documented separately by the supervisor and the supervisee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cd4696e58af2caf0c2061a550f5ac1738e3bb8efda1a4ea99c3b4c3df0e927f",
+        "reviewer": "reader-calcswle-2",
+        "reason": "The Supervision Standards say each session 'should be documented separately by the supervisor and the supervisee'. That is D. A joint entry, taking turns and a combined later entry all lack separate records of the session. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Best-Practice-Standards-in-Social-Work-Supervision": "01d067295b29a9581d869f01ef639e6c316814870186783bae6f9d10bfc5dbab"
+      }
+    },
+    "CALCSWLE-PRC-019": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Session times and test results are excluded",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8, interpretation",
+          "quote": "Psychotherapy notes do not include any information about medication prescription and monitoring, counseling session start and stop times, the modalities and frequencies of treatment furnished, or results of clinical tests"
+        },
+        {
+          "claim": "Separated analyses of private, group or family sessions can qualify",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers",
+          "edition": "NASW Practice Standards for Clinical Social Workers, June 2025",
+          "locator": "Standard 8, interpretation",
+          "quote": "documenting or analyzing the contents of conversation during a private counseling session or a group, joint, or family counseling session and that are separated from the rest of the patient’s medical record"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d6f4b6f292eb53d25b77bbaab9f938602e0ad144d2dc5e9e395dc1f36b8f249",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Clinical Standard 8 excludes session start and stop times and clinical test results from psychotherapy notes, so both parts of C are always outside. A and B each include a session analysis that can qualify when kept separately, and D has two of them. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Practice-Standards-for-Clinical-Social-Workers": "513dfa70919f457ab4075728a89ae37a352c201d2231b1c4f60f462f439c9650"
+      }
+    },
+    "CALCSWLE-PRC-021": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Billing names who provided the service, not who referred, supervised or billed",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-in-Practice-Settings",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "3.05",
+          "quote": "establish and maintain billing practices that accurately reflect the nature and extent of services provided and that identify who provided the service in the practice setting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c3a79d0172d2feb46a97c2608d4e90e657268014ff3854403c42bdfb6c800b39",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 3.05 calls for billing that identifies 'who provided the service in the practice setting'. Kim conducted the session, so A. Lee referred, Patel supervised and Ortiz billed, and none of them provided it. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-in-Practice-Settings": "0fa7b985aaa3adc3a2bce505c743ce6e1183bfecbf8714e8931feddb7804a12a"
+      }
+    },
+    "CALCSWLE-PRC-022": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The periodic check is each worker's own duty and covers others' postings",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 1.02, interpretation",
+          "quote": "Social workers should periodically review information posted online by themselves or other parties to ensure that their professional credentials and other information are accurately portrayed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e64311660efda986ef68ac5b88f68d85ca3cfbeb416cee99e53d1eb3778f317f",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Technology Standard 1.02 says social workers should periodically review information posted 'by themselves or other parties' so that 'their professional credentials' are accurate. That makes it each clinician's own check (B). Supervisor, director and peer checks (A, C, D) move the duty to someone else. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice": "087b871fb1d45f7f3ecdfc6e2ae3f9bf49f316bdefbc7e6a593bf07debe2aae3"
+      }
+    },
+    "CALCSWLE-PRC-026": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Uninvited solicitation of people vulnerable through their circumstances is barred. Agency approval, separate records and a voluntary offer are not listed as exceptions",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "4.07(a)",
+          "quote": "Social workers should not engage in uninvited solicitation of potential clients who, because of their circumstances, are vulnerable to undue influence, manipulation, or coercion."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b89c927307aa237817ce9b4f416d8688d73523f6877371b305a0f4545b137241",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 4.07(a) bars uninvited solicitation of people whose circumstances leave them vulnerable to undue influence. Waiting on this worker's housing recommendation is such a circumstance, so B. Saying it is voluntary (A), agency approval (C) and separate records (D) do not remove the dependence, and the section makes no exception for them. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-as-Professionals": "99e7298ee533fb61f015b999a7b9612a18993d20789d9865dc5518f82fd5dc73"
+      }
+    },
+    "CALCSWLE-PRC-027": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Access is given while others' confidentiality is protected. Masking is one such step, by inference",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "1.08(c)",
+          "quote": "When providing clients with access to their records, social workers should take steps to protect the confidentiality of other individuals identified or discussed in such records."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "396d2507f2c63d91be1f329e5170f2b4f9dd5dfdd2e298f122c9890188093ed4",
+        "reviewer": "reader-calcswle-3",
+        "reason": "NASW 1.08(a) supports reasonable client access to records, and 1.08(c) says that when giving access social workers should take steps to protect the confidentiality of other individuals identified or discussed in them. Masking the sibling's information does both, so C follows as a direct application, although the Code does not name masking. A: supervised viewing of the full chart still shows the sibling's disclosures. B: nothing in 1.08 makes access to the patient's own entries depend on a sibling's consent. D: a nondisclosure pledge still reveals the information to the patient. The explanation attributes only the privacy duty to 1.08(c). The live NASW page still carries this text and NASW still presents the 2021 updates as current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Clients": "02a41fb4052c28bc278ce9da609a44c3a15fe0c1425aa27051a7b7b9233c11e2"
+      }
+    },
+    "CALCSWLE-PRC-029": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Encryption and confidentiality policies are the two things to verify",
+          "url": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice",
+          "edition": "NASW/ASWB/CSWE/CSWA Standards for Technology in Social Work Practice, 2017",
+          "locator": "Standard 2.08",
+          "quote": "shall take reasonable steps to ensure that business associates use proper encryption and have confidentiality policies and procedures consistent with social work standards and relevant laws"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0bdb790728482ad3ba86bf27bb4a4b530620fc8a4849665113ef7e45bba0902",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Technology Standard 2.08 requires reasonable steps to ensure business associates 'use proper encryption and have confidentiality policies and procedures'. Encryption is given, so A remains. Code review, client signatures and insurer certification are not in the standard. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/Standards-for-Technology-in-Social-Work-Practice": "087b871fb1d45f7f3ecdfc6e2ae3f9bf49f316bdefbc7e6a593bf07debe2aae3"
+      }
+    },
+    "CALCSWLE-PRC-032": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The two findings are interference with practice and inadequate steps. No diagnosis or client injury is listed",
+          "url": "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Colleagues",
+          "edition": "NASW Code of Ethics, 2021 revision, read live December 30, 2026",
+          "locator": "2.08(b)",
+          "quote": "Social workers who believe that a social work colleague’s impairment interferes with practice effectiveness and that the colleague has not taken adequate steps to address the impairment should take action through appropriate channels"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f26be6ac897f47882ff776afdfac96167d5b607b2e3cc7073fe87a2c55771ddc",
+        "reviewer": "reader-calcswle-2",
+        "reason": "NASW 2.08(b) calls for action through appropriate channels when impairment 'interferes with practice effectiveness' and the colleague 'has not taken adequate steps'. D has both. A replaces the second finding with client injury, B replaces the first with a diagnosis, and C has neither. Round 2 check: this rests on an NASW standard, and none of the added sources cites NASW or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English/Social-Workers-Ethical-Responsibilities-to-Colleagues": "7b87aa4d97a82af7f8026dd61fc9d4e48f83bd83d64948ffb985564eed39f784"
+      }
+    },
+    "CALCSWLE-CON-011": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A third person's presence does not defeat confidentiality when disclosure to that person is reasonably necessary to transmit the information or advances the consultation. That a credential, a job or a pledge alone is not enough is an inference from this test.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1970",
+          "locator": "Evidence Code 1012",
+          "quote": "discloses the information to no third persons other than those who are present to further the interest of the patient in the consultation, or those to whom disclosure is reasonably necessary for the transmission of the information or the accomplishment of the purpose"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b1bf67b798b05b0bf6be4a99fef15245db5b51443b8c1f75df319a359e565ba",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Evidence Code 1012 keeps a communication confidential when the only third persons present further the patient's interest or are 'reasonably necessary for the transmission of the information'. A cousin the patient needs to help her respond fits that, so C. A certificate (A), a clinic job (B) and a signed pledge (D) say nothing about necessity in this session. The passage is the same in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-CON-029": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A recipient needs a new authorization to disclose further, unless law requires or permits it.",
+          "url": "https://apcp.assembly.ca.gov/sites/privacycp.assembly.ca.gov/files/SB%201184%20%28Cortese%29%20.pdf",
+          "edition": "Assembly Privacy Committee analysis of SB 1184, June 21, 2022 hearing, stating existing law under Civil Code 56.13. A restatement; later amendment not excluded from this document",
+          "locator": "Existing law, item 8, citing Civil Code 56.13",
+          "quote": "may not further disclose that medical information except in accordance with a new authorization that meets specified requirements, or as specifically required or permitted by other provisions of law"
+        },
+        {
+          "claim": "A 2025 court form still uses the same rule, so the original authorization does not cover onward release.",
+          "url": "https://www.santacruz.courts.ca.gov/system/files/forms-and-filings/cc-packet-april-2025.pdf",
+          "edition": "Santa Cruz Superior Court release form, version April 5, 2025. It repeats the wording of Civil Code 56.13 but misnames the code as Health and Safety Code",
+          "locator": "Authorization for release, redisclosure notice",
+          "quote": "may not further disclose the medical information except in accordance with a new authorization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "007483217640b0d5d3d82327293d762900646c110d212fb58897a6e8347a1890",
+        "reviewer": "reader-calcswle-2",
+        "reason": "The key rests on Civil Code 56.13: a recipient under an authorization 'may not further disclose' except under 'a new authorization' or as other law allows. The 2022 Assembly analysis states that and cites the section, and the June 2025 state health information manual (section 2.1.1) cites 56.13 for the same limit of an exception or an additional authorization. That satisfies me the rule is current. The first authorization (B), the new recipient's request (C) and the original provider's approval (D) are none of these.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://apcp.assembly.ca.gov/sites/privacycp.assembly.ca.gov/files/SB%201184%20%28Cortese%29%20.pdf": "e1b408fb071bebe2a59e805e69262950576647e8debfa8e1ef8a610a66ea72f5",
+        "https://www.santacruz.courts.ca.gov/system/files/forms-and-filings/cc-packet-april-2025.pdf": "e7841f36924071f910ac5253a1d21db5ac08734cb6c5f7546e1b471dbb5295a5"
+      }
+    },
+    "CALCSWLE-CON-032": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The provider may decline patient access for a substantial risk of harm.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 888, effective January 1, 2023",
+          "locator": "Health and Safety Code 123115(b)",
+          "quote": "the provider may decline to permit inspection or provide copies of the records to the patient, subject to the following conditions"
+        },
+        {
+          "claim": "The patient may designate one of the listed licensed professionals, including an LCSW. A registered associate, patient relations officer or eligibility worker is not listed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 888, effective January 1, 2023",
+          "locator": "Health and Safety Code 123115(b)(2)(A)",
+          "quote": "licensed clinical social worker, or licensed professional clinical counselor, designated by request of the patient"
+        },
+        {
+          "claim": "The designation is made by written authorization of the patient.",
+          "url": "https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf",
+          "edition": "California Statewide Health Information Policy Manual, June 2025",
+          "locator": "Patient access to mental health records, denial procedure, citing Health and Safety Code 123115(b)",
+          "quote": "licensed clinical social worker, or licensed professional clinical counselor designated by written authorization of the patient"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a91289e72d1a683ea34e678ac6de62c7e186a22c92e1721c8e7ca68eb291019a",
+        "reviewer": "reader-calcswle-2",
+        "reason": "HSC 123115(b)(2)(A) requires access by 'a licensed physician and surgeon, licensed psychologist, licensed marriage and family therapist, licensed clinical social worker, or licensed professional clinical counselor' the patient designates. An LCSW is listed, so D. An associate registration (A), a patient relations officer (B) and an eligibility worker (C) are not. Paragraph (3) uses 'written authorization of the patient', which supports the explanation. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4",
+        "https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf": "7bd994758e1a92f3d1dfd84d57a60f9e867559fee3a024212fef96b2f4f58d38"
+      }
+    },
+    "CALCSWLE-REP-003": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A person who can survive safely with responsible help is not gravely disabled under this test.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Subdivision (d)(1)-(2) is word for word the same in the Board's 2026 edition (statutes through the 2025 session); Stats 2024 ch 492 changed other wording in the section",
+          "locator": "Welfare and Institutions Code 5250(d)(1)",
+          "quote": "a person is not “gravely disabled” if that person can survive safely without involuntary detention with the help of responsible family, friends, or others who are both willing and able to help provide for the person’s basic personal needs for food, clothing, or shelter"
+        },
+        {
+          "claim": "The helpers themselves must state willingness and ability in writing, so an oral promise or another person's note does not count.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Subdivision (d)(1)-(2) is word for word the same in the Board's 2026 edition (statutes through the 2025 session); Stats 2024 ch 492 changed other wording in the section",
+          "locator": "Welfare and Institutions Code 5250(d)(2)",
+          "quote": "unless they speciﬁcally indicate in writing their willingness and ability to help, family, friends, or others shall not be considered willing or able to provide this help"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c906419aa09fc9a2eb33e762e78abb8fe75bb5ebbe1b5985242d0560e0d8bbc9",
+        "reviewer": "reader-calcswle-2",
+        "reason": "WIC 5250(d)(2) says friends 'shall not be considered willing or able' to help unless 'they specifically indicate in writing their willingness and ability'. The writing must be the friend's own, so C. An oral promise (A), an LCSW's note of it (B) and a coordinator's assessment (D) are not. Section 5250 was amended by Stats 2024 ch 492, so I read it in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt): (d)(1) and (d)(2) are unchanged, and only (d)(3) and other wording moved.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-REP-010": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Seeking therapy to escape detection after a crime or tort defeats privilege. The test is why services were sought, so success of the concealment is not required (inference), and a completed offense is covered.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1018",
+          "quote": "if the services of the psychotherapist were sought or obtained to enable or aid anyone to commit or plan to commit a crime or a tort or to escape detection or apprehension after the commission of a crime or a tort"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28f59207aacb8fe47b3a496631ea0f7be6687b763cf249c7c9cd81493d16a581",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Evidence Code 1018 removes privilege when services were sought to enable anyone 'to escape detection or apprehension after the commission of a crime or a tort'. Hiding past fraud from investigators is that aim, so B. The completed offense does not save privilege (A), the text turns on why help was sought and not on success (C), and no further offense is needed (D). Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-REP-017": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The exclusion needs consultation with a physician who examined the minor; a nurse, counselor or social worker is not listed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 770, effective January 1, 2023",
+          "locator": "Penal Code 11165.2(b), final paragraph",
+          "quote": "An informed and appropriate medical decision made by parent or guardian after consultation with a physician or physicians who have examined the minor does not constitute neglect"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2635d844812393458529503e88ff5fcf149bde239719fd46c011459fb2844ff",
+        "reviewer": "reader-calcswle-2",
+        "reason": "The last paragraph of Penal Code 11165.2(b) excludes an informed, appropriate medical decision made 'after consultation with a physician or physicians who have examined the minor'. That needs both a physician and an examination, so A. The nurse, counselor and social worker are not physicians, and the nurse only read the chart. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt), with no amendment after 2022.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-REP-022": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "The 72 hours start at first detention, not at arrival, admission or assessment.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "The 72-hour period begins at the time when the person is ﬁrst detained."
+        },
+        {
+          "claim": "The hold has a 72-hour maximum.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "period of up to 72 hours for assessment, evaluation, and crisis intervention"
+        },
+        {
+          "claim": "Section 5151(a) uses the same 72-hour maximum and the same start.",
+          "url": "https://www.dhcs.ca.gov/wp-content/uploads/2025/10/BHIN-23-051.pdf",
+          "edition": "DHCS Behavioral Health Information Notice 23-051, September 28, 2023, describing sections 5150 and 5151 as amended by AB 2275 effective January 1, 2023; no later amendment of 5151 was looked up (that section is not in the Psychology law books)",
+          "locator": "W&I Code section 5151",
+          "quote": "for a period not to exceed 72 hours. AB 2275 clarifies that the 72-hour period begins at the time that the person was first detained."
+        },
+        {
+          "claim": "Weekends and holidays may be excluded only with the state certification for the facility.",
+          "url": "https://www.dhcs.ca.gov/wp-content/uploads/2025/10/BHIN-23-051.pdf",
+          "edition": "DHCS Behavioral Health Information Notice 23-051, September 28, 2023, describing sections 5150 and 5151 as amended by AB 2275 effective January 1, 2023; no later amendment of 5151 was looked up (that section is not in the Psychology law books)",
+          "locator": "Footnote 6, quoting section 5151(a)",
+          "quote": "Saturdays, Sundays, and holidays may be excluded from the period if the State Department of Health Care Services certifies for each facility"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "414f30cc5f2ef3a93095c76b508008c9eee2ed57b654cec21a9eb832b7763d72",
+        "reviewer": "reader-calcswle-2",
+        "reason": "WIC 5150(a) says 'The 72-hour period begins at the time when the person is first detained', which here is the field hold, so B. DHCS notice 23-051 says the same of the section 5151 period. Admission (A), the assessment (C) and arrival (D) all come later. Section 5150(a) is unchanged in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4",
+        "https://www.dhcs.ca.gov/wp-content/uploads/2025/10/BHIN-23-051.pdf": "20a6d80b3fdfcf56247c78b1244f5d8e6509e1aec2a576d95c3c29afdb86a1c7"
+      }
+    },
+    "CALCSWLE-REP-025": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A court appointment ordinarily removes the privilege.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1987",
+          "locator": "Evidence Code 1017(a)",
+          "quote": "There is no privilege under this article if the psychotherapist is appointed by order of a court to examine the patient"
+        },
+        {
+          "claim": "The privilege stays only when defense counsel requested the appointment for advice on an insanity plea or a mental-condition defense; sentencing, probation and prosecution purposes are excluded because they are not listed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1987",
+          "locator": "Evidence Code 1017(a)",
+          "quote": "this exception does not apply where the psychotherapist is appointed by order of the court upon the request of the lawyer for the defendant in a criminal proceeding in order to provide the lawyer with information needed so that he or she may advise the defendant whether to enter or withdraw a plea based on insanity or to present a defense based on his or her mental or emotional condition"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28227e7e95c8116c06eb690cff2db649ded10d8bc365f6a48d8641c64676e951",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Evidence Code 1017(a) keeps privilege when defense counsel requests the appointment to advise 'whether to enter or withdraw a plea based on insanity' or on a mental-condition defense. Advice on withdrawing an insanity plea is A. A shorter sentence (B), probation treatment (C) and release supervision (D) are not pleas or defenses. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-REP-026": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "A mutual fight between minors is outside the definition of child abuse. No subdivision makes intent or visible injury an exception, so the other options fail by inference.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2007, effective January 1, 2008",
+          "locator": "Penal Code 11165.6",
+          "quote": "“Child abuse or neglect” does not include a mutual affray between minors."
+        },
+        {
+          "claim": "Non-accidental physical injury to a child is otherwise within the definition, so bruising is not itself a ground for exclusion.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2007, effective January 1, 2008",
+          "locator": "Penal Code 11165.6",
+          "quote": "includes physical injury or death inﬂicted by other than accidental means upon a child by another person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "158fd6f678ab744bd8c3e6758ddc4f58bdc01668fab8415da95f102dc1a6e7f5",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Penal Code 11165.6 says child abuse or neglect 'does not include a mutual affray between minors'. Two minors fighting willingly is that, so B. Deliberate blows (A) and visible injury (D) do not undo the exclusion, and C gives a wrong reason, since minor bruising is not an exclusion. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALCSWLE-REP-031": {
+      "author": "collector-calcswle",
+      "citations": [
+        {
+          "claim": "Danger to the patient alone qualifies, and the exception is tied to a disclosure necessary to prevent the danger. That the rest of the treatment history stays privileged is an inference from the words \"the communication\".",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1024",
+          "quote": "if the psychotherapist has reasonable cause to believe that the patient is in such mental or emotional condition as to be dangerous to himself or to the person or property of another and that disclosure of the communication is necessary to prevent the threatened danger"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cc519a115b30dae609e32ef909a740fd4598a4722fa4c7456e99e8761313d92",
+        "reviewer": "reader-calcswle-2",
+        "reason": "Evidence Code 1024 lifts privilege when the patient is dangerous 'to himself or to the person or property of another' and 'disclosure of the communication is necessary to prevent the threatened danger'. Self-harm qualifies, so C and not B. No attempt is needed (A), and the exception reaches the necessary communication, not the whole history (D). Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    }
+  }
+}

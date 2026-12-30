@@ -210,7 +210,7 @@ Q = [
         "F070 California Civil Code 43.92(a)-(b)",
     ),
     (
-        "A California LCSW must share a communication to prevent a patient's self-harm. What happens to privilege?",
+        "A California LCSW reasonably believes disclosure is needed to prevent self-harm from a patient's mental condition. What happens to privilege?",
         "The exception covers that disclosure",
         ["It continues until an attempt occurs", "It yields only if others are in danger", "It ends for the whole treatment history"],
         "A risk to the patient can qualify when the clinician reasonably believes the person's condition creates danger and disclosure is necessary to prevent it. The exception does not depend on a threat to another person.",

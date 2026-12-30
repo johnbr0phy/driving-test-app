@@ -47,10 +47,10 @@ Q = [
      "The scheduled review takes place each hour. The regular issue interval is three hours. An amendment can appear between routine issues.",
      "F132 BoM TAF and TAF3 26 November 2026 p 2, TAF3"),
 
-    ("On a GAF, area B has 8 km visibility and cloud base 3,000 ft AMSL. B1 lists only 5 km visibility. What applies in B1?",
+    ("On a GAF, area B has 8 km visibility, and cloud base 3,000 ft AMSL covers all of B. Sub area B1 lists 5 km visibility. What applies in B1?",
      "5 km, 3,000 ft AMSL",
      ["8 km, 3,000 ft AMSL", "5 km, no cloud forecast", "8 km, no cloud forecast"],
-     "A subarea replaces only the conditions it lists. B1 changes the visibility but retains the cloud base for area B.",
+     "The 5 km visibility entry applies only to sub area B1. The cloud entry covers all of area B, so its 3,000 ft AMSL base applies in B1 too.",
      "F133 BoM Graphical Area Forecast p 4, Sub Areas"),
 
     ("A GAF gives a cloud base of 5,500 ft over a plateau at 3,200 ft. How far above the plateau is the base?",

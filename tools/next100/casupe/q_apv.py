@@ -11,13 +11,13 @@ Q = [
      "A deposit falls outside this category if any part of its return tracks another financial instrument or index. A rate that rises by agreed amounts on fixed dates has no such link.",
      "F130 CIRO IDPC, August 11, 2026, 2553(3)(iv)(a), deposit instrument exclusion"),
 
-    ("How long is a new retail Registered Representative closely supervised, and which reports must the dealer keep?",
+    ("How long is a new retail Registered Representative with no prior approval closely supervised, and which reports must the dealer keep?",
      "Six months, each monthly report",
      ["Three months, each monthly report", "Six months, one final report", "Three months, one final report"],
      "Close supervision runs for six months from approval. The dealer must complete and keep every monthly report for CIRO inspection, so a summary alone falls short.",
      "F131 CIRO IDPC, August 11, 2026, 3947(1)-(3), close supervision and monthly reports"),
 
-    ("Noor was approved for eight months to trade for retail clients but not advise them. For which retail role can she skip close supervision?",
+    ("Noor was approved for eight months at an SRO member firm to trade for retail clients but not advise them. For which retail role can she skip close supervision?",
      "Investment Representative alone",
      ["Registered Representative alone", "Either representative role", "Neither representative role"],
      "Six months of prior approval to trade or advise for retail clients qualifies an Investment Representative. A Registered Representative needs six months of prior approval to advise on retail trades.",
@@ -47,7 +47,7 @@ Q = [
      "The Supervisor must decide if the Registered Representative should continue trading for this client. The decision depends on the performance of that specific account.",
      "F136 CIRO IDPC, August 11, 2026, 3970(2)-(3), continued authority of the representative"),
 
-    ("A new retail Investment Representative finishes dealer training 50 days after first approval. How many days normally remain to notify CIRO?",
+    ("A new retail Investment Representative in general securities finishes dealer training 50 days after first approval. How many days normally remain to notify CIRO?",
      "40 days",
      ["30 days", "90 days", "10 days"],
      "The dealer has 90 days from approval to provide training suited to the products and clients and notify CIRO. Finishing on day 50 leaves 40 days to give notice.",
@@ -89,7 +89,7 @@ Q = [
      "The dealer first learns of the intended borrowing now. The six-month exception has expired, and borrowing from another lender still requires a statement and positive acknowledgement of receipt.",
      "F143 CIRO IDPC, August 11, 2026, 3217(1)-(2), and CIRO GN-3200-22-001 section 1, off-book borrowing"),
 
-    ("A client acknowledged the leverage statement seven months ago. When must it be repeated for the dealer's first leveraged purchase recommendation?",
+    ("A retail client acknowledged the leverage statement seven months ago. When must it be repeated for the dealer's first leveraged purchase recommendation?",
      "Before making the recommendation",
      ["When the client accepts it", "Before the lender advances funds", "When the client places the order"],
      "The six-month exception has expired. The dealer must give the client the statement and obtain positive acknowledgement before recommending the purchase.",

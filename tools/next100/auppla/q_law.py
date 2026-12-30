@@ -83,7 +83,7 @@ Q = [
      "In uncontrolled airspace at or above 3,000 ft AMSL, this exception applies below 1,500 ft above ground.",
      "F014 CASR 91.275(1), (2)(b)"),
 
-    ("Over a public gathering, the highest obstacle within 600 m reaches 1,340 ft AMSL. What is the minimum cruise altitude?",
+    ("Over a public gathering, the highest feature or obstacle within 600 m reaches 1,340 ft AMSL. What is the minimum cruise altitude?",
      "2,340 ft AMSL",
      ["1,840 ft AMSL", "1,940 ft AMSL", "3,340 ft AMSL"],
      "The public gathering rule adds 1,000 ft to the highest feature or obstacle within the 600 m radius. Adding that margin gives 2,340 ft AMSL.",
@@ -119,7 +119,7 @@ Q = [
      "The pilot must promptly inform ATS or the authority controlling that area and fly out of it.",
      "F020 CASR 91.260(1)(a)(ii), (1)(b), (2)(a)-(b)"),
 
-    ("A northbound aeroplane is converging with another on its right at the same level. Who normally gives way?",
+    ("A northbound aeroplane risks collision while converging with another on its right at the same level. Who normally gives way?",
      "The northbound pilot",
      ["The pilot approaching from the right", "Both pilots equally", "The pilot with the higher airspeed"],
      "The pilot who has the other aeroplane on the right must normally give way. Here that is the northbound pilot.",

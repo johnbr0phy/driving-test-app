@@ -23,7 +23,7 @@ Q = [
      "FINTRAC recommends training personnel who process activity for investors. The settlement clerk can spot unusual activity without dealing directly with a client.",
      "F004 FINTRAC Compliance program requirements, October 11, 2024, section 6, Training recipients"),
 
-    ("On Monday an Approved Person hears a client accuse a colleague of forging a signature. In a normal business week, when is the internal report due?",
+    ("On Monday an Approved Person hears a client accuse another Approved Person of forging a signature. In a normal business week, when is the internal report due?",
      "Wednesday",
      ["Tuesday", "Thursday", "Friday"],
      "An oral allegation of forgery starts the two-business-day reporting period. Tuesday is day one and Wednesday is day two. A written complaint is unnecessary.",
@@ -47,7 +47,7 @@ Q = [
      "The dealer reports the foreign decision and any later resolution. Leaving the firm does not exclude conduct that occurred during the person's employment.",
      "F008 CIRO IDPC, August 11, 2026, 3703(2)(iv)(d) and (v), foreign licensing decisions"),
 
-    ("An overseas branch finds evidence of past unauthorized trading by a former Approved Person. No client has complained. What must the dealer do?",
+    ("An overseas branch finds a former Approved Person traded without authorization while employed there. No client has complained. What must the dealer do?",
      "Open an internal investigation",
      ["Seek an order from the local regulator", "Obtain a signed complaint from the client", "Await a formal referral from CIRO"],
      "Apparent unauthorized trading triggers the dealer's investigation duty even abroad. The former representative's departure and the absence of a complaint do not remove it.",
@@ -74,7 +74,7 @@ Q = [
     ("Frequent written complaints of forgery suggest a serious recurring problem. After reviewing procedures, what must the dealer do?",
      "Recommend remedies to management",
      ["Present a revised fee scale to clients", "Obtain releases from the complainants", "Refer the file to its insurance broker"],
-     "A pattern of individually small complaints can reveal a systemic issue. The dealer reviews its practices and sends suitable recommendations to the appropriate management level.",
+     "Frequent, similar complaints may together show a serious problem. The dealer must review its procedures and send recommendations to the appropriate management level.",
      "F013 CIRO IDPC, August 11, 2026, 3721(1)-(3) and 3723(3)(i)-(ii), repetitive retail complaints"),
 
     ("What right must a dealer preserve when settling a complaint?",
@@ -96,8 +96,8 @@ Q = [
      "F016 CIRO IDPC, August 11, 2026, 3785(1) and 3703(2)(i), documents for reported matters"),
 
     ("An issuer role could impair an adviser's judgement. What must the firm confirm before approving it?",
-     "Conflict is addressed in clients' best interest",
-     ["Clients can check the issuer's disclosures", "The issuer pays a fixed annual fee", "The adviser has reported the annual fee"],
+     "It has addressed the conflict in clients' best interests",
+     ["Clients can check the issuer's public disclosures", "The issuer sets the fee at a fixed annual rate", "The adviser has reported the annual fee to the firm"],
      "The role can limit the information the adviser can share or use. Approval depends on addressing the conflict in the clients' best interest.",
      "F017 CIRO IDPC, August 11, 2026, 2554(1)-(2), and CIRO GN-2500-22-001, section 3.2, Activities preventing fully-informed advice"),
 
@@ -107,7 +107,7 @@ Q = [
      "Firm stationery and support personnel can give clients the impression that an outside activity belongs to the dealer. Keep both out of the separate business.",
      "F018 CIRO IDPC, August 11, 2026, 2554(2), and CIRO GN-2500-22-001, section 3.4, Use of Dealer's facilities"),
 
-    ("An Investment Representative wants to be executor for a client who is a Related Person under tax law. What is needed?",
+    ("Following firm procedures, an Investment Representative wants to be executor for a client who is a Related Person under tax law. What else is needed?",
      "Disclosure and prior written approval",
      ["Disclosure and prior oral approval", "Disclosure and later written approval", "Disclosure and later oral approval"],
      "The family exception is narrow. The representative must disclose the arrangement and obtain the dealer's written approval before agreeing to act.",

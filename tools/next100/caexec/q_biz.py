@@ -35,8 +35,8 @@ Q = [
     ),
     (
         "Which dealer policy must a client receive when opening a managed account?",
-        'Fair allocation of opportunities', ['Routing of client orders', 'Selection of portfolio managers', 'Review of investment performance'],
-        "Managed account clients must receive the dealer's fair allocation policy. The internal approval record documents oversight but does not explain how the firm shares opportunities among accounts.",
+        'Fair allocation of opportunities', ["Supervision of managed accounts", 'Selection of portfolio managers', 'Review of investment performance'],
+        "Managed account clients must receive the dealer's fair allocation policy. It explains how the firm shares investment opportunities among accounts.",
         'F021 IDPC 3277(1)(iv)-(vi)',
     ),
     (
@@ -53,7 +53,7 @@ Q = [
     ("Which client software function must a dealer bar in an order execution only account?",
      "Generating orders for the dealer",
      ["Matching fills to submitted orders", "Calculating limits for client review", "Testing rules on historical prices"],
-     "The client cannot use a personal automated order system to generate orders destined for the dealer. Broker filters do not cure that problem. Analysis and reconciliation alone are different functions.",
+     "The client cannot use a personal automated order system to generate orders destined for the dealer. Analysis and reconciliation alone are different functions.",
      "F024 IDPC 3241(1)(ii)(a)"),
     (
         'Which pay formula does CIRO specifically prohibit for the designated manager of a managed account?',
@@ -68,14 +68,14 @@ Q = [
         'F026 IDPC 3301(2), 3302(1)-(2)',
     ),
     ("A foreign sub-adviser is properly licensed, but its local conflict rules fall short. What must it agree to?",
-     "Follow the dealer conflict provisions",
+     "Follow CIRO's managed account conflict rules",
      ["Apply the home regulator's rules", "Give clients annual conflict notices", "File quarterly conflict certifications"],
      "A sub-adviser appropriately licensed or exempt at its head office or principal place of business must also satisfy CIRO's conflict condition. Without equivalent local rules it must agree to follow CIRO's managed account conflict provisions.",
      "F027 IDPC 3279(1)-(2)"),
     (
         "An introducing broker moves from Type 1 to Type 2. By how much does its minimum capital rise?",
         '$175,000', ['$150,000', '$250,000', '$325,000'],
-        'Type 2 requires $250,000 against the old $75,000 minimum. Subtracting the capital already held gives an increase of $175,000.',
+        "Type 2 requires $250,000 against the $75,000 minimum for Type 1. The difference is $175,000.",
         'F028 IDPC 2410(1), 2415(1)',
     ),
     (

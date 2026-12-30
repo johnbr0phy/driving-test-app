@@ -1,5 +1,5 @@
 Q = [
-    ("Two Supervisors each review one product line for the same client. Besides clear assignments, what must the dealer keep?",
+    ("A client trades equities and derivatives. Two qualified Supervisors each review one product line. Besides clear assignments, what must the dealer preserve?",
      "Communication and an overall client view",
      ["Separation of the two client profiles", "Separate reporting of unrelated balances", "Identical product limits for both desks"],
      "Specialists can split the work if they communicate and maintain a complete picture of the client's circumstances and activity across products.",
@@ -23,7 +23,7 @@ Q = [
      "The dealer certifies compliance with the applicable requirements. CIRO can seek a legal opinion to clarify whether the contract meets the minimum terms.",
      "F044 CIRO IDPC, August 11, 2026, 2304(4)-(5) and (7), and CIRO GN-2300-21-001, Agreements between Dealers and agents"),
 
-    ("A regulator tells a dealer it is investigating alleged misconduct by an agent. How soon may the dealer take over the client?",
+    ("A securities regulator tells a dealer it is investigating alleged misconduct by an agent. How soon may the dealer take over the client?",
      "Immediately without prior notice",
      ["On giving the agent written notice", "Once formal charges are laid", "After a finding of misconduct"],
      "Notice of the investigation allows the dealer to assume responsibility immediately without notifying the agent. It need not await a decision on the allegations.",
@@ -47,13 +47,13 @@ Q = [
      "Where local safeguards fall short of equivalence, the agreement can bind the sub-advisor to the applicable CIRO conflict provisions.",
      "F048 CIRO IDPC, August 11, 2026, 3279(2)(ii) and 3280, sub-advisor conflict safeguards"),
 
-    ("An execution-only platform keeps sending every user alerts promoting one fund. What can make these a prohibited recommendation?",
+    ("An execution-only platform repeatedly sends every user alerts promoting one fund. Which factor can turn the alerts into a prohibited recommendation?",
      "A reasonable perception of endorsement",
      ["The size of the distribution list", "A change in the fund's daily price", "The cost of issuing the message"],
      "An ordinary client could reasonably see repeated prompts as endorsing a specific investment decision. Sending them to everyone does not rule out a recommendation.",
      "F049 CIRO IDPC, August 11, 2026, 3955(1)(ii), and CIRO GN-3200-26-001, sections 2.1 and 3.1.1, alerts and notifications"),
 
-    ("An execution-only dealer adds a fund ranking tool. What should it keep monitoring after launch, under CIRO guidance?",
+    ("An execution-only dealer adds a fund ranking tool to its platform. Beyond launch, what should the firm keep monitoring in line with CIRO guidance?",
      "Changes affecting client understanding",
      ["Changes in the provider's staffing", "Changes to the dealer's sales targets", "Changes in the issuer's ownership"],
      "A tool's design can evolve after launch. Look for significant changes affecting how clients interpret the output or experience the service.",

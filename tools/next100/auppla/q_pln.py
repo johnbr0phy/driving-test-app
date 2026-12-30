@@ -35,7 +35,7 @@ Q = [
      "Multiplying the index by 1,000 restores the moment. Here 1,247.6 times 1,000 gives 1,247,600 kg mm.",
      "F158 FAA-H-8083-25C p. 10-5, Moment index and FAA-H-8083-1B p. 5-4, Moment Indexes"),
 
-    ("A 20 kg bag moves 1.2 m aft in an aeroplane weighing 800 kg. How does the centre of gravity shift?",
+    ("A 20 kg bag moves 1.2 m aft in an aeroplane weighing 800 kg loaded. How does the centre of gravity shift?",
      "30 mm aft",
      ["30 mm forward", "24 mm forward", "24 mm aft"],
      "The shift is 20 times 1.2 divided by 800, or 0.03 m. It follows the bag aft.",
@@ -113,7 +113,7 @@ Q = [
      "An uphill slope reduces acceleration, so the aeroplane travels farther along the surface before lifting off.",
      "F171 Part 91 MOS 24.02(3)(c) and FAA-H-8083-25C p. 11-13, Runway Surface and Gradient"),
 
-    ("Take-off weight is 1,085 kg. The structural limit is 1,180 kg and the climb limit 1,115 kg. What margin remains?",
+    ("Take-off weight is 1,085 kg. The structural limit is 1,180 kg and the climb limit 1,115 kg. What margin meets both limits?",
      "30 kg",
      ["65 kg", "95 kg", "35 kg"],
      "The lower climb limit governs. Subtracting the loaded weight of 1,085 kg from 1,115 kg leaves a 30 kg margin.",

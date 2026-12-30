@@ -41,7 +41,7 @@ Q = [
      "The elevator varies the aerodynamic force at the tail. This changes its pitching moment without moving the centre of gravity.",
      "F123 CAP2090G 081.12.01.02, NASA Trimmed Aircraft, Lift and Torque, and PHAK 6-5 to 6-6, Elevator"),
 
-    ("A 790 kg aeroplane needs its centre of gravity moved 20 mm forwards. Where, relative to the original centre, should 10 kg of ballast go?",
+    ("A 790 kg aeroplane needs its centre of gravity moved 20 mm forwards. Where, relative to the original centre, should an extra 10 kg of ballast go?",
      "1.60 m ahead",
      ["1.58 m ahead", "1.60 m aft", "1.58 m aft"],
      "The new mass is 800 kg. The extra forward moment needed is 800 times 0.020, or 16 kg m. Dividing by 10 kg gives an arm of 1.60 m.",

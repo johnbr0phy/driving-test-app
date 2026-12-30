@@ -332,3 +332,7 @@ The Met Office supplies UK examples and meteorology. The FAA reference below is 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [Met Office, Thunder and lightning](https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning) (fetched 2026-12-30).

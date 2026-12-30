@@ -44,7 +44,7 @@ Q = [
      ["4,500 ft above local ground", "450 ft above mean sea level", "450 ft above local ground"],
      "The zero degree level uses hundreds of feet above mean sea level. Multiplying 45 by 100 gives 4,500 ft.",
      "F174 UK AIP GEN 3.5 paragraph 4.3.2.1, Cloud and zero degree Celsius isotherm"),
-    ("A sea-level aerodrome has 14 km visibility and no significant weather. The highest minimum sector altitude is 7,000 ft. Which layer permits CAVOK?",
+    ("A sea-level aerodrome has 14 km visibility, no minimum visibility reported and no significant weather. The highest minimum sector altitude is 7,000 ft. Which layer permits CAVOK?",
      "Altocumulus at 7,500 ft",
      ["Altocumulus at 6,500 ft", "Towering cumulus at 6,500 ft", "Towering cumulus at 7,500 ft"],
      "The cloud limit here is 7,000 ft because it exceeds 5,000 ft. Towering cumulus and cumulonimbus preclude CAVOK at any height.",

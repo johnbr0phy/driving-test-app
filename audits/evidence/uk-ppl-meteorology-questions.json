@@ -1,0 +1,1145 @@
+{
+  "bank": "data/uk-ppl-meteorology-questions.json",
+  "sources": "tools/next100/ukpplmet/sources.md",
+  "items": {
+    "UKPPLMET-ATM-009": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Going to lower pressure without resetting puts the aircraft below the indication. That the old setting is then too high follows directly",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 8-12, 8.4.1.2.1 Altimeter Setting",
+          "quote": "As the pilot flies from high pressure to low pressure, the plane is lower than the altimeter indicates."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3c2f717684a838d99cbd0fa1ae7ab551d93dc62994905edd0c031ea9dcca3e3",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 8-12 says flying to lower pressure without resetting puts the aircraft below the indication. 1021 set against 1007 actual is a setting 14 hPa too high, so true altitude is lower. B and D have the wrong direction and C calls the setting low.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-ATM-013": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Cloud traps heat leaving the Earth, so nights are warmer",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 7-3, greenhouse warming",
+          "quote": "Heat energy from the Earth can be trapped by clouds, leading to higher temperatures as compared to nights with clear skies."
+        },
+        {
+          "claim": "Earth radiates at long wavelength, so the extra radiation at night is longwave",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 7-2, energy balance",
+          "quote": "its radiating energy is much weaker (long wavelength) infrared energy"
+        },
+        {
+          "claim": "Water in the air absorbs and emits this radiation. Re-emission towards the ground is by inference",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 6-1, 6.1",
+          "quote": "through absorption and emission of radiation, most significantly in the thermal infrared (i.e., the greenhouse effect)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7db31a38cdb76205149a9927aa73615e6d1d877aa27e7baca1d31f6e31c833b7",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH pp. 6-1, 7-2 and 7-3: the Earth radiates longwave, water in the air absorbs and emits it, and cloudy nights are warmer. So more longwave returns. B would cool the ground faster, and shortwave (C, D) from the Sun is absent after dark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-ATM-014": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Station pressure is converted to mean sea level with a formula that uses air temperature",
+          "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-atmospheric-pressure",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "How are pressure observations used?",
+          "quote": "all values of station level pressure are converted to an estimate of the pressure at mean sea level, using a formula that takes into account the air temperature"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0b0d1229b714f3eccb222bda2b92f8424a9a23846f218a6e9247dab66da5081",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says station pressures are converted to mean sea level with a formula that takes account of air temperature. A and C use wind speed, and C and D keep pressures at different field levels, not a common datum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-atmospheric-pressure": "8c47fa4887f28fd9ee9f374a3826021517fd81000e52dc374e04d0a8cc2d7532"
+      }
+    },
+    "UKPPLMET-ATM-017": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Density altitude corrects pressure altitude for temperature",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 8-14, 8.4.1.5 Density Altitude",
+          "quote": "Density altitude is the pressure altitude corrected for temperature deviations from the standard atmosphere."
+        },
+        {
+          "claim": "Less dense air means higher density altitude",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 8-14, 8.4.1.5 Density Altitude",
+          "quote": "as air density decreases, the density altitude increases"
+        },
+        {
+          "claim": "Performance falls. A poorer climb is part of that",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 8-14, 8.4.1.5 Density Altitude",
+          "quote": "Higher density altitude decreases aircraft performance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fcfe2b331f17ae66d050e6562011b3575bfd874fcc1e821cfde4e0104d1707f",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 8-14 defines density altitude as pressure altitude corrected for temperature; hotter air is less dense, so it rises and performance falls. B pairs it with better climb, and C and D have density altitude falling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-ATM-020": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Below 1013 hPa, pressure altitude is above the altitude",
+          "url": "https://www.caa.co.uk/publication/download/23321",
+          "edition": "Safety Sense 35, November 2024",
+          "locator": "p. 9, Density and pressure",
+          "quote": "when the sea level air pressure is lower than 1013 hPa, the pressure altitude becomes higher than altitude above mean sea level (QNH)"
+        },
+        {
+          "claim": "The CAA works the same sum at 27 ft per hPa",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAP 1535, November 2023",
+          "locator": "p. 53",
+          "quote": "if the elevation is 500 ft and the QNH is 1000 hPa, it would display 851 ft with 1013 hPa set"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600 + (1013 - 998) * 27",
+          "result": "1,005",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1013 - 998",
+          "result": "15",
+          "unit": "hPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "15 * 27",
+          "result": "405",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "02132bcf38c59ffcdd68254589471d5446c4bc7e042f33140dbbd01dce1c7364",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "1013 - 998 = 15 hPa, x 27 = 405 ft, added to 600 because QNH is below standard, giving 1,005 ft. 195 subtracts it, and 870 and 330 add or subtract 10 hPa's worth. Skyway Code p. 53 does the same sum: 500 ft at 1000 hPa gives 851 ft.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/23321": "d581b25ddbf8cab26f55dd49fe638654f9ed7e631db57a5e4ee8d0ee33357a1c",
+        "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf": "f22c827566ac2df15b2ae3eba0f3b416173ef2ecab65469a2dcb58a73649379e"
+      }
+    },
+    "UKPPLMET-ATM-022": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Water changes temperature more slowly than land",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 5-10, 5.7",
+          "quote": "It warms up and cools down more slowly than land and helps to moderate nearby air temperature."
+        },
+        {
+          "claim": "Places downwind of the sea have a smaller daily range",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 5-10, 5.7",
+          "quote": "localities located immediately downwind from the ocean or a large lake (maritime locations) exhibit smaller diurnal and seasonal temperature variations than localities well inland"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5b4f5e96e55db14c9dbc4e664c9978478728f821011f817c530118a995a1032",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 5-10 says water warms and cools more slowly and places just downwind of the ocean have a smaller daily range. A and C have the wrong size of range, and C and D the wrong rate for the sea.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-ATM-023": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "QNH uses standard atmosphere conditions through the height difference",
+          "url": "https://www.caa.co.uk/publication/download/12602",
+          "edition": "CAP 746 issue 6, August 2023",
+          "locator": "p. 52, 4.122",
+          "quote": "The QNH is the atmospheric pressure corrected to mean sea level (based on International Standard Atmosphere conditions throughout the height difference)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d11410c16be9d0aeccd72ba7fb8f27fe3730f6398f1f7742abcdcc0e357b470f",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "CAP 746 para 4.122 bases QNH on International Standard Atmosphere conditions throughout the height difference. Actual, constant surface or dry adiabatic temperatures are not used, however cold the day.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/12602": "c7ab1282b1364136448514603c59d42869658764723b85d7a18315fe7cdd6388"
+      }
+    },
+    "UKPPLMET-ATM-024": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Altitude descending, flight level climbing",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-ENR-1.7-en-GB.html",
+          "edition": "UK AIP, AIRAC 24 December 2026",
+          "locator": "3.3",
+          "quote": "When descending through the Transition Layer the vertical position will be expressed by pilots in terms of Altitude, and when climbing in terms of Flight Level."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a3a0367710fdb8324649afc382e8c957b0969d2f86814e880e8d180b2f32520",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "UK AIP ENR 1.7 para 3.3 says altitude when descending through the transition layer and flight level when climbing. A reverses this, and B and C use one reference both ways.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-ENR-1.7-en-GB.html": "ce76f9b92c245b17b045d3923c60aecfd4011d4cd05712a4e48524a44df30263"
+      }
+    },
+    "UKPPLMET-WND-002": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Air flows from the sea to the warmer land. With the sea to the east that is an easterly",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/types-of-wind",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Small-scale winds",
+          "quote": "we now have a pressure difference set up, and air moves inland from the sea to try and equalise this difference"
+        },
+        {
+          "claim": "It blows from sea to land when the sea is colder",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-9, 10.6.1 Sea Breeze",
+          "quote": "a coastal local wind that blows from sea to land and is caused by temperature differences when the sea surface is colder than the adjacent land"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40948d1918f326da1c351de6aa74670d5a2147feb5ef10d8b4fadaba13ae873f",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says air moves inland from the sea as the land warms, and AWH 10.6.1 agrees. With the sea to the east, that wind comes from the east. Westerly is offshore, and northerly and southerly run along the coast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/types-of-wind": "781de94364079b51a4a66ba4cc6c9803265a6dab1d0de265638e3607532a19a7",
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-WND-004": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Sea breezes from both shores meet near the middle. Onshore means westerly on the west coast and easterly on the east coast",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-10, 10.6.1.2",
+          "quote": "the sea breezes that formed along opposing shores merge near the center of the peninsula or island"
+        },
+        {
+          "claim": "The lift can start showers if there is moisture and instability",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-11, Figure 10-15",
+          "quote": "Stronger lift may be sufficient to initiate showers and thunderstorms if the air mass is sufficiently moist and unstable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "982a63695e474d6b601c53f7c9fe5e39ba33d57c61f1254f2d921dbc466ca0ea",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 10-10 says sea breezes from opposing shores merge near the peninsula's centre, and p. 10-11 says the lift can start showers. Onshore is westerly on the west coast and easterly on the east. A is offshore on both, and B and C give one direction without convergence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-WND-006": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "It blows offshore",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-11, 10.6.2 Land Breeze",
+          "quote": "a coastal breeze blowing from land to sea caused by the temperature difference when the sea surface is warmer than the adjacent land"
+        },
+        {
+          "claim": "Air rises over the water",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-12, 10.6.2 Land Breeze",
+          "quote": "The air rises over water and sinks over land."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4813e29c01b52d90e96c302aaa6cb007b09733a319a7b1cb4dc130264375198",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 10.6.2 says the land breeze blows from land to sea and air rises over water and sinks over land. A has the wrong wind, C the wrong place for ascent and D both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-WND-007": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Zero at the equator and greatest at the poles",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-4, 10.3.2",
+          "quote": "Coriolis force varies with latitude from zero at the Equator to a maximum at the poles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "799724a900c46a6f2b4165e125c35daebd2513d28bec67323e0b792d54b386dd",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 10-4 says Coriolis varies from zero at the equator to a maximum at the poles. A reverses it, and B and D put the maximum or zero in middle latitudes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-WND-009": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Friction slows the wind and weakens Coriolis",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-7, 10.5 Surface Wind",
+          "quote": "As frictional force slows the wind speed, Coriolis force decreases."
+        },
+        {
+          "claim": "The wind turns towards low pressure",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 10-7, 10.5 Surface Wind",
+          "quote": "The stronger PGF turns the wind at an angle across the isobars toward lower pressure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2242cfb227bf099beb956daa2bfba58f64fdbec2ce4165d17f730e63803664f1",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 10.5 says friction slows the wind, Coriolis falls and the stronger pressure gradient force turns it across the isobars towards lower pressure. B and C speed it up, and C and D turn it towards high pressure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-WND-014": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "The cloud stays put while air blows through it",
+          "url": "https://www.caa.co.uk/publication/download/23321",
+          "edition": "Safety Sense 35, November 2024",
+          "locator": "Mountain clouds",
+          "quote": "These clouds are typically stationary above the ground, even though the wind is normally blowing through them at high speed."
+        },
+        {
+          "claim": "Cloud forms where rising air reaches its dew point and stops forming as the air sinks",
+          "url": "https://www.caa.co.uk/publication/download/23321",
+          "edition": "Safety Sense 35, November 2024",
+          "locator": "Mountain clouds",
+          "quote": "The leading edge appears where the ascending air reaches the dew point in the atmosphere. After the airflow has peaked, the air begins to descend again, and cloud formation stops."
+        },
+        {
+          "claim": "Rising air in the wave cools and forms the lens-shaped cloud",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/lee-waves",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "How are they formed?",
+          "quote": "As air rises through the wave motion, it cools and forms a cloud that sits at each crest of the wave."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ac044631982de6b952e4183e38515164eae2ba3099bc9d861a9b2811d1b5c60",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "Safety Sense 35 says cloud starts where ascending air reaches its dew point and stops forming as air descends, while wind blows through a stationary cloud. A and D form droplets in sinking, warming air, and C has them freeze rather than evaporate on warming.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/23321": "d581b25ddbf8cab26f55dd49fe638654f9ed7e631db57a5e4ee8d0ee33357a1c",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/lee-waves": "e1c60dd4d885adff0ce28632d789d574dea20a3d90acab79723cbf149a0720a7"
+      }
+    },
+    "UKPPLMET-WND-016": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Air on the lee side is warmer and drier",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Foehn effect",
+          "quote": "The foehn effect causes warming and drying of air on the lee side of cross mountain wind."
+        },
+        {
+          "claim": "The eastern side of the Highlands is the lee side",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "What is the foehn effect?",
+          "quote": "the lower lying east enjoys the warmth and sunshine of the foehn effect"
+        },
+        {
+          "claim": "It can happen without rain",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Condensation and precipitation",
+          "quote": "the common occurrence of 'dry' foehn events, where there is no precipitation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a155f9b2e24b41d2c2669e6862a58acafe153d6e924ea69869645fa36869f5c8",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says the foehn warms and dries air on the lee side and names the lower-lying east of the Highlands. A and C raise relative humidity, and B and C cool the air.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/foehn-effect": "9e7fce4d6f15e14069a8de9fc876fba12ee467a642cc3d030928af0b3f6cdd6a"
+      }
+    },
+    "UKPPLMET-THM-003": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Capacity depends on temperature at constant pressure",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 6-4, 6.4 Relative Humidity",
+          "quote": "An air parcel’s capacity to hold water vapor (at a constant pressure) is directly related to its temperature."
+        },
+        {
+          "claim": "Relative humidity can change while vapour content does not",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 6-4, 6.4 Relative Humidity",
+          "quote": "It is possible to change an air parcel’s relative humidity without changing its water vapor content."
+        },
+        {
+          "claim": "Mixing ratio compares vapour mass with dry air mass, both unchanged here",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/humidity",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Specific humidity and the mixing ratio",
+          "quote": "the mixing ratio compares the mass of water vapour to the mass of dry air"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "411903620a348cc26361c5965b718830a422a8c3ec2a0223a980b837d88c5b7e",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 6.4 says capacity at constant pressure depends on temperature, so relative humidity falls on warming with vapour fixed. The Met Office mixing ratio compares two masses that do not change, so B and D fail; A has the wrong direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/humidity": "200583174f2673acdf682f7dfc5f6e5c0c9e920bbac4ed98a6ed6137e8e74767"
+      }
+    },
+    "UKPPLMET-THM-010": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "The lapse rate given is conditional instability",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 13-5, 13.3.4 Conditional Instability",
+          "quote": "when its lapse rate of temperature is less than the dry adiabatic lapse rate but greater than the moist adiabatic lapse rate"
+        },
+        {
+          "claim": "The parcel is buoyant once saturated and warmer than its surroundings",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 13-5, 13.3.4 Conditional Instability",
+          "quote": "lifted dry adiabatically until saturated and moist adiabatically thereafter would first become warmer than the surrounding environmental air (i.e., unstable)"
+        },
+        {
+          "claim": "It needs lifting to that level first",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 13-5, 13.3.4 Conditional Instability",
+          "quote": "the parcel must be lifted to a particular level (altitude) before it becomes unstable and rises because of its own buoyancy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e3d16b6a34b305e81c0685d78cf0108bbc4ea47fbe7a37291021cbad7325d42",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 13.3.4 says a conditionally unstable parcel rises by its own buoyancy once saturated and warmer than its surroundings, at the level of free convection. A and C are cooler, so not buoyant, and at cloud base (D) the parcel can still be cooler.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-THM-012": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Unsaturated air cools 3°C per 1,000 ft as it rises, so with 4°C outside it stays warmer",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 12-2, 12.2",
+          "quote": "is approximately 3°C per 1,000 ft (9.8°C per km). This is called the dry adiabatic lapse rate."
+        },
+        {
+          "claim": "A greater lapse rate than that is absolute instability",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 13-4, 13.3.3 Absolute Instability",
+          "quote": "greater than the dry adiabatic lapse rate). An air parcel displaced vertically would be accelerated in the direction of the displacement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ce96d0f825ca201d458c81d23e9f2dd76fb69f58734f5b7efd26fb4c9a0d482",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The parcel cools at 3 C per 1,000 ft (AWH 12.2) while the surroundings fall 4 C, so it is warmer and accelerates upward (13.3.3). A and C make it cooler, and B has a warmer parcel sinking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-CLD-006": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Ice grows while droplets shrink",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 14-3, ice crystal process",
+          "quote": "it is easier for water vapor to deposit directly onto the ice crystals so the ice crystals grow at the expense of the water droplets"
+        },
+        {
+          "claim": "The crystals can then fall",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 14-3, ice crystal process",
+          "quote": "The crystals eventually become heavy enough to fall."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f844e03453d20766c04ae4d0573d8a2d8841ae3bce3d3976f8e8ac82cabc05c",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH p. 14-3 says ice crystals grow at the expense of the water droplets, so droplets evaporate. A and C shrink the ice, and C and D grow the droplets.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-CLD-008": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Cold air over warmer water",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Evaporation fog",
+          "quote": "Caused by cold air passing over warmer water or moist land."
+        },
+        {
+          "claim": "Vapour condenses as it mixes with the colder air",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Evaporation fog",
+          "quote": "The warm, moist air cools as it mixes with the colder air, allowing condensation and fog to occur."
+        },
+        {
+          "claim": "It is common over lakes",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 18-7, steam fog",
+          "quote": "It is commonly observed over lakes and streams on cold autumn mornings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17abb774d2a593a8ddeb2d38e2fb00e995c35771faa2432289e71a496d369aa6",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office attributes evaporation fog to cold air passing over warmer water, with steam fog as an example. A is the advection fog set-up, and B and C lack the contrast needed for strong evaporation and mixing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog": "71ad4a0a6a5db9870f0c583f2bf198f8dea0356cb9b477285af89f4d923480fd",
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-CLD-013": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "It shows instability and can lead to thunderstorms",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/mid-level-clouds",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Altocumulus castellanus",
+          "quote": "An indicator of instability, altocumulus castellanus towers can lead to the formation of cumulonimbus thunderstorms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90e251d02a29683abeef9e376bcdd42fecd4b8b6cef1e4eaffef445ebc82b9af",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office calls altocumulus castellanus an indicator of instability that can lead to cumulonimbus. B and C describe stable conditions, and D describes lenticular cloud in wave flow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/mid-level-clouds": "da4a0e158d3b111a10f8dcb94ca0a3f87d039712bdc7a4f8d00b864e788ce4f6"
+      }
+    },
+    "UKPPLMET-SYN-001": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Short track gives clear skies and frost, long track gives showers",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Polar continental air mass",
+          "quote": "leading to clear skies and severe frosts if it crosses a short sea track, or showers of rain or snow if it crosses a longer sea track"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae83d95cfe2e835912330e6a434fbd37a0cb69b2961681eef5ef36460a6d2455",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says polar continental air gives clear skies and severe frost on a short sea track but showers of rain or snow on a longer one. B and C are the short-track or dry weather, and D belongs to mild moist air.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere": "88be7e06cf986168f459e4eddb6ec6cee52f38138c7f6e2e0e136c9de8ce36b0"
+      }
+    },
+    "UKPPLMET-SYN-003": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "It warms and becomes unstable",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Polar maritime air mass",
+          "quote": "starting cold and dry but warming and becoming unstable as it passes over the relatively warm waters of the North Atlantic"
+        },
+        {
+          "claim": "A sea track adds moisture",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Air mass modification",
+          "quote": "Maritime tracks increase moisture through evaporation of water from the sea surface"
+        },
+        {
+          "claim": "Showers follow, mostly west and north",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Polar maritime air mass",
+          "quote": "It brings frequent showers at any time of year, with hail and thunder common in winter, especially in western and northern regions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "100d9dfe0e4fb76e08f81c12c12806950888c4a15c29576b9c0e2636f7502daa",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says polar maritime air starts cold and dry, warms and becomes unstable over the North Atlantic, and maritime tracks add moisture. A and D make it more stable, and B and D lose moisture.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere": "88be7e06cf986168f459e4eddb6ec6cee52f38138c7f6e2e0e136c9de8ce36b0"
+      }
+    },
+    "UKPPLMET-SYN-004": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Pressure falls until the front passes",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 11-5, 11.3.1 Warm Front",
+          "quote": "as the warm front approaches, the barometric pressure continues to fall until the front passes completely"
+        },
+        {
+          "claim": "Temperature rises during the passage",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 11-5, 11.3.1 Warm Front",
+          "quote": "The temperature rises steadily from the inflow of relatively warmer air."
+        },
+        {
+          "claim": "Pressure stops falling",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 11-5, 11.3.1 Warm Front",
+          "quote": "the dewpoint remains steady and the pressure levels off"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d25a4fbd5f2385e2692eff23cb04c71f6154329c9d435057bf71492325faf9a9",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 11.3.1 says pressure falls until the warm front passes, then temperature rises and pressure levels off. A and C have temperature falling, and B and C have pressure falling faster.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-SYN-011": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Colder and drier because of the shorter sea track",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "Arctic maritime air mass",
+          "quote": "Similar to a polar maritime air mass but colder and less moist due to shorter sea track."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d92868e9ff02806206bb6e194310c2604a15cc558a08ba75188288ee92593380",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says Arctic maritime air is colder and less moist than polar maritime because of its shorter sea track. A and D call it milder, and B and D moister.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere": "88be7e06cf986168f459e4eddb6ec6cee52f38138c7f6e2e0e136c9de8ce36b0"
+      }
+    },
+    "UKPPLMET-HAZ-017": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "WSFR needs a report within the last hour, on approach or climb-out",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.5-en-GB.html",
+          "edition": "UK AIP, AIRAC 24 December 2026",
+          "locator": "3.5.2.2",
+          "quote": "supported by a report from at least one aircraft of windshear on the approach or climb-out within the last hour"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f487709e219ffeab0b99f295af6e26294796017dce249e6e90a04c865130ab9c",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "UK AIP GEN 3.5 para 3.5.2.2 defines WSFR as a forecast supported by an aircraft report of windshear on approach or climb-out within the last hour. The 15, 30 and 120 minute options do not match that period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.5-en-GB.html": "1fe130bd639cf13649f52f5f7466871095daba0730d0a12b2a39020c01db0256"
+      }
+    },
+    "UKPPLMET-HAZ-018": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Turbulence and wind shear are hazards under the storm",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 22-21, 22.8.2 point 2",
+          "quote": "Do not attempt to fly under a thunderstorm, even if you can see through to the other side. Turbulence and wind shear under the storm could be hazardous."
+        },
+        {
+          "claim": "Severe turbulence is possible under the anvil. The source names wind shear for the storm, so shear under the anvil is an inference",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 22-21, 22.8.2 point 3",
+          "quote": "Do not attempt to fly under the anvil of a thunderstorm. There is a potential for severe and extreme CAT."
+        },
+        {
+          "claim": "Sudden wind change reaches beyond the rain",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 19-3, thunderstorm turbulence",
+          "quote": "Gust fronts often move far ahead (up to 15 mi) of associated precipitation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b22f8db1de6eb814f4fff2a075d82702a1d73aa6fe53113c31348a4b9f82a22",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 22.8.2 warns of severe and extreme turbulence under the anvil and of turbulence and wind shear under the storm, and p. 19-3 says gust fronts move up to 15 miles ahead of the rain. So both remain, and A, C and D each remove one or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-HAZ-020": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Shear is a change of speed or direction between levels. Here only direction changes",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 19-7, 19.2.4 Wind Shear",
+          "quote": "Wind shear is the sudden, drastic change in wind speed and/or direction over a small area, from one level or point to another, usually in the vertical"
+        },
+        {
+          "claim": "It is split into horizontal and vertical shear",
+          "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf",
+          "edition": "FAA-H-8083-28B, 2026",
+          "locator": "p. 19-7, 19.2.4 Wind Shear",
+          "quote": "it is measured along vertical and horizontal axes, thus becoming horizontal and vertical wind shear"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d469c79a95b0429ce5eb7b0f05a4353512c1e444335c1302c3cd837379463b66",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "AWH 19.2.4 covers a change in speed or direction between levels, split into vertical and horizontal. The two winds are above one point (vertical), with equal speed and a 110 degree change in direction. A and C are horizontal, and B and C are speed changes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf": "2a87e4a5613e2a8e060aaf83a95dfc55b61b0e576f5b783df9fdcebe62da62c3"
+      }
+    },
+    "UKPPLMET-OBS-006": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Clockwise circulation",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "High pressure (Anticyclone)",
+          "quote": "Winds tend to be light and blow clockwise in the northern hemisphere."
+        },
+        {
+          "claim": "Sinking air limits cloud",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "High pressure (Anticyclone)",
+          "quote": "The descending air reduces cloud formation, resulting in settled weather."
+        },
+        {
+          "claim": "Low cloud can persist. Fog is also listed as a winter hazard, which covers mist by inference",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure/weather-conditions",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "High pressure, Winter",
+          "quote": "stratocumulus cloud can become established leading to several days of no sunshine"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0e2daa39bf775b75cd6163b1d8993261071a84e3ef907a92e6c42187537d890",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says winds blow clockwise round a northern hemisphere high and its air descends. C and D describe a low's circulation, and A and D a low's rising air.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure": "8eb26f5ddccb626bf0b794e483f11e1de3c048538288d2ae682254efac35a9ff",
+        "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure/weather-conditions": "3eac3c40e7ab5017df404c5adf04c1a5ef8e7743ff53f53a1a5db1448ab7c1c7"
+      }
+    },
+    "UKPPLMET-MSG-010": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "The cloud limit is the higher of 5,000 ft and the highest minimum sector altitude",
+          "url": "https://www.caa.co.uk/publication/download/12602",
+          "edition": "CAP 746 issue 6, August 2023",
+          "locator": "p. 33, 4.23",
+          "quote": "No cloud below 5000 ft or below the highest Minimum Sector Altitude, whichever is the greater."
+        },
+        {
+          "claim": "Towering cumulus and cumulonimbus rule it out",
+          "url": "https://www.caa.co.uk/publication/download/12602",
+          "edition": "CAP 746 issue 6, August 2023",
+          "locator": "p. 33, 4.23",
+          "quote": "No towering cumulus or cumulonimbus clouds."
+        },
+        {
+          "claim": "The visibility needed",
+          "url": "https://www.caa.co.uk/publication/download/12602",
+          "edition": "CAP 746 issue 6, August 2023",
+          "locator": "p. 33, 4.23",
+          "quote": "Prevailing visibility is 10 km or more."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfc3808d9e4e83edc0d64de17805a9aba4973b2a58171485f38135d6fb1222cb",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "CAP 746 para 4.23 needs no cloud below the greater of 5000 ft and the highest minimum sector altitude, here 7,000 ft, and no towering cumulus. 7,500 ft altocumulus passes, 6,500 ft altocumulus is below the limit, and C and D contain towering cumulus. The sea-level site removes any height datum problem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/12602": "c7ab1282b1364136448514603c59d42869658764723b85d7a18315fe7cdd6388"
+      }
+    },
+    "UKPPLMET-HAZ-021": {
+      "author": "collector-ukpplmet",
+      "citations": [
+        {
+          "claim": "Falling hail hits smaller ice particles",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "What causes lightning?",
+          "quote": "bumping into smaller ice particles as they do so"
+        },
+        {
+          "claim": "The collisions move electrons",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "What causes lightning?",
+          "quote": "During these collisions, electrons are transferred to the hail giving the hail a negative charge, while the ice particles that have lost electrons gain a positive charge."
+        },
+        {
+          "claim": "Updraughts carry the ice up while hail falls",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning",
+          "edition": "Met Office page, read 30 December 2026",
+          "locator": "What causes lightning?",
+          "quote": "The updraughts continue to carry the ice particles upwards, giving the top of the cloud a positive charge."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d0a22f0bdcf289aeb06566c20c61c6bc2bb0209e16c8245bbe36a0e95d588ad",
+        "reviewer": "reader-ukpplmet-1",
+        "reason": "The Met Office says hail falling through the cloud hits smaller ice particles and electrons transfer, separating charge. Evaporation, condensation on salt and melting snow are not the charging process it describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning": "c964b0c6176f8959ac203a730a78466b35f21cb02d7de6d73ae1f238a98d8724"
+      }
+    }
+  }
+}

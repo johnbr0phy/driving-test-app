@@ -11,7 +11,7 @@ Q = [
      "Blade angle uses the plane in which the propeller rotates. Measuring from the local relative airflow gives the section's angle of attack.",
      "F178 CAP2090G 081.24.01.01 and PHAK 5-28 to 5-29, Basic Propeller Principles"),
 
-    ("A blade section 0.4 m from the shaft moves at 90 m/s. How fast does the section at 1.0 m move?",
+    ("A blade section 0.4 m from the shaft has a tangential speed of 90 m/s. What is it at 1.0 m?",
      "225 m/s",
      ["36 m/s", "180 m/s", "135 m/s"],
      "Both sections turn through the same angle each second. The radius increases by a factor of 2.5, so the tangential speed is 90 times 2.5.",

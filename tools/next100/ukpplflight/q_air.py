@@ -83,7 +83,7 @@ Q = [
      "In steady flow an air particle follows a streamline. The streamlines draw closer together without letting air escape across either side.",
      "F014 CAP2090G 081.01.01.02(a)-(b) and NASA Definition of Streamlines, Streamline"),
 
-    ("A wing makes 60 N drag in flight. In a tunnel with the same relative airflow, how do lift and drag change?",
+    ("A wing makes 60 N drag in flight. In a tunnel with matching air and relative airflow, how do lift and drag change?",
      "Both forces unchanged",
      ["Lift unchanged, drag doubles", "Lift halves, drag unchanged", "Both forces halve"],
      "The wing responds to relative airflow. Fixing it in the tunnel leaves both forces the same, including the 60 N drag, when the airflow and air properties match.",

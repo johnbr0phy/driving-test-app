@@ -82,7 +82,7 @@ Q = [
      "A properly taught strain uses the legs and abdominal muscles together with grunting. The muscle tension helps resist the movement of blood away from the head.",
      "F031 SSL19 p. 9, Effects of g-loading"),
     ("A significant illness kept a UK Class 2 medical holder from flying duties. When must the pilot seek aeromedical advice?",
-     "Without undue delay, before flying again", ["Within 24 hours, even if grounded", "On recovery, before carrying passengers", "At the next renewal, if recovered"],
+     "Without undue delay, before using the licence", ["Within 24 hours, even if grounded", "On recovery, before carrying passengers", "At the next renewal, if recovered"],
      "UK Part-MED bases the duty on the illness having caused incapacity. Recovery alone does not remove the need to seek advice from an aeromedical centre or examiner before exercising privileges.",
      "F039 UK Part-MED MED.A.020(b)(4) and (c)(1). SSL24 p. 12, Medical requirements"),
     ("A carbon monoxide alarm sounds in flight. With control secure, how does CAA SSL34 advise ventilating the cabin initially?",

@@ -39,7 +39,7 @@ Q = [
      ["1,020 hPa at 25°C", "980 hPa at 5°C", "980 hPa at 25°C"],
      "Pressure and temperature both matter. Higher pressure and lower absolute temperature each favour a greater mass of air in a given volume.",
      "F012 AWH 8-8 to 8-9, sections 8.3.2-4"),
-    ("You keep 1021 hPa set as local QNH drops to 1007 hPa. How does true altitude compare with indicated?",
+    ("In standard temperatures, you keep 1021 hPa set as local QNH drops to 1007 hPa. How does true altitude compare with indicated?",
      "Lower, as the setting is high",
      ["Higher, as the setting is high", "Lower, as the setting is low", "Higher, as the setting is low"],
      "The old setting is now too high. With the indication held steady, the aircraft flies lower than intended over level terrain.",

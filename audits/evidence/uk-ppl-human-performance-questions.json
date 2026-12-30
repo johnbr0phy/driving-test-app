@@ -1,0 +1,1976 @@
+{
+  "bank": "data/uk-ppl-human-performance-questions.json",
+  "sources": "tools/next100/ukpplhpl/sources.md",
+  "items": {
+    "UKPPLHPL-OXY-002": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Essential flight crew must use oxygen continuously when impairment is expected",
+          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "NCO.OP.190(a)",
+          "quote": "all flight crew members engaged in performing duties essential to the safe operation of an aircraft in flight use supplemental oxygen continuously"
+        },
+        {
+          "claim": "For passengers the duty is availability, not use",
+          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "NCO.OP.190(a)",
+          "quote": "shall ensure that supplemental oxygen is available to passengers when lack of oxygen might harmfully affect passengers"
+        },
+        {
+          "claim": "The time-based fallback applies only when effects cannot be determined",
+          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "NCO.OP.190(b)",
+          "quote": "In any other case when the pilot-in-command cannot determine how the lack of oxygen might affect all occupants on board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5828cb9f1db3912eb03816d7475746e4f2c332a3efb82e3ab15b53e41f12fed4",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "NCO.OP.190(a) requires essential flight crew to use oxygen continuously when impairment is expected and oxygen to be available to passengers who might be harmed. A reverses the duties, C turns availability into use for passengers, and D imports the 30 minute rule from (b), which covers only cases the pilot cannot determine.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2012/965/annex/VII": "c9cc94eade7133c1c1af88bea1de0661bc6509534577e3d4aa41553ca14f5177"
+      }
+    },
+    "UKPPLHPL-OXY-007": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Uptake rate rises with depth",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Altitude-Induced_Decompression_Sickness.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 1, Scuba Diving Before Flying",
+          "quote": "The deeper the SCUBA dive, the greater the rate of body nitrogen saturation."
+        },
+        {
+          "claim": "Breathing compressed air adds nitrogen, so uptake continues rather than switching to release",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Altitude-Induced_Decompression_Sickness.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 1, Scuba Diving Before Flying",
+          "quote": "SCUBA diving requires breathing air under high pressure. Under these conditions, there is a significant increase in the amount of nitrogen dissolved in the body"
+        },
+        {
+          "claim": "The extra gas matters at later reduced pressure",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Altitude-Induced_Decompression_Sickness.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 1, Scuba Diving Before Flying",
+          "quote": "if not enough time is allowed to eliminate the excess nitrogen stored in the body, altitude DCS can occur"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9280c94b223de4db289e2e21a3a8b5e8d09462d002b2e137f10b0666c9775221",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "The FAA DCS brochure says the deeper the dive, the greater the rate of body nitrogen saturation, so uptake is faster. A and B contradict that, and release (D) follows pressure reduction, not greater depth. This is physiology and does not depend on US rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Altitude-Induced_Decompression_Sickness.pdf": "d84666fd96c948dd73681e33d4232c9d15428663915e1ecfb7f7a32b22217cdf"
+      }
+    },
+    "UKPPLHPL-OXY-015": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Fallback applies when effects on all occupants cannot be determined",
+          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "NCO.OP.190(b)",
+          "quote": "when the pilot-in-command cannot determine how the lack of oxygen might affect all occupants on board"
+        },
+        {
+          "claim": "Oxygen is required for time beyond 30 minutes between 10,000 and 13,000 ft",
+          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "NCO.OP.190(b)(1)",
+          "quote": "for any period in excess of 30 minutes when the pressure altitude in the the passenger compartment will be between 10 000 ft and 13 000 ft"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45 - 30",
+          "result": "15",
+          "unit": "minutes",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "7ffa717006f467bccdf2bbf71c90a8f115acbeddd3a3833de9d74deb927df1b1",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "NCO.OP.190(b)(1) applies when effects cannot be determined and requires oxygen for any period beyond 30 minutes between 10,000 and 13,000 ft. 45 - 30 = 15 final minutes. 45 minutes ignores the allowance; 30 is the allowance itself and 25 is not derived from the rule.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2012/965/annex/VII": "c9cc94eade7133c1c1af88bea1de0661bc6509534577e3d4aa41553ca14f5177"
+      }
+    },
+    "UKPPLHPL-OXY-016": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Hyperventilation depletes blood carbon dioxide",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-4, Hyperventilation",
+          "quote": "Hyperventilation is the excessive rate and depth of respiration leading to abnormal loss of carbon dioxide from the blood."
+        },
+        {
+          "claim": "Returning to normal breathing brings recovery. That the depleted carbon dioxide level rises again is inferred from the two passages together",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-5, Hyperventilation",
+          "quote": "Recovery is usually rapid once the breathing rate is returned to normal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1b3979d8e46040c8bf6dddb4366077dc9efcd928840878763446cb7d265f455",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-4 says hyperventilation causes abnormal loss of carbon dioxide and p. 17-5 that normal breathing brings recovery, so the depleted level rises. A has the wrong direction. Breathing rate cannot change inspired oxygen percentage (B), and nitrogen (C) is unrelated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-FIT-009": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Thirst stops after a little fluid, before the deficit is replaced",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-14, Dehydration and Heatstroke",
+          "quote": "A small amount of fluid in the mouth turns this mechanism off and the replacement of needed body fluid is delayed."
+        },
+        {
+          "claim": "Thirst is a poor guide to the deficit",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-14, Dehydration and Heatstroke",
+          "quote": "the thirst mechanism arrives too late and is turned off too easily"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e804bc382faa58f0f5cffee6f792f6ac5150779b7696a3be7e331a3bfceebd44",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-14 says a little fluid in the mouth turns thirst off while replacement of body fluid is delayed. B and C reverse that order or claim full replacement, and D conflicts with thirst being 'turned off too easily'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-FIT-012": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Cold hands reduce dexterity",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 9, Heat and cold",
+          "quote": "Cold hands can lead to reduced manual dexterity, making it difficult to handle controls precisely or operate instruments."
+        },
+        {
+          "claim": "A lower core temperature slows reactions. The order follows the order given in the stem",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 9, Heat and cold",
+          "quote": "A drop in core body temperature will slow your reaction times"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "08acdc93aee3c76fed79c61dd7561520e0f5a1ca82dcae9e2c57b183770f52a5",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 24 p. 9 links cold hands to reduced dexterity and a drop in core temperature to slower reactions; the stem gives the order. A reverses it, and B and C have one effect improving.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf": "beae80a633338f93e85a9582d07249b2a6fe47ac9201187cea999a197d077405"
+      }
+    },
+    "UKPPLHPL-FIT-013": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Exhaust can enter from outside through doors",
+          "url": "https://www.caa.co.uk/media/xs5axnpi/safety-sense-leaflet-34.pdf",
+          "edition": "Safety Sense Leaflet 34, CAP 3322, November 2026",
+          "locator": "p. 4, External ingestion",
+          "quote": "there is usually a stream of exhaust gas flowing down the outside of the fuselage that could enter the cabin via poorly fitting doors, windows, panels, or vents"
+        },
+        {
+          "claim": "The lower cabin pressure draws fumes in",
+          "url": "https://www.caa.co.uk/media/xs5axnpi/safety-sense-leaflet-34.pdf",
+          "edition": "Safety Sense Leaflet 34, CAP 3322, November 2026",
+          "locator": "p. 4, External ingestion",
+          "quote": "In an unpressurised aircraft the interior air pressure is typically slightly lower than outside, which can have the effect of sucking flowing fumes inside through external gaps."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "447dc661237a2ac609d81e5233bbbd6852be7e644cecc389c414a4c62c2e12fe",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 34 p. 4 says cabin pressure is typically slightly lower than outside, drawing exhaust in through poorly fitting doors. B would push air out, and C and D concern the heater, which the stem says is sound.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/xs5axnpi/safety-sense-leaflet-34.pdf": "b22c012c047519052ea104064e337d5246032f0b1ddc50222a9530a5755df294"
+      }
+    },
+    "UKPPLHPL-FIT-016": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A large rpm drop with carburettor heat points to the exhaust system",
+          "url": "https://www.caa.co.uk/media/xs5axnpi/safety-sense-leaflet-34.pdf",
+          "edition": "Safety Sense Leaflet 34, CAP 3322, November 2026",
+          "locator": "p. 5, Aircraft maintenance",
+          "quote": "a large drop in engine rpm when applying carburettor heat are often associated with an exhaust system requiring attention"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "061f6fef470693c443c06cf5a82714af9359d64b62883f939d9784cff6f356c2",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 34 p. 5 associates a large rpm drop on carburettor heat with an exhaust system needing attention. Ignition, fuel vents and propeller governor are not named for that sign in the leaflet.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/xs5axnpi/safety-sense-leaflet-34.pdf": "b22c012c047519052ea104064e337d5246032f0b1ddc50222a9530a5755df294"
+      }
+    },
+    "UKPPLHPL-FIT-017": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Pushing into a dive gives negative G",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 2, Physiological Effects of High G Forces",
+          "quote": "–Gz (negative) travels from foot to head, and it is experienced when a pilot pushes over into a dive."
+        },
+        {
+          "claim": "Negative G sends blood to the head",
+          "url": "https://www.caa.co.uk/media/jkxlnrvv/caa9396_safetysense_aerobatics-v5.pdf",
+          "edition": "Safety Sense Leaflet 19, v5",
+          "locator": "p. 9, Effects of g-loading",
+          "quote": "Negative g manoeuvres cause blood to accumulate in the head"
+        },
+        {
+          "claim": "The visual effect is red-out",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 2, Physiological Effects of High G Forces",
+          "quote": "the visual effect is a loss of vision due to “Red Out.”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33b53244d24757f9329edc542518859515a88832bf93c5bc51c071aebe723798",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "The FAA brochure puts pushing over into a dive as negative Gz with red-out, and Safety Sense 19 p. 9 says negative g makes blood accumulate in the head. B has the wrong blood direction, and C and D the wrong sign of G.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf": "02bd9c390c1f80cba2c2c3a520fe2397bab401ff880ec16dfe42d7e3e3deca57",
+        "https://www.caa.co.uk/media/jkxlnrvv/caa9396_safetysense_aerobatics-v5.pdf": "a8cf3b51c14d22f5146e6b1d5dea135c3823a1714168f7d2f3503be6c5c64cec"
+      }
+    },
+    "UKPPLHPL-FIT-020": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Tensing stomach and legs with a grunt raises tolerance",
+          "url": "https://www.caa.co.uk/media/jkxlnrvv/caa9396_safetysense_aerobatics-v5.pdf",
+          "edition": "Safety Sense Leaflet 19, v5",
+          "locator": "p. 9, Effects of g-loading",
+          "quote": "Tensing the stomach and leg muscles and making a grunting sound will increase the loading the body is able to sustain"
+        },
+        {
+          "claim": "It should be taught as part of aerobatic training",
+          "url": "https://www.caa.co.uk/media/jkxlnrvv/caa9396_safetysense_aerobatics-v5.pdf",
+          "edition": "Safety Sense Leaflet 19, v5",
+          "locator": "p. 9, Effects of g-loading",
+          "quote": "this should form part of aerobatic training"
+        },
+        {
+          "claim": "Muscle tension resists blood flow away from the head",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 2, The Anti-G Straining Maneuvers",
+          "quote": "This resistance inhibits the blood from flowing away from the brain"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7cf9e0ab95f7b04fd2ba53b31c7be9573e42d290fc08b80154d3565cef075c15",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 19 p. 9 says tensing the stomach and leg muscles with a grunting sound raises tolerance and should be taught in aerobatic training. A and C relax muscles, and B omits legs, abdomen and grunt.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/jkxlnrvv/caa9396_safetysense_aerobatics-v5.pdf": "a8cf3b51c14d22f5146e6b1d5dea135c3823a1714168f7d2f3503be6c5c64cec",
+        "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf": "02bd9c390c1f80cba2c2c3a520fe2397bab401ff880ec16dfe42d7e3e3deca57"
+      }
+    },
+    "UKPPLHPL-FIT-021": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The time limit is without undue delay and before exercising privileges",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)",
+          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
+        },
+        {
+          "claim": "A significant illness that stopped flight crew duties triggers the duty",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)(4)",
+          "quote": "have been suffering from any significant illness involving incapacity to function as a member of the flight crew"
+        },
+        {
+          "claim": "Class 2 holders go to an aeromedical centre or examiner",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(c)(1)",
+          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cab944e217f129c7ecbdaecd678a8f1058d3c938c0f76a83f90a7d8eb872fb7",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.A.020(b)(4) with (c)(1) requires advice without undue delay and before exercising privileges after a significant illness that stopped crew duties. The rule has no 24 hour limit, passenger condition or wait until renewal, so B, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
+      }
+    },
+    "UKPPLHPL-FIT-023": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Hydration keeps up circulating volume and brain perfusion",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf",
+          "edition": "FAA pilot safety brochure",
+          "locator": "p. 1",
+          "quote": "When an aviator is well hydrated, there is more circulating volume in the blood stream, and it is easier for the heart to keep the brain perfused with oxygenated blood."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fb3cfd1e4c5ca67a60b532d05fa97b5847b40f09af29db01a849a59310f66d4",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "The FAA acceleration brochure says good hydration gives more circulating volume, helping the heart keep the brain perfused. Water does not add red cells, change oxygen in a breath or speed nitrogen release in this context.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf": "02bd9c390c1f80cba2c2c3a520fe2397bab401ff880ec16dfe42d7e3e3deca57"
+      }
+    },
+    "UKPPLHPL-VIS-002": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The optic disc is where the optic nerve joins the retina",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-21, Central Blind Spot",
+          "quote": "The area where the optic nerve connects to the retina in the back of each eye is known as the optic disk."
+        },
+        {
+          "claim": "It has no rods or cones and is blind",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-21, Central Blind Spot",
+          "quote": "There is a total absence of cones and rods in this area, and consequently, each eye is completely blind in this spot."
+        },
+        {
+          "claim": "Two unobstructed eyes cover for each other",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-21, Central Blind Spot",
+          "quote": "this is not a problem because an object cannot be in the blind spot of both eyes at the same time"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "558830b6df3db87a9bfbe1fe9069c4a7f2258bc8a9ec3a2e785516b54f7956b2",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-21 says the optic disc has no rods or cones and that a target can fall there when the other eye is obstructed. The parafovea and periphery have rods and the fovea has cones, so the others contain receptors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-VIS-003": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The lens focuses less well on near objects with age",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 6, Vision and flying",
+          "quote": "the ability of the lens to focus on near objects decreases with age, making near objects appear blurry"
+        },
+        {
+          "claim": "Charts become harder to read",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 6, Vision and flying",
+          "quote": "This may make reading cockpit instruments or aviation charts more challenging."
+        },
+        {
+          "claim": "CAA use of the term presbyopic for people with good distance vision who need reading glasses. The page does not define the term",
+          "url": "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/visual/spectacle-frame-and-lens-choice/",
+          "edition": "Live page, read 2026-12-30",
+          "locator": "Spectacle frame choice",
+          "quote": "For presbyopic pilots/air traffic controllers (ATCOs) with good uncorrected distance vision, reading glasses should be"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "478553f40565aa62deda482fbe7f19dd177db805a7571fba056187cb69b11fae",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 24 p. 6 says the lens's ability to focus on near objects falls with age, blurring charts. Clear distance vision argues against a cloudy cornea, and pupil reflex or rod loss would not make holding the chart further away help.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf": "beae80a633338f93e85a9582d07249b2a6fe47ac9201187cea999a197d077405",
+        "https://www.caa.co.uk/aeromedical/medical-standards/pilots/medical-conditions/visual/spectacle-frame-and-lens-choice/": "11a5d5de4f051908cc8e3c31f0083c9ea92ddc3e57a9d7432591036e53420bb8"
+      }
+    },
+    "UKPPLHPL-VIS-017": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Near objects sweep back while far ones stay fixed or move along",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-25, Motion Parallax",
+          "quote": "near objects appear to move backward, past, or opposite the path of motion; far objects seem to move in the direction of motion or remain fixed"
+        },
+        {
+          "claim": "Motion parallax is a monocular cue, so it works with one eye",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-25",
+          "quote": "The monocular cues that aid in distance estimation and depth perception include motion parallax, geometric perspective, retinal image size, and aerial perspective."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff3825b24e739481b8a8d2c05758d5d7be173b6158c6327f937289b3aba1f634",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-25 describes near objects moving backward while far ones stay nearly fixed as motion parallax, a monocular cue. Aerial perspective is haze, linear perspective is converging lines and binocular disparity needs two views.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-VIS-018": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Distance correction must be worn",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.B.070(g)(3)",
+          "quote": "For distant vision, spectacles or contact lenses shall be worn when exercising the privileges of the applicable licence(s)."
+        },
+        {
+          "claim": "Near spectacles must be available",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.B.070(g)(4)",
+          "quote": "For near vision, a pair of spectacles shall be kept available when exercising the privileges of the applicable licence(s)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e57d5f37b03879f8531b41425951bd15274456c59667525038e3f7256cf2f44",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.B.070(g)(3) says distance correction shall be worn and (g)(4) that near spectacles shall be kept available. A swaps them, C fails to have the distance correction worn and D makes near spectacles compulsory wear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070": "ddc61b434517cf8a5a2b615e10909a05c539293096945fa47d70e9dba7de7abc"
+      }
+    },
+    "UKPPLHPL-VIS-019": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The image fades after a few seconds of off-centre viewing",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-23, Scanning Techniques",
+          "quote": "With off-center vision, the images of an object viewed longer than 2 to 3 seconds will disappear."
+        },
+        {
+          "claim": "The rods stop responding until the scene changes",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-23, Scanning Techniques",
+          "quote": "This occurs because the rods reach a photochemical equilibrium that prevents any further response until the scene changes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5720fa5e75b18dbb90c92cd846822a322c480c616e0e0e5528e18490dd8643da",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-23 says off-centre images disappear after 2 to 3 seconds because the rods reach a photochemical equilibrium until the scene changes. Cones do not take over in dim light, the blind spot is fixed, and refocusing is not the cause given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-VIS-021": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The spare must be spectacles with similar correction, ready for immediate use",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.B.070(g)(5)",
+          "quote": "A spare set of similarly correcting spectacles, for distant or near vision as applicable, shall be readily available for immediate use"
+        },
+        {
+          "claim": "Contact lenses are an accepted way to correct distance vision",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.B.070(g)(3)",
+          "quote": "For distant vision, spectacles or contact lenses shall be worn"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e20169e55bdfb71ea6c955ff1c3c91358008b2c574fc96495630d2149b2ef5f",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.B.070(g)(5) requires a spare set of similarly correcting spectacles readily available. B and D offer contact lenses, not spectacles, and C corrects near vision, not distance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070": "ddc61b434517cf8a5a2b615e10909a05c539293096945fa47d70e9dba7de7abc"
+      }
+    },
+    "UKPPLHPL-VIS-022": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Lack of oxygen makes rods less sensitive",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-24, Oxygen Supply",
+          "quote": "Lack of oxygen to the rods (hypoxia) significantly reduces their sensitivity."
+        },
+        {
+          "claim": "The effect grows with altitude without extra oxygen",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-24, Oxygen Supply",
+          "quote": "As altitude increases, the available oxygen decreases, degrading night vision."
+        },
+        {
+          "claim": "It starts at modest altitude",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-24, Oxygen Supply",
+          "quote": "an individual’s night vision declines measurably at pressure altitudes above 4,000 feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c2677e7011c2d420dac82cd1070316c1d4f2a7e841d6cf50cec22d5cac375b7",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-24 says lack of oxygen significantly reduces rod sensitivity and night vision declines measurably above 4,000 ft. Pupil narrowing, bleaching by thin air and an infinity shift are not mechanisms it gives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-VIS-023": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Binocular cues need a clear difference in viewing angle",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-26, Binocular Cues",
+          "quote": "make an obvious difference in the viewing angle of both eyes"
+        },
+        {
+          "claim": "Outside distances are too great for them to help",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-26, Binocular Cues",
+          "quote": "most distances outside the cockpit are so great that binocular cues are of little, if any, value"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da7fdd510631a715530eb6f12f5ea91e20f0bc496308e02f6fca5e2ced01e20f",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-26 says binocular cues depend on differing viewing angles and are of little value at most outside distances. Both eyes focus alike, an image is not normally on the disc, and peripheral vision does not suppress the centre.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ORI-008": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The body cannot separate gravity from manoeuvring forces",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-6",
+          "quote": "the body cannot distinguish between acceleration forces due to gravity and those resulting from maneuvering the aircraft"
+        },
+        {
+          "claim": "The signals come from skin, joints and muscles",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-6",
+          "quote": "The somatosensory system sends signals from the skin, joints, and muscles to the brain"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0117ead73ef6c9ecac9577ac4e8088394e07ce1048f93df52f2b39de5e9410e1",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-6 says the body cannot distinguish gravity from manoeuvring forces, sensed through skin, joints and muscles. A denies sensing acceleration, while B and C describe quantities these receptors do not measure alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ORI-011": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Outside pressure rises on descent while the middle ear stays low",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-5, Middle Ear and Sinus Problems",
+          "quote": "While the pressure of the air in the external ear canal increases, the middle ear cavity, which equalized with the lower pressure at altitude, is at lower pressure than the external ear canal."
+        },
+        {
+          "claim": "The eardrum bulges inwards",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-5, Middle Ear and Sinus Problems",
+          "quote": "This results in the higher outside pressure causing the eardrum to bulge inward."
+        },
+        {
+          "claim": "Hearing may be reduced. The sentence introduces trapped gas in general",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-5, Middle Ear and Sinus Problems",
+          "quote": "ear pain and sinus pain, as well as a temporary reduction in the ability to hear"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e6e1861b3461f288eef293f4e65c1e4fbd1f998abcdf8d05d75f261166f680b",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-5 says external pressure rises in descent while the middle ear stays lower, bulging the drum inward. A and D bend it out, and B and D have outside pressure falling, which is a climb.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ORI-015": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A non-sedating decongestant may be acceptable",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Decongestants",
+          "quote": "Non-sedating nasal decongestants may be acceptable."
+        },
+        {
+          "claim": "Difficulty equalising pressure rules out flying",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Decongestants",
+          "quote": "If there is difficulty in equalising the pressure in the ears or sinuses, the underlying condition is incompatible with flying duties"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7065fd89b6632ced38f8f72437ac141b2e7146e438e8a29e980c642646b8e6fb",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAA medication guidance v2.0 p. 2 accepts non-sedating decongestants but says difficulty equalising ear or sinus pressure is incompatible with flying. Smell, taste and one blocked nostril are not named as bars.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf": "61eab5943e38d0606bc78fde6d9de99c211cf34c3b3b033ad463be5237f563f2"
+      }
+    },
+    "UKPPLHPL-ILL-003": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A long constant-rate turn can feel like no turn",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-7, Graveyard Spiral",
+          "quote": "a pilot in a prolonged coordinated, constant-rate turn may experience the illusion of not turning"
+        },
+        {
+          "claim": "The sensation stops once fluid and tube wall move together",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-7, Figure 17-4",
+          "quote": "No sensation after fluid Sensation of turning in accelerates to same opposite direction as moving speed as tube wall."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14594b63d565d02db3beb4a36c0b7dab798dce93f63c5cf129efa525a3f59da9",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-7 and Figure 17-4 show no sensation once the fluid reaches the same speed as the tube wall in a constant turn. A would keep a signal, and otoliths and the eardrum do not sense steady rotation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ILL-004": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A stationary light seems to move when stared at in the dark",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-8, Autokinesis",
+          "quote": "When flying in the dark, a stationary light may appear to move if it is stared at for a prolonged period of time."
+        },
+        {
+          "claim": "The name of the illusion",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-8, Autokinesis",
+          "quote": "This illusion is known as “autokinesis.”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43ee0c8cb973ff0fbb9d7183fec3847bfbcc65003e1fc76c6eeb4af1a17feef3",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-8 names autokinesis for a stationary light that seems to move when stared at in the dark. The leans concern bank, empty-field myopia focus, and motion parallax needs observer movement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ILL-005": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A head movement in another plane creates rotation about another axis",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-7, Coriolis Illusion",
+          "quote": "A movement of the head in a different plane, such as looking at something in a different part of the flight deck, may set the fluid moving, creating the illusion of turning or accelerating on an entirely different axis."
+        },
+        {
+          "claim": "CAA description of the same illusion in a prolonged turn",
+          "url": "https://www.caa.co.uk/media/v43pcnok/safety-sense-leaflet-33.pdf",
+          "edition": "Safety Sense Leaflet 33, May 2024",
+          "locator": "p. 4, Spatial disorientation, Coriolis",
+          "quote": "The Coriolis illusion can occur when a pilot rapidly moves their head during a prolonged turn"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40a90e30efdaacc11f2c2bfa8eed89292acefe2a2b622f19e67c34afc9006d77",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-7 and Safety Sense 33 p. 4 both describe rapid head movement in a prolonged turn giving false rotation on another axis as Coriolis. Inversion follows a climb to level change, elevator vertical acceleration and somatogravic linear acceleration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5",
+        "https://www.caa.co.uk/media/v43pcnok/safety-sense-leaflet-33.pdf": "47160a5f8495349a57ff05125f4548575860df408af42753df7c29e635fdc124"
+      }
+    },
+    "UKPPLHPL-ILL-008": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A downhill runway leads to a high approach",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 28, Glideslope",
+          "quote": "A runway that slopes downhill, away from the pilot is likely to generate a high approach"
+        },
+        {
+          "claim": "An upslope makes the aircraft seem higher than it is",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Runway and Terrain Slopes Illusion",
+          "quote": "can create an illusion that the aircraft is at a higher altitude than it actually"
+        },
+        {
+          "claim": "A downslope has the opposite effect, so the aircraft seems lower",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Runway and Terrain Slopes Illusion",
+          "quote": "Downsloping runways and downsloping approach terrain can have the opposite effect."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33159423b9a7299d09a129f6fcbec0a428b7eda7c2bc32c3a744a7a1e045f8d1",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 28 says a runway sloping down away from the pilot is likely to give a high approach, and PHAK p. 17-10 makes the downslope opposite to the upslope's 'too high' illusion. A is the upslope case, and B and C pair mismatched effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1",
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ILL-010": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Dark water makes the aircraft seem too high",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Featureless Terrain Illusion",
+          "quote": "An absence of surrounding ground features, as in an overwater approach over darkened areas or terrain made featureless by snow, can create an illusion that the aircraft is at a higher altitude than it actually is."
+        },
+        {
+          "claim": "The result is a low approach",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Featureless Terrain Illusion",
+          "quote": "causes pilots to fly a lower approach than is desired"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c872e26b091254e3787c9a7ebe77d5e80106de2a03445e5651377e992a6afc3",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-10 says dark featureless overwater approaches make the aircraft seem higher than it is and lead to a lower approach. A and C underestimate height, and D has the wrong resulting path.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ILL-014": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Haze makes the runway seem further and the aircraft higher",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Haze",
+          "quote": "Atmospheric haze can create an illusion of being at a greater distance and height from the runway."
+        },
+        {
+          "claim": "Very clear air makes it seem closer",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Haze",
+          "quote": "can give the pilot the illusion of being closer than he or she actually is"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebd56938e494fa9fb69cf8bad196d48d6642d456c490e840532b30132ff73acd",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-10 says haze makes the runway seem further and extremely clear air makes the pilot seem closer. A reverses these; C and D give one effect for both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-ILL-015": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Level the wings on instruments before seeking visual references",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 10, Spatial disorientation",
+          "quote": "If you unintentionally enter cloud, the best course of action is to trust your instruments, level the wings, and stabilise your flight path, before trying to regain visual references."
+        },
+        {
+          "claim": "Control comes before any turn",
+          "url": "https://www.caa.co.uk/media/v43pcnok/safety-sense-leaflet-33.pdf",
+          "edition": "Safety Sense Leaflet 33, May 2024",
+          "locator": "p. 11, Exit from IMC",
+          "quote": "Ensure you have control of the aircraft before attempting a turn."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cde2b803523c12d59cdf92eb39eab23f1ff5182eb2d55aa540a5927e1a4f521c",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 24 p. 10 says trust instruments, level the wings and stabilise before seeking visual references, and Safety Sense 33 p. 11 wants control before any turn. A turns first, and B and D put height or navigation ahead of control.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf": "beae80a633338f93e85a9582d07249b2a6fe47ac9201187cea999a197d077405",
+        "https://www.caa.co.uk/media/v43pcnok/safety-sense-leaflet-33.pdf": "47160a5f8495349a57ff05125f4548575860df408af42753df7c29e635fdc124"
+      }
+    },
+    "UKPPLHPL-ILL-016": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Bright lights in dark surroundings make the runway seem closer",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Ground Lighting Illusions",
+          "quote": "Bright runway and approach lighting systems, especially where few lights illuminate the surrounding terrain, may create the illusion of less distance to the runway."
+        },
+        {
+          "claim": "The result is a high approach",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 17",
+          "locator": "p. 17-10, Ground Lighting Illusions",
+          "quote": "The pilot who does not recognize this illusion will often fly a higher approach."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebaa67107ed0f3005a9f09c6a9f26eb0a6cdd771d8b2d93ea770e39ee285c5ef",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 17-10 says bright runway and approach lights in dark surroundings give an illusion of less distance and a higher approach. A and C have the runway further, and B has the wrong path.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "UKPPLHPL-MED-001": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Advice must be sought without undue delay and before exercising privileges",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)",
+          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
+        },
+        {
+          "claim": "Starting regular use of any medication is a trigger",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)(2)",
+          "quote": "have commenced the regular use of any medication"
+        },
+        {
+          "claim": "Class 2 holders go to an aeromedical centre or examiner",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(c)(1)",
+          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de7cd16f65163609b6956298f6cd9b4196503ea6155d32c612382459bd7ee5f9",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.A.020(b)(2) is triggered by commencing the regular use of any medication, prescribed or not. A single dose (B), an occasional remedy (C) and a continuing treatment (D) do not commence regular use, and the stem rules out side effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
+      }
+    },
+    "UKPPLHPL-MED-004": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Needing correcting lenses for the first time is a trigger",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)(7)",
+          "quote": "first require correcting lenses"
+        },
+        {
+          "claim": "Class 2 holders use an aeromedical centre or examiner",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(c)(1)",
+          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
+        },
+        {
+          "claim": "Those bodies decide on resuming",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(c)(1)",
+          "quote": "the AeMC or AME shall assess their medical fitness and decide whether they are fit to resume the exercise of their privileges"
+        },
+        {
+          "claim": "The time limit in the explanation",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(b)",
+          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48e909d53529ee2ad9926ddbdc3c24cd1adb2b05d6367b610028890cc27a9135",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.A.020(b)(7) and (c)(1) send Class 2 holders first needing lenses to an AeMC or AME, who assess and decide. A GP route exists only for LAPL holders in (c)(2), and an optometrist has no such power, so A, B and C fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
+      }
+    },
+    "UKPPLHPL-MED-005": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Impairment by drink is an offence in itself",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/92",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 92(1)(a)",
+          "quote": "he performs an aviation function at a time when his ability to perform the function is impaired because of drink or drugs"
+        },
+        {
+          "claim": "The alcohol limit is a separate offence",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/93",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 93(1)(a)",
+          "quote": "he performs an aviation function at a time when the proportion of alcohol in his breath, blood or urine exceeds the prescribed limit"
+        },
+        {
+          "claim": "Acting as a pilot is an aviation function",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 94(1)(a)",
+          "quote": "acting as a pilot of an aircraft during flight"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36ab8322762b9a2325572b211d8134152577603a0f201d6a6d46fc476de563ea",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Railways and Transport Safety Act 2003 s. 92(1)(a) makes impairment through drink an offence separate from the s. 93 limit. Any detectable alcohol, a drink within 24 hours or a gap under eight hours is not an element of either offence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/ukpga/2003/20/section/92": "a07be10bd83552c26d06be30d954a373648e7797227add04c92add03c8cfaa65",
+        "https://www.legislation.gov.uk/ukpga/2003/20/section/93": "a0b5fd09a88abbd684602941952890eefdafa0f7821ecafaa6e93dced45655ba",
+        "https://www.legislation.gov.uk/ukpga/2003/20/section/94": "1d3e6eb033d5292bb4d33cd182e55370f14162c73024308cb43bf668215cec44"
+      }
+    },
+    "UKPPLHPL-MED-006": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Later cycles hold more REM sleep",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 133, Stages of sleep",
+          "quote": "each succeeding cycle containing greater amounts of REM sleep"
+        },
+        {
+          "claim": "Deep sleep comes early",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 133, Stages of sleep",
+          "quote": "Most stage 4 sleep happens early in the night"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "725260776d9633281bc8e90f8b918145e20210b9a6d91144a875ab4de6aad72e",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 133 says stage 4 sleep happens mostly early and each later cycle has more REM. A reverses it, and C and D put both at the same end.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-MED-007": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The rule covers student pilots flying solo",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(a)",
+          "quote": "student pilots shall not fly solo, at any time when they:"
+        },
+        {
+          "claim": "It covers prescribed and non-prescribed medication",
+          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "MED.A.020(a)(2)",
+          "quote": "take or use any prescribed or non-prescribed medication which is likely to interfere with the safe exercise of the privileges"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5838894a16aba72e76413bf980bbc473f0cf0141c88ea0d0dc6b9de33738f830",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "MED.A.020(a)(2) stops student pilots flying solo when using any prescribed or non-prescribed medication likely to interfere. A and D narrow the source of the medicine, and B and D refer to dual lessons, which the rule does not mention.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
+      }
+    },
+    "UKPPLHPL-MED-008": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Preparation counts once a person sets out to fly",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 94(6)",
+          "quote": "Where a person sets out to perform an aviation function, anything which he does by way of preparing to perform the function shall be treated as an activity ancillary to it."
+        },
+        {
+          "claim": "The limit applies to ancillary activity",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/93",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 93(1)(b)",
+          "quote": "he carries out an activity which is ancillary to an aviation function at a time when the proportion of alcohol in his breath, blood or urine exceeds the prescribed limit"
+        },
+        {
+          "claim": "Payment does not matter",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
+          "edition": "Latest revised version, read 2026-12-30",
+          "locator": "s. 94(7)",
+          "quote": "it is immaterial whether a person performs a function or carries out an activity in the course of an employment or trade or otherwise"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b47d081c5d2e111b3c222029108a20f3e57683b71af3596e42101893ee6e0b59",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Section 94(6) treats preparation as ancillary once a person sets out to perform the function, s. 93(1)(b) applies the limits to it and s. 94(7) makes payment immaterial. Engine start, taxi and take-off are all later than preparation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.uk/ukpga/2003/20/section/94": "1d3e6eb033d5292bb4d33cd182e55370f14162c73024308cb43bf668215cec44",
+        "https://www.legislation.gov.uk/ukpga/2003/20/section/93": "a0b5fd09a88abbd684602941952890eefdafa0f7821ecafaa6e93dced45655ba"
+      }
+    },
+    "UKPPLHPL-MED-013": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The drug is acceptable but the illness is not",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Anti-diarrhoeal drugs",
+          "quote": "Loperamide is acceptable. However, the underlying diarrhoea is incompatible with flight duties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b9065139e264bba2bf7064258cfdf73a28396b1b6317328484db61504483537d",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAA medication guidance v2.0 p. 2 says loperamide is acceptable but the underlying diarrhoea is incompatible with flight duties. The other three options misstate the status of the drug, the illness or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf": "61eab5943e38d0606bc78fde6d9de99c211cf34c3b3b033ad463be5237f563f2"
+      }
+    },
+    "UKPPLHPL-MED-015": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Temperature and digestion rhythms fall out of phase with sleep",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 134, Performance and alertness",
+          "quote": "the various intrinsic rhythms for temperature, digestion and excretion get out of phase with the rhythm for sleep"
+        },
+        {
+          "claim": "That mismatch causes jet lag. That sleep adapts first is inferred from this and from the stem, where the pilot already sleeps at local times",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 134, Performance and alertness",
+          "quote": "This leads to jet lag or circadian dysrhythmia."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48b3bb054081575120783d018c23bdae3a14b287f96aefd4dc08adf55d71c2bb",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 134 says temperature and digestion rhythms get out of phase with sleep, causing jet lag. The stem already has sleep on local time, so digestion lags. A, B and D all describe rhythms in step, which would not explain it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-MED-016": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Dextromethorphan is ruled out",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Cough medicines",
+          "quote": "Antitussives which contain codeine, dextromethorphan or pseudoephedrine are not acceptable for flying."
+        },
+        {
+          "claim": "Mucus-thinning medicines are acceptable",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Cough medicines",
+          "quote": "Mucolytic agents (for example, carbocysteine) are acceptable."
+        },
+        {
+          "claim": "Paracetamol is not ruled out",
+          "url": "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf",
+          "edition": "v2.0, January 2026",
+          "locator": "p. 2, Common pain killers (analgesics)",
+          "quote": "Paracetamol and non-steroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen, may be acceptable"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37d430dc75024ad730aaf87a7873837f61c5dff11afc14a2c6facca95f16af49",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAA medication guidance v2.0 p. 2 says antitussives with dextromethorphan are not acceptable. Carbocysteine is named acceptable, acetylcysteine is of the same mucolytic class and paracetamol may be acceptable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/1j5d4i2i/20260126-v20-guidance-material-for-medication-used-by-pilots.pdf": "61eab5943e38d0606bc78fde6d9de99c211cf34c3b3b033ad463be5237f563f2"
+      }
+    },
+    "UKPPLHPL-MED-020": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Onset, duration and weaker effect in heavy users",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 138",
+          "quote": "A cup of coffee usually takes about 15 and 30 minutes to become effective, and the effect lasts for between 3 and 4 hours, although this is less effective for those who consume regular large quantities of coffee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "53cb3769dd4d4d23325b0800d780d02a13067c2cb5a9da8965397121b5bd6509",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 138 gives about 15 to 30 minutes to take effect and 3 to 4 hours of effect. A and C have the wrong onset, and B and C the wrong duration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-MED-024": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Subjective sleepiness is only a perception",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 135",
+          "quote": "Subjective sleepiness - this is an individual’s perception of his or her sleepiness but it may be affected by other factors."
+        },
+        {
+          "claim": "The physiological need is met only by sleep",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 135",
+          "quote": "this is a requirement like hunger or thirst and can only be reversed by sleep"
+        },
+        {
+          "claim": "People feel more alert than they are",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 135",
+          "quote": "Individuals tend to report a greater level of alertness than is actually the case."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42131c56c2dceabe9cfeec2ed226526c4d7d51f1c856ae1900b93196088c1262",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 135 separates perceived sleepiness from a physiological need met only by sleep and says people report more alertness than they have. The pilot feels alert (excluding A and C) and is underperforming after little rest (excluding B).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-COG-003": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Texture flow at the sides is the main cue to speed",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 30, Speed",
+          "quote": "A major natural cue for perceiving the speed of one’s movement is texture flow, usually in peripheral vision."
+        },
+        {
+          "claim": "A downwind turn can give a false impression of rising speed",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 31, AAIB extract",
+          "quote": "this impression of increasing ground speed as the aircraft turned downwind influenced the pilot"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b61244a5feb1eb67196c52f713b001c365de7793d746fcf482c2d26ff0ded5e",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 30 makes peripheral texture flow a major speed cue, and the AAIB extract on p. 31 describes a downwind turn giving that impression. Distant clouds barely move, and size below and wing angle do not change at constant height once established.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-COG-014": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The plan is carried out correctly but is wrong",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 55, Knowledge based mistakes",
+          "quote": "mistakes occur in the planning stage of an activity, such that the planned actions are correctly carried out, but the plan turns out to have been wrong"
+        },
+        {
+          "claim": "It is not a slip or lapse",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 55, Knowledge based mistakes",
+          "quote": "The action was carried out as intended (there was no slip or lapse) but it turned out to be wrong."
+        },
+        {
+          "claim": "Wrong reasoning on a new problem is a knowledge-based mistake",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 50",
+          "quote": "the pilot comes to the wrong conclusion, then they are said to have made a ‘knowledge-based mistake’"
+        },
+        {
+          "claim": "A violation needs a deliberate breach of rules",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 55, Violations",
+          "quote": "violations differ from slips, lapses and mistakes because they are deliberate ‘illegal’ actions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "142d883843eec6263e5b2635d8feb631346a15e1039d9a387229c40bdcd91556",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 pp. 50 and 55 call a wrong conclusion on a novel problem a knowledge-based mistake, carried out as intended. That excludes slip and lapse, and no deliberate rule breach is described, so it is not a violation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-DEC-001": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The third level is projecting what happens next",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 90",
+          "quote": "projecting the situation (equivalent to being able to project ahead to predict what is likely to happen next)"
+        },
+        {
+          "claim": "The first two levels are perceiving and understanding",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 90",
+          "quote": "perceiving the situation (equivalent to recognising what is happening at the time), understanding the situation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf8e52610264aad6c08e1b28a683dca9a637d780bf67c7328713307081d4a822",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 90 lists perceiving, understanding, then projecting what happens next. The first two are done, so prediction completes it. B and C are decisions or actions, and D is still assessing the present.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-DEC-004": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "The matrix combines likelihood and consequence",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 2",
+          "locator": "p. 2-6, Figure 2-5",
+          "quote": "This risk matrix can be used for almost any operation by assigning likelihood and consequence."
+        },
+        {
+          "claim": "Severity is the other element",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 2",
+          "locator": "p. 2-6, Severity of an Event",
+          "quote": "The next element is the severity or consequence of a pilot’s action(s)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d570988ec009c59501349d736ef4420afbdbcbd7e688a0b65217f3da33db741d",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK pp. 2-5 to 2-6 build the matrix from likelihood and severity. The pilot has likelihood, so severity is missing. A, B and C only refine likelihood. This is a general method that does not depend on US rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf": "3ba88fcb9d0d7fae81df25e4c4b23500d154b6acc83bfbf8c1d570a913a761cd"
+      }
+    },
+    "UKPPLHPL-DEC-007": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Analytical decisions cost time and attention",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 98",
+          "quote": "attempting to make decisions in this way is cognitively challenging, uses a lot of time and attention, and generates workload"
+        },
+        {
+          "claim": "They weigh all information and options",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 98",
+          "quote": "based on an objective evaluation of all relevant information and potential options available"
+        },
+        {
+          "claim": "Diversion requirements include runway length and weather",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 105",
+          "quote": "identifying the important requirements (e.g. runway length, weather, range, etc.)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da5cc049377b7cf7ee28b242bc69117594635da3b6dc6f0b617f091f421a61d2",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 98 says analytical decision making uses a lot of time and attention. A and B describe rule-based or recognition approaches, and D is satisficing, the opposite of comparing all options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-DEC-012": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Excessive stress brings excessive anxiety",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 128",
+          "quote": "excessive stress levels lead to excessive anxiety"
+        },
+        {
+          "claim": "Some stress helps, too much hurts",
+          "url": "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf",
+          "edition": "Safety Sense Leaflet 24, June 2025",
+          "locator": "p. 3, Stress",
+          "quote": "An optimum amount of stress is necessary for an individual to function efficiently, but excessive physical or mental stress will reduce performance."
+        },
+        {
+          "claim": "Raised arousal can improve performance and overload reduces it",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 129, Stress Management",
+          "quote": "in certain conditions, it may be beneficial in raising arousal and hence improving performance. However, stress overload can reduce performance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39a6aac2a056ae5908c21e0db2fc4e6891c4cfef42b4eea1ca4bece11dab1216",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "Safety Sense 24 p. 3 says an optimum amount of stress is needed but excess reduces performance, and CAP 737 pp. 128 to 129 agrees. A inverts the curve, and B and C deny the fall at high stress.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1",
+        "https://www.caa.co.uk/media/dvfk0ogj/safetysense_pilot_health.pdf": "beae80a633338f93e85a9582d07249b2a6fe47ac9201187cea999a197d077405"
+      }
+    },
+    "UKPPLHPL-DEC-014": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Resignation is the belief that one can make little difference",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 2",
+          "locator": "p. 2-5, Figure 2-4",
+          "quote": "do not see themselves as being able to make a great deal of difference in what happens to them"
+        },
+        {
+          "claim": "Such a pilot leaves the action to others",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 2",
+          "locator": "p. 2-5, Figure 2-4",
+          "quote": "The pilot will leave the action to others, for better or worse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f5134d6761479672b1c190af3ef0cda3fe7920dd907c1382783828022f1bc56",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "PHAK p. 2-5 describes resignation as not seeing oneself able to make much difference and leaving action to others. Anti-authority rejects rules, macho takes risks to impress and invulnerability assumes accidents happen to others.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf": "3ba88fcb9d0d7fae81df25e4c4b23500d154b6acc83bfbf8c1d570a913a761cd"
+      }
+    },
+    "UKPPLHPL-DEC-020": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "A busy listener may react without processing the content",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 179",
+          "quote": "they may hear the communication and even react to it, but without processing the content"
+        },
+        {
+          "claim": "Timing of the message matters",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 179",
+          "quote": "sends it at an appropriate moment (not when the other party is engaged in hard mental effort)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5494af9609810eed8ca2fd0e4b2b61f2aa4b3a15626d76df1b1420bf1c7a3f02",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 179 says an occupied listener may hear and even react to a communication without processing the content. A, B and C all assume some content was processed, which is not the failure described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-DEC-022": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Options are handled one after another",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 117",
+          "quote": "one fundamental part of recognition-primed decisions is the serial processing of options"
+        },
+        {
+          "claim": "Each is mentally tested before another is generated",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 117",
+          "quote": "a single option is generated and then tested (mentally simulated) before any other options are generated"
+        },
+        {
+          "claim": "If the first is unsuitable the pilot tries another",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 117",
+          "quote": "If that first option is not satisfactory, then they move to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8c5d404a7c30df1edab9985bc8a96d9dfb24148322bef7b1ca9f70d399d135b",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 117 describes serial processing: one option generated and mentally simulated before any other. A and C compare options together, and D omits the mental test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    },
+    "UKPPLHPL-DEC-023": {
+      "author": "collector-ukpplhpl",
+      "citations": [
+        {
+          "claim": "Advocacy means stating beliefs despite role",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 181",
+          "quote": "Advocacy (stating beliefs despite one’s social or team role)"
+        },
+        {
+          "claim": "Enquiry is seeking clarification",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 181",
+          "quote": "Enquiry (countering the reluctance to seek clarification"
+        },
+        {
+          "claim": "Critique is feedback",
+          "url": "https://www.caa.co.uk/publication/download/14984",
+          "edition": "CAP 737 second edition, February 2023",
+          "locator": "p. 181",
+          "quote": "Critique: (feedback to improve future performance)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3f4c900db7264c2911dc8d67522e29b9c15407b2df778899eb60b38d7b1f08c",
+        "reviewer": "reader-ukpplhpl-1",
+        "reason": "CAP 737 p. 181 defines advocacy as stating beliefs despite one's social or team role. Enquiry is seeking clarification, critique is feedback for future performance and listening is receiving, not arguing a case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ Q = [
      ["Assessment for orthostatic hypotension", "Assessment of ventricular function", "Evaluation for exercise-induced ischemia"],
      "FMCSA advises evaluation for secondary hypertension when high pressures persist despite two to three agents near maximal doses. This pattern warrants looking beyond the measured pressure alone.",
      "F069 49 CFR 391 App. A (MAC) II.E.8"),
-    ("A patient gives urine for DOT drug testing during a physical. When may the examiner first test leftover urine for glucose?", "Once the DOT bottles are sealed", ["Before filling the DOT bottles", "After the laboratory confirms receipt", "After the medical review officer reports"], "The rule permits a related medical test on urine remaining in the collection container once the DOT portion is sealed. The examiner need not wait for a drug test result.", "F078 49 CFR §40.13(d)"),
+    ("A patient gives urine for DOT drug testing during a required DOT physical. When may the examiner first test leftover urine for glucose?", "Once the DOT bottles are sealed", ["Before filling the DOT bottles", "After the laboratory confirms receipt", "After the medical review officer reports"], "The rule permits a related medical test on urine remaining in the collection container once the DOT portion is sealed. The examiner need not wait for a drug test result.", "F078 49 CFR §40.13(d)"),
     ("A driver repeatedly squeezes an inflated cuff during FMCSA's grip screen. Which reading should the examiner note?",
      "Maximum gauge deflection",
      ["Mean gauge deflection", "Time to peak deflection", "Pressure between squeezes"],

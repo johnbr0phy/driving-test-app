@@ -289,3 +289,8 @@ Use current federal standards for the tasks in the old outline. Exclude unverifi
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [49 CFR Part 391, annual edition of October 1, 2025 (govinfo.gov PDF)](https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf) (fetched 2026-12-30).
+- [49 CFR Part 40, annual edition of October 1, 2025 (govinfo.gov PDF)](https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-part40.pdf) (fetched 2026-12-30).

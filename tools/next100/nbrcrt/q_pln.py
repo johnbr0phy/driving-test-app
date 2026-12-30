@@ -14,7 +14,7 @@ Q = [
         "F111 GINA Summary Guide 2026 table 1 notes c and g",
     ),
     (
-        "A stable adult with COPD repeatedly has a resting room-air PaO2 of 52 mm Hg. How much daily oxygen does ATS 2020 recommend?",
+        "A stable adult with COPD repeatedly has a resting room-air PaO2 of 52 mm Hg. What minimum daily oxygen does ATS 2020 recommend?",
         "At least 15 hours",
         ["At least 8 hours nightly", "At least 12 hours", "At least 18 hours each day"],
         "ATS 2020 recommends at least 15 hours daily for severe chronic resting hypoxemia in COPD. Twelve hours falls short of that recommendation, while 18 hours exceeds the minimum asked for.",

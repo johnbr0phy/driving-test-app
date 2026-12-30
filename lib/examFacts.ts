@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  feenv: {
+    answer:
+      "FE Environmental is the environmental discipline of the Fundamentals of Engineering exam from NCEES. The computer-based exam gives you 5 hours 20 minutes to answer 110 questions. NCEES reports a pass or fail result and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "110, including unscored items" },
+      { label: "Test time", value: "5 hours 20 minutes" },
+      { label: "Units", value: "SI and US customary" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Environmental specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam and discipline specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
   petfs: {
     answer:
       "The NCEES PE Mechanical Thermal and Fluid Systems exam has 80 questions and eight hours of testing in a nine-hour appointment. NCEES reports pass or fail and does not publish a passing percentage.",

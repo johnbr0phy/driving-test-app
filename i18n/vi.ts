@@ -183,6 +183,21 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    feenvMath: "Mathematics",
+    feenvStats: "Probability and Statistics",
+    feenvEthics: "Ethics and Professional Practice",
+    feenvEconomics: "Engineering Economics",
+    feenvPrinciples: "Fundamental Principles",
+    feenvChemistry: "Environmental Chemistry",
+    feenvRisk: "Health Hazards and Risk Assessment",
+    feenvFluids: "Fluid Mechanics and Hydraulics",
+    feenvThermo: "Thermodynamics",
+    feenvSurface: "Surface Water Resources and Hydrology",
+    feenvGround: "Groundwater, Soils, and Sediments",
+    feenvTreatment: "Water and Wastewater",
+    feenvAir: "Air Quality and Control",
+    feenvWaste: "Solid and Hazardous Waste",
+    feenvEnergy: "Energy and Environment",
     petfsPrinciples: "Thermal/Fluid Principles",
     petfsEquipment: "Fluid Equipment and Distribution Systems",
     petfsPower: "Power Systems and Components",

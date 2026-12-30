@@ -12308,6 +12308,20 @@
     --brand-gradient-to: 69 40% 96%;
   }
 
+  /* FE Environmental dark forest green */
+  [data-theme="feenv"] {
+    --brand: 116 70% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 116 40% 96%;
+    --brand-hover: 116 70% 5%;
+    --brand-dark: 116 70% 5%;
+    --brand-darker: 116 65% 4%;
+    --brand-muted: 116 30% 68%;
+    --brand-border: 116 30% 80%;
+    --brand-border-light: 116 25% 90%;
+    --brand-gradient-to: 106 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12354,6 +12368,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="feenv"] {
+    --brand: 116 70% 31.2%;
+    --brand-hover: 116 70% 23.2%;
+    --brand-light: 116 40% 13%;
+    --brand-gradient-to: 106 40% 11%;
+    --brand-border-light: 116 25% 24%;
+    --brand-border: 116 30% 34%;
+    --brand-muted: 116 30% 45%;
+    --brand-dark: 116 70% 65%;
+    --brand-darker: 116 65% 78%;
   }
 
   .dark [data-theme="petfs"] {

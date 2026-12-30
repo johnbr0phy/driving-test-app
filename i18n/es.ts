@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    petfsPrinciples: "Thermal/Fluid Principles",
+    petfsEquipment: "Fluid Equipment and Distribution Systems",
+    petfsPower: "Power Systems and Components",
+    petfsCooling: "Cooling/Heating Systems and Components",
+    petfsSupport: "Supportive Knowledge",
     pehvacLoads: "Heating & Cooling Loads",
     pehvacAir: "Air Properties & Processes",
     pehvacMoisture: "Humidity Control",

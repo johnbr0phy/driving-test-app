@@ -1,0 +1,23 @@
+{
+  "basis": "NCEES PE Mechanical Thermal and Fluid Systems, effective October 2025. Each simulated form covers all five domains. Scenario stems describe plant conditions and equipment. The person-name detector does not cover equipment cases.",
+  "caseShareMin": 0,
+  "topics": [
+    {"name": "Heat transfer", "min": 16, "max": 16},
+    {"name": "Thermodynamics", "min": 20, "max": 20},
+    {"name": "Fluid principles", "min": 20, "max": 20},
+    {"name": "Piping components", "min": 8, "max": 8},
+    {"name": "Distribution", "min": 12, "max": 12},
+    {"name": "Pumps and fans", "min": 16, "max": 16},
+    {"name": "Compressors, nozzles and diffusers", "min": 12, "max": 12},
+    {"name": "Turbines", "min": 12, "max": 12},
+    {"name": "Steam generation and recovery", "min": 12, "max": 12},
+    {"name": "Condensers", "min": 8, "max": 8},
+    {"name": "Power cycles", "min": 16, "max": 16},
+    {"name": "Heat exchangers", "min": 12, "max": 12},
+    {"name": "Cooling towers", "min": 8, "max": 8},
+    {"name": "Refrigeration and heat pumps", "min": 12, "max": 12},
+    {"name": "Economics and scheduling", "min": 6, "max": 6},
+    {"name": "Electrical concepts", "min": 4, "max": 4},
+    {"name": "Materials, stress and standards", "min": 6, "max": 6}
+  ]
+}

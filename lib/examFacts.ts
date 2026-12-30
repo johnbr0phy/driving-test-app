@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  petfs: {
+    answer:
+      "The NCEES PE Mechanical Thermal and Fluid Systems exam has 80 questions and eight hours of testing in a nine-hour appointment. NCEES reports pass or fail and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "80, including unscored pretest questions" },
+      { label: "Format", value: "Computer based, multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "SI and US Customary" },
+      { label: "Scoring", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Mechanical specifications effective October 2025 and the November 2026 NCEES Examinee Guide",
+    source: { name: "NCEES PE Mechanical exam information", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
   pehvac: {
     answer:
       "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",

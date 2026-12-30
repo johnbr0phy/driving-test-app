@@ -12294,6 +12294,20 @@
     --brand-gradient-to: 91 40% 96%;
   }
 
+  /* PE Mechanical Thermal and Fluid Systems, graphite */
+  [data-theme="petfs"] {
+    --brand: 79 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 79 40% 96%;
+    --brand-hover: 79 10% 10%;
+    --brand-dark: 79 10% 8%;
+    --brand-darker: 79 5% 5%;
+    --brand-muted: 79 30% 68%;
+    --brand-border: 79 30% 80%;
+    --brand-border-light: 79 25% 90%;
+    --brand-gradient-to: 69 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12340,6 +12354,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="petfs"] {
+    --brand: 79 10% 42.7%;
+    --brand-hover: 79 10% 34.7%;
+    --brand-light: 79 40% 13%;
+    --brand-gradient-to: 69 40% 11%;
+    --brand-border-light: 79 25% 24%;
+    --brand-border: 79 30% 34%;
+    --brand-muted: 79 30% 45%;
+    --brand-dark: 79 10% 65%;
+    --brand-darker: 79 5% 78%;
   }
 
   .dark [data-theme="pehvac"] {

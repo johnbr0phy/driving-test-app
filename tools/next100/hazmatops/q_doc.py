@@ -151,7 +151,7 @@ Q = [
      "For each package carrying either yellow label, the shipping paper lists the assigned transport index. Look for the value tied to that package.",
      "F044 49 CFR 172.203(d)(5)"),
     ("A DOT emergency line reaches a dispatcher who does not know the material. Which arrangement meets the rule?",
-     "Live transfer to an expert on it",
+     "Live transfer to that material's response expert",
      ["Live transfer to a routing supervisor", "Callback from a chemist in five minutes", "Page to the maker's safety engineer"],
      "The line must provide immediate access to someone who knows the product and has full response and mitigation information. A callback or a contact who handles routing alone falls short.",
      "F050 49 CFR 172.604(a)(1) to (2)"),

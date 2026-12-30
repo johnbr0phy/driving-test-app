@@ -1,6 +1,6 @@
 Q = [
     ("Under HAZWOPER, how much contamination must decon remove from workers and equipment?",
-     "Enough to prevent foreseeable harm",
+     "Enough to prevent health effects",
      ["Enough to reach background levels", "Enough to meet an eight-hour limit", "Enough to leave no detectable trace"],
      "HAZWOPER sets the endpoint in terms of foreseeable health effects. Its definition gives no fixed residue level for all substances.",
      "F103 29 CFR 1910.120(a)(3), Decontamination"),

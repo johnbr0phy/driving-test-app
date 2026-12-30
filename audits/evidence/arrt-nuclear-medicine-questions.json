@@ -1,0 +1,1169 @@
+{
+  "bank": "data/arrt-nuclear-medicine-questions.json",
+  "sources": "tools/next100/arrtnmt/sources.md",
+  "items": {
+    "NMT-PAT-005": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The request is checked for appropriateness against the clinical indication and the protocol.",
+          "url": "https://www.asrt.org/docs/default-source/practice-standards/asrt-practice-standards-for-medical-imaging-and-radiation-therapy.pdf?sfvrsn=de532d0_43",
+          "edition": "ASRT Practice Standards, June 28, 2026",
+          "locator": "PS 17, Standard One, General Criteria",
+          "quote": "Verifies appropriateness of the requested or prescribed procedure, in compliance with the clinical indication and protocol"
+        },
+        {
+          "claim": "Identity is a separate check, so matching identifiers does not settle appropriateness.",
+          "url": "https://www.asrt.org/docs/default-source/practice-standards/asrt-practice-standards-for-medical-imaging-and-radiation-therapy.pdf?sfvrsn=de532d0_43",
+          "edition": "ASRT Practice Standards, June 28, 2026",
+          "locator": "PS 17, Standard One, General Criteria",
+          "quote": "Verifies patient identification"
+        },
+        {
+          "claim": "Consent is also a separate check.",
+          "url": "https://www.asrt.org/docs/default-source/practice-standards/asrt-practice-standards-for-medical-imaging-and-radiation-therapy.pdf?sfvrsn=de532d0_43",
+          "edition": "ASRT Practice Standards, June 28, 2026",
+          "locator": "PS 17, Standard One, General Criteria",
+          "quote": "Verifies that the patient has consented to the procedure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f965eb8bf8e7786c59122787352e8392bd6d3594c16be91d7d59c4bac52b7c96",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "PS 17 (June 28, 2026) lists, as a general criterion for every modality, verifying appropriateness of the procedure 'in compliance with the clinical indication and protocol'. Identity and consent are separate bullets, so the stem properly sets them aside. B and D add a signature and C and D add an accession number; neither appears in the appropriateness criterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.asrt.org/docs/default-source/practice-standards/asrt-practice-standards-for-medical-imaging-and-radiation-therapy.pdf?sfvrsn=de532d0_43": "24809a60e49dafeae08d7dcc92605ef8aa551af61682e3b854237261a66d6a4f"
+      }
+    },
+    "NMT-PAT-013": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Alcohol handrub is preferred when hands are not visibly soiled.",
+          "url": "https://iris.who.int/server/api/core/bitstreams/0146bfe0-89ac-43f9-b8d2-24b8c62bd6e6/content",
+          "edition": "WHO standard precautions aide-memoire, 2022",
+          "locator": "p. 2, Hand hygiene, Summary technique",
+          "quote": "as the preferred method for hand hygiene in health care, if hands are not visibly soiled"
+        },
+        {
+          "claim": "Cover all areas and rub until dry for 20 to 30 seconds.",
+          "url": "https://iris.who.int/server/api/core/bitstreams/0146bfe0-89ac-43f9-b8d2-24b8c62bd6e6/content",
+          "edition": "WHO standard precautions aide-memoire, 2022",
+          "locator": "p. 2, Hand hygiene, Summary technique",
+          "quote": "Apply enough alcohol-based handrub product to cover all areas of the hands; rub hands until dry (20–30 seconds)."
+        },
+        {
+          "claim": "The 40 to 60 second time belongs to soap and water.",
+          "url": "https://iris.who.int/server/api/core/bitstreams/0146bfe0-89ac-43f9-b8d2-24b8c62bd6e6/content",
+          "edition": "WHO standard precautions aide-memoire, 2022",
+          "locator": "p. 2, Hand hygiene, Summary technique",
+          "quote": "Wet hands and apply soap; rub all surfaces (40–60 seconds)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62f0cb7c3aa5503f879539fc1e69b7ce1112b250cb0310130c6a9763074ffd31",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "The WHO 2022 aide-memoire prefers handrub when hands are not visibly soiled and gives 'rub hands until dry (20-30 seconds)', which matches the clean-hands stem and A. The 40-60 seconds in C is the soap-and-water rub in the same document. B is below and D above the stated handrub range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://iris.who.int/server/api/core/bitstreams/0146bfe0-89ac-43f9-b8d2-24b8c62bd6e6/content": "0d6b21fbb7b2844be8d73d10a56896ab4a155f5be2402ec7f2098acfeff4c175"
+      }
+    },
+    "NMT-SAF-007": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The tenth-value layer cuts intensity to one tenth.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 1.6.2, p. 32",
+          "quote": "is the thickness of a homogeneous absorber that attenuates the beam intensity I(0) to one tenth (10%) of its original intensity"
+        },
+        {
+          "claim": "The exponent at the tenth-value layer is ln 10, or 2.303.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 1.6.2, p. 32, eq. 1.49",
+          "quote": "= ln 10 = 2.303 (1.49)"
+        },
+        {
+          "claim": "The relation is given for a monoenergetic narrow beam.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 1.6.2, p. 31",
+          "quote": "is shown in Fig. 1.4 for a monoenergetic and narrow photon beam"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.303/0.46",
+          "result": "5.0",
+          "unit": "cm",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "2.303/0.46",
+          "result": "5.0",
+          "unit": "cm",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "386489231f0010b44ef64c8eddaf42ff08629c773eeb71a80796626fc053645d",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Eq. 1.49-1.50 gives TVL = ln 10 / mu for a narrow monoenergetic beam, the stated geometry. I get 2.303/0.46 = 5.006, or 5.0 cm. A is the half-value layer (0.693/0.46 = 1.5), B is the mean free path (1/0.46 = 2.2) and D is twice the correct thickness.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-SAF-011": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Cataract is a deterministic effect whose severity depends on dose.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 2.7.4, p. 68",
+          "quote": "Deterministic effects (e.g. cataract induction, general radiation syndromes, bone marrow ablation, etc.) manifest themselves with a severity which is dose related."
+        },
+        {
+          "claim": "Stochastic severity does not depend on dose.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 2.7.4, p. 68",
+          "quote": "but the severity of the resultant condition is not related to the dose received"
+        },
+        {
+          "claim": "Tissue reaction is another name for a deterministic effect.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf",
+          "edition": "IAEA Diagnostic Radiology Physics, 2014, with 2015 corrigendum",
+          "locator": "Chapter 20, radiation biology, introduction to radiation effects",
+          "quote": "deterministic effects (also known as ‘tissue reactions’) and stochastic effects"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06fe08ffa507125c72e21a44201bae3c434f42619102fb551f7878f68231b3bf",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 2.7.4 names cataract induction as a deterministic effect with dose-related severity, and Diagnostic Radiology Physics 20.1.1 equates deterministic effects with tissue reactions. A gives the wrong severity relation. B and D call it stochastic, and B also contradicts the source statement that stochastic severity is not dose related.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a",
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf": "648a78e360da383461820067b0b59777165a2c12459579172e7d2dc1edc43e1a"
+      }
+    },
+    "NMT-SAF-012": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Photon and alpha weighting factors are 1 and 20.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 3.2.3.1, p. 78",
+          "quote": "For X rays, γ rays and electrons, wR = 1; for α particles, wR = 20."
+        },
+        {
+          "claim": "Contributions from each radiation type are added.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 3.2.3.1, p. 78",
+          "quote": "the total equivalent dose is the sum of the equivalent dose from each type of radiation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*1+0.3*20",
+          "result": "8",
+          "unit": "mSv",
+          "target": "answer"
+        },
+        {
+          "expression": "2*1",
+          "result": "2",
+          "unit": "mSv",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.3*20",
+          "result": "6",
+          "unit": "mSv",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "16261dd665af1e208b3530d01fa47bcc2b26af8d1e7e7dc21cdf7b26625bb073",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Eq. 3.2 multiplies each absorbed dose by its radiation weight and the section says to sum the radiation types. I get 2 x 1 + 0.3 x 20 = 2 + 6 = 8 mSv. A adds the doses unweighted, B counts only alpha particles and C applies 20 to the photons and 1 to the alphas (40.3).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-SAF-019": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The licensee must monitor occupational intake.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1502(b)",
+          "quote": "Each licensee shall monitor (see § 20.1204) the occupational intake of radioactive material by and assess the committed effective dose equivalent to—"
+        },
+        {
+          "claim": "The adult trigger is a likely yearly intake above 10 percent of the applicable ALI.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1502(b)(1)",
+          "quote": "Adults likely to receive, in 1 year, an intake in excess of 10 percent of the applicable ALI(s)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80*0.10",
+          "result": "8",
+          "unit": "kBq",
+          "target": "answer"
+        },
+        {
+          "expression": "80*0.10",
+          "result": "8",
+          "unit": "kBq",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "47fd0c35e06b2ed3af08186662df7e7a34d72e3030aa11f3ad26186fe0cfa6ab",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 20.1502(b)(1) requires intake monitoring for adults likely to exceed 10 percent of the applicable ALI in a year; the eCFR shows no later change. I get 0.10 x 80 = 8 kBq. A is 5%, B is 20% and D is 50% of the limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf": "c55bcf5d3b2feb5cbea0e96bc721fee2b158abf22d82cb8782a6f45eac9ba8fc"
+      }
+    },
+    "NMT-SAF-020": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Public limits keep applying to members of the public in controlled areas.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1301(b)",
+          "quote": "If the licensee permits members of the public to have access to controlled areas, the limits for members of the public continue to apply to those individuals."
+        },
+        {
+          "claim": "Occupational dose is received in the course of employment, which excludes an off-duty visitor.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1003, Occupational dose",
+          "quote": "Occupational dose means the dose received by an individual in the course of employment in which the individual’s assigned duties involve exposure to radiation"
+        },
+        {
+          "claim": "A specific authorization for visitors can allow a higher dose.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1301(c)",
+          "quote": "a licensee may permit visitors to an individual who cannot be released, under § 35.75, to receive a radiation dose greater than 0.1 rem (1 mSv)"
+        },
+        {
+          "claim": "That exception needs a determination by the authorized user before the visit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1301(c)(2)",
+          "quote": "has determined before the visit that it is appropriate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf48ab40474c33c5173b7c3a48778ca7908ee3741e663865344964018a9a3d28",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 20.1301(b) keeps public limits on members of the public admitted to controlled areas. The 20.1003 definition ties occupational dose to employment duties, so an off-duty visitor is not covered by A. Nothing says the person is a minor worker (B), and a planned special exposure (C) is an occupational arrangement. The stem rules out the 20.1301(c) visitor exception. The 2026 amendment to 20.1003 changed only the License definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf": "c55bcf5d3b2feb5cbea0e96bc721fee2b158abf22d82cb8782a6f45eac9ba8fc"
+      }
+    },
+    "NMT-SAF-022": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Monitor as soon as practical after receipt.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1906(c)",
+          "quote": "as soon as practical after receipt of the package"
+        },
+        {
+          "claim": "After-hours receipt gives three hours from the start of the next working day.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (section unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1906(c)",
+          "quote": "or not later than 3 hours from the beginning of the next working day if it is received after working hours"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7+3",
+          "result": "10",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "a016e9ce1f3853a342af4dceb88d26265802f63f708f0aa9ae16c507c982aa1a",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 20.1906(c) sets three hours from the beginning of the next working day for after-hours receipt. 07:30 plus 3 hours is 10:30. A and C are one and two hours after opening, earlier than the limit, and D is four hours after, past it. The current text is unchanged since 2020.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf": "c55bcf5d3b2feb5cbea0e96bc721fee2b158abf22d82cb8782a6f45eac9ba8fc"
+      }
+    },
+    "NMT-SAF-023": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The survey is due at the end of each day of use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.70(a)",
+          "quote": "a licensee shall survey with a radiation detection survey instrument at the end of each day of use"
+        },
+        {
+          "claim": "It covers areas where material requiring a written directive was prepared or administered.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.70(a)",
+          "quote": "A licensee shall survey all areas where unsealed byproduct material requiring a written directive was prepared for use or administered."
+        },
+        {
+          "claim": "The exception covers areas confining people who cannot be released.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.70(b)",
+          "quote": "where patients or human research subjects are confined when they cannot be released under § 35.75"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aacf530e16fa79a2ff4eed964743f9aaf25998db3c149aad354367911ca09553",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 35.70(a) requires a survey at the end of each day of use wherever unsealed material requiring a written directive was prepared or administered, which includes this hot lab. A and D use the start instead of the end, and B and D use a weekly interval the rule does not allow. The explanation states the 35.70(b) confinement exception correctly, and it does not cover a preparation area.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf": "69455e45f374eaa78609a61c0a81263864c3b3f21cdadc6099e4635d3e25b583"
+      }
+    },
+    "NMT-SAF-026": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Written instructions are part of the duty and go to the released individual, parent or guardian.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.75(b)",
+          "quote": "A licensee shall provide the released individual, or the individual’s parent or guardian, with instructions, including written instructions,"
+        },
+        {
+          "claim": "The threshold is a total effective dose equivalent likely to exceed 1 mSv to any other individual.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.75(b)",
+          "quote": "if the total effective dose equivalent to any other individual is likely to exceed 1 mSv (0.1 rem)"
+        },
+        {
+          "claim": "The 5 mSv figure is the release limit, a different threshold.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.75(a)",
+          "quote": "from exposure to the released individual is not likely to exceed 5 mSv (0.5 rem)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46c04070d2d2323960b8c0061c7e1eb5dd827e7e44b10aca5487e0822b4acf72",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 35.75(b) requires instructions, including written ones, when the TEDE to any other individual is likely to exceed 1 mSv. As the most exposed person, the caregiver is the one who determines this. A and C are below the trigger, and D is the separate 5 mSv release limit in 35.75(a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf": "69455e45f374eaa78609a61c0a81263864c3b3f21cdadc6099e4635d3e25b583"
+      }
+    },
+    "NMT-SAF-027": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The telephone notice is due no later than the next calendar day after discovery.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.3045(c)",
+          "quote": "no later than the next calendar day after discovery of the medical event"
+        },
+        {
+          "claim": "The call goes to the NRC Operations Center.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.3045(c)",
+          "quote": "The licensee shall notify by telephone the NRC Operations Center"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5+1",
+          "result": "6",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "5+1",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "856f4aa1ea1dc2dc44e4c096683e376a7e2f09d6f209e8bf9656a8b1a008d6cc",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 35.3045(c) requires the call no later than the next calendar day after discovery. June 5 plus one day is Saturday June 6, and calendar days include weekends. A is earlier than the deadline, while B and D run past it. D is the next-business-day mistake. June 5, 2026 is a Friday, so the dates are consistent.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf": "69455e45f374eaa78609a61c0a81263864c3b3f21cdadc6099e4635d3e25b583"
+      }
+    },
+    "NMT-IMG-013": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "A pinhole image is inverted.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.2.1, p. 318",
+          "quote": "As a result of this, the image is inverted compared to the object."
+        },
+        {
+          "claim": "Magnification depends on whether the image plane is farther from the pinhole than the object.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.2.1, p. 318",
+          "quote": "the object can be either minified or magnified depending on whether the distance from the image plane to the focal point is less than or greater than the distance from the pinhole to the object plane"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e3f5cd02a11a4d1996ea1558fde2284700275859ba12480511f1997bcefc881",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.2.2.1 says a pinhole image is inverted, and is magnified when the image plane is farther from the pinhole than the object is. Here 12 cm exceeds 6 cm, a factor of 2. B and D deny inversion. C and D would need the detector to be nearer the pinhole than the thyroid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-015": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Collimator blur grows with distance.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.2.1, p. 322, eq. 11.1",
+          "quote": "the FWHM is linearly related to the distance from the face of the collimator"
+        },
+        {
+          "claim": "Sensitivity does not change with distance.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.2.1, p. 324",
+          "quote": "for a parallel-hole collimator, the sensitivity is independent of the distance to the collimator face"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11dca3a122ade7415fdff1db938ddc9431563eccb7383ca7d1873cec9cf0758d",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Eq. 11.1 makes collimator FWHM grow linearly with distance, so resolution worsens. Page 324 says parallel-hole sensitivity is independent of distance to the collimator face. A and D reverse the resolution change, and B and D wrongly lower the sensitivity. Specifying air removes attenuation as a reason for falling counts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-019": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "An intrinsic test is done with the collimator off.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 8.6.1, image uniformity",
+          "quote": "Intrinsic uniformity is measured without a collimator by exposing the detector to a uniform activity distribution"
+        },
+        {
+          "claim": "An extrinsic test is done with the collimator on.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 8.6.1, image uniformity",
+          "quote": "The extrinsic system uniformity is determined with a collimator in place"
+        },
+        {
+          "claim": "Collimators can cause their own defects in the image.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 8.6.1, image uniformity",
+          "quote": "Collimators can also have defects that lead to non-uniformities in the image."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "17972d1af2579a7c1830f1a806ab4afd1f57790dba635ad943740d7b81aa4168",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 8.6.1 measures intrinsic uniformity without a collimator and extrinsic uniformity with one in place, and notes that collimator defects cause non-uniformity. Removing the collimator therefore isolates the detector. A includes the collimator. B and D pair each test name with the wrong setup, and B would still include the collimator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-021": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Center of rotation errors can cause blur and rings.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.3.1, p. 343",
+          "quote": "Errors due to these factors can potentially lead to a loss of spatial resolution and the introduction of image distortion or ring artefacts."
+        },
+        {
+          "claim": "The center of rotation test uses an off-center point source.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.3.1, p. 343",
+          "quote": "an experimental centre of rotation procedure is employed. A small point source is placed in the FOV at an off-centre location."
+        },
+        {
+          "claim": "Deviation from the sinusoid is the test finding.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.2.3.1, p. 343",
+          "quote": "deviations from the expected sinusoidal pattern are measured in the resulting sinograms"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5e8f88a8c63c9aac7181542b268611c3cfff8b66b09b11bc72897b9616cab5c",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.2.3.1 links centre-of-rotation errors to ring artefacts and tests them with an off-centre point source by looking for deviation from the expected sinusoid, exactly the finding given. Energy window (B), scatter correction (C) and matrix (D) do not displace a point source from its sinusoidal path.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-022": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Sample at twice the highest recordable frequency.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 12.4.1, p. 426",
+          "quote": "to avoid aliasing, the sampling should be twice the highest frequency that can be recorded by a camera"
+        },
+        {
+          "claim": "The source works the same calculation for a 40 cm field.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 12.4.1, p. 426",
+          "quote": "if the FOV of the camera is 40 cm and the camera can detect frequencies up to 2 cycles/cm"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*2*32",
+          "result": "128",
+          "unit": "samples",
+          "target": "answer"
+        },
+        {
+          "expression": "2*2*32",
+          "result": "128",
+          "unit": "samples",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*2",
+          "result": "Four",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "50bceab0df02709331af37b122f094c37a155646d0eae3da3cac6552bd8d40b1",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 12.4.1 calls for sampling at twice the highest recorded frequency and works the same calculation for 40 cm. I get 2 x 2 x 32 = 128. A gives 1 sample/cm and C gives 2 samples/cm, both below the required 4. D is 8 samples/cm, twice the minimum requested.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-026": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "A scattered partner puts the event on a line that misses the annihilation site.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.3.2.3, p. 358",
+          "quote": "leading to an inaccurate coincidence event whose LOR does not pass through the true location of the original annihilation"
+        },
+        {
+          "claim": "A scattered coincidence follows scatter of either photon.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Fig. 11.30",
+          "quote": "A scattered coincidence event can occur when either photon is scattered within the body but is still detected."
+        },
+        {
+          "claim": "A random coincidence needs unrelated annihilations.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Fig. 11.30",
+          "quote": "A random coincidence event occurs when two photons from unrelated annihilation events are detected at approximately the same time."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbbca9add8aed8f69a79b9977543b708478c3da6e9bc59d673b0a3fd47188e68",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.3.2.3 and Fig. 11.30(c) describe one photon deflected but still detected as a scattered coincidence whose line misses the annihilation site. A wrongly keeps the true line after deflection to a different detector. C and D need photons from unrelated annihilations, but these two are partners.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-027": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Displacement is half the time difference times the speed of light.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.3.4.4, pp. 378-379",
+          "quote": "The two parameters are related by Δx = cΔt/2, where c is the speed of light (3 × 108 m/s)."
+        },
+        {
+          "claim": "The time difference gives the position along the line. The side follows by inference: the earlier photon travelled the shorter path.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.3.4.4, p. 378, fig. 11.39",
+          "quote": "the time difference between the signals recorded at detectors A and B is used to estimate the position of the annihilation event along the line of response"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200*0.30/2",
+          "result": "30",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "200*0.30/2",
+          "result": "30",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6a8b96a8c3bdab040c72b189d5c871895bd3e055d8b404f926f1900c54ce2ea5",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.3.4.4 gives displacement = c x time difference / 2. I get 0.30 x 200 / 2 = 30 mm. The earlier photon travelled the shorter path, so the source is on the left. A and B omit the division by two, and A and D also place it on the wrong side.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-029": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "CT values are scaled to linear coefficients at 511 keV.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.3.5.3, pp. 387-388",
+          "quote": "scale the CT images to linear attenuation coefficients that are applicable to 511 keV photons"
+        },
+        {
+          "claim": "CT values cannot be used unscaled.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 11.3.5.3, p. 387",
+          "quote": "CT Hounsfield units reflect tissue linear attenuation coefficients that are higher than those applicable to PET photons"
+        },
+        {
+          "claim": "Correction factors are computed after rescaling.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Fig. 11.43",
+          "quote": "The rescaled CT images are then forward projected to produce attenuation correction factors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b8f226fd29c7622a1b6fd85450cf9c2f341a437370696c2d6bd8610703c26f64",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.3.5.3 and Fig. 11.43 rescale CT numbers to linear attenuation coefficients at 511 keV before forward projection into correction factors. B and D name mass coefficients, which are not what the scaled map holds. C and D use 140 keV, the technetium energy rather than the annihilation photon energy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-IMG-031": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Pitch is table travel per rotation divided by nominal beam width.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf",
+          "edition": "IAEA Diagnostic Radiology Physics, 2014, with 2015 corrigendum",
+          "locator": "Section 11.5.3, pp. 275-276",
+          "quote": "the ratio of table translation per 360° tube rotation relative to the nominal beam width in helical CT is referred to as the pitch factor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24/16",
+          "result": "1.50",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "24/16",
+          "result": "1.50",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7b99722fbab31933b2b4ecfef5b5ca67ca523d86573a5316d5611544feb91033",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 11.5.3 defines pitch as table travel per 360-degree rotation over nominal beam width. I get 24/16 = 1.50. A is the inverse ratio (0.67), B is half the correct value and D is twice it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf": "648a78e360da383461820067b0b59777165a2c12459579172e7d2dc1edc43e1a"
+      }
+    },
+    "NMT-RPH-010": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Biological loss is described by its own exponential decay constant.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626",
+          "quote": "λ the decay constant for the radionuclide, λj the biological decay constant"
+        },
+        {
+          "claim": "A decay constant is ln 2 divided by the half-life.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626, eq. 18.13",
+          "quote": "The decay constant λ equals the natural logarithm of 2 (ln 2 = 0.693) divided by the half-life."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10/2",
+          "result": "5",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "80/2/2",
+          "result": "20",
+          "unit": "kBq",
+          "target": "explanation"
+        },
+        {
+          "expression": "10/2",
+          "result": "five",
+          "unit": "hours",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "80/2",
+          "result": "40",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3a025f4371068a61c809e884a175f3a20eaff935db50af79f63ac2f9872352ab",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "The curve is already decay corrected and uptake has stopped, so eq. 18.12-18.13 leave only the biological constant. 80 to 40 to 20 is two halvings in 10 hours, or 5 hours each. A assumes four halvings, C is not a halving time for this fall (it would leave about 32 kBq), and D assumes one halving.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-RPH-011": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Physical and biological half-lives combine into an effective half-life.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626, eq. 18.14",
+          "quote": "can be combined into an effective half-life T1/2,eff according to Eq. (18.14)"
+        },
+        {
+          "claim": "The effective value is shorter than either one, which excludes 9 and 18 hours.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626, eq. 18.14",
+          "quote": "The effective half-life is always shorter than both the biological and the physical half-lives alone."
+        },
+        {
+          "claim": "Reciprocals of the two half-lives add.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626, eq. 18.14",
+          "quote": "1 1 1 = + T1/2,eff T1/2, j T1/2 (18.14)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12*6/(12+6)",
+          "result": "4",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "12*6/(12+6)",
+          "result": "4",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "12+6",
+          "result": "18",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7ba143088de0801184e6a869004308a1e237a3de36be920d346c2929577cdcb0",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Eq. 18.14 adds the reciprocals: 1/12 + 1/6 = 1/4, so 4 hours (72/18). A is half the biological value, B is the average and D is the sum. B and D also break the source statement that the effective half-life is shorter than either component.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-RPH-012": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Activity falls exponentially under both constants. Their sum in the exponent makes the two fractions multiply (inference from eq. 18.12).",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626, eq. 18.12",
+          "quote": "λ the decay constant for the radionuclide, λj the biological decay constant and t the time after the administration of the radiopharmaceutical"
+        },
+        {
+          "claim": "The activity is a sum of exponential terms.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf",
+          "edition": "IAEA Nuclear Medicine Physics, 2015",
+          "locator": "Section 18.1.2, p. 626",
+          "quote": "The activity as a function of time A(t) can often be described by a sum of exponential functions (Eq. (18.12))"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80*50/100",
+          "result": "40",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "0.80*0.50",
+          "result": "0.40",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "100-(20+50)",
+          "result": "30",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "778f0df7620adfd6b8276be8e831020d0c79fcf0979f4ac138be430b32d384f8",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Eq. 18.12 puts the physical and biological constants together in one exponent, so the retained fractions multiply: 0.80 x 0.50 = 0.40. A subtracts the 20% and 50% losses, B ignores physical decay and C is not a product of the two fractions. The stem states independence and no further uptake.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf": "781f71a33aa8666973d5c61d7922395b315e9db8780be66bc23cd5b81989880a"
+      }
+    },
+    "NMT-RPH-019": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "Specific activity can be stated per total mass of carrier molecule.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-1856web.pdf",
+          "edition": "IAEA TECDOC-1856, 2018",
+          "locator": "Glossary, p. 130, Specific activity",
+          "quote": "the measure of radioactivity per total mass of the carrier molecule that is present in the sample"
+        },
+        {
+          "claim": "Divide activity by mass.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-1856web.pdf",
+          "edition": "IAEA TECDOC-1856, 2018",
+          "locator": "Section 3.3.2.1, p. 18",
+          "quote": "Calculate the specific activity by dividing the counted radioactivity by the mass determined."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24/(2+6)",
+          "result": "3",
+          "unit": "MBq per mg",
+          "target": "answer"
+        },
+        {
+          "expression": "24/(2+6)",
+          "result": "3",
+          "unit": "MBq per mg",
+          "target": "explanation"
+        },
+        {
+          "expression": "2+6",
+          "result": "8",
+          "unit": "mg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f19830f99a959b017759c47615f484eae5cd684c4386114bf819dfe75c993d68",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "The TECDOC-1856 glossary gives a usage of specific activity as radioactivity per total mass of carrier molecule present, and 3.3.2.1 divides activity by mass. The labeled and unlabeled amounts of the same molecule total 8 mg, so 24/8 = 3 MBq per mg. D counts only labeled mass, A counts only unlabeled mass and B corresponds to no relevant mass (4 mg).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-1856web.pdf": "66d59a970cf002685fab15704ed416d40d6299c0d5a60d54690eb2d220e647a4"
+      }
+    },
+    "NMT-RPH-028": {
+      "author": "collector-arrtnmt",
+      "citations": [
+        {
+          "claim": "The record covers dosage determinations.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.2063(a)",
+          "quote": "A licensee shall maintain a record of dosage determinations required by § 35.63 for 3 years."
+        },
+        {
+          "claim": "The record names the person who determined the dosage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.2063(b)(5)",
+          "quote": "The name of the individual who determined the dosage."
+        },
+        {
+          "claim": "It also gives the date and time.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf",
+          "edition": "10 CFR Part 35, annual edition of January 1, 2026",
+          "locator": "§ 35.2063(b)(4)",
+          "quote": "The date and time of the dosage determination"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1686eeb22544368bcd30a99f6aad5d41e345479cd25ec041230276a76e47651",
+        "reviewer": "reader-arrtnmt-1",
+        "reason": "Section 35.2063(b)(5) requires the name of the individual who determined the dosage. The stem says the dose was assayed, so that is the person who performed the assay. The five listed record items do not include the injector (A), the prescriber (B) or the package receiver (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part35.pdf": "69455e45f374eaa78609a61c0a81263864c3b3f21cdadc6099e4635d3e25b583"
+      }
+    }
+  }
+}

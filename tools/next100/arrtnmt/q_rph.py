@@ -54,7 +54,7 @@ Q = [
         "F093 IAEA Nuclear Medicine Physics (2015), sec. 1.4.1, p. 18, eq. 1.17",
     ),
     (
-        "A patient's decay-corrected kidney activity falls from 80 to 20 kBq in ten hours with no more uptake. What is the biological half-life?",
+        "A patient's decay-corrected kidney activity falls exponentially from 80 to 20 kBq in ten hours with no more uptake. What is the biological half-life?",
         "5 hours", ["2.5 hours", "7.5 hours", "10 hours"],
         "After physical decay correction, this decline reflects biological clearance. Two halvings take the activity from 80 to 40 to 20 kBq, so each takes five hours.",
         "F094 IAEA Nuclear Medicine Physics (2015), sec. 18.1.2, p. 626, eqs. 18.12-18.14",
@@ -65,7 +65,7 @@ Q = [
         "Multiply 12 by 6 and divide by their sum, 18. The resulting effective half-life is 4 hours.",
         "F095 IAEA Nuclear Medicine Physics (2015), sec. 18.1.2, p. 626, eq. 18.14",
     ),
-    ("In a patient's organ, physical decay leaves 80% and biological clearance leaves 50%. What percentage of the tracer remains?",
+    ("An organ takes up no more tracer. Physical decay leaves 80% and independent biological clearance leaves 50%. What percentage remains?",
      "40%",
      ["30%", "50%", "70%"],
      "Multiply the independent retention fractions. The product of 0.80 and 0.50 is 0.40. Adding the two losses instead would predict 30% remaining.",

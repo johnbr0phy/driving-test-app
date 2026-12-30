@@ -119,7 +119,7 @@ Q = [
      "ASRT specifies minimal sedation in this nuclear medicine criterion. It does not by itself authorize the technologist to manage a deeper level of sedation.",
      "F020 ASRT 2026 PS 29, Standard Four, Nuclear Medicine, minimal sedation"),
 
-    ("An insulin-dependent adult has a solid-meal gastric emptying study. Which blood glucose value must be in the report?",
+    ("An insulin-dependent adult has a solid-meal gastric emptying study. Which blood glucose value does the guideline want in the report?",
      "At the start of the meal",
      ["One hour after the meal", "Two hours after the meal", "Immediately before the final image"],
      "The guideline specifies the glucose level at meal ingestion for the report. Later readings may reflect a different metabolic state.",

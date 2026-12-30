@@ -35,7 +35,7 @@ Q = [
         "F030 IAEA Nuclear Medicine Physics (2015), sec. 1.6.5, pp. 38-39",
     ),
     (
-        "A narrow beam crosses shielding with a linear attenuation coefficient of 0.46 per cm. What is the tenth-value thickness?",
+        "A narrow monoenergetic beam crosses shielding with a linear attenuation coefficient of 0.46 per cm. What is the tenth-value thickness?",
         "5.0 cm", ["1.5 cm", "2.2 cm", "10.0 cm"],
         "Divide the natural logarithm of 10 by the attenuation coefficient. The result is 2.303 divided by 0.46, or about 5.0 cm.",
         "F031 IAEA Nuclear Medicine Physics (2015), sec. 1.6.2, pp. 31-33, eqs. 1.49-1.50",
@@ -110,7 +110,7 @@ Q = [
         "The trigger is a likely intake above 10% of the applicable annual limit. Ten percent of 80 kBq is 8 kBq.",
         "F043 10 CFR 20.1502(b)(1), internal occupational monitoring",
     ),
-    ("An off-duty technologist enters an NRC controlled area as a visitor. Which dose limits apply?",
+    ("An off-duty technologist enters an NRC controlled area as a visitor, with no special authorization. Which dose limits apply?",
      "General public dose limits",
      ["Adult occupational limits", "Minor occupational limits", "Planned special exposure limits"],
      "Public limits normally apply to visitors in controlled areas. Occupational limits concern work exposure. A specific visitor authorization could change the applicable limit.",

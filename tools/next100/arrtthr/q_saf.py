@@ -28,7 +28,7 @@ Q = [
         "F076 IAEA Radiation Oncology Physics (2005), sec. 16.17.3, p. 599",
     ),
     (
-        "Above what percentage of an adult annual limit does likely external dose require individual monitoring under NRC rules?",
+        "Above what percentage of an adult's annual occupational limit does likely external dose require individual monitoring under NRC rules?",
         "10%",
         ["5%", "20%", "25%"],
         "The NRC threshold for an adult is likely external exposure above 10% of any applicable occupational limit in one year. The licensee must provide and require use of a monitor.",

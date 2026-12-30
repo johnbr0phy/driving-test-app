@@ -10,7 +10,7 @@ Q = [
      ["Subtract adjacent frames", "Display alternating frames", "Interpolate shorter frames"],
      "Short frames may contain too few counts to reveal slow bleeding. Summing consecutive frames creates a longer counting interval for review.",
      "F167 SNMMI/ACNM GI Bleeding Scintigraphy 3.0 (2025), VI.D.1 Image acquisition, reformatting"),
-    ("Red cell imaging of a patient shows a faint focus at the cecum that moves on and pools in the sigmoid. Where is the source?",
+    ("Continuous red cell imaging shows a faint focus at the cecum that moves on and pools in the sigmoid. Where is the source?",
      "Cecum",
      ["Sigmoid", "Rectum", "Ileum"],
      "Localize the bleed to the cecum, where the labeled cells first left the circulation. Later pooling can produce stronger activity farther along the bowel.",

@@ -6,8 +6,8 @@ Q = [
      "F181 49 CFR 830.2, Aircraft accident"),
 
     ("Which required hospital stay alone meets the NTSB definition of serious injury?",
-     "50 hours, starting on day six",
-     ["48 hours, starting on day six", "50 hours, starting on day eight", "48 hours, starting on day eight"],
+     "50 hours, starting six days after injury",
+     ["48 hours, starting six days after injury", "50 hours, starting eight days after injury", "48 hours, starting eight days after injury"],
      "Hospitalization must exceed 48 hours and begin within seven days of the injury. Exactly 48 hours fails the duration test even when admission is timely.",
      "F182 49 CFR 830.2, Serious injury (1)"),
 

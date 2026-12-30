@@ -125,7 +125,7 @@ Q = [
      "This type of TFR limits entry to hazard relief aircraft under the direction of the official in charge at the scene. Dispatching an aircraft to help is insufficient by itself.",
      "F081 14 CFR 91.137(a)(1), (b)"),
 
-    ("A personal VFR flight goes to an airport inside a TFR protecting disaster relief aircraft. Whom must the pilot notify for advisories?",
+    ("A personal VFR flight goes directly to an airport inside a TFR protecting disaster relief aircraft. Whom must the pilot notify for advisories?",
      "Facility specified in the NOTAM",
      ["Nearest Flight Service station", "Tower closest to the incident", "Center serving the departure airport"],
      "The notice identifies the Flight Service or ATC facility to contact. The flight must also avoid hampering or endangering relief operations and have a purpose other than observing the disaster.",
@@ -137,8 +137,8 @@ Q = [
      "The FAA issues an immediately effective rule for this type of emergency. The NOTAM communicates its terms without waiting for individual pilots to acknowledge them.",
      "F083 14 CFR 91.139(b)(1)-(2), (c)"),
 
-    ("Besides ATC authorization, what could permit a sightseeing flight inside an aerial demonstration TFR?",
-     "Flight Standards waiver for the flight",
+    ("Besides ATC authorization, what could permit a sightseeing flight contrary to an aerial demonstration TFR?",
+     "Flight Standards waiver for the event",
      ["Consent from the airport manager", "Authorization from the event organizer", "Flight Service acceptance of the plan"],
      "A Flight Standards Certificate of Waiver or Authorization issued for the event can cover the proposed operation. The organizer's consent alone cannot change the TFR.",
      "F084 14 CFR 91.145(c), (d)(1)-(2), (g)"),
@@ -149,7 +149,7 @@ Q = [
      "The altitude must permit an emergency landing without undue hazard to people or property on the surface. Over open water, that need not mean reaching land.",
      "F085 14 CFR 91.119 introductory text and (a)"),
 
-    ("Over a congested city, the highest obstacle within 2,000 feet reaches 1,650 feet MSL. What is the minimum altitude?",
+    ("Over a congested city, the highest obstacle within 2,000 feet horizontally reaches 1,650 feet MSL. What is the minimum altitude for an airplane?",
      "2,650 feet MSL",
      ["2,150 feet MSL", "3,150 feet MSL", "3,650 feet MSL"],
      "Add 1,000 feet of vertical clearance to the obstacle's top, giving 2,650 feet MSL. The 2,000 feet sets the horizontal search radius.",
@@ -311,7 +311,7 @@ Q = [
      "The minimum ceiling is 1,000 feet within the lateral limits of controlled airspace designated to the surface for an airport. Adequate visibility alone does not remove this requirement.",
      "F112 14 CFR 91.155(c)"),
 
-    ("Within the vertical limits of an airport's controlled surface area, what altitude limit applies under special VFR?",
+    ("Within the upward extension of an airport's controlled surface area, what altitude limit applies under special VFR?",
      "Below 10,000 feet MSL",
      ["Through 10,000 feet MSL", "Below 10,000 feet AGL", "Through 10,000 feet AGL"],
      "Special VFR requires ATC clearance and stays below 10,000 feet above mean sea level. The limit excludes exactly 10,000 feet MSL.",

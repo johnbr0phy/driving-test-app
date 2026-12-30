@@ -26,7 +26,7 @@ Q = [
      ["February 28", "March 4", "February 4"],
      "The ordinary annual inspection interval runs for 12 calendar months. A March approval covers the entire following March, even if the work ended early in the month.",
      "F053 14 CFR 91.409(a)-(c)"),
-    ("You do authorized preventive maintenance on your own Part 91 trainer. What minimum pilot certificate lets you sign it off?",
+    ("You do authorized preventive maintenance on your own standard-category Part 91 trainer. What minimum pilot certificate lets you sign it off?",
      "Private pilot",
      ["Sport pilot", "Recreational pilot", "Commercial pilot"],
      "A private pilot may approve return to service after personally performing authorized preventive work on an airplane the pilot owns or operates outside Parts 121, 129 and 135. The sport pilot exception concerns a special airworthiness certificate in the light-sport category.",

@@ -233,7 +233,7 @@ Q = [
      "Night currency depends on the same aircraft category and class here. Two airplane models from different manufacturers can belong to the same class.",
      "F039 14 CFR 61.57(b)(1)(ii), (e)"),
 
-    ("Which session in an FAA-qualified full flight simulator counts for night passenger currency?",
+    ("Which session in a full flight simulator approved for takeoffs and landings counts for night passenger currency?",
      "Night visuals, approved Part 142 course",
      ["Day visuals, approved Part 142 course", "Night visuals, independent practice", "Day visuals, independent practice"],
      "The simulator must represent the qualifying night period and be used in an approved Part 142 training center course. Independent practice lacks the course requirement.",
@@ -293,7 +293,7 @@ Q = [
      "The inspection rule pairs the requested medical certificate with photo identification. A flight review record cannot establish identity for this purpose.",
      "F049 14 CFR 61.3(l)(4)"),
 
-    ("A pilot holds an unexpired medical. When does a new condition bar command of a flight that requires it?",
+    ("A pilot holds an unexpired medical. When does a new disqualifying condition bar command of a flight that requires it?",
      "When the pilot has reason to know of it",
      ["When a physician documents it", "When the FAA issues a suspension notice", "When the pilot fails a later FAA exam"],
      "The duty begins when the pilot knows or has reason to know the condition prevents meeting the required standards. Waiting for written FAA action could leave a pilot flying while disqualified.",

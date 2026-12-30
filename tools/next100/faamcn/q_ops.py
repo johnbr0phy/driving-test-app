@@ -329,7 +329,7 @@ Q = [
      "The no-MEL provision excludes equipment an applicable airworthiness directive requires to be operational. A recommendation alone lacks that effect.",
      "F175 14 CFR 91.213(d)(1), (d)(2)(iv)"),
 
-    ("An eligible failed instrument stays installed without an MEL, and a pilot finds no hazard. What must happen before takeoff?",
+    ("An eligible failed instrument stays installed without an MEL, and a qualified pilot finds no hazard. What must happen before takeoff?",
      "Deactivate it, placard it Inoperative",
      ["Deactivate it, placard it Optional", "Leave it active, placard it Inoperative", "Leave it active, placard it Optional"],
      "The installed item must be deactivated and marked Inoperative. If deactivation involves maintenance, the work must be performed and recorded under Part 43.",

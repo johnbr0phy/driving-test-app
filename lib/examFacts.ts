@@ -1970,7 +1970,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "70% (14 of 20)" },
       { label: "Where", value: "In person at an SNHD office by appointment" },
     ],
-    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 31, 2026",
     source: { name: "SNHD Food Handler Safety Training Card Program", url: "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/" },
   },
   casktrailer: {

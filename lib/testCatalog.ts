@@ -223,7 +223,7 @@ const EXAM_BLURBS: Record<string, string> = {
   fdnyg82: "Practice for the FDNY G-82 exam on carbon dioxide containers, beverage systems, leak checks, alarms and delivery records.",
   fdnyf60: "Practice for the FDNY F-60 Fire Guard for Torch Operations exam with hot work checks, roofing duties, watch times and extinguisher ratings.",
   fdnya35: "Prepare for the FDNY A-35 air compressor exam with New York City permit rules, valve functions, receiver checks and maintenance schedules.",
-  snhd: "Practice for the first SNHD Food Handler Safety Training Card in Las Vegas and Clark County. Review handwashing, delivery checks, cooking temperatures and sanitation on four 20-question tests.",
+  snhd: "Practice for the first SNHD Food Handler Safety Training Card in Las Vegas and Clark County. Review handwashing, delivery checks, cooking temperatures and sanitation on eight 20-question tests.",
   casktrailer: "Practise for SGI's Heavy Trailer G paper with towing weights, hitch checks, trailer brakes and winter driving in Saskatchewan.",
   caskair: "Prepare for the Saskatchewan SGI air brake A endorsement with questions on pressure readings, dual circuits, trailer brakes and brake adjustment.",
   caskbus: "Practise for the Saskatchewan SGI school bus driver S endorsement with student stops, school bus inspections, railway crossings and driver duties.",

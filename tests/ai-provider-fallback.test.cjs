@@ -204,10 +204,12 @@ test('only a fix run that recorded what it found uses up an attempt, and a faile
   const fs = require('node:fs');
   const src = fs.readFileSync('scripts/question-audit.ts', 'utf8');
   const notes = src.slice(src.indexOf('if (NOTES) {'), src.indexOf('recorded ${n} fix notes'));
-  assert.match(notes, /attempts: \(\(snap\.data\(\)!\.attempts as number \| undefined\) \?\? 0\) \+ 1/);
-  assert.equal(src.match(/attempts:[^,\n]*\+ 1/g).length, 1, 'attempts are counted in one place');
+  assert.match(notes, /attempts: \(\(snap\.data\(\)!\.attempts as number \| undefined\) \?\? 0\) \+ \(args\.includes\("--no-attempt"\) \? 0 : 1\)/);
+  assert.equal(src.match(/attempts:[^,\n]*\?\? 0\) \+/g).length, 1, 'attempts are counted in one place');
   const yml = fs.readFileSync('.github/workflows/question-audit.yml', 'utf8');
-  assert.match(yml, /always\(\) && steps\.fix\.outcome == 'failure'/);
+  assert.match(yml, /always\(\) && \(steps\.fix\.outcome == 'failure' \|\| steps\.verify\.outcome == 'failure'\)/);
+  // A second review that stopped early judged nothing, so it uses up no attempt.
+  assert.match(yml, /steps\.verify\.outcome == 'failure' && '--no-attempt'/);
 });
 
 test('Claude usage is charged at list price, cached tokens included, and betas are sent on', () => configured(async () => {

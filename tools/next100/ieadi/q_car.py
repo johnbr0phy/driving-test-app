@@ -197,9 +197,9 @@ Q = [
      "The RSA recommends light traffic for this positioning work. The learner needs opportunities to practise on bends and when approaching and leaving junctions.",
      "F193 RSA EDT learner booklet p. 11, Session 2, minimum coverage, and SI 173/2011 Schedule, lesson 2"),
 
-    ("Which tasks belong together in EDT Session 5 on positioning in more complex situations?",
-     "A turnabout and a stop in a tight space",
-     ["A turnabout and recovery from a stall", "Route choice and a stop in a tight space", "Route choice and recovery from a stall"],
+    ("Which tasks belong in EDT Session 5 on positioning in more complex situations?",
+     "A turnabout, a stop in a tight space",
+     ["A turnabout, recovery from a stall", "Route choice, a stop in a tight space", "Route choice, recovery from a stall"],
      "Session 5 includes positioning during a turnabout and when stopping in a confined space. Independent route choice is a focus of the more complex session on changing direction.",
      "F194 RSA EDT learner booklet p. 17, Session 5, minimum coverage, and SI 173/2011 Schedule, lesson 5"),
 

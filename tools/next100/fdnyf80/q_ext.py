@@ -65,9 +65,9 @@ Q = [
      "A listed and approved monitor must continuously confirm location and charge. These are two of the requirements for the inspection exception.",
      "F191 NYC FC 906.2.1.1 exception item 1 p. 33"),
 
-    ("An approved company sends a trainee studying for the extinguisher servicing certificate. What supervision is required?",
-     "Personal supervision by a certified servicer",
-     ["General supervision by a certified servicer", "Personal supervision by a certified fire guard", "General supervision by a certified fire guard"],
+    ("A company sends a trainee to service extinguishers. What supervision is required?",
+     "Personal, by a certified servicer",
+     ["General, by a certified servicer", "Personal, by a certified fire guard", "General, by a certified fire guard"],
      "The trainee must be working toward the servicing certificate. A holder of that certificate must personally supervise the work.",
      "F192 NYC FC 901.6.3.1 p. 4 and 906.2.1.2 p. 33"),
 ]

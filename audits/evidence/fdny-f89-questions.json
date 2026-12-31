@@ -1,0 +1,463 @@
+{
+  "bank": "data/fdny-f89-questions.json",
+  "sources": "tools/next100/fdnyf89/sources.md",
+  "items": {
+    "F89-ALM-015": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "The rule applies to every smoke detector on a defined fire alarm system.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(e)(4)(B), p. 432",
+          "quote": "All smoke detectors connected to a defined fire alarm system shall be:"
+        },
+        {
+          "claim": "Smoke-entry testing is at least yearly, with no exception for intelligent detectors.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(e)(4)(B)(2), p. 432",
+          "quote": "tested for smoke entry not less than once a year"
+        },
+        {
+          "claim": "The six-month interval and the intelligent detector exception concern cleaning.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(e)(4)(B)(1), p. 432",
+          "quote": "cleaned not less than once every six (6) months, except for analog (intelligent) smoke detectors"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1*12",
+          "result": "12",
+          "unit": "months",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "a401b432e502f5b576e94034cb500d85e15b6c3ae817beaace01de000491d657",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 907-01(e)(4)(B)(2) requires every smoke detector on a defined fire alarm system to be tested for smoke entry at least once a year, or 12 months. It has no intelligent detector exception. Items 1 and 3 make exceptions only for cleaning and sensitivity. Three months has no basis, six months is the ordinary cleaning interval, and 24 months misses the annual minimum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-ALM-016": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "Intelligent detectors are cleaned within one week of the cleaning indication.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(e)(4)(B)(1), p. 432",
+          "quote": "except for analog (intelligent) smoke detectors, which shall be cleaned no later than one (1) week from receipt of an indication of the need for cleaning"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1*7",
+          "result": "Seven",
+          "unit": "days",
+          "target": "answer",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "56ec3d10686fd1917ecbd7b5792a3dbde79e4b60855de85053d61cb9709f84fd",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 907-01(e)(4)(B)(1) requires analog (intelligent) detectors to be cleaned no later than one week from receipt of the cleaning indication, which is 7 days. Three days is stricter than the rule requires, and 14 and 30 days are both late.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-REC-006": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "The record shows the actions taken for occupants who need help, not the time, place or recipient of the request.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(g)(6), p. 203",
+          "quote": "The actions taken during the drill to address the functional needs of building occupants who require assistance in evacuating from or relocating within the building."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfe2258dcbe9ed1c3d591a25ac66efc5ff48daf1bcdc7601a203848754bf920e",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 401-07(g)(6) requires a record of the actions taken during the drill to address occupants needing help relocating or evacuating. The cited paragraph does not ask when the request came, where staff met the visitor, or who received the request, so A, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-REC-008": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "An outside conductor records the location of each presentation along with the problems and outline. Duration, question counts and handouts are not listed.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(g), final paragraph, p. 203",
+          "quote": "The drill conductor, if not a member of the emergency preparedness staff of the building or occupancy, shall maintain a record of each drill, the location of each presentation, the problems encountered, and an outline of the drill content."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3ece63b1229844cd1af4808f49c4057f080afa4cee147d5d94c5077e7fc3439",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "The closing paragraph of 3 RCNY 401-07(g) applies to a conductor outside the preparedness staff. It lists each drill, the location of each presentation, the problems and a content outline. The stem supplies problems and outline, leaving location. Question counts, talk length and handout distribution are not listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-DRL-010": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "When such an occupant cannot attend, staff promptly convey the information and evaluate how needs can be met.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(c)(4), p. 193",
+          "quote": "Where such building occupants are not able to participate in a drill, alternative arrangements shall promptly be made by the emergency preparedness staff of the building or occupancy to suitably communicate to such persons the information presented during the drill and to evaluate whether and how their functional needs can be met."
+        },
+        {
+          "claim": "The rule concerns occupants who may need assistance.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(c)(4), p. 193",
+          "quote": "who may require assistance in the event of an emergency shall be encouraged to participate in drills"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d98f6cb5de34b74c412bfe349db27b562b51be5da13a4409be6e4cca76563f77",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 401-07(c)(4) requires staff promptly to communicate the drill information suitably and to evaluate whether and how the person's needs can be met. B covers both tasks. A sends material but skips the evaluation. C delays the information. D covers only attendance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-RES-007": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "In a fire the director notifies the personnel designated to assist, not those holding other assignments.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 11.3, p. 254",
+          "quote": "In the event of fire/smoke situation, FLS Director should notify the designated personnel to assist the disabled individuals."
+        },
+        {
+          "claim": "The plan specifies the assistance procedures.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 11.3, p. 254",
+          "quote": "The FDNY plan must specify the procedures for identifying occupants who require assistance, and the procedures for providing such assistance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05bba773096530d8a0b3baf943293de0ff8b8749dc60b57830a883af022b86d2",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "FLSD curriculum section 11.3 tells the director to notify the personnel designated to assist occupants needing help, under the plan's procedures. The plan in the stem gives guest escorts to Chen. Drew registers guests, Alex searches and Noor covers exits, so none is designated to assist the visitor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf": "dbd77d5ea2e6e4730c30eea7fda00be2a69f95c998d0fc526e5e368ae4f0f1ab"
+      }
+    },
+    "F89-RES-011": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "The report covers the nature of the emergency and the response to it, meaning what has been done.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.4.5.1 item 2, p. 6",
+          "quote": "notify arriving emergency response personnel of the nature of the emergency and the response thereto"
+        },
+        {
+          "claim": "FDNY states the second element as actions already taken, which excludes proposed or pending actions and repair requests.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 11.5, p. 258",
+          "quote": "required to notify arriving FDNY firefighting personnel and other first responders of the nature of the emergency and the actions already taken"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "832b77644c0b13ad138acdd78b61ba7c520db1412dbd6406d963982768745e5c",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "FC 401.4.5.1 item 2 requires notice of the nature of the emergency and the response thereto. Curriculum p. 258 states the second part as the actions already taken. The nature is given, so C remains. A and D describe actions not yet taken, and B is a building repair matter outside the report.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf": "dbd77d5ea2e6e4730c30eea7fda00be2a69f95c998d0fc526e5e368ae4f0f1ab"
+      }
+    },
+    "F89-TRN-008": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "A floor-limited non-fire drill covers all egress on that floor.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(f)(4)(A), p. 201",
+          "quote": "if the presentation is limited to occupants on a particular floor or area of the building, all the means of egress available on that floor or in"
+        },
+        {
+          "claim": "It also covers other areas those occupants regularly use. Daily meals on floor 2 qualify; one visit to floor 6 does not.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 401-07(f)(4)(A), p. 202",
+          "quote": "any other areas that the building occupants on that floor or area may regular access"
+        },
+        {
+          "claim": "The curriculum states the same rule for non-fire drills.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 14.6.3, p. 277",
+          "quote": "Identify all of the means of egress in the building or if the presentation is limited to occupants on a particular floor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "181a8e13ef67712e4088e045f7f60c10cd2a80c66a3c075659e1774af7980ae3",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 401-07(f)(4)(A) covers egress on the presented floor and in other areas its occupants may regularly access. Daily meals make floor 2 regular. A single visit does not make floor 6 regular. Floors 13 and 15 are merely adjacent, with no stated use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf": "dbd77d5ea2e6e4730c30eea7fda00be2a69f95c998d0fc526e5e368ae4f0f1ab"
+      }
+    },
+    "F89-TRN-009": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "NYPD must have at least 72 hours of advance notice of a full evacuation drill.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 404-02(l)(4)(A)(3), p. 341",
+          "quote": "provide not less than 72 hours advance notification to the New York City Police Department and New York City Department of Transportation of any full building evacuation drill"
+        },
+        {
+          "claim": "Such drills are voluntary and the owner gives the notice.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 404-02(l)(4)(A), p. 340",
+          "quote": "Any owner wishing to undertake a full building evacuation drill shall:"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72/24",
+          "result": "three",
+          "unit": "days",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "eb317a6e2f1e8137a71105f689cec55e597b33075bad566733d5380f2d19f89b",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 404-02(l)(4)(A)(3) requires at least 72 hours of advance notice to NYPD for a full building evacuation drill. 72/24=3 days, so Friday noon less three days is Tuesday noon. Monday is allowed but is not the latest time. Wednesday gives 48 hours and Thursday gives 24, so both are late.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-EAP-003": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "Some but not all occupants leaving the building is a partial evacuation.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 15.3, p. 285",
+          "quote": "Partial evacuation. The emptying of a building of some but not all building occupants in response to an emergency."
+        },
+        {
+          "claim": "A full evacuation, phased or not, empties the building of everyone.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 15.3, p. 285",
+          "quote": "Evacuation (Full evacuation). The emptying of a building of all building occupants in response to an emergency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73816da2bff57afade5a517b7120a60f8e50401485d1bafd53565c53aa0537fb",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "Curriculum section 15.3 defines partial evacuation as emptying a building of some but not all occupants. Two floors leave and two stay, which matches. A and D require everyone to leave, and the stem says the others stay. B keeps people inside the building, but these people leave it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf": "dbd77d5ea2e6e4730c30eea7fda00be2a69f95c998d0fc526e5e368ae4f0f1ab"
+      }
+    },
+    "F89-EAP-009": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "The plan counts floor occupants including the visitors estimated for a typical day, so a one-off event is not the basis.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 404-02(g)(3)(A), p. 331",
+          "quote": "set forth the number of building occupants on each floor, including an estimate of the number of visitors, if any, on a typical day"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60+8",
+          "result": "68",
+          "unit": "people",
+          "target": "answer"
+        },
+        {
+          "expression": "60+8",
+          "result": "68",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "60+20",
+          "result": "80",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0e9424ddd1742d1991627804f24621ccaf897759de4c727e53ba58702ecddb02",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "3 RCNY 404-02(g)(3)(A) counts each floor's occupants, including estimated visitors on a typical day: 60+8=68. B omits typical visitors. C uses the one-off event count, 60+20=80. D adds both visitor figures, 60+8+20=88. The one-off event does not change the typical-day figure.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "F89-WTH-005": {
+      "author": "collector-fdnyf89",
+      "citations": [
+        {
+          "claim": "Without a basement the advice is a small interior space on the lowest floor.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 16.3.3, p. 311",
+          "quote": "room or hallway on the lowest floor and cover yourself with anything close at hand"
+        },
+        {
+          "claim": "This is the fallback when there is no basement, and the space is small and interior rather than a large hall.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 16.3.3, p. 310",
+          "quote": "If a basement is not available, move to a small interior"
+        },
+        {
+          "claim": "A designated shelter or basement comes first where one exists.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf",
+          "edition": "FDNY FLSD curriculum, version .02, October 26, 2022",
+          "locator": "section 16.3.3, p. 310",
+          "quote": "Occupants may need to move to a pre-designated shelter, such as a basement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fddc81099a253b9c6d489492622c29c53b0f42e42a10b504cc64f5e19a500eb8",
+        "reviewer": "reader-fdnyf89-1",
+        "reason": "Curriculum section 16.3.3, pp. 310-311 says that without a basement people should move to a small interior room or hallway on the lowest floor. The stem rules out a basement or shelter. B and D are not on the lowest floor. C and D are large halls, not small interior spaces.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/fire-and-life-safety-director-FLSD-curriculum.pdf": "dbd77d5ea2e6e4730c30eea7fda00be2a69f95c998d0fc526e5e368ae4f0f1ab"
+      }
+    }
+  }
+}

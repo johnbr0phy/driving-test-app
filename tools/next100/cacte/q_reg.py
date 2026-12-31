@@ -1,5 +1,5 @@
 Q = [
-    ("A recognized exchange delegates trading oversight. What must it put in place under NI 23-101?",
+    ("What must a recognized exchange have in place under NI 23-101 before it delegates trading oversight?",
      "Written terms with its regulatory provider",
      ["Written terms with its settlement bank", "Verbal terms with its regulatory provider", "Verbal terms with its listing authority"],
      "An exchange can monitor its members directly. If a provider does the work, the exchange must enter into a written agreement covering monitoring and enforcement.",
@@ -23,7 +23,7 @@ Q = [
      "The specific extension lists Part 3 and Rules 2.1, 2.2 and 2.3. The separate extension for a Participant's staff also lists Rule 4.1.",
      "F004 UMIR 10.4(2)(a) and CIRO GN-URPART1-25-0002"),
 
-    ("UMIR imposes an interim access restriction on 6 May 2027 without notice or hearing. With no further action, when does it expire?",
+    ("UMIR imposes an interim access restriction on 6 May 2027 without notice or hearing. When does it expire if nothing more happens?",
      "21 May",
      ["16 May", "20 May", "5 June"],
      "The ordinary period is 15 days after the order date. A timely hearing, consent to extend or a direction from the securities authority can change the result.",

@@ -11,8 +11,8 @@ Q = [
      "UMIR prohibits splitting orders to impose an execution duty that a combined order or simultaneous entries would avoid.",
      "F186 CIRO UMIR, August 11, 2026, 1.1, Marketplace Trading Obligations, and 2.1(1)(b)(i) with concluding condition"),
 
-    ("A dealer makes a market in the issuer's equity convertibles but not its shares. Where must printed single-issuer equity research disclose that role?",
-     "Within the report itself",
+    ("A dealer makes a market in an issuer's convertibles but not its shares. Where must printed research on that issuer disclose this?",
+     "In the report itself",
      ["In the annual disclosure statement", "On a linked disclosure page", "In the client agreement"],
      "Equity-related convertible securities count for market-making disclosure. This printed report covers one issuer, so referral to an external disclosure is insufficient.",
      "F187 CIRO IDPC, August 11, 2026, 3606(1), equity related security, 3608(1) and (2)(vi), and 3612(1)"),
@@ -35,9 +35,9 @@ Q = [
      "An analyst cannot be paid directly for a specific underwriting transaction. Disclosure of general banking revenue incentives does not cure that link.",
      "F190 CIRO IDPC, August 11, 2026, 3606(1), investment banking, and 3620(1)-(2), transaction-specific compensation"),
 
-    ("An analyst visits two of five material plants at dealer expense. What must the report state about the trip?",
-     "Whether and how extensively sites were visited",
-     ["Names and titles of each employee interviewed", "Travel costs for each location inspected", "Daily schedule of each site inspection"],
+    ("An analyst visits two of five material plants at the dealer's expense. What must the report state about the trip?",
+     "Whether and how far sites were visited",
+     ["Names of each employee interviewed", "Travel costs for each location", "Daily schedule of each visit"],
      "The report must disclose whether the analyst visited material operations and which operations the visit covered, regardless of who paid.",
      "F191 CIRO IDPC, August 11, 2026, 3613(1)(i)-(ii), Visiting an issuer"),
 
@@ -89,9 +89,9 @@ Q = [
      "A regulation services provider may receive the data directly. The separate public-information exception requires lawful earlier disclosure by someone else.",
      "F199 NI 21-101, September 14, 2020, 5.10(1), opening text and paragraph (c), Confidential Treatment of Trading Information"),
 
-    ("A marketplace plans to supply identifiable order data for permitted research. What agreement does it need?",
+    ("What does a marketplace need before supplying identifiable order data for permitted research?",
      "Written agreement with each recipient",
-     ["Written agreement with lead researcher alone", "Verbal consent from each recipient", "Verbal consent from lead researcher alone"],
+     ["Written agreement with the lead researcher", "Verbal consent from each recipient", "Verbal consent from the lead researcher"],
      "The marketplace needs a written agreement with each recipient. It must reasonably believe the information is needed solely for permitted research that does not target individual participants or their clients.",
      "F200 NI 21-101, September 14, 2020, 5.10(1.1)(a)-(c), capital markets research, and 5.10(1.2)-(3), safeguards and oversight"),
 ]

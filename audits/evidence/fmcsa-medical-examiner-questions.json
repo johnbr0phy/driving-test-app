@@ -1,0 +1,678 @@
+{
+  "bank": "data/fmcsa-medical-examiner-questions.json",
+  "sources": "tools/next100/fmcsame/sources.md",
+  "items": {
+    "NRCME-PHY-004": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Leftover urine may be tested for glucose once the DOT portion is sealed, when the physical is required by DOT agency rules.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-part40.pdf",
+          "edition": "49 CFR Part 40, annual edition of October 1, 2025",
+          "locator": "40.13(d)",
+          "quote": "When a DOT urine drug test collection is conducted as part of a physical examination required by DOT agency regulations, it is permissible to conduct medical tests related to this physical examination (e.g., for glucose) on any specimen remaining in the collection container after the DOT portion has been sealed into the specimen bottles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2b678235584bedc4964c87adc0471d5751cbff427d782ee60431c0a1a3b3913",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 49 CFR 40.13(d): in a DOT-required physical, medical tests such as glucose are permitted on urine left in the container after the DOT portion is sealed into the bottles. A comes before sealing. B and C add waits for the laboratory or review officer that the rule does not contain. The eCFR shows 40.13 last changed in 2023; the 2026 Part 40 rules changed other sections.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol1/pdf/CFR-2025-title49-vol1-part40.pdf": "98aa50f918c43e3d91ec25d85550c0c7b016549c464e65bb54da1da39133c16b"
+      }
+    },
+    "NRCME-PHY-017": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The better ear must hear the whisper at 5 feet or more, with or without an aid.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.41(b)(11)",
+          "quote": "First perceives a forced whispered voice in the better ear at not less than 5 feet with or without the use of a hearing aid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "260e49141cffdab0331f004de9353ff6d1400ddf9a919b8d71fcecf0c670bb46",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.41(b)(11): the better ear must perceive a forced whisper at not less than 5 feet, with or without a hearing aid. B is even below this patient's failing 4 feet. C and D exceed the minimum. The July 21, 2026 amendment to 391.41 changed only a medical variance phrase in paragraph (a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-PHY-024": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Hypertension alone is unlikely to interfere, but target organ damage raises the likelihood, cerebrovascular disease above all.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.E.2",
+          "quote": "Hypertension alone is unlikely to interfere with the ability to operate a commercial motor vehicle safely; however, the likelihood increases when target organ damage, particularly cerebral vascular disease, is present."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d292e6aed24f1822342805672fd3a2bcdbfbe80dcc133d0618a629aacec72c8",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.E.2: the likelihood of interference increases with target organ damage, 'particularly cerebral vascular disease', which is D. A, B and C are forms of target organ damage but are not named there. The stem asks what FMCSA singles out and does not present it as a rule. The appendix is unchanged since January 2024.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-PHY-032": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The tested ear faces the examiner and the other ear is covered.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.I.2",
+          "quote": "with the ear being tested turned toward the medical examiner. The other ear is covered."
+        },
+        {
+          "claim": "The examiner uses words or random numbers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.I.2",
+          "quote": "the medical examiner whispers words or random numbers such as 66, 18, 3, etc."
+        },
+        {
+          "claim": "Sibilants alone are not acceptable.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.I.2",
+          "quote": "The medical examiner should not use only sibilants"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa0daa9c182fa21ac6c5ebc8c595d6c92b966872529f120b461944470c578127",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.I.2: the tested ear faces the examiner, the other ear is covered, and words or random numbers are whispered, not sibilants alone. For the right ear this is D. A and C cover the ear being tested, and B and C use only sibilants. The stem correctly calls this guidance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-REF-011": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The form is voluntary, needs the individual's consent and is optional.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.J.3",
+          "quote": "may be used, with the individual’s consent, as an optional tool to obtain the required information"
+        },
+        {
+          "claim": "Written communication from the prescriber is one way to show the exception is met.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.J.3",
+          "quote": "One of the ways for the medical examiner to obtain the information that shows the prescription exception is satisfied is to request a written communication from the prescribing licensed medical practitioner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "622107008ae764b53e757f6227b02e22a978293f3ffaa0dd0dd8b7433a679936",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.J.3: the voluntary MCSA-5895 form may be used 'with the individual's consent, as an optional tool'. A and D wrongly make the form mandatory. B and D substitute the carrier's consent for the individual's. The explanation correctly presents the form as one method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-REF-015": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The treating clinician manages the diabetes and prescribes the insulin, as authorized by the state.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(b)",
+          "quote": "means a healthcare professional who manages, and prescribes insulin for, the treatment of the individual’s diabetes mellitus as authorized by the healthcare professional’s State licensing authority"
+        },
+        {
+          "claim": "That clinician completes the assessment form.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(b)(1)",
+          "quote": "the treating clinician must complete the Insulin-Treated Diabetes Mellitus Assessment Form, MCSA–5870"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "789f42ccb97e7889987caa18ca25f723eeb63d7196854472ce45b7975106dca1",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.46(b) and (b)(1): the treating clinician, defined as the professional who manages and prescribes insulin for the diabetes as authorized by the state, must complete MCSA-5870. The certifying examiner (A) receives the form. Dispensing insulin (B) or following retinopathy (D) does not meet the definition. The section has not changed since 2019.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-REF-022": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "A non-DOT test may be requested when undisclosed use is suspected.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.J.4",
+          "quote": "The medical examiner may request a non-Department of Transportation drug test to aid in the physical qualification determination, including when signs exist indicating the individual may not have disclosed use of a scheduled drug or substance."
+        },
+        {
+          "claim": "No substance abuse professional is required.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.J.4",
+          "quote": "is not required as part of a non-Department of Transportation drug test"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee28f4490efb814fee3cebbf88f6c1e8f2005189de650194f7f4cc88cdd68ea9",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.J.4: the examiner may request a non-DOT drug test to aid the qualification decision when undisclosed scheduled drug use is suspected, and a substance abuse professional is not required. A adds a referral the text says is not required. C and D use DOT testing, which is a separate program from this clinical request. 'Permit' matches the source's 'may request'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-REF-036": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The certificate covers limb impairment only.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.B.2",
+          "quote": "A skill performance evaluation certificate is only available under § 391.41(b)(2) for impairment, defect, or limitation of a limb."
+        },
+        {
+          "claim": "Spine or torso impairment is excluded only when no limb is affected.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.B.2",
+          "quote": "is not available for impairment of the spine or torso that does not result in impairment, defect, or limitation of a limb"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35f8274014adfbf0efad1598fcee590fd518068ff33108135ae33ce7d28205b6",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory interpretation of 391.41(b)(2), Appendix A II.B.2: the certificate covers limb impairment and is unavailable for spine or torso impairment that does not affect a limb. Trunk rotation alone (D) is that case. A has a spinal cause but impairs the hands, so it can qualify; B and C are leg and arm limitations. The regulation itself also speaks of limb defects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-DOC-001": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The meter must store all readings, record date and time, and allow download.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(d)",
+          "quote": "measured with an electronic glucometer that stores all readings, that records the date and time of readings, and from which data can be electronically downloaded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5efc74a956fadd27c54e3353e73ba2d0a318617a6eda9612f5b1a4084e856a4e",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.46(d): the glucometer must store all readings, record their date and time, and allow electronic download. B and D keep only daily means, and C and D lack download. The current text matches the cited edition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-DOC-006": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The driver supplies the findings behind the first certificate for the zone.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.43(d)",
+          "quote": "shall furnish the examining medical examiner with a copy of the medical findings that led to the issuance of the first certificate of medical examination which allowed the driver to operate a commercial motor vehicle wholly within an exempt intracity zone"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1b7f404bcaf325461638d7ed91fe35e2f24065d46fb3e21ffdc4d88a58df2f8",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.43(d): a driver authorized in an exempt intracity zone must give the examiner the medical findings that led to the first certificate allowing that operation. A is a later renewal, C predates or lies outside the zone authorization and D concerns licensing. Section 391.62 still provides the limited exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-DOC-009": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The hearing aid box is not selected on either form.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.I.3",
+          "quote": "the box for ‘‘Wearing hearing aid’’ should NOT be selected on either the Medical Examination Report Form, MCSA–5875, or Medical Examiner’s Certificate, Form MCSA–5876"
+        },
+        {
+          "claim": "Only the exemption box is selected.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.I.3",
+          "quote": "Instead, only the box for accompanied by a hearing exemption is selected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06db0b3261bcae1255b14113301b123131c2503b48dfe4a24861053b1ddf0dc4",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.I.3: when the standard is not met with an aid and an exemption is needed, the hearing-aid box should not be selected and only the exemption box is selected on MCSA-5875 and MCSA-5876. B selects the wrong box, C selects both and D omits the exemption. The explanation correctly says 'advises'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-EDU-004": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The driver keeps the form and gives it to the examiner at the next examination.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(e)(2)",
+          "quote": "The individual must retain the Form and provide it to the medical examiner at the individual’s next medical examination."
+        },
+        {
+          "claim": "The form is the new assessment completed after the episode.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(e)(1)(iii)",
+          "quote": "Completes a new Insulin-Treated Diabetes Mellitus Assessment Form, MCSA–5870."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3804465dce3f619e23a760e420ce7e9fcb25c35147510823124061b65602728",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.46(e)(2): the individual must retain the new MCSA-5870 completed after the episode and provide it to the medical examiner at the next examination. Paragraph (e) does not direct her to send it to the Registry (A), the licensing office (B) or the employer (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-001": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "A prosthesis does not remove the certificate requirement.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.A.2",
+          "quote": "Even if an individual has a prosthesis that replaces the foot, leg, hand, or arm, as applicable, certification is precluded without a skill performance evaluation certificate."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3997e95d6a350c20d9c3866fdaf8105306aa2ddd3b786339218043af49543392",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.41(b)(1): a person with loss of a foot needs a skill performance evaluation certificate. Appendix A II.A.2 adds the interpretation that a prosthesis does not remove that need. B and C cannot replace the certificate, and D omits it. I confirmed the rule in the current eCFR text, so 'federal qualification still require' is accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-012": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Ten years applies to a history of epilepsy.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.5",
+          "quote": "When an individual has a medical history of epilepsy or a seizure disorder, the medical examiner may certify the individual if the individual is both off antiseizure medication and seizure free for 10 years or more."
+        },
+        {
+          "claim": "Five years applies to a single unprovoked nonepileptic seizure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.3",
+          "quote": "if the individual is both off antiseizure medication and seizure free for 5 years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d0e5e195fbcefbed580a03cea3b1e018c6dc47873431966857fc0081b816eda",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.G.5: with a history of epilepsy the examiner may certify if the person is both off antiseizure medication and seizure free for 10 years or more. A is the II.G.3 period for a single unprovoked nonepileptic seizure. B falls short of ten years and C exceeds the minimum. The stem correctly says 'advise' and excludes an exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-016": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Full recovery off antiseizure medication, with recurrence and trigger exposure both unlikely.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.4",
+          "quote": "if the individual has fully recovered, has no existing residual complications, and is not taking antiseizure medication and seizure recurrence and exposure to the provoking trigger in the future is unlikely"
+        },
+        {
+          "claim": "An acute metabolic disturbance is a listed provoking trigger.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.4",
+          "quote": "acute infectious disease, dehydration, or acute metabolic disturbance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2adb86fdd973d143a8f61ce5be6fde3bb5406637c83f7d8e5557b36e65afe19",
+        "reviewer": "reader-fmcsame-2",
+        "reason": "Advisory, Appendix A II.G.4: after a single provoked nonepileptic seizure, with acute metabolic disturbance a listed trigger, the examiner may certify if the person has fully recovered, has no residual complications, takes no antiseizure medication, and both recurrence and future exposure to the trigger are unlikely. The stem states recovery, medication status and recurrence, leaving trigger exposure, D. A, B and C (treatment change, another metabolic risk, referral) are not conditions in the paragraph. 'What does FMCSA advise' and 'advisory criteria also look for' now present this as guidance, consistent with the appendix calling itself strictly advisory, and every listed condition is in the text. The appendix was last amended January 19, 2024.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-019": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "The summary covers precision prehension.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.49(d)(3)(ii)(C)",
+          "quote": "A statement by the examiner that the applicant is capable of demonstrating precision prehension (e.g., grasping and manipulating knobs and switches using the fingers/thumb)"
+        },
+        {
+          "claim": "It also covers power grasp, with each hand separately.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.49(d)(3)(ii)(C)",
+          "quote": "power grasp prehension (e.g., grasping, holding, and maneuvering the steering wheel using a hand) with each hand separately"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83e9c74c50836c9a28f6ba8ef6e783c9c238f8fa9cda60004a162cb9fd1975ea",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.49(d)(3)(i)(B) and (ii)(C): the specialist's summary must state that the applicant can demonstrate precision and power grasp prehension 'with each hand separately'. A tests the hands together, B splits the functions between hands and D omits the other hand. The current text matches the cited edition, and the wording applies to first applications under either limb standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-023": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Only loss of all five fingers is loss of a hand.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.A.1",
+          "quote": "Only individuals with loss of all five fingers are considered to have loss of a hand under § 391.41(b)(1)."
+        },
+        {
+          "claim": "Fewer lost fingers call for a functional evaluation.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.B.1",
+          "quote": "to determine whether there is an impairment, defect, or limitation of a hand or foot that interferes with the ability to perform normal tasks associated with operating a commercial motor vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d680433b281ff687ce2afcdb3433a1b5fba04b3b5d7716840db87f93cb3b6e39",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory interpretation, Appendix A II.A.1 and II.B.1: only loss of all five fingers counts as loss of a hand, and loss of fewer calls for evaluation under 391.41(b)(2) of whether hand function interferes with driving tasks. With the thumb kept, C fits. A and D misclassify it as hand loss. B adds a dominance test that is not in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-RSK-028": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "People in the listed groups are not physically qualified.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.1",
+          "quote": "Therefore, the following individuals are not physically qualified"
+        },
+        {
+          "claim": "Taking antiseizure medication to prevent seizures is one of the groups.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "Appendix A, Medical Advisory Criteria II.G.1",
+          "quote": "An individual who is taking antiseizure medication to prevent seizures."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6884c24a1abe3b3903cdc9bfdc48622ec1175ae247fcbf5437ef213584f827bf",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Advisory, Appendix A II.G.1: an individual taking antiseizure medication to prevent seizures is listed as not physically qualified. A, B and C each allow certification based on dose or drug level, which the paragraph does not. The stem says 'advise', and the explanation limits the point to seizure prevention, as the source does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-OUT-016": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "This paragraph covers drivers whose vehicle needs no CDL or CLP.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.43(g)(2)(ii)",
+          "quote": "if the medical examiner identifies that the person examined will not be operating a commercial motor vehicle that requires a commercial driver’s license or a commercial learner’s permit"
+        },
+        {
+          "claim": "The driver gets the original and a requesting carrier gets a copy.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.43(g)(2)(ii)",
+          "quote": "furnish the original to the person who was examined. The examiner must provide a copy to a prospective or current employing motor carrier who requests it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4761a666e4d2308dd3e96795ca7595b806e587ed9f923beee590585a00d5158",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.43(g)(2)(ii), in effect since June 23, 2025: for a qualified person who will not drive a vehicle needing a CDL or CLP, the examiner gives that person the original and must provide a copy to a prospective or current employing carrier on request. A and C give the carrier the original, and B and C replace a certificate with a summary. No later change appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    },
+    "NRCME-OUT-023": {
+      "author": "collector-fmcsame",
+      "citations": [
+        {
+          "claim": "Without three months of records the limit is three months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(c)(2)(iv)",
+          "quote": "ically qualified to operate a commercial motor vehicle for more than 3 months"
+        },
+        {
+          "claim": "The rule applies when the three months of records are missing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(c)(2)(iv)",
+          "quote": "The individual who does not provide the treating clinician with at least the preceding 3 months of electronic blood glucose self-monitoring records while being treated with insulin"
+        },
+        {
+          "claim": "Compliant records and a new assessment allow up to 12 months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR Part 391, annual edition of October 1, 2025",
+          "locator": "391.46(c)(2)(iv)",
+          "quote": "the medical examiner may issue a medical examiner’s certificate that is valid for up to the maximum 12-month period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d8ba36dc75f4c85c66c3b451bfb9d5e5a63b2b8bd59aa1c1c8b209630da7cf96",
+        "reviewer": "reader-fmcsame-1",
+        "reason": "Requirement, 391.46(c)(2)(iv): a person without the preceding 3 months of compliant electronic records is not qualified for more than 3 months, and six weeks is less than that. A exceeds the cap. B needs the full records and a new assessment. D is the 45-day window for the examination after the clinician signs the form, not a certificate term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
+    }
+  }
+}

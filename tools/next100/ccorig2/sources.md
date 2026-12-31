@@ -106,3 +106,14 @@ CCO lists about 15%, 15%, 34%, 13%, 10% and 13% in outline order. Each full-leng
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [29 CFR 1910.184, Slings](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf) (fetched 2026-12-30).
+- [29 CFR 1910.179, Overhead and gantry cranes](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.251, Rigging equipment for material handling](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.1401, Definitions](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.1417, Operation](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.1424, Work area control](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.1425, Keeping clear of the load](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf) (fetched 2026-12-30).
+- [29 CFR 1926.1431, Hoisting personnel](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf) (fetched 2026-12-30).

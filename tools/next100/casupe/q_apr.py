@@ -5,19 +5,19 @@ Q = [
      "The dealer needs the holder's full, accurate name and address to assign the number early. It must record that number on the application.",
      "F059 CIRO IDPC, August 11, 2026, 3214(1) and 3212(3), account numbering"),
 
-    ("A dealer assigns an account number on Friday. Monday is a statutory holiday in the District. When is the complete application due?",
+    ("A dealer assigns an account number on Friday. Monday is a local statutory holiday. When is the complete application due?",
      "Tuesday",
      ["Monday", "Wednesday", "Friday"],
      "The dealer must receive the application by the next business day. The weekend and Monday's statutory holiday leave Tuesday as the deadline.",
      "F060 CIRO IDPC, August 11, 2026, 3214(1) and 1201(2), business day"),
 
-    ("A branch sends two reminders about a missing required agreement. No trades have occurred. When may the Supervisor grant final approval?",
+    ("A branch has sent two reminders about a missing required agreement. No trades have occurred. When may the Supervisor give final approval?",
      "Once all client records arrive",
      ["Once 25 business days have elapsed", "Once the client confirms by phone", "Once staff document both requests"],
      "The dealer must track missing documents and follow up on overdue items. Neither a reminder nor the passage of time allows final approval while a required record is missing.",
      "F061 CIRO IDPC, August 11, 2026, 3213(2)(i)-(ii), 3214(2) and 3210(1), pending documents and approval"),
 
-    ("A branch logs a missing document at opening. Unless a shorter deadline applies, after how many business days must staff act to obtain it?",
+    ("A branch logs a missing document at account opening. By default, after how many business days must staff act to get it?",
      "25",
      ["20", "30", "15"],
      "The dealer must take specific steps after 25 business days from account opening. A pending entry in the log cannot replace those steps or delay earlier follow-up when warranted.",
@@ -35,15 +35,15 @@ Q = [
      "Access controls must prevent staff from changing material information without the necessary approval. Checking a log later leaves unapproved changes in place.",
      "F064 CIRO IDPC, August 11, 2026, 3215(5) and 3926(5), system access controls"),
 
-    ("An advisory application was approved 30 months ago. If the Registered Representative and Supervisor initial updates, how long from approval can they use a copy?",
+    ("An advisory application was approved 30 months ago. How long from approval can staff keep using a copy with initialled updates?",
      "36 months",
      ["12 months", "24 months", "48 months"],
-     "The dealer can use the copy if it approved the current advisory application within the last 36 months. At 30 months, the application qualifies if both people initial each change.",
+     "The dealer can use the copy if it approved the current advisory application within the last 36 months. At 30 months, the application qualifies if the Registered Representative and Supervisor initial each change.",
      "F065 CIRO IDPC, August 11, 2026, 3215(3)-(4), advisory account updates"),
 
-    ("A dealer approved two managed account applications 8 and 15 months ago. Which copies may the Portfolio Manager and Supervisor update by initialling changes?",
+    ("A dealer approved two managed account applications 8 and 15 months ago. Which copies may be updated by initialling changes?",
      "The newer copy alone",
-     ["The older copy alone", "Both application copies", "Neither application copy"],
+     ["The older copy alone", "Both copies", "Neither copy"],
      "The approval must fall within the past 12 months for a managed account. Initialling changes meets one requirement but cannot extend the time limit on the older file.",
      "F066 CIRO IDPC, August 11, 2026, 3215(4), managed account updates"),
 
@@ -59,13 +59,13 @@ Q = [
      "Different obligations apply to the qualifying hedges. CIRO recommends a full list of requirements and clear examples of information the dealer need no longer give the client.",
      "F068 CIRO IDPC, August 11, 2026, 1201(2), institutional client (vii), and CIRO GN-1200-24-001, Disclosure by Investment Dealer Members"),
 
-    ("A retail advisory account fits a client's needs, but access to leveraged funds does not. When must the dealer resolve the mismatch?",
+    ("A retail advisory account suits a client, but its access to leveraged funds does not. When must the dealer resolve this?",
      "Before opening the account",
      ["Before the first fund order", "At the first account review", "Before the first settlement"],
      "The dealer must separately assess the proposed products and services in the client's interest before opening. It can narrow access to fit the client at that stage.",
      "F069 CIRO IDPC, August 11, 2026, 3211(1)(i)-(ii), (2)-(3), account and product scope"),
 
-    ("A bank lends to a furniture maker. Each seeks its own advisory account. Who qualifies for the bank exemption from the appropriateness assessment?",
+    ("A bank and its borrower, a furniture maker, each seek an advisory account. Who is exempt as a bank from the appropriateness assessment?",
      "Lender alone",
      ["Borrower alone", "Both parties", "Neither party"],
      "The holder's identity determines this exemption. The bank qualifies for its own account, while the operating company must undergo assessment even if the bank funds it.",
@@ -107,7 +107,7 @@ Q = [
      "The client needs to know what steps they must take to correct a deficiency. The agreement must also explain the nature of the prior notice.",
      "F076 CIRO IDPC, August 11, 2026, 3247(2)(v), prior notice and remedies"),
 
-    ("Under a derivatives trading agreement, who has the express duty to deal with trading errors and omissions once the client reports them?",
+    ("Under a derivatives trading agreement, who must deal with trading errors once the client reports them?",
      "Investment dealer",
      ["Clearing agency", "Account holder", "Contract issuer"],
      "The agreement assigns the dealer responsibility for dealing with errors and omissions. The client's own trading obligations do not shift that duty.",
@@ -149,9 +149,9 @@ Q = [
      "Each managed account requires the designated Supervisor's written approval. A shared agreement does not remove the need to retain proof for all three.",
      "F083 CIRO IDPC, August 11, 2026, 3277(1)(iv)-(v) and 3278(1)(i), account-level approvals"),
 
-    ("A dealer accepts a managed mandate limited to existing bonds. No new issue is planned. Which policy must the client receive?",
-     "Fair allocation of investment opportunities",
-     ["Pricing of bonds on the secondary market", "Selection of approved bond dealers", "Allocation of trading costs to branches"],
+    ("A dealer accepts a managed mandate limited to existing bonds. Which policy must the client receive?",
+     "Fair allocation of opportunities",
+     ["Pricing of secondary market bonds", "Selection of bond dealers", "Allocation of trading costs"],
      "The dealer must give the client its policy for sharing investment opportunities fairly among managed accounts. This duty also applies to existing securities.",
      "F084 CIRO IDPC, August 11, 2026, 3277(1)(vi) and 3280(4), fair allocation"),
 
@@ -173,9 +173,9 @@ Q = [
      "The dealer cannot knowingly arrange an associate's trade in reliance on information about managed account trades. This covers completed purchases as well as planned orders.",
      "F087 CIRO IDPC, August 11, 2026, 3280(1), reliance on trade information"),
 
-    ("A dealer knows a managed account's Portfolio Manager holds an undisclosed seat on a retailer's board. What must precede buying the retailer's shares?",
-     "Written consent from the client",
-     ["Written clearance from the issuer", "Verbal consent from the client", "Approval from the dealer's board"],
+    ("A dealer knows a managed account's Portfolio Manager sits on a retailer's board. The client has not been told. What is needed before buying the retailer's shares?",
+     "Client's written consent",
+     ["Issuer's written clearance", "Client's verbal consent", "Dealer board's approval"],
      "With the directorship undisclosed, the dealer cannot knowingly allow the purchase without prior written client consent. An internal approval does not supply that consent.",
      "F088 CIRO IDPC, August 11, 2026, 3279(1)(i) and 3280(2)(ii), issuer directorships"),
 

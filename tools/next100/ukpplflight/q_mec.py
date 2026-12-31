@@ -11,7 +11,7 @@ Q = [
      "Lift balances only the component of weight perpendicular to the flight path. In a climb this component is smaller than the full weight.",
      "F190 CAP2090G 081.27.01.02 and NASA Forces in a Climb, force balance"),
 
-    ("In a steady climb the propulsive force along the path is 980 N, drag 380 N and weight 6,000 N. What is the sine of the climb angle?",
+    ("In a steady climb, propulsive force is 980 N, drag 380 N and weight 6,000 N. What is the sine of the climb angle?",
      "0.10",
      ["0.20", "0.30", "0.50"],
      "Subtract drag from thrust to find 600 N of excess thrust. Dividing by 6,000 N gives a sine of 0.10.",
@@ -29,7 +29,7 @@ Q = [
      "Part of the weight acts down the slope and supplies the forward force equal to drag. Lift balances the component normal to the path.",
      "F193 CAP2090G 081.27.01.04 and NASA Vector Balance of Forces-Glider, flight path components"),
 
-    ("In a steady straight glide in still air with zero thrust and level wings, lift is 13 times drag. How far horizontally does the aeroplane travel per 600 m lost?",
+    ("In a steady glide in still air, lift is 13 times drag. How far does the aeroplane travel per 600 m lost?",
      "7.8 km",
      ["6.6 km", "8.4 km", "7.2 km"],
      "With lift balancing the normal weight component and drag balancing the component along the flight path, glide ratio equals lift-to-drag ratio. Multiplying 600 m by 13 gives 7,800 m.",
@@ -53,7 +53,7 @@ Q = [
      "Bank inclines the lift vector. Its inward horizontal component changes the direction of flight while the vertical component balances weight.",
      "F197 CAP2090G 081.27.01.05(a)-(b), NASA Banking Turns and PHAK 5-22 to 5-23"),
 
-    ("At constant bank a coordinated level turn has a radius of 200 m at 80 kt TAS. What radius applies at 120 kt TAS?",
+    ("A coordinated level turn has a radius of 200 m at 80 kt TAS. What is it at 120 kt with the same bank?",
      "450 m",
      ["300 m", "400 m", "500 m"],
      "Radius varies with the square of true airspeed at fixed bank. Multiplying 200 m by the square of 1.5 gives 450 m.",

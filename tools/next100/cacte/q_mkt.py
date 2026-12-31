@@ -95,13 +95,13 @@ Q = [
      "The restriction here requires a Canadian account, Canadian currency and a qualifying order such as a pre-arranged trade that would avoid the better protected price.",
      "F052 UMIR 6.4(2)(d) and (3), NI 23-101 Part 6"),
 
-    ("Absent regulatory relief, what minimum schedule and reviewer meet the marketplace independent systems rule?",
-     "Annual review by qualified external auditors",
-     ["Annual review by the internal audit unit", "Quarterly review by systems management", "Biennial review by qualified external auditors"],
+    ("What minimum schedule and reviewer meet the marketplace independent systems rule, absent relief?",
+     "Annual, qualified external auditors",
+     ["Annual, internal audit unit", "Quarterly, systems management", "Biennial, qualified external auditors"],
      "A marketplace must engage qualified external auditors as often as reasonably needed and at least once a year. Internal checks do not replace that review.",
      "F053 NI 21-101 s. 12.2(1)"),
 
-    ("A marketplace completes its systems report on 1 May and delivers it to its audit committee on 6 May. Counting calendar days without adjustment, when is regulatory delivery due?",
+    ("A marketplace completes its systems report on 1 May and gives it to its audit committee on 6 May. In calendar days, when must regulators receive it?",
      "5 June",
      ["31 May", "30 June", "5 July"],
      "Thirty days after committee delivery is 5 June. Sixty days after completion is 30 June. The earlier deadline governs.",
@@ -125,7 +125,7 @@ Q = [
      "The fallback is an information vendor meeting standards set by a regulation services provider. Order display obligations still apply.",
      "F057 NI 21-101 s. 7.1(1)-(2)"),
 
-    ("A Canadian listed-share trade occurs at 09:42:05. The venue supplies its information processor five seconds later. When is the earliest release to subscribers?",
+    ("A Canadian share trades at 09:42:05. The venue sends it to its information processor five seconds later. When may subscribers first receive it?",
      "09:42:10",
      ["09:42:09", "09:42:11", "09:42:15"],
      "The venue may release the information simultaneously with making it available to the information processor. A subscription cannot buy earlier access.",
@@ -149,15 +149,15 @@ Q = [
      "The venue's public fee disclosures extend to routing services provided by affiliates or outsourced suppliers. The party billing the charge does not remove that duty.",
      "F061 NI 21-101 s. 10.1(a)"),
 
-    ("A venue sends some orders elsewhere. Beyond the types accepted, what must its public website explain under NI 21-101 section 10.1?",
+    ("Besides order types, what must a venue that routes orders elsewhere explain on its website under NI 21-101 section 10.1?",
      "Interaction and routing decisions",
      ["Interaction and broker commissions", "Routing decisions and client rebates", "Broker commissions and client rebates"],
      "NI 21-101 requires the website to explain order entry, interaction and execution. When the marketplace offers routing it must also explain how it decides where to send orders.",
      "F062 NI 21-101 s. 10.1(b) and (g)"),
 
-    ("No registered adviser processes a covered DAP trade. Which corporate institutional investor is a trade-matching party based on securities under management?",
-     "One managing $12 million",
-     ["One managing $10 million", "One managing $5 million", "One managing $8 million"],
+    ("No registered adviser handles a covered DAP trade. Which corporate institutional investor is a trade-matching party by securities managed?",
+     "One with $12 million",
+     ["One with $10 million", "One with $5 million", "One with $8 million"],
      "Without a registered adviser processing the trade, the non-individual institutional investor counts unless its securities under administration or management total $10 million or less.",
      "F063 NI 24-101 s. 1.1, trade-matching party (b), and s. 3.2"),
 

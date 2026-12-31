@@ -41,13 +41,13 @@ Q = [
      "An occupant facing injury or serious hardship must request an exemption from the FLS director. The director must grant it before the occupant is exempt.",
      "F143 3 RCNY 404-02(n)(1)(C), p. 343 and (l)(3)(B)(1)(b), p. 339"),
 
-    ("A non-fire drill is limited to floor 14. Staff eat on floor 2 daily and visited floor 6 once. Which additional exits must the presenter identify?",
+    ("A non-fire drill covers only floor 14. Staff eat on floor 2 daily and visited floor 6 once. Which other exits must be covered?",
      "Those serving level 2",
      ["Those serving level 6", "Those serving level 13", "Those serving level 15"],
      "The instruction covers the floor and other areas its occupants regularly use. The daily meal break brings the dining area into scope.",
      "F144 3 RCNY 401-07(f)(4)(A), pp. 201-202 and FDNY FLSD curriculum 14.6.3, p. 277"),
 
-    ("An owner schedules a voluntary full-building office evacuation drill for Friday noon. When is notice to NYPD due at the latest?",
+    ("An owner schedules a voluntary full-building office evacuation drill for Friday noon. By when must NYPD be told?",
      "Tuesday noon",
      ["Monday noon", "Wednesday noon", "Thursday noon"],
      "The rule calls for at least 72 hours of advance notice. Counting back three days from noon Friday gives noon Tuesday.",

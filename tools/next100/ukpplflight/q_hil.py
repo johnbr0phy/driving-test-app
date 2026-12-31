@@ -89,9 +89,9 @@ Q = [
      "Ice can prevent the stall warning vane from moving, so the device may give no warning.",
      "F115 CAP2090G 081.07.01.04(e), 081.07.01.05(e)(1) and CAA Safety Sense 03 p 20, Airframe icing, frozen stall warner"),
 
-    ("Which combination does CAA Safety Sense 03 describe as ice builds on a conventional tail before a tailplane stall?",
-     "Heavier feel and less elevator response",
-     ["Lighter feel and less elevator response", "Heavier feel and more elevator response", "Lighter feel and more elevator response"],
+    ("What does CAA Safety Sense 03 describe as ice builds on a conventional tail before it stalls?",
+     "Heavier feel, less elevator response",
+     ["Lighter feel, less elevator response", "Heavier feel, more elevator response", "Lighter feel, more elevator response"],
      "The CAA describes reduced elevator authority and heavier pitch control as ice accumulates on the tail. An actual tailplane stall is a more severe condition.",
      "F116 CAP2090G 081.10.00.01(f)-(g) and CAA Safety Sense 03 p 20, Airframe icing, tail ice"),
 ]

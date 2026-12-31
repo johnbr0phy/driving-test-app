@@ -385,3 +385,23 @@ The plan omits changing tick and access fee figures, circuit-breaker parameters 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [UMIR changes published by the CSA, November 2022](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf) (fetched 2026-12-30).
+- [IDPC Rules clean copy dated November 24, 2022](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf) (fetched 2026-12-30).
+- [UMIR full text in a May 2008 OSC-published copy](https://www.osc.ca/sites/default/files/2020-12/sro-iiroc_20080530_sch-a1-rule1_0.pdf) (fetched 2026-12-30).
+- [IIROC approval notice, January 8, 2010](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20100108_rn-noa-umir.pdf) (fetched 2026-12-30).
+- [IIROC approval notice, August 26, 2011](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20110826_nca-umir-amd.pdf) (fetched 2026-12-30).
+- [IIROC Notice 12-0363, December 7, 2012](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20121207_amd-electronic-trading.pdf) (fetched 2026-12-30).
+- [IIROC approval notice on the Order Protection Rule, effective February 1, 2011](https://www.osc.ca/en/industry/market-regulation/self-regulatory-organizations-sro/investment-industry-regulatory/iiroc-rule-review/provisions-respecting-implementation) (fetched 2026-12-30).
+- [IIROC Notice 19-0071, April 18, 2019](https://www.osc.ca/sites/default/files/2020-12/iiroc_20190418_notice-amendments-respecting-client-identifiers.pdf) (fetched 2026-12-30).
+- [Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf) (fetched 2026-12-30).
+- [Final T+1 amendments, clean copy (Bulletin 23-0150, October 26, 2023), effective May 27, 2024](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Appendix-B-to-proposed-amendments-to-facilitate-T1-Proposed-Amendments-October-26-2023.pdf) (fetched 2026-12-30).
+- [IIROC Notice 08-0143, published October 24, 2008](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20081024_noa-umir-shortsales.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf) (fetched 2026-12-30).
+- [IIROC Notice 12-0130, April 13, 2012, effective October 10, 2012](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20120413_amendments-umir-dl.pdf) (fetched 2026-12-30).
+- [Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf) (fetched 2026-12-30).
+- [IIROC Notice 13-0184, July 4, 2013](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20130704_notice-amd-third-party-electronic-access.pdf) (fetched 2026-12-30).
+- [IIROC Notice 20-0202, October 8, 2020, request for comment](https://www.osc.ca/sites/default/files/2021-02/iiroc_20201008_iiroc-notice-20-0202.pdf) (fetched 2026-12-30).
+- [IIROC Notice 22-0140, approval of the UMIR derivatives amendments](https://www.osc.ca/sites/default/files/2022-09/iiroc_20220815-notice-22-0140_0.pdf) (fetched 2026-12-30).

@@ -1,0 +1,1563 @@
+{
+  "bank": "data/uk-ppl-principles-of-flight-questions.json",
+  "sources": "tools/next100/ukpplflight/sources.md",
+  "items": {
+    "UKPFL-AIR-026": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Angle of attack is pitch angle minus flight path angle",
+          "url": "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf",
+          "edition": "CAP 1972, 09/24",
+          "locator": "p. 1",
+          "quote": "Subtract the flight path angle from the pitch angle you get the angle of attack."
+        },
+        {
+          "claim": "Angle of attack is measured from the chord line to the relative wind, which comes from along the flight path. The question gives the chord angle directly",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The AOA is defined as the acute angle between the chord line of the airfoil and the direction of the relative wind."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4 - (0 - 3)",
+          "result": "7",
+          "unit": "°",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "6b63a2d3d0c72124ce1d1634f42e3ca798d76f4c729151ca93defbf942b4f53d",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "CAP 1972 p.1 gives angle of attack as pitch angle minus flight path angle and treats the flight path angle as the climb or descent angle, positive in a climb. PHAK p.5-2 measures it from the chord line, and the stem gives the chord angle itself, so 4 - (-3) = 7 degrees. 1 degree comes from subtracting 3 without its sign; minus 1 and minus 7 reverse the subtraction. Zero bank and sideslip make the plane-angle sum valid.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf": "7535f98d7f3a4ccc3ca11f480029fb305e9777e8f2119bea26dfcc3bb814adcc",
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-LFT-017": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "The drag coefficient is drag pressure over dynamic pressure. Taking drag pressure as drag divided by the reference area gives drag over dynamic pressure times area, a rearrangement of the drag equation printed beside this passage",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio and lift and drag equations",
+          "quote": "S = the area of the lifting body (in square feet); and CD = Ratio of drag pressure to dynamic pressure"
+        },
+        {
+          "claim": "The coefficient needs the stated reference area",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "is used to quantify the drag of an object in a fluid environment, such as air, and is always associated with a particular surface area"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "360 / (500 * 12)",
+          "result": "0.06",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "500 * 12",
+          "result": "6,000",
+          "unit": "N",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "8a68e3364003f04ae6f482af2b878f0def0557a01637b6018758c143b5f4b027",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-5 prints D = CD x rho x V squared x S / 2 with q = half rho V squared, so CD = D / (qS). 360 / (500 x 12) = 360 / 6,000 = 0.06. 0.72 omits the area; 0.12 and 0.03 are double and half the result. The coefficient is dimensionless, so SI inputs are valid although the handbook lists US units. The explanation's figures are right.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-LFT-018": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Dividing the coefficients gives lift over drag only because everything else in the two equations cancels",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "The L/D ratio is determined by dividing the CL by the CD, which is the same as dividing the lift equation by the drag equation as all of the variables, aside from the coefficients, cancel out."
+        },
+        {
+          "claim": "Area is one of those variables, so by inference it cancels only if both coefficients use the same one",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio and lift and drag equations",
+          "quote": "S = the area of the lifting body (in square feet)"
+        },
+        {
+          "claim": "A drag coefficient belongs to a particular area",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-5, Lift, L/D ratio",
+          "quote": "is always associated with a particular surface area"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7cd21dc7e2e5d1a0c54601fbb95eb620d5cb0b9001b6cf3e0e3d86f19e91326",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-5 says CL/CD equals the lift equation divided by the drag equation because every variable except the coefficients cancels, and both printed equations contain S. By direct algebra S cancels only if it is the same area; the page also ties a drag coefficient to a particular surface area. Lever arms and points of action (A, D) do not appear in either equation, and the axes in C differ by definition since lift and drag are perpendicular. The area-ratio example in the explanation is correct.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-001": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Pressure drives air outwards underneath and round the tips",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Formation of Vortices",
+          "quote": "there is a spanwise movement of air from the bottom of the airfoil outward from the fuselage around the tips"
+        },
+        {
+          "claim": "The flow goes up from high pressure below to low pressure above",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-7, Induced Drag",
+          "quote": "the air tends to flow from the high pressure area below the tip upward to the low pressure area on the upper surface"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "406f5a8ff64f56cdb4799c6e21426529ef5b16c901f8daaf27749d6dc619894b",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-8 describes spanwise movement from the bottom of the aerofoil outward round the tips, and p.5-7 says air goes from high pressure below the tip up to low pressure above. B reverses the pressure difference; C is wrong because p.5-8 puts the inward flow on the upper surface; D describes the general stream, not the pressure-driven flow at the tip. The explanation matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-006": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "A light crosswind holds the upwind vortex while the downwind one leaves faster. With wind from the left the upwind vortex is the left one",
+          "url": "https://www.caa.co.uk/media/a0jeuuf3/20130121ssl15.pdf",
+          "edition": "Safety Sense 15c, January 2013",
+          "locator": "p. 3, section 1(e)",
+          "quote": "They tend to move apart at about 5 kt in still air, so a crosswind component of 5 kt can keep the upwind vortex stationary on or near the runway while the downwind vortex moves away at about 10 kt."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "519d681d8a734bf079ea34a71bda70731066ef46bba701a80258c4759533870f",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 15c says vortices move apart and a 5 kt crosswind can hold the upwind vortex near the runway. With wind from the left that is the left vortex, whose drift is opposed. A and D name the downwind one, and C has wind assisting the left.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/a0jeuuf3/20130121ssl15.pdf": "e727c0095930ae315b5bd0fa5a32bcc103b106ca2a90664be8a23b9ef14d7c3d"
+      }
+    },
+    "UKPFL-DRG-008": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Crossing at right angles gives vertical and pitch changes",
+          "url": "https://www.caa.co.uk/media/a0jeuuf3/20130121ssl15.pdf",
+          "edition": "Safety Sense 15c, January 2013",
+          "locator": "p. 2, section 2(b)",
+          "quote": "If the vortex is entered at right angles to its axis, rapid vertical and pitch displacements with airspeed changes are likely."
+        },
+        {
+          "claim": "A severe roll belongs to flying along the same axis",
+          "url": "https://www.caa.co.uk/media/a0jeuuf3/20130121ssl15.pdf",
+          "edition": "Safety Sense 15c, January 2013",
+          "locator": "p. 2, section 2(a)",
+          "quote": "a vortex from a larger aircraft on a similar trajectory and axis can experience a severe roll"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f17bde643adc366a1f35e31a54796799c5b3d3a365052c49a9fd706bef840bdd",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 15c para 2(b) gives rapid vertical and pitch displacements at right angles. Roll (A) belongs to flying along the vortex in para 2(a), and B and C are not its described effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/a0jeuuf3/20130121ssl15.pdf": "e727c0095930ae315b5bd0fa5a32bcc103b106ca2a90664be8a23b9ef14d7c3d"
+      }
+    },
+    "UKPFL-DRG-010": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Lift is perpendicular to the local relative wind, which downwash turns downward",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-7, Induced Drag",
+          "quote": "Downwash points the relative wind downward, so the more downwash you have, the more your relative wind points downward. That's important for one very good reason: lift is always perpendicular to the relative wind."
+        },
+        {
+          "claim": "Downwash tilts lift rearward and the rearward part is induced drag",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Induced Drag",
+          "quote": "has the same effect as bending the lift vector rearward; therefore, the lift is slightly aft of perpendicular to the relative wind, creating a rearward lift component. This is induced drag."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1f27c9d9c19ae92aeffaf70aad65601e419c22300e1822d0e67bc44cac2e7c0",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-7 says downwash turns the relative wind down and lift stays perpendicular to it; p.5-8 says the lift vector is bent rearward, creating a rearward component which is induced drag. A gives the opposite tilt, C contradicts lift being perpendicular to the flow, and D denies the tilt that the passage describes. The explanation correctly separates local flow from the undisturbed airflow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-STL-001": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Air touching the wing does not move relative to it. The handbook says virtually motionless, and 0 is the only option that fits",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Skin Friction Drag",
+          "quote": "The air molecules, which come in direct contact with the surface of the wing, are virtually motionless."
+        },
+        {
+          "claim": "Speed rises outwards to that of the surrounding flow",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Skin Friction Drag",
+          "quote": "Each layer of molecules above the surface moves slightly faster until the molecules are moving at the velocity of the air moving around the aircraft."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8811267878a7ab22bde5c500f940f176eaa8637d7c0b8472a93fd8d1f1939c1b",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-6 says molecules in direct contact with the wing are virtually motionless and that speed rises through successive layers to the free-stream value. Relative to the wing that is the no-slip condition, 0 m/s. 10 and 20 m/s belong to layers away from the surface and 40 m/s to the external flow. The explanation says the same.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-STL-006": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Lift goes with the square of speed. At fixed density, wing area and maximum coefficient, the speed needed to carry a load therefore goes with the square root of that load. This is an inference from the lift equation",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-4, Lift",
+          "quote": "Lift is proportional to the square of the aircraft’s velocity."
+        },
+        {
+          "claim": "The stall comes at the same angle of attack, so more weight needs more lift from the same coefficient",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-4, Lift",
+          "quote": "Since an airfoil always stalls at the same AOA, if increasing weight, lift must also be increased."
+        },
+        {
+          "claim": "Higher wing loading raises the stall speed",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-44, Effect of Load Distribution",
+          "quote": "This is because the stalling AOA is reached at a higher speed due to increased wing loading."
+        },
+        {
+          "claim": "CAA states the same square root rule for load factor, which raises lift demand in the same way",
+          "url": "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf",
+          "edition": "Safety Sense 30, July 2022",
+          "locator": "p. 3, Aerodynamics of the stall",
+          "quote": "the stall speed will increase by the square root of the load factor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50 * sqrt(1.44)",
+          "result": "60",
+          "unit": "kt",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "sqrt(1.44)",
+          "result": "1.2",
+          "unit": "",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "7446f2d7797e4a78a1794a4315f519804816834ff893c589d3d348c3dfb91e96",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-4 gives L = CL x rho x V squared x S / 2 and says the aerofoil always stalls at the same angle, so with density and maximum CL fixed the one-g stall speed varies as the square root of W/S. PHAK p.5-44 links higher wing loading to a higher stall speed, and CAA Safety Sense 30 p.3 gives the same square-root law for load factor. 50 x sqrt(1.44) = 50 x 1.2 = 60 kt. 72 kt applies 44 percent directly; 55 and 61 kt do not equal the square-root result.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37",
+        "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf": "6d231ee76e7484358ed937de82fa251903761a0f978e15eb80ae30a0fbfd4be0"
+      }
+    },
+    "UKPFL-STL-012": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Sink rises even with the nose high",
+          "url": "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf",
+          "edition": "Safety Sense 30, July 2022",
+          "locator": "p. 7, Developed stall",
+          "quote": "Rate of descent will increase, even if nose attitude remains high"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e601a65d412d2eb4aeb7031ec6b52c3addc2f0eff57a0306fa5a18e2a31ffedb",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 30 p. 7 says descent rate increases even if the nose stays high. Only D has positive pitch with sink growing from 300 to 800 ft/min. A shows less sink, and B and C have the nose low.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf": "6d231ee76e7484358ed937de82fa251903761a0f978e15eb80ae30a0fbfd4be0"
+      }
+    },
+    "UKPFL-STL-018": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Power loss slows the aeroplane and raises angle of attack",
+          "url": "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf",
+          "edition": "Safety Sense 30, July 2022",
+          "locator": "p. 5, Engine failure on takeoff",
+          "quote": "An engine failure or partial loss of power will lead to a rapid deceleration and increasing angle of attack."
+        },
+        {
+          "claim": "The cure is a lower nose, so holding pitch leaves the problem",
+          "url": "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf",
+          "edition": "Safety Sense 30, July 2022",
+          "locator": "p. 5, Engine failure on takeoff",
+          "quote": "the pilot must promptly select a lower nose attitude"
+        },
+        {
+          "claim": "With pitch held, a lower flight path means a larger angle of attack",
+          "url": "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf",
+          "edition": "CAP 1972, 09/24",
+          "locator": "p. 1",
+          "quote": "Subtract the flight path angle from the pitch angle you get the angle of attack."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc885033c9ae3f7772b63e709fccba09516e6c3b6e3ac19b915a975daab2fc73",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 30 says power loss after take-off brings rapid deceleration and increasing angle of attack until the nose is lowered. Holding pitch while the path sinks raises the angle (CAP 1972). A and C have speed rising, and D the angle falling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/ukogcsea/caa8230_safetysense_30-lossofcontrol_v10.pdf": "6d231ee76e7484358ed937de82fa251903761a0f978e15eb80ae30a0fbfd4be0",
+        "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf": "7535f98d7f3a4ccc3ca11f480029fb305e9777e8f2119bea26dfcc3bb814adcc"
+      }
+    },
+    "UKPFL-STL-019": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Using rudder to move the nose round in the turn leads to opposite aileron",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "p. 4-9, landing pattern turns",
+          "quote": "This will increase the bank angle, which most pilots will correct by using opposite aileron."
+        },
+        {
+          "claim": "The advice concerns turns before landing",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "p. 4-9, landing pattern turns",
+          "quote": "do not cross-control by using the rudder to move the nose"
+        },
+        {
+          "claim": "The result is a cross-control stall. For a left turn, inside rudder is left and opposite stick is right, by inference",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "p. 4-10",
+          "quote": "this will result in a cross-control stall and a roll to a near vertical bank attitude at the beginning of a spin"
+        },
+        {
+          "claim": "A skidding stall comes from a poor base to final turn",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, chapter 5",
+          "locator": "p. 5-20, Cross-Control Stall",
+          "quote": "A skidding cross-control stall is most likely to occur in the traffic pattern during a poorly planned and executed base-to-final approach turn."
+        },
+        {
+          "claim": "The excess rudder is towards the inside of the turn",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, chapter 5",
+          "locator": "p. 5-20, Cross-Control Stall",
+          "quote": "applying excess rudder in the direction of the turn (i.e., inside or bottom rudder pressure)"
+        },
+        {
+          "claim": "There is little warning",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, chapter 5",
+          "locator": "p. 5-20, Cross-Control Stall",
+          "quote": "this stall can occur with very little warning"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ffe301de9e0d27f6b87718e26eaa69115c155cae4b53fc902d6452a8394ba26",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "AFH p. 5-20 describes excess inside rudder with opposite aileron on the base to final turn. In a left turn that is left rudder and right stick. A is the reverse, a slip combination, and B and D have no excess rudder.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf": "16d6e211f5358576e708f331dc3233fe602cafd694aeb754507aec6f03df6329",
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf": "4e8b1c1f7e439568fb90bf2ec8b2c43b81b10832ee51abe04c22d1d06d08f950"
+      }
+    },
+    "UKPFL-STL-024": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Spin recovery may be slow or impossible",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 7, Exceeding the aft limit",
+          "quote": "unknown spin behaviour, with delayed or inability to recover"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b19a0ee2b478c7e5f27c7f7e020f1475eda224411c516899b1e9a12c689a37a",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 09 p. 7 lists delayed recovery or inability to recover from a spin beyond the aft limit. A is wrong as stability falls, B suits a forward position and C is not the spin recovery risk listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
+      }
+    },
+    "UKPFL-HIL-016": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Tail ice cuts elevator authority and makes pitch heavier",
+          "url": "https://www.caa.co.uk/media/3hwj223x/safety-sense-03-winter-flying-version-9.pdf",
+          "edition": "Safety Sense 03, December 2024",
+          "locator": "p. 20, Airframe icing",
+          "quote": "This will reduce elevator authority and make the aircraft heavier in pitch."
+        },
+        {
+          "claim": "A tail stall is the extreme case",
+          "url": "https://www.caa.co.uk/media/3hwj223x/safety-sense-03-winter-flying-version-9.pdf",
+          "edition": "Safety Sense 03, December 2024",
+          "locator": "p. 20, Airframe icing",
+          "quote": "In extreme encounters the tail may stall, leading to loss of control."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2505cdf256c3259e6f846f99c5e1bcd062673785176b91de24168e8402bf719e",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 03 p. 20 says tail ice reduces elevator authority and makes the aircraft heavier in pitch. A and C say lighter, and B and C say more response. The tail stall is described separately as the extreme case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/3hwj223x/safety-sense-03-winter-flying-version-9.pdf": "c7d98738a7d644c525840171d88b08fec307311e7c83efbe89d58dc4c27b20fc"
+      }
+    },
+    "UKPFL-STA-001": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Upward and downward forces balance, so wing lift equals weight plus the tail's down force",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The sum of all upward components of forces (not just lift) equals the sum of all downward components of forces (not just weight)"
+        },
+        {
+          "claim": "The tailplane pushes down",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 6, CG limits",
+          "quote": "the pitch down tendency of the aircraft is balanced by the downward force from the horizontal tailplane"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8500 + 350",
+          "result": "8,850",
+          "unit": "N",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "8531eeb5bf430717ba44bd3f1bb010f4f025ba07cf85634494cb1b8c96d17190",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-2 requires upward components to equal downward components in steady flight, and Safety Sense 09 p.6 shows the tailplane force acting down. Wing lift = 8,500 + 350 = 8,850 N. 8,150 N subtracts the tail load as if it acted up, 8,500 N ignores it, and 9,200 N adds it twice. The explanation follows.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37",
+        "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
+      }
+    },
+    "UKPFL-STA-002": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Holding speed needs thrust equal to drag, so thrust must rise by the same 75 N",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-3, Thrust",
+          "quote": "constant airspeed, thrust and drag must remain equal, just as lift and weight must be equal to maintain a constant altitude"
+        },
+        {
+          "claim": "Forward and backward forces balance in steady flight",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "The sum of all forward components of forces (not just thrust) equals the sum of all backward components of forces (not just drag)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "640 + 75",
+          "result": "715",
+          "unit": "N",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "5095b2355a28fa4158990285d57603a843e84c776038021cebf0690aa264956c",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK, in the sentence running from p.5-2 to p.5-3, says thrust and drag must remain equal to hold a constant airspeed. Thrust and drag start at 640 N, so drag becomes 715 N and thrust must match it. 565 N subtracts the rise, 640 N leaves a deficit and the aircraft would slow, and 790 N adds the rise twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-STA-003": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "A moment is the tendency to rotate about the centre of gravity. Zero net moment therefore means no pitching tendency, by inference",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-13, Moment and Moment Arm",
+          "quote": "the mathematical measure of an aircraft’s tendency to rotate about its CG is called a “moment.”"
+        },
+        {
+          "claim": "A nose-heavy aircraft needs an opposing nose-up effect to hold pitch. That the opposing moment must equal the 150 N m excess is an inference from balance",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-16, Longitudinal Stability (Pitching)",
+          "quote": "requires that there be a slight downward force on the horizontal stabilizer in order to balance the aircraft and keep the nose from continually pitching downward"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "410 - 260",
+          "result": "150",
+          "unit": "N m",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "eb728c7ed35396c490197364550e06e48b6afa591b0248e40a3ed1b1677d9e61",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-13 defines a moment as the tendency to rotate about the CG, and p.5-16 describes an opposing tail force that balances the aircraft and stops the nose continually pitching down, using a lever in balance. Zero rotational tendency requires the moments to cancel, so the 410 - 260 = 150 N m nose-down excess needs 150 N m nose-up. A doubles the excess, B adds the two moments and acts the wrong way, and D adds the moments and would leave 520 N m nose-up.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-STA-008": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Moment is weight times arm",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 6, Balance",
+          "quote": "The moment is an item’s weight multiplied by the distance arm."
+        },
+        {
+          "claim": "Position is total moment over total weight",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 8",
+          "quote": "Divide the total moments by the total weight"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(790 + 10) * 0.020 / 10",
+          "result": "1.60",
+          "unit": "m",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "790 + 10",
+          "result": "800",
+          "unit": "kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "800 * 0.020",
+          "result": "16",
+          "unit": "kg m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d88af0e378735d1841a654a3bae51995be7cc206b38d39239bfa59a15d7c8da0",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 09 gives position as total moment over total weight. About the original centre, 800 x 0.020 / 10 = 1.60 m ahead. 1.58 uses 790 kg and omits the ballast, and B and C put it aft.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
+      }
+    },
+    "UKPFL-STA-014": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Nose-up authority falls and landing is harder. The source says pitch authority, so elevator in the flare is by inference",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 7, Exceeding forward limit",
+          "quote": "reduced upward pitch authority and trim, causing difficulties during takeoff and landing"
+        },
+        {
+          "claim": "A forward centre of gravity cuts elevator authority",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 6, CG limits",
+          "quote": "a higher angle of attack is required and elevator authority is reduced"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "905603aeaa8ae8bd74365a13e56e31f9cf05aab08a8a718409d111c78fb83ca2",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 09 p. 7 says exceeding the forward limit reduces upward pitch authority and makes landing difficult, so nose-up elevator may be insufficient. A is the opposite direction, and C and D concern yaw and roll.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
+      }
+    },
+    "UKPFL-ENV-002": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Mass behind the hinge lags and the aileron goes down",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "6.8.4",
+          "quote": "the center of mass will be behind the hinge line and the inertial lag will result in the aileron being deflected downwards"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1655a6d019f8a60f3dc5bd9dee43a856e3f260653651a7a713e1a554e7f93fae",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "AC 90-89C para 6.8.4 says mass behind the hinge lags and the aileron deflects downwards as the wing rises. A is the reverse, C ignores inertia and D is not a hinge movement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf": "16d6e211f5358576e708f331dc3233fe602cafd694aeb754507aec6f03df6329"
+      }
+    },
+    "UKPFL-ENV-003": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "When the airflow input equals damping the motion just continues",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "6.8.6",
+          "quote": "When they are large enough to cancel the damping, the motion becomes continuous."
+        },
+        {
+          "claim": "Beyond that the oscillation grows and can break the structure quickly",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "6.8.7",
+          "quote": "will produce a divergent or increasing oscillation, which can quickly exceed the structural limits of the airframe"
+        },
+        {
+          "claim": "Stronger damping stops flutter",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf",
+          "edition": "AC 90-89C, 14 February 2023",
+          "locator": "6.8.6",
+          "quote": "structural and aerodynamic damping quickly suppresses the flutter motion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a128c085cd2500fe1ff33cdf6fef366852b5aca401dfd9d6e9fd04f73f5becf",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "AC 90-89C 6.8.6 and 6.8.7 say driving forces that cancel damping sustain the motion and a further increase makes it diverge. A and D decay, and B only sustains the oscillation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf": "16d6e211f5358576e708f331dc3233fe602cafd694aeb754507aec6f03df6329"
+      }
+    },
+    "UKPFL-ENV-010": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Above 1g the stall comes at a higher speed but the same angle",
+          "url": "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf",
+          "edition": "CAP 1972, 09/24",
+          "locator": "p. 2",
+          "quote": "at loads of more than 1g (which will accompany aggressive manoeuvres) the stall occurs at much higher speeds than you might expect, although the angle of attack at the stall will be the same as always"
+        },
+        {
+          "claim": "The critical angle does not change",
+          "url": "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf",
+          "edition": "CAP 1972, 09/24",
+          "locator": "p. 1",
+          "quote": "the critical angle of attack remains the same"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "428ab9a8a2fd1e1b4e2818df6f908d1534bcac8bf556a0bafc071de9c3e058cc",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "CAP 1972 says above 1g the stall comes at a much higher speed but at the same angle of attack. A and C change the critical angle, which stays fixed, and C and D have lift demand falling in a pull-up.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/1jtdnqaw/cap1972-stay-in-control-angle-of-attack.pdf": "7535f98d7f3a4ccc3ca11f480029fb305e9777e8f2119bea26dfcc3bb814adcc"
+      }
+    },
+    "UKPFL-ENV-012": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Weight can rule out the utility category",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 9",
+          "quote": "the weight of the aircraft is such that it cannot operate in the ‘utility category’, which may mean certain manoeuvres are prohibited"
+        },
+        {
+          "claim": "Weight and balance both restrict",
+          "url": "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf",
+          "edition": "Safety Sense 09, August 2024",
+          "locator": "p. 9",
+          "quote": "Many light aircraft will have manoeuvre or g-loading restrictions defined by weight and balance."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "860 - 820",
+          "result": "40",
+          "unit": "kg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "14ee8afe7577cb09211fb2d56e7eaa2de8d3cb2cf239559797620a7422aeb9f9",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "Safety Sense 09 p. 9 shows weight alone can exclude the utility category. 860 is below 950 but 40 kg above 820, so normal only. A and B allow utility, and C wrongly excludes normal.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/wcebqozv/ssl09-caa-safety-sense-weight-balance-and-performance.pdf": "41a5e23c35760439254c9c0ba1033f9ef8fbf578f13e80563432ea2fda478cc3"
+      }
+    },
+    "UKPFL-MEC-003": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Steady climb thrust is drag plus a share of weight set by the climb angle. The 10° example gives 17 percent, which is the sine of 10°. That the share is the sine in general is an inference from resolving weight along the path",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-24, Forces in Climbs",
+          "quote": "The thrust required for a stabilized climb equals drag plus a percentage of weight dependent on the angle of climb. For example, a 10° climb would require thrust to equal drag plus 17 percent of weight."
+        },
+        {
+          "claim": "At 90° the share is all of the weight, as a sine requires",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-24, Forces in Climbs",
+          "quote": "To climb straight up would require thrust to equal all of weight and drag."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(980 - 380) / 6000",
+          "result": "0.10",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "980 - 380",
+          "result": "600",
+          "unit": "N",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f33f46ff6391d03f9e5de8f38e789ea872fc697efaa218610585d1e25055782a",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "PHAK p.5-24 says steady-climb thrust equals drag plus a share of weight, from the weight component parallel to drag, and gives 17 percent at 10 degrees (sin 10 = 0.174) and all of the weight straight up. Resolving weight along the path gives sine = (980 - 380) / 6,000 = 0.10. The other options, 0.20, 0.30 and 0.50, do not satisfy that balance. 600 N in the explanation is right.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-MEC-006": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "In a glide part of the weight acts along the path in place of thrust, so it balances drag",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "In glides, a portion of the weight vector is directed along the forward flight path and, therefore, acts as thrust."
+        },
+        {
+          "claim": "Steady flight balances these forces, including in a descent. Drag is then weight times the sine of the glide angle and lift is weight times its cosine, so lift over drag equals horizontal distance over height lost. The ratio is an inference by resolving forces, not stated in the handbook",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-2, Forces Acting on the Aircraft",
+          "quote": "In steady flight, the sum of these opposing forces is always zero."
+        },
+        {
+          "claim": "Lift acts at right angles to the path, which fixes the geometry used",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-1, Forces Acting on the Aircraft",
+          "quote": "acts perpendicular to the flight path through the center of lift (CL)"
+        },
+        {
+          "claim": "Drag acts along the relative wind, opposite to the path",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-1, Forces Acting on the Aircraft",
+          "quote": "drag opposes thrust and acts rearward parallel to the relative wind"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600 * 13 / 1000",
+          "result": "7.8",
+          "unit": "km",
+          "target": "answer"
+        },
+        {
+          "expression": "600 * 13",
+          "result": "7,800",
+          "unit": "m",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7ed841ef6d7aec21ef134d0517dee8d6ce185a2255cced68272745cae2376473",
+        "reviewer": "reader-ukpplflight-2",
+        "reason": "Every premise is on PHAK pp.5-1 to 5-2: forces sum to zero in steady flight including descents, weight acts vertically, part of it acts along the glide path as thrust, lift is perpendicular to the path and drag is parallel to the relative wind. Resolving weight gives D = W sin(angle) and L = W cos(angle), so L/D = cot(angle) = horizontal distance over height lost. That follows from the supplied premises with no further aerodynamic fact needed. 600 x 13 = 7,800 m = 7.8 km. 6.6, 7.2 and 8.4 km correspond to ratios 11, 12 and 14. Distance along the path instead would be 7.82 km, which also rounds to 7.8, so the wording causes no ambiguity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-016": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Smooth rejoining lowers form drag",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Form Drag",
+          "quote": "How quickly and smoothly it rejoins is representative of the resistance that it creates"
+        },
+        {
+          "claim": "The cure is streamlining",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-6, Form Drag",
+          "quote": "The solution is to streamline as many of the parts as possible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bca7bc46ddf8a54722ae7c0ce802c9f4ec6cdd2dff9b1f98b599d3db822afd8f",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-6 links form drag to how quickly and smoothly air rejoins, and says to streamline. A concerns skin friction, which a fairing can raise, and B and C would increase form drag.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-017": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Induced drag falls and parasite drag rises with speed",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Induced Drag",
+          "quote": "The amount of induced drag varies inversely with the square of the airspeed. Conversely, parasite drag increases as the square of the airspeed."
+        },
+        {
+          "claim": "At high speed the parasite rise wins",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-8, Induced Drag",
+          "quote": "as the aircraft reaches its never-exceed speed (VNE), the total drag increases rapidly due to the sharp increase of parasite drag"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84ba44c2feb27d26c34a4da2ebb70b5385636404e9cbbf5b3b14506a0421e6fa",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-8 says induced drag falls and parasite drag rises with speed, with total drag rising sharply towards VNE. So parasite rises more. B would cut total drag, and C and D reverse both trends.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-022": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "The surface restricts vertical flow",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-11, Ground Effect",
+          "quote": "the vertical component of the airflow around the wing is restricted by the surface"
+        },
+        {
+          "claim": "Downwash falls at constant angle of attack",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-11, Ground Effect",
+          "quote": "As the wing encounters ground effect and is maintained at a constant AOA, there is consequent reduction in the upwash, downwash, and wingtip vortices."
+        },
+        {
+          "claim": "It applies over water too",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-11, Ground Effect",
+          "quote": "due to the interference of the ground (or water) surface with the airflow patterns"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "572318da8281e203daccc376c4e4cd801b2b8520901a38b0208667698a29ee06",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-11 says the surface, ground or water, restricts vertical flow and reduces downwash at constant angle of attack. A is the reverse, C ignores the effect and D claims a reversal the source does not describe.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-DRG-024": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Higher speed gives more float in ground effect",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, chapter 9",
+          "locator": "p. 9-24, Soft-Field Approach and Landing",
+          "quote": "The use of higher approach speeds may result in excessive float in ground effect"
+        },
+        {
+          "claim": "Touchdown moves farther along the runway",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, chapter 9",
+          "locator": "Floating During Round Out",
+          "quote": "the airplane may be well past the desired landing point"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b117f7b97ff1b8afc3004364e40a8080d1533cda837f326af1bbbcddf9520535",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "AFH p. 9-24 says higher approach speeds may cause excessive float in ground effect. A and B contradict that, and closing the power (C) does not by itself end the float.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf": "6ffdf93b601c3de993dcc664be0dd91455b634e7def2991a859039ce621a6853"
+      }
+    },
+    "UKPFL-STL-004": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Separation moves forward as angle of attack rises",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-47, Boundary Layer Separation",
+          "quote": "The boundary layer separation point moves forward on the wing as the AOA is increased."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "64a004abcf7d98fc7469c0b4c1f49579a54b979bd1e73867c717c38176582728",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-47 says the separation point moves forward as angle of attack increases. B is the reverse, and A and C are spanwise movements, not the chordwise one described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-CTL-003": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Downwash meets the tail from above and presses it down",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-16, longitudinal stability",
+          "quote": "This downwash strikes the top of the stabilizer and produces a downward pressure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2e92bea020c5d39a33d643e69fe17485825c5a6887010e2a7ae74beeb93549de",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-16 says downwash strikes the top of the stabiliser and pushes it down, so more downwash lowers its angle to the local flow. A reverses this, B ignores it and D needs one specific amount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-CTL-013": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Adverse yaw is stronger at low speed",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 6",
+          "locator": "p. 6-3, Adverse Yaw",
+          "quote": "Adverse yaw becomes more pronounced at low airspeeds."
+        },
+        {
+          "claim": "More rudder is needed at low speed and high angle of attack",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 6",
+          "locator": "p. 6-4, Adverse Yaw",
+          "quote": "The amount of rudder control required is greatest at low airspeeds, high angles of attack, and with large aileron deflections."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c43bc9d75befe32ef037f123d693720f78d4fc297d3c0dea6bf5d3e743117f3f",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK pp. 6-3 and 6-4 say adverse yaw is more pronounced at low speed and most rudder is needed at low speed and high angle of attack. B, C and D each reduce one or both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf": "0a96b7ea01fe975dceef40f0bab184030a886eb3373db810ce8f8da3506c0d5b"
+      }
+    },
+    "UKPFL-ENV-011": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "The point is where the two lines meet",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-37, Vg Diagram",
+          "quote": "One point is the intersection of the positive limit load factor and the line of maximum positive lift capability."
+        },
+        {
+          "claim": "It is the lowest speed at which the limit load can be reached",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-37, Vg Diagram",
+          "quote": "The airspeed at this point is the minimum airspeed at which the limit load can be developed aerodynamically."
+        },
+        {
+          "claim": "The diagram holds only for a stated weight",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-37, Vg Diagram",
+          "quote": "Each aircraft has its own Vg diagram that is valid at a certain weight and altitude."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6584cad968044130f6aadca2a1c703ab2c5b925546800bee579f084d8a49366c",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-37 describes the intersection of the positive limit load factor and the line of maximum positive lift. A uses zero load, B the negative limit and D the one-g line, which marks the normal stall speed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-ENV-014": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Gust load rises with airspeed",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-37, Rough Air",
+          "quote": "Gust load factors increase with increasing airspeed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d0946e9a5f16534da1907d00d4f92ffafda7edb3b24969f94ed8693bfdbadce",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-37 says gust load factors increase with airspeed, so the highest speed, 135 kt, gives the most. 95, 110 and 120 kt are all lower.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-PRP-001": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Slip is geometric minus effective pitch",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "Propeller section, Figure 5-45",
+          "quote": "Propeller slip is the difference between the geometric pitch of the propeller and its effective pitch."
+        },
+        {
+          "claim": "What the two pitches mean",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "Propeller section, Figure 5-45",
+          "quote": "Geometric pitch is the theoretical distance a propeller should advance in one revolution"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.8-1.5",
+          "result": "0.30",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "1.8-1.5",
+          "result": "0.30",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "90608a09b194839090b607aa122092e3e336f7be36ad3aba92f48699f20bc389",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK defines slip as geometric minus effective pitch: 1.8 - 1.5 = 0.30 m. 0.15 is half the difference, 1.65 is the mean and 3.30 the sum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-PRP-003": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Outer parts of the blade travel faster. That speed is in proportion to radius is basic rotation, not stated",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "Propeller section, blade twist, Figure 5-46",
+          "quote": "the outer parts of the propeller blades, like all things that turn about a central point, travel faster than the portions near the hub"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90*1.0/0.4",
+          "result": "225",
+          "unit": "m/s",
+          "target": "answer"
+        },
+        {
+          "expression": "1.0/0.4",
+          "result": "2.5",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "84dd76b41acda1739dd7e9c8ee02ce761246ef31fdbb4adaffde8c8777db79b5",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK says outer parts travel faster about the common centre. Speed varies with radius, so 90 x 1.0 / 0.4 = 225 m/s. 36 inverts the ratio, and 135 and 180 use factors of 1.5 and 2.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-PRP-004": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Outer parts of the blade travel faster. That speed is in proportion to radius is basic rotation, not stated",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "Propeller section, blade twist, Figure 5-46",
+          "quote": "the outer parts of the propeller blades, like all things that turn about a central point, travel faster than the portions near the hub"
+        },
+        {
+          "claim": "Twist keeps angle of attack nearly constant along the blade",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "Propeller section, blade twist, Figure 5-46",
+          "quote": "permits the propeller to operate with a relatively constant AOA along its length when in cruising flight"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e742c53491baddb668f5138db645c7a650820f1637bafea97919cae739451ac4",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK says outer parts travel faster and twist allows a relatively constant angle of attack along the blade. A and C cannot result from twist as speed and distance depend on radius, and B would defeat its purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-PRP-012": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "The descending blade gives more thrust at high angle of attack",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-33, Asymmetric Loading",
+          "quote": "the “bite” of the downward moving blade is greater than the “bite” of the upward moving blade"
+        },
+        {
+          "claim": "The centre of thrust moves right",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-33, Asymmetric Loading",
+          "quote": "This moves the center of thrust to the right of the prop disc area"
+        },
+        {
+          "claim": "The discussion assumes clockwise rotation from the cockpit",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-31, Torque Reaction",
+          "quote": "clockwise, as viewed from the pilot’s seat. The discussion here is with reference to those engines."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9de5fd95e6139f3b4fc2f116210cb9ffd6c75a37ec01515e4bdfd7c018f7fb9a",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-33 says the descending blade takes the bigger bite and the centre of thrust moves right, for clockwise rotation seen from the cockpit. A and B move it left, and C names the ascending blade, which is on the left.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "UKPFL-MEC-010": {
+      "author": "collector-ukpplflight",
+      "citations": [
+        {
+          "claim": "Radius goes with speed squared at a given bank",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023, chapter 5",
+          "locator": "p. 5-39, Radius of Turn",
+          "quote": "The radius of turn is equal to the velocity squared (V2) divided by 11.26 times the tangent of the bank angle."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200*(120/80)*(120/80)",
+          "result": "450",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "200*1.5*1.5",
+          "result": "450",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0851abbec6f751174e2b5b6c59ff1b6bbd45a357f0addc8c40fba320e2854e6b",
+        "reviewer": "reader-ukpplflight-1",
+        "reason": "PHAK p. 5-39 gives radius as speed squared over a constant times the tangent of bank. 200 x (120/80) squared = 450 m. 300 scales directly with speed, and 400 and 500 do not match a factor of 2.25.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    }
+  }
+}

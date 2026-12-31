@@ -89,9 +89,9 @@ Q = [
      "The order trades at the day's closing sale price after the marketplace has established it. A Market-on-Close Order helps determine that price.",
      "F191 CIRO UMIR 1.1, Closing Price Order and Market-on-Close Order"),
 
-    ("For a UMIR Net Asset Value Order on an Exempt ETF, must the NAV be published when the trade is agreed, and may the entry quote help set the price?",
-     "NAV unpublished, entry quote excluded",
-     ["NAV published, entry quote excluded", "NAV unpublished, entry quote used", "NAV published, entry quote used"],
+    ("For a UMIR Net Asset Value Order on an Exempt ETF, is the NAV published at agreement, and may the entry quote set the price?",
+     "Not yet published, quote excluded",
+     ["Already published, quote excluded", "Not yet published, quote used", "Already published, quote used"],
      "The issuer must not yet have published the NAV when execution is agreed. The price cannot depend directly or indirectly on the quote at entry.",
      "F192 CIRO UMIR 1.1, Net Asset Value Order, and Bulletin 25-0200, Appendix A, effective 13 January 2026"),
 
@@ -137,7 +137,7 @@ Q = [
      "Opportunity cost captures the lost gain on the shares the trader could not buy. Delay cost relates to waiting before submitting an order.",
      "F199 CFA Institute 2026, Trade Strategy and Execution, Summary, implementation shortfall attribution"),
 
-    ("A desk fills 90,000 of 150,000 shares ordered. What percentage of 600,000 shares in average daily volume does the original order represent?",
+    ("A desk fills 90,000 of a 150,000-share order. Average daily volume is 600,000. What percentage of it was the original order?",
      "25%",
      ["15%", "10%", "40%"],
      "Divide the 150,000 shares ordered by average daily volume of 600,000. The order represents 25% of normal volume, while 15% reflects only the fill.",

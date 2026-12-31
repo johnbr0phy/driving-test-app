@@ -1,0 +1,2202 @@
+{
+  "bank": "data/ciro-rse-questions.json",
+  "sources": "tools/next100/carse/sources.md",
+  "items": {
+    "CARSE-KYC-009": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Net worth takes in every asset and liability, so the home, investments, mortgage and loan all count.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.2, Client's financial assets and net worth",
+          "quote": "take reasonable steps to determine a client’s net worth, which includes all types of assets and liabilities"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "620000+90000-260000-15000",
+          "result": "435,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "620000+90000",
+          "result": "710,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "260000+15000",
+          "result": "275,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "bb7131ae77e5ca4288d401d9f0029a8f87088721b9bad172e94528d5ceb971fc",
+        "reviewer": "reader-carse-1",
+        "reason": "31-103CP 13.2 says net worth includes all types of assets and liabilities, so 620,000 + 90,000 - 260,000 - 15,000 = 435,000. $345,000 leaves out the investments, $695,000 leaves out the mortgage, and $465,000 adds the loan instead of deducting it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-KYC-013": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Agreed goals should be specific and measurable, such as an amount by a date.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.2, Client's investment needs and objectives",
+          "quote": "they should be set out in terms that are specific and measurable"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(84000-24000)/1000",
+          "result": "60",
+          "unit": "deposits",
+          "target": "answer"
+        },
+        {
+          "expression": "84000-24000",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5abbd1e1434b527d9c99ea66b432d60f2c6251f6875b3f97189a1544fc911bc1",
+        "reviewer": "reader-carse-1",
+        "reason": "The gap is 84,000 - 24,000 = 60,000, which takes 60 monthly deposits of 1,000. 84 ignores existing savings; 48 and 72 leave the balance at 72,000 and 96,000. 31-103CP supports setting goals in specific, measurable terms.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-KYC-020": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Knowledge is assessed through previous experience and awareness, which past decisions reveal.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.2, Client's investment knowledge",
+          "quote": "We expect registrants to inquire about a client’s level of awareness and previous experiences with finances and investments"
+        },
+        {
+          "claim": "Knowledge includes understanding risk and possible returns.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.2, Client's investment knowledge",
+          "quote": "how the level of risk taken affects potential returns"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a386e0dc288442064b18cb24940e98af616801e791c4f7e654d4999c92abd2ef",
+        "reviewer": "reader-carse-1",
+        "reason": "31-103CP says to ask about previous experience and awareness, and to cover understanding of how risk affects returns, which is past decisions and price falls. Withdrawals are needs, purchase dates and costs describe units chosen by someone else, and comfort with losses is risk tolerance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-KYC-021": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A refusal does not block, delay or restrict the account once reasonable steps were taken.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Appendix G, Obtaining trusted contact person information and consent",
+          "quote": "Registrants are not prevented from opening and maintaining a client account if the client refuses or fails to identify a TCP; however, they must still take reasonable steps to obtain the information"
+        },
+        {
+          "claim": "The dealer must make reasonable efforts to obtain the designation.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Appendix G, Trusted contact person",
+          "quote": "take reasonable steps to obtain the name and contact information of a trusted contact person"
+        },
+        {
+          "claim": "Contact depends on the client's written consent.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Appendix G, Trusted contact person",
+          "quote": "in accordance with the client’s written consent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a44f938fe2ca6c6691d1aa3a237a9853edf92b6a505361a2c36e38a1e55e0d23",
+        "reviewer": "reader-carse-1",
+        "reason": "31-103CP Appendix G says a refusal does not prevent opening the account provided reasonable steps were taken, which the stem states. Nothing in that passage imposes a waiting period, liquidation-only status or a relative's signature.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-BND-009": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Price is the present value of the coupons plus the present value of the principal.",
+          "url": "https://openstax.org/books/principles-finance/pages/10-2-bond-valuation",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "10.2 Bond Valuation, equation method",
+          "quote": "we use the equation for the present value of a lump sum payment. So, by combining these, we will have the present value of the coupon payment stream"
+        },
+        {
+          "claim": "A 4% semi-annual bond pays half the annual coupon each period and is discounted at the half-year yield.",
+          "url": "https://openstax.org/books/principles-finance/pages/10-2-bond-valuation",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "10.2 Bond Valuation, Pricing a Bond Using a Financial Calculator, Table 10.3",
+          "quote": "Enter coupon payment $1,000 × 4%2=$20"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2/1.03+2/(1.03*1.03)+2/(1.03*1.03*1.03)+102/(1.03*1.03*1.03*1.03)",
+          "result": "96.28",
+          "unit": "$",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "2/1.03+2/(1.03*1.03)+2/(1.03*1.03*1.03)+2/(1.03*1.03*1.03*1.03)",
+          "result": "7.43",
+          "unit": "$",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "100/(1.03*1.03*1.03*1.03)",
+          "result": "88.85",
+          "unit": "$",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "7802e2725d1d1e881b47aeb1dc134ce0de97cfde7a425ba78953c96626f3b5c8",
+        "reviewer": "reader-carse-1",
+        "reason": "Four $2 coupons at 3% are worth 7.434 and $100 is worth 88.849, total 96.28. $98.09 prices only two half-year periods, $86.14 discounts at 6% a period and $94.51 does not come from four $2 coupons plus $100 at 3%. The source formula is coupons plus principal at the per-period yield.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/10-2-bond-valuation": "280095873608edbaedc57eb0ee2b2c042991638002182b481dac1b284eb5e011"
+      }
+    },
+    "CARSE-BND-011": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A rise in yields lowers the price in proportion to duration.",
+          "url": "https://www.finra.org/investors/insights/bonds-interest-rate-changes-duration",
+          "edition": "FINRA investor insight, September 19, 2024",
+          "locator": "Duration section",
+          "quote": "a bond will rise or fall in the opposite direction by an amount equal to its duration number"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6.4*0.15",
+          "result": "0.96",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "15/10000",
+          "result": "0.0015",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "682fc124ab1a80084c2400894303415006d76f888df7e603cc624c15cee535d1",
+        "reviewer": "reader-carse-1",
+        "reason": "FINRA states price moves opposite to yields by the duration number per one percentage point, so 6.4 x 0.15 = 0.96% down. The increases have the wrong sign and 0.48% halves the move. The stated modified duration makes this the direct estimate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.finra.org/investors/insights/bonds-interest-rate-changes-duration": "000fe06ef096d50c661fa319693fe681144edac97b2e409a36eda30d0e15714c"
+      }
+    },
+    "CARSE-EQU-002": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Voting power is measured as a share of all voting rights, not of shares outstanding.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 10.6(3)",
+          "quote": "state the percentage of the aggregate voting rights attached to the issuer’s securities that will be represented by"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000*6/(80000+20000*6)*100",
+          "result": "60",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "20000*6",
+          "result": "120,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000+20000*6",
+          "result": "200,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000/100000*100",
+          "result": "20",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "5d21ea91ecc006450547d46a051237aa9295f21cfd1f12f701b3f7c6c8bb3c3f",
+        "reviewer": "reader-carse-1",
+        "reason": "Class B has 20,000 x 6 = 120,000 of 200,000 votes, 60%. 20% is its share of shares outstanding, 40% is Class A's vote share, and 86% (6 of 7 votes) ignores the share counts. Form 41-101F1 item 10.6(3) measures aggregate voting rights in the same way.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804": "3c3df42afc44c5205feec87feaf5599192e75360b3b963efa96bbc8883cd90ca"
+      }
+    },
+    "CARSE-EQU-005": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Missed and current dividends both rank ahead of common dividends.",
+          "url": "https://openstax.org/books/principles-finance/pages/11-4-preferred-stock",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "11.4 Preferred Stock, Features of Preferred Stock",
+          "quote": "preferred shareholders receiving all past (if cumulative) and present dividends before common shareholders receive any cash dividends"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*0.60*500",
+          "result": "900",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "7ff862ff92203406f22239fad6fc1900bb0ea2797d79c9e048412e7de35978af",
+        "reviewer": "reader-carse-1",
+        "reason": "OpenStax 11.4 puts all past and present cumulative dividends ahead of common, so 3 quarters x 0.60 x 500 = 900. $600 omits the current quarter, $300 omits the arrears and $1,200 counts four quarters.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/11-4-preferred-stock": "b1019ae36cc39fb58be44b5afc16a64f67c80df246ebe7e7134114a0eb20306b"
+      }
+    },
+    "CARSE-EQU-006": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The holder can exchange preferred shares for common shares.",
+          "url": "https://openstax.org/books/principles-finance/pages/11-4-preferred-stock",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "11.4 Preferred Stock, conversion",
+          "quote": "conversion features give preferred shareholders the right to convert to common shares after a predetermined period"
+        },
+        {
+          "claim": "Conversion terms are set out for the issue.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 10.1(e)",
+          "quote": "conversion or exchange rights"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300*2*18-300*34",
+          "result": "600",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "300*2*18",
+          "result": "10,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "300*34",
+          "result": "10,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "300*2",
+          "result": "600",
+          "unit": "common shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "81bc72a94bb928232cc3cce56f36d920285a6e3d75c1659aec2c917b16577d0f",
+        "reviewer": "reader-carse-1",
+        "reason": "Converting gives 300 x 2 x 18 = 10,800 against 300 x 34 = 10,200 from selling the preferred directly, a gain of 600. The reductions reverse the sign and $300 is half the difference. The two routes in the stem make the comparison clear.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/11-4-preferred-stock": "b1019ae36cc39fb58be44b5afc16a64f67c80df246ebe7e7134114a0eb20306b",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804": "3c3df42afc44c5205feec87feaf5599192e75360b3b963efa96bbc8883cd90ca"
+      }
+    },
+    "CARSE-EQU-007": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A level perpetual preferred dividend is divided by the required return.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary",
+          "quote": "The value of non-callable fixed-rate perpetual preferred stock is V 0 = D/r, where D is the stock’s (constant) annual dividend."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.80/0.075",
+          "result": "24.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1.80/0.075",
+          "result": "24.00",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4f8496cfc7657865654d220f70aff171e27824b8ff66fbfbf69ec400126aeca6",
+        "reviewer": "reader-carse-1",
+        "reason": "CFA gives D/r for non-callable fixed-rate perpetual preferred: 1.80/0.075 = 24.00. $22.33 discounts that value one more year, $25.80 adds a dividend to it, and $23.87 matches no level perpetuity on these terms.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation": "4afa6092b6c4fbf952b050335250b38f7b5517c4998b84916f5babfbc9505543"
+      }
+    },
+    "CARSE-EQU-013": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The certificate states the full, true and plain disclosure standard.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 37.2, issuer certificate",
+          "quote": "constitutes full, true and plain disclosure of all material facts relating to the securities offered by this prospectus"
+        },
+        {
+          "claim": "The disclosure supports an informed investment decision.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "General Instructions (1)",
+          "quote": "needs in order to make an informed investment decision"
+        },
+        {
+          "claim": "Form 41-101F1 governs a long form prospectus.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803",
+          "edition": "NI 41-101, BCSC version September 19, 2025",
+          "locator": "Section 1.1, definition",
+          "quote": "“long form prospectus” means a prospectus filed in the form of Form 41-101F1"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "89e39d3645aafaca31c1e4d261e26a58ccb6e252c40a8da42d96ae16a7395c64",
+        "reviewer": "reader-carse-1",
+        "reason": "Form 41-101F1 item 37.2 has the issuer certify full, true and plain disclosure of all material facts. Fair presentation is an audit opinion on financial statements, and neither assurance over projections nor balanced forecasts appears in the certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804": "3c3df42afc44c5205feec87feaf5599192e75360b3b963efa96bbc8883cd90ca",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101-NI-September-19-2025.pdf?dt=20250915195803": "96ab2cfff546a79d0122f04b3bc8924ae8e5054a09f0312910c5c6e926beb6ca"
+      }
+    },
+    "CARSE-EQU-015": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The minimum and maximum amounts need disclosure, not the target or forecast.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 6.3(2)",
+          "quote": "If the closing of the distribution is subject to a minimum offering amount, provide disclosure of the use of proceeds for the minimum and maximum offering amounts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "817b03219a854867372a917291ef05062669e3927df5302b7424d4386cc16147",
+        "reviewer": "reader-carse-1",
+        "reason": "Item 6.3(2) requires use of proceeds at the minimum and maximum when closing depends on a minimum, which the $6 million needed to close and $10 million cap are. Every other pair includes the $8 million target or $9 million expectation, which the item does not call for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804": "3c3df42afc44c5205feec87feaf5599192e75360b3b963efa96bbc8883cd90ca"
+      }
+    },
+    "CARSE-EQU-016": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The commission is shown separately from the public price.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 1.4(1) table",
+          "quote": "Underwriting discounts or commission"
+        },
+        {
+          "claim": "The issuer's proceeds are a separate figure.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804",
+          "edition": "Form 41-101F1, BCSC version September 19, 2025",
+          "locator": "Item 1.4(1) table",
+          "quote": "Proceeds to issuer or selling securityholders"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15-15*0.06",
+          "result": "14.10",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "15*0.06",
+          "result": "0.90",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "18726d1022bd7f74286a71d1ef22cc4f053d6292db3280d8aa5e7156a01c308a",
+        "reviewer": "reader-carse-1",
+        "reason": "The Form 41-101F1 cover table separates price to public, commission and proceeds to issuer, so 15 - 0.90 = 14.10. $15.00 ignores the commission, $15.90 adds it and $14.15 divides by 1.06 instead of deducting 6%.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F1-F-September-19-2025.pdf?dt=20250915195804": "3c3df42afc44c5205feec87feaf5599192e75360b3b963efa96bbc8883cd90ca"
+      }
+    },
+    "CARSE-ANA-003": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Inventory and prepayments are left out.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "6.3 Liquidity Ratios, Quick Ratio",
+          "quote": "the most liquid assets, which exclude inventory and prepaid expenses"
+        },
+        {
+          "claim": "The numerator is cash, short-term investments and receivables, divided by current liabilities.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "6.3 Liquidity Ratios, equation 6.17",
+          "quote": "Quick Ratio=Cash + Short-Term Investments + Accounts ReceivableCurrent Liabilities"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/80000",
+          "result": "1.25",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "110000/80000",
+          "result": "1.38",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "abdc1ae46ee1234cd29479d684088704356c92e4221c1a0fa26ebc55222e8c92",
+        "reviewer": "reader-carse-1",
+        "reason": "OpenStax 6.3 excludes inventory and prepaid expenses, leaving 100,000/80,000 = 1.25. 1.38 includes prepayments, 1.75 includes inventory and 1.88 includes both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios": "b84eaca7c0f50ef735c39697b75d57d710c8add4d3ff738a8e5d220502149a24"
+      }
+    },
+    "CARSE-ANA-013": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The dividend and the sale price are both discounted one year.",
+          "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation",
+          "edition": "CFA Institute 2026 refresher reading",
+          "locator": "Summary, single holding period",
+          "quote": "The DDM with a single holding period gives stock value as V 0 = D 1 ( 1 + r ) 1 + P 1 ( 1 + r ) 1 = D 1 + P 1 ( 1 + r ) 1"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(2+53)/1.10",
+          "result": "50.00",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "2+53",
+          "result": "55",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "53/1.10",
+          "result": "48.18",
+          "unit": "$",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "1e4d9f4076b18558dd1de076182eab2f8a5fc25a92a5a87c2637724b725c7479",
+        "reviewer": "reader-carse-1",
+        "reason": "The one-period DDM discounts both cash flows: (2 + 53)/1.10 = 50.00. $48.18 discounts only the sale price, $50.18 adds an undiscounted dividend to that and $55.00 does not discount at all.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation": "4afa6092b6c4fbf952b050335250b38f7b5517c4998b84916f5babfbc9505543"
+      }
+    },
+    "CARSE-FND-004": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "An order received Monday may be rejected no later than Tuesday.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81102-NI-October-1-2026.pdf?dt=20261001200530",
+          "edition": "NI 81-102, BCSC version October 1, 2026",
+          "locator": "Section 9.2(a)",
+          "quote": "the rejection of the order is made no later than one business day after receipt by the mutual fund of the order"
+        },
+        {
+          "claim": "The refund must be immediate, not the next day.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81102-NI-October-1-2026.pdf?dt=20261001200530",
+          "edition": "NI 81-102, BCSC version October 1, 2026",
+          "locator": "Section 9.2(b)",
+          "quote": "on rejection of the order, all cash received with the order is refunded immediately"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05b6948111e1db0e7f61f5fc39d5313fec5e23dea7ae2878aa47ed79537653af",
+        "reviewer": "reader-carse-1",
+        "reason": "NI 81-102 s. 9.2(a) allows rejection no later than one business day after receipt, so Tuesday for a Monday order, and 9.2(b) requires an immediate refund on rejection. Both Wednesday options are late and the next-day refund breaks 9.2(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81102-NI-October-1-2026.pdf?dt=20261001200530": "dd8c59865a7a4612090c6e522803c4557dd2b7f1e7f424c44df19435311f076c"
+      }
+    },
+    "CARSE-FND-005": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The latest filed version must be delivered, so an outdated copy is not enough.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81101-NI-September-19-2025.pdf?dt=20250915200637",
+          "edition": "NI 81-101, BCSC version September 19, 2025",
+          "locator": "Section 3.2.01(1)",
+          "quote": "deliver to the purchaser the fund facts document most recently filed under this Instrument"
+        },
+        {
+          "claim": "The deadline is acceptance of the purchase instruction.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81101-NI-September-19-2025.pdf?dt=20250915200637",
+          "edition": "NI 81-101, BCSC version September 19, 2025",
+          "locator": "Section 3.2.01(1)",
+          "quote": "before the dealer accepts an instruction from the purchaser for the purchase of the security"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0dda4212cc5eda8d0d609a656c5a190fb33837f4f459c4fdd7fe940ee1ed6edd",
+        "reviewer": "reader-carse-1",
+        "reason": "NI 81-101 s. 3.2.01(1) requires the most recently filed Fund Facts before the dealer accepts the purchase instruction. Confirmation, settlement and the first statement all come later. The stem rules out the exceptions, and the outdated copy is not the latest filed one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81101-NI-September-19-2025.pdf?dt=20250915200637": "6a360ce37161c11dd420bc74d1b093148a7d948182a4522cfcd9b45c2542ad32"
+      }
+    },
+    "CARSE-FND-007": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The published return is already net of fund expenses.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81101F3-F-October-1-2026.pdf?dt=20261001200606",
+          "edition": "Form 81-101F3, BCSC version October 1, 2026",
+          "locator": "Part I, Item 5(1)",
+          "quote": "Returns are after expenses have been deducted. These expenses reduce the fund’s returns."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "25000*0.064",
+          "result": "1,600",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ec45430e38ae51ce51c86908cd84236b5c2822a5f66dd335fe78f7172bdafe44",
+        "reviewer": "reader-carse-1",
+        "reason": "Form 81-101F3 item 5(1) states returns are after expenses, so 25,000 x 6.4% = 1,600. $1,250 deducts the 1.4% again, $1,950 adds it back and $1,350 matches no use of the published net return.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-8/81101F3-F-October-1-2026.pdf?dt=20261001200606": "e56b78ea41db2ceb19016ee5d7f04aaf2a14ad379a5ec828594c248ebc893dc2"
+      }
+    },
+    "CARSE-FND-014": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The higher bid is used.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540",
+          "edition": "Form 41-101F4, BCSC version March 3, 2025",
+          "locator": "Part I, Item 6, Pricing",
+          "quote": "The bid is the highest price a buyer is willing to pay"
+        },
+        {
+          "claim": "The lower ask is used.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540",
+          "edition": "Form 41-101F4, BCSC version March 3, 2025",
+          "locator": "Part I, Item 6, Pricing",
+          "quote": "The ask is the lowest price a seller is willing to accept"
+        },
+        {
+          "claim": "The spread is ask less bid.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540",
+          "edition": "Form 41-101F4, BCSC version March 3, 2025",
+          "locator": "Part I, Item 6, Pricing",
+          "quote": "The difference between the two is called the “bid-ask spread”."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "31.49-31.42",
+          "result": "0.07",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "4cf5260f6f198b122aa1b0b6a4b7c740a3cd38e807d5630390348b58713f732c",
+        "reviewer": "reader-carse-1",
+        "reason": "The form defines the bid as the highest buying price and the ask as the lowest selling price, so 31.49 - 31.42 = 0.07. $0.11 pairs a worse bid with the best ask or the reverse, $0.15 uses both outer quotes and $0.04 is a gap between two quotes on one side.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/41101F4-F-March-3-2025.pdf?dt=20250227173540": "37888687c23d812a2e4d2ee3efe4c765c080d72bf32c2ab627293ae0a95f24c9"
+      }
+    },
+    "CARSE-PTF-009": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Beta is covariance with the market divided by market variance.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Equation 15",
+          "quote": "βi = cov (rM , ri ) var (rM )"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.024/0.016",
+          "result": "1.50",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "0.024/0.040",
+          "result": "0.60",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3276ec7730d6fec32a221e9fd77134d05ec0b2430a42d972946a8c26826a0059",
+        "reviewer": "reader-carse-1",
+        "reason": "MIT equation 15 divides covariance with the market by market variance: 0.024/0.016 = 1.50. 0.60 divides by the stock's variance, 0.67 inverts the ratio and 2.50 compares the two variances.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/df52f7f91f5a13fbfa988a0becb6334a_154336capm1.pdf": "e825305a07445fd10565d48f8eea5c8c8115014de537e711c38d1cca62251135"
+      }
+    },
+    "CARSE-PTF-011": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A beta above one means greater sensitivity in the same direction.",
+          "url": "https://openstax.org/books/principles-finance/pages/15-3-the-capital-asset-pricing-model-capm",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "15.3, Interpreting Beta",
+          "quote": "If a company has a beta greater than 1, then the stock tends to have a more pronounced move in the same direction as a market move."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c2132826e77725d3bb012ed5c5cc248024efb063691af7b86dc9fed62a9599cc",
+        "reviewer": "reader-carse-1",
+        "reason": "OpenStax 15.3 says beta above 1 means a more pronounced move in the same direction as the market, which fits 1.35. Less sensitive needs beta below 1, and opposite direction needs a negative beta.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/15-3-the-capital-asset-pricing-model-capm": "6e9567db0e16acf65ac83e772fe0ab690c4daddc83809837b52a39a45aec2aa7"
+      }
+    },
+    "CARSE-PTF-012": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Portfolio expected return is the weighted sum.",
+          "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d87bfc38cba412a4187bb892a70fe372_154335portfolio3.pdf",
+          "edition": "MIT OCW 15.433 Investments, Spring 2003",
+          "locator": "Equation 1",
+          "quote": "µP = w · µ1 + (1 − w) · µ2 (1)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.70*8.5+0.30*4.5",
+          "result": "7.3",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "0.70*8.5",
+          "result": "5.95",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.30*4.5",
+          "result": "1.35",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b18a8bbeb3f92ee2f28ef2a81af23d64625539f0da97e10c79465320ff742e65",
+        "reviewer": "reader-carse-1",
+        "reason": "Portfolio expected return is the weighted sum: 0.70 x 8.5 + 0.30 x 4.5 = 7.3%. 6.5% is the simple average, 5.7% reverses the weights and 6.8% matches no use of the 70/30 split.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d87bfc38cba412a4187bb892a70fe372_154335portfolio3.pdf": "e6f69945c1bd852bff7d28ffc9ac3a0489a0f211785170203f6c38610014dfe9"
+      }
+    },
+    "CARSE-REC-014": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A single future amount is discounted at the periodic rate for each period.",
+          "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "8.2 Annuities, equation 8.11",
+          "quote": "discount them to today’s value using the simple present value formula"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24000/(1.05*1.05*1.05)",
+          "result": "20,732",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en",
+          "places": 0
+        },
+        {
+          "expression": "24000/(1.05*1.05*1.05)",
+          "result": "20,732.10",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "34d2601bd082d3ea6b729ea3b6883dcad004e72cb950cd0e5b67de14b47bb5dc",
+        "reviewer": "reader-carse-1",
+        "reason": "24,000/1.05^3 = 20,732.10. $20,870 matches simple interest of 15% (24,000/1.15), $21,769 discounts only two years and $19,745 discounts four. The explanation states the unrounded amount.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/8-2-annuities": "0ad3d92cf9a869e2ca4188a5018c415a43c62b634d39fa69d83e160d4713c95f"
+      }
+    },
+    "CARSE-REC-015": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The future value formula is solved for the payment.",
+          "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "8.2 Annuities, equation 8.23",
+          "quote": "where FVa is the future value of the annuity, PYMT is a one-time payment or receipt in the series, r is the interest rate, and n is the number of periods"
+        },
+        {
+          "claim": "Future value equals the payment times ((1 + r) to the n, less 1) over r.",
+          "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "8.2 Annuities, equation 8.23",
+          "quote": "FVa=PYMT×(1+r)N−1r FVa=PYMT×(1+r)N−1r"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15000*0.04/(1.04*1.04*1.04*1.04-1)",
+          "result": "3,532",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en",
+          "places": 0
+        },
+        {
+          "expression": "15000*0.04/(1.04*1.04*1.04*1.04-1)",
+          "result": "3,532.35",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "1ea3183e8ac326b048da93748d1dff40efb5ac990d76482ce499a0573204c82d",
+        "reviewer": "reader-carse-1",
+        "reason": "Solving the future value of an ordinary annuity gives 15,000 x 0.04/(1.04^4 - 1) = 3,532.35. $3,396 is the beginning-of-year deposit, $3,750 ignores growth and $4,132 is the payment that repays a loan of 15,000.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/8-2-annuities": "0ad3d92cf9a869e2ca4188a5018c415a43c62b634d39fa69d83e160d4713c95f"
+      }
+    },
+    "CARSE-REC-016": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Equal withdrawals are valued as an annuity.",
+          "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "8.2 Annuities, equation 8.14",
+          "quote": "we can calculate the present value of an annuity in one step using an equation"
+        },
+        {
+          "claim": "The formula takes an equal payment at the end of each period.",
+          "url": "https://openstax.org/books/principles-finance/pages/8-2-annuities",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "8.2 Annuities, equation 8.14",
+          "quote": "PVa is the present value of the annuity and PYMT is the amount of one payment"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3500/1.06+3500/(1.06*1.06)+3500/(1.06*1.06*1.06)+3500/(1.06*1.06*1.06*1.06)",
+          "result": "12,128",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en",
+          "places": 0
+        },
+        {
+          "expression": "3500/1.06+3500/(1.06*1.06)+3500/(1.06*1.06*1.06)+3500/(1.06*1.06*1.06*1.06)",
+          "result": "12,127.87",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "44d5e7c5cd1a6e64864fc05d280296450f79392592bac8fc8f935c1f8743373d",
+        "reviewer": "reader-carse-1",
+        "reason": "Four year-end payments of 3,500 at 6% are worth 12,127.87. $12,856 treats them as start-of-year payments, $15,311 is their future value and $11,089 is the single amount 14,000 discounted four years.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/8-2-annuities": "0ad3d92cf9a869e2ca4188a5018c415a43c62b634d39fa69d83e160d4713c95f"
+      }
+    },
+    "CARSE-REC-021": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Concentration is considered across all accounts held with the firm.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.3, Portfolio approach to suitability",
+          "quote": "the registrant must take into consideration whether a recommendation or decision for one account would materially affect the concentration and liquidity of the client’s investments across all their accounts held with the firm"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18000/40000*100",
+          "result": "45",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "18000/100000*100",
+          "result": "18",
+          "unit": "%",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "a90a96e4f3a0237082db4683829c82d66b1ec256a1e0e791564dca3152a2b823",
+        "reviewer": "reader-carse-1",
+        "reason": "18,000/40,000 is 45% of that account and 18,000/100,000 is 18% overall. 30% divides by the larger account and 9% halves the overall figure. 31-103CP 13.3 requires the effect on concentration across all accounts at the firm to be considered.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-EXE-002": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Immediate or cancel accepts the 600 shares available.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Order types, IOC",
+          "quote": "this order type is eligible to receive a full or partial fill"
+        },
+        {
+          "claim": "Fill or kill cancels when 1,000 cannot be filled.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Order types, FOK",
+          "quote": "this order type is eligible to receive a full fill and if not fully filled is cancelled immediately"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1000-600",
+          "result": "400",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ef90b592539e90ea8f736980e57d90466220d106ceb23b413446e71a9995b018",
+        "reviewer": "reader-carse-1",
+        "reason": "TSX says IOC takes a full or partial fill and FOK is cancelled if not fully filled, so 600 and 0. 600 for FOK would be a partial fill it does not allow, and 0 for IOC ignores the 600 shares available.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CARSE-EXE-004": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The limit is the $35 trigger, not the traded price.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "On-Stop Order",
+          "quote": "Trigger price is always equal to its limit price"
+        },
+        {
+          "claim": "The triggered order is a limit order, not a market order.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "On-Stop Order",
+          "quote": "at which time it becomes a regular limit order in the Continuous Limit Order Book (CLOB)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5316bd610f00e777a8b496b9df468574a0de1a1a358630eac94f55f032de4906",
+        "reviewer": "reader-carse-1",
+        "reason": "TSX says the on-stop trigger price always equals its limit price and the order becomes a regular limit order, so it is a sell limit at $35. $34.50 is the trade that set it off, and the market orders contradict the order type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CARSE-MON-010": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Excess return is divided by standard deviation.",
+          "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "15.4, Sharpe Ratio",
+          "quote": "computed as a portfolio’s risk premium divided by the standard deviation of the portfolio’s return"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(9-3)/12",
+          "result": "0.50",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "9-3",
+          "result": "6",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a61f650b381858e7cb65e782e4748fc51fba755a514231f3413e72ac9563518f",
+        "reviewer": "reader-carse-1",
+        "reason": "(9 - 3)/12 = 0.50 under the OpenStax formula. 0.25 divides the risk-free rate by the deviation, 0.75 fails to deduct the risk-free rate and 1.00 adds the 3% to the return.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement": "238598a40a33848b3277ff62675a221819564ad28e69f8ca05a86b64e005142d"
+      }
+    },
+    "CARSE-MON-011": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Excess return is divided by beta.",
+          "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "15.4, Treynor ratio",
+          "quote": "using the beta of the portfolio in the denominator"
+        },
+        {
+          "claim": "The risk-free rate is deducted first.",
+          "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "15.4, Treynor ratio",
+          "quote": "the numerator of the Treynor ratio is a portfolio’s risk premium"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(11-3)/1.25",
+          "result": "6.4",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "11-3",
+          "result": "8",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "11/1.25",
+          "result": "8.8",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d6038374453ea77b6e6d4e8d10115fac6eaa78f5fc327d7ce8af68349f79c597",
+        "reviewer": "reader-carse-1",
+        "reason": "(11 - 3)/1.25 = 6.4%, dividing the risk premium by beta. 8.8% does not deduct the risk-free rate, 8.0% does not divide by beta and 5.8% deducts 3 after dividing 11 by 1.25.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement": "238598a40a33848b3277ff62675a221819564ad28e69f8ca05a86b64e005142d"
+      }
+    },
+    "CARSE-MON-012": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Alpha is the return above the CAPM expectation.",
+          "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement",
+          "edition": "OpenStax Principles of Finance, web edition",
+          "locator": "15.4, Jensen's Alpha",
+          "quote": "is computed as the raw portfolio return minus the expected portfolio return predicted by the CAPM"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "11-(1+0.75*(9-1))",
+          "result": "4.0",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "9-1",
+          "result": "8",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "1+0.75*8",
+          "result": "7",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8c2f62f8241ab48aa13d7e6ea9167d8a199e533f69ea193f88f61a0f6b9ad549",
+        "reviewer": "reader-carse-1",
+        "reason": "The CAPM return is 1 + 0.75 x 8 = 7%, so alpha is 11 - 7 = 4%. 2.0% is the plain gap to the market, 3.0% deducts only the 8% market premium, and 5.0% deducts 0.75 x 8 without adding back the risk-free rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement": "238598a40a33848b3277ff62675a221819564ad28e69f8ca05a86b64e005142d"
+      }
+    },
+    "CARSE-KYC-001": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The representative may trade but not advise.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1201, Investment Representative",
+          "quote": "to trade in, but not advise on, securities or derivatives"
+        },
+        {
+          "claim": "The representative may accept the client's order.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 2553, clause on Investment Representatives",
+          "quote": "An Investment Representative dealing with: (a) retail clients, may take orders from all types of clients"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91b08e3f4c2fa4c643d0a5ce655197cc8f11e74a30f85f6d67cd39e697643fd5",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 1201 as amended in January 2024 defines the role as trading in, but not advising on, securities, and 2553 lets these representatives take client orders. A price recommendation is advice, so that option and Both fail, and Neither denies the order-taking power. The April 2025 proficiency bulletin lists only 2553(4) to (6) among later 2553 reference changes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-008": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "A person controlling 40% must be identified.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3204(1)(iii)",
+          "quote": "is the beneficial owner, or exercises direct or indirect control or direction, of 25% or more of the voting rights"
+        },
+        {
+          "claim": "Only liquidating trades may proceed, so purchases and new short sales may not.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3206(3)-(4)",
+          "quote": "the Dealer Member must restrict the account solely to liquidating trades, transfers, paying out funds or delivering securities"
+        },
+        {
+          "claim": "The restriction applies after 30 days.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3206(3)-(4)",
+          "quote": "cannot be established within 30 days of opening an account"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c2a4bde75d3d82e23b3e6c3eb51d97d7d27949e200102dab7d07363fda65c8e8",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3204(1)(iii) covers anyone controlling 25% or more, and 3206(4) limits the account to liquidating trades, transfers, payments out or deliveries once 30 days pass unverified. Selling a held bond liquidates. The bill and fund purchases add positions and a short sale opens one. The 2024 blackline changes only 3207(1)(i), not 3204 or 3206.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-019": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The conflict is discussed with the client and the result recorded.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf",
+          "edition": "Joint CSA/CIRO Staff Notice 31-368, December 10, 2025",
+          "locator": "A.1(b)",
+          "quote": "Any inconsistencies should be discussed with the client, and the resolution should be documented."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ec0284acb0039707d4afff6716f1b9c5310056a13078c653166750d57b03558",
+        "reviewer": "reader-carse-1",
+        "reason": "Staff Notice 31-368 A.1(b) says inconsistencies should be discussed with the client and the resolution documented. An average, a supervisor's choice and filing both while using the lower all skip the discussion that resolves the conflict.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf": "63d39922ff23d096ae1218ef2c4696535f44d664bef38232d6c14019641a6c1a"
+      }
+    },
+    "CARSE-KYC-025": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The dealer assesses the products and services available within the account.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3211(1)(ii)",
+          "quote": "the scope of products, services and account relationships which the person would have access to within the account are appropriate for the person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1c254c7a3666bc3b203f512cb60d09a2b1080a4b4021e571dd005fd4a07a124",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3211(1) has two limbs: that opening the account is appropriate, which the stem gives, and that the scope of products, services and account relationships available in it is appropriate. Turnover, competitors and dealer income are not in the section. No later notice amends 3211, and a retail advisory account is outside its exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-028": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The signed copy is needed before the account opens.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3247(1)(i)-(ii)",
+          "quote": "Prior to opening a margin account, a Dealer Member must: (i) deliver a margin account agreement to the client, and (ii) obtain a copy of the margin account agreement signed by the client."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "27db4f7853ecf016dc11baa2aecb2a6b37d02cef22f54f7717d1a9662619bb0c",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3247(1) requires a signed copy of the margin agreement before the margin account is opened. A first order, first loan and first settlement all come after that. No later notice read amends 3247, and the 2024 derivatives text starts its changes in this rule at 3250.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-029": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The seven years run from creation, not account closure.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3803(1)",
+          "quote": "for a minimum of seven years from the date the record is created"
+        },
+        {
+          "claim": "The seven years are a default.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3803(1)",
+          "quote": "relating to the specific type of record require a different retention period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b409694138336d1936db7eee76376d14863ee49d7543764e1cbad518678648c",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3803(1) runs seven years from the date the record is created, so June 2026 gives June 2033. June 2035 counts from closure, and 2031 and 2038 use five and twelve years. The stem says the general period applies, which sets aside record-specific periods. 3803 itself is unamended in the notices read.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-030": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The account holder signs, not the person authorized.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3220(1)(iii)",
+          "quote": "a signed trading authorization from the account holder authorizing a person, other than the account holder, to give trading instructions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6a8e2973432507814e4514a4067220209dea83a131017e3b5ec76e905cd04b9",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3220(1)(iii) requires a signed trading authorization from the account holder for another person to give instructions. The brother is not the holder, branch approval is not that record, and a trusted contact has no trading authority. No later notice amends 3220.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-KYC-034": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The adviser must understand initial and ongoing costs and their impact.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3302(1)",
+          "quote": "structure, features, risks, initial and ongoing costs and the impact of those costs"
+        },
+        {
+          "claim": "The impact on client returns must be considered.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.2.1, costs",
+          "quote": "the initial and ongoing costs of acquiring, owning and disposing of the security, as well as the impact of those costs on performance, client returns or otherwise"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc92edfd3f3857f31c2455b0d89c0b5a41e8a766ee8b72485c48640e4734400d",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3302(1), 2024 text, requires understanding initial and ongoing costs and the impact of those costs, and 31-103CP 13.2.1 names impact on client returns. Peer comparison, dealer revenue and commission comparison cover only part of this or a different matter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-KYC-036": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The note likelier to change is reviewed more often.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf",
+          "edition": "Joint CSA/CIRO Staff Notice 31-368, December 10, 2025",
+          "locator": "B.4(b)",
+          "quote": "The greater the security’s risk or likelihood of significant changes, the more frequently and closely it should be monitored."
+        },
+        {
+          "claim": "The dealer has a duty to monitor.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3301(1)(iii)",
+          "quote": "monitor the securities or derivatives for significant changes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c6afbfe806f280b721cb40678176ff8300a2b1a848f027eee02a85d85026f3a",
+        "reviewer": "reader-carse-1",
+        "reason": "Staff Notice 31-368 B.4(b) says the greater the likelihood of significant changes, the more often and closely to monitor, so the less stable note gets more reviews. The other options reverse that or keep equal reviews until some event. IDPC 3301(1)(iii) supplies the monitoring duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf": "63d39922ff23d096ae1218ef2c4696535f44d664bef38232d6c14019641a6c1a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CARSE-KYC-039": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The rationale for the higher cost must be documented.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf",
+          "edition": "Joint CSA/CIRO Staff Notice 31-368, December 10, 2025",
+          "locator": "C.3(b)",
+          "quote": "They must put the client’s interest first when choosing among suitable options and document the rationale if recommending higher-cost products."
+        },
+        {
+          "claim": "Cost is a suitability factor.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(1)(i)(d)",
+          "quote": "the potential and actual impact of costs on the retail client’s returns"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f0e55f4b1b850535890724d6db8f9c1c32009a5f31cfa4349e5fc4f8fd5cceb",
+        "reviewer": "reader-carse-1",
+        "reason": "Staff Notice 31-368 C.3(b) says to document the rationale when recommending higher-cost products and to put the client first, so the record is why the benefits justify the cost. Dealer fee acceptance, a manager's return view and eligibility do not explain the higher cost to this client.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf": "63d39922ff23d096ae1218ef2c4696535f44d664bef38232d6c14019641a6c1a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CARSE-KYC-040": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The dealer explains the finding and advises against it.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(5)(i)",
+          "quote": "informed the retail client of the basis for the determination that the action will not satisfy subsection 3402(1) and advised the client against proceeding with the order"
+        },
+        {
+          "claim": "An alternative is offered.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(5)(ii)",
+          "quote": "recommended to the retail client an alternative action"
+        },
+        {
+          "claim": "Recorded confirmation completes the steps.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(5)(iii)",
+          "quote": "received recorded confirmation of the retail client’s instruction to proceed"
+        },
+        {
+          "claim": "The dealer may, but need not, execute.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(5)",
+          "quote": "the Dealer Member may carry out the retail client’s instruction if"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "227ccce90e9361c7461c721f05d3910670e168bcbd86ac8b68a3fdd03ef3563f",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3402(5) has three conditions: explain and advise against, recommend an alternative, and receive recorded confirmation to proceed. The stem supplies the first two. Changed objectives, acceptance of the alternative and a new quote are not conditions. The 2024 amendments leave 3402(5) alone, and may carry out supports the dealer's right to decline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-BND-016": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Both an off-market price and a manifest error are required.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7110(1)(vi)",
+          "quote": "completing a trade when the price is clearly outside of the prevailing market and proposed or agreed to as a result of a manifest error"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1dd3427765f5921a294a740078b0a4c1a8942def155849c7b5719160e4aebb93",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 7110(1)(vi) bars completing a trade when the price is clearly outside the prevailing market and results from a manifest error, so both elements are needed. Two options are within the spread and the far-off concession is deliberate, not an error. No later notice amends 7110.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-REC-004": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The record explains why the trade serves the client.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf",
+          "edition": "Joint CSA/CIRO Staff Notice 31-368, December 10, 2025",
+          "locator": "C.1",
+          "quote": "more detailed documentation should be maintained to support the suitability determination and demonstrate that the client’s interests were put first"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a2b3bcee72ec62f1167aeb24446ccbcad8ce215ffdff3f27c41157cb609b89b7",
+        "reviewer": "reader-carse-1",
+        "reason": "Staff Notice 31-368 C.1 asks for more detailed documentation showing the client's interests came first where an action appears inconsistent with a factor but is ultimately suitable. A client acknowledgement, a past account review and dealer product approval do not show that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf": "63d39922ff23d096ae1218ef2c4696535f44d664bef38232d6c14019641a6c1a"
+      }
+    },
+    "CARSE-REC-022": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The resulting portfolio must be suitable.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(4)",
+          "quote": "would result from the investment action the Dealer Member takes, recommends or exercises discretion to take is suitable for the retail client and puts the retail client’s interest first"
+        },
+        {
+          "claim": "Looking at the bond alone is not enough.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800",
+          "edition": "Companion Policy 31-103CP, BCSC version January 30, 2026",
+          "locator": "Part 13, s. 13.3, Portfolio approach to suitability",
+          "quote": "suitability cannot be determined only on a trade by trade basis, but must be determined on the basis of the client’s overall circumstances"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "851adf2c6d137370ad0c008ca27b58bdcb17a010c5bd9a7a7f6395e04495f504",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3402(4) requires a reasonable basis that the portfolio resulting from the action is suitable and puts the client first. The existing portfolio omits the bond, and issuer credit or other clients do not address this client. The 2024 text marks 3402(3) to (5) as unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-3/31103CP-CP-January-30-2026.pdf?dt=20260202163800": "70b3ad0b16630ed83a8ff0a3cbd0d475d70780e0fd680249eb7af366e2a5c156"
+      }
+    },
+    "CARSE-EXE-010": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Every order needs a record.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)",
+          "quote": "an adequate record of each order, transaction or other instruction given or received"
+        },
+        {
+          "claim": "Unfilled orders are included.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)",
+          "quote": "whether executed or unexecuted"
+        },
+        {
+          "claim": "The original terms, changes and cancellation are all recorded.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3815(1)(i)",
+          "quote": "the terms and conditions of the order, transaction or instruction and of any modification or cancellation thereof"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bdcfb2bba73426701a57683967486c30a6e3e0689c62027aa4af02bbe546050a",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3815(1)(i), 2024 text, covers orders executed or not and requires the terms and any modification or cancellation. Only the original order, changes and cancellation contains all three. The other options drop the original order or the cancellation and add quotes the section does not list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CARSE-EXE-011": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The settlement date is required.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3816(2)",
+          "quote": "the settlement date of the trade"
+        },
+        {
+          "claim": "The firm's capacity is required.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3816(2)(i)(c)",
+          "quote": "whether or not the person or company that executed the trade acted as principal or agent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "005c8ff40401b257951b013f84bc226ecda7d0f5d8946244496cb7888477a7e4",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3816(2) requires the settlement date and, under (i)(c), whether the executing firm acted as principal or agent. The ex-dividend date is not listed, and adviser or custodian is not the capacity named. The 2024 text is later than the T+1 change, and the 2025 cost reporting text leaves 3816 alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CARSE-MON-001": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The review covers the account and its holdings.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(2)",
+          "quote": "A Dealer Member must review the retail client’s account and the securities, derivatives or precious metals bullion, in the retail client’s account"
+        },
+        {
+          "claim": "A transfer in triggers the review.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(2)(i)",
+          "quote": "are received or delivered into the client’s account by way of deposit or transfer-in"
+        },
+        {
+          "claim": "The review is due within a reasonable time.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(2)",
+          "quote": "take reasonable steps, within a reasonable time, after any of the following events"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f750c99d728097b840673b503279ba9d8bbe3ba80e5bb1987be9ba9437855d44",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3402(2)(i) makes a transfer-in a trigger to review the account and the securities in it within a reasonable time. Incoming shares alone, past purchases and the next purchase each cover less than the account and its holdings.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CARSE-MON-002": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The new representative checks the details with the client.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3215(2)(i)",
+          "quote": "verify the client information in the account application with the client as soon as practicable"
+        },
+        {
+          "claim": "The new representative and Supervisor acknowledge in writing.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3215(2)(ii)",
+          "quote": "and the designated Supervisor acknowledge, in writing, that the account application was reviewed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cae12b99a1f03d3e5ccb049c298fbe23c2aee82d5e5c87724929cec9227213b",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3215(2)(ii) requires the new representative and the designated Supervisor to acknowledge the review in writing. The departing representative has no role, and the client verifies information under (i) but does not sign that acknowledgement. No later notice amends 3215.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CARSE-MON-003": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "KYC information is updated within a reasonable time.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3209(3)",
+          "quote": "including updating the information within a reasonable time after the Dealer Member becomes aware of a significant change"
+        },
+        {
+          "claim": "The change also triggers a review of the holdings.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3402(2)(iii)",
+          "quote": "the Dealer Member becomes aware of a change in the retail client’s information collected in accordance with subsection 3202(1)"
+        },
+        {
+          "claim": "A job loss is a significant change.",
+          "url": "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf",
+          "edition": "Joint CSA/CIRO Staff Notice 31-368, December 10, 2025",
+          "locator": "A.3",
+          "quote": "(e.g., loss of job, retirement, divorce)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b46533986e20748ac5ab6b1d2619ad29687209f57c035a3b4fa0e1c0c094de34",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3209(3) requires updating information within a reasonable time of a significant change, and 3402(2)(iii) triggers a review of holdings when the change could make them unsuitable. Waiting for a trade, using the old file or waiting for the annual meeting misses one or both duties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf": "63d39922ff23d096ae1218ef2c4696535f44d664bef38232d6c14019641a6c1a"
+      }
+    },
+    "CARSE-MON-006": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "The daily ratio is multiplied by the unit's market value.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3802(1), fund expenses per security for the day",
+          "quote": "A = the fund expense ratio for the day of the applicable class or series of securities of the investment fund"
+        },
+        {
+          "claim": "The market value is the day's value per unit.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3802(1), fund expenses per security for the day",
+          "quote": "B = the market value of a security for the day"
+        },
+        {
+          "claim": "The amount per unit is then multiplied by the units held.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3802(1), total amount of fund expenses",
+          "quote": "A = the fund expenses per security for the day of the applicable class or series of securities of the investment fund; B = the number of the applicable class or series of securities"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "800*30*0.00005",
+          "result": "1.20",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "800*30",
+          "result": "24,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "2ef72122933e3cd4f4313dc80ff6869fd961e2a9f7b9d1d7ed632bab7a1c0bb8",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3802(1) from January 1, 2026 multiplies the day's ratio by unit market value, then by units: 0.00005 x 30 x 800 = 1.20. The other amounts are decimal-place errors in converting 0.005%. The stem gives a daily ratio, so no division by 365 is needed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf": "d615890b5b9286c9e7a8bab2eed37f3689acd593f6abbae16c84737f31914ebe"
+      }
+    },
+    "CARSE-MON-007": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Operating and transaction charges are added.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3811(2)(vi)",
+          "quote": "the aggregate total amount of all charges reported under clauses 3811(2)(iii) and 3811(2)(v)"
+        },
+        {
+          "claim": "The $40 already counted is excluded from direct fund charges.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3811(2)(x)(b)",
+          "quote": "excluding any charges reported as transaction charges under clause 3811(2)(iv), (c)"
+        },
+        {
+          "claim": "The report shows one combined total.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf",
+          "edition": "Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3811(2)(x)(d)",
+          "quote": "the aggregate total amount of all Dealer Member charges and investment fund expenses and charges"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100+250+400+90-40",
+          "result": "800",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "100+250+400+90",
+          "result": "840",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "90-40",
+          "result": "50",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2c357dd377c173d3e223421e83759718217e2d8afa9081623a1bb92ce06487a7",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3811(2)(x)(d) totals dealer charges and fund costs, and (x)(b) excludes direct charges already reported as transaction charges: 100 + 250 + 400 + 50 = 800. $840 double counts the 40, $750 drops all direct fund charges and $760 deducts the 40 overlap twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf": "d615890b5b9286c9e7a8bab2eed37f3689acd593f6abbae16c84737f31914ebe"
+      }
+    },
+    "CARSE-MON-009": {
+      "author": "collector-carse",
+      "citations": [
+        {
+          "claim": "Deposits are deducted and transfers out added back.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3810(2)(iv)(b)",
+          "quote": "- Deposits and transfers in [Sub-clause 3810(2)(ii)(b)] + Withdrawals and transfers out [Sub-clause 3810(2)(iii)(b)]"
+        },
+        {
+          "claim": "The calculation starts from the closing value.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3810(2)(iv)(b)",
+          "quote": "Total 12-month market value change = Closing market value"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "154000-125000-15000+4000",
+          "result": "18,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "154000-125000",
+          "result": "29,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c25ce8410b1f0c89102d534d520d541c484b5ca00a5eecb21b2a49d0d239eb39",
+        "reviewer": "reader-carse-1",
+        "reason": "IDPC 3810(2)(iv)(b) is closing less opening less deposits plus transfers out: 154,000 - 125,000 - 15,000 + 4,000 = 18,000. $14,000 leaves out the transfer, $10,000 deducts it and $29,000 is the raw change.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    }
+  }
+}

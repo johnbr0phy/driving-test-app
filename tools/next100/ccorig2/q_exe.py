@@ -5,9 +5,9 @@ Q = [
      "A basket supports the load from below. Balance it in the hitch so it cannot slip out as the sling takes weight.",
      "F130 29 CFR 1910.184(c)(5)"),
 
-    ("A sheet edge bears against a sling. Which measure addresses the sharp edge hazard?",
-     "Fit suitable protection at the contact point",
-     ["Increase the opening of the upper sling eye", "Move the hook higher over the balance point", "Spread the two legs farther apart at the hook"],
+    ("A sheet edge bears against a sling. What addresses the sharp edge hazard?",
+     "Protection at the contact point",
+     ["A wider upper sling eye", "A higher hook over the balance point", "A wider spread between the legs"],
      "Protect the sling where the sharp edge contacts it. A change at the hook does not shield that contact surface.",
      "F131 29 CFR 1910.184(c)(7)"),
 
@@ -77,9 +77,9 @@ Q = [
      "The tip point acts as the pivot during upending. The center of gravity and the lift point move around it.",
      "F142 Brookhaven Basic Rigging Workbook p. 38"),
 
-    ("A crew plans to upend a load around a fixed floor pivot. How should the hoist follow the lift point?",
-     "Combine vertical and horizontal travel",
-     ["Raise vertically over the starting point", "Travel horizontally at constant height", "Raise vertically over the final position"],
+    ("A crew will upend a load around a fixed floor pivot. How should the hoist move?",
+     "Vertically and horizontally together",
+     ["Straight up over the start", "Horizontally at constant height", "Straight up over the final position"],
      "The lift point follows an arc. Coordinating the two movements helps keep the tip point from dragging along the floor.",
      "F143 Brookhaven Basic Rigging Workbook p. 38"),
 
@@ -102,8 +102,8 @@ Q = [
      "F146 29 CFR 1910.179(n)(3)(i)"),
 
     ("What brake check is required each time an overhead crane handles a near-rated load?",
-     "Raise it a few inches and apply the brakes",
-     ["Raise the empty hook and apply the brakes", "Travel a few feet and stop the bridge", "Stop the trolley at the pickup point"],
+     "Raise it a few inches, apply the brakes",
+     ["Raise the empty hook, apply the brakes", "Travel a few feet, stop the bridge", "Stop the trolley at the pickup point"],
      "Test the brakes under the actual near-rated load by raising it a few inches and applying them. An empty hook test does not establish holding performance.",
      "F147 29 CFR 1910.179(n)(3)(vii)"),
 

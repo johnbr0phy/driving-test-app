@@ -29,7 +29,7 @@ Q = [
      "The retention period is one year from the last occasion on which that ADI supervised the trainee. The date of the trainee's first session does not start it.",
      "F005 SI 203/2009 reg 25(2) and (5), Training records"),
 
-    ("A pupil stops car EDT after three lessons. How long must the ADI keep that pupil's records after the last lesson?",
+    ("A pupil stops car EDT after three lessons. How long must the ADI keep the records after the last one?",
      "Two years",
      ["One year", "Three years", "Five years"],
      "The clock starts with the last instruction given to that pupil. The two-year requirement applies even if the pupil leaves before finishing the course.",
@@ -59,7 +59,7 @@ Q = [
      "The RSA issues a stamp to each ADI. Sharing a school stamp would fail to identify the individual instructor in the required way.",
      "F010 SI 172/2011 reg 6(1)-(2), Essential Driver Training Stamp"),
 
-    ("An ADI has completed, signed and stamped the pages for a satisfactory EDT lesson. When does the learner get the logbook back?",
+    ("An ADI has completed, signed and stamped the pages for an EDT lesson. When does the learner get the logbook back?",
      "Immediately after that entry",
      ["At the next scheduled lesson", "Once the sponsor signs it", "When the course is complete"],
      "The instructor returns the logbook as soon as the lesson entry is complete. The pupil keeps it between sessions.",
@@ -71,7 +71,7 @@ Q = [
      "The ADI recording course completion must inform the Road Safety Authority and retain evidence of that notification. The learner cannot take over the instructor's duty.",
      "F012 SI 172/2011 reg 5(2)-(3), Training records"),
 
-    ("Under the revised EDT sequence, a pupil has completed lessons 1 to 5. Which order is allowed for the next four, assuming all sign-offs?",
+    ("Under the revised EDT sequence, a pupil has finished lessons 1 to 5. Which order is allowed for the next four?",
      "8, 6, 7, 10",
      ["7, 8, 9, 6", "6, 9, 8, 7", "8, 7, 10, 6"],
      "Lesson 1 comes first. Lessons 2 to 8 can then be taken in any order, with the required signatures and stamps. Completing 8, 6 and 7 finishes that group, so lesson 10 may follow.",
@@ -83,13 +83,13 @@ Q = [
      "The reduced course uses lessons 1, 5, 6, 7, 9 and 10. Lessons 4 and 8 fall outside that list.",
      "F014 SI 9/2019 reg 2(c), inserting SI 173/2011 reg 4(3B), and RSA Reduced EDT booklet Appendix A"),
 
-    ("A driver applies for an ordinary third car learner permit after four years on permits. How recent must their category B test be?",
+    ("A driver applies for a third car learner permit after four years on permits. How recent must their driving test be?",
      "Within the previous two years",
      ["Within the previous six months", "Within the previous year", "Within the previous four years"],
      "The applicant needs evidence of taking the category B driving test in the two years before applying. A booking alone does not show attendance.",
      "F015 SI 527/2025 reg 2(b), SI 537/2006 reg 19(1)(a)-(b), SI 543/2026 reg 2(c), RSA Multiple learner permits, An overview of the new rules"),
 
-    ("A learner's category B permit expires after seven years on permits in that category. How will the next request be treated?",
+    ("A learner's category B permit expires after seven years on permits in that category. How is the next request treated?",
      "As a first application",
      ["As a one-year renewal", "As a two-year renewal", "As a replacement request"],
      "Seven or more years on permits in that category brings the learner back to the first application process when the permit expires.",

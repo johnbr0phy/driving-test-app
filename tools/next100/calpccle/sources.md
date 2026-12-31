@@ -783,3 +783,14 @@ The live legislative compilation includes sections already marked effective Janu
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [California Board of Psychology Laws and Regulations, 2023 edition](https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf) (fetched 2026-12-30).
+- [California Statewide Health Information Policy Manual, June 2025](https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf) (fetched 2026-12-30).
+- [Senate Judiciary Committee analysis of AB 1697, July 6, 2023 hearing](https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/ab_1697_sjud_analysis.pdf) (fetched 2026-12-30).
+- [Senate Judiciary Committee analysis of AB 1109, July 1, 2025 hearing](https://sjud.senate.ca.gov/system/files/2025-06/ab-1109-kalra-sjud-analysis.pdf) (fetched 2026-12-30).
+- [Senate Judiciary Committee analysis of SB 402, January 11, 2024 hearing](https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_402_wahab_sjud_analysis.pdf) (fetched 2026-12-30).
+- [California POST Learning Domain 37 workbook, version 7.0, revised July 2025](https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_37-V7.0.pdf) (fetched 2026-12-30).
+- [California Department of Insurance SIU Guidelines, March 2011](https://www.insurance.ca.gov/0300-fraud/0350-fraud-claims-and-forms/upload/WC-SIU-Guidelines-and-Protocols.pdf) (fetched 2026-12-30).
+- [Monterey Superior Court bail schedule, effective February 13, 2025](https://www.monterey.courts.ca.gov/system/files/general/monterey-county-bail-schedule-2025-2-10-25-revised.pdf) (fetched 2026-12-30).

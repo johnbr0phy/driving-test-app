@@ -11,13 +11,13 @@ Q = [
      "Water moving through the pipe pushes a vane or paddle. Its movement operates the switch that signals the fire alarm control panel.",
      "F044 FDNY S-95 section 6.3 p. 26"),
 
-    ("The lobby station's cover acts as its lever. At the stairway, users must first lift a separate cover. Which station is single action?",
+    ("The lobby station's cover is its lever. At the stairway station, users must first lift a separate cover. Which is single action?",
      "Lobby station alone",
      ["Stairway station alone", "Both stations", "Neither station"],
      "When the cover itself operates the switch, one action initiates the alarm. A separate cover that must be opened to reach the lever adds a second action.",
      "F045 FDNY S-95 section 6.5 p. 28"),
 
-    ("A detector is visible behind a locked grille in a room with no security restrictions. Which provision still matters for periodic testing?",
+    ("A detector is visible behind a locked grille in a room with no security restrictions. What does periodic testing still need?",
      "Physical access to the detector",
      ["Floor plans beside the device", "Visibility of the detector light", "Contact details on the grille"],
      "Service personnel need to get close enough for cleaning and testing. A view through the grille does not provide that access.",
@@ -95,9 +95,9 @@ Q = [
      "FDNY directs the holder to record the finding immediately and arrange replacement by a qualified technician. A test alone would leave the painted device in place.",
      "F058 FDNY S-95 section 10.4 p. 41"),
 
-    ("What must an owner's employee have to clean smoke detectors in-house on a defined fire alarm system?",
-     "Detector maintenance certificate and service tools",
-     ["Detector maintenance certificate and panel keys", "Alarm supervision certificate and service tools", "Alarm supervision certificate and panel keys"],
+    ("What must an owner's employee have to clean smoke detectors on a defined system?",
+     "Detector maintenance certificate, service tools",
+     ["Detector maintenance certificate, panel keys", "Alarm supervision certificate, service tools", "Alarm supervision certificate, panel keys"],
      "The owner's employee needs the proper Certificate of Fitness for smoke detector maintenance and the necessary equipment. An S-95 alone covers visual supervision.",
      "F059 NYC FC 901.6.3.4 p. 5, 3 RCNY 907-01(e)(2)-(3) p. 431"),
 

@@ -83,9 +83,9 @@ Q = [
      "The crew checks that the system mixes the foam solution in the proper proportions before applying it to the spill.",
      "F126 PSFA Operations Skill Stations, July 2026, p. 6, E4-6"),
 
-    ("How does Pennsylvania direct crews to use sorbents in the two stages of its spill drill?",
-     "Absorb then adsorb, changing materials",
-     ["Adsorb then absorb, changing materials", "Absorb then adsorb, using the same material", "Adsorb then absorb, using the same material"],
+    ("How does Pennsylvania's spill drill use sorbents in its two stages?",
+     "Absorb, then adsorb, two materials",
+     ["Adsorb, then absorb, two materials", "Absorb, then adsorb, one material", "Adsorb, then absorb, one material"],
      "Crews absorb the spill first. They use a different material to adsorb the product that remains.",
      "F128 PSFA Operations Skill Stations, July 2026, p. 7, F directions"),
 

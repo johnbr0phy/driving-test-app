@@ -5,7 +5,7 @@ Q = [
      "The identification must include reach as well as size, grade and rated capacity. Pitch describes an individual link dimension.",
      "F046 29 CFR 1910.184(e)(1)"),
 
-    ("In general industry a chain rates 8,500 lb, its coupling 7,100 lb and hook 9,000 lb. Which limit governs a straight pull?",
+    ("In general industry, a chain is rated 8,500 lb, its coupling 7,100 lb and its hook 9,000 lb. Which limit governs?",
      "7,100 lb",
      ["8,500 lb", "9,000 lb", "8,200 lb"],
      "Under the general industry rule the coupling has the lowest rating and limits the assembly. Construction rules instead require attachments rated at least as high as the chain.",
@@ -47,9 +47,9 @@ Q = [
      "Large exposed wires help resist surface wear. Their increased size does not make the rope easier to bend.",
      "F053 DOE TR244C Rev. 5 PDF p. 5"),
 
-    ("To mark one rope lay, what distance does the inspector measure parallel to the rope axis?",
+    ("What distance along a rope is one rope lay?",
      "One strand's full turn around the core",
-     ["One wire's full turn within its strand", "Spacing between two adjacent strand crowns", "Length along a strand around one spiral"],
+     ["One wire's full turn within its strand", "Spacing between two strand crowns", "Length along a strand for one spiral"],
      "Follow the same strand through one complete revolution. Measure the distance parallel to the rope axis rather than along the spiral.",
      "F054 DOE TR244C Rev. 5 PDF p. 6"),
 
@@ -173,13 +173,13 @@ Q = [
      "The general industry temperature ceiling for polypropylene webbing is 200 degrees F. Other limits such as chemical exposure still apply.",
      "F074 29 CFR 1910.184(i)(7)"),
 
-    ("A web sling breaks at 24,000 lb and carries a 4,800 lb rating. What minimum breaking strength must its fittings have?",
+    ("A web sling breaks at 24,000 lb and is rated 4,800 lb. What minimum breaking strength must its fittings have?",
      "24,000 lb",
      ["4,800 lb", "9,600 lb", "12,000 lb"],
      "The fitting must match at least the breaking strength of the sling. Working capacity and proof loads are different values.",
      "F075 29 CFR 1910.184(i)(3)(i)"),
 
-    ("A shackle has a 4-ton working load limit from its maker. A size table says 5 tons. Which governs a straight pull?",
+    ("A shackle's maker gives a 4-ton working load limit. A size table says 5 tons. Which governs?",
      "4 tons",
      ["5 tons", "4.5 tons", "2.5 tons"],
      "Use the working limit marked for the actual shackle. A general table for that size cannot increase its rating.",

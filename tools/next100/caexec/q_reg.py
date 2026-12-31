@@ -1,6 +1,6 @@
 Q = [
     (
-        "A director leaves all CIRO-regulated roles. Two years later, CIRO opens an investigation into the director's former dealer. How much of its continuing jurisdiction over the director remains?",
+        "A director leaves every CIRO-regulated role. Two years later, CIRO opens an investigation. How much longer does its jurisdiction last?",
         'Four years', ['Three years', 'Five years', 'Six years'],
         'CIRO retains investigative jurisdiction for six years after the director leaves. Two years have already elapsed, so four remain when the investigation begins.',
         'F001 IDPC 8107(1)(v)',
@@ -28,7 +28,7 @@ Q = [
      "CIPF assigns dual registrants to the Investment Dealer Fund for coverage. Holding mutual funds does not shift a claim to the Mutual Fund Dealer Fund.",
      "F005 CIPF Coverage Policy B.1 and B.4"),
     (
-        'A dealer blocks a wire instruction that could involve sanctions evasion. No money changes hands. What threshold triggers reporting the attempted transaction to FINTRAC?',
+        "A dealer blocks a wire that may involve sanctions evasion. What threshold requires reporting the attempt to FINTRAC?",
         'Reasonable grounds to suspect', ['Reasonable grounds to believe', 'Proof on a balance of probabilities', 'Confirmation of a listed beneficiary'],
         'Federal reporting starts on reasonable grounds to suspect a link to an offence or attempted offence. The dealer need not prove evasion or allow the transfer to settle.',
         'F006 PCMLTFA 5(g), 7(a)-(c), 10.1',
@@ -57,7 +57,7 @@ Q = [
         'FINTRAC counts two years between review start dates. The previous review must finish first, but the July completion date does not reset the clock.',
         'F010 PCMLTFR 156(3), FINTRAC Compliance program 7',
     ),
-    ("CIRO investigators request a report from the firm. A knowledgeable employee offers to respond on its behalf. Who decides whether the employee is acceptable?",
+    ("CIRO investigators request a report from a firm. Who decides whether an employee is acceptable to respond?",
      "Enforcement staff",
      ["Hearing panel chair", "Dealer's board", "Chief compliance officer"],
      "CIRO Enforcement Staff assess the employee's position and knowledge when deciding whether that employee may fulfil the firm's request. Internal designation alone does not settle the choice.",
@@ -74,7 +74,7 @@ Q = [
      "The federal anonymity rule applies if prescribed identity verification fails or the name is obviously fictitious. A plausible name cannot cure failed verification or make opening permissible.",
      "F013 PCMLTFA 9.2(1)-(2)"),
     (
-        "An investment dealer gives a compliance specialist responsibility for implementing its anti-money laundering program. Which role must approve the firm's written policies under federal regulations?",
+        "Who must approve a dealer's written anti-money laundering policies under federal regulations?",
         'Senior company officer', ['External audit partner', 'Program administrator', 'Independent director'],
         "A senior officer must approve the corporation's written policies. Appointing a program administrator does not by itself give that person approval authority.",
         'F014 PCMLTFR 156(1)(a)-(b), FINTRAC Compliance program 2-3',

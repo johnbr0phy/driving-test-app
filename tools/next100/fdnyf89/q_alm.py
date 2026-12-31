@@ -83,13 +83,13 @@ Q = [
      "The director's announcement requests contact. The warden initiates the call from the floor to the fire command center.",
      "F046 FDNY FLSD curriculum 5.2.11(2)(a) p. 119"),
 
-    ("Under 3 RCNY 907-01, how often must intelligent smoke detectors on an office fire alarm system pass a smoke-entry test at minimum?",
-     "12 months",
-     ["3 months", "6 months", "24 months"],
+    ("Under 3 RCNY 907-01, how often must an office's intelligent smoke detectors pass a smoke-entry test?",
+     "Every 12 months",
+     ["Every 3 months", "Every 6 months", "Every 24 months"],
      "The annual minimum for smoke-entry testing also applies to intelligent smoke detectors. Their special cleaning provisions address a different task.",
      "F047 FDNY FLSD curriculum 5.2.12(5)(b) p. 121, 3 RCNY 907-01(e)(4)(B)(2) p. 432"),
 
-    ("An office alarm reports an intelligent smoke detector needs cleaning. Under 3 RCNY 907-01, how soon after receipt must it be cleaned?",
+    ("An office alarm reports that an intelligent smoke detector needs cleaning. Under 3 RCNY 907-01, how soon must it be cleaned?",
      "Seven days",
      ["Three days", "Fourteen days", "Thirty days"],
      "Under the FDNY maintenance rule, an intelligent smoke detector must be cleaned within one week of receiving its cleaning indication.",

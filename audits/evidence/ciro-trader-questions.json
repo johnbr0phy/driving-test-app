@@ -1,0 +1,2122 @@
+{
+  "bank": "data/ciro-trader-questions.json",
+  "sources": "tools/next100/cacte/sources.md",
+  "items": {
+    "CACTE-REG-001": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The exchange may monitor directly or through a provider.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "7.1(2)",
+          "quote": "A recognized exchange must monitor the conduct of its members and enforce the requirements set under subsection (1), either (a) directly, or (b) indirectly through a regulation services provider."
+        },
+        {
+          "claim": "A written agreement with the provider is required, which rules out verbal terms and other counterparties.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "7.2",
+          "quote": "A recognized exchange that monitors the conduct of its members indirectly through a regulation services provider must enter into a written agreement with the regulation services provider"
+        },
+        {
+          "claim": "The agreement covers enforcement as well as monitoring.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "7.2(c)",
+          "quote": "enforce the requirements set under subsection 7.1(1)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "713b52cba90cb3750fb0ed43fdfc3d96a04aeabc9382d536a53db760bdbf42f6",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.1(2)(b) lets the exchange monitor indirectly through a regulation services provider, and 7.2 says it must then enter into a written agreement with that provider covering monitoring and enforcement. B names a settlement bank and D a listing authority, neither a party under 7.2; C and D are verbal, but 7.2 says written. Text is the April 2017 consolidation, still the current one on the BCSC and OSC registers; the only later final amendment (April 23, 2026, in force November 2, 2026) changes s. 6.6.1 alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303": "87a4511f4eb8a91503293ca7e5ab5d6a50b233a77ea6f27260c8ef8f943755d2"
+      }
+    },
+    "CACTE-CAP-003": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The increase may be up to the base plus the over-allotment quantity.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/44101-NI-September-19-2025.pdf?dt=20250915220513",
+          "edition": "NI 44-101, BCSC version September 19, 2025",
+          "locator": "7.3(2)(a)",
+          "quote": "the number of additional securities to be purchased does not exceed 100% of the total of the base offering contemplated by the original agreement plus any securities that would be acquired upon the exercise of an overallotment option"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000+60000",
+          "result": "460,000",
+          "unit": "",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000+60000",
+          "result": "460,000",
+          "unit": "shares",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "85a6e8d13fc0c8d29b109fe72e2b5bef3aa75e0ede6f90bc39a4338667282ea1",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.3(2)(a): additional securities may not exceed 100% of the total of the original base offering plus the over-allotment securities, so 400,000 + 60,000 = 460,000. A leaves out the option, B subtracts it, D (520,000) adds it twice. September 19, 2025 version, still current on the BCSC register.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/44101-NI-September-19-2025.pdf?dt=20250915220513": "b699a68d9bdde55138d28ab7ce9d204ee618ae3f32168426fc1f0105f28e3fcb"
+      }
+    },
+    "CACTE-CAP-005": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Look through a vehicle used solely to hold the shares and count each beneficiary.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "2.4(1)(b)(ii)",
+          "quote": "provided that each person is counted as one beneficial owner unless the person is created or used solely to purchase or hold securities of the issuer in which case each beneficial owner or each beneficiary of the person"
+        },
+        {
+          "claim": "Current and former employees are left out of the count, which the stem rules out.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "2.4(1)(b)(ii)",
+          "quote": "not including employees and former employees of the issuer or its affiliates"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "46+6",
+          "result": "52",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "c5af1dca9f3d55e499b4e5a22b20dab5fde809280563a7a160e5007e7a573c1d",
+        "reviewer": "reader-cacte-3",
+        "reason": "NI 45-106 s. 2.4(1)(b), full subsection read in the BCSC consolidation dated September 19, 2025. The securities must be 'beneficially owned by not more than 50 persons, not including employees and former employees of the issuer or its affiliates', each person counting as one beneficial owner unless 'created or used solely to purchase or hold securities of the issuer', in which case each beneficial owner or beneficiary 'must be counted as a separate beneficial owner'. The stem's vehicle is used solely to hold the issuer's shares, so it is looked through: 46 individuals + 6 beneficiaries = 52 (A), recomputed. 'Six others' rules out overlap with the 46. 'None has ever worked for the issuer or an affiliate' covers all the owners and rules out the only exclusion from the count, current and former employees of the issuer or its affiliates. The securities are shares, so the non-convertible debt carve-out does not apply. B (47) counts the vehicle as one owner, which the 'solely' proviso forbids. C (53) counts the vehicle as well as its six beneficiaries; they are counted in its place, not in addition. D (46) drops the beneficiaries, and nothing in the subsection excludes them. The explanation states the look-through and the sum correctly. Edition: BCSC's instrument page, checked 2026-12-30, still lists the September 19, 2025 version as current. BC Instrument 45-538 (order dated December 10, 2026, effective March 10, 2027) adds purchaser categories to 2.4(2) and (2.1) and commission carve-outs (3.1) and (3.2); it does not vary the 2.4(1) count. The July 23, 2026 proposed amendments (Annex A) address Part 5A and Form 45-106F19 only. Companion Policy s. 3.6 says nothing that changes the count.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806": "810c2187063e9b14e4984c320e517b9f57f7c2817fc09b6f6d734a8733172ed0"
+      }
+    },
+    "CACTE-CAP-006": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Current and former employees of affiliates are left out of the count.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "2.4(1)(b)(ii)",
+          "quote": "are beneficially owned by not more than 50 persons, not including employees and former employees of the issuer or its affiliates"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "56-4-3",
+          "result": "49",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "56-4-3",
+          "result": "49",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0f2aec280871ba89f233c3cf83f9d5a3a7f96a6a5fa7c948b27f3ee930c4d7a4",
+        "reviewer": "reader-cacte-1",
+        "reason": "2.4(1)(b)(ii) counts beneficial owners 'not including employees and former employees of the issuer or its affiliates'. Four current and three retired affiliate employees come out: 56 - 4 - 3 = 49. A removes only the four, C only the three, D neither group. September 19, 2025 version, current in BC; the amendment due March 10, 2027 adds buyers to 2.4(2) and does not touch this text.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806": "810c2187063e9b14e4984c320e517b9f57f7c2817fc09b6f6d734a8733172ed0"
+      }
+    },
+    "CACTE-EXE-005": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The employee exemption needs voluntary participation.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "2.24(1)",
+          "quote": "if participation in the distribution is voluntary"
+        },
+        {
+          "claim": "Tying the job to subscribing makes participation involuntary. Dividend, bonus and discount terms are not in this test.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806",
+          "edition": "NI 45-106, BCSC version September 19, 2025",
+          "locator": "2.23(2)(a)",
+          "quote": "is not induced to participate in the distribution by expectation of employment or continued employment of the employee with the issuer or a related entity of the issuer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba32e2900f66040e5d0d68fc6d5a6f0d2936754d083d3d04aa404a8076061e70",
+        "reviewer": "reader-cacte-1",
+        "reason": "2.24(1) applies if participation is voluntary, and 2.23(2)(a) says an employee's participation is voluntary if not induced by expectation of employment or continued employment. Making the job depend on subscribing breaks that. B, C and D are share benefits, not employment, so they do not fail this test. September 19, 2025 version, current in BC; the amendment due March 10, 2027 adds buyers to 2.4(2) and does not touch this text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-4/45106-NI-September-19-2025.pdf?dt=20250915195806": "810c2187063e9b14e4984c320e517b9f57f7c2817fc09b6f6d734a8733172ed0"
+      }
+    },
+    "CACTE-EXE-016": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The 600 order is cancelled and the 900 order keeps the difference.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/24/",
+          "edition": "TMX Order Types and Functionality Guide v1.77, page 24",
+          "locator": "3.7.1, Decrement Largest and Cancel Smallest",
+          "quote": "If orders are not equivalent in size, the smaller order is cancelled and the larger order is decremented by the size of the smaller order."
+        },
+        {
+          "claim": "The two orders do not trade with each other.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/24/",
+          "edition": "TMX Order Types and Functionality Guide v1.77, page 24",
+          "locator": "3.7.1, Decrement Largest and Cancel Smallest",
+          "quote": "prevents an incoming order from executing against a passive order from the same broker with a self-trade prevention instruction and matching self-trade keys"
+        },
+        {
+          "claim": "The feature applies in continuous trading.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/24/",
+          "edition": "TMX Order Types and Functionality Guide v1.77, page 24",
+          "locator": "3.7.1, Additional Details",
+          "quote": "Self-trade prevention is applied during Continuous Trading session only"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900-600",
+          "result": "300",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "900-600",
+          "result": "300",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "010cf35ad0433e82db5ce23c7de87460ae69219090570036dfcd7b3b93612c30",
+        "reviewer": "reader-cacte-1",
+        "reason": "Guide 3.7.1: with unequal sizes under Decrement Largest and Cancel Smallest, the smaller order is cancelled and the larger is cut by the smaller's size, so the 900 order keeps 900 - 600 = 300. A and B leave shares on the smaller side, which is cancelled; C ignores the decrement. The feature runs in continuous trading, as the stem says, and both sizes are board lots.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/ebooks/en/order-types-guide/24/": "c9f986d1f08f479c17212c377ce0383f89f13aad7aee9d34c4166d4da4334de8"
+      }
+    },
+    "CACTE-EXE-018": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The last sale price stays at $31.20.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/25/",
+          "edition": "TMX Order Types and Functionality Guide v1.77, page 25",
+          "locator": "3.7.2",
+          "quote": "As these trades are suppressed from the public realm, the trades do not update the LSP, or any trading statistics such as daily volume and turnover."
+        },
+        {
+          "claim": "The trade executes but is not published.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Self Trade Management",
+          "quote": "it suppresses the trade from market data feeds thereby preventing the trade from setting the Last Sale Price"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0170a75bb2519064530ec09326e3cfb3419f381f15c0f708fafe1409a47cce6",
+        "reviewer": "reader-cacte-1",
+        "reason": "Guide 3.7.2: suppressed self-trades 'do not update the LSP', and the live TSX page says the feature stops the trade setting the Last Sale Price. The feed therefore still shows $31.20. A is the suppressed execution price; C and D are prices at which nothing printed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/ebooks/en/order-types-guide/25/": "0254eec2d74d11002e0f0003da8be2763dcc4860986fea3cd4be7c040e76e54e",
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-MKT-017": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Annual at minimum, by qualified external auditors.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "12.2(1)",
+          "quote": "On a reasonably frequent basis and, in any event, at least annually, a marketplace must engage one or more qualified external auditors to conduct an independent systems review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "915fd1ada64778eccd7c2635fcc914d7ac3f895686711a390c833f42e212830e",
+        "reviewer": "reader-cacte-1",
+        "reason": "12.2(1): at least annually, a marketplace must engage one or more qualified external auditors for the independent systems review. B is internal, C is management itself, and D's two-year gap is longer than annual. The October 2020 consolidation is still current on the BCSC and OSC registers; the November 26, 2026 items there are proposals only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338": "62cad465e032fb11e208443cd88c08e818bc73aa6a80b406f7d2d2f788e15586"
+      }
+    },
+    "CACTE-MKT-018": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Thirty days after 6 May is 5 June and sixty days after 1 May is 30 June. The earlier date is 5 June.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "12.2(2)(b)",
+          "quote": "by the earlier of (i) the 30th day after providing the report to its board of directors or the audit committee, and (ii) the 60th day after the report’s completion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4899a1d42d17326d898d432ac9160dfdb163a49ffbf51c4a3d3dbfaf619d25bb",
+        "reviewer": "reader-cacte-1",
+        "reason": "12.2(2)(b): the earlier of the 30th day after giving the report to the board or audit committee and the 60th day after completion. 6 May + 30 = 5 June; 1 May + 60 = 30 June; the earlier is 5 June. A counts 30 days from completion, C is the later limb, D counts 60 days from committee delivery. The October 2020 consolidation is still current on the BCSC and OSC registers; the November 26, 2026 items there are proposals only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338": "62cad465e032fb11e208443cd88c08e818bc73aa6a80b406f7d2d2f788e15586"
+      }
+    },
+    "CACTE-MKT-022": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Subscribers cannot get the trade before the processor. Release at the same moment is not before it.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "7.2(2)",
+          "quote": "must not make the information referred to in that subsection available to any person or company before it makes that information available to an information processor"
+        },
+        {
+          "claim": "The rule covers trades in exchange-traded securities.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "7.2(1)",
+          "quote": "A marketplace must provide accurate and timely information regarding trades for exchange-traded securities executed on the marketplace to an information processor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6abc9cee9fef37f015fe2e3c18439e14dcfd84a77dff29441cfa11145223c34",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.2(2): trade information may not go to any person before it is made available to the information processor. 09:42:05 + 5 seconds = 09:42:10, and release at the same moment is not 'before'. A is one second early; C and D are later than the earliest permitted time. The October 2020 consolidation is still current on the BCSC and OSC registers; the November 26, 2026 items there are proposals only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338": "62cad465e032fb11e208443cd88c08e818bc73aa6a80b406f7d2d2f788e15586"
+      }
+    },
+    "CACTE-MKT-026": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The website must explain order interaction.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "10.1(b)",
+          "quote": "how orders are entered, interact and execute"
+        },
+        {
+          "claim": "A venue that routes must explain its routing decisions.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "10.1(g)",
+          "quote": "where routing is offered, how routing decisions are made"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e23d20b38c31861695ac4c0c7fe2ca1327484e340dec8756bb65cea06d71b48d",
+        "reviewer": "reader-cacte-1",
+        "reason": "10.1(b) requires disclosure of how orders are entered, interact and execute, and 10.1(g) how routing decisions are made where routing is offered. A, C and D each include broker commissions or client rebates, which are charges between a dealer and its client. 10.1(a) covers only fees charged by the marketplace, its affiliates or its outsourced service providers. The October 2020 consolidation is still current on the BCSC and OSC registers; the November 26, 2026 items there are proposals only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338": "62cad465e032fb11e208443cd88c08e818bc73aa6a80b406f7d2d2f788e15586"
+      }
+    },
+    "CACTE-MKT-027": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Without an adviser, only an investor above $10 million counts. Exactly $10 million does not exceed it.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/24101-NI-May-27-2024.pdf?dt=20240521182620",
+          "edition": "NI 24-101, BCSC version May 27, 2024",
+          "locator": "1.1, trade-matching party (b)",
+          "quote": "if a registered adviser is not acting for the institutional investor in processing the trade, the institutional investor unless the institutional investor is (i) an individual, or (ii) a person or company with total securities under administration or management not exceeding $10 million"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "211c89b4ced6126458246366a01725a31747570284b3ee5c8ab780acde2941f2",
+        "reviewer": "reader-cacte-1",
+        "reason": "'Trade-matching party' (b): with no registered adviser processing the trade, the institutional investor counts unless it is an individual or has securities under administration or management 'not exceeding $10 million'. Only $12 million exceeds it. A is exactly $10 million, which does not exceed; B and D are below. May 27, 2024 version, still current on both registers; the November 2026 amendment is only proposed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/24101-NI-May-27-2024.pdf?dt=20240521182620": "303fae19127bba82a44bd034c7728fc79e63b139abbd6fffb860a9254cb2351f"
+      }
+    },
+    "CACTE-MET-003": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "With no assigned trader the two odd lots can only match each other.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.5, TSX/TSXV",
+          "quote": "For stocks with no RT/odd lot dealer, odd lots can only trade against each other in the manner described above."
+        },
+        {
+          "claim": "The quantities must be identical, and 65 and 45 are not.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.5, TSX/TSXV",
+          "quote": "If an opposite side odd lot order is entered with the exact same volume and priced at or better than a resting odd lot order’s price, then the odd lots can trade against each other."
+        },
+        {
+          "claim": "A partial fill of 45 shares is ruled out.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.5, TSX/TSXV",
+          "quote": "Odd lots only trade as “All or None” which means partial fills are not accepted."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a880c9e4b908233a967ce680fcfc2cc71fea2508beb23daf64ffec78a0385fe3",
+        "reviewer": "reader-cacte-1",
+        "reason": "Guide 2.5: with no RT, odd lots trade only against each other, and only when the opposite order has the exact same volume; partial fills are not accepted. 65 and 45 differ, so nothing trades. B is a partial fill of the larger order, A the difference, D would overfill the 45-share order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7": "53cd8466cb1396bac004f6466827dc29f59b3266cd5c80060a84a056de3d94e5"
+      }
+    },
+    "CACTE-MET-004": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The $21.10 buy reaches the $21.04 protected offer, so all 35 shares fill there.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.5, TSX/TSXV",
+          "quote": "The RT/odd lot dealer automatically guarantees a complete fill at the Protected NBBO for incoming odd lot orders priced at or better than the opposite Protected NBBO."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "35*21.04",
+          "result": "736.40",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "35*21.04",
+          "result": "736.40",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c72633a910fc0e3154889511638cf08416d19c59c7d210e141cda7cc1baa53cc",
+        "reviewer": "reader-cacte-1",
+        "reason": "Guide 2.5: the RT guarantees a complete fill at the Protected NBBO for an incoming odd lot priced at or better than the opposite side. $21.10 reaches the $21.04 offer, so 35 x $21.04 = $736.40. A uses the bid, B the order's own limit, C the $21.02 midpoint.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7": "53cd8466cb1396bac004f6466827dc29f59b3266cd5c80060a84a056de3d94e5"
+      }
+    },
+    "CACTE-MET-010": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "A sell above the reference price keeps its own limit.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "MOC Orders",
+          "quote": "For Pegged LOC orders less aggressive than the Reference Price, the limit price remains as entered and there is no difference from a normal LOC order."
+        },
+        {
+          "claim": "Only a sell below the reference price is repriced.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "MOC Orders",
+          "quote": "sell orders with a price lower than the Reference Price"
+        },
+        {
+          "claim": "The order can trade only at the closing price, which is below its limit.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "MOC Orders",
+          "quote": "are limit orders that only trade at the calculated closing price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8-5",
+          "result": "three",
+          "unit": "cents",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "8-5",
+          "result": "3",
+          "unit": "cents",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "13386f440877ac3f6cb16b0265a068137139d54fab65aae15ab3e0855a94f19b",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: LOC orders in the freeze are pegged only if more aggressive than the MOC Reference Price; a sell above it is less aggressive and keeps its limit. LOC orders trade only at the closing price, so a limit at +8 cents misses a +5 close by 3. A measures from the reference price; C and D would sell below the limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-MET-011": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Pine's own ordinary offer ranks ahead of Cedar's Long Life offer.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.4, steps 2-3",
+          "quote": "2. Broker Preference amongst displayed portions of non-Long Life orders (in time priority if multiple matches exist). 3. Displayed portions of all other Long Life orders"
+        },
+        {
+          "claim": "Broker comes before Long Life and time.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.4",
+          "quote": "Displayed portions of CLOB orders are given trading priority based on Price/Broker/Long Life/Time priority."
+        },
+        {
+          "claim": "The order must be attributed and not a jitney.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.4",
+          "quote": "Broker priority does not apply if either side has marked their order Anonymous or Jitney."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500-300",
+          "result": "200",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "500-300",
+          "result": "200",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2a29d96927a43d9abfd27505ea471ef619bea77a78a8990bcf883208f8a6bb42",
+        "reviewer": "reader-cacte-1",
+        "reason": "Guide 2.4 sequence: step 2 fills same-broker displayed non-Long Life orders before step 3, other brokers' Long Life orders. Pine's buy takes Pine's own 300 first, then 500 - 300 = 200 from Cedar. D gives Cedar time or Long Life priority over broker, B is Pine's size, A is what Pine's offer would sell under D's order.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7": "53cd8466cb1396bac004f6466827dc29f59b3266cd5c80060a84a056de3d94e5"
+      }
+    },
+    "CACTE-MET-015": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Only the 500 visible shares and the 200 displayed iceberg shares can trade.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Bypass Marker",
+          "quote": "Orders sent containing the bypass flag trade only with booked visible volume, and avoid any non-displayed volume including undisclosed iceberg volume, dark orders, RT participation and RT MGF board lot obligations."
+        },
+        {
+          "claim": "The hidden 400 shares are not reached by this order.",
+          "url": "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7",
+          "edition": "TMX Order Types and Functionality Guide v1.77",
+          "locator": "2.4, step 5",
+          "quote": "if the incoming order was marked ‘bypass’ the undisclosed portions of icebergs are replenished and there is no further matching"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500+200",
+          "result": "700",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "600-200",
+          "result": "400",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2266454495170dfc961b84c6876d197faf0c74f6133aff0706b733fc1f8c1d36",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: bypass orders trade only with booked visible volume and avoid undisclosed iceberg volume; guide 2.4 step 5 ends matching there. 500 + 200 displayed = 700. A drops the displayed iceberg part, B counts only hidden iceberg volume with the 500, D counts the full iceberg.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245",
+        "https://www.tsx.com/ebooks/en/order-types-guide/?v1.7": "53cd8466cb1396bac004f6466827dc29f59b3266cd5c80060a84a056de3d94e5"
+      }
+    },
+    "CACTE-MET-016": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Neither the participation shares nor the guaranteed board lot shares can fill a bypass order.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Bypass Marker",
+          "quote": "avoid any non-displayed volume including undisclosed iceberg volume, dark orders, RT participation and RT MGF board lot obligations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "beab05bc8400f4e89998c2d961f03b48f93ed24aa7148230001c3aecd0cccc94",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: bypass orders avoid RT participation and RT MGF board lot obligations, so neither the 300 nor the 200 can be added and the answer is 0. A allows the guaranteed fill, B the participation, C both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-MET-018": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The board lot part cannot trade at once, so the whole mixed lot order is accepted.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Post Only Order Feature",
+          "quote": "When post only is applied to a mixed lot order, it only rejects the entire order based on whether the board lot portion is immediately tradable, regardless of the tradable status of the odd lot portion."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400+35",
+          "result": "435",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "400+35",
+          "result": "435",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1b7e67cf85e4f393dc869ec024f69e811ac00257c460efd573367411da01ec9b",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: Post Only on a mixed lot rejects the entire order only on whether the board lot portion is immediately tradable, whatever the odd lot can do. The 400 cannot trade at once, so 400 + 35 = 435 are accepted. A drops the odd lot, C accepts only it, D rejects because the odd lot is marketable.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-TRD-035": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The routed orders must cover the displayed volume only, for each protected order traded through.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.2(c)",
+          "quote": "a trade-through by a marketplace that simultaneously routes a directed-action order to execute against the total displayed volume of any protected order that is traded through"
+        },
+        {
+          "claim": "The volume depends on which orders are traded through.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.2(c)",
+          "quote": "to execute against the total displayed volume of any protected order that is traded through"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300+500",
+          "result": "800",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "300+500",
+          "result": "800",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ba7443c55f75b643e0dd5be48fb542c7c9259face42ab69e660b73e991c9f9a3",
+        "reviewer": "reader-cacte-1",
+        "reason": "6.2(c): the marketplace must simultaneously route a directed-action order against the total displayed volume of any protected order traded through. Both offers are traded through, so 300 + 500 = 800. A adds the 200 hidden shares; B and D cover one offer only. Text is the April 2017 consolidation, still the current one on the BCSC and OSC registers; the only later final amendment (April 23, 2026, in force November 2, 2026) changes s. 6.6.1 alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303": "87a4511f4eb8a91503293ca7e5ab5d6a50b233a77ea6f27260c8ef8f943755d2"
+      }
+    },
+    "CACTE-TRD-037": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "If the affected venue sent no notice, the executing or routing marketplace must.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.3(2)",
+          "quote": "a notification has not been sent under subsection (1), the marketplace that is executing the transaction or routing the order for execution must immediately notify the following"
+        },
+        {
+          "claim": "The exception rests on a reasonable conclusion about the displaying marketplace.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.2(a)",
+          "quote": "reasonably concluded that the marketplace displaying the protected order"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b740764c915c3aa0197218d0fcffc57be92bafecde38499b7c1ae19b1f01ba9f",
+        "reviewer": "reader-cacte-1",
+        "reason": "6.3(2): if no notice was sent under 6.3(1), the marketplace executing the transaction or routing the order must immediately notify the listed parties. B is the venue whose own duty is under 6.3(1) and which sent nothing; C is a recipient of notice; D has no duty under 6.3(2). Text is the April 2017 consolidation, still the current one on the BCSC and OSC registers; the only later final amendment (April 23, 2026, in force November 2, 2026) changes s. 6.6.1 alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303": "87a4511f4eb8a91503293ca7e5ab5d6a50b233a77ea6f27260c8ef8f943755d2"
+      }
+    },
+    "CACTE-TRD-038": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "With no processor, the vendors that publish its data must be told.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.3(1)(d)",
+          "quote": "any information processor or, if there is no information processor, any information vendor that disseminates its data under Part 7 of NI 21-101"
+        },
+        {
+          "claim": "The notice is immediate.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303",
+          "edition": "NI 23-101, BCSC version April 12, 2017; the only final amendment listed since changes section 6.6.1",
+          "locator": "6.3(1)",
+          "quote": "must immediately notify"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52c2e803bfd12cd3eaadb3579bb91ba7f7837ed8ecf65ec249d8408fc0e8bf7c",
+        "reviewer": "reader-cacte-1",
+        "reason": "6.3(1)(d): notify any information processor or, if there is none, any information vendor that disseminates its data under Part 7 of NI 21-101, meaning its order and trade data. A, C and D name firms that route, clear or store, none of which disseminates that data. Text is the April 2017 consolidation, still the current one on the BCSC and OSC registers; the only later final amendment (April 23, 2026, in force November 2, 2026) changes s. 6.6.1 alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/Resources/Securities_Law/Policies/Policy2/23101-NI-April-12-2017.pdf?dt=20200325221303": "87a4511f4eb8a91503293ca7e5ab5d6a50b233a77ea6f27260c8ef8f943755d2"
+      }
+    },
+    "CACTE-TRD-039": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "After the local fill the rest is cancelled.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Protect Cancel and Protect Reprice Orders",
+          "quote": "A Protect Cancel order will execute on the receiving market to the extent possible before cancelling any residual volume."
+        },
+        {
+          "claim": "The order cannot take $19.84 while a better protected offer stands at $19.82.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Protect Cancel and Protect Reprice Orders",
+          "quote": "execute orders with protection from trade-throughs or locking/crossing the NBBO"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200-300",
+          "result": "900",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "1200-300",
+          "result": "900",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4d1e93b226663b55f6d5e96db272c62ebd45c9f6756db6540c745ea476ca71b6",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: Protect Cancel executes on the receiving market as far as possible without a trade-through, then cancels the rest. 300 trade at $19.80; the $19.84 shares are behind the $19.82 protected offer elsewhere. 1,200 - 300 = 900 unfilled. A also takes the 200 at $19.84, B is the filled amount, D the untouched offer.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-TRD-040": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The buy books one cent below $16.47.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Protect Cancel and Protect Reprice Orders",
+          "quote": "A Protect Reprice order will execute on the receiving market to the extent possible before booking any residual volume one tick away from the opposite side of the NBBO."
+        },
+        {
+          "claim": "The later move to $16.49 leaves the price alone.",
+          "url": "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types",
+          "edition": "TSX live page, read December 2026",
+          "locator": "Protect Cancel and Protect Reprice Orders",
+          "quote": "Once the order is booked on the receiving market with the adjusted price, this price of the order will not change with subsequent changes to the NBBO."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "16.47-0.01",
+          "result": "16.46",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "16.47-0.01",
+          "result": "16.46",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1d55cb1487cf8716e6c1fcfbed9e976725bad8408dfee3a56fd76442b081267b",
+        "reviewer": "reader-cacte-1",
+        "reason": "TSX page: Protect Reprice books the residual one tick from the opposite NBBO, and that price does not change with later NBBO moves. $16.47 - $0.01 = $16.46. A re-prices off the new $16.49 offer, B would lock it, C is the original limit. The trading increment amendments do not start until November 1, 2027.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types": "ed87e46237de71e771cb88747c33148d0f348da5be245d298760e19ee7c58245"
+      }
+    },
+    "CACTE-DRV-006": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The dealer is the reporting counterparty.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "25(1)(b)",
+          "quote": "if paragraph (a) does not apply and the derivative is between a derivatives dealer and a counterparty that is not a derivatives dealer, the derivatives dealer"
+        },
+        {
+          "claim": "A written choice counts only when the dealer rule does not apply.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "25(1)(c)",
+          "quote": "if paragraphs (a) and (b) do not apply and the counterparties to the derivative have, before or at the time of the transaction, agreed in writing"
+        },
+        {
+          "claim": "The reporting counterparty carries the duty.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "26(1)",
+          "quote": "A reporting counterparty in respect of a derivative involving a local counterparty must report, or cause to be reported, the data required to be reported under this Part"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a9522ddef20530630e6f9bee7616dd67e08cd3351621775d4ad9e26b4e9b4ec",
+        "reviewer": "reader-cacte-1",
+        "reason": "25(1)(b): between a derivatives dealer and a non-dealer, the dealer is the reporting counterparty. 25(1)(c), the written choice, applies only if (a) and (b) do not, so naming Pine changes nothing, and 26(1) puts the duty on Oak. A follows the agreement; C is not a rule in s. 25; D is 25(1)(d), the fallback case. July 25, 2025 version, current on the BCSC page; the August 2026 notice changes the companion policy and the November 2026 amendment is only proposed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055": "3acbc7625a3564b4746ba9fa66e0071e389a9902e747b5956481a841f1ef7907"
+      }
+    },
+    "CACTE-DRV-008": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "A qualified reporting counterparty reports by the end of Friday.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "32(1)",
+          "quote": "A qualified reporting counterparty must report all lifecycle event data relating to a derivative that is required to be reported under this Instrument to a recognized trade repository by the end of the business day on which the lifecycle event occurs."
+        },
+        {
+          "claim": "The extra business day applies only when same-day reporting is not practicable.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "32(2)",
+          "quote": "if it is not practicable to report lifecycle event data by the end of the business day on which the lifecycle event occurs"
+        },
+        {
+          "claim": "A non-qualified counterparty has a later deadline.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "32(3)",
+          "quote": "A reporting counterparty that is not a qualified reporting counterparty in respect of a derivative must report all lifecycle event data no later than the end of the second business day following the day on which the lifecycle event occurs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7dddbde9b1ed10d9dd3a7bf81fd8b49daed61d91679bbeee8aedf935794c1a5",
+        "reviewer": "reader-cacte-1",
+        "reason": "32(1): a qualified reporting counterparty reports lifecycle event data by the end of the business day on which the event occurs. Same-day reporting is possible here, so 32(2)'s extra day does not apply and the deadline is the end of Friday. A is too early, C is the 32(2) deadline, B has no basis in s. 32. July 25, 2025 version, current on the BCSC page; the August 2026 notice changes the companion policy and the November 2026 amendment is only proposed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055": "3acbc7625a3564b4746ba9fa66e0071e389a9902e747b5956481a841f1ef7907"
+      }
+    },
+    "CACTE-DRV-009": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "This dealer falls in the 30-day group.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "26.1(c)",
+          "quote": "a derivatives dealer that is not a notional amount threshold derivatives dealer"
+        },
+        {
+          "claim": "The check is due at least every 30 days.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "26.1(c)",
+          "quote": "that the reported derivatives data does not contain an error or omission, at least every 30 days"
+        },
+        {
+          "claim": "The quarterly interval belongs to notional amount threshold dealers.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055",
+          "edition": "MI 96-101, BCSC version July 25, 2025",
+          "locator": "26.1(b)",
+          "quote": "at least once every calendar quarter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72d9c9a75e7f24398da23e82d44b874510709295e186fe4a204acda6d0d4b0cc",
+        "reviewer": "reader-cacte-1",
+        "reason": "26.1(c): a derivatives dealer that is not a notional amount threshold derivatives dealer verifies reported data at least every 30 days. D echoes the calendar-quarter interval in 26.1(b) for threshold dealers; B and C appear nowhere in the section, B being more often than required and C too slow. July 25, 2025 version, current on the BCSC page; the August 2026 notice changes the companion policy and the November 2026 amendment is only proposed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-9/96101MI-July-25-2025.pdf?dt=20250724162055": "3acbc7625a3564b4746ba9fa66e0071e389a9902e747b5956481a841f1ef7907"
+      }
+    },
+    "CACTE-SET-002": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Only obligations with the same value date are alike, so the 100 shares for Wednesday stay out.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.3.4",
+          "quote": "with the same Value Date, denominated in the same currency, for the same issue of Securities"
+        },
+        {
+          "claim": "Tuesday's deliveries and receipts net to one obligation.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.3.4",
+          "quote": "netted with their like novated obligations and rights in order to calculate a single CNS Obligation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900-650",
+          "result": "250",
+          "unit": "shares",
+          "target": "answer"
+        },
+        {
+          "expression": "900-650",
+          "result": "250",
+          "unit": "shares",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "69bb45da74eaf8a0510b43c4cc17b36c2433f4b95e93c756538e7053f7c47896",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.3.4: like obligations share value date, currency and issue and net to a single CNS Obligation. Wednesday's 100 has another value date, so Tuesday is 900 - 650 = 250. A also nets the 100, C adds it back, D nets nothing. Text read in the June 26, 2026 rules.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf": "405bd2fe3ca010a1270c997d3d32075cc9232b93d2f666aff45035c492082f25"
+      }
+    },
+    "CACTE-SET-004": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Partial settlement is only for trades reported by a third-party clearing system.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.4.2",
+          "quote": "Settles a Trade only if the entire Trade can be Settled, except when such Trade is reported by a TPCS as described in Rule 7.2.7."
+        },
+        {
+          "claim": "The full trade stays pending. It is not split, returned or moved to CNS.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.4.2",
+          "quote": "it is not partially Settled and remains a pending Trade that shall be reconsidered for Settlement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c59c636e3f1fa29fc09f3ed1a484a48513e21485c0e058e9c6c42037354a8816",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.4.2: a trade settles only if the entire trade can; otherwise it is not partially settled and remains a pending trade to be reconsidered. The exception is a trade reported by a third-party clearing system, not two brokers. A is that exception; B has no basis since the trade stays in the system; C fails because the process does not novate or net into CNS. Text read in the June 26, 2026 rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf": "405bd2fe3ca010a1270c997d3d32075cc9232b93d2f666aff45035c492082f25"
+      }
+    },
+    "CACTE-SET-005": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The receiver asks.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.4.6",
+          "quote": "a Participant who is due to receive Securities under an outstanding CNS Obligation may request CDS to execute a buy-in"
+        },
+        {
+          "claim": "The obligation ends.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.4.6",
+          "quote": "the CNS Obligation shall be terminated"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "466b4d1c1ba65983148b41ee39d2a3305a2c8b76a623ff6410917b1b8386e549",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.4.6: a participant due to receive securities under an outstanding CNS Obligation may request a buy-in, and in that event the CNS Obligation shall be terminated. C and D name the party that failed to deliver; B and D keep the obligation open. Text read in the June 26, 2026 rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf": "405bd2fe3ca010a1270c997d3d32075cc9232b93d2f666aff45035c492082f25"
+      }
+    },
+    "CACTE-SET-006": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The defaulting participant owes the buy-in price plus costs.",
+          "url": "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf",
+          "edition": "CDS Participant Rules, June 26, 2026",
+          "locator": "7.4.6",
+          "quote": "the purchase price of the Securities, and all costs and expenses incurred by CDS in connection with the purchase, shall be an amount immediately due and owing to CDS by the Participant who did not deliver the Securities"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "46800+160",
+          "result": "46,960",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7f2558d592309f4805dcc4ec408dc2c81dfb6564c31ef3d06a0773609fc9bbff",
+        "reviewer": "reader-cacte-1",
+        "reason": "7.4.6: the purchase price plus all costs and expenses CDS incurs is immediately due from the participant who did not deliver. $46,800 + $160 = $46,960. A is the original value, C adds the costs to that, D leaves the costs out. Text read in the June 26, 2026 rules.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cds.ca/resource/en/660/cds-participant-rules-release-2026-06.pdf": "405bd2fe3ca010a1270c997d3d32075cc9232b93d2f666aff45035c492082f25"
+      }
+    },
+    "CACTE-SET-010": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Matching outside the agency requires reporting both items.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/24101-NI-May-27-2024.pdf?dt=20240521182620",
+          "edition": "NI 24-101, BCSC version May 27, 2024",
+          "locator": "1.2(1)(b)",
+          "quote": "unless the process is effected through the facilities of a clearing agency, the matched details and settlement instructions are reported to a clearing agency"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb768ab791cf754ee0fe53f02f9972ec89494ced958a6ed7c09883638e588bfc",
+        "reviewer": "reader-cacte-1",
+        "reason": "1.2(1)(b): unless matching is through a clearing agency's facilities, the matched details and settlement instructions are reported to a clearing agency. A, C and D each swap in trading authorizations or account mandates, which the section does not mention. May 27, 2024 version, still current on both registers; the November 2026 amendment is only proposed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/24101-NI-May-27-2024.pdf?dt=20240521182620": "303fae19127bba82a44bd034c7728fc79e63b139abbd6fffb860a9254cb2351f"
+      }
+    },
+    "CACTE-ETH-016": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Each recipient must sign a written agreement.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "5.10(1.1)(c)",
+          "quote": "has entered into a written agreement with each person or company that will receive the order and trade information"
+        },
+        {
+          "claim": "The marketplace needs a reasonable belief about use.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "5.10(1.1)(a)",
+          "quote": "reasonably believes that the information will be used solely for the purpose of capital markets research"
+        },
+        {
+          "claim": "The research must not target participants or clients.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338",
+          "edition": "NI 21-101, BCSC version October 15, 2020",
+          "locator": "5.10(1.1)(b)",
+          "quote": "that the research is not intended for the purpose of (A) identifying a particular marketplace participant or a client of the marketplace participant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60fffb0d8161245015e65f92ad1b6a1e8d26cda2ea0788de30dc7d5551f2f7e1",
+        "reviewer": "reader-cacte-1",
+        "reason": "5.10(1.1)(c) requires a written agreement with each person or company that will receive the information. A covers only the lead researcher; B and C are verbal. The further conditions in (a) and (b) are in the explanation and do not make another option right. The October 2020 consolidation is still current on the BCSC and OSC registers; the November 26, 2026 items there are proposals only.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Securities-Law/Instruments-and-Policies/Policy-2/21101-NI-October-15-2020.pdf?dt=20201015222338": "62cad465e032fb11e208443cd88c08e818bc73aa6a80b406f7d2d2f788e15586"
+      }
+    },
+    "CACTE-REG-005": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The order lapses 15 days after its date.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf",
+          "edition": "UMIR changes published by the CSA, November 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 10.5(1)",
+          "quote": "provided such interim order shall expire 15 days after the date on which the interim order is made unless"
+        },
+        {
+          "claim": "This is the order made without notice or hearing.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf",
+          "edition": "UMIR changes published by the CSA, November 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 10.5(1)",
+          "quote": "by an interim order without notice or hearing, order the restriction or suspension of access to the marketplace"
+        },
+        {
+          "claim": "A hearing, consent or a direction can change the result.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf",
+          "edition": "UMIR changes published by the CSA, November 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 10.5(1)(b)-(c)",
+          "quote": "consents to an extension of the interim order until a hearing of the matter is held; or (c) an applicable securities regulatory authority directs that the interim order be rescinded or extended"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4542686f1aea609ee0e34f57c4f24e4977de7da70dd072ffb8b2ecb468946a78",
+        "reviewer": "reader-cacte-1",
+        "reason": "UMIR 10.5(1): an interim order made without notice or hearing expires 15 days after its date unless a hearing starts, the person consents or a regulator directs otherwise. 6 May + 15 = 21 May. B is 10 days, C counts the order date as day one, D is 30 days. Currency: the clean UMIR text on the CSA site (November 2022, after approval of Notice 22-0140) has the same clause. Notice 20-0202 shows that project only extends 10.5 to listed derivatives, and the UMIR amendments of 2023 to 2026 do not touch it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf": "a4eef5abab99b9b3545b82ddaa49a3d7e2f06f881ceff7026a47345080e5b092"
+      }
+    },
+    "CACTE-CAP-007": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The offering price of $14 caps both sales and bids accepted.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3506(1)",
+          "quote": "must not offer for sale or accept any offer to buy all or any part of those securities at a price higher than the stated initial public offering price of the securities"
+        },
+        {
+          "claim": "Selling group members are covered.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3506(1)",
+          "quote": "as a member of a banking or selling group"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0633ea7911e827921fe52e945328889057a5d4f931aba0e37488cac166e2c0ff",
+        "reviewer": "reader-cacte-1",
+        "reason": "3506(1): during distribution an underwriter or banking or selling group member must not offer for sale or accept any offer to buy above the stated IPO price, so $14.00 is the cap. A and B are above it. D is allowed but is not the most it may charge. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-MET-029": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Tuesday and the directed Thursday are both standard.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Appendix-B-to-proposed-amendments-to-facilitate-T1-Proposed-Amendments-October-26-2023.pdf",
+          "edition": "Final T+1 amendments, clean copy (Bulletin 23-0150, October 26, 2023), effective May 27, 2024; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 1.1, Special Terms Order (i)-(ii)",
+          "quote": "the first business day following the date of the trade, or (ii) any settlement date specified in a special rule or direction referred to in subsection (2) of Rule 6.1 that is issued by an Exchange or a QTRS"
+        },
+        {
+          "claim": "Any other date, such as Wednesday or Friday, needs the mark.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Appendix-B-to-proposed-amendments-to-facilitate-T1-Proposed-Amendments-October-26-2023.pdf",
+          "edition": "Final T+1 amendments, clean copy (Bulletin 23-0150, October 26, 2023), effective May 27, 2024; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 1.1, Special Terms Order",
+          "quote": "that on execution would be settled on a date other than"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ebbbd0c62d993c01b61a96abde061c9ba593e10562646f64ec3b3f50473c859",
+        "reviewer": "reader-cacte-1",
+        "reason": "UMIR 1.1, Special Terms Order: an order that would settle on a date other than the first business day after trade or a date set by an Exchange direction. Tuesday and the directed Thursday are both standard, so only Wednesday and Friday need the mark. B and D include Tuesday; C and D include Thursday. Text is the final T+1 version; the December 22, 2025 contingent derivative change only adds an order type to the exclusions, and a regular board lot is not one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Appendix-B-to-proposed-amendments-to-facilitate-T1-Proposed-Amendments-October-26-2023.pdf": "7ba8d52257eea7e800f7272c764ebcb36ba780a98aa97fb459946967ac545c7b"
+      }
+    },
+    "CACTE-TRD-004": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The sale is marked short despite the deemed ownership exception.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf",
+          "edition": "CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026",
+          "locator": "Bulletin 26-0067, 3.2.2",
+          "quote": "the trade would still need to be marked as a ‘short sale’ on the marketplace under UMIR 6.2(1)(b)(viii)"
+        },
+        {
+          "claim": "Late delivery makes it a short sale.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf",
+          "edition": "CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026",
+          "locator": "Bulletin 26-0067, 3.2.2",
+          "quote": "Given that the seller would not expect to receive delivery of the shares until after settlement date, the trade would be considered a short sale pursuant to section 1.1 of UMIR."
+        },
+        {
+          "claim": "Exercising the warrants gives deemed ownership.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf",
+          "edition": "CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026",
+          "locator": "UMIR 1.1, deemed to own (d)",
+          "quote": "has a right or warrant to subscribe for the security and has exercised the right or warrant"
+        },
+        {
+          "claim": "An exempt order carries the other mark.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf",
+          "edition": "Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 6.2(1)(b)(viii)",
+          "quote": "a short sale but not including an order which is designated as a “short-marking exempt order”"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26879071a4e50ea323cfac1368530b2862e86927bcef4c0d481cc718e0a41cd2",
+        "reviewer": "reader-cacte-1",
+        "reason": "Bulletin 26-0067, 3.2.2: a seller relying on 'deemed to own' through exercised warrants must still mark the trade as a short sale under 6.2(1)(b)(viii), because delivery is expected after settlement. A confuses deemed ownership with a long sale; B concerns order conditions or settlement dates; C is removed by the stem. In force August 11, 2026, and 6.2(1)(b)(viii) was read in the July 2025 final text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf": "fb152e69e25f8ff35c04f2938d50206ebea9c373516e6aec78de968aaf553b36",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf": "fe4424e5d97ea90189a9b9dcd430b2ef9a878e801bb27c7491d3e7a3f8a7f248"
+      }
+    },
+    "CACTE-TRD-005": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The expectation must exist before the order goes to the executing dealer.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf",
+          "edition": "CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026",
+          "locator": "IDPC 4782(1)",
+          "quote": "Before submitting an order to a Dealer Member to sell a listed security on a Marketplace that on execution would result in a short sale, a Dealer Member that is not a Participant must have a reasonable expectation to settle any resulting trade on the intended settlement date."
+        },
+        {
+          "claim": "Deemed ownership is the exception the stem removes.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf",
+          "edition": "CIRO Bulletin 26-0067 with appendices, April 2, 2026, effective August 11, 2026",
+          "locator": "IDPC 4782(2)(i)",
+          "quote": "a person that is deemed to own the security, provided that the Participant has been reasonably informed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5389c53f69b89d7aba9d753ece2d42ba2a992bfd2bc3cfd8e0b5f66290597bb8",
+        "reviewer": "reader-cacte-1",
+        "reason": "IDPC 4782(1): a Dealer Member that is not a Participant must have the reasonable expectation before submitting the order to a Dealer Member. B and C fall later, once the executing dealer already holds the order; D is after the trade. The stem removes the 4782(2) deemed-ownership exception. Final text in Bulletin 26-0067, in force August 11, 2026.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2026/CIRO-Rules-Bulletin-Amendments-Respecting-Reasonable-Expectations-to-Settle-Short-Sales-April-2-2026.pdf": "fb152e69e25f8ff35c04f2938d50206ebea9c373516e6aec78de968aaf553b36"
+      }
+    },
+    "CACTE-TRD-028": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "One person must direct both managed accounts, alongside fair allocation.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf",
+          "edition": "Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 5.3(2)(b)(iii)",
+          "quote": "for a managed account and the client order is for a managed account under the direction of the same person and in respect of which executions are allocated between the various managed accounts on an equitable basis in accordance with the established practices of the Participant"
+        },
+        {
+          "claim": "The exception stays subject to the frontrunning rule.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf",
+          "edition": "Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "UMIR 5.3(2)",
+          "quote": "Despite subsection (1) but subject to Rule 4.1, a Participant is not required to give priority to a client order if"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d86eef4338e8fcbf8f6d17b21c067c7e2d3ce1df3894543ec71a44cf99a3930",
+        "reviewer": "reader-cacte-1",
+        "reason": "UMIR 5.3(2)(b)(iii): both orders are for managed accounts under the direction of the same person, with equitable allocation under established practices. The stem supplies the allocation, so common direction is what is left. Custodian, objectives and account size are not in the clause. Read in the July 2025 final text, later than Notice 22-0140; the December 2025 contingent derivative change adds a separate exception to 5.3.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf": "fe4424e5d97ea90189a9b9dcd430b2ef9a878e801bb27c7491d3e7a3f8a7f248"
+      }
+    },
+    "CACTE-TRD-031": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Ask the executing dealer and record the result.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3124(1)(iii)",
+          "quote": "the non-executing Dealer Member must follow-up with the executing Dealer Member if it identifies trade execution results that are inconsistent with the executing Dealer Member’s best execution disclosure and document the results of its inquiry"
+        },
+        {
+          "claim": "The attestation is a separate yearly duty.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3124(1)(ii)",
+          "quote": "must obtain an annual attestation from the executing Dealer Member"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "542d5588508d0089925f5688615506fd6a0718e6d2c4b8a04b0fcaa53c5205a1",
+        "reviewer": "reader-cacte-1",
+        "reason": "3124(1)(iii): the non-executing dealer must follow up with the executing dealer on inconsistent execution results and document the results of its inquiry. A and D name the clearing dealer, absent from the section. B is the separate yearly attestation in 3124(1)(ii). Final Stage 1 text (24-0014, in force September 28, 2024); no later approved amendment on the OSC and BCSC lists touches the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CACTE-TRD-032": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Other liquidity sources, including Canadian ones, must be considered.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3125(1)",
+          "quote": "must not include the practice of sending client orders in listed securities in bulk to a foreign intermediary for execution outside of Canada, without considering other liquidity sources, including liquidity sources within Canada"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34199cd17f8d4910fe7d7f6886cd0f313b5b0e51e99300d67933fa5ccab8f6da",
+        "reviewer": "reader-cacte-1",
+        "reason": "3125(1): no bulk sending of listed-security client orders to a foreign intermediary for execution abroad without considering other liquidity sources, including those within Canada. A leaves out Canada; B and C are custody and clearing, not liquidity. Final Stage 1 text (24-0014, in force September 28, 2024); no later approved amendment on the OSC and BCSC lists touches the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CACTE-TRD-033": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "A change that may affect best execution triggers a review. Actual harm is not needed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3126(1)",
+          "quote": "at least annually, and whenever there is a material change to the trading environment or market structure that may impact a Dealer Member’s ability to achieve best execution for its clients"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18d75adf4439abb602c3f2776ff838d9ed6b9c0375fe9a5be77166127d80f651",
+        "reviewer": "reader-cacte-1",
+        "reason": "3126(1): review at least annually and whenever a material change to the trading environment or market structure 'may impact' the dealer's ability to achieve best execution. A states that test. B waits for actual harm; C and D concern desk revenue, not client execution. The Stage 1 blackline skips from 3125 to 3127, so 3126 stands as in the November 2022 copy. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-TRD-034": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Information sources must be specified.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3126(2)(ii)",
+          "quote": "what information sources will be used"
+        },
+        {
+          "claim": "Recipients must be specified.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3126(2)(vi)",
+          "quote": "who will receive reports of the results"
+        },
+        {
+          "claim": "The rest of the list. It has no sample size or approval deadline.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3126(2)(i)-(v)",
+          "quote": "a description of any specific events that will trigger a review in addition to annual reviews, (v) how the Dealer Member evaluates whether its policies and procedures for best execution are effective"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "045f2a7bafc3d5217088445c992d8b8e4d43516a5eb07091b8654a66576c4d0b",
+        "reviewer": "reader-cacte-1",
+        "reason": "3126(2) lists (ii) what information sources will be used and (vi) who will receive reports of the results. A and D include a minimum sample size and C and D approval deadlines, neither of which is in (i) to (vi). November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DSK-013": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "This trade is on the list of trades left out.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7203(2)(ii)",
+          "quote": "a transaction in exchange listed debt securities executed on a Marketplace that transmits to the Corporation trade information required under National Instrument 23‐101"
+        },
+        {
+          "claim": "The dealer must not report it.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7203(2)",
+          "quote": "The following must not be reported under subsection 7203(1)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39354c26fbdcdabd18ba91b3f201a568e14178a03cd01494599db84db8a415f1",
+        "reviewer": "reader-cacte-1",
+        "reason": "7203(2)(ii): a transaction in exchange-listed debt executed on a Marketplace that sends the Corporation the NI 23-101 trade information must not be reported by the dealer. B, C and D each put an entry in the report. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DSK-014": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Assigned at 3 p.m. Tuesday, so due by 10 p.m. Tuesday.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7204(1)(ii)(a)",
+          "quote": "where the ISIN or CUSIP is assigned before 4:00 p.m., no later than 10:00 p.m. on the same business day that the ISIN or CUSIP number is assigned"
+        },
+        {
+          "claim": "A new issue without an identifier is still reported.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7203(2)(i)",
+          "quote": "if that transaction is a new issue of a debt security, it shall be reported within the timeframe stated in clause 7204(1)(ii)"
+        },
+        {
+          "claim": "Times are Eastern.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 1102(2)",
+          "quote": "are Eastern Standard Time, or Eastern Daylight Savings Time when in effect, unless stated otherwise"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ded88ae7c12944dfed70dc6ffe1909f5efe0e3b086773700348ac556f31b457",
+        "reviewer": "reader-cacte-1",
+        "reason": "7203(2)(i) keeps a new issue without an identifier reportable, and 7204(1)(ii)(a) sets 10 p.m. on the same business day when the ISIN is assigned before 4 p.m. 3 p.m. Tuesday gives 10 p.m. Tuesday. A uses the assignment cut-off as the deadline, D is the rule for assignment after 4 p.m., C mixes the two. 1102(2) makes times Eastern. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DSK-015": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Tacit consent counts, and reasonable knowledge is enough.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7109(2)(iii)",
+          "quote": "participating in or tacitly consenting to spreading rumours or information about issuers that are known, or ought reasonably to be known, to be false or misleading"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ef2092d34626d9204a3f9aac89b0992ace4aef15b990d5ec6bdbd89332e3520",
+        "reviewer": "reader-cacte-1",
+        "reason": "7109(2)(iii): tacitly consenting to spreading information about issuers 'known, or ought reasonably to be known' to be false or misleading. The minimum is constructive knowledge, C. B is actual knowledge, a higher bar; A and D need proof the rule never mentions. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DSK-016": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Circulating the notice is the breach, and an implied claim is enough.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 7109(2)(iv)",
+          "quote": "disseminating any information that falsely states or implies governmental approval of any institution or trading"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f90671e74cc947b13a996e9750dea5e68a61cf19bfade9fbc16011735566260c",
+        "reviewer": "reader-cacte-1",
+        "reason": "7109(2)(iv): 'disseminating any information that falsely states or implies governmental approval of any institution or trading'. Circulating the notice is dissemination. Drafting, approving and scheduling all come before anyone receives it. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DSK-017": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The duty lasts until the complaint is resolved.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3727(1)",
+          "quote": "the Approved Person must continue to co‐operate with the Dealer Member where they were employed or acted as an agent until the complaint has been resolved"
+        },
+        {
+          "claim": "Unauthorized trading is alleged misconduct under the complaint rule.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3721(2)(i)",
+          "quote": "or unauthorized trading relating to the client’s account"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0573fe3ef63e20d8f35e4b87ab63513a093af2cae2d611b2bfc81bcd0a80b43b",
+        "reviewer": "reader-cacte-1",
+        "reason": "3727(1): an Approved Person who moves to a different Dealer Member after a complaint must keep co-operating with the former one until the complaint has been resolved. 3721(2)(i) covers unauthorized trading. B, C and D are employment or registration events, not the end point in the rule. Stage 1 changed 3721(2) only by adding 'or other property'; the October 2026 complaint proposal is not in force. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DRV-011": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Both expenses and profit are listed factors.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3122(3)(iii)-(iv)",
+          "quote": "the expense involved in effecting the transaction or transactions, (iv) the fact that the Dealer Member is entitled to a profit"
+        },
+        {
+          "claim": "The whole price, with any markup, is assessed.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3122(3)",
+          "quote": "at an aggregate price (including any mark-up or mark-down) that is fair and reasonable, taking into consideration all relevant factors"
+        },
+        {
+          "claim": "OTC derivatives as principal are covered.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3122(2)(iii)",
+          "quote": "transact in over-the-counter derivatives with a client"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75471e1106f7eb0605c687dd8f380ff28602286efb5067f3bb7cb2ad9c78eb3a",
+        "reviewer": "reader-cacte-1",
+        "reason": "3122(3)(iii) and (iv) list the expense of effecting the transaction and the dealer's entitlement to a profit among the factors for a fair aggregate price, and 3122(2)(iii) covers OTC derivatives as principal. A and B leave out one listed factor and D both. Final Stage 1 text (24-0014, in force September 28, 2024); no later approved amendment on the OSC and BCSC lists touches the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CACTE-DRV-012": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The amount at risk is a pricing factor whatever the premium.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014); section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3122(3)(v)",
+          "quote": "the total dollar amount or dollar amount at risk of the transaction or transactions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c69bd9d119576aeb73bdf7871d5896bbc55bcdaa3f2b18813f54c5a87324c5ff",
+        "reviewer": "reader-cacte-1",
+        "reason": "3122(3)(v) requires considering the total dollar amount or dollar amount at risk of the transaction. For a written put that is the loss on exercise, whatever the premium. A, B and C are financing, hedging and funding results outside the transaction itself, not listed factors. Final Stage 1 text (24-0014, in force September 28, 2024); no later approved amendment on the OSC and BCSC lists touches the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CACTE-DRV-015": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Writing the option is what needs the margin account.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5710(2)",
+          "quote": "A Dealer Member writing over‐the‐counter options on behalf of a client must do so in a margin account."
+        },
+        {
+          "claim": "Issuing or guaranteeing raises a separate agreement duty.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5710(3)",
+          "quote": "A Dealer Member writing and issuing or guaranteeing over‐the‐counter options on behalf of a client must either"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9457a3e464c509fa2d4b9ecc88c302f938c6019022392591ec3485c4a4ec4a2",
+        "reviewer": "reader-cacte-1",
+        "reason": "5710(2): a Dealer Member writing OTC options on behalf of a client must do so in a margin account, so the requirement applies when the position is opened. A, B and D are later events that the clause does not mention. 5710(3) shows issuing or guaranteeing raises a separate duty. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DRV-016": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "This agreement is the alternative.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5710(3)(ii)",
+          "quote": "have and maintain with that client a supplementary over‐the‐counter options agreement defining the rights and obligations between them relating to transacting in over‐the‐counter options"
+        },
+        {
+          "claim": "The separate margin agreement is the first choice.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5710(3)(i)",
+          "quote": "have and maintain with that client a separate written margin agreement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e02d994c20543c9225c18f67fb04f49597bea56f838eb7174f4ce7405dc9513",
+        "reviewer": "reader-cacte-1",
+        "reason": "5710(3): for OTC options it writes and guarantees, the dealer needs (i) a separate written margin agreement or (ii) a supplementary over-the-counter options agreement defining rights and obligations. A, B and C are other documents, not the listed alternative. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-DRV-017": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The difference is measured from the underlying price.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5711(1)(ii)(a)",
+          "quote": "for equity, index participation unit, debt or currency options, any difference between the market price of the underlying interest"
+        },
+        {
+          "claim": "None of it can move to another option.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5711(1)(ii)",
+          "quote": "the exercise price of the option has value only in providing the amount of margin required on that particular option"
+        },
+        {
+          "claim": "Each option stands alone.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 5711(1)(ii)",
+          "quote": "each option must be margined separately"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "127f9dcee43a702c51724cd87cb134c34394ac23e9003908239c84910335b94e",
+        "reviewer": "reader-cacte-1",
+        "reason": "5711(1)(ii): each option must be margined separately, and the difference between underlying price and exercise price 'has value only in providing the amount of margin required on that particular option'. Nothing moves to the unrelated call, so B, C and D all fail. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-ETH-003": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "Market making in a related security must be disclosed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3608(2)(vi)",
+          "quote": "if it is making a market in any equity security or equity related security of the subject issuer"
+        },
+        {
+          "claim": "Convertibles count.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3606(1), equity related security",
+          "quote": "including derivatives, convertible securities and income trust units"
+        },
+        {
+          "claim": "Pointing elsewhere is only for long multi-issuer or electronic reports.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3612(1)",
+          "quote": "covering six or more issuers, the report may direct the reader to where the disclosures required under sections 3608, 3609 and 3616 may be found, or (ii) electronically"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85d9f1d22a7195d435633b6783307a4bc25aefdc4e6f4b4694059b06176ca9db",
+        "reviewer": "reader-cacte-1",
+        "reason": "3608(2)(vi) requires disclosure of market making in any equity or equity related security, and 3606 counts convertibles. 3612(1) allows pointing elsewhere only for reports on six or more issuers or sent electronically, so a printed report on one issuer must carry it. A, B and D all sit outside the report. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CACTE-ETH-007": {
+      "author": "collector-cacte",
+      "citations": [
+        {
+          "claim": "The report states whether and how far.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3613(1)(i)",
+          "quote": "whether, and to what extent, an analyst has visited the issuer’s material operations"
+        },
+        {
+          "claim": "Only issuer-paid travel adds a disclosure, not dealer-paid costs.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules clean copy dated November 24, 2022; section unchanged in regulator amendment notices through June 22, 2026 (OSC and BCSC lists checked to October 29, 2026)",
+          "locator": "IDPC 3613(1)(ii)",
+          "quote": "if the issuer has paid or reimbursed any of the analyst’s travel expenses with respect to the visit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "faf48249a4706647658b909e670fb6da0f0932086723b384b473bfeb3653a91c",
+        "reviewer": "reader-cacte-1",
+        "reason": "3613(1)(i): the report must disclose whether, and to what extent, an analyst has visited the issuer's material operations. Travel cost matters under (ii) only if the issuer paid, and here the dealer did, so B fails. A and D are details the section does not ask for. November 2022 copy; I searched every IDPC amendment approved since (margin 2023, T+1, Stage 1, 24-0076, 24-0199, cost reporting, proficiency, financing, short sales) and none changes this clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    }
+  }
+}

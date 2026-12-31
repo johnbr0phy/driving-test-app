@@ -68,7 +68,7 @@ Q = [
         "DOT uses a boiling point colder than -90 degrees C at this pressure for refrigerated liquefied gases. The temperature of the container alone cannot establish that property.",
         "F005 49 CFR 173.115(g)",
     ),
-    ("A trailer displays DANGEROUS for mixed non-bulk freight. One facility loads a single Table 2 category. At what gross weight does that category first need its own placard?",
+    ("A trailer shows DANGEROUS for mixed non-bulk freight. At what gross weight loaded at one facility must a Table 2 category first have its own placard?",
      "1,000 kg",
      ["500 kg", "1,500 kg", "2,000 kg"],
      "DOT permits DANGEROUS for certain mixed loads in non-bulk packages. A category loaded at one facility at 1,000 kg gross or more still needs its own placard.",

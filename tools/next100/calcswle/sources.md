@@ -643,3 +643,11 @@ These professional recommendations inform applied ethics scenarios. Identify the
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [California Board of Psychology Laws and Regulations, 2023 edition](https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf) (fetched 2026-12-30).
+- [DHCS Behavioral Health Information Notice 23-051, September 28, 2023](https://www.dhcs.ca.gov/wp-content/uploads/2025/10/BHIN-23-051.pdf) (fetched 2026-12-30).
+- [California Statewide Health Information Policy Manual, June 2025](https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf) (fetched 2026-12-30).
+- [Assembly Privacy Committee analysis of SB 1184, June 21, 2022 hearing](https://apcp.assembly.ca.gov/sites/privacycp.assembly.ca.gov/files/SB%201184%20%28Cortese%29%20.pdf) (fetched 2026-12-30).
+- [Santa Cruz Superior Court release form, version April 5, 2025](https://www.santacruz.courts.ca.gov/system/files/forms-and-filings/cc-packet-april-2025.pdf) (fetched 2026-12-30).

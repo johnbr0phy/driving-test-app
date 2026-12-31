@@ -1,0 +1,352 @@
+{
+  "bank": "data/nbrc-rt-questions.json",
+  "sources": "tools/next100/nbrcrt/sources.md",
+  "items": {
+    "NBRT-DAT-014": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "Chronic respiratory acidosis covers 3 to 5 days, with 3.5 per 10 mm Hg.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 4, compensation table",
+          "quote": "Chronic respiratory acidosis (3-5 days) Increase in [HCO3-]= 3.5(∆ PaCO2/10)"
+        },
+        {
+          "claim": "The acute rule gives 1 per 10 mm Hg.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 4, compensation table",
+          "quote": "Acute respiratory acidosis Increase in [HCO3-]= ∆ PaCO2/10"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.5*20/10",
+          "result": "7",
+          "unit": "mEq/L",
+          "target": "answer"
+        },
+        {
+          "expression": "3.5*20/10",
+          "result": "7",
+          "unit": "mEq/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "20/10",
+          "result": "2",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "53ff4c48c324f4250da4b15e0a45cf27684aae2eaf2de90a88eca1a56ccd59af",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "The ATS step 4 table gives chronic respiratory acidosis (3-5 days) a bicarbonate rise of 3.5 per 10 mm Hg. Five days fits, and I get 3.5 x 2 = 7 mEq/L. A is the acute rule (1 per 10). C and D use 2 and 5 per 10, which the table gives for respiratory alkalosis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs": "f932554cfd38374b5773c77903ce5d206aa51a53f0001a384ca138b2d91f67fa"
+      }
+    },
+    "NBRT-DAT-017": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "A ratio below 1 suggests an added normal gap acidosis.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 6",
+          "quote": "< 1.0, then a concurrent non-anion gap metabolic acidosis is likely to be present"
+        },
+        {
+          "claim": "A ratio above 2 suggests metabolic alkalosis.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 6",
+          "quote": "> 2.0, then a concurrent metabolic alkalosis is likely to be present"
+        },
+        {
+          "claim": "The ratio is gap change over bicarbonate change.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 6",
+          "quote": "Assess the ratio of the change in the anion gap (∆AG ) to the change in [HCO3-]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6/12",
+          "result": "0.5",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9c069daac0b7b0679a34d8bba374b1e48e80e3280589b79b094cf9927cc36215",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "ATS step 6 takes gap rise over bicarbonate fall. I get 6/12 = 0.5, and a ratio below 1.0 makes a concurrent normal gap metabolic acidosis likely. B needs a ratio above 2.0. The ratio does not diagnose C or D, and the stem gives no PaCO2 to assess either.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs": "f932554cfd38374b5773c77903ce5d206aa51a53f0001a384ca138b2d91f67fa"
+      }
+    },
+    "NBRT-DAT-020": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "The acute rule is the PaCO2 change divided by 10. The table adds a tolerance of 3.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 4, compensation table",
+          "quote": "Acute respiratory acidosis Increase in [HCO3-]= ∆ PaCO2/10"
+        },
+        {
+          "claim": "The larger distractor uses the chronic rule.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 4, compensation table",
+          "quote": "Increase in [HCO3-]= 3.5(∆ PaCO2/10)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(70-40)/10",
+          "result": "3",
+          "unit": "mEq/L",
+          "target": "answer"
+        },
+        {
+          "expression": "70-40",
+          "result": "30",
+          "unit": "mm Hg",
+          "target": "explanation"
+        },
+        {
+          "expression": "30/10",
+          "result": "three",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "3.5*30/10",
+          "result": "10.5",
+          "unit": "mEq/L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "87072f4e06af40ed1a671baf894185e3ea168e4bcf8c03d4842c387709b10320",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "The ATS acute rule is the PaCO2 change divided by 10. I get (70 - 40)/10 = 3 mEq/L. A doubles the rule, B counts only one 10 mm Hg step and C is the chronic estimate (3.5 x 3 = 10.5).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs": "f932554cfd38374b5773c77903ce5d206aa51a53f0001a384ca138b2d91f67fa"
+      }
+    },
+    "NBRT-DAT-028": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "pH over 7.45 is alkalemia.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Step 2",
+          "quote": "pH > 7.45 alkalemia This is usually the primary disorder"
+        },
+        {
+          "claim": "A primary fall in PaCO2 with raised pH is respiratory alkalosis. Low PaCO2 reflects increased alveolar ventilation (inference).",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Table 1",
+          "quote": "Respiratory alkalosis ↑ ↓ in PaCO2 ↓ in [HCO3-]"
+        },
+        {
+          "claim": "A primary bicarbonate gain would raise bicarbonate and PaCO2.",
+          "url": "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs",
+          "edition": "ATS Interpretation of ABGs, live page read 2026-12-30",
+          "locator": "Table 1",
+          "quote": "Metabolic alkalosis ↑ ↑ in HCO3- ↑ in PaCO2"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c44ccf0249f8490a19d46a2d87971ff14ca154ddef8f8c9c68b5150d77704bba",
+        "reviewer": "reader-nbrcrt-2",
+        "reason": "ATS step 2 makes pH 7.52 alkalemia. Step 3 and Table 1 make high pH with low PaCO2 respiratory alkalosis, and a PaCO2 of 28 results from increased alveolar ventilation, so D is the primary change. A would raise PaCO2 and lower pH. B is absent, since 22 mEq/L is not raised, and Table 1 pairs a primary gain with a rise in PaCO2, not a fall. C alone would lower pH. The new explanation is accurate: it says only that bicarbonate is not elevated, which holds for 22 under any usual reference range, and it correctly uses that to exclude metabolic alkalosis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs": "f932554cfd38374b5773c77903ce5d206aa51a53f0001a384ca138b2d91f67fa"
+      }
+    },
+    "NBRT-DEV-001": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "Thick, copious secretions rule out an HME.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/12.05.0782.pdf",
+          "edition": "AARC Humidification guideline, 2012",
+          "locator": "HMV 4.1",
+          "quote": "Use of an HME is contraindicated for patients with frank bloody or thick, copious secretions."
+        },
+        {
+          "claim": "Replace the HME with a heated humidifier.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/12.05.0782.pdf",
+          "edition": "AARC Humidification guideline, 2012",
+          "locator": "HMV 10.5",
+          "quote": "an HH should replace the HME"
+        },
+        {
+          "claim": "Secretions raise resistance and may, but need not, raise peak pressure.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/12.05.0782.pdf",
+          "edition": "AARC Humidification guideline, 2012",
+          "locator": "HMV 10.6",
+          "quote": "The presence of copious secretions increases the resistance of air flow through the HME. This event may increase peak pressures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "831257514cd851b1343ff4b5385ff144087fc8a979b78ff5da601e3a85d4d49b",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "AARC 2012 HMV 4.1 contraindicates an HME with thick, copious secretions, and 10.5 says a heated humidifier should replace it. The replacement is triggered by the secretions, so B adds a condition the guideline does not require. C and D both keep a contraindicated exchanger. HMV 10.6 says secretions 'may' raise peak pressure, which supports the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aarc.org/wp-content/uploads/2014/08/12.05.0782.pdf": "a7373f7f10098d841629135c96d1ed9a3f03c48b30449e5a5167483b61e38303"
+      }
+    },
+    "NBRT-AIR-012": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "Preference, toleration and effectiveness guide therapy for symptomatic retention.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/nonpharmacologic_2013.pdf",
+          "edition": "AARC Nonpharmacologic Airway Clearance Therapies, 2013",
+          "locator": "Non-CF recommendations, item 3",
+          "quote": "ACT may be considered in patients with COPD with symptomatic secretion retention, guided by patient preference, toleration, and effectiveness of therapy"
+        },
+        {
+          "claim": "The recommendation is for hospitalized patients without cystic fibrosis.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/nonpharmacologic_2013.pdf",
+          "edition": "AARC Nonpharmacologic Airway Clearance Therapies, 2013",
+          "locator": "Abstract",
+          "quote": "ric patients without cystic fibrosis, 1) chest physiotherapy (CPT) is not recommended"
+        },
+        {
+          "claim": "Cough matters to whether therapy is needed at all.",
+          "url": "https://www.aarc.org/wp-content/uploads/2014/08/nonpharmacologic_2013.pdf",
+          "edition": "AARC Nonpharmacologic Airway Clearance Therapies, 2013",
+          "locator": "Non-CF recommendations, item 4",
+          "quote": "ACT is not recommended if the patient is able to mobilize secretions with cough"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12056d6ca47b77a52e74e4a915b5eafc1b20819a6083c91bfca6e126ba9a1690",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "AARC 2013 non-CF recommendation 3 says clearance therapy for COPD with symptomatic retention is guided by patient preference, toleration and effectiveness, which is D. A substitutes cough frequency and sputum color, B exacerbations and airflow grade, and C sputum volume and cough strength. Cough ability appears only in item 4, on whether therapy is needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aarc.org/wp-content/uploads/2014/08/nonpharmacologic_2013.pdf": "1c4f40a7be76638d682bec562afd0d7f8d17eac7259b035640f20ad33f817ac1"
+      }
+    },
+    "NBRT-AIR-015": {
+      "author": "collector-nbrcrt",
+      "citations": [
+        {
+          "claim": "Deep suctioning is for failed shallow suctioning.",
+          "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf",
+          "edition": "AARC Artificial Airway Suctioning, 2022",
+          "locator": "Abstract, recommendation 9",
+          "quote": "deep suctioning should only be used when shallow suctioning is ineffective"
+        },
+        {
+          "claim": "Saline is generally avoided.",
+          "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf",
+          "edition": "AARC Artificial Airway Suctioning, 2022",
+          "locator": "Abstract, recommendation 5",
+          "quote": "the use of normal saline solution should generally be avoided during suctioning"
+        },
+        {
+          "claim": "Suction is limited to 15 seconds.",
+          "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf",
+          "edition": "AARC Artificial Airway Suctioning, 2022",
+          "locator": "Abstract, recommendation 8",
+          "quote": "suction should be applied for a maximum of 15 s per suctioning procedure"
+        },
+        {
+          "claim": "Routine bronchoscopy is not recommended.",
+          "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf",
+          "edition": "AARC Artificial Airway Suctioning, 2022",
+          "locator": "Abstract, recommendation 10",
+          "quote": "routine bronchoscopy for secretion removal is not recommended"
+        },
+        {
+          "claim": "Shallow suctioning stops at the tube end, so deep suctioning goes past it.",
+          "url": "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf",
+          "edition": "AARC Artificial Airway Suctioning, 2022",
+          "locator": "Shallow versus deep suctioning, study description",
+          "quote": "the suction catheter was inserted no further than the end of the ETT in the shallow suction group"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4f453a707eec85c22810706a3907427781cc8f11b191beea40a346c983e1914",
+        "reviewer": "reader-nbrcrt-1",
+        "reason": "AARC 2022 recommendation 9 allows deep suctioning when shallow suctioning is ineffective, and the cited trial defines shallow as no further than the tube end. Failure at that depth supports C. A conflicts with recommendation 5 on saline, B exceeds the 15-second maximum in recommendation 8 and D conflicts with recommendation 10.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf": "ca55d8ff5ae39a6dc93991bf295e78902855a3e410063b062435f406385fce5b"
+      }
+    }
+  }
+}

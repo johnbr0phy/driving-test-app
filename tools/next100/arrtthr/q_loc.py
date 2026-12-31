@@ -65,7 +65,7 @@ Q = [
      "Slice location lines on a scout relate the transverse section to visible skeletal landmarks. The axial window changes tissue display on just one section.",
      "F135 IAEA Radiation Oncology Physics pp. 231 and 233, 7.4.7.1 and Fig. 7.8"),
 
-    ("A patient's beam crosses lung and soft tissue. Which property can a planning system derive from CT values for heterogeneity corrections?",
+    ("A patient's beam crosses lung and soft tissue. What can planning software derive from CT values to correct for this?",
      "Electron density",
      ["Oxygen tension", "Tissue weighting factor", "Cell survival fraction"],
      "An electron density calibration converts CT numbers into estimates of electron density for the calculation. CT values do not measure the survival of irradiated cells.",

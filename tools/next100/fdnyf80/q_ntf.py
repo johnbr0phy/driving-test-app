@@ -23,7 +23,7 @@ Q = [
      "The public address system combines a microphone, amplifier and loudspeakers. The amplifier boosts the sound for distribution through the speakers.",
      "F132 FDNY F-80 section 2 p. 20, Public Address System, and section 10.11 p. 53"),
 
-    ("An alarm can send spoken instructions to occupants. What return voice link is needed for voice communication capability under FC 202?",
+    ("An alarm can speak instructions to occupants. What return voice link does FC 202 require for voice capability?",
      "None required",
      ["A warden phone", "An entrance intercom", "A portable radio"],
      "One-way voice communication through the alarm system is sufficient under this definition. Two-way communication is also possible.",

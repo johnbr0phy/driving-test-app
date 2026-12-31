@@ -1,6 +1,6 @@
 Q = [
     (
-        'A CBCA board considers closing a division. Employees want continuity, creditors want lower costs and shareholders want a sale. To whom do directors owe their duty of loyalty?',
+        "A CBCA board considers closing a division. To whom do directors owe their duty of loyalty?",
         'Corporation itself', ['Shareholders as a class', 'Affected employees', 'Unsecured creditors'],
         "The directors must act honestly and in good faith in the corporation's best interests. They may weigh the interests of employees, creditors and shareholders without making any one of those groups the beneficiary of the duty.",
         'F071 CBCA 122(1)(a), 122(1.1)',
@@ -24,14 +24,14 @@ Q = [
         'F074 CBCA 42',
     ),
     (
-        'A director pays a CBCA judgment for an unlawful dividend. Some colleagues voted in favour while others formally dissented. From which directors can the payer claim statutory contribution?',
-        'Those who approved or consented', ['Those who received the dividend', 'Those present at the payment date', 'Those who prepared the accounts'],
+        "A director pays a CBCA judgment for an unlawful dividend. Which other directors can be made to contribute?",
+        "Those who approved or consented", ["Those who received the dividend", "Those present at the payment date", "Those who prepared the accounts"],
         'The right to contribution turns on voting for or consenting to the unlawful act. Receiving a distribution involves a different route to possible recovery.',
         'F075 CBCA 118(2)(c), 118(3), 123(4)',
     ),
-    ("A CBCA director relies in good faith on a consultant's acquisition report. What makes the professional report defence available for a particular statement?",
+    ("When does the CBCA good-faith reliance defence cover a statement in a consultant's report?",
      "The author's profession lends it credibility",
-     ["Appointment by independent directors", "A retainer covering the last fiscal year", "Prior work for the acquisition target"],
+     ["Independent directors appointed the author", "The author was on retainer last year", "The author worked for the target before"],
      "The defence turns on whether the author's profession gives credibility to the statement relied on. Prior service or appointment by a committee cannot establish that link.",
      "F076 CBCA 123(5)(a)-(b)"),
     (
@@ -59,13 +59,13 @@ Q = [
         'F080 CBCA 123(1)(a)-(c)',
     ),
     (
-        'A CBCA corporation advances defence costs to a director. The proceeding establishes that the director failed the statutory good-faith condition. What happens to the advance?',
-        'Director returns the full amount paid', ['Director returns only the excess costs', 'Corporation deducts insurance proceeds', 'Corporation absorbs reasonable legal fees'],
+        "A CBCA director received advances for defence costs but failed the good-faith condition. What happens to the money?",
+        "Director repays the full amount", ["Director repays only excess costs", "Corporation deducts insurance proceeds", "Corporation absorbs reasonable fees"],
         'Advances are conditional on meeting the statutory conduct tests. The director must repay the money if a test fails, even if the initial outlay covered reasonable costs.',
         'F081 CBCA 124(1)-(3)',
     ),
     (
-        'A CBCA by-law is rejected by its required vote. Directors adopt different wording with substantially the same effect. When can the replacement take effect?',
+        "Shareholders reject a CBCA by-law. Directors adopt one with substantially the same effect. When does it take effect?",
         'Upon shareholder confirmation', ['Upon a second board resolution', 'When meeting notices circulate', 'When the chair signs the minutes'],
         'A new resolution with substantially the same purpose or effect must wait for shareholder confirmation, including confirmation as amended. Rewriting the text does not restore immediate effect.',
         'F082 CBCA 103(4)',
@@ -76,9 +76,9 @@ Q = [
         'The CBCA measures the two-year limit from the resolution authorizing the act. A later payment does not restart it.',
         'F083 CBCA 118(1)-(2), 118(7)',
     ),
-    ("For CBCA indemnity in a criminal proceeding enforced by a monetary penalty, what must accompany honesty and good faith?",
-     "Reasonable grounds to believe the conduct lawful",
-     ["A sincere belief that prosecution was unlikely", "Prior written authorization from corporate counsel", "Approval of the conduct by independent directors"],
+    ("For CBCA indemnity in a criminal case enforced by a monetary penalty, what is needed besides honesty and good faith?",
+     "Reasonable belief the conduct was lawful",
+     ["Sincere belief prosecution was unlikely", "Prior written approval from counsel", "Approval by independent directors"],
      "For criminal or administrative proceedings enforced by a monetary penalty, the person must reasonably have believed the conduct lawful. A belief about the chances of prosecution addresses a different issue.",
      "F084 CBCA 124(3)"),
     (
@@ -88,8 +88,8 @@ Q = [
         'F085 NP 58-201 3.4(b)',
     ),
     (
-        'A CBCA director approves shares for machinery worth less than the equivalent cash issue price. Which finding on the valuation shortfall supports the specific statutory defence?',
-        'Unknown and beyond reasonable discovery', ['Unknown but apparent from available records', 'Known but disclosed to the other directors', 'Known but immaterial to the voting outcome'],
+        "A CBCA director approved shares for machinery worth less than their cash price. What finding on the shortfall supports the specific statutory defence?",
+        "Unknown and not reasonably discoverable", ["Unknown but apparent from the records", "Known but disclosed to other directors", "Known but immaterial to the vote"],
         'The director must prove both lack of knowledge and inability reasonably to have known of the shortfall. Missing a gap that available records would have revealed fails the second test.',
         'F086 CBCA 118(1), 118(6)',
     ),

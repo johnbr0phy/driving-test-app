@@ -1,37 +1,37 @@
 Q = [
-    ("An Investment Representative approved only for institutional bond orders receives a retail request to sell bonds. What additional approval would allow acceptance?",
-     "CIRO approval to deal with retail clients",
-     ["Written delegation from a retail Supervisor", "CIRO approval for more product types", "Written authority from the retail client"],
+    ("An Investment Representative approved only for institutional bond orders gets a retail order to sell bonds. What would allow acceptance?",
+     "CIRO approval for retail clients",
+     ["Written delegation from a retail Supervisor", "CIRO approval for more products", "Written authority from the client"],
      "Approval limits both the products and the clients a representative may handle. The bond falls within the product approval, but taking this client's order requires retail approval.",
      "F129 CIRO IDPC, August 11, 2026, 2553(3)(i) and (iii)(b), prior approval and client type"),
 
-    ("A representative can sell mutual funds, government debt and certain deposits. Which deposit from a federally regulated bank falls outside that approval?",
+    ("A representative can sell mutual funds, government debt and certain deposits. Which bank deposit falls outside that approval?",
      "Fixed rate plus a stock index bonus",
      ["Fixed rate plus a renewal bonus", "Rate that rises on fixed dates", "Fixed rate paid in foreign currency"],
      "A deposit falls outside this category if any part of its return tracks another financial instrument or index. A rate that rises by agreed amounts on fixed dates has no such link.",
      "F130 CIRO IDPC, August 11, 2026, 2553(3)(iv)(a), deposit instrument exclusion"),
 
-    ("How long does close supervision last for a new retail Registered Representative with no prior approval, and which reports must the dealer keep?",
+    ("How long is a new retail Registered Representative with no prior approval closely supervised, and which reports must the dealer keep?",
      "Six months, each monthly report",
-     ["Three months, each monthly report", "Six months, a final summary", "Three months, a final summary"],
+     ["Three months, each monthly report", "Six months, one final report", "Three months, one final report"],
      "Close supervision runs for six months from approval. The dealer must complete and keep every monthly report for CIRO inspection, so a summary alone falls short.",
      "F131 CIRO IDPC, August 11, 2026, 3947(1)-(3), close supervision and monthly reports"),
 
-    ("Noor has just completed eight months of approval at an SRO member firm to trade for retail clients but not to advise them. Which retail role qualifies for the close-supervision exception?",
+    ("Noor was approved for eight months at an SRO member firm to trade for retail clients but not advise them. For which retail role can she skip close supervision?",
      "Investment Representative alone",
      ["Registered Representative alone", "Either representative role", "Neither representative role"],
      "Six months of prior approval to trade or advise for retail clients qualifies an Investment Representative. A Registered Representative needs six months of prior approval to advise on retail trades.",
      "F132 CIRO IDPC, August 11, 2026, 3947(1) and (2)(i)-(ii), previous approval exceptions"),
 
-    ("A central team screens trades in a retail managed account. Its head signs off on purchases. Who remains primarily responsible for suitability?",
+    ("A central team screens trades in a retail managed account and its head signs off. Who is primarily responsible for suitability?",
      "Assigned Portfolio Manager",
      ["Central review team leader", "Branch trading Supervisor", "Chief Compliance Officer"],
      "The Portfolio Manager assigned to the account remains responsible for assessing suitability. Central screening can assist with the work but cannot take over that duty.",
      "F133 CIRO IDPC, August 11, 2026, 3406(1)-(2), primary responsibility and delegation"),
 
-    ("A pension fund places a bond order in a non-exempt institutional advisory account. When is the Registered Representative's suitability check due?",
+    ("A pension fund places a bond order in a non-exempt institutional advisory account. When is the suitability check due?",
      "Before accepting the order",
-     ["After acceptance, before routing", "On execution of the order", "At settlement of the trade"],
+     ["After acceptance, before routing", "On execution", "At settlement"],
      "The dealer must supervise the representative's compliance with the institutional suitability requirement. The assessment must precede acceptance, even if routing occurs later.",
      "F134 CIRO IDPC, August 11, 2026, 3951(1), 3403(1)(i) and 3404, supervision and exemptions"),
 
@@ -41,9 +41,9 @@ Q = [
      "The designated Supervisor must review each account at least once a month. A delegate may prepare figures, but the Supervisor must perform the review.",
      "F135 CIRO IDPC, August 11, 2026, 3970(1) and (3), discretionary account review"),
 
-    ("What decision about a Registered Representative must the Supervisor base on a discretionary account's returns?",
-     "Keeping authority to trade for that client",
-     ["Keeping authority to approve new accounts", "Changing the limit on personal trades", "Changing the split of fees with the branch"],
+    ("What must a Supervisor decide about a Registered Representative from a discretionary account's returns?",
+     "Whether to keep that trading authority",
+     ["Whether to keep account opening authority", "Whether to change personal trade limits", "Whether to change the fee split"],
      "The Supervisor must decide if the Registered Representative should continue trading for this client. The decision depends on the performance of that specific account.",
      "F136 CIRO IDPC, August 11, 2026, 3970(2)-(3), continued authority of the representative"),
 
@@ -53,7 +53,7 @@ Q = [
      "The dealer has 90 days from approval to provide training suited to the products and clients and notify CIRO. Finishing on day 50 leaves 40 days to give notice.",
      "F137 CIRO IDPC, August 11, 2026, 2604(1)(i) and (a), 2605(2), 2625(2), and CIRO GN-2600-25-002, training for new representatives"),
 
-    ("A first-time Supervisor completes mandatory conduct training 12 days after approval. How many days remain for the dealer to notify CIRO?",
+    ("A first-time Supervisor completes conduct training 12 days after approval. How many days remain to notify CIRO?",
      "18 days",
      ["30 days", "78 days", "12 days"],
      "The ordinary 30-day deadline applies to both completion and notification. Counting from approval leaves 30 minus 12, or 18 days, for the notice.",
@@ -83,15 +83,15 @@ Q = [
      "Along with explaining how benchmarks help clients judge performance, the dealer must describe any benchmark information choices it offers. Detailed index construction rules are unnecessary.",
      "F142 CIRO IDPC, August 11, 2026, 3216(5)(ii)(m), investment performance benchmarks"),
 
-    ("An existing retail client first reveals plans to buy shares with a bank loan. When must the dealer renew eight-month-old leverage disclosure?",
+    ("A retail client first reveals plans to buy shares with a loan. When must the dealer renew eight-month-old leverage disclosure?",
      "On learning of the plan",
      ["On approval of the loan", "On receipt of the funds", "On acceptance of the order"],
      "The dealer first learns of the intended borrowing now. The six-month exception has expired, and borrowing from another lender still requires a statement and positive acknowledgement of receipt.",
      "F143 CIRO IDPC, August 11, 2026, 3217(1)-(2), and CIRO GN-3200-22-001 section 1, off-book borrowing"),
 
-    ("A retail client last acknowledged the leverage statement seven months ago. When must the dealer repeat disclosure and acknowledgement for its first leveraged purchase recommendation?",
+    ("A retail client acknowledged the leverage statement seven months ago. When must it be repeated for the dealer's first leveraged purchase recommendation?",
      "Before making the recommendation",
-     ["When the client accepts the recommendation", "Before the lender advances the funds", "When the client submits a purchase order"],
+     ["When the client accepts it", "Before the lender advances funds", "When the client places the order"],
      "The six-month exception has expired. The dealer must give the client the statement and obtain positive acknowledgement before recommending the purchase.",
      "F144 CIRO IDPC, August 11, 2026, 3217(1)(i)-(ii) and (2), initial recommendation"),
 ]

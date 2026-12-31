@@ -1,0 +1,58 @@
+Q = [
+    (
+        "A pregnant patient previously delivered twins at 32 weeks and miscarried at eight weeks. Which notation fits?",
+        "G3 P1",
+        ["G4 P2", "G3 P2", "G4 P1"],
+        "Count the twin pregnancy once, the early loss once and the current pregnancy once. Only the twin delivery contributes to parity.",
+        "F001 H9_7 2025, Gravidity and Parity",
+    ),
+    (
+        "A woman's calf cramps during walks and recovers with rest. Pedal pulses are weak. What fits best?",
+        "Peripheral arterial disease",
+        ["Chronic venous insufficiency", "Deep vein thrombosis", "Lumbar spinal stenosis"],
+        "Reproducible exertional pain relieved by rest suggests claudication. Weak distal pulses support reduced arterial flow.",
+        "F004 M5_9 2025, Table 5.9, peripheral arterial disease",
+    ),
+    (
+        "A woman's cardiac examination reveals a low-pitched sound just after S2. What is it?",
+        "Third heart sound",
+        ["Fourth heart sound", "Split first heart sound", "Systolic ejection click"],
+        "An S3 gallop follows the second heart sound. An S4 occurs just before the first heart sound.",
+        "F003 M5_3 2025, Auscultation, gallops",
+    ),
+    (
+        "A woman develops anorexia and diffuse abdominal pain. Rebound tenderness localizes to the right lower quadrant. What leads the differential?",
+        "Appendicitis",
+        ["Cholecystitis", "Acute cystitis", "Ureteral colic"],
+        "The shift from diffuse pain to focal right lower tenderness with rebound and appetite loss suggests appendicitis.",
+        "F006 M11_5 2025, Appendicitis, physical exam",
+    ),
+    (
+        "A patient describes oral and anal contact. Which of the CDC's five Ps identifies these exposure sites?",
+        "Practices",
+        ["Protection", "Partners", "Past infections"],
+        "The practices domain records types of sexual contact and helps identify exposed sites. The partners domain focuses on whom the patient has sex with.",
+        "F002 STIG 2021, Box 1, sexual history",
+    ),
+    (
+        "A woman has a goiter, tachycardia, tremor and prominent eyes. Which disorder best explains the combination?",
+        "Hyperthyroidism",
+        ["Hypothyroidism", "Pheochromocytoma", "Panic disorder"],
+        "Thyroid enlargement and eye signs accompanying adrenergic symptoms point to thyroid hormone excess. Tremor and tachycardia alone are less specific.",
+        "F009 M7_6 2025, Table 7.6b, manifestations of hyperthyroidism",
+    ),
+    (
+        "A patient walks unsteadily. Which maneuver directly tests coordination of the lower limbs?",
+        "Heel-to-shin testing",
+        ["Plantar reflex testing", "Resisted ankle flexion", "Great toe position testing"],
+        "Sliding the heel along the opposite shin tests coordinated movement, a component of the cerebellar examination.",
+        "F008 M9_3 2025, Cerebellar Function",
+    ),
+    (
+        "A teenager develops abrupt, severe unilateral scrotal pain and swelling. Which diagnosis needs urgent surgical assessment?",
+        "Testicular torsion",
+        ["Acute epididymitis", "Testicular cancer", "Thrombosed varicocele"],
+        "Twisting of the spermatic cord compromises blood flow. Sudden severe pain and swelling warrant emergency evaluation to preserve the testicle.",
+        "F010 H8_9 2025, Testicular Torsion",
+    ),
+]

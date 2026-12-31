@@ -1,0 +1,337 @@
+{
+  "id": "uswhnp",
+  "stateCode": "USWHNP",
+  "idBase": 2021600,
+  "slug": "/us-whnp",
+  "landingPath": "/womens-health-nurse-practitioner-practice-test",
+  "bankFile": "data/us-whnp-questions.json",
+  "sourcesDir": "tools/next100/uswhnp",
+  "name": "Women's Health Care Nurse Practitioner Practice Test",
+  "shortName": "Women's Health NP",
+  "examLabel": "women's health care nurse practitioner exam",
+  "fullName": "Women's Health Care Nurse Practitioner certification in the United States",
+  "questionIdPrefix": "USWHNP-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The 2026 National Certification Corporation guide for women's health care nurse practitioners, pp. 6-15 and 18, and the NP registration catalog, p. 16, give six weights of 12%, 13%, 33%, 29%, 10% and 3%. Largest remainders with ties favoring reproductive health and professional practice give 6, 6, 17, 14, 5 and 2 per 50. Independent practice has four choices and raw scores. The exam has three choices and no fixed passing percentage.",
+  "categories": [
+    {
+      "key": "uswhnpExam",
+      "label": "History and physical examination",
+      "perTest": 2,
+      "segment": "EXM"
+    },
+    {
+      "key": "uswhnpDiagnostics",
+      "label": "Laboratory tests and imaging",
+      "perTest": 4,
+      "segment": "LAB"
+    },
+    {
+      "key": "uswhnpPrimary",
+      "label": "Primary care disorders",
+      "perTest": 4,
+      "segment": "PCM"
+    },
+    {
+      "key": "uswhnpPrevention",
+      "label": "Screening and prevention",
+      "perTest": 2,
+      "segment": "SCR"
+    },
+    {
+      "key": "uswhnpCycles",
+      "label": "Menstrual and endocrine disorders",
+      "perTest": 3,
+      "segment": "MEN"
+    },
+    {
+      "key": "uswhnpPelvis",
+      "label": "Pelvic disorders and bleeding",
+      "perTest": 3,
+      "segment": "PEL"
+    },
+    {
+      "key": "uswhnpBreast",
+      "label": "Breast and vulvar disorders",
+      "perTest": 2,
+      "segment": "BRV"
+    },
+    {
+      "key": "uswhnpInfection",
+      "label": "Vaginitis and sexual health",
+      "perTest": 3,
+      "segment": "STI"
+    },
+    {
+      "key": "uswhnpFertility",
+      "label": "Ovulation and infertility",
+      "perTest": 2,
+      "segment": "FER"
+    },
+    {
+      "key": "uswhnpContraception",
+      "label": "Contraceptive care",
+      "perTest": 4,
+      "segment": "CON"
+    },
+    {
+      "key": "uswhnpPrenatal",
+      "label": "Pregnancy changes and prenatal care",
+      "perTest": 3,
+      "segment": "ANT"
+    },
+    {
+      "key": "uswhnpFetal",
+      "label": "Fetal assessment",
+      "perTest": 2,
+      "segment": "FET"
+    },
+    {
+      "key": "uswhnpMedical",
+      "label": "Medical disorders in pregnancy",
+      "perTest": 2,
+      "segment": "MAT"
+    },
+    {
+      "key": "uswhnpComplications",
+      "label": "Obstetric complications",
+      "perTest": 4,
+      "segment": "OBS"
+    },
+    {
+      "key": "uswhnpPostpartum",
+      "label": "Postpartum and lactation care",
+      "perTest": 3,
+      "segment": "POS"
+    },
+    {
+      "key": "uswhnpDrugAction",
+      "label": "Drug action and disposition",
+      "perTest": 2,
+      "segment": "PKD"
+    },
+    {
+      "key": "uswhnpTherapy",
+      "label": "Prescribing and medication safety",
+      "perTest": 3,
+      "segment": "RXM"
+    },
+    {
+      "key": "uswhnpPractice",
+      "label": "Professional practice",
+      "perTest": 2,
+      "segment": "PRF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Assessment and primary care",
+      "categories": [
+        "uswhnpExam",
+        "uswhnpDiagnostics",
+        "uswhnpPrimary",
+        "uswhnpPrevention"
+      ]
+    },
+    {
+      "name": "Gynecology and sexual health",
+      "categories": [
+        "uswhnpCycles",
+        "uswhnpPelvis",
+        "uswhnpBreast",
+        "uswhnpInfection"
+      ]
+    },
+    {
+      "name": "Fertility and prenatal care",
+      "categories": [
+        "uswhnpFertility",
+        "uswhnpContraception",
+        "uswhnpPrenatal",
+        "uswhnpFetal",
+        "uswhnpMedical"
+      ]
+    },
+    {
+      "name": "Obstetrics, medicines and practice",
+      "categories": [
+        "uswhnpComplications",
+        "uswhnpPostpartum",
+        "uswhnpDrugAction",
+        "uswhnpTherapy",
+        "uswhnpPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your women's health practice scores and review missed questions",
+    "trainingSub": "Work through exam findings, reproductive health decisions and pregnancy complications. Missed questions come back for another try.",
+    "testsHeading": "Four women's health practice tests with 50 questions each",
+    "heroSubs": [
+      "Start with Assessment and primary care, the first of four sets.",
+      "Use the timing of symptoms to narrow the possibilities.",
+      "Review the findings that changed your treatment choice.",
+      "Check your results by topic before taking another test.",
+      "You completed all four sets and tests. Review any clinical decisions you want to revisit."
+    ],
+    "sourceLine": "Independent study based on the published US women's health care nurse practitioner outline and clinical references. Tigertest has no affiliation with the certifier. For education only."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 316,
+    "saturation": 5,
+    "lightness": 8,
+    "comment": "Dark plum for women's health nurse practitioner practice"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice evaluating pelvic pain, choosing contraception and interpreting prenatal tests. Independent study for US women's health nurse practitioners.",
+    "org": "Independent US advanced practice nursing review",
+    "group": "Healthcare certification exams",
+    "aliases": "whnp uswhnp",
+    "searchCases": [
+      [
+        "WHNP",
+        "US"
+      ],
+      [
+        "USWHNP",
+        "US"
+      ],
+      [
+        "Women's Health Care Nurse Practitioner",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a women's health nurse practitioner program",
+  "facts": {
+    "answer": "The National Certification Corporation gives women's health care nurse practitioner candidates three hours for 175 multiple-choice questions. Each question has three choices and one correct answer. The certifier scores 150 questions and uses 25 for pretesting.",
+    "rows": [
+      {
+        "label": "Exam length",
+        "value": "175 questions in 3 hours"
+      },
+      {
+        "label": "Scoring",
+        "value": "150 scored questions and 25 unscored questions"
+      },
+      {
+        "label": "Choices per question",
+        "value": "3 on the exam and 4 in Tigertest practice"
+      },
+      {
+        "label": "Passing standard",
+        "value": "The certifier compares estimated ability with a standard. It sets no fixed passing percentage."
+      }
+    ],
+    "basedOn": "the 2026 candidate guide and exam details for women's health care nurse practitioners from the National Certification Corporation, checked December 31, 2026",
+    "source": {
+      "name": "National Certification Corporation, women's health care nurse practitioner exam details",
+      "url": "https://www.nccwebsite.org/certification-exams/details/8"
+    }
+  },
+  "landing": {
+    "title": "Free Women's Health Care Nurse Practitioner Practice Test 2027 - WHNP Review",
+    "metaDescription": "Study for the US women's health nurse practitioner exam with 200 original practice questions on gynecology, pregnancy care, primary care and prescribing.",
+    "description": "Practice interpreting lab findings, evaluating pelvic pain and recognizing pregnancy complications. Work by topic or take four 50-question tests. Each answer includes an explanation, and each test gives you a raw score.",
+    "keywords": "women's health care nurse practitioner practice test, WHNP review, women's health NP questions, reproductive health nursing",
+    "currency": "USD",
+    "subtitle": "Review women's health care with 200 original questions for US nurse practitioner candidates. Practice uses four choices per question. The certification exam uses three. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four training sets by topic",
+      "Four practice tests of 50 questions each",
+      "Four choices with one correct answer",
+      "Raw scores and review of missed questions"
+    ],
+    "howTrain": "Start with assessment and primary care. Then review gynecology, fertility and prenatal care. Finish with obstetric complications, prescribing and professional practice.",
+    "howTest": "Choose one answer per question. Check your score out of 50, then review the finding or clinical rule behind each decision.",
+    "blueprintHeading": "What the women's health care nurse practitioner exam covers",
+    "blueprintIntro": "The 2026 candidate guide gives the six percentages below. Each Tigertest form follows that order with 6, 6, 17, 14, 5 and 2 questions. Rounding to whole questions makes the practice mix approximate.",
+    "contentAreas": [
+      {
+        "name": "Physical assessment and diagnostic tests",
+        "weight": "12%"
+      },
+      {
+        "name": "Primary care and prevention",
+        "weight": "13%"
+      },
+      {
+        "name": "Gynecology and reproductive health",
+        "weight": "33%"
+      },
+      {
+        "name": "Obstetric and postpartum care",
+        "weight": "29%"
+      },
+      {
+        "name": "Pharmacology",
+        "weight": "10%"
+      },
+      {
+        "name": "Professional practice",
+        "weight": "3%"
+      }
+    ],
+    "studyHeading": "How to review clinical decisions",
+    "studyTips": [
+      {
+        "title": "Build a short differential",
+        "body": "For pelvic pain, note the onset, bleeding pattern and pregnancy status. Identify the finding that makes one cause more likely than another."
+      },
+      {
+        "title": "Check the purpose of each test",
+        "body": "Distinguish screening from diagnosis. For a patient with a breast lump, decide what information you need from imaging."
+      },
+      {
+        "title": "Follow the pregnancy timeline",
+        "body": "Note the gestational age or time since birth before interpreting symptoms. Compare what you would expect at that stage with the findings in the case."
+      },
+      {
+        "title": "Review medicines in context",
+        "body": "For each contraceptive method, pair a relevant medical condition with a drug interaction. Decide how each would change the available choices."
+      }
+    ],
+    "faqHeading": "Questions about women's health nurse practitioner practice",
+    "faqs": [
+      {
+        "q": "Who is this practice for?",
+        "a": "It is for candidates preparing for US specialty certification as a women's health care nurse practitioner. Check the certifier's current requirements for nursing licensure and graduate education before applying."
+      },
+      {
+        "q": "What does the 2027 date mean?",
+        "a": "It identifies the Tigertest practice edition. This review follows the 2026 guide available when we checked the certifier's website on December 31, 2026."
+      },
+      {
+        "q": "How does practice compare with the certification exam?",
+        "a": "Each practice test has 50 questions with four choices each. The certification exam has 175 questions with three choices each and allows three hours. Both ask for one answer per question."
+      },
+      {
+        "q": "Is there a passing percentage?",
+        "a": "The certifier uses an ability standard and accounts for differences in difficulty between exam forms. It does not set a fixed passing percentage. Tigertest shows your raw score for review and cannot predict a pass."
+      },
+      {
+        "q": "Does the certifier provide these questions?",
+        "a": "No. Tigertest writes original exercises and has no affiliation with or endorsement from the National Certification Corporation."
+      },
+      {
+        "q": "Can I use the explanations for patient care?",
+        "a": "The explanations are for study only. Clinical decisions require an individual assessment, current professional guidance and the applicable local protocols."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start without an account. Premium unlocks the remaining practice content."
+      }
+    ],
+    "ctaHeading": "Ready to practice women's health care?",
+    "ctaText": "Start with assessment and review the reasoning behind each answer.",
+    "teachClass": "a women's health nurse practitioner class",
+    "teachWhat": "clinical decisions"
+  }
+}

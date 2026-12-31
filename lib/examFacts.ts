@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uswhnp: {
+    answer:
+      "The National Certification Corporation gives women's health care nurse practitioner candidates three hours for 175 multiple-choice questions. Each question has three choices and one correct answer. The certifier scores 150 questions and uses 25 for pretesting.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scoring", value: "150 scored questions and 25 unscored questions" },
+      { label: "Choices per question", value: "3 on the exam and 4 in Tigertest practice" },
+      { label: "Passing standard", value: "The certifier compares estimated ability with a standard. It sets no fixed passing percentage." },
+    ],
+    basedOn: "the 2026 candidate guide and exam details for women's health care nurse practitioners from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, women's health care nurse practitioner exam details", url: "https://www.nccwebsite.org/certification-exams/details/8" },
+  },
   ukppllaw: {
     answer:
       "Air Law is subject 010 of the UK private pilot theory exams. You need at least 75% of the marks on this paper. Wrong answers carry no penalty.",

@@ -24,3 +24,7 @@ Security+ sources (tools/secplus) and took the analyst's angle where a topic ove
 
 Writers: tools/cysa/BRIEF.md. Rebuild with `python3 -I tools/cysa/build.py`, validate with
 `python3 -I tools/validate_v2_bank.py cysa '{"1": {"cysa": {"1": 85}}, "2": {"cysa": {"1": 85}}}'`.
+
+UTC offsets (T1-015, reworded 2026-12-30 after two student reports of typing 1320): RFC 3339, sections 4.1
+and 4.2 (https://www.rfc-editor.org/rfc/rfc3339.txt), read 2026-12-30. The answer box strips the colon, so 1320 is
+accepted as well as 13.

@@ -311,11 +311,12 @@
     "skill": "Time synchronization",
     "difficulty": 2,
     "format": "numeric",
-    "stem": "A firewall logs an outbound connection at 18:20 UTC. The workstation that made it records local time in a zone that is UTC minus 5 hours, with no daylight saving in effect. At what hour of the day (24-hour clock) does the workstation log show the same connection? Type the number only.",
-    "explanation": "Local time is UTC minus 5 hours, so 18:20 UTC is 13:20 on the workstation. Normalizing every source to UTC in the SIEM avoids this kind of hand conversion during an investigation.",
+    "stem": "A firewall logs an outbound connection at 18:20 UTC. The workstation that made it records local time in a zone that is UTC minus 5 hours, with no daylight saving in effect. At what hour does the workstation log show the same connection? Give the hour only, on the 24-hour clock from 0 to 23, without the minutes. Type the number only.",
+    "explanation": "Local time is UTC minus 5 hours, so 18:20 UTC is 13:20 on the workstation, and the hour is 13. Normalizing every source to UTC in the SIEM avoids this kind of hand conversion during an investigation.",
     "numeric": {
       "answers": [
-        "13"
+        "13",
+        "1320"
       ],
       "tolerance": 0,
       "wholeNumber": true

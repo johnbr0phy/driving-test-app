@@ -1,6 +1,6 @@
 import type { Firestore } from 'firebase-admin/firestore';
-import { HAIKU_PRICES, SONNET_PRICES, PRICES, usageCostUsd } from '@/lib/apiBudget';
-import { AiRejected, AiUnavailable, mayFallback, type Provider } from '@/lib/ai/budget';
+import { HAIKU_PRICES, HAIKU_LONG_PRICES, HAIKU_LONG_TOKENS, SONNET_PRICES, PRICES, usageCostUsd } from '@/lib/apiBudget';
+import { AiRejected, AiUnavailable, mayFallback, refusalReason, type Provider } from '@/lib/ai/budget';
 import { toResponses, fromResponses, type Ask, type Reply } from '@/lib/ai/protocol';
 import { AiLedger } from '@/lib/server/aiBudget';
 
@@ -15,7 +15,7 @@ function openaiRates() {
   if (!(input > 0 && output > 0) || !process.env.OPENAI_TEXT_MODEL) throw new AiUnavailable('OpenAI model and verified prices are not configured');
   return { input: input * 2, output: output * 1.5, cacheWrite: input * 2.5, cacheRead: input * 2, webSearch: 0.01 };
 }
-export function claudePrices(model: string) { return model.includes('haiku') ? HAIKU_PRICES : model.includes('sonnet') ? SONNET_PRICES : PRICES; }
+export function claudePrices(model: string, promptTokens = 0) { return model.includes('haiku') ? (promptTokens > HAIKU_LONG_TOKENS ? HAIKU_LONG_PRICES : HAIKU_PRICES) : model.includes('sonnet') ? SONNET_PRICES : PRICES; }
 
 /** Budgeted regular Messages/Responses calls, including the CLI's tool loop. Never calls the Codex API. */
 export class AiSession {
@@ -38,19 +38,20 @@ export class AiSession {
     return Math.max(0, Math.min(this.capUsd - this.heldUsd, total));
   }
   private key(p: Provider) { return p === 'claude' ? process.env.ANTHROPIC_API_KEY : process.env.OPENAI_API_KEY; }
-  create(ask: Ask): Promise<Reply> {
-    const next = this.queue.then(() => this.request(ask));
+  /** `betas`: the caller's anthropic-beta header, sent on to Claude only. */
+  create(ask: Ask, betas = ''): Promise<Reply> {
+    const next = this.queue.then(() => this.request(ask, betas));
     this.queue = next.catch(() => undefined);
     return next;
   }
-  private async request(ask: Ask): Promise<Reply> {
+  private async request(ask: Ask, betas: string): Promise<Reply> {
     ask = { ...ask, tools: ask.tools?.map((t) => String(t.type).startsWith('web_search_') ? { ...t, max_uses: 1 } : t) };
     let unavailable = 'No provider has budget';
     for (const provider of ['claude', 'openai'] as const) {
       const key = this.key(provider);
       if (!key || this.disabled.has(provider)) continue;
       let prices: typeof PRICES;
-      try { prices = provider === 'claude' ? claudePrices(ask.model) : openaiRates(); }
+      try { prices = provider === 'claude' ? claudePrices(ask.model, Buffer.byteLength(JSON.stringify(ask))) : openaiRates(); }
       catch (e) { if (e instanceof AiUnavailable) continue; throw e; }
       // Images/documents require separate token metering. Refuse them rather than undercount.
       if (/"type":"(?:image|document)"/.test(JSON.stringify(ask))) throw new Error('This gateway budgets text requests only');
@@ -74,7 +75,7 @@ export class AiSession {
       try {
         res = await this.fetcher(provider === 'claude' ? 'https://api.anthropic.com/v1/messages' : 'https://api.openai.com/v1/responses', {
           method: 'POST', signal: AbortSignal.timeout(DEADLINE_MS),
-          headers: { 'Content-Type': 'application/json', ...(provider === 'claude' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01' } : { Authorization: `Bearer ${key}` }) },
+          headers: { 'Content-Type': 'application/json', ...(provider === 'claude' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01', ...(betas ? { 'anthropic-beta': betas } : {}) } : { Authorization: `Bearer ${key}` }) },
           body: JSON.stringify(body),
         });
       } catch {
@@ -87,7 +88,7 @@ export class AiSession {
         if (res.status < 500 && res.status !== 408) { await settle(0); this.heldUsd -= reserveUsd; }
         const errorBody = await res.text();
         const creditError = res.status === 400 && /credit balance|insufficient.quota|billing/i.test(errorBody);
-        if (!mayFallback(res.status) && !creditError) throw new AiRejected(provider, res.status);
+        if (!mayFallback(res.status) && !creditError) throw new AiRejected(provider, res.status, refusalReason(errorBody));
         this.disabled.add(provider); unavailable = `${provider} unavailable (${res.status})`; continue;
       }
       const raw = await res.json();
@@ -95,7 +96,13 @@ export class AiSession {
       const usage = raw.usage;
       if (!usage || !Number.isFinite(usage.input_tokens) || !Number.isFinite(usage.output_tokens)) throw new Error('Missing API usage; reservation retained');
       const billedUsage = provider === 'openai' ? { ...usage, server_tool_use: { web_search_requests: (raw.output ?? []).filter((o: { type: string }) => o.type === 'web_search_call').length } } : usage;
-      const actual = usageCostUsd(billedUsage, { ...prices, input: inputRate, output: outputRate, cacheWrite: inputRate, cacheRead: inputRate });
+      // Claude is charged at list price from the reported usage: no long-context premium on
+      // Opus or Sonnet, a higher Haiku price for long prompts, and cache writes at the
+      // one-hour rate (2x input) in case they were. OpenAI keeps the conservative rates.
+      const listed = claudePrices(ask.model, (usage.input_tokens ?? 0) + (usage.cache_creation_input_tokens ?? 0) + (usage.cache_read_input_tokens ?? 0));
+      const actual = provider === 'claude'
+        ? Math.min(reserveUsd, usageCostUsd(usage, { ...listed, cacheWrite: listed.input * 2 }))
+        : usageCostUsd(billedUsage, { ...prices, input: inputRate, output: outputRate, cacheWrite: inputRate, cacheRead: inputRate });
       await settle(actual); this.heldUsd -= reserveUsd - actual;
       if (provider === 'claude' && raw.stop_reason === 'max_tokens') throw new Error('AI response was truncated');
       this.lastProvider = provider; this.lastModel = raw.model;

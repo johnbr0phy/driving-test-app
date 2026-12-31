@@ -114,6 +114,7 @@ jobs:
         if: ${{ !inputs.export_open }}
         env:
           AI_JOB: question-audit
+          AI_GATEWAY_LOG: ${{ runner.temp }}/ai-gateway.log
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
@@ -144,6 +145,7 @@ jobs:
         if: ${{ !inputs.export_open }}
         env:
           AI_JOB: question-audit
+          AI_GATEWAY_LOG: ${{ runner.temp }}/ai-gateway.log
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
@@ -187,6 +189,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         env:
           AI_JOB: question-audit
+          AI_GATEWAY_LOG: ${{ runner.temp }}/ai-gateway.log
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
@@ -279,6 +282,7 @@ jobs:
         if: ${{ !inputs.export_open && steps.findings.outputs.count != '0' && steps.fix.outcome == 'success' }}
         env:
           AI_JOB: question-audit
+          AI_GATEWAY_LOG: ${{ runner.temp }}/ai-gateway.log
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
@@ -297,6 +301,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         env:
           AI_JOB: question-audit
+          AI_GATEWAY_LOG: ${{ runner.temp }}/ai-gateway.log
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
@@ -456,5 +461,6 @@ jobs:
       - name: Fail the run when the fix step failed
         if: ${{ always() && steps.fix.outcome == 'failure' }}
         run: |
+          cat "$RUNNER_TEMP/ai-gateway.log" 2>/dev/null || true
           echo "::error::Claude Code did not finish the fix step, so no finding was fixed in this run."
           exit 1

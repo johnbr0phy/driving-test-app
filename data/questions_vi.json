@@ -774,14 +774,14 @@
   "state": "ALL",
   "questionId": "U-056",
   "category": "rulesOfRoad",
-  "question": "Vạch kẻ liền màu vàng ở giữa đường có nghĩa là gì?",
+  "question": "Theo tiêu chuẩn quốc gia về vạch kẻ đường, vạch liền màu vàng ở giữa đường hai làn xe, phía bên bạn, có nghĩa là gì?",
   "optionA": "Cấm vượt",
   "optionB": "Được phép vượt",
-  "optionC": "Giao thông hai chiều",
+  "optionC": "Đường một chiều",
   "optionD": "Làn đường kết thúc",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "Vạch liền màu vàng ở phía bên bạn có nghĩa là không được phép vượt."
+  "explanation": "Theo tiêu chuẩn quốc gia về vạch kẻ đường, vạch liền màu vàng ở phía bên bạn đánh dấu khu vực bạn không được phép vượt."
  },
  {
   "type": "Universal",
@@ -3938,14 +3938,14 @@
   "state": "CA",
   "questionId": "CA-002",
   "category": "gdlLicensing",
-  "question": "Ai phải đi kèm với người giữ bằng tập lái khi lái xe ở California?",
+  "question": "Ai phải đi kèm với người giữ bằng tập lái dưới 18 tuổi khi lái xe ở California?",
   "optionA": "Bất kỳ người lớn nào trên 18 tuổi",
   "optionB": "Người lái xe có bằng từ 25 tuổi trở lên",
   "optionC": "Chỉ cha mẹ hoặc người giám hộ",
   "optionD": "Bất kỳ người lớn nào có bằng lái",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "California yêu cầu người giữ bằng tập lái phải có một người lái xe có bằng, ít nhất 25 tuổi, ngồi ở ghế hành khách phía trước đi kèm."
+  "explanation": "Người giữ bằng tập lái dưới 18 tuổi phải tập lái cùng một người có bằng lái California, ít nhất 25 tuổi và ngồi đủ gần để kiểm soát xe khi cần."
  },
  {
   "type": "State-Specific",
@@ -4050,28 +4050,28 @@
   "state": "CA",
   "questionId": "CA-010",
   "category": "gdlLicensing",
-  "question": "Người giữ bằng lái tạm thời ở California có được dùng điện thoại rảnh tay (hands-free) khi lái xe không?",
+  "question": "Nếu không phải trường hợp khẩn cấp, người lái xe dưới 18 tuổi ở California có được dùng điện thoại rảnh tay (hands-free) khi lái xe không?",
   "optionA": "Có, nếu được gắn giá đỡ đúng cách",
   "optionB": "Không, kể cả rảnh tay cũng không",
   "optionC": "Có, nhưng chỉ để dùng GPS",
-  "optionD": "Có, nhưng chỉ trong trường hợp khẩn cấp",
+  "optionD": "Có, nhưng chỉ khi dừng đèn đỏ",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Người giữ bằng lái tạm thời dưới 18 tuổi ở California không được sử dụng bất kỳ thiết bị liên lạc điện tử nào khi lái xe, kể cả ở chế độ rảnh tay, ngoại trừ trường hợp khẩn cấp."
+  "explanation": "Ở California, người lái xe dưới 18 tuổi không được dùng điện thoại không dây hay thiết bị liên lạc điện tử khác khi lái xe, kể cả ở chế độ rảnh tay. Ngoại lệ duy nhất là trường hợp khẩn cấp."
  },
  {
   "type": "State-Specific",
   "state": "CA",
   "questionId": "CA-011",
   "category": "gdlLicensing",
-  "question": "Yêu cầu về độ tuổi tối thiểu đối với người lái xe có bằng giám sát người giữ bằng tập lái ở California là bao nhiêu?",
+  "question": "Ở California, người lái xe có bằng giám sát người giữ bằng tập lái dưới 18 tuổi phải ít nhất bao nhiêu tuổi?",
   "optionA": "18 tuổi",
   "optionB": "21 tuổi",
   "optionC": "25 tuổi",
   "optionD": "23 tuổi",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Người lái xe giám sát phải ít nhất 25 tuổi và giữ một bằng lái xe hợp lệ của California."
+  "explanation": "Người giám sát phải có bằng lái xe California và ít nhất 25 tuổi khi người giữ bằng tập lái dưới 18 tuổi. Nếu người giữ bằng tập lái là người lớn, độ tuổi tối thiểu là 18."
  },
  {
   "type": "State-Specific",
@@ -10686,14 +10686,14 @@
   "state": "KY",
   "questionId": "KY-004",
   "category": "gdlLicensing",
-  "question": "Phải ghi nhận bao nhiêu giờ thực hành lái xe có giám sát trước khi lên từ giấy phép ở Kentucky?",
+  "question": "Phải ghi nhận bao nhiêu giờ thực hành lái xe để chuyển từ giấy phép tập lái lên bằng lái trung cấp ở Kentucky?",
   "optionA": "tổng cộng 40, 10 giờ ban đêm",
   "optionB": "tổng cộng 50, 10 giờ ban đêm",
   "optionC": "tổng cộng 30, 10 giờ ban đêm",
   "optionD": "tổng cộng 60, 10 giờ ban đêm",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Để lên từ giấy phép, cần tối thiểu tổng cộng 60 giờ lái xe có giám sát, trong đó ít nhất 10 giờ vào ban đêm."
+  "explanation": "Để có bằng lái trung cấp, cần có nhật ký ít nhất 60 giờ thực hành lái xe, trong đó có 10 giờ vào ban đêm."
  },
  {
   "type": "State-Specific",
@@ -11169,21 +11169,21 @@
   "optionD": "Không được phép trừ khi giao thông thông thoáng",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Bạn phải dừng và đứng yên cho đến khi xe buýt đón hoặc trả khách xong và chạy tiếp, vì vậy bạn không được rẽ phải khi đèn đỏ để vượt qua xe. Chỉ xe đi từ chiều ngược lại trên đường có từ bốn làn trở lên, được chia bằng rào chắn cao hoặc dải phân cách không lát mặt, mới được miễn."
+  "explanation": "Bạn phải dừng và đứng yên cho đến khi xe buýt đón hoặc trả khách xong và chạy tiếp, vì vậy bạn không được rẽ phải khi đèn đỏ để vượt qua xe. Chỉ xe đi từ chiều ngược lại trên đường có từ bốn làn trở lên, được chia bằng dải ngăn cách nhô cao hơn mặt đường hoặc dải phân cách không lát mặt, mới được miễn."
  },
  {
   "type": "State-Specific",
   "state": "KY",
   "questionId": "KY-039",
   "category": "stateUnique",
-  "question": "Trên đường bốn làn được chia bằng rào chắn cao hoặc dải phân cách không lát mặt ở Kentucky, ai phải dừng cho xe buýt trường học đang bật đèn và đưa cần STOP ra?",
+  "question": "Trên đường bốn làn được chia bằng dải ngăn cách nhô cao hơn mặt đường hoặc dải phân cách không lát mặt ở Kentucky, ai phải dừng cho xe buýt trường học đang bật đèn và đưa cần STOP ra?",
   "optionA": "Mọi xe từ cả hai chiều",
   "optionB": "Không ai cần dừng lại",
   "optionC": "Chỉ xe cùng chiều",
   "optionD": "Chỉ xe ở làn bên cạnh xe buýt",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Trên đường có từ bốn làn trở lên được chia bằng rào chắn cao hoặc dải phân cách không lát mặt, xe đi từ chiều ngược lại không cần dừng. Nếu không có phần phân cách đó, xe ở cả hai chiều phải dừng."
+  "explanation": "Trên đường có từ bốn làn trở lên được chia bằng dải ngăn cách nhô cao hơn mặt đường hoặc dải phân cách không lát mặt, xe đi từ chiều ngược lại không cần dừng. Nếu không có phần phân cách đó, xe ở cả hai chiều phải dừng."
  },
  {
   "type": "State-Specific",
@@ -18841,7 +18841,7 @@
   "optionD": "Đến 5 tuổi hoặc cao 48 inches",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Trẻ em phải ngồi ghế an toàn trẻ em hoặc ghế nâng đến khi 8 tuổi hoặc cao 57 inches, tùy điều kiện nào đến trước. Sau đó, dây an toàn phải vừa vặn đúng cách."
+  "explanation": "Trẻ em phải ngồi ghế an toàn trẻ em hoặc ghế nâng đến khi 8 tuổi hoặc cao 57 inches, tùy điều kiện nào đến trước. Sau đó, trẻ phải thắt dây an toàn được điều chỉnh và cài đúng cách."
  },
  {
   "type": "State-Specific",
@@ -20941,7 +20941,7 @@
   "optionD": "Có, khi đang dừng ở đèn đỏ",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi không được dùng điện thoại trừ khi khẩn cấp hoặc dùng dẫn đường rảnh tay."
+  "explanation": "Luật lái xe mất tập trung của Ohio cho phép tài xế từ 18 tuổi dùng điện thoại khi đang dừng ở đèn tín hiệu màu đỏ. Tài xế dưới 18 tuổi không được dùng điện thoại khi lái xe, trừ khi khẩn cấp hoặc dùng dẫn đường rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -21664,12 +21664,12 @@
   "category": "stateUnique",
   "question": "Ở ngưỡng thiệt hại tài sản nào bạn phải nộp báo cáo tai nạn bằng văn bản cho Oklahoma DPS?",
   "optionA": "Bất kỳ mức thiệt hại nào",
-  "optionB": "$500 trở lên",
-  "optionC": "Từ $1,000 trở lên",
-  "optionD": "$3,000 trở lên",
+  "optionB": "Trên $500",
+  "optionC": "Trên $1,000",
+  "optionD": "Trên $3,000",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Từ ngày 1 tháng 11 năm 2026, ngưỡng thiệt hại tài sản phải nộp báo cáo bằng văn bản cho DPS là $3,000, tăng từ $300. Phải nộp báo cáo nếu vụ va chạm chưa được giải quyết trong vòng sáu tháng. Không cần báo cáo khi mọi bên đồng ý trao đổi thông tin và chỉ có xe bị hư hại, không ai bị thương hay tử vong."
+  "explanation": "Từ ngày 1 tháng 11 năm 2026, phải nộp báo cáo bằng văn bản cho DPS khi thiệt hại của một xe hoặc tài sản khác vượt quá $3,000, tăng từ $300. Phải nộp báo cáo nếu vụ va chạm chưa được giải quyết trong vòng sáu tháng. Không cần báo cáo khi mọi bên đồng ý trao đổi thông tin và chỉ có xe bị hư hại, không ai bị thương hay tử vong."
  },
  {
   "type": "State-Specific",
@@ -23769,7 +23769,7 @@
   "optionD": "Nghe âm thanh rảnh tay",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "Khi lái xe, bạn không được cầm điện thoại, đọc, viết hoặc gửi tin nhắn, hay xem video. Gọi điện, dẫn đường và nghe âm thanh được phép khi rảnh tay."
+  "explanation": "Khi lái xe, bạn không được cầm điện thoại, đọc hoặc gõ tin nhắn, hay xem video. Gọi điện, dẫn đường, nghe âm thanh và soạn tin nhắn bằng giọng nói được phép khi rảnh tay."
  },
  {
   "type": "State-Specific",
@@ -25652,14 +25652,14 @@
   "state": "TX",
   "questionId": "TX-033",
   "category": "stateUnique",
-  "question": "Cảnh sát điều tra một vụ tai nạn ở Texas gây thiệt hại tài sản trên $1,000. Ai phải nộp báo cáo tai nạn bằng văn bản?",
+  "question": "Cảnh sát điều tra một vụ tai nạn ở Texas gây thiệt hại trên $1,000 cho tài sản của một người. Ai phải nộp báo cáo tai nạn bằng văn bản?",
   "optionA": "Không ai, không cần báo cáo",
   "optionB": "Công ty bảo hiểm của các tài xế",
   "optionC": "Cảnh sát điều tra vụ tai nạn",
   "optionD": "Từng tài xế, trong vòng 10 ngày",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Cảnh sát điều tra vụ tai nạn có người bị thương, tử vong hoặc thiệt hại tài sản từ $1,000 trở lên phải gửi báo cáo bằng văn bản cho Sở Giao thông Vận tải Texas trong vòng 10 ngày. Mẫu CR-2, báo cáo tai nạn cũ của tài xế, không còn được sử dụng."
+  "explanation": "Cảnh sát điều tra vụ tai nạn có người bị thương, tử vong hoặc thiệt hại từ $1,000 trở lên đối với tài sản của một người phải gửi báo cáo bằng văn bản cho Sở Giao thông Vận tải Texas trong vòng 10 ngày. Sở Giao thông Vận tải Texas không còn lưu giữ hoặc cung cấp mẫu CR-2, báo cáo tai nạn cũ của tài xế."
  },
  {
   "type": "State-Specific",
@@ -27490,10 +27490,10 @@
   "optionA": "Bất kỳ bạn bè nào ở trường",
   "optionB": "Chỉ một hành khách không phải người thân",
   "optionC": "Tối đa hai hành khách không phải người thân",
-  "optionD": "Chỉ các thành viên gia đình trực hệ",
+  "optionD": "Chỉ người thân gần trong gia đình",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, hành khách dưới 20 tuổi chỉ được đi trong xe nếu là thành viên gia đình trực hệ."
+  "explanation": "Trong sáu tháng đầu của bằng lái Trung cấp, hoặc cho đến khi người lái đủ 18 tuổi nếu điều đó đến trước, hành khách dưới 20 tuổi chỉ được đi trong xe nếu là người thân gần trong gia đình, kể cả anh chị em."
  },
  {
   "type": "State-Specific",
@@ -29502,7 +29502,7 @@
   "state": "WY",
   "questionId": "WY-028",
   "category": "stateUnique",
-  "question": "WYDOT có thể hạn chế lưu thông trên đường cao tốc đối với loại xe nào trong điều kiện mùa đông nguy hiểm ở Wyoming?",
+  "question": "Trong điều kiện mùa đông nguy hiểm ở Wyoming, WYDOT có thể hạn chế lưu thông trên đường cao tốc chỉ dành cho những loại xe nào?",
   "optionA": "Xe có xích, lốp tuyết hoặc dẫn động tất cả bánh",
   "optionB": "Xe dẫn động cầu trước hoặc có bốn cửa",
   "optionC": "Xe có biển số Wyoming hoặc giấy phép thương mại",
@@ -30783,7 +30783,7 @@
   "optionD": "Chỉ pháo sáng khẩn cấp",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "Trong cái nóng mùa hè ở Arizona, hãy luôn mang theo nước để tránh mất nước và giữ điện thoại được sạc để có thể gọi trợ giúp nếu xe bị hỏng."
+  "explanation": "Trong cái nóng mùa hè ở Arizona, hãy luôn mang theo nước để tránh mất nước và giữ điện thoại được sạc."
  },
  {
   "type": "State-Specific",

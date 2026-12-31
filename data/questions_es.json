@@ -774,14 +774,14 @@
     "state": "ALL",
     "questionId": "U-056",
     "category": "rulesOfRoad",
-    "question": "¿Qué significa una línea central amarilla sólida?",
+    "question": "Según la norma nacional de marcas viales, ¿qué significa una línea central amarilla sólida de su lado en una carretera de dos carriles?",
     "optionA": "No se permite rebasar",
     "optionB": "Se permite rebasar",
-    "optionC": "Tráfico en ambas direcciones",
+    "optionC": "Tráfico en un solo sentido",
     "optionD": "El carril termina",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Una línea amarilla sólida de su lado significa que no se permite rebasar."
+    "explanation": "Según la norma nacional de marcas viales, una línea amarilla sólida de su lado indica que usted está en una zona donde no se permite rebasar."
   },
   {
     "type": "Universal",
@@ -4463,7 +4463,7 @@
     "optionD": "Solo bengalas de emergencia",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "En el calor del verano de Arizona, lleve siempre agua para evitar la deshidratación y mantenga cargado su teléfono celular para poder pedir ayuda si su vehículo se avería."
+    "explanation": "En el calor del verano de Arizona, lleve siempre agua para evitar la deshidratación y mantenga cargado su teléfono celular."
   },
   {
     "type": "State-Specific",
@@ -4498,14 +4498,14 @@
     "state": "CA",
     "questionId": "CA-002",
     "category": "gdlLicensing",
-    "question": "¿Quién debe acompañar a un titular de permiso mientras conduce en California?",
+    "question": "¿Quién debe acompañar a un titular de permiso menor de 18 años mientras conduce en California?",
     "optionA": "Cualquier adulto mayor de 18 años",
-    "optionB": "Conductor con licencia de 25+ años",
+    "optionB": "Conductor de 25 años o más con licencia",
     "optionC": "Solo un padre o tutor",
     "optionD": "Cualquier conductor adulto con licencia",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "California requiere que los titulares de permisos estén acompañados por un conductor con licencia de al menos 25 años, sentado en el asiento del pasajero delantero."
+    "explanation": "Un titular de permiso menor de 18 años debe practicar con un conductor con licencia de California que tenga al menos 25 años y se siente lo bastante cerca para tomar el control del vehículo."
   },
   {
     "type": "State-Specific",
@@ -4610,28 +4610,28 @@
     "state": "CA",
     "questionId": "CA-010",
     "category": "gdlLicensing",
-    "question": "¿Puede un titular de licencia provisional de California usar un teléfono celular manos libres mientras conduce?",
+    "question": "Si no hay una emergencia, ¿puede un conductor menor de 18 años usar un teléfono celular manos libres mientras conduce en California?",
     "optionA": "Sí, si está montado correctamente",
     "optionB": "No, ni siquiera manos libres",
     "optionC": "Sí, pero solo para GPS",
-    "optionD": "Sí, pero solo para emergencias",
+    "optionD": "Sí, pero solo en los semáforos en rojo",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Los titulares de licencia provisional de California menores de 18 años no pueden usar ningún dispositivo de comunicación electrónica mientras conducen, ni siquiera en modo manos libres, excepto para emergencias."
+    "explanation": "En California, los conductores menores de 18 años no pueden usar un teléfono inalámbrico ni otro dispositivo de comunicación electrónica mientras conducen, ni siquiera con manos libres. La única excepción son las emergencias."
   },
   {
     "type": "State-Specific",
     "state": "CA",
     "questionId": "CA-011",
     "category": "gdlLicensing",
-    "question": "¿Cuál es el requisito de edad mínima para el conductor con licencia que supervisa a un titular de permiso en California?",
+    "question": "¿Cuál es la edad mínima del conductor con licencia que supervisa a un titular de permiso menor de 18 años en California?",
     "optionA": "18 años",
     "optionB": "21 años",
     "optionC": "25 años",
     "optionD": "23 años",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "El conductor supervisor debe tener al menos 25 años y poseer una licencia de conducir válida de California."
+    "explanation": "El conductor supervisor debe tener una licencia de conducir de California y al menos 25 años cuando el titular del permiso es menor de 18 años. Si el titular del permiso es adulto, la edad mínima es de 18 años."
   },
   {
     "type": "State-Specific",
@@ -11246,14 +11246,14 @@
     "state": "KY",
     "questionId": "KY-004",
     "category": "gdlLicensing",
-    "question": "¿Cuántas horas de práctica de manejo supervisado deben documentarse antes de avanzar desde un permiso en Kentucky?",
+    "question": "¿Cuántas horas de práctica de manejo deben registrarse para pasar del permiso a la licencia intermedia en Kentucky?",
     "optionA": "40 en total, 10 de noche",
     "optionB": "50 en total, 10 de noche",
     "optionC": "30 en total, 10 de noche",
     "optionD": "60 en total, 10 de noche",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Avanzar de un permiso requiere un mínimo de 60 horas totales de conducción supervisada, incluyendo al menos 10 horas de noche."
+    "explanation": "Para obtener la licencia intermedia se requiere un registro de al menos 60 horas de práctica de manejo, incluidas 10 horas de noche."
   },
   {
     "type": "State-Specific",
@@ -15495,7 +15495,7 @@
     "optionD": "Sí, cuando no hay tráfico",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A diferencia de algunos estados, Missouri no permite girar a la izquierda en rojo, ni siquiera desde una calle de un solo sentido a otra calle de un solo sentido."
+    "explanation": "En Missouri nunca se permite girar a la izquierda en rojo, ni siquiera desde una calle de un solo sentido a otra calle de un solo sentido."
   },
   {
     "type": "State-Specific",
@@ -19401,7 +19401,7 @@
     "optionD": "Hasta los 5 años o 48 pulgadas de alto",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Un niño debe viajar en un asiento de seguridad infantil o un asiento elevador hasta cumplir 8 años o medir 57 pulgadas, lo que ocurra primero. Después, el cinturón de seguridad debe ajustarse correctamente."
+    "explanation": "Un niño debe viajar en un asiento de seguridad infantil o un asiento elevador hasta cumplir 8 años o medir 57 pulgadas, lo que ocurra primero. Después, el niño debe usar el cinturón de seguridad, bien ajustado y abrochado."
   },
   {
     "type": "State-Specific",
@@ -21501,7 +21501,7 @@
     "optionD": "Sí, mientras está detenido en rojo",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "La ley de conducción distraída de Ohio permite a los conductores de 18 años o más usar el teléfono mientras están detenidos en un semáforo en rojo. Los menores de 18 años no pueden usar el teléfono, salvo en emergencias o para navegación con manos libres."
+    "explanation": "La ley de conducción distraída de Ohio permite a los conductores de 18 años o más usar el teléfono mientras están detenidos en un semáforo en rojo. Los menores de 18 años no pueden usar el teléfono mientras conducen, salvo en emergencias o para navegación con manos libres."
   },
   {
     "type": "State-Specific",
@@ -22224,12 +22224,12 @@
     "category": "stateUnique",
     "question": "¿A partir de qué monto de daños a la propiedad debe presentar un informe de accidente por escrito ante el DPS de Oklahoma?",
     "optionA": "Cualquier monto de daños",
-    "optionB": "$500 o más",
-    "optionC": "$1,000 o más",
-    "optionD": "$3,000 o más",
+    "optionB": "Más de $500",
+    "optionC": "Más de $1,000",
+    "optionD": "Más de $3,000",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Desde el 1 de noviembre de 2026, el umbral de daños a la propiedad para el informe por escrito ante el DPS es de $3,000, en lugar de $300. El informe se exige si no se ha llegado a un acuerdo sobre el choque en un plazo de seis meses. No se necesita informe cuando todos acuerdan intercambiar información y solo hubo daños a los vehículos, sin lesiones ni muertes."
+    "explanation": "Desde el 1 de noviembre de 2026, el informe por escrito ante el DPS se exige cuando los daños a un vehículo u otra propiedad superan los $3,000, en lugar de $300. Debe presentarse si no se ha llegado a un acuerdo sobre el choque en un plazo de seis meses. No se necesita informe cuando todos acuerdan intercambiar información y solo hubo daños a los vehículos, sin lesiones ni muertes."
   },
   {
     "type": "State-Specific",
@@ -24329,7 +24329,7 @@
     "optionD": "Escuchar audio con manos libres",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Mientras conduce no puede sostener un teléfono, leer, escribir o enviar textos, ni ver videos. Las llamadas, la navegación y el audio se permiten con manos libres."
+    "explanation": "Mientras conduce no puede sostener un teléfono, leer ni teclear textos, ni ver videos. Las llamadas, la navegación, el audio y el dictado de mensajes por voz se permiten con manos libres."
   },
   {
     "type": "State-Specific",
@@ -26212,14 +26212,14 @@
     "state": "TX",
     "questionId": "TX-033",
     "category": "stateUnique",
-    "question": "La policía investiga un choque en Texas que causó más de $1,000 en daños a la propiedad. ¿Quién debe presentar el informe de choque por escrito?",
+    "question": "La policía investiga un choque en Texas que causó más de $1,000 en daños a la propiedad de una persona. ¿Quién debe presentar el informe de choque por escrito?",
     "optionA": "Nadie, no se necesita informe",
     "optionB": "Las aseguradoras de los conductores",
     "optionC": "El agente que investiga",
     "optionD": "Cada conductor, dentro de 10 días",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "El agente que investiga un choque con lesiones, muerte o daños a la propiedad de $1,000 o más debe enviar un informe por escrito al Departamento de Transporte de Texas dentro de 10 días. El antiguo informe del conductor, el formulario CR-2, ya no se usa."
+    "explanation": "El agente que investiga un choque con lesiones, muerte o daños de $1,000 o más a la propiedad de una sola persona debe enviar un informe por escrito al Departamento de Transporte de Texas dentro de 10 días. El Departamento de Transporte de Texas ya no conserva ni proporciona el antiguo informe del conductor, el formulario CR-2."
   },
   {
     "type": "State-Specific",
@@ -28053,7 +28053,7 @@
     "optionD": "Solo miembros de la familia inmediata",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Durante los primeros seis meses de una Licencia Intermedia de Conductor, los pasajeros menores de 20 años solo pueden viajar en el vehículo si son miembros de la familia inmediata."
+    "explanation": "Durante los primeros seis meses de una Licencia Intermedia de Conductor, o hasta que el conductor cumpla 18 años si eso ocurre antes, los pasajeros menores de 20 años solo pueden viajar en el vehículo si son miembros de la familia inmediata."
   },
   {
     "type": "State-Specific",

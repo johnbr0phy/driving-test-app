@@ -744,3 +744,4 @@ import "./series27";
 import "./indra";
 import "./inamlkyc";
 import "./az700";
+import "./ms700";

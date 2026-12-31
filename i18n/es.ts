@@ -183,6 +183,18 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ms700Network: "Network Planning",
+    ms700Security: "Security & Compliance",
+    ms700Governance: "Governance & Lifecycle",
+    ms700External: "External Collaboration",
+    ms700Devices: "Clients & Devices",
+    ms700Teams: "Teams & Templates",
+    ms700Channels: "Channels & Chat",
+    ms700Apps: "Apps & Permissions",
+    ms700Meetings: "Meetings & Events",
+    ms700Phone: "Teams Phone",
+    ms700Monitor: "Monitoring & Reports",
+    ms700Troubleshoot: "Troubleshooting",
     az700Core: "Core Networking Infrastructure",
     az700Connectivity: "Connectivity Services",
     az700Delivery: "Application Delivery",

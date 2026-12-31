@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ms700: {
+    answer:
+      "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "MS-700, Managing Microsoft Teams" },
+      { label: "Time", value: "100 minutes for the Microsoft exam" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Practice", value: "Four tests of 50 questions each, with raw scores" },
+    ],
+    basedOn: "the MS-700 study guide effective October 27, 2026, the Microsoft certification page and Microsoft's exam scoring guidance",
+    source: { name: "Microsoft Learn MS-700 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700" },
+  },
   az700: {
     answer:
       "AZ-700 is the exam for Microsoft Certified: Azure Network Engineer Associate. Microsoft allows 100 minutes and sets a passing score of 700 on a scale of 1 to 1,000. Tigertest reports how many questions you answered correctly.",

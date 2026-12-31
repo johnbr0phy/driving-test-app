@@ -1,0 +1,114 @@
+{
+  "id": "series27",
+  "stateCode": "FN27",
+  "idBase": 8272300,
+  "slug": "/series27",
+  "landingPath": "/series-27-practice-test",
+  "bankFile": "data/series27-questions.json",
+  "sourcesDir": "tools/next100/series27",
+  "name": "Series 27 Practice Test",
+  "shortName": "Series 27",
+  "examLabel": "FINRA Series 27 exam",
+  "fullName": "FINRA Series 27 Financial and Operations Principal Qualification Examination",
+  "questionIdPrefix": "FN27-",
+  "icon": "building",
+  "passPct": 69,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "FINRA Series 27 outline (2024), checked December 30, 2026. The five functions carry 25, 42, 24, 41 and 13 of 145 scored items. Largest remainder gives 9, 14, 8, 14 and 5 per 50, awarding the final tie to the smaller funding function. Topic splits within functions are editorial.",
+  "categories": [
+    {"key":"series27Reporting","label":"Financial Reporting","perTest":9,"segment":"RPT"},
+    {"key":"series27Operations","label":"Operations, Regulation and Records","perTest":14,"segment":"OPS"},
+    {"key":"series27Protection","label":"Customer Protection","perTest":8,"segment":"PRO"},
+    {"key":"series27Capital","label":"Net Capital","perTest":14,"segment":"CAP"},
+    {"key":"series27Funding","label":"Funding and Cash Management","perTest":5,"segment":"FND"}
+  ],
+  "trainingSets": [
+    {"name":"Financial Reporting","categories":["series27Reporting"]},
+    {"name":"Operations, Regulation and Records","categories":["series27Operations"]},
+    {"name":"Customer Protection","categories":["series27Protection"]},
+    {"name":"Net Capital","categories":["series27Capital"]},
+    {"name":"Funding and Cash Management","categories":["series27Funding"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Series 27 results and revisit the questions you missed",
+    "trainingSub": "Practice one FINOP function at a time. Work through reporting decisions, trades, reserves, capital and funding. Missed questions come back for review.",
+    "testsHeading": "Series 27 practice tests · 50 questions each · 69% to pass",
+    "heroSubs": [
+      "Start with Financial Reporting, the first of five FINOP training sets.",
+      "Try a training set, then check your progress on a mixed test.",
+      "Review the calculations behind your missed answers.",
+      "Return to your lowest-scoring function before your next test.",
+      "All sets and tests complete. Check your results by function."
+    ],
+    "sourceLine": "Original Tigertest questions based on FINRA's Series 27 outline, SEC and FINRA rules and Federal Reserve Regulation T."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {"hue": 250, "saturation": 60, "lightness": 8, "comment": "Series 27 FINOP, midnight indigo"},
+  "mascot": "series7",
+  "catalog": {
+    "blurb": "FINRA Series 27 FINOP practice with broker-dealer reporting, reserve calculations, settlement, net capital and margin. Try four shorter tests weighted to the five exam functions.",
+    "org": "FINRA · Financial and Operations Principal",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "finra series 27 finop series27",
+    "searchCases": [["FINRA Series 27","US"],["Series 27","US"],["FINOP","US"],["financial and operations principal","US"],["finra series 27 exam","US"]]
+  },
+  "teacherLed": "a Series 27 preparation course",
+  "facts": {
+    "answer": "FINRA's Series 27 qualifies financial and operations principals. The exam has 145 scored multiple-choice questions and 10 unmarked, unscored questions. You have 3 hours and 45 minutes to answer all 155. The passing score is 69%.",
+    "rows": [
+      {"label":"Questions","value":"155 total, including 145 scored"},
+      {"label":"Time limit","value":"3 hours and 45 minutes"},
+      {"label":"Passing score","value":"69%"}
+    ],
+    "basedOn": "FINRA's Series 27 exam page and linked content outline, checked December 2026",
+    "source": {"name":"FINRA Series 27 exam and content outline","url":"https://www.finra.org/registration-exams-ce/qualification-exams/series27"}
+  },
+  "landing": {
+    "title": "Free Series 27 Practice Test 2027 - FINRA FINOP Prep",
+    "metaDescription": "Prepare for FINRA Series 27 with 200 original FINOP practice questions. Try four 50-question tests covering net capital, customer reserves, margin and more.",
+    "description": "Review the decisions a financial and operations principal makes at a broker-dealer. Work out required net capital, check a customer reserve deposit and decide when a reporting issue needs immediate attention. Each of the 200 questions includes an explanation.",
+    "keywords": "Series 27 practice test, FINRA Series 27, FINOP exam, Financial and Operations Principal, net capital questions, broker-dealer financial reporting",
+    "currency": "USD",
+    "subtitle": "Practice all five FINOP functions with 200 original Series 27 questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original Series 27 practice questions",
+      "4 shorter tests with 50 questions each",
+      "5 training sets based on FINRA's exam functions",
+      "Worked examples of net capital and reserve calculations",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Pick one FINOP function. Work through the figures or choose what the firm must do next, then read the explanation. Return to the questions you missed.",
+    "howTest": "Take a 50-question test covering all five functions. Each test uses the 69% target, so 35 correct answers put you over the line. Allow about 73 minutes if you want to practice at the official exam's pace.",
+    "blueprintHeading": "How FINRA weights Series 27",
+    "blueprintIntro": "The counts below cover the 145 scored questions. Operations and net capital together make up 83 of them. Each shorter practice test has 14 questions in each of those two areas, nine on reporting, eight on customer protection and five on funding.",
+    "contentAreas": [
+      {"name":"Financial Reporting","weight":"25 of 145"},
+      {"name":"Operations, General Securities Industry Regulations, and Preservation of Books and Records","weight":"42 of 145"},
+      {"name":"Customer Protection","weight":"24 of 145"},
+      {"name":"Net Capital","weight":"41 of 145"},
+      {"name":"Funding and Cash Management","weight":"13 of 145"}
+    ],
+    "studyHeading": "How to prepare for Series 27",
+    "studyTips": [
+      {"title":"Identify the firm's role","body":"Mark whether the firm carries accounts, clears trades or introduces customers. Check who holds the assets before choosing a capital minimum or a filing obligation."},
+      {"title":"Show the capital calculation","body":"Start with net worth and list adjustments separately. Keep a second column for amounts that affect the minimum required. Compare your final capital figure with that minimum."},
+      {"title":"Keep reserve accounts separate","body":"On each reserve problem, identify whose account is involved. Total credits and debits separately, then check how much the firm already has on deposit."},
+      {"title":"Label the clock","body":"Write down the event that starts each deadline. A discovery date, settlement date and quarter-end can give three different answers. Check whether the rule counts business or calendar days."}
+    ],
+    "faqHeading": "Series 27 exam questions",
+    "faqs": [
+      {"q":"What does a FINOP do?","a":"A financial and operations principal oversees a broker-dealer's financial reporting and related operations. Duties include supervising the preparation of financial reports, maintaining records and monitoring compliance with financial responsibility rules."},
+      {"q":"How long is the Series 27 exam?","a":"FINRA gives you 3 hours and 45 minutes for 155 multiple-choice questions. Ten are unscored and mixed in without labels. There is no penalty for guessing, so answer every question."},
+      {"q":"What score do I need to pass Series 27?","a":"FINRA sets the passing score at 69% on the 145 scored questions. The shorter practice tests use the same percentage target."},
+      {"q":"Do I need sponsorship or a corequisite exam?","a":"You must be associated with and sponsored by a FINRA member firm or another applicable self-regulatory organization member firm. FINRA lists no corequisite exam for Series 27."},
+      {"q":"Which topics carry the most weight?","a":"Operations, regulation and records account for 42 scored questions and net capital accounts for 41. Financial reporting has 25, customer protection has 24 and funding and cash management has 13."},
+      {"q":"Are these actual FINRA questions?","a":"No. Tigertest writes original practice material using the public outline and regulatory sources. Tigertest is independent of FINRA. Each practice test has 50 questions and counts every answer."}
+    ],
+    "ctaHeading": "Try Series 27 practice",
+    "ctaText": "Start free with Financial Reporting and review your answers as you go.",
+    "teachClass": "a Series 27 prep class",
+    "teachWhat": "FINOP functions"
+  }
+}

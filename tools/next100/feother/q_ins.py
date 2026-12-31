@@ -1,0 +1,48 @@
+"""FE Other Disciplines. Four practice forms in sequence."""
+
+Q = [
+    # Form 1
+    ("A thermocouple produces 7.2 mV across its terminals. The cold junction corresponds to +1.1 mV relative to 0 °C. What is the compensated EMF?",
+     "8.3 mV",
+     ["6.1 mV", "7.2 mV", "5.0 mV"],
+     "The instrument measures the hot junction voltage minus the terminal junction voltage. Restore the terminal contribution by adding 1.1 mV to 7.2 mV.",
+     "F037 Texas Instruments, A Basic Guide to Thermocouple Measurements"),
+    ("Which listed sampling rate is the lowest that prevents aliasing for any baseband signal up to 7 kHz?",
+     "16 kHz",
+     ["12 kHz", "20 kHz", "13 kHz"],
+     "For arbitrary baseband signals the sampling rate must exceed twice the highest frequency. Both 16 and 20 kHz exceed 14 kHz, and 16 kHz is the smaller choice.",
+     "F041 NI, Acquiring an Analog Signal"),
+    # Form 2
+    ("A two-wire RTD circuit measures 114.8 Ω. Each lead contributes 1.6 Ω. What is the element resistance?",
+     "111.6 Ω",
+     ["113.2 Ω", "113.8 Ω", "118.0 Ω"],
+     "Both leads are in series with the sensing element. Subtract their combined 3.2 Ω from the meter reading.",
+     "F038 Texas Instruments, A Basic Guide to RTD Measurements"),
+    ("A recorder samples a 730 Hz sinusoid at 1,000 samples per second. Which frequency appears in the baseband?",
+     "270 Hz",
+     ["365 Hz", "460 Hz", "500 Hz"],
+     "The tone lies above the 500 Hz Nyquist limit. It folds down to the difference between 1,000 and 730 Hz.",
+     "F042 Analog Devices, MT-002"),
+    # Form 3
+    ("An ideal 12-bit converter spans −5.12 V to +5.12 V. What is one code step?",
+     "2.50 mV",
+     ["1.25 mV", "0.63 mV", "0.80 mV"],
+     "The full span is 10.24 V over 4,096 codes. Dividing gives 0.0025 V per code, or 2.50 mV.",
+     "F039 Analog Devices, MT-001"),
+    ("Which pair of logic levels drives the output of a two-input NAND gate low?",
+     "High, high",
+     ["Low, high", "High, low", "Low, low"],
+     "An AND operation is high only when both inputs are high. Inverting that result gives the required low output.",
+     "F043 Texas Instruments, SN74HC00 data sheet"),
+    # Form 4
+    ("An ideal converter rounds to the nearest 6 mV step. Away from clipping, what is the maximum absolute quantization error?",
+     "3.0 mV",
+     ["2.0 mV", "5.4 mV", "1.7 mV"],
+     "The furthest input from its nearest level lies halfway between adjacent levels. Half a 6 mV step is 3 mV.",
+     "F040 Analog Devices, MT-001"),
+    ("An XOR gate receives paired input bits 11, 01, 00, 10 in sequence. What output sequence follows?",
+     "0101",
+     ["1000", "1010", "0010"],
+     "Compare the two bits in each pair. The second and fourth pairs differ, so those two positions alone produce a high output.",
+     "F044 Texas Instruments, SN74HC86 data sheet"),
+]

@@ -1,0 +1,242 @@
+{
+  "id": "petfs",
+  "stateCode": "PETFS",
+  "idBase": 6814500,
+  "slug": "/pe-mechanical-thermal-fluid-systems",
+  "landingPath": "/pe-mechanical-thermal-fluid-systems-practice-test",
+  "bankFile": "data/petfs-questions.json",
+  "sourcesDir": "tools/next100/petfs",
+  "name": "PE Mechanical Thermal and Fluid Systems Practice Test",
+  "shortName": "PE Mechanical TFS",
+  "examLabel": "PE Mechanical Thermal and Fluid Systems exam",
+  "fullName": "Principles and Practice of Engineering in Mechanical Engineering, Thermal and Fluid Systems",
+  "questionIdPrefix": "PETFS-",
+  "icon": "thermometer",
+  "passPct": null,
+  "blueprintComment": "NCEES PE Mechanical Thermal and Fluid Systems CBT, effective October 2025. Ranges 19-29, 17-26, 17-26, 12-18 and 5-8. Normalize the five midpoints to 50 by largest remainders for 14, 12, 12, 8 and 4. Four practice forms, raw scores.",
+  "categories": [
+    {
+      "key": "petfsPrinciples",
+      "label": "Thermal/Fluid Principles",
+      "perTest": 14,
+      "segment": "PRI"
+    },
+    {
+      "key": "petfsEquipment",
+      "label": "Fluid Equipment and Distribution Systems",
+      "perTest": 12,
+      "segment": "EQP"
+    },
+    {
+      "key": "petfsPower",
+      "label": "Power Systems and Components",
+      "perTest": 12,
+      "segment": "PWR"
+    },
+    {
+      "key": "petfsCooling",
+      "label": "Cooling/Heating Systems and Components",
+      "perTest": 8,
+      "segment": "CLG"
+    },
+    {
+      "key": "petfsSupport",
+      "label": "Supportive Knowledge",
+      "perTest": 4,
+      "segment": "SUP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Thermal and Fluid Principles",
+      "categories": [
+        "petfsPrinciples"
+      ]
+    },
+    {
+      "name": "Fluid Equipment and Distribution",
+      "categories": [
+        "petfsEquipment"
+      ]
+    },
+    {
+      "name": "Power Systems and Components",
+      "categories": [
+        "petfsPower"
+      ]
+    },
+    {
+      "name": "Heating, Cooling and Plant Design",
+      "categories": [
+        "petfsCooling",
+        "petfsSupport"
+      ]
+    }
+  ],
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "copy": {
+    "guestPrompt": "to save your PE Mechanical TFS progress and review missed calculations",
+    "trainingSub": "Follow the flow from an energy balance to a working plant. Four training sets cover the five NCEES domains. Missed questions come back for review.",
+    "testsHeading": "Four practice tests of 50 questions with raw scores",
+    "heroSubs": [
+      "Start with Thermal and Fluid Principles, then work through plant equipment and power cycles.",
+      "Use the worked solutions to check your assumptions and units.",
+      "Try a practice test and see which systems need more work.",
+      "Review the problems you missed before another attempt.",
+      "All sets and tests complete. Revisit the calculations you found hardest."
+    ],
+    "sourceLine": "Original practice based on the NCEES PE Mechanical Thermal and Fluid Systems specifications effective October 2025. Scores show your accuracy. NCEES reports pass or fail."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 79,
+    "saturation": 10,
+    "lightness": 14,
+    "comment": "PE Mechanical Thermal and Fluid Systems, graphite"
+  },
+  "mascot": "epa608",
+  "catalog": {
+    "blurb": "Prepare for the PE Mechanical Thermal and Fluid Systems exam with worked problems on heat transfer, pumps, turbines, power cycles and process cooling. Four 50-question tests use both SI and US Customary units.",
+    "org": "NCEES · PE Mechanical Thermal and Fluid Systems",
+    "group": "Workplace & job certifications",
+    "aliases": "pe mechanical thermal and fluid systems pe tfs petfs ncees thermal fluids mechanical engineer professional engineering thermodynamics power cycles fluid systems pumps turbines heat transfer",
+    "searchCases": [
+      [
+        "pe mechanical thermal fluid systems",
+        "US"
+      ],
+      [
+        "pe tfs",
+        "US"
+      ],
+      [
+        "petfs",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a PE Mechanical exam review course",
+  "facts": {
+    "answer": "The NCEES PE Mechanical Thermal and Fluid Systems exam has 80 questions and eight hours of testing in a nine-hour appointment. NCEES reports pass or fail and does not publish a passing percentage.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80, including unscored pretest questions"
+      },
+      {
+        "label": "Format",
+        "value": "Computer based, multiple choice and alternative item types"
+      },
+      {
+        "label": "Time",
+        "value": "8 hours of testing in a 9-hour appointment"
+      },
+      {
+        "label": "Units",
+        "value": "SI and US Customary"
+      },
+      {
+        "label": "Scoring",
+        "value": "Pass or fail"
+      }
+    ],
+    "basedOn": "the NCEES PE Mechanical specifications effective October 2025 and the November 2026 NCEES Examinee Guide",
+    "source": {
+      "name": "NCEES PE Mechanical exam information",
+      "url": "https://ncees.org/exams/pe-exam/mechanical/"
+    }
+  },
+  "landing": {
+    "title": "Free PE Mechanical Thermal and Fluid Systems Practice Test 2027 - PE TFS Prep",
+    "metaDescription": "Practice for the PE Mechanical Thermal and Fluid Systems exam with 200 original questions, worked solutions and four 50-question tests. Start free.",
+    "description": "A new pump supplies less flow than predicted. Is the pump undersized, or did the design miss a loss in the piping? Work through decisions like these in 200 original questions for the PE Mechanical Thermal and Fluid Systems exam. Check each step in the explanations, then use four shorter tests to measure your progress across all five NCEES domains.",
+    "keywords": "PE Mechanical Thermal and Fluid Systems practice test, PE TFS 2027, NCEES mechanical engineering exam practice, thermodynamics problems, fluid mechanics practice questions, PE power cycles",
+    "currency": "USD",
+    "subtitle": "200 PE Mechanical TFS questions with worked solutions in SI and US Customary units. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four 50-question practice tests",
+      "Four training sets across five NCEES domains",
+      "Worked calculations in SI and US Customary units",
+      "Raw scores and review of missed questions"
+    ],
+    "howTrain": "Start with heat transfer, thermodynamics and fluid mechanics. Move on to equipment, power systems and process cooling. Repeat missed problems until you can explain the balance or selection rule behind each answer.",
+    "howTest": "Take a 50-question test and check your raw score. Each test uses single-answer questions. The 80-question NCEES exam also uses other item types. Your practice score measures accuracy and cannot predict a pass.",
+    "blueprintHeading": "How the five NCEES domains fit into practice",
+    "blueprintIntro": "NCEES gives a range of questions for each domain on the 80-question exam. The ranges below come from the specification effective October 2025. We scale their midpoints to 50 questions and round to whole items, giving 14 on principles, 12 on fluid equipment, 12 on power systems, eight on heating and cooling and four on supportive knowledge.",
+    "contentAreas": [
+      {
+        "name": "Thermal/Fluid Principles",
+        "weight": "19 to 29 questions"
+      },
+      {
+        "name": "Fluid Equipment and Distribution Systems",
+        "weight": "17 to 26 questions"
+      },
+      {
+        "name": "Power Systems and Components",
+        "weight": "17 to 26 questions"
+      },
+      {
+        "name": "Cooling/Heating Systems and Components",
+        "weight": "12 to 18 questions"
+      },
+      {
+        "name": "Supportive Knowledge",
+        "weight": "5 to 8 questions"
+      }
+    ],
+    "studyHeading": "How to work through a thermal and fluids problem",
+    "studyTips": [
+      {
+        "title": "Choose a boundary first",
+        "body": "Sketch the flow path and circle the equipment you are analyzing. A turbine's power output and a plant's net power require different boundaries. Mark the work inputs and each mass stream before calculating."
+      },
+      {
+        "title": "Check pressure and temperature references",
+        "body": "Convert gauge pressure to absolute pressure for a gas law. Use kelvin or degrees Rankine for temperature ratios. For a heat exchanger, pair the temperatures at the same physical end before taking a difference."
+      },
+      {
+        "title": "Test the operating point",
+        "body": "Plot pump head and system head against the same flow scale. Read their intersection, then check efficiency and available suction head at that flow. A catalog maximum rarely answers a selection problem on its own."
+      },
+      {
+        "title": "Explain a missed result",
+        "body": "Repeat the calculation with the units visible. If you missed a cycle problem, check whether you counted auxiliary loads. If you missed a pipe loss, check the inside diameter and the velocity used for each fitting."
+      }
+    ],
+    "faqHeading": "PE Mechanical Thermal and Fluid Systems exam questions",
+    "faqs": [
+      {
+        "q": "What is on the PE Mechanical Thermal and Fluid Systems exam?",
+        "a": "The five domains cover thermal and fluid principles, fluid equipment and distribution, power systems, heating and cooling, and supportive knowledge. Expect to apply engineering principles to tasks such as sizing equipment, analyzing a cycle or evaluating a design."
+      },
+      {
+        "q": "How long is the PE Mechanical exam?",
+        "a": "You have eight hours for 80 questions. The nine-hour appointment also includes two minutes for the agreement, an eight-minute tutorial and an optional 50-minute scheduled break. The practice tests here contain 50 questions each."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "NCEES converts scored responses to a scaled score and reports pass or fail. It does not publish a fixed passing percentage. Some questions are unscored and unidentified. There is no penalty for a wrong answer, so attempt every question."
+      },
+      {
+        "q": "Can I bring reference books?",
+        "a": "The exam is closed book. NCEES supplies an electronic reference during the exam. Download the current handbook through MyNCEES and practice searching for the quantities you need before test day."
+      },
+      {
+        "q": "Which units should I practice?",
+        "a": "NCEES uses SI and US Customary units and assumes sea level unless stated otherwise. Practice using both sets of units, especially for pressure, energy, power and temperature."
+      },
+      {
+        "q": "Are these official NCEES questions?",
+        "a": "No. Tigertest wrote these independent practice questions using the published outline and technical references. NCEES does not endorse this practice test. Each problem here has one correct answer out of four choices. The live exam also includes alternative item types."
+      }
+    ],
+    "ctaHeading": "Ready to work through a plant problem?",
+    "ctaText": "Start with Thermal and Fluid Principles for free. No account required.",
+    "teachClass": "a PE Mechanical review class",
+    "teachWhat": "engineering topics"
+  }
+}

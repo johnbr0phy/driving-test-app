@@ -11,13 +11,13 @@ Q = [
      "TSX splits a mixed lot on entry. Whole board lots go to the central limit order book and the remaining shares receive odd lot handling.",
      "F066 TSX Order Types, Mixed Lots and Odd Lots, and TMX Order Types and Functionality Guide v1.77, sections 2.4-2.5"),
 
-    ("A TSX stock has no assigned Registered Trader. During continuous trading, opposite odd lots of 65 and 45 shares meet at one price inside the protected spread. How many shares trade?",
+    ("A TSX stock has no Registered Trader. Odd lots of 65 and 45 shares meet at one price inside the protected spread. How many shares trade?",
      "0 shares",
      ["20 shares", "45 shares", "65 shares"],
      "Without an assigned Registered Trader, the odd lots can trade with each other only if their quantities match. Both orders remain in the odd lot book.",
      "F067 TMX Order Types and Functionality Guide v1.77, section 2.5, p. 14, TSX/TSXV"),
 
-    ("During TSX continuous trading, a 35-share odd lot buy at $21.10 has no resting match. The protected bid is $21.00 and the offer is $21.04. What is the cost before fees with an assigned Registered Trader?",
+    ("A 35-share TSX odd lot buy at $21.10 has no resting match. The protected quote is $21.00 bid, $21.04 offered. With a Registered Trader assigned, what does it cost?",
      "$736.40",
      ["$735.00", "$738.50", "$735.70"],
      "The buy limit reaches the protected national best offer, so the assigned trader fills the order in full at $21.04. The cost is 35 x $21.04 = $736.40.",
@@ -53,13 +53,13 @@ Q = [
      "TSX pegs an aggressive freeze-period buy to the MOC Reference Price. The effective limit is $28.62 - $0.12 = $28.50.",
      "F073 TMX Order Types and Functionality Guide v1.77, section 2.6.2, p. 15, item 2, and TSX Order Types, MOC Orders"),
 
-    ("A sell LOC for eligible TSX shares arrives during the freeze eight cents above reference. The auction closes five cents above reference. What happens?",
+    ("A sell LOC arrives during the TSX freeze, priced eight cents above reference. The auction closes five cents above reference. What happens?",
      "It misses by three cents",
      ["It misses by eight cents", "It fills at the closing price", "It fills at the reference price"],
      "A sell above the MOC Reference Price keeps its higher limit. The closing price falls 8 - 5 = 3 cents short.",
      "F074 TMX Order Types and Functionality Guide v1.77, section 2.6.2, p. 15, item 2, and TSX Order Types, MOC Orders"),
 
-    ("In 100-share TSX lots, Pine offers 300 shares after Cedar's 400-share Long Life offer at the same price. All are displayed, attributed and non-jitney. Pine buys 500 for another client in continuous trading. How many does Cedar sell?",
+    ("In 100-share TSX lots, Cedar offers 400 Long Life shares, then Pine offers 300 at the same price. All are displayed, attributed and non-jitney. In continuous trading, Pine buys 500 for another client. How many does Cedar sell?",
      "200 shares",
      ["100 shares", "300 shares", "400 shares"],
      "Broker preference comes before Long Life priority. Pine's offer fills first, leaving 500 - 300 = 200 shares for Cedar.",
@@ -83,13 +83,13 @@ Q = [
      "Public market displays keep the anonymous code 001 after execution. TSX sends CDS the actual Participant's identity to settle the trade.",
      "F078 TSX Attribution Choices, How it works, and TSX Order Types, Anonymous Orders"),
 
-    ("At one TSX price, 500 visible shares rest beside a 600-share iceberg showing 200. How many can a valid 1,200-share bypass buy take during continuous trading?",
+    ("At one TSX price, 500 visible shares rest beside a 600-share iceberg showing 200. How many can a valid 1,200-share bypass buy take in continuous trading?",
      "700 shares",
      ["500 shares", "900 shares", "1,100 shares"],
      "Bypass reaches the 500 ordinary shares plus the 200 displayed iceberg shares. The other 400 shares remain hidden from this incoming order.",
      "F079 UMIR 1.1, bypass order, TSX Order Types, Bypass Marker, and TMX Order Types and Functionality Guide v1.77, section 2.4, p. 12, steps 1-9"),
 
-    ("A valid TSX bypass buy exhausts visible board lots during continuous trading. The assigned trader could otherwise add 300 participation shares and 200 guaranteed shares. How many additional shares can those facilities supply?",
+    ("A TSX bypass buy exhausts the visible board lots. The assigned trader could otherwise add 300 participation and 200 guaranteed shares. How many more can it supply?",
      "0 shares",
      ["200 shares", "300 shares", "500 shares"],
      "Bypass excludes Registered Trader participation and board lot minimum guaranteed fills. Neither source adds shares to this execution.",
@@ -101,7 +101,7 @@ Q = [
      "Any immediate match against resting visible liquidity triggers rejection of the entire board lot order, even if most of it would have rested.",
      "F081 TSX Order Types, Post Only Order Feature"),
 
-    ("In continuous trading a displayed TSX Post Only order has 400 board-lot shares and 35 odd shares. Only the latter can trade immediately. How many shares are accepted, including any immediate fills?",
+    ("A displayed TSX Post Only order has 400 board-lot shares and 35 odd shares. Only the odd shares can trade at once. How many shares are accepted?",
      "435 shares",
      ["400 shares", "35 shares", "0 shares"],
      "TSX tests the board lot portion of a mixed Post Only order. Those 400 shares cannot trade immediately, so all 400 + 35 = 435 shares pass the entry test.",
@@ -167,7 +167,7 @@ Q = [
      "Marketplace Trading Obligations support exempt marking for assigned activity. An unrelated short sale outside that assignment requires the short sale designation.",
      "F092 UMIR 1.1, short-marking exempt order (b), 6.2(1)(b)(viii)-(ix), and CIRO GN-URPart6-25-0002, section 1.2.2"),
 
-    ("A regular board lot trades Monday in a five-business-day week. The exchange directs Thursday settlement. Which pair of settlement dates would both require Special Terms marking?",
+    ("A regular board lot trades Monday in a full business week, and the exchange directs Thursday settlement. Which two settlement dates would both need Special Terms marking?",
      "Wednesday and Friday",
      ["Tuesday and Friday", "Wednesday and Thursday", "Tuesday and Thursday"],
      "Tuesday is the next business day and Thursday follows the special direction. Choosing Wednesday or Friday instead creates a non-standard settlement date.",

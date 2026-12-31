@@ -1,0 +1,953 @@
+{
+  "bank": "data/fdny-s95-questions.json",
+  "sources": "tools/next100/fdnys95/sources.md",
+  "items": {
+    "S95-SIT-001": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "S-95 covers alarm systems without voice communication where no FLSD, F-80 or F-53 is required.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1, p. 10",
+          "quote": "Fire alarm system without voice communication system S-95 and not requiring an FLSD/F-80/F-53"
+        },
+        {
+          "claim": "Supervision of such a system must be by an S-95 holder.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1, p. 10",
+          "quote": "any approved fire alarm system without voice communication system must be under supervision of an S-95 Certificate of Fitness holder"
+        },
+        {
+          "claim": "F-78 and S-78 are for cleaning and testing smoke detectors, a different job.",
+          "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page",
+          "edition": "FDNY certificate page, live",
+          "locator": "Description",
+          "quote": "must hold a valid Certificate of Fitness for Cleaning and Testing of Smoke Detectors (F-78 / S-78)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4882082cab674e10073f33bc5411835dd22c33a338ec18c29a94e1f6512e59b5",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 10 assigns S-95 to an alarm system without voice that requires no FLSD, F-80 or F-53, and the text below the table repeats it. The stem supplies all four conditions. F-78 and S-78 cover detector cleaning and testing, not supervision of the system. F-40 does not appear in the alarm supervision table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887",
+        "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s78.page": "81d8292b03f3b29981498b90403e1041528565d39ca09169b02c43fffdd85018"
+      }
+    },
+    "S95-SIT-002": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "A one-way announcement system needing no FLSD or F-80 calls for F-53.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1, p. 10",
+          "quote": "Fire alarm system with one way communication system F-53 (public announcement system), not requiring an FLSD/F80"
+        },
+        {
+          "claim": "Building personnel who use one-way voice systems need an F-53 holder on site.",
+          "url": "https://www.nyc.gov/site/fdny/business/all-certifications/cof-f53.page",
+          "edition": "FDNY certificate page, live",
+          "locator": "Description",
+          "quote": "If the fire alarm system with one-way communication system is installed to be used by building personnel, there must be at least one F-53 C of F holder, on premises"
+        },
+        {
+          "claim": "S-95 is for systems without voice communication.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1, p. 10",
+          "quote": "Fire alarm system without voice communication system S-95"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "453541751b34617b414052120657afa065e724eefcf2abdc2e3d18f8fef211a9",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 10 gives F-53 for a one-way communication system requiring neither FLSD nor F-80, and the live F-53 page covers building personnel who use such a system. S-95 is for systems without voice. S-97 is for alarm inspection, testing and service, and F-40 is not in the table for this assignment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887",
+        "https://www.nyc.gov/site/fdny/business/all-certifications/cof-f53.page": "8f392ccbbecf63f5e64c5cff484b47da82c931c0c8b7a15b850afcc6291d56cd"
+      }
+    },
+    "S95-SIT-009": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The ban applies where the look-alike may be confused with real fire protection equipment, whoever owns it.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.4.4, p. 2",
+          "quote": "It shall be unlawful to install or maintain any device that has the physical appearance of fire protection equipment but that does not perform the fire protection function, in any building, structure or premises where it may be confused with actual fire protection equipment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63f5e72de8cc16342d8dc103cb56739b1e16f6c938e1b4998fd463310a35097f",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 901.4.4 bans look-alike, non-functioning equipment in any premises where it may be confused with actual fire protection equipment, which is A. Nearness to a panel, tenant ownership and whether an alarm is mandatory are not conditions in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-SIT-013": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Smoke alarms may be multiple-station but are not connected to a fire alarm system.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, p. 14",
+          "quote": "SMOKE ALARM: A single-or multiple-station alarm responsive to smoke and not connected to a fire alarm system."
+        },
+        {
+          "claim": "A device connected to the alarm system is a smoke detector instead, which rules out the panel and zone options.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, p. 14",
+          "quote": "SMOKE DETECTOR: A listed device that senses visible or invisible particles of combustion that is connected to a fire alarm system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c769e6f698c84310f7a5acb37eb03611744fc705fd605b71724f5a3e58ffbe38",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 14 defines a smoke alarm as single- or multiple-station, responsive to smoke and not connected to a fire alarm system. Interconnection among units is therefore allowed. B, C and D each link the units to the building system, which makes them smoke detectors under the next definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-SIT-016": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The service is monitoring to report fire alarms to the department, and voluntary systems count.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 2",
+          "locator": "FC 202, Protected Premises, p. 43",
+          "quote": "that transmits an alarm signal to the department or a central station that monitors such system for the purposes of reporting fire alarms to the department, whether or not the installation of such system on the premises is required by law"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "093cda068a4c6efd953b85092c30679c6e7c30e1fef577d8e41cd1bc2b4cb593",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 202 defines protected premises by an alarm signal sent to FDNY, or to a central station monitoring for the purpose of reporting fire alarms to FDNY, whether or not the installation is required by law. Only D describes that service. Fault reports, tenant notices and test results do not meet the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf": "93feb07960f9cecabc1fb308a435000930643c33f6d2f83fcfed84946bbe2c22"
+      }
+    },
+    "S95-SIT-017": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "A subsystem counts if it transmits automatically to FDNY or a central station in premises that must have an alarm system. Manual calls and local-only signals do not meet this.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, p. 12",
+          "quote": "A fire alarm system or any sub-system thereof that automatically transmits signals to the department or a central station and that is installed in premises which are required to have a fire alarm system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36173b8ecb4b6f103652c8dd7f1c6c5d6c83e1a1dae9d5468684470e0be5fa1c",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 12 defines a defined system as a system or subsystem that automatically transmits to FDNY or a central station in premises required to have an alarm. The stem gives the required-system condition. B is automatic but reaches only the site office. C and D rely on staff calls, which are not automatic transmission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-SIT-018": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Central station monitoring is not required for these smoke alarms.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.15, exception 1, p. 38",
+          "quote": "Central station monitoring is not required for: 1. Single- and multiple-station smoke alarms required by Section 907.2.10 of the Building Code."
+        },
+        {
+          "claim": "Smoke detectors are connected to the alarm system and are a different device.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, p. 14",
+          "quote": "SMOKE DETECTOR: A listed device that senses visible or invisible particles of combustion that is connected to a fire alarm system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cf9036f305aff992d220d282b2a6ba8a32f79f41fa69f47762c8c477a1a6aa2",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 907.15 exception 1 removes central station monitoring for single- and multiple-station smoke alarms required by Building Code 907.2.10. Manual stations, smoke detectors and heat detectors are not in exception 1. The separate detector exception is limited to Group I-3 and does not rest on 907.2.10.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-SIT-019": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The owner of the installed alarm system who arranges monitoring is the subscriber, even without owning the building.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 901-01(b), Subscriber, p. 411",
+          "quote": "An owner of a protected premises, or an owner of a fire alarm system installed on such a premises, who has arranged for a central station company to monitor the fire alarm system on the protected premises for the purpose of reporting fire alarms to the Department."
+        },
+        {
+          "claim": "A designated representative is someone the subscriber names.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, p. 12",
+          "quote": "A person or entity designated by the subscriber who shall be responsible for receiving notifications from the central station company"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0a6914227019d4890319c7246673ed5be50fe68285a772eafe53aec4badcb6e",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 901-01(b) defines a subscriber to include the owner of an alarm system on protected premises who arranges central station monitoring to report fires to FDNY. The tenant fits without owning the building. A designated representative is appointed by the subscriber, and an operator works at the station. Service principal is not a term in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-SIG-009": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "A fault in a monitored circuit gives a trouble signal that an approved company must investigate and correct.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, Trouble Signal, p. 14",
+          "quote": "It annunciates audibly and visually at the Fire Alarm Control Panel to indicate the trouble condition, which must be investigated and corrected by an approved company."
+        },
+        {
+          "claim": "Repair is reserved to service certificate holders, so the S-95 holder may not do it.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.2, p. 36",
+          "quote": "Any programming, servicing, testing, repairing and/or replacing the fire alarm system components must be conducted only by an S-97/S-98 Certificate of Fitness holder."
+        },
+        {
+          "claim": "Transmitter repairs are arranged by the central station company, a separate matter.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 9, p. 34",
+          "quote": "The central station company must arrange for any and all repairs as soon as possible."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea94485a221374e4a239dc9bf87d65a1a23256b9cb9a5b776ef13a39525aaa02",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 14 says a trouble condition in a monitored circuit must be corrected by an approved company, and p. 36 limits repair to S-97/S-98 holders. The p. 15 chart denies repair to S-95 holders. The station operator and designated representative receive signals or notices but have no repair authority. The stem excludes the transmitter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-SIG-016": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The alarm signal goes to FDNY at once even if the premises system restores itself.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 3.2.1, p. 17",
+          "quote": "EVERY fire alarm signal must be re-transmitted immediately to the FDNY as a fire alarm signal even if it is automatically restored by the premises fire alarm system."
+        },
+        {
+          "claim": "The duty starts on receipt of the full signal.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 901-01(f)(3)(C), p. 414",
+          "quote": "Alarm signals shall be re-transmitted to the Department immediately upon receipt of the full signal at the central station."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e5ccc0b13105414a264c863deac1cf51eb7bf8898fe613c01f8a865f84f9a12",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet section 3.2.1 requires every fire alarm signal to be sent to FDNY immediately as a fire alarm signal even if the premises system restores itself, with no exceptions. 3 RCNY 901-01(f)(3)(C) starts the duty at receipt of the full signal. A, B and C would reclassify the signal, contrary to that wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-SIG-018": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Supervisory signals that follow an alarm from the same building go to FDNY on receipt. Another building or a service request does not trigger this rule.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 901-01(f)(4)(D), p. 415",
+          "quote": "Subsequent alarm and supervisory signals received from the same building shall be retransmitted to the Department upon receipt."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b91991c9d437c7949ba43136ce2a746d16332e04ab16f1581146956f6d0fb298",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 901-01(f)(4)(D) requires subsequent alarm and supervisory signals received from the same building to go to FDNY on receipt. The preceding text in (C) concerns alarm signals and their source, so \"subsequent\" follows an alarm there. A and C begin with a service request, which is not a signal, and C and D concern another building.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-DEV-003": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "A cover that serves as the lever makes the station single action.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 6.5, p. 28",
+          "quote": "The cover on these alarm stations serves as a lever. When the cover is pulled down, it allows a switch inside to close."
+        },
+        {
+          "claim": "A cover lifted before the lever is pulled makes it double action.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 6.5, p. 28",
+          "quote": "To activate this type of alarm station the cover must be lifted before the lever is pulled. This kind of double action station"
+        },
+        {
+          "claim": "Single action means one step.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 6.5, p. 28",
+          "quote": "Single action stations require only one step to activate the alarm."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5cec4f92ed94cfc55b01425092738cafa3de4c748e9282a024d0e3a628b8bc11",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 28 says a cover that itself serves as the lever is single action, while a cover that must be lifted before pulling the lever makes two steps. The lobby station is therefore single and the stairway station double. A reverses them, B ignores the extra step, and D ignores the lobby design.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-DEV-004": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Accessible means close approach is possible without locked doors.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 1.1, Accessibility, p. 12",
+          "quote": "admitting close approach: not guarded by locked doors, elevation, and other effective means"
+        },
+        {
+          "claim": "Detectors must be accessible for periodic cleaning and testing.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 6, p. 23",
+          "quote": "must be installed in a manner that provides accessibility for periodic cleaning and testing"
+        },
+        {
+          "claim": "This applies where security is not an issue.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 6, p. 23",
+          "quote": "must apply this to all system components requiring maintenance and where security is not an issue"
+        },
+        {
+          "claim": "The code requires access for testing.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.13, p. 38",
+          "quote": "Access shall be provided to each detector for periodic inspection, testing and other maintenance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82f3a88dffe4a99bb8b76729741f76d44d2b7f3d43a69ca1d0896e346a00a840",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet section 6 requires accessibility for periodic cleaning and testing where security is not an issue, defined as close approach not guarded by locked doors. FC 907.13 also requires access. The locked grille defeats this despite the view. Plans, light visibility and contact details do not provide close approach.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-DEV-017": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "An owner's employee may do the work with a detector maintenance certificate and the needed tools.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(e)(3), p. 431",
+          "quote": "may be performed by an owner of the premises, or an employee thereof, who possesses a certificate of fitness for smoke detector maintenance and the tools, instruments or other equipment necessary to perform smoke detector cleaning and testing required by this section"
+        },
+        {
+          "claim": "S-95 holders do visual inspections, not cleaning and testing.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.1, p. 35",
+          "quote": "The required visual inspections can be done by the S-95"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ead57a6e52fc45b15e53a19f7cd89817ef8db23c79565dd91f2066404498519",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(e)(3) lets an owner's employee do this work with a smoke detector maintenance certificate and the necessary tools, instruments or equipment. B replaces the tools with panel keys. C and D use the supervision certificate, and the S-95 duty chart says NO for detector cleaning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-REC-001": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Without a fire safety director, the owner designates the person responsible for the log.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(d)(2), p. 429",
+          "quote": "The fire safety director, or in buildings not requiring a fire safety director, a person designated by the owner, shall be responsible to make all log book entries required by this section."
+        },
+        {
+          "claim": "A visiting technician may write the entry, but supervision of the log stays with the building's holder.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.2, p. 36",
+          "quote": "Although an S-97/S-98 COF holder may be allowed to make the entry when he/she services the fire alarm system, the S-95 COF holder is responsible for supervising the entries and the maintenance of the alarm log book."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91ac113e57f9d4ed75b8998dc18b41fcfc4c7785b65d7b4c43a2763c7af72deb",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(d)(2) makes a person designated by the owner responsible for log entries where no fire safety director is required. S-95 p. 36 lets a technician write an entry while supervision stays with the building's S-95 holder. The technician, the station and the signer have no power to appoint the responsible person.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-REC-004": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Without a secure location at the main panel, the log may be secured elsewhere during non-business hours only, if available to FDNY.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(d)(3), p. 429",
+          "quote": "In the absence of a secure location at the main fire alarm control panel, the alarm log book may be secured during non-business hours in another area provided it is made available for inspection by any Department"
+        },
+        {
+          "claim": "It must stay available to FDNY staff answering an alarm.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.2(1), p. 36",
+          "quote": "in another area provided it is made available for inspection by any FDNY representatives responding to an alarm on the premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "348b8dfed20313efa51591df0aff06ad824b820a0c79b16d88206a79fb3ceb52",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(d)(3) allows the log to be secured in another area during non-business hours if the main panel has no secure location and FDNY can inspect it. The stem supplies those conditions. The rule gives no such permission for business hours, service visits or outages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-REC-005": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The two logs may share a binding.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.2(2), p. 36",
+          "quote": "The FSP (fire safety and evacuation plan) log book is different from the alarm log book. It could be bound with the fire alarm log book but must be"
+        },
+        {
+          "claim": "They must be labeled and divided, which a combined index or alternating pages would not do.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 10.2(2), p. 37",
+          "quote": "properly labeled and divided"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f89fc73310fb6c34be1aa7da5da0f27cd7afd897f57ca743724dc91f2074367b",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet pp. 36-37 lets the fire safety plan log be bound with the alarm log but requires it to be properly labeled and divided. Combined indexes by date or type and alternating pages would mix the two records, not divide them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "S95-REC-010": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The entry needs the off-line time and reason and the date and time service was actually restored.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(d)(5)(B), p. 430",
+          "quote": "and the date and time the system was restored to service, shall be entered in the alarm log book in each such circumstance"
+        },
+        {
+          "claim": "The first part of the entry covers when and why the system went off line.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(d)(5)(B), p. 430",
+          "quote": "The date and time the alarm system was taken offline, the reason for such action"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acb74d831e9b2be3794bf8b4d77b168bf76694a4a9f30e3c4bd13c8c5679c310",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(d)(5)(B) requires the time off line, the reason, the notification, and the date and time the system was restored. That is the actual return, as B says. A is only an estimate, and the technician and supervisor times in C and D are not listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-REC-011": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The substitute proof must satisfy the Department, not the owner or a contractor.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(d)(5)(B), p. 430",
+          "quote": "the name and certificate of fitness number of the person notified at the central station (or other evidence of notification satisfactory to the Department)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f5742348d0081543b94ffcc5a0735529cc1f921762a3ad1eb5cd1a2277f7c5f",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(d)(5)(B) accepts other evidence of notification satisfactory to the Department in place of the name and certificate number. A substitutes the owner's satisfaction. A job number or initials alone do not meet the stated standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-REC-018": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "A malicious false alarm from a manual box is excluded from unnecessary alarms. The rule names no other category.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(c)(7), p. 429",
+          "quote": "the malicious transmission of a false alarm by activation of a manual fire alarm box shall not be construed as an unnecessary alarm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efc56be2a35e1ef52d1473239b600d784e924eb560db585f8c732501cfc95996",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(c)(7) says malicious transmission by a manual box shall not be construed as an unnecessary alarm. It names no other category. Unwarranted alarms concern malfunction or poor maintenance, and supervisory and trouble signals are not mentioned in the exclusion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-REC-019": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The owner's duty expressly includes a lessee of the premises. Monitoring, service and supply companies are not named.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 907-01(c)(1), p. 428",
+          "quote": "automatically transmits signals to the Department or a central station, the owner (including any lessee) of the premises shall be responsible for preventing the transmission of unnecessary or unwarranted alarms"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc26cdad05f43d806eb31a2c9d7c05a4207a55b3cc3f2aa267c38f33e89aae9c",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "3 RCNY 907-01(c)(1) places the prevention duty on the owner, including any lessee, of premises whose system signals FDNY or a central station automatically. C matches. The dispatcher, the service contractor and an equipment supplier are not owners or lessees of the premises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    },
+    "S95-REC-020": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The duty covers a voluntary subsystem that transmits automatically, with no wait for a first or second alarm.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.20.6, p. 40",
+          "quote": "monitored by a fire alarm system or sub-system thereof, whether required or not required by this code, which automatically transmits signals to the department or to a central station, shall be responsible for preventing unnecessary and unwarranted alarms"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aad7b292b1083a2e47791551d36dd136f310c923a3637602fc01deedfff9e582",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 907.20.6 gives the prevention duty to owners of premises monitored by a system or subsystem, required or not, that automatically transmits signals. The duty therefore runs while automatic reporting is active. A and B confuse it with the violation count in 907-01(c), and C contradicts \"required or not required\".",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-IMP-001": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The impairment coordinator both authorizes and personally supervises the outage.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.3, p. 6",
+          "quote": "The impairment coordinator shall authorize and personally supervise the placing of the fire protection system out of service."
+        },
+        {
+          "claim": "The rule covers planned removal of a fire alarm system or a component.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.3, p. 6",
+          "quote": "any planned removal from service of a standpipe system, sprinkler system or fire alarm system, or system component"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4179e41dadc5b9f904167506c71fad68619f5bde61babd7622d3fa3d786d10d9",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 901.7.3 covers planned removal of a fire alarm system or component and says the impairment coordinator shall authorize and personally supervise it. The maintenance supervisor and the central station are only notified under items 1 and 7. The installing technician has no authorizing role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-IMP-002": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "The contact is the holder who supervises maintenance of the system.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.3(1), p. 7",
+          "quote": "notify the certificate of fitness holder responsible for supervising the maintenance of the standpipe system, sprinkler system or fire alarm system"
+        },
+        {
+          "claim": "The notice comes before the outage is authorized, and other steps are listed too.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.3, p. 7",
+          "quote": "Before authorizing the placing of the fire protection out of service the impairment coordinator shall:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69923860ceaa9cb35a966b8da6fdf75bfb83640d3d2b3ec7e9cbaede4668daba",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 901.7.3 item 1 requires notice to the certificate holder responsible for supervising maintenance of the affected system. The central station is a separate notice in item 7. Installation and detector cleaning holders are not named in item 1.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-IMP-007": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "On becoming aware of an unplanned failure, a person notifies the owner and the impairment coordinator. Insurers and installers are not named.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.4, p. 7",
+          "quote": "inoperable in whole or in part, shall notify the owner and the impairment coordinator of such condition"
+        },
+        {
+          "claim": "The duty arises on becoming aware of the condition.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.4, p. 7",
+          "quote": "Any person, upon becoming aware of any condition, except a planned removal from service"
+        },
+        {
+          "claim": "The coordinator then takes further impairment steps.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.7.4, p. 7",
+          "quote": "The impairment coordinator shall take the actions set forth in FC 901.7.3 and 901.7.5"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0c4332d4039254573aba2007a2ee86cab54cdb486a79027b1049079499ff7fd",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 901.7.4 requires anyone who becomes aware of an unplanned out-of-service condition to notify the owner and the impairment coordinator. A and B include an installer the section never names. B and D include the insurer, who is notified later by the coordinator under 901.7.3(7).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-IMP-013": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Records may be on a tag or label, on an inspection checklist kept on file, or in an approved electronic form.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 906.2.1.1, p. 33",
+          "quote": "on an inspection checklist maintained on file or by an approved electronic method that provides a permanent record"
+        },
+        {
+          "claim": "The records must show who inspected which units and when, which a schedule, route list or work order summary would not.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 906.2.1.1, p. 32",
+          "quote": "The person conducting such inspections shall keep records of all portable fire extinguishers inspected, including the date the inspection was performed, the person performing the inspection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bddcb772f6033407e1dfa2b9c410e63b157ca197edc79e239784b78f04ec35f8",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "FC 906.2.1.1 allows monthly inspection records on a tag or label, on an inspection checklist kept on file, or by an approved electronic method. A is the listed file record. A schedule, route assignment or work order summary would not show the date, inspector and units inspected.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "S95-IMP-018": {
+      "author": "collector-fdnys95",
+      "citations": [
+        {
+          "claim": "Continuing heat generation, even with no visible fire, is the process named.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 12, p. 51",
+          "quote": "These batteries may continue to generate heat even when there is no visible sign of fire. Once heat reaches a certain level fire may reignite on the battery and surrounding area."
+        },
+        {
+          "claim": "Re-ignition can come days later.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "section 12, p. 51",
+          "quote": "minutes, hours, and even days after all visible fire has been put out"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "472970b7664e73d97dea140ffd7dfe81ba5931128f2e0d5b2473110d709daca8",
+        "reviewer": "reader-fdnys95-1",
+        "reason": "S-95 booklet p. 51 says these batteries may continue to generate heat without visible fire, and that fire may reignite once the heat reaches a certain level. B states this. Charge recovery, leakage into the case and gas absorption are not described there. The text mentions gas release, the opposite of D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    }
+  }
+}

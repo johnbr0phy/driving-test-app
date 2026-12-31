@@ -1,0 +1,265 @@
+{
+  "id": "fmcsame",
+  "stateCode": "FMCSAME",
+  "idBase": 7139500,
+  "slug": "/fmcsa-medical-examiner",
+  "landingPath": "/fmcsa-medical-examiner-practice-test",
+  "bankFile": "data/fmcsa-medical-examiner-questions.json",
+  "sourcesDir": "tools/next100/fmcsame",
+  "name": "FMCSA Medical Examiner Practice Test",
+  "shortName": "FMCSA Medical Examiner",
+  "examLabel": "FMCSA Medical Examiner certification test",
+  "fullName": "FMCSA National Registry Medical Examiner Certification Test",
+  "questionIdPrefix": "NRCME-",
+  "icon": "stethoscope",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "FMCSA Complete Guide to Medical Examiner Certification, Table 1 and Appendix B, as listed December 2026. Of 100 scored items, I.A-D have 20, 25, 18, 7 and II.A-C have 4, 14, 12. Scale to 50 by largest remainder (tie to I.B). Each form has 35 information and 15 disposition questions. No fixed pass percentage in the guide.",
+  "categories": [
+    {
+      "key": "nrcmeHistory",
+      "label": "Identification and history",
+      "perTest": 10,
+      "segment": "HIS"
+    },
+    {
+      "key": "nrcmeExam",
+      "label": "Physical examination and evaluation",
+      "perTest": 13,
+      "segment": "PHY"
+    },
+    {
+      "key": "nrcmeTests",
+      "label": "Diagnostic tests and referrals",
+      "perTest": 9,
+      "segment": "REF"
+    },
+    {
+      "key": "nrcmeRecords",
+      "label": "Supporting reports and records",
+      "perTest": 3,
+      "segment": "DOC"
+    },
+    {
+      "key": "nrcmeCounseling",
+      "label": "Driver counseling",
+      "perTest": 2,
+      "segment": "EDU"
+    },
+    {
+      "key": "nrcmeRisk",
+      "label": "Risk assessment",
+      "perTest": 7,
+      "segment": "RSK"
+    },
+    {
+      "key": "nrcmeDecisions",
+      "label": "Certification decisions and intervals",
+      "perTest": 6,
+      "segment": "OUT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Identification & History",
+      "categories": [
+        "nrcmeHistory"
+      ]
+    },
+    {
+      "name": "Physical Examination",
+      "categories": [
+        "nrcmeExam"
+      ]
+    },
+    {
+      "name": "Tests, Referrals & Records",
+      "categories": [
+        "nrcmeTests",
+        "nrcmeRecords"
+      ]
+    },
+    {
+      "name": "Risk & Certification",
+      "categories": [
+        "nrcmeCounseling",
+        "nrcmeRisk",
+        "nrcmeDecisions"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FMCSA Medical Examiner progress and revisit missed cases",
+    "trainingSub": "Work through a driver visit from the first history to the certification decision. Review the explanation after each answer and try missed cases again.",
+    "testsHeading": "Four 50-question practice tests with raw scores",
+    "heroSubs": [
+      "Start with Identification & History, then work through the examination.",
+      "Use each case to practice a decision.",
+      "Check your missed cases before the next test.",
+      "Review the findings that changed your decision.",
+      "All eight steps complete. Revisit any case for more practice."
+    ],
+    "sourceLine": "Original questions based on FMCSA's test outline, the Medical Examiner's Handbook and 49 CFR Part 391. Independent study material for clinicians."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 85,
+    "saturation": 55,
+    "lightness": 10,
+    "comment": "FMCSA Medical Examiner deep olive"
+  },
+  "mascot": "pance",
+  "catalog": {
+    "blurb": "Practice for the FMCSA Medical Examiner certification test with cases on driver history, physical findings, referrals and certification decisions.",
+    "org": "Federal Motor Carrier Safety Administration (FMCSA)",
+    "group": "Healthcare certification exams",
+    "aliases": "nrcme nrcme exam fmcsa medical examiner dot medical examiner national registry of certified medical examiners",
+    "searchCases": [
+      [
+        "nrcme",
+        "US"
+      ],
+      [
+        "fmcsa medical examiner",
+        "US"
+      ],
+      [
+        "dot medical examiner",
+        "US"
+      ]
+    ],
+    "related": [
+      "fnp",
+      "pance",
+      "comlex2ce"
+    ]
+  },
+  "teacherLed": "a medical examiner training course",
+  "facts": {
+    "answer": "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120 total, 100 scored"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Scored topics",
+        "value": "70 on driver medical information and 30 on qualification and disposition"
+      },
+      {
+        "label": "Format",
+        "value": "Four choices, one best response"
+      }
+    ],
+    "basedOn": "FMCSA's Complete Guide to Medical Examiner Certification and National Registry requirements, checked December 2026",
+    "source": {
+      "name": "FMCSA Complete Guide to Medical Examiner Certification",
+      "url": "https://nationalregistry.fmcsa.dot.gov/assets/resource-center/Complete_Guide_to_ME_Certification.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FMCSA Medical Examiner Practice Test 2027 - NRCME Prep",
+    "metaDescription": "Practice for the FMCSA Medical Examiner test with 200 original questions on driver exams, referrals and certification. Try a 50-question test for free.",
+    "description": "Prepare for the FMCSA National Registry Medical Examiner certification test with 200 original questions. Check driver histories, interpret exam findings and decide how current federal standards apply. Each of four 50-question practice tests follows the two main exam weights and gives a raw score with explanations.",
+    "keywords": "FMCSA medical examiner practice test, NRCME practice questions, DOT medical examiner certification, National Registry of Certified Medical Examiners, FMCSA medical examiner exam prep",
+    "currency": "USD",
+    "subtitle": "Practice with 200 original questions on commercial driver examinations and certification. Free to start, no account needed.",
+    "featureList": [
+      "200 original FMCSA Medical Examiner practice questions",
+      "Four topic sets covering the seven tested areas",
+      "Four 50-question tests",
+      "Raw scores and topic results",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Work through a driver visit in four sets. Check the history, interpret the physical exam, weigh supporting reports and decide how the findings affect certification. Missed questions come back for review.",
+    "howTest": "Each short test includes 35 questions on medical information and 15 on qualification decisions. Review your score out of 50 and read the explanation for each answer.",
+    "blueprintHeading": "What the FMCSA Medical Examiner test covers",
+    "blueprintIntro": "FMCSA assigns 70 of the 100 scored items to driver medical information and 30 to qualification and disposition. The percentages below are for the official test. Each short practice test rounds physical examination to 13 questions and supporting records to three.",
+    "contentAreas": [
+      {
+        "name": "I.A. Identification and history",
+        "weight": "20%"
+      },
+      {
+        "name": "I.B. Physical examination and evaluation",
+        "weight": "25%"
+      },
+      {
+        "name": "I.C. Diagnostic tests and referrals",
+        "weight": "18%"
+      },
+      {
+        "name": "I.D. Supporting reports and records",
+        "weight": "7%"
+      },
+      {
+        "name": "II.A. Driver counseling",
+        "weight": "4%"
+      },
+      {
+        "name": "II.B. Risk assessment",
+        "weight": "14%"
+      },
+      {
+        "name": "II.C. Certification decisions and intervals",
+        "weight": "12%"
+      }
+    ],
+    "studyHeading": "How to study for the NRCME test",
+    "studyTips": [
+      {
+        "title": "Check the rule before applying the guidance",
+        "body": "Read the physical qualification standard in Part 391. Then check Appendix A and the Medical Examiner's Handbook for guidance on how to assess the finding."
+      },
+      {
+        "title": "Separate the two vision pathways",
+        "body": "Start with the results for each eye. Mark which findings meet the usual standard and which call for an evaluation under the alternative standard."
+      },
+      {
+        "title": "Trace each report back to its author",
+        "body": "Compare a vision report with an insulin assessment. Identify who signs each one, when the examination must start and who makes the final decision."
+      },
+      {
+        "title": "Work through the timeline",
+        "body": "For each case, mark the last exam, the date of a new event and any follow-up visit. Check whether the driver needs a new examination or more information for a pending one."
+      }
+    ],
+    "faqHeading": "FMCSA Medical Examiner test questions",
+    "faqs": [
+      {
+        "q": "Who takes the FMCSA Medical Examiner test?",
+        "a": "Clinicians seeking National Registry certification take this test. They need state authority to perform physical examinations and must complete the required training. Commercial drivers attend a physical examination separately."
+      },
+      {
+        "q": "How long is the National Registry test?",
+        "a": "FMCSA gives candidates two hours to answer 120 items. Each has four choices and one best response. It scores 100 of them and evaluates 20 for possible future use. Each Tigertest practice test has 50 questions."
+      },
+      {
+        "q": "How does Tigertest score a practice test?",
+        "a": "You see the number correct out of 50 and your percentage. FMCSA's guide gives no fixed passing percentage, so Tigertest reports your practice score without a pass or fail label."
+      },
+      {
+        "q": "What topics does the National Registry test cover?",
+        "a": "FMCSA assigns 70 scored questions to driver medical information, including the history, physical exam, tests and supporting reports. The other 30 cover counseling, risk assessment and qualification decisions."
+      },
+      {
+        "q": "Does this practice count toward FMCSA training?",
+        "a": "No. Tigertest offers independent practice for the certification test. It does not provide required training, certify medical examiners or reproduce official test questions."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "Start with the open training sets and the first practice test without an account. Premium unlocks the remaining steps and full statistics."
+      }
+    ],
+    "ctaHeading": "Practice a commercial driver examination",
+    "ctaText": "Start with the history, then work through the findings and the certification decision. Free to start, no account needed.",
+    "teachClass": "a medical examiner training course",
+    "teachWhat": "medical examiner questions"
+  }
+}

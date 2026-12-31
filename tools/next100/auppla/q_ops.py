@@ -35,25 +35,25 @@ Q = [
      "Once in the circuit, a landplane makes all turns to the left unless the authorised information specifies a direction.",
      "F034 CASR 91.385(1)(b)(i)-(ii), (2)"),
 
-    ("A landplane departs a non-controlled strip over a flat plateau at 1,200 ft AMSL. At what minimum altitude may it normally change track?",
+    ("A landplane departs a non-controlled strip on a flat plateau at 1,200 ft AMSL. At what altitude may it normally first change track?",
      "1,700 ft AMSL",
      ["1,500 ft AMSL", "2,200 ft AMSL", "1,800 ft AMSL"],
      "With no need to avoid terrain, the track requirement lasts to 500 ft AGL. Here 1,200 plus 500 gives 1,700 ft AMSL.",
      "F035 CASR 91.390(1)-(3)"),
 
-    ("On a day VFR straight-in to a non-controlled strip, what minimum distance from the threshold applies when establishing a standard aeroplane on final?",
+    ("On a day VFR straight-in to a non-controlled strip, how far from the threshold must a standard aeroplane be established on final?",
      "3 NM",
      ["2 NM", "5 NM", "1 NM"],
      "All manoeuvring to establish the aeroplane on final must be complete at least 3 NM from the intended runway threshold.",
      "F036 CASR 91.395(1), (2)(c), (2A)"),
 
-    ("A radio-qualified pilot has working VHF at a non-controlled strip. What triggers the general duty to broadcast on CTAF?",
-     "Pilot considers a call needed to avoid collision",
-     ["Other traffic requests a position report", "Another aircraft announces a circuit entry", "Pilot loses sight of traffic in the circuit"],
+    ("A radio-qualified pilot has working VHF at a non-controlled strip. What triggers the duty to broadcast on CTAF?",
+     "A call is needed to avoid collision",
+     ["Other traffic asks for a position", "Another aircraft announces a circuit entry", "Pilot loses sight of circuit traffic"],
      "The pilot must ensure a broadcast whenever it seems reasonably necessary to avoid a collision with another aircraft.",
      "F037 CASR 91.360, 91.630(1) and Part 91 MOS 21.04(1)-(2), Table 21.04(1) item 1"),
 
-    ("A pilot approaches a mandatory broadcast area from outside. With no active SFIS, when is the latest call stating intended use due?",
+    ("A pilot is about to enter a mandatory broadcast area with no active SFIS. When is the latest call stating intentions due?",
      "Immediately after entry",
      ["Just before reaching the boundary", "While crossing the boundary", "On joining the circuit"],
      "With no active surveillance flight information service, broadcast before entry or immediately afterwards. Calling before the boundary is valid but earlier than the deadline.",
@@ -71,7 +71,7 @@ Q = [
      "The agreed schedule calls for reports before the overwater leg and when that leg is complete.",
      "F040 Part 91 MOS 21.07(1)-(2), Table 21.07(1) item 2"),
 
-    ("A private sightseeing trip crosses a designated remote area entirely in Class G by day VFR. What can replace a flight plan or arrival SARTIME?",
+    ("A private day VFR flight crosses a designated remote area in Class G. What can replace a flight plan or arrival SARTIME?",
      "Flight note with a responsible person",
      ["Route entry in the aircraft flight log", "Position report to a nearby aerodrome", "Departure broadcast with an arrival estimate"],
      "For an ordinary private flight in these circumstances, leaving a flight note with a responsible person is a permitted notification method.",
@@ -107,9 +107,9 @@ Q = [
      "The briefing must explain how passengers use the emergency exits as well as where to find them.",
      "F046 CASR 91.565(1)-(2) and Part 91 MOS 20.06(g)"),
 
-    ("Passengers are told to fasten seatbelts. How should a seated adult restrain an infant on their lap?",
-     "Infant belt fitted, adult belt around the adult",
-     ["Infant belt fitted, adult belt around both", "Infant held by hand, adult belt around both", "Infant held by hand, adult belt around the adult"],
+    ("Passengers must fasten seatbelts. How should a seated adult restrain an infant on their lap?",
+     "Infant belt on, adult belt around adult only",
+     ["Infant belt on, adult belt around both", "Infant held, adult belt around both", "Infant held, adult belt around adult only"],
      "The adult wears their own belt without fastening it around the infant. The infant also needs an effective restraint, such as a supplemental loop belt.",
      "F047 CASR 91.560(1) and Part 91 MOS 20.03(1)(a)-(c)"),
 
@@ -131,7 +131,7 @@ Q = [
      "The stowage rule requires ready access for the adult looking after the infant when the device is not being worn.",
      "F050 Part 91 MOS 26.56(2)(a), 26.57(1), (2)(a)"),
 
-    ("A single-engine aeroplane cruises beyond gliding range of land. Above what height over water are adults exempt from wearing life jackets?",
+    ("A single-engine aeroplane is beyond gliding range of land. Above what height over water need adults not wear life jackets?",
      "2,000 ft",
      ["1,000 ft", "1,500 ft", "3,000 ft"],
      "The height exemption applies only when the aeroplane is higher than 2,000 ft above the water. It concerns wearing the jacket.",

@@ -101,9 +101,9 @@ Q = [
      "Each sub-account file must refer to its supporting documentation in the master file. A consolidated statement alone does not make that link.",
      "F017 IDPC 3230(2)(ii)"),
 
-    ("A dealer takes over an affiliate's accounts. Custody fees rise while total fees fall. If other conditions hold, can it rely on the affiliate's records?",
-     "No, holding charges rose",
-     ["No, total charges changed", "Yes, total charges fell", "Yes, holding charges changed"],
+    ("A dealer takes over an affiliate's accounts. Custody fees rise while total fees fall. Can it rely on the affiliate's records?",
+     "No, custody fees rose",
+     ["No, total fees changed", "Yes, total fees fell", "Yes, custody fees changed"],
      "The receiving dealer cannot use the records exception if the cost of holding investments increases. Lower or unchanged charges pass that part of the test.",
      "F018 IDPC 3212(1) and (4)(ii)(b)"),
 
@@ -131,7 +131,7 @@ Q = [
      "A pattern of accepting the dealer's recommendations matters when assessing reliance. It is one factor in the required suitability review.",
      "F022 IDPC 3403(2)(ii)"),
 
-    ("An institution usually holds Canadian-dollar bonds. It considers an unhedged euro bond. Which additional risk should the dealer check it can assess?",
+    ("An institution that holds Canadian-dollar bonds considers an unhedged euro bond. Which added risk should its dealer check it can assess?",
      "Exchange rate movements",
      ["Issuer credit deterioration", "Domestic rate changes", "Bond market illiquidity"],
      "The dealer should consider whether the fund can assess currency risk on this instrument. Broad experience in domestic bonds does not establish that skill.",
@@ -167,9 +167,9 @@ Q = [
      "For an account held by a bank, the dealer need not assess the suitability of keeping the account or its available products, services and relationships.",
      "F028 IDPC 3403(4)(i)-(ii) and 3404(3)(i) and (4)"),
 
-    ("An exempt equity offering may switch to a prospectus. When does the restriction on soliciting public interest start for informed staff?",
-     "When a change can reasonably be expected",
-     ["When a change receives formal approval", "When the issuer considers a change", "When advisers expect the filing date"],
+    ("An exempt equity offering may switch to a prospectus. When does the premarketing restriction start for informed staff?",
+     "When the switch can reasonably be expected",
+     ["When the switch is formally approved", "When the issuer first considers the switch", "When advisers expect the filing date"],
      "For a genuine exempt offering, the restriction starts when a decision to switch can reasonably be expected. Formal approval may come later.",
      "F029 IDPC 3509(1), (2) and (5)(i)-(ii)"),
 
@@ -179,9 +179,9 @@ Q = [
      "Announcing the agreement by press release requires both issuance and filing under securities law to lift the restriction by this route.",
      "F030 IDPC 3509(2)(ii) and (3)"),
 
-    ("Two dealer employees know about a planned share distribution. Which request by one employee to the other breaks the premarketing rule?",
+    ("Two dealer employees know about a planned share distribution. Which request between them breaks the premarketing rule?",
      "Make a market in those shares",
-     ["Fill an unsolicited agency sale in those shares", "Make a market in unrelated shares", "Fill an unsolicited agency sale in unrelated shares"],
+     ["Fill an unsolicited agency sale of those shares", "Make a market in unrelated shares", "Fill an unsolicited agency sale of unrelated shares"],
      "Actual knowledge of the talks makes the employees informed persons. One cannot induce the other to make a market in the securities being discussed.",
      "F031 IDPC 3509(1)(i) and (4)"),
 

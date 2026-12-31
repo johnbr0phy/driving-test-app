@@ -1,0 +1,248 @@
+{
+  "id": "ukmott",
+  "stateCode": "UKMOTT",
+  "idBase": 2297700,
+  "slug": "/mot-tester-annual-assessment",
+  "landingPath": "/mot-tester-annual-assessment-practice-test",
+  "bankFile": "data/ukmott-questions.json",
+  "sourcesDir": "tools/next100/ukmott",
+  "name": "MOT Tester Annual Assessment Group B Practice Test",
+  "shortName": "MOT Group B",
+  "examLabel": "MOT tester annual assessment for Group B",
+  "fullName": "DVSA MOT Tester Annual Assessment for Group B",
+  "questionIdPrefix": "UKMOTT-",
+  "icon": "car",
+  "passPct": 80,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "blueprintComment": "DVSA, Cars and passenger vehicles (group B), 1 April 2026 to 31 March 2027. Published counts per 30 are 4 lamps, 5 testing guide, 5 brakes, 12 inspection manual and 4 previous topics.",
+  "categories": [
+    {
+      "key": "ukmottLamps",
+      "label": "Lamps, reflectors and electrics",
+      "perTest": 4,
+      "segment": "LMP"
+    },
+    {
+      "key": "ukmottGuide",
+      "label": "MOT testing guide",
+      "perTest": 5,
+      "segment": "GUI"
+    },
+    {
+      "key": "ukmottBrakes",
+      "label": "Braking requirements",
+      "perTest": 5,
+      "segment": "BRK"
+    },
+    {
+      "key": "ukmottManual",
+      "label": "MOT inspection manual",
+      "perTest": 12,
+      "segment": "MAN"
+    },
+    {
+      "key": "ukmottReview",
+      "label": "Previous training topics",
+      "perTest": 4,
+      "segment": "REV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Lamps, reflectors and electrics",
+      "categories": [
+        "ukmottLamps"
+      ]
+    },
+    {
+      "name": "MOT testing guide",
+      "categories": [
+        "ukmottGuide"
+      ]
+    },
+    {
+      "name": "Braking requirements",
+      "categories": [
+        "ukmottBrakes"
+      ]
+    },
+    {
+      "name": "MOT inspection manual",
+      "categories": [
+        "ukmottManual"
+      ]
+    },
+    {
+      "name": "Previous training topics",
+      "categories": [
+        "ukmottReview"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Group B progress and review the MOT decisions you missed",
+    "trainingSub": "Work through five sets for the 2026/27 Group B annual assessment. Each explanation shows how the inspection rules apply to the vehicle or test record in front of you.",
+    "testsHeading": "Group B practice tests for 2026/27, 24 out of 30 to pass",
+    "heroSubs": [
+      "Start with Lamps, reflectors and electrics, then try a mixed test.",
+      "Check each decision against the MOT inspection manual.",
+      "Return to any inspection rules you missed.",
+      "Try another 30-question test, then review your mistakes.",
+      "Revisit any topic before your annual assessment."
+    ],
+    "sourceLine": "Original practice based on the DVSA Group B topics through 31 March 2027, the MOT testing guide and the inspection manual for cars and passenger vehicles. The topics change on 1 April 2027."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 239.5,
+    "saturation": 92,
+    "lightness": 52,
+    "comment": "MOT tester annual assessment Group B, cobalt blue"
+  },
+  "mascot": "caauto",
+  "catalog": {
+    "blurb": "Practise for the 2026/27 DVSA MOT tester annual assessment for Group B with 30-question tests on lighting, brakes, tyres, suspension, emissions and the MOT testing guide.",
+    "org": "Driver and Vehicle Standards Agency (DVSA)",
+    "group": "UK workplace and trade certificates",
+    "aliases": "ukmott dvsa mot tester annual assessment group b",
+    "searchCases": [
+      [
+        "mot tester annual assessment",
+        "UK"
+      ],
+      [
+        "dvsa mot group b",
+        "UK"
+      ],
+      [
+        "mot annual assessment",
+        "UK"
+      ]
+    ]
+  },
+  "shareCard": {
+    "title": "MOT Tester Annual Assessment Group B",
+    "description": "Practise for the 2026/27 Group B assessment with four 30-question tests and explanations of each inspection decision."
+  },
+  "facts": {
+    "answer": "The 2026/27 DVSA MOT tester annual assessment for Group B has 30 multiple-choice questions. You need 24 correct answers (80%) to pass. It covers testers of classes 3, 4, 5 and 7 in England, Scotland and Wales.",
+    "rows": [
+      {
+        "label": "Training year",
+        "value": "1 April 2026 to 31 March 2027"
+      },
+      {
+        "label": "Format",
+        "value": "30 multiple-choice questions online"
+      },
+      {
+        "label": "Time",
+        "value": "Usually about 1 hour"
+      },
+      {
+        "label": "Pass mark",
+        "value": "80% (24 out of 30)"
+      },
+      {
+        "label": "Materials allowed",
+        "value": "Your notes and the MOT inspection manual"
+      }
+    ],
+    "basedOn": "DVSA's Group B training topics and assessment guidance for 2026/27, checked 30 December 2026",
+    "source": {
+      "name": "GOV.UK, Taking your annual MOT tester assessment",
+      "url": "https://www.gov.uk/mot-tester-training-assessments/taking-your-assessment"
+    }
+  },
+  "landing": {
+    "title": "Free MOT Tester Group B Practice Test 2026/27 - Annual Assessment",
+    "metaDescription": "Practise for the 2026/27 MOT tester annual assessment for Group B. Try 30 questions on DVSA inspection rules, with explanations. Free to start.",
+    "description": "Prepare for the Group B MOT tester annual assessment in England, Scotland and Wales. Work through 120 original questions on lighting, brakes, tyres, suspension, emissions and the MOT testing guide. Each of the four tests follows DVSA's 2026/27 topic counts and 80% pass mark.",
+    "keywords": "MOT tester annual assessment Group B, MOT annual assessment 2026/27, DVSA Group B practice test, MOT tester training questions, MOT classes 3 4 5 7",
+    "currency": "GBP",
+    "subtitle": "Practise the inspection decisions in the Group B annual assessment through 31 March 2027. Free to start, no account needed.",
+    "featureList": [
+      "120 original questions for qualified Group B testers",
+      "Four 30-question tests with an 80% pass mark",
+      "The same topic counts as the 2026/27 DVSA assessment",
+      "Five sets for targeted revision",
+      "Explanations of the inspection and reporting rules"
+    ],
+    "howTrain": "Choose a topic and work through one decision at a time. Read the explanation after each answer. Questions you miss come back for another try.",
+    "howTest": "Each of the four tests draws 30 different questions from the same bank as the topic sets. Score 24 to pass, then review the decisions you missed. The practice tests are untimed.",
+    "blueprintHeading": "What the 2026/27 Group B assessment covers",
+    "blueprintIntro": "DVSA sets the number of questions in each area. The largest group covers tyres, suspension, emissions and smoke checks in the inspection manual. For the four questions on earlier training, Tigertest includes electric vehicles, adapted controls, test records and structural repairs.",
+    "contentAreas": [
+      {
+        "name": "Lamps, reflectors and electrical equipment",
+        "weight": "4 of 30"
+      },
+      {
+        "name": "MOT testing guide",
+        "weight": "5 of 30"
+      },
+      {
+        "name": "Braking requirements",
+        "weight": "5 of 30"
+      },
+      {
+        "name": "MOT inspection manual for cars and passenger vehicles",
+        "weight": "12 of 30"
+      },
+      {
+        "name": "Topics from previous training years",
+        "weight": "4 of 30"
+      }
+    ],
+    "studyHeading": "How to revise for the annual assessment",
+    "studyTips": [
+      {
+        "title": "Keep the right manual open",
+        "body": "Use the inspection manual for cars and passenger vehicles. Practise finding the test method, then read the defect table in the same section. The table shows how the category changes with the severity of a fault."
+      },
+      {
+        "title": "Check the vehicle details first",
+        "body": "Note the class, first-use date and weight before choosing a limit. For tyre checks, count the passenger seats and check whether the rule includes the driver's seat."
+      },
+      {
+        "title": "Separate the two brake checks",
+        "body": "For a four-wheel drive vehicle, look up the advice for that model. Write down how to test the service brake and the parking brake separately. The two methods can differ."
+      },
+      {
+        "title": "Review the latest notices",
+        "body": "Compare your training notes with DVSA's current special notices and manual updates. In particular, revisit the 2026 changes for LED replacement bulbs and front fog lamps."
+      }
+    ],
+    "faqHeading": "MOT tester annual assessment questions",
+    "faqs": [
+      {
+        "q": "Who is Group B practice for?",
+        "a": "It is for qualified MOT testers in England, Scotland and Wales who test vehicles in classes 3, 4, 5 or 7. Motorcycles and sidecars come under Group A. Testers who cover both groups have to complete both assessments."
+      },
+      {
+        "q": "How many questions do I need to get right?",
+        "a": "For 1 April 2026 to 31 March 2027 the pass mark is 80%, which means 24 correct answers out of 30. The online assessment usually takes about an hour."
+      },
+      {
+        "q": "Can I use the MOT manual during the assessment?",
+        "a": "Yes. DVSA allows your notes and the MOT inspection manual. You must complete the assessment yourself."
+      },
+      {
+        "q": "What do I need to do by 31 March 2027?",
+        "a": "Complete at least three hours of annual training for each group you test, record it on the MOT testing service and pass the annual assessment. Check that your provider has uploaded the result to your profile. Tigertest provides independent revision only. You still need to complete the official steps."
+      },
+      {
+        "q": "Will the topics change in April 2027?",
+        "a": "Yes. DVSA has published new topics for the training year starting 1 April 2027. MOT test equipment replaces the dedicated lighting topic and other subjects change too. These practice tests cover the 2026/27 assessment only."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "Start without an account. The first three topic sets and Practice Test 1 are free. Premium unlocks the remaining two sets and three tests. Tigertest writes its own questions and is independent of DVSA."
+      }
+    ],
+    "ctaHeading": "Practise for Group B",
+    "ctaText": "Start with headlamps and signals or try 30 mixed questions. Free to start, no account needed."
+  }
+}

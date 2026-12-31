@@ -47,6 +47,314 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ms700: {
+    answer:
+      "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "MS-700, Managing Microsoft Teams" },
+      { label: "Time", value: "100 minutes for the Microsoft exam" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Practice", value: "Four tests of 50 questions each, with raw scores" },
+    ],
+    basedOn: "the MS-700 study guide effective October 27, 2026, the Microsoft certification page and Microsoft's exam scoring guidance",
+    source: { name: "Microsoft Learn MS-700 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700" },
+  },
+  az700: {
+    answer:
+      "AZ-700 is the exam for Microsoft Certified: Azure Network Engineer Associate. Microsoft allows 100 minutes and sets a passing score of 700 on a scale of 1 to 1,000. Tigertest reports how many questions you answered correctly.",
+    rows: [
+      { label: "Exam", value: "AZ-700, Designing and Implementing Microsoft Azure Networking Solutions" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Format", value: "Proctored exam that may include interactive tasks" },
+    ],
+    basedOn: "Microsoft's AZ-700 study guide effective July 27, 2026, certification page and exam scoring guide, checked December 2026",
+    source: { name: "Microsoft Learn AZ-700 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700" },
+  },
+  inamlkyc: {
+    answer:
+      "The Indian Institute of Banking & Finance (IIBF) tests anti-money laundering and know your customer procedures in one English paper. You have two hours for 120 multiple-choice questions worth 100 marks. You need 60 marks to pass. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Exam", value: "IIBF AML/KYC certificate (1002)" },
+      { label: "Format", value: "120 multiple-choice questions for 100 marks" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "60 out of 100 marks" },
+      { label: "Delivery", value: "Online in English with remote proctoring" },
+    ],
+    basedOn: "IIBF Rules and Syllabus 2026 for the February 2027 sittings, checked in December 2026",
+    source: { name: "IIBF AML/KYC exam schedule and syllabus", url: "https://www.iibf.org.in/certificate-examination-in-AML-KYC" },
+  },
+  indra: {
+    answer:
+      "The IIBF Debt Recovery Agents exam has 100 multiple-choice questions worth 100 marks. You have two hours online and need 50 marks to pass. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Format", value: "100 online multiple-choice questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50 out of 100" },
+      { label: "Marking", value: "No negative marks for wrong answers" },
+      { label: "Language", value: "IIBF offers English, Hindi and other Indian languages. This practice is in English." },
+    ],
+    basedOn: "the IIBF DRA Rules and Syllabus 2024, checked 30 December 2026 for the January and February 2027 exams",
+    source: { name: "IIBF Debt Recovery Agents examination and syllabus", url: "https://www.iibf.org.in/certificate-examination-for-DRA?from=exam-courses" },
+  },
+  series27: {
+    answer:
+      "FINRA's Series 27 qualifies financial and operations principals. The exam has 145 scored multiple-choice questions and 10 unmarked, unscored questions. You have 3 hours and 45 minutes to answer all 155. The passing score is 69%.",
+    rows: [
+      { label: "Questions", value: "155 total, including 145 scored" },
+      { label: "Time limit", value: "3 hours and 45 minutes" },
+      { label: "Passing score", value: "69%" },
+    ],
+    basedOn: "FINRA's Series 27 exam page and linked content outline, checked December 2026",
+    source: { name: "FINRA Series 27 exam and content outline", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series27" },
+  },
+  cpco: {
+    answer:
+      "The AAPC Certified Professional Compliance Officer (CPCO) exam tests how you run a healthcare compliance program and apply federal rules to practice decisions. You have four hours to answer 100 multiple-choice questions and need 70 correct to pass.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "4 hours in one sitting" },
+      { label: "Pass mark", value: "70% overall" },
+      { label: "Delivery", value: "Live remote proctor or testing center" },
+    ],
+    basedOn: "AAPC's CPCO exam breakdown and test-day instructions, checked December 2026",
+    source: { name: "AAPC, Taking the CPCO exam", url: "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam" },
+  },
+  ukpplperf: {
+    answer:
+      "Flight Performance and Planning is UK CAA PPL subject 030. For aeroplanes, it covers mass and balance, aircraft performance and planning and monitoring a VFR flight. The pass mark for each theory paper is 75%.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "030 Flight Performance and Planning" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "8 tests of 20 questions, 15 correct to pass each one" },
+    ],
+    basedOn: "UK CAA CAP2090B, Standards Document 11 and UK Part-FCL, checked 30 December 2026",
+    source: { name: "UK CAA CAP2090B learning objectives", url: "https://www.caa.co.uk/data-and-publications/publications/documents/content/cap2090b/" },
+  },
+  ciilm1: {
+    answer:
+      "The Chartered Insurance Institute gives you one hour to answer 50 multiple-choice questions in London Market Insurance Essentials (LM1). Choose one answer from four. The standard pass mark is 70%, which the CII can adjust for differences in paper difficulty.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice, 4 options each" },
+      { label: "Time", value: "1 hour" },
+      { label: "Standard pass mark", value: "70%" },
+      { label: "Legal basis", value: "English law and practice unless stated otherwise" },
+    ],
+    basedOn: "the CII LM1 unit page, 2027 syllabus and examination guide, checked December 2026",
+    source: { name: "CII London Market Insurance Essentials (LM1)", url: "https://www.cii.co.uk/learning/qualifications/unit-london-market-insurance-essentials-lm1/" },
+  },
+  apmpfq: {
+    answer:
+      "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",
+    rows: [
+      { label: "Questions", value: "60, with four choices each" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "36 out of 60 (60%)" },
+      { label: "Experience", value: "No prior experience required" },
+    ],
+    basedOn: "the APM Project Fundamentals Qualification handbook, sections 2, 6, 11 and 12",
+    source: { name: "APM Project Fundamentals Qualification handbook", url: "https://www.apm.org.uk/media/kcjbezhz/apm-project-fundamentals-qualification-handbook.pdf" },
+  },
+  feenv: {
+    answer:
+      "FE Environmental is the environmental discipline of the Fundamentals of Engineering exam from NCEES. The computer-based exam gives you 5 hours 20 minutes to answer 110 questions. NCEES reports a pass or fail result and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "110, including unscored items" },
+      { label: "Test time", value: "5 hours 20 minutes" },
+      { label: "Units", value: "SI and US customary" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Environmental specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam and discipline specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  petfs: {
+    answer:
+      "The NCEES PE Mechanical Thermal and Fluid Systems exam has 80 questions and eight hours of testing in a nine-hour appointment. NCEES reports pass or fail and does not publish a passing percentage.",
+    rows: [
+      { label: "Questions", value: "80, including unscored pretest questions" },
+      { label: "Format", value: "Computer based, multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "SI and US Customary" },
+      { label: "Scoring", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES PE Mechanical specifications effective October 2025 and the November 2026 NCEES Examinee Guide",
+    source: { name: "NCEES PE Mechanical exam information", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
+  pehvac: {
+    answer:
+      "The PE Mechanical HVAC and Refrigeration exam tests how engineers size and analyze heating, cooling and refrigeration systems. NCEES gives 80 questions in 8 hours of testing within a 9-hour appointment. Tigertest offers four shorter, single-answer practice tests.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and alternative item types" },
+      { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
+      { label: "Units", value: "U.S. customary units only" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+    ],
+    basedOn: "the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025 and the November 2026 Examinee Guide",
+    source: { name: "NCEES PE Mechanical", url: "https://ncees.org/exams/pe-exam/mechanical/" },
+  },
+  feother: {
+    answer:
+      "The FE Other Disciplines exam has 110 questions and 5 hours 20 minutes of exam time. NCEES reports pass or fail using a scaled score. Tigertest shows how many of the 50 practice questions you got right.",
+    rows: [
+      { label: "Exam", value: "110 questions" },
+      { label: "Exam time", value: "5 hours 20 minutes" },
+      { label: "Reference", value: "Electronic reference provided" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the NCEES FE Other Disciplines specification effective July 2020 and the November 2026 Examinee Guide",
+    source: { name: "NCEES FE exam information", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  fechem: {
+    answer:
+      "FE Chemical is the chemical engineering discipline of the Fundamentals of Engineering exam. NCEES gives you 5 hours and 20 minutes to answer 110 questions on a computer. It reports a pass or fail result without publishing the passing score.",
+    rows: [
+      { label: "Questions", value: "110, including unscored pretest items" },
+      { label: "Testing time", value: "5 hours and 20 minutes" },
+      { label: "Format", value: "Multiple choice and alternative item types" },
+      { label: "Reference", value: "Electronic handbook supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a cut score." },
+    ],
+    basedOn: "the NCEES FE Chemical CBT specifications and November 2026 Examinee Guide, checked December 30, 2026",
+    source: { name: "NCEES FE exam information and specifications", url: "https://ncees.org/exams/fe-exam/" },
+  },
+  warst: {
+    answer:
+      "The WA Recreational Skipper's Ticket (RST) theory assessment has 40 multiple-choice questions. You need 34 correct (85%) before you can take the practical assessment on the water.",
+    rows: [
+      { label: "Theory", value: "40 multiple-choice questions" },
+      { label: "Time", value: "Allow about 1 hour for theory" },
+      { label: "Pass mark", value: "34 out of 40 (85%)" },
+      { label: "Next stage", value: "A practical boating assessment with an authorised assessor" },
+    ],
+    basedOn: "the WA Department of Transport and Major Infrastructure assessment guide and July 2026 RST Workbook, checked December 2026",
+    source: { name: "Transport WA, Get a Recreational Skipper's Ticket", url: "https://www.transport.wa.gov.au/marine/recreational-boating/recreational-skippers-ticket/get-rst" },
+  },
+  calpccle: {
+    answer:
+      "The California LPCC Law and Ethics Examination has 75 questions in 90 minutes. Fifty count toward your result. The other 25 are unmarked pretest questions mixed throughout the exam. The Board adjusts for differences in difficulty between versions.",
+    rows: [
+      { label: "Questions", value: "50 scored and 25 unscored" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Coverage", value: "44% law and 56% ethics" },
+      { label: "Results", value: "Pass or fail, with a numeric score on a failing report" },
+    ],
+    basedOn: "the October 2026 California Board of Behavioral Sciences candidate handbook and the LPCC outline effective February 2024, checked December 2026",
+    source: { name: "California BBS candidate handbook at Pearson", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/580500.pdf" },
+  },
+  soafm: {
+    answer:
+      "The Society of Actuaries gives you 2 hours and 30 minutes for 30 questions on Exam FM. Each question has five choices and one correct answer. You calculate the value of payments over time and apply it to loans, bonds and portfolios.",
+    rows: [
+      { label: "Questions", value: "30 multiple choice, including unscored pilot questions" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Choices", value: "5 per question on Exam FM, 4 in practice here" },
+      { label: "Scoring", value: "The SOA scales exam forms. An unanswered scored question counts as incorrect." },
+      { label: "Background", value: "The syllabus assumes basic calculus." },
+    ],
+    basedOn: "the Society of Actuaries Exam FM syllabuses for December 2026, February 2027 and April 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam FM syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-fm-detail/study/" },
+  },
+  ukmott: {
+    answer:
+      "The 2026/27 DVSA MOT tester annual assessment for Group B has 30 multiple-choice questions. You need 24 correct answers (80%) to pass. It covers testers of classes 3, 4, 5 and 7 in England, Scotland and Wales.",
+    rows: [
+      { label: "Training year", value: "1 April 2026 to 31 March 2027" },
+      { label: "Format", value: "30 multiple-choice questions online" },
+      { label: "Time", value: "Usually about 1 hour" },
+      { label: "Pass mark", value: "80% (24 out of 30)" },
+      { label: "Materials allowed", value: "Your notes and the MOT inspection manual" },
+    ],
+    basedOn: "DVSA's Group B training topics and assessment guidance for 2026/27, checked 30 December 2026",
+    source: { name: "GOV.UK, Taking your annual MOT tester assessment", url: "https://www.gov.uk/mot-tester-training-assessments/taking-your-assessment" },
+  },
+  ukpplhpl: {
+    answer:
+      "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Subject", value: "040 Human Performance" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090C and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
+  ukpplnav: {
+    answer:
+      "Navigation is paper 060 for both UK Part-FCL aeroplane and helicopter private pilots. You need at least 75% of the marks on the paper. There is no penalty for a wrong answer.",
+    rows: [
+      { label: "Subject", value: "060 Navigation" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online with a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090E, Standards Document 11 and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA Theoretical Knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
+  iepplperf: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P70 Flight Performance and Planning. The Part-FCL pass mark is 75% per paper. In these practice tests you need 15 correct answers out of 20.",
+    rows: [
+      { label: "Exam", value: "P70 Flight Performance and Planning" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-(eu-regulations)/examination-dates---multiple-choice-questions-(mcq)/ppl-examinations" },
+  },
+  fmcsame: {
+    answer:
+      "FMCSA's National Registry certification test is for clinicians who assess interstate commercial drivers. You have two hours for 120 items. FMCSA scores 100 and evaluates 20 for future use.",
+    rows: [
+      { label: "Questions", value: "120 total, 100 scored" },
+      { label: "Time", value: "2 hours" },
+      { label: "Scored topics", value: "70 on driver medical information and 30 on qualification and disposition" },
+      { label: "Format", value: "Four choices, one best response" },
+    ],
+    basedOn: "FMCSA's Complete Guide to Medical Examiner Certification and National Registry requirements, checked December 2026",
+    source: { name: "FMCSA Complete Guide to Medical Examiner Certification", url: "https://nationalregistry.fmcsa.dot.gov/assets/resource-center/Complete_Guide_to_ME_Certification.pdf" },
+  },
+  caexec: {
+    answer:
+      "The CIRO Director and Executive Exam gives you 2 hours and 30 minutes for 75 multiple-choice questions. It includes 50 standard questions and 25 questions grouped in item sets. Each exam version has its own passing grade.",
+    rows: [
+      { label: "Questions", value: "75" },
+      { label: "Time allowed", value: "2 hours and 30 minutes" },
+      { label: "Delivery", value: "Proctored online or in person" },
+      { label: "Pass mark", value: "CIRO does not publish a fixed percentage" },
+    ],
+    basedOn: "CIRO Director and Executive Exam syllabus, page 2, and CIRO guidance for new candidates",
+    source: { name: "CIRO Director and Executive Exam", url: "https://www.ciro.ca/registered-individuals/proficiency/exam-hub/director-and-executive-exam" },
+  },
+  ccorig2: {
+    answer:
+      "CCO gives you 60 minutes for 50 questions on the Rigger Level II written exam. You may use a calculator. Choosing components accounts for about a third of the paper. The practical exam is separate.",
+    rows: [
+      { label: "Exam", value: "Rigger Level II written" },
+      { label: "Questions", value: "50" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Calculator", value: "Permitted" },
+    ],
+    basedOn: "CCO Rigger Level II written examination outline",
+    source: { name: "CCO Rigger certification", url: "https://ccocert.org/en/certifications/rigger/" },
+  },
+  ukpplmet: {
+    answer:
+      "Meteorology is paper 050 for both UK aeroplane and helicopter private pilot candidates. UK Part-FCL requires at least 75% of the marks on each paper, with no penalty for a wrong answer.",
+    rows: [
+      { label: "Subject", value: "050 Meteorology" },
+      { label: "Licence", value: "UK Part-FCL PPL(A) and PPL(H)" },
+      { label: "Delivery", value: "Online under a CAA ground examiner" },
+      { label: "Pass mark", value: "75% on the paper" },
+      { label: "Tigertest practice", value: "Eight tests of 20 questions" },
+    ],
+    basedOn: "UK CAA CAP2090D and UK Part-FCL FCL.025 and FCL.215",
+    source: { name: "UK CAA, GA theoretical knowledge e-Exams", url: "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/" },
+  },
   casupe: {
     answer:
       "The CIRO Supervisor Exam lasts three hours and has 90 multiple-choice questions. There are 60 standalone questions and 30 grouped in item sets. CIRO does not publish a fixed pass mark.",

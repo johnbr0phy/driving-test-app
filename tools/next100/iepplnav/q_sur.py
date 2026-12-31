@@ -23,7 +23,7 @@ Q = [
      "High ground can obstruct the beam and leave a radar shadow. Nominal range alone does not guarantee low-level coverage.",
      "F106 Part-FCL AMC1 §9.2 p 267, Ground radar coverage, and FAA AIM 4-5-1, Limitations, Figure 4-5-1 and terrain screening"),
 
-    ("Two targets at equal range occupy the same radar beam. One has a smaller effective reflecting area. How does its return usually compare?",
+    ("Two targets at equal range are in the same radar beam. One reflects over a smaller effective area. How does its return compare?",
      "Lower received power",
      ["Shorter travel time", "Greater received power", "Longer travel time"],
      "A smaller radar cross-section generally returns less energy under the same illumination. Equal range gives the same round-trip travel time.",
@@ -65,13 +65,13 @@ Q = [
      "Code 7600 indicates radio communication failure. It lets a surveillance unit distinguish that condition from a general emergency or unlawful interference.",
      "F113 Part-FCL AMC1 §9.2 p 267, Modes and codes, and EASA SERA.13005(a)(2) p 130 and SERA.14083(c)(2)-(3) p 198"),
 
-    ("A pilot in Ireland declares a general emergency. ATC has not previously assigned a code. Which Mode A selection indicates that emergency?",
+    ("A pilot in Ireland declares a general emergency and has no assigned code. Which Mode A code should be set?",
      "7700",
      ["7600", "2000", "7500"],
      "The emergency indication is 7700. The other special codes distinguish communication failure and unlawful interference. No previously directed code applies here.",
      "F114 Part-FCL AMC1 §9.2 p 267, Modes and codes, and EASA SERA.13005(a)(1) p 130, emergency and previous ATC code exception"),
 
-    ("A GPS receiver compares the transmission time in a satellite signal with its own arrival time. What does this initially provide?",
+    ("A GPS receiver compares a signal's transmission time with its own arrival time. What does this first give?",
      "Pseudorange",
      ["Track angle", "Vertical speed", "Clock drift rate"],
      "The receiver multiplies apparent travel time by propagation speed. Its clock offset affects this apparent distance until the navigation solution accounts for it.",
@@ -83,19 +83,19 @@ Q = [
      "There are four unknowns, three position coordinates and a receiver clock offset. A fourth independent range allows the receiver to solve for the time error.",
      "F116 Part-FCL AMC1 §9.2 p 267, GNSS operation, EASA Aircrew 062 06 01 02(18)-(19) p 752 and PHAK 16-31, pseudorange measurement"),
 
-    ("Two receivers have comparable ranging errors. One sees six widely spaced satellites, the other six clustered together. What can clustering cause?",
+    ("One receiver sees six widely spaced satellites, another sees six clustered together. What can clustering cause?",
      "Greater position uncertainty",
      ["Smaller position uncertainty", "More accurate range measurements", "A longer signal travel time"],
      "Poor angular separation weakens the intersection of the range measurements. The same ranging errors can then produce a larger position error.",
      "F117 Part-FCL AMC1 §9.2 p 267, GNSS accuracy, and EASA Aircrew 062 06 01 03(05)-(06) p 754, geometric dilution of precision"),
 
-    ("A GPS antenna receives a satellite signal directly and again after reflection from a hangar. What can distort the measured range?",
+    ("A GPS antenna receives a signal directly and again reflected from a hangar. What can distort the range?",
      "Multipath interference",
      ["Satellite clock drift", "Poor orbital geometry", "Atmospheric refraction"],
      "The reflected copy travels further and arrives late. The receiver can combine it with the direct signal and misjudge the time of arrival.",
      "F118 Part-FCL AMC1 §9.2 p 267, GNSS errors, EASA Aircrew 062 01 03 06(06), 062 06 01 03(01) and IFH 9-31, GPS multipath"),
 
-    ("A pilot loses GNSS reception in an area of deliberate interference that prevents the receiver tracking genuine signals. What is this called?",
+    ("Deliberate interference stops a receiver tracking genuine GNSS signals. What is this called?",
      "Jamming",
      ["Spoofing", "Masking", "Scalloping"],
      "Jamming prevents useful reception of the genuine signals. Spoofing instead presents misleading signals that can support a false solution.",

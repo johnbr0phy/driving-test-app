@@ -1,19 +1,19 @@
 Q = [
     ("An institution pays debit interest. When may its derivatives undertaking omit the terms for transfers between accounts?",
      "Client acknowledges them elsewhere in writing",
-     ["Dealer files them with the clearing firm", "Client gives verbal acknowledgement", "Dealer retains them in its operating manual"],
+     ["Dealer files them with the clearing firm", "Client acknowledges them verbally", "Dealer keeps them in its operating manual"],
      "A letter of undertaking replacing the trading agreement can leave out those conditions if the institutional client acknowledges them in another document.",
      "F013 IDPC 3253(1) and (2)(ii)"),
 
-    ("A dealer wants to take the other side of a derivatives trade. What must the agreement require?",
+    ("What must the agreement require before a dealer takes the other side of a client's derivatives trade?",
      "Prior consent, record each response",
      ["Prior consent, record refusals alone", "Consent at settlement, record each response", "Consent at settlement, record refusals alone"],
      "The dealer must obtain consent before taking the opposite side and document whether the client gives consent.",
      "F014 IDPC 3252(1)(v)(b)"),
 
     ("For options on futures, what must the agreement specify about exercise and assignment notices, respectively?",
-     "Submission deadlines and allocation method",
-     ["Submission method and allocation deadlines", "Submission deadlines and allocation deadlines", "Submission method and allocation method"],
+     "Submission deadline, allocation method",
+     ["Submission method, allocation deadline", "Submission deadline, allocation deadline", "Submission method, allocation method"],
      "The agreement sets the dealer's deadlines for clients to exercise and explains how the dealer distributes assignment notices.",
      "F015 IDPC 3252(1)(xi)(a)-(b)"),
 
@@ -71,7 +71,7 @@ Q = [
      "An open CFD at day-end requires daily information to be available. The dealer must send a monthly statement if the position remains open at month-end.",
      "F024 IDPC 3808(1)(i), (2)(ii)(d), (6) and (11)"),
 
-    ("A retail advisory client trades a listed futures option. Beyond premium, strike and declaration date, which contract date must the confirmation show?",
+    ("Beyond premium, strike and declaration date, which contract date must a futures option confirmation show a retail advisory client?",
      "Date of the underlying future",
      ["First possible assignment date", "Last date to give delivery notice", "Date of the next futures roll"],
      "The confirmation must identify the underlying futures contract and its date separately from the option details.",

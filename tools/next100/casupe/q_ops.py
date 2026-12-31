@@ -23,13 +23,13 @@ Q = [
      "The dealer certifies compliance with the applicable requirements. CIRO can seek a legal opinion to clarify whether the contract meets the minimum terms.",
      "F044 CIRO IDPC, August 11, 2026, 2304(4)-(5) and (7), and CIRO GN-2300-21-001, Agreements between Dealers and agents"),
 
-    ("A securities regulator informs a dealer that it has begun investigating alleged misconduct by an agent. How soon may the dealer take over the affected client?",
+    ("A securities regulator tells a dealer it is investigating alleged misconduct by an agent. How soon may the dealer take over the client?",
      "Immediately without prior notice",
      ["On giving the agent written notice", "Once formal charges are laid", "After a finding of misconduct"],
      "Notice of the investigation allows the dealer to assume responsibility immediately without notifying the agent. It need not await a decision on the allegations.",
      "F045 CIRO IDPC, August 11, 2026, 2304(7)(vii)(a)(I)-(II), assuming responsibility for clients"),
 
-    ("A dealer takes over a client under its agency agreement. Which service plan can it use while it has exclusive responsibility?",
+    ("A dealer takes over a client under its agency agreement. How can the client be served while the dealer has exclusive responsibility?",
      "New appointee serves, no agent contact",
      ["New appointee serves, agent may call", "Only the agent serves and takes calls", "Agent serves, no contact by the firm"],
      "The dealer can assign a qualified person. The displaced agent must refrain from dealings and communications with the client, even for routine service.",
@@ -83,15 +83,15 @@ Q = [
      "Daily resets compound gains and losses along the path taken by prices. Both the variation in returns and the time invested affect the result.",
      "F054 CIRO GN-3400-21-001, effective December 31, 2021, Executive Summary and sections 2 and 5, suitability and training"),
 
-    ("A dealer notifies retail clients of a higher administration fee on 1 March. Counting elapsed calendar days, what is the earliest charge date?",
+    ("A dealer notifies retail clients of a fee increase on 1 March. In elapsed calendar days, what is the earliest charge date?",
      "30 April",
      ["31 March", "29 April", "1 May"],
      "The dealer needs at least 60 days' notice. Thirty days elapse by 31 March and another thirty by 30 April.",
      "F055 CIRO IDPC, August 11, 2026, 3504(1)(ii)-(iii) and (2)-(3), notice of fee increases"),
 
     ("Which pair falls outside the IDPC fee schedule and increase notice requirements?",
-     "Institutional fees and debit interest",
-     ["Retail service fees and debit interest", "Institutional fees and retail service fees", "Retail transfer and maintenance fees"],
+     "Institutional fees, debit interest",
+     ["Retail service fees, debit interest", "Institutional fees, retail service fees", "Retail transfer and maintenance fees"],
      "Institutional client accounts fall outside these requirements. The provisions also exclude interest charged on an account.",
      "F056 CIRO IDPC, August 11, 2026, 3504(1)-(4), exemptions for institutional accounts and interest"),
 
@@ -101,7 +101,7 @@ Q = [
      "The rule limits sharing to specified registered roles. An unregistered support employee falls outside that list, even if they helped process the transaction.",
      "F057 CIRO IDPC, August 11, 2026, 3505(1), eligible commission and fee recipients"),
 
-    ("A retail account has a flat annual fee and no trade commissions. How should the dealer select activity for supervisory review?",
+    ("A retail account pays a flat annual fee and no commissions. How should the dealer select activity to review?",
      "Use measures such as trading volume",
      ["Use a standard commission threshold", "Treat the annual fee as one trade charge", "Limit the review to the annual fee"],
      "The dealer still needs effective activity supervision when trading generates no commissions. It must use other selection criteria that meet the review requirements.",

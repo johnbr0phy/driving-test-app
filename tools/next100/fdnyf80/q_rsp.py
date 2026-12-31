@@ -23,9 +23,9 @@ Q = [
      "The shelter plan identifies the staff responsible for ensuring that FDNY and occupants receive notice. Describing the procedures alone leaves those assignments unclear.",
      "F072 FDNY F-80 section 5.1 items 8-9 p. 29, NYC FC 401.5.3 items 2-3 p. 8"),
 
-    ("The shelter plan lists primary and secondary contact methods. Which should the coordinator use with staff in FDNY's example evacuation drill?",
-     "Both during the exercise",
-     ["The primary method alone", "The secondary method alone", "Either at the coordinator's choice"],
+    ("The shelter plan lists primary and secondary contact methods. Which does FDNY's example evacuation drill use?",
+     "Both",
+     ["The primary only", "The secondary only", "Either, as the coordinator chooses"],
      "The coordinator should use both methods during the drill. This gives the staff practice keeping in contact through each channel in the plan.",
      "F073 FDNY F-80 section 4 item 3 p. 26 and section 7.1 step 5 p. 35"),
 
@@ -65,7 +65,7 @@ Q = [
      "FDNY asks callers to describe any hazards involved in a medical emergency. Naming the person who found the spill does not tell responders about the risk.",
      "F079 FDNY F-80 section 17.3 pp. 72-73"),
 
-    ("A coordinator calls 911 about an injury. Which group does section 17.3 of the F-80 guide specifically say to alert under the plan?",
+    ("A coordinator calls 911 about an injury. Whom does section 17.3 of the F-80 guide say to alert?",
      "Employees qualified in CPR",
      ["Employees trained in first aid", "Emergency dispatch staff", "Evacuation team leaders"],
      "FDNY recommends alerting CPR-qualified employees identified in the shelter plan. First aid training alone does not tell the coordinator who has the CPR qualification.",

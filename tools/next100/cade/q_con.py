@@ -1,5 +1,5 @@
 Q = [
-    ("A corporate eligible derivatives party enters a covered OTC swap outside the eligible commercial hedger category. Which duty does the NI 93-101 exemption remove?",
+    ("A corporate eligible derivatives party, not a commercial hedger, enters a covered OTC swap. Which duty does the NI 93-101 exemption remove?",
      "Suitability assessment",
      ["Fair dealing", "Conflict identification", "Material conflict disclosure"],
      "The exemption removes the instrument's suitability requirement in this case. Fair dealing and the duties to identify and address conflicts, including disclosure where required, continue.",
@@ -11,9 +11,9 @@ Q = [
      "The duty applies to the derivatives firm and the individual acting for it. Negotiating favourable terms as principal still requires honesty, fairness and good faith.",
      "F173 NI 93-101 s. 9(1)-(2) and 93-101CP section 9, General Principle and principal negotiations, pp. 12-13"),
 
-    ("A dealer disclosed a material swap conflict at account opening months ago. If a reasonable derivatives party expects disclosure and confidentiality allows it, when does CSA guidance call for a reminder?",
-     "At recommendation or shortly before trading",
-     ["At confirmation or shortly before trading", "At recommendation or shortly before settlement", "At confirmation or shortly before settlement"],
+    ("A dealer disclosed a material swap conflict months ago at account opening. When does CSA guidance call for a reminder, if a reasonable client would expect one?",
+     "At recommendation or just before trading",
+     ["At confirmation or just before trading", "At recommendation or just before settlement", "At confirmation or just before settlement"],
      "For a conflict a reasonable derivatives party would expect to know about, the CSA expects a timely reminder. Repeat disclosure at the recommendation or shortly before the trade so the party can decide whether to proceed.",
      "F174 NI 93-101 s. 10(1)-(3) and CSA 93-101CP section 10, Timing of disclosure and How to disclose a conflict of interest, p. 16"),
 
@@ -23,13 +23,13 @@ Q = [
      "The related or connected issuer rule extends to options on the issuer's shares. The dealer needs the client's written consent before knowingly allowing the purchase.",
      "F175 IDPC 3280(2)(i), investments in a security or derivative of a security of a related or connected issuer"),
 
-    ("A client consents in writing to a managed account's equity option purchase. Under CIRO rules, whose personal account must the dealer still exclude as seller?",
+    ("A client consents in writing to a managed account's equity option purchase. Under CIRO rules, who still cannot be the seller?",
      "Dealer's portfolio manager",
      ["Dealer's external auditor", "Issuer's finance director", "Issuer's corporate secretary"],
      "A dealer cannot knowingly arrange a purchase from a Portfolio Manager's personal account. Client consent for an issuer conflict cannot authorize that trade.",
      "F176 IDPC 3280(2) and (3)(i), managed-account purchases from portfolio managers"),
 
-    ("An employee selects holdings for a managed account, advises Fund A and processes subscriptions for Fund B. Under IDPC 3280, which funds may buy the account's equity options if no sub-advisers are involved?",
+    ("An employee picks holdings for a managed account, advises Fund A and processes subscriptions for Fund B. Under IDPC 3280, with no sub-advisers, which funds may buy the account's options?",
      "Fund B only",
      ["Fund A only", "Both funds", "Neither fund"],
      "The employee participates in the managed account's investment decisions and advises Fund A. The restriction covers that fund. Processing subscriptions for Fund B does not make the employee its adviser.",
@@ -47,7 +47,7 @@ Q = [
      "Paying a client's loss from personal funds requires the dealer's prior written consent. That condition applies separately from the rule on settlement agreements.",
      "F179 IDPC 3115(1) and (2)(ii)(b)"),
 
-    ("What threshold applies to CIRO's investor confidence test for investment dealers, independently of negligence or other breaches?",
+    ("What threshold applies to CIRO's investor confidence test for dealers, apart from negligence or other breaches?",
      "Likely loss of trust in market integrity",
      ["Proven loss of trust in market integrity", "Likely loss of trust in market returns", "Proven loss of trust in market returns"],
      "CIRO can treat conduct likely to undermine investor confidence in derivatives market integrity as a breach. This ground stands independently of negligence or failure to meet another obligation.",

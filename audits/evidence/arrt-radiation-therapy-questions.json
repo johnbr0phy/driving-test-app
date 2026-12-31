@@ -1,0 +1,1342 @@
+{
+  "bank": "data/arrt-radiation-therapy-questions.json",
+  "sources": "tools/next100/arrtthr/sources.md",
+  "items": {
+    "THR-PAT-002": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The exception needs assistance or personal supervision by a competent person.",
+          "url": "https://assets-us-01.kc-usercontent.com/406ac8c6-58e8-00b3-e3c1-0c312965deb2/9a769d60-98f4-4c8d-a006-c8478e5b6e04/ARRT_Standards_of_Ethics.pdf",
+          "edition": "ARRT Standards of Ethics, March 31, 2026",
+          "locator": "Scope of Practice, B.10 Technical Incompetence",
+          "quote": "Performing procedures which the individual is not competent to perform through appropriate training and/or education or experience unless assisted or personally supervised by someone who is competent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc7873625b95cf6653365b9e04d966ad08cce3ce44a91eccd219ab81bab42b8f",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Standards of Ethics B.10 (March 31, 2026) forbids procedures the person is not competent to perform 'unless assisted or personally supervised by someone who is competent'. B is that arrangement. Prior clearance (A) and written instructions (D) provide neither assistance nor personal supervision during the procedure, and chart review (C) happens afterward.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets-us-01.kc-usercontent.com/406ac8c6-58e8-00b3-e3c1-0c312965deb2/9a769d60-98f4-4c8d-a006-c8478e5b6e04/ARRT_Standards_of_Ethics.pdf": "37391c4a982abae078d63afa4a9c289e5125875a02cb7ddb6a46870db00795ff"
+      }
+    },
+    "THR-PAT-005": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Mostly physical questions at the start signal that other concerns do not matter.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 4.5, pp. 36-37",
+          "quote": "if most questions focus on physical aspects of care at the outset, patients presume that other aspects of their"
+        },
+        {
+          "claim": "Psychological issues are one such concern. Anxiety is an example by inference.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 4.5, p. 37",
+          "quote": "experience are unimportant to clinicians, such as psychological issues and their concerns"
+        },
+        {
+          "claim": "Self-care is the other named concern. Difficulty washing is an example by inference.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 4.5, p. 37",
+          "quote": "including the impact on activities of daily living such as ability to self-care"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6acb6d61cefdb234500841b4a59cbc9b6cc4106f0ca02e6016b3f868728c7af",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "TECDOC-2138 section 4.5 says mostly physical questions at the outset make patients assume psychological issues and concerns are unimportant, and may stop them disclosing effects on daily living such as ability to self-care. Anxiety is a psychological issue and washing is self-care. Pain rules out B and D, and swallowing, a physical symptom, rules out C.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf": "3b1e61219dd3f199531d310039c286608790a4b0ea728dea9b20557cb216b11f"
+      }
+    },
+    "THR-REC-018": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Check primary data because transfer can add errors.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 5.1, p. 39",
+          "quote": "It is important to always check with the primary source data as errors may have been introduced afterwards (e.g. during data transfer)"
+        },
+        {
+          "claim": "Primary data are the original CT and the dose prescription.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 5.1, p. 39",
+          "quote": "Primary source data are the original CT exam that may have been used in diagnosis, treatment planning, and the dose prescription."
+        },
+        {
+          "claim": "Suspected exposure means telling the radiation oncologist at once and suspending treatment.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf",
+          "edition": "IAEA TECDOC-2138, 2026",
+          "locator": "Section 5.1, p. 39",
+          "quote": "If an unintended or accidental medical exposure is suspected, the radiation oncologist needs to be informed immediately, and treatment suspended."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d90e1a5403cc8d25e31d655c7400e6eba7fadefec224dc212518fa8e02d6ec36",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "TECDOC-2138 section 5.1 says to check primary source data because transfer may add errors, and defines them as the original CT used in planning and the dose prescription. A (setup note, daily image), C (calendar, portal image) and D (consent, console list) contain neither item. The instruction to inform the oncologist and suspend treatment is on the same page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2138web.pdf": "3b1e61219dd3f199531d310039c286608790a4b0ea728dea9b20557cb216b11f"
+      }
+    },
+    "THR-PHY-005": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The orbital electron is ejected as a photoelectron with kinetic energy given by eq. 1.75.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 1.4.4, p. 28",
+          "quote": "the orbital electron is ejected from the atom as a photoelectron with a kinetic energy EK"
+        },
+        {
+          "claim": "The terms are the photon energy and the binding energy.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 1.4.4, p. 29, eq. 1.75",
+          "quote": "is the incident photon energy and EB is the binding energy of the electron"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40-6",
+          "result": "34",
+          "unit": "keV",
+          "target": "answer"
+        },
+        {
+          "expression": "40-6",
+          "result": "34",
+          "unit": "keV",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "eb3d1b567c7341647e9698b2547a47699428da7def54ca532c1d1bc839dccde1",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 1.75 gives kinetic energy = photon energy minus binding energy. I get 40 - 6 = 34 keV. B adds the binding energy, C ignores it and D is the binding energy itself.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-PHY-012": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "External beam photon sources are treated as points.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.4, p. 167",
+          "quote": "photon sources are often assumed to be point sources"
+        },
+        {
+          "claim": "Air kerma in air follows the inverse square law.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.4, pp. 168-169, eq. 6.24",
+          "quote": "it is reasonable to conclude that the three quantities X, (Kair)air and D′med all follow this inverse square law behaviour"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "36*(2/3)*(2/3)",
+          "result": "16",
+          "unit": "microGy/h",
+          "target": "answer"
+        },
+        {
+          "expression": "36*(2/3)*(2/3)",
+          "result": "16",
+          "unit": "microGy/h",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ff4338af57b7706dd7655233f93eedccadf7793cf214504d7f6c363fdf81095f",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 6.4 treats the source as a point and applies the inverse square law to air kerma in air, with attenuation and scatter excluded by the stem. I get 36 x (2/3)^2 = 16. A uses a single inverse ratio (24), B multiplies by 3/2 (54) and C multiplies by (3/2)^2 (81).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-PHY-016": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Effective dose sums the equivalent doses, each times its tissue weight.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 16.5.2.3, p. 556",
+          "quote": "defined as the summation of tissue equivalent doses, each multiplied by the appropriate tissue weighting factor wT"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6*0.12+3*0.04",
+          "result": "0.84",
+          "unit": "mSv",
+          "target": "answer"
+        },
+        {
+          "expression": "6*0.12+3*0.04",
+          "result": "0.84",
+          "unit": "mSv",
+          "target": "explanation"
+        },
+        {
+          "expression": "6*0.12",
+          "result": "0.72",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*0.04",
+          "result": "0.12",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "52a38bd4bcd8f443dc1de90302c1ee73d30ee975d5ac470eddeaa0fee8cdd623",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 16.6 sums equivalent dose times tissue weight. I get 6 x 0.12 + 3 x 0.04 = 0.72 + 0.12 = 0.84 mSv. A swaps the weights (0.24 + 0.36), B omits the second organ and C applies 0.12 to both organs.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-PHY-020": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "RBE is standard dose over test dose for the same effect.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 14.11, p. 500, eq. 14.3",
+          "quote": "Dose from standard radiation to produce a given biological effect Dose from test radiation to produce the same biological effect (14.3)"
+        },
+        {
+          "claim": "It compares test and standard doses for the same effect.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 14.11, p. 500",
+          "quote": "compares the dose of test radiation to the dose of standard radiation to produce the same biological effect"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6/4",
+          "result": "1.50",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "6/4",
+          "result": "1.50",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8b1b6a6cd8453eeff3b9956d452481a05ca547f04b288e90c1ec9143197065d3",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 14.3 is standard-radiation dose over test-radiation dose for the same effect, and equal survival is the common endpoint. I get 6/4 = 1.50. A is the inverse, B is the 2 Gy difference and C does not equal the dose ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-PHY-021": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Cancer probability rises with dose while severity does not depend on it.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 16.2.2, stochastic effects",
+          "quote": "The probability of occurrence of cancer is higher for higher doses, but the severity of any cancer that may result from irradiation is independent of dose."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7612f29502507c10c61d64bb218c93058dac831e1f8ab1c288ec90da26315805",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 16.2.2 says cancer probability is higher at higher doses while severity is independent of dose, which is A. B reverses the two, C wrongly makes severity rise and D wrongly keeps probability fixed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-SAF-002": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The criterion is over 1 mSv in 1 hour at 30 cm.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1003, High radiation area",
+          "quote": "could result in an individual receiving a dose equivalent in excess of 0.1 rem (1 mSv) in 1 hour at 30 centimeters from the radiation source"
+        },
+        {
+          "claim": "The area must be accessible to individuals and the source external.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1003, High radiation area",
+          "quote": "High radiation area means an area, accessible to individuals, in which radiation levels from radiation sources external to the body"
+        },
+        {
+          "claim": "The distance can also run from a surface the radiation penetrates.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1003, High radiation area",
+          "quote": "or 30 centimeters from any surface that the radiation penetrates"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25325af07fcd9345b40287c00e9caf76ebb5cf039eb3f4fda9beb0536408a34a",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 20.1003 defines a high radiation area by a dose equivalent above 0.1 rem (1 mSv) in 1 hour at 30 cm from the source or penetrated surface. A is the radiation area criterion (0.05 mSv). C is a tenth of the threshold and D is five times it. The 2026 amendments to 20.1003 did not change this definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf": "c55bcf5d3b2feb5cbea0e96bc721fee2b158abf22d82cb8782a6f45eac9ba8fc"
+      }
+    },
+    "THR-SAF-005": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Adults likely to exceed 10 percent of the occupational limits need monitoring.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1502(a)(1)",
+          "quote": "a dose in excess of 10 percent of the limits in § 20.1201(a)"
+        },
+        {
+          "claim": "The licensee must supply and require the monitor for occupational exposure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1502(a)",
+          "quote": "shall supply and require the use of individual monitoring devices by—"
+        },
+        {
+          "claim": "The rule covers adults and external sources over one year.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf",
+          "edition": "10 CFR Part 20, annual edition of January 1, 2026 (passage unchanged by the April 2026 amendments)",
+          "locator": "§ 20.1502(a)(1)",
+          "quote": "Adults likely to receive, in 1 year from sources external to the body"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87b3196c74a7902c6268e50da86f91b64a440b78f1d7835dfc32b42e2c7dc000",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 20.1502(a)(1) requires monitoring for adults likely to receive over 10 percent of the 20.1201(a) limits from external sources in a year. B, C and D (5, 20 and 25%) are not the regulatory fraction. Paragraph (a) also supports the explanation's duty to supply and require the device. No later amendment appears in the eCFR.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part20.pdf": "c55bcf5d3b2feb5cbea0e96bc721fee2b158abf22d82cb8782a6f45eac9ba8fc"
+      }
+    },
+    "THR-SAF-016": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Open chambers need an air density correction.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/p15048-DOC-010-398-Rev1_web.pdf",
+          "edition": "IAEA TRS-398 Rev. 1, 2024",
+          "locator": "Section 4.4.3.1, p. 56",
+          "quote": "the mass of air in the cavity volume is subject to atmospheric variations"
+        },
+        {
+          "claim": "The factor uses measured and reference pressure and temperature. At reference temperature only the pressure ratio remains (inference from eq. 10).",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/p15048-DOC-010-398-Rev1_web.pdf",
+          "edition": "IAEA TRS-398 Rev. 1, 2024",
+          "locator": "Section 4.4.3.1, pp. 56-57, eq. 10",
+          "quote": "are the cavity air pressure and temperature, respectively, at the time of the measurements"
+        },
+        {
+          "claim": "The factor brings cavity air mass to reference conditions.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/p15048-DOC-010-398-Rev1_web.pdf",
+          "edition": "IAEA TRS-398 Rev. 1, 2024",
+          "locator": "Section 4.4.3.1, p. 56, eq. 10",
+          "quote": "should be applied to convert the cavity air mass to the reference conditions"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24*100/96",
+          "result": "25.00",
+          "unit": "nC",
+          "target": "answer"
+        },
+        {
+          "expression": "24*100/96",
+          "result": "25",
+          "unit": "nC",
+          "target": "explanation"
+        },
+        {
+          "expression": "24*96/100",
+          "result": "23.04",
+          "unit": "nC",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a9bad70a5f5ca62c6d5426db7fd1169ba7abb403fe249db7cbe57439db7fc035",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "TRS-398 Rev. 1 eq. 10 reduces to reference pressure over measured pressure at reference temperature. I get 24 x 100/96 = 25.00 nC. A reverses the ratio (23.04), B leaves the reading uncorrected and C applies the 100/96 correction twice (26.04). The stem supplies 100 kPa, so the usual 101.3 kPa does not intrude.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/p15048-DOC-010-398-Rev1_web.pdf": "0a01df3925e6c1bc5396c8a158d5e3b1912964693e1dc0ecefa0c95187fa130b"
+      }
+    },
+    "THR-ONC-022": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The diagnosis stage is kept after spread.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "Introduction, last paragraph before How Stage Is Determined",
+          "quote": "A cancer is always referred to by the stage it was given at diagnosis, even if it gets worse or spreads."
+        },
+        {
+          "claim": "New information is added to it.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "Introduction, last paragraph before How Stage Is Determined",
+          "quote": "New information about how a cancer has changed over time is added to the original stage."
+        },
+        {
+          "claim": "So the stage is not replaced.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "Introduction, last paragraph before How Stage Is Determined",
+          "quote": "So the stage doesn't change, even though the cancer might."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22c590b31134d5d72aa6254848d529299e39daaf563507e7a9070e4197bb9b28",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "The NCI page says a cancer keeps the stage given at diagnosis even if it spreads, with new information added to it, which is B. A and C replace the stage. C and D bring in grade, which is not what records later spread.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/staging": "d58b7f8dc70066b91ad740fab03ce12af643c8200f87d5cb058f4557470c6878"
+      }
+    },
+    "THR-ONC-023": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "NX is for nodes that cannot be measured.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "The TNM Staging System, Regional lymph nodes (N)",
+          "quote": "NX: Cancer in nearby lymph nodes cannot be measured."
+        },
+        {
+          "claim": "N0 is for no nodal cancer.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "The TNM Staging System, Regional lymph nodes (N)",
+          "quote": "N0: There is no cancer in nearby lymph nodes."
+        },
+        {
+          "claim": "N1 means nodes contain cancer, which excludes B and D.",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging",
+          "edition": "NCI Cancer Staging, live page read 2026-12-30",
+          "locator": "The TNM Staging System, Regional lymph nodes (N)",
+          "quote": "N1, N2, N3: Refers to the number and location of lymph nodes that contain cancer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a99dbe21887da18f92c3d6bfbb8631f4912e83c883a5d02a015cbf302f8f3228",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "The NCI TNM list gives NX for nodes that cannot be measured and N0 for no cancer in nearby nodes, in the order the stem asks. A reverses them. B and D use N1, which means the nodes contain cancer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cancer.gov/about-cancer/diagnosis-staging/staging": "d58b7f8dc70066b91ad740fab03ce12af643c8200f87d5cb058f4557470c6878"
+      }
+    },
+    "THR-LOC-012": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "CT data give electron density for inhomogeneity calculations.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.4.7.1, p. 231",
+          "quote": "Electron density information, useful in the calculation of dose inhomogeneities due to the differing composition of human tissues, can also be extracted from the CT data set."
+        },
+        {
+          "claim": "CT data are converted to electron density for corrections.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.4.2, p. 225",
+          "quote": "use the CT data themselves (with an appropriate conversion to electron density) for point to point correction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5373eaff3bb1019db75df11c3a91be03a33f4aa4a1abe6928c81e24d69b9a344",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Sections 7.4.7.1 and 7.4.2 say electron density can be extracted from CT data for inhomogeneity calculations. CT numbers do not provide oxygen tension (A) or cell survival (C), and a tissue weighting factor (B) is a tabulated radiation protection value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-010": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "SSD runs from source to surface.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.4, set-up conventions",
+          "quote": "In an SSD set-up, the distance from the source to the surface of the patient"
+        },
+        {
+          "claim": "Isocenter lies at the SAD from the source. Subtracting the two distances on one ray gives depth (geometric inference).",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.8.1, p. 184, fig. 6.11",
+          "quote": "is at the machine isocentre at a distance SAD from the source"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-87",
+          "result": "13",
+          "unit": "cm",
+          "target": "answer"
+        },
+        {
+          "expression": "100-87",
+          "result": "13",
+          "unit": "cm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "598764a10469ffbfe5c34e48e88dcbf9e1376486feee3ad7b47266c1e7436761",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "SSD runs from source to surface and isocenter lies at the SAD, so depth on the ray is 100 - 87 = 13 cm. A halves the difference, C repeats the SSD and D adds the distances.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-013": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "PDD is 100 times the ratio of dose at Q to dose at P.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.7.1, pp. 179-180, eq. 6.34",
+          "quote": "The PDD is thus defined as follows:"
+        },
+        {
+          "claim": "P is at the depth of maximum dose on the central axis.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.7.1, p. 180",
+          "quote": "point P represents the specific dose reference point at z = zmax on the beam central axis"
+        },
+        {
+          "claim": "Q is at the depth of interest.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.7.1, p. 180",
+          "quote": "Point Q is an arbitrary point at depth z on the beam central axis"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240*0.75",
+          "result": "180",
+          "unit": "cGy",
+          "target": "answer"
+        },
+        {
+          "expression": "240*0.75",
+          "result": "180",
+          "unit": "cGy",
+          "target": "explanation"
+        },
+        {
+          "expression": "240-180",
+          "result": "60",
+          "unit": "cGy",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a1a8580d4cc18e7878692ab46645e4f691be37c9e381e5b06cbb392c70f0446d",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 6.34 defines PDD as 100 times dose at depth over dose at maximum on the axis. I get 240 x 0.75 = 180 cGy. B divides by 0.75 (320), C is the 60 cGy lost and D subtracts 75 from 240.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-015": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Beam doses at isocenter follow relative weights.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.7.2, pp. 268-269",
+          "quote": "These doses are obtained by considering the relative weight of each beam"
+        },
+        {
+          "claim": "The total at isocenter is the sum of the weights.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.7.3, p. 270",
+          "quote": "the isodose value at the isocentre is simply the sum of the absolute weights of each beam"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "210*3/(4+3)",
+          "result": "90",
+          "unit": "cGy",
+          "target": "answer"
+        },
+        {
+          "expression": "210*3/(4+3)",
+          "result": "90",
+          "unit": "cGy",
+          "target": "explanation"
+        },
+        {
+          "expression": "210*4/(4+3)",
+          "result": "120",
+          "unit": "cGy",
+          "target": "explanation"
+        },
+        {
+          "expression": "4+3",
+          "result": "seven",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "320c4ef62591d019e3d399ec9c6c558f91fc72e4595bbf7ff6af096fecb01432",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Sections 7.7.2-7.7.3 divide the isocenter dose by relative beam weight. The posterior share is 3 of 7, so 210 x 3/7 = 90 cGy. A is the anterior share, B assumes equal beams and D is one third of the total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-016": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The off-axis ratio is off-axis dose over central-axis dose at the same depth.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.9, p. 194",
+          "quote": "is usually defined as the ratio of dose at an off-axis point to the dose on the central beam axis at the same depth in a phantom"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160*0.95",
+          "result": "152",
+          "unit": "cGy",
+          "target": "answer"
+        },
+        {
+          "expression": "160*0.95",
+          "result": "152",
+          "unit": "cGy",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "bebfc0607cc2760bfc92fda13c688bdb5e2bec882f6b0c8dd0ab20abd0c8c0f9",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 6.9 defines the off-axis ratio as off-axis dose over central-axis dose at the same depth. I get 160 x 0.95 = 152 cGy. A divides by 0.95 (168.4), B subtracts 5 cGy and C is the 5% reduction alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-017": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The heel is the thick end and has the lowest dose under it.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.5.2, p. 243",
+          "quote": "The thick end of the wedge is called the heel: the dose is lowest underneath this end."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86fe4f9bc3ea10a533d6aed6397459705645f424ce4ef417c1d37f574baa35c9",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 7.5.2 says the heel is the thick end and dose is lowest beneath it. With the heel on the left and matched depths and distances, the left dose is lower. B reverses it and C ignores the wedge. D fails because wedge angle changes the size of the difference, not its direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-018": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The wedge factor is wedged dose over open dose on the central axis.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.5.2, pp. 243-244",
+          "quote": "is defined as the ratio of dose at a specified depth (usually zmax) on the central axis with the wedge in the beam to the dose under"
+        },
+        {
+          "claim": "Conditions must match, including depth and field size.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.5.2, p. 244",
+          "quote": "the same conditions without the wedge"
+        },
+        {
+          "claim": "It varies with depth and field size, so the setup must stay the same.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.5.2, p. 244",
+          "quote": "The WF depends on the depth and field size."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72/96",
+          "result": "0.75",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "72/96",
+          "result": "0.75",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "96/72",
+          "result": "1.33",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "72/100",
+          "result": "0.72",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "96/100",
+          "result": "0.96",
+          "unit": "Gy",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b86905d332554486d426d9977a60b53782843d2a17dee4b338c8a00f67b4dc6b",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 7.5.2 defines the wedge factor as wedged over open central-axis dose under the same conditions, and 'same setup and MU' covers depth and field size. I get 72/96 = 0.75. A is the inverse (1.33); C and D are the open and wedged doses in Gy.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-019": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The factor makes up for the lost transmission in the MU calculation.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.5.2, p. 244",
+          "quote": "This factor is used in MU calculations to compensate for the reduction in beam transmission produced by the wedge."
+        },
+        {
+          "claim": "MU is dose divided by output, and the wedge factor multiplies the output in the divisor.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.7.1, p. 267, eqs. 7.10-7.11",
+          "quote": "1.0 cGy/MU ¥ 0.97 ¥ 0.53 (7.11)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160/0.80",
+          "result": "200",
+          "unit": "MU",
+          "target": "answer"
+        },
+        {
+          "expression": "160/0.80",
+          "result": "200",
+          "unit": "MU",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6e5f5cc1e783950b7a9addec981ba4a4c4d8a9f7ffb097b48c606db2ad2461e7",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 7.11 puts the wedge factor in the MU divisor. I get 160/0.80 = 200 MU. A multiplies by 0.80, B adds 20% and gives only 192 x 0.80 = 153.6 open-equivalent MU, and D makes no correction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-DOS-020": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "MU is the dose divided by the corrected output in cGy per MU.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.7.1, p. 267, eq. 7.10",
+          "quote": "= 131.6 cGy = 134 MU 1.0 cGy/MU ¥ 0.98 (7.10)"
+        },
+        {
+          "claim": "The wedge factor is one of the transmission factors already in the output.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 7.7.1, p. 267",
+          "quote": "any other applicable transmission factors (such as the WF or the tray factor)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "162/0.90",
+          "result": "180",
+          "unit": "MU",
+          "target": "answer"
+        },
+        {
+          "expression": "162/0.90",
+          "result": "180",
+          "unit": "MU",
+          "target": "explanation"
+        },
+        {
+          "expression": "162/0.90/0.80",
+          "result": "225",
+          "unit": "MU",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1362515bf737321882e11b46a22d2b752a502dde5c0aaa9aea00e58fa1654a64",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Eq. 7.10-7.12 divide dose by corrected output. The 0.90 cGy/MU already contains the wedge factor, so 162/0.90 = 180 MU. A multiplies that by 0.80, B treats output as 1 cGy/MU and C applies the wedge a second time.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-001": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Radiation before surgery shrinks the cancer for removal.",
+          "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy",
+          "edition": "NCI Radiation Therapy to Treat Cancer, live page read 2026-12-30",
+          "locator": "How radiation is used with other cancer treatments, surgery",
+          "quote": "Before surgery, to shrink the size of the cancer so it can be removed by surgery and be less likely to return."
+        },
+        {
+          "claim": "Radiation after surgery targets cells left behind, which a positive margin suggests (inference).",
+          "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy",
+          "edition": "NCI Radiation Therapy to Treat Cancer, live page read 2026-12-30",
+          "locator": "How radiation is used with other cancer treatments, surgery",
+          "quote": "After surgery to kill any cancer cells that remain."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33a55b8d30f107798feb9df03a46541135c887c6eba6789f76d69bdd18f38307",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "NCI lists radiation before surgery to shrink a cancer for removal and after surgery to kill remaining cells. A positive margin on pathology points to cells left after resection, so A fits both in order. B and D do not shrink the first tumor before removal. B and C fail the second patient, whose surgical specimen has already been examined.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy": "99707c1957e39f987d1f2ac57b34bbe50afcc7d121ce66cbcbd93c841ec55e99"
+      }
+    },
+    "THR-TXD-002": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Sensitive normal tissue is shielded or moved out of the field. That the shield must sit on the beam side of the loop is an inference from this.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 15.5, p. 527",
+          "quote": "with all or most radiosensitive normal tissues either shielded or displaced out of the radiation field"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "15d1a390e4d917080493ec235227983d901da1032516adabd94a130ae84ee378",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 15.5 says sensitive normal tissue is shielded or displaced from the field during intraoperative irradiation. The loop cannot be moved, so the shield must lie upstream of it, between applicator and loop. A and C are beyond the loop, and D is outside the field, so none of them intercepts the beam first.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-021": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Compensators match bolus but keep skin sparing.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.11.2.3, p. 203",
+          "quote": "Compensators are used to produce the same effect as the bolus yet preserve the skin sparing effect of megavoltage photon beams."
+        },
+        {
+          "claim": "Bolus loses skin sparing.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.11.2.2, p. 203",
+          "quote": "for megavoltage photon beams it results in the loss of the skin sparing effect in the skin under the bolus layer"
+        },
+        {
+          "claim": "Compensators sit away from the skin.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 6.11.2.3, p. 203",
+          "quote": "are placed in the radiation beam at some 15–20 cm from the skin surface"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23ee90e43d4bdb997d09ff19b4f2ca34c8ff905dd39e5670fecd5bee8aa75f8f",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Sections 6.11.2.2-6.11.2.3 say contact bolus loses skin sparing for megavoltage photons, while a compensator 15-20 cm from the skin preserves it. B reverses the devices. C is wrong for bolus and D is wrong for the compensator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-022": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Use bolus with the higher energy when the two energies straddle the depth.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 8.3.6, p. 292",
+          "quote": "If the lower energy is not penetrating enough and the next available energy is too penetrating, bolus may be used with the higher energy beam to fine tune the electron beam range."
+        },
+        {
+          "claim": "Tissue-equivalent bolus shortens the range in the patient.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 8.3.6, p. 292",
+          "quote": "is placed on the surface of the patient with the intent to shorten the range of the beam in the patient"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74c96a271b2501bc9cd84ed129e49c037fac070530689dca0cdb5d49d76260a3",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 8.3.6 describes this case: when the lower energy is not penetrating enough and the next is too penetrating, use bolus with the higher energy. A shortens an already inadequate range, D leaves it short and C leaves the higher energy too deep.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-029": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Staff need a clear and full view of the patient.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+          "edition": "IAEA SSG-46, 2018, with 2021 corrigendum",
+          "locator": "Para. 5.35, p. 209",
+          "quote": "allow staff to have communication with, and a clear and full view of, the patient"
+        },
+        {
+          "claim": "They also need voice contact from the control panel.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+          "edition": "IAEA SSG-46, 2018, with 2021 corrigendum",
+          "locator": "Para. 5.35, p. 209",
+          "quote": "Oral communication from the control panel should be possible with the patient in the treatment (and imaging) room"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "037da9762cc12aeebf870e164326ba72fc380345f4240c031bb786e4f69bd446",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "SSG-46 para. 5.35 calls for communication with, and 'a clear and full view of, the patient', which means the whole patient. B, C and D each show only part of the body. The oral communication the stem mentions is a separate sentence in the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf": "168642b19af0edc993bfb4a1c82ee41e57f12edfbbf56bf692a8574d1788ea61"
+      }
+    },
+    "THR-TXD-030": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "The system stores machine scales and angle conventions.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+          "edition": "IAEA SSG-46, 2018, with 2021 corrigendum",
+          "locator": "Para. 5.69, p. 217",
+          "quote": "including coordinates, scales and angles conventions used, beam energies, available field sizes"
+        },
+        {
+          "claim": "Wrong entries cause systematic errors. That source position points to the gantry angle is an inference.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+          "edition": "IAEA SSG-46, 2018, with 2021 corrigendum",
+          "locator": "Para. 5.69, p. 217",
+          "quote": "if these parameters are incorrectly introduced into the RVS, systematic treatment errors will occur"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cee8036d70b20bd6541b08c7b025e0bd2fc38ec4f81e26c864fefc22db79927",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "SSG-46 para. 5.69 says a record-and-verify system stores scale and angle conventions and that wrong entries cause systematic errors. The source position around the patient is set by the gantry, so a mirrored position points to its angle convention. A turns the field about the beam axis without moving the source. C is excluded because couch rotation is verified, and D changes only how an image looks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf": "168642b19af0edc993bfb4a1c82ee41e57f12edfbbf56bf692a8574d1788ea61"
+      }
+    },
+    "THR-TXD-033": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Exit readings test how body size and density affect the dose calculation.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 12.4.3, p. 439",
+          "quote": "to check the dose calculation algorithm and to determine the influence of shape, size and density variations of the body of the patient on the dose calculation procedure"
+        },
+        {
+          "claim": "Entrance readings test output and setup instead.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 12.4.3, p. 439",
+          "quote": "Entrance dose measurements serve to check the output and performance of the treatment apparatus as well as the accuracy of patient set-up"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5a6a0e09c942f8d3af45ff5e942c4624d91504e3b591cca1d52c857b998a0a6",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 12.4.3 says exit readings also show how variations in shape, size and density of the body affect the dose calculation. Thickness is the relevant size along the beam, which supports A. B and D include sensitivity, and C and D include oxygenation; neither is cited, and both concern biological response.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-034": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Entrance and exit need separate calibrations in both orientations.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 12.4.3.1, p. 441",
+          "quote": "For entrance and exit dose measurements, separate calibrations are required, with the diodes irradiated in both orientations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "44fa4141568aa5aa1b3688e394fc6fa5347657cc841fe2650b4f74327f8e788a",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 12.4.3.1 requires separate calibrations for entrance and exit dose, with the diode irradiated in both orientations. A reuses the entrance value, C has no basis in that requirement and D is only a small correction made in addition to the separate calibration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    },
+    "THR-TXD-036": {
+      "author": "collector-arrtthr",
+      "citations": [
+        {
+          "claim": "Dose is the reading times the calibration coefficient and correction factors.",
+          "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf",
+          "edition": "IAEA Radiation Oncology Physics, 2005",
+          "locator": "Section 12.4.3.1, p. 441",
+          "quote": "can be derived from diode readings by multiplication with an absorbed dose to water calibration coefficient and a number of correction factors"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4*0.50*1.05",
+          "result": "2.10",
+          "unit": "Gy",
+          "target": "answer"
+        },
+        {
+          "expression": "4*0.50*1.05",
+          "result": "2.10",
+          "unit": "Gy",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*0.50",
+          "result": "2.00",
+          "unit": "Gy",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e33e28edf07723b2f1b3ddef4a8391d5a07575583d0666dceb1c0fee2b523a88",
+        "reviewer": "reader-arrtthr-1",
+        "reason": "Section 12.4.3.1 multiplies the reading by the calibration coefficient and correction factors. I get 4 x 0.50 x 1.05 = 2.10 Gy. A omits the correction factor, B divides by it (1.90) and C divides by the calibration instead of multiplying (4/0.50 x 1.05 = 8.40).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1196_web.pdf": "da4e3b5af19ed9506a812fea6704ff15cf55991902684a17759dbc7cbba05da0"
+      }
+    }
+  }
+}

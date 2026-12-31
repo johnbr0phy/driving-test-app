@@ -419,3 +419,18 @@ These sources support general finance mathematics. Use Canadian rules above for 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf) (fetched 2026-12-30).
+- [IDPC Rules clean copy dated November 24, 2022](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf) (fetched 2026-12-30).
+- [Joint CSA/CIRO Staff Notice 31-368, December 10, 2025](https://www.osc.ca/sites/default/files/2025-12/csa-ciro_20251210_31-368_client-focused-reforms.pdf) (fetched 2026-12-30).
+- [CFA Institute 2026 refresher reading](https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/security-market-indexes) (fetched 2026-12-30).
+- [OSC GetSmarterAboutMoney live page, read December 2026](https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/segregated-funds-explained/) (fetched 2026-12-30).
+- [OSC GetSmarterAboutMoney live page, read December 2026](https://www.getsmarteraboutmoney.ca/learning-path/gics/what-is-a-gic-and-how-does-it-work/) (fetched 2026-12-30).
+- [OSC GetSmarterAboutMoney live page, read December 2026](https://www.getsmarteraboutmoney.ca/learning-path/managing-debt/what-are-ways-to-borrow-money-for-investing/) (fetched 2026-12-30).
+- [OSC GetSmarterAboutMoney live page, read December 2026](https://www.getsmarteraboutmoney.ca/learning-path/tfsas/9-reasons-to-open-a-tfsa/) (fetched 2026-12-30).
+- [UMIR full text in a May 2008 OSC-published copy](https://www.osc.ca/sites/default/files/2020-12/sro-iiroc_20080530_sch-a1-rule1_0.pdf) (fetched 2026-12-30).
+- [Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf) (fetched 2026-12-30).
+- [IIROC amendment notice, March 2, 2012](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20120302_nca-umir-failed-trades.pdf) (fetched 2026-12-30).
+- [Final IDPC text published July 3, 2025, effective January 1, 2026 (Bulletin 25-0176)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf) (fetched 2026-12-30).

@@ -774,14 +774,14 @@
   "state": "ALL",
   "questionId": "U-056",
   "category": "rulesOfRoad",
-  "question": "实线黄色中心线是什么意思？",
+  "question": "根据美国国家道路标线标准，在双车道道路上，您这一侧的中心黄色实线是什么意思？",
   "optionA": "禁止超车",
   "optionB": "允许超车",
-  "optionC": "双向交通",
+  "optionC": "单向交通",
   "optionD": "车道结束",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "您这一侧是黄色实线时，表示不准超车。"
+  "explanation": "根据美国国家道路标线标准，您这一侧的黄色实线表示您所在方向为禁止超车区。"
  },
  {
   "type": "Universal",
@@ -2258,14 +2258,14 @@
   "state": "CA",
   "questionId": "CA-002",
   "category": "gdlLicensing",
-  "question": "在加州，持学习驾照者驾车时必须由谁陪同？",
+  "question": "在加州，18岁以下持学习驾照者驾车时必须由谁陪同？",
   "optionA": "任何18岁以上的成年人",
   "optionB": "25岁及以上的持照驾驶人",
   "optionC": "只能是父母或监护人",
   "optionD": "任何持照的成年驾驶人",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "加州要求持学习驾照者必须由一名年满25岁的持照驾驶人陪同，且陪同者须坐在前排乘客座位。"
+  "explanation": "18岁以下持学习驾照者练习驾驶时，必须由年满25岁的加州持照驾驶人陪同，且陪同者须坐得足够近，以便必要时控制车辆。"
  },
  {
   "type": "State-Specific",
@@ -2370,28 +2370,28 @@
   "state": "CA",
   "questionId": "CA-010",
   "category": "gdlLicensing",
-  "question": "在加州，持临时驾照者驾车时可以用免提方式使用手机吗？",
+  "question": "在加州，非紧急情况下，18岁以下的驾驶人驾车时可以用免提方式使用手机吗？",
   "optionA": "可以，只要正确固定好手机",
   "optionB": "不可以，免提也不行",
   "optionC": "可以，但仅限于导航",
-  "optionD": "可以，但仅限于紧急情况",
+  "optionD": "可以，但仅限于等红灯时",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "加州18岁以下的临时驾照持有人驾车时不得使用任何电子通讯设备，即使是免提模式也不行，紧急情况除外。"
+  "explanation": "在加州，18岁以下的驾驶人驾车时不得使用无线电话或其他电子通讯设备，即使免提也不行。唯一的例外是紧急情况。"
  },
  {
   "type": "State-Specific",
   "state": "CA",
   "questionId": "CA-011",
   "category": "gdlLicensing",
-  "question": "在加州，陪同持学习驾照者的持照驾驶人最低年龄要求是多少？",
+  "question": "在加州，陪同18岁以下持学习驾照者的持照驾驶人最低年龄是多少？",
   "optionA": "18岁",
   "optionB": "21岁",
   "optionC": "25岁",
   "optionD": "23岁",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "陪同驾驶人必须年满25岁，并持有有效的加州驾照。"
+  "explanation": "持学习驾照者未满18岁时，陪同驾驶人必须持有加州驾照并年满25岁。持学习驾照者为成年人时，陪同驾驶人的最低年龄为18岁。"
  },
  {
   "type": "State-Specific",
@@ -4841,7 +4841,7 @@
   "optionD": "5岁或身高48英寸",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "儿童必须坐儿童安全座椅或增高座椅，直到年满8岁或身高达到57英寸，以先达到者为准。之后，安全带必须正确贴合。"
+  "explanation": "儿童必须坐儿童安全座椅或增高座椅，直到年满8岁或身高达到57英寸，以先达到者为准。之后，儿童必须正确调整并系好安全带。"
  },
  {
   "type": "State-Specific",
@@ -6612,14 +6612,14 @@
   "state": "TX",
   "questionId": "TX-033",
   "category": "stateUnique",
-  "question": "警察在德克萨斯州调查一起财产损失超过$1,000的车祸。谁必须提交书面车祸报告？",
+  "question": "警察在德克萨斯州调查一起造成某一人财产损失超过$1,000的车祸。谁必须提交书面车祸报告？",
   "optionA": "无人提交，不需要报告",
   "optionB": "各驾驶人的保险公司",
   "optionC": "负责调查的警察",
   "optionD": "每位驾驶人，在10天内",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "警察调查造成人员受伤、死亡或财产损失达$1,000或以上的车祸时，必须在10天内向德州交通部提交书面报告。过去由驾驶人填写的CR-2车祸报告表已不再使用。"
+  "explanation": "警察调查造成人员受伤、死亡或任何一人的财产损失达$1,000或以上的车祸时，必须在10天内向德州交通部提交书面报告。德州交通部不再保存或提供过去由驾驶人填写的CR-2车祸报告表。"
  },
  {
   "type": "State-Specific",
@@ -7330,10 +7330,10 @@
   "optionA": "任何学校的朋友",
   "optionB": "只能载一名非家庭成员乘客",
   "optionC": "最多两名非家庭成员乘客",
-  "optionD": "只限直系家庭成员",
+  "optionD": "只限近亲家庭成员",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "持有中级驾照的头六个月内，未满20岁的乘客只有直系家庭成员才可以乘车。"
+  "explanation": "持有中级驾照的头六个月内，或直到驾驶人年满18岁（以先到者为准），未满20岁的乘客只有近亲家庭成员（包括兄弟姐妹）才可以乘车。"
  },
  {
   "type": "State-Specific",

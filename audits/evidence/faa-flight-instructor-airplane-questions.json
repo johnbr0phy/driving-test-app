@@ -1,0 +1,1728 @@
+{
+  "bank": "data/faa-flight-instructor-airplane-questions.json",
+  "sources": "tools/next100/faafia/sources.md",
+  "items": {
+    "FAAFIA-MAN-028": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "From the 90-degree point the pilot rolls out at a constant rate with pitch held.",
+          "url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
+          "edition": "FAA-S-ACS-25, November 2023",
+          "locator": "p. 60, AI.IX.C.S6",
+          "quote": "Begin a coordinated constant rate rollout from the 90° point to the 180° point maintaining power and a constant pitch attitude."
+        },
+        {
+          "claim": "Rollout finishes at the 180-degree point.",
+          "url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
+          "edition": "FAA-S-ACS-25, November 2023",
+          "locator": "p. 60, AI.IX.C.S7",
+          "quote": "Complete rollout at the 180° point"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "228eea3eaee7ddfdcb04f07ac112bc8177a081c59396f87469183ea87ce93ef5",
+        "reviewer": "reader-faafia-1",
+        "reason": "ACS-25 AI.IX.C.S6 to S7 has the rollout start at the 90 degree point and finish at the 180 degree point with constant pitch, which is D. A and C raise pitch, which the task holds constant. B and C keep the bank, but bank comes off throughout the second half.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf": "67f98971c8cb53b5e8a7869c9a3b43424070ab1c5b2594492f24f8b823d41caf"
+      }
+    },
+    "FAAFIA-RSK-031": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Buffet alone is a recovery cue.",
+          "url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
+          "edition": "FAA-S-ACS-25, November 2023",
+          "locator": "p. 89, AI.XIII.B.S5",
+          "quote": "Recognize and recover at the first indication of loss of directional control, stall warning, or buffet."
+        },
+        {
+          "claim": "Reduce operating-engine power and angle of attack together.",
+          "url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
+          "edition": "FAA-S-ACS-25, November 2023",
+          "locator": "p. 89, AI.XIII.B.S6",
+          "quote": "Recover promptly by simultaneously reducing power sufficiently on the operating engine, decreasing the angle of attack as necessary to regain airspeed and directional control"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfc08c046f291f5ce4b2dfe0ce3fe2c4c420751cd33f4cf77c07373aa5de3bae",
+        "reviewer": "reader-faafia-1",
+        "reason": "ACS-25 AI.XIII.B.S5 makes buffet by itself a first indication, and S6 reduces operating engine power and angle of attack simultaneously. A keeps the angle of attack, B keeps the power, and D waits for yaw although recovery is due at the first indication.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf": "67f98971c8cb53b5e8a7869c9a3b43424070ab1c5b2594492f24f8b823d41caf"
+      }
+    },
+    "FAAFIA-INS-001": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The pre-solo test covers flight characteristics and operating limits of the make and model, which rules out maintenance history, inspection intervals and bulletins.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.87(b)(1)(iii)",
+          "quote": "Flight characteristics and operational limitations for the make and model of aircraft to be flown"
+        },
+        {
+          "claim": "The student must pass a knowledge test covering the listed topics.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.87(b)",
+          "quote": "A student pilot must demonstrate satisfactory aeronautical knowledge on a knowledge test"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95040ab1fa0859fd46bd00e9d04891ccf6d3d60a2e41bd60514024199a3a3bcf",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.87(b)(1)(iii) names flight characteristics and operational limitations for the make and model. Maintenance history (B), inspection intervals (C) and service bulletins (D) are not among the listed test subjects, so each of those pairs has a wrong half.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-003": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "A rated instructor logs PIC for all time serving as the authorized instructor, demonstration and coaching alike.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(e)(3)",
+          "quote": "A certificated flight instructor may log pilot in command flight time for all flight time while serving as the authorized instructor in an operation if the instructor is rated to act as pilot in command of that aircraft."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.3+0.8",
+          "result": "1.1",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "0.3+0.8",
+          "result": "1.1",
+          "unit": "hours",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "56f761f2ec8f774b5dfc6e721a660f6adda0679c1cbc9718d826834347d46449",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.51(e)(3) lets a CFI rated to act as PIC log all flight time serving as the authorized instructor, so demonstrating and coaching both count: 0.3 + 0.8 = 1.1. A counts only the demonstration, B only the coaching and D neither.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-006": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The review window opens at the start of the 24th calendar month before the flight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(c)",
+          "quote": "since the beginning of the 24th calendar month before the"
+        },
+        {
+          "claim": "Listed practical tests replace the flight review.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(d)",
+          "quote": "passed any of the following need not accomplish the flight review required by this section"
+        },
+        {
+          "claim": "An examiner-conducted practical test for an added CFI rating is on the list. Knowledge tests, ground courses and endorsements are not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(d)(2)(ii)",
+          "quote": "(ii) An additional rating on a flight instructor certificate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25111f0e6e6c5e6da43023075f35c240813a446a720750b6ddc6003364bb9b58",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.56(d)(2)(ii) credits an examiner's practical test for an additional rating on a flight instructor certificate. Paragraph (d) lists practical tests and proficiency checks, not a knowledge test (A), and a ground instructor course (C) or a complex endorsement (D) is not in (d) or (e).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-015": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "A landplane needs retractable gear, flaps and a controllable pitch propeller.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.1(b), Complex airplane",
+          "quote": "Complex airplane means an airplane that has a retractable landing gear, flaps, and a controllable pitch propeller"
+        },
+        {
+          "claim": "A seaplane needs only flaps and a controllable pitch propeller.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.1(b), Complex airplane",
+          "quote": "in the case of a seaplane, flaps and a controllable pitch propeller"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f761b37d0b5118b22e01874005f5b127a436a944c1359ddba07cc1b4ccceff25",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.1(b) needs only flaps and a controllable pitch propeller for a complex seaplane, and the stem gives flaps, so C fits. A lacks the retractable gear a landplane needs. B and D lack the controllable propeller.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-021": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "At least five applicants must be endorsed and at least 80 percent must pass at first attempt. Five of seven is about 71 percent and six of seven about 86 percent.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.197(b)(2)(i)",
+          "quote": "endorsed at least 5 applicants for a practical test for a certificate or rating and at least 80 percent of all applicants endorsed passed that test on the first attempt"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d48a2d80d48ffc1465c07dfbfcb63109d4c6f744bcfb61e60d4eca028c01a91c",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.197(b)(2)(i) needs at least 5 endorsed applicants and 80 percent of all endorsed passing first time. 80 percent of 7 is 5.6, so 6 passes. Five is 71.4 percent and four 57.1 percent, both short, and 7 is more than required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-022": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Three takeoffs and three landings are needed in the preceding 90 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(a)(1)",
+          "quote": "has made at least three takeoffs and three landings within the preceding 90 days"
+        },
+        {
+          "claim": "The pilot must have been sole manipulator.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(a)(1)(i)",
+          "quote": "The person acted as the sole manipulator of the flight controls"
+        },
+        {
+          "claim": "For a tailwheel airplane the landings must be full stop, so the touch-and-go does not count.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(a)(1)(ii)",
+          "quote": "the takeoffs and landings must have been made to a full stop in an airplane with a tailwheel"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3-2",
+          "result": "1",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "48ec472e8510295b40df1fdcb63b09c67e802b8d3ee18346edc31bd1babf601d",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.57(a)(1)(ii) counts only landings to a full stop in a tailwheel airplane, so the touch-and-go is excluded and 3 - 2 = 1. Zero counts the touch-and-go. Two and three ignore one or both of the full stops, which were flown solo and so as sole manipulator.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-024": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Ten hours may combine complex, turbine-powered and technically advanced airplanes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.129(a)(3)(ii)",
+          "quote": "10 hours of training in a complex airplane, a turbine-powered airplane, or a technically advanced airplane (TAA)"
+        },
+        {
+          "claim": "The types can be combined, and the airplane must suit the land or sea rating sought.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.129(a)(3)(ii)",
+          "quote": "or any combination thereof. The airplane must be appropriate to land or sea for the rating sought"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10-(6+3)",
+          "result": "1",
+          "unit": "hour",
+          "target": "answer"
+        },
+        {
+          "expression": "6+3",
+          "result": "Nine",
+          "unit": "hours",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "de2d5ad07d746432fbe293b094b5805a19f2b8518e321fb62ff55cb6057ed6fc",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.129(a)(3)(ii) needs 10 hours in complex, turbine or TAA airplanes in any combination, suited to land or sea. All nine hours are in landplanes, so 10 - 9 = 1. Four ignores the TAA time, seven ignores the complex time and ten ignores both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-026": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The endorsement must be dated within the 90 days before the flight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.95(a)(2)",
+          "quote": "the endorsement is dated within the 90-day period preceding the date of the flight in that Class B airspace area"
+        },
+        {
+          "claim": "Training must be on, and flown in, the specific Class B area.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.95(a)(1)",
+          "quote": "the flight training was received in the specific Class B airspace area for which solo flight is authorized"
+        },
+        {
+          "claim": "The endorsement certifies proficiency for that specific area.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.95(a)(3)",
+          "quote": "has been found proficient to conduct solo flight in that specific Class B airspace area"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5db7c762f7633219a3a6c786a2a5e12e931bda622e89444a4c05901e8e9fc70",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.95(a)(2) requires the endorsement to be dated within the 90 days before the flight, and 61.95(c) exempts only sport and recreational students, so the private student is covered. 30 and 60 days are stricter than the rule and 120 is too old.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-INS-031": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Wheel landings are required unless the manufacturer recommends against them. No other exception is listed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.31(i)(1)(ii)",
+          "quote": "Wheel landings (unless the manufacturer has recommended against such landings)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a52efc4619562a0f4d09b6dbf13b548c85a7b4b33f3be347028453b956f37bc1",
+        "reviewer": "reader-faafia-1",
+        "reason": "61.31(i)(1)(ii) requires wheel landings unless the manufacturer has recommended against them. That is the only exception to this item. The rule gives no exception for an instructor endorsement (A), school runways (B) or a rental policy (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "FAAFIA-REG-001": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The throwover wheel rule covers flight reviews.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.109(b)",
+          "quote": "may be used for flight instruction to conduct a flight review required by § 61.56 of this chapter"
+        },
+        {
+          "claim": "The instructor needs 25 hours of PIC time in that make and model.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.109(b)(3)",
+          "quote": "logged at least 25 hours of pilot-in-command flight time in the make and model of airplane"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8da69d4495030d14b6a53b63939632b225925d324bbe770676b682b203dd8e9",
+        "reviewer": "reader-faafia-1",
+        "reason": "91.109(b)(3) requires at least 25 hours of PIC time in the make and model for the instructor on a throwover wheel flight review. 5 and 10 hours fall short and 50 is not in the rule. The section is not touched by the rule effective January 11, 2027.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "FAAFIA-REG-003": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "200 knots is the limit at or below 2,500 feet above the surface within 4 NM of a Class D primary airport, unless ATC authorizes or requires otherwise.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.117(b)",
+          "quote": "at or below 2,500 feet above the surface within 4 nautical miles of the primary airport of a Class C or Class D airspace area at an indicated airspeed of more than 200 knots"
+        },
+        {
+          "claim": "ATC may authorize or require another speed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.117(b)",
+          "quote": "(b) Unless otherwise authorized or required by ATC"
+        },
+        {
+          "claim": "A higher minimum safe speed takes precedence.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.117(d)",
+          "quote": "the aircraft may be operated at that minimum speed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f8a761a821a37f04d902ece00f19085c0f77683a74aaac71fcfae57e138f936",
+        "reviewer": "reader-faafia-1",
+        "reason": "91.117(b) sets 200 knots indicated at or below 2,500 feet above the surface within 4 NM of a Class D primary airport, and 3 NM at 2,000 feet AGL is inside both limits. 250 is the 91.117(a) limit below 10,000 feet. 180 and 230 are not knot limits in the section (230 is its mph figure). The explanation correctly gives the ATC and minimum safe speed exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "FAAFIA-REG-007": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "A private pilot can approve return to service after preventive maintenance.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "43.7(f)",
+          "quote": "A person holding at least a private pilot certificate may approve an aircraft for return to service after performing preventive maintenance under the provisions of § 43.3(g)."
+        },
+        {
+          "claim": "The pilot must own or operate the aircraft and it must be outside Parts 121, 129 and 135.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "43.3(g)",
+          "quote": "may perform preventive maintenance on any aircraft owned or operated by that pilot which is not used under part 121, 129, or 135 of this chapter"
+        },
+        {
+          "claim": "A sport pilot can sign off only an owned or operated light-sport category aircraft.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "43.7(h)",
+          "quote": "The holder of at least a sport pilot certificate may approve an aircraft owned or operated by that pilot and issued a special airworthiness certificate in the light-sport category for return to service"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fddf2aecfa96b1ad32d175e37150527dfcbfe4c20477ee318746b2349d7d71b",
+        "reviewer": "reader-faafia-1",
+        "reason": "43.7(f) requires at least a private pilot certificate to approve return to service after preventive maintenance under 43.3(g). A sport pilot (A) is limited by 43.7(h) to light-sport category airworthiness. A recreational pilot (B) may do the work under 43.3(g) but has no signoff authority in 43.7. A commercial certificate (D) exceeds the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf": "91b3ca39c24e05fe8e49682b7a91598a655f571ee26bcea4089bbac195222c1b"
+      }
+    },
+    "FAAFIA-REG-012": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "A full spare set or three spares of each kind, accessible in flight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.205(c)(6)",
+          "quote": "One spare set of fuses, or three spare fuses of each kind required, that are accessible to the pilot in flight."
+        },
+        {
+          "claim": "The item is on the night VFR list.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.205(c)",
+          "quote": "For VFR flight at night, the following instruments and equipment are required"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8ee8bb7d24d451d4b5673481138f48556f6c2dcf92b104333e9772724ac7cba",
+        "reviewer": "reader-faafia-1",
+        "reason": "91.205(c)(6), in the night VFR list, accepts one spare set or three spare fuses of each kind required, so the substitute is three. Two is too few, and four and five exceed the stated number. The explanation also has the accessible in flight condition right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "FAAFIA-AER-004": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Radius varies with velocity squared at a given bank.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Radius of Turn, p. 5-39",
+          "quote": "The radius of turn is equal to the velocity squared (V2) divided by 11.26 times the tangent of the bank angle."
+        },
+        {
+          "claim": "The square relation is stated for doubled speed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Radius of Turn, p. 5-39",
+          "quote": "if the speed is doubled, the radius is quadrupled"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1000*(120/80)*(120/80)",
+          "result": "2,250",
+          "unit": "feet",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1000*(120/80)*(120/80)",
+          "result": "2,250",
+          "unit": "feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "120/80",
+          "result": "1.5",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ef48152342d991b047aad27965b13491567177c74cadf58312357b8d1ef7333e",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 5-39 has radius proportional to velocity squared at fixed bank: 1,000 x (120/80)^2 = 2,250 feet. 1,500 uses the plain speed ratio, and 1,750 and 3,000 match neither relation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "FAAFIA-AER-012": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Stall speed rises with the square root of the load factor. The printed sentence is split by a figure after \"square root of the\".",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Load Factors and Stalling Speeds, p. 5-34",
+          "quote": "stalling speed increases in proportion to the square root of the"
+        },
+        {
+          "claim": "A worked example confirms that the quantity is load factor: 4 G doubles stall speed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Load Factors and Stalling Speeds, p. 5-35",
+          "quote": "can be stalled at 100 knots by inducing a load factor of 4 Gs"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "48*sqrt(2.25)",
+          "result": "72",
+          "unit": "knots",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "48*sqrt(2.25)",
+          "result": "72",
+          "unit": "knots",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "sqrt(2.25)",
+          "result": "1.5",
+          "unit": "",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "da4f401936a528d0e6db709289bb80b639b46744ec2ea08c44ca72d5ac330d93",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK pp. 5-34 to 5-35: stall speed rises with the square root of load factor, and sqrt(2.25) x 48 = 1.5 x 48 = 72 knots. 108 multiplies by the load factor itself. 60 and 84 correspond to factors of 1.25 and 1.75, not 1.5.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "FAAFIA-AER-017": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "With pitot pressure trapped, a climb lowers static pressure and raises the indication.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Blocked Pitot System, p. 8-10",
+          "quote": "if the aircraft were to climb, the static pressure would decrease allowing the diaphragm to expand, thereby showing an indication of greater airspeed"
+        },
+        {
+          "claim": "A descent raises static pressure and lowers the indication.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Blocked Pitot System, p. 8-10",
+          "quote": "thereby resulting in an indication of decreased airspeed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4eeaff2a46aa05d51b368d60b2f88d9327bb942032a2a8f40837cf3cc1b0cb0f",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK pp. 8-10 to 8-11: with the pitot tube and drain blocked, falling static pressure in a climb expands the diaphragm and the indication increases, and a descent decreases it. B reverses this. C ignores the working static side. D describes a blocked inlet with the drain open, not this case.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "FAAFIA-AER-026": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Above the blockage altitude the indicator reads low because trapped static pressure is high.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Blocked Static System, p. 8-11",
+          "quote": "indicates lower than the actual airspeed when the aircraft is operated above the altitude where the static ports became blocked because the trapped static pressure is higher than normal for that altitude"
+        },
+        {
+          "claim": "Below it the indicator reads high because trapped static pressure is low.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Blocked Static System, p. 8-11",
+          "quote": "When operating at a lower altitude, a faster than actual airspeed is displayed due to the relatively low static pressure trapped in the system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0854bcab7fffa5f56801adf5f9c0ec4055412375886aaed0ff57050b763c045",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 8-11: above the blockage altitude trapped static pressure is too high and the indicator reads low, and below it the indicator reads fast. A is the reverse. C and D give one error in both directions, although the pressure difference changes sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "FAAFIA-AER-027": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The lower limit of the white arc is VS0, set at maximum landing weight with gear and flaps down.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Airspeed Indicator Markings, p. 8-9",
+          "quote": "this is the power-off stall speed at the maximum landing weight in the landing configuration (gear and flaps down)"
+        },
+        {
+          "claim": "The clean, maximum takeoff weight stall belongs to the green arc.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Airspeed Indicator Markings, p. 8-9",
+          "quote": "this is the power-off stall speed at the maximum takeoff weight in the clean configuration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6244b801fec8cb1d7759b25792db2b730733049d74ceaaf23097b6fc86820ff2",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 8-9 defines the lower white arc, VS0, for small aircraft as the power-off stall speed at maximum landing weight in the landing configuration. B describes the bottom of the green arc. A has the wrong configuration and D the wrong weight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "FAAFIA-AER-029": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Strong directional stability with weak dihedral effect gives spiral instability.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Spiral Instability, p. 5-20",
+          "quote": "Spiral instability exists when the static directional stability of the aircraft is very strong as compared to the effect of its dihedral in maintaining lateral equilibrium."
+        },
+        {
+          "claim": "The bank steepens if not corrected.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Spiral Instability, pp. 5-20 to 5-21",
+          "quote": "if not corrected by the pilot, results in the bank angle becoming steeper and steeper"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b412c5882938e69c8e76678631fe9f55c1c7908d8271fe28211f995412abc9c",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 5-20 describes spiral instability as very strong directional stability compared with the dihedral effect, with a slow downward spiral following a gust. B is the Dutch roll balance. C has weak directional stability and D strong dihedral effect, each the opposite of the stated cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "FAAFIA-AER-030": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Rate of turn is the constant times the tangent of bank divided by airspeed, so it varies inversely with airspeed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Rate of Turn, p. 5-38",
+          "quote": "multiplying it by the tangent of any bank angle and dividing that product by a given airspeed in knots"
+        },
+        {
+          "claim": "A worked example at doubled airspeed and the same bank halves the rate.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Rate of Turn, p. 5-39",
+          "quote": "the ROT is only about 2.63° per second"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4*90/120",
+          "result": "3",
+          "unit": "degrees per second",
+          "target": "answer"
+        },
+        {
+          "expression": "4*90/120",
+          "result": "3",
+          "unit": "degrees per second",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "66afe7f43975d9ffdcc1bd236b432590a9af749f0850d860d742251fb3e89a6e",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 5-38 divides 1,091 x tan(bank) by airspeed, so the rate is 4 x 90/120 = 3 degrees per second. 5.3 inverts the ratio, 7.1 applies the inverted ratio squared, and 2 would need double the speed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "FAAFIA-PRE-003": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Setting 29.92 gives pressure altitude.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Pressure Altitude, p. 11-3",
+          "quote": "setting the barometric scale of the altimeter to 29.92 \"Hg and reading the indicated altitude"
+        },
+        {
+          "claim": "Density altitude corrects pressure altitude for temperature.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Density Altitude, p. 11-3",
+          "quote": "Density altitude is pressure altitude corrected for nonstandard temperature."
+        },
+        {
+          "claim": "The chart is entered with outside air temperature.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Fig. 11-4, axis label and caption",
+          "quote": "Outside air temperature (OAT) Figure 11-4. Density altitude chart."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49e14e46b46a703fb87c27d96cb2ffddfafdb75580b4cabcd0f7bc3842595dd4",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 11-3 gets pressure altitude by setting 29.92, and Fig. 11-4 is entered with outside air temperature. A and D read indicated altitude at a local setting, which still needs a correction. B and D use dew point, which is not a chart axis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "FAAFIA-PRE-009": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "An index is a moment divided by a constant such as 100, so multiplying restores it.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Terms and Definitions, Moment index, p. 10-5",
+          "quote": "a moment divided by a constant such as 100, 1,000, or 10,000"
+        },
+        {
+          "claim": "Total moment is weight times CG distance from datum.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Terms and Definitions, Moment, p. 10-5",
+          "quote": "Total moment is the weight of the airplane multiplied by the distance between the datum and the CG."
+        },
+        {
+          "claim": "New CG is new moments over total weight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Weight shift example, p. 10-11",
+          "quote": "Then determine the new CG by dividing the new moments by the total weight"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(975*100+7500)/2500",
+          "result": "42",
+          "unit": "inches",
+          "target": "answer"
+        },
+        {
+          "expression": "975*100+7500",
+          "result": "105,000",
+          "unit": "pound-inches",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(975*100+7500)/2500",
+          "result": "42",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0d87b8d90bd390b1e981bf437da900a776b64bae82af3ebe0cc08926e477b62e",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 10-5 defines the index as moment divided by a constant. 975 x 100 + 7,500 = 105,000 lb-in, and 105,000/2,500 = 42 inches. 39 leaves out the cargo moment, 36 subtracts it, and 45 adds it twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "FAAFIA-PRE-011": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "More water vapor lowers air density and raises density altitude.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Effects of Humidity, p. 11-5",
+          "quote": "as the water content of the air increases, the air becomes less dense, increasing density altitude and decreasing performance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0a192a34289f8b49b93e38c022dc27ed4ef2259b656b9b0f0a07d9539790baa",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 11-5: as water content rises the air becomes less dense, which increases density altitude. A reverses both. B and D pair density and density altitude moving together, though they move in opposite directions. 'Alone' in the stem holds pressure and temperature fixed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "FAAFIA-PRE-018": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Zero fuel weight excludes usable fuel.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Terms and Definitions, p. 10-5",
+          "quote": "the maximum weight, exclusive of usable fuel"
+        },
+        {
+          "claim": "Payload is occupants, cargo and baggage.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Terms and Definitions, p. 10-5",
+          "quote": "the weight of occupants, cargo, and baggage"
+        },
+        {
+          "claim": "An excess is cured by removing passengers or cargo.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Computations With Zero Fuel Weight, p. 10-10",
+          "quote": "passengers or cargo would have needed to be reduced to bring the weight at or below the max"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2680-245-2400",
+          "result": "35",
+          "unit": "pounds",
+          "target": "answer"
+        },
+        {
+          "expression": "2680-245",
+          "result": "2,435",
+          "unit": "pounds",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2680-245-2400",
+          "result": "35",
+          "unit": "pounds",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "912d725dadb5d04ccaa547ab8a59fbf25ae257ae2e035308fc1f3bbc3a73c58e",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 10-5 excludes usable fuel from zero fuel weight: 2,680 - 245 = 2,435, and 2,435 - 2,400 = 35 pounds over, cured by removing payload (p. 10-10). 280 ignores the fuel exclusion, 245 is the fuel itself, and 45 does not follow from the figures.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "FAAFIA-PRE-023": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Magnetic heading corrected for deviation is compass heading, so true heading is not used at this step.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Deviation, p. 16-8",
+          "quote": "The magnetic heading, when corrected for deviation, is known as compass heading."
+        },
+        {
+          "claim": "The card gives the signed correction.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Deviation, p. 16-8",
+          "quote": "showing the addition or subtraction required to correct for deviation on various headings"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "187-3",
+          "result": "184",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "187-3",
+          "result": "184",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f47303d761c5aa3311f15fb13464d110d53069fb4a7401637daa2600d2de7b1b",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 16-8: magnetic heading corrected for deviation is compass heading, with the card showing what to add or subtract, so 187 - 3 = 184. 190 adds the correction, 191 applies it to true heading, and 197 adds it to true heading.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "FAAFIA-PRE-028": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Interpolation computes a value between known chart values.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Interpolation, p. 11-20",
+          "quote": "Interpolating information means that by taking the known information, a pilot can compute intermediate information."
+        },
+        {
+          "claim": "The handbook averages the two rows for a midpoint altitude.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Interpolation, Fig. 11-21, p. 11-20",
+          "quote": "average the ground roll for 2,000 feet and 3,000 feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(740+920)/2",
+          "result": "830",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "(740+920)/2",
+          "result": "830",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "69b74a5bc973b1425487e83d9b99c7f1058b63ea9544a84cba4b95fb8af9d2bb",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 11-20 averages adjacent rows for a midpoint altitude, and 3,000 is halfway from 2,000 to 4,000, so (740 + 920)/2 = 830 feet. 785 is a quarter of the way and 875 three quarters. 810 matches no midpoint.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "FAAFIA-PRE-029": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Temperature and dew point converge at 4.4 °F per 1,000 feet of lift.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Temperature/Dew Point Relationship, p. 12-14",
+          "quote": "This results in a convergence of temperature and dew point at a rate of 4.4 °F."
+        },
+        {
+          "claim": "The result is cloud base above ground.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Temperature/Dew Point Relationship, p. 12-14",
+          "quote": "× 1,000 feet = height of cloud base AGL"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(78-56)/4.4*1000",
+          "result": "5,000",
+          "unit": "feet AGL",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "78-56",
+          "result": "22",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "(78-56)/4.4*1000",
+          "result": "5,000",
+          "unit": "feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "94f3920b05e0f0ea561f0652541705fe6e4ae68018bae2ed53fa5ea632e6bf10",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 12-14 divides the spread by 4.4 and multiplies by 1,000: 22/4.4 x 1,000 = 5,000 feet AGL. 4,100 is close to dividing by the 5.4 lapse rate, 5,500 divides by 4 and 6,300 by about 3.5, none of which is the stated convergence rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf": "1df7412106699c46f9ea9aab52f9d06ee50787202971c3d907a77d74638d32dc"
+      }
+    },
+    "FAAFIA-PRE-031": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Flight time is distance divided by groundspeed, not airspeed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Basic Calculations, p. 16-11",
+          "quote": "To find the time (T) in flight, divide the distance (D) by the GS."
+        },
+        {
+          "claim": "Fuel is time multiplied by burn rate.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Fuel Consumption, p. 16-12",
+          "quote": "multiplying the estimated flight time by the rate of consumption"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "135/90*8",
+          "result": "12",
+          "unit": "gallons",
+          "target": "answer"
+        },
+        {
+          "expression": "135/90",
+          "result": "1.5",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "135/90*8",
+          "result": "12",
+          "unit": "gallons",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2baa710d51be6692ef8c1076e224b775ceb5434b3637c2c93984964ab97cac84",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK pp. 16-11 to 16-12 use groundspeed for time: 135/90 = 1.5 hours, x 8 = 12 gallons. 9.8 uses the 110 knot airspeed. 10.8 and 16 correspond to 1.35 and 2 hours, neither of which is the leg time.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "FAAFIA-MAN-005": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Close the throttle opposite the spot and hold altitude while slowing.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "180-degree Power-Off Approach, p. 9-27",
+          "quote": "When abreast of or opposite the desired landing spot, the throttle is closed and altitude maintained while decelerating to the manufacturer’s recommended glide speed"
+        },
+        {
+          "claim": "That point is the downwind key position.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "180-degree Power-Off Approach, p. 9-27",
+          "quote": "The point at which the throttle is closed is the downwind key position."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a2c746f24e51c630d2d95650e48ffd92db61df6906e5f080e21cd675d66351d",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 9-27: opposite the desired landing spot the throttle is closed and altitude maintained while slowing to glide speed. B descends too soon. C and D wait until base, but the downwind key position is where power comes off.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf": "6ffdf93b601c3de993dcc664be0dd91455b634e7def2991a859039ce621a6853"
+      }
+    },
+    "FAAFIA-MAN-006": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Pitch attitude is set first, then the aircraft is trimmed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Trim Systems, p. 6-11",
+          "quote": "Pilots normally establish the desired power, pitch attitude, and configuration first, and then trim the aircraft to relieve"
+        },
+        {
+          "claim": "Trim removes the need for constant control pressure.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Trim Systems, p. 6-11",
+          "quote": "Trim systems are used to relieve the pilot of the need to maintain constant pressure on the flight controls"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86e56d4b2219d9e53cf3bbe2227d64504297341102c6bd8cdbc804f3a63439e8",
+        "reviewer": "reader-faafia-1",
+        "reason": "PHAK p. 6-11 establishes pitch attitude first and then trims to relieve pressure, which is B. The reworded B and D now differ: B completes the attitude with elevator and trims afterward, while D uses trim to finish the pitch change. A and C also move the nose with trim. Only B leaves trim out of setting the attitude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf": "0a96b7ea01fe975dceef40f0bab184030a886eb3373db810ce8f8da3506c0d5b"
+      }
+    },
+    "FAAFIA-MAN-014": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "More bank gives a steeper descent in a forward slip.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Intentional Slips, p. 9-13",
+          "quote": "The steeper the bank, the steeper the descent."
+        },
+        {
+          "claim": "Airspeed is controlled with elevator, not rudder.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Intentional Slips, p. 9-13",
+          "quote": "The pilot controls airspeed using elevator control."
+        },
+        {
+          "claim": "Opposite rudder holds the flightpath.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Intentional Slips, p. 9-13",
+          "quote": "sufficient opposite rudder is used to yaw the airplane’s nose in the opposite direction such that the airplane remains on its original flightpath"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd6c81a5a3532f2016aaa8cac70de754e2405e24a20b1ed8c0f54314c4df4a3a",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 9-13: sink rate in a forward slip follows bank angle, a steeper bank gives a steeper descent, and airspeed is controlled with elevator. A and D reduce the bank. C and D use rudder for speed, but rudder holds the flightpath. The spare rudder in the stem removes the practical slip limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf": "6ffdf93b601c3de993dcc664be0dd91455b634e7def2991a859039ce621a6853"
+      }
+    },
+    "FAAFIA-MAN-015": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Sudden full retraction loses lift and lets the airplane settle.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Go-Arounds, Configuration, p. 9-11",
+          "quote": "A sudden and complete retraction of the flaps could cause a loss of lift resulting in the airplane settling into the ground."
+        },
+        {
+          "claim": "Flaps come up as the manufacturer recommends.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Go-Arounds, Configuration, p. 9-11",
+          "quote": "placed in the takeoff position as recommended by the manufacturer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48d95610e5974fbde639cd0a7ed639b40efab6481f5e50a6cf6ca7b4877391af",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 9-11 warns that sudden and complete retraction can lose lift and let the airplane settle into the ground. Retraction removes lift and drag, so A and B run the wrong way. D is wrong because stall speed rises as flaps come up.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf": "6ffdf93b601c3de993dcc664be0dd91455b634e7def2991a859039ce621a6853"
+      }
+    },
+    "FAAFIA-MAN-019": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Cruise trim leaves strong aft pressure.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Performing the Slow Flight Maneuver, p. 5-11",
+          "quote": "If the airplane remains trimmed at the pre-maneuver cruising speed, strong aft (back) control pressure is needed on the elevator"
+        },
+        {
+          "claim": "Retrimming compensates for control pressure changes.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Performing the Slow Flight Maneuver, p. 5-11",
+          "quote": "the pilot should trim the airplane to compensate for changes in control pressures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81359ed8c184ab1b24527ff92f2edb60c091f49aa739a5b17581094762541bcc",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 5-11: if the airplane stays trimmed for pre-maneuver cruise speed, strong aft pressure is needed on the elevator. A understates the force. B and D push forward, which would lower the nose from slow flight attitude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf": "4e8b1c1f7e439568fb90bf2ec8b2c43b81b10832ee51abe04c22d1d06d08f950"
+      }
+    },
+    "FAAFIA-MAN-021": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The checklist waits until the airplane is stopped beyond the holding position markings.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "After-Landing, p. 2-22",
+          "quote": "the after-landing checklist should be performed only after the airplane is brought to a complete stop beyond the runway holding position markings"
+        },
+        {
+          "claim": "The manufacturer may specify otherwise.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "After-Landing, p. 2-22",
+          "quote": "this procedure may be modified if the manufacturer recommends that specific after-landing items be accomplished"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a803615ef12558e7d8f196fcb6a2f1c0ae5f5e384dbafd3294067f6b544f7bf1",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 2-22 has the checklist performed only after a complete stop beyond the runway holding position markings, and the stem removes the manufacturer exception. B stops while not yet clear. C and D start it while the airplane is still moving.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf": "83d499db7a4b2ff1f5f90241d53ec80a83514241291de94051a2b0c3c4fe7142"
+      }
+    },
+    "FAAFIA-MAN-030": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The turn indicator shows spin direction.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Incipient Phase, p. 5-24",
+          "quote": "the symbolic airplane of the turn indicator should indicate the direction of the spin"
+        },
+        {
+          "claim": "A left-mounted ball moves left even in a right spin.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Incipient Phase, p. 5-24",
+          "quote": "the ball mounted on the left side of the airplane will always move to the left, even in spin with rotation to the right"
+        },
+        {
+          "claim": "The ball cannot establish spin direction.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Incipient Phase, p. 5-24",
+          "quote": "The pilot should not use the slip/skid ball (inclinometer) to determine spin direction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b5e110dda6fa5d6a955ce31c98ed7af922b624aa13dda64e6b42506039deb28",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 5-24: the turn indicator gives spin direction, and a ball mounted on the left always moves left, even in a right spin, because of its location. A and D contradict the needle. C credits the ball's movement to the rotation, which the handbook expressly rejects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf": "4e8b1c1f7e439568fb90bf2ec8b2c43b81b10832ee51abe04c22d1d06d08f950"
+      }
+    },
+    "FAAFIA-MAN-033": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Lower the nose gently with the wheels clear.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Soft/Rough-Field Takeoff, Lift-Off, p. 6-13",
+          "quote": "the pilot should gently lower the nose with the wheels clear of the surface to allow the airplane to accelerate"
+        },
+        {
+          "claim": "Stay in ground effect to at least Vx.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Soft/Rough-Field Takeoff, Lift-Off, p. 6-13",
+          "quote": "it is essential that the airplane remain in ground effect until at least VX is reached"
+        },
+        {
+          "claim": "Leaving ground effect early can cause settling.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Soft/Rough-Field Takeoff, Lift-Off, p. 6-13",
+          "quote": "the airplane will have a tendency to settle back onto the surface, even with full power applied"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c24e41fe68041bd788290ed3e9ed2b0f1f2e26789b8b3e16e956540154b916c7",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 6-13 lowers the nose gently with the wheels clear and stays in ground effect until at least Vx. B and D leave ground effect early, which risks settling. C puts the wheels back on the soft surface.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf": "99a261f92cdb1427ce36daf09e3092f1a132b2d7fa76a78782135b385fe754f5"
+      }
+    },
+    "FAAFIA-MAN-039": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Slowing first avoids a long time in a steep attitude.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Full Stalls, Power-On, p. 5-18",
+          "quote": "to avoid an excessively steep nose-up attitude for a long period before the airplane stalls"
+        },
+        {
+          "claim": "The purpose named is for reducing to lift-off airspeed first.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Full Stalls, Power-On, p. 5-18",
+          "quote": "The purpose of reducing the airspeed to lift-off airspeed before the throttle is advanced"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "687b06ade120c4b05a02a9a90317bcd30f2ccceb20f555531b717afe7262b0cc",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 5-18 states the purpose of slowing to lift-off speed first: to avoid an excessively steep nose-up attitude for a long period before the stall. It gives no rudder (A) or delayed break (B) purpose, and D conflicts with the climb attitude the maneuver uses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf": "4e8b1c1f7e439568fb90bf2ec8b2c43b81b10832ee51abe04c22d1d06d08f950"
+      }
+    },
+    "FAAFIA-MAN-040": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "Airspeed is stabilized in a developed spin.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Developed Phase, p. 5-24",
+          "quote": "rotation rate, airspeed, and vertical speed are stabilized in a flightpath that is nearly vertical"
+        },
+        {
+          "claim": "Airspeed can rise rapidly in a spiral dive.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Spiral Dive, p. 5-26",
+          "quote": "airspeed and G-load can increase rapidly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d93b5e78ec8d4204337bcb87fbbcb23e857bf056daa13ce546b8b67cc3c40025",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 5-24 has airspeed stabilized in the developed spin, and p. 5-26 has the airplane accelerating in a spiral dive. A swaps the two. B misses the acceleration in the spiral and C the equilibrium in the spin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf": "4e8b1c1f7e439568fb90bf2ec8b2c43b81b10832ee51abe04c22d1d06d08f950"
+      }
+    },
+    "FAAFIA-RSK-016": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "No change confirms the failed engine.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Engine Failure After Takeoff, Configuration, p. 13-32",
+          "quote": "No change in performance when the suspected throttle is retarded is verification that the correct engine has been identified as failed."
+        },
+        {
+          "claim": "The procedure assumes adequate single-engine climb.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Landing Gear Control Selected Up, p. 13-31",
+          "quote": "If the single-engine rate of climb is adequate, the procedures for continued flight should be followed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62b65f07abc84f691887f81e945065c9f79adeb56f18173266299f93c084d9fd",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 13-32: no change in performance when the suspected throttle is retarded verifies the failed engine. A reduced climb (A) or sharper yaw (B) would mean a working engine was retarded. An improvement (C) is not the verification described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf": "a4b9136006206584f3daad3ae8779b5d9b51302125698d19840b3395ef532ecd"
+      }
+    },
+    "FAAFIA-RSK-023": {
+      "author": "collector-faafia",
+      "citations": [
+        {
+          "claim": "The right descending blade has the longer arm.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Derivation of VMC, p. 13-23",
+          "quote": "The descending propeller blade of the right engine is also a greater distance from the center of gravity, and therefore has a longer moment arm than the descending propeller blade of the left engine."
+        },
+        {
+          "claim": "Losing the left engine gives the most yaw.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Derivation of VMC, p. 13-23",
+          "quote": "failure of the left engine will result in the most asymmetrical thrust (adverse yaw)"
+        },
+        {
+          "claim": "The effect applies under power at positive angle of attack.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf",
+          "edition": "FAA-H-8083-3C, 2021",
+          "locator": "Derivation of VMC, p. 13-23",
+          "quote": "operated under power and at positive angles of attack"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4f3d6aa982cb41a12eb46fd0e317c9eddff5990d39116466cb31495afc52d52",
+        "reviewer": "reader-faafia-1",
+        "reason": "AFH p. 13-23: with conventional clockwise rotation the right engine's descending blade has the longer arm, so losing the left engine gives the most yaw. A and D name the wrong engine. B has the right engine failure but the wrong arm.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf": "a4b9136006206584f3daad3ae8779b5d9b51302125698d19840b3395ef532ecd"
+      }
+    }
+  }
+}

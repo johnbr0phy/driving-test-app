@@ -1,11 +1,11 @@
 Q = [
-    ("An approved alarm system has no voice capability. No Fire and Life Safety Director, F-80 or F-53 holder is required. Which certificate covers visual supervision?",
+    ("An alarm system has no voice capability, and no director, F-80 or F-53 holder is required. Which certificate covers visual supervision?",
      "S-95",
      ["F-78", "F-40", "S-78"],
      "FDNY assigns S-95 to this type of system. The assignment depends on the building's staffing requirements as well as its voice equipment.",
      "F001 FDNY S-95 section 1 p. 10 and S-95 certificate description"),
 
-    ("Staff use one-way emergency announcements. The building needs neither a Fire and Life Safety Director nor a shelter coordinator. Which certificate covers the announcements?",
+    ("Staff make one-way emergency announcements. The building needs no Fire and Life Safety Director or shelter coordinator. Which certificate covers this?",
      "F-53",
      ["S-95", "F-40", "S-97"],
      "F-53 covers building staff who use one-way emergency voice communication in this setting. S-95 applies to systems without voice communication.",
@@ -48,8 +48,8 @@ Q = [
      "F008 NYC FC 907.18 p. 38"),
 
     ("When does the Fire Code ban a device that looks like alarm equipment but offers no protection?",
-     "When it could be mistaken for a working unit",
-     ["When it sits near a working alarm panel", "When a tenant owns it in a commercial building", "When the building requires an alarm system"],
+     "When it could be mistaken for a real unit",
+     ["When it is near a working alarm panel", "When a tenant owns it", "When the building must have an alarm"],
      "The ban applies where people could mistake a device for actual fire protection equipment. Ownership of the device does not decide the issue.",
      "F009 NYC FC 901.4.4 p. 2, FDNY S-95 section 3 p. 16"),
 
@@ -71,9 +71,9 @@ Q = [
      "Crews can use the annunciator to locate the device that started the alarm. The display can identify its zone or its specific location.",
      "F012 FDNY S-95 section 8.2 p. 33"),
 
-    ("Several interconnected units sense smoke and sound together. What qualifies them as smoke alarms under FDNY terminology?",
-     "They have no link to the building alarm system",
-     ["They share a zone on the building alarm system", "They send a common signal to the building alarm panel", "They send separate signals to the building alarm panel"],
+    ("Several linked units sense smoke and sound together. What makes them smoke alarms under FDNY terms?",
+     "They are not tied to the building alarm",
+     ["They share a zone on the building alarm", "They send one signal to the panel", "They send separate signals to the panel"],
      "A smoke alarm can serve one or several stations. Interconnected smoke alarms remain separate from the building fire alarm system.",
      "F013 FDNY S-95 section 1.1 p. 14, NYC FC 202 Smoke Alarm p. 47"),
 
@@ -89,25 +89,25 @@ Q = [
      "The base system must identify the specific kind of subsystem and where it is. A model number or a service date cannot replace either detail.",
      "F015 FDNY S-95 section 3.3 p. 19"),
 
-    ("A voluntary alarm sends signals to a central station. Which service makes the site a protected premises under the Fire Code?",
+    ("A voluntary alarm signals a central station. Which service makes the site a protected premises under the Fire Code?",
      "Forwarding alarms to FDNY",
      ["Reporting faults to technicians", "Sending service notices to tenants", "Reporting test results to FDNY"],
      "The site qualifies when the station monitors alarms to report fires to FDNY. The definition covers voluntary installations as well as required ones.",
      "F016 NYC FC 202 Protected Premises p. 43, FDNY S-95 section 1.1 p. 13"),
 
-    ("A building requires a fire alarm system. How must a subsystem transmit signals to meet the FDNY definition of a defined system?",
-     "Automatic transmission to a central station",
-     ["Automatic transmission to the site office alone", "Staff phone calls to a central station", "Staff phone calls to FDNY"],
+    ("A building must have a fire alarm system. How must a subsystem send signals to be part of a defined system?",
+     "Automatically to a central station",
+     ["Automatically to the site office only", "By staff call to a central station", "By staff call to FDNY"],
      "A subsystem at these premises qualifies when it sends signals automatically to FDNY or a central station. A staff phone call cannot meet that condition.",
      "F017 FDNY S-95 section 1.1 p. 12"),
 
-    ("Which devices required by Building Code 907.2.10 are exempt from the Fire Code's remote monitoring requirement?",
+    ("Which devices required by Building Code 907.2.10 are exempt from remote monitoring?",
      "Single- or multiple-station smoke alarms",
-     ["Single- or double-action manual stations", "Photoelectric or ionization system detectors", "Fixed-temperature or rate-of-rise detectors"],
+     ["Single- or double-action manual stations", "Photoelectric or ionization detectors", "Fixed-temperature or rate-of-rise detectors"],
      "The exception covers smoke alarms required by that Building Code provision. Smoke detectors connected to the building system fall outside that exception.",
      "F018 NYC FC 907.15 exception 1 p. 38, FDNY S-95 section 1.1 p. 14"),
 
-    ("A tenant owns the alarm system and arranges central station monitoring to report fires to FDNY. What role does the tenant fill?",
+    ("A tenant owns the alarm system and arranges central station monitoring. What is the tenant called?",
      "Subscriber",
      ["Designated representative", "Station operator", "Service principal"],
      "The owner of the installed alarm can be the subscriber by arranging this service. Ownership of the building is a separate matter.",

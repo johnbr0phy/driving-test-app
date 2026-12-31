@@ -65,7 +65,7 @@ Q = [
      "Identifying the channel explains how alerts reach the shelter. The plan should also explain how staff monitor that channel.",
      "F023 FDNY F-80 5.1 item 11 p. 29, NYC FC 401.5.3(5) p. 8"),
 
-    ("The plan names who checks for fire hazards. What related duty does FDNY say to assign to preparedness or building staff?",
+    ("The plan names who checks for fire hazards. What related duty does FDNY say to assign to staff?",
      "Addressing unsafe conditions",
      ["Classifying code violations", "Issuing inspection certificates", "Approving repair estimates"],
      "The plan specifies which preparedness or building staff will address unsafe conditions. Completing a check alone leaves the problem unresolved.",

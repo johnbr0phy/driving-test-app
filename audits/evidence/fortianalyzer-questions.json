@@ -1,0 +1,439 @@
+{
+  "bank": "data/fortianalyzer-questions.json",
+  "sources": "tools/next100/fortianalyzer/sources.md",
+  "items": {
+    "FAZ-FEA-019": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "When Analytics retention expires, the database entries go and the compressed files stay on disk.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/531107/data-policy-and-automatic-deletion",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "How long to keep Analytics logs indexed in the database",
+          "quote": "When the specified length of time in the data policy expires, logs are automatically purged from the database but remain compressed in a log file on the FortiAnalyzer disks."
+        },
+        {
+          "claim": "Deletion from disk waits for the separate Archive retention limit, which has not been reached.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/531107/data-policy-and-automatic-deletion",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "How long to keep Archive logs on the FortiAnalyzer disks",
+          "quote": "When the specified length of time in the data policy expires, Archive logs are deleted from the FortiAnalyzer disks."
+        },
+        {
+          "claim": "Storage limits can also remove Archive logs, as the explanation says.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/87802/automatic-deletion",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Disk utilization",
+          "quote": "Disk utilization settings delete the oldest Archive logs for each device when the allotted disk space is filled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc84c2dfcff39943119444be7ee8a75cfe8c5338089e038a06efd7ac3193f631",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 guide says that when Analytics retention expires, logs are purged from the database but remain compressed on disk, and Archive logs are deleted when their own period expires. Archive has not expired, so C. A and B wrongly remove the disk copy, and B and D wrongly keep the database entries. The automatic deletion page supports the explanation's storage-limit caveat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/531107/data-policy-and-automatic-deletion": "03399d80bfb97836070d39cd0d8a34986b75837a7d9b760aea65e377e87585eb",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/87802/automatic-deletion": "d1761e4211ba5dcec1e404e19ae676675d8937c0927a6c482a8eee60f5b0cef0"
+      }
+    },
+    "FAZ-FEA-036": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "The forwarding unit keeps a local copy governed by the archived-log data policy.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/621804/log-forwarding",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Log Forwarding",
+          "quote": "the client retains a local copy of the logs. The local copy of the logs is subject to the data policy settings for archived logs."
+        },
+        {
+          "claim": "The client that keeps the copy is the forwarding unit, not the receiving unit.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/621804/log-forwarding",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Log Forwarding",
+          "quote": "The client is the FortiAnalyzer unit that forwards logs to another device."
+        },
+        {
+          "claim": "Analytics and Archive retention are both set in data policies, so the archived-log setting is a distinct one.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/87802/automatic-deletion",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Data policy",
+          "quote": "Data policies specify how long to store Analytics and Archive logs for each device."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70871025fe7e045f1c0854161f6619f9bd349b012d9ce700d6098f73077e8044",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 Log Forwarding page says the client, meaning the forwarding unit, retains a local copy subject to the data policy settings for archived logs (D). That excludes the analytics setting (A). The receiving unit is the server, so its quota (B) does not govern the client's copy, and the page gives no retention setting in a forwarding profile (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/621804/log-forwarding": "f7cc1317a67271822c50f076328d0106523cb80decfddbc6765b22644b035c44",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/87802/automatic-deletion": "d1761e4211ba5dcec1e404e19ae676675d8937c0927a6c482a8eee60f5b0cef0"
+      }
+    },
+    "FAZ-FEA-037": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "The imported log messages must contain device_id.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/982164/importing-a-log-file",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To import a log file",
+          "quote": "If you select [Taken From Imported File], the log file must contain a device_id field in its log messages."
+        },
+        {
+          "claim": "The option reads the device ID, not a name, time or VDOM, from the file.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/982164/importing-a-log-file",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To import a log file",
+          "quote": "select [Taken From Imported File] to read the device ID from the log file"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "169cabdeb1ac60e1671e5d89a792badaadc3ca03c2b9390c28cb3c657a7ff72e",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 import procedure says that with [Taken From Imported File] the log file must contain a device_id field in its log messages, because the device ID is read from the file (A). device_name, itime and vd are not the required field, and the procedure's later check also uses device_id.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/982164/importing-a-log-file": "48a10a4f6779a04769ccd0ce27764052979dc4134fd27e81eeffde733fef2397"
+      }
+    },
+    "FAZ-LOG-002": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "AND is the default relationship and the operator toggles between AND and OR.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/368629/filtering-messages",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Filter mode search",
+          "quote": "It will be added with an AND relationship to the previous filter. You can click the operator in the Add Filter box to toggle between AND and OR"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41a4d76364212de06a3fa5b45f4200786fc1d75a973559aea45b9af7e970ed7e",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 Filter mode search section says another filter is added with an AND relationship to the previous one (B). OR is available only by clicking the operator to toggle it, so A is not the default. NOT and AND NOT are not the joining relationship offered. The explanation matches the toggle text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/368629/filtering-messages": "a7357b7b500400ed05e65bf767dd77ec62b018e4df373ad0265ec135528d6164"
+      }
+    },
+    "FAZ-LOG-012": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "A UTM profile denial takes its reason from the threat type in craction.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/368629/filtering-messages",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Filtering messages using smart action filters",
+          "quote": "If the traffic is denied due to UTM profile, the deny reason is based on the FortiView threattype from craction."
+        },
+        {
+          "claim": "The policy action field supplies the reason only for a policy denial.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/368629/filtering-messages",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Filtering messages using smart action filters",
+          "quote": "If the traffic is denied due to policy, the deny reason is based on the policy log field action."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af128c3a9812587c7a5d9a928eca5d17c1dfc23b511e3f70b397c9f678a97459",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 smart action filter section says a denial due to a UTM profile takes its reason from the FortiView threattype from craction (D). The policy action field (A) is the source only for a policy denial. The section does not use the log subtype (B) or event handler tags (C) for the reason.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/368629/filtering-messages": "a7357b7b500400ed05e65bf767dd77ec62b018e4df373ad0265ec135528d6164"
+      }
+    },
+    "FAZ-LOG-026": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "Top Threats needs Traffic logs enabled in the ADOM.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/711505/customizing-the-monitors-dashboard",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To add a widget",
+          "quote": "Some widgets can only be added when their corresponding log type is enabled in the ADOM, for example, the Top Threats widget requires that Traffic logs are enabled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "762f0ae1230597f21758474408cdccd68b4600ff9fe053706d68120bf8e64691",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 'To add a widget' steps name Top Threats as the example of a widget that requires Traffic logs to be enabled in the ADOM (B). Event, IPS and Antivirus logs are plausible guesses, but the guide does not give them as this widget's requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/711505/customizing-the-monitors-dashboard": "3a7619fa03afb7b49132539a65539d8b53f555912d8b10262fa3b177fa5b8c38"
+      }
+    },
+    "FAZ-SOC-014": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "Handlers belong to the individual ADOM.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/444315/event-handlers",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Event handlers",
+          "quote": "When ADOMs are enabled, each ADOM has its own event handlers and list of events."
+        },
+        {
+          "claim": "A custom handler reaches other ADOMs only through export and import, so it is not shared automatically with the same type, root or every ADOM.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/444315/event-handlers",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Event handlers",
+          "quote": "You can import and export the event handlers, allowing you to develop custom event handlers and deploy them in bulk to other ADOMs or FortiAnalyzer units, if needed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35a348f2efd3bf750bb1093469c8c58dccfa637035c878d6b4635e4155a71216",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 Event handlers page says each ADOM has its own event handlers and event list when ADOMs are enabled, so the custom handler exists only where it was made (B). Reaching other ADOMs takes export and import, which rules out automatic sharing with the same type (A), every ADOM (C) or root (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/444315/event-handlers": "6825cf5517dd9aad8ce5984e1ae01ffbe129a7e126d64fec5f7ca6f9582d9a5c"
+      }
+    },
+    "FAZ-SOC-035": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "Without Save Enrichment the indicator is neither processed nor enriched, which rules out every enriched option.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/254348/managing-indicators",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To enrich an indicator",
+          "quote": "Click Save Enrichment or Cancel according to the review. The indicator will only be processed and enriched after clicking Save Enrichment."
+        },
+        {
+          "claim": "The same rule applies when enriching from an incident.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/646282/indicator-enrichment",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To enrich an indicator from an incident",
+          "quote": "The indicator will only be processed and enriched after clicking Save Enrichment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd83fbbbe9c766400dafc7f90f29b82f04a4cfb3513e5e806a0b486eedea7c63",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "Both 7.6.0 indicator pages say the indicator is processed and enriched only after clicking Save Enrichment. A new indicator closed before saving is therefore neither (C). A fails because no partial FortiGuard enrichment is saved. I checked B because enrichment uses a predefined playbook that is on by default, but the same page still makes saving the condition. Acknowledgement (D) is not a trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/254348/managing-indicators": "c4b1e40f04ff713223d6bcefa98384a8eefe7ebbcb1b61d14b2fc42310093b26",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/646282/indicator-enrichment": "79460390e8aa1fd164a63308802b40e92725f4db26559f9c4926eb5891017c5d"
+      }
+    },
+    "FAZ-RPT-002": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "Reports query Analytics logs and never Archive logs.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/94419/logs-used-for-reports",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Logs used for reports",
+          "quote": "Reports uses Analytics logs to generate reports. Archive logs are not used to generate reports."
+        },
+        {
+          "claim": "Compressed Archive files cannot be reported on.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/761825/analytics-and-archive-logs",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Archive logs",
+          "quote": "You also cannot generate reports about the logs in the Reports pane."
+        },
+        {
+          "claim": "Data outside Analytics retention returns through a database rebuild from Archive, not an IOC rescan.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/761825/analytics-and-archive-logs",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Analytic logs",
+          "quote": "If you need to run analytics for dates outside your Analytics retention, you may perform a database rebuild and load the particular date range."
+        },
+        {
+          "claim": "Reports are not limited to the current month.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Time Period",
+          "quote": "This Month, Previous Month, This Quarter, Previous Quarter, This Year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f39505f608bcbe8a2cf2f834b24046ebf772da23769ca04ca7d862402dcb512b",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 guide says reports use Analytics logs and Archive logs are not used, so March logs held only in Archive give no data (B). The analytics page describes the SQL database for these logs, not the SIEM database (A). The fix is a database rebuild, not an IOC rescan (C). Report periods include previous months, quarters and custom dates, so D is false.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/94419/logs-used-for-reports": "b852286e523fde28c2adc67d77d28c273e2a404aa1c86d0f3a138ed77a76dbf8",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/761825/analytics-and-archive-logs": "9521cceb0ea6a69ac3130c650953d47e6e0abe7f378626495acb6b37d7890012",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab": "5f69e115ebfc96b8487d53291899fd39eb6f456380c8a5ef4c8034480f2c5df8"
+      }
+    },
+    "FAZ-RPT-029": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "Enable Notification turns on delivery to the selected output profile.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Enable Notification",
+          "quote": "Enable Notification Select to enable notification to the selected output profile."
+        },
+        {
+          "claim": "The output profile is chosen as well.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Output Profile",
+          "quote": "Output Profile Select the output profile from the dropdown list"
+        },
+        {
+          "claim": "Enable Schedule only controls schedules.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Enable Schedule",
+          "quote": "Enable Schedule Select to enable report template schedules."
+        },
+        {
+          "claim": "Report filter caching only affects speed.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Advanced Settings, Enable Report Filter Caching",
+          "quote": "Enable Report Filter Caching Select to accelerate processing speed when generating multiple reports."
+        },
+        {
+          "claim": "Print Cover Page only adds a cover page.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "Advanced Settings, Print Cover Page",
+          "quote": "Print Cover Page Select to print the report cover page."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ffdc28490724b8ecb2aad202d446025d82ede409d1ba691321f9ee72be86f459",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 Settings tab describes Enable Notification as enabling notification to the selected output profile, with Output Profile chosen from a list (A). Enable Schedule only turns on schedules, Report Filter Caching speeds up generation of multiple reports, and Print Cover Page only prints the cover, so B, C and D do not deliver output.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/227385/reports-settings-tab": "5f69e115ebfc96b8487d53291899fd39eb6f456380c8a5ef4c8034480f2c5df8"
+      }
+    },
+    "FAZ-RPT-040": {
+      "author": "collector-fortianalyzer",
+      "citations": [
+        {
+          "claim": "A device type mismatch is rejected with an error, not imported, converted or redirected.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/490181/importing-and-exporting-reports",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "To import reports",
+          "quote": "If the device type used in the charts and datasets for the report does not match the ADOM type, the import will be rejected with an error."
+        },
+        {
+          "claim": "A report for one device type cannot enter an ADOM of another type.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/392032/how-adoms-affect-reports",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "How ADOMs affect reports",
+          "quote": "a FortiGate report cannot be imported to an ADOM for a different device type; it can only be imported to a FortiGate or Fabric ADOM."
+        },
+        {
+          "claim": "Fabric ADOMs accept all reports.",
+          "url": "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/392032/how-adoms-affect-reports",
+          "edition": "FortiAnalyzer 7.6.0 Administration Guide, read 2026-12-30",
+          "locator": "How ADOMs affect reports",
+          "quote": "Fabric ADOMs support all reports, regardless of the device type used in the charts and datasets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e4373b5e8cb034592adf2e8b9ef544368628a352d2b3d7ecdb273833fcacaf0",
+        "reviewer": "reader-fortianalyzer-1",
+        "reason": "The 7.6.0 import steps say a report whose chart and dataset device type does not match the ADOM type is rejected with an error. FortiMail into a FortiGate ADOM is such a mismatch (D). A and B wrongly let it import, and the guide describes no redirect to root (C). The explanation's Fabric ADOM exception is stated on the ADOM reports page, and the stem's ADOM is not Fabric.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/490181/importing-and-exporting-reports": "5f65eddf114cb63245a3a99a07b2d3a831498fa1473c9394419e8c423d75ce19",
+        "https://docs.fortinet.com/document/fortianalyzer/7.6.0/administration-guide/392032/how-adoms-affect-reports": "309b4dbdfbaf481e6668ab237889b252451986341f576629d05bc242098f7d1d"
+      }
+    }
+  }
+}

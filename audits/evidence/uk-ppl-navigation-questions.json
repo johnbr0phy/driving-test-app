@@ -1,0 +1,3293 @@
+{
+  "bank": "data/uk-ppl-navigation-questions.json",
+  "sources": "tools/next100/ukpplnav/sources.md",
+  "items": {
+    "UKPPLNAV-GEO-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Meridians are straight lines from a point and parallels are concentric arcs on a normal conic, so curved or parallel meridians and straight parallels are wrong.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 133",
+          "quote": "The meridians appear as straight lines radiating from a point, which, in all normal projections, represents the geographic pole. The parallels of latitude are arcs of circles, concentric at this point."
+        },
+        {
+          "claim": "The Lambert conformal is the two-standard-parallel conic treated in this section.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 139",
+          "quote": "The Lambert conformal is a non-perspective projection with two standard parallels."
+        },
+        {
+          "claim": "The conics described, Lambert included, are normal ones.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 131",
+          "quote": "All the conic projections described in detail are normal to the equatorial plane"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5623dbd353346f3e384bc720365801b2a8f5ad71cea684f6a613b18302776269",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "AP3456 9-3 para 133 says meridians on a normal conic are straight lines from a point and parallels are arcs concentric at that point; para 139 makes Lambert such a conic. A and D fail on curved meridians, B on parallel meridians and straight parallels (a Mercator pattern).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-GEO-009": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Scale is correct only at the equator and grows as the secant (1/cos) of latitude.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 111(a)",
+          "quote": "Scale is correct only along the equator; elsewhere it increases as the secant of the latitude."
+        },
+        {
+          "claim": "The same factor applies along a parallel such as 60 degrees north.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 102",
+          "quote": "Scale factor along the parallels of latitude can be derived as sec φ."
+        },
+        {
+          "claim": "Secant is one divided by cosine.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-10, trigonometric ratios",
+          "quote": "The secant of an angle (sec) = 1 cos A"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4/cos(60)",
+          "result": "8",
+          "unit": "cm",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "cos(60)",
+          "result": "0.5",
+          "unit": "",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "a0ab45f9070470b021ba902054d8f9c3898826b11856528500895399de30f7df",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Para 111(a) says scale on a Mercator grows as sec latitude from the equator. sec 60 is 2, so 4 cm becomes 8 cm. 2 cm uses cos instead of sec, 4 cm ignores expansion and 6 cm matches no scale relation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-GEO-010": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A rhumb line track keeps a constant direction from true north.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 28",
+          "quote": "rhumb line track maintains a constant direction relative to true North"
+        },
+        {
+          "claim": "A rhumb line cuts all meridians at the same angle.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 13",
+          "quote": "A rhumb line is a regularly curved line on the surface of the Earth cutting all meridians at the same angle."
+        },
+        {
+          "claim": "Wind makes heading differ from track, so heading is not constant.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 30",
+          "quote": "Drift is due to the effect of the wind and is the lateral movement imparted to an aircraft by the wind."
+        },
+        {
+          "claim": "Variation changes from place to place, so magnetic directions change.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 27",
+          "quote": "Variation is not constant over the Earth’s surface, but varies from place to place."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e28d241536b397db64d5b0cf361ad27d732eb66de635006924723f5ed32674c",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-4 para 28 says a rhumb line track keeps a constant direction from true north. Wind alters heading (para 30), ruling out A and D, and variation changes from place to place (9-1 para 27), ruling out C and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-GEO-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Summer time starts at 0100 UTC on the last Sunday in March.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html",
+          "edition": "UK AIP GEN 2.1, AIRAC 24 December 2026",
+          "locator": "GEN 2.1 para 2.3",
+          "quote": "is introduced every year on the last Sunday in MAR at 01:00 UTC"
+        },
+        {
+          "claim": "During it local time is UTC plus one hour.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html",
+          "edition": "UK AIP GEN 2.1, AIRAC 24 December 2026",
+          "locator": "GEN 2.1 para 2.2",
+          "quote": "Daylight saving time is UTC plus 1 hour."
+        },
+        {
+          "claim": "UK clocks go forward one hour at 1am that day; before then local time equals UTC (GMT).",
+          "url": "https://www.gov.uk/when-do-the-clocks-change",
+          "edition": "GOV.UK, last updated 24 November 2025",
+          "locator": "When do the clocks change?",
+          "quote": "In the UK the clocks go forward 1 hour at 1am on the last Sunday in March"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100+45+55-60",
+          "result": "0140",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "100+45+55-60+100",
+          "result": "0240",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "3ab4a10579693658c67d1a16548085e270600ba8e61f0075dfa1419e531776b4",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 2.1 para 2.3 starts summer time at 0100 UTC on the last Sunday in March. 0045 UTC plus 55 min is 0140 UTC, which is 0240 local. 0140 omits the clock change, 0040 moves it the wrong way and 0210 has no basis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html": "1a7317eeecd57100060509a78413cfa42093e16641cf12a1bf01ce444def5a5b",
+        "https://www.gov.uk/when-do-the-clocks-change": "98c7e09a5d60775f5ca9769d8ca53f410f5a3b580b2106bbd499320678fef36f"
+      }
+    },
+    "UKPPLNAV-GEO-012": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "At any point on a conformal chart scale is the same in all directions.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 40",
+          "quote": "By definition scale at a point must be the same in all directions."
+        },
+        {
+          "claim": "That property is what makes the projection conformal and preserves angles.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 36",
+          "quote": "This requires that at a given point on the chart the scale expansion is the same in all directions. A projection which has this property is called conformal or orthomorphic."
+        },
+        {
+          "claim": "Scale still differs from place to place.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 30",
+          "quote": "it cannot be arranged to have the same value everywhere"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be7d186ff8f9ab684ab6e5b7e1237e458174c97cc57263c8d53210d4a5103dea",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-3 paras 36 and 40 say scale at a point on a conformal chart is the same in all directions, so 030 and 120 match everywhere, not only at a standard parallel (C). A and B assume directional scale, which conformality excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-GEO-014": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The apparent Sun moves at a varying rate, which changes the length of the apparent day.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-11 para 5",
+          "quote": "The Earth’s variable speed along the ecliptic (Kepler’s 2nd Law) causes variations in the length of the apparent solar day."
+        },
+        {
+          "claim": "Apparent time is variable and mean time constant, so options A, C and D fail.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-11 para 8",
+          "quote": "Mean time increases at a constant rate while apparent time increases at a variable rate."
+        },
+        {
+          "claim": "The mean Sun is fictitious and moves uniformly, and the mean day averages apparent days.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-11 para 6",
+          "quote": "a fictitious body assumed to travel around the equinoctial at a constant rate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59ff16a2ba016e5e20e99657da41b9de1b6b34f95565f158db71b03e04edf831",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-11 para 5 attributes the varying apparent solar day to the Earth's variable speed on the ecliptic, and para 8 says apparent time runs at a variable rate. C contradicts that. A and D give the mean Sun a varying rate, but para 6 makes it constant.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-GEO-021": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The straight line on Mercator is the rhumb line.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 111(c)",
+          "quote": "A straight line represents a rhumb line."
+        },
+        {
+          "claim": "The great circle bows towards the nearer pole, here north, for the whole arc.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 111(d)",
+          "quote": "A great circle (apart from the equator and the meridians) is represented by a curved line convex to the nearer pole."
+        },
+        {
+          "claim": "The rhumb line lies nearer the equator than the great circle.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 13",
+          "quote": "lie nearer the equator than the corresponding great circles"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1db2657b8a9055d3a674154179e7b992eae537ff70083c2144ffb46122500537",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Para 111(c) and (d): the straight line is the rhumb line and the great circle curves convex to the nearer pole, so between two northern points it stays north throughout. B reverses it and C and D need a crossing that a hemisphere-only arc does not make.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-GEO-024": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Scale is correct at the standards, smaller between them and larger outside.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 135",
+          "quote": "Scale is correct along the standard parallels and increases away from them; in the two-standard case it decreases between them."
+        },
+        {
+          "claim": "The Lambert chart has two standard parallels with scale factor 1.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 139",
+          "quote": "The scale factor at these standard parallels is 1, varying at other latitudes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2503f791c748913f3909d6f7f3c6f793474a54d3d2c8a907b2317ec837a7e23",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Para 135 says scale is correct on the standards, decreases between them and increases outside. 55N lies between 49N and 61N so is smaller, 63N is outside so is larger. A reverses both; B and C each get one wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAG-002": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "In the northern hemisphere acceleration shows a false turn to north, which from west is to the right.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 13(a)(3)",
+          "quote": "(3) Acceleration causes an apparent turn to the North."
+        },
+        {
+          "claim": "Speed increase on west gives an apparent turn north.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 12",
+          "quote": "If the error is caused by an increase in speed, the effect is an apparent turn to North"
+        },
+        {
+          "claim": "The effect belongs to speed changes on east and west headings in a direct indicating compass. The opposite sign for deceleration follows by reversing the force (inference).",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 9",
+          "quote": "when the aircraft changes speed on easterly or westerly headings, or turns through North or South"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0e3364e7eca4dc89b32b7db019fdd8efa30ccc9e3af20e3818aba5532b3f4e9",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-10 para 13(a)(3) gives an apparent turn to north on acceleration in the northern hemisphere. From west, north is to the right; reversing the force on deceleration gives an apparent turn south, to the left. A reverses both and C and D keep one sense for opposite forces.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450"
+      }
+    },
+    "UKPPLNAV-MAG-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Chart variation is updated with the printed annual change.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 28",
+          "quote": "the annual change, so that the isogonal values may be updated"
+        },
+        {
+          "claim": "East and west variation carry opposite signs, and east means magnetic north lies east of true.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 26",
+          "quote": "Variation is measured in degrees and is named East (+) or West (–)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9*8",
+          "result": "72",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "9*8-45",
+          "result": "27",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "27a6d9d7f0790d59629574f5bb8a31c3fe2ee7a62e29bd681dbd32b332186c90",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9 min east a year for 8 years is 72 min east; 45 west less 72 gives 27 min east. 1 57 W and 1 57 E add the figures, and 0 27 W has the wrong final sign. The stated annual change is used as 9-1 para 28 intends.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAG-004": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Hard iron is structure that has acquired permanent magnetism.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-15 para 6",
+          "quote": "Magnetic material of the aircraft structure which has acquired permanent magnetism is described as hard iron."
+        },
+        {
+          "claim": "Magnetism induced only while in external fields is soft iron.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-15 para 7",
+          "quote": "Magnetic material in which temporary magnetism is induced while in the presence of external fields is described as soft iron."
+        },
+        {
+          "claim": "The Earth and electrical currents are sources that induce temporary magnetism.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-15 para 7",
+          "quote": "The temporary magnetism may be induced by the Earth’s field, the hard iron, electrical currents, and weapons or cargo."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "deef4ddcdf850529913a4656ea6a023ae569808f8c4ebd9a9715491feb4b9b77",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-15 para 6 defines hard iron as structure with permanent magnetism, so it remains after the field goes. A is soft iron (para 7), B is an inducing current and C is the Earth's own field, not aircraft magnetism.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450"
+      }
+    },
+    "UKPPLNAV-MAG-006": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The fluid damps oscillations of the moving parts.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 7(b)",
+          "quote": "Some 'damping out' of the oscillations by immersing the moving parts of the compass system in fluid."
+        },
+        {
+          "claim": "The oscillations come from vibration and acceleration.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 7",
+          "quote": "The compass system is prone to vibrations and accelerations in flight, and these can cause undesirable periodic oscillations."
+        },
+        {
+          "claim": "Deviation comes from aircraft magnetism, which the liquid does not remove.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 29",
+          "quote": "it is subject to a number of additional magnetic fields created by various electrical circuits and magnetized pieces of metal within the aircraft"
+        },
+        {
+          "claim": "Dip tilts the magnet system everywhere except the magnetic equator, whatever the liquid, and the magnet aligns with the magnetic field, not true north.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 3",
+          "quote": "At all other places, the magnet system is tilted in the direction of the total field (T)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e00e7ff9d0a1b5be46598deef6a14aa0039b798a4e58c788ddd270d8e451cf9",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-10 para 7(b) lists immersion in fluid as the damping of oscillations. The liquid does not remove deviation (aircraft fields, 9-1 para 29) or dip (para 3 still tilts the system) and cannot align magnets with true north.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAG-013": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Deviation varies with heading, so the two entries differ and one correction cannot serve both.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 31",
+          "quote": "it varies with the heading of the aircraft"
+        },
+        {
+          "claim": "The card tabulates the deviation found on various headings for one compass.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 31",
+          "quote": "a tabulation of the deviations of that compass, found on various headings, is required"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "274-84",
+          "result": "190",
+          "unit": "°",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "0949baafa0a4df5051586158ada7a8d1ff43a0e9d77cb1d01bdfa986f43fa6f4",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Subtracting the two compass readings gives 274 - 84 = 190 clockwise. 170 is the anticlockwise change, while 178 and 182 match no reading. 9-1 para 31 confirms deviation varies with heading, so the change need not be 180.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAG-014": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "At the magnetic equator the field is parallel to the surface.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 3",
+          "quote": "At the magnetic equator, the field direction is parallel to the Earth’s surface."
+        },
+        {
+          "claim": "The inclination, or dip, exists everywhere except there.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-15 para 2",
+          "quote": "Except at the magnetic equator the Earth’s magnetic field is inclined to the Earth’s surface, the angle of inclination being known as dip."
+        },
+        {
+          "claim": "Dip is the angle from the horizontal; variation is a horizontal angle from true north, so it need not vanish.",
+          "url": "https://geomag.bgs.ac.uk/education/earthmag.html",
+          "edition": "British Geological Survey, The Earth's Magnetic Field, read 30 December 2026",
+          "locator": "Section 2.1",
+          "quote": "declination (or magnetic variation) D (the horizontal angle between true north and the field vector, measured positive eastwards)"
+        },
+        {
+          "claim": "Deviation depends on aircraft heading and the compass, not on magnetic latitude alone.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-1 para 31",
+          "quote": "it varies with the heading of the aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03ac41f444ee4dd5c591db84a1622e1458fd540e536b1bdde82731a7533ecea8",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-10 para 3 and 5-15 para 2 say the field is parallel to the surface at the magnetic equator, so dip is zero. Horizontal strength is then the whole field, variation is a separate horizontal angle (BGS 2.1) and deviation depends on heading and aircraft fields.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450",
+        "https://geomag.bgs.ac.uk/education/earthmag.html": "6c450bca7d35edaafb62690dc927b98ba3c77e08065dbd7d48b068d79c8ca02b",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAG-016": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Northern hemisphere turns through north are under-indicated.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 13(a)(4)",
+          "quote": "(4) Turns through North cause the compass to under-indicate the turn."
+        },
+        {
+          "claim": "Turns through south are over-indicated.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 13(a)(5)",
+          "quote": "(5) Turns through South cause the compass to over-indicate the turn."
+        },
+        {
+          "claim": "The indicated turn lags but still moves, so it neither leads, matches nor stays fixed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-10 para 12",
+          "quote": "in all but the most violent manoeuvres, the indicated turn is slower than the actual turn"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c6523c53ce954ee0885bb6c1ca11777627e35215bceaf1eaa151b09126125f4",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-10 para 13(a)(4) says turns through north under-indicate in the northern hemisphere, and para 12 says the indicated turn is slower than the actual one. That is a lag. A describes south, B ignores the error and C is excluded because it still moves.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450"
+      }
+    },
+    "UKPPLNAV-MAP-002": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Italic figures are the obstacle top above mean sea level.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/export/sites/default/en/Charts/vfr-charts/1500k-chart-amendments/HALFLEGENDA4_2025.pdf",
+          "edition": "NATS Aeronautical Chart ICAO 1:500,000 legend, 2025",
+          "locator": "Air navigation obstacles",
+          "quote": "Numerals in italics indicate elevation of top of obstacle above Mean Sea Level."
+        },
+        {
+          "claim": "Bracketed figures are height above local ground.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/export/sites/default/en/Charts/vfr-charts/1500k-chart-amendments/HALFLEGENDA4_2025.pdf",
+          "edition": "NATS Aeronautical Chart ICAO 1:500,000 legend, 2025",
+          "locator": "Air navigation obstacles",
+          "quote": "Numerals in brackets indicate height of top of obstacle above local Ground Level."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1370-460",
+          "result": "910",
+          "unit": "ft",
+          "target": "answer"
+        },
+        {
+          "expression": "1370-460",
+          "result": "910",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a5514f1c0a4d3b813c6767a9a215062a389ab5ca0a0ebd16ca26cf77a90c1728",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "The NATS legend makes the italic figure the top AMSL and the bracketed one height above local ground, so 1370 - 460 = 910 ft. 1,830 adds them, 460 is the height above ground and 1,370 is the top.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://nats-uk.ead-it.com/cms-nats/export/sites/default/en/Charts/vfr-charts/1500k-chart-amendments/HALFLEGENDA4_2025.pdf": "768f33d7fd3404b692aa7e0f7753db39f218d45a084a6edb6e24063a81ed90a0"
+      }
+    },
+    "UKPPLNAV-MAP-005": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Quarter-million contours start above 200 ft AMSL.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Charts/vfr-charts/1250k-chart-amendments/",
+          "edition": "NATS 1:250,000 chart series page, read 30 December 2026",
+          "locator": "1:250K chart series description",
+          "quote": "Terrain contours at intervals above 200 FT AMSL depicted."
+        },
+        {
+          "claim": "Half-million contours start above 500 ft AMSL.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Charts/vfr-charts/1500k-chart-amendments/",
+          "edition": "NATS 1:500,000 chart series page, read 30 December 2026",
+          "locator": "1:500K chart series description",
+          "quote": "Terrain contours at intervals above 500ft AMSL depicted"
+        },
+        {
+          "claim": "The quarter-million base map is the more detailed.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Charts/vfr-charts/1250k-chart-amendments/",
+          "edition": "NATS 1:250,000 chart series page, read 30 December 2026",
+          "locator": "1:250K chart series description",
+          "quote": "The charts show a more detailed topographical base than the 1:500,000 scale charts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e634e718f42b48230bc2eaff67f704d1d23d0044e80968ba55681d34b38cc6e9",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "The two NATS series pages state contours above 200 ft AMSL for 1:250,000 and above 500 ft AMSL for 1:500,000. B and C have the wrong first value; C and D have the wrong second.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://nats-uk.ead-it.com/cms-nats/opencms/en/Charts/vfr-charts/1250k-chart-amendments/": "359d31080f68aa5d8adfbb29fdde8b9200290c46219bdc19c228554c75ba7722",
+        "https://nats-uk.ead-it.com/cms-nats/opencms/en/Charts/vfr-charts/1500k-chart-amendments/": "23b5e134110f8655795f8fefb7a67e50150a1e46558faf3b725007ce58f29b21"
+      }
+    },
+    "UKPPLNAV-MAP-009": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Scale is chart length over Earth length, so at 1:250,000 each side of the same paper square covers half the ground it does at 1:500,000.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-3 para 30",
+          "quote": "Scale is defined as the ratio of chart length to Earth length"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160*(250000/500000)*(250000/500000)",
+          "result": "40",
+          "unit": "square kilometres",
+          "target": "answer"
+        },
+        {
+          "expression": "160/4",
+          "result": "40",
+          "unit": "square kilometres",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f6f3e1a9b1991a8f63f7122be7d10acf3b7703eeeea8ee5e44df86913934a164",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Scale is chart length over Earth length (9-3 para 30). Halving the denominator halves each ground side, so area is a quarter of 160, or 40. 80 halves only once, while 320 and 640 go the wrong way.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-MAP-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The series stops at 5,000 ft altitude.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.2-en-GB.html",
+          "edition": "UK AIP GEN 3.2, AIRAC 24 December 2026",
+          "locator": "GEN 3.2 para 4.2.2.1",
+          "quote": "The vertical limit of the series is 5000 FT ALT."
+        },
+        {
+          "claim": "FL 55 bases are also shown unless a minimum altitude above 5,000 ft applies, so FL 60 and 6,000 ft fail.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.2-en-GB.html",
+          "edition": "UK AIP GEN 3.2, AIRAC 24 December 2026",
+          "locator": "GEN 3.2 para 4.2.2.1",
+          "quote": "airspace with a base of FL 55 is shown, EXCEPT where a minimum ALT in excess of 5000 FT applies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db5d438222254c1544bea53352e8c23a01f4da8ac0bc6eb56b8fe0a4e179b1b4",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.2 para 4.2.2.1 says airspace with a base of FL 55 is also shown except where a minimum altitude above 5000 ft applies, which equals 'if 5,000 ft or less'. A and D use FL 60 and B and D use 6,000 ft.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.2-en-GB.html": "c0d39bcc88ae61109c221d6a7c93cc5dcb1353de60b073b3570c77e5aed4808b"
+      }
+    },
+    "UKPPLNAV-MAP-013": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The stated threshold is 1013 hPa and the half-million chart is the check.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.2-en-GB.html",
+          "edition": "UK AIP GEN 3.2, AIRAC 24 December 2026",
+          "locator": "GEN 3.2 para 4.2.2.1",
+          "quote": "If the QNH is below 1013 hPa Controlled Airspace not shown on the charts may be below 5000 FT ALT and reference must be made to Aeronautical Chart ICAO 1:500,000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abf5aff2c3657fddd48acfa20397f56e75196e0f636a89c8796caaf7193a1b1f",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.2 para 4.2.2.1 gives QNH below 1013 hPa as the condition for unshown controlled airspace being below 5000 ft ALT. The other three pressures do not appear in the warning. Low QNH does lower a flight level, so the direction is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.2-en-GB.html": "c0d39bcc88ae61109c221d6a7c93cc5dcb1353de60b073b3570c77e5aed4808b"
+      }
+    },
+    "UKPPLNAV-MAP-014": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The figure is the higher of two altitudes.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 43, Altitude selection",
+          "quote": "known as the ‘maximum elevation figure’ (MEF), represent the higher altitude of:"
+        },
+        {
+          "claim": "The extra 300 ft belongs to terrain where no charted obstacle governs.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 43, Altitude selection",
+          "quote": "obstacles less than 300 ft above ground level are not always captured in aeronautical data – hence the addition of 300 ft"
+        },
+        {
+          "claim": "Obstacle tops carry no extra margin.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 43, Altitude selection",
+          "quote": "They do not have any additional margin included."
+        },
+        {
+          "claim": "One choice is the highest obstacle top.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 43, Altitude selection",
+          "quote": "The highest obstacle in the box"
+        },
+        {
+          "claim": "The 300 ft is added when no obstacle in the box is 300 ft or higher.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 43, Altitude selection",
+          "quote": "obstacles in the box that are 300 ft or higher"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1900+300",
+          "result": "2,200",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1900+300",
+          "result": "2,200",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "dcb4c4144db82ae009f4ebe1274a592b7de87b089e1ed349ed5682310a0dbcef",
+        "reviewer": "reader-ukpplnav-2",
+        "reason": "Skyway Code v4 p. 43: the figure is the higher of the highest obstacle in the box and the highest terrain +300 ft, and obstacles get no extra margin. 1,900 + 300 = 2,200, above the 2,100 ft obstacle top. The 300 ft addition applies when no obstacle in the box is 300 ft or higher; this one is 200 ft tall. A adds 300 to the obstacle, C uses the lower altitude, D matches neither. Read around the quotes: nothing supports another option. Version 4 is still the current edition on the CAA page.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf": "f22c827566ac2df15b2ae3eba0f3b416173ef2ecab65469a2dcb58a73649379e"
+      }
+    },
+    "UKPPLNAV-DRV-001": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The error is about 4 ft per 1,000 ft per degree from ISA.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-2 para 17",
+          "quote": "The magnitude of the error is approximately 4 ft/1,000 ft for each 1 ºC of difference from ISA."
+        },
+        {
+          "claim": "In cold air the altimeter over-reads, so true height is lower.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-2 para 17",
+          "quote": "In a cold air mass, the air density is greater than in a warm air mass, the pressure levels are more closely spaced and the altimeter will over-read"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3000-4*3*15",
+          "result": "2,820",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4*3*15",
+          "result": "180",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "5afea8c477fa5a6efc359f46614381ae6ea55fc9a3b4b4448aba100b4ffba157",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-2 para 17 gives 4 ft per 1,000 ft per degree and says the altimeter over-reads in cold air. 4 x 3 x 15 = 180, subtracted for 2,820. B applies it the wrong way; C and D use half the correction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450"
+      }
+    },
+    "UKPPLNAV-DRV-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Fuel used is the rate for a period times the time that rate applies. Adding the phases is arithmetic.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 28",
+          "quote": "Given the fuel consumption rate (e.g. in kg/min) and the leg time over which that consumption rate applies, the circular slide rule can conveniently be used to determine the total fuel used."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "36*12/60+24*48/60",
+          "result": "26.4",
+          "unit": "litres",
+          "target": "answer"
+        },
+        {
+          "expression": "36*12/60",
+          "result": "7.2",
+          "unit": "litres",
+          "target": "explanation"
+        },
+        {
+          "expression": "24*48/60",
+          "result": "19.2",
+          "unit": "litres",
+          "target": "explanation"
+        },
+        {
+          "expression": "36*12/60+24*48/60",
+          "result": "26.4",
+          "unit": "litres",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0914a231f8231ab3fd3bc8c7cf11c1ff208817fdf6543c17b3a3ee5940025182",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "36 x 12/60 = 7.2 and 24 x 48/60 = 19.2, total 26.4 litres. 19.2 leaves out climb, 24.0 uses cruise flow for the hour and 31.2 does not follow from the rates and times.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-DRV-004": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "TAS needs CAS, corrected outside temperature and pressure altitude, not true altitude or standard temperature.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 18",
+          "quote": "The procedure for calculating TAS from inputs of CAS, corrected OAT, and pressure altitude is as follows"
+        },
+        {
+          "claim": "TAS is then read against CAS.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 18(b)",
+          "quote": "The value of computed TAS can now be read on the outer scale against the value of CAS on the inner scale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbb19c076e5315a09393f6dbecc621ea0fec20e4c42144a64dd3620ea4e82950",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-8 para 18 lists CAS, corrected OAT and pressure altitude as the TAS inputs. A and B use true altitude; B and C use standard temperature, which would ignore the actual day.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-DRV-005": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Heading and TAS plus wind velocity give track and groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 11",
+          "quote": "the component vectors represent the aircraft’s velocity (true heading and true airspeed) and wind velocity; the resultant vector represents the aircraft’s true track and groundspeed"
+        },
+        {
+          "claim": "For vectors at right angles the resultant is the hypotenuse.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-10 para 10",
+          "quote": "in any right-angled triangle, the square on the hypotenuse is equal to the sum of the squares on the other two sides"
+        },
+        {
+          "claim": "Straight addition applies only to flight directly up or down wind.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 8",
+          "quote": "(i.e., the aircraft flies directly upwind or downwind), the resultant velocity is the algebraic sum of the aircraft speed and wind speed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(60*60+25*25)",
+          "result": "65",
+          "unit": "kt",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "sqrt(60*60+25*25)",
+          "result": "65",
+          "unit": "kt",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "43747125170251b7526d21071ec5126e6763fb632f27c05117571d228768dcfe",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Wind is abeam of the heading, so air and wind vectors are perpendicular and groundspeed is sqrt(60^2 + 25^2) = 65 kt. 55 would apply to holding a track, 60 ignores wind and 85 adds directly, which 9-4 para 8 limits to a direct tailwind.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-DRV-007": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Height AAL is measured from the aerodrome.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html",
+          "edition": "UK AIP GEN 2.1, AIRAC 24 December 2026",
+          "locator": "GEN 2.1 para 4.4",
+          "quote": "Above Aerodrome Level (AAL) - The vertical distance measured from a specified aerodrome."
+        },
+        {
+          "claim": "Height AGL is measured from the surface below, a different figure.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html",
+          "edition": "UK AIP GEN 2.1, AIRAC 24 December 2026",
+          "locator": "GEN 2.1 para 4.4",
+          "quote": "Above Ground Level (AGL) - The vertical distance measured from the surface of the earth."
+        },
+        {
+          "claim": "Altitude is measured from mean sea level.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html",
+          "edition": "UK AIP GEN 2.1, AIRAC 24 December 2026",
+          "locator": "GEN 2.1 para 4.4",
+          "quote": "Altitude (ALT) - The vertical distance measured from Mean Sea Level (MSL)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3250-410",
+          "result": "2,840",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3250-870",
+          "result": "2,380",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "83d408f818a6ce34d35069e83bac01aa95f3a0411e2693d43d128b2bad05e645",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 2.1 para 4.4 measures AAL from the specified aerodrome, so 3,250 - 410 = 2,840 ft. 2,380 is above local ground, 3,660 adds the aerodrome elevation and 4,120 adds the terrain.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-2.1-en-GB.html": "1a7317eeecd57100060509a78413cfa42093e16641cf12a1bf01ce444def5a5b"
+      }
+    },
+    "UKPPLNAV-DRV-008": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The heading to make good a track comes from the triangle of track, TAS and wind.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 40",
+          "quote": "The direction of BC, 065° (T), is the heading required to make good a track of 060° (T)"
+        },
+        {
+          "claim": "With the crosswind opposite the correction angle and TAS as hypotenuse, its sine is 20/100.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-10, trigonometric ratios",
+          "quote": "The sine of an angle (sin) = opposite hypotenuse"
+        },
+        {
+          "claim": "Drift is caused by wind; the correction is therefore into wind, left here.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 30",
+          "quote": "Drift is due to the effect of the wind and is the lateral movement imparted to an aircraft by the wind."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240-atan2(20,sqrt(100*100-20*20))",
+          "result": "228",
+          "unit": "°T",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "atan2(20,sqrt(100*100-20*20))",
+          "result": "11.5",
+          "unit": "°",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "a6bc9a27ff81c1f9da7a8354581ab794d93113d618edc85674ca8245e9fa7edc",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Correction angle is asin(20/100) = 11.5 degrees and wind from the left needs a left correction, giving 228.5, nearest 228. Taking the crosswind as abeam of heading gives 228.7, so D still holds. A turns away from wind; B and C are too small or wrong way.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-DRV-009": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Time for a distance is inversely proportional to groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 18",
+          "quote": "The time taken to travel a certain distance is calculated using the following formula: Time Distance = Groundspeed"
+        },
+        {
+          "claim": "Fuel used is rate times time, so at the same flow fuel per mile rises in the ratio 100/80.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 28",
+          "quote": "Given the fuel consumption rate (e.g. in kg/min) and the leg time over which that consumption rate applies"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(100/80-1)*100",
+          "result": "25",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "100/80",
+          "result": "1.25",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(100-80)/100*100",
+          "result": "20",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f781ca9cda67eec7c52cc5cf04ebd03c1a02b1ecbf08e2b20ea3a026b3748ae0",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "At constant hourly flow, fuel per NM varies as 1/groundspeed, so 100/80 = 1.25, up 25%. 20% is the speed loss, and 33% and 10% match neither ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-DRV-020": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Groundspeed along track is the resultant of heading/TAS and wind.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 11",
+          "quote": "the resultant vector represents the aircraft’s true track and groundspeed"
+        },
+        {
+          "claim": "The along-track part of TAS is TAS times the cosine of the correction angle.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-10, trigonometric ratios",
+          "quote": "The cosine of an angle (cos) = adjacent hypotenuse"
+        },
+        {
+          "claim": "A headwind component is subtracted.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 17(e)",
+          "quote": "A headwind component will be subtracted from the TAS value while a tailwind component will be added."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "120*cos(15)-10",
+          "result": "106",
+          "unit": "kt",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "120*cos(15)",
+          "result": "116",
+          "unit": "kt",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "120*cos(15)-10",
+          "result": "106",
+          "unit": "kt",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "47422b4acd073e6b2d2b322bab43e47890f200661f91e0bd08e3f7761eb35766",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "120 cos 15 = 115.9, less the 10 kt headwind = 105.9 kt. 110 ignores the correction angle, 126 adds the wind and 130 does both. 9-19 para 17(e) confirms a headwind is subtracted.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-DRV-021": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Groundspeed on the outer scale is set against the hour (60 minute) mark of the inner scale.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 25",
+          "quote": "the given groundspeed is set, in knots on the outer scale, against the black (hour) arrow of the inner scale"
+        },
+        {
+          "claim": "Distance is then read outside against minutes inside.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 25",
+          "quote": "Distance is then read on the outer scale, against time in minutes on the inner scale."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "108*60/60",
+          "result": "108",
+          "unit": "NM",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f047b23063e44db19af5fdd8571ae58278cec5b4e9fc0c5289da7364a5f3e829",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-8 para 25 sets groundspeed on the outer scale against the hour (60 min) arrow on the inner scale. B reverses the scales; C and D use 100, which is not an hour in minutes.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-DRV-022": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Pitot (total) pressure is led to one side.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-5 para 4",
+          "quote": "The pitot pressure is led through a pipeline to one side of a sealed chamber, divided by a thin flexible diaphragm."
+        },
+        {
+          "claim": "Local static pressure is led to the other side, so standard and aerodrome pressures play no part.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-5 para 4",
+          "quote": "the small holes will pick up local static pressure. The static pressure is led through a second pipeline to the other side of the diaphragm"
+        },
+        {
+          "claim": "Static cancels the static part of pitot pressure.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 5, Flight Instruments",
+          "locator": "5-5 para 5",
+          "quote": "the static pressure component of the pitot pressure is balanced by the static pressure on the other side of the diaphragm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a223f0e1d7a5dce87fbef7aed79aff5843cf90e8f883e6f7e4d0919e6f0129c8",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "5-5 para 4 leads pitot (total) pressure to one side of the diaphragm and local static to the other. A and C bring in standard pressure and D aerodrome pressure, which are not sensed; C and D also omit total pressure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18affaed915d3b1410a57f/Volume_05_Flight_Instruments.pdf": "2f607ce60766b0cb15688d2ddaa5495652e31519b4ad5aa135e33713db5ef450"
+      }
+    },
+    "UKPPLNAV-DRV-024": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Fuel used is rate times time, so time available is fuel available divided by rate. Deducting taxi, climb and reserve fuel first follows from the question.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 28",
+          "quote": "The total fuel used can then be read on the outer scale against the leg time on the inner scale."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "86-10-16",
+          "result": "60",
+          "unit": "litres",
+          "target": "explanation"
+        },
+        {
+          "expression": "(86-10-16)/24",
+          "result": "2.5",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "((86-10-16)/24-2)*60",
+          "result": "30",
+          "unit": "minutes",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "b783018769517c38d035d7671003370cd03ae1a87d95505e4855be43a77b9d2b",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "86 - 10 - 16 = 60 litres; at 24 l/h that is 2.5 h. 2 h 55 deducts only the 16 reserve, 3 h 10 deducts only the 10, and 3 h 35 deducts nothing.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-002": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Time in minutes is distance times 60 over groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 19",
+          "quote": "distance (D) in nautical miles (nm), groundspeed (GS) in knots (kt) and time (T) in minutes"
+        },
+        {
+          "claim": "Remaining time is distance over groundspeed, added to the actual time at the fix.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 18",
+          "quote": "The time taken to travel a certain distance is calculated using the following formula: Time Distance = Groundspeed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1348+42/84*60+40",
+          "result": "1418",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "1348+42/84*60+40",
+          "result": "1418",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6b34f17f1b37226216ae5c6729a62ba3b154102b5a40772ee5b4fb547c950d08",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "42 NM at 84 kt is 30 min from the actual time 1348, so 1418. 1412 starts from the planned 1342, 1424 adds the six-minute delay a second time and 1430 matches no valid sum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A position found without an earlier position is a fix, which covers options A, B and D.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 1",
+          "quote": "A position determined without reference to any former position is called a fix."
+        },
+        {
+          "claim": "Position is reckoned from heading, speed and time.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-24 para 9",
+          "quote": "Provided that the correct heading and speed are flown, time will provide a relatively accurate means of reckoning position"
+        },
+        {
+          "claim": "Identifying a feature vertically below is an instant fix.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 2",
+          "quote": "Instantaneous fixes can be obtained from electronic navigation systems or the visual identification of the aircraft position vertically beneath the aircraft."
+        },
+        {
+          "claim": "Two or more position lines, such as bearings or ranges, give a fix.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 3",
+          "quote": "This is known as a position line (P/L) and two or more such lines can provide a fix."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "039e66e75fc2222710949cff63fb2606076200e4e405163990c38931ac69de87",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-24 para 9 reckons position from heading, speed and time. 9-6 paras 1 to 3 class crossed bearings, a feature vertically below and crossed ranges as fixes, found without an earlier position, so A, B and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-004": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Track error and closing angle are the two angles used.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 2",
+          "quote": "The 1 in 60 rule is used as a method of assessing track error and closing angle"
+        },
+        {
+          "claim": "First fly parallel to the required track, then apply the closing angle. Adding the two is inferred from this.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 21",
+          "quote": "The aircraft should be flown parallel to the required track before applying the SCA."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+7",
+          "result": "11",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "4+7",
+          "result": "11",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "54c732e2cde935d901195794f7252613a15ffe1be6aa71baaf80c47e054418f3",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Right of track needs a left turn: 4 degrees to parallel (9-19 para 21 has the aircraft parallel first) plus 7 to close, 11 left. 3 left subtracts the angles; B and C turn further from track.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-005": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Two features in transit put the aircraft on the line through them. With the church nearer and the tower west of it, the aircraft must be on the far side of the church, to the east (geometry).",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 6",
+          "quote": "A line drawn on a chart through two features observed to be in line, i.e. in transit, must pass through the aircraft’s position at the time of sighting."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7adf9ec1282027bbf52df860a219bad1d40baff1a18b2e344bafac81a4f1c4ec",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "In transit the observer is on the extended line (9-6 para 6). With the church nearer and the tower west of it, the observer is east of the church. West of the tower would make the tower nearer, and between them they would not be in line in one direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-006": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Groundspeed can be found from the time taken between two known positions.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 22(b)",
+          "quote": "Measuring the time taken to travel a known distance between two positions on the ground."
+        },
+        {
+          "claim": "Distance and time give groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 27",
+          "quote": "If the distance flown in a given time is known, the circular slide rule can be used to find the groundspeed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "27/((60-46+4)/60)",
+          "result": "90",
+          "unit": "kt",
+          "target": "answer"
+        },
+        {
+          "expression": "60-46+4",
+          "result": "18",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "18/60",
+          "result": "0.3",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "27/0.3",
+          "result": "90",
+          "unit": "kt",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7cb2fb7b824206a1e4d6c404bedda5e0c45b287230d77d2215a8971d18b07dd6",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "1046 to 1104 is 18 min or 0.3 h, and 27/0.3 = 90 kt. 81 uses 20 min, 108 uses 15 min and 75 uses 21.6 min.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-007": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Heading and wind combine to give track and groundspeed, so for a fixed track and TAS a new wind changes heading and groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-4 para 11",
+          "quote": "the component vectors represent the aircraft’s velocity (true heading and true airspeed) and wind velocity; the resultant vector represents the aircraft’s true track and groundspeed"
+        },
+        {
+          "claim": "Flight time depends on groundspeed.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 18",
+          "quote": "The time taken to travel a certain distance is calculated using the following formula: Time Distance = Groundspeed"
+        },
+        {
+          "claim": "The log must use the latest winds.",
+          "url": "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf",
+          "edition": "CAA CAP1535S Skyway Code version 4, November 2023",
+          "locator": "p. 42, Planning the route",
+          "quote": "Always ensure the PLOG reflects the latest winds aloft information."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21fc3acd5182c9f8155b896d5be0b29b465694ae57b5448652bce25c11d5b47b",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-4 para 11 makes heading and groundspeed the parts of the triangle that change with wind for a fixed track and TAS, and time follows groundspeed. A, B and D include true track or distance, fixed by the plotted route.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://www.caa.co.uk/media/b5jd2xk3/cap1535s.pdf": "f22c827566ac2df15b2ae3eba0f3b416173ef2ecab65469a2dcb58a73649379e"
+      }
+    },
+    "UKPPLNAV-FIX-010": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The wind vector is the third side of the triangle of air and ground vectors.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-5 para 6",
+          "quote": "determines the length and direction of one side of the triangle (the wind vector), given the length and direction of the other two sides (the heading and track vectors)"
+        },
+        {
+          "claim": "Wind direction is quoted as where it blows from.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 7, note",
+          "quote": "wind direction is conventionally quoted as the direction from which the wind is blowing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(16*16+(90-78)*(90-78))",
+          "result": "20",
+          "unit": "kt",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "atan2(16,78-90)+180",
+          "result": "307",
+          "unit": "°T",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "atan2(16,78-90)",
+          "result": "127",
+          "unit": "°",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "90-78",
+          "result": "12",
+          "unit": "kt",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ddb7ea1c6abdbe57676e5906f88b8a01fbbb6551be35fb874e6f20b6261371a0",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Ground minus air is 12 kt south and 16 kt east, magnitude 20 kt towards 126.9. Wind is reported as from (9-8 para 7 note), so 307. A gives the towards direction and C and D have a component reversed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A position line nearly parallel to track checks track made good.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 15",
+          "quote": "To check track made good, a position line is required which is parallel or nearly parallel (±10°) to DR track"
+        },
+        {
+          "claim": "A groundspeed check needs a line nearly perpendicular to track.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 12",
+          "quote": "For a groundspeed check, a position line is required which lies as nearly as possible perpendicular to the aircraft’s track"
+        },
+        {
+          "claim": "So does a check of distance or time to the next turning point.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 14",
+          "quote": "A position line near the perpendicular to track may provide a check of ETA at the next turning point by enabling the distance to run to be measured accurately."
+        },
+        {
+          "claim": "The distance flown since the last fix completes the track check.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 16",
+          "quote": "an arc equal in radius to the ground distance flown since the last fix"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9361e8d50f557a567268679dc05683088bab5b0772e49bcc4de3f6c26a8841b0",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-6 para 15 wants a position line parallel or nearly parallel to track to check track made good. Paras 12 and 14 want a nearly perpendicular line for groundspeed and for distance or ETA, which excludes A, B and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-015": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Continuous timing starts once and runs on without reset at turning points.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-24 para 10",
+          "quote": "It requires the stopwatch and the route timing marks to be started from zero at the navigation start point (or take-off point), and both to run continuously"
+        },
+        {
+          "claim": "Restarting each leg is leg timing, a different method.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-24 para 11",
+          "quote": "consists of starting the stopwatch at the beginning of every track"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "14+19+7",
+          "result": "40",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "14+19+7",
+          "result": "40",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "29551e470004624810b048d5b5c7e8e6966bd2b1dc46de82cce1b32b0b4a2f24",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-24 para 10 runs the watch from the start without reset, so 14 + 19 + 7 = 40. 45 is the full route, 26 is 19 + 7 and 21 is 14 + 7.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-FIX-016": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A correction vector is added to the wind in use, given a DR position and simultaneous fix.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 14",
+          "quote": "It is possible to find a new wind velocity by applying a correction vector to the wind velocity in use, given a simultaneous DR position and fix."
+        },
+        {
+          "claim": "Its length is the error per hour and it runs from the DR position to the fix.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 14(b)",
+          "quote": "The dial is rotated until the bearing of the fix from the DR position is against the lubber line."
+        },
+        {
+          "claim": "The error is scaled to an hourly rate.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-8 para 14(b)",
+          "quote": "(an error of 5 nm in 20 minutes is equivalent to 15 nm per hour)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6/(24/60)",
+          "result": "15",
+          "unit": "kt",
+          "target": "answer"
+        },
+        {
+          "expression": "24/60",
+          "result": "0.4",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "6/0.4",
+          "result": "15",
+          "unit": "kt",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "19402642b8dbe1665b1d7f64aeecb85e6858ffb2f11d9fe3372ac77267eae400",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "9-8 para 14(b) uses the bearing of the fix from the DR position (west) and the hourly error, 6 NM / 0.4 h = 15 kt. A points from fix to DR position, B has both wrong and C has the wrong length and direction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-ADF-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Night effect is sky wave from the same beacon contaminating its ground wave.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.4",
+          "quote": "it is possible for the reception of a ground wave signal from an individual NDB to be contaminated by a skywave signal from the same transmission source"
+        },
+        {
+          "claim": "It is worst at twilight and causes fading and a wandering needle.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.4",
+          "quote": "Night effect is usually most marked during the twilight hours when skywave contamination can cause 'fading' of signal strength with resultant wandering of the ADF bearing pointer."
+        },
+        {
+          "claim": "Bending at the coast is a separate error, coastal refraction.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.6",
+          "quote": "This error, known as 'Coastal Refraction', is most marked when the transmissions cross the coastline at an oblique angle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2793f3ac80fe0331b51767c9ea2ef28cb86fff38fd977b7e6c46b173d7c77d03",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.4 para 3.1.10.3.4 describes night effect as the beacon's own skywave contaminating its ground wave, with fading and a wandering pointer. A is coastal refraction (3.1.10.3.6); B and D are not causes the AIP gives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html": "bffbfcbc8092f0e1567944f95a7686bda684253a72d3a0926beaa7519ca34abd"
+      }
+    },
+    "UKPPLNAV-ADF-004": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Direct and ground-reflected signals interfere and vary the signal level.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 14, Electronics",
+          "locator": "14-21 para 16(b)",
+          "quote": "there may be marked variations in signal level, due to the interference effects between the direct and Earth-reflected components"
+        },
+        {
+          "claim": "VHF arrives by a direct path plus an earth-reflected path, not by surface or sky wave.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 14, Electronics",
+          "locator": "14-21 para 15",
+          "quote": "Transmissions at VHF and above cannot propagate by either surface or sky wave, and so, at these frequencies, energy can normally only reach a receiver by a direct path plus an Earth-reflected path."
+        },
+        {
+          "claim": "The ionosphere does not return VHF.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 14, Electronics",
+          "locator": "14-21 para 13(c)",
+          "quote": "Above about 30 MHz, the waves are never sufficiently refracted to be returned to Earth and they escape into outer space."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "138a06cc7df31341a2c653a039d232134c110d70cd21ad9a81d08716970af72d",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "14-21 para 16(b) attributes signal level variations to interference between direct and Earth-reflected components. Para 15 rules out surface and sky wave at VHF and para 13(c) ionospheric return; carrier spacing does not depend on height.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf": "80aead173a649e6bc39f70ec10961a4b8be93eae2ab77d96b01846bd22c34bac"
+      }
+    },
+    "UKPPLNAV-ADF-005": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "QDM is the magnetic heading to the station with no wind.",
+          "url": "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf",
+          "edition": "CAA CAP 413 edition 24, 1 July 2026",
+          "locator": "para 6.37(2)",
+          "quote": "QDM – Magnetic heading to be steered by the aircraft (assuming no wind) to reach the VDF station"
+        },
+        {
+          "claim": "With wind, drift is applied to the QDM to get the heading to steer.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 8",
+          "quote": "Using a local wind velocity, the ground operator assesses the drift and applies this to the QDM measured, to calculate the steer for the aircraft."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "85-6",
+          "result": "079",
+          "unit": "°M",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "19f46c9523dcd4f22df9a22ebe847eb5ea618b2207163284a9742723a1c3b601",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "CAP 413 defines QDM as the no-wind magnetic heading to the station, so 6 left gives 085 - 6 = 079. 091 corrects the wrong way, and 259 and 271 are based on the reciprocal.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf": "576b1c98b7f8be567f50f66341e2a0f74eec8799c55f54b69fdf20928b031f0f",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-ADF-008": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A ground station takes a bearing on the transmission.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 8",
+          "quote": "A position line may be obtained by a direction- finding ground station taking a bearing on an aircraft’s radio transmission."
+        },
+        {
+          "claim": "The controller asks for a transmission so the bearing can be observed.",
+          "url": "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf",
+          "edition": "CAA CAP 413 edition 24, 1 July 2026",
+          "locator": "para 6.39",
+          "quote": "Controllers may request a pilot to make a transmission so that the DF bearing associated with the transmission may be observed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "491da99e1fbb164739cf0cc82bd579c1cc6e3043e55da9cf841f44985c3307b0",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "CAP 413 para 6.39 has the pilot transmit so the DF bearing can be observed, and 9-6 para 8 describes the station taking a bearing on the transmission. A is DME timing, C is Doppler speed, and a bearing does not reveal heading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf": "576b1c98b7f8be567f50f66341e2a0f74eec8799c55f54b69fdf20928b031f0f"
+      }
+    },
+    "UKPPLNAV-ADF-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "One degree gives one unit off to the side at 60 units.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 3",
+          "quote": "if the length of the hypotenuse is 60 units, the number of units of length of the small side opposite the small angle will be approximately the same as the number of degrees in the small angle"
+        },
+        {
+          "claim": "VDF accuracy is given as plus or minus degrees, so the band lies on both sides.",
+          "url": "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf",
+          "edition": "CAA CAP 413 edition 24, 1 July 2026",
+          "locator": "para 6.40",
+          "quote": "Class B – Accurate within plus or minus 5 degrees."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*45*4/60",
+          "result": "6",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "45*4/60",
+          "result": "3",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*45*4/60",
+          "result": "6",
+          "unit": "NM",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c37d5f395a884a0605b879bf852ac87820e43719c3e2ae6040eac4d8380289e9",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "One in sixty gives 45 x 4/60 = 3 NM each side, 6 NM across (6.28 exactly). 3 is only one side; 4 and 8 use the degree figure without the range.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf": "576b1c98b7f8be567f50f66341e2a0f74eec8799c55f54b69fdf20928b031f0f"
+      }
+    },
+    "UKPPLNAV-ADF-014": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "QTE is already a true bearing of the aircraft from the station, so neither variation nor a reciprocal is applied.",
+          "url": "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf",
+          "edition": "CAA CAP 413 edition 24, 1 July 2026",
+          "locator": "para 6.37(3)",
+          "quote": "QTE – True bearing of the aircraft from the station"
+        },
+        {
+          "claim": "Variation and the reciprocal belong to a QDM instead.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 8",
+          "quote": "the magnetic variation, measured at the station, must be applied, so obtaining the true track to the station; the reciprocal is then plotted"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5ca2ffc50157608971434a3242502b32204918755acd95bed3e338fd13174e1",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "CAP 413 defines QTE as the true bearing of the aircraft from the station, so 157T is plotted directly. 337 is the reciprocal, 154 applies variation and 334 does both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/km2juvmx/cap413-edition-24-radio-telephony.pdf": "576b1c98b7f8be567f50f66341e2a0f74eec8799c55f54b69fdf20928b031f0f",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-ADF-018": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The correct method is to monitor audio identification and pointer behaviour.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.7",
+          "quote": "monitoring the audio identification signal and the pointer behaviour is the correct method of assuring normal system operation"
+        },
+        {
+          "claim": "Most ADFs give no failure warning.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.7",
+          "quote": "Because of the absence of failure warning devices on most ADF instruments, failure in any part of the system (including the NDB) may produce false indications which are not readily detectable."
+        },
+        {
+          "claim": "Frequency alone does not confirm reception.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.10.3.3",
+          "quote": "frequency references alone cannot guarantee that the required NDB is being unambiguously received"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "414824dda718a44c0149724b78e162e039a92bdad71b0d494bc241ba78972248",
+        "reviewer": "reader-ukpplnav-2",
+        "reason": "UK AIP GEN 3.4 para 3.1.10.3.7, Lack of Failure Warning System, says that having selected and identified the NDB, monitoring the audio identification signal and the pointer behaviour is the correct method of assuring normal system operation. Compass setting is not mentioned there, so A and C fail. D is the closest rival: 3.1.10.3.3 also advises frequent checks of callsign and tuning accuracy, but that is about station interference, while the stem asks about missing failure flags and confirming the system works. Frequency is selected first and is not what 3.1.10.3.7 says to monitor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html": "bffbfcbc8092f0e1567944f95a7686bda684253a72d3a0926beaa7519ca34abd"
+      }
+    },
+    "UKPPLNAV-VOR-002": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Groundspeed is computed from rate of change of distance and is right only along the track to the beacon.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 47",
+          "quote": "the aircraft’s groundspeed is calculated from the rate of change of distance to a DME beacon. The feature only works accurately for beacons along the aircraft’s track"
+        },
+        {
+          "claim": "The distance is slant range, constant in a level circle.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 38",
+          "quote": "the distance shown on the airborne equipment is slant range, not ground range, from the beacon"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "510ff4c8d93d25f614b2b5c6dac640e44069a7961c7983d298f17e20101e033a",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "7-7 para 47 derives the speed from rate of change of distance, and slant range is constant in a level circle centred on the beacon, so it reads zero. 45 and 64 are arbitrary fractions and 90 is actual groundspeed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-VOR-003": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The needle shows which way to go to reach the selected track, so left of centre means the track is to the left (west) and the aircraft is east of it.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(c)",
+          "quote": "It does indicate the direction relative to the selected track that the aircraft must be flown in order to achieve that track."
+        },
+        {
+          "claim": "TO shows the sector, before the perpendicular through the beacon, so the aircraft is not north of or over the station.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(b)",
+          "quote": "The TO/FROM indicator shows the operator which sector the aircraft is in relative to the perpendicular to the selected track through the beacon"
+        },
+        {
+          "claim": "The indicator is central only on the selected track.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(c)",
+          "quote": "The deviation indicator will only be central when the aircraft is actually on the selected track."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8db2fddd5987279d9a4f1d5c19b6a45aa2994c771914224959153806a142e39",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "7-6 para 22(c) says the needle shows the direction of the selected track. Flying north with the needle left, the course is to the west and the aircraft east. A reverses it; TO means south of the station, excluding B and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-VOR-004": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "An ILS-paired DME reads zero at the threshold of its runway, with precise ranges only in line on the approach.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.6",
+          "quote": "is arranged to give zero range indication with respect to the threshold of the runway with which it is associated and precise ranges will only be indicated when aircraft are in line with the runway on the approach path"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90701447684f0d141d03efb1111db97e180f5afe353669ec7e50b858ada323b3",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.4 para 3.1.6 says an ILS-paired DME gives zero range at the threshold of the associated runway. The antenna is the reference for other DMEs, and touchdown and midpoint are not the stated reference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html": "bffbfcbc8092f0e1567944f95a7686bda684253a72d3a0926beaa7519ca34abd"
+      }
+    },
+    "UKPPLNAV-VOR-006": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The irregular interrogation intervals let the receiver pick out its own replies.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 13",
+          "quote": "It can do this because it transmits interrogations at irregular intervals"
+        },
+        {
+          "claim": "Its own replies come at a regular time after each interrogation; replies to others do not.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 13",
+          "quote": "All other signals, whether they are random transmissions or replies to other aircraft, will be received at varying times with respect to each interrogation."
+        },
+        {
+          "claim": "The interval between pulse pairs is what varies.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 5",
+          "quote": "The repetition interval between these 'pulse pairs' is varied"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e051f3d92204e0e9fee254e111d81021b55d95fa78c1b83dd19c5910f19fc868",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "7-7 paras 5 and 13 say the interval between pulse pairs is jittered, so only the aircraft's own replies keep a constant delay. DME uses no Mode A code or private carrier, and the Morse identifier names the beacon.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-VOR-007": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "TO or FROM shows the sector relative to the selected track.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(b)",
+          "quote": "The TO/FROM indicator shows the operator which sector the aircraft is in relative to the perpendicular to the selected track through the beacon"
+        },
+        {
+          "claim": "It does not depend on heading, so turning in the hover changes nothing.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(b)",
+          "quote": "It does not indicate that the aircraft is heading towards or away from the beacon."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86dcf2fc7fc0e4207a43aa542faf0eb4699765ab3fcbf4d9c9a87dd94eaec122",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "7-6 para 22(b) ties TO/FROM to position relative to the perpendicular through the beacon and says it does not show heading. Hovering keeps position and the selector is fixed, so A and D fail and nothing would remove the indication (B).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-VOR-008": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "DME shows slant range, which overhead is the height above the antenna (geometry).",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 38",
+          "quote": "the distance shown on the airborne equipment is slant range, not ground range, from the beacon"
+        },
+        {
+          "claim": "One nautical mile is 1,852 metres.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-7, conversion table",
+          "quote": "nautical miles (nm) metres (m) 1852.0"
+        },
+        {
+          "claim": "One foot is 0.3048 metres.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-7, conversion table",
+          "quote": "feet (ft) metres (m) 0.3048"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(7200-1100)*0.3048/1852",
+          "result": "1.0",
+          "unit": "NM",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "7200-1100",
+          "result": "6,100",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "7200*0.3048/1852",
+          "result": "1.2",
+          "unit": "NM",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "f49830c9562270f42d8969e201faa0686565e3f1e25a30d1a3938c4a959be96f",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Overhead slant range is 7,200 - 1,100 = 6,100 ft, 1.004 NM. 1.2 uses altitude AMSL, 0.2 uses antenna elevation alone and 1.4 adds the two.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-VOR-009": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Full scale is about 10 degrees, so half scale on a linear display is 5 degrees.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(c)",
+          "quote": "Full-scale deflection is approximately 10º off the selected track."
+        },
+        {
+          "claim": "Track error in degrees is distance off times 60 over distance along.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-19 para 4",
+          "quote": "Track error (degrees) = Distance off Track x 60 Distance along Track"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "36*(10/2)/60",
+          "result": "3",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "10/2",
+          "result": "5",
+          "unit": "°",
+          "target": "explanation"
+        },
+        {
+          "expression": "36*5/60",
+          "result": "3",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "36*10/60",
+          "result": "6",
+          "unit": "NM",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "db42abc56916942489a082f495d561f46d7bca5f7b98c17c5d6134869b5479b2",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Half of the stated 10 degree full scale is 5 degrees, and 36 x 5/60 = 3 NM. 6 is full scale, 1.5 a quarter scale and 4.5 three quarters.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-VOR-010": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Readings between the thresholds should be ignored, offset or not.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.8",
+          "quote": "Any DME range indications observed when between runway thresholds should be ignored."
+        },
+        {
+          "claim": "Offsets are set for specific thresholds and noted in AD 2.19.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.8",
+          "quote": "Aerodrome DME with their zero range off-set to occur at specific runway thresholds are identified by comments in Column 7 at AD 2 item 2.19."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e5ab9e21d8a1f6b19fb6bb30668bca0b675b89122d0c52cb6a7cc1a33d7a5f4",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.4 para 3.1.8 says DME indications between runway thresholds should be ignored and mentions offsets in the same passage. A, C and D all use the reading, contrary to that instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html": "bffbfcbc8092f0e1567944f95a7686bda684253a72d3a0926beaa7519ca34abd"
+      }
+    },
+    "UKPPLNAV-VOR-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Channels are shared and planned to limit co-channel interference.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.9.1",
+          "quote": "most NDB, VOR and DME facilities operate on a shared frequency channel"
+        },
+        {
+          "claim": "Interference causes bearing errors.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.9.2",
+          "quote": "Garbled identification; Bearing/range errors;"
+        },
+        {
+          "claim": "Outside the coverage errors can arise.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.9.4",
+          "quote": "Using a VOR/DME outside the Designated Operational Coverage (DOC) can lead to errors in navigation."
+        },
+        {
+          "claim": "Coverage is published in AD 2.19 and ENR 4.1.",
+          "url": "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html",
+          "edition": "UK AIP GEN 3.4, AIRAC 24 December 2026",
+          "locator": "GEN 3.4 para 3.1.9.4",
+          "quote": "DOCs are published in the UK AIP AD 2 item 2.19 and ENR 4.1."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd49d50dec612d0ad85759da158e76a80250046624b1c18919eb818834388b78",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GEN 3.4 paras 3.1.9.1 to 3.1.9.4 describe shared channels, co-channel interference giving bearing errors and errors outside the DOC. The reference stays magnetic, VOR does not give relative bearing and no course reversal occurs with range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.aurora.nats.co.uk/htmlAIP/Publications/2026-12-24-AIRAC/html/eAIP/EG-GEN-3.4-en-GB.html": "bffbfcbc8092f0e1567944f95a7686bda684253a72d3a0926beaa7519ca34abd"
+      }
+    },
+    "UKPPLNAV-VOR-012": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "DME range is slant and must be converted to plan range.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 10",
+          "quote": "The range displayed is a slant value (Fig 4), which should be converted to plan range before plotting."
+        },
+        {
+          "claim": "Slant range is the hypotenuse.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 13, Maths and Physics",
+          "locator": "13-10 para 10",
+          "quote": "in any right-angled triangle, the square on the hypotenuse is equal to the sum of the squares on the other two sides"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(2.5*2.5-1.5*1.5)",
+          "result": "2.0",
+          "unit": "NM",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "sqrt(2.5*2.5-1.5*1.5)",
+          "result": "2",
+          "unit": "NM",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "d0ab994440c3b00410fd919d8fe1a4fa612e8bb2649d1a16d941d8ba1710eed2",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "sqrt(2.5^2 - 1.5^2) = 2.0 NM with slant range as hypotenuse. 1.0 subtracts, 4.0 adds and 2.9 treats 2.5 as horizontal range.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://assets.publishing.service.gov.uk/media/5e18bd31ed915d3b06f2b7b4/Volume_13_Maths_and_Physics.pdf": "7af91967a5e3838b8b560912eee5483a861d2030611c81f2b94ebf59d0ea21bd"
+      }
+    },
+    "UKPPLNAV-VOR-014": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A centred needle gives either the bearing to or the radial from the beacon.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(a)",
+          "quote": "The current radial or magnetic bearing to the beacon can be determined by adjusting the track selector such that the deviation indicator is zeroed."
+        },
+        {
+          "claim": "TO places the aircraft in the TO sector, so 310 degrees is the bearing to the beacon and the radial is its reciprocal.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-6 para 22(b)",
+          "quote": "The TO/FROM indicator shows the operator which sector the aircraft is in relative to the perpendicular to the selected track through the beacon"
+        },
+        {
+          "claim": "DME range is plotted from the beacon after conversion to plan range.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation",
+          "locator": "9-6 para 10",
+          "quote": "The circular position line is drawn with the plan range as radius and with the beacon as the centre."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "310-180",
+          "result": "130",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "56a44f3ae16ea26957b9cda654d8fa5e520cee3a6d0e12619ef2d09ef6053d96",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "A centred needle with TO makes 310 the bearing to the station (7-6 para 22), so the aircraft is on the reciprocal radial 130 at 14 NM. A would need FROM; C and D are 90 degrees off the line.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872",
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2"
+      }
+    },
+    "UKPPLNAV-VOR-016": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "DME is a UHF aid using interrogation on one frequency and reply on another.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 1",
+          "quote": "which involves the ground beacon receiving interrogation pulses on one frequency and, after a set delay time, replying to the interrogating aircraft on a different frequency"
+        },
+        {
+          "claim": "It works in the UHF band, not VHF.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 1",
+          "quote": "They both operate in the UHF band from 962 to 1213 MHz."
+        },
+        {
+          "claim": "Slant range comes from timing the exchange.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 6",
+          "quote": "It calculates the slant range between the aircraft and the ground beacon by using the time interval between transmission of the interrogation and receipt of the reply."
+        },
+        {
+          "claim": "Pulses are sent in pairs.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-7 para 5",
+          "quote": "The pulses are transmitted in pairs with a fixed time interval between the two pulses in the pair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9998542b30ae972f5dfbafd8e9131ae0d2e788729f5d6206b14a48ad344242e6",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "7-7 paras 1 and 6 describe a UHF interrogation, a reply on a different frequency and range from the time interval. A has one frequency; B is VOR's principle and C uses signal strength at VHF, neither DME.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-SAT-002": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Small angular separation gives poor accuracy.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 2(c)",
+          "quote": "at certain times their angular separation may be small, giving rise to poor accuracy"
+        },
+        {
+          "claim": "High DOP means degraded accuracy.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 2(c)",
+          "quote": "A high DOP (more than 5) indicates that GPS position accuracy is significantly degraded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd113ba658f9350ce8ce2537272c3857bde0569886150109e6854a64cc53e29b",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 25 section 2(c) ties small angular separation to poor accuracy and high DOP to degraded position. A and C lower the DOP, and C and D claim better accuracy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf": "f9d5505236fddfb0a137fe030eb33f20f87e4c69e7bda099548837776af1f80b"
+      }
+    },
+    "UKPPLNAV-SAT-006": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The cable altitude may be hidden.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 5, Layers of Information",
+          "quote": "information such as the maximum cable altitude may be hidden"
+        },
+        {
+          "claim": "Select the site to see it.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 5, Layers of Information",
+          "quote": "Sometimes to establish the altitude, the depiction must be selected to review detailed information on the site."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bf45426100c0f3e85c07e48013073391a5058092ffe897f64386668806f35186",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 29 p. 5 says the cable altitude may be hidden and the depiction must be selected to review the site's details. Spot heights, airspace limits and the box figure are different data and do not give the cable altitude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf": "b364d0af7db8311e69da4250e7cac2d49a933bfc3e83cdd048e0678100d974d3"
+      }
+    },
+    "UKPPLNAV-SAT-009": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Without a usable map, compare each leg with the prepared log.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 6(b)",
+          "quote": "If there is no map, or it is too small to be of practical use, compare each individual track and distance as displayed on the GPS screen with your previously prepared flight log."
+        },
+        {
+          "claim": "The log is prepared first, independently of the receiver.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 5(d)",
+          "quote": "Plan the flight and prepare a map and log in the normal way."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bbc495e78df8bdc976226bf3672f5599a83a3f4268df602ce66a6fd1539c767a",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 25 section 6(b) says to compare each individual track and distance with the prepared log when there is no usable map. Total distance, end coordinates or duration can all look right with one misplaced intermediate point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf": "f9d5505236fddfb0a137fe030eb33f20f87e4c69e7bda099548837776af1f80b"
+      }
+    },
+    "UKPPLNAV-SAT-010": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Radar frequencies reach a receiver by the direct path (plus ground reflection), not surface or sky wave.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 14, Electronics",
+          "locator": "14-21 para 15",
+          "quote": "Transmissions at VHF and above cannot propagate by either surface or sky wave"
+        },
+        {
+          "claim": "Radar uses this space wave path. Screening by a ridge is inferred from it.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 14, Electronics",
+          "locator": "14-21 para 18",
+          "quote": "all propagation at VHF and above is by space wave. This includes short-range communication, television and FM sound broadcasting, radio-relay, radar"
+        },
+        {
+          "claim": "Primary radar uses reflected waves and secondary uses retransmitted ones, so no transponder reply is involved.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b9a3ed915d3b15939ad9/Volume_11_Radar.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 11, Radar",
+          "locator": "11-1, introduction",
+          "quote": "the process of locating targets by means of reflected radio waves (primary radar) or automatically retransmitted radio waves (secondary radar)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cc6c4092961504545e93f1e88b13d55e984568363246d096012d4858e924daf",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "14-21 paras 15 and 18 say radar energy travels only by direct path plus Earth reflection, so an intervening ridge cuts it off until the aircraft climbs. D fails because sky wave is unavailable, C because primary radar uses echoes, and A because altitude reporting is not a primary function.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18bd4eed915d3b0e875d5e/Volume_14_Electronics.pdf": "80aead173a649e6bc39f70ec10961a4b8be93eae2ab77d96b01846bd22c34bac",
+        "https://assets.publishing.service.gov.uk/media/5e18b9a3ed915d3b15939ad9/Volume_11_Radar.pdf": "ebcee2db86dd1e74d59cfff4498baa75378f5be5bdc029d5cf0bcac5c890be77"
+      }
+    },
+    "UKPPLNAV-SAT-011": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Constellations share few bands, so jamming hits most of them.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf",
+          "edition": "UK AIC P 046/2023",
+          "locator": "para 3.3.2",
+          "quote": "As GNSS constellations operate on a limited number of frequency bands, typically any GNSS jamming activity will impact most constellations and risk compromising most receivers within a certain range."
+        },
+        {
+          "claim": "GPS and Galileo are among those sharing allocations.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf",
+          "edition": "UK AIC P 046/2023",
+          "locator": "para 3.3.3",
+          "quote": "These include GPS, GLONASS and Galileo."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ba97add608680dfd09aad42c4c6a8a28b4d493a0938332ec052582155d06643e",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "AIC P 046/2023 para 3.3.2 says constellations use a limited number of bands so jamming affects most of them, and 3.3.3 names GPS and Galileo. They have separate satellites and control networks, and a chart database plays no part in reception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf": "9570cbc5c491e4e70a3bfceaa79a05bb4ba5980ef80172ec30f02945dcadb5dd"
+      }
+    },
+    "UKPPLNAV-SAT-015": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Loss of GNSS can stop airspace warnings and other position-dependent functions.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf",
+          "edition": "UK AIC P 046/2023",
+          "locator": "para 7.5.1",
+          "quote": "Loss of GNSS may also inhibit airspace warnings and other GNSS dependent functions."
+        },
+        {
+          "claim": "Another way to navigate is needed. That stored map data stays available is an inference from the functions named.",
+          "url": "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf",
+          "edition": "UK AIC P 046/2023",
+          "locator": "para 7.5.1",
+          "quote": "Operators should be prepared to revert to alternative forms of navigation in case of performance degradation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6908ef5ced06af37f964614dbaf9a76346eaa68e9ba22e6157970e042a869cb",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "AIC P 046/2023 para 7.5.1 names airspace warnings as inhibited by GNSS loss. Drawn boundaries, stored classes and waypoint selection come from the database and need no position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/aip-supplements/EG_Circ_2023_P_046_en.pdf": "9570cbc5c491e4e70a3bfceaa79a05bb4ba5980ef80172ec30f02945dcadb5dd"
+      }
+    },
+    "UKPPLNAV-SAT-018": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Fly a heading on the direction indicator and check track on the map.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 7, Inflight",
+          "quote": "fly the appropriate heading on the aircraft’s direction indicator and check the track against the Moving Map"
+        },
+        {
+          "claim": "Hold steady headings and correct periodically instead of chasing the line.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 7, Inflight",
+          "quote": "Avoid ‘track crawling’ or chasing the ‘magenta line’ with frequently changing headings – it is better to fly steady headings and periodically correct as required."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc6b8ac1891d8160440e535b4e1a81e92d8c53751c2b0d0d1d67a0d45cde557b",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 29 p. 7 says to fly steady headings on the direction indicator and correct periodically. A and D are the frequent changes it warns against; C ignores the wind that caused the drift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf": "b364d0af7db8311e69da4250e7cac2d49a933bfc3e83cdd048e0678100d974d3"
+      }
+    },
+    "UKPPLNAV-SAT-020": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Satellites send their position and the time, one way.",
+          "url": "https://www.gps.gov/gps",
+          "edition": "GPS.gov, The Global Positioning System, read 30 December 2026",
+          "locator": "Space segment",
+          "quote": "transmit one-way signals that give the current GPS satellite position and time"
+        },
+        {
+          "claim": "The receiver works out its own position from them.",
+          "url": "https://www.gps.gov/gps",
+          "edition": "GPS.gov, The Global Positioning System, read 30 December 2026",
+          "locator": "User segment",
+          "quote": "uses the transmitted information to calculate the user's three-dimensional position and time"
+        },
+        {
+          "claim": "Receivers are passive, so satellites do not track users.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 7, Avionics",
+          "locator": "7-8 para 1",
+          "quote": "As the receivers operate passively there can be an unlimited number of simultaneous users."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5054b8086bbb3b083aacdb0bb71302302204a49070777d423f7a8ce639cd495e",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "GPS.gov says satellites transmit their position and time. Reception time is measured by the receiver, excluding A and C, and satellites do not know a passive user's position, excluding B and C.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gps.gov/gps": "fc30938fa001a25dd03d1108bac5e51e64b0e20eb5ef372c6c4a79c2f3f0d5c7",
+        "https://assets.publishing.service.gov.uk/media/5e18b074ed915d3b08797c2d/Volume_07_Avionics.pdf": "fdf9ffe3c46fc282ff6c86c0483014e90d3e9cc3cc769c67ab611f8f1b5a0872"
+      }
+    },
+    "UKPPLNAV-SAT-021": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "The CAA recommends an accessible paper chart, marked and folded.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 8, Paper Back-Up",
+          "quote": "The CAA recommends that a paper chart be carried which is accessible, marked and folded for the relevant route or area of operation."
+        },
+        {
+          "claim": "Compare ground features with the display in flight.",
+          "url": "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf",
+          "edition": "CAA Safety Sense 29 v2, November 2021",
+          "locator": "p. 8, Paper Back-Up",
+          "quote": "you should also be periodically checking that ground features correspond to the displayed position on the Moving Map device"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "59bba0a08d9f7652e20ef5dfba162b03e471f9e35e39c148605733cad3763678",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 29 p. 8 recommends an accessible paper chart, marked and folded for the route. A second tablet on the same receiver, a coordinate list and screenshots are not that recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/ytknwgk5/safetysense29-moving-maps-v2.pdf": "b364d0af7db8311e69da4250e7cac2d49a933bfc3e83cdd048e0678100d974d3"
+      }
+    },
+    "UKPPLNAV-SAT-023": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "RAIM compares information from several satellites.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 2(d)",
+          "quote": "RAIM compares the information received from a number of satellites and alerts the user to an error."
+        },
+        {
+          "claim": "With enough satellites it can isolate the faulty one.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 2(d)",
+          "quote": "If enough satellites are visible, the function can identify the faulty signal and discard it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7d937585d5d4fe8a0931a5e6456e55cf7a633179b4a5142ea477603464f651e",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 25 section 2(d) says RAIM compares information from a number of satellites and with enough can discard the faulty one. Databases, heading and terrain are not used in that comparison.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf": "f9d5505236fddfb0a137fe030eb33f20f87e4c69e7bda099548837776af1f80b"
+      }
+    },
+    "UKPPLNAV-SAT-024": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "A current database can still be wrong and must be checked against charts and the AIP.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 7(b)",
+          "quote": "Even a current database cannot be automatically assumed to be error free"
+        },
+        {
+          "claim": "The checks are current charts and the AIP.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 7(b)",
+          "quote": "only careful checking against current charts and the AIP may identify these"
+        },
+        {
+          "claim": "NOTAMs must be consulted as well.",
+          "url": "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf",
+          "edition": "CAA Safety Sense 25, October 2009",
+          "locator": "Section 7(b)",
+          "quote": "NOTAMs must still be consulted before flight"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c499acdd053a829dc6e9bcbf4e0d8c3ebd6f35de9340bde2a519eec0f3146fb6",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "Safety Sense 25 section 7(b) says a current database may still be wrong, to check it against current charts and the AIP, and to consult NOTAMs. A omits the AIP and NOTAMs, B checks satellites and C checks only dates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.caa.co.uk/media/zrffibcd/ga_srg_09webssl25october.pdf": "f9d5505236fddfb0a137fe030eb33f20f87e4c69e7bda099548837776af1f80b"
+      }
+    },
+    "UKPPLNAV-ADF-021": {
+      "author": "collector-ukpplnav",
+      "citations": [
+        {
+          "claim": "Keeping the needle on zero is homing.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, chapter 16",
+          "locator": "Chapter 16, Automatic Direction Finder",
+          "quote": "If the pilot continues flight toward the station keeping the needle on 0°, the procedure is called homing to the station."
+        },
+        {
+          "claim": "In a crosswind this needs repeated turns and gives a curved path.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, chapter 16",
+          "locator": "Chapter 16, Automatic Direction Finder",
+          "quote": "If a crosswind exists, the ADF needle continues to drift away from zero. To keep the needle on zero, the aircraft must be turned slightly resulting in a curved flight path to the station."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c63095c7daf1767ab68773f11d27bb42af18ceb468ada51f60494ba85aa3053",
+        "reviewer": "reader-ukpplnav-1",
+        "reason": "PHAK ch. 16 calls keeping the needle on zero homing, and says a crosswind then needs repeated turns and gives a curved path. This is geometry, the same in UK practice. B and C have a straight track, C and D a constant heading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    }
+  }
+}

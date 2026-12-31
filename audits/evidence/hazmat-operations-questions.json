@@ -1,0 +1,230 @@
+{
+  "bank": "data/hazmat-operations-questions.json",
+  "sources": "tools/next100/hazmatops/sources.md",
+  "items": {
+    "HMO-PPE-017": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "Level A has the greatest skin and respiratory protection.",
+          "url": "https://www.epa.gov/emergency-response/personal-protective-equipment",
+          "edition": "EPA web page, read 2026-12-30",
+          "locator": "Level A Protection",
+          "quote": "when the greatest level of skin, respiratory, and eye protection is required."
+        },
+        {
+          "claim": "Level B keeps the highest respiratory protection with less skin protection.",
+          "url": "https://www.epa.gov/emergency-response/personal-protective-equipment",
+          "edition": "EPA web page, read 2026-12-30",
+          "locator": "Level B Protection",
+          "quote": "requiring the highest level of respiratory protection, with lesser level of skin protection."
+        },
+        {
+          "claim": "Hooded chemical-resistant clothing is typical of Level B.",
+          "url": "https://www.epa.gov/emergency-response/personal-protective-equipment",
+          "edition": "EPA web page, read 2026-12-30",
+          "locator": "Level B Protection, examples",
+          "quote": "hooded chemical resistant clothing; coveralls; and outer chemical-resistant boots."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "94b7cfbad9a9a635ae57e7d421f7ed541122a4122e4a1cabcf07833b7c743efd",
+        "reviewer": "reader-hazmatops-1",
+        "reason": "EPA's PPE page puts Level A at the greatest skin, respiratory and eye protection, and Level B at the highest respiratory protection with a lesser level of skin protection. 29 CFR 1910.120 Appendix B Part A.II says the same. So breathing protection is equal and skin protection is lower (A). B fails because skin protection drops; C and D fail because both levels use SCBA or supplied air with escape SCBA. Hooded chemical-resistant clothing is in EPA's Level B examples.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.epa.gov/emergency-response/personal-protective-equipment": "9dff5c16f5cf0a78d77c194c768871a53f74a4ad3f8eeb3342d7fabbecc9e2bf"
+      }
+    },
+    "HMO-CTL-015": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "Absorption comes first, then adsorption of what remains.",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/hazardous%20materials%20operations%20skill%20sheets.pdf",
+          "edition": "PSFA Hazardous Materials Operations Skill Stations, July 2026",
+          "locator": "Station F, Absorption / Adsorption",
+          "quote": "First absorb the HAZMAT spill then apply adsorbent to the remaining product."
+        },
+        {
+          "claim": "The two stages use different materials.",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/hazardous%20materials%20operations%20skill%20sheets.pdf",
+          "edition": "PSFA Hazardous Materials Operations Skill Stations, July 2026",
+          "locator": "Station F, Absorption / Adsorption",
+          "quote": "Use two different materials to complete these tasks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d35fa774da02fa9da20d53654f1e827477773fb56e5d9a1aa16ed50f4112385",
+        "reviewer": "reader-hazmatops-1",
+        "reason": "Station F of the July 2026 PSFA skill sheets tells candidates to absorb the spill first, then apply adsorbent to the remaining product, using two different materials. That gives order and material count together (C). A and D reverse the order; B and D use one material, which the directions rule out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/hazardous%20materials%20operations%20skill%20sheets.pdf": "d6e6b7f15fbedda1470e1a653c1e3868fc5348e535feb3a62325b675684329bf"
+      }
+    },
+    "HMO-HAZ-012": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "Mixed non-bulk loads of Table 2 categories may use DANGEROUS.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-504.pdf",
+          "edition": "49 CFR, October 1, 2025 edition",
+          "locator": "49 CFR 172.504(b)",
+          "quote": "may be placarded with a DANGEROUS placard instead of the separate placarding specified for each of the materials in table 2"
+        },
+        {
+          "claim": "A category at 1,000 kg gross or more from one facility needs its own placard.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-504.pdf",
+          "edition": "49 CFR, October 1, 2025 edition",
+          "locator": "49 CFR 172.504(b)",
+          "quote": "when 1,000 kg (2,205 pounds) aggregate gross weight or more of one category of material is loaded therein at one loading facility"
+        },
+        {
+          "claim": "That category's Table 2 placard is mandatory.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-504.pdf",
+          "edition": "49 CFR, October 1, 2025 edition",
+          "locator": "49 CFR 172.504(b)",
+          "quote": "for that category must be applied."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c751f6bf072396f6dab37be64691450398023db3f93e5dfd38d39074d4725e0",
+        "reviewer": "reader-hazmatops-1",
+        "reason": "49 CFR 172.504(b) allows DANGEROUS for non-bulk packages of two or more Table 2 categories, but requires the category's own placard at 1,000 kg (2,205 lb) aggregate gross or more loaded at one facility. The first trigger is therefore 1,000 kg (D): 500 kg is below it, and 1,500 and 2,000 kg are above the first trigger. I compared eCFR text for 1 July and 3 September 2026: the 2026 amendments changed only the empty-package exception, so (b) is still current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-504.pdf": "571194d4c2b3574b91471bb8620d1789e238fa53a40a883b8ae458b92ceb50c6"
+      }
+    },
+    "HMO-DOC-024": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "The person answering must have, or immediately reach someone with, product knowledge and response and mitigation information.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-604.pdf",
+          "edition": "49 CFR, October 1, 2025 edition",
+          "locator": "49 CFR 172.604(a)(2)",
+          "quote": "has comprehensive emergency response and incident mitigation information for that material, or has immediate access to a person who possesses such knowledge and information."
+        },
+        {
+          "claim": "Callbacks and pagers fail.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-604.pdf",
+          "edition": "49 CFR, October 1, 2025 edition",
+          "locator": "49 CFR 172.604(a)(2)",
+          "quote": "A telephone number that requires a call back (such as an answering service, answering machine, or beeper device) does not meet the requirements"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1bd26909642d29508372aba8d37bc6fb57e3510c3a34935a83094529e009f1d7",
+        "reviewer": "reader-hazmatops-2",
+        "reason": "49 CFR 172.604(a)(2) accepts a number answered by someone who has immediate access to a person who knows the shipped material and has comprehensive emergency response and incident mitigation information for it. Option D now says 'that material's response expert', which can only mean the material in the stem, so it names both the material knowledge and the response role, and a live transfer is immediate access. A is also a live transfer, but a routing supervisor is not described as having either kind of knowledge. B fails because (a)(2) rejects a number that requires a call back, however short the wait. C fails because a page relies on a beeper-style call back, also rejected, even though the engineer may know the product. The explanation matches the rule. The eCFR version history shows no amendment to this section after 11 May 2020, so the 2025 edition is current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-604.pdf": "5b93de4a2d04b7ca9d2c830278a893c5c14a8bfb02bd3a3fc0311999f6590d5f"
+      }
+    },
+    "HMO-ICS-010": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "Incidental releases controlled by employees in the immediate area are not emergency responses.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf",
+          "edition": "29 CFR, 2025 annual edition",
+          "locator": "29 CFR 1910.120(a)(3), Emergency response",
+          "quote": "Responses to incidental releases of hazardous substances where the substance can be absorbed, neutralized, or otherwise controlled at the time of release by employees in the immediate release area, or by maintenance personnel are not considered to be emergency responses within the scope of this standard."
+        },
+        {
+          "claim": "Uncontrolled releases are what emergency response addresses.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf",
+          "edition": "29 CFR, 2025 annual edition",
+          "locator": "29 CFR 1910.120(a)(3), Emergency response",
+          "quote": "which results, or is likely to result, in an uncontrolled release of a hazardous substance."
+        },
+        {
+          "claim": "Post-emergency work follows an emergency response.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf",
+          "edition": "29 CFR, 2025 annual edition",
+          "locator": "29 CFR 1910.120(a)(3), Post emergency response",
+          "quote": "performed after the immediate threat of a release has been stabilized or eliminated and clean-up of the site has begun."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ede76b42166a215345b7d75d238284aca64d948c57aa7a1988562fdd2b0baa0",
+        "reviewer": "reader-hazmatops-1",
+        "reason": "1910.120(a)(3) excludes from emergency response incidental releases that employees in the immediate area can control at the time of release. The stem gives immediate control, local workers and no escalation, so it is incidental (B). A fails because the spill is controlled at once; C fails because a spill has actually happened and the standard has no such class here; D fails because post-emergency response is by definition part of an emergency response, and there was none. The definition is unchanged since the cited edition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf": "0d5f4d9463547c032f503e5f7a0a1de37451b3b232bdb0f99f6c6870c720c4a8"
+      }
+    },
+    "HMO-DEC-001": {
+      "author": "collector-hazmatops",
+      "citations": [
+        {
+          "claim": "The endpoint is preventing foreseeable adverse health effects, with no residue limit stated.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf",
+          "edition": "29 CFR, 2025 annual edition",
+          "locator": "29 CFR 1910.120(a)(3), Decontamination",
+          "quote": "the removal of hazardous substances from employees and their equipment to the extent necessary to preclude the occurrence of foreseeable adverse health affects."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb2087250c32dc3c6b7f8237de9b7eb59760b16356939829335acaffecb1a806",
+        "reviewer": "reader-hazmatops-1",
+        "reason": "1910.120(a)(3) defines decontamination as removal to the extent necessary to preclude foreseeable adverse health effects, which is A. The definition and paragraph (k) set no background level, eight-hour limit or no-detectable-trace endpoint, so B, C and D fail. The explanation restores the word 'foreseeable' and correctly says the definition gives no fixed residue level.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf": "0d5f4d9463547c032f503e5f7a0a1de37451b3b232bdb0f99f6c6870c720c4a8"
+      }
+    }
+  }
+}

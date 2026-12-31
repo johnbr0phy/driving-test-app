@@ -1,0 +1,929 @@
+{
+  "bank": "data/faa-prh-questions.json",
+  "sources": "tools/next100/faaprh/sources.md",
+  "items": {
+    "PRH-PRE-012": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The hazard is assumed to exist between the snapshots.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-1-6, Interpolation of time periods",
+          "quote": "The user should assume the hazardous weather condition is occurring between the snap shots unless informed otherwise."
+        },
+        {
+          "claim": "The official example is the same pattern: absent, present, absent three hours apart.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-1-6, Interpolation of time periods",
+          "quote": "the user should assume the hazard exists from the 0001 hour to the 0559 hour time period"
+        },
+        {
+          "claim": "The assumption yields to a defined start or end time.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-1-6, Interpolation of time periods",
+          "quote": "unless there is a defined initiation or ending time for the hazardous weather"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18-12",
+          "result": "6",
+          "unit": "hours",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "0280b24ef1bd780382f44513fd9956e58845fbdbe14ca1034d52c96efa30dc0c",
+        "reviewer": "reader-faaprh-1",
+        "reason": "AIM 7-1-6 gives this same pattern (no hazard, hazard, no hazard at three-hour steps) and says to assume the hazard from 0001 to 0559. From 12Z to 18Z is 18 - 12 = 6 hours. 3 covers only one gap, and 9 and 12 run past graphics that show no icing.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html": "ac11dfdff23c9dc970b2b73b39acda15fd8a562da9765b660e972c7178db694c"
+      }
+    },
+    "PRH-PRE-018": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "An ATC clearance is needed.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "4-4-6 b",
+          "quote": "An ATC clearance must be obtained prior to operating within a Class B, Class C, Class D, or Class E surface area when the weather is less than that required for VFR flight."
+        },
+        {
+          "claim": "Helicopters must stay clear of clouds.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "4-4-6",
+          "quote": "Helicopters must remain clear of clouds and may operate in Class B, Class C, Class D, and Class E surface areas with less than 1 statute mile visibility."
+        },
+        {
+          "claim": "The night instrument rating and equipment conditions are stated for fixed-wing aircraft only.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "4-4-6",
+          "quote": "Special VFR operations by fixed-wing aircraft are prohibited between sunset and sunrise unless the pilot is instrument rated and the aircraft is equipped for IFR flight."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dbf9b8bdfeabba7b43d2463ffb46cda39c7958456f93c96453baa564c1da5b8d",
+        "reviewer": "reader-faaprh-1",
+        "reason": "AIM 4-4-6 requires an ATC clearance and clear of clouds for helicopters and puts the night instrument rating and equipment conditions on fixed-wing aircraft. I confirmed the same in 91.157(b)(1), (2) and (4). A and D keep the instrument rating, and C and D the instrument equipment, from which helicopters are excepted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html": "72d292cc8be6c3c727e54b0b4cd9a15ba86f3be86cfa1f7273fb206711d85b2c"
+      }
+    },
+    "PRH-PRE-004": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "A 100-hour inspection substitutes only with annual authority and an annual entry.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(a)",
+          "quote": "unless it is performed by a person authorized to perform annual inspections and is entered as an ‘‘annual’’ inspection in the required maintenance records"
+        },
+        {
+          "claim": "Otherwise no 100-hour inspection may stand in for the annual.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(a)",
+          "quote": "No inspection performed under paragraph (b) of this section may be substituted for any inspection required by this paragraph"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4dcee5d0f650a26f36fe7177acd00e1936d81dca9a548dca22621b00720a586",
+        "reviewer": "reader-faaprh-1",
+        "reason": "91.409(a) lets a 100-hour inspection stand in only if performed by a person authorized to perform annuals and entered as an annual. A and C lack the authority. B and C lack the annual entry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "PRH-PRE-006": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Each seat of a later-built rotorcraft needs a shoulder harness meeting the airworthiness standard.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.205(b)(17)",
+          "quote": "For rotorcraft manufactured after September 16, 1992, a shoulder harness for each seat that meets the requirements of § 27.2 or § 29.2 of this chapter"
+        },
+        {
+          "claim": "The paragraph accepts the listed equipment or FAA-approved equivalents, in operable condition. The quote starts after a line-break hyphen in \"FAA-approved\".",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.205(a)",
+          "quote": "equivalents) for that type of operation, and those instruments and items of equipment are in operable condition"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cbf8b19127c62d30f5155d815cad6bfd76f9e2b26694077da2734d5ec2719e5",
+        "reviewer": "reader-faaprh-1",
+        "reason": "91.205(b)(17) requires a shoulder harness for each seat in rotorcraft manufactured after September 16, 1992, and 91.205(a) accepts FAA-approved equivalents in operable condition. A and D limit it to occupied seats. C and D deny equivalents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "PRH-PRE-013": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The rotorcraft reserve is 20 minutes at normal cruise after the first intended landing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(b)",
+          "quote": "assuming normal cruising speed, to fly after that for at least 20 minutes"
+        },
+        {
+          "claim": "Wind and forecast weather are considered.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(b)",
+          "quote": "No person may begin a flight in a rotorcraft under VFR conditions unless (considering wind and forecast weather conditions)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12*20/60",
+          "result": "4",
+          "unit": "gallons",
+          "target": "answer"
+        },
+        {
+          "expression": "12*20/60",
+          "result": "4",
+          "unit": "gallons",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a6109522011f3eb5054a845ebea640c503b8c357773c208eb5eca8ab0b2ed495",
+        "reviewer": "reader-faaprh-1",
+        "reason": "91.151(b) requires 20 minutes at normal cruise after the first intended landing for rotorcraft: 12 x 20/60 = 4 gallons. 3 is 15 minutes, 6 the airplane day reserve and 9 the airplane night reserve.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "PRH-PRE-016": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "By day a helicopter needs half a mile, clear of clouds.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "Table 3-1-1, Class G",
+          "quote": "For helicopters: Day ½ statute mile Clear of clouds"
+        },
+        {
+          "claim": "The row includes exactly 1,200 feet above the surface.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "Table 3-1-1, Class G",
+          "quote": "Class G 1,200 feet or less above the surface (regardless of MSL altitude)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2635120a7e04185b35e9aa9b75da89c16e26a83be5c8b2335debb6e9efdcc6d8",
+        "reviewer": "reader-faaprh-1",
+        "reason": "AIM Table 3-1-1 gives helicopters 1/2 statute mile by day, clear of clouds, in Class G at 1,200 feet or less above the surface, which includes exactly 1,200. 1 mile is the airplane day or helicopter night figure, 3 the airplane night figure, and 1/4 is not in the table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html": "64d1021350a0f244797289da68f78c0c95438232cef2a240f7fbc7a23ea1e2c8"
+      }
+    },
+    "PRH-PRE-017": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The helicopter must be clear of clouds, in the pattern and within half a mile.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.155(b)(1)",
+          "quote": "A helicopter may be operated clear of clouds in an airport traffic pattern within 1⁄2 mile of the runway or helipad of intended landing if the flight visibility is not less than 1⁄2 statute mile."
+        },
+        {
+          "claim": "The exception applies below 1,200 feet above the surface.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.155(b)",
+          "quote": "may be conducted in Class G airspace below 1,200 feet above the surface"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00ec4ff7adb18a939274b0eb8e39078fd424f290fa49a59ebe9dec628120c264",
+        "reviewer": "reader-faaprh-1",
+        "reason": "91.155(b)(1) allows clear of clouds in an airport traffic pattern within 1/2 mile of the runway or helipad with at least 1/2 mile visibility, below 1,200 feet. At night with 3/4 SM the 1-mile table minimum is not met, so this exception is needed. 1 and 2 miles exceed it, and 1/4 is stricter than required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "PRH-PRE-024": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "A heavy pilot and full fuel on one side can affect lateral CG and should be checked.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch06.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Lateral Balance, p. 6-3",
+          "quote": "that could affect the lateral CG, such as a heavy pilot and a full load of fuel on one side of the helicopter, its position should be checked against the CG envelope"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "189439cd104037977e8465acbb428590237eb9613f5ac52998b17b0f727dcbce",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 6-3 names a heavy pilot and full fuel on one side as a situation that could affect lateral CG and calls for a check against the envelope. Longitudinal trim (A) and forward CG (C) concern fore and aft loading. Fuel pressure (B) is not a loading limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch06.pdf": "e150139991b6f6f535ced3032c0cf0307a210eb736837e5bacdc5f596867508e"
+      }
+    },
+    "PRH-PRE-032": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The disk tilts the way the cyclic moves.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch03.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Cyclic Pitch Control, p. 3-3",
+          "quote": "The rotor disk tilts in the same direction the cyclic pitch control is moved."
+        },
+        {
+          "claim": "Cyclic input varies blade angle around the disk rather than evenly.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Rotor Blade Angles, p. 2-14",
+          "quote": "Cyclic feathering changes the blade’s AOA differentially around the rotor disk and creates a differential lift."
+        },
+        {
+          "claim": "An even pitch change is collective, not cyclic.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Rotor Blade Angles, p. 2-13",
+          "quote": "Collective feathering changes angle of incidence equally and in the same direction on all rotor blades simultaneously."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "672ef39abb105b1bffef2fddeaeaab58b0cfa8e0c7bcee88cf90e4bbfd1a6336",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 3-3 tilts the disk in the direction the cyclic moves, and p. 2-14 has cyclic change blade angle differentially around the disk. A and B tilt left, against the input. B and C give the equal change that belongs to collective.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch03.pdf": "0387e355e9c87bc4189e4c71b0eb1faec84d0f19f3a9dbcc41e82dac36020ee6",
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf": "e4d68018907bcb73bee1e5e00a979161d7b116809480355a000b20284be8812d"
+      }
+    },
+    "PRH-PRE-036": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The boom acts as a wing in rotor downwash and supplies part of the hover antitorque.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "NOTAR, p. 4-8",
+          "quote": "flying in the downwash of the rotor system, producing up to 60 percent of the antitorque required in a hover"
+        },
+        {
+          "claim": "The air leaves through slots along the boom.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "NOTAR, p. 4-8",
+          "quote": "The air is expelled through two slots which run the length of the tailboom on the right side"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33f33bf906dae0d860a056299b4b434a26d441aa2ba46dbc6a5875ab21d04fc4",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 4-8: air expelled through two tailboom slots causes the Coanda effect, so the boom acts as a wing in the rotor downwash. The end jet (A) is a separate directional control. Exhaust over stabilizers (B) and a ducted fan (C) are not how this boom force is made.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf": "9968b84ec8f85e3a7478cc4ea5ed7ed38a4a733b4b11c1eaf67232393f5934e2"
+      }
+    },
+    "PRH-PRE-037": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The transmission reduces engine rpm to rotor rpm.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Main Rotor Transmission, p. 4-11",
+          "quote": "The primary purpose of the main rotor transmission is to reduce engine output rpm to optimum rotor rpm."
+        },
+        {
+          "claim": "A worked example gives the ratio as engine rpm to rotor rpm.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Main Rotor Transmission, p. 4-11",
+          "quote": "A rotor speed of 450 rpm would require a 6:1 reduction."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2400/400",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a2a8a7a4da25b72588976a05a4491100474e1837cc91f09a21ce5dbf2cd3e61b",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 4-11 gives the main rotor transmission the job of reducing engine rpm to rotor rpm, and 2,400/400 = 6, matching the 6:1 example. A clutch (B) and freewheeling unit (D) connect or disconnect the drive, and a governor (C) holds rpm. None sets the ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf": "9968b84ec8f85e3a7478cc4ea5ed7ed38a4a733b4b11c1eaf67232393f5934e2"
+      }
+    },
+    "PRH-CHK-009": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Belts and installed harnesses are worn during surface movement as well as takeoff and landing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.107(a)(3)",
+          "quote": "must occupy an approved seat or berth with a safety belt and, if installed, shoulder harness, properly secured about him or her during movement on the surface, takeoff, and landing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ea29415af013abf6e455e67a036ed828682bf16f5e2db56df77c8c9c031c4f8",
+        "reviewer": "reader-faaprh-1",
+        "reason": "91.107(a)(3) requires belts and installed harnesses during movement on the surface, takeoff and landing. Ground taxi is surface movement. Engine start (B) and shutdown (D) are not in themselves movement, and cruise (C) is not listed. The wheeled helicopter and adult limits keep out the float and child exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "PRH-HOV-002": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Ground effect helps up to about one rotor diameter, measured to the disk.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "In Ground Effect, p. 2-12",
+          "quote": "Rotor efficiency is increased by ground effect to a height of about one rotor diameter (measured from the ground to the rotor disk) for most helicopters."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18*2",
+          "result": "36",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "18*2",
+          "result": "36",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2d0ba0bf767e697c207a045978386386ea5a72a17b78aebb95817fb9ea9f2e6c",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 2-12 extends the benefit to about one rotor diameter measured from the ground to the disk: 2 x 18 = 36 feet. 27 is 1.5 radii, 54 is 1.5 diameters and 72 is two diameters.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf": "e4d68018907bcb73bee1e5e00a979161d7b116809480355a000b20284be8812d"
+      }
+    },
+    "PRH-HOV-012": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Lateral cyclic toward the slope holds the skid.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Slope Landing, p. 10-8",
+          "quote": "then apply slight lateral cyclic in the direction of the slope"
+        },
+        {
+          "claim": "More cyclic is needed as the other skid comes down.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Slope Landing, p. 10-8",
+          "quote": "continue to move the cyclic toward the slope to maintain a fixed position"
+        },
+        {
+          "claim": "A slope that cyclic cannot hold is too steep.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Slope Landing, p. 10-8",
+          "quote": "The slope must be shallow enough to hold the helicopter against it with the cyclic during the entire landing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a4949d2f1e8485215fdde7199e57a7d184ec04e243d855cb710d9bfff122a8a",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 10-8 holds position across the slope with cyclic toward the slope, first described as lateral cyclic, and requires a slope shallow enough for that cyclic to hold throughout the landing. Collective (A) lowers the helicopter, pedals (B) keep heading, and longitudinal cyclic (C) acts along the fuselage, not across the slope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf": "897e44e2f1bf493641576c92fb8166db7343ea6676bfec5b3b247d308c41e834"
+      }
+    },
+    "PRH-OFF-012": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The wind effect is lost below the barriers. Lower airspeed is an inference from losing the headwind.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Steep Approach, p. 10-6",
+          "quote": "any wind effect is lost once the aircraft has descended below the barriers surrounding a confined area, causing the aircraft to settle more quickly"
+        },
+        {
+          "claim": "More power may be needed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Steep Approach, p. 10-6",
+          "quote": "Additional power may be needed on a strong wind condition as the helicopter descends below the barriers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d237edca44eff0ca9d917b5cd8e94ac11ca8c07da1ddd84ef011e1c42194adc",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 10-6 states the power half directly: below the barriers wind effect is lost, the aircraft settles faster and additional power may be needed in strong wind. The airspeed half is not in those words but follows from the stem, since losing a headwind on an approach into wind reduces airspeed until the pilot corrects. The FAA says so directly in PHAK Chapter 12 (a headwind lost to a tailwind decreases airspeed), and HFH p. 7-2 links more headwind to more translational lift and less power. A and C have airspeed rising. A and B have power falling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf": "897e44e2f1bf493641576c92fb8166db7343ea6676bfec5b3b247d308c41e834"
+      }
+    },
+    "PRH-OFF-017": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The tail rotor may be out of view, including in a hover.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Confined Area Operations, p. 10-9",
+          "quote": "it is not always visible from the cabin. This not only applies while making the approach, but also while hovering."
+        },
+        {
+          "claim": "Turning the tail into obstructions is the hazard.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Confined Area Operations, p. 10-10",
+          "quote": "After coming to a hover, avoid turning the tail into obstructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bca48600493b2adca3db25cea9e786aa08fbfe19ab4f6d4caf23c78d6161690d",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH pp. 10-9 to 10-10 warns that the tail rotor is not always visible from the cabin, including while hovering, and to avoid turning the tail into obstructions. The mast (B), forward skid tips (C) and cabin doors (D) lie inside the main disk, which the stem says is clear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf": "897e44e2f1bf493641576c92fb8166db7343ea6676bfec5b3b247d308c41e834"
+      }
+    },
+    "PRH-NAV-001": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Confirm a checkpoint by other nearby features such as railroad tracks.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Pilotage, p. 16-12",
+          "quote": "Choose checkpoints that can be readily identified by other features, such as roads, rivers, railroad tracks, lakes, and power lines."
+        },
+        {
+          "claim": "One checkpoint alone is not enough.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, 2023",
+          "locator": "Pilotage, p. 16-12",
+          "quote": "Never place complete reliance on any single checkpoint."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "debd630c6e8cd1c7a9403e309fa72960f5893ec4d8fe79423fe5645173bc389c",
+        "reviewer": "reader-faaprh-1",
+        "reason": "PHAK p. 16-12 says to choose checkpoints readily identified by other features such as railroad tracks. A rail junction on the chart separates similar bridges. Arrival time (B) and heading flown (D) are dead reckoning, and river length (C) does not single out a bridge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "PRH-EMG-001": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Losing tail rotor thrust lets the helicopter drift left.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Practicing Power Failure in a Hover, p. 11-8",
+          "quote": "to keep the helicopter from drifting to the left, to compensate for the loss of tail rotor thrust"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35fe46cbe110ebc6436c02f56d8ccaa7abe9e23fcade4fdb58502daa288645e2",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-8 needs slight right cyclic to keep the helicopter from drifting left, to compensate for the lost tail rotor thrust, for the usual counterclockwise rotor. Right drift (B) is the opposite. Forward (C) and rearward (D) are not the lateral effect of tail thrust.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-004": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "In the left region airspeed is too low to enter autorotation in time.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Height/Velocity Diagram, pp. 7-2 to 7-3",
+          "quote": "primarily due to having insufficient airspeed to enter an autorotative profile in time to avoid a crash"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ccc6659c00604e2438caec02a378526a8f6ce0c28872e93b5e096865751eca0e",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH pp. 7-2 to 7-3 describes the left area as having insufficient airspeed to enter autorotation in time. A and B concern high speed near the ground, the lower right area. C is a climb performance goal, not the task after power loss.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf": "ad8ced83828b4222e699f3d6440da476cc7a22346d696f033e7132b635ee1702"
+      }
+    },
+    "PRH-EMG-007": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Holding altitude and airspeed depends on weight, density altitude and single-engine capability.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Multiengine Emergency Operations, Single-Engine Failure, p. 11-23",
+          "quote": "Whether or not this is possible becomes a function of such combined variables as aircraft weight, density altitude, height above ground, airspeed, phase of flight, and single-engine capability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ab4ab59499e789e9f8f9acbfc90937bb30cc893cacfe083a4de025aec10a75c",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-23 lists aircraft weight, density altitude, airspeed and single-engine capability among the variables. A and D use combined power, which is gone after a failure. B and D use indicated altitude, which is not the listed measure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-009": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The lower-right area is not shown for helicopters that can hover and fly on one engine.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Height/Velocity Diagram, p. 7-3",
+          "quote": "This shaded area at the lower right is not portrayed in H/V diagrams for multiengine helicopters capable of safely hovering and flying with a single engine failure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0655b4c359c5d3e0c1eca6ccd7f4e6d0643a0ac04114c329225327b612cd61fe",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 7-3 says the shaded area at the lower right is not portrayed for multiengine helicopters capable of safely hovering and flying after a single engine failure. The other shaded area is on the left, so B and C name the wrong side, and D is not a shaded area in the diagram.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf": "ad8ced83828b4222e699f3d6440da476cc7a22346d696f033e7132b635ee1702"
+      }
+    },
+    "PRH-EMG-019": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "The second ring forms where flow changes from up to down.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Vortex Ring State, p. 11-9",
+          "quote": "The secondary vortex ring is generated about the point on the blade where the airflow changes from up to down."
+        },
+        {
+          "claim": "It is separate from the tip vortices.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Vortex Ring State, p. 11-9",
+          "quote": "This produces a secondary vortex ring in addition to the normal tip vortices."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9cfe107c859a6ff043b2d441798bdd4112a63afbcbd92a4a851f0b2be2b98680",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-9 generates the secondary ring about the point on the blade where airflow changes from up to down. It is in addition to the tip vortices, which rules out A. Blade grips (B) and the outer wake (D) are not where that reversal happens.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-020": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "Pitch and roll oscillations with little or no collective authority mark the developed state.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Vortex Ring State, p. 11-9",
+          "quote": "the helicopter experiences uncommanded pitch and roll oscillations, has little or no collective authority"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd73246ed1a14d6dc4fce32e524372c36a37f1342fc56431ccf3d523ec1b66f5",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-9 describes the fully developed state as uncommanded pitch and roll oscillations with little or no collective authority. A and C keep normal collective response. B and C have steady attitude.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-021": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "More collective enlarges the stalled area and increases the descent rate.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Vortex Ring State, p. 11-10",
+          "quote": "this only results in increasing the stalled area of the rotor, thereby increasing the rate of descent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dcf5fb49f0560278b235d10ee7d5944b87d7da32030214fd8ad1166f29ce5cf5",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-10: increasing collective only increases the stalled area and thereby the rate of descent. B and D shrink the stalled area, and C and D slow the sink. 'Alone' keeps out the recovery that combines power with lateral cyclic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-028": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "A skid touching a fixed object in a sideward hover can start dynamic rollover.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Dynamic Rollover, p. 11-12",
+          "quote": "if the skid or wheel contacts a fixed object while hovering sideward"
+        },
+        {
+          "claim": "The caught skid is the pivot.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Dynamic Rollover, p. 11-12",
+          "quote": "the right skid contacts an object and becomes the pivot point while the helicopter starts rolling to the right"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b94ce45c374d77d97fb76f61a8d4cbcb8316ab36416cc2856a0ee616d0b355f4",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-12 names a skid contacting a fixed object while hovering sideward as a start of dynamic rollover, with the skid as pivot. Ground resonance (A) is a vibration, mast bumping (B) a hub contact problem, and loss of tail rotor effectiveness (C) an uncommanded yaw.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    },
+    "PRH-EMG-032": {
+      "author": "collector-faaprh",
+      "citations": [
+        {
+          "claim": "An unbalanced rotor excites the airframe at its resonant frequency or a multiple.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Ground Resonance, p. 11-11",
+          "quote": "The unbalanced rotor disk vibrates at the same frequency (or multiple thereof) of the airframe’s resonant frequency"
+        },
+        {
+          "claim": "The natural frequency is what the rotor intensifies.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Ground Resonance, p. 11-11",
+          "quote": "the helicopter’s airframe having a natural frequency that can be intensified by an out-of-balance rotor"
+        },
+        {
+          "claim": "Growth can be destructive within seconds.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf",
+          "edition": "FAA-H-8083-21B, 2019",
+          "locator": "Ground Resonance, p. 11-11",
+          "quote": "This condition can cause a helicopter to self-destruct in a matter of seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33a67be0caee2bc7490fca6563b61d385b6b535992751980b358199c6f527031",
+        "reviewer": "reader-faaprh-1",
+        "reason": "HFH p. 11-11: the unbalanced disk vibrates at the airframe's resonant frequency or a multiple, and engine power makes the oscillation grow. Engine and rotor rpm matching (A) and tip speed matching (B) are not the mechanism, and normal governed speed (C) does not by itself produce resonance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf": "f48372232c7a43d294f3d7713707583c5baabca8f7194fb1ba362e70767e0c17"
+      }
+    }
+  }
+}

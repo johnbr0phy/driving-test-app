@@ -1,0 +1,494 @@
+{
+  "bank": "data/github-foundations-questions.json",
+  "sources": "tools/next100/gh900/sources.md",
+  "items": {
+    "GH900-GIT-021": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Direct conversion is impossible, whatever is renamed, removed or changed. A new account plus repository transfer works.",
+          "url": "https://docs.github.com/en/organizations/managing-organization-settings/converting-an-organization-into-a-user",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "It's not possible to convert an organization into a personal account, but you can create a new personal account and transfer the organization's repositories to it."
+        },
+        {
+          "claim": "The procedure moves the repositories to the new account.",
+          "url": "https://docs.github.com/en/organizations/managing-organization-settings/converting-an-organization-into-a-user",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Procedure, repository transfer step",
+          "quote": "Transfer each organization repository to the new personal account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6957c8f87e6b6e7fffa669d7601bb25b0301b5cae03457b14e7b52f2f50a4c2",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs says an organization cannot be converted into a personal account, but its repositories can be transferred to a new personal account (A). Renaming and removing teams (B), removing members and changing type (C), and converting the owner role (D) all rely on a conversion GitHub says is not possible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/organizations/managing-organization-settings/converting-an-organization-into-a-user": "2653e91726e9363f50db84ed97556d27942b9de23df774720c2fe9142c258374"
+      }
+    },
+    "GH900-GIT-030": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "A single-repository address overrides the global one there and leaves other repositories alone.",
+          "url": "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Setting your email address for a single repository",
+          "quote": "This will override your global Git configuration settings in this one repository, but will not affect any other repositories."
+        },
+        {
+          "claim": "Existing commits keep the earlier address.",
+          "url": "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Setting your commit email address in Git",
+          "quote": "Any commits you made prior to changing your commit email address are still associated with your previous email address."
+        },
+        {
+          "claim": "The new address applies to future commits.",
+          "url": "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Setting your commit email address in Git",
+          "quote": "The new email address you set will be visible in any future commits you push to GitHub from the command line."
+        },
+        {
+          "claim": "With --local, the setting is written to that repository's own configuration file.",
+          "url": "https://git-scm.com/docs/git-config",
+          "edition": "git-config documentation, read 2026-12-30",
+          "locator": "OPTIONS, --local",
+          "quote": "For writing options: write to the repository .git/config file."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "397dcd05ff2d2bd129acecb2804a47ec174042b9dde44b5051987689a7692c40",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs says a single-repository email overrides the global setting there and does not affect other repositories, and earlier commits keep the previous address. git-config confirms --local writes to that repository's .git/config. So only new commits in api change (B). A and D wrongly include web; C and D wrongly rewrite past commits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address": "de2d10ef66bae9052c49ea85c485f91c46d58d2a16fd094910043ef4d3dfa79d",
+        "https://git-scm.com/docs/git-config": "b5207af6fa034a76c01d04aec6ba371db43b66ec95f7b659549ee6ecea449ae0"
+      }
+    },
+    "GH900-GIT-036": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "The commit's snapshot holds every tracked file.",
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/commits?view=azure-devops",
+          "edition": "Microsoft Learn, Azure Repos documentation, read 2026-12-30",
+          "locator": "What's in a commit",
+          "quote": "A snapshot of all tracked files in your repo at the time of the commit."
+        },
+        {
+          "claim": "Unmodified files count in the snapshot along with staged files.",
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/commits?view=azure-devops",
+          "edition": "Microsoft Learn, Azure Repos documentation, read 2026-12-30",
+          "locator": "How Git tracks changes",
+          "quote": "When you create a commit, only staged files and unmodified files are used for the snapshot."
+        },
+        {
+          "claim": "Staging adds the two new files to the snapshot.",
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/commits?view=azure-devops",
+          "edition": "Microsoft Learn, Azure Repos documentation, read 2026-12-30",
+          "locator": "How to stage your changes",
+          "quote": "Stage new files to let Git know you want them added to the snapshot"
+        },
+        {
+          "claim": "The snapshot is not just the five changed files.",
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/commits?view=azure-devops",
+          "edition": "Microsoft Learn, Azure Repos documentation, read 2026-12-30",
+          "locator": "What's in a commit",
+          "quote": "A snapshot isn't the difference between commits, although Git uses snapshots to compute the difference."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7+2",
+          "result": "9",
+          "unit": "files",
+          "target": "answer"
+        },
+        {
+          "expression": "7+2",
+          "result": "nine",
+          "format": "cardinal-en",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "06d1805b0344e94b35c159618ea7f926c67ce1de3481da30087dd3558726aa84",
+        "reviewer": "reader-gh900-1",
+        "reason": "Microsoft's Git documentation says a commit snapshot holds all tracked files, using staged and unmodified files, and that staging adds new files. Seven tracked plus two new staged files is 7+2=9 (D), recomputed. 3 counts only edits, 5 counts only changed files (3+2), and 7 omits the new files. The three edited files are already among the seven.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/azure/devops/repos/git/commits?view=azure-devops": "117f5d216dee0cebd53c1bd37ac180aa5630956ea3566795a244ad7f35044d07"
+      }
+    },
+    "GH900-GIT-040": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "The pull request's changes are rebased onto the latest base.",
+          "url": "https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/keeping-your-pull-request-in-sync-with-the-base-branch",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "About keeping your pull request in sync",
+          "quote": "you can update by merging the base branch into your head branch or by rebasing your changes onto the latest base branch."
+        },
+        {
+          "claim": "A rebase rewrites the branch being rebased, so rebasing the base would change the base instead.",
+          "url": "https://docs.github.com/en/get-started/learning-about-github/github-glossary",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "rebase",
+          "quote": "To reapply a series of changes from a branch to a different base, and reset the HEAD of that branch to the result."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a2608be9720b472bff44c441269cbc5d81e5432b565a745235ac138ee0b42c3",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs says a pull request can be updated by rebasing your changes onto the latest base branch, which means head onto latest base (D). A and C rebase the base branch instead of the proposal. B replays the head on its old starting point, so it picks up none of the newer base commits. The glossary's definition of rebase supports the direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/keeping-your-pull-request-in-sync-with-the-base-branch": "4b3e783e6ef3f792eff06f2ff62cd49d564f0087b6d2c50db332c1246ce35dea",
+        "https://docs.github.com/en/get-started/learning-about-github/github-glossary": "197fc3068b8e60eba32ca17942b078d1806c4d9a041cf08cf77b3586a54eebcb"
+      }
+    },
+    "GH900-GIT-041": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "The revert adds one commit.",
+          "url": "https://docs.github.com/en/desktop/managing-commits/reverting-a-commit-in-github-desktop",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Effect on commit history",
+          "quote": "When you revert to a previous commit, the revert is also a commit."
+        },
+        {
+          "claim": "The reverted commit stays, so nothing is subtracted.",
+          "url": "https://docs.github.com/en/desktop/managing-commits/reverting-a-commit-in-github-desktop",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Effect on commit history",
+          "quote": "The original commit also remains in the repository's history."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8+1",
+          "result": "Nine",
+          "format": "cardinal-en",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "81f7f86d69bc00465a6d9faaa82af084a561e6e1194c332f8a5bb926836a764c",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs for Desktop says the revert is also a commit and the original commit remains in the history. Eight existing commits plus one is 8+1=9 (A), recomputed. Seven treats the revert as a deletion, eight ignores the new commit, and ten adds one too many.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/desktop/managing-commits/reverting-a-commit-in-github-desktop": "e07a25e9aa226f543ae32e6a42c6c19dbfc1c4cca5c1b429a966fb5066075e1f"
+      }
+    },
+    "GH900-GIT-053": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Git tracks and records changes.",
+          "url": "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "GitHub and Git",
+          "quote": "Git is a version control system that tracks changes to files. It lets you work on your own copy of a project, record a history of your changes"
+        },
+        {
+          "claim": "GitHub hosts the repositories and adds the collaboration tools.",
+          "url": "https://docs.github.com/en/get-started/start-your-journey/what-is-github",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "GitHub and Git",
+          "quote": "GitHub builds on Git by hosting your Git projects, called repositories, in the cloud, as well as adding planning and collaboration tools"
+        },
+        {
+          "claim": "Committing is a Git function.",
+          "url": "https://docs.github.com/en/get-started/using-git/about-git",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Basic Git commands, git commit",
+          "quote": "git commit saves the snapshot to the project history and completes the change-tracking process."
+        },
+        {
+          "claim": "Staging belongs to Git, not GitHub.",
+          "url": "https://docs.github.com/en/get-started/using-git/about-git",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Basic Git commands, git add",
+          "quote": "git add stages a change. Git tracks changes to a developer's codebase"
+        },
+        {
+          "claim": "Code review is a GitHub function, not a Git one.",
+          "url": "https://docs.github.com/en/get-started/using-git/about-git",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "How GitHub works",
+          "quote": "GitHub hosts Git repositories and provides developers with tools to ship better code through command line features, issues (threaded discussions), pull requests, code review"
+        },
+        {
+          "claim": "Local commits are sent on to the shared remote.",
+          "url": "https://docs.github.com/en/get-started/using-git/about-git",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Basic Git commands, git push",
+          "quote": "git push updates the remote repository with any commits made locally to a branch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85df65681a7f71c58ab97ad87b750c565d43fd4cd3f2c63413662acd6b5f7103",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs describes Git as the version control system that records a history of changes and GitHub as hosting repositories in the cloud (A). B reverses hosting and gives GitHub staging, which is git add. C gives GitHub commits and Git reviews, but git commit records and GitHub provides review. D gives Git account management, which is GitHub's, and GitHub the tracking of edits, which is Git's.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/get-started/start-your-journey/what-is-github": "e00ddb5877d14fe90fae096cabb3eb9d8563d5a673ea5df8dc4abb4137a00342",
+        "https://docs.github.com/en/get-started/using-git/about-git": "aea2d661e40c702318421dcb6ac3c6d346bef14af186a3c798bce536aaf7cae2"
+      }
+    },
+    "GH900-COL-007": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Both repositories need the same owner, which excludes the different-owner options.",
+          "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/transferring-an-issue-to-another-repository",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Note on transfers",
+          "quote": "You can only transfer issues between repositories owned by the same user or organization account."
+        },
+        {
+          "claim": "A public destination is blocked for a private repository's issue.",
+          "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/transferring-an-issue-to-another-repository",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Note on transfers",
+          "quote": "A private repository issue cannot be transferred to a public repository."
+        },
+        {
+          "claim": "Open issues can be transferred.",
+          "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/transferring-an-issue-to-another-repository",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "you can transfer open issues to other repositories."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b38daec9fef0a505de80eb4b5c1eeaf453ed805295a827fdf84b8dababa20895",
+        "reviewer": "reader-gh900-1",
+        "reason": "The transfer page allows issue transfers only between repositories owned by the same user or organization, and bars moving a private repository's issue to a public repository. Only a private repository with the same owner meets both (C). A fails on visibility, B on ownership and D on both. The page confirms open issues can be transferred.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/transferring-an-issue-to-another-repository": "99f60dcefd836c7f989bbff793e2b3eca35d59e6875e7bf6b35533780ea06b21"
+      }
+    },
+    "GH900-COL-026": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Undo adds a new event, rather than removing, editing or hiding events.",
+          "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/marking-issues-or-pull-requests-as-a-duplicate",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Unmarking duplicates",
+          "quote": "You can unmark duplicate issues and pull requests by clicking Undo in the timeline. This will add a new timeline event, indicating that the issue or pull request was unmarked."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2887e7308b2e9056833184113f05e095d256ccb35edfbfabd810c151b05669b",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub Docs says clicking Undo in the timeline unmarks the duplicate and adds a new timeline event saying so (B). Because an event is added, it does not work by removing (A) or editing (C) the original event, and the page describes no hiding from others (D). The page covers pull requests as well as issues.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/marking-issues-or-pull-requests-as-a-duplicate": "dfe2ff8b989e6267f5993e867b11371f062cd14e228cd1ca90dd1bc779925bc7"
+      }
+    },
+    "GH900-DEV-012": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Several codespaces can exist on one branch, so no replacement or new branch is needed.",
+          "url": "https://docs.github.com/en/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "About creating a codespace for a repository",
+          "quote": "You can create more than one codespace per repository or even per branch."
+        },
+        {
+          "claim": "A fork arises for a person with only read access when they commit or push, not because the branch has another codespace.",
+          "url": "https://docs.github.com/en/codespaces/about-codespaces/deep-dive",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Committing and pushing your changes",
+          "quote": "If you only have read access to a repository, then you can create a codespace for the repository as long as you can fork it. When you make a commit from the codespace, or push a new branch, GitHub Codespaces either automatically creates a fork"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f76580c8604094f75fcf2b22f24333da6970e84925d0bd17843d56234d2135b",
+        "reviewer": "reader-gh900-1",
+        "reason": "The Codespaces page says you can create more than one codespace per repository or even per branch, so both stay on that branch (D). That rules out replacing the first (A) and needing a new branch (C). The deep-dive page ties forks to read-only users who commit or push, not to a second codespace (B).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository": "d585003d3723cd7d40283f175f794dbf4370c21cc9e4687c9bd5cfec7207c1f0",
+        "https://docs.github.com/en/codespaces/about-codespaces/deep-dive": "18c315c66ebc943e681c21fd212f42ab7c54fba9783cf0bb1aa1ee53af64d762"
+      }
+    },
+    "GH900-DEV-023": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "Both plans put credits in a shared pool.",
+          "url": "https://docs.github.com/en/copilot/get-started/plans",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Organization and enterprise plans, How the billing models differ",
+          "quote": "Copilot Business and Copilot Enterprise charge a monthly fee per seat and include a shared pool of AI credits."
+        },
+        {
+          "claim": "Enterprise contributes more per seat.",
+          "url": "https://docs.github.com/en/copilot/get-started/plans",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Organization and enterprise plans, How the billing models differ",
+          "quote": "Copilot Enterprise includes more credits per seat and priority access to new models and features."
+        },
+        {
+          "claim": "Seat credits are pooled, not reserved for each user.",
+          "url": "https://docs.github.com/en/copilot/get-started/plans",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Organization and enterprise plans, credit allowances",
+          "quote": "These licenses contribute credits to a shared pool, and usage beyond the pool is charged"
+        },
+        {
+          "claim": "Policies and spending controls apply.",
+          "url": "https://docs.github.com/en/copilot/get-started/plans",
+          "edition": "GitHub.com documentation, read 2026-12-30",
+          "locator": "Introduction to plans",
+          "quote": "Feature and model availability is subject to administrator policies and spending controls."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0e4130789232bdf14d57d147e6e80889185365b030b4aafc5eb9e0c9e03977c",
+        "reviewer": "reader-gh900-1",
+        "reason": "The Copilot plans page says Business and Enterprise include a shared pool of AI credits and Enterprise includes more per seat, currently 3,900 against 1,900 per user per month (C). A and D have the amount backwards. B and D wrongly reserve credits per user, while the page says licenses contribute to a shared pool. The policy and spending control statement is also on that page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.github.com/en/copilot/get-started/plans": "eb5490c1571013f9f3878554dd2a2ad13914ded88757799ee437a1d239254ce4"
+      }
+    },
+    "GH900-COM-007": {
+      "author": "collector-gh900",
+      "citations": [
+        {
+          "claim": "InnerSource is open source practice applied to proprietary software.",
+          "url": "https://github.com/resources/articles/innersource",
+          "edition": "GitHub Resources article, July 29, 2024, read 2026-12-30",
+          "locator": "An introduction to innersource",
+          "quote": "Innersource is a development methodology where engineers build proprietary software using best practices from large-scale open source projects"
+        },
+        {
+          "claim": "Contributions come from across the company, not one team.",
+          "url": "https://github.com/resources/articles/innersource",
+          "edition": "GitHub Resources article, July 29, 2024, read 2026-12-30",
+          "locator": "Participation is critical",
+          "quote": "welcome contributions from across your organization"
+        },
+        {
+          "claim": "The code can stay private.",
+          "url": "https://github.com/resources/articles/innersource",
+          "edition": "GitHub Resources article, July 29, 2024, read 2026-12-30",
+          "locator": "An open source community behind your firewall",
+          "quote": "You don’t necessarily have to share proprietary software publicly or invite any outside individuals to view source code or access innersource projects"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db372e167133c9c5d24531a19744fbc6e8cd69c923e028da74797c1739ca164e",
+        "reviewer": "reader-gh900-1",
+        "reason": "GitHub's innersource article defines it as building proprietary software using best practices from large open source projects (C). A and D fail because the software is proprietary, not public. B and D fail because the article calls for contributions from across the organization, not one team. It also says code need not be shared publicly, supporting the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://github.com/resources/articles/innersource": "e6941ed686b4585ee2341bac8258d3545f88b260669dde34cc5e2885197c391c"
+      }
+    }
+  }
+}

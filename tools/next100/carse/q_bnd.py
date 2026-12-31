@@ -47,7 +47,7 @@ Q = [
      "With an inverted curve the yields fall as maturity lengthens. A rise or fall confined to the middle maturity produces a bend in the curve.",
      "F052 OSC, Factors that affect bond prices and how to monitor them, What are bond yield curves and how are they used?, 3. Inverted (or negative) yield curve."),
 
-    ("A 4% bond has two years left just after paying a semi-annual coupon. At a 3% half-year yield, what is its price per $100 repayable at maturity?",
+    ("A 4% semi-annual bond has two years left and just paid a coupon. At a 3% half-year yield, what is its price per $100?",
      "$96.28",
      ["$98.09", "$94.51", "$86.14"],
      "Discount the four $2 coupons at 3% for one, two, three and four periods, then discount the $100 principal for four periods. The present values total $7.43 for coupons and $88.85 for principal, giving $96.28 rounded.",
@@ -59,7 +59,7 @@ Q = [
      "A buyer seeking 5.0% from a bond paying 4.5% needs a price below par. The gain at redemption supplements the coupons. Matching rates imply a price at par.",
      "F054 OpenStax Principles of Finance 10.2, The Relationship of Yield to Maturity and Coupon Rate to Bond Prices."),
 
-    ("An option-free bond has modified duration of 6.4 years. If a flat yield curve rises 15 basis points, what price change does duration predict?",
+    ("An option-free bond has a modified duration of 6.4. If yields rise 15 basis points, what price change does duration predict?",
      "A 0.96% decrease",
      ["A 0.96% increase", "A 0.48% decrease", "A 0.48% increase"],
      "A rise of 15 basis points is 0.0015 in decimal form. Multiplying by negative modified duration gives −6.4 × 0.0015 = −0.0096, or an estimated 0.96% fall.",
@@ -89,9 +89,9 @@ Q = [
      "CIRO requires dealers to detect charges above their own limits and ensure each departure is justified. Client agreement on price alone does not explain the excess mark-up.",
      "F059 CIRO IDPC 7103(2)(vi)(a) and (b), retail debt pricing policies and monitoring."),
 
-    ("A Canadian debt trader reviews four deals. Which one does CIRO's manifest error rule prohibit completing?",
-     "Obvious entry error, price far outside the market",
-     ["Obvious entry error, price within the spread", "Deliberate concession, price within the spread", "Deliberate concession, price far outside the market"],
+    ("Which debt trade does CIRO's manifest error rule prohibit completing?",
+     "Obvious entry error, price far off market",
+     ["Obvious entry error, price within the spread", "Deliberate concession, price within the spread", "Deliberate concession, price far off market"],
      "The proposed or agreed price must be clearly outside the prevailing market because of a manifest error. A deliberate concession may raise other concerns, but lacks that mistake.",
      "F060 CIRO IDPC 7110(1)(vi), Taking unfair advantage."),
 ]

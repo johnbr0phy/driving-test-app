@@ -17,7 +17,7 @@ Q = [
      "Canadian guidance on derivatives party agreements includes custody arrangements for initial margin where applicable. This identifies how the posted assets are held.",
      "F096 93-101CP section 34, Derivatives party agreement, initial margin and valuation, p. 32 para 2"),
 
-    ("You bid for 14 futures at a limit of 97.25. Six are offered at 97.20 and ten at 97.30. Partial fills are allowed. How many remain after immediate matching?",
+    ("You bid 97.25 for 14 futures. Six are offered at 97.20 and ten at 97.30. After immediate partial fills, how many remain?",
      "8",
      ["0", "4", "6"],
      "Only the six offered at 97.20 meet the price limit. Subtract that fill from 14, leaving eight to buy.",
@@ -29,7 +29,7 @@ Q = [
      "Triggering releases a market order. If buyers are available only at lower prices, the seller can receive less than $42.",
      "F098 CFTC Glossary, Stop Order and Market Order, and CIRO risk disclosure on stop orders, GN-3200-24-001 Attachment A, Hedging and risk management strategies, para 2"),
 
-    ("An execution engine fails to stop after filling its target. Repeated orders reach the exchange without new instructions. Which trading risk materialized?",
+    ("An execution engine fails to stop after filling its target and keeps sending orders. Which trading risk is this?",
      "A runaway algorithm",
      ["A manual quantity error", "A delayed market data feed", "A lost network connection"],
      "A coding fault can keep releasing unintended orders after the target is met. Repeated reports or quotes alone do not show that the program is submitting more trades.",
@@ -89,13 +89,13 @@ Q = [
      "Availability and the expense of arranging the transaction matter when assessing the charge. The dealer acts for the client in this trade.",
      "F108 IDPC 3122(4)(i)-(ii)"),
 
-    ("An order enters at 09:13. The client requests withdrawal at 09:28. The venue cancels at 09:29 and confirms at 09:31. Which time does IDPC 3815(1)(v) require where feasible?",
+    ("An order enters at 09:13. The client asks to cancel at 09:28, the venue cancels at 09:29 and confirms at 09:31. Where feasible, which must the dealer record as the cancellation time?",
      "09:29",
      ["09:13", "09:28", "09:31"],
      "The time of cancellation is 09:29. The request comes earlier and the confirmation arrives later. The entry time is a separate record.",
      "F109 IDPC 3815(1)(i) and (v)"),
 
-    ("At order entry a dealer combines three clients' futures instructions in an omnibus account. What allocation details must its order record show?",
+    ("A dealer combines three clients' futures orders in an omnibus account. What allocation details must the record show at order entry?",
      "Component accounts and intended split",
      ["Component accounts and final split", "Clearing accounts and intended split", "Clearing accounts and final split"],
      "The record identifies the accounts represented and how the dealer intends to divide the execution among them.",
@@ -167,13 +167,13 @@ Q = [
      "The short option minimum totals $920 + $280 = $1,200. Use the larger of this minimum and the scan. Do not add them together.",
      "F121 CDCC Risk Manual November 30, 2026 p. 26, 7.1 and 7.1.1, Short Option Minimum"),
 
-    ("In one CDCC combined commodity, two positions return -$700 and +$400 in one scenario, +$100 and -$600 in the other. What is scanning risk across these scenarios?",
+    ("Two positions in one CDCC combined commodity return -$700 and +$400 in scenario one, and +$100 and -$600 in scenario two. What is the scanning risk?",
      "$500",
      ["$300", "$700", "$1,300"],
      "Add the results within each scenario before comparing losses. The first loses $300 and the second loses $500, so the highest loss is $500.",
      "F122 CDCC Risk Manual November 30, 2026 p. 26, 7.1 and 7.1.1, Scanning Risk"),
 
-    ("Matching offsetting positions sit in CDCC gross client margin and non-gross accounts. What share of the smaller requirement can be offset between them?",
+    ("Matching offsetting positions sit in CDCC gross client margin and non-gross accounts. How much of the smaller requirement can be offset?",
      "0%",
      ["25%", "50%", "100%"],
      "CDCC excludes offsets between these two regimes. Even matching economic exposures do not create a credit across that boundary.",

@@ -2,6 +2,407 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "indra",
+      "name": "IIBF Debt Recovery Agents",
+      "region": "IN",
+      "engine": "v1",
+      "owner": "Indian Institute of Banking & Finance",
+      "siblings": [
+        "injaiib",
+        "ibpspo"
+      ],
+      "search": [
+        "IIBF DRA",
+        "Debt Recovery Agents",
+        "Debt Recovery Agent",
+        "DRA"
+      ],
+      "notDuplicate": "IIBF tests debt recovery agents after accredited training. JAIIB tests banking associates, and the IIBF AML/KYC certificate addresses customer due diligence."
+    },
+    {
+      "id": "inamlkyc",
+      "name": "IIBF Anti-Money Laundering and Know Your Customer",
+      "region": "IN",
+      "engine": "v1",
+      "owner": "Indian Institute of Banking & Finance",
+      "siblings": [
+        "injaiib",
+        "cams"
+      ],
+      "search": [
+        "IIBF AML KYC",
+        "AML/KYC",
+        "1002",
+        "Anti Money Laundering and Know Your Customer"
+      ],
+      "notDuplicate": "IIBF awards a separate Indian AML/KYC certificate. JAIIB is a general banking qualification, DRA tests debt recovery, and ACAMS awards CAMS under a global framework."
+    },
+    {
+      "id": "ciilm1",
+      "name": "CII London Market Insurance Essentials LM1",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Chartered Insurance Institute",
+      "siblings": [
+        "ukcemap2",
+        "pnc",
+        "insurance"
+      ],
+      "search": [
+        "CII LM1",
+        "London Market Insurance Essentials",
+        "CII London Market"
+      ]
+    },
+    {
+      "id": "cpco",
+      "name": "Certified Professional Compliance Officer CPCO",
+      "region": "US",
+      "engine": "v1",
+      "owner": "AAPC",
+      "siblings": [
+        "cpc",
+        "cca",
+        "cams"
+      ],
+      "search": [
+        "AAPC CPCO",
+        "Certified Professional Compliance Officer",
+        "CPCO"
+      ]
+    },
+    {
+      "id": "series27",
+      "name": "FINRA Series 27 Financial and Operations Principal",
+      "region": "US",
+      "engine": "v1",
+      "owner": "Financial Industry Regulatory Authority",
+      "siblings": [
+        "series24",
+        "series7",
+        "series26"
+      ],
+      "search": [
+        "FINRA Series 27",
+        "Series 27 FINOP",
+        "Financial and Operations Principal"
+      ],
+      "notDuplicate": "The separate FINRA Series 27 outline covers broker-dealer financial responsibility, capital and reporting. Series 24 and 26 are different principal qualifications. Series 7 is a representative qualification."
+    },
+    {
+      "id": "ukpplperf",
+      "name": "UK PPL Flight Performance and Planning",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplnav",
+        "ukpplmet",
+        "ukpplflight",
+        "iepplperf"
+      ],
+      "search": [
+        "UK PPL 030",
+        "UK CAA Flight Performance and Planning",
+        "UK PPL flight planning",
+        "CAP2090B"
+      ],
+      "notDuplicate": "UK CAA CAP2090B identifies UK PPL 030 Flight Performance and Planning as a standalone pilot theory paper. The road theory test covers motorists. Papers 060 and 081 cover navigation and principles of flight respectively. Ireland's IAA P70 is a separate regulator's examination."
+    },
+    {
+      "id": "feenv",
+      "name": "FE Environmental",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "fecivil",
+        "pecivilwr",
+        "wastewaterop"
+      ],
+      "search": [
+        "FE Environmental",
+        "NCEES FE Environmental",
+        "Fundamentals of Engineering Environmental"
+      ]
+    },
+    {
+      "id": "petfs",
+      "name": "PE Mechanical Thermal and Fluid Systems",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "femech",
+        "peciviltr"
+      ],
+      "search": [
+        "NCEES Thermal and Fluid Systems",
+        "Mechanical PE Thermal",
+        "PE TFS"
+      ]
+    },
+    {
+      "id": "apmpfq",
+      "name": "APM Project Fundamentals Qualification",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Association for Project Management",
+      "siblings": [
+        "prince2",
+        "capm",
+        "pmp"
+      ],
+      "search": [
+        "APM PFQ",
+        "Project Fundamentals Qualification",
+        "APM Project Fundamentals"
+      ]
+    },
+    {
+      "id": "feother",
+      "name": "FE Other Disciplines",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "feee",
+        "femech",
+        "fecivil"
+      ],
+      "search": [
+        "NCEES FE Other Disciplines",
+        "FE Other",
+        "Fundamentals of Engineering Other Disciplines"
+      ],
+      "notDuplicate": "NCEES lists Other Disciplines as a separate FE examination with its own specification. The Electrical and Computer FE is a different exam. Other Disciplines includes fluids, thermodynamics and mechanics of materials."
+    },
+    {
+      "id": "fechem",
+      "name": "FE Chemical",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "femech",
+        "fecivil",
+        "feee"
+      ],
+      "search": [
+        "NCEES FE Chemical",
+        "FE Chemical",
+        "Fundamentals of Engineering Chemical"
+      ]
+    },
+    {
+      "id": "pehvac",
+      "name": "PE Mechanical HVAC and Refrigeration",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "femech",
+        "peciviltr",
+        "hvacjourney"
+      ],
+      "search": [
+        "PE HVAC",
+        "PE Mechanical HVAC and Refrigeration",
+        "NCEES HVAC",
+        "Mechanical PE HVAC"
+      ]
+    },
+    {
+      "id": "warst",
+      "name": "Western Australia Recreational Skipper's Ticket",
+      "region": "AU",
+      "engine": "v1",
+      "owner": "WA Department of Transport and Major Infrastructure",
+      "siblings": [
+        "nswboat",
+        "vicboat",
+        "nzboat"
+      ],
+      "search": [
+        "WA RST",
+        "Western Australia skipper's ticket",
+        "WA Recreational Skippers Ticket",
+        "RST theory"
+      ]
+    },
+    {
+      "id": "calpccle",
+      "name": "California LPCC Law and Ethics Examination",
+      "region": "US",
+      "engine": "v1",
+      "owner": "California Board of Behavioral Sciences",
+      "siblings": [
+        "calmftle",
+        "calcswle",
+        "ncmhce"
+      ],
+      "search": [
+        "California APCC law and ethics",
+        "California LPCC Law and Ethics",
+        "LPCC law ethics",
+        "580502"
+      ],
+      "notDuplicate": "Pearson VUE lists 580502 specifically for professional clinical counselors. The LMFT and LCSW law and ethics examinations serve different professions and the NCMHCE is a separate clinical exam."
+    },
+    {
+      "id": "ukmott",
+      "name": "DVSA MOT Tester Annual Assessment Group B",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "Driver and Vehicle Standards Agency",
+      "siblings": [
+        "ukadi",
+        "ukcpc2"
+      ],
+      "search": [
+        "MOT tester assessment",
+        "MOT annual training",
+        "Group B MOT assessment",
+        "DVSA annual assessment"
+      ]
+    },
+    {
+      "id": "soafm",
+      "name": "SOA Exam FM Financial Mathematics",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "owner": "Society of Actuaries",
+      "siblings": [
+        "soap",
+        "cfal1"
+      ],
+      "search": [
+        "SOA Exam FM",
+        "actuarial FM",
+        "financial mathematics exam",
+        "Exam FM"
+      ]
+    },
+    {
+      "id": "ukpplhpl",
+      "name": "UK CAA PPL Human Performance (040)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "faapvt",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Human Performance",
+        "CAA PPL 040",
+        "PPL HPL",
+        "Human Performance and Limitations",
+        "UK PPL Human Factors"
+      ],
+      "notDuplicate": "The CAA lists Human Performance 040 under CAP2090C as a separate paper for UK aeroplane and helicopter PPL candidates. UK PPL 081 covers Principles of Flight and 050 covers Meteorology. UK car theory tests drivers. Ireland's IAA P90 covers Navigation, and US FAA and Australian CASA private pilot knowledge tests follow their own national syllabuses."
+    },
+    {
+      "id": "ukpplnav",
+      "name": "UK CAA PPL Navigation (060)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Navigation",
+        "CAA PPL 060",
+        "CAP2090E",
+        "UK private pilot navigation",
+        "UK PPL theory"
+      ],
+      "notDuplicate": "UK Part-FCL FCL.215 and CAA CAP2090E specify the separate 060 Navigation paper for aeroplane and helicopter private pilots. The IAA sets Irish P90 under a different authority and syllabus. UK 081 Principles of Flight and 050 Meteorology test different subjects. UK car theory covers driving, and the CASA and FAA private pilot exams are Australian and US qualifications."
+    },
+    {
+      "id": "iepplperf",
+      "name": "Ireland PPL(A) Flight Performance and Planning P70",
+      "region": "IE",
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iepplnav",
+        "faapvt"
+      ],
+      "sells": 1,
+      "search": [
+        "Ireland PPL Performance",
+        "P70 IAA",
+        "PPL Flight Planning"
+      ],
+      "notDuplicate": "Ireland lists P70 Flight Performance and Planning as a separate examination from P90 Navigation. This paper tests loading, balance, runway and airborne performance, fuel and flight planning against Irish and EASA requirements."
+    },
+    {
+      "id": "fmcsame",
+      "name": "FMCSA National Registry Medical Examiner Certification Test",
+      "owner": "Federal Motor Carrier Safety Administration (FMCSA)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fnp",
+        "pance"
+      ],
+      "search": [
+        "NRCME",
+        "FMCSA medical examiner",
+        "DOT medical examiner",
+        "National Registry of Certified Medical Examiners"
+      ],
+      "notDuplicate": "FMCSA certifies clinicians to assess interstate commercial drivers. The CDL and school bus tests assess drivers. The FNP and PANCE examinations test general clinical practice, and NREMT certifies emergency medical personnel."
+    },
+    {
+      "id": "caexec",
+      "name": "CIRO Director and Executive Exam",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Canadian Investment Regulatory Organization",
+      "siblings": [
+        "casupe",
+        "cacire",
+        "cacte",
+        "carse",
+        "caise",
+        "cade"
+      ],
+      "search": [
+        "CIRO Director and Executive",
+        "CIRO Director Exam",
+        "CIRO Executive Exam",
+        "CIRO UDP"
+      ],
+      "notDuplicate": "IDPC 2603(1)(i)(j) and (k) specify the Director and Executive Exam for qualifying directors, the Ultimate Designated Person and other covered executives. Its governance and risk syllabus is distinct from the Supervisor, CIRE, Trader, Retail, Institutional, Derivatives and chief officer exams."
+    },
+    {
+      "id": "ukpplmet",
+      "name": "UK CAA PPL Meteorology (050)",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "iepplnav",
+        "auppla"
+      ],
+      "search": [
+        "UK PPL Meteorology",
+        "CAA PPL 050",
+        "PPL Met",
+        "UK private pilot weather",
+        "UK PPL theory"
+      ],
+      "notDuplicate": "The UK CAA lists 050 Meteorology for Part-FCL PPL aeroplane and helicopter candidates as its own paper under CAP2090D. UK PPL 081 tests aeroplane Principles of Flight under CAP2090G. UK car theory is a driving exam. The Irish Navigation paper and Australian and US private pilot exams use other national syllabuses."
+    },
+    {
       "id": "casupe",
       "name": "CIRO Supervisor Exam",
       "region": "CA",
@@ -6360,6 +6761,24 @@
         "nicet fire alarm"
       ],
       "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ccorig2",
+      "name": "CCO Rigger Level II written exam",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Commission for the Certification of Crane Operators",
+      "siblings": [
+        "ncccorigger",
+        "nccco"
+      ],
+      "sells": 1.0,
+      "search": [
+        "rigger level 2",
+        "NCCCO RIG II",
+        "CCO Rigger Level II"
+      ],
+      "notDuplicate": "The Level II written credential has its own 50-question paper that tests planning, center of gravity and component selection. The existing ncccorigger bank prepares for Rigger Level I and Signalperson. Mobile Crane Core tests the operator."
     },
     {
       "id": "ncccorigger",

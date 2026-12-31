@@ -30,6 +30,7 @@ The Pennsylvania Emergency Management Agency (PEMA) hosts the FEMA manual. Only 
 - [EPA booms, types, elements and wave limitations for floating oil](https://www.epa.gov/emergency-response/booms) (fetched 2026-12-29).
 - [eCFR title currency, Titles 29 and 49 through December 23, 2026](https://www.ecfr.gov/api/versioner/v1/titles.json) (fetched 2026-12-29).
 - [29 CFR 1910.120(a)(3) and (q), response levels, site safety and PPE, with guidance in Appendices B, C and E](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120) (fetched 2026-12-29).
+- [29 CFR 1910.120, 2025 annual edition](https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-120.pdf) (fetched 2026-12-30). Official copy of the same rule.
 - [OSHA Standards Improvement Project, May 2019 final rule, section 1910.120](https://www.govinfo.gov/content/pkg/FR-2019-05-14/html/2019-07902.htm) (fetched 2026-12-29).
 - [29 CFR 1910.134(b), (d), (f) to (h) and Appendices B-1 and B-2, respiratory protection](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-I/section-1910.134) (fetched 2026-12-29).
 - [OSHA September 2019 fit testing amendment and effective date](https://www.govinfo.gov/content/pkg/FR-2019-09-26/pdf/2019-20686.pdf) (fetched 2026-12-29).
@@ -50,6 +51,8 @@ Only hazard and safety data sheet (SDS) concepts common to the pre-transition an
 Use the federal Hazardous Materials Regulations to interpret clues available from a safe location or through the carrier. The practice excludes shipper compliance calculations, reportable quantity thresholds and cargo handling procedures. Dates below identify the reviewed section versions. They need not be the dates when individual provisions first took effect.
 
 - [49 CFR 171.8, packaging, packing groups and residue](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8) (fetched 2026-12-29).
+- [49 CFR 172.504, general placarding, October 1, 2025 edition](https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-504.pdf) (fetched 2026-12-30). The August 2026 amendment changes paragraph (d) only.
+- [49 CFR 172.604, emergency response telephone number, October 1, 2025 edition](https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol2/pdf/CFR-2025-title49-vol2-sec172-604.pdf) (fetched 2026-12-30).
 - [eCFR 171.8 amendment history](https://www.ecfr.gov/api/versioner/v1/versions/title-49.json?part=171&section=171.8) (fetched 2026-12-29).
 - [December 1, 2026 version of 171.8 for comparison](https://www.ecfr.gov/on/2026-12-01/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8) (fetched 2026-12-29).
 - [49 CFR 173.2, hazard classes and divisions](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-A/section-173.2) (fetched 2026-12-29).

@@ -68,9 +68,10 @@ def multi(test, skill, diff, stem, options, expl, n=2):
     return q
 
 
-def numeric(test, skill, diff, stem, answer, expl):
+def numeric(test, skill, diff, stem, answer, expl, also=()):
+    """also: other spellings of the same answer to accept, such as 1320 for hour 13."""
     q = _base(test, skill, diff, "numeric", stem, expl)
-    q["numeric"] = {"answers": [str(answer)], "tolerance": 0, "wholeNumber": True}
+    q["numeric"] = {"answers": [str(answer), *map(str, also)], "tolerance": 0, "wholeNumber": True}
     return q
 
 

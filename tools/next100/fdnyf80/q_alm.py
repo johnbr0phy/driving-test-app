@@ -66,8 +66,8 @@ Q = [
      "F107 NYC FC 907.19 p. 38"),
 
     ("What supervision does the Fire Code require for a shelter's presignal alarm system?",
-     "Personal supervision at an approved location",
-     ["General supervision at an approved location", "Personal supervision at the service office", "General supervision at the service office"],
+     "Personal, at an approved location",
+     ["General, at an approved location", "Personal, at the service office", "General, at the service office"],
      "A presignal system requires personal supervision at an approved location. General supervision does not meet the requirement even at that location.",
      "F108 NYC FC 907.8 p. 38"),
 

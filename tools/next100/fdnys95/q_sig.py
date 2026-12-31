@@ -47,7 +47,7 @@ Q = [
      "The company must notify FDNY and the designated representative for the affected premises. Both notices apply when station equipment fails and blocks receipt of signals.",
      "F029 3 RCNY 901-01(f)(6)(A)(2) p. 416"),
 
-    ("The panel indicates a wiring fault on a building circuit outside the transmitter. Who may investigate and repair it under S-95 guidance?",
+    ("The panel shows a wiring fault on a building circuit outside the transmitter. Under S-95 guidance, who may repair it?",
      "Approved alarm service company",
      ["Building's S-95 holder", "Monitoring operator on duty", "Site's designated representative"],
      "Faults in the building's alarm equipment need an approved service company. A central station company's specific responsibility for the transmitter is a separate matter.",
@@ -89,7 +89,7 @@ Q = [
      "One-way speech through the alarm system is enough for voice capability. Horns and strobes provide sound and light without spoken instructions.",
      "F036 FDNY S-95 sections 1 and 8.1 pp. 10 and 32, NYC FC 202 Voice Communication Capability p. 52"),
 
-    ("A central station receives a full fire alarm signal. The building system automatically returns to normal. Which report does FDNY still require immediately?",
+    ("A central station receives a full fire alarm signal, then the system returns to normal by itself. What must it still report at once?",
      "The original alarm signal",
      ["Supervisory signal", "Fire alarm system trouble", "Maintenance warning"],
      "The station's duty to forward the fire alarm starts when it receives the full signal. An automatic return to normal leaves that duty in place.",
@@ -101,9 +101,9 @@ Q = [
      "The report must identify the alarm as manual when the station can tell how it originated. An automatic detector would give a different alarm type.",
      "F038 FDNY S-95 section 3.2.1 p. 17, 3 RCNY 901-01(f)(3)(D) and (4)(C) pp. 414-415"),
 
-    ("When must a central station relay a supervisory signal to FDNY under the rule for follow-up signals?",
-     "After an alarm from the same building",
-     ["After a service request from the same building", "After a service request from another building", "After an alarm from another building"],
+    ("When must a central station relay a supervisory signal to FDNY as a follow-up signal?",
+     "After an alarm, same building",
+     ["After a service request, same building", "After a service request, another building", "After an alarm, another building"],
      "The rule covers supervisory signals that follow an alarm from the same building. The station must forward each of them upon receipt.",
      "F039 3 RCNY 901-01(f)(4)(D) p. 415"),
 

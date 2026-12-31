@@ -1,0 +1,57 @@
+{
+  "bank": "data/criminologist-licensure-questions.json",
+  "sources": "tools/next100/phcle/sources.md",
+  "items": {
+    "PHCLE-PRO-010": {
+      "author": "report-fix-collector",
+      "citations": [
+        {
+          "claim": "The threshold under Department Circular No. 015 is six years and one day.",
+          "url": "https://lawphil.net/judjuris/juri2025/apr2025/pdf/gr_258563_gesmundo.pdf",
+          "edition": "G.R. No. 258563, concurring opinion, April 2025",
+          "locator": "Discussion of DOJ Department Circular Nos. 15 and 028",
+          "quote": "at least six years and one day without regard to fine"
+        },
+        {
+          "claim": "The circular is the instrument that sets the requirement.",
+          "url": "https://lawphil.net/judjuris/juri2025/apr2025/pdf/gr_258563_gesmundo.pdf",
+          "edition": "G.R. No. 258563, concurring opinion, April 2025",
+          "locator": "Discussion of DOJ Department Circular Nos. 15 and 028",
+          "quote": "DOJ Department Circular No. 15 requires the conduct of a"
+        },
+        {
+          "claim": "The circular replaced inconsistent parts of Rule 112.",
+          "url": "https://lawphil.net/judjuris/juri2025/nov2025/pdf/gr_280455_2025.pdf",
+          "edition": "G.R. No. 280455, November 11, 2025",
+          "locator": "Ruling of the Court",
+          "quote": "upon its promulgation, the pertinent inconsistent provisions of Rule 112 of the Rules of Criminal Procedure are deemed repealed"
+        },
+        {
+          "claim": "The former threshold in Rule 112, Section 1.",
+          "url": "https://lawphil.net/courts/rules/rc_110-127_crim.html",
+          "edition": "Revised Rules of Criminal Procedure, 2000 text",
+          "locator": "Rule 112, Section 1",
+          "quote": "at least four (4) years, two (2) months and one (1) day without regard to the fine"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec897ebbb74d7330dc4e9bb2694864e7577032a45dc5de0d2bcfb26d9d831152",
+        "reviewer": "report-fix-reader-1",
+        "reason": "Chief Justice Gesmundo's concurring opinion in G.R. No. 258563 (p. 17) says Circular No. 15 requires a preliminary investigation where the penalty prescribed by law is at least six years and one day without regard to fine. That is the key and the first explanation sentence. The figure rests on a concurring opinion because the DOJ site blocks reading, but it is an official Supreme Court text stating the circular's content, and Section 3 of an unofficial full-text copy reads the same. The en banc decision in G.R. No. 280455 names the circular the 2024 DOJ-NPS Rules, upholds it and treats inconsistent provisions of Rule 112 as repealed on its promulgation. That supports the second sentence and excludes 4 years, 2 months and 1 day, the former Rule 112 Section 1 threshold. 1 year and 1 day starts the expedited track of the separate Circular No. 028, so naming Circular No. 015 in the stem excludes it. 6 years, 2 months and 1 day appears in none of these texts as a threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://lawphil.net/judjuris/juri2025/apr2025/pdf/gr_258563_gesmundo.pdf": "b6931eaabbe2446ca9a6aaa8a48163afb4db5f1e5b40d60d0ff9a9113b09feb7",
+        "https://lawphil.net/judjuris/juri2025/nov2025/pdf/gr_280455_2025.pdf": "eb8d4bfd826d8a8c5a38c18d5a80f42e313085cc027f4954d9103a1c6edce597",
+        "https://lawphil.net/courts/rules/rc_110-127_crim.html": "1d60e6f5903bc9157f676c3addb3e8c9c14310546063ce3bc971a11e1024c941"
+      }
+    }
+  }
+}

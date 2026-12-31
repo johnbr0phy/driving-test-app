@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextFetchEvent, NextRequest, NextResponse } from "next/server";
 import {
   REGION_COOKIE,
   REGION_COOKIE_MAX_AGE,
@@ -11,6 +11,8 @@ import {
 import { CRAWLER_UA } from "@/lib/botUserAgent";
 import { LANG_COOKIE, isHomeLanguage } from "@/lib/homeLanguages";
 import { LANDING_STATE_COOKIE } from "@/lib/landingStateGeo";
+import { OPENAI_BOT_BEACON, botPagePath, openAiBot } from "@/lib/openaiBots";
+import { SITE_URL } from "@/lib/siteUrl";
 
 const HOME_REGION = new Map(REGIONS.map((r) => [regionHomePath(r.code), r]));
 
@@ -40,7 +42,24 @@ export const STATE_LANDING_PATHS = new Set([
   "/pesticide-applicator-practice-test",
 ]);
 
-export function middleware(req: NextRequest) {
+// Count a page fetch by an OpenAI search bot (lib/openaiBots.ts), after the
+// response, so the bot waits for nothing. Live site only: previews and local
+// runs share the live Firestore.
+function countOpenAiBot(req: NextRequest, event?: NextFetchEvent) {
+  const ua = req.headers.get("user-agent");
+  const path = botPagePath(req.nextUrl.pathname);
+  if (!event || !path || req.method !== "GET" || !openAiBot(ua) || req.nextUrl.origin !== SITE_URL) return;
+  event.waitUntil(
+    fetch(SITE_URL + OPENAI_BOT_BEACON, {
+      method: "POST",
+      headers: { "content-type": "application/json", "user-agent": ua! },
+      body: JSON.stringify({ path }),
+    }).catch(() => {}),
+  );
+}
+
+export function middleware(req: NextRequest, event?: NextFetchEvent) {
+  countOpenAiBot(req, event);
   const crawler = CRAWLER.test(req.headers.get("user-agent") ?? "");
   // Set the hint in the original HTML/RSC response. The same cached static
   // page serves every state; no redirect, dynamic render or geolocation call.
@@ -107,5 +126,11 @@ export const config = {
     "/esthetician-practice-test", "/barber-practice-test",
     "/nail-technician-practice-test", "/contractor-business-and-law-practice-test",
     "/pesticide-applicator-practice-test",
+    // Every other page, for OpenAI's search bots only (countOpenAiBot): the
+    // user agent is part of the match, so people's page views never run this.
+    {
+      source: "/((?!api/|_next/|.*\\.).*)",
+      has: [{ type: "header", key: "user-agent", value: ".*(?:OAI-SearchBot|ChatGPT-User).*" }],
+    },
   ],
 };

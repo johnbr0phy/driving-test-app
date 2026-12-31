@@ -774,14 +774,14 @@
     "state": "ALL",
     "questionId": "U-056",
     "category": "rulesOfRoad",
-    "question": "What does a solid yellow center line mean?",
+    "question": "Under the national road marking standard, what does a solid yellow center line on your side of a two-lane road mean?",
     "optionA": "No passing",
     "optionB": "Passing allowed",
-    "optionC": "Two-way traffic",
+    "optionC": "One-way traffic",
     "optionD": "Lane ends",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A solid yellow line on your side means passing is not permitted."
+    "explanation": "Under the national road marking standard, a solid yellow line on your side marks a no-passing zone for you."
   },
   {
     "type": "Universal",
@@ -3938,14 +3938,14 @@
     "state": "CA",
     "questionId": "CA-002",
     "category": "gdlLicensing",
-    "question": "Who must accompany a permit holder while driving in California?",
+    "question": "Who must accompany a permit holder under 18 while driving in California?",
     "optionA": "Any adult over age 18",
-    "optionB": "Licensed driver 25+ years",
+    "optionB": "Licensed driver age 25 or older",
     "optionC": "A parent or guardian only",
     "optionD": "Any licensed adult driver",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "California requires permit holders to be accompanied by a licensed driver who is at least 25 years old, seated in the front passenger seat."
+    "explanation": "A permit holder under 18 must practice with a California-licensed driver who is at least 25 years old and sits close enough to take control of the vehicle."
   },
   {
     "type": "State-Specific",
@@ -4050,28 +4050,28 @@
     "state": "CA",
     "questionId": "CA-010",
     "category": "gdlLicensing",
-    "question": "Can a California provisional license holder use a cell phone hands-free while driving?",
+    "question": "Outside an emergency, can a California driver under 18 use a hands-free cell phone while driving?",
     "optionA": "Yes, if mounted properly",
     "optionB": "No, not even hands-free",
     "optionC": "Yes, but only for GPS",
-    "optionD": "Yes, but only for emergencies",
+    "optionD": "Yes, but only at red lights",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "California provisional license holders under 18 cannot use any electronic communication device while driving, even in hands-free mode, except for emergencies."
+    "explanation": "California drivers under 18 cannot use a wireless phone or other electronic communication device while driving, even hands-free. The only exception is for emergencies."
   },
   {
     "type": "State-Specific",
     "state": "CA",
     "questionId": "CA-011",
     "category": "gdlLicensing",
-    "question": "What is the minimum age requirement for the licensed driver who supervises a permit holder in California?",
+    "question": "What is the minimum age of the licensed driver who supervises a permit holder under 18 in California?",
     "optionA": "18 years old",
     "optionB": "21 years old",
     "optionC": "25 years old",
     "optionD": "23 years old",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The supervising driver must be at least 25 years old and hold a valid California driver's license."
+    "explanation": "The supervising driver must hold a California driver's license and be at least 25 years old when the permit holder is under 18. For an adult permit holder, the minimum age is 18."
   },
   {
     "type": "State-Specific",
@@ -10686,14 +10686,14 @@
     "state": "KY",
     "questionId": "KY-004",
     "category": "gdlLicensing",
-    "question": "How many hours of supervised driving practice must be documented before advancing from a permit in Kentucky?",
+    "question": "How many hours of practice driving must be logged to move from a permit to an intermediate license in Kentucky?",
     "optionA": "40 total, 10 at night",
     "optionB": "50 total, 10 at night",
     "optionC": "30 total, 10 at night",
     "optionD": "60 total, 10 at night",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Advancing from a permit requires a minimum of 60 total supervised driving hours, including at least 10 hours at night."
+    "explanation": "An intermediate license requires a practice driving log of at least 60 hours, including 10 hours at night."
   },
   {
     "type": "State-Specific",
@@ -18841,7 +18841,7 @@
     "optionD": "Until age 5 or 48 inches tall",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A child must ride in a child safety seat or booster seat until reaching age 8 or 57 inches tall, whichever comes first. After that, the seat belt must fit properly."
+    "explanation": "A child must ride in a child safety seat or booster seat until reaching age 8 or 57 inches tall, whichever comes first. After that, the child must wear a properly adjusted and fastened seat belt."
   },
   {
     "type": "State-Specific",
@@ -20941,7 +20941,7 @@
     "optionD": "Yes, while stopped at the red light",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. Drivers under 18 may not use a phone except for emergencies or hands-free navigation."
+    "explanation": "Ohio's distracted driving law lets drivers 18 and older use a phone while stopped at a traffic signal showing red. While driving, drivers under 18 may not use a phone except for emergencies or hands-free navigation."
   },
   {
     "type": "State-Specific",
@@ -21664,12 +21664,12 @@
     "category": "stateUnique",
     "question": "At what property damage threshold must you file a written accident report with Oklahoma DPS?",
     "optionA": "Any amount of damage",
-    "optionB": "$500 or more",
-    "optionC": "$1,000 or more",
-    "optionD": "$3,000 or more",
+    "optionB": "More than $500",
+    "optionC": "More than $1,000",
+    "optionD": "More than $3,000",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Since November 1, 2026, the property damage threshold for a written report to DPS is $3,000, up from $300. The report is due if the collision has not been settled within six months. No report is needed when everyone agrees to exchange information and only vehicles were damaged, with no injury or death."
+    "explanation": "Since November 1, 2026, a written report to DPS is due when damage to one vehicle or other property is more than $3,000, up from $300. It must be filed if the collision has not been settled within six months. No report is needed when everyone agrees to exchange information and only vehicles were damaged, with no injury or death."
   },
   {
     "type": "State-Specific",
@@ -23769,7 +23769,7 @@
     "optionD": "Listening to audio hands-free",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "While driving you may not hold a phone, read, write or send texts, or watch videos. Calls, navigation and audio are allowed hands-free."
+    "explanation": "While driving you may not hold a phone, read or type texts, or watch videos. Calls, navigation, audio and voice-to-text are allowed hands-free."
   },
   {
     "type": "State-Specific",
@@ -25652,14 +25652,14 @@
     "state": "TX",
     "questionId": "TX-033",
     "category": "stateUnique",
-    "question": "Police investigate a Texas crash that caused over $1,000 in property damage. Who must file the written crash report?",
+    "question": "Police investigate a Texas crash that caused over $1,000 in damage to one person's property. Who must file the written crash report?",
     "optionA": "No one, no report is needed",
     "optionB": "The drivers' insurance companies",
     "optionC": "The investigating officer",
     "optionD": "Each driver, within 10 days",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "An officer who investigates a crash with injury, death, or property damage of $1,000 or more must send a written report to the Texas Department of Transportation within 10 days. The old driver's crash report, Form CR-2, is no longer used."
+    "explanation": "An officer who investigates a crash with injury, death, or damage of $1,000 or more to any one person's property must send a written report to the Texas Department of Transportation within 10 days. TxDOT no longer keeps or provides the old driver's crash report, Form CR-2."
   },
   {
     "type": "State-Specific",
@@ -27493,7 +27493,7 @@
     "optionD": "Immediate family members only",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For the first six months of an Intermediate Driver's License, passengers under age 20 may ride in the vehicle only if they are immediate family members."
+    "explanation": "For the first six months of an Intermediate Driver's License, or until the driver turns 18 if that comes first, passengers under age 20 may ride in the vehicle only if they are immediate family members."
   },
   {
     "type": "State-Specific",
@@ -30783,7 +30783,7 @@
     "optionD": "Emergency flares only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In Arizona's summer heat, always carry water to avoid dehydration, and keep your cell phone charged so you can call for help if your vehicle breaks down."
+    "explanation": "In Arizona's summer heat, always carry water to avoid dehydration, and keep your cell phone charged."
   },
   {
     "type": "State-Specific",

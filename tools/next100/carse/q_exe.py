@@ -5,7 +5,7 @@ Q = [
      "The limit sets a floor for a sale. Both $42.50 and $42.55 meet it, while a fill even five cents below the limit would breach the instruction.",
      "F177 TMX TSX and TSX Venture Exchange Order Types, Limit Order"),
 
-    ("A TSX board-lot order seeks 1,000 shares. Only 600 are immediately available within the limit. How many fill under immediate or cancel versus fill or kill?",
+    ("A TSX order seeks 1,000 shares, but only 600 are available within the limit. How many fill under immediate or cancel versus fill or kill?",
      "600 versus 0",
      ["600 versus 600", "0 versus 600", "0 versus 0"],
      "Immediate or cancel takes the available 600 shares and cancels the remaining 400. Fill or kill cancels the entire order because 1,000 shares cannot be filled immediately.",
@@ -17,7 +17,7 @@ Q = [
      "The order displays 3,200 minus 2,400, or 800 shares. Only that visible quantity retains time priority at its price.",
      "F179 TMX TSX and TSX Venture Exchange Order Types, Iceberg Order"),
 
-    ("A native on-stop sell order entered directly on TSX triggers at $35 as the stock falls to $34.50. What order results?",
+    ("A native on-stop sell order on TSX triggers at $35 as the stock falls to $34.50. What order results?",
      "Sell limit at $35.00",
      ["Sell limit at $34.50", "Market sell at the next bid", "Market sell at the next opening"],
      "Trading through the trigger activates a regular limit order priced at $35. If buyers remain below $35 the order may go unfilled.",
@@ -54,14 +54,14 @@ Q = [
      "F185 IDPC 3119(1), 3120(1) and 3121(1)(i)-(iv)"),
 
     ("A client cancels a revised, unfilled order. Which records must the dealer keep?",
-     "Original order, changes and cancellation",
-     ["Revised order, market quote and cancellation", "Original order, changes and closing quote", "Revised order, closing quote and rejection"],
+     "Original order, changes, cancellation",
+     ["Revised order, market quote, cancellation", "Original order, changes, closing quote", "Revised order, closing quote, rejection"],
      "IDPC order records must cover the original terms, changes and cancellation. A quote cannot replace the history of instructions.",
      "F186 IDPC 3815(1)(i)-(iii)"),
 
-    ("A retail advisory client buys common shares. Which date and firm capacity belong on the written trade confirmation?",
-     "Settlement date and principal or agent",
-     ["Settlement date and adviser or custodian", "Ex-dividend date and principal or agent", "Ex-dividend date and adviser or custodian"],
+    ("A retail advisory client buys common shares. Which details belong on the trade confirmation?",
+     "Settlement date, principal or agent",
+     ["Settlement date, adviser or custodian", "Ex-dividend date, principal or agent", "Ex-dividend date, adviser or custodian"],
      "The client must be able to identify when the trade settles and whether the executing firm acted as principal or agent. Dividend dates serve another purpose.",
      "F187 IDPC 3816(1) and (2)(i)(a)-(c)"),
 

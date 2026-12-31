@@ -91,7 +91,7 @@ Q = [
         "F029 GINA Summary Guide 2026, Triggers",
     ),
     (
-        "A patient's PaCO2 has risen 20 mm Hg over five days. What bicarbonate increase does the ATS chronic compensation rule predict?",
+        "A patient's PaCO2 has risen 20 mm Hg over five days. What bicarbonate rise does the ATS chronic rule predict?",
         "7 mEq/L",
         ["2 mEq/L", "4 mEq/L", "10 mEq/L"],
         "After several days of respiratory acidosis, allow about 3.5 mEq/L per 10 mm Hg. Two increments give 7 mEq/L. Using the acute rule would give 2.",
@@ -112,7 +112,7 @@ Q = [
         "F020 ATS/ERS Spirometry 2019 table 7, glottic closure",
     ),
     (
-        "An adult with high gap acidosis has a gap rise of 6 and bicarbonate fall of 12 mEq/L. Which additional process does ATS suggest?",
+        "An adult with high gap acidosis has a gap rise of 6 and a bicarbonate fall of 12 mEq/L. What else does ATS suggest?",
         "Normal gap metabolic acidosis",
         ["Metabolic alkalosis", "Acute respiratory alkalosis", "Chronic respiratory acidosis"],
         "The ratio of the gap rise to the bicarbonate fall is 6 divided by 12, or 0.5. A value below 1 suggests concurrent normal gap acidosis. A value above 2 would suggest metabolic alkalosis.",
@@ -133,7 +133,7 @@ Q = [
         "F032 GOLD Pocket Guide 2027, Diagnosis and assessment, key points",
     ),
     (
-        "An adult's PaCO2 abruptly increases from 40 to 70 mm Hg. Using the ATS acute rule, what bicarbonate rise is expected?",
+        "An adult's PaCO2 rises abruptly from 40 to 70 mm Hg. What bicarbonate rise does the ATS acute rule predict?",
         "3 mEq/L",
         ["6 mEq/L", "1 mEq/L", "10.5 mEq/L"],
         "The increase is 30 mm Hg, or three steps of 10. In acute respiratory acidosis the estimated rise is 1 mEq/L per step. The larger 10.5 mEq/L change uses the chronic estimate.",
@@ -189,10 +189,10 @@ Q = [
         "F023 ATS/ERS Spirometry 2019 table 7, repeatability",
     ),
     (
-        "A patient's pH is 7.52 with PaCO2 28 mm Hg and bicarbonate 22 mEq/L. Which primary change accounts for the alkalemia?",
+        "A patient has pH 7.52, PaCO2 28 mm Hg and bicarbonate 22 mEq/L. Which primary change explains the alkalemia?",
         "Increased alveolar ventilation",
         ["Reduced alveolar ventilation", "Increased plasma bicarbonate", "Reduced plasma bicarbonate"],
-        "The low carbon dioxide level with a high pH indicates respiratory alkalosis. The bicarbonate is slightly low, so a primary bicarbonate gain does not explain the result.",
+        "The low carbon dioxide level with a high pH indicates respiratory alkalosis. The bicarbonate is not elevated, so a primary bicarbonate gain does not explain the result.",
         "F002 ATS Interpretation of ABGs steps 2 and 3",
     ),
     (

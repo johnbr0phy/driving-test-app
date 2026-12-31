@@ -1,0 +1,348 @@
+{
+  "id": "feother",
+  "stateCode": "FEOTHER",
+  "idBase": 7827800,
+  "slug": "/fe-other-disciplines",
+  "landingPath": "/fe-other-disciplines-practice-test",
+  "bankFile": "data/fe-other-disciplines-questions.json",
+  "sourcesDir": "tools/next100/feother",
+  "name": "FE Other Disciplines Practice Test",
+  "shortName": "FE Other Disciplines",
+  "examLabel": "FE Other Disciplines exam",
+  "fullName": "Fundamentals of Engineering Other Disciplines",
+  "questionIdPrefix": "FEOTHER-",
+  "icon": "calculator",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES Other Disciplines CBT specifications effective July 2020, pp. 1-3. Published counts per 110 in outline order are 8-12, 6-9, 5-8, 4-6, 5-8, 6-9, 6-9, 9-14, 9-14, 9-14, 6-9, 12-18, 6-9, 9-14. The practice allocation prorates the midpoints to 50 with whole-question adjustments for coverage. Practice uses four choices and a raw score.",
+  "categories": [
+    {
+      "key": "feotherMth",
+      "label": "Mathematics",
+      "perTest": 4,
+      "segment": "MTH"
+    },
+    {
+      "key": "feotherPrb",
+      "label": "Probability and Statistics",
+      "perTest": 3,
+      "segment": "PRB"
+    },
+    {
+      "key": "feotherChm",
+      "label": "Chemistry",
+      "perTest": 2,
+      "segment": "CHM"
+    },
+    {
+      "key": "feotherIns",
+      "label": "Instrumentation and Controls",
+      "perTest": 2,
+      "segment": "INS"
+    },
+    {
+      "key": "feotherEth",
+      "label": "Engineering Ethics and Societal Impacts",
+      "perTest": 3,
+      "segment": "ETH"
+    },
+    {
+      "key": "feotherShe",
+      "label": "Safety, Health, and Environment",
+      "perTest": 3,
+      "segment": "SHE"
+    },
+    {
+      "key": "feotherEco",
+      "label": "Engineering Economics",
+      "perTest": 3,
+      "segment": "ECO"
+    },
+    {
+      "key": "feotherSta",
+      "label": "Statics",
+      "perTest": 4,
+      "segment": "STA"
+    },
+    {
+      "key": "feotherDyn",
+      "label": "Dynamics",
+      "perTest": 4,
+      "segment": "DYN"
+    },
+    {
+      "key": "feotherStr",
+      "label": "Strength of Materials",
+      "perTest": 5,
+      "segment": "STR"
+    },
+    {
+      "key": "feotherMat",
+      "label": "Materials",
+      "perTest": 3,
+      "segment": "MAT"
+    },
+    {
+      "key": "feotherFlu",
+      "label": "Fluid Mechanics",
+      "perTest": 6,
+      "segment": "FLU"
+    },
+    {
+      "key": "feotherEle",
+      "label": "Basic Electrical Engineering",
+      "perTest": 3,
+      "segment": "ELE"
+    },
+    {
+      "key": "feotherThm",
+      "label": "Thermodynamics and Heat Transfer",
+      "perTest": 5,
+      "segment": "THM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Math, Science and Instruments",
+      "categories": [
+        "feotherMth",
+        "feotherPrb",
+        "feotherChm",
+        "feotherIns"
+      ]
+    },
+    {
+      "name": "Practice, Safety and Economics",
+      "categories": [
+        "feotherEth",
+        "feotherShe",
+        "feotherEco"
+      ]
+    },
+    {
+      "name": "Forces, Motion and Materials",
+      "categories": [
+        "feotherSta",
+        "feotherDyn",
+        "feotherMat"
+      ]
+    },
+    {
+      "name": "Strength and Fluid Flow",
+      "categories": [
+        "feotherStr",
+        "feotherFlu"
+      ]
+    },
+    {
+      "name": "Circuits and Thermal Systems",
+      "categories": [
+        "feotherEle",
+        "feotherThm"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FE Other Disciplines progress and revisit questions you missed",
+    "trainingSub": "Work through the 14 subjects in five sets. Each solution explains the rule or shows how to check the calculation.",
+    "testsHeading": "Four 50-question FE Other Disciplines practice tests with raw scores",
+    "heroSubs": [
+      "Start with Math, Science and Instruments, then try a practice test.",
+      "Check units before you compare answers.",
+      "Revisit missed questions before your next test.",
+      "Use another practice test to see where you improved.",
+      "All sets complete. Review the topics that took you the longest."
+    ],
+    "sourceLine": "Original questions based on the NCEES FE Other Disciplines specification. Independent practice with no NCEES endorsement."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 267,
+    "saturation": 98,
+    "lightness": 4,
+    "comment": "FE Other Disciplines in dark violet"
+  },
+  "mascot": "caauto",
+  "catalog": {
+    "blurb": "Practice across all 14 FE Other Disciplines areas, from sensor readings and beam loads to pump power and heat transfer.",
+    "org": "National Council of Examiners for Engineering and Surveying",
+    "group": "Workplace & job certifications",
+    "aliases": "fe other disciplines feod ncees fundamentals of engineering other disciplines eit general engineering fe other disciplines exam",
+    "searchCases": [
+      [
+        "fe other disciplines",
+        "US"
+      ],
+      [
+        "ncees fe other disciplines",
+        "US"
+      ],
+      [
+        "feod",
+        "US"
+      ],
+      [
+        "fundamentals of engineering other disciplines",
+        "US"
+      ]
+    ],
+    "related": [
+      "femech",
+      "fecivil",
+      "feee"
+    ]
+  },
+  "facts": {
+    "answer": "The FE Other Disciplines exam has 110 questions and 5 hours 20 minutes of exam time. NCEES reports pass or fail using a scaled score. Tigertest shows how many of the 50 practice questions you got right.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "110 questions"
+      },
+      {
+        "label": "Exam time",
+        "value": "5 hours 20 minutes"
+      },
+      {
+        "label": "Reference",
+        "value": "Electronic reference provided"
+      },
+      {
+        "label": "Result",
+        "value": "Pass or fail"
+      }
+    ],
+    "basedOn": "the NCEES FE Other Disciplines specification effective July 2020 and the November 2026 Examinee Guide",
+    "source": {
+      "name": "NCEES FE exam information",
+      "url": "https://ncees.org/exams/fe-exam/"
+    }
+  },
+  "landing": {
+    "title": "Free FE Other Disciplines Practice Test 2027 - NCEES Prep",
+    "metaDescription": "Try 200 original FE Other Disciplines questions in four practice tests. Review solutions in statics, fluids, circuits and all 14 NCEES subjects. Start free.",
+    "description": "Prepare for the Fundamentals of Engineering Other Disciplines exam with 200 original questions. Calculate support forces, interpret stress and strain, and find a pump's shaft power. Every answer comes with an explanation.",
+    "keywords": "FE Other Disciplines practice test, FEOD practice questions, NCEES FE Other Disciplines, EIT general engineering",
+    "currency": "USD",
+    "subtitle": "Practice all 14 FE Other Disciplines subjects with worked solutions. Free to start, no account needed.",
+    "featureList": [
+      "200 original FE Other Disciplines questions",
+      "Four practice tests of 50 questions each",
+      "Five training sets spanning all 14 subjects",
+      "Calculations with SI and US customary units",
+      "An explanation for every answer"
+    ],
+    "howTrain": "Start with math, science and instruments. The later sets combine related topics, so you can work on forces and motion together or focus on circuits and thermal systems. Missed questions return for review.",
+    "howTest": "Each test mixes 50 questions across all 14 subjects. You can check the solution to each question after finishing and use your raw score to track progress.",
+    "blueprintHeading": "What the FE Other Disciplines exam covers",
+    "blueprintIntro": "NCEES gives a range of question counts for each subject on the 110-question exam. Fluid mechanics has the largest range of counts. Each shorter practice test includes six fluid mechanics questions.",
+    "contentAreas": [
+      {
+        "name": "Mathematics",
+        "weight": "8 to 12 questions"
+      },
+      {
+        "name": "Probability and Statistics",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Chemistry",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Instrumentation and Controls",
+        "weight": "4 to 6 questions"
+      },
+      {
+        "name": "Engineering Ethics and Societal Impacts",
+        "weight": "5 to 8 questions"
+      },
+      {
+        "name": "Safety, Health, and Environment",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Engineering Economics",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Statics",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Dynamics",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Strength of Materials",
+        "weight": "9 to 14 questions"
+      },
+      {
+        "name": "Materials",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Fluid Mechanics",
+        "weight": "12 to 18 questions"
+      },
+      {
+        "name": "Basic Electrical Engineering",
+        "weight": "6 to 9 questions"
+      },
+      {
+        "name": "Thermodynamics and Heat Transfer",
+        "weight": "9 to 14 questions"
+      }
+    ],
+    "studyHeading": "How to study across engineering subjects",
+    "studyTips": [
+      {
+        "title": "Draw the load first",
+        "body": "For a beam, mark the supports and replace each distributed load by its resultant before you sum moments."
+      },
+      {
+        "title": "Track a unit through the calculation",
+        "body": "If flow is in liters per second, convert to cubic meters per second before using pressure in pascals to find power in watts."
+      },
+      {
+        "title": "Choose a system boundary",
+        "body": "On a heat or work problem, mark what crosses the boundary and decide whether energy can accumulate inside."
+      },
+      {
+        "title": "Review one decision at a time",
+        "body": "For each missed problem, identify the first wrong step. A sign error, an incorrect model and a missed conversion need different practice."
+      }
+    ],
+    "faqHeading": "FE Other Disciplines practice questions",
+    "faqs": [
+      {
+        "q": "How long is the FE Other Disciplines exam?",
+        "a": "NCEES allows 5 hours and 20 minutes for 110 questions. Budget about six hours at the test center for the exam, instructions and scheduled break."
+      },
+      {
+        "q": "Does the FE exam have a passing percentage?",
+        "a": "NCEES converts correct answers to a scaled score and reports pass or fail. It gives no universal raw percentage for passing. Practice shows your score out of 50."
+      },
+      {
+        "q": "Can I use a handbook?",
+        "a": "The FE exam is closed book with an electronic reference. Practice locating equations in your current FE Reference Handbook as you work through these problems."
+      },
+      {
+        "q": "How does the practice format compare?",
+        "a": "These are four shorter, untimed tests with four choices per question. The real FE exam also uses other formats, such as questions with multiple correct responses."
+      },
+      {
+        "q": "Is this the same as FE Mechanical?",
+        "a": "NCEES publishes separate specifications. Other Disciplines includes chemistry, instrumentation, basic electrical engineering and mechanics. Choose the test that matches your registration."
+      },
+      {
+        "q": "Where do these questions come from?",
+        "a": "Tigertest wrote original problems using the published NCEES subject areas. NCEES does not sponsor or endorse this practice material."
+      }
+    ],
+    "ctaHeading": "Try FE Other Disciplines practice",
+    "ctaText": "Start with a question and check the solution before your next one."
+  }
+}

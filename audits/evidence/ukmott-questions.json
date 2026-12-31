@@ -1,0 +1,1016 @@
+{
+  "bank": "data/ukmott-questions.json",
+  "sources": "tools/next100/ukmott/sources.md",
+  "items": {
+    "UKMOTT-LMP-010": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A missing sticker and an illegible one lead to the same rejection.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.4, headlamp conversions",
+          "quote": "If an LEDr light source is fitted and the required approval sticker is missing, illegible, damaged, appears to have been tampered with, or does not correspond with the fitted LEDr light source, the headlamp must be rejected for ‘light source and lamp not compatible’."
+        },
+        {
+          "claim": "That defect is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.4, defect (c)",
+          "quote": "(c) Light source and lamp not compatible Major"
+        },
+        {
+          "claim": "The rule applies to vehicles first used on or after 1 April 1986, so it covers 2017 cars.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.4, headlamp conversions",
+          "quote": "For vehicles first used on or after 1 April 1986, existing halogen headlamp units must not be converted to be used with either"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "985bae1d17ae1525e0a9939de96e0a4d8f3b9b70dc5dc8df19302483fa6ad62f",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 4.1.4 (LEDr text added 14 October 2026, page updated 27 November 2026) says a missing or illegible LEDr sticker means rejection for \"light source and lamp not compatible\", defect (c), Major. It applies to vehicles first used from 1 April 1986, so both 2017 cars count. A, C and D each use Minor, a grade this defect does not have.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment": "013ccd0aa4af33b0d8c2afee5ed0084d4a41f6ec157e4e870d1ab209739d83b1"
+      }
+    },
+    "UKMOTT-LMP-013": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "This beam pattern is checked on main beam.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.2, British American, check on main beam",
+          "quote": "British American type headlamps are checked on main beam if they have an asymmetric main beam pattern with a central area of maximum intensity, known as a ‘hot spot’."
+        },
+        {
+          "claim": "The limits are set by the hot spot centre, not its upper edge.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.2, British American, check on main beam",
+          "quote": "You must fail a British American type lamp if its ‘hot spot’ centre is any of the following"
+        },
+        {
+          "claim": "The brightest part must drop on dipping.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "4.1.2, British American, check on main beam",
+          "quote": "you must also make sure the brightest part of the image moves downwards when the lamp is dipped"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b3ef18e749922975539b5350e8823c348c765db20bdbcaa571dc572f12320bc",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 4.1.2 checks this British American pattern on main beam and fails it by the position of the hot spot centre. B and D use dipped beam, which is for the flat-topped figure 2 lamp. C and D use the upper edge, which is that lamp's reference. The dip movement in the explanation is also in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment": "013ccd0aa4af33b0d8c2afee5ed0084d4a41f6ec157e4e870d1ab209739d83b1"
+      }
+    },
+    "UKMOTT-GUI-001": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "The test is aborted and repeated in full, not completed or limited to some checks.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/e-tester",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "E2, Restricted driving licences",
+          "quote": "if that need becomes apparent during a test, the test must be aborted and repeated in full by a tester with an appropriate driving licence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca8ac1787caca2342988cddc44513c1373155f64981d1e3473720c36bf9cc1c2",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide E2, restricted licences, says that if the need for a road test emerges mid-test, the test must be aborted and repeated in full by a tester with an appropriate licence. B, C and D would each keep part of the aborted test, which \"repeated in full\" excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/e-tester": "940ab8df0dde1fe41f438dcd51ff1931df6c3ff7c80f610c7731703f31925ca1"
+      }
+    },
+    "UKMOTT-GUI-013": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "The cut-off is 4 weeks of service with the AE.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/appendix-8-disciplinary-procedures",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "Appendix 8.4, C Training",
+          "quote": "Testers with less than 4 weeks service with an AE should not impact the AE."
+        },
+        {
+          "claim": "The AE may get the same sanction after continuous service at the station and earlier advice or notice.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/appendix-8-disciplinary-procedures",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "Appendix 8.4, C Training",
+          "quote": "Where the tester has been in continuous service at the same VTS corresponding to the shortcoming and has received advice/advisory notice previously, consideration should be given to applying the same sanction to the AE."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9dfe36971968c7cca6c6f7ef8560585b5673cac7b6cdc0c0bfad3d228bffb001",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide Appendix 8, Training, says testers with less than 4 weeks' service with an AE should not impact the AE. The effect can therefore begin at 4 weeks. Two weeks is inside the protected period, and 6 and 8 weeks are later than the stated cut-off. The explanation's second sentence matches the note on the same table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/appendix-8-disciplinary-procedures": "01c01c0dade90fa624dd945eb9def65af8a92a7d748ed8715411033eedc2538e"
+      }
+    },
+    "UKMOTT-GUI-014": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Defects found in the partial test are recorded.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "H4, If the test is abandoned",
+          "quote": "complete as much of the test as possible and include any failure defects found during the partial test"
+        },
+        {
+          "claim": "The reason it could not be completed is recorded too. Outstanding checks and repair times are not asked for.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "H4, If the test is abandoned",
+          "quote": "give the reason why it was considered that the test could not be completed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cddf1a2c4c7d639654b904d66ed9b7ba9a5ee9d14da09abce9a958af23cdbca",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide H4 requires a tester abandoning a test to include failure defects found in the partial test and give the reason it could not be completed. B has both. A omits the defects, C omits the reason, and D omits both. Outstanding checks and repair times are not requested.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/h-documentation": "d975f037f499481970c83d5145d5fad775cb2fcf5ad21a26a0d144e70c2f8ecc"
+      }
+    },
+    "UKMOTT-GUI-016": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Losing the licence does not automatically end approval.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/e-tester",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "E2, Disqualification of testers from driving",
+          "quote": "A tester is not automatically subject to cessation from MOT testing on loss of a driving licence."
+        },
+        {
+          "claim": "The restriction is on road tests, not on full tests as against retests.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/e-tester",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "E2, Disqualification of testers from driving",
+          "quote": "A disqualified tester must not carry out road tests where these are necessary."
+        },
+        {
+          "claim": "They should not start a test likely to need one.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/e-tester",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "E2, Disqualification of testers from driving",
+          "quote": "A tester without a valid driving licence should not start an MOT test if a road test is likely to be needed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d8898fd9974743ae1ca79e6e9b7b2c030197c09e0a41c0d238305079546eb56",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide E2 says loss of a driving licence does not automatically end testing, but a disqualified tester must not carry out road tests. D states both. A and C assert an automatic lapse. B limits work to retests, which the section does not do.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/e-tester": "940ab8df0dde1fe41f438dcd51ff1931df6c3ff7c80f610c7731703f31925ca1"
+      }
+    },
+    "UKMOTT-GUI-020": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "The inspection may move to hard standing within the testing facility, so off-site areas are excluded.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5. Narrow track vehicles",
+          "quote": "the inspection can be carried out on an area of hard standing within the testing facility"
+        },
+        {
+          "claim": "Headlamp aim must still use approved equipment in the headlamp aim standing area.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5. Narrow track vehicles",
+          "quote": "this only applies where the headlamp aim test can be conducted using the approved equipment and with the vehicle placed in the headlamp aim standing area"
+        },
+        {
+          "claim": "All testable items must be covered.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5. Narrow track vehicles",
+          "quote": "You should use appropriate test methods covering all testable items set out in the inspection manual."
+        },
+        {
+          "claim": "The test is declined if it cannot be done safely.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5. Narrow track vehicles",
+          "quote": "If you have health and safety concerns regarding these procedures or the suitability of the test equipment, you should decline to test the vehicle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d5b3d6173474b20b05b141976403d6df7c94005e4f42f3495a3b678fb7c3e67",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual Introduction section 5 allows a narrow track vehicle to be inspected on hard standing within the testing facility, only if headlamp aim uses approved equipment with the vehicle in the headlamp aim standing area. A and C allow any level aim area. B and C move the inspection off site.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction": "a087775b52c89b0165dfb099af21028c1248f8999c78feccb6c22353835641d5"
+      }
+    },
+    "UKMOTT-BRK-002": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "After depleting the vacuum, the brake is fully applied and held at constant pressure while the engine is started. That excludes releasing, pressing harder and pumping.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.1.10, vacuum servo",
+          "quote": "Deplete the stored vacuum by repeatedly applying the service brake. Fully apply the brake and hold at a constant pressure. Start the engine. Note if the pedal can be felt to travel further."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6b82e929860baa27be9114a7bac230054631097348ea3bc4abda995c76c0317",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.1.10 says to deplete the vacuum, fully apply the brake, hold at constant pressure, start the engine and feel for further travel. B follows this. Releasing the pedal hides the travel, pressing harder is not constant pressure, and pumping belongs to the earlier engine-off step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-003": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Below 70% of the higher effort is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1(b)(i)",
+          "quote": "less than 70% of the maximum effort recorded from the other wheel on the same axle"
+        },
+        {
+          "claim": "Dangerous needs below 50% on a steered axle.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1(b)(ii)",
+          "quote": "less than 50% of the maximum effort recorded from the other wheel on a steered axle Dangerous"
+        },
+        {
+          "claim": "The exceptions for a locked wheel or a higher effort of 40 kg or less do not apply here.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Calculating brake imbalance",
+          "quote": "Disregard any brake imbalance across an axle if the lower recorded effort is as a result of a locked wheel or if the higher brake effort from a wheel is not more than 40kg."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "110/180*100",
+          "result": "61",
+          "unit": "%",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "51ff29ec732912f629e96da707891fc8e2179df62f7112fb14982b6e4d363661",
+        "reviewer": "reader-ukmott-1",
+        "reason": "110/180 = 61.1%. Manual 1.2.1 (b)(i) makes less than 70% major, and (b)(ii) needs less than 50% on a steered axle for dangerous. With no lock and a higher effort above 40 kg, neither exemption applies. A would need under 90 kg, B is not a grade for this defect, and D would need at least 126 kg.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-005": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "The rigid roof rule covers the cab and passenger compartment only.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/a-introduction",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "A2.2, Option B",
+          "quote": "For the purposes of Option B, the requirement for a rigid roof applies to the cab and passenger compartment."
+        },
+        {
+          "claim": "An open load bed is allowed.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/a-introduction",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "A2.2, Option B",
+          "quote": "An open load-carrying area, such as a pickup bed or tipper body, does not prevent a vehicle from meeting this requirement."
+        },
+        {
+          "claim": "The clarification dates from November 2026.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/updates",
+          "edition": "DVSA MOT testing guide update log, latest entry 21 December 2026",
+          "locator": "30 November 2026 published amendments",
+          "quote": "30 November 2026 published amendments A. Introduction 2.2 Dual purpose vehicles – added: \"For the purposes of Option B, the requirement for a rigid roof applies to the cab and passenger compartment."
+        },
+        {
+          "claim": "All-wheel drive is the other route, which a two-wheel drive pickup cannot use.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/a-introduction",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "A2.2, Option A",
+          "quote": "transmitted to all the wheels of the vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8c17037faa10f18eb3aaaa2f0b5eb531ec1a99435bbe29d03e8e268431a5acd",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide A2.2, amended 30 November 2026, applies the Option B rigid roof requirement to the cab and passenger compartment and allows an open load area. Two-wheel drive rules out Option A. B, C and D each require a roof over the bed, and B and D also leave out one of the required areas.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/a-introduction": "ca3fafbd55f99714d5492562432f4a886f9d7532848f059ff235eff21b75c193",
+        "https://www.gov.uk/guidance/mot-testing-guide/updates": "b0ba77067509941d8c055764a01cc7f1123ffd1edc90635448dd3afc7d17d607"
+      }
+    },
+    "UKMOTT-BRK-008": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A shortfall with both rollers running means repeating with each run individually.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Non-ATL test procedure",
+          "quote": "if the rollers are run together and the vehicle fails to meet the minimum performance requirement, the test must be repeated running the rollers individually"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "951a9f52cf3ebe7202a5874e1b1c4dfc912515270383ae6fefe1f69aa34c5d62",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.2.1, non-ATL procedure, says that if the rollers are run together and minimum performance is not met, the test must be repeated running them individually. A changes speed, which is not a step. B repeats the same method. C is for vehicles that cannot be roller tested or certain vehicles of unknown weight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-010": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "With only an unladen weight, add 63.5 kg for each passenger seat.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.2, brake test weight",
+          "quote": "On vehicles where only the ULW is displayed, you must calculate the DGW by multiplying the number of passenger seats by 63.5kg (or 140lbs) and adding the ULW"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3200+20*63.5",
+          "result": "4,470",
+          "unit": "kg",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20*63.5",
+          "result": "1,270",
+          "unit": "kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3200+20*63.5",
+          "result": "4,470",
+          "unit": "kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "83ea188c0d0139d1ba324b90ae63109dbf89f6f0181835767c7a570c777f185a",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.2.2 says that where only ULW is displayed, passenger seats are multiplied by 63.5 kg and added to ULW. 20 x 63.5 = 1,270, and 3,200 + 1,270 = 4,470 kg. The other options are 100 kg or 200 kg away and match no seat allowance in the manual.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-013": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "The alternative rule needs 100 kg at each rear wheel on a two-axle van and 50 kg on a three-axle one.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Performance",
+          "quote": "the efficiency requirements are met if the front wheels lock on the service brake of an unladen Class 7 vehicle with at least a 100kg force at each rear wheel for a two-axle vehicle, or at least 50kg force at each rear wheel on a three-axle vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "886715a4740af13c99b458bea5d5fab88a673e4921b28cfb3218a40f25b8a79b",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.2.1 accepts an unladen Class 7 vehicle whose front wheels lock with at least 100 kg at each rear wheel on two axles, or 50 kg on three. The van has two axles, so 100 kg. B is the three-axle figure, C is below the minimum, and D is more than the rule asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-018": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "On the first run light constant pressure is applied just before the plates.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Using a plate brake tester",
+          "quote": "On the first run, just before the wheels are on the plate high friction surfaces, apply a light constant pressure to the brake pedal."
+        },
+        {
+          "claim": "Building to maximum on the plates belongs to the second run.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Using a plate brake tester",
+          "quote": "On the second run, as soon as the wheels are on the plate high friction braking surfaces, apply the service brake progressively until maximum effort is achieved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4c17e2b36d3a5116d22be37e21605c344e0d9475553e008700584e420299ca4a",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.2.1, plate tester, says light constant pressure is applied just before the plates on the first run. A applies it too late. D describes the second run, when effort builds to maximum on the plates. C builds to maximum before the plates, which matches neither run.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-BRK-020": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A presented weight below 2,000 kg means the nominal 2,600 kg is used.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Using a plate brake tester",
+          "quote": "a nominal DGW figure of 2,600kg if the presented weight is less than 2,000kg"
+        },
+        {
+          "claim": "The plated design gross weight is used only from 2,000 kg presented weight.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.1, Using a plate brake tester",
+          "quote": "the actual design gross weight (DGW) where the presented weight is at least 2,000kg"
+        },
+        {
+          "claim": "A Ministry plate would override, so its absence matters.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "1.2.2, Manufacturer's plates",
+          "quote": "information displayed on that plate will always override the information displayed on the Manufacturer’s plate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c991d5f20154e5aebed6f46687cabd5684d18b0870b224b603ebaab8fa9b9af8",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 1.2.1 uses a nominal 2,600 kg for a Class 7 vehicle on a plate tester when the presented weight is under 2,000 kg. 1,950 is under. A is the presented weight, B is only the threshold, and C applies from 2,000 kg presented. The stem rules out an overriding Ministry plate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes": "f7ef0afdc3997eec1f921c74a4c2c2b098e0795e9e1100acfb96dfbeb4fff700"
+      }
+    },
+    "UKMOTT-MAN-003": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "When cords are felt but not seen, the cut fails only above 25 mm or 10% of section width, whichever is greater.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, cuts",
+          "quote": "if a cut which is more than 25mm or 10% of the section width whichever is the greater, is opened with a blunt instrument and cords can be felt but not seen - fail"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300*0.10",
+          "result": "30",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "300*0.10",
+          "result": "30",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6949b8fa4b60bdd8ebdf88f3a534ec13a760d8c64de9bdd01ce0f21cc517cd99",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.2.3 fails a cut of more than 25 mm or 10% of section width, whichever is greater, when cords can be felt but not seen. 10% of 300 mm is 30 mm, the greater figure. A and B are below it. D would wrongly pass cuts between 30 and 35 mm.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-013": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Over 8 passenger seats, excluding the driver's, puts the vehicle in the 1.0 mm group.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth",
+          "quote": "The following vehicles must have 1.0mm tread depth: vehicles first used before 3 January 1933 passenger vehicles with more than 8 passenger seats excluding the driver’s seat"
+        },
+        {
+          "claim": "The band is a single one of at least three quarters over any section, so it need not be central, and the pattern must show across the whole tread.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth",
+          "quote": "The tread pattern must be visible over the whole tread area (see diagram 2), and have a depth of at least 1.0mm throughout a single band of at least three-quarters over any section of the breadth of tread round the entire outer circumference of the tyre."
+        },
+        {
+          "claim": "The 1.6 mm central band rule is for vehicles with up to 8 passenger seats.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth",
+          "quote": "need 1.6mm tread depth: passenger vehicles with a maximum of 8 passenger seats, excluding the driver’s seat"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "54c78af3ddcafcac877d219cf06dffbffa1de471ce1c566b63d78abbdf90a9e4",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.2.3 puts passenger vehicles with more than 8 passenger seats in the 1.0 mm group, measured in a single band of at least three quarters over any section of the tread. A matches. B wrongly fixes the band in the centre. C and D use 1.6 mm, the depth for vehicles with up to 8 passenger seats.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-018": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Severe deterioration alone is minor.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.4(b)(i)",
+          "quote": "(b)(i) A suspension joint dust cover severely deteriorated Minor"
+        },
+        {
+          "claim": "Once it no longer keeps dirt out, it is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.4(b)(ii)",
+          "quote": "(b)(ii) A suspension joint dust cover missing or no longer prevents the ingress of dirt etc. Major"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0b920cb908b8da42dae69d57941af9435bcbc6532113a538e959c92e0714925",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.3.4 grades a severely deteriorated dust cover (b)(i) Minor, and one that no longer keeps out dirt (b)(ii) Major. The stem gives them in that order. A and C use Dangerous, which is not a dust cover grade. C and D overgrade the cover that still seals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-019": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "An unsafe modification is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.3(c)(i)",
+          "quote": "(c)(i) A suspension component with an unsafe modification Major"
+        },
+        {
+          "claim": "It is dangerous when the change makes the suspension inoperative or likely to foul.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.3(c)(ii)",
+          "quote": "(c)(ii) A suspension component modified so that the suspension is inoperative or likely to foul other components Dangerous"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84e316c93138654f21bf9f95ad0bb7f036968042fbac68f85811e37e76df7e1f",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.3.3 grades an unsafe modification (c)(i) Major, and one leaving the suspension inoperative or likely to foul other components (c)(ii) Dangerous. A misses the change. B and D start from Minor, which is not the grade for an unsafe modification.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-025": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Grooves cut as deep when new as those with wear indicators are primary.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth",
+          "quote": "grooves containing tread wear indicators (TWI) or grooves cut as deep as those containing the wear indicators when new, are considered to be primary grooves"
+        },
+        {
+          "claim": "Shallower grooves and sipes are secondary and not measured. Width does not matter.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth",
+          "quote": "Other grooves or sipes that are not cut as deep as the primary grooves are secondary grooves and are not to be considered when assessing tread depth."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "607ea2d60a0fe53f1d086feea730834a99abf53e3b2b5aa87ef2896200c2955e",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.2.3 treats grooves with wear indicators, or cut as deep as those when new, as primary, and shallower grooves and sipes as secondary. A matches. Width is not a test, so B and D fail. C uses present depth against a sipe, not original depth against an indicator groove.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-028": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A film of fluid from slight seepage passes.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.2",
+          "quote": "Slight seepage causing a film of fluid on a shock absorber is not a reason for rejection."
+        },
+        {
+          "claim": "Negligible damping is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.2(d)",
+          "quote": "(d) A shock absorber which has negligible damping effect Major"
+        },
+        {
+          "claim": "Severe leakage is major.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.2(b)",
+          "quote": "showing signs of severe leakage Major"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec2f5dba2a37f6f4ec98ae8b4d0252d54d15fccf1af5327261534b8a83a7c8cb",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.3.2 says slight seepage causing a film of fluid is not a reason for rejection, and (d) grades negligible damping Major. A and C give the film a defect grade it does not have. B and C use Dangerous, which in this section is for a missing or detaching absorber.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-029": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "After the wheel top, the grip moves to 3 and 9 o'clock.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.4, front suspension without spring force on the lower arm",
+          "quote": "Grasp the top of each wheel and push and pull vigorously in and out to check for play. Grasp each wheel at the 3 o’clock and 9 o’clock positions and push and pull vigorously without pivoting the wheel to check for play."
+        },
+        {
+          "claim": "This sequence is for suspension with no spring or torsion force on the lower arm.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.4, front suspension without spring force on the lower arm",
+          "quote": "For vehicles with front suspension systems that do not have the torsion bar or spring force acting on the lower suspension arm follow these steps"
+        },
+        {
+          "claim": "An assistant repeats the movement for observation.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.3.4, front suspension without spring force on the lower arm",
+          "quote": "Use an assistant to shake the wheels as per item 3, whilst observing the relevant components."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a3345810e2dd3ab8974be7adc65b9e0f5f59a7451071ea6e1e37993539b9131",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.3.4 sets the sequence for suspension without spring or torsion bar force on the lower arm. After the wheel top on unlocked turning plates, grasp at 3 and 9 o'clock and push and pull without pivoting. The other clock positions are not in this sequence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-MAN-037": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "Up to 410 kg and 50 cc there is no 1 mm minimum.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth, tricycles",
+          "quote": "Tricycles with an ULW not exceeding 410kg with an engine capacity not greater than 50cc do not need to have 1mm of tread."
+        },
+        {
+          "claim": "The pattern must be visible all round and across the whole breadth, not only in a central band.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "5.2.3, Tread depth, tricycles",
+          "quote": "they must have a visible tread pattern around the entire circumference and across the whole breadth of the tread"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14665c7ea65a350a3b56548911242b547e74d0fc06e9a21fe92c75b94e5f652a",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual 5.2.3 says tricycles up to 410 kg ULW and 50 cc do not need 1 mm but must show pattern around the whole circumference and across the whole breadth. 350 kg and 49 cc petrol qualifies. B limits the width. C and D impose the 1 mm depth from which this tricycle is exempt.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension": "8ed31803caab9443da15b52bcaf352801301f3bfb90717fa6c62ced9e2995d0d"
+      }
+    },
+    "UKMOTT-REV-010": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A vehicle first used without British registration, such as an import, takes its manufacture date when first use is unknown.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "6. Vehicle first used dates, a",
+          "quote": "Its date of manufacture, if the vehicle was originally used without being registered in Great Britain, such as an imported vehicle or ex-HM Forces vehicle."
+        },
+        {
+          "claim": "The rule applies when the first used date is unknown or wrong.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "6. Vehicle first used dates",
+          "quote": "When the ‘first used’ date is not known or incorrect, you should determine the vehicle’s ‘first used’ date as follows"
+        },
+        {
+          "claim": "First registration and the six-month date belong to other cases.",
+          "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+          "edition": "DVSA MOT inspection manual, updated 27 November 2026",
+          "locator": "6. Vehicle first used dates, c",
+          "quote": "In any other case, the earlier of either its date of first registration or the date 6 months after it was manufactured"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a5ada46345aa23f2fe5ac4ce9e508efcff5fe1c3b394f1242be2ff6e71df09b",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Manual Introduction section 6(a) uses the date of manufacture when first use is unknown and the vehicle was originally used without GB registration. No Q plate excludes (b). C and D come from rule (c), which covers any other case. Arrival in Britain is not a listed date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction": "a087775b52c89b0165dfb099af21028c1248f8999c78feccb6c22353835641d5"
+      }
+    },
+    "UKMOTT-REV-013": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "With Park and the parking brake set, pressing start/stop without touching the brake pedal turns the ignition on.",
+          "url": "https://www.gov.uk/government/publications/alternative-fuel-vehicles-guidance-for-mot-testers/hybrid-electric-and-hydrogen-fuel-cell-systems-guidance-for-mot-testers",
+          "edition": "DVSA guidance, revised 1 May 2021",
+          "locator": "4. When you need the ignition on",
+          "quote": "Without touching the brake pedal, press the ‘start/stop’ button. The ignition should now be on."
+        },
+        {
+          "claim": "Ready indications should stay out.",
+          "url": "https://www.gov.uk/government/publications/alternative-fuel-vehicles-guidance-for-mot-testers/hybrid-electric-and-hydrogen-fuel-cell-systems-guidance-for-mot-testers",
+          "edition": "DVSA guidance, revised 1 May 2021",
+          "locator": "4. When you need the ignition on",
+          "quote": "Any ‘ready’ indications, if fitted, should not be illuminated."
+        },
+        {
+          "claim": "The starting state matches the stem.",
+          "url": "https://www.gov.uk/government/publications/alternative-fuel-vehicles-guidance-for-mot-testers/hybrid-electric-and-hydrogen-fuel-cell-systems-guidance-for-mot-testers",
+          "edition": "DVSA guidance, revised 1 May 2021",
+          "locator": "4. When you need the ignition on",
+          "quote": "Turn the ignition off and put the vehicle in ‘park’ with the parking brake applied."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "107a5b5a300afe4d848089cb60552bd72a41b244dc04b3c1628bab3cb339a1f0",
+        "reviewer": "reader-ukmott-1",
+        "reason": "DVSA hybrid guidance section 4, revised 1 May 2021 and still published, says that with Park and the parking brake set, pressing start/stop without touching the brake pedal turns the ignition on with ready indications out. B, C and D all touch the brake pedal, contrary to that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/government/publications/alternative-fuel-vehicles-guidance-for-mot-testers/hybrid-electric-and-hydrogen-fuel-cell-systems-guidance-for-mot-testers": "0efe8dbab34fd336d93db988ff2b472af3595878892eea18772f8944d989f5e0"
+      }
+    },
+    "UKMOTT-REV-015": {
+      "author": "collector-ukmott",
+      "citations": [
+        {
+          "claim": "A mark changed after the test cannot be altered by a station, and the customer is sent to DVLA.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "H4, Test record corrections",
+          "quote": "If the VRM of a vehicle is changed after the test has been recorded on the MOT testing service, this cannot be altered by a VTS. The customer should be advised to contact the Driver and Vehicle Licensing Agency (DVLA)."
+        },
+        {
+          "claim": "DVSA is the contact only when the original entry was wrong.",
+          "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+          "edition": "DVSA MOT testing guide, updated 21 December 2026",
+          "locator": "H4, Test record corrections",
+          "quote": "If the test result is recorded against an incorrect VRM and/or VIN, you must contact DVSA."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfc68bdcdd0bd0749c58ff52814c3cd924def80c1d6dcf6b0af555ea12778dac",
+        "reviewer": "reader-ukmott-1",
+        "reason": "Testing guide H4 says a VTS cannot alter a record when the mark changes after the test, and the customer should be advised to contact DVLA. DVSA is for a result recorded against an incorrect mark, but this record was accurate. The original station cannot make the change, and the manufacturer has no role in the record.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.gov.uk/guidance/mot-testing-guide/h-documentation": "d975f037f499481970c83d5145d5fad775cb2fcf5ad21a26a0d144e70c2f8ecc"
+      }
+    }
+  }
+}

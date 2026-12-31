@@ -1,0 +1,2464 @@
+{
+  "bank": "data/ca-lpcc-law-ethics-questions.json",
+  "sources": "tools/next100/calpccle/sources.md",
+  "items": {
+    "CALPCCLE-CON-001": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Every owner's name and license is disclosed before treatment. A clinician who is not an owner is not named in the duty",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.72",
+          "quote": "shall inform the patient, prior to the commencement of treatment, of the name and license designation of the owner or owners of the practice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8782ebe8761f1374c5b6b0728aa8a535d310146c73764c73d9e16d12348ae4f",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.72 requires an LPCC using a fictitious business name to tell the patient, before treatment, 'the name and license designation of the owner or owners of the practice'. Lee and Kim are the owners, so A holds. B and C each drop an owner and add Patel, and D adds Patel, who only does intake. Edition check: 4999.72 is identical in both editions. The neighbouring Notice to Clients section, 4999.71, gained a safety exception for some institutional settings, but that does not reach fictitious name disclosures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-004": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The general limit is 15 days from receiving the request",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 123110(b)(1)",
+          "quote": "The health care provider shall ensure that the copies are transmitted within 15 days after receiving the request."
+        },
+        {
+          "claim": "This is the ordinary request with a fee",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 123110(b)(1)",
+          "quote": "upon presenting a request to the health care provider specifying the records to be copied, together with a fee to defray the costs of producing the copy or summary"
+        },
+        {
+          "claim": "Free copies under subdivision (d) have a separate limit",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 123110(e)",
+          "quote": "the health care provider shall ensure that the copies are transmitted within 30 days after receiving the written request"
+        },
+        {
+          "claim": "Subdivision (d) covers public benefit claims",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 123110(d)(1)",
+          "quote": "proof that the records or supporting forms are needed to support a claim or appeal regarding eligibility for a public benefit program"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21d74c898c2ef8c0166121ffdf4a3edae99653df609086d95b52bc1d781d66b9",
+        "reviewer": "reader-calpccle-4",
+        "reason": "HSC 123110(b)(1) requires copies to be 'transmitted within 15 days after receiving the request' once a fee is paid, so D holds. A (10) and B (20) appear nowhere in the rule, and C (30) belongs to the free copies for benefit claims under (d) and (e). The explanation points to that separate timetable correctly. Edition check: 123110 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The 15 and 30 day figures are both unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-008": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The client's location decides which other jurisdiction's rules apply, so the platform and insurer do not",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "16 CCR 1815.5(e)",
+          "quote": "may provide telehealth services to clients located in another jurisdiction only if the California licensee or registrant meets the requirements to lawfully provide services in that jurisdiction, and delivery of services via telehealth is allowed by that jurisdiction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5ac6c1802a83263aa1c5cf7be393ecf926d445ba9d1c19a85686614d684a6ed",
+        "reviewer": "reader-calpccle-4",
+        "reason": "16 CCR 1815.5(e) lets a California licensee serve clients 'located in another jurisdiction only if' they meet that jurisdiction's requirements and it allows telehealth. The patient attends from Nevada, so D holds. A follows the video vendor, B the insurer, and C adds the insurer's state; none is the client's location. Edition check: 1815.5 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The amendment to BPC 2290.5 on autism paraprofessionals has no effect here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-012": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "When the requested format is not readily producible, provider and patient agree on another readable one. A vendor is not a party",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 123110(b)(2)",
+          "quote": "if they are readily producible in that form and format, or, if not, in a readable electronic form and format as agreed to by the health care provider and the patient or patient’s personal representative"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bbc3329e3f896407bdd530c67d997417712dfb5e5cc3e0b236e94ce73cfccb27",
+        "reviewer": "reader-calpccle-4",
+        "reason": "HSC 123110(b)(2) says that if the requested electronic format is not readily producible, records go in another readable electronic form 'as agreed to by the health care provider and the patient or patient's personal representative'. That is D. A and B put the software vendor in place of one party, and C substitutes a referring clinician. Edition check: 123110 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The agreement language in (b)(2) is untouched.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-017": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Three business days after the request when nothing is scheduled",
+          "url": "https://www.cms.gov/files/document/nsa-gfe-decision-tree.pdf",
+          "edition": "CMS good faith estimate decision tree, September 2023",
+          "locator": "Decision tree, Step 2",
+          "quote": "The good faith estimate must be provided no later than 3 business days after the date of the request."
+        },
+        {
+          "claim": "A cost question counts as a request",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2021-10-07/pdf/2021-21441.pdf",
+          "edition": "86 FR 55980, October 7, 2021, adding 45 CFR 149.610",
+          "locator": "45 CFR 149.610(b)(1)(iv)",
+          "quote": "shall consider any discussion or inquiry regarding the potential costs of items or services under consideration as a request for a good faith estimate"
+        },
+        {
+          "claim": "Asking about cost is enough without scheduling",
+          "url": "https://www.cms.gov/files/document/nsa-gfe-decision-tree.pdf",
+          "edition": "CMS good faith estimate decision tree, September 2023",
+          "locator": "Decision tree, Step 1",
+          "quote": "requesting a good faith estimate or asking about the cost of items or services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff6525ba74aee1b9305b3fc347b2e0862ed40107564955f5dc67b559da669a41",
+        "reviewer": "reader-calpccle-2",
+        "reason": "45 CFR 149.610(b)(1)(iv) treats a cost inquiry as a request for a good faith estimate, and the CMS decision tree gives 3 business days after the request when nothing is scheduled. Counting Tuesday, Wednesday and Thursday from Monday gives Thursday (A). Tuesday is the one-day rule for some scheduled services, Wednesday is two days and Friday is four. Round 2 check: none of the added sources mentions good faith estimates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cms.gov/files/document/nsa-gfe-decision-tree.pdf": "a547bcf8e2f6e24cec54458a2ddc95bd6aa2c3976c396af03c1b74346861745c",
+        "https://www.govinfo.gov/content/pkg/FR-2021-10-07/pdf/2021-21441.pdf": "c71552a9a08084f05bb3b2d59689dce4f0c225717c992aac23ea299a24b961bc"
+      }
+    },
+    "CALPCCLE-CON-018": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The treating professional decides after consulting the minor",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "FAM 6924(d)",
+          "quote": "unless the professional person who is treating or counseling the minor, after consulting with the minor, determines that the involvement would be inappropriate"
+        },
+        {
+          "claim": "The same rule applies under the Health and Safety Code",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 124260(c)",
+          "quote": "shall include involvement of the minor’s parent or guardian, unless the professional person who is treating or counseling the minor, after consulting with the minor, determines that the involvement would be inappropriate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fca746bf3dd0554bf968d9f9b2fe0a11ba90396b14c8df4be9829281290ae00a",
+        "reviewer": "reader-calpccle-4",
+        "reason": "Family Code 6924(d) and HSC 124260(c) both require parental involvement unless the professional 'who is treating or counseling the minor, after consulting with the minor, determines that the involvement would be inappropriate'. That is the clinician, after consulting the teen, B. A and D consult the parent, and C and D hand the decision to a clinic director. Edition check: Both sections are the same in the two editions apart from page numbers; the only other differences near 6924 are in the index printed after it. 6924(g) still shows an operative date of July 1, 2024, which has passed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-023": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Resources, including emergency services, are sought where the patient is",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "16 CCR 1815.5(c)(4)",
+          "quote": "Document reasonable efforts made to ascertain the contact information of relevant resources, including emergency services, in the patient’s geographic area."
+        },
+        {
+          "claim": "This is done when telehealth starts",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "16 CCR 1815.5(c)",
+          "quote": "Upon initiation of telehealth services, a licensee or registrant shall do the following"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "766a407af0b0d8354e9840d194f65225bedb3b8e86e20495c90f52e48445c8e9",
+        "reviewer": "reader-calpccle-4",
+        "reason": "16 CCR 1815.5(c)(4) requires documented reasonable efforts to find relevant resources, 'including emergency services, in the patient's geographic area'. The patient is in Fresno, so C holds. A uses the LPCC's location, B the referral source, and D adds San Diego without any basis in the rule. Edition check: 1815.5 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The duty still applies at the start of telehealth, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-024": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The treatment exception covers only the clinician who wrote the notes",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf",
+          "edition": "45 CFR 164.508, October 1, 2025 edition",
+          "locator": "45 CFR 164.508(a)(2)(i)(A)",
+          "quote": "Use by the originator of the psychotherapy notes for treatment"
+        },
+        {
+          "claim": "Otherwise authorization is needed, so Lee may not rely on the exception",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf",
+          "edition": "45 CFR 164.508, October 1, 2025 edition",
+          "locator": "45 CFR 164.508(a)(2)",
+          "quote": "a covered entity must obtain an authorization for any use or disclosure of psychotherapy notes, except"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d912b469f0f59bea5185f4bbf7690eb38e780baec120f2ecac4f36089cf5c6e2",
+        "reviewer": "reader-calpccle-2",
+        "reason": "45 CFR 164.508(a)(2)(i)(A) excepts only 'use by the originator of the psychotherapy notes for treatment'. Kim wrote them, so D. Lee needs authorization even as the treating clinician, which defeats A and B, and the exception for Kim defeats C. Round 2 check: the June 2025 state manual says the same, 'only when used for treatment by the originator of the psychotherapy notes'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf": "6f475ae7350f891a8fd83dfef43fef0557237c07d7c2d5b8d40b67668f60892e"
+      }
+    },
+    "CALPCCLE-CON-026": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Liability follows participation, visit by visit, and not scheduling",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "HSC 124260(d)",
+          "quote": "unless the parent or guardian participates in the mental health treatment or counseling, and then only for services rendered with the participation of the parent or guardian"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "443aa096a672489ef5b7bf3241b02781a56815d308a93979686c160677e0fc89",
+        "reviewer": "reader-calpccle-4",
+        "reason": "HSC 124260(d) makes a parent liable for minor-consented counseling only if the parent participates, 'and then only for services rendered with the participation of the parent'. The parent joined visits two and three, so B holds. A follows scheduling, C adds visit four, which the parent did not attend, and D leaves out visit three. Edition check: 124260 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The parallel rule in Family Code 6924(e) is also unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-031": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Full name and address of present location, verbally, at the start of each session. Birth date and mailing address are not listed",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "16 CCR 1815.5(d)(1)",
+          "quote": "Verbally obtain from the client and document the client’s full name and address of present location, at the beginning of each telehealth session."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fb95ed2e795b3f967f6ed74db73e61e15bdfc0a07a4522c32e5b2eef380c00b",
+        "reviewer": "reader-calpccle-4",
+        "reason": "16 CCR 1815.5(d)(1) requires the licensee each session to 'verbally obtain from the client and document the client's full name and address of present location'. C is the only option with the name and where the patient is now. A gives a mailing address, B replaces the name with a birth date, and D has both errors. Edition check: 1815.5 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The requirement still applies at the beginning of each session.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-CON-032": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The exception is for defending a proceeding the individual brought, which leaves out the clinic's own fee suit",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf",
+          "edition": "45 CFR 164.508, October 1, 2025 edition",
+          "locator": "45 CFR 164.508(a)(2)(i)(C)",
+          "quote": "Use or disclosure by the covered entity to defend itself in a legal action or other proceeding brought by the individual"
+        },
+        {
+          "claim": "Authorization is the default",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf",
+          "edition": "45 CFR 164.508, October 1, 2025 edition",
+          "locator": "45 CFR 164.508(a)(2)",
+          "quote": "a covered entity must obtain an authorization for any use or disclosure of psychotherapy notes, except"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "970645b01a00935803fd42f75b4535344f92b29bac608fed0bbcf7c85a8ded40",
+        "reviewer": "reader-calpccle-2",
+        "reason": "45 CFR 164.508(a)(2)(i)(C) allows use without authorization for the entity 'to defend itself in a legal action or other proceeding brought by the individual'. Only the patient's suit fits, so D. The clinic's own fee suit is not a defense against the patient, so A and B fail, and the exception defeats C. Round 2 check: the state manual says the same, limited to the entity defending itself in a proceeding 'brought by the patient'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-508.pdf": "6f475ae7350f891a8fd83dfef43fef0557237c07d7c2d5b8d40b67668f60892e"
+      }
+    },
+    "CALPCCLE-REP-001": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Written report within 36 hours of receiving the information",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "PEN 11166(a)",
+          "quote": "shall prepare and send, fax, or electronically transmit a written followup report within 36 hours of receiving the information concerning the incident"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8+36-24-12",
+          "result": "8",
+          "unit": "p.m.",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "7652335f1f4d5c7a8e956fc15671d99c82d1a88c8ae09ddac3a6b38f32b646df",
+        "reviewer": "reader-calpccle-4",
+        "reason": "PEN 11166(a) requires the written followup 'within 36 hours of receiving the information'. From Monday 8 a.m., 24 hours reach Tuesday 8 a.m. and 12 more reach Tuesday 8 p.m., A. I recomputed 8+36-24-12=8. B is 12 hours, C is 24 and D is 48. Edition check: 11166 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The 36 hours and the immediate phone call are both unchanged.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-REP-003": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Only the reporter's consent or a court order opens the identity to the employer",
+          "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/info_bulletins/2020-dle-17.pdf",
+          "edition": "California DOJ Information Bulletin 2020-DLE-17",
+          "locator": "Part B.5, citing PEN 11167(d)(2)",
+          "quote": "The identity of persons who make CANRA reports cannot be disclosed to that person’s employer, except when the person making the CANRA report gives consent or when ordered by a court."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0eb3402737e8cdce74cafbea55b153a6c7ed259a16d7b5a32d14e6852d07030",
+        "reviewer": "reader-calpccle-2",
+        "reason": "DOJ bulletin 2020-DLE-17, part B.5, citing PEN 11167(d)(2), bars giving the reporter's identity to the employer except when the reporter consents or a court orders it. That is C. Parent consent (A, D) and agency review (B, D) are not exceptions. Round 2 check: Penal Code 11167(d)(2) in the 2026 law book now confirms it directly: 'except with the employee's consent or by court order'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/info_bulletins/2020-dle-17.pdf": "e02298ca0594787269002b956c21e1a758189199871bd1960a00ffbc0bbb1839"
+      }
+    },
+    "CALPCCLE-REP-005": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Police are told at once and within two hours at most. Three written reports are due within 24 hours",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(1)(A)(ii)",
+          "quote": "In all other instances, immediately or as soon as practically possible, but no longer than two hours, the reporter shall submit a verbal report of the known, suspected, or alleged instance of abuse to the local law enforcement agency, and shall submit a written report to all of the following agencies within 24 hours: (I) The long-term care ombudsman. (II) The local law enforcement agency. (III) The corresponding state licensing agency."
+        },
+        {
+          "claim": "The clock starts on observation",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(1)(A)(iii)",
+          "quote": "the time limit for reporting begins when the mandated reporter observes, obtains knowledge of, or suspects the abuse or neglect"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2+2",
+          "result": "4",
+          "unit": "p.m.",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "4f75ec54b64ed018459ff9cfb9743973b6c857c44489946de95dd4edce49cb8c",
+        "reviewer": "reader-calpccle-4",
+        "reason": "WIC 15630(b)(1)(A)(ii) requires a verbal report to local law enforcement 'no longer than two hours', and (iii) starts the clock when the reporter observes the abuse. 2 p.m. plus two hours is 4 p.m., A; I recomputed 2+2=4. B is one hour, C three and D four. Staff abuse falls under clause (ii), not the resident dementia exception in (i), and the three written recipients within 24 hours match. Edition check: 15630 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The two-hour limit stands.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-REP-011": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Ages 18 to 64, whether or not the person lives independently",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 3112, citing WIC 15610.23",
+          "quote": "A “dependent adult” is a person, regardless of whether or not the person lives independently, who is between the ages of 18 and 64 years"
+        },
+        {
+          "claim": "A limiting physical or mental condition is needed. Rent support alone is excluded by inference",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 3112, citing WIC 15610.23",
+          "quote": "has physical or mental limitations that restrict that person’s ability to carry out normal activities or to protect that person’s rights"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06442ca9961ea7ca3666d04f2a9a2e03200bbdbe7c61b09475feff1d83a60441",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Fresh reading of the revised explanation. WIC 15610.23(a), now read in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt), covers a person aged 18 to 64 'regardless of whether the person lives independently' whose physical or mental limitations restrict normal activities. Ben, 42, has such a disability, so C. Rosa's reliance on rent support is not a limitation, which defeats A and B, and Ben defeats D. The explanation no longer gives an age range and is accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "CALPCCLE-REP-013": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The finding is a reasonable clinical belief that the abuse did not occur. Doubt about identity, timing or recurrence is not listed",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(3)(A)(iv)",
+          "quote": "In the exercise of clinical judgment, the physician and surgeon, the registered nurse, or the psychotherapist, as defined in Section 1010 of the Evidence Code, reasonably believes that the abuse did not occur."
+        },
+        {
+          "claim": "No corroborating evidence is known",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(3)(A)(ii)",
+          "quote": "The mandated reporter is unaware of any independent evidence that corroborates the statement that the abuse has occurred."
+        },
+        {
+          "claim": "The adult must have a diagnosis",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(3)(A)(iii)",
+          "quote": "The elder or dependent adult has been diagnosed with a mental illness or dementia"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37ccaf73189050cbc382454a58613e5f249e3053be674c5947ac63f7fcb94201",
+        "reviewer": "reader-calpccle-4",
+        "reason": "WIC 15630(b)(3)(A) excuses a psychotherapist only if an elder reported abuse, no independent corroboration is known, the elder has a mental illness or dementia, and in clinical judgment the reporter 'reasonably believes that the abuse did not occur'. The stem gives the first three, so the missing one is A. B (identity) and C (timing) do not deny that abuse happened, and D (recurrence) is about the future. Edition check: 15630 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. All four conditions are still required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-REP-015": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Severe substance use disorder that prevents personal safety qualifies",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002, citing WIC 5008(h)",
+          "quote": "unable to provide for the person’s basic needs for food, clothing, shelter, personal safety, or necessary medical care because of [a mental health disorder/a severe substance use disorder"
+        },
+        {
+          "claim": "Intellectual disability alone does not",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002, citing WIC 5008(h)",
+          "quote": "The term “gravely disabled” does not include persons with intellectual disabilities by reason of the disability alone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c41f9c98415c02eeb8cc73949b933fb9ad32bbbf4d6de2b811250b0a7a57cd0",
+        "reviewer": "reader-calpccle-2",
+        "reason": "CACI 4002, citing WIC 5008(h), lists severe substance use disorder as a cause and personal safety as a need, so Pat can qualify. It excludes 'persons with intellectual disabilities by reason of the disability alone', so Lee cannot. That gives C. The county deferral of these terms ended January 1, 2026. Round 2 check: the 2024 Senate analysis gives the same current definition, with severe substance use disorder and personal safety, and the same January 1, 2026 end to county delay. The POST workbook's glossary keeps the older wording, but its main text matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "CALPCCLE-REP-018": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The report is optional and the threshold is a substantial risk of serious emotional damage",
+          "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/info_bulletins/2020-dle-17.pdf",
+          "edition": "California DOJ Information Bulletin 2020-DLE-17",
+          "locator": "Part A.1, citing PEN 11166.05",
+          "quote": "any mandated reporter may, but is not required to, make a report if they reasonably suspect that a child is suffering—or is at a substantial risk of suffering—serious emotional damage, evidenced by states of being or behavior, including, but not limited to, severe anxiety, depression, withdrawal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f3794c65645078b0f7a08ef4b45b19b8b4c50bb9d861daef3a8c727a679d5e3",
+        "reviewer": "reader-calpccle-2",
+        "reason": "DOJ bulletin 2020-DLE-17, citing PEN 11166.05, says a mandated reporter 'may, but is not required to' report when a child is suffering or 'at a substantial risk of suffering' serious emotional damage, and it lists severe withdrawal. That is B. Any possibility is below that level, and near or medical certainty is above it. Round 2 check: Penal Code 11166.05 in the 2026 law book has the same 'substantial risk' wording and says the reporter 'may' report.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://oag.ca.gov/sites/all/files/agweb/pdfs/info_bulletins/2020-dle-17.pdf": "e02298ca0594787269002b956c21e1a758189199871bd1960a00ffbc0bbb1839"
+      }
+    },
+    "CALPCCLE-REP-020": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Two working days after a phone report, by written or internet report",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(1)",
+          "quote": "If reported by telephone, a written report shall be sent, or an internet report shall be made through the confidential internet reporting tool established in Section 15658, within two working days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dcbf056f5cbceeb49e31e49fa9dbdc2cf60f2382d49e4e5e23d0b55ff47cf889",
+        "reviewer": "reader-calpccle-4",
+        "reason": "WIC 15630(b)(1) requires a written or internet report 'within two working days' after a telephone report. After a Friday call, Monday is the first working day and Tuesday the second, D. A is not a working day, B is only the first and C is the third. A private home is outside the long-term care facility rules in (A). Edition check: 15630 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The two working days are unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-REP-021": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Immunity needs reasonable efforts to reach both victim and police, so employer or family is not a substitute",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 503B, Directions for Use, citing Civil Code 43.92(b)",
+          "quote": "The therapist is immune from liability under Tarasoff if the therapist makes reasonable efforts to communicate the threat to the victim and to a law enforcement agency."
+        },
+        {
+          "claim": "The trigger is a serious threat of physical violence against an identifiable victim",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 503A, Sources and Authority, quoting Barry v. Turek",
+          "quote": "the patient has communicated to his or her psychotherapist a serious threat of physical violence against a reasonably identifiable victim or victims"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9fc2fe1b4db236b8ff061f6ca7c35d6810580a784823d34da9c3391be35ebfb1",
+        "reviewer": "reader-calpccle-2",
+        "reason": "CACI 503B, citing Civil Code 43.92(b), says the therapist is immune after reasonable efforts to communicate the threat 'to the victim and to a law enforcement agency'. That is A. B omits police, C omits the target and D omits both. Round 2 check: Civil Code 43.92(b) in the 2026 law book has the same two parties, the victim or victims and a law enforcement agency.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "CALPCCLE-REP-023": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The likely outcome that counts is serious bodily injury",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002, citing WIC 5008(q)",
+          "quote": "determines to be necessary to prevent serious deterioration of an existing physical medical condition that, if left untreated, is likely to result in serious bodily injury"
+        },
+        {
+          "claim": "A licensed practitioner acting within scope makes the finding",
+          "url": "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf",
+          "edition": "Judicial Council of California Civil Jury Instructions, 2026",
+          "locator": "CACI 4002",
+          "quote": "care that a licensed health care practitioner, while operating within the scope of their practice, determines to be necessary"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36477d334ff74cd4fbc316d880dbaa1b4b79482da72d771e1d6a5d653495cef5",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Fresh reading of the new wording. CACI 4002, citing WIC 5008(q), describes necessary medical care as preventing deterioration that, untreated, is 'likely to result in serious bodily injury'. The stem now asks for that result, so C. Mild discomfort (A), higher costs (B) and time off work (D) fall outside the instruction's definition of serious bodily injury, so the round 1 overlap is gone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://courts.ca.gov/system/files/file/judicial_council_of_california_civil_jury_instructions_2026.pdf": "592a3bd5a1f5d15f784f6c8a3ef35efbf98b27f010324ef994580659625662ec"
+      }
+    },
+    "CALPCCLE-REP-026": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "One selected member may report for the team",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "PEN 11166(h)",
+          "quote": "the telephone report may be made by a member of the team selected by mutual agreement and a single report may be made and signed by the selected member of the reporting team"
+        },
+        {
+          "claim": "Knowing the selected member failed triggers the other's own report",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "PEN 11166(h)",
+          "quote": "member who has knowledge that the member designated to report has failed to do so shall thereafter make the report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d317030ab87f1d77436a1a7a5fb0fb7f1b7cad701a60c33161549723bd733553",
+        "reviewer": "reader-calpccle-4",
+        "reason": "PEN 11166(h) allows one selected team member to report for all, and says 'Any member who has knowledge that the member designated to report has failed to do so shall thereafter make the report'. That is B. A is when the shared arrangement begins, C is when the designee has complied, and D (an open inquiry) is not a trigger in the text. Edition check: 11166 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. Subdivision (h) kept its letter and wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-REP-028": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The resident with dementia rule sends written reports to the ombudsman and local police",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(1)(A)(i)",
+          "quote": "If the abuse was allegedly caused by another resident of the facility with dementia diagnosed by a licensed physician and there was no serious bodily injury, the reporter shall submit a written report of the known, suspected, or alleged instance of abuse to both of the following agencies within 24 hours: (I) The long-term care ombudsman. (II) The local law enforcement agency."
+        },
+        {
+          "claim": "Other cases, such as staff abuse, add the licensing agency",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "WIC 15630(b)(1)(A)(ii)",
+          "quote": "(III) The corresponding state licensing agency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02845cf32750631515a13320a2860ec1a53ba51372199240a8fa24d654773ca3",
+        "reviewer": "reader-calpccle-4",
+        "reason": "WIC 15630(b)(1)(A)(i) covers abuse by a resident with physician-diagnosed dementia and no serious bodily injury, and sends written reports within 24 hours to the long-term care ombudsman and local law enforcement, D. A swaps police for the licensing agency, which appears only in clause (ii). B and C bring in adult protective services, which neither clause lists. Edition check: 15630 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The two recipient lists are unchanged, so the staff abuse contrast in the explanation holds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-002": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Hours under a relative never count",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.3(e)",
+          "quote": "Any experience obtained under the supervision of a spouse, relative, or domestic partner shall not be credited toward the required hours of supervised experience."
+        },
+        {
+          "claim": "A past work tie bars hours only if it undermines supervision",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.3(e)",
+          "quote": "has had or currently has a personal, professional, or business relationship that undermines the authority or effectiveness of the supervision shall not be credited toward the required hours of supervised experience"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10bd247cb6b8cad569b5908700fd4e3dc83d8f958f3c6134453d67a1620cb4da",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.46.3(e) never credits hours supervised by a 'spouse, relative, or domestic partner', which rules out the sister. A past business or professional relationship excludes hours only if it 'undermines the authority or effectiveness of the supervision', and the stem says supervision is effective, so the former coworker counts, B. A and C credit the sister, and D wrongly rejects the coworker. Edition check: 4999.46.3 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The supervisor definition in 4999.12 is also unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-003": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The brochure must be provided and discussed. A receipt, notice to the prior therapist or board complaint is not listed",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 728(a)",
+          "quote": "the psychotherapist or employer shall discuss the brochure with the client"
+        },
+        {
+          "claim": "An allegation of sexual behavior by a previous psychotherapist triggers the duty",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 728(a)",
+          "quote": "the client had alleged sexual intercourse or alleged sexual behavior or sexual contact with a previous psychotherapist during the course of a prior treatment shall provide to the client a brochure"
+        },
+        {
+          "claim": "Sexual behavior includes communication",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 728(c)(2)",
+          "quote": "“Sexual behavior” means inappropriate contact or communication of a sexual nature."
+        },
+        {
+          "claim": "LPCCs are covered",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 728(c)(1)(L)",
+          "quote": "A licensed professional clinical counselor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "24578fc223aa3ac7ef79816f6ed7496c44791273ac4dfdbe6af7cbba3d3fefad",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 728(a) requires the brochure and adds that 'the psychotherapist or employer shall discuss the brochure with the client', so C holds. Soliciting sex is covered because (c)(2) defines sexual behavior to include inappropriate communication of a sexual nature, and (c)(1)(L) lists LPCCs. A, B and D (a receipt, a copy to the therapist, a complaint) are not in the section. Edition check: 728 changed only in a Penal Code 243.4 cross-reference in (c)(4), from (g) to (h), which defines touching and not communication, and in 'their' for 'his or her' in (c)(5).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-008": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "A supervisor who gives no therapy for the employer must meet both conditions",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.4(b)(2)",
+          "quote": "Either provides psychotherapeutic services to clients for the associate’s employer, or meets both of the following"
+        },
+        {
+          "claim": "Access equal to employees' access, under a written contract",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.4(b)(2)(A)",
+          "quote": "have a written contract providing the supervisor the same access to the associate’s clinical records provided to employees of that employer"
+        },
+        {
+          "claim": "The clients authorize release, not the associate",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.4(b)(2)(B)",
+          "quote": "The associate’s clients authorize the release of their clinical records to the supervisor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d395f08f7002f43cdbcaacf7733aae38a6553b96d4fb149711775274670df89",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.46.4(b)(2) requires a supervisor who provides no therapy for the employer to have (A) a written contract giving 'the same access to the associate's clinical records provided to employees' and (B) a release authorized by the associate's clients. That is D. A and C use the associate's consent in place of the clients', and B and C cut access to summaries. Edition check: 4999.46.4 is word for word the same in the January 2026 and January 2027 books apart from one page number; no second version or future operative date is printed. The 2027 changes to associate registration limits and private practice work sit in 4999.100 and do not alter this rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-013": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The exclusion starts at three tests. Neuropsychological testing is a separate limit",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.20(c)",
+          "quote": "neuropsychological testing, or utilization of a battery of three or more tests to determine the presence of psychosis, dementia, amnesia, cognitive impairment, or criminal behavior"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eda63065349aaada25b05ca8f95028997eada90baded936041a292de13bbe72d",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.20(c) excludes from assessment 'utilization of a battery of three or more tests to determine the presence of psychosis, dementia, amnesia, cognitive impairment, or criminal behavior'. The exclusion begins at three, A. B (two) is below the threshold, and C and D (four, five) are already past it. The explanation's caution about neuropsychological testing matches the separate exclusion in the same sentence. Edition check: 4999.20 is word for word the same in the January 2026 and January 2027 books apart from one page number; no second version or future operative date is printed. The threshold is unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-014": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Six people in total across individual and triadic supervision in nonexempt settings",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.46.4(c)",
+          "quote": "supervisors in nonexempt settings shall not serve as individual or triadic supervisors for more than a total of six persons who are not fully licensed at the highest level for independent clinical practice"
+        },
+        {
+          "claim": "The limit covers all nonexempt settings together",
+          "url": "https://www.bbs.ca.gov/pdf/supervisees_per_supervisor_faq_sb_1024.pdf",
+          "edition": "BBS SB 1024 supervision FAQ, September 2024",
+          "locator": "Exempt and nonexempt settings question",
+          "quote": "the limit of six supervisees per supervisor applies across all nonexempt settings in which the supervisor is working"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6-2",
+          "result": "Four",
+          "unit": "",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "6-2",
+          "result": "four",
+          "unit": "places",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "138462fe0a9638486ca5aa066f2f64d4352ed6dadb205c40ca76795512cd4be7",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.46.4(c) caps individual or triadic supervision at 'a total of six persons' in nonexempt settings, and the BBS SB 1024 FAQ counts the people in a triad toward that cap. Two associates in one triad use two places, leaving four, B. I recomputed 6-2=4 both times. A, C and D (two, three, five) do not fit six minus two. Edition check: 4999.46.4 is word for word the same in the January 2026 and January 2027 books apart from one page number; no second version or future operative date is printed. The re-posted FAQ is word for word the same as my earlier copy and its footer still reads 9.2024, so its September 2024 label is right and it agrees with the 2027 statute.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c",
+        "https://www.bbs.ca.gov/pdf/supervisees_per_supervisor_faq_sb_1024.pdf": "2c4450cf37d7607d0a43f1924e76bffad242957c66beed205aebb44d87826939"
+      }
+    },
+    "CALPCCLE-LAW-015": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The test's value must depend, in whole or part, on the subject's unfamiliarity",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.90(q)",
+          "quote": "the value of which depends in whole or in part on the naivete of the subject, in ways that might invalidate the test or device"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe27eb114fa36808a778621c4de23afc9f9fe7ce081e9a8dd14aa27ed11a65ed",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.90(q) bars publicizing a test 'the value of which depends in whole or in part on the naivete of the subject' in ways that might invalidate it. Naivete here means the test taker has not seen it, C. A (reading ability), B (examiner training) and D (time limits) are not the condition in the text. Edition check: 4999.90 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. Subdivision (q) kept its letter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-017": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "A collaboration fee needs disclosure under subdivision (n)",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.90(o)",
+          "quote": "no fee shall be charged for that collaboration, except when disclosure of the fee has been made in compliance with subdivision (n)"
+        },
+        {
+          "claim": "Subdivision (n) sets the time as before treatment starts",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.90(n)",
+          "quote": "Prior to the commencement of treatment, failing to disclose to the client or prospective client the fee to be charged for the professional services, or the basis upon which that fee will be computed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "71c17145d59c6b9c1bc90b0c076e4cd8840b9b75cf6750eaaf2429522707c81e",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.90(o) allows a collaboration fee only when disclosed 'in compliance with subdivision (n)', and (n) requires the fee or its basis to be disclosed 'prior to the commencement of treatment'. So a planned conference charge must be disclosed before treatment, A. B, C and D (joint review, first invoice, case closing) all come after treatment starts. Edition check: 4999.90 is word for word the same in the January 2026 and January 2027 books apart from page numbers; no second version or future operative date is printed. The link from (o) to (n) and both letters are unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-LAW-021": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Seven years run from the end of therapy, not its start",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.75(a)",
+          "quote": "health service records for a minimum of seven years from the date therapy is terminated"
+        },
+        {
+          "claim": "The rule covers therapy ending in 2026",
+          "url": "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf",
+          "edition": "BBS Statutes and Regulations, January 2027",
+          "locator": "BPC 4999.75(b)",
+          "quote": "whose therapy is terminated on or after January 1, 2015"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+7",
+          "result": "2033",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "2022+7",
+          "result": "2029",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1c796f9e57f64b60f9ee38e21bcc840bba6c243b3573b1b9982eba783f61f18c",
+        "reviewer": "reader-calpccle-4",
+        "reason": "BPC 4999.75(a) requires records to be kept 'a minimum of seven years from the date therapy is terminated', and (b) covers therapy ended on or after January 1, 2015. An adult whose counseling ended in 2026 reaches 2033, A. I recomputed 2026+7=2033 and 2022+7=2029. B counts from the first year, C is six years and D is ten. The age 18 rule for minors does not apply. Edition check: 4999.75 is identical in both editions.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bbs.ca.gov/pdf/publications/lawsregs.pdf": "7089293ce2827eeaf024d41c7a10ee9a349cb6e005e66922d73697e17355672c"
+      }
+    },
+    "CALPCCLE-INT-006": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Former clients, and clients' partners and family, are not evaluated. That \"clients\" in the later phrases includes former clients is an inference",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "E.13.c",
+          "quote": "Counselors do not evaluate current or former clients, clients’ romantic partners, or clients’ family members for forensic purposes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef12a96f2ea181282bd04e743a33d0c7637eea0f05e83b6d4e494be0e335c076",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Fresh reading of the new wording. ACA E.13.c bars forensic evaluation of current or former clients and of clients' romantic partners or family members, and the 2014 and 2027 codes agree. The adult is a current client and the spouse is her partner, so neither may be evaluated (B). A allows the client, C the spouse and D both. The explanation now covers both people.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-008": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Faculty or supervisors are notified, and services are limited or suspended",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "F.5.b",
+          "quote": "They notify their faculty and/or supervisors and seek assistance for problems that reach the level of professional impairment, and, if necessary, they limit, suspend, or terminate their professional responsibilities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5decfbca0edd9e945dbda1b9d0cc475045ab906bf43cba114af64fcb0e052ca6",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA F.5.b says students 'notify their faculty and/or supervisors and seek assistance' for problems at the level of professional impairment. The notice goes to faculty or supervisors (D). Referring clinicians, disability services and the counseling center are not named. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-015": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The flat ban covers current clients only",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.5.e",
+          "quote": "Counselors are prohibited from engaging in a personal virtual relationship with individuals with whom they have a current counseling relationship"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83ad70ecb41b60b1f2e1f988709797a7f7bf68c8b81ad8025cf6295ab0a2b4df",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.5.e prohibits 'a personal virtual relationship with individuals with whom they have a current counseling relationship', with no harm or romance condition. That is C. Former clients and their relatives fall under rules tied to romance or potential harm, which the stem removes, and a client's coworker is not covered. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-016": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Impairment that affects the duties bars any endorsement, whatever the qualifications",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "F.6.d",
+          "quote": "supervisors do not endorse supervisees whom they believe to be impaired in any way that would interfere with the performance of the duties associated with the endorsement"
+        },
+        {
+          "claim": "Licensure and employment are both named",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "F.6.d",
+          "quote": "licensure, employment, or completion of an academic or training program only when they believe"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "774ce155dbe24e9d4ad713eff8e58f12b40a60809ccdce4e89f78ff461f1885d",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA F.6.d says supervisors, regardless of qualifications, do not endorse supervisees 'impaired in any way that would interfere with the performance of the duties associated with the endorsement'. The stem finds that for both practice and employment, so D. A, B and C each allow a barred endorsement. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-019": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Bias is addressed in oneself and in others",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "E.5.c",
+          "quote": "strive to become aware of and address such biases in themselves or others"
+        },
+        {
+          "claim": "The concern is misdiagnosis",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "E.5.c",
+          "quote": "Counselors recognize historical and social prejudices in the misdiagnosis and"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb1fed09993d8504e3a05ad96eb41c17c878c22f1646eaa23e329321e24d9a83",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA E.5.c says counselors recognize prejudice in misdiagnosis and 'address such biases in themselves or others'. That covers the LPCC and colleagues (C). A and B leave out one group, and D would wait until after the diagnosis the rule is about. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-021": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Consent and the right to refuse",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.6.d",
+          "quote": "they obtain informed consent from the client and explain the client’s right to refuse services related to the change"
+        },
+        {
+          "claim": "Individual to family counseling is a role change",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.6.d",
+          "quote": "changing from individual to relationship or family counseling, or vice versa"
+        },
+        {
+          "claim": "Expected consequences are explained",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.6.d",
+          "quote": "Clients must be fully informed of any anticipated consequences"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab64dc5d69762f17706cb90872434f680ee4f62b9bf180a25e5d48bac02fa360",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.6.d lists individual to family counseling as a role change. It requires explaining the right to refuse and informing the client of 'any anticipated consequences'. A has both. B, C and D replace one or both with record access or session structure, which the provision does not name. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-022": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Clients' partners and family are both covered",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.5.a",
+          "quote": "interactions or relationships with current clients, their romantic partners, or their family members are prohibited"
+        },
+        {
+          "claim": "Online contact is covered",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.5.a",
+          "quote": "This prohibition applies to both inperson and electronic interactions or relationships."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "638625b4536ef800bb72a3dda7653b5ee5683d2dda5de2e629931cc2b2493d5f",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.5.a bars romantic relationships with current clients' 'romantic partners, or their family members' and applies to 'both in-person and electronic interactions'. The sister and partner are both covered, online included (B). A and D limit it to in-person contact, and C and D leave out the sister. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-023": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "One act can be enough if intense or severe. Rank, a complaint or a witness is not the test",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "C.6.a",
+          "quote": "Sexual harassment can consist of a single intense or severe act, or multiple persistent or pervasive acts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4827b50945a9ffd705f400a91a4b88ff0d9abe489ebe07366157ab4ba1c1ee0",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA C.6.a says harassment 'can consist of a single intense or severe act'. Seriousness is what makes one act enough (C). Rank, a written complaint and a witness are not part of the definition. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-029": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Role expectations and confidentiality are clarified",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "D.1.e",
+          "quote": "serve in more than one role in judicial or administrative proceedings, they clarify role expectations and the parameters of confdentiality with their colleagues"
+        },
+        {
+          "claim": "The duty applies to required roles",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "D.1.e",
+          "quote": "When counselors are required by law, institutional policy, or extraordinary circumstances"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6557984b1a0a8a0d74850b043b0fe4bb2a930d325b7e233b63ef88226519fe5c",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA D.1.e says counselors required by institutional policy to serve in more than one role in administrative proceedings 'clarify role expectations and the parameters of confidentiality'. The stem gives the first, leaving A. Test interpretation, supervision terms and record retention are not in the provision. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-INT-030": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "No time limit is stated, so both former partners are covered",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.5.b",
+          "quote": "Counselors are prohibited from engaging in counseling relationships with persons with whom they have had a previous sexual and/or romantic relationship."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "806afd4864b940e244c5deaee08c5957c3c41bbae199452ef3cc7ec5a450f9b6",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.5.b prohibits counseling anyone with whom the counselor has had 'a previous sexual and/or romantic relationship', with no time limit. Both people were dated, so B. A, C and D would need a cutoff the text does not contain. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-013": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Consent discussions continue and are documented. A discussion of the risks of a proposed technique is one, by inference from A.2.b",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.2.a",
+          "quote": "Informed consent is an ongoing part of the counseling process, and counselors appropriately document discussions of informed consent throughout the counseling relationship."
+        },
+        {
+          "claim": "Risks and techniques are consent topics",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.2.b",
+          "quote": "the purposes, goals, techniques, procedures, limitations, potential risks, and benefits of services"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41ef45b49d8771a7ba307265a3eac45fa40c3773b01d11741a3e4fc8b1c08561",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.2.a makes consent ongoing and calls for documenting consent discussions, and A.2.b lists techniques and potential risks as consent topics. Reviewing the risks of adding exposure therapy is that discussion (A). B, C and D record treatment response, progress and test results. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-014": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Refusal of a modality change and its consequences. The same sentence lists the other rights",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.2.b",
+          "quote": "to obtain clear information about their records, to participate in the ongoing counseling plans, and to refuse any services or modality changes and to be advised of the consequences of such refusal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b448e068c006e8511e10575f760b55083f97df1af70acda58b1457ccda6272d7",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.2.b gives clients the right 'to refuse any services or modality changes and to be advised of the consequences of such refusal'. A move to group care is a modality change, so B. Records, planning and confidentiality are separate rights in the same sentence, not about the switch. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-019": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Permission comes from an appropriate third party",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "B.5.c",
+          "quote": "counselors seek permission from an appropriate third party to disclose information"
+        },
+        {
+          "claim": "The client is told at their level",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "B.5.c",
+          "quote": "counselors inform clients consistent with their level of understanding"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "416658b2a1acf7d72ebd353c7da5e897cea56340541bf7b360b2e73a781a6fa8",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA B.5.c says that for adults lacking capacity counselors seek permission from 'an appropriate third party' and inform clients 'consistent with their level of understanding'. That is guardian, then client (C). A reverses them, and B and D put the recipient in one of the roles. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-020": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Consent is needed for advocacy on behalf of an identifiable client. That an anonymous campaign falls outside follows by inference",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.7.b",
+          "quote": "Counselors obtain client consent prior to engaging in advocacy efforts on behalf of an identifable client"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc04766baebb09d4827623eac17d1c40fa0b2baee871eebbe1400310a89587b7",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.7.b requires consent before advocacy 'on behalf of an identifiable client'. The appeal names the patient and the campaign uses anonymous statistics, so only the appeal needs it (D). A and B add the campaign, and C leaves out the appeal. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-024": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The duty is to assist with arrangements, including after termination. No guarantee of placement or attendance is stated",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.12",
+          "quote": "Counselors assist in making appropriate arrangements for the continuation of treatment, when necessary, during interruptions such as vacations, illness, and following termination."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca6aaaada3de9634e2af7fb316c0c3682e4b2cf32de3f3f08cb33cc6599ffdf9",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.12 says counselors 'assist in making appropriate arrangements for the continuation of treatment, when necessary', including 'following termination'. That is D. Confirming admission, resuming sessions and checking attendance go beyond assisting with arrangements. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CLI-035": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Pretermination counseling is the named service, with referral when needed",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.11.c",
+          "quote": "Counselors provide pretermination counseling and recommend other service providers when necessary."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "052432643dbb01ea86fd2784d29217e0c06b5d85b490ae3ca4da091b0864ba45",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.11.c says counselors 'provide pretermination counseling and recommend other service providers when necessary'. The referral is done, leaving counseling about the ending (C). Group screening, new long-term goals and a new diagnosis are not in the provision. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-POL-004": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Neither current nor former clients may be asked",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "C.3.b",
+          "quote": "Counselors who use testimonials do not solicit them from current clients, former clients, or any other persons who"
+        },
+        {
+          "claim": "The sentence continues in the next column. The vulnerability wording follows \"any other persons\", so it is read as limiting that last group only",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "C.3.b",
+          "quote": "may be vulnerable to undue infuence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfeb85b552da146c55717c390372eb1fba79e69b02e0f18ca4df13c1cd55a48d",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA C.3.b says counselors do not solicit testimonials from 'current clients, former clients, or any other persons who may be vulnerable to undue influence'. Current and former clients are each named, so D. The vulnerability phrase follows 'any other persons', and no exception is given for anonymity or consent, so A, B and C fail. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-POL-016": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Informal resolution comes first when no substantial harm has occurred",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "I.2.a",
+          "quote": "substantial harm has not occurred, they attempt to frst resolve the issue informally with the other counselor if feasible, provided such action does not violate confdentiality rights that may be involved"
+        },
+        {
+          "claim": "Further action is for substantial or likely harm, or failed informal efforts",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "I.2.a",
+          "quote": "If an apparent violation has substantially harmed or is likely to substantially harm a person or organization and is not appropriate for informal resolution or is not resolved properly, counselors take further action"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "109029b0367a7eaf113d6f755dfaf3ce372dbb3fad4513fac2aa3c9d71ab170a",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA I.2.a says that when substantial harm has not occurred counselors first try to resolve the issue 'informally with the other counselor if feasible', subject to confidentiality. The stem meets each condition, so D. A committee referral is a later step, and director consultation and mediation are not the named first step. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-POL-018": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Other options for private counseling must be disclosed",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.10.a",
+          "quote": "the clients must be informed of other options open to them should they seek private counseling services"
+        },
+        {
+          "claim": "Self-referral needs an explicit policy",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "A.10.a",
+          "quote": "unless the policies of a particular organization make explicit provisions for self-referrals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ffee9c114352939d9f3ec38de2b690c6c2507efe752c98e798a151b3f2ff0fb",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA A.10.a allows self-referral only where policy provides for it, and then clients 'must be informed of other options open to them should they seek private counseling services'. That is B. Waiting times, colleagues' training and referral volume are not required disclosures. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-POL-025": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Purpose and operation are the two things verified",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "H.4.c",
+          "quote": "Counselors verify that clients understand the purpose and operation of technology applications"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7b7248033ddda6db71cdcbea3ab55e8ae7bd7ede6b7c30806e9525082dcd07b",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA H.4.c says counselors verify that clients 'understand the purpose and operation of technology applications'. Accurate data entry shows operation, so purpose remains (A). Data retention, identity checks and response time are not the two points in that sentence. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-POL-032": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Both the person who complained and the person complained about are protected",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "I.2.f",
+          "quote": "Counselors do not deny individuals employment, advancement, admission to academic or other programs, tenure, or promotion based solely on their having made or their being the subject of an ethics complaint."
+        },
+        {
+          "claim": "The outcome may still be considered",
+          "url": "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf",
+          "edition": "ACA Code of Ethics, 2014, in force until February 15, 2027",
+          "locator": "I.2.f",
+          "quote": "This does not preclude taking action based on the outcome of such proceedings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f558afd655808f958580d86c55d82b5a8e231880d7d0b8c9c6f2a3601605045",
+        "reviewer": "reader-calpccle-2",
+        "reason": "ACA I.2.f bars denying employment based solely on 'having made' or 'being the subject of an ethics complaint'. Both applicants are protected, so D. A, B and C each allow a barred rejection. The outcome sentence matches the text. Round 2 check: this rests on the ACA code, and none of the added sources cites the ACA or changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf": "950c0187a74693524b7c600da9a594aedaba4e46d8ee66dd2dad337461fc248e"
+      }
+    },
+    "CALPCCLE-CON-014": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The therapist must claim the privilege when present and authorized to claim it.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1015",
+          "quote": "shall claim the privilege whenever he is present when the communication is sought to be disclosed and is authorized to claim the privilege under subdivision (c) of Section 1014"
+        },
+        {
+          "claim": "The treating therapist is authorized unless no holder exists or an authorized person instructs otherwise.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2011, effective January 1, 2012",
+          "locator": "Evidence Code 1014(c)",
+          "quote": "The person who was the psychotherapist at the time of the conﬁdential communication, but the person may not claim the privilege if there is no holder of the privilege in existence or if he or she is otherwise instructed by a person authorized to permit disclosure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11066472ad7cb00e36c7b4b30491f3c825c08eb47abce576239f9b8b5ba1eba3",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1015 says the psychotherapist 'shall claim the privilege whenever he is present' and authorized under 1014(c). That authority exists for the treating psychotherapist unless there is no holder or an authorized person instructs otherwise. The stem has a holder and no instructions, so B. Waiting for the holder (A) or counsel (D) contradicts 'shall', and a holder already exists (C). Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-CON-019": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "County-contracted alcohol counseling is covered.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Subdivisions (a), (b) and (d) are unchanged in the Board's 2026 edition (statutes through the 2025 session); Stats 2023 ch 456 changed only (e)",
+          "locator": "Family Code 6929(a)(1)",
+          "quote": "a provider under a contract with the state or a county to provide alcohol or drug abuse counseling services"
+        },
+        {
+          "claim": "A 15-year-old may consent.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Subdivisions (a), (b) and (d) are unchanged in the Board's 2026 edition (statutes through the 2025 session); Stats 2023 ch 456 changed only (e)",
+          "locator": "Family Code 6929(b)",
+          "quote": "A minor who is 12 years of age or older may consent to medical care and counseling relating to the diagnosis and treatment of a drug- or alcohol-related problem"
+        },
+        {
+          "claim": "The parent who participates is liable for services to the minor and to that parent; a parent who does not participate is not liable.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Subdivisions (a), (b) and (d) are unchanged in the Board's 2026 edition (statutes through the 2025 session); Stats 2023 ch 456 changed only (e)",
+          "locator": "Family Code 6929(d)",
+          "quote": "is not liable for payment for care provided to a minor pursuant to this section, except that if the minor’s parent or guardian participates in a counseling program pursuant to this section, the parent or guardian is liable for the cost of the services provided to the minor and the parent or guardian"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30f68b8657788700a4b5cd80ba7a4ff16315d43b2033032a875be2366e704ef9",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Family Code 6929(d) makes a parent who takes part liable for 'the services provided to the minor and the parent'. Only the mother takes part, so C. A leaves out the teen's services, and B and D charge a parent who did not take part. Section 6929 was amended by Stats 2023 ch 456, so I read it in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt): only (e), on narcotic treatment, changed, and (a), (b) and (d) are the same.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-CON-021": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The limit is one year unless the signer asks for longer.",
+          "url": "https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf",
+          "edition": "California Statewide Health Information Policy Manual, June 2025",
+          "locator": "2.1.1 Authorizations, III.D.6.a, citing Civil Code 56.11(b)(8)",
+          "quote": "The authorization expiration date or event must be limited to one year unless the person signing it requests a longer timeframe"
+        },
+        {
+          "claim": "Research has its own rule. This is a pre-enactment description, so the enacted research wording is not directly quoted.",
+          "url": "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/ab_1697_sjud_analysis.pdf",
+          "edition": "Senate Judiciary Committee analysis of AB 1697, July 6, 2023 hearing. It describes the amendments agreed before enactment (Stats 2023 ch 374), not the enacted text",
+          "locator": "Comment on the author's amendments",
+          "quote": "an expiration event cannot extend beyond one year from the date of signing, except in the case of clinical trials or research studies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "119ad4e8c17a99e2fbb8d69a625bda2374d04eed665515bc8caadfe8ba6f832d",
+        "reviewer": "reader-calpccle-2",
+        "reason": "The current statute settles this one. The Board of Psychology 2026 law book (saved as calcswle/r2-06.txt) prints Civil Code 56.11(b)(8): the date or event 'shall limit the duration of the authorization to one year or less, unless the person signing the authorization requests a specific date beyond a year' or it concerns a clinical trial or research study. A routine release with no request for longer is capped at one year, so A. Six months (B) is below the cap, and two and three years (C, D) exceed it. The state manual in the packet agrees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cdii.ca.gov/wp-content/uploads/2025/06/SHIPM-06_2025-FINAL_2025-0513.pdf": "7bd994758e1a92f3d1dfd84d57a60f9e867559fee3a024212fef96b2f4f58d38",
+        "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/ab_1697_sjud_analysis.pdf": "d0fca18619a58a01dda8cdade2a207e9f0b2e1d216f13e10aa8fb38964373b3b"
+      }
+    },
+    "CALPCCLE-CON-030": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Voluntary disclosure of a significant part waives privilege for that communication. That other sessions keep their privilege is an inference from this limit.",
+          "url": "https://sjud.senate.ca.gov/system/files/2025-06/ab-1109-kalra-sjud-analysis.pdf",
+          "edition": "Senate Judiciary Committee analysis of AB 1109, July 1, 2025 hearing, stating existing law under Evidence Code 912. A restatement, not the section itself; later amendment not excluded",
+          "locator": "Existing law, item 3, citing Evidence Code 912(a), (d)",
+          "quote": "is waived with respect to a protected communication if the holder of the privilege has disclosed a significant part of that communication or consented to disclosure, without coercion"
+        },
+        {
+          "claim": "Disclosure needed for the purpose of the consultation is not a waiver; telling a neighbor is not such a purpose.",
+          "url": "https://sjud.senate.ca.gov/system/files/2025-06/ab-1109-kalra-sjud-analysis.pdf",
+          "edition": "Senate Judiciary Committee analysis of AB 1109, July 1, 2025 hearing, stating existing law under Evidence Code 912. A restatement, not the section itself; later amendment not excluded",
+          "locator": "Existing law, item 3, citing Evidence Code 912(d)",
+          "quote": "a disclosure does not constitute a waiver where it was reasonably necessary to accomplish the purposes for which the lawyer, lawyer referral service, physician, psychotherapist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5266dd1f69ac8464eec774951a445ab8e6d81d1f8e16234c057b2e5d2f38f18",
+        "reviewer": "reader-calpccle-2",
+        "reason": "The July 2025 Assembly analysis states Evidence Code 912(a) as existing law: privilege is waived 'with respect to a protected communication if the holder of the privilege has disclosed a significant part of that communication' without coercion. The rule works one communication at a time, so only the conversation shared with the neighbor is lost (B). A and C reach communications that were not disclosed, and D ignores the waiver. The 912(d) exception for disclosures needed for treatment does not fit a social chat. The bill analyzed only proposes a union privilege, and section 1014 in the 2026 law book is still 'subject to Section 912'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://sjud.senate.ca.gov/system/files/2025-06/ab-1109-kalra-sjud-analysis.pdf": "4b65026a8843a6c9853b03789129b3d824d1ce705e5ba50e7603d764e8b9df08"
+      }
+    },
+    "CALPCCLE-REP-006": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The period starts at first detention, here noon, not at transport, assessment or admission.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "The 72-hour period begins at the time when the person is ﬁrst detained."
+        },
+        {
+          "claim": "The initial period is up to 72 hours.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "period of up to 72 hours for assessment, evaluation, and crisis intervention"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "16-12",
+          "result": "four",
+          "unit": "hours",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "60e2b662c56a35c59431bc79a9d72efec455bee21791063505269a1250092f17",
+        "reviewer": "reader-calpccle-2",
+        "reason": "WIC 5150(a) starts the 72 hours 'at the time when the person is first detained'. Police detain the adult at noon, so B. Transport at 1 p.m. (A), assessment at 2 p.m. (C) and admission at 4 p.m. (D) are later steps. I recomputed 16 minus 12 as four hours, as the explanation says. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-008": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The exception covers breach by either the therapist or the patient of a duty arising from the relationship.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1020",
+          "quote": "relevant to an issue of breach, by the psychotherapist or by the patient, of a duty arising out of the psychotherapist-patient relationship"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ef06cf0e0782ae30d7fba329d377e4cb5914a625e9b0888acb75136e4241cfc",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1020 removes privilege for a communication relevant to a breach 'by the psychotherapist or by the patient' of a duty arising from the relationship. Either one's breach counts, so D. A and B each drop one party, and C drops both. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-014": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Danger to self from a mental health disorder is a ground.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "When a person, as a result of a mental health disorder, is a danger to others, or to themselves, or gravely disabled"
+        },
+        {
+          "claim": "A county-designated professional may start the hold. Licensure alone, supervisor approval and a consultant role are not listed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(a)",
+          "quote": "professional person designated by the county may, upon probable cause, take, or cause to be taken, the person into custody"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5fe4cd5ab4065814654ab4f0e79ac1b2a527b08fb3266d95e859097562a82301",
+        "reviewer": "reader-calpccle-2",
+        "reason": "WIC 5150(a) lists who may detain on probable cause, including a 'professional person designated by the county'. That is B. An independent license (A), supervisor approval (C) and a hospital referral role (D) are not on the list. The section is unchanged in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-016": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "A court appointment ordinarily removes the privilege.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1987",
+          "locator": "Evidence Code 1017(a)",
+          "quote": "There is no privilege under this article if the psychotherapist is appointed by order of a court to examine the patient"
+        },
+        {
+          "claim": "The privilege stays only when defense counsel requested the appointment for advice on an insanity plea or a mental-condition defense; sentencing, probation and prosecution purposes are excluded because they are not listed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1987",
+          "locator": "Evidence Code 1017(a)",
+          "quote": "this exception does not apply where the psychotherapist is appointed by order of the court upon the request of the lawyer for the defendant in a criminal proceeding in order to provide the lawyer with information needed so that he or she may advise the defendant whether to enter or withdraw a plea based on insanity or to present a defense based on his or her mental or emotional condition"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af5648ba9bbb06468e359fce5fefdb1624f41d53ac68efa0cdc05227dbc969aa",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1017(a) keeps privilege only when the appointment is 'upon the request of the lawyer for the defendant' to advise on an insanity plea or a mental-condition defense. D has both the requester and the purpose. A and C have the prosecutor asking, and B has the defense asking about sentencing. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-022": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Section 5150.05 applies when deciding whether to take the person into custody, and the decision is not limited to imminent harm.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(b)",
+          "quote": "When determining if a person should be taken into custody pursuant to subdivision (a), the individual making that determination shall apply the provisions of Section 5150.05, and shall not be limited to consideration of the danger of imminent harm."
+        },
+        {
+          "claim": "The evaluator must consider available history that has a reasonable bearing on the decision.",
+          "url": "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_402_wahab_sjud_analysis.pdf",
+          "edition": "Senate Judiciary Committee analysis of SB 402, January 11, 2024 hearing, stating existing law. It miscites 5150.05 as 5150.5 at this point; a restatement",
+          "locator": "Existing law, item 8",
+          "quote": "shall consider available relevant information about the historical course of the person’s mental disorder if the authorized person determines that the information has a reasonable bearing on the determination"
+        },
+        {
+          "claim": "History includes evidence from family.",
+          "url": "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_402_wahab_sjud_analysis.pdf",
+          "edition": "Senate Judiciary Committee analysis of SB 402, January 11, 2024 hearing, stating existing law. It miscites 5150.05 as 5150.5 at this point; a restatement",
+          "locator": "Existing law, item 8",
+          "quote": "evidence presented by the person’s family members"
+        },
+        {
+          "claim": "A 2025 state source still places this duty at the probable cause decision.",
+          "url": "https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_37-V7.0.pdf",
+          "edition": "California POST Learning Domain 37 workbook, version 7.0, revised July 2025; restates section 5150.05",
+          "locator": "Chapter 5, Welfare and Institutions Code Section 5150.05",
+          "quote": "When determining if probable cause exists to take a person into custody or cause a person to be taken into custody"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6126a22028b10d24cf87044d8d85669bb4f6ae28cf29afdc9c453ffcdbddc96f",
+        "reviewer": "reader-calpccle-2",
+        "reason": "WIC 5150(b), unchanged in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt), applies section 5150.05 'when determining if a person should be taken into custody' and says the decision is not limited to 'imminent harm'. The 2024 Senate analysis and the July 2025 POST workbook both state 5150.05 as requiring available history, including from family, when deciding whether probable cause exists. So B. Admission (A) and the certification hearing (D) come later, and C contradicts 5150(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4",
+        "https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_402_wahab_sjud_analysis.pdf": "64d47936e22681791060de21c56767e01055818ed3428385f063a5dce1903d6a",
+        "https://post.ca.gov/portals/0/post_docs/basic_course_resources/workbooks/LD_37-V7.0.pdf": "3cde1295fb433091030f10414869aab416ba245b1e327604e50c13eaf666c41f"
+      }
+    },
+    "CALPCCLE-REP-024": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Seeking help to escape detection after a tort removes privilege for the second patient. The first patient, who only describes guilt, sought no such help (application of the text).",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1018",
+          "quote": "if the services of the psychotherapist were sought or obtained to enable or aid anyone to commit or plan to commit a crime or a tort or to escape detection or apprehension after the commission of a crime or a tort"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e3fe7d57a9426d121f21b73c65269124e6f8021cdf63d1d012ee42c9582e64f",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1018 applies when services were sought to help someone commit a crime or tort 'or to escape detection or apprehension' afterward. The second patient wants that help, so D. The first only talks about a past crime out of guilt, which rules out A and B, and the second patient's purpose rules out C. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-025": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Inadequate supervision without injury but with substantial risk of serious physical harm is general neglect; injury is not needed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 770, effective January 1, 2023",
+          "locator": "Penal Code 11165.2(b)",
+          "quote": "supervision where no physical injury to the child has occurred but the child is at substantial risk of suffering serious physical harm or illness"
+        },
+        {
+          "claim": "The endangerment form of severe neglect needs willful conduct.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 770, effective January 1, 2023",
+          "locator": "Penal Code 11165.2(a)",
+          "quote": "willfully causes or permits the person or health of the child to be placed in a situation such that their person or health is endangered"
+        },
+        {
+          "claim": "Economic disadvantage is excluded.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 770, effective January 1, 2023",
+          "locator": "Penal Code 11165.2(b)",
+          "quote": "“General neglect” does not include a parent’s economic disadvantage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1962ca847efc4062891e42a5d9c4eb82bcefc7c65e7d894daef8b47aafda138e",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Penal Code 11165.2(b) defines general neglect as negligent failure to provide care or 'supervision where no physical injury to the child has occurred but the child is at substantial risk of suffering serious physical harm'. The stem matches it, so A. Severe neglect (B) and willful endangerment (C) need more than this negligence, and D contradicts 'no physical injury'. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-029": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Danger to the person or property of another qualifies. Reasonable cause and necessity are required; prior injury is not among the conditions.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1024",
+          "quote": "if the psychotherapist has reasonable cause to believe that the patient is in such mental or emotional condition as to be dangerous to himself or to the person or property of another and that disclosure of the communication is necessary to prevent the threatened danger"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ba1917332a47d363ef23e79f90fb76230de017d798d2466a6f241280e90a860",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1024 covers a patient dangerous 'to the person or property of another' when disclosure is necessary to prevent the danger. Both count, so A. B drops property, C drops persons, and D adds a prior injury the section does not require. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-030": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "A person who can be served without detention gets inpatient or outpatient services voluntarily, so the rule covers both Eva and Leo.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2022 ch 960, effective January 1, 2023",
+          "locator": "Welfare and Institutions Code 5150(c)",
+          "quote": "the person can be properly served without being detained, the person shall be provided evaluation, crisis intervention, or other inpatient or outpatient services on a voluntary basis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c7809283c733cea552a74552c0f71d276cc6414ec72b409aee6f888a3f090b0f",
+        "reviewer": "reader-calpccle-2",
+        "reason": "WIC 5150(c) says a person who can be served without detention 'shall be provided evaluation, crisis intervention, or other inpatient or outpatient services on a voluntary basis'. That covers Eva's inpatient and Leo's outpatient care, so B. A and C each drop one of the two settings, and D drops both. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-031": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Only communications relevant to the condition the patient put at issue lose privilege; unrelated April grief is outside it by application of the text.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1965 (as enacted)",
+          "locator": "Evidence Code 1016(a)",
+          "quote": "as to a communication relevant to an issue concerning the mental or emotional condition of the patient if such issue has been tendered by: (a) The patient"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "118a802af1f16acb161bf2dd7ebd046125b4bca0b57e2f676a4c85497f702540",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1016(a) removes privilege for a communication 'relevant to an issue concerning the mental or emotional condition of the patient' that the patient tendered. The panic attacks are in issue and only March covered them, so C. April's unrelated grief is not relevant to that issue, which defeats A and B, and D ignores March. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-REP-032": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The patient must be under 16, so the 16-year-old is outside the exception.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1970 (as added)",
+          "locator": "Evidence Code 1027(a)",
+          "quote": "The patient is a child under the age of 16."
+        },
+        {
+          "claim": "Both beliefs are also required.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 1970 (as added)",
+          "locator": "Evidence Code 1027(b)",
+          "quote": "has reasonable cause to believe that the patient has been the victim of a crime and that disclosure of the communication is in the best interest of the child"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a0e815a7f1e4c410bf23b321f349eeb273689cb7e5e01665fb7260b6ef0f0f4",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Evidence Code 1027 needs a patient 'under the age of 16', reasonable cause to believe the patient was a crime victim, and disclosure in the child's best interest. The last two hold for both, so age decides: the 15-year-old qualifies and the 16-year-old does not (D). A and B include the 16-year-old, and C excludes both. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-LAW-006": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The offense is knowingly presenting multiple claims for the same benefit with intent to defraud. Actual payment is not an element in this text (inference from its absence).",
+          "url": "https://www.insurance.ca.gov/0300-fraud/0350-fraud-claims-and-forms/upload/WC-SIU-Guidelines-and-Protocols.pdf",
+          "edition": "California Department of Insurance SIU Guidelines, March 2011, reproducing Penal Code 550(a) in part. Old copy; no official statement that the wording is unamended was found, see the 2025 court schedule",
+          "locator": "California Penal Code Section 550(a), paragraph (8)",
+          "quote": "Knowingly present multiple claims for payment of the same health care benefit with intent to defraud."
+        },
+        {
+          "claim": "The same paragraph and offense were still listed in 2025.",
+          "url": "https://www.monterey.courts.ca.gov/system/files/general/monterey-county-bail-schedule-2025-2-10-25-revised.pdf",
+          "edition": "Monterey Superior Court bail schedule, effective February 13, 2025. Shows the same paragraph number and offence still in force; short label, not statute text",
+          "locator": "Penal Code 550(a)(8)",
+          "quote": "(Multiple Claims For Same Health Care Benefit)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f5fcfc663103b742a62afec7b09149a8f35a1e1312a047502a7278c609947f2",
+        "reviewer": "reader-calpccle-2",
+        "reason": "The 2011 guide quotes Penal Code 550(a)(8) as knowingly presenting multiple claims for the same health care benefit 'with intent to defraud'. Because that is old, I checked the Judicial Council's 2026 criminal jury instructions: No. 2001, covering 550(a)(8), requires two or more claims, knowledge and intent to defraud, and says no one need actually suffer a loss. The stem gives the claims and knowledge, so intent alone remains (B). A and C require payment, and D drops intent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.insurance.ca.gov/0300-fraud/0350-fraud-claims-and-forms/upload/WC-SIU-Guidelines-and-Protocols.pdf": "d8ab93b06be62c5e363a9aeef804863a351aa0ccfa5d4733dc74c418da7e5784",
+        "https://www.monterey.courts.ca.gov/system/files/general/monterey-county-bail-schedule-2025-2-10-25-revised.pdf": "d954a4227f0fcb13924acf15ec0330815c4006ac624255ce1b7e28d6c869fb54"
+      }
+    },
+    "CALPCCLE-LAW-012": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "Known overcharges for that claimant must be presented at the same time as the undercharges, here Wednesday.",
+          "url": "https://www.insurance.ca.gov/0300-fraud/0350-fraud-claims-and-forms/upload/WC-SIU-Guidelines-and-Protocols.pdf",
+          "edition": "California Department of Insurance SIU Guidelines, March 2011, reproducing Penal Code 550(a) in part. Old copy; no official statement that the wording is unamended was found, see the 2025 court schedule",
+          "locator": "California Penal Code Section 550(a), paragraph (9)",
+          "quote": "Knowingly present for payment any undercharges for health care benefits on behalf of a specific claimant unless any known overcharges for health care benefits for that claimant are presented for reconciliation at that same time."
+        },
+        {
+          "claim": "The same paragraph and offense were still listed in 2025.",
+          "url": "https://www.monterey.courts.ca.gov/system/files/general/monterey-county-bail-schedule-2025-2-10-25-revised.pdf",
+          "edition": "Monterey Superior Court bail schedule, effective February 13, 2025. Shows the same paragraph number and offence still in force; short label, not statute text",
+          "locator": "Penal Code 550(a)(9)",
+          "quote": "(Failing to Concurrently Present Overcharges for Health Care Benefits When"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4acf4c880602e726c3d192e125743da6375a66d2b61959365153b7e8674ea95d",
+        "reviewer": "reader-calpccle-2",
+        "reason": "The 2011 guide quotes Penal Code 550(a)(9) as barring undercharges unless known overcharges for that claimant are presented 'at that same time'. The Judicial Council's 2026 criminal jury instructions, No. 2000 alternative 1F, state the same current element. The undercharge goes in two days after Monday, so the overcharge is due then, on Wednesday (D). Monday (A) is when it was found, and Tuesday (B) and Thursday (C) are not the submission date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.insurance.ca.gov/0300-fraud/0350-fraud-claims-and-forms/upload/WC-SIU-Guidelines-and-Protocols.pdf": "d8ab93b06be62c5e363a9aeef804863a351aa0ccfa5d4733dc74c418da7e5784",
+        "https://www.monterey.courts.ca.gov/system/files/general/monterey-county-bail-schedule-2025-2-10-25-revised.pdf": "d954a4227f0fcb13924acf15ec0330815c4006ac624255ce1b7e28d6c869fb54"
+      }
+    },
+    "CALPCCLE-LAW-018": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The request must be written and signed.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(a)",
+          "quote": "a written request, signed by the person requesting the information or an authorized agent of the entity requesting the information"
+        },
+        {
+          "claim": "It states the information sought and the intended use.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(a)(1)",
+          "quote": "being requested and its speciﬁc intended use or uses"
+        },
+        {
+          "claim": "It states the retention period.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(a)(2)",
+          "quote": "The length of time during which the information will be kept before being destroyed or disposed of."
+        },
+        {
+          "claim": "It limits other uses.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(a)(3)",
+          "quote": "A statement that the information will not be used for any purpose other than its intended use."
+        },
+        {
+          "claim": "It covers disposition. Premium amount and payment deadline are not among the four required items.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(a)(4)",
+          "quote": "will cause it to be destroyed, or will return the information and all copies of it before or immediately after the length of time speciﬁed in paragraph (2) has expired"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63dcb7f38ce64b2cace81f000b28d76c2ba305e1cc2f3add7a02aadbdb820444",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Civil Code 56.104(a) requires a signed request stating the information sought 'and its specific intended use or uses' (1) and 'the length of time during which the information will be kept' (2). B has both. A payment deadline (A, D) and a premium amount (C, D) are not on the list. The treatment exception in (e)(1) does not cover a payer's payment request. Section 56.104 is unchanged in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt), with no amendment after 2013.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    },
+    "CALPCCLE-LAW-024": {
+      "author": "collector-calpccle",
+      "citations": [
+        {
+          "claim": "The requester sends the patient a copy within 30 days of receiving the information unless the patient signed a waiver.",
+          "url": "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf",
+          "edition": "California Board of Psychology Laws and Regulations, 2023 edition (statutes through the 2022 session). Compared with the Board's 2026 edition (statutes through the 2025 session): section unchanged, last amended 2013, effective January 1, 2014",
+          "locator": "Civil Code 56.104(b)",
+          "quote": "The person or entity requesting the information shall submit a copy of the written request required by this section to the patient within 30 days of receipt of the information requested, unless the patient has signed a written waiver"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d94c258f712fc5a7cc67959ae6b0f241ad3896d9252d08377df7b39aba72b6ab",
+        "reviewer": "reader-calpccle-2",
+        "reason": "Civil Code 56.104(b) says the 'person or entity requesting the information shall submit a copy of the written request' to the patient 'within 30 days of receipt', unless waived in writing. That is D. B and C give the duty to the provider, and A and C use 15 days. Same text in the Board of Psychology 2026 law book (saved as calcswle/r2-06.txt).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.psychology.ca.gov/laws_regs/2023lawsregs.pdf": "9763fac01c43504b50384a408810f1c51e5e515ef013a92c36db21a53879a4d4"
+      }
+    }
+  }
+}

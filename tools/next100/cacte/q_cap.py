@@ -11,7 +11,7 @@ Q = [
      "A market-out clause lets underwriters withdraw for specified market conditions. The bought deal definition excludes an agreement containing that escape clause.",
      "F010 NI 44-101 ss. 7.1, bought deal agreement (b) and market-out clause, 7.2(a)"),
 
-    ("A bought deal has 400,000 base shares and a fixed 60,000-share over-allotment option. Other conditions met, what maximum increase in base shares is allowed?",
+    ("A bought deal has 400,000 base shares and a fixed 60,000-share over-allotment option. What is the largest increase in base shares allowed?",
      "460,000",
      ["400,000", "340,000", "520,000"],
      "For the increase limit add the original base and the original option quantity. NI 44-101 permits an addition of up to that sum, or 460,000 shares.",
@@ -23,19 +23,19 @@ Q = [
      "Count four business days after signing. Wednesday, Thursday and Friday account for three. Monday is the fourth business day.",
      "F012 NI 44-101 s. 7.3(3)"),
 
-    ("To test private issuer eligibility, count 46 individual owners plus a vehicle holding solely for six others. With no exclusions, how many owners count?",
+    ("An issuer has 46 individual owners plus a vehicle used solely to hold its shares for six others. None has ever worked for the issuer or an affiliate. How many owners count toward private issuer status?",
      "52",
      ["47", "53", "46"],
      "Look through a vehicle used solely to hold these shares. Count the six beneficiaries once each in place of the vehicle, giving 46 plus six.",
      "F013 NI 45-106 s. 2.4(1)(b)(ii)"),
 
-    ("Among 56 shareholders, four work for an affiliate and three retired from it. Without other exclusions, how many count towards private issuer status?",
+    ("Among 56 shareholders, four work for an affiliate and three retired from it. How many count toward private issuer status?",
      "49",
      ["52", "53", "56"],
      "Current and former employees of the issuer or its affiliates are excluded. Subtract both groups from 56 to leave 49 counted owners.",
      "F014 NI 45-106 s. 2.4(1)(b)(ii)"),
 
-    ("A selling group receives a $14.40 bid during a $14 IPO. What is its maximum permitted sale price to that buyer?",
+    ("A selling group receives a $14.40 bid during a $14 IPO. What is the most it may charge that buyer?",
      "$14.00",
      ["$14.20", "$14.40", "$13.60"],
      "During distribution the stated initial public offering price caps both offers for sale and bids the dealer can accept. A higher unsolicited bid does not lift the cap.",

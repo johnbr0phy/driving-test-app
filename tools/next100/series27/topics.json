@@ -1,0 +1,174 @@
+{
+  "note": "The automated case detector uses patient words. Review applied broker-dealer cases, calculations and decisions against a 60% target separately.",
+  "caseShareMin": 0,
+  "topics": [
+    {
+      "name": "statements",
+      "label": "1.1 and 1.5 Financials, ledgers, material transactions and affiliate risk",
+      "target": 8,
+      "min": 5,
+      "max": 11
+    },
+    {
+      "name": "focus",
+      "label": "1.2 FOCUS and supplemental reporting",
+      "target": 6,
+      "min": 4,
+      "max": 9
+    },
+    {
+      "name": "audit",
+      "label": "1.3 Annual audits and controls",
+      "target": 10,
+      "min": 7,
+      "max": 12
+    },
+    {
+      "name": "notice",
+      "label": "1.4 Regulatory notifications",
+      "target": 12,
+      "min": 8,
+      "max": 15
+    },
+    {
+      "name": "settle",
+      "label": "2.1 Settlement, delivery and confirmations",
+      "target": 16,
+      "min": 12,
+      "max": 19
+    },
+    {
+      "name": "records",
+      "label": "2.2 Financial records and retention",
+      "target": 11,
+      "min": 8,
+      "max": 15
+    },
+    {
+      "name": "controls",
+      "label": "2.2 Reconciliations, continuity and counts",
+      "target": 9,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "name": "conduct",
+      "label": "2.3 Supervision, registration, conduct and disputes",
+      "target": 13,
+      "min": 10,
+      "max": 17
+    },
+    {
+      "name": "aml",
+      "label": "2.3 AML and related controls",
+      "target": 7,
+      "min": 4,
+      "max": 10
+    },
+    {
+      "name": "custody",
+      "label": "3.1 Possession or control and custody",
+      "target": 8,
+      "min": 6,
+      "max": 10
+    },
+    {
+      "name": "reserve",
+      "label": "3.2 Customer reserve computation",
+      "target": 9,
+      "min": 7,
+      "max": 12
+    },
+    {
+      "name": "pab",
+      "label": "3.3 PAB reserve",
+      "target": 5,
+      "min": 3,
+      "max": 7
+    },
+    {
+      "name": "deposit",
+      "label": "3.4 Reserve bank accounts",
+      "target": 6,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "name": "exempt",
+      "label": "3.5 Exemptions and transmission",
+      "target": 4,
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "minimum",
+      "label": "4.1 Method and required capital",
+      "target": 9,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "name": "debt",
+      "label": "4.2 Aggregate indebtedness",
+      "target": 7,
+      "min": 5,
+      "max": 10
+    },
+    {
+      "name": "allow",
+      "label": "4.3 Allowable assets",
+      "target": 7,
+      "min": 5,
+      "max": 10
+    },
+    {
+      "name": "worth",
+      "label": "4.4 Adjustments to net worth",
+      "target": 6,
+      "min": 4,
+      "max": 9
+    },
+    {
+      "name": "charges",
+      "label": "4.5 Operating charges and deductions",
+      "target": 7,
+      "min": 5,
+      "max": 10
+    },
+    {
+      "name": "cuts",
+      "label": "4.6 Haircuts, commitments and concentration",
+      "target": 12,
+      "min": 9,
+      "max": 15
+    },
+    {
+      "name": "limits",
+      "label": "4.7 Compliance and withdrawals",
+      "target": 8,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "name": "margin",
+      "label": "5.1 Margin calculations, credit and calls",
+      "target": 8,
+      "min": 6,
+      "max": 11
+    },
+    {
+      "name": "cash",
+      "label": "5.1 Account activity, delivery and financing",
+      "target": 6,
+      "min": 4,
+      "max": 9
+    },
+    {
+      "name": "funding",
+      "label": "5.2 Subordination and secured demand notes",
+      "target": 6,
+      "min": 4,
+      "max": 10
+    }
+  ]
+}

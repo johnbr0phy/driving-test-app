@@ -11,7 +11,7 @@ Q = [
      "Subtract east variation from the true direction. The result is minus 5°, which is 355° when expressed clockwise from north.",
      "F098 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.4.2, p 485 and PHAK 16-8 to 16-9"),
 
-    ("Variation is 7°E and deviation is 2°W on the relevant heading. To maintain 180° magnetic, which compass heading should you fly?",
+    ("Variation is 7°E and deviation is 2°W. Which compass heading maintains 180° magnetic?",
      "182°",
      ["175°", "178°", "185°"],
      "The magnetic heading already accounts for variation. Add westerly deviation to the magnetic heading to find the required compass indication, giving 180° + 2° = 182°.",
@@ -35,7 +35,7 @@ Q = [
      "With the previous higher pressure set, the altimeter reads too high. The aeroplane is lower than indicated and closer to the ground.",
      "F102 Part 61 MOS Sch 3 PFRA 2.6.5(e) p 437 and PHAK 8-4 to 8-5, Effect of Nonstandard Pressure and Temperature"),
 
-    ("At a surveyed site 3,600 ft above sea level with accurate QNH set, what is the ordinary VFR altimeter error limit?",
+    ("At a surveyed site 3,600 ft above sea level with accurate QNH set, how much altimeter error does VFR allow?",
      "110 ft",
      ["100 ft", "75 ft", "125 ft"],
      "The site is above 3,300 ft, so the limit is 110 ft. The 100 ft limit applies at sites up to and including 3,300 ft.",
@@ -71,27 +71,27 @@ Q = [
      "The sideways airspeed component must be 28 kt. The along-track speed is the square root of 100² minus 28², or 96 kt.",
      "F108 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.4.5(b) and PHAK 16-13 to 16-14"),
 
-    ("Continuing VFR navigation by visual reference, you fix your position at 02:47 UTC. When is the next fix due at the latest?",
+    ("On a VFR flight navigating visually, you fix your position at 02:47 UTC. When is the next fix due at the latest?",
      "03:17 UTC",
      ["03:02 UTC", "03:32 UTC", "03:47 UTC"],
      "Visual fixes using charted features must be no more than 30 minutes apart. Adding that interval to 02:47 gives 03:17 UTC.",
      "F109 Part 91 MOS 13.02(1)"),
 
-    ("Two towers fixed to the seabed are easy to identify. Your topographical chart shows tower A but omits B. Which can serve as a VFR fix at sea?",
+    ("Two towers fixed to the seabed are easy to identify. Your topographical chart shows A but not B. Which is a valid VFR fix?",
      "Tower A alone",
      ["Tower B alone", "Either tower", "Neither tower"],
      "An identifiable fixed structure can support the fix if it appears on the appropriate topographical chart. Here the chart includes A alone.",
      "F110 Part 91 MOS 13.02(2)"),
 
-    ("Several similar parallel roads lie near your expected checkpoint. Which observation best establishes your position?",
+    ("Several similar roads lie near your checkpoint. Which observation best confirms your position?",
      "A mapped road crossing at a river bend",
-     ["A long road segment beside similar fields", "A broad strip of trees along a straight road", "A road running parallel to the track"],
+     ["A long road beside similar fields", "Trees along a straight road", "A road parallel to the track"],
      "The river bend and road crossing identify a distinct point. A straight feature alone can leave several possible positions along its length.",
      "F111 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.5.1(c)-(d) and PHAK 16-12, Pilotage"),
 
-    ("Between visual fixes, which calculation estimates your position by dead reckoning?",
-     "Advance the last fix using track and groundspeed",
-     ["Advance the last fix using heading and airspeed", "Plot the planned track from the next checkpoint", "Plot a bearing to a landmark without range"],
+    ("How do you estimate position by dead reckoning between visual fixes?",
+     "Last fix plus track and groundspeed",
+     ["Last fix plus heading and airspeed", "Planned track from the next checkpoint", "Bearing to a landmark without range"],
      "Use the best current estimate of ground track and distance travelled since the last fix. Heading and airspeed alone omit the wind.",
      "F112 Part 61 MOS Sch 3 PNVC 2.4.5(c), 2.5.3(e) and PHAK 16-13, Dead Reckoning"),
 
@@ -107,7 +107,7 @@ Q = [
      "Count clockwise from 356° through north to 003°. Four degrees plus three gives seven degrees of drift to the right.",
      "F114 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.5.3(b) and PHAK 16-9 to 16-11"),
 
-    ("Two fixes 24 NM apart take 16 minutes. At the second fix it is 03:42 UTC. With 39 NM remaining at this groundspeed, when will you arrive?",
+    ("Two fixes 24 NM apart take 16 minutes, the second at 03:42 UTC. At this groundspeed, when will you cover the last 39 NM?",
      "04:08 UTC",
      ["04:03 UTC", "04:18 UTC", "04:21 UTC"],
      "The observed groundspeed is 24 ÷ 16 = 1.5 NM per minute. Another 39 NM takes 26 minutes. Add 26 minutes to 03:42.",
@@ -125,7 +125,7 @@ Q = [
      "The 6,000 ft gain takes 12 minutes. Multiply 95 kt by 12/60 of an hour to get 19 NM.",
      "F117 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.4.5(d)-(e), p 486"),
 
-    ("Descend from 8,500 ft to 2,500 ft by 4 NM out. At 600 ft/min and 120 kt groundspeed, how far out should descent start?",
+    ("You must descend from 8,500 ft to 2,500 ft by 4 NM out. At 600 ft/min and 120 kt groundspeed, how far out do you start?",
      "24 NM",
      ["16 NM", "20 NM", "14 NM"],
      "Descending 6,000 ft takes 10 minutes. At 2 NM per minute that covers 20 NM. The end point is still 4 NM out, giving 24 NM in total.",
@@ -155,7 +155,7 @@ Q = [
      "DME measures the straight line between aircraft and station. Overhead, the vertical separation of about 6,100 ft is close to one nautical mile.",
      "F122 Part 61 MOS Sch 3 Unit 1.7.1 PNVC 2.7.3(a) and PHAK 16-27 to 16-28, Distance Measuring Equipment"),
 
-    ("In an Australian FIR with regular ATS contact required, GNSS integrity fails in the terminal phase. When must you advise ATS?",
+    ("GNSS integrity fails in the terminal phase where regular ATS contact is required. When must you tell ATS?",
      "When the failure occurs",
      ["After five minutes of failure", "At the next scheduled call", "When normal service resumes"],
      "For this terminal phase the notification duty applies when integrity is lost. The more-than-five-minute threshold concerns loss during the en route phase.",

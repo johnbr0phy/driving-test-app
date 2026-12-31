@@ -149,7 +149,7 @@ Q = [
      "The relative airflow travels opposite to the flight path through the air. It comes from 4° below the horizon even though the nose points 2° above it.",
      "F025 CAP2090G 081.01.01.03(d), CAP1972 p 1, flight path angle, and AFH G-12, Relative wind"),
 
-    ("With no bank or sideslip, the chord points 4° above horizontal and the air-relative flight path 3° below. What is the angle of attack?",
+    ("With no bank or sideslip, the chord points 4° above horizontal and the flight path 3° below. What is the angle of attack?",
      "7°",
      ["1°", "Minus 1°", "Minus 7°"],
      "Subtract the signed flight path angle from the chord angle. The descent makes the flight path angle negative, so 4° minus negative 3° gives 7°.",

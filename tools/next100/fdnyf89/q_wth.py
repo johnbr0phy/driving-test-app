@@ -23,9 +23,9 @@ Q = [
      "Flash flooding can develop in minutes even when no rain is visible nearby. The street's present appearance does not rule out imminent flooding.",
      "F180 FDNY FLSD curriculum 16.3.2, p. 309 and NYC Emergency Management, Flooding, Know the Terms"),
 
-    ("A tornado warning applies. Without a basement, special shelter or flood risk, which space does FDNY recommend?",
-     "Small interior room on the lowest floor",
-     ["Small interior room midway up the building", "Large central hall on the lowest floor", "Large central hall midway up the building"],
+    ("A tornado warning applies, with no basement, shelter or flood risk. Which space does FDNY recommend?",
+     "Small interior room, lowest floor",
+     ["Small interior room, middle floor", "Large central hall, lowest floor", "Large central hall, middle floor"],
      "FDNY recommends a small interior room or hallway on the lowest floor when a basement is unavailable. An interior room halfway up the building misses the floor guidance.",
      "F181 FDNY FLSD curriculum 16.3.3, pp. 310-311"),
 

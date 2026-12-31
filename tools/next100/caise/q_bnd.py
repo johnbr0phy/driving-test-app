@@ -17,7 +17,7 @@ Q = [
      "The parties must disclose their full names to the counterparties at the time of the trade. Waiting until settlement is too late.",
      "F051 IDPC 4509(1) and (3)(iii)"),
 
-    ("The Bank of Canada requests a Net Position Report for federal bonds. What must the dealer and related companies disclose per holding?",
+    ("The Bank of Canada requests a Net Position Report for federal bonds. Which amount must be disclosed per holding?",
      "Par value",
      ["Book value", "Market price", "Original cost"],
      "The dealer and any related company must disclose each specified holding's par value confidentially in the prescribed form.",
@@ -35,13 +35,13 @@ Q = [
      "The dealer must use the current mid-market price derived from the broker's composite prices. A bid or offer alone gives just one side of the market.",
      "F054 IDPC 4504(3)"),
 
-    ("A repo buyer is due $1,020,000 before adjustments. It received an $8,000 coupon and made no separate payment. Under standard terms, what does it collect at closing?",
+    ("A repo buyer is due $1,020,000 and received an $8,000 coupon that it has not passed on. Under standard terms, what does it collect at closing?",
      "$1,012,000",
      ["$1,028,000", "$1,020,000", "$1,016,000"],
      "The seller retains the economic benefit of the coupon unless the parties agree otherwise. Deduct it from the closing payment to the buyer, giving $1,020,000 minus $8,000 = $1,012,000.",
      "F055 IDPC 4506(1)-(2)"),
 
-    ("A dealer and a client separately trade bonds with an alternative trading system (ATS). Who reports these reportable trades?",
+    ("A dealer and a client each trade bonds with an alternative trading system (ATS). Who reports the trades?",
      "Dealer for its trade, ATS for the client's",
      ["Dealer for its trade, client for its own", "ATS for the dealer's trade, client for its own", "ATS for each of the two trades"],
      "The dealer reports its transaction with the alternative trading system (ATS). The ATS reports the separate trade it makes directly with the client.",
@@ -83,7 +83,7 @@ Q = [
      "Only principal repayments reduce the redemption amount. Subtract $120,000 interest from $620,000 to get $500,000 of principal repaid, leaving $1,500,000.",
      "F062 CFA Institute 2026, Fixed-Income Cash Flows and Types, Overview, bullet and amortizing bonds"),
 
-    ("A default-free, option-free bond pays positive coupons before maturity. Spot rates rise strictly with term. With identical compounding, where is its yield to maturity?",
+    ("A default-free, option-free bond pays coupons, and spot rates rise steadily with term. Where is its yield to maturity?",
      "Below the final spot rate",
      ["At the final spot rate", "Above the final spot rate", "On either side depending on coupon size"],
      "Earlier coupons are discounted at lower spot rates. Discounting every payment at the final rate would undervalue the bond, so the single yield matching its price is lower.",
@@ -107,13 +107,13 @@ Q = [
      "Higher volatility makes the investor's right to sell more valuable. This raises the bond's value even without a change in the level of rates.",
      "F066 CFA Institute 2026, Valuation and Analysis of Bonds with Embedded Options, Summary, interest rate volatility and putable bonds"),
 
-    ("On the only call date, remaining payments have a present value of $104 and redemption costs $101. With certain rates and payments, what benefits the issuer?",
+    ("On a bond's only call date, remaining payments are worth $104 today and redemption costs $101. What should the issuer do?",
      "Call and save $3",
      ["Continue and save $3", "Call and save $1", "Continue and save $1"],
      "Compare the two values on the call date. Paying $101 to cancel payments worth $104 saves the issuer $3.",
      "F067 CFA Institute 2026, Valuation and Analysis of Bonds with Embedded Options, Summary, exercise decisions without default or interest rate volatility"),
 
-    ("A $1,000 bond can convert now into 20 shares worth $51.25 each. Its straight value is $980. What's the minimum no-arbitrage value now?",
+    ("A $1,000 bond converts into 20 shares worth $51.25 each. Its straight value is $980. What is its minimum no-arbitrage value?",
      "$1,025",
      ["$1,000", "$980", "$2,005"],
      "Conversion yields shares worth 20 × $51.25 = $1,025. The floor is the higher of $1,025 and the $980 straight value.",
@@ -131,7 +131,7 @@ Q = [
      "The half-year yield is 0.08 / 2 = 0.04. Divide 6.24 years by 1.04 to get 6.00 years.",
      "F070 MIT Investments class 13, p. 14, equation 10, and Bank of Canada, The Canadian market for zero-coupon bonds, p. 61, equation A5"),
 
-    ("An option-free fixed-rate position has full market value of $8.4 million and modified duration of 3.6 years. What's the approximate absolute dollar change for a one-basis-point yield move?",
+    ("An option-free bond position is worth $8.4 million with a modified duration of 3.6. What is the approximate dollar change per basis point?",
      "$3,024",
      ["$30,240", "$840", "$2,333"],
      "One basis point is 0.0001 in decimal form. The estimated magnitude is 3.6 × $8,400,000 × 0.0001 = $3,024.",

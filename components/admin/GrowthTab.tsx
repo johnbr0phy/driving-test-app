@@ -12,6 +12,7 @@ import {
 } from "recharts";
 import { CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
 import type { TranslationReport } from "@/lib/gscTranslations";
+import { OpenAiBotsCard } from "@/components/admin/OpenAiBotsCard";
 import { TranslationSearchCard } from "@/components/admin/TranslationSearchCard";
 import type { LandingRow } from "@/lib/funnelLanding";
 import { WeeklyActiveLearners } from "@/components/admin/WeeklyActiveLearners";
@@ -1307,6 +1308,7 @@ export function GrowthTab() {
         {/* Funnel: first visit to purchase */}
         {metrics.visitorFunnel && <DashboardReach daily={metrics.visitorFunnel.daily} />}
         {metrics.visitorFunnel && <VisitorFunnel data={metrics.visitorFunnel} />}
+        <OpenAiBotsCard visits={metrics.visitorFunnel?.daily.visit_chatgpt ?? {}} />
         <TranslationSearchCard report={metrics.translations} />
     </>
   );

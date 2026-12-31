@@ -1,0 +1,49 @@
+{
+  "bank": "data/ccs-questions.json",
+  "sources": "tools/next100/ccs/sources.md",
+  "items": {
+    "CCS-PCS-014": {
+      "author": "report-fix-collector",
+      "citations": [
+        {
+          "claim": "Hand-assisted percutaneous endoscopic procedures take the approach Percutaneous Endoscopic.",
+          "url": "https://www.cms.gov/files/document/april-1-2026-official-icd-10-pcs-coding-guidelines.pdf",
+          "edition": "ICD-10-PCS Official Guidelines, April 1, 2026 update",
+          "locator": "Guideline B5.2b",
+          "quote": "Procedures performed using the percutaneous endoscopic approach with hand-assistance,"
+        },
+        {
+          "claim": "The hand-assisted laparoscopic sigmoid colon resection is the guideline example.",
+          "url": "https://www.cms.gov/files/document/2027-official-icd-10-pcs-coding-guidelines.pdf",
+          "edition": "ICD-10-PCS Official Guidelines, FY2027",
+          "locator": "Guideline B5.2b, Examples",
+          "quote": "Hand-assisted laparoscopic sigmoid colon resection with exteriorization of a"
+        },
+        {
+          "claim": "An open approach with percutaneous endoscopic assistance is coded Open.",
+          "url": "https://www.cms.gov/files/document/2027-official-icd-10-pcs-coding-guidelines.pdf",
+          "edition": "ICD-10-PCS Official Guidelines, FY2027",
+          "locator": "Guideline B5.2a",
+          "quote": "Procedures performed using the open approach with percutaneous endoscopic assistance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92f6345e97c350421ae926f6c20ecc2472b2329eb7583853afd8bfc13daa6898",
+        "reviewer": "report-fix-reader-1",
+        "reason": "Guideline B5.2b, identical in the April 1, 2026 and FY2027 editions, codes procedures using the percutaneous endoscopic approach with hand-assistance to Percutaneous Endoscopic, and its first example is a hand-assisted laparoscopic sigmoid colon resection. Hand-assistance alone meets the rule because the incision and exteriorization conditions are joined by or, so omitting exteriorization from the stem does not change the key. Open is excluded because B5.2a covers an open approach with percutaneous endoscopic assistance; its example is a laparoscopic-assisted sigmoidectomy, not a hand-assisted laparoscopic one. Percutaneous omits the endoscope, and no natural opening is used to reach the site. Both explanation sentences restate B5.2b and B5.2a correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.cms.gov/files/document/april-1-2026-official-icd-10-pcs-coding-guidelines.pdf": "60c46e064073ce6f95ab499f8fea348d2ea3a928bb01b499b9bdbfcd33a80aff",
+        "https://www.cms.gov/files/document/2027-official-icd-10-pcs-coding-guidelines.pdf": "5bed1b9979d2de881dbc1f960c335394369c3eed055c758454886e7b7c3a7038"
+      }
+    }
+  }
+}

@@ -193,6 +193,7 @@ Use current GitHub.com behavior, specifying Enterprise Cloud or a named plan whe
 - [Fork a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo), fetched 2026-12-27. F199 About forks.
 - [Forks](https://docs.github.com/en/pull-requests/reference/forks), fetched 2026-12-27. F205 Visibility of forks.
 - [About GitHub Sponsors](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors), fetched 2026-12-27. F208 About GitHub Sponsors.
+- [git-config documentation](https://git-scm.com/docs/git-config) (fetched 2026-12-30). Repository and global configuration.
 
 ## Release checks for this revision
 

@@ -5,7 +5,7 @@ Q = [
      "Novation replaces rights between participants with rights against CDS. The securities are due on the trade's value date.",
      "F173 CDS Participant Rules, June 26, 2026, 7.3.1 and 7.3.3, pp. 197-199"),
 
-    ("One CAD issue has CNS deliveries of 900 on Tuesday. Receipts are 650 for Tuesday and 100 for Wednesday. What is due on Tuesday?",
+    ("One CAD issue has CNS deliveries of 900 on Tuesday, and receipts of 650 for Tuesday and 100 for Wednesday. What is due Tuesday?",
      "250 shares",
      ["150 shares", "350 shares", "900 shares"],
      "The 100 shares due tomorrow have a different value date. Today's matching obligations leave 900 minus 650, or 250 shares to deliver to CDS.",
@@ -17,19 +17,19 @@ Q = [
      "Real-time trade-for-trade processing keeps the trades separate. It creates no new central counterparty obligation through novation or netting.",
      "F175 CDS Participant Rules, June 26, 2026, 7.4.2, p. 204, Real Time TFT Process"),
 
-    ("Two brokers report a real-time TFT trade directly to CDS. The seller has only half the required shares. What happens at the settlement check?",
+    ("Two brokers report a real-time TFT trade to CDS. The seller has only half the shares. What happens at the settlement check?",
      "Full amount stays pending",
-     ["Available half settles immediately", "Full amount returns for re-entry", "Available half moves to CNS"],
+     ["Available half settles now", "Full amount returns for re-entry", "Available half moves to CNS"],
      "The entire trade remains pending for reconsideration. The partial settlement exception concerns trades reported by a third-party clearing system.",
      "F176 CDS Participant Rules, June 26, 2026, 7.4.2, pp. 204-205, and 7.2.7, p. 197, Third Party Clearing Systems"),
 
-    ("A CNS delivery is overdue. Who may request a buy-in from CDS, and what happens upon execution?",
-     "Receiver, with termination of the obligation",
-     ["Receiver, with the obligation still open", "Deliverer, with termination of the obligation", "Deliverer, with the obligation still open"],
+    ("A CNS delivery is overdue. Who may ask CDS for a buy-in, and what happens to the obligation once it executes?",
+     "Receiver asks, obligation ends",
+     ["Receiver asks, obligation stays open", "Deliverer asks, obligation ends", "Deliverer asks, obligation stays open"],
      "The participant due to receive the securities can request a buy-in. The buy-in terminates the affected CNS obligation.",
      "F177 CDS Participant Rules, June 26, 2026, 7.4.6, p. 208, Buy-in, opening sentence and first item"),
 
-    ("A CNS delivery fails at $46,500. CDS buys in at $46,800 with $160 purchase expenses. What amount does the participant owe CDS immediately?",
+    ("A $46,500 CNS delivery fails. CDS buys in at $46,800 plus $160 expenses. What does the participant owe CDS immediately?",
      "$46,960",
      ["$46,500", "$46,660", "$46,800"],
      "The participant that failed to deliver owes CDS the purchase price plus all related costs, so $46,800 plus $160 is due immediately.",
@@ -53,9 +53,9 @@ Q = [
      "A repurchase agreement finances the position through a sale and agreed buyback. Repurchase and reverse repurchase transactions are excluded even with delivery against payment privileges.",
      "F181 NI 24-101, May 27, 2024, 1.1, institutional investor and DAP/RAP trade, 2.1(e) and 3.1(1)"),
 
-    ("Parties match an institutional DAP trade outside the clearing agency. What must they report to the agency?",
-     "Agreed details and settlement instructions",
-     ["Agreed details and trading authorizations", "Settlement instructions and account mandates", "Trading authorizations and account mandates"],
+    ("Parties match an institutional DAP trade outside the clearing agency. What must they report to it?",
+     "Agreed details, settlement instructions",
+     ["Agreed details, trading authorizations", "Settlement instructions, account mandates", "Trading authorizations, account mandates"],
      "External matching includes sending the agreed trade details and settlement instructions to the clearing agency for the covered DAP trade.",
      "F182 NI 24-101, May 27, 2024, 1.1, DAP/RAP trade, and 1.2(1)(a)-(b), trade matching"),
 

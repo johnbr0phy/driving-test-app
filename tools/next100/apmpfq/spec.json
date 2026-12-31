@@ -1,0 +1,290 @@
+{
+  "id": "apmpfq",
+  "stateCode": "APMPFQ",
+  "idBase": 3562800,
+  "slug": "/apm-pfq",
+  "landingPath": "/apm-pfq-practice-test",
+  "bankFile": "data/apm-pfq-questions.json",
+  "sourcesDir": "tools/next100/apmpfq",
+  "name": "APM Project Fundamentals Qualification Practice Test",
+  "shortName": "APM PFQ",
+  "examLabel": "APM PFQ exam",
+  "fullName": "APM Project Fundamentals Qualification",
+  "questionIdPrefix": "APMPFQ-",
+  "icon": "book",
+  "passPct": 60,
+  "testCount": 4,
+  "questionsPerTest": 60,
+  "blueprintComment": "APM Project Fundamentals Qualification handbook v5 (April 2026), sections 2, 11(d), 12(c,d), and the live APM eighth-edition qualification page. All 59 learning outcomes plus one repeated outcome per exam. The four 60-question practice papers each allocate 6/4/2/11/8/6/8/6/5/4 in syllabus order. We repeat 3.1 to sample several distinct project roles. APM does not name the repeat in advance. 36/60, one correct response of four. Untimed practice. The current handbook controls online delivery over the answer sheet on the older sample cover. No 2027 replacement identified in APM's qualification, updates and booking pages.",
+  "categories": [
+    {
+      "key": "apmpfqEnv",
+      "label": "Projects and their Environment",
+      "perTest": 6,
+      "segment": "ENV"
+    },
+    {
+      "key": "apmpfqLif",
+      "label": "Project Life Cycles",
+      "perTest": 4,
+      "segment": "LIF"
+    },
+    {
+      "key": "apmpfqRol",
+      "label": "Project Roles",
+      "perTest": 2,
+      "segment": "ROL"
+    },
+    {
+      "key": "apmpfqPln",
+      "label": "Project Planning",
+      "perTest": 11,
+      "segment": "PLN"
+    },
+    {
+      "key": "apmpfqScp",
+      "label": "Scope and Change",
+      "perTest": 8,
+      "segment": "SCP"
+    },
+    {
+      "key": "apmpfqSch",
+      "label": "Resources and Scheduling",
+      "perTest": 6,
+      "segment": "SCH"
+    },
+    {
+      "key": "apmpfqRsk",
+      "label": "Risk and Issues",
+      "perTest": 8,
+      "segment": "RSK"
+    },
+    {
+      "key": "apmpfqQlt",
+      "label": "Quality and Reviews",
+      "perTest": 6,
+      "segment": "QLT"
+    },
+    {
+      "key": "apmpfqCom",
+      "label": "Project Communication",
+      "perTest": 5,
+      "segment": "COM"
+    },
+    {
+      "key": "apmpfqTea",
+      "label": "Leadership and Teamwork",
+      "perTest": 4,
+      "segment": "TEA"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Projects, life cycles and roles",
+      "categories": [
+        "apmpfqEnv",
+        "apmpfqLif",
+        "apmpfqRol"
+      ]
+    },
+    {
+      "name": "Planning and estimating",
+      "categories": [
+        "apmpfqPln"
+      ]
+    },
+    {
+      "name": "Scope, resources and schedules",
+      "categories": [
+        "apmpfqScp",
+        "apmpfqSch"
+      ]
+    },
+    {
+      "name": "Risk, issues and quality",
+      "categories": [
+        "apmpfqRsk",
+        "apmpfqQlt"
+      ]
+    },
+    {
+      "name": "Communication and teams",
+      "categories": [
+        "apmpfqCom",
+        "apmpfqTea"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PFQ scores and review the questions you missed",
+    "trainingSub": "Work through five sets covering all ten objectives. Practise deciding who takes action, which record to update and when to ask for approval.",
+    "testsHeading": "Four APM PFQ practice papers, 36 out of 60 to pass",
+    "heroSubs": [
+      "Begin with Projects, life cycles and roles.",
+      "Check who owns the decision in each scenario.",
+      "Try a full paper to find topics worth revisiting.",
+      "Review your missed questions before the next paper.",
+      "Return to any set for another run through the details."
+    ],
+    "sourceLine": "Independent questions based on the APM Project Fundamentals Qualification syllabus and public APM guidance. No official exam questions are reproduced."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 214,
+    "saturation": 91,
+    "lightness": 4,
+    "comment": "APM PFQ in dark blue"
+  },
+  "mascot": "pmp",
+  "catalog": {
+    "blurb": "Work through project roles, estimates, change requests and team decisions. Four 60-question papers cover all 59 learning outcomes in the APM PFQ syllabus.",
+    "org": "Association for Project Management",
+    "group": "Business and project management",
+    "aliases": "apmpfq apm pfq apm pfq mock exam apm fundamentals pfq practice",
+    "searchCases": [
+      [
+        "apm pfq",
+        "UK"
+      ],
+      [
+        "apm project fundamentals qualification",
+        "UK"
+      ],
+      [
+        "apmpfq",
+        "UK"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The APM PFQ exam has 60 multiple-choice questions in 60 minutes. You need 36 correct answers to pass. There is no penalty for an incorrect answer.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60, with four choices each"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "36 out of 60 (60%)"
+      },
+      {
+        "label": "Experience",
+        "value": "No prior experience required"
+      }
+    ],
+    "basedOn": "the APM Project Fundamentals Qualification handbook, sections 2, 6, 11 and 12",
+    "source": {
+      "name": "APM Project Fundamentals Qualification handbook",
+      "url": "https://www.apm.org.uk/media/kcjbezhz/apm-project-fundamentals-qualification-handbook.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free APM PFQ Practice Test 2027 - Project Fundamentals",
+    "metaDescription": "Try four APM PFQ practice papers with 60 questions each. Review all 59 learning outcomes, see answer explanations and check your score against 36 out of 60.",
+    "description": "Prepare for the APM Project Fundamentals Qualification with 240 original questions. Decide what belongs in a business case, trace a delay through a schedule and choose how to handle a change request.",
+    "keywords": "APM PFQ practice test, APM Project Fundamentals Qualification, APM PFQ mock exam, PFQ questions",
+    "currency": "GBP",
+    "subtitle": "Check your project management knowledge with four full-length papers and five topic sets. Free to start, no account needed.",
+    "featureList": [
+      "240 original multiple-choice questions",
+      "All 59 learning outcomes on every paper",
+      "Four papers with a pass mark of 36 out of 60",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Start with project roles and life cycles. Then practise planning, handling change, managing risk and working with people. Each answer explains the decision in the scenario.",
+    "howTest": "Each paper gives you 60 questions with four choices each. Select one answer per question. For a timed rehearsal, set a 60-minute timer before you start.",
+    "blueprintHeading": "What each PFQ paper covers",
+    "blueprintIntro": "APM assesses each of the 59 learning outcomes and repeats one. These practice papers repeat project roles to give you two decisions about responsibilities. APM does not specify which outcome will repeat on your exam.",
+    "contentAreas": [
+      {
+        "name": "Projects and their Environment",
+        "weight": "6 of 60"
+      },
+      {
+        "name": "Project Life Cycles",
+        "weight": "4 of 60"
+      },
+      {
+        "name": "Project Roles",
+        "weight": "2 of 60"
+      },
+      {
+        "name": "Project Planning",
+        "weight": "11 of 60"
+      },
+      {
+        "name": "Scope and Change",
+        "weight": "8 of 60"
+      },
+      {
+        "name": "Resources and Scheduling",
+        "weight": "6 of 60"
+      },
+      {
+        "name": "Risk and Issues",
+        "weight": "8 of 60"
+      },
+      {
+        "name": "Quality and Reviews",
+        "weight": "6 of 60"
+      },
+      {
+        "name": "Project Communication",
+        "weight": "5 of 60"
+      },
+      {
+        "name": "Leadership and Teamwork",
+        "weight": "4 of 60"
+      }
+    ],
+    "studyHeading": "How to prepare for the PFQ",
+    "studyTips": [
+      {
+        "title": "Put a name to each decision",
+        "body": "For a project you know, name the person who justified the investment and the person who coordinated the work. Link those decisions to the sponsor and project manager."
+      },
+      {
+        "title": "Sketch the handover",
+        "body": "Draw the point where a new service enters use. Add a later date to measure the benefit so you can see the difference between delivery and adoption."
+      },
+      {
+        "title": "Track one request",
+        "body": "Take a proposed change to a product. Follow the request from initial logging to a decision and identify the records that would need updating after approval."
+      },
+      {
+        "title": "Rehearse the pace",
+        "body": "Allow about a minute per question. Leave time to return to uncertain answers, as an incorrect choice carries no penalty."
+      }
+    ],
+    "faqHeading": "APM PFQ exam questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the APM PFQ exam?",
+        "a": "There are 60 standalone multiple-choice questions. Each has four possible answers and one correct choice. You have 60 minutes."
+      },
+      {
+        "q": "What is the PFQ pass mark?",
+        "a": "You need 36 correct answers out of 60, or 60%. Each correct answer earns a mark. Incorrect and unanswered questions score zero."
+      },
+      {
+        "q": "Do I need project experience?",
+        "a": "APM requires no prior knowledge or experience for the PFQ. You can study independently and book an open online exam or take an accredited course."
+      },
+      {
+        "q": "Which syllabus do the papers follow?",
+        "a": "The current PFQ syllabus draws on the eighth edition of the APM Body of Knowledge. The ten learning objectives run from project context to leadership and teamwork."
+      },
+      {
+        "q": "Are these official APM papers?",
+        "a": "These are independent, original practice questions. The practice papers are untimed and include explanations for review. Book the actual assessment through APM or your training provider."
+      }
+    ],
+    "ctaHeading": "Try a project decision",
+    "ctaText": "Choose a topic or start a full PFQ paper and see which decisions need more practice."
+  }
+}

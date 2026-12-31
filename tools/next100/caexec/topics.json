@@ -1,0 +1,288 @@
+{
+  "_": "Both tests cover all 28 topics. Within each topic, rotate facts across forms. Each test includes 25 standalone cases and 50 individual questions. The automated case detector matches patient, age and similar terms. Count dealer scenarios separately.",
+  "caseShareMin": 0,
+  "standaloneCasesPerTest": 25,
+  "minimumAppliedDecisionsPerTest": 45,
+  "topics": [
+    {
+      "name": "Authority and enforcement",
+      "segment": "REG",
+      "outcomes": "1.1-1.3",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Dealer insolvency and CIPF coverage",
+      "segment": "REG",
+      "outcomes": "1.4",
+      "perTest": 2,
+      "caseCountPerTest": 0,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Anti-money laundering controls",
+      "segment": "REG",
+      "outcomes": "1.5-1.6",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Account types and authority",
+      "segment": "BIZ",
+      "outcomes": "2.1-2.4",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Dealer services and compensation",
+      "segment": "BIZ",
+      "outcomes": "2.2-2.4 and 2.8",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Product risks and due diligence",
+      "segment": "BIZ",
+      "outcomes": "2.5-2.7 and 2.10-2.12",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Prospectuses and exemptions",
+      "segment": "OFF",
+      "outcomes": "3.1 and 3.3",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Underwriter diligence and distribution",
+      "segment": "OFF",
+      "outcomes": "3.2 and 3.5",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Disclosure and shareholder rights",
+      "segment": "OFF",
+      "outcomes": "3.4 and 3.6-3.7",
+      "perTest": 2,
+      "caseCountPerTest": 0,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Board qualifications and mandate",
+      "segment": "GOV",
+      "outcomes": "4.1-4.2",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Conflicts and director interests",
+      "segment": "GOV",
+      "outcomes": "4.4-4.7",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Outside activities and personal dealings",
+      "segment": "GOV",
+      "outcomes": "4.8-4.9",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Information barriers and research",
+      "segment": "GOV",
+      "outcomes": "4.10",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Director duties and corporate decisions",
+      "segment": "DUT",
+      "outcomes": "5.1-5.3",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Director liability and dissent",
+      "segment": "DUT",
+      "outcomes": "5.2 and 5.4",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Indemnification and defences",
+      "segment": "DUT",
+      "outcomes": "5.6-5.7",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Control design and supervisory records",
+      "segment": "CTL",
+      "outcomes": "6.1-6.5",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Board reporting and audit",
+      "segment": "CTL",
+      "outcomes": "6.3 and 6.6-6.7",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Financial risk and credit limits",
+      "segment": "CTL",
+      "outcomes": "6.6 and 6.10-6.12",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Event reporting and escalation",
+      "segment": "CTL",
+      "outcomes": "6.3 and 6.9-6.10",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Assignment of significant risks",
+      "segment": "RSK",
+      "outcomes": "7.1-7.2",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Asset protection and operations",
+      "segment": "RSK",
+      "outcomes": "7.3-7.4",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Trading and market integrity",
+      "segment": "RSK",
+      "outcomes": "7.3-7.4",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Technology and business continuity",
+      "segment": "RSK",
+      "outcomes": "7.3-7.4",
+      "perTest": 2,
+      "caseCountPerTest": 0,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "UDP authority and compliance oversight",
+      "segment": "UDP",
+      "outcomes": "8.1-8.2",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Executive reporting and access",
+      "segment": "UDP",
+      "outcomes": "8.2-8.3",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Early warning response",
+      "segment": "UDP",
+      "outcomes": "8.4",
+      "perTest": 3,
+      "caseCountPerTest": 1,
+      "target": 6,
+      "min": 6,
+      "max": 6
+    },
+    {
+      "name": "Examinations and risk assessments",
+      "segment": "UDP",
+      "outcomes": "8.5-8.6",
+      "perTest": 2,
+      "caseCountPerTest": 1,
+      "target": 4,
+      "min": 4,
+      "max": 4
+    }
+  ]
+}

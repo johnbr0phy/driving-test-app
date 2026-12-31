@@ -53,13 +53,13 @@ Q = [
      "A discretionary account cannot hold publicly traded securities of the dealer or its affiliates. Written consent does not override that ban.",
      "F041 IDPC 3276(1)"),
 
-    ("A dealer underwrites a secondary offering. Whose prior consent does it need for a managed account purchase, and in what form?",
-     "Client, in writing",
-     ["Client, orally", "Supervisor, in writing", "Supervisor, orally"],
+    ("A dealer underwrites a secondary offering. Whose prior consent does it need to buy for a managed account?",
+     "Client's, in writing",
+     ["Client's, orally", "Supervisor's, in writing", "Supervisor's, orally"],
      "The client must consent in writing before the dealer knowingly allows the managed account to invest in its underwriting.",
      "F042 IDPC 3280(2)(iii)"),
 
-    ("A Registered Representative wants to be a client's trustee. They are related under the Income Tax Act. Beyond disclosure and dealer procedures, what approval is needed?",
+    ("A Registered Representative wants to be trustee for a client who is a relative under the Income Tax Act. Besides disclosure, what approval is needed?",
      "Written dealer approval beforehand",
      ["Verbal dealer approval beforehand", "Written dealer approval afterwards", "Verbal dealer approval afterwards"],
      "Even for a related person under the Income Tax Act, the representative needs the dealer's written approval before assuming control as trustee.",

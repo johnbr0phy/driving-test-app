@@ -1,7 +1,7 @@
 Q = [
-    ("A retail securities Investment Representative receives precise instructions to buy shares and a request for a price recommendation. Which services are permitted?",
-     "Order acceptance alone",
-     ["Price advice alone", "Both tasks", "Neither task"],
+    ("A client gives an Investment Representative precise orders to buy shares and asks for a price recommendation. Which may the representative do?",
+     "Accept the order alone",
+     ["Give price advice alone", "Both", "Neither"],
      "The representative can accept the client's order. Recommending a limit price would involve advice and falls outside this approval.",
      "F001 IDPC 1201(2), Investment Representative, and 2553(3)(iii)(a)"),
 
@@ -41,13 +41,13 @@ Q = [
      "The dealer must establish the identity of each individual who controls the partnership's affairs. A large share of profits alone need not give a silent partner that power.",
      "F007 IDPC 3203(1)(ii)-(iv), 3206 and 3207(1)"),
 
-    ("An individual controlling 40% of a non-exempt company's votes remains unverified 31 days after its first account opens. Which trade may proceed?",
-     "Sell an existing bond position",
-     ["Sell shares short to hedge risk", "Buy a short-term Treasury bill", "Buy more units of a fund held"],
+    ("A person controlling 40% of a non-exempt company's votes is still unverified 31 days after account opening. Which trade may proceed?",
+     "Sell an existing bond",
+     ["Sell shares short as a hedge", "Buy a short-term Treasury bill", "Buy more units of a fund held"],
      "After 30 days the dealer must restrict trading to liquidation until it verifies the owner's identity. Selling short would open a position, even though the order is a sale.",
      "F008 IDPC 3204(1)(iii)-(iv), 3206(1)-(4) and 3207(1)"),
 
-    ("A client's only assets are a $620,000 home and $90,000 in investments. Debts are a $260,000 mortgage and a $15,000 loan. What is net worth?",
+    ("A client has a $620,000 home, $90,000 in investments, a $260,000 mortgage and a $15,000 loan. What is net worth?",
      "$435,000",
      ["$345,000", "$695,000", "$465,000"],
      "Assets total $710,000 and liabilities total $275,000. Subtracting both debts gives $435,000. Counting the mortgage again after using home equity would understate wealth.",
@@ -71,7 +71,7 @@ Q = [
      "The dealer needs enough information about each spouse to assess that person's account. Combined figures can obscure different financial obligations and investment needs.",
      "F012 IDPC 3202(1)(iii) and CSA/CIRO Staff Notice 31-368 A.2(a), No or inadequate collection of individual KYC information"),
 
-    ("A client needs $84,000 for a home deposit, has $24,000 and can save $1,000 monthly. Ignoring returns, when is the target reached?",
+    ("A client needs $84,000, has $24,000 and saves $1,000 a month. Ignoring returns, when is the target reached?",
      "After 60 deposits",
      ["After 84 deposits", "After 48 deposits", "After 72 deposits"],
      "The shortfall is $84,000 less $24,000, or $60,000. At $1,000 per month this gives the measurable goal a five-year horizon.",
@@ -107,19 +107,19 @@ Q = [
      "The lower assessment generally governs, so low tolerance limits the profile here. A different assessment requires a clear, documented rationale.",
      "F018 CSA/CIRO Staff Notice 31-368 A.1(b), Determination of risk profile"),
 
-    ("An aggressive questionnaire score conflicts with Mei's stated loss limit. How should her representative resolve the discrepancy?",
+    ("An aggressive questionnaire score conflicts with Mei's stated loss limit. What should her representative do?",
      "Clarify it with Mei and record the result",
-     ["Ask Mei to sign off on an average score", "Ask a supervisor to select a rating", "File both ratings and use the lower one"],
+     ["Ask Mei to approve an average score", "Ask a supervisor to choose a rating", "File both ratings and use the lower"],
      "Discussion lets the client clarify what each answer meant. The representative should record the resolution because mechanically choosing the lower answer can leave a misunderstanding in the file.",
      "F019 CSA/CIRO Staff Notice 31-368 A.1(b), Determination of risk profile"),
 
     ("An investor inherited several bond funds. Which inquiry best assesses investment knowledge?",
      "Past decisions and how prices can fall",
-     ["Expected withdrawals and income needs", "Purchase dates and original unit costs", "Comfort with losses and planned holding periods"],
+     ["Expected withdrawals and income needs", "Purchase dates and original costs", "Comfort with losses and holding periods"],
      "Investment knowledge includes experience and an understanding of risks and possible returns. Owning inherited units reveals little about the decisions the investor has made.",
      "F020 IDPC 3202(1)(iii)(a)(IV) and 31-103CP 13.2, p. 42, Client's investment knowledge"),
 
-    ("An individual declines to name a trusted contact after reasonable, documented efforts. What is the effect on an otherwise complete application?",
+    ("A client declines to name a trusted contact after reasonable, documented efforts. What happens to an otherwise complete application?",
      "Eligible for account opening",
      ["Subject to a 30-day waiting period", "Restricted to liquidating trades", "Pending a relative's signature"],
      "The dealer must make reasonable efforts to obtain the designation and written consent. A documented refusal leaves the dealer free to open the account.",
@@ -143,7 +143,7 @@ Q = [
      "The dealer must lift the hold or explain its continuation within the first 30 days and each following 30-day period. Initial notice of the hold and its reasons is due as soon as possible.",
      "F024 IDPC 3222(3)(iv)(a)-(b)"),
 
-    ("Opening a retail advisory account is appropriate for a new direct client. What else must the dealer assess under CIRO's account rule?",
+    ("A retail advisory account is appropriate for a new client. What else must the dealer assess under CIRO's account rule?",
      "Available products and services",
      ["Projected turnover and volume", "Products and fees at competing firms", "Projected account income and fees"],
      "The dealer must consider whether its available products, services and account relationships are appropriate, putting the client first. Reviewing a proposed portfolio addresses a different decision.",
@@ -161,21 +161,21 @@ Q = [
      "A discretionary account agreement has a 12-month ceiling and cannot be renewed. Scheduling an annual review would not confer a right to extend it.",
      "F027 IDPC 3274(1)(iii)-(iv)"),
 
-    ("A dealer sends a margin agreement to a new retail client. Which event sets the deadline for receiving the signed copy?",
+    ("A dealer sends a new retail client a margin agreement. By which event must it receive the signed copy?",
      "Opening the account",
      ["Entering the first order", "Extending the first loan", "Settling the first trade"],
      "CIRO Rule 3247 requires the dealer to provide the agreement and receive the client's signed copy before opening the account. Waiting for an order or loan would be too late.",
      "F028 IDPC 3247(1)(i)-(ii)"),
 
-    ("A record created in June 2026 follows CIRO's general retention rule. The account closes in June 2028. When does minimum retention end?",
+    ("A record is created in June 2026 and the account closes in June 2028. When does CIRO's general retention period end?",
      "June 2033",
      ["June 2031", "June 2035", "June 2038"],
      "The default seven years run from creation in June 2026, so the period ends in June 2033. Counting from closure would add two years.",
      "F029 IDPC 3220(3) and 3803(1)"),
 
-    ("A sole investor authorizes her brother to trade on her behalf. Which document must the dealer retain?",
-     "Trading authority signed by the holder",
-     ["Trading authority signed by the brother", "Written approval from the branch supervisor", "Signed consent to name a trusted contact"],
+    ("A client authorizes her brother to trade for her. Which document must the dealer retain?",
+     "Trading authority signed by the client",
+     ["Trading authority signed by the brother", "Written approval from the branch supervisor", "Signed consent to a trusted contact"],
      "The account holder must sign the authorization allowing another person to give trading instructions. The brother's own signature cannot confer that authority.",
      "F030 IDPC 3220(1)(iii)"),
 
@@ -197,9 +197,9 @@ Q = [
      "The dealer must approve a security for clients before a representative recommends it. Listing and prospectus clearance do not establish that the dealer has completed its review.",
      "F033 IDPC 3301(1)(ii), 3301(2) and 3303(1)"),
 
-    ("Under KYP, an adviser knows a fund's structure, features and risks. Which assessment of charges is still required?",
+    ("Under KYP, an adviser knows a fund's structure, features and risks. What must still be assessed about its charges?",
      "How initial and ongoing fees affect returns",
-     ["How annual expenses compare with peers", "How trading volume affects dealer revenue", "How entry charges compare with commissions"],
+     ["How annual expenses compare with peers", "How trading volume affects dealer revenue", "How entry charges compare to commissions"],
      "The adviser must understand the effect of both initial and recurring costs on investor returns. A comparison of annual expenses alone misses the effect of charges paid upfront.",
      "F034 IDPC 3302(1)-(2) and CSA/CIRO Staff Notice 31-368 B.2(b)"),
 
@@ -209,9 +209,9 @@ Q = [
      "Selecting the holdings requires understanding each security included in the model. A review by asset class can conceal important differences between securities in the same class.",
      "F035 CSA/CIRO Staff Notice 31-368 B.2(b), KYP - Registered Individuals"),
 
-    ("Two approved notes pose similar risk. One faces likely material changes. How should the dealer monitor them?",
+    ("Two approved notes pose similar risk, but one faces likely material changes. How should the dealer monitor them?",
      "Review the less stable note more often",
-     ["Review the more stable note more often", "Keep equal intervals until a rating changes", "Keep equal intervals until a client trades"],
+     ["Review the more stable note more often", "Review both equally until a rating changes", "Review both equally until a client trades"],
      "A higher likelihood of significant change calls for closer and more frequent monitoring. Similar current risks do not imply that the two products will remain equally stable.",
      "F036 IDPC 3301(1)(iii) and CSA/CIRO Staff Notice 31-368 B.4(b), Monitoring for significant changes in securities"),
 
@@ -227,15 +227,15 @@ Q = [
      "The comparison concerns a reasonable range of actions the dealer can offer at the time of assessment. A prior review may omit newly available choices.",
      "F038 IDPC 3402(1)(i)(e) and 3406(1)"),
 
-    ("Two funds suit an advisory client. What must the adviser document when recommending the pricier fund?",
-     "Why the benefits to the client warrant the cost",
-     ["Why the dealer accepted the fee schedule", "Why the manager expects rising returns", "Why the client qualifies for the purchase"],
+    ("Two funds suit an advisory client. What must the adviser document when recommending the pricier one?",
+     "Why the benefits justify the cost",
+     ["Why the dealer accepted the fees", "Why the manager expects higher returns", "Why the client qualifies to buy it"],
      "A higher-cost choice requires a client-specific reason showing how it puts the client's interest first. Meeting a purchase minimum establishes eligibility but does not justify paying more.",
      "F039 IDPC 3402(1)(i)(d)-(e) and (ii), CSA/CIRO Staff Notice 31-368 C.3(b) and C.4(b)"),
 
-    ("A client insists on an unsuitable unsolicited order. The adviser explains the concerns, advises against it and offers a suitable alternative. What else is required before executing the original order?",
+    ("A client insists on an unsuitable order. The adviser explains why, advises against it and offers a suitable alternative. What else is needed before executing it?",
      "Recorded confirmation to proceed",
-     ["Revised investment objectives", "Acceptance of the alternative", "A request for an updated quote"],
+     ["Revised investment objectives", "Acceptance of the alternative", "A request for a new quote"],
      "The client must confirm the instruction despite the advice, and the dealer must record that confirmation. The dealer may still decline to execute.",
      "F040 IDPC 3402(5)(i)-(iii)"),
 

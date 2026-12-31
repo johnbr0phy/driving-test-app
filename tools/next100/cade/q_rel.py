@@ -5,7 +5,7 @@ Q = [
      "CIRO requires written approval before the retail offer even when the dealer already has approval for the product on another underlying.",
      "F001 IDPC 2246(3)(ii)"),
 
-    ("A retail adviser projects a $640 quarterly gain on a leveraged derivative. What remains after financing a $10,000 debit at 7% simple annual interest?",
+    ("A client projects a $640 quarterly gain on a leveraged derivative. What remains after financing $10,000 at 7% simple annual interest?",
      "$465",
      ["$640", "$815", "$175"],
      "The adviser must consider the cost of carrying the debit. One quarter of $700 annual interest is $175, leaving $465 of the projected gain.",
@@ -23,7 +23,7 @@ Q = [
      "The dealer looks for a historical and commercial relationship between the two prices when the hedge uses a different underlying commodity.",
      "F004 IDPC 1201(2), hedger (i) and (ii)(a),(c), and CIRO GN-1200-24-001, Attachment A, Qualifying a client as a hedger, second paragraph"),
 
-    ("A business hedge substitutes a related currency with a reasonable expectation of material offset. Which exposure must stay level or fall?",
+    ("A business hedges with a related currency that should offset most of the risk. Which exposure must not rise?",
      "Aggregate currency risk",
      ["Risk in the new currency", "Risk in each maturity band", "Risk on each foreign invoice"],
      "CIRO tests aggregate currency risk when one currency replaces another. The company must also have reasonable grounds to expect a material or full offset.",
@@ -35,13 +35,13 @@ Q = [
      "The dealer should verify that actual trades still offset the business risk. Institutional treatment under the hedger category covers qualifying hedging activities and positions.",
      "F006 IDPC 1201(2), hedger (ii)(c) and institutional client (vii), 3804(2)(xx), and CIRO GN-1200-24-001, Attachment A, Categorizing a qualifying hedger as an institutional client"),
 
-    ("A client trades puts on wheat futures. Which approval meets CIRO's access requirement during normal business hours?",
+    ("A client trades puts on wheat futures. Access to which approved person meets CIRO's rule during normal business hours?",
      "Investment Representative for futures products",
      ["Investment Representative for equity options", "Trading supervisor for futures products", "Trading supervisor for equity options"],
      "Options on futures belong to the futures group. CIRO allows access through a Registered Representative, Investment Representative, Portfolio Manager or Associate Portfolio Manager approved for that group or for all derivatives.",
      "F007 IDPC 3962(2) and 3964(1)(ii)-(iii)"),
 
-    ("A derivatives supervisor can still work. Volume requires more qualified staff. The alternate assumes part of the workload. Which assessment fits CIRO's rule?",
+    ("A derivatives supervisor stays on, but volume requires more qualified staff. An alternate takes part of the workload. Which assessment fits CIRO's rule?",
      "Transfer required, scope permitted",
      ["Transfer required, scope insufficient", "Transfer optional, scope permitted", "Transfer optional, scope insufficient"],
      "Increased trading activity requiring extra qualified people triggers the duty to transfer responsibilities. The alternate can assume part or all of them even while the supervisor is present.",
@@ -65,9 +65,9 @@ Q = [
      "The dealer must identify the material assumptions behind conclusions drawn from statistics, even when it labels the forecast and explains the risks.",
      "F011 IDPC 3602(1)(iii)-(v)"),
 
-    ("A dealer changes its derivatives policies. A share split alters options held by retail clients. Which changes must notification procedures cover?",
+    ("A dealer changes its derivatives policies, and a share split alters retail clients' options. Which changes must its notification procedures cover?",
      "All policy changes, significant option changes",
-     ["All policy changes, all option changes", "Significant policy changes, all option changes", "Significant policy changes, significant option changes"],
+     ["All policy changes, all option changes", "Significant policy changes, all option changes", "Significant policy and option changes"],
      "IDPC 3962 covers every change in the dealer's business policy. Changes in the underlying interest must cause a significant change in the derivative for that notification duty to apply.",
      "F012 IDPC 3962(4)(ii)-(iii)"),
 ]

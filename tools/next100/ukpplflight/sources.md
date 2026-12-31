@@ -333,3 +333,10 @@ The 25C handbook makes an overbroad claim about combined gusts and manoeuvres on
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [FAA, PHAK chapter 5, Aerodynamics of Flight](https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf) (fetched 2026-12-30).
+- [FAA, PHAK chapter 6, Flight Controls](https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf) (fetched 2026-12-30).
+- [FAA, Airplane Flying Handbook chapter 9, Approaches and Landings](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf) (fetched 2026-12-30).
+- [FAA, Airplane Flying Handbook chapter 5, Maintaining Aircraft Control](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf) (fetched 2026-12-30).

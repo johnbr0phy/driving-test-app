@@ -1,0 +1,276 @@
+{
+  "id": "ukpplhpl",
+  "stateCode": "UKPPLHPL",
+  "idBase": "auto",
+  "slug": "/uk-ppl-human-performance",
+  "landingPath": "/uk-ppl-human-performance-practice-test",
+  "bankFile": "data/uk-ppl-human-performance-questions.json",
+  "sourcesDir": "tools/next100/ukpplhpl",
+  "name": "UK PPL Human Performance Practice Test",
+  "shortName": "UK PPL Human Performance",
+  "examLabel": "PPL Human Performance",
+  "fullName": "UK Civil Aviation Authority Private Pilot Licence Human Performance (040)",
+  "questionIdPrefix": "UKPPLHPL-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 8,
+  "questionsPerTest": 20,
+  "blueprintComment": "UK CAA CAP2090C version 1, both Part-FCL PPL columns, 040.01 to 040.09. FCL.025(b)(1) requires 75% of the marks on each paper. The 20-question length and one item per study topic are editorial choices.",
+  "categories": [
+    {
+      "key": "ukHplAltitude",
+      "label": "Oxygen and pressure",
+      "perTest": 2,
+      "segment": "OXY"
+    },
+    {
+      "key": "ukHplFitness",
+      "label": "Circulation and pilot health",
+      "perTest": 3,
+      "segment": "FIT"
+    },
+    {
+      "key": "ukHplVision",
+      "label": "Vision and lookout",
+      "perTest": 3,
+      "segment": "VIS"
+    },
+    {
+      "key": "ukHplOrientation",
+      "label": "Hearing and balance",
+      "perTest": 2,
+      "segment": "ORI"
+    },
+    {
+      "key": "ukHplIllusions",
+      "label": "Disorientation and approach cues",
+      "perTest": 2,
+      "segment": "ILL"
+    },
+    {
+      "key": "ukHplSubstances",
+      "label": "Medicines and fatigue",
+      "perTest": 3,
+      "segment": "MED"
+    },
+    {
+      "key": "ukHplAttention",
+      "label": "Attention and errors",
+      "perTest": 2,
+      "segment": "COG"
+    },
+    {
+      "key": "ukHplDecisions",
+      "label": "Decisions and workload",
+      "perTest": 3,
+      "segment": "DEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Altitude, circulation and health",
+      "categories": [
+        "ukHplAltitude",
+        "ukHplFitness"
+      ]
+    },
+    {
+      "name": "Vision, hearing and balance",
+      "categories": [
+        "ukHplVision",
+        "ukHplOrientation"
+      ]
+    },
+    {
+      "name": "Illusions and fitness to fly",
+      "categories": [
+        "ukHplIllusions",
+        "ukHplSubstances"
+      ]
+    },
+    {
+      "name": "Human error and judgement",
+      "categories": [
+        "ukHplAttention",
+        "ukHplDecisions"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Human Performance scores and review missed questions",
+    "trainingSub": "Work through one topic set at a time. Read the explanation to see how each effect could show up in flight.",
+    "testsHeading": "Eight practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with the effects of altitude on the body.",
+      "Find out what can hide traffic during a scan.",
+      "Practise spotting a misleading visual cue on approach.",
+      "Revisit the questions you missed on fatigue and judgement.",
+      "All twelve steps complete. Review your most challenging topic."
+    ],
+    "sourceLine": "Based on the UK CAA learning objectives for Human Performance 040, CAP2090C, for aeroplane and helicopter PPL candidates."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 45,
+    "saturation": 10,
+    "lightness": 14,
+    "comment": "UK PPL Human Performance"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise UK CAA PPL Human Performance 040. Study hypoxia, visual illusions, fitness to fly, fatigue and cockpit decisions.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk caa ppl human performance limitations hpl 040 cap2090c pilot human factors aeroplane helicopter private pilot licence theory ppl a ppl h",
+    "searchCases": [
+      [
+        "uk ppl human performance",
+        "UK"
+      ],
+      [
+        "caa ppl 040",
+        "UK"
+      ],
+      [
+        "cap2090c",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplflight",
+      "iepplnav",
+      "auppla"
+    ]
+  },
+  "teacherLed": "a private pilot ground school",
+  "facts": {
+    "answer": "Human Performance is paper 040 for both aeroplane and helicopter candidates on the UK Part-FCL private pilot licence route. A pass requires at least 75% of the marks on the paper. Wrong answers carry no penalty.",
+    "rows": [
+      {
+        "label": "Subject",
+        "value": "040 Human Performance"
+      },
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A) and PPL(H)"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online under a CAA ground examiner"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Eight tests of 20 questions"
+      }
+    ],
+    "basedOn": "UK CAA CAP2090C and UK Part-FCL FCL.025 and FCL.215",
+    "source": {
+      "name": "UK CAA, GA theoretical knowledge e-Exams",
+      "url": "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Human Performance Practice Test 2027 - CAA 040",
+    "metaDescription": "Study UK CAA PPL Human Performance 040 with 160 original questions on hypoxia, visual illusions, pilot health, fatigue and decision making.",
+    "description": "Explore how runway width can distort your sense of height, how a turn can fool the inner ear and what makes a pilot miss a warning. Read the explanation after each answer in training.",
+    "keywords": "UK PPL Human Performance practice test, CAA 040, CAP2090C, PPL HPL, Human Performance and Limitations, pilot human factors, UK PPL theory",
+    "currency": "GBP",
+    "subtitle": "Prepare for UK CAA paper 040 with 160 original questions for aeroplane and helicopter pilots. Free to start, no account needed.",
+    "featureList": [
+      "160 original questions with explanations",
+      "Four topic sets of 40 questions",
+      "Eight mixed practice tests",
+      "Visual and movement illusions",
+      "Pilot health and cockpit decisions"
+    ],
+    "howTrain": "Choose a topic set and work through 40 questions. Check each explanation, then revisit the situations you found difficult.",
+    "howTest": "Answer 20 questions across all four sets. Each correct answer earns one mark, so 15 correct answers reach 75% in practice.",
+    "blueprintHeading": "What UK PPL Human Performance covers",
+    "blueprintIntro": "The CAA publishes the learning objectives in CAP2090C. Tigertest groups them into 20 study topics and includes one question on each in every mixed test. The counts below show our practice mix.",
+    "contentAreas": [
+      {
+        "name": "Oxygen and pressure",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Circulation and pilot health",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Vision and lookout",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Hearing and balance",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Disorientation and approach cues",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Medicines and fatigue",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Attention and errors",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Decisions and workload",
+        "weight": "3 of 20"
+      }
+    ],
+    "studyHeading": "How to study human performance in flight",
+    "studyTips": [
+      {
+        "title": "Trace the oxygen supply",
+        "body": "Follow oxygen from the air to the lungs, then into the blood. Locate the problem for altitude exposure and for carbon monoxide poisoning."
+      },
+      {
+        "title": "Sketch the approach",
+        "body": "Draw the usual runway and a narrower one from the same point on final. Predict how the view could affect your judgement of height."
+      },
+      {
+        "title": "Follow a turn in stages",
+        "body": "Separate entry, steady turning and roll-out. Compare what the inner ear might signal at each stage with the aircraft attitude."
+      },
+      {
+        "title": "Reconstruct a mistake",
+        "body": "Write down what the pilot intended to do and what actually happened. Decide whether the plan, the action or the memory of a step failed."
+      }
+    ],
+    "faqHeading": "UK PPL Human Performance questions",
+    "faqs": [
+      {
+        "q": "Who takes the 040 paper?",
+        "a": "Human Performance is a common subject for the UK Part-FCL PPL(A) and PPL(H). These practice questions cover that subject. The other theory papers need separate study."
+      },
+      {
+        "q": "How do I arrange a sitting?",
+        "a": "Register on the CAA customer portal and arrange your exam through your training organisation. It books your sitting. A ground examiner supervises the online exam."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "UK Part-FCL awards a pass for at least 75% of the marks on the paper, with no penalty marking. In a 20-question Tigertest practice test, 15 correct answers earn 75%."
+      },
+      {
+        "q": "Does Tigertest use official exam questions?",
+        "a": "Tigertest writes original questions from the published objectives and aviation guidance. The practice length and topic mix are our own. Confirm the duration and number of questions for your CAA sitting with your training organisation."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "You can start with two topic sets and four mixed tests. Premium opens the remaining two sets and four tests."
+      }
+    ],
+    "ctaHeading": "Start with altitude and pilot health",
+    "ctaText": "Try a question and check the reason behind the answer.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "human performance questions"
+  }
+}

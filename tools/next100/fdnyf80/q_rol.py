@@ -1,5 +1,5 @@
 Q = [
-    ("Both fire alarms have one-way voice capability. Neither site needs an FLSD. Which certificates cover supervision at a homeless shelter and an office, respectively?",
+    ("A homeless shelter and an office have alarms with one-way voice. Neither needs an FLSD. Which certificates cover supervision, respectively?",
      "F-80 and F-53",
      ["F-80 and S-95", "F-02 and F-53", "F-02 and S-95"],
      "The shelter assignment calls for F-80. A site with one-way voice announcements that requires neither an FLSD nor a shelter coordinator falls under F-53 in the FDNY table.",
@@ -29,13 +29,13 @@ Q = [
      "The owner designates a competent person for this role. The authority to issue a certificate and the responsibility to assign a person are separate.",
      "F005 FDNY F-80 4 p. 27, NYC FC 401.5.5 p. 10"),
 
-    ("Four nonmanagers have the necessary certification. Which pair of conditions qualifies someone to coordinate the shelter plan?",
-     "Employment on site and FEP team membership",
-     ["Employment on site and a guard post", "Employment elsewhere and FEP team membership", "Employment elsewhere and a guard post"],
+    ("Four nonmanagers are certified. What also qualifies one to coordinate the shelter plan?",
+     "Works on site, on the FEP team",
+     ["Works on site, has a guard post", "Works elsewhere, on the FEP team", "Works elsewhere, has a guard post"],
      "A responsible person employed at the shelter and serving on its preparedness staff can fill this role. A management title is unnecessary.",
      "F006 NYC FC 401.5.5.1 p. 10, FDNY F-80 4 p. 27"),
 
-    ("A shelter has qualified employees available for preparedness duties. How many additional hires does the code require solely for those duties?",
+    ("A shelter has qualified employees for preparedness duties. How many extra hires does the code require for those duties?",
      "None",
      ["One per building", "One per shift", "Two per building"],
      "The owner may assign preparedness duties to qualified staff already employed at the shelter. The code does not require additional hires just for this work.",

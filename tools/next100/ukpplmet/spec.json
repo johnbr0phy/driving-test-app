@@ -1,0 +1,276 @@
+{
+  "id": "ukpplmet",
+  "stateCode": "UKPPLMET",
+  "idBase": "auto",
+  "slug": "/uk-ppl-meteorology",
+  "landingPath": "/uk-ppl-meteorology-practice-test",
+  "bankFile": "data/uk-ppl-meteorology-questions.json",
+  "sourcesDir": "tools/next100/ukpplmet",
+  "name": "UK PPL Meteorology Practice Test",
+  "shortName": "UK PPL Meteorology",
+  "examLabel": "PPL Meteorology",
+  "fullName": "UK Civil Aviation Authority Private Pilot Licence Meteorology (050)",
+  "questionIdPrefix": "UKPPLMET-",
+  "icon": "cloud",
+  "passPct": 75,
+  "testCount": 8,
+  "questionsPerTest": 20,
+  "blueprintComment": "CAA CAP2090D version 1, 050.01 to 050.11, aeroplane and helicopter PPL columns. FCL.025(b)(1) sets 75% per paper. Each practice test covers 20 study topics, with five questions per training set. Length and weights are editorial.",
+  "categories": [
+    {
+      "key": "ukMetAir",
+      "label": "Atmosphere and altimetry",
+      "perTest": 3,
+      "segment": "ATM"
+    },
+    {
+      "key": "ukMetWind",
+      "label": "Wind and terrain",
+      "perTest": 2,
+      "segment": "WND"
+    },
+    {
+      "key": "ukMetWater",
+      "label": "Humidity and stability",
+      "perTest": 2,
+      "segment": "THM"
+    },
+    {
+      "key": "ukMetClouds",
+      "label": "Cloud, fog and precipitation",
+      "perTest": 3,
+      "segment": "CLD"
+    },
+    {
+      "key": "ukMetSystems",
+      "label": "Air masses and fronts",
+      "perTest": 2,
+      "segment": "SYN"
+    },
+    {
+      "key": "ukMetHazards",
+      "label": "Flight hazards",
+      "perTest": 3,
+      "segment": "HAZ"
+    },
+    {
+      "key": "ukMetCharts",
+      "label": "Observations and surface charts",
+      "perTest": 2,
+      "segment": "OBS"
+    },
+    {
+      "key": "ukMetReports",
+      "label": "Aviation reports and forecasts",
+      "perTest": 3,
+      "segment": "MSG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Atmosphere, altimetry and wind",
+      "categories": [
+        "ukMetAir",
+        "ukMetWind"
+      ]
+    },
+    {
+      "name": "Moisture, cloud and visibility",
+      "categories": [
+        "ukMetWater",
+        "ukMetClouds"
+      ]
+    },
+    {
+      "name": "Weather systems and flight hazards",
+      "categories": [
+        "ukMetSystems",
+        "ukMetHazards"
+      ]
+    },
+    {
+      "name": "Charts, reports and forecasts",
+      "categories": [
+        "ukMetCharts",
+        "ukMetReports"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPL Meteorology scores and review missed questions",
+    "trainingSub": "Practise one weather topic at a time. Check the explanation after each answer.",
+    "testsHeading": "Eight practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with the atmosphere, altimetry and wind.",
+      "Check how terrain affects wind and cloud.",
+      "Try a weather report before you look up the codes.",
+      "Review your missed forecasts and pressure calculations.",
+      "All twelve steps complete. Revisit a topic you found tricky."
+    ],
+    "sourceLine": "Based on UK CAA CAP2090D, the Meteorology learning objectives for the aeroplane and helicopter PPL."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 121,
+    "saturation": 25,
+    "lightness": 10,
+    "comment": "UK PPL Meteorology"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise UK CAA PPL Meteorology with weather charts, visibility, altimetry and coded aviation forecasts.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk caa ppl meteorology 050 cap2090d ppl met private pilot licence weather ppl a ppl h theory aeroplane helicopter",
+    "searchCases": [
+      [
+        "uk ppl meteorology",
+        "UK"
+      ],
+      [
+        "caa ppl 050",
+        "UK"
+      ],
+      [
+        "cap2090d",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplflight",
+      "iepplnav",
+      "auppla"
+    ]
+  },
+  "teacherLed": "a private pilot ground school",
+  "facts": {
+    "answer": "Meteorology is paper 050 for both UK aeroplane and helicopter private pilot candidates. UK Part-FCL requires at least 75% of the marks on each paper, with no penalty for a wrong answer.",
+    "rows": [
+      {
+        "label": "Subject",
+        "value": "050 Meteorology"
+      },
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A) and PPL(H)"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online under a CAA ground examiner"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Eight tests of 20 questions"
+      }
+    ],
+    "basedOn": "UK CAA CAP2090D and UK Part-FCL FCL.025 and FCL.215",
+    "source": {
+      "name": "UK CAA, GA theoretical knowledge e-Exams",
+      "url": "https://www.caa.co.uk/general-aviation/pilot-training-organisations/ga-theoretical-knowledge-e-exams/"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Meteorology Practice Test 2027 - CAA 050",
+    "metaDescription": "Prepare for UK CAA PPL Meteorology 050 with 160 original questions. Decode METARs and TAFs, practise altimetry and recognise weather hazards.",
+    "description": "Read a weather report, work out the effect of an altimeter setting and judge how a front could change flying conditions. Check the reasoning behind each answer.",
+    "keywords": "UK PPL Meteorology practice test, CAA 050, PPL Met, CAP2090D, PPL(A) weather, PPL(H) theory, METAR and TAF",
+    "currency": "GBP",
+    "subtitle": "Practise UK CAA paper 050 with 160 original questions for aeroplane and helicopter pilots. Free to start, no account needed.",
+    "featureList": [
+      "160 original questions with explanations",
+      "Four study sets of 40 questions",
+      "Eight mixed practice tests",
+      "METAR and TAF decoding",
+      "Altimetry calculations and flight hazards"
+    ],
+    "howTrain": "Choose a 40-question topic set. Check the explanation while the weather situation is fresh, then revisit the questions you missed.",
+    "howTest": "Answer 20 questions covering all four sets. Each answer is worth one mark, so 15 correct answers reach 75% in practice.",
+    "blueprintHeading": "What UK PPL Meteorology covers",
+    "blueprintIntro": "The CAA lists the learning objectives in CAP2090D. Tigertest gives each of the 20 study topics one place on every practice test. The counts below show our choice of topic mix.",
+    "contentAreas": [
+      {
+        "name": "Atmosphere and altimetry",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Wind and terrain",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Humidity and stability",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Cloud, fog and precipitation",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Air masses and fronts",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Flight hazards",
+        "weight": "3 of 20"
+      },
+      {
+        "name": "Observations and surface charts",
+        "weight": "2 of 20"
+      },
+      {
+        "name": "Aviation reports and forecasts",
+        "weight": "3 of 20"
+      }
+    ],
+    "studyHeading": "How to practise a weather briefing",
+    "studyTips": [
+      {
+        "title": "Check the height reference",
+        "body": "Write down whether the figure is a height above the aerodrome, an altitude above mean sea level or a flight level."
+      },
+      {
+        "title": "Follow the air mass",
+        "body": "Trace its path over land and sea. Decide whether the surface below will warm or cool it."
+      },
+      {
+        "title": "Sketch the terrain",
+        "body": "Mark the windward and lee slopes of a ridge. Place the likely wave and rotor before reading the choices."
+      },
+      {
+        "title": "Draw a timeline",
+        "body": "Separate the issue time of a forecast from its validity period. Mark which changes apply at your arrival time."
+      }
+    ],
+    "faqHeading": "UK PPL Meteorology questions",
+    "faqs": [
+      {
+        "q": "Who studies Meteorology 050?",
+        "a": "Meteorology is a common theory subject for the UK Part-FCL aeroplane and helicopter PPL. These questions cover that paper. You will need to study the other licence subjects separately."
+      },
+      {
+        "q": "How do I book the CAA paper?",
+        "a": "Register through the CAA candidate portal and arrange your sitting with your training organisation. It books the exam for you. A ground examiner supervises the online sitting."
+      },
+      {
+        "q": "How many marks do I need?",
+        "a": "UK Part-FCL requires at least 75% of the marks on each theory paper. There is no penalty marking. In each Tigertest practice test, 15 correct answers out of 20 reach that mark."
+      },
+      {
+        "q": "Are these official CAA questions?",
+        "a": "Tigertest writes its own questions using the published CAA objectives and aviation weather guidance. The 20-question length and topic mix are for practice. Check the timing and length of your sitting with your training organisation."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "Start with the first two topic sets and the first four mixed tests. Premium opens the other two sets and four more tests."
+      }
+    ],
+    "ctaHeading": "Start with the atmosphere and wind",
+    "ctaText": "Try a weather question and check the explanation.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "meteorology questions"
+  }
+}

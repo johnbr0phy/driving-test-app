@@ -1,0 +1,1877 @@
+{
+  "bank": "data/dp-600-questions.json",
+  "sources": "tools/next100/dp600/sources.md",
+  "items": {
+    "DP600-SEC-002": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Access across roles is a union.",
+          "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-onelake-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Resolve access",
+          "quote": "After resolving each role, OneLake combines the roles by using a union, or least-restrictive, model."
+        },
+        {
+          "claim": "Row rules from several roles on one table combine with OR, so US, UK and EU rows are all visible.",
+          "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-onelake-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Combine access across roles",
+          "quote": "When multiple roles grant access to the same table, row-level security rules combine with an OR operator."
+        },
+        {
+          "claim": "Access from any one role is enough.",
+          "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-onelake-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Combine access across roles",
+          "quote": "means that access granted by any role becomes part of the effective role."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "713be332d389823b4614f508ae2f231c8d8a1c65630588004d248f432fe3f996",
+        "reviewer": "reader-dp600-1",
+        "reason": "OneLake security page: roles combine by union and row rules for one table combine with OR, so (US or UK) or (UK or EU) is every region. The intersection (A) applies only within one role; C ignores the second role and D drops UK, which both roles grant. The access-control model page says the same for RLS.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-onelake-security": "ba443b13e2f6100595642a9cd619182f3f5890c1c949c9b81233125b3bcbabd8"
+      }
+    },
+    "DP600-SEC-007": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Permissions inherited from a workspace role can be neither modified nor removed on that page. No exception is given for an Admin.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/share-items",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Grant and manage access directly, note",
+          "quote": "You can't modify or remove permissions that are inherited from a workspace role in the permission management page."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cfed0b1ee94c4676bb7f91129bed00f751fe53125bbdbca62ddb7368ebec73f",
+        "reviewer": "reader-dp600-1",
+        "reason": "Share items page note: permissions inherited from a workspace role can't be modified or removed in the permission management page. That excludes removal (A), lowering (B), and any Admin exception (D), since none is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/share-items": "7d144ed6475f31ed25067a7c372071d3e194d70438b06bbd99be5c412ba80405"
+      }
+    },
+    "DP600-SEC-008": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The default grant is Read, not ReadData.",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/permission-model",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Item permissions",
+          "quote": "Sharing an item grants the user the read permission for that item by default."
+        },
+        {
+          "claim": "Read does not reach underlying data in SQL or OneLake.",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/permission-model",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Item permissions",
+          "quote": "However, read permissions don't allow users to access underlying data in SQL or OneLake."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee514de7b9917960da6cef8d3133b745dd6ee7c6f20bd8b37b4b3174f1cc45a2",
+        "reviewer": "reader-dp600-1",
+        "reason": "Permission model page: sharing grants Read by default, and Read does not reach underlying data in SQL or OneLake. The lakehouse sharing page (Aug 2026) agrees: Read opens the item, and Read all with SQL analytics endpoint is an additional permission. So ReadData (B, C) and SQL data access (A, C) are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/security/permission-model": "5f0114db16ec96c8098af54116110684d342c97ed13e40cb52d2844f37af5a21"
+      }
+    },
+    "DP600-SEC-009": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Rows are filtered for the table owner, dbo and db_owner members alike.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/row-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Filter predicates",
+          "quote": "If a dbo user, a member of the db_owner role, or the table owner queries a table that has a security policy defined and enabled, the rows are filtered or blocked as defined by the security policy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1be98ee2b5780753db082c536f15673e91cd253d4a93e3dc332f6e32a412dae",
+        "reviewer": "reader-dp600-1",
+        "reason": "Warehouse RLS page: when a dbo user, db_owner member or the table owner queries a table with an enabled policy, rows are filtered as the policy defines. B assumes an owner bypass, C invents a load criterion, and D describes masking rather than RLS.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/row-level-security": "2d44285ce1e9c0f42fea347a6ef648ba6747ced55be27e6953b1d886c44305bd"
+      }
+    },
+    "DP600-SEC-011": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Column-level security uses GRANT.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/column-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Examples",
+          "quote": "Implement column-level security with the GRANT T-SQL statement."
+        },
+        {
+          "claim": "SELECT * fails for a user without the last column.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/column-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Examples",
+          "quote": "GRANT SELECT ON Customers(CustomerID, FirstName, LastName, Phone, Email) TO [Charlie@contoso.com]; Queries executed as charlie@contoso.com will fail if they include the CreditCard column: SELECT * FROM Customers;"
+        },
+        {
+          "claim": "The result is an error, not an empty set or a partial result.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/column-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Examples",
+          "quote": "The SELECT permission was denied on the column 'CreditCard' of the object 'Customers'"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "104ffca9e9358ee2ba786e909e758b96b4d41b58a4257dc6a48c0db7aa8fa1a8",
+        "reviewer": "reader-dp600-1",
+        "reason": "Warehouse column-level security page shows this case: a user granted all columns but one runs SELECT * and gets Msg 230, SELECT permission denied on the column. That is an error, not an empty set, a trimmed column list or NULLs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/column-level-security": "df847c8c9ed42426dc4df3f8f013863e442c454917e54d277246e4cb0e4973f4"
+      }
+    },
+    "DP600-SEC-014": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Dynamic rules with userprincipalname() can only be defined using DAX.",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Define roles and rules in Power BI Desktop",
+          "quote": "Limitations include expressions that today can only be defined using DAX including dynamic rules such as username() or userprincipalname()."
+        },
+        {
+          "claim": "The default editor cannot define every filter.",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Define roles and rules in Power BI Desktop, note",
+          "quote": "Not all row-level security filters supported in Power BI can be defined using the default editor."
+        },
+        {
+          "claim": "The rule is written in Desktop by switching editor, not after publishing.",
+          "url": "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Define roles and rules in Power BI Desktop, note",
+          "quote": "To define roles using these filters switch to use the DAX editor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "802e7c78d97c9dac12dd1c16696968830a401c4a1222d723548545941daa565b",
+        "reviewer": "reader-dp600-1",
+        "reason": "RLS page note: rules with username() or userprincipalname() can today only be defined using DAX, so switch to the DAX editor. That excludes the default drop-down editor (A, C), and it is done in Desktop, so D is wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security": "8e967c30bcb689e64c6a5f1136a7896e0abbdd0a9a0d7c1f0ad02265430cdfd1"
+      }
+    },
+    "DP600-SEC-018": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A user in several roles sees the union of the allowed rows, so 40 and 60 other rows add up.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/rls-guidance",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Create roles",
+          "quote": "RLS filters become additive. It means report users can see table rows that represent the union of those filters."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40+60",
+          "result": "100",
+          "unit": "rows",
+          "target": "answer"
+        },
+        {
+          "expression": "40+60",
+          "result": "100",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "edfabb2bd6c8ade7e5224799dcd9ceea8c142c8eb41b4316fe61e16fec989718",
+        "reviewer": "reader-dp600-1",
+        "reason": "RLS guidance: filters from several roles are additive and give the union. The 60 rows are stated to be other rows, so 40+60=100. 0 would be the intersection of disjoint sets, and 40 or 60 honours only one role.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/rls-guidance": "5e5e31340665a093e699e90e177f94e5f31610f7645cf923e0e37f2b92a9a3f1"
+      }
+    },
+    "DP600-SEC-020": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Direct Lake model rules apply only inside the model. Other engines such as Spark do not apply them.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-manage",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "OneLake security",
+          "quote": "In contrast, OLS/RLS defined within a Direct Lake semantic model only apply within the scope of that model. Other compute engines don't apply these Direct Lake security rules"
+        },
+        {
+          "claim": "A user with OneLake access still gets the data.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-manage",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "OneLake security, Important",
+          "quote": "users who have OneLake access can still retrieve and work with the data"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00d644618acfa75137a2c7bf0a8669bd65f83fc63df9bec9289b0af00829715e",
+        "reviewer": "reader-dp600-1",
+        "reason": "Direct Lake manage page: OLS/RLS defined in a Direct Lake model applies only within that model, and users with OneLake access still get the data elsewhere. Ana has full lakehouse access, so Spark returns all regions; West only, no rows or an error would need the rule to reach Spark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-manage": "16f610da3b990c7df2900a5a1f330dabbd614b0c2c689bea22cff91bbb425151"
+      }
+    },
+    "DP600-SEC-022": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Mandatory labeling is enforced for Power BI items such as reports.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Mandatory labeling",
+          "quote": "Mandatory labeling is currently supported for Power BI items only."
+        },
+        {
+          "claim": "For pipelines the logic is not enforced, so they can be saved without a label.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Mandatory labeling",
+          "quote": "However, mandatory labeling logic isn't enforced. That means that the user can save the item without a label"
+        },
+        {
+          "claim": "The pipeline case is named, with default labeling off.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Mandatory labeling",
+          "quote": "For lakehouses, pipelines, and data warehouses: Assuming that information protection is enabled, if mandatory labeling is on and default labeling is off, it will be possible for the user to select a label."
+        },
+        {
+          "claim": "Another experience can still demand a label.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Mandatory labeling",
+          "quote": "unless the experience itself requires that a label be set."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6194180f75b5eb669cb2296740a72ac57450d1fb40e7699d80b01c6a6d5df05",
+        "reviewer": "reader-dp600-1",
+        "reason": "Official pages conflict. The mandatory label policy page (Dec 2025) says all item types except scorecards, dataflows and streaming items are supported, which would favour C. The Fabric information protection page (Jul 2026) says Power BI items only and names pipelines as savable without a label. It is newer and specific to pipelines, so B stands; A and D fail because reports are enforced.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/governance/information-protection": "b5487fc988f2d74914be1b0d56b2f34a30465726f6842eb0bd3dcb04bf009ae8"
+      }
+    },
+    "DP600-SEC-024": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The endpoint takes the parent lakehouse label and does not inherit from further upstream.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Downstream inheritance",
+          "quote": "Autogenerated items from a lakehouse or data warehouse take their sensitivity label from their parent lakehouse or data warehouse. They don't inherit the label from items further upstream."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10f99228bbcabd52ccef7dd0a694e2f68022f9eab40464fe41cf2d9efab183b7",
+        "reviewer": "reader-dp600-1",
+        "reason": "Information protection page: items autogenerated from a lakehouse take their label from the parent and don't inherit from items further upstream. So the endpoint is Confidential; A is the excluded upstream label, and B and C ignore the parent rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/governance/information-protection": "b5487fc988f2d74914be1b0d56b2f34a30465726f6842eb0bd3dcb04bf009ae8"
+      }
+    },
+    "DP600-ALM-004": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Unpaired items do not overwrite each other, and a duplicate copy is created and paired.",
+          "url": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/intro-to-deployment-pipelines",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Item pairing",
+          "quote": "If items aren't paired, even if they appear to be the same (have the same name, type, and folder), they don't overwrite on a deployment. Instead, a duplicate copy is created and paired with the item in the previous stage."
+        },
+        {
+          "claim": "The same case with two reports of one name and type: the source report is copied and both stay.",
+          "url": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/assign-pipeline",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Item pairing, scenario 3",
+          "quote": "If items aren't paired, the report in stage A is copied to stage B. There are then two files in stage B with the same name- one paired and one unpaired."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efaa80bb7f8121b1255b42537ab9a519ce7d91cf6e15131e84890c8285f854ab",
+        "reviewer": "reader-dp600-1",
+        "reason": "Pages conflict. The deployment-process page (Sep 2026) limitations say a first deployment fails if the target has an item of the same name and type. The pipelines intro (Dec 2026) and assign-workspace page (Nov 2026) say unpaired items with the same name, type and folder don't overwrite and a duplicate copy is created and paired, with a worked report scenario. Those are newer and address this exact case, so D stands; no overwrite (A), skip (B) or pairing demand (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/intro-to-deployment-pipelines": "b70417d7761af84522dda7e2a6d2f3d916eaf56ed368769703fe7693eebcf166",
+        "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/assign-pipeline": "19637226dcb9972213ec1aa8907b39e5e1f77a425a80690e0cf046572fc21057"
+      }
+    },
+    "DP600-ALM-008": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Switch branch overrides all items with the content of the selected branch. It does not merge or limit itself to changed items.",
+          "url": "https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Branch tab",
+          "quote": "Syncs the workspace with another new or existing branch and overrides all items in the workspace with the content of the selected branch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1eacbe0b5ab19f2ec90290a9e0df6c6ba7f20e6e4a439d4c34b47be0368c252",
+        "reviewer": "reader-dp600-1",
+        "reason": "Git integration process page: Switch branch syncs with another branch and overrides all items in the workspace with that branch's content. That rules out merging (B, C) and limiting the change to altered items (A, C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-integration-process": "63f47f35ba5b5d49d9d8b63f9b9651338685162b1fb537844f02bdcf212410ae"
+      }
+    },
+    "DP600-ALM-016": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Deployment fails when the dependency is neither deployed nor in the target stage.",
+          "url": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/understand-the-deployment-process",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Autobinding",
+          "quote": "Deployment pipelines fail a deployment if an item has a dependency on another item, and the item providing the data isn't deployed and doesn't reside in the target stage."
+        },
+        {
+          "claim": "The report without its semantic model is the documented example.",
+          "url": "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/understand-the-deployment-process",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Autobinding",
+          "quote": "if you deploy a report from development to test, and the test stage doesn't contain its semantic model, the deployment fails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3725d288d45bfc2ab1f6fc17ba12e1663739940e65537bca813dcaf45b775d6c",
+        "reviewer": "reader-dp600-1",
+        "reason": "Deployment process page: a deployment fails if an item's dependency isn't deployed and isn't in the target, with a report lacking its semantic model as the example. The stage is empty and only the report is deployed, so skipping, cross-stage binding and an unbound report do not occur.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/cicd/deployment-pipelines/understand-the-deployment-process": "8048a06483f9ebfcb349673e69ea9b31d8950620b4e62299308f6a6c6df17b73"
+      }
+    },
+    "DP600-ALM-022": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "For a data source only direct children show. Going further means running impact analysis on the child, here the model.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/impact-analysis",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "For data sources, you can only see direct children. To see further downstream items for data sources, use impact analysis on the direct children of the data source."
+        },
+        {
+          "claim": "No all-levels view exists for data sources.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/impact-analysis",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Impact analysis pane",
+          "quote": "Data sources show direct child items only."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2f377c10e55dd1e77969f3a8540cf2acd4e7048c79ca3e0416138298f0f3f9a",
+        "reviewer": "reader-dp600-1",
+        "reason": "Impact analysis page: data sources show only direct children, and to go further you use impact analysis on those children. Here the child is the model. A is impossible for sources, C only changes counts, and D looks downstream from the report rather than linking the source to it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/governance/impact-analysis": "eae8da65d536e7b4b7453c8caa7ea60d3f93f20c3eadf8a5bde82dc647a7ea30"
+      }
+    },
+    "DP600-ALM-025": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Home tenant users can put myorg in the URL.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-connect-tools",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "B2B and guest users",
+          "quote": "When users access a workspace in their home tenant, the tenant name section in the URL can be replaced by myorg."
+        },
+        {
+          "claim": "A B2B guest must name the other tenant, the one that hosts the workspace.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-connect-tools",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "B2B and guest users",
+          "quote": "When B2B\\guest users access workspaces in a different tenant, that tenant name must be specified in the data source URL."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fff042e185122bbb7c8b97ce5b798b5eace536298c44bd79ae4f54fa09f8ca04",
+        "reviewer": "reader-dp600-1",
+        "reason": "XMLA page: B2B guests accessing another tenant must specify that tenant's name in the URL, as fabrikam.com in the example. myorg (B) stands for the home tenant, the home tenant name (C) points to the wrong tenant, and a UPN is used only for personal workspaces.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/enterprise/service-premium-connect-tools": "a35487d3603160b56a5dffdbc1e57b0cadeecc89a998123c9cbd54274bf54940"
+      }
+    },
+    "DP600-ALM-032": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A free user must save the report to My workspace.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-build-permissions",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Free users with Build permission",
+          "quote": "With Build permission, a free user can create a report from a shared semantic model when the semantic model is stored on Fabric F64 or higher or Power BI Premium capacity. The user can create the report in Power BI Desktop or the Power BI service, but must save it to My workspace."
+        },
+        {
+          "claim": "Any other workspace needs a paid license.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-build-permissions",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Free users with Build permission",
+          "quote": "Sharing the report or saving it to another workspace requires a Power BI Pro or Premium Per User (PPU) license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "389c9d77c593cffabe0d330230e91f015d350c0cd9c54bd0d24d346c9eacdaab",
+        "reviewer": "reader-dp600-1",
+        "reason": "Build permission page: on F64 or Premium a free user with Build can create the report but must save it to My workspace; saving elsewhere needs Pro or PPU. That excludes the model's workspace, other F64 workspaces and shared-capacity workspaces.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-build-permissions": "63158e21a04e291eb8abe89325f18890973c144e14de7f2a7121353a54a3cd87"
+      }
+    },
+    "DP600-GET-003": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Most T-SQL users are consumers who do not write INSERT, UPDATE or DELETE.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-data-store",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Scenario 2",
+          "quote": "The team has a mix of PySpark and T-SQL skills. Most of the team running T-SQL queries are consumers, and therefore don't need to write INSERT, UPDATE, or DELETE statements."
+        },
+        {
+          "claim": "The choice in that scenario is a lakehouse.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-data-store",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Scenario 2",
+          "quote": "Rob decides to use a lakehouse"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7cc98044affdd387d9bb5646b9379105a2339e6906279c08d1217cb6d4e6b8e0",
+        "reviewer": "reader-dp600-1",
+        "reason": "Decision guide scenario 2: most T-SQL users are consumers who don't need INSERT, UPDATE or DELETE, and the choice is a lakehouse. B contradicts that directly; stored procedures and streaming queries are not what the scenario says of them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-data-store": "2bc02afa6622cb7e45e2d81d3ecf590cf220accd43f4c9d26291a523a0a1e58e"
+      }
+    },
+    "DP600-GET-009": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Only items the user can access and discoverable items appear.",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/onelake-catalog-explore",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Scope the catalog",
+          "quote": "workspaces you don't have access to might be listed if the workspace contains items that you do have access to (through explicitly granted permissions, for example) or that are configured as discoverable. If you select such a workspace, only the items you have access to and any discoverable items appear in the items list."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1e401a37d398dd1dffd8eb7c1ecc46d00e08c7da98a3b0e174d81a75e962f37",
+        "reviewer": "reader-dp600-1",
+        "reason": "OneLake catalog page: for a listed workspace you can't access, only items you have access to and discoverable items appear. Endorsement (B) is unrelated, C overstates, and D contradicts the reason the workspace is listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/governance/onelake-catalog-explore": "c17a261cc9865c942d42cc14ed0c99cecc2ee376c8fdebb907dfdeefd38aaf10"
+      }
+    },
+    "DP600-GET-011": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The documented steps start by opening the eventstream, then add a KQL Database destination and query the table.",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-hub/real-time-hub-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Process, analyze, and act on data streams",
+          "quote": "To analyze a stream, you open the eventstream associated with the data stream, add a KQL Database destination to send the data to a KQL table, and then open KQL database and run queries against the KQL table."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a8e8e31fa1cfb09b39f9c61796a86b2b322b7e8a56c3b3d595066a99bd65ab8",
+        "reviewer": "reader-dp600-1",
+        "reason": "Real-Time hub overview: to analyze a stream you open its eventstream, add a KQL Database destination, then query the KQL table. The stem asks where the steps start, so C. A queryset needs a table first, and a shortcut or lakehouse table is not part of these steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/real-time-hub/real-time-hub-overview": "c220b268158e458725c714705ce42fcd4412d9cf8fff322b4799159ef607b8ce"
+      }
+    },
+    "DP600-GET-012": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The two named decision points are skill set and multi-table transactions.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-data-store",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Scenario 1",
+          "quote": "the primary decision points are the available skill set and the need for multi-table transactions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cdfd4b59d75ec54b58106cbb107f694d4b45d8bdcb245bf12ab905e97a73431",
+        "reviewer": "reader-dp600-1",
+        "reason": "Data store guide scenario 1 names skill set and need for multi-table transactions as primary decision points; the newer warehouse versus lakehouse guide also asks about multi-table transactions. RLS, streaming ingestion and time travel are not named as that decision point in either.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-data-store": "2bc02afa6622cb7e45e2d81d3ecf590cf220accd43f4c9d26291a523a0a1e58e"
+      }
+    },
+    "DP600-MDL-003": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Several date keys, one per milestone, mark an accumulating snapshot.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Accumulating snapshot fact tables",
+          "quote": "Accumulating snapshot fact table have multiple date dimension keys, each representing a milestone event."
+        },
+        {
+          "claim": "A periodic snapshot stores measurements at set times instead.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Periodic snapshot fact tables",
+          "quote": "A periodic snapshot fact table stores measurements at a predefined time, or specific intervals."
+        },
+        {
+          "claim": "A transaction fact table stores single events instead.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Transaction fact tables",
+          "quote": "A transaction fact table stores business events or transactions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c896e57bc6d13b991df62b9dea8d06e38b0b4efb7495c54efe5067c866e12af",
+        "reviewer": "reader-dp600-1",
+        "reason": "Fact table page: accumulating snapshots have multiple date keys, each a milestone event. Periodic snapshots measure at set intervals, transaction facts store single events, and factless tables lack measures, so none fits one date key per milestone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables": "618dd2b156cc51a5cc46f974deedc09272f528d8564bc66862767cbc8da51f3f"
+      }
+    },
+    "DP600-MDL-004": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Sales order information sits in attribute columns of the fact table.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fact table structure",
+          "quote": "In this example, attribute columns store sales order information."
+        },
+        {
+          "claim": "Such an attribute can form a degenerate dimension.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fact table structure",
+          "quote": "For analysis purposes, an attribute could form a degenerate dimension."
+        },
+        {
+          "claim": "A junk dimension is a separate combined table.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Junk dimensions",
+          "quote": "The objective of a junk dimension is to consolidate many small dimensions into a single dimension."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e63a5f6a76bebd1288255869c15f2d352d4e69bc1d940167ae6773c9d887203b",
+        "reviewer": "reader-dp600-1",
+        "reason": "Fact table page: attribute columns such as sales order information could form a degenerate dimension; the star schema guidance uses the sales order number as its example. A junk dimension is a separate combined table, role-playing reuses one table, and an inferred member is a placeholder row.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-fact-tables": "618dd2b156cc51a5cc46f974deedc09272f528d8564bc66862767cbc8da51f3f",
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables": "21459c5e908a6c226f71460ea3f9fedfc3c7ea16f665b19395f4152f23506c9c"
+      }
+    },
+    "DP600-MDL-010": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "IDENTITY_INSERT is the way to add a sentinel value such as -1.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Insert values with IDENTITY_INSERT",
+          "quote": "you might need to insert specific values during data migration, disaster recovery, or when you populate sentinel values, such as -1 for \"Unknown\" in dimension tables. Use SET IDENTITY_INSERT to temporarily allow explicit inserts into an identity column"
+        },
+        {
+          "claim": "The INSERT needs a column list.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Insert values with IDENTITY_INSERT",
+          "quote": "A column list is required with the INSERT statement."
+        },
+        {
+          "claim": "Reseed afterwards.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Insert values with IDENTITY_INSERT, Important",
+          "quote": "After turning IDENTITY_INSERT off, reseed identity values with DBCC CHECKIDENT."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b943320be1c06bc5ea1a130da3eca63444c6411b7faece5605f7c1f1ebea38b",
+        "reviewer": "reader-dp600-1",
+        "reason": "Warehouse IDENTITY page: when IDENTITY_INSERT is ON a column list is required with INSERT, with a -1 sentinel in the example. It asks for no explicit transaction, OUTPUT clause or TABLOCK hint. The reseed advice in the explanation is also stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/identity": "ddeba27ceef55b0ab62c16e6a72efc94f25a546932c7b85948f69a3f8ce32045"
+      }
+    },
+    "DP600-MDL-013": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The fact row stores the surrogate key of the current version, 311.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-load-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Process fact tables",
+          "quote": "When a dimension supports SCD type 2, the surrogate key for the current version of the dimension member should be retrieved."
+        },
+        {
+          "claim": "Versions of a member repeat the natural (business) key, so it cannot pick one row.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "SCD type 2",
+          "quote": "A surrogate key is required because there will be duplicate natural keys when multiple versions are stored."
+        },
+        {
+          "claim": "The natural key is the key from the source system, also called the business key.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Natural keys",
+          "quote": "Sometimes a natural key is called a business key"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8633f5e7d98439e5e0366b60249845b4400ab2cab02c419b0bf4415e64182e03",
+        "reviewer": "reader-dp600-1",
+        "reason": "Load tables page: for an SCD type 2 dimension the fact row takes the current version's surrogate key, 311. The dimension page says natural keys repeat across versions, which excludes 59 and 40, and version 2 is not unique to a customer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-load-tables": "01d5200476873bdcc6cedc974cef186709e2054223f9fbf68223d5142f0e036d",
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables": "21459c5e908a6c226f71460ea3f9fedfc3c7ea16f665b19395f4152f23506c9c"
+      }
+    },
+    "DP600-MDL-020": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Many small dimensions are consolidated into a junk dimension.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Dimension tables",
+          "quote": "When you have many small dimensions, consider consolidating them into a junk dimension."
+        },
+        {
+          "claim": "It suits dimensions with few attributes and few values.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Junk dimensions",
+          "quote": "A junk dimension is useful when there are many independent dimensions, especially when they comprise a few attributes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "039873ebb8da506d548041eab508f338499d06a41daa7db1ae9580fc179f0a12",
+        "reviewer": "reader-dp600-1",
+        "reason": "Dimension tables page tip: many small dimensions can be consolidated into a junk dimension. Degenerate dimensions live in the fact table, role-playing reuses one dimension, and a snowflake splits tables rather than combining them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-dimension-tables": "21459c5e908a6c226f71460ea3f9fedfc3c7ea16f665b19395f4152f23506c9c"
+      }
+    },
+    "DP600-CLN-001": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "COUNT(*) returns all rows, 10.",
+          "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/count-transact-sql",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Remarks",
+          "quote": "COUNT(*) returns the number of rows in a specified table, and it preserves duplicate rows."
+        },
+        {
+          "claim": "COUNT(expression) counts only non-null values, 7.",
+          "url": "https://learn.microsoft.com/en-us/sql/t-sql/functions/count-transact-sql",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Remarks",
+          "quote": "COUNT(ALL <expression>) evaluates expression for each row in a group, and returns the number of non-null values."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10-3",
+          "result": "7",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "10-3",
+          "result": "7",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f6441d11f501187b660d0a64472933befd7a8e0e981a0c23b1a0d8111ec9b09d",
+        "reviewer": "reader-dp600-1",
+        "reason": "COUNT page: COUNT(*) counts all rows including nulls, so 10; COUNT(expression) counts non-null values, 10-3=7. B counts nulls in Email, C drops rows from COUNT(*), and D reverses the two.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/sql/t-sql/functions/count-transact-sql": "a2b508702ad1ee4a9ab390e22c7397ed446c1f43e244110f69eb87fb3a8bfa61"
+      }
+    },
+    "DP600-CLN-004": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Fill down fills null values only.",
+          "url": "https://learn.microsoft.com/en-us/power-query/fill-values-column",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fill down",
+          "quote": "The fill down operation takes a column and traverses through the values in it to fill any null values in the next rows until it finds a new value."
+        },
+        {
+          "claim": "Fill up also fills null values only.",
+          "url": "https://learn.microsoft.com/en-us/power-query/fill-values-column",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fill up",
+          "quote": "fill up finds the last value of the column and fills any null values in the previous rows"
+        },
+        {
+          "claim": "Cells that only look empty must first become null with Replace values.",
+          "url": "https://learn.microsoft.com/en-us/power-query/fill-values-column",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fill up",
+          "quote": "Instead it has what appears to be empty cells. Before you can do the fill up operation, you need to transform those empty cells into null values: select the column, go to the Transform tab, and then select Replace values."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "600a23cc9137d8a097230fe4a56492888aeee6917aa6e70439935374d8a18af2",
+        "reviewer": "reader-dp600-1",
+        "reason": "Fill values page: fill replaces null values only, and cells that merely look empty must first be replaced with null. So empty text stays as it is; it is not filled, converted or turned into an error by Fill down.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-query/fill-values-column": "aebf0592b4f9d4480abadaf60b4b378f165bf85a013318a4a15112752e599eec"
+      }
+    },
+    "DP600-CLN-008": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "dcount() returns an estimate of distinct values, not an exact or a plain non-null count.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/dcount-aggregation-function",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "Calculates an estimate of the number of distinct values that are taken by a scalar expression in the summary group."
+        },
+        {
+          "claim": "It gives up exactness for speed.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/dcount-aggregation-function",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction, note",
+          "quote": "It trades accuracy for performance, and might return a result that varies between executions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fa0ef6d4dd0a09ddb89ac215ec944fc6dcd96c762e15a94009f48f50761dc2b",
+        "reviewer": "reader-dp600-1",
+        "reason": "dcount page: it calculates an estimate of the number of distinct values and trades accuracy for performance. Exact (A, B) is contradicted, and a non-null row count (B, C) is a different measure from distinct values.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/kusto/query/dcount-aggregation-function": "b984e9279f7266ef7794f9cd474c5fc91c24aa58c1595061d8ffe8bfef9b2a3f"
+      }
+    },
+    "DP600-CLN-009": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "avg() uses the non-null values only.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/summarize-operator",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Examples",
+          "quote": "The avg aggregate sums only the non-null values and counts only those values in its calculation, ignoring any nulls."
+        },
+        {
+          "claim": "count() includes nulls.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/summarize-operator",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Examples",
+          "quote": "The standard count function includes null values in its count"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(10+20)/2",
+          "result": "15",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(10+20)/2",
+          "result": "15",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "67597a6f8e44b86c3d25a05df070d0e518d63d9d27b9b0431934da83b16c43fb",
+        "reviewer": "reader-dp600-1",
+        "reason": "summarize page: count() includes null values so 3; avg sums and counts only non-null values, (10+20)/2=15. 10 would be 30/3 with the null counted, and 2 would leave the null row out of count().",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/kusto/query/summarize-operator": "30c99d3dc00e09941ec9412dc3f9b52c65e452f39860597dd119eeb143880251"
+      }
+    },
+    "DP600-CLN-012": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Columns must be selected in the same order in both tables.",
+          "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Identify tables for merging",
+          "quote": "When you select multiple columns for a join, the order you select the columns in each table must match."
+        },
+        {
+          "claim": "Column names do not have to match.",
+          "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Identify tables for merging, note",
+          "quote": "Column headers don't need to match between tables."
+        },
+        {
+          "claim": "Pairs follow selection order, not column position or row order.",
+          "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Identify tables for merging, note",
+          "quote": "the first column selected in the left table is matched with the first column selected in the right table, and so on."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d78dcb40ada83b50434f79f17cc4164d815d52b8bf5f672a7573d79790a62e5",
+        "reviewer": "reader-dp600-1",
+        "reason": "Merge overview: the order in which multiple columns are selected in each table must match, while column headers need not. Pairing follows selection order, so column position (B) and row sort (C) are irrelevant.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-query/merge-queries-overview": "43954fffe80ef64c0de90bf7a7779c9fa191b2288dd2d9e072a74962cb12c16b"
+      }
+    },
+    "DP600-CLN-015": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "UNION removes duplicates and UNION ALL keeps them.",
+          "url": "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/set-operators-union-transact-sql",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "UNION ALL - Includes duplicates. UNION - Excludes duplicates."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5+3-2",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "5+3",
+          "result": "8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "5+3-2",
+          "result": "6",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "5+3",
+          "result": "8",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "92d247ff7166c1689587725a26d4d4aba968a90602cb5f3bf0bcd7b26d41feb5",
+        "reviewer": "reader-dp600-1",
+        "reason": "UNION page: UNION excludes duplicates and UNION ALL includes them. 5+3-2=6 and 5+3=8, in the order asked. A reverses them, B removes duplicates in both and D in neither.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/set-operators-union-transact-sql": "8880a16195861f3f3f0f2a9ce419a0c596432cc6c4143efb7f6e7465fb3e6f05"
+      }
+    },
+    "DP600-CLN-016": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Comparison is case-sensitive, so North, north and NORTH differ.",
+          "url": "https://learn.microsoft.com/en-us/power-query/working-with-duplicates",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Remove duplicates",
+          "quote": "Power Query is case-sensitive when comparing values, so apply an uppercase or lowercase transform first if case shouldn't affect the comparison."
+        },
+        {
+          "claim": "Remove duplicates deletes repeated values.",
+          "url": "https://learn.microsoft.com/en-us/power-query/working-with-duplicates",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Remove duplicate rows",
+          "quote": "Use Remove duplicates to delete rows where selected columns contain repeated values."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6167e0afecff5ad5f8cdd0ddcc9c6a3eef145028ac99ffefc2fe7fbcb7fa782",
+        "reviewer": "reader-dp600-1",
+        "reason": "Duplicates page: Power Query is case-sensitive when comparing values, so only the two identical 'North' values collapse, leaving North, north and NORTH = 3. 1 assumes case-insensitive comparison, 4 assumes no removal, and 2 matches neither rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-query/working-with-duplicates": "e17ff589aeefc65e5806e66f4afa5797851d94260fac7a4b1bb54baa8060f2be"
+      }
+    },
+    "DP600-CLN-020": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "An inferred member is updated in place and its flag set to FALSE, without SCD versioning.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-load-tables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Manage historical change, note",
+          "quote": "If the dimension table row is an inferred member (inserted by a fact load process), you should treat any changes as late arriving dimension details instead of an SCD change. In this case, any changed attributes should be updated and the inferred member flag column set to FALSE."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36da8f573e142cb4846f441cc1be62ab09c41c49d106ab07ae305330a4284678",
+        "reviewer": "reader-dp600-1",
+        "reason": "Load tables page: changes to an inferred member are late-arriving details, not an SCD change; update the attributes and set the flag to FALSE. That excludes a new version (A), replacement (B) and a second current row (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-load-tables": "01d5200476873bdcc6cedc974cef186709e2054223f9fbf68223d5142f0e036d"
+      }
+    },
+    "DP600-CLN-027": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A comparison of two columns goes last because it cannot use the index and forces a scan.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/where-operator",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Performance tips",
+          "quote": "Notice that we put the comparison between two columns last, as the where operator can't use the index and forces a scan."
+        },
+        {
+          "claim": "Clauses on one column go first.",
+          "url": "https://learn.microsoft.com/en-us/kusto/query/where-operator",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Performance tips",
+          "quote": "put first the clauses that involve just one column."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4db23527907e3113b583c1ce105070c3f1ad041fbca26b90075691df8af3277e",
+        "reviewer": "reader-dp600-1",
+        "reason": "where operator page: single-column clauses go first and a comparison between two columns goes last because it can't use the index and forces a scan. After status is last; the other three positions put it ahead of an indexable filter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/kusto/query/where-operator": "d94f4ffe6c760a62987c4c4291eaf974785673f748673f0b8e76bb467dc608d8"
+      }
+    },
+    "DP600-QRY-001": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Save as table uses CREATE TABLE AS SELECT.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Save as table",
+          "quote": "provide table name to load results into the table using CREATE TABLE AS SELECT statement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "671bb05741e6ad2ac894281a069d4dcd309c277ff267ef530330ad63dc8540db",
+        "reviewer": "reader-dp600-1",
+        "reason": "Visual query editor page: Save as table loads results using a CREATE TABLE AS SELECT statement. CLONE copies a table, and SELECT INTO or INSERT SELECT are not the statement named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor": "ab95a7f952a7ace3374294f791af88618c1caec4901a2ccd3b7c21d452de3cca"
+      }
+    },
+    "DP600-QRY-004": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "All rows tied at the N-th position are returned, so the result can exceed N.",
+          "url": "https://learn.microsoft.com/en-us/dax/topn-function-dax",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Remarks",
+          "quote": "If there is a tie, in Order_By values, at the N-th row of the table, then all tied rows are returned. Then, when there are ties at the N-th row the function might return more than n rows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2+2",
+          "result": "4",
+          "unit": "rows",
+          "target": "answer"
+        },
+        {
+          "expression": "2+2",
+          "result": "4",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "49d5a8f9adad2055f3efe1df10b474b04acca17713e828190e89745e5b0755ac",
+        "reviewer": "reader-dp600-1",
+        "reason": "TOPN page: when rows tie at the N-th position all tied rows are returned. Two rows rank ahead and two tie for third, 2+2=4. 3 would cut the tie, 2 would drop it, and 5 has no source.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/topn-function-dax": "fb8aada431d58f36d3f8a69ffd0d8cef719c7e4bf85d995ed7fbcf86c0f0ef88"
+      }
+    },
+    "DP600-QRY-006": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Only the table with Enable load selected shows its script.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Limitations with visual query editor",
+          "quote": "When viewing SQL script joining two or more tables, only the table with load enabled selected will show the corresponding SQL script."
+        },
+        {
+          "claim": "The context menu sets which one that is, not list order or step count.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "View SQL",
+          "quote": "To specify which table's query should be shown in the SQL script, select the context menu and then Enable load."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9afc29d257b85342f1acb7a1075721ff82aeed6cfd542ab256c57a4f3dc1477",
+        "reviewer": "reader-dp600-1",
+        "reason": "Visual query editor page: when joining two or more tables only the one with load enabled shows its SQL script, and Enable load is how you choose it. Selection in the diagram, list order and step count do not decide it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/visual-query-editor": "ab95a7f952a7ace3374294f791af88618c1caec4901a2ccd3b7c21d452de3cca"
+      }
+    },
+    "DP600-QRY-010": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Each Run is a batch and a session lasts only for that batch.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Limitations",
+          "quote": "Each Run action in the SQL query editor is a batch request, and a session only exists per batch."
+        },
+        {
+          "claim": "Runs in one tab use different batches and sessions.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Limitations",
+          "quote": "Each execution of code in the same query window runs in a different batch and session."
+        },
+        {
+          "claim": "A BEGIN TRAN without COMMIT TRAN in its batch is not committed.",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Limitations",
+          "quote": "If the SQL batch doesn't include a COMMIT TRAN, the changes applied after BEGIN TRAN aren't committed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb173f40c66c49a734a0f304d9b94f7da3b4cf2d346efe64c096672a5a16e998",
+        "reviewer": "reader-dp600-1",
+        "reason": "SQL query editor page: each Run is a batch request and each execution in the same window runs in a different batch and session. That excludes a shared session (A, D) and a shared batch (C, D). The BEGIN TRAN remark is also stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/data-warehouse/sql-query-editor": "0b35153bba229d1fa9ae7450b175c1cfba811665831e6550d58293b09bc54122"
+      }
+    },
+    "DP600-QRY-017": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The query measure overrides the model measure of the same name, only within the query.",
+          "url": "https://learn.microsoft.com/en-us/dax/dax-queries",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "DEFINE Remarks",
+          "quote": "Measure definitions for a query override model measures of the same name but are only used within the query."
+        },
+        {
+          "claim": "The model measure is not replaced.",
+          "url": "https://learn.microsoft.com/en-us/dax/dax-queries",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "DEFINE Remarks",
+          "quote": "They will not affect the model measure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "811f191495d39f7a08aaf0b6be5a1dd6a2952b6a7e6aa2c129562f7fd8f12be9",
+        "reviewer": "reader-dp600-1",
+        "reason": "DAX queries page: query measure definitions override model measures of the same name, only within the query, and don't affect the model measure. So B, a conflict error (C) and permanent replacement (D) are excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/dax-queries": "b8c55cf7636bcbfb58ccc078632d910af61e6d9e9e1154353fa068ec89335301"
+      }
+    },
+    "DP600-SEM-004": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Skip is the default, and five values tied at 11 are followed by 16.",
+          "url": "https://learn.microsoft.com/en-us/dax/rankx-function-dax",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Parameters, ties",
+          "quote": "For example if five (5) values are tied with a rank of 11 then the next value will receive a rank of 16 (11 + 5). This is the default value when ties parameter is omitted."
+        },
+        {
+          "claim": "12 is the Dense result.",
+          "url": "https://learn.microsoft.com/en-us/dax/rankx-function-dax",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Parameters, ties",
+          "quote": "For example if five (5) values are tied with a rank of 11 then the next value will receive a rank of 12."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "11+5",
+          "result": "16",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "11+5",
+          "result": "16",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6a7dbfd2dc99f0cd34e72b9ea43259328fbe58453b7ee2ba7e8d3899a7324794",
+        "reviewer": "reader-dp600-1",
+        "reason": "RANKX page: Skip is the default and five values tied at 11 are followed by 11+5=16. 12 is Dense; 15 and 17 are miscounts.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/dax/rankx-function-dax": "4da292f7e6526914c356769e53e8b2057efd6162d57da73a3f6153958f76689e"
+      }
+    },
+    "DP600-SEM-005": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A dynamic format string keeps the data type of the measure.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-dynamic-format-strings",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "When you use dynamic format strings, the measure keeps its data type and doesn't change to a string data type."
+        },
+        {
+          "claim": "FORMAT returns text, which charts that need numbers cannot use.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-dynamic-format-strings",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "FORMAT returns all results as strings, even numeric data types. This behavior can cause problems with visuals like charts that need numeric values."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dcd106e1dc844f94cd420b036d4a7e095552443fa25fde5c69f789b344fa05ca",
+        "reviewer": "reader-dp600-1",
+        "reason": "Dynamic format string page: the measure keeps its data type, while FORMAT returns strings that cause problems in charts. B and D give text; CURRENCY changes the data type and value, not a per-country display format.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-dynamic-format-strings": "2aee903b01194d11406867291605305f14562b4026a09b538b95df41b0db956e"
+      }
+    },
+    "DP600-SEM-007": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Both changes are allowed, and neither can be set back to DirectQuery.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Use the Storage mode property",
+          "quote": "You can change a DirectQuery table to an Import or Dual table. After you set this property, you can't set the mode back to DirectQuery."
+        },
+        {
+          "claim": "Exceptions exist outside a local model.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Use the Storage mode property",
+          "quote": "Exceptions are Power BI web modeling and live editing in Power BI Desktop."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4792894578d0991cf026aa4ebde83ea5691f6db18aa0ee440a94ae1554c44bb9",
+        "reviewer": "reader-dp600-1",
+        "reason": "Storage mode page: a DirectQuery table can become Import or Dual, and after that the mode can't be set back to DirectQuery; exceptions are web modeling and live editing, which the stem's local model excludes. The DirectQuery overview (newer) says tables can switch between modes if steps fold, but in one general note; the storage mode page is specific to this property and direction, so C stands over A, B and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode": "44f5c5b995a3144a425bebaa1b9becdfb7aba92e6491649ec65fed2b808cdc87"
+      }
+    },
+    "DP600-SEM-011": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Duplicate the role-playing dimension table for each role.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Recommendations",
+          "quote": "It means that role-playing dimension tables should be duplicated in your model."
+        },
+        {
+          "claim": "An inactive relationship is an option only without simultaneous filtering by different roles.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Recommendations",
+          "quote": "You can consider this approach when: There's no requirement for report visuals to simultaneously filter by different roles."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbc4d41da7d3750d80a6a55e3bb2003ac9220845397a8cf0a9d09f35e6050d61",
+        "reviewer": "reader-dp600-1",
+        "reason": "Active versus inactive guidance: duplicate role-playing dimension tables; inactive relationships suit only cases with no need to filter by different roles simultaneously, which rules out A here. A role selector (B) picks one role at a time and a merged column (D) is not recommended.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive": "1196181bf30698623b58562173a4cd9ef39070e4fca68061c85424df7c4ddfb8"
+      }
+    },
+    "DP600-SEM-014": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A bridge joins the two dimensions.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-many-to-many",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Relate many-to-many dimensions guidance",
+          "quote": "Add a bridging table to store associated entities."
+        },
+        {
+          "claim": "One bidirectional relationship is set.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-many-to-many",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Relate many-to-many dimensions guidance",
+          "quote": "Set one bi-directional relationship to allow filter propagation to continue to the fact table."
+        },
+        {
+          "claim": "It is the one between accounts and the bridge.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-many-to-many",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Relate many-to-many dimensions",
+          "quote": "the relationship between the Account and AccountCustomer tables is propagating in the wrong direction. The filter direction for this relationship must be set to Both."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97de9559baffff0b1298cf8f1f4209a9306a28a5612dc65fbd317277eb041441",
+        "reviewer": "reader-dp600-1",
+        "reason": "Many-to-many guidance: set one bidirectional relationship, between Account and the bridge, so customer filters reach transactions. None leaves the filter stopped at the bridge; customer to bridge and account to transaction already filter the right way, so two or three are unnecessary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-many-to-many": "37b52bebec51df780a1cbb18295b942295c77d0b126b0a4b0b0a526b4a9fd7b7"
+      }
+    },
+    "DP600-SEM-015": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "A variable is evaluated outside the filters applied in RETURN, so the new filter does not change it.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/dax-variables",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Reduce complexity",
+          "quote": "Variables are always evaluated outside the filters your RETURN expression applies."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3f8f64f82e2b23c44c961412f0416225fd624178b85116d4c814794822c3cdd",
+        "reviewer": "reader-dp600-1",
+        "reason": "DAX variables page: variables are always evaluated outside the filters RETURN applies. The stored value is therefore unchanged by CALCULATE, which excludes re-evaluation under the filter (A) or per row (B), and nothing makes it blank (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/dax-variables": "34e3c6464d5112f1dfda183d593af6799a07ddb096ecf925a1bfbe69af329264"
+      }
+    },
+    "DP600-SEM-023": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "All measures use the variant data type once a calculation group exists.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/calculation-groups",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Considerations",
+          "quote": "As soon as a calculation group is added to a semantic model, Power BI reports use the variant data type for all measures."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "199e1490768ba50bc09965f69d4d649118b45d2623391c2b1fe67243faa0cd76",
+        "reviewer": "reader-dp600-1",
+        "reason": "Calculation groups pages (Power BI and Analysis Services): once a calculation group is added, reports use the variant data type for all measures. Text, binary and decimal are not that type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/transform-model/calculation-groups": "26cc7a84a813f7a7beeee3048464b38a01ab2866ee4f72b4c49c526e52f15232"
+      }
+    },
+    "DP600-SEM-026": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "The three values are a name, a column reference and the order number.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-field-parameters",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Edit a field parameter",
+          "quote": "for each field, three columns are provided: a name, column reference, and the order number."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fabff4332764aa8d1c62bc7e84c3f2c740e0e8f1e81f916f9d96703a344a2db1",
+        "reviewer": "reader-dp600-1",
+        "reason": "Field parameters page: three columns are provided for each field: a name, a column reference and the order number. Data type, format string and source table name are not among them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-field-parameters": "faa834c593e7cbfaa7e5fd1da5d2ec06e97a1c1bc6cf279c2daf4181efcc5a3d"
+      }
+    },
+    "DP600-SEM-032": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "All imported sources share one source group.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Source groups",
+          "quote": "Importing data from another source doesn't add another source group, because all items from all imported sources are in one source group."
+        },
+        {
+          "claim": "A DirectQuery source forms its own group.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Source groups",
+          "quote": "such as a DirectQuery connection to a SQL Server database called Inventory, the items from that source are added as another source group"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+1",
+          "result": "2",
+          "unit": "groups",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f2178b78243689a886d050f809470c3771db1f1f2a9da55e7e5a55baaf8f788c",
+        "reviewer": "reader-dp600-1",
+        "reason": "Composite models page: all imported sources share one source group and a DirectQuery source forms another, 1+1=2, and importing from Excel adds none. 1 ignores DirectQuery, 3 counts each source, and 4 has no basis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models": "1322c28f10a2c02bbaa078373da3aede073151c3dfb1eb07101ce978aba09546"
+      }
+    },
+    "DP600-OPT-001": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "With the default Automatic the query silently falls back to DirectQuery.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-how-it-works",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Control fallback with DirectLakeBehavior",
+          "quote": "Automatic (Default) If conditions aren't met, the query silently falls back to DirectQuery mode."
+        },
+        {
+          "claim": "An error is the DirectLakeOnly behavior.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-how-it-works",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Control fallback with DirectLakeBehavior",
+          "quote": "DirectLakeOnly If conditions aren't met, the query fails with an error."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c34553eb128ae0e6b3f8673eadb18f88c668bbb5d90f91dc0baec7820b69ce88",
+        "reviewer": "reader-dp600-1",
+        "reason": "How Direct Lake works: with the default Automatic, a query silently falls back to DirectQuery. An error belongs to DirectLakeOnly; there is no fallback to Import and queries do not wait for framing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-how-it-works": "1f19f178fc7295f9076cf90cff9eb71412df0f522efc395362cd5cfee50cfedd"
+      }
+    },
+    "DP600-OPT-006": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Model size on OneLake is judged for the whole model. The other limits are judged per query.",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Fabric capacity requirements",
+          "quote": "The Max model size on disk/OneLake guardrail is evaluated at the model level and affects all queries. All other guardrails presented in the table are evaluated per query."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a2a07d849739f64a58fccd5eb733420da2ddabd4bb46c8f46de320c17606be9",
+        "reviewer": "reader-dp600-2",
+        "reason": "Re-read the Direct Lake overview (updated 2026-11-25), Fabric capacity requirements. Its table lists Parquet files, row groups and rows per table and max model size on disk/OneLake. The note below says the size guardrail 'is evaluated at the model level and affects all queries' and all others in the table 'are evaluated per query'. That establishes B and directly excludes row count (A), Parquet file count (C) and row group count (D). The explanation restates that note accurately. The round 1 objection is resolved: the stem now asks about evaluation scope in the named table, not the effect of Sales growth, so the storage type no longer changes the answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview": "a76b8b7e2c568ccfb95dac2f41894572aed641e6468af88c27de4e81541b1fe1"
+      }
+    },
+    "DP600-OPT-018": {
+      "author": "collector-dp600",
+      "citations": [
+        {
+          "claim": "Power Query columns are more efficient than DAX calculated columns.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Preference for custom columns",
+          "quote": "It's therefore less efficient to add table columns as calculated columns than Power Query computed columns (defined in M). Whenever possible, preference creating custom columns in Power Query."
+        },
+        {
+          "claim": "Calculated columns typically compress less efficiently.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Preference for custom columns",
+          "quote": "typically achieve less efficient compression."
+        },
+        {
+          "claim": "They are built after the Power Query tables are loaded.",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction",
+          "edition": "Microsoft Learn, read 2026-12-30",
+          "locator": "Preference for custom columns",
+          "quote": "the data structures are built once all Power Query tables are loaded, which can result in extended data refresh times."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e338f4f17e07730c4ba6c525475f5e4288a4f971d2a0a5b1cd85cc81daa8289d",
+        "reviewer": "reader-dp600-1",
+        "reason": "Data reduction guidance: calculated columns are less efficient than Power Query computed columns, so prefer custom columns in Power Query. C is that slower route, a merge (A) joins tables rather than combining columns in one table, and a calculated table (D) adds a second DAX structure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://learn.microsoft.com/en-us/power-bi/guidance/import-modeling-data-reduction": "16cda1890a6edff44e6a91c1d963ce89b0efb3cecbacf7226d5c3cd282ee8cf1"
+      }
+    }
+  }
+}

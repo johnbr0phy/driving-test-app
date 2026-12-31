@@ -12098,6 +12098,356 @@
     --brand-gradient-to: 58 40% 96%;
   }
 
+  /* UK PPL Meteorology */
+  [data-theme="ukpplmet"] {
+    --brand: 121 25% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 121 40% 96%;
+    --brand-hover: 121 25% 6%;
+    --brand-dark: 121 25% 5%;
+    --brand-darker: 121 20% 4%;
+    --brand-muted: 121 30% 68%;
+    --brand-border: 121 30% 80%;
+    --brand-border-light: 121 25% 90%;
+    --brand-gradient-to: 111 40% 96%;
+  }
+
+  /* CCO Rigger Level II warm steel */
+  [data-theme="ccorig2"] {
+    --brand: 36 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 36 40% 96%;
+    --brand-hover: 36 5% 12%;
+    --brand-dark: 36 5% 10%;
+    --brand-darker: 36 0% 7%;
+    --brand-muted: 36 30% 68%;
+    --brand-border: 36 30% 80%;
+    --brand-border-light: 36 25% 90%;
+    --brand-gradient-to: 26 40% 96%;
+  }
+
+  /* CIRO Director and Executive Exam, dark green */
+  [data-theme="caexec"] {
+    --brand: 119 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 119 40% 96%;
+    --brand-hover: 119 10% 12%;
+    --brand-dark: 119 10% 10%;
+    --brand-darker: 119 5% 7%;
+    --brand-muted: 119 30% 68%;
+    --brand-border: 119 30% 80%;
+    --brand-border-light: 119 25% 90%;
+    --brand-gradient-to: 109 40% 96%;
+  }
+
+  /* FMCSA Medical Examiner deep olive */
+  [data-theme="fmcsame"] {
+    --brand: 85 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 55% 6%;
+    --brand-dark: 85 55% 5%;
+    --brand-darker: 85 50% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
+  /* Irish PPL flight performance */
+  [data-theme="iepplperf"] {
+    --brand: 100 5% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 100 40% 96%;
+    --brand-hover: 100 5% 12%;
+    --brand-dark: 100 5% 10%;
+    --brand-darker: 100 0% 7%;
+    --brand-muted: 100 30% 68%;
+    --brand-border: 100 30% 80%;
+    --brand-border-light: 100 25% 90%;
+    --brand-gradient-to: 90 40% 96%;
+  }
+
+  /* UK PPL Navigation */
+  [data-theme="ukpplnav"] {
+    --brand: 325 5% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 325 40% 96%;
+    --brand-hover: 325 5% 10%;
+    --brand-dark: 325 5% 8%;
+    --brand-darker: 325 0% 5%;
+    --brand-muted: 325 30% 68%;
+    --brand-border: 325 30% 80%;
+    --brand-border-light: 325 25% 90%;
+    --brand-gradient-to: 315 40% 96%;
+  }
+
+  /* UK PPL Human Performance */
+  [data-theme="ukpplhpl"] {
+    --brand: 45 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 45 40% 96%;
+    --brand-hover: 45 10% 10%;
+    --brand-dark: 45 10% 8%;
+    --brand-darker: 45 5% 5%;
+    --brand-muted: 45 30% 68%;
+    --brand-border: 45 30% 80%;
+    --brand-border-light: 45 25% 90%;
+    --brand-gradient-to: 35 40% 96%;
+  }
+
+  /* MOT tester annual assessment Group B, cobalt blue */
+  [data-theme="ukmott"] {
+    --brand: 239.5 92% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 239.5 40% 96%;
+    --brand-hover: 239.5 92% 48%;
+    --brand-dark: 239.5 92% 46%;
+    --brand-darker: 239.5 87% 43%;
+    --brand-muted: 239.5 30% 68%;
+    --brand-border: 239.5 30% 80%;
+    --brand-border-light: 239.5 25% 90%;
+    --brand-gradient-to: 229.5 40% 96%;
+  }
+
+  /* SOA Exam FM Financial Mathematics, dark sage */
+  [data-theme="soafm"] {
+    --brand: 110 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 110 40% 96%;
+    --brand-hover: 110 10% 10%;
+    --brand-dark: 110 10% 8%;
+    --brand-darker: 110 5% 5%;
+    --brand-muted: 110 30% 68%;
+    --brand-border: 110 30% 80%;
+    --brand-border-light: 110 25% 90%;
+    --brand-gradient-to: 100 40% 96%;
+  }
+
+  /* California LPCC Law and Ethics theme in deep violet */
+  [data-theme="calpccle"] {
+    --brand: 256.5 85% 28%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 256.5 40% 96%;
+    --brand-hover: 256.5 85% 24%;
+    --brand-dark: 256.5 85% 22%;
+    --brand-darker: 256.5 80% 19%;
+    --brand-muted: 256.5 30% 68%;
+    --brand-border: 256.5 30% 80%;
+    --brand-border-light: 256.5 25% 90%;
+    --brand-gradient-to: 246.5 40% 96%;
+  }
+
+  /* WA Recreational Skipper's Ticket, deep navy */
+  [data-theme="warst"] {
+    --brand: 211 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 211 40% 96%;
+    --brand-hover: 211 100% 5%;
+    --brand-dark: 211 100% 5%;
+    --brand-darker: 211 95% 4%;
+    --brand-muted: 211 30% 68%;
+    --brand-border: 211 30% 80%;
+    --brand-border-light: 211 25% 90%;
+    --brand-gradient-to: 201 40% 96%;
+  }
+
+  /* FE Chemical, warm graphite */
+  [data-theme="fechem"] {
+    --brand: 331 5% 47%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 331 40% 96%;
+    --brand-hover: 331 5% 43%;
+    --brand-dark: 331 5% 41%;
+    --brand-darker: 331 0% 38%;
+    --brand-muted: 331 30% 68%;
+    --brand-border: 331 30% 80%;
+    --brand-border-light: 331 25% 90%;
+    --brand-gradient-to: 321 40% 96%;
+  }
+
+  /* FE Other Disciplines in dark violet */
+  [data-theme="feother"] {
+    --brand: 267 70% 4%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 267 40% 96%;
+    --brand-hover: 267 70% 5%;
+    --brand-dark: 267 70% 5%;
+    --brand-darker: 267 65% 4%;
+    --brand-muted: 267 30% 68%;
+    --brand-border: 267 30% 80%;
+    --brand-border-light: 267 25% 90%;
+    --brand-gradient-to: 257 40% 96%;
+  }
+
+  /* PE Mechanical HVAC and Refrigeration in dark spruce */
+  [data-theme="pehvac"] {
+    --brand: 101 20% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 101 40% 96%;
+    --brand-hover: 101 20% 6%;
+    --brand-dark: 101 20% 5%;
+    --brand-darker: 101 15% 4%;
+    --brand-muted: 101 30% 68%;
+    --brand-border: 101 30% 80%;
+    --brand-border-light: 101 25% 90%;
+    --brand-gradient-to: 91 40% 96%;
+  }
+
+  /* PE Mechanical Thermal and Fluid Systems, graphite */
+  [data-theme="petfs"] {
+    --brand: 79 10% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 79 40% 96%;
+    --brand-hover: 79 10% 10%;
+    --brand-dark: 79 10% 8%;
+    --brand-darker: 79 5% 5%;
+    --brand-muted: 79 30% 68%;
+    --brand-border: 79 30% 80%;
+    --brand-border-light: 79 25% 90%;
+    --brand-gradient-to: 69 40% 96%;
+  }
+
+  /* FE Environmental dark forest green */
+  [data-theme="feenv"] {
+    --brand: 116 70% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 116 40% 96%;
+    --brand-hover: 116 70% 5%;
+    --brand-dark: 116 70% 5%;
+    --brand-darker: 116 65% 4%;
+    --brand-muted: 116 30% 68%;
+    --brand-border: 116 30% 80%;
+    --brand-border-light: 116 25% 90%;
+    --brand-gradient-to: 106 40% 96%;
+  }
+
+  /* APM PFQ in dark blue */
+  [data-theme="apmpfq"] {
+    --brand: 214 70% 4%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 214 40% 96%;
+    --brand-hover: 214 70% 5%;
+    --brand-dark: 214 70% 5%;
+    --brand-darker: 214 65% 4%;
+    --brand-muted: 214 30% 68%;
+    --brand-border: 214 30% 80%;
+    --brand-border-light: 214 25% 90%;
+    --brand-gradient-to: 204 40% 96%;
+  }
+
+  /* CII LM1 London Market Insurance Essentials (UK), dark green */
+  [data-theme="ciilm1"] {
+    --brand: 85 95% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 85 40% 96%;
+    --brand-hover: 85 95% 5%;
+    --brand-dark: 85 95% 5%;
+    --brand-darker: 85 90% 4%;
+    --brand-muted: 85 30% 68%;
+    --brand-border: 85 30% 80%;
+    --brand-border-light: 85 25% 90%;
+    --brand-gradient-to: 75 40% 96%;
+  }
+
+  /* UK PPL Flight Performance and Planning */
+  [data-theme="ukpplperf"] {
+    --brand: 214 10% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 214 40% 96%;
+    --brand-hover: 214 10% 5%;
+    --brand-dark: 214 10% 5%;
+    --brand-darker: 214 5% 4%;
+    --brand-muted: 214 30% 68%;
+    --brand-border: 214 30% 80%;
+    --brand-border-light: 214 25% 90%;
+    --brand-gradient-to: 204 40% 96%;
+  }
+
+  /* CPCO practice theme in dark plum */
+  [data-theme="cpco"] {
+    --brand: 298 10% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 298 40% 96%;
+    --brand-hover: 298 10% 6%;
+    --brand-dark: 298 10% 5%;
+    --brand-darker: 298 5% 4%;
+    --brand-muted: 298 30% 68%;
+    --brand-border: 298 30% 80%;
+    --brand-border-light: 298 25% 90%;
+    --brand-gradient-to: 288 40% 96%;
+  }
+
+  /* Series 27 FINOP, midnight indigo */
+  [data-theme="series27"] {
+    --brand: 250 60% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 250 40% 96%;
+    --brand-hover: 250 60% 5%;
+    --brand-dark: 250 60% 5%;
+    --brand-darker: 250 55% 4%;
+    --brand-muted: 250 30% 68%;
+    --brand-border: 250 30% 80%;
+    --brand-border-light: 250 25% 90%;
+    --brand-gradient-to: 240 40% 96%;
+  }
+
+  /* Dark olive for IIBF Debt Recovery Agents */
+  [data-theme="indra"] {
+    --brand: 58 95% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 58 40% 96%;
+    --brand-hover: 58 95% 5%;
+    --brand-dark: 58 95% 5%;
+    --brand-darker: 58 90% 4%;
+    --brand-muted: 58 30% 68%;
+    --brand-border: 58 30% 80%;
+    --brand-border-light: 58 25% 90%;
+    --brand-gradient-to: 48 40% 96%;
+  }
+
+  /* IIBF AML/KYC deep green */
+  [data-theme="inamlkyc"] {
+    --brand: 130 100% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 100% 5%;
+    --brand-dark: 130 100% 5%;
+    --brand-darker: 130 95% 4%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
+  /* AZ-700 Azure Network Engineer in deep navy */
+  [data-theme="az700"] {
+    --brand: 224.5 70% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 224.5 40% 96%;
+    --brand-hover: 224.5 70% 8%;
+    --brand-dark: 224.5 70% 6%;
+    --brand-darker: 224.5 65% 4%;
+    --brand-muted: 224.5 30% 68%;
+    --brand-border: 224.5 30% 80%;
+    --brand-border-light: 224.5 25% 90%;
+    --brand-gradient-to: 214.5 40% 96%;
+  }
+
+  /* MS-700 Teams Administrator, violet */
+  [data-theme="ms700"] {
+    --brand: 257.5 90% 64%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 257.5 40% 96%;
+    --brand-hover: 257.5 90% 60%;
+    --brand-dark: 257.5 90% 58%;
+    --brand-darker: 257.5 85% 55%;
+    --brand-muted: 257.5 30% 68%;
+    --brand-border: 257.5 30% 80%;
+    --brand-border-light: 257.5 25% 90%;
+    --brand-gradient-to: 247.5 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12144,6 +12494,300 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ms700"] {
+    --brand-light: 257.5 40% 13%;
+    --brand-gradient-to: 247.5 40% 11%;
+    --brand-border-light: 257.5 25% 24%;
+    --brand-border: 257.5 30% 34%;
+    --brand-muted: 257.5 30% 45%;
+    --brand-dark: 257.5 90% 79%;
+    --brand-darker: 257.5 85% 89%;
+  }
+
+  .dark [data-theme="az700"] {
+    --brand: 224.5 70% 50%;
+    --brand-hover: 224.5 70% 42%;
+    --brand-light: 224.5 40% 13%;
+    --brand-gradient-to: 214.5 40% 11%;
+    --brand-border-light: 224.5 25% 24%;
+    --brand-border: 224.5 30% 34%;
+    --brand-muted: 224.5 30% 45%;
+    --brand-dark: 224.5 70% 65%;
+    --brand-darker: 224.5 65% 78%;
+  }
+
+  .dark [data-theme="inamlkyc"] {
+    --brand: 130 100% 26.7%;
+    --brand-hover: 130 100% 18.7%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 100% 65%;
+    --brand-darker: 130 95% 78%;
+  }
+
+  .dark [data-theme="indra"] {
+    --brand: 58 95% 25%;
+    --brand-hover: 58 95% 17%;
+    --brand-light: 58 40% 13%;
+    --brand-gradient-to: 48 40% 11%;
+    --brand-border-light: 58 25% 24%;
+    --brand-border: 58 30% 34%;
+    --brand-muted: 58 30% 45%;
+    --brand-dark: 58 95% 65%;
+    --brand-darker: 58 90% 78%;
+  }
+
+  .dark [data-theme="series27"] {
+    --brand: 250 60% 50%;
+    --brand-hover: 250 60% 42%;
+    --brand-light: 250 40% 13%;
+    --brand-gradient-to: 240 40% 11%;
+    --brand-border-light: 250 25% 24%;
+    --brand-border: 250 30% 34%;
+    --brand-muted: 250 30% 45%;
+    --brand-dark: 250 60% 66%;
+    --brand-darker: 250 55% 78%;
+  }
+
+  .dark [data-theme="cpco"] {
+    --brand: 298 10% 47.8%;
+    --brand-hover: 298 10% 39.8%;
+    --brand-light: 298 40% 13%;
+    --brand-gradient-to: 288 40% 11%;
+    --brand-border-light: 298 25% 24%;
+    --brand-border: 298 30% 34%;
+    --brand-muted: 298 30% 45%;
+    --brand-dark: 298 10% 65%;
+    --brand-darker: 298 5% 78%;
+  }
+
+  .dark [data-theme="ukpplperf"] {
+    --brand: 214 10% 46.9%;
+    --brand-hover: 214 10% 38.9%;
+    --brand-light: 214 40% 13%;
+    --brand-gradient-to: 204 40% 11%;
+    --brand-border-light: 214 25% 24%;
+    --brand-border: 214 30% 34%;
+    --brand-muted: 214 30% 45%;
+    --brand-dark: 214 10% 65%;
+    --brand-darker: 214 5% 78%;
+  }
+
+  .dark [data-theme="ciilm1"] {
+    --brand: 85 95% 26.3%;
+    --brand-hover: 85 95% 18.3%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 95% 65%;
+    --brand-darker: 85 90% 78%;
+  }
+
+  .dark [data-theme="apmpfq"] {
+    --brand: 214 70% 50%;
+    --brand-hover: 214 70% 42%;
+    --brand-light: 214 40% 13%;
+    --brand-gradient-to: 204 40% 11%;
+    --brand-border-light: 214 25% 24%;
+    --brand-border: 214 30% 34%;
+    --brand-muted: 214 30% 45%;
+    --brand-dark: 214 70% 65%;
+    --brand-darker: 214 65% 78%;
+  }
+
+  .dark [data-theme="feenv"] {
+    --brand: 116 70% 31.2%;
+    --brand-hover: 116 70% 23.2%;
+    --brand-light: 116 40% 13%;
+    --brand-gradient-to: 106 40% 11%;
+    --brand-border-light: 116 25% 24%;
+    --brand-border: 116 30% 34%;
+    --brand-muted: 116 30% 45%;
+    --brand-dark: 116 70% 65%;
+    --brand-darker: 116 65% 78%;
+  }
+
+  .dark [data-theme="petfs"] {
+    --brand: 79 10% 42.7%;
+    --brand-hover: 79 10% 34.7%;
+    --brand-light: 79 40% 13%;
+    --brand-gradient-to: 69 40% 11%;
+    --brand-border-light: 79 25% 24%;
+    --brand-border: 79 30% 34%;
+    --brand-muted: 79 30% 45%;
+    --brand-dark: 79 10% 65%;
+    --brand-darker: 79 5% 78%;
+  }
+
+  .dark [data-theme="pehvac"] {
+    --brand: 101 20% 40.8%;
+    --brand-hover: 101 20% 32.8%;
+    --brand-light: 101 40% 13%;
+    --brand-gradient-to: 91 40% 11%;
+    --brand-border-light: 101 25% 24%;
+    --brand-border: 101 30% 34%;
+    --brand-muted: 101 30% 45%;
+    --brand-dark: 101 20% 65%;
+    --brand-darker: 101 15% 78%;
+  }
+
+  .dark [data-theme="feother"] {
+    --brand: 267 70% 50%;
+    --brand-hover: 267 70% 42%;
+    --brand-light: 267 40% 13%;
+    --brand-gradient-to: 257 40% 11%;
+    --brand-border-light: 267 25% 24%;
+    --brand-border: 267 30% 34%;
+    --brand-muted: 267 30% 45%;
+    --brand-dark: 267 70% 65%;
+    --brand-darker: 267 65% 78%;
+  }
+
+  .dark [data-theme="fechem"] {
+    --brand-light: 331 40% 13%;
+    --brand-gradient-to: 321 40% 11%;
+    --brand-border-light: 331 25% 24%;
+    --brand-border: 331 30% 34%;
+    --brand-muted: 331 30% 45%;
+    --brand-dark: 331 5% 65%;
+    --brand-darker: 331 0% 78%;
+  }
+
+  .dark [data-theme="warst"] {
+    --brand: 211 100% 45.9%;
+    --brand-hover: 211 100% 37.9%;
+    --brand-light: 211 40% 13%;
+    --brand-gradient-to: 201 40% 11%;
+    --brand-border-light: 211 25% 24%;
+    --brand-border: 211 30% 34%;
+    --brand-muted: 211 30% 45%;
+    --brand-dark: 211 100% 65%;
+    --brand-darker: 211 95% 78%;
+  }
+
+  .dark [data-theme="calpccle"] {
+    --brand: 256.5 85% 50%;
+    --brand-hover: 256.5 85% 42%;
+    --brand-light: 256.5 40% 13%;
+    --brand-gradient-to: 246.5 40% 11%;
+    --brand-border-light: 256.5 25% 24%;
+    --brand-border: 256.5 30% 34%;
+    --brand-muted: 256.5 30% 45%;
+    --brand-dark: 256.5 85% 68%;
+    --brand-darker: 256.5 80% 78%;
+  }
+
+  .dark [data-theme="soafm"] {
+    --brand: 110 10% 43.5%;
+    --brand-hover: 110 10% 35.5%;
+    --brand-light: 110 40% 13%;
+    --brand-gradient-to: 100 40% 11%;
+    --brand-border-light: 110 25% 24%;
+    --brand-border: 110 30% 34%;
+    --brand-muted: 110 30% 45%;
+    --brand-dark: 110 10% 65%;
+    --brand-darker: 110 5% 78%;
+  }
+
+  .dark [data-theme="ukmott"] {
+    --brand-light: 239.5 40% 13%;
+    --brand-gradient-to: 229.5 40% 11%;
+    --brand-border-light: 239.5 25% 24%;
+    --brand-border: 239.5 30% 34%;
+    --brand-muted: 239.5 30% 45%;
+    --brand-dark: 239.5 92% 71%;
+    --brand-darker: 239.5 87% 78%;
+  }
+
+  .dark [data-theme="ukpplhpl"] {
+    --brand: 45 10% 43.6%;
+    --brand-hover: 45 10% 35.6%;
+    --brand-light: 45 40% 13%;
+    --brand-gradient-to: 35 40% 11%;
+    --brand-border-light: 45 25% 24%;
+    --brand-border: 45 30% 34%;
+    --brand-muted: 45 30% 45%;
+    --brand-dark: 45 10% 65%;
+    --brand-darker: 45 5% 78%;
+  }
+
+  .dark [data-theme="ukpplnav"] {
+    --brand: 325 5% 47%;
+    --brand-hover: 325 5% 39%;
+    --brand-light: 325 40% 13%;
+    --brand-gradient-to: 315 40% 11%;
+    --brand-border-light: 325 25% 24%;
+    --brand-border: 325 30% 34%;
+    --brand-muted: 325 30% 45%;
+    --brand-dark: 325 5% 65%;
+    --brand-darker: 325 0% 78%;
+  }
+
+  .dark [data-theme="iepplperf"] {
+    --brand: 100 5% 44.6%;
+    --brand-hover: 100 5% 36.6%;
+    --brand-light: 100 40% 13%;
+    --brand-gradient-to: 90 40% 11%;
+    --brand-border-light: 100 25% 24%;
+    --brand-border: 100 30% 34%;
+    --brand-muted: 100 30% 45%;
+    --brand-dark: 100 5% 65%;
+    --brand-darker: 100 0% 78%;
+  }
+
+  .dark [data-theme="fmcsame"] {
+    --brand: 85 55% 32.4%;
+    --brand-hover: 85 55% 24.4%;
+    --brand-light: 85 40% 13%;
+    --brand-gradient-to: 75 40% 11%;
+    --brand-border-light: 85 25% 24%;
+    --brand-border: 85 30% 34%;
+    --brand-muted: 85 30% 45%;
+    --brand-dark: 85 55% 65%;
+    --brand-darker: 85 50% 78%;
+  }
+
+  .dark [data-theme="caexec"] {
+    --brand: 119 10% 43.8%;
+    --brand-hover: 119 10% 35.8%;
+    --brand-light: 119 40% 13%;
+    --brand-gradient-to: 109 40% 11%;
+    --brand-border-light: 119 25% 24%;
+    --brand-border: 119 30% 34%;
+    --brand-muted: 119 30% 45%;
+    --brand-dark: 119 10% 65%;
+    --brand-darker: 119 5% 78%;
+  }
+
+  .dark [data-theme="ccorig2"] {
+    --brand: 36 5% 45.2%;
+    --brand-hover: 36 5% 37.2%;
+    --brand-light: 36 40% 13%;
+    --brand-gradient-to: 26 40% 11%;
+    --brand-border-light: 36 25% 24%;
+    --brand-border: 36 30% 34%;
+    --brand-muted: 36 30% 45%;
+    --brand-dark: 36 5% 65%;
+    --brand-darker: 36 0% 78%;
+  }
+
+  .dark [data-theme="ukpplmet"] {
+    --brand: 121 25% 40.4%;
+    --brand-hover: 121 25% 32.4%;
+    --brand-light: 121 40% 13%;
+    --brand-gradient-to: 111 40% 11%;
+    --brand-border-light: 121 25% 24%;
+    --brand-border: 121 30% 34%;
+    --brand-muted: 121 30% 45%;
+    --brand-dark: 121 25% 65%;
+    --brand-darker: 121 20% 78%;
   }
 
   .dark [data-theme="casupe"] {

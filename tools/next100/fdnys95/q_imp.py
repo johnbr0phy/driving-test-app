@@ -1,13 +1,13 @@
 Q = [
-    ("A contractor proposes taking a fire alarm component out of service. Who must authorize the planned outage and personally supervise it?",
+    ("A contractor wants to take a fire alarm component out of service. Who must authorize and personally supervise the outage?",
      "Site impairment coordinator",
      ["Alarm maintenance supervisor", "Central station supervisor", "Installing technician"],
      "The impairment coordinator both authorizes the planned removal and personally supervises it. A contractor may carry out assigned work under that supervision.",
      "F088 NYC FC 901.7.3 p. 6, FDNY S-95 section 10.7 pp. 43-44"),
 
-    ("Before authorizing a planned alarm outage, which certificate holder must the impairment coordinator notify under FC 901.7.3(1)?",
-     "The holder supervising system maintenance",
-     ["The holder supervising station operations", "The holder assigned to the installation", "The holder assigned to detector cleaning"],
+    ("Before a planned alarm outage, which certificate holder must the impairment coordinator notify under FC 901.7.3(1)?",
+     "The one supervising maintenance",
+     ["The one supervising station operations", "The one assigned to the installation", "The one assigned to detector cleaning"],
      "The required contact under this provision is the holder responsible for supervising maintenance of the affected system. There may be other notices to give as well.",
      "F089 NYC FC 901.7.3(1) p. 7"),
 
@@ -35,9 +35,9 @@ Q = [
      "Report whether the building's other fire protection systems are in good working order. That tells FDNY which protection remains available.",
      "F093 NYC FC 901.7.5.3(8) p. 8, FDNY S-95 section 10.7 item 7 p. 44"),
 
-    ("An unexpected failure disables the alarm system. Who must be told immediately under FC 901.7.4?",
-     "Owner and impairment coordinator",
-     ["Owner and installation contractor", "Insurance carrier and installation contractor", "Insurance carrier and impairment coordinator"],
+    ("A failure disables the alarm system. Who must be told immediately under FC 901.7.4?",
+     "Owner, impairment coordinator",
+     ["Owner, installation contractor", "Insurer, installation contractor", "Insurer, impairment coordinator"],
      "Notify both the owner and impairment coordinator upon learning of the failure. Further impairment procedures and reporting duties can also apply.",
      "F094 FDNY S-95 section 10.7 p. 42, NYC FC 901.7.4 p. 7"),
 
@@ -71,7 +71,7 @@ Q = [
      "Rubber and wood are ordinary Class A combustibles. Lacquer is a Class B example, while combustible metals and cooking oils have separate classifications.",
      "F099 FDNY S-95 section 11 p. 45"),
 
-    ("A site records monthly portable extinguisher checks on paper away from the units. Which record on file does the code expressly allow?",
+    ("A site records monthly portable extinguisher checks on paper. Which record on file does the code expressly allow?",
      "A checklist of inspections",
      ["A schedule of inspections", "An assignment of routes", "A summary of work orders"],
      "An inspection checklist maintained on file can document monthly checks. A purchase or annual service record does not show those inspections.",
@@ -101,7 +101,7 @@ Q = [
      "An incompatible combination may defeat the cutoff that limits charging at full capacity. Use the charger specified for the device.",
      "F104 FDNY S-95 section 12 p. 50, FDNY lithium-ion battery safety booklet p. 4"),
 
-    ("A damaged lithium-ion battery can reignite days after the flames go out. Which ongoing process does the FDNY study guide describe?",
+    ("A damaged lithium-ion battery can reignite days later. Which ongoing process does the FDNY study guide give?",
      "Heat production inside cells",
      ["Charge recovery inside cells", "Current leakage into the case", "Gas absorption by the casing"],
      "The battery can continue to produce heat and reignite even days later. A lack of visible flame does not mean it is safe.",

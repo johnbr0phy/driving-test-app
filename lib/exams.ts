@@ -240,7 +240,7 @@ import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "casupe" | "iepplnav" | "fdnys95" | "cacte" | "cade" | "caise" | "carse" | "ukpplflight" | "auppla" | "faaprh" | "faamcn" | "ieadi" | "arrtnmt" | "arrtthr" | "fdnyf80" | "fdnyf89" | "fdnyg60" | "hazmatops" | "faafia" | "calmftle" | "uscgrules" | "awsdop" | "dp600" | "sc401" | "gh900" | "calcswle" | "nbrcrt" | "fortianalyzer" | "abrcore" | "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "ms700" | "az700" | "inamlkyc" | "indra" | "series27" | "cpco" | "ukpplperf" | "ciilm1" | "apmpfq" | "feenv" | "petfs" | "pehvac" | "feother" | "fechem" | "warst" | "calpccle" | "soafm" | "ukmott" | "ukpplhpl" | "ukpplnav" | "iepplperf" | "fmcsame" | "caexec" | "ccorig2" | "ukpplmet" | "casupe" | "iepplnav" | "fdnys95" | "cacte" | "cade" | "caise" | "carse" | "ukpplflight" | "auppla" | "faaprh" | "faamcn" | "ieadi" | "arrtnmt" | "arrtthr" | "fdnyf80" | "fdnyf89" | "fdnyg60" | "hazmatops" | "faafia" | "calmftle" | "uscgrules" | "awsdop" | "dp600" | "sc401" | "gh900" | "calcswle" | "nbrcrt" | "fortianalyzer" | "abrcore" | "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -30375,6 +30375,1616 @@ const casupe: ExamConfig = {
 // IDs: tests 7264201-7264202, sets 7264201-7264206 (fast build 2026-12-29).
 // Dashboard: 6 sets + 2 tests = 8 steps.
 
+const ukpplmet: ExamConfig = {
+  id: "ukpplmet",
+  stateCode: "UKPPLMET",
+  idBase: 3994300,
+  slug: "/uk-ppl-meteorology",
+  landingPath: "/uk-ppl-meteorology-practice-test",
+  name: "UK PPL Meteorology Practice Test",
+  shortName: "UK PPL Meteorology",
+  examLabel: "PPL Meteorology",
+  fullName: "UK Civil Aviation Authority Private Pilot Licence Meteorology (050)",
+  questionIdPrefix: "UKPPLMET-",
+  icon: "cloud",
+  testCount: 8,
+  questionsPerTest: 20,
+  passPct: 75,
+  // CAA CAP2090D version 1, 050.01 to 050.11, aeroplane and helicopter PPL columns. FCL.025(b)(1)
+  // sets 75% per paper. Each practice test covers 20 study topics, with five questions per training
+  // set. Length and weights are editorial.
+  blueprint: {
+    ukMetAir: 3,
+    ukMetWind: 2,
+    ukMetWater: 2,
+    ukMetClouds: 3,
+    ukMetSystems: 2,
+    ukMetHazards: 3,
+    ukMetCharts: 2,
+    ukMetReports: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3994301, name: "Atmosphere, altimetry and wind", categories: ["ukMetAir", "ukMetWind"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 3994302, name: "Moisture, cloud and visibility", categories: ["ukMetWater", "ukMetClouds"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 3994303, name: "Weather systems and flight hazards", categories: ["ukMetSystems", "ukMetHazards"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 3994304, name: "Charts, reports and forecasts", categories: ["ukMetCharts", "ukMetReports"], size: 40, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ukMetAir: "Atmosphere and altimetry",
+    ukMetWind: "Wind and terrain",
+    ukMetWater: "Humidity and stability",
+    ukMetClouds: "Cloud, fog and precipitation",
+    ukMetSystems: "Air masses and fronts",
+    ukMetHazards: "Flight hazards",
+    ukMetCharts: "Observations and surface charts",
+    ukMetReports: "Aviation reports and forecasts",
+  },
+  copy: {
+    guestPrompt: "to save your PPL Meteorology scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise one weather topic at a time. Check the explanation after each answer.",
+    testsHeading: "Eight practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with the atmosphere, altimetry and wind.",
+      "Check how terrain affects wind and cloud.",
+      "Try a weather report before you look up the codes.",
+      "Review your missed forecasts and pressure calculations.",
+      "All twelve steps complete. Revisit a topic you found tricky.",
+    ],
+    sourceLine: "Based on UK CAA CAP2090D, the Meteorology learning objectives for the aeroplane and helicopter PPL.",
+    analyticsKey: "ukpplmet",
+  },
+};
+// IDs: tests 3994301-3994308, sets 3994301-3994304 (fast build 2026-12-30).
+// Dashboard: 4 sets + 8 tests = 12 steps.
+
+const ccorig2: ExamConfig = {
+  id: "ccorig2",
+  stateCode: "CCORIG2",
+  idBase: 1902400,
+  slug: "/cco-rigger-level-2",
+  landingPath: "/cco-rigger-level-2-practice-test",
+  name: "CCO Rigger Level II Practice Test",
+  shortName: "CCO Rigger Level II",
+  examLabel: "CCO Rigger Level II",
+  fullName: "CCO Rigger Level II written certification exam",
+  questionIdPrefix: "CCORIG2-",
+  icon: "hardhat",
+  testCount: 3,
+  questionsPerTest: 50,
+  passPct: null,
+  // CCO Rigger Level II written outline, Rigger Candidate Handbook DOC 50016-102 pp. 6-7. Scope 15%,
+  // planning 15%, selection 34%, technical knowledge 13%, inspection 10%, execution 13%. Practice
+  // rounds to 8, 7, 17, 6, 5 and 7 for 50 questions in 60 minutes. Calculator permitted. Original
+  // written practice, no practical tasks, ASME-only provisions, product charts or recertification
+  // additions. Raw score only.
+  cyclicTestPools: {"rigTwoScope":[[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1]],"rigTwoPlan":[[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1]],"rigTwoParts":[[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1]],"rigTwoRules":[[3,1],[3,1],[3,1],[3,1],[3,1],[3,1]],"rigTwoChecks":[[3,1],[3,1],[3,1],[3,1],[3,1]],"rigTwoUse":[[3,1],[3,1],[3,1],[3,1],[3,1],[3,1],[3,1]]},
+  blueprint: {
+    rigTwoScope: 8,
+    rigTwoPlan: 7,
+    rigTwoParts: 17,
+    rigTwoRules: 6,
+    rigTwoChecks: 5,
+    rigTwoUse: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1902401, name: "Load weight, balance and hazards", categories: ["rigTwoScope"], size: 24, weightLabel: "8 of 50 test questions" },
+    { setNumber: 2, id: 1902402, name: "Lift plans, signals and leg tension", categories: ["rigTwoPlan"], size: 21, weightLabel: "7 of 50 test questions" },
+    { setNumber: 3, id: 1902403, name: "Selecting slings and hardware", categories: ["rigTwoParts"], size: 51, weightLabel: "17 of 50 test questions" },
+    { setNumber: 4, id: 1902404, name: "Proof tests and inspections", categories: ["rigTwoRules", "rigTwoChecks"], size: 33, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 1902405, name: "Hitches, jacks and load movement", categories: ["rigTwoUse"], size: 21, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    rigTwoScope: "Load weight, balance and hazards",
+    rigTwoPlan: "Lift plans, signals and leg tension",
+    rigTwoParts: "Selecting slings and hardware",
+    rigTwoRules: "Technical rules and proof tests",
+    rigTwoChecks: "Inspection and removal limits",
+    rigTwoUse: "Hitches, jacks and load movement",
+  },
+  copy: {
+    guestPrompt: "to track your Rigger Level II scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Try a rigging problem, then check each step of the calculation.",
+    testsHeading: "Three practice tests · 50 questions each",
+    heroSubs: [
+      "Start with weight and balance.",
+      "Check your sling angle calculations.",
+      "Review the ratings on each component.",
+      "Try a 50-question practice test.",
+      "All eight steps complete. Review any missed questions.",
+    ],
+    sourceLine: "Based on the CCO Rigger Level II written outline, OSHA rules and US national laboratory rigging guides.",
+    analyticsKey: "ccorig2",
+  },
+};
+// IDs: tests 1902401-1902403, sets 1902401-1902405 (fast build 2026-12-30).
+// Dashboard: 5 sets + 3 tests = 8 steps.
+
+const caexec: ExamConfig = {
+  id: "caexec",
+  stateCode: "CAEXEC",
+  idBase: 4184000,
+  slug: "/ciro-director-and-executive-exam",
+  landingPath: "/ciro-director-and-executive-exam-practice-test",
+  name: "CIRO Director and Executive Exam Practice Test",
+  shortName: "CIRO Director and Executive",
+  examLabel: "Director and Executive Exam",
+  fullName: "Canadian Investment Regulatory Organization Director and Executive Exam",
+  questionIdPrefix: "CAEXEC-",
+  icon: "book",
+  testCount: 2,
+  questionsPerTest: 75,
+  passPct: null,
+  // CIRO Director and Executive Exam syllabus, June 23, 2025, p. 2. The two practice tests each
+  // follow the eight indicative counts of 7/9/7/12/8/12/10/10. Each has 50 individual questions and
+  // 25 independent cases. CIRO groups 25 questions into item sets. Practice scores are raw.
+  blueprint: {
+    caexecFramework: 7,
+    caexecModels: 9,
+    caexecOfferings: 7,
+    caexecGovernance: 12,
+    caexecDuties: 8,
+    caexecControls: 12,
+    caexecRisks: 10,
+    caexecOversight: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4184001, name: "Regulation and Dealer Services", categories: ["caexecFramework", "caexecModels"], size: 32, weightLabel: "16 of 75 test questions" },
+    { setNumber: 2, id: 4184002, name: "Offerings and Director Liability", categories: ["caexecOfferings", "caexecDuties"], size: 30, weightLabel: "15 of 75 test questions" },
+    { setNumber: 3, id: 4184003, name: "Board Governance and Ethics", categories: ["caexecGovernance"], size: 24, weightLabel: "12 of 75 test questions" },
+    { setNumber: 4, id: 4184004, name: "Risk Management and Controls", categories: ["caexecControls"], size: 24, weightLabel: "12 of 75 test questions" },
+    { setNumber: 5, id: 4184005, name: "Significant Risks", categories: ["caexecRisks"], size: 20, weightLabel: "10 of 75 test questions" },
+    { setNumber: 6, id: 4184006, name: "UDP Oversight", categories: ["caexecOversight"], size: 20, weightLabel: "10 of 75 test questions" },
+  ],
+  categoryLabels: {
+    caexecFramework: "General regulatory framework",
+    caexecModels: "Investment dealer business models",
+    caexecOfferings: "Offering and distribution of securities",
+    caexecGovernance: "Corporate governance and ethics",
+    caexecDuties: "Duties, liabilities and defences",
+    caexecControls: "Risk management and internal controls",
+    caexecRisks: "Significant areas of risk",
+    caexecOversight: "Ultimate Designated Person responsibilities",
+  },
+  copy: {
+    guestPrompt: "to save your Director and Executive Exam scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise board decisions, risk controls and the duties of investment dealer executives.",
+    testsHeading: "Two practice tests of 75 questions each",
+    heroSubs: [
+      "Start with Regulation and Dealer Services.",
+      "Choose a topic and work through the dealer decisions.",
+      "Compare the duties of directors and executives.",
+      "Set aside time for a 75-question practice test.",
+      "You completed all eight steps. Revisit any topic to practise again.",
+    ],
+    sourceLine: "Based on the CIRO Director and Executive Exam syllabus and Canadian investment dealer rules.",
+    analyticsKey: "caexec",
+  },
+};
+// IDs: tests 4184001-4184002, sets 4184001-4184006 (fast build 2026-12-30).
+// Dashboard: 6 sets + 2 tests = 8 steps.
+
+const fmcsame: ExamConfig = {
+  id: "fmcsame",
+  stateCode: "FMCSAME",
+  idBase: 7139500,
+  slug: "/fmcsa-medical-examiner",
+  landingPath: "/fmcsa-medical-examiner-practice-test",
+  name: "FMCSA Medical Examiner Practice Test",
+  shortName: "FMCSA Medical Examiner",
+  examLabel: "FMCSA Medical Examiner certification test",
+  fullName: "FMCSA National Registry Medical Examiner Certification Test",
+  questionIdPrefix: "NRCME-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // FMCSA Complete Guide to Medical Examiner Certification, Table 1 and Appendix B, as listed
+  // December 2026. Of 100 scored items, I.A-D have 20, 25, 18, 7 and II.A-C have 4, 14, 12. Scale to
+  // 50 by largest remainder (tie to I.B). Each form has 35 information and 15 disposition questions.
+  // No fixed pass percentage in the guide.
+  blueprint: {
+    nrcmeHistory: 10,
+    nrcmeExam: 13,
+    nrcmeTests: 9,
+    nrcmeRecords: 3,
+    nrcmeCounseling: 2,
+    nrcmeRisk: 7,
+    nrcmeDecisions: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7139501, name: "Identification & History", categories: ["nrcmeHistory"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 7139502, name: "Physical Examination", categories: ["nrcmeExam"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 7139503, name: "Tests, Referrals & Records", categories: ["nrcmeTests", "nrcmeRecords"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 7139504, name: "Risk & Certification", categories: ["nrcmeCounseling", "nrcmeRisk", "nrcmeDecisions"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nrcmeHistory: "Identification and history",
+    nrcmeExam: "Physical examination and evaluation",
+    nrcmeTests: "Diagnostic tests and referrals",
+    nrcmeRecords: "Supporting reports and records",
+    nrcmeCounseling: "Driver counseling",
+    nrcmeRisk: "Risk assessment",
+    nrcmeDecisions: "Certification decisions and intervals",
+  },
+  copy: {
+    guestPrompt: "to save your FMCSA Medical Examiner progress and revisit missed cases",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through a driver visit from the first history to the certification decision. Review the explanation after each answer and try missed cases again.",
+    testsHeading: "Four 50-question practice tests with raw scores",
+    heroSubs: [
+      "Start with Identification & History, then work through the examination.",
+      "Use each case to practice a decision.",
+      "Check your missed cases before the next test.",
+      "Review the findings that changed your decision.",
+      "All eight steps complete. Revisit any case for more practice.",
+    ],
+    sourceLine: "Original questions based on FMCSA's test outline, the Medical Examiner's Handbook and 49 CFR Part 391. Independent study material for clinicians.",
+    analyticsKey: "fmcsame",
+  },
+};
+// IDs: tests 7139501-7139504, sets 7139501-7139504 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const iepplperf: ExamConfig = {
+  id: "iepplperf",
+  stateCode: "IEPPLPERF",
+  idBase: 7194200,
+  slug: "/ireland-ppl-flight-planning",
+  landingPath: "/ireland-ppl-flight-planning-practice-test",
+  name: "Ireland PPL Flight Performance and Planning Practice Test",
+  shortName: "Ireland PPL Performance",
+  examLabel: "PPL Flight Performance and Planning",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Flight Performance and Planning P70",
+  questionIdPrefix: "IEPPLPERF-",
+  icon: "book",
+  testCount: 6,
+  questionsPerTest: 20,
+  passPct: 75,
+  // Irish Aviation Authority PPL exams, P70 Flight Performance and Planning for aeroplanes. EASA
+  // AMC1 to FCL.210 and FCL.215 section 7, pp. 251-253, aeroplane column only. PPL papers require
+  // 75% under FCL.025. Six practice tests use 20 equal marks each, a 60 minute target, and an
+  // editorial split of 5 mass, 6 performance, 5 planning and monitoring, and 4 ATS flight plan
+  // questions.
+  cyclicTestPools: {"iePlanMass":[[6,1],[6,1],[6,1],[6,1],[6,1]],"iePlanPerf":[[6,1],[6,1],[6,1],[6,1],[6,1],[6,1]],"iePlanPrep":[[6,1],[6,1],[6,1],[6,1],[6,1]],"iePlanForm":[[6,1],[6,1],[6,1],[6,1]]},
+  blueprint: {
+    iePlanMass: 5,
+    iePlanPerf: 6,
+    iePlanPrep: 5,
+    iePlanForm: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7194201, name: "Mass and balance", categories: ["iePlanMass"], size: 30, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 7194202, name: "Aeroplane performance", categories: ["iePlanPerf"], size: 36, weightLabel: "6 of 20 test questions" },
+    { setNumber: 3, id: 7194203, name: "Pre-flight checks and fuel", categories: ["iePlanPrep"], size: 30, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 7194204, name: "ATS flight plans", categories: ["iePlanForm"], size: 24, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    iePlanMass: "Mass and balance",
+    iePlanPerf: "Aeroplane performance",
+    iePlanPrep: "Pre-flight checks and fuel",
+    iePlanForm: "ATS flight plans",
+  },
+  copy: {
+    guestPrompt: "to track your P70 scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through a loading or flight planning problem, then check the method.",
+    testsHeading: "Six practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with the load sheet.",
+      "Work out take-off and climb performance.",
+      "Check fuel and reserve calculations.",
+      "Try a 20-question practice paper.",
+      "All ten steps complete. Revisit any calculations you missed.",
+    ],
+    sourceLine: "Based on the Irish Aviation Authority P70 format and the EASA PPL aeroplane syllabus.",
+    analyticsKey: "iepplperf",
+  },
+};
+// IDs: tests 7194201-7194206, sets 7194201-7194204 (fast build 2026-12-30).
+// Dashboard: 4 sets + 6 tests = 10 steps.
+
+const ukpplnav: ExamConfig = {
+  id: "ukpplnav",
+  stateCode: "UKPPLNAV",
+  idBase: 2835200,
+  slug: "/uk-ppl-navigation",
+  landingPath: "/uk-ppl-navigation-practice-test",
+  name: "UK PPL Navigation Practice Test",
+  shortName: "UK PPL Navigation",
+  examLabel: "PPL Navigation",
+  fullName: "UK Civil Aviation Authority Private Pilot Licence Navigation (060)",
+  questionIdPrefix: "UKPPLNAV-",
+  icon: "plane",
+  testCount: 8,
+  questionsPerTest: 20,
+  passPct: 75,
+  // CAA CAP2090E v1, PPL(A) and PPL(H), 061.01 to 061.10. Each practice test samples 20 study
+  // topics, with 12 general and eight radio navigation questions. Length and weighting are
+  // editorial. UK Part-FCL FCL.025 sets 75% per paper.
+  blueprint: {
+    ukNavEarth: 3,
+    ukNavCompass: 2,
+    ukNavCharts: 2,
+    ukNavVectors: 3,
+    ukNavFixes: 2,
+    ukNavRadio: 3,
+    ukNavBeacons: 2,
+    ukNavPosition: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2835201, name: "Earth, charts and compasses", categories: ["ukNavEarth", "ukNavCompass"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 2835202, name: "Plotting and dead reckoning", categories: ["ukNavCharts", "ukNavVectors"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 2835203, name: "Fixes and direction finding", categories: ["ukNavFixes", "ukNavRadio"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 2835204, name: "VOR, DME, radar and GNSS", categories: ["ukNavBeacons", "ukNavPosition"], size: 40, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ukNavEarth: "Earth, time and projections",
+    ukNavCompass: "Magnetism and compass headings",
+    ukNavCharts: "UK charts and plotting",
+    ukNavVectors: "Dead reckoning and the wind triangle",
+    ukNavFixes: "In-flight fixes and flight logs",
+    ukNavRadio: "Radio waves, direction finding and ADF",
+    ukNavBeacons: "VOR and DME",
+    ukNavPosition: "Radar, transponders and GNSS",
+  },
+  copy: {
+    guestPrompt: "to save your PPL Navigation scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through one navigation topic at a time. Check your working against each explanation.",
+    testsHeading: "Eight practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with Earth, charts and compasses.",
+      "Work out a heading before checking the choices.",
+      "Try a leg with a crosswind and check your drift.",
+      "Review the radio bearings and fixes you missed.",
+      "All twelve steps complete. Revisit your trickiest calculations.",
+    ],
+    sourceLine: "Based on the UK CAA Navigation learning objectives in CAP2090E for aeroplane and helicopter private pilots.",
+    analyticsKey: "ukpplnav",
+  },
+};
+// IDs: tests 2835201-2835208, sets 2835201-2835204 (fast build 2026-12-30).
+// Dashboard: 4 sets + 8 tests = 12 steps.
+
+const ukpplhpl: ExamConfig = {
+  id: "ukpplhpl",
+  stateCode: "UKPPLHPL",
+  idBase: 4872900,
+  slug: "/uk-ppl-human-performance",
+  landingPath: "/uk-ppl-human-performance-practice-test",
+  name: "UK PPL Human Performance Practice Test",
+  shortName: "UK PPL Human Performance",
+  examLabel: "PPL Human Performance",
+  fullName: "UK Civil Aviation Authority Private Pilot Licence Human Performance (040)",
+  questionIdPrefix: "UKPPLHPL-",
+  icon: "plane",
+  testCount: 8,
+  questionsPerTest: 20,
+  passPct: 75,
+  // UK CAA CAP2090C version 1, both Part-FCL PPL columns, 040.01 to 040.09. FCL.025(b)(1) requires
+  // 75% of the marks on each paper. The 20-question length and one item per study topic are
+  // editorial choices.
+  blueprint: {
+    ukHplAltitude: 2,
+    ukHplFitness: 3,
+    ukHplVision: 3,
+    ukHplOrientation: 2,
+    ukHplIllusions: 2,
+    ukHplSubstances: 3,
+    ukHplAttention: 2,
+    ukHplDecisions: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4872901, name: "Altitude, circulation and health", categories: ["ukHplAltitude", "ukHplFitness"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 4872902, name: "Vision, hearing and balance", categories: ["ukHplVision", "ukHplOrientation"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 4872903, name: "Illusions and fitness to fly", categories: ["ukHplIllusions", "ukHplSubstances"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 4872904, name: "Human error and judgement", categories: ["ukHplAttention", "ukHplDecisions"], size: 40, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ukHplAltitude: "Oxygen and pressure",
+    ukHplFitness: "Circulation and pilot health",
+    ukHplVision: "Vision and lookout",
+    ukHplOrientation: "Hearing and balance",
+    ukHplIllusions: "Disorientation and approach cues",
+    ukHplSubstances: "Medicines and fatigue",
+    ukHplAttention: "Attention and errors",
+    ukHplDecisions: "Decisions and workload",
+  },
+  copy: {
+    guestPrompt: "to save your Human Performance scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through one topic set at a time. Read the explanation to see how each effect could show up in flight.",
+    testsHeading: "Eight practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with the effects of altitude on the body.",
+      "Find out what can hide traffic during a scan.",
+      "Practise spotting a misleading visual cue on approach.",
+      "Revisit the questions you missed on fatigue and judgement.",
+      "All twelve steps complete. Review your most challenging topic.",
+    ],
+    sourceLine: "Based on the UK CAA learning objectives for Human Performance 040, CAP2090C, for aeroplane and helicopter PPL candidates.",
+    analyticsKey: "ukpplhpl",
+  },
+};
+// IDs: tests 4872901-4872908, sets 4872901-4872904 (fast build 2026-12-30).
+// Dashboard: 4 sets + 8 tests = 12 steps.
+
+const ukmott: ExamConfig = {
+  id: "ukmott",
+  stateCode: "UKMOTT",
+  idBase: 2297700,
+  slug: "/mot-tester-annual-assessment",
+  landingPath: "/mot-tester-annual-assessment-practice-test",
+  name: "MOT Tester Annual Assessment Group B Practice Test",
+  shortName: "MOT Group B",
+  examLabel: "MOT tester annual assessment for Group B",
+  fullName: "DVSA MOT Tester Annual Assessment for Group B",
+  questionIdPrefix: "UKMOTT-",
+  icon: "car",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 80,
+  // DVSA, Cars and passenger vehicles (group B), 1 April 2026 to 31 March 2027. Published counts per
+  // 30 are 4 lamps, 5 testing guide, 5 brakes, 12 inspection manual and 4 previous topics.
+  blueprint: {
+    ukmottLamps: 4,
+    ukmottGuide: 5,
+    ukmottBrakes: 5,
+    ukmottManual: 12,
+    ukmottReview: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2297701, name: "Lamps, reflectors and electrics", categories: ["ukmottLamps"], size: 16, weightLabel: "4 of 30 test questions" },
+    { setNumber: 2, id: 2297702, name: "MOT testing guide", categories: ["ukmottGuide"], size: 20, weightLabel: "5 of 30 test questions" },
+    { setNumber: 3, id: 2297703, name: "Braking requirements", categories: ["ukmottBrakes"], size: 20, weightLabel: "5 of 30 test questions" },
+    { setNumber: 4, id: 2297704, name: "MOT inspection manual", categories: ["ukmottManual"], size: 48, weightLabel: "12 of 30 test questions" },
+    { setNumber: 5, id: 2297705, name: "Previous training topics", categories: ["ukmottReview"], size: 16, weightLabel: "4 of 30 test questions" },
+  ],
+  categoryLabels: {
+    ukmottLamps: "Lamps, reflectors and electrics",
+    ukmottGuide: "MOT testing guide",
+    ukmottBrakes: "Braking requirements",
+    ukmottManual: "MOT inspection manual",
+    ukmottReview: "Previous training topics",
+  },
+  copy: {
+    guestPrompt: "to save your Group B progress and review the MOT decisions you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets for the 2026/27 Group B annual assessment. Each explanation shows how the inspection rules apply to the vehicle or test record in front of you.",
+    testsHeading: "Group B practice tests for 2026/27, 24 out of 30 to pass",
+    heroSubs: [
+      "Start with Lamps, reflectors and electrics, then try a mixed test.",
+      "Check each decision against the MOT inspection manual.",
+      "Return to any inspection rules you missed.",
+      "Try another 30-question test, then review your mistakes.",
+      "Revisit any topic before your annual assessment.",
+    ],
+    sourceLine: "Original practice based on the DVSA Group B topics through 31 March 2027, the MOT testing guide and the inspection manual for cars and passenger vehicles. The topics change on 1 April 2027.",
+    analyticsKey: "ukmott",
+  },
+};
+// IDs: tests 2297701-2297704, sets 2297701-2297705 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const soafm: ExamConfig = {
+  id: "soafm",
+  stateCode: "SOAFM",
+  idBase: 2717100,
+  slug: "/soa-exam-fm",
+  landingPath: "/soa-exam-fm-practice-test",
+  name: "SOA Exam FM Financial Mathematics Practice Test",
+  shortName: "SOA Exam FM",
+  examLabel: "SOA Exam FM",
+  fullName: "Society of Actuaries Financial Mathematics Exam (Exam FM)",
+  questionIdPrefix: "SOAFM-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: null,
+  // SOA Exam FM syllabus, December 2026, pp. 1 to 5. February and April 2027 retain the same ranges.
+  // Each form covers time value of money (3, 5% to 15%), annuities (8, 20% to 30%), loans and bonds
+  // (6 each, 15% to 25% each) and portfolios (7, 20% to 30%). Practice uses four choices per item
+  // and raw scores. Exam FM allows 150 minutes for 30 five-choice questions, including unscored
+  // pilots. Practice omits the clock, pilots and statistical scaling.
+  blueprint: {
+    soafmTime: 3,
+    soafmAnnuities: 8,
+    soafmLoans: 6,
+    soafmBonds: 6,
+    soafmPortfolio: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2717101, name: "Time Value of Money and Annuities", categories: ["soafmTime", "soafmAnnuities"], size: 44, weightLabel: "11 of 30 test questions" },
+    { setNumber: 2, id: 2717102, name: "Loans", categories: ["soafmLoans"], size: 24, weightLabel: "6 of 30 test questions" },
+    { setNumber: 3, id: 2717103, name: "Bonds", categories: ["soafmBonds"], size: 24, weightLabel: "6 of 30 test questions" },
+    { setNumber: 4, id: 2717104, name: "Portfolios and Immunization", categories: ["soafmPortfolio"], size: 28, weightLabel: "7 of 30 test questions" },
+  ],
+  categoryLabels: {
+    soafmTime: "Time Value of Money",
+    soafmAnnuities: "Annuities and Cash Flows",
+    soafmLoans: "Loans",
+    soafmBonds: "Bonds",
+    soafmPortfolio: "Portfolios and Asset Liability Management",
+  },
+  copy: {
+    guestPrompt: "to save your Exam FM progress and revisit any calculations you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Start with payment dates and interest rates. Then work through loans, bonds and portfolios. Missed questions come back for another try.",
+    testsHeading: "Practice tests · 30 questions each, scored out of 30",
+    heroSubs: [
+      "Start with Time Value of Money and Annuities, then try Test 1.",
+      "Mark the payment dates before you start calculating.",
+      "Try a mixed test and see which topics need more work.",
+      "Review your missed questions before the next test.",
+      "You've finished all four sets and tests. Try your missed questions again.",
+    ],
+    sourceLine: "Original Tigertest questions follow the SOA Exam FM syllabus. Practice questions have four choices. The official exam has five.",
+    analyticsKey: "soafm",
+  },
+};
+// IDs: tests 2717101-2717104, sets 2717101-2717104 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const calpccle: ExamConfig = {
+  id: "calpccle",
+  stateCode: "CALPCCLE",
+  idBase: 5504000,
+  slug: "/ca-lpcc-law-ethics",
+  landingPath: "/california-lpcc-law-and-ethics-practice-test",
+  name: "California LPCC Law and Ethics Practice Test",
+  shortName: "California LPCC Law and Ethics",
+  examLabel: "California LPCC Law and Ethics exam",
+  fullName: "California Licensed Professional Clinical Counselor Law and Ethics Examination",
+  questionIdPrefix: "CALPCCLE-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // BBS LPCC Law and Ethics outline effective February 1, 2024 (Pearson 580502, pp. 1-19). Law 44%
+  // and ethics 56%. Six weights of 16%, 16%, 12%, 16%, 24% and 16% give 8, 8, 6, 8, 12 and 8
+  // questions per 50. Practice omits the 25 unscored items and shows raw scores.
+  blueprint: {
+    calpccleConsent: 8,
+    calpccleReporting: 8,
+    calpcclePractice: 6,
+    calpccleIntegrity: 8,
+    calpccleClients: 12,
+    calpcclePolicies: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5504001, name: "Consent and Privacy", categories: ["calpccleConsent"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 2, id: 5504002, name: "Reporting and Legal Standards", categories: ["calpccleReporting", "calpcclePractice"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 5504003, name: "Competence and Integrity", categories: ["calpccleIntegrity"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 5504004, name: "Counseling Relationships", categories: ["calpccleClients"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 5504005, name: "Practice Policies", categories: ["calpcclePolicies"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    calpccleConsent: "Consent, Confidentiality and Privilege",
+    calpccleReporting: "Limits to Confidentiality and Mandated Reporting",
+    calpcclePractice: "Legal Standards for Professional Practice",
+    calpccleIntegrity: "Professional Competence and Integrity",
+    calpccleClients: "Responsibility to Clients and Counseling Relationships",
+    calpcclePolicies: "Practice Policies and Professional Responsibilities",
+  },
+  copy: {
+    guestPrompt: "to save your California LPCC practice scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets cover the six sections of the LPCC outline. Work through clinical situations from a first visit to a transfer of care. Missed questions come back for review.",
+    testsHeading: "Practice tests · 22 law and 28 ethics questions each",
+    heroSubs: [
+      "Start with Consent and Privacy, the first of five training sets.",
+      "Check who can consent and who can see the record in each case.",
+      "Look for the fact that changes the counselor's next step.",
+      "Review your missed questions before trying another test.",
+      "All steps complete. Revisit the topics you found hardest.",
+    ],
+    sourceLine: "Original practice based on the California BBS LPCC outline. Ethics questions identify American Counseling Association (ACA) guidance. Scores show the number correct.",
+    analyticsKey: "calpccle",
+  },
+};
+// IDs: tests 5504001-5504004, sets 5504001-5504005 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const warst: ExamConfig = {
+  id: "warst",
+  stateCode: "WARST",
+  idBase: 7822600,
+  slug: "/wa-skippers-ticket",
+  landingPath: "/wa-skippers-ticket-practice-test",
+  name: "WA Recreational Skipper's Ticket Practice Test",
+  shortName: "WA Skipper's Ticket",
+  examLabel: "WA RST theory assessment",
+  fullName: "Western Australian Recreational Skipper's Ticket (RST) theory assessment",
+  questionIdPrefix: "WARST-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 40,
+  passPct: 85,
+  // WA DTMI Recreational Skipper's Ticket Workbook, eighth edition, July 2026, p. 6. Theory has 40
+  // questions and requires 34 correct. DTMI lists eight topics without weights. The 6/5/5/4/4/7/5/4
+  // split is Tigertest's practice mix, with extra space for the WA rules and equipment chapters.
+  blueprint: {
+    warstRules: 6,
+    warstCollision: 5,
+    warstLights: 5,
+    warstBuoyage: 4,
+    warstMaintenance: 4,
+    warstEquipment: 7,
+    warstOperations: 5,
+    warstEmergencies: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7822601, name: "WA Rules & Collision Avoidance", categories: ["warstRules", "warstCollision"], size: 44, weightLabel: "11 of 40 test questions" },
+    { setNumber: 2, id: 7822602, name: "Navigation Lights & Buoyage", categories: ["warstLights", "warstBuoyage"], size: 36, weightLabel: "9 of 40 test questions" },
+    { setNumber: 3, id: 7822603, name: "Maintenance & Safety Equipment", categories: ["warstMaintenance", "warstEquipment"], size: 44, weightLabel: "11 of 40 test questions" },
+    { setNumber: 4, id: 7822604, name: "Safe Operations & Emergencies", categories: ["warstOperations", "warstEmergencies"], size: 36, weightLabel: "9 of 40 test questions" },
+  ],
+  categoryLabels: {
+    warstRules: "WA Rules & Regulations",
+    warstCollision: "Collision Avoidance",
+    warstLights: "Navigation Lights",
+    warstBuoyage: "IALA Buoyage",
+    warstMaintenance: "Maintenance",
+    warstEquipment: "Safety Equipment",
+    warstOperations: "Safe Operations",
+    warstEmergencies: "Emergencies",
+  },
+  copy: {
+    guestPrompt: "to save your WA RST progress and revisit tricky questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through the eight WA theory topics in four sets. Each question you miss comes back for another try.",
+    testsHeading: "Practice tests · 40 questions each, 34 correct to pass",
+    heroSubs: [
+      "Start with WA Rules & Collision Avoidance.",
+      "Try the lights and marks you might see on the water.",
+      "Review the rules you missed before your next test.",
+      "Practise your remaining topics and revisit missed questions.",
+      "All four sets and four tests complete. Review any tricky questions.",
+    ],
+    sourceLine: "Original questions based on the WA Recreational Skipper's Ticket Workbook, eighth edition, and WA marine regulations. Theory practice only.",
+    analyticsKey: "warst",
+  },
+};
+// IDs: tests 7822601-7822604, sets 7822601-7822604 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fechem: ExamConfig = {
+  id: "fechem",
+  stateCode: "FECHEM",
+  idBase: 3539300,
+  slug: "/fe-chemical",
+  landingPath: "/fe-chemical-practice-test",
+  name: "FE Chemical Practice Test",
+  shortName: "FE Chemical",
+  examLabel: "FE Chemical exam",
+  fullName: "Fundamentals of Engineering (FE) Chemical exam",
+  questionIdPrefix: "FECHEM-",
+  icon: "thermometer",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES FE Chemical CBT specifications, effective July 2020. In outline order, weights of 6-9,
+  // 4-6, 4-6, 4-6, 7-11, 8-12, 8-12, 10-15, 8-12, 8-12, 3-5, 7-11, 4-6, 7-11, 4-6, 5-8 and 3-5
+  // questions. Normalize the range midpoints and allocate 50 by largest remainder. Raw scores only.
+  blueprint: {
+    fechMath: 3,
+    fechStats: 2,
+    fechSciences: 2,
+    fechMaterials: 2,
+    fechChemistry: 3,
+    fechFlow: 4,
+    fechThermo: 4,
+    fechBalances: 5,
+    fechHeat: 4,
+    fechSeparation: 4,
+    fechSolids: 2,
+    fechReaction: 3,
+    fechEconomics: 2,
+    fechDesign: 3,
+    fechControls: 2,
+    fechSafety: 3,
+    fechEthics: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3539301, name: "Math, Science and Materials", categories: ["fechMath", "fechStats", "fechSciences", "fechMaterials", "fechChemistry"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 3539302, name: "Flow, Thermodynamics and Balances", categories: ["fechFlow", "fechThermo", "fechBalances"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 3539303, name: "Transfer, Solids and Reactions", categories: ["fechHeat", "fechSeparation", "fechSolids", "fechReaction"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 3539304, name: "Design, Controls and Practice", categories: ["fechEconomics", "fechDesign", "fechControls", "fechSafety", "fechEthics"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    fechMath: "Mathematics",
+    fechStats: "Probability and Statistics",
+    fechSciences: "Engineering Sciences",
+    fechMaterials: "Materials Science",
+    fechChemistry: "Chemistry and Biology",
+    fechFlow: "Fluid Mechanics and Dynamics",
+    fechThermo: "Thermodynamics",
+    fechBalances: "Material and Energy Balances",
+    fechHeat: "Heat Transfer",
+    fechSeparation: "Mass Transfer and Separation",
+    fechSolids: "Solids Handling",
+    fechReaction: "Chemical Reaction Engineering",
+    fechEconomics: "Economics",
+    fechDesign: "Process Design",
+    fechControls: "Process Control",
+    fechSafety: "Safety, Health and Environment",
+    fechEthics: "Ethics and Professional Practice",
+  },
+  copy: {
+    guestPrompt: "to save your FE Chemical progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice each subject, from material balances to separation and process control. Missed questions come back for another try.",
+    testsHeading: "Four FE Chemical practice tests of 50 questions each",
+    heroSubs: [
+      "Start with Math, Science and Materials.",
+      "Try a test after each training set.",
+      "Check your balance equations before solving.",
+      "Use your missed questions to plan a review.",
+      "Revisit the topics you found hardest.",
+    ],
+    sourceLine: "Original questions based on the NCEES FE Chemical exam specifications. Scores show how many questions you got right.",
+    analyticsKey: "fechem",
+  },
+};
+// IDs: tests 3539301-3539304, sets 3539301-3539304 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const feother: ExamConfig = {
+  id: "feother",
+  stateCode: "FEOTHER",
+  idBase: 7827800,
+  slug: "/fe-other-disciplines",
+  landingPath: "/fe-other-disciplines-practice-test",
+  name: "FE Other Disciplines Practice Test",
+  shortName: "FE Other Disciplines",
+  examLabel: "FE Other Disciplines exam",
+  fullName: "Fundamentals of Engineering Other Disciplines",
+  questionIdPrefix: "FEOTHER-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES Other Disciplines CBT specifications effective July 2020, pp. 1-3. Published counts per
+  // 110 in outline order are 8-12, 6-9, 5-8, 4-6, 5-8, 6-9, 6-9, 9-14, 9-14, 9-14, 6-9, 12-18, 6-9,
+  // 9-14. The practice allocation prorates the midpoints to 50 with whole-question adjustments for
+  // coverage. Practice uses four choices and a raw score.
+  blueprint: {
+    feotherMth: 4,
+    feotherPrb: 3,
+    feotherChm: 2,
+    feotherIns: 2,
+    feotherEth: 3,
+    feotherShe: 3,
+    feotherEco: 3,
+    feotherSta: 4,
+    feotherDyn: 4,
+    feotherStr: 5,
+    feotherMat: 3,
+    feotherFlu: 6,
+    feotherEle: 3,
+    feotherThm: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7827801, name: "Math, Science and Instruments", categories: ["feotherMth", "feotherPrb", "feotherChm", "feotherIns"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 7827802, name: "Practice, Safety and Economics", categories: ["feotherEth", "feotherShe", "feotherEco"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 7827803, name: "Forces, Motion and Materials", categories: ["feotherSta", "feotherDyn", "feotherMat"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 7827804, name: "Strength and Fluid Flow", categories: ["feotherStr", "feotherFlu"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 7827805, name: "Circuits and Thermal Systems", categories: ["feotherEle", "feotherThm"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    feotherMth: "Mathematics",
+    feotherPrb: "Probability and Statistics",
+    feotherChm: "Chemistry",
+    feotherIns: "Instrumentation and Controls",
+    feotherEth: "Engineering Ethics and Societal Impacts",
+    feotherShe: "Safety, Health, and Environment",
+    feotherEco: "Engineering Economics",
+    feotherSta: "Statics",
+    feotherDyn: "Dynamics",
+    feotherStr: "Strength of Materials",
+    feotherMat: "Materials",
+    feotherFlu: "Fluid Mechanics",
+    feotherEle: "Basic Electrical Engineering",
+    feotherThm: "Thermodynamics and Heat Transfer",
+  },
+  copy: {
+    guestPrompt: "to save your FE Other Disciplines progress and revisit questions you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through the 14 subjects in five sets. Each solution explains the rule or shows how to check the calculation.",
+    testsHeading: "Four 50-question FE Other Disciplines practice tests with raw scores",
+    heroSubs: [
+      "Start with Math, Science and Instruments, then try a practice test.",
+      "Check units before you compare answers.",
+      "Revisit missed questions before your next test.",
+      "Use another practice test to see where you improved.",
+      "All sets complete. Review the topics that took you the longest.",
+    ],
+    sourceLine: "Original questions based on the NCEES FE Other Disciplines specification. Independent practice with no NCEES endorsement.",
+    analyticsKey: "feother",
+  },
+};
+// IDs: tests 7827801-7827804, sets 7827801-7827805 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const pehvac: ExamConfig = {
+  id: "pehvac",
+  stateCode: "PEHVAC",
+  idBase: 7350000,
+  slug: "/pe-mechanical-hvac",
+  landingPath: "/pe-mechanical-hvac-practice-test",
+  name: "PE Mechanical HVAC and Refrigeration Practice Test",
+  shortName: "PE Mechanical HVAC",
+  examLabel: "PE Mechanical HVAC and Refrigeration exam",
+  fullName: "NCEES Principles and Practice of Engineering exam in Mechanical Engineering, HVAC and Refrigeration",
+  questionIdPrefix: "PEHVAC-",
+  icon: "thermometer",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES PE Mechanical HVAC and Refrigeration CBT specifications effective October 2025. Normalize
+  // midpoints of the four ranges (18 to 27, 20 to 30, 24 to 36 and 8 to 12 of 80) to 50 by largest
+  // remainder for 13, 14, 17 and 6. US customary units. The exam has 80 questions in 8 hours,
+  // including alternative item types. Practice uses shorter single-answer forms without chart
+  // interaction, the electronic reference or scaled scoring. NCEES does not publish a passing score.
+  blueprint: {
+    pehvacLoads: 5,
+    pehvacAir: 4,
+    pehvacMoisture: 4,
+    pehvacDucts: 5,
+    pehvacPiping: 3,
+    pehvacSystems: 6,
+    pehvacPlant: 4,
+    pehvacExchangers: 4,
+    pehvacRotating: 4,
+    pehvacRecovery: 5,
+    pehvacSupport: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7350001, name: "Loads & Psychrometrics", categories: ["pehvacLoads", "pehvacAir", "pehvacMoisture"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 7350002, name: "Distribution & Refrigeration", categories: ["pehvacDucts", "pehvacPiping", "pehvacSystems"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 7350003, name: "Plant Equipment & Fans", categories: ["pehvacPlant", "pehvacExchangers", "pehvacRotating"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 7350004, name: "Coils, Recovery & Support", categories: ["pehvacRecovery", "pehvacSupport"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pehvacLoads: "Heating & Cooling Loads",
+    pehvacAir: "Air Properties & Processes",
+    pehvacMoisture: "Humidity Control",
+    pehvacDucts: "Ducts & Ventilation",
+    pehvacPiping: "Fluid Distribution",
+    pehvacSystems: "Controls & Refrigeration",
+    pehvacPlant: "Cooling Towers & Boilers",
+    pehvacExchangers: "Heat Exchangers & Chillers",
+    pehvacRotating: "Pumps, Compressors & Fans",
+    pehvacRecovery: "Coils & Energy Recovery",
+    pehvacSupport: "Supportive Knowledge",
+  },
+  copy: {
+    guestPrompt: "to save your PE Mechanical HVAC practice and return to missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice in four sets, from estimating building loads to selecting equipment. Missed questions come back for another try.",
+    testsHeading: "Four 50-question tests with a score by topic",
+    heroSubs: [
+      "Start with Loads & Psychrometrics.",
+      "Build up to a mixed practice test.",
+      "Check your progress on each topic.",
+      "Review your calculations on missed questions.",
+      "Return to a set for more practice.",
+    ],
+    sourceLine: "Original practice based on the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025.",
+    analyticsKey: "pehvac",
+  },
+};
+// IDs: tests 7350001-7350004, sets 7350001-7350004 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const petfs: ExamConfig = {
+  id: "petfs",
+  stateCode: "PETFS",
+  idBase: 6814500,
+  slug: "/pe-mechanical-thermal-fluid-systems",
+  landingPath: "/pe-mechanical-thermal-fluid-systems-practice-test",
+  name: "PE Mechanical Thermal and Fluid Systems Practice Test",
+  shortName: "PE Mechanical TFS",
+  examLabel: "PE Mechanical Thermal and Fluid Systems exam",
+  fullName: "Principles and Practice of Engineering in Mechanical Engineering, Thermal and Fluid Systems",
+  questionIdPrefix: "PETFS-",
+  icon: "thermometer",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES PE Mechanical Thermal and Fluid Systems CBT, effective October 2025. Ranges 19-29, 17-26,
+  // 17-26, 12-18 and 5-8. Normalize the five midpoints to 50 by largest remainders for 14, 12, 12, 8
+  // and 4. Four practice forms, raw scores.
+  blueprint: {
+    petfsPrinciples: 14,
+    petfsEquipment: 12,
+    petfsPower: 12,
+    petfsCooling: 8,
+    petfsSupport: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6814501, name: "Thermal and Fluid Principles", categories: ["petfsPrinciples"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 6814502, name: "Fluid Equipment and Distribution", categories: ["petfsEquipment"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 6814503, name: "Power Systems and Components", categories: ["petfsPower"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 6814504, name: "Heating, Cooling and Plant Design", categories: ["petfsCooling", "petfsSupport"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    petfsPrinciples: "Thermal/Fluid Principles",
+    petfsEquipment: "Fluid Equipment and Distribution Systems",
+    petfsPower: "Power Systems and Components",
+    petfsCooling: "Cooling/Heating Systems and Components",
+    petfsSupport: "Supportive Knowledge",
+  },
+  copy: {
+    guestPrompt: "to save your PE Mechanical TFS progress and review missed calculations",
+    trainingHeading: "Train by topic",
+    trainingSub: "Follow the flow from an energy balance to a working plant. Four training sets cover the five NCEES domains. Missed questions come back for review.",
+    testsHeading: "Four practice tests of 50 questions with raw scores",
+    heroSubs: [
+      "Start with Thermal and Fluid Principles, then work through plant equipment and power cycles.",
+      "Use the worked solutions to check your assumptions and units.",
+      "Try a practice test and see which systems need more work.",
+      "Review the problems you missed before another attempt.",
+      "All sets and tests complete. Revisit the calculations you found hardest.",
+    ],
+    sourceLine: "Original practice based on the NCEES PE Mechanical Thermal and Fluid Systems specifications effective October 2025. Scores show your accuracy. NCEES reports pass or fail.",
+    analyticsKey: "petfs",
+  },
+};
+// IDs: tests 6814501-6814504, sets 6814501-6814504 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const feenv: ExamConfig = {
+  id: "feenv",
+  stateCode: "FEENV",
+  idBase: 9825900,
+  slug: "/fe-environmental",
+  landingPath: "/fe-environmental-practice-test",
+  name: "FE Environmental Practice Test",
+  shortName: "FE Environmental",
+  examLabel: "FE Environmental exam",
+  fullName: "Fundamentals of Engineering (FE) Environmental exam",
+  questionIdPrefix: "FEENV-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES FE Environmental CBT specifications, effective July 2020 and linked December 30, 2026.
+  // Real exam 110 questions in 5 hours 20 minutes of test time. Published ranges in order 5-8, 4-6,
+  // 5-8, 5-8, 7-11, 7-11, 4-6, 12-18, 3-5, 9-14, 8-12, 12-18, 8-12, 7-11, 4-6. Normalize their
+  // midpoints to 50 and use largest remainders for 3, 2, 3, 3, 3, 3, 2, 6, 2, 4, 4, 6, 4, 3, 2
+  // questions on each form. Single-answer practice with raw scores. NCEES publishes no fixed passing
+  // percentage.
+  blueprint: {
+    feenvMath: 3,
+    feenvStats: 2,
+    feenvEthics: 3,
+    feenvEconomics: 3,
+    feenvPrinciples: 3,
+    feenvChemistry: 3,
+    feenvRisk: 2,
+    feenvFluids: 6,
+    feenvThermo: 2,
+    feenvSurface: 4,
+    feenvGround: 4,
+    feenvTreatment: 6,
+    feenvAir: 4,
+    feenvWaste: 3,
+    feenvEnergy: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 9825901, name: "Math, Ethics & Economics", categories: ["feenvMath", "feenvStats", "feenvEthics", "feenvEconomics"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 9825902, name: "Chemistry, Risk & Hydraulics", categories: ["feenvPrinciples", "feenvChemistry", "feenvRisk", "feenvFluids"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 9825903, name: "Heat, Hydrology & Groundwater", categories: ["feenvThermo", "feenvSurface", "feenvGround"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 9825904, name: "Water, Air, Waste & Energy", categories: ["feenvTreatment", "feenvAir", "feenvWaste", "feenvEnergy"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    feenvMath: "Mathematics",
+    feenvStats: "Probability and Statistics",
+    feenvEthics: "Ethics and Professional Practice",
+    feenvEconomics: "Engineering Economics",
+    feenvPrinciples: "Fundamental Principles",
+    feenvChemistry: "Environmental Chemistry",
+    feenvRisk: "Health Hazards and Risk Assessment",
+    feenvFluids: "Fluid Mechanics and Hydraulics",
+    feenvThermo: "Thermodynamics",
+    feenvSurface: "Surface Water Resources and Hydrology",
+    feenvGround: "Groundwater, Soils, and Sediments",
+    feenvTreatment: "Water and Wastewater",
+    feenvAir: "Air Quality and Control",
+    feenvWaste: "Solid and Hazardous Waste",
+    feenvEnergy: "Energy and Environment",
+  },
+  copy: {
+    guestPrompt: "to save your FE Environmental progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice the 15 FE Environmental subjects in four sets. Review a worked solution after each answer and try missed questions again.",
+    testsHeading: "FE Environmental practice tests · 50 questions each, scored out of 50",
+    heroSubs: [
+      "Four training sets and four practice tests. Start with Math, Ethics & Economics.",
+      "Review the worked solutions as you go.",
+      "Try a mixed test to see where to focus your next study session.",
+      "Rework missed problems and check your units.",
+      "All done. Review any topic to keep your skills fresh.",
+    ],
+    sourceLine: "Original questions based on the NCEES FE Environmental specifications. Independent practice with raw scores.",
+    analyticsKey: "feenv",
+  },
+};
+// IDs: tests 9825901-9825904, sets 9825901-9825904 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const apmpfq: ExamConfig = {
+  id: "apmpfq",
+  stateCode: "APMPFQ",
+  idBase: 3562800,
+  slug: "/apm-pfq",
+  landingPath: "/apm-pfq-practice-test",
+  name: "APM Project Fundamentals Qualification Practice Test",
+  shortName: "APM PFQ",
+  examLabel: "APM PFQ exam",
+  fullName: "APM Project Fundamentals Qualification",
+  questionIdPrefix: "APMPFQ-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 60,
+  passPct: 60,
+  // APM Project Fundamentals Qualification handbook v5 (April 2026), sections 2, 11(d), 12(c,d), and
+  // the live APM eighth-edition qualification page. All 59 learning outcomes plus one repeated
+  // outcome per exam. The four 60-question practice papers each allocate 6/4/2/11/8/6/8/6/5/4 in
+  // syllabus order. We repeat 3.1 to sample several distinct project roles. APM does not name the
+  // repeat in advance. 36/60, one correct response of four. Untimed practice. The current handbook
+  // controls online delivery over the answer sheet on the older sample cover. No 2027 replacement
+  // identified in APM's qualification, updates and booking pages.
+  blueprint: {
+    apmpfqEnv: 6,
+    apmpfqLif: 4,
+    apmpfqRol: 2,
+    apmpfqPln: 11,
+    apmpfqScp: 8,
+    apmpfqSch: 6,
+    apmpfqRsk: 8,
+    apmpfqQlt: 6,
+    apmpfqCom: 5,
+    apmpfqTea: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3562801, name: "Projects, life cycles and roles", categories: ["apmpfqEnv", "apmpfqLif", "apmpfqRol"], size: 48, weightLabel: "12 of 60 test questions" },
+    { setNumber: 2, id: 3562802, name: "Planning and estimating", categories: ["apmpfqPln"], size: 44, weightLabel: "11 of 60 test questions" },
+    { setNumber: 3, id: 3562803, name: "Scope, resources and schedules", categories: ["apmpfqScp", "apmpfqSch"], size: 56, weightLabel: "14 of 60 test questions" },
+    { setNumber: 4, id: 3562804, name: "Risk, issues and quality", categories: ["apmpfqRsk", "apmpfqQlt"], size: 56, weightLabel: "14 of 60 test questions" },
+    { setNumber: 5, id: 3562805, name: "Communication and teams", categories: ["apmpfqCom", "apmpfqTea"], size: 36, weightLabel: "9 of 60 test questions" },
+  ],
+  categoryLabels: {
+    apmpfqEnv: "Projects and their Environment",
+    apmpfqLif: "Project Life Cycles",
+    apmpfqRol: "Project Roles",
+    apmpfqPln: "Project Planning",
+    apmpfqScp: "Scope and Change",
+    apmpfqSch: "Resources and Scheduling",
+    apmpfqRsk: "Risk and Issues",
+    apmpfqQlt: "Quality and Reviews",
+    apmpfqCom: "Project Communication",
+    apmpfqTea: "Leadership and Teamwork",
+  },
+  copy: {
+    guestPrompt: "to save your PFQ scores and review the questions you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets covering all ten objectives. Practise deciding who takes action, which record to update and when to ask for approval.",
+    testsHeading: "Four APM PFQ practice papers, 36 out of 60 to pass",
+    heroSubs: [
+      "Begin with Projects, life cycles and roles.",
+      "Check who owns the decision in each scenario.",
+      "Try a full paper to find topics worth revisiting.",
+      "Review your missed questions before the next paper.",
+      "Return to any set for another run through the details.",
+    ],
+    sourceLine: "Independent questions based on the APM Project Fundamentals Qualification syllabus and public APM guidance. No official exam questions are reproduced.",
+    analyticsKey: "apmpfq",
+  },
+};
+// IDs: tests 3562801-3562804, sets 3562801-3562805 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ciilm1: ExamConfig = {
+  id: "ciilm1",
+  stateCode: "CIILM1",
+  idBase: 1173400,
+  slug: "/cii-lm1",
+  landingPath: "/cii-lm1-practice-test",
+  name: "CII LM1 London Market Insurance Essentials Practice Test",
+  shortName: "CII LM1",
+  examLabel: "CII LM1 exam",
+  fullName: "Chartered Insurance Institute London Market Insurance Essentials (LM1) exam",
+  questionIdPrefix: "CIILM1-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CII LM1 London Market Insurance Essentials 2027, syllabus published October 2026, checked
+  // 2026-12-30. English law and practice. Each of four 50-question tests uses indicative counts 6,
+  // 10, 4, 1, 3, 5, 10, 2, 2, 4, 3 for outcomes 1 to 11. CII generally varies each by up to two.
+  // Standard pass mark 70%, subject to adjustment by CII.
+  blueprint: {
+    ciilm1Terms: 6,
+    ciilm1Risk: 10,
+    ciilm1Classes: 4,
+    ciilm1Cycle: 1,
+    ciilm1Reinsurance: 3,
+    ciilm1Market: 5,
+    ciilm1Regulation: 10,
+    ciilm1Controls: 2,
+    ciilm1Data: 2,
+    ciilm1Broking: 4,
+    ciilm1Underwriting: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1173401, name: "Terms and classes of insurance", categories: ["ciilm1Terms", "ciilm1Classes"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 1173402, name: "Risk and insurance", categories: ["ciilm1Risk"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 1173403, name: "The London Market and reinsurance", categories: ["ciilm1Cycle", "ciilm1Reinsurance", "ciilm1Market"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 1173404, name: "Regulation and law", categories: ["ciilm1Regulation"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 1173405, name: "Controls, broking and underwriting", categories: ["ciilm1Controls", "ciilm1Data", "ciilm1Broking", "ciilm1Underwriting"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ciilm1Terms: "Insurance terms",
+    ciilm1Risk: "Risk and insurance",
+    ciilm1Classes: "Classes of business",
+    ciilm1Cycle: "Insurance cycle",
+    ciilm1Reinsurance: "Reinsurance",
+    ciilm1Market: "London Market structure",
+    ciilm1Regulation: "Regulation and law",
+    ciilm1Controls: "Systems and controls",
+    ciilm1Data: "Data and money laundering",
+    ciilm1Broking: "Insurance brokers",
+    ciilm1Underwriting: "Underwriting",
+  },
+  copy: {
+    guestPrompt: "to save your CII LM1 progress and revisit any questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets cover all 11 LM1 outcomes. Follow a risk from the first quotation through placement and settlement. Questions you miss come back for another try.",
+    testsHeading: "Practice tests · 50 questions each, 70% practice pass mark",
+    heroSubs: [
+      "Five training sets and four practice tests. Start with Terms and classes of insurance.",
+      "Build your knowledge of risk, cover and claims.",
+      "Use the explanations to check why each answer fits.",
+      "Review the questions you missed before your next test.",
+      "All four tests complete. Review your weakest topics before exam day.",
+    ],
+    sourceLine: "Independent practice based on the CII LM1 2027 syllabus and English law and practice. All questions are original.",
+    analyticsKey: "ciilm1",
+  },
+};
+// IDs: tests 1173401-1173404, sets 1173401-1173405 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ukpplperf: ExamConfig = {
+  id: "ukpplperf",
+  stateCode: "UKPPLPERF",
+  idBase: 5416800,
+  slug: "/uk-ppl-flight-performance-and-planning",
+  landingPath: "/uk-ppl-flight-performance-and-planning-practice-test",
+  name: "UK PPL Flight Performance and Planning Practice Test",
+  shortName: "UK PPL Flight Performance and Planning",
+  examLabel: "PPL(A) Flight Performance and Planning",
+  fullName: "UK CAA Private Pilot Licence (Aeroplanes) Flight Performance and Planning (030)",
+  questionIdPrefix: "UKPPLPERF-",
+  icon: "plane",
+  testCount: 8,
+  questionsPerTest: 20,
+  passPct: 75,
+  // UK CAA CAP2090B v1 and corrected ORS9 0053 Schedule 2, PPL aeroplane column. Tigertest uses 5
+  // questions on 031, 7 on 032 and 8 on 033. The practice length and mix are editorial. UK
+  // FCL.025(b)(1) sets the 75% paper pass mark.
+  blueprint: {
+    ukPerfMass: 5,
+    ukPerfRunway: 5,
+    ukPerfClimb: 2,
+    ukPerfFuel: 3,
+    ukPerfPlan: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5416801, name: "Mass and balance", categories: ["ukPerfMass"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 2, id: 5416802, name: "Take-off and landing", categories: ["ukPerfRunway"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 5416803, name: "Climb, cruise and fuel", categories: ["ukPerfClimb", "ukPerfFuel"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 4, id: 5416804, name: "VFR planning and replanning", categories: ["ukPerfPlan"], size: 40, weightLabel: "5 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ukPerfMass: "Mass and balance",
+    ukPerfRunway: "Take-off and landing",
+    ukPerfClimb: "Climb and cruise",
+    ukPerfFuel: "Fuel planning and monitoring",
+    ukPerfPlan: "VFR planning and replanning",
+  },
+  copy: {
+    guestPrompt: "to save your UK PPL(A) Flight Performance and Planning progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on loading, runway performance, fuel and VFR planning. Missed questions return for another try.",
+    testsHeading: "Eight practice tests of 20 questions, with 75% to pass",
+    heroSubs: [
+      "Start with Mass and balance, then take a mixed practice test.",
+      "Check the units before you work through a loading sheet.",
+      "Compare the distance required with the runway available.",
+      "Review the calculations you missed and try another test.",
+      "You have finished all four topics and eight practice tests.",
+    ],
+    sourceLine: "Original aeroplane questions based on the UK CAA's CAP2090B, corrected ORS9 0053 and pilot guidance. Use current flight manuals and official briefings for real flights.",
+    analyticsKey: "ukpplperf",
+  },
+};
+// IDs: tests 5416801-5416808, sets 5416801-5416804 (fast build 2026-12-30).
+// Dashboard: 4 sets + 8 tests = 12 steps.
+
+const cpco: ExamConfig = {
+  id: "cpco",
+  stateCode: "CPCO",
+  idBase: 4739200,
+  slug: "/cpco",
+  landingPath: "/cpco-practice-test",
+  name: "CPCO Practice Test",
+  shortName: "CPCO",
+  examLabel: "AAPC CPCO exam",
+  fullName: "AAPC Certified Professional Compliance Officer (CPCO) exam",
+  questionIdPrefix: "CPCO-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // AAPC, Taking the CPCO exam, checked 2026-12-30. The 100-question breakdown assigns 5 to history,
+  // 22 to physician guidance, 3 to labs and billers, 3 to hospitals, 19 to risk, 12 to fraud, 24 to
+  // other laws, 9 to investigations and 3 to resources. Group history with resources and the two
+  // smaller industry domains together. Scale to 50 by largest remainder, breaking the tie in favor
+  // of risk. Short practice forms omit the live clock and reference interface.
+  blueprint: {
+    cpcoFoundation: 4,
+    cpcoPractice: 11,
+    cpcoIndustry: 3,
+    cpcoRisk: 10,
+    cpcoFraud: 6,
+    cpcoLaw: 12,
+    cpcoInquiry: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4739201, name: "Practice Compliance Programs", categories: ["cpcoFoundation", "cpcoPractice"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 4739202, name: "Billing & Referral Risks", categories: ["cpcoIndustry", "cpcoRisk"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 4739203, name: "Privacy, Safety & Other Laws", categories: ["cpcoLaw"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 4739204, name: "Fraud & Investigations", categories: ["cpcoFraud", "cpcoInquiry"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cpcoFoundation: "Compliance History & Resources",
+    cpcoPractice: "Practice Compliance Programs",
+    cpcoIndustry: "Labs, Billing Companies & Hospitals",
+    cpcoRisk: "Billing & Referral Risks",
+    cpcoFraud: "Fraud & Abuse Laws",
+    cpcoLaw: "Other Laws & Regulations",
+    cpcoInquiry: "Investigations & Audits",
+  },
+  copy: {
+    guestPrompt: "to save your CPCO progress and review the questions you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on compliance programs, billing risks, federal law and investigations. Missed questions come back for another try.",
+    testsHeading: "CPCO practice tests with 50 questions each and a 70% pass mark",
+    heroSubs: [
+      "Start with Practice Compliance Programs, then try the first test.",
+      "Review the rules behind each missed question.",
+      "Use your results to choose a topic to revisit.",
+      "Try the remaining sets and tests.",
+      "Review your CPCO results by topic.",
+    ],
+    sourceLine: "Original practice questions based on AAPC's CPCO outline, federal rules and OIG guidance. Tigertest is independent of AAPC.",
+    analyticsKey: "cpco",
+  },
+};
+// IDs: tests 4739201-4739204, sets 4739201-4739204 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const series27: ExamConfig = {
+  id: "series27",
+  stateCode: "FN27",
+  idBase: 8272300,
+  slug: "/series27",
+  landingPath: "/series-27-practice-test",
+  name: "Series 27 Practice Test",
+  shortName: "Series 27",
+  examLabel: "FINRA Series 27 exam",
+  fullName: "FINRA Series 27 Financial and Operations Principal Qualification Examination",
+  questionIdPrefix: "FN27-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 69,
+  // FINRA Series 27 outline (2024), checked December 30, 2026. The five functions carry 25, 42, 24,
+  // 41 and 13 of 145 scored items. Largest remainder gives 9, 14, 8, 14 and 5 per 50, awarding the
+  // final tie to the smaller funding function. Topic splits within functions are editorial.
+  blueprint: {
+    series27Reporting: 9,
+    series27Operations: 14,
+    series27Protection: 8,
+    series27Capital: 14,
+    series27Funding: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8272301, name: "Financial Reporting", categories: ["series27Reporting"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 8272302, name: "Operations, Regulation and Records", categories: ["series27Operations"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 8272303, name: "Customer Protection", categories: ["series27Protection"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 8272304, name: "Net Capital", categories: ["series27Capital"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 5, id: 8272305, name: "Funding and Cash Management", categories: ["series27Funding"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    series27Reporting: "Financial Reporting",
+    series27Operations: "Operations, Regulation and Records",
+    series27Protection: "Customer Protection",
+    series27Capital: "Net Capital",
+    series27Funding: "Funding and Cash Management",
+  },
+  copy: {
+    guestPrompt: "to save your Series 27 results and revisit the questions you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice one FINOP function at a time. Work through reporting decisions, trades, reserves, capital and funding. Missed questions come back for review.",
+    testsHeading: "Series 27 practice tests · 50 questions each · 69% to pass",
+    heroSubs: [
+      "Start with Financial Reporting, the first of five FINOP training sets.",
+      "Try a training set, then check your progress on a mixed test.",
+      "Review the calculations behind your missed answers.",
+      "Return to your lowest-scoring function before your next test.",
+      "All sets and tests complete. Check your results by function.",
+    ],
+    sourceLine: "Original Tigertest questions based on FINRA's Series 27 outline, SEC and FINRA rules and Federal Reserve Regulation T.",
+    analyticsKey: "series27",
+  },
+};
+// IDs: tests 8272301-8272304, sets 8272301-8272305 (fast build 2026-12-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const indra: ExamConfig = {
+  id: "indra",
+  stateCode: "INDRA",
+  idBase: 9814300,
+  slug: "/iibf-dra",
+  landingPath: "/iibf-dra-practice-test",
+  name: "IIBF DRA Practice Test",
+  shortName: "IIBF DRA",
+  examLabel: "IIBF DRA exam",
+  fullName: "IIBF Certificate Examination for Debt Recovery Agents",
+  questionIdPrefix: "INDRA-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 50,
+  // IIBF Certificate Examination for Debt Recovery Agents, Rules and Syllabus 2024, pages 2 to 4,
+  // checked 30 December 2026 for the January and February 2027 sittings. The four modules have no
+  // published weights. Each shorter practice test gives 11 questions to banking, 15 each to lending
+  // and recovery law and to agent conduct, and 9 to NBFCs. The study target scales 50 out of 100 to
+  // 25 out of 50.
+  blueprint: {
+    indraBanking: 11,
+    indraLoans: 15,
+    indraRecovery: 15,
+    indraNbfcs: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 9814301, name: "Banking basics", categories: ["indraBanking"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 9814302, name: "Loan products and recovery law", categories: ["indraLoans"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 9814303, name: "Agent conduct and communication", categories: ["indraRecovery"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 9814304, name: "NBFCs and fair practices", categories: ["indraNbfcs"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    indraBanking: "Banking basics",
+    indraLoans: "Loan products and recovery law",
+    indraRecovery: "Agent conduct and communication",
+    indraNbfcs: "NBFCs and fair practices",
+  },
+  copy: {
+    guestPrompt: "to save your IIBF DRA practice and return to your results",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a module to practise checking account records, interpreting loan terms or handling a difficult collection call.",
+    testsHeading: "Four mixed tests of 50 questions",
+    heroSubs: [
+      "Start with Banking basics, then try a test covering all four modules.",
+      "Read each loan case closely. Who borrowed the money and which lender made the loan?",
+      "Review missed questions and check which detail changed the answer.",
+      "Try the remaining tests and revisit any unfamiliar recovery procedures.",
+      "All eight steps complete. Review your results or retake a test.",
+    ],
+    sourceLine: "Based on the IIBF DRA Rules and Syllabus and Reserve Bank of India directions. Practice is separate from the required training and official examination.",
+    analyticsKey: "indra",
+  },
+};
+// IDs: tests 9814301-9814304, sets 9814301-9814304 (fast build 2026-12-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const inamlkyc: ExamConfig = {
+  id: "inamlkyc",
+  stateCode: "INAMLKYC",
+  idBase: 4658900,
+  slug: "/iibf-aml-kyc",
+  landingPath: "/iibf-aml-kyc-practice-test",
+  name: "IIBF AML/KYC Practice Test",
+  shortName: "IIBF AML/KYC",
+  examLabel: "IIBF AML/KYC certificate exam",
+  fullName: "IIBF Certificate Examination in Anti-Money Laundering and Know Your Customer",
+  questionIdPrefix: "INAML-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // IIBF Rules and Syllabus 2026, certificate 1002, indicative parts (i) and (ii), February 2027
+  // sitting with a 30 June 2026 cutoff. IIBF gives no topic weights. The 19 AML and 31 KYC questions
+  // per form reflect the range of tasks, with commercial banks in India as the banking context. IIBF
+  // uses 120 MCQs in two hours for 100 marks with a 60-mark pass. Short English practice shows raw
+  // scores and omits official marking and remote proctoring.
+  blueprint: {
+    inamlFramework: 10,
+    inamlReporting: 9,
+    inamlIdentity: 12,
+    inamlOwnership: 10,
+    inamlMonitoring: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4658901, name: "Money Laundering & Global Standards", categories: ["inamlFramework"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 4658902, name: "FIU Reporting & Bank Controls", categories: ["inamlReporting"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 4658903, name: "Individual Accounts & Digital KYC", categories: ["inamlIdentity"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 4658904, name: "Ownership & Enhanced Checks", categories: ["inamlOwnership"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 4658905, name: "Account Reviews & Transfers", categories: ["inamlMonitoring"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    inamlFramework: "Money Laundering & Global Standards",
+    inamlReporting: "FIU Reporting & Bank Controls",
+    inamlIdentity: "Individual Accounts & Digital KYC",
+    inamlOwnership: "Ownership & Enhanced Checks",
+    inamlMonitoring: "Account Reviews & Transfers",
+  },
+  copy: {
+    guestPrompt: "to save your IIBF AML/KYC progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets on money laundering, reporting, customer identification, ownership and account reviews. Missed questions come back for another attempt.",
+    testsHeading: "Four practice tests with 50 questions each and a score out of 50",
+    heroSubs: [
+      "Start with Money Laundering & Global Standards.",
+      "Use the explanations to check how each rule applies.",
+      "Try a mixed test after your next topic.",
+      "Revisit the steps you missed on the last test.",
+      "You have completed all five topics and four tests.",
+    ],
+    sourceLine: "Original practice for the IIBF AML/KYC syllabus. Indian banking cases use RBI rules for commercial banks at the February 2027 exam cutoff.",
+    analyticsKey: "inamlkyc",
+  },
+};
+// IDs: tests 4658901-4658904, sets 4658901-4658905 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const az700: ExamConfig = {
+  id: "az700",
+  stateCode: "AZ700",
+  idBase: 4122300,
+  slug: "/az-700",
+  landingPath: "/az-700-practice-test",
+  name: "AZ-700 Azure Network Engineer Practice Test",
+  shortName: "AZ-700",
+  examLabel: "Microsoft AZ-700 exam",
+  fullName: "Microsoft Exam AZ-700, Designing and Implementing Microsoft Azure Networking Solutions",
+  questionIdPrefix: "AZ700-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Microsoft AZ-700 English study guide effective July 27, 2026. Normalize the midpoints of 25-30%,
+  // 20-25%, 15-20%, 10-15% and 15-20% to 50 and use largest remainders for 14, 12, 9, 6 and 9. Raw
+  // scores for independent practice.
+  blueprint: {
+    az700Core: 14,
+    az700Connectivity: 12,
+    az700Delivery: 9,
+    az700Private: 6,
+    az700Security: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4122301, name: "Core Networking Infrastructure", categories: ["az700Core"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 4122302, name: "Connectivity Services", categories: ["az700Connectivity"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 4122303, name: "Application Delivery", categories: ["az700Delivery"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 4122304, name: "Private Access to Azure Services", categories: ["az700Private"], size: 24, weightLabel: "6 of 50 test questions" },
+    { setNumber: 5, id: 4122305, name: "Network Security", categories: ["az700Security"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    az700Core: "Core Networking Infrastructure",
+    az700Connectivity: "Connectivity Services",
+    az700Delivery: "Application Delivery",
+    az700Private: "Private Access to Azure Services",
+    az700Security: "Network Security",
+  },
+  copy: {
+    guestPrompt: "to save your AZ-700 progress and revisit missed questions.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice one Azure networking topic at a time and review the reasoning behind each answer.",
+    testsHeading: "AZ-700 practice tests",
+    heroSubs: [
+      "Start with Core Networking Infrastructure.",
+      "Review the network settings behind each missed question.",
+      "Try a mixed test across all five topics.",
+      "Go back to the routes and policies you missed.",
+      "All five topics and four practice tests are complete.",
+    ],
+    sourceLine: "Independent practice based on Microsoft's July 27, 2026 AZ-700 English study guide and Azure documentation.",
+    analyticsKey: "az700",
+  },
+};
+// IDs: tests 4122301-4122304, sets 4122301-4122305 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ms700: ExamConfig = {
+  id: "ms700",
+  stateCode: "MS700",
+  idBase: 7059400,
+  slug: "/ms-700",
+  landingPath: "/ms-700-practice-test",
+  name: "MS-700 Teams Administrator Practice Test",
+  shortName: "MS-700 Teams Administrator",
+  examLabel: "MS-700",
+  fullName: "MS-700 Managing Microsoft Teams for Microsoft 365 Certified: Teams Administrator Associate",
+  questionIdPrefix: "MS700-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // MS-700 English study guide effective October 27, 2026. The midpoints of 40-45%, 20-25%, 15-20%
+  // and 15-20% give 21, 11, 9 and 9 questions by largest remainder. Independent single-answer skills
+  // practice with raw scores. No simulation of labs, item formats or official scores.
+  blueprint: {
+    ms700Network: 3,
+    ms700Security: 5,
+    ms700Governance: 4,
+    ms700External: 5,
+    ms700Devices: 4,
+    ms700Teams: 4,
+    ms700Channels: 4,
+    ms700Apps: 3,
+    ms700Meetings: 5,
+    ms700Phone: 4,
+    ms700Monitor: 5,
+    ms700Troubleshoot: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7059401, name: "Network, Security & Governance", categories: ["ms700Network", "ms700Security", "ms700Governance"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 7059402, name: "External Access & Devices", categories: ["ms700External", "ms700Devices"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 7059403, name: "Teams, Channels, Chat & Apps", categories: ["ms700Teams", "ms700Channels", "ms700Apps"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 7059404, name: "Meetings, Events & Calling", categories: ["ms700Meetings", "ms700Phone"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 7059405, name: "Monitoring & Troubleshooting", categories: ["ms700Monitor", "ms700Troubleshoot"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ms700Network: "Network Planning",
+    ms700Security: "Security & Compliance",
+    ms700Governance: "Governance & Lifecycle",
+    ms700External: "External Collaboration",
+    ms700Devices: "Clients & Devices",
+    ms700Teams: "Teams & Templates",
+    ms700Channels: "Channels & Chat",
+    ms700Apps: "Apps & Permissions",
+    ms700Meetings: "Meetings & Events",
+    ms700Phone: "Teams Phone",
+    ms700Monitor: "Monitoring & Reports",
+    ms700Troubleshoot: "Troubleshooting",
+  },
+  copy: {
+    guestPrompt: "to save your MS-700 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets on Microsoft Teams administration. Review how a policy affects an organizer, a participant or a whole team.",
+    testsHeading: "Four 50-question MS-700 practice tests with raw scores",
+    heroSubs: [
+      "Begin with Network, Security & Governance.",
+      "Try one topic and review each explanation.",
+      "Mix topics in a practice test.",
+      "Revisit the decisions you missed.",
+      "You've completed all five sets and four tests.",
+    ],
+    sourceLine: "Independent practice based on the October 2026 MS-700 study guide and Microsoft product documentation. Tigertest is unaffiliated with Microsoft.",
+    analyticsKey: "ms700",
+  },
+};
+// IDs: tests 7059401-7059404, sets 7059401-7059405 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -47665,7 +49275,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [casupe, iepplnav, fdnys95, cacte, cade, caise, carse, ukpplflight, auppla, faaprh, faamcn, ieadi, arrtnmt, arrtthr, fdnyf80, fdnyf89, fdnyg60, hazmatops, faafia, calmftle, uscgrules, awsdop, dp600, sc401, gh900, calcswle, nbrcrt, fortianalyzer, abrcore, cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [ms700, az700, inamlkyc, indra, series27, cpco, ukpplperf, ciilm1, apmpfq, feenv, petfs, pehvac, feother, fechem, warst, calpccle, soafm, ukmott, iepplperf, fmcsame, caexec, casupe, iepplnav, fdnys95, cacte, cade, caise, carse, ukpplflight, ukpplmet, ukpplnav, ukpplhpl, auppla, faaprh, faamcn, ieadi, arrtnmt, arrtthr, fdnyf80, fdnyf89, fdnyg60, hazmatops, faafia, calmftle, uscgrules, awsdop, dp600, sc401, gh900, calcswle, nbrcrt, fortianalyzer, abrcore, cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, ccorig2, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

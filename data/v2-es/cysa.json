@@ -147,8 +147,8 @@
    "explanation": "RAM se pierde en el power-off y mantiene procesos de funcionamiento, conexiones de red y claves, por lo que se captura primero. El disco y sus archivos de registro sobreviven apagado, y los registros SIEM ya se almacenan en otros lugares."
   },
   "CYSA-T1-015": {
-   "stem": "Un firewall registra una conexión de salida a las 18:20 UTC. La estación de trabajo que lo hizo registrar el tiempo local en una zona que es UTC menos 5 horas, sin ningún ahorro de luz en efecto. A qué hora del día (24 horas de reloj) muestra la misma conexión el registro de la estación de trabajo? Introduzca el número solamente.",
-   "explanation": "El tiempo local es UTC menos 5 horas, por lo que 18:20 UTC es 13:20 en la estación de trabajo. Normalizar cada fuente a UTC en el SIEM evita esta clase de conversión de mano durante una investigación."
+   "stem": "Un firewall registra una conexión saliente a las 18:20 UTC. La estación de trabajo que la inició registra la hora local en una zona que es UTC menos 5 horas, sin horario de verano. ¿A qué hora aparece la misma conexión en el registro de la estación de trabajo? Escriba solo la hora, en formato de 24 horas (de 0 a 23), sin los minutos.",
+   "explanation": "La hora local es UTC menos 5 horas, así que las 18:20 UTC son las 13:20 en la estación de trabajo, y la hora es 13. Normalizar todas las fuentes a UTC en el SIEM evita este tipo de conversión manual durante una investigación."
   },
   "CYSA-T1-016": {
    "stem": "Una alerta de control de acceso a la red informa de una nueva dirección MAC en una sala de conferencias, y su prefijo de proveedor pertenece a un fabricante de ordenadores de una sola tabla de la empresa nunca compra. ¿Qué debe hacer el analista primero para localizarla?",

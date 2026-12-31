@@ -17,9 +17,9 @@ Q = [
      "Future earnings can replace some lost capital. A drop in earning power limits that financial cushion even if the client's preferences stay unchanged.",
      "F155 OSC What is an investment time horizon?, What are factors that can affect your time horizon?, human capital"),
 
-    ("A suitable recommendation appears inconsistent with one client factor. What should the adviser document about the competing considerations?",
+    ("A suitable recommendation conflicts with one client factor. What should the adviser document?",
      "How the trade serves the client's interests",
-     ["How the client acknowledged the discrepancy", "How the account passed its last review", "How the product received dealer approval"],
+     ["How the client acknowledged the conflict", "How the account passed its last review", "How the product got dealer approval"],
      "Staff expect a detailed rationale showing why the trade remains suitable and puts the client first. An acknowledgement cannot replace that analysis.",
      "F156 CSA and CIRO Staff Notice 31-368 C.1, Suitability determinations and factors to be considered, documentation of competing considerations"),
 
@@ -77,19 +77,19 @@ Q = [
      "Multiply $12,500 by 1.045 raised to the fourth power to get $14,906.48. Simple interest would give $14,750 because it excludes earnings on earlier interest.",
      "F165 OpenStax Principles of Finance 7.3, equation 7.14"),
 
-    ("A client needs $24,000 in three years. At 5% effective annually, what single deposit today is required to the nearest dollar?",
+    ("A client needs $24,000 in three years. At 5% effective annually, what single deposit is needed today?",
      "$20,732",
      ["$20,870", "$21,769", "$19,745"],
      "Divide $24,000 by 1.05 cubed to discount the payment for three years. The result is $20,732.10 before rounding to whole dollars.",
      "F166 OpenStax Principles of Finance 8.2, equation 8.11"),
 
-    ("Starting from zero, what equal year-end deposits will accumulate $15,000 in four years at 4% effective annually, to the nearest dollar?",
+    ("What equal year-end deposits grow to $15,000 in four years at 4% effective annually?",
      "$3,532",
      ["$3,396", "$3,750", "$4,132"],
      "Multiply $15,000 by 0.04 and divide by the difference between 1.04 to the fourth power and one. The deposit is about $3,532.35. Beginning-of-year deposits would be smaller.",
      "F167 OpenStax Principles of Finance 8.2, Calculating the Future Value of an Annuity, equation 8.23 solved for payment"),
 
-    ("A client plans four $3,500 year-end withdrawals and a zero final balance. At 6% effective annually, what deposit is needed today to the nearest dollar?",
+    ("A client plans four year-end withdrawals of $3,500, leaving nothing. At 6% effective annually, what deposit is needed today?",
      "$12,128",
      ["$12,856", "$15,311", "$11,089"],
      "Discount the four payments back one, two, three and four years at 6%. Their present values total $12,127.87. Starting withdrawals today would require a larger deposit.",
@@ -119,15 +119,15 @@ Q = [
      "An FHSA supports buying or building a qualifying first home. A property acquired as a rental investment serves a different purpose.",
      "F172 CRA First Home Savings Account (FHSA), opening description of the plan objective"),
 
-    ("A client's two advisory accounts at one dealer hold $40,000 and $60,000. The client spends $18,000 of cash in the smaller account on their only mining shares. Which exposures apply?",
+    ("A client's two accounts at one dealer hold $40,000 and $60,000. The client puts $18,000 of cash from the smaller one into their only mining shares. What are the exposures?",
      "45% in that account and 18% overall",
      ["30% in that account and 18% overall", "45% in that account and 9% overall", "30% in that account and 9% overall"],
      "The proposed position is 45% of $40,000 and 18% of the combined $100,000. The dealer must consider concentration and liquidity within the account and across the client's accounts at the firm.",
      "F173 IDPC 3402(1)(i)(c) and CSA and CIRO Staff Notice 31-368 C.2, Impact on client's account or portfolio, first paragraph"),
 
-    ("A bond suits a client in isolation. Before recommending it for a retail advisory account, what must the dealer establish?",
+    ("A bond looks suitable on its own. What must a dealer establish before recommending it for a retail advisory account?",
      "Suitability of the resulting portfolio",
-     ["Suitability of the existing portfolio", "Suitability of the issuer's credit rating", "Suitability of the bond for similar clients"],
+     ["Suitability of the existing portfolio", "Quality of the issuer's credit rating", "Suitability for similar clients"],
      "The dealer needs a reasonable basis to conclude that the portfolio after the purchase suits this client and puts the client's interests first. The individual bond assessment is insufficient.",
      "F174 IDPC 3402(4), portfolio resulting from the investment action"),
 

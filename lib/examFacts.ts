@@ -47,6 +47,55 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pebctech: {
+    answer:
+      "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",
+    rows: [
+      { label: "Questions", value: "120 scored and 30 pretest" },
+      { label: "Time", value: "Two 100-minute sections, about 3 hours 45 minutes in total" },
+      { label: "Result", value: "Pass or fail. The cut score varies by exam." },
+    ],
+    basedOn: "the PEBC technician Part I blueprint, candidate guides and scoring policy, checked December 2026",
+    source: { name: "PEBC Pharmacy Technician Part I", url: "https://pebc.ca/pharmacy-technicians/pharmacy-technician-qualifying-examination/about-the-examination/about-the-examination-part-i/" },
+  },
+  nceesps: {
+    answer:
+      "The Principles and Practice of Surveying (PS) exam tests professional decisions about boundaries, measurements and survey projects. NCEES allows 6 hours for 100 questions. These four shorter practice tests follow the specifications for exams through June 30, 2027.",
+    rows: [
+      { label: "Questions", value: "100, including multiple choice and alternative item types" },
+      { label: "Time", value: "6 hours of testing within a 7-hour appointment" },
+      { label: "Units", value: "U.S. customary units" },
+      { label: "References", value: "Electronic handbook and standards supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+      { label: "Edition", value: "The exam uses ALTA/NSPS 2021 through June 30, 2027. A revised outline and ALTA/NSPS 2026 apply from July 1, 2027." },
+    ],
+    basedOn: "the NCEES PS specifications for exams before July 2027 and the November 2026 Examinee Guide",
+    source: { name: "Texas licensing board overview of the national PS exam", url: "https://pels.texas.gov/lsexams.htm" },
+  },
+  hkiiqe6: {
+    answer:
+      "Hong Kong's Travel Insurance Agents Examination is Paper VI of the Insurance Intermediaries Qualifying Examination (IIQE). Candidates have two hours to answer 80 compulsory multiple-choice questions in English and Chinese. The pass mark is 70%.",
+    rows: [
+      { label: "Questions", value: "80 compulsory multiple-choice questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "English and Chinese, on paper or computer" },
+    ],
+    basedOn: "the VTC PEAK handbook for the Travel Insurance Agents Examination and the Insurance Authority's 2021 Paper VI study notes",
+    source: { name: "VTC PEAK Travel Insurance Agents Examination handbook", url: "https://www.peak.edu.hk/exam/en/doc/P6_Handbook_Eng_202609.pdf" },
+  },
+  gh200: {
+    answer:
+      "GH-200 is the GitHub Actions certification exam. Microsoft allows 100 minutes and lists 700 as the passing score. Each practice test shows your number correct out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-200, GitHub Actions" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-200 study guide for January 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-200 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200" },
+  },
   ms700: {
     answer:
       "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",

@@ -2,6 +2,60 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "hkiiqe6",
+      "name": "Hong Kong IIQE Paper VI Travel Insurance",
+      "region": "HK",
+      "engine": "v1",
+      "owner": "Hong Kong Insurance Authority and VTC PEAK",
+      "siblings": [
+        "hkiiqe1",
+        "hkiiqe2"
+      ],
+      "search": [
+        "IIQE Paper VI",
+        "IIQE Paper 6",
+        "Hong Kong travel insurance exam",
+        "insurance intermediaries travel insurance"
+      ],
+      "note": "English practice for the travel insurance paper. See the PEAK candidate handbook effective January 2027."
+    },
+    {
+      "id": "nceesps",
+      "name": "NCEES Principles and Practice of Surveying (PS)",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "nceesfs",
+        "fecivil"
+      ],
+      "search": [
+        "NCEES PS",
+        "Principles and Practice of Surveying",
+        "PS surveying exam",
+        "professional land surveyor PS"
+      ],
+      "note": "National practice exam before the separate state-specific test. The July 2027 NCEES outline needs its own update."
+    },
+    {
+      "id": "pebctech",
+      "name": "PEBC Pharmacy Technician Qualifying Examination Part I (MCQ)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Pharmacy Examining Board of Canada",
+      "siblings": [
+        "ptcb",
+        "excpt"
+      ],
+      "search": [
+        "PEBC pharmacy technician",
+        "PEBC technician Part I",
+        "PEBC technician MCQ",
+        "Canadian pharmacy technician qualifying exam"
+      ],
+      "note": "Canadian technician written examination under the September 2026 blueprint for 2027 sittings. Exclude the Part II OSPE and pharmacist exams."
+    },
+    {
       "id": "indra",
       "name": "IIBF Debt Recovery Agents",
       "region": "IN",
@@ -9172,6 +9226,7 @@
         "gh-200",
         "github actions certification"
       ],
+      "notDuplicate": "GH-200 covers writing, maintaining and troubleshooting GitHub Actions workflows. GH-900 covers the foundations of GitHub collaboration. GitHub lists them as separate credentials at https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications.",
       "note": "Confirm on GitHub or Microsoft Learn that the exam is still offered and use the current outline."
     },
     {

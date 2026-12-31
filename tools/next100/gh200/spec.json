@@ -1,0 +1,245 @@
+{
+  "id": "gh200",
+  "stateCode": "GH200",
+  "idBase": 8559200,
+  "slug": "/gh-200",
+  "landingPath": "/gh-200-practice-test",
+  "bankFile": "data/gh200-questions.json",
+  "sourcesDir": "tools/next100/gh200",
+  "name": "GitHub Actions GH-200 Practice Test",
+  "shortName": "GH-200",
+  "examLabel": "GH-200 exam",
+  "fullName": "GitHub Actions certification exam GH-200",
+  "questionIdPrefix": "GH200-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "January 2026 English GH-200 guide. The four forms sample all five domains. Of 50 questions, 12 cover workflows, 10 troubleshooting, 9 custom actions, 12 enterprise administration and 7 security and efficiency. These editorial weights fall within the published ranges. Raw scores only.",
+  "categories": [
+    {
+      "segment": "WRK",
+      "key": "gh200Build",
+      "label": "Workflow design",
+      "perTest": 12
+    },
+    {
+      "segment": "TRB",
+      "key": "gh200Debug",
+      "label": "Runs and troubleshooting",
+      "perTest": 10
+    },
+    {
+      "segment": "ACT",
+      "key": "gh200Create",
+      "label": "Custom actions",
+      "perTest": 9
+    },
+    {
+      "segment": "ENT",
+      "key": "gh200Manage",
+      "label": "Enterprise administration",
+      "perTest": 12
+    },
+    {
+      "segment": "OPT",
+      "key": "gh200Protect",
+      "label": "Security and efficiency",
+      "perTest": 7
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Workflow design",
+      "categories": [
+        "gh200Build"
+      ]
+    },
+    {
+      "name": "Runs and troubleshooting",
+      "categories": [
+        "gh200Debug"
+      ]
+    },
+    {
+      "name": "Custom actions",
+      "categories": [
+        "gh200Create"
+      ]
+    },
+    {
+      "name": "Enterprise administration",
+      "categories": [
+        "gh200Manage"
+      ]
+    },
+    {
+      "name": "Security and efficiency",
+      "categories": [
+        "gh200Protect"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your GH-200 progress and review missed questions.",
+    "trainingSub": "Choose a topic and work through short GitHub Actions scenarios.",
+    "testsHeading": "GH-200 practice tests",
+    "heroSubs": [
+      "Start with Workflow design.",
+      "Review the settings behind each missed question.",
+      "Try a mixed test across all five topics.",
+      "Return to the workflows you missed.",
+      "You finished the five topic sets and four practice tests."
+    ],
+    "sourceLine": "Independent practice based on the January 2026 GH-200 study guide and GitHub documentation.",
+    "analyticsKey": "gh200"
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "mascot": "aws",
+  "theme": {
+    "hue": 356,
+    "saturation": 10,
+    "lightness": 10,
+    "comment": "GitHub Actions in charcoal"
+  },
+  "catalog": {
+    "blurb": "Choose workflow triggers, trace a failed build and check runner settings in short GitHub Actions certification questions.",
+    "org": "GitHub Actions",
+    "group": "IT certifications",
+    "aliases": "gh200 gh-200 gh 200 github actions certification git hub actions ci cd workflows",
+    "searchCases": [
+      [
+        "gh200",
+        "US"
+      ],
+      [
+        "gh-200",
+        "US"
+      ],
+      [
+        "github actions certification",
+        "US"
+      ]
+    ],
+    "related": [
+      "gh900",
+      "terraform",
+      "aws"
+    ]
+  },
+  "shareCard": {
+    "title": "GitHub Actions GH-200",
+    "description": "Practice workflow design, troubleshooting, runner management and custom actions with four 50-question tests."
+  },
+  "facts": {
+    "answer": "GH-200 is the GitHub Actions certification exam. Microsoft allows 100 minutes and lists 700 as the passing score. Each practice test shows your number correct out of 50.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "GH-200, GitHub Actions"
+      },
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on the exam scale"
+      },
+      {
+        "label": "Format",
+        "value": "Proctored exam with possible interactive tasks"
+      }
+    ],
+    "basedOn": "Microsoft Learn GH-200 study guide for January 2026, certification page and GitHub Docs, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn GH-200 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200"
+    }
+  },
+  "landing": {
+    "title": "Free GH-200 Practice Test 2027 - GitHub Actions",
+    "metaDescription": "Prepare for GitHub Actions GH-200 with 200 original practice questions. Test your workflow, runner and deployment decisions. Each answer has an explanation.",
+    "description": "Practice GitHub Actions in five training sets and four mixed tests. Review the rule behind each result.",
+    "keywords": "GH-200 practice test, GitHub Actions certification practice exam, GH200 questions, GitHub Actions exam prep",
+    "currency": "USD",
+    "subtitle": "Trace workflow runs and fix build problems with 200 original questions. Tigertest is independent of GitHub and Microsoft. Neither company endorses this practice test. Free to start, no account needed.",
+    "featureList": [
+      "200 original GH-200 questions",
+      "Five focused training sets",
+      "Four 50-question practice tests",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic such as custom actions. Make a prediction before reading the choices, then check the explanation.",
+    "howTest": "Each test covers all five skill areas. Answer 50 questions and review the ones you missed.",
+    "blueprintHeading": "What GH-200 covers",
+    "blueprintIntro": "The January 2026 study guide gives ranges for five skill areas. Each practice test includes 12 questions on workflow design, 10 on troubleshooting, 9 on custom actions, 12 on enterprise administration and 7 on security and efficiency.",
+    "contentAreas": [
+      {
+        "name": "Workflow design",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Runs and troubleshooting",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Custom actions",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Enterprise administration",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Security and efficiency",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to study for GH-200",
+    "studyTips": [
+      {
+        "title": "Trace a run",
+        "body": "List the events that start a workflow. Mark the jobs that wait for another job and predict which ones run if a prerequisite fails."
+      },
+      {
+        "title": "Draw the matrix",
+        "body": "Write down the combinations of operating systems and tool versions. Apply exclusions before you consider the extra entries."
+      },
+      {
+        "title": "Check the runner",
+        "body": "Compare the group and labels in a job with the runners available to its repository. Then check which ones are idle."
+      },
+      {
+        "title": "Read the logs",
+        "body": "Choose a failed step from a practice project. Identify the first error and decide whether a rerun would change the result."
+      }
+    ],
+    "faqHeading": "GitHub Actions exam questions",
+    "faqs": [
+      {
+        "q": "What is GH-200?",
+        "a": "GH-200 is the GitHub Actions certification exam. It covers workflow design, troubleshooting, custom actions, enterprise administration and security."
+      },
+      {
+        "q": "How does GH-200 differ from GH-900?",
+        "a": "GitHub Foundations covers collaboration across GitHub. GH-200 focuses on building and managing automation with GitHub Actions."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "Microsoft lists 100 minutes for the assessment. The proctored exam can include interactive tasks. These practice tests use one correct answer per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The study guide lists 700 as the passing score. Your practice result counts correct answers out of 50. It cannot predict an official score."
+      },
+      {
+        "q": "Can I practice for free?",
+        "a": "Yes. You can start without an account. Premium unlocks the full set of 200 questions."
+      }
+    ],
+    "ctaHeading": "Try a GitHub Actions question",
+    "ctaText": "Start with a workflow decision and check your reasoning against the explanation."
+  }
+}

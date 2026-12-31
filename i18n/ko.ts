@@ -185,6 +185,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    peEnvWater: "Water",
+    peEnvWaste: "Solid and hazardous waste",
+    peEnvSustain: "Sustainability",
+    peEnvAir: "Air",
+    peEnvSite: "Site assessment and remediation",
+    peEnvHealth: "Health and safety",
     usnicuAssessment: "Perinatal risk and newborn exam",
     usnicuStabilization: "Stabilization at birth",
     usnicuBreathing: "Gas exchange and breathing support",

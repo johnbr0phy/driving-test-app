@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  peenv: {
+    answer:
+      "PE Environmental covers water, waste, sustainability, air, site cleanup and health and safety. You have eight hours for 80 questions. Each 50-question practice test covers all six subjects.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+    ],
+    basedOn: "the PE Environmental specifications effective April 2026",
+    source: { name: "Nebraska engineering board on PE exam delivery", url: "https://ea.nebraska.gov/principles-and-practice-engineering-pe-exam" },
+  },
   usnicu: {
     answer:
       "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",

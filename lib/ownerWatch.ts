@@ -105,8 +105,7 @@ export interface DigestInput {
    */
   lastWeek?: { title: string; lines: string[] } | null;
   /**
-   * Student reports the audit could not settle ("Not confirmed"), waiting for
-   * John to pick a reply (lib/reportOutcome.ts isHeldForOwner). Left out when absent.
+   * Student reports waiting for John to pick or okay a reply (lib/reportOutcome.ts isHeldForOwner). Left out when absent.
    */
   heldReports?: number | null;
 }
@@ -183,7 +182,7 @@ export function buildOwnerDigest(input: DigestInput): OwnerDigest {
     const href = `${input.siteUrl}${QUESTIONS_TAB_PATH}`;
     sections.push({
       title: "Student reports waiting for you",
-      lines: [{ text: `${plural(held, "report the audit could not settle", "reports the audit could not settle")}. No student is emailed until you pick a reply.`, href }],
+      lines: [{ text: `${plural(held, "report", "reports")}. No student is emailed until you pick a reply.`, href }],
       href,
     });
   }
@@ -239,9 +238,9 @@ export interface HeldReportLine {
 }
 
 /**
- * The email to John when the daily reply run finds new reports the audit
- * could not settle (John, Dec 12 2026: "flag to me before emailing the user
- * back"). Null when there are none.
+ * The email to John when the daily reply run finds new reports that wait for
+ * him: ones the audit could not settle, and settled ones whose reply needs his
+ * okay (John, Dec 30 2026). Null when there are none.
  */
 /** dashUrl: John's review dashboard, when held reports are sent there (lib/server/reviewDash.ts). */
 export function heldReportsEmail(items: HeldReportLine[], siteUrl: string, dashUrl?: string): { subject: string; html: string } | null {
@@ -257,7 +256,7 @@ export function heldReportsEmail(items: HeldReportLine[], siteUrl: string, dashU
     })
     .join("");
   const html =
-    `<p><strong>The audit could not settle ${items.length === 1 ? "this student report" : "these student reports"}. The question is unchanged.</strong></p>` +
+    `<p><strong>${items.length === 1 ? "This student report is" : "These student reports are"} ready for your call.</strong></p>` +
     `<ul>${rows}</ul>` +
     `<p>No student has been emailed. Pick a reply, or close it with no email, on <a href="${esc(href)}">${where}</a>.</p>`;
   return { subject, html };

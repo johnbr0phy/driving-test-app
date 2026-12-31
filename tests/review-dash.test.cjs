@@ -47,6 +47,13 @@ test('the dashboard question reads in John\'s order and fits the dashboard\'s li
   assert.ok(!/—/.test(JSON.stringify(body)), 'no em dashes');
 });
 
+test('a settled report only asks for the okay on its email', () => {
+  const { body } = toDashQuestion(card({ report: { ...report, outcome: 'fixed' } }));
+  assert.match(body.text, /okay the reply to the student who reported it\?$/);
+  assert.deepEqual(body.options, ["Tell the student it's fixed", 'Close with no email']);
+  assert.match(body.context, /\*\*What is left:\*\* Nothing\./);
+});
+
 test('a very long research trail drops its oldest notes first, and the choices stay whole', () => {
   const many = Array.from({ length: 40 }, (_, i) => ({ at: `2026-11-${String((i % 28) + 1).padStart(2, '0')}T05:00:00Z`, status: 'unsettled', note: 'x', found: `Run ${i}: ` + 'read the handbook again '.repeat(8) }));
   const { body } = toDashQuestion(card({ finding: { ...finding, fixNotes: many } }));

@@ -4,8 +4,8 @@ const { test } = require('node:test');
 const { replyOutcomeOf } = require('../lib/reportOutcome.ts');
 const { REPORT_REPLY_COPY } = require('../lib/reportReplyCopy.ts');
 
-// Every closed report gets a reply (John, Dec 8 2026), so every closed report
-// maps to an outcome, and every language has copy for every outcome.
+// Every closed report maps to an outcome, and every language has copy for every
+// outcome. No reply is sent without John's okay (Dec 30 2026).
 
 test('closed reports always map to a reply outcome', () => {
   assert.equal(replyOutcomeOf({ status: 'open' }), null);
@@ -25,10 +25,10 @@ test('every reply language has copy for every outcome', () => {
   }
 });
 
-// "Not confirmed" reports wait for John before the student is emailed (John, Dec 12 2026).
-const { isHeldForOwner, replyDueOutcome } = require('../lib/reportOutcome.ts');
+// Every reply waits for John before the student is emailed (John, Dec 30 2026).
+const { isHeldForOwner, replyApproved, replyDueOutcome } = require('../lib/reportOutcome.ts');
 
-test('a kept report is held for John, other outcomes are sent as before', () => {
+test('every closed report with an email waits for John, and none is due on its own', () => {
   const kept = { status: 'dismissed', replyOutcome: 'kept' };
   assert.equal(isHeldForOwner(kept), true);
   assert.equal(replyDueOutcome(kept), null);
@@ -36,8 +36,11 @@ test('a kept report is held for John, other outcomes are sent as before', () => 
   assert.equal(isHeldForOwner({ status: 'dismissed', closedReason: 'Not settled after 3 fix runs: no official source confirmed a change.' }), true);
   for (const outcome of ['fixed', 'right', 'removed']) {
     const r = { status: outcome === 'fixed' ? 'fixed' : 'dismissed', replyOutcome: outcome };
+    assert.equal(isHeldForOwner({ ...r, email: 'a@example.com' }), true, outcome);
+    assert.equal(replyDueOutcome({ ...r, email: 'a@example.com' }), null, outcome);
+    // No address: there is no email to okay, so it needs nothing from him.
     assert.equal(isHeldForOwner(r), false, outcome);
-    assert.equal(replyDueOutcome(r), outcome, outcome);
+    assert.equal(replyDueOutcome(r), null, outcome);
   }
   assert.equal(isHeldForOwner({ status: 'open' }), false);
   assert.equal(replyDueOutcome({ status: 'open' }), null);
@@ -48,7 +51,7 @@ test('a kept report is held for John, other outcomes are sent as before', () => 
 test("John's pick releases a held report with his reply, or closes it with none", () => {
   const kept = { status: 'dismissed', replyOutcome: 'kept' };
   const at = '2026-12-12T18:00:00Z';
-  for (const pick of ['kept', 'right', 'fixed']) {
+  for (const pick of ['kept', 'right', 'fixed', 'removed']) {
     const r = { ...kept, ownerDecision: pick, ownerDecidedAt: at };
     assert.equal(isHeldForOwner(r), false, pick);
     assert.equal(replyDueOutcome(r), pick, pick);
@@ -60,7 +63,16 @@ test("John's pick releases a held report with his reply, or closes it with none"
   assert.equal(replyOutcomeOf(closed), 'kept');
 });
 
-// The daily reply run: a held report gets no student email, John hears once.
+test('a reply is approved only by a pick of exactly that reply', () => {
+  const at = '2026-12-31T18:00:00Z';
+  assert.equal(replyApproved({ replyOutcome: 'fixed' }, 'fixed'), false);
+  assert.equal(replyApproved({ ownerDecision: 'fixed' }, 'fixed'), false);
+  assert.equal(replyApproved({ ownerDecision: 'right', ownerDecidedAt: at }, 'fixed'), false);
+  assert.equal(replyApproved({ ownerDecision: 'none', ownerDecidedAt: at }, 'fixed'), false);
+  assert.equal(replyApproved({ ownerDecision: 'fixed', ownerDecidedAt: at }, 'fixed'), true);
+});
+
+// The daily reply run: no student email without John's pick, and he hears once.
 const Module = require('node:module');
 function load(path, mocks) {
   const oldLoad = Module._load;
@@ -76,7 +88,23 @@ function load(path, mocks) {
   }
 }
 
-test('the reply run holds Not confirmed reports and flags them to John once', async () => {
+test('the send itself refuses a reply John has not okayed', async () => {
+  const sent = [];
+  const { emailReporter } = load('../lib/server/reportReply.ts', {
+    '@/lib/resend': { sendEmail: async (p) => { sent.push(p); return { ok: true }; } },
+    '@/lib/server/classBanksAll': {},
+    '@/lib/server/classQuestions': { classQuestionLookup: () => () => ({ question: 'Q?', options: [], answer: 'A', explanation: 'E' }) },
+  });
+  const doc = (data) => ({ id: 'r1', data: () => data, ref: { update: async () => {} } });
+  const base = { status: 'fixed', replyOutcome: 'fixed', email: 'a@example.com', examId: 'dmv', questionId: 'U-001', lang: 'en' };
+  assert.equal(await emailReporter(doc(base), 'fixed'), 'not_approved');
+  assert.equal(await emailReporter(doc({ ...base, ownerDecision: 'none', ownerDecidedAt: 'x' }), 'fixed'), 'not_approved');
+  assert.equal(sent.length, 0);
+  assert.equal(await emailReporter(doc({ ...base, ownerDecision: 'fixed', ownerDecidedAt: 'x' }), 'fixed'), 'sent');
+  assert.equal(sent.length, 1);
+});
+
+test('the reply run emails only what John okayed and flags the rest to him once', async () => {
   const { NextRequest } = require('next/server');
   const closedAt = new Date().toISOString();
   const updates = {};
@@ -98,10 +126,10 @@ test('the reply run holds Not confirmed reports and flags them to John once', as
   process.env.CRON_SECRET = 'cron';
   const res = await GET(new NextRequest('https://www.tigertest.io/api/cron/report-replies', { headers: { authorization: 'Bearer cron' } }));
   const body = await res.json();
-  assert.deepEqual(replies.sort(), [['r-fixed', 'fixed'], ['r-picked', 'right']]);
-  assert.equal(body.held, 2);
+  assert.deepEqual(replies.sort(), [['r-picked', 'right']]);
+  assert.equal(body.held, 3);
   assert.equal(owner.length, 1);
-  assert.match(owner[0].subject, /1 question report needs you/);
+  assert.match(owner[0].subject, /2 question reports need you/);
   assert.match(owner[0].html, /U-056/);
   assert.ok(!/U-057/.test(owner[0].html));
   assert.ok(!/b@example\.com/.test(owner[0].html));

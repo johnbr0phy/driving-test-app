@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  inamlkyc: {
+    answer:
+      "The Indian Institute of Banking & Finance (IIBF) tests anti-money laundering and know your customer procedures in one English paper. You have two hours for 120 multiple-choice questions worth 100 marks. You need 60 marks to pass. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Exam", value: "IIBF AML/KYC certificate (1002)" },
+      { label: "Format", value: "120 multiple-choice questions for 100 marks" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "60 out of 100 marks" },
+      { label: "Delivery", value: "Online in English with remote proctoring" },
+    ],
+    basedOn: "IIBF Rules and Syllabus 2026 for the February 2027 sittings, checked in December 2026",
+    source: { name: "IIBF AML/KYC exam schedule and syllabus", url: "https://www.iibf.org.in/certificate-examination-in-AML-KYC" },
+  },
   indra: {
     answer:
       "The IIBF Debt Recovery Agents exam has 100 multiple-choice questions worth 100 marks. You have two hours online and need 50 marks to pass. Wrong answers carry no penalty.",

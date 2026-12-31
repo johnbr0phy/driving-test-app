@@ -1,0 +1,112 @@
+{
+  "id": "inamlkyc",
+  "stateCode": "INAMLKYC",
+  "idBase": 4658900,
+  "slug": "/iibf-aml-kyc",
+  "landingPath": "/iibf-aml-kyc-practice-test",
+  "bankFile": "data/inamlkyc-questions.json",
+  "sourcesDir": "tools/next100/inamlkyc",
+  "name": "IIBF AML/KYC Practice Test",
+  "shortName": "IIBF AML/KYC",
+  "examLabel": "IIBF AML/KYC certificate exam",
+  "fullName": "IIBF Certificate Examination in Anti-Money Laundering and Know Your Customer",
+  "questionIdPrefix": "INAML-",
+  "icon": "shield",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "IIBF Rules and Syllabus 2026, certificate 1002, indicative parts (i) and (ii), February 2027 sitting with a 30 June 2026 cutoff. IIBF gives no topic weights. The 19 AML and 31 KYC questions per form reflect the range of tasks, with commercial banks in India as the banking context. IIBF uses 120 MCQs in two hours for 100 marks with a 60-mark pass. Short English practice shows raw scores and omits official marking and remote proctoring.",
+  "categories": [
+    {"key":"inamlFramework", "label":"Money Laundering & Global Standards", "perTest":10, "segment":"AML"},
+    {"key":"inamlReporting", "label":"FIU Reporting & Bank Controls", "perTest":9, "segment":"REP"},
+    {"key":"inamlIdentity", "label":"Individual Accounts & Digital KYC", "perTest":12, "segment":"IDV"},
+    {"key":"inamlOwnership", "label":"Ownership & Enhanced Checks", "perTest":10, "segment":"ENT"},
+    {"key":"inamlMonitoring", "label":"Account Reviews & Transfers", "perTest":9, "segment":"MON"}
+  ],
+  "trainingSets": [
+    {"name":"Money Laundering & Global Standards", "categories":["inamlFramework"]},
+    {"name":"FIU Reporting & Bank Controls", "categories":["inamlReporting"]},
+    {"name":"Individual Accounts & Digital KYC", "categories":["inamlIdentity"]},
+    {"name":"Ownership & Enhanced Checks", "categories":["inamlOwnership"]},
+    {"name":"Account Reviews & Transfers", "categories":["inamlMonitoring"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your IIBF AML/KYC progress and revisit missed questions",
+    "trainingSub": "Work through five sets on money laundering, reporting, customer identification, ownership and account reviews. Missed questions come back for another attempt.",
+    "testsHeading": "Four practice tests with 50 questions each and a score out of 50",
+    "heroSubs": [
+      "Start with Money Laundering & Global Standards.",
+      "Use the explanations to check how each rule applies.",
+      "Try a mixed test after your next topic.",
+      "Revisit the steps you missed on the last test.",
+      "You have completed all five topics and four tests."
+    ],
+    "sourceLine": "Original practice for the IIBF AML/KYC syllabus. Indian banking cases use RBI rules for commercial banks at the February 2027 exam cutoff."
+  },
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {"hue":130, "saturation":100, "lightness":8, "comment":"IIBF AML/KYC deep green"},
+  "catalog": {
+    "blurb": "Practise for the IIBF AML/KYC certificate in India. Check customer identity, trace beneficial ownership and review suspicious transactions.",
+    "org": "Indian Institute of Banking & Finance",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "iibf amlkyc iibf aml kyc iibf 1002",
+    "searchCases": [["IIBF AML KYC","IN"],["IIBF AML/KYC","IN"],["IIBF AML KYC 1002","IN"]]
+  },
+  "facts": {
+    "answer": "The Indian Institute of Banking & Finance (IIBF) tests anti-money laundering and know your customer procedures in one English paper. You have two hours for 120 multiple-choice questions worth 100 marks. You need 60 marks to pass. Wrong answers carry no penalty.",
+    "rows": [
+      {"label":"Exam", "value":"IIBF AML/KYC certificate (1002)"},
+      {"label":"Format", "value":"120 multiple-choice questions for 100 marks"},
+      {"label":"Time", "value":"2 hours"},
+      {"label":"Pass mark", "value":"60 out of 100 marks"},
+      {"label":"Delivery", "value":"Online in English with remote proctoring"}
+    ],
+    "basedOn": "IIBF Rules and Syllabus 2026 for the February 2027 sittings, checked in December 2026",
+    "source": {"name":"IIBF AML/KYC exam schedule and syllabus", "url":"https://www.iibf.org.in/certificate-examination-in-AML-KYC"}
+  },
+  "landing": {
+    "title": "Free IIBF AML/KYC Practice Test 2027 - Certificate 1002",
+    "metaDescription": "Practise IIBF AML/KYC in English with 200 original questions. Review RBI customer checks, beneficial ownership and financial intelligence reports in India.",
+    "description": "Study for the IIBF Certificate Examination in Anti-Money Laundering and Know Your Customer with five topic sets and four mixed tests. Apply Indian commercial bank rules to customer files, account reviews and transfers. Check each answer against a short explanation.",
+    "keywords": "IIBF AML KYC practice test, IIBF AML/KYC certificate 1002, anti-money laundering and know your customer India, IIBF English practice, IIBF February 2027",
+    "currency": "INR",
+    "subtitle": "Practise IIBF AML/KYC in English with 200 original questions on Indian banking and international standards. Free to start, no account needed.",
+    "featureList": [
+      "200 original English questions",
+      "Five topic sets covering AML and KYC",
+      "Four mixed tests of 50 questions",
+      "Commercial bank cases under RBI rules",
+      "Explanations and a score out of 50"
+    ],
+    "howTrain": "Start with a topic such as digital KYC or reporting. After each answer, read why the rule applies. Questions you miss return for another try.",
+    "howTest": "Each test mixes 50 questions from all five topics. Use the score and missed questions to choose what to revise next. IIBF awards marks on a different scale.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "IIBF lists two broad subjects, anti-money laundering and know your customer. Tigertest divides them into five topics for practice. These counts are our study plan. IIBF publishes no topic weights.",
+    "contentAreas": [
+      {"name":"Money laundering and global standards", "weight":"10 of 50"},
+      {"name":"FIU reporting and bank controls", "weight":"9 of 50"},
+      {"name":"Individual accounts and digital KYC", "weight":"12 of 50"},
+      {"name":"Ownership and enhanced checks", "weight":"10 of 50"},
+      {"name":"Account reviews and transfers", "weight":"9 of 50"}
+    ],
+    "studyHeading": "How to revise for the AML/KYC certificate",
+    "studyTips": [
+      {"title":"Name the rule maker", "body":"Mark each revision note as Indian law, an RBI instruction or international guidance. Check which one the case asks you to apply."},
+      {"title":"Map the customer file", "body":"For a business account, sketch who owns the firm, who controls it and who can sign. Work out which documents support each role."},
+      {"title":"Separate the checks", "body":"Review video identification, Aadhaar OTP onboarding and small accounts side by side. Write down the conditions and limits for each route."},
+      {"title":"Follow the transaction", "body":"Trace a payment from the sender to the recipient. At each bank, decide what information should arrive, what to retain and what needs review."}
+    ],
+    "faqHeading": "IIBF AML/KYC exam questions",
+    "faqs": [
+      {"q":"Who can take the IIBF AML/KYC exam?", "a":"IIBF accepts members and non-members who have passed the 12th standard or its equivalent, or completed the IIBF BC/BF examination."},
+      {"q":"What is the exam format?", "a":"The exam is online with remote proctoring. IIBF gives you two hours to answer 120 multiple-choice questions in English. There is no penalty for wrong answers."},
+      {"q":"How many marks do I need?", "a":"IIBF requires 60 out of 100 marks. Tigertest gives one point per correct answer on each 50-question test. Your score tells you how many practice questions you got right."},
+      {"q":"Which rules do the banking cases use?", "a":"For February 2027, IIBF sets 30 June 2026 as the cutoff for regulatory guidance and developments. The Indian banking cases focus on rules for commercial banks that remained unchanged in the later updates we checked."},
+      {"q":"Are these official IIBF questions?", "a":"Tigertest writes its own practice questions. IIBF keeps its exam bank confidential. Check the IIBF syllabus and current notices when planning your sitting."},
+      {"q":"What can I try for free?", "a":"Start with the first topic and Test 1 without an account. Premium unlocks the later steps, including more practice questions and tests."}
+    ],
+    "ctaHeading": "Practise your first AML/KYC topic",
+    "ctaText": "Try a set of questions, then review your answers before taking a mixed test."
+  }
+}

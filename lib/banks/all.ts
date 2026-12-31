@@ -742,3 +742,4 @@ import "./ukpplperf";
 import "./cpco";
 import "./series27";
 import "./indra";
+import "./inamlkyc";

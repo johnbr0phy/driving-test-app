@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    inamlFramework: "Money Laundering & Global Standards",
+    inamlReporting: "FIU Reporting & Bank Controls",
+    inamlIdentity: "Individual Accounts & Digital KYC",
+    inamlOwnership: "Ownership & Enhanced Checks",
+    inamlMonitoring: "Account Reviews & Transfers",
     indraBanking: "Banking basics",
     indraLoans: "Loan products and recovery law",
     indraRecovery: "Agent conduct and communication",

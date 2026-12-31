@@ -1,0 +1,266 @@
+{
+  "id": "pebctech",
+  "stateCode": "PEBCTECH",
+  "idBase": 8824100,
+  "slug": "/pebc-pharmacy-technician",
+  "landingPath": "/pebc-pharmacy-technician-practice-test",
+  "bankFile": "data/pebctech-questions.json",
+  "sourcesDir": "tools/next100/pebctech",
+  "name": "PEBC Pharmacy Technician Part I Practice Test",
+  "shortName": "PEBC Pharmacy Technician",
+  "examLabel": "PEBC Pharmacy Technician Part I",
+  "fullName": "PEBC Pharmacy Technician Qualifying Examination Part I (MCQ)",
+  "questionIdPrefix": "PEBCT-",
+  "icon": "pill",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Pharmacy Examining Board of Canada technician blueprint effective September 2026. The six Part I areas carry about 17%, 53%, 6%, 5%, 6% and 13%. Largest remainders with ties favouring patient care and communication give 9, 26, 3, 3, 3 and 6 per 50. Distribution splits into 7 order, 6 preparation, 7 check and 6 stock questions. Independent English practice with raw scores. No full timed sitting, pretest items, Part II stations or pharmacist exam.",
+  "categories": [
+    {
+      "key": "pebctCare",
+      "label": "Patient histories and follow-up",
+      "perTest": 9,
+      "segment": "CAR"
+    },
+    {
+      "key": "pebctOrders",
+      "label": "Orders and calculations",
+      "perTest": 7,
+      "segment": "ORD"
+    },
+    {
+      "key": "pebctPreparation",
+      "label": "Product selection and preparation",
+      "perTest": 6,
+      "segment": "PRE"
+    },
+    {
+      "key": "pebctChecks",
+      "label": "Verification and release",
+      "perTest": 7,
+      "segment": "VER"
+    },
+    {
+      "key": "pebctInventory",
+      "label": "Stock and recalls",
+      "perTest": 6,
+      "segment": "STK"
+    },
+    {
+      "key": "pebctEvidence",
+      "label": "Evidence and product information",
+      "perTest": 3,
+      "segment": "EVI"
+    },
+    {
+      "key": "pebctCommunication",
+      "label": "Communication and teamwork",
+      "perTest": 3,
+      "segment": "COM"
+    },
+    {
+      "key": "pebctCommunity",
+      "label": "Community health",
+      "perTest": 3,
+      "segment": "PUB"
+    },
+    {
+      "key": "pebctPractice",
+      "label": "Professional practice and safety",
+      "perTest": 6,
+      "segment": "PRO"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patient Care and Evidence",
+      "categories": [
+        "pebctCare",
+        "pebctEvidence"
+      ]
+    },
+    {
+      "name": "Orders and Preparation",
+      "categories": [
+        "pebctOrders",
+        "pebctPreparation"
+      ]
+    },
+    {
+      "name": "Checks, Release and Stock",
+      "categories": [
+        "pebctChecks",
+        "pebctInventory"
+      ]
+    },
+    {
+      "name": "Teamwork, Outreach and Safety",
+      "categories": [
+        "pebctCommunication",
+        "pebctCommunity",
+        "pebctPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PEBC technician practice and review missed questions",
+    "trainingSub": "Work through four sets, from medication histories to order checks and patient safety. Questions you miss come back for another try.",
+    "testsHeading": "Four Part I practice tests with 50 questions each",
+    "heroSubs": [
+      "Start with Patient Care and Evidence.",
+      "Try Orders and Preparation and check each unit.",
+      "Use a mixed test to spot topics to revisit.",
+      "Return to questions you missed on your last test.",
+      "Review your results by topic."
+    ],
+    "sourceLine": "Independent practice for the Canadian technician Part I outline. Questions draw on NAPRA standards and Canadian safety guidance. Provincial rules vary."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 89,
+    "saturation": 40,
+    "lightness": 9,
+    "comment": "Canadian pharmacy technician practice in deep moss green"
+  },
+  "mascot": "ptcb",
+  "catalog": {
+    "blurb": "PEBC Part I practice for Canadian pharmacy technicians. Check orders, compare medication histories and work through supply calculations.",
+    "org": "Pharmacy Examining Board of Canada",
+    "group": "Canada healthcare and first aid",
+    "aliases": "pebc technician part i pebc technician part 1 pebc tech mcq pebc pharmacy tech pebc ptqe",
+    "searchCases": [
+      [
+        "PEBC pharmacy technician",
+        "CA"
+      ],
+      [
+        "PEBC technician Part I",
+        "CA"
+      ],
+      [
+        "PEBC technician MCQ",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a pharmacy technician program",
+  "facts": {
+    "answer": "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120 scored and 30 pretest"
+      },
+      {
+        "label": "Time",
+        "value": "Two 100-minute sections, about 3 hours 45 minutes in total"
+      },
+      {
+        "label": "Result",
+        "value": "Pass or fail. The cut score varies by exam."
+      }
+    ],
+    "basedOn": "the PEBC technician Part I blueprint, candidate guides and scoring policy, checked December 2026",
+    "source": {
+      "name": "PEBC Pharmacy Technician Part I",
+      "url": "https://pebc.ca/pharmacy-technicians/pharmacy-technician-qualifying-examination/about-the-examination/about-the-examination-part-i/"
+    }
+  },
+  "landing": {
+    "title": "Free PEBC Pharmacy Technician Part I Practice Test 2027",
+    "metaDescription": "Practise for PEBC Pharmacy Technician Part I with 200 original questions on orders, calculations, medication histories and safety. Free to start.",
+    "description": "Prepare for the Canadian Pharmacy Technician Qualifying Examination Part I with 200 original English questions. Each of the four short tests covers all six competency areas and shows your score out of 50.",
+    "keywords": "PEBC pharmacy technician practice test, PEBC technician MCQ, pharmacy technician qualifying examination Part I, PEBC tech exam Canada",
+    "currency": "CAD",
+    "subtitle": "Check prescriptions, calculate days of supply and review patient records with 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Four 50-question Part I practice tests",
+      "All six technician competency areas",
+      "Topic sets that revisit missed questions",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic set and work through one decision at a time. Read the explanation after each answer, then try missed questions again.",
+    "howTest": "Take a 50-question test with a mix of all six areas. Review your score and the questions you missed before the next test.",
+    "blueprintHeading": "What does Part I cover?",
+    "blueprintIntro": "PEBC gives each area an approximate weight for the technician multiple-choice exam. Distribution accounts for just over half. On each shorter practice test, 26 of the 50 questions cover order processing, preparation, checks and stock.",
+    "contentAreas": [
+      {
+        "name": "Clinical care",
+        "weight": "17%"
+      },
+      {
+        "name": "Distribution",
+        "weight": "53%"
+      },
+      {
+        "name": "Knowledge and expertise",
+        "weight": "6%"
+      },
+      {
+        "name": "Communication and collaboration",
+        "weight": "5%"
+      },
+      {
+        "name": "Leadership and stewardship",
+        "weight": "6%"
+      },
+      {
+        "name": "Professionalism",
+        "weight": "13%"
+      }
+    ],
+    "studyHeading": "How to study for the technician MCQ",
+    "studyTips": [
+      {
+        "title": "Trace an order from start to finish",
+        "body": "Compare the original prescription, computer entry and label. Mark the first place where the details differ."
+      },
+      {
+        "title": "Write the units beside each number",
+        "body": "Before calculating a supply, decide whether the question asks for a quantity, a number of packages or a number of days."
+      },
+      {
+        "title": "Separate the two checks",
+        "body": "For each scenario, identify what a technician can verify and what needs a pharmacist to assess."
+      },
+      {
+        "title": "Review by cause",
+        "body": "Sort missed questions by the mistake you made. A missed unit conversion calls for different practice than overlooking a change in a patient record."
+      }
+    ],
+    "faqHeading": "PEBC Pharmacy Technician Part I questions",
+    "faqs": [
+      {
+        "q": "Which exam does this practice cover?",
+        "a": "It covers Part I of the Pharmacy Examining Board of Canada technician qualifying exam. Part II is a separate practical exam called the OSPE. Pharmacists have a separate qualifying exam."
+      },
+      {
+        "q": "How many questions are on the real exam?",
+        "a": "There are 150 standalone questions. PEBC scores 120 and uses the other 30 as pretest questions. Each Tigertest practice test has 50 questions, all of which count toward your practice score."
+      },
+      {
+        "q": "How much time does PEBC allow?",
+        "a": "You have two sections of 100 minutes each. The tutorial, time between sections and survey bring the sitting to about 3 hours and 45 minutes. These practice tests are shorter."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "PEBC adjusts the cut score for the difficulty of each exam and keeps it private. Tigertest shows your raw practice score out of 50. It cannot predict your PEBC result."
+      },
+      {
+        "q": "Are these official PEBC questions?",
+        "a": "Tigertest writes its own questions in English using Canadian practice standards and guidance. This independent resource has no affiliation with PEBC."
+      },
+      {
+        "q": "How much practice can I try for free?",
+        "a": "Start with free training and the first practice test without an account. Premium unlocks the remaining sets and tests."
+      }
+    ],
+    "ctaHeading": "Start practising for Part I",
+    "ctaText": "Choose a topic or try a mixed test of 50 questions.",
+    "teachClass": "a pharmacy technician program",
+    "teachWhat": "pharmacy technician students"
+  }
+}

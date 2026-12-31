@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pebctech: {
+    answer:
+      "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",
+    rows: [
+      { label: "Questions", value: "120 scored and 30 pretest" },
+      { label: "Time", value: "Two 100-minute sections, about 3 hours 45 minutes in total" },
+      { label: "Result", value: "Pass or fail. The cut score varies by exam." },
+    ],
+    basedOn: "the PEBC technician Part I blueprint, candidate guides and scoring policy, checked December 2026",
+    source: { name: "PEBC Pharmacy Technician Part I", url: "https://pebc.ca/pharmacy-technicians/pharmacy-technician-qualifying-examination/about-the-examination/about-the-examination-part-i/" },
+  },
   nceesps: {
     answer:
       "The Principles and Practice of Surveying (PS) exam tests professional decisions about boundaries, measurements and survey projects. NCEES allows 6 hours for 100 questions. These four shorter practice tests follow the specifications for exams through June 30, 2027.",

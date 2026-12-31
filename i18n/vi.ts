@@ -183,6 +183,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pebctCare: "Patient histories and follow-up",
+    pebctOrders: "Orders and calculations",
+    pebctPreparation: "Product selection and preparation",
+    pebctChecks: "Verification and release",
+    pebctInventory: "Stock and recalls",
+    pebctEvidence: "Evidence and product information",
+    pebctCommunication: "Communication and teamwork",
+    pebctCommunity: "Community health",
+    pebctPractice: "Professional practice and safety",
     nceespsLegal: "Legal Principles",
     nceespsPractice: "Professional Survey Practices",
     nceespsStandards: "Standards & Specifications",

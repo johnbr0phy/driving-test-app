@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hkSixPrinciples: "Insurance principles",
+    hkSixAgents: "Agents and professional conduct",
+    hkSixCover: "Trip cover and personal benefits",
+    hkSixBaggage: "Belongings, liability and delays",
+    hkSixClaims: "Disruption and claims",
     gh200Build: "Workflow design",
     gh200Debug: "Runs and troubleshooting",
     gh200Create: "Custom actions",

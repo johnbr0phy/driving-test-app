@@ -1,0 +1,233 @@
+{
+  "id": "hkiiqe6",
+  "stateCode": "HKIIQE6",
+  "idBase": 3103800,
+  "slug": "/iiqe-paper-6",
+  "landingPath": "/iiqe-paper-6-practice-test",
+  "bankFile": "data/hkiiqe6-questions.json",
+  "sourcesDir": "tools/next100/hkiiqe6",
+  "name": "IIQE Paper 6 Practice Test",
+  "shortName": "IIQE Paper 6",
+  "examLabel": "IIQE Paper VI",
+  "fullName": "Hong Kong IIQE Paper VI, Travel Insurance Agents Examination",
+  "questionIdPrefix": "HKIIQE6-",
+  "icon": "plane",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "VTC PEAK IIQE Paper VI syllabus for sittings from 31 March 2022 and IA 2021 Study Notes p ii. The 35% principles and 65% travel weights scale to 17.5 and 32.5. Resolve the tie as 18 and 32 per 50, with editorial subdivisions. The official paper has 80 questions.",
+  "categories": [
+    {
+      "key": "hkSixPrinciples",
+      "label": "Insurance principles",
+      "perTest": 9,
+      "segment": "INS"
+    },
+    {
+      "key": "hkSixAgents",
+      "label": "Agents and professional conduct",
+      "perTest": 9,
+      "segment": "AGT"
+    },
+    {
+      "key": "hkSixCover",
+      "label": "Trip cover and personal benefits",
+      "perTest": 10,
+      "segment": "TRP"
+    },
+    {
+      "key": "hkSixBaggage",
+      "label": "Belongings, liability and delays",
+      "perTest": 11,
+      "segment": "BAG"
+    },
+    {
+      "key": "hkSixClaims",
+      "label": "Disruption and claims",
+      "perTest": 11,
+      "segment": "CLM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Insurance principles",
+      "categories": [
+        "hkSixPrinciples"
+      ]
+    },
+    {
+      "name": "Agents and professional conduct",
+      "categories": [
+        "hkSixAgents"
+      ]
+    },
+    {
+      "name": "Trip cover and personal benefits",
+      "categories": [
+        "hkSixCover"
+      ]
+    },
+    {
+      "name": "Belongings, liability and delays",
+      "categories": [
+        "hkSixBaggage"
+      ]
+    },
+    {
+      "name": "Disruption and claims",
+      "categories": [
+        "hkSixClaims"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your IIQE Paper 6 results and revisit the questions you missed",
+    "trainingSub": "Work through five topics, from insurable interest to proving a travel claim. Questions you miss come back for another try.",
+    "testsHeading": "Practice tests · 50 questions each · 70% to pass",
+    "heroSubs": [
+      "Start with Insurance principles, then apply them to travel claims.",
+      "Check how each policy defines a trip and who it covers.",
+      "Compare cash benefits with payments for actual expenses.",
+      "Review missed claims and check the policy terms again.",
+      "All five topics and four practice tests complete. Review any answers you missed."
+    ],
+    "sourceLine": "Original English practice based on the Insurance Authority's Paper VI syllabus and study notes. Cover depends on the individual policy."
+  },
+  "region": "HK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 214,
+    "saturation": 10,
+    "lightness": 9,
+    "comment": "IIQE Paper 6 theme (Hong Kong), deep slate"
+  },
+  "mascot": "hkiiqe1",
+  "catalog": {
+    "blurb": "Prepare for Hong Kong's Travel Insurance Agents Examination with IIQE Paper VI questions on agent duties, medical expenses, delayed flights and claims.",
+    "org": "Insurance Authority · IIQE Paper VI, administered by VTC's PEAK Exam Centre",
+    "group": "Hong Kong insurance and securities exams",
+    "aliases": "hkiiqe6 iiqe 6 iiqe paper 6 iiqe paper vi iiqe p6 vtc peak iiqe travel insurance agents examination insurance intermediaries qualifying examination paper vi 旅遊保險代理人考試 保險中介人資格考試卷六",
+    "searchCases": [
+      [
+        "hkiiqe6",
+        "HK"
+      ],
+      [
+        "IIQE Paper 6",
+        "HK"
+      ],
+      [
+        "旅遊保險代理人考試",
+        "HK"
+      ]
+    ],
+    "related": [
+      "hkiiqe1",
+      "hkiiqe2",
+      "hkiiqe3"
+    ]
+  },
+  "facts": {
+    "answer": "Hong Kong's Travel Insurance Agents Examination is Paper VI of the Insurance Intermediaries Qualifying Examination (IIQE). Candidates have two hours to answer 80 compulsory multiple-choice questions in English and Chinese. The pass mark is 70%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80 compulsory multiple-choice questions"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "English and Chinese, on paper or computer"
+      }
+    ],
+    "basedOn": "the VTC PEAK handbook for the Travel Insurance Agents Examination and the Insurance Authority's 2021 Paper VI study notes",
+    "source": {
+      "name": "VTC PEAK Travel Insurance Agents Examination handbook",
+      "url": "https://www.peak.edu.hk/exam/en/doc/P6_Handbook_Eng_202609.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free IIQE Paper 6 Practice Test 2027 - Travel Insurance Agents",
+    "metaDescription": "Practise Hong Kong IIQE Paper VI in English with 200 original questions on travel cover, policy limits and claims. Four 50-question tests with explanations.",
+    "description": "Prepare for Hong Kong's Travel Insurance Agents Examination with 200 original English questions. Try four shorter tests on insurance principles, agent duties, travel benefits and claims. Each answer includes an explanation.",
+    "keywords": "IIQE Paper 6 practice test, IIQE Paper VI, Hong Kong Travel Insurance Agents Examination, VTC PEAK travel insurance, IIQE travel insurance mock exam",
+    "currency": "HKD",
+    "subtitle": "Practise for the Travel Insurance Agents Examination with 200 original questions in English. Free to start, no account needed.",
+    "featureList": [
+      "200 original English questions",
+      "Five training sets by topic",
+      "Four shorter tests with 50 questions each",
+      "70% practice pass mark",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with risks and agent duties. Then compare policies for medical treatment, delayed baggage and cancelled trips. Try missed questions again as you go.",
+    "howTest": "Each test has 18 questions on insurance principles and 32 on travel insurance. Score 35 out of 50 to reach the 70% practice mark. The official bilingual examination has 80 questions.",
+    "blueprintHeading": "What IIQE Paper VI covers",
+    "blueprintIntro": "The Insurance Authority gives travel insurance the larger share of the paper. The weights below come from its study notes. Each shorter practice test rounds the split to 18 and 32 questions.",
+    "contentAreas": [
+      {
+        "name": "Part I. Principles and Practice of Insurance",
+        "weight": "35%"
+      },
+      {
+        "name": "Part II. Travel Insurance",
+        "weight": "65%"
+      }
+    ],
+    "studyHeading": "How to approach travel insurance claims",
+    "studyTips": [
+      {
+        "title": "Draw a trip timeline",
+        "body": "Mark the date of purchase, departure, incident and return. A cancellation before travel raises different questions from a trip cut short overseas."
+      },
+      {
+        "title": "Identify how the benefit pays",
+        "body": "A fixed hospital allowance and payment of a hospital bill can arise from the same stay. Check which payment depends on the actual expense."
+      },
+      {
+        "title": "Check refunds before applying limits",
+        "body": "For a cancelled trip, separate sums the airline and hotel will return from costs the traveller cannot recover. Then apply the policy terms."
+      },
+      {
+        "title": "Match the proof to the loss",
+        "body": "An airline delay report establishes what happened to a bag. Receipts show how much a traveller spent while waiting for it."
+      }
+    ],
+    "faqHeading": "IIQE Paper 6 questions",
+    "faqs": [
+      {
+        "q": "What is IIQE Paper VI?",
+        "a": "It is Hong Kong's Travel Insurance Agents Examination. The Insurance Authority appoints the Vocational Training Council to run the exam through its PEAK Exam Centre."
+      },
+      {
+        "q": "How many questions are on the examination?",
+        "a": "There are 80 compulsory multiple-choice questions in two hours. At an even pace, that allows 90 seconds per question."
+      },
+      {
+        "q": "What is the pass mark for IIQE Paper 6?",
+        "a": "The minimum score is 70%. On each shorter Tigertest practice test that means 35 correct answers out of 50."
+      },
+      {
+        "q": "Can I sit the exam in English?",
+        "a": "The examination presents questions in both English and Chinese. Candidates can choose paper or computer delivery. Tigertest offers this practice in English."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "Tigertest writes its own questions and explanations. The scenarios use example policy terms. Actual benefits, limits and exclusions depend on the contract."
+      },
+      {
+        "q": "What can I practise for free?",
+        "a": "Start with the first training topic and Practice Test 1 without an account. Premium unlocks later training and tests, plus full statistics."
+      }
+    ],
+    "ctaHeading": "Try a Paper VI claim",
+    "ctaText": "Start for free and learn how a policy term can change the outcome of a claim."
+  }
+}

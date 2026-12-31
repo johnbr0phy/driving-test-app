@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkiiqe6: {
+    answer:
+      "Hong Kong's Travel Insurance Agents Examination is Paper VI of the Insurance Intermediaries Qualifying Examination (IIQE). Candidates have two hours to answer 80 compulsory multiple-choice questions in English and Chinese. The pass mark is 70%.",
+    rows: [
+      { label: "Questions", value: "80 compulsory multiple-choice questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "English and Chinese, on paper or computer" },
+    ],
+    basedOn: "the VTC PEAK handbook for the Travel Insurance Agents Examination and the Insurance Authority's 2021 Paper VI study notes",
+    source: { name: "VTC PEAK Travel Insurance Agents Examination handbook", url: "https://www.peak.edu.hk/exam/en/doc/P6_Handbook_Eng_202609.pdf" },
+  },
   gh200: {
     answer:
       "GH-200 is the GitHub Actions certification exam. Microsoft allows 100 minutes and lists 700 as the passing score. Each practice test shows your number correct out of 50.",

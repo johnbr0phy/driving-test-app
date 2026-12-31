@@ -183,6 +183,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    dp300Platform: "Platform and migration",
+    dp300Security: "Security and compliance",
+    dp300Performance: "Monitoring and tuning",
+    dp300Automation: "Task automation",
+    dp300Recovery: "Availability and recovery",
     gcpmlLowCode: "Low-code AI solutions",
     gcpmlCollaboration: "Data and model collaboration",
     gcpmlTraining: "Model training and scaling",

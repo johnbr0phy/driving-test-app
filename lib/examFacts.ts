@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  dp300: {
+    answer:
+      "DP-300 is the Microsoft exam for the Azure Database Administrator Associate certification. Microsoft lists 100 minutes for the proctored exam and may include interactive tasks. You need a scaled score of at least 700 on a 1 to 1,000 scale.",
+    rows: [
+      { label: "Exam", value: "DP-300, Administering Microsoft Azure SQL Solutions" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft DP-300 English skills outline effective October 27, 2026, the certification listing and the scoring guide, checked December 31, 2026",
+    source: { name: "Microsoft DP-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300" },
+  },
   gcpml: {
     answer:
       "The standard Google Cloud Professional Machine Learning Engineer exam gives you two hours for 50 to 60 multiple-choice questions. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",

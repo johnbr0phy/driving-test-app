@@ -1,0 +1,250 @@
+{
+  "id": "peenv",
+  "stateCode": "PEENV",
+  "region": "US",
+  "nonDriving": true,
+  "idBase": 1212900,
+  "slug": "/pe-environmental",
+  "landingPath": "/pe-environmental-practice-test",
+  "bankFile": "data/pe-environmental-questions.json",
+  "sourcesDir": "tools/next100/peenv",
+  "name": "PE Environmental Practice Test",
+  "shortName": "PE Environmental",
+  "examLabel": "PE Environmental exam",
+  "fullName": "Principles and Practice of Engineering exam in Environmental Engineering",
+  "questionIdPrefix": "PEENV-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Each short practice test covers all six subjects from the April 2026 PE Environmental outline. Counts reflect the practice allocation. The full exam uses a different mix.",
+  "categories": [
+    {
+      "key": "peEnvWater",
+      "label": "Water",
+      "perTest": 14,
+      "segment": "WAT"
+    },
+    {
+      "key": "peEnvWaste",
+      "label": "Solid and hazardous waste",
+      "perTest": 8,
+      "segment": "WST"
+    },
+    {
+      "key": "peEnvSustain",
+      "label": "Sustainability",
+      "perTest": 5,
+      "segment": "SUS"
+    },
+    {
+      "key": "peEnvAir",
+      "label": "Air",
+      "perTest": 9,
+      "segment": "AIR"
+    },
+    {
+      "key": "peEnvSite",
+      "label": "Site assessment and remediation",
+      "perTest": 9,
+      "segment": "REM"
+    },
+    {
+      "key": "peEnvHealth",
+      "label": "Health and safety",
+      "perTest": 5,
+      "segment": "HLT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Water",
+      "categories": [
+        "peEnvWater"
+      ]
+    },
+    {
+      "name": "Solid and Hazardous Waste",
+      "categories": [
+        "peEnvWaste"
+      ]
+    },
+    {
+      "name": "Air",
+      "categories": [
+        "peEnvAir"
+      ]
+    },
+    {
+      "name": "Site Assessment and Remediation",
+      "categories": [
+        "peEnvSite"
+      ]
+    },
+    {
+      "name": "Sustainability and Health",
+      "categories": [
+        "peEnvSustain",
+        "peEnvHealth"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Environmental progress and revisit missed problems",
+    "trainingSub": "Pick a subject. Work through each problem, then check your solution.",
+    "testsHeading": "Four 50-question tests with topic scores",
+    "heroSubs": [
+      "Estimate runoff at a storm drain.",
+      "Choose a treatment for contaminated soil.",
+      "Track the mass of waste going to landfill.",
+      "Check which pollutants a device captures.",
+      "Compare the cost of two cleanup plans."
+    ],
+    "sourceLine": "Independent practice based on the PE Environmental subject outline and public engineering references."
+  },
+  "theme": {
+    "hue": 345,
+    "saturation": 15,
+    "lightness": 8,
+    "comment": "PE Environmental in dark plum"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Size water systems, compare waste controls and select a cleanup method for a contaminated site.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "peenv pe environmental environmental pe exam environmental engineering pe ncees pe environmental pe env principles and practice of engineering environmental",
+    "searchCases": [
+      [
+        "peenv",
+        "US"
+      ],
+      [
+        "PE Environmental",
+        "US"
+      ],
+      [
+        "NCEES PE Environmental",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "PE Environmental covers water, waste, sustainability, air, site cleanup and health and safety. You have eight hours for 80 questions. Each 50-question practice test covers all six subjects.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80, including multiple choice and other formats"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours in a 9-hour appointment"
+      },
+      {
+        "label": "Schedule",
+        "value": "Computer testing throughout the year"
+      },
+      {
+        "label": "Scoring",
+        "value": "Official results are pass or fail. Practice shows your number correct."
+      }
+    ],
+    "basedOn": "the PE Environmental specifications effective April 2026",
+    "source": {
+      "name": "Nebraska engineering board on PE exam delivery",
+      "url": "https://ea.nebraska.gov/principles-and-practice-engineering-pe-exam"
+    }
+  },
+  "landing": {
+    "title": "Free PE Environmental Practice Test 2027",
+    "metaDescription": "Try a free PE Environmental practice test. Solve 200 original questions on water, air, waste, site cleanup, sustainability and health with explanations.",
+    "description": "Estimate runoff, choose air controls and plan site cleanup. Each PE Environmental question explains how to reach the answer.",
+    "keywords": "PE Environmental practice test, environmental engineering PE exam prep, water treatment, site remediation, waste management, air pollution",
+    "currency": "USD",
+    "subtitle": "Work through 200 original questions on water, waste, air quality, site cleanup, sustainability and health. Free to start, no account needed.",
+    "featureList": [
+      "200 original PE Environmental questions with explanations",
+      "Four 50-question tests covering all six subjects",
+      "Five practice sets for focused study",
+      "Topic scores and a list of missed questions"
+    ],
+    "howTrain": "Choose a subject such as Water. Try a problem and compare your approach with the worked answer.",
+    "howTest": "Take a 50-question practice test. Use the topic scores to decide which problems to revisit.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Each short test includes all six subjects. These counts describe one practice test. The mix on the full exam can vary.",
+    "contentAreas": [
+      {
+        "name": "Water",
+        "weight": "14 of 50"
+      },
+      {
+        "name": "Solid and hazardous waste",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Sustainability",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Air",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Site assessment and remediation",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Health and safety",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to approach a site problem",
+    "studyTips": [
+      {
+        "title": "Locate the pollutant",
+        "body": "Check whether it is in soil, groundwater or air. A method that draws vapors from dry soil may work poorly below the water table."
+      },
+      {
+        "title": "Track what leaves",
+        "body": "A filter can remove material from water and still leave a waste stream to manage. Account for both streams."
+      },
+      {
+        "title": "Separate rate from load",
+        "body": "A lower concentration can hide a higher daily discharge if flow increases. Compare mass per day."
+      },
+      {
+        "title": "Check site constraints",
+        "body": "Consider access, water depth and the space available before choosing a treatment method."
+      }
+    ],
+    "faqHeading": "PE Environmental practice questions",
+    "faqs": [
+      {
+        "q": "How long is the PE Environmental exam?",
+        "a": "You have eight hours for 80 questions in a nine-hour appointment. That works out to six minutes per question on average."
+      },
+      {
+        "q": "Is this PE Civil Water Resources and Environmental?",
+        "a": "No. This is the separate PE Environmental exam. It includes air pollution control, hazardous waste, site cleanup and worker health alongside water topics."
+      },
+      {
+        "q": "Which outline do the questions follow?",
+        "a": "The practice tests cover the six subjects in the PE Environmental outline effective April 2026. The year in the title identifies the practice edition."
+      },
+      {
+        "q": "How does practice scoring work?",
+        "a": "You see the number correct overall and by topic. The official result is pass or fail. A practice score cannot predict that result."
+      },
+      {
+        "q": "Do these tests use the official format?",
+        "a": "The practice sets use four choices with one correct answer. They are shorter than the full exam, which can include other question types."
+      },
+      {
+        "q": "Can I try a question for free?",
+        "a": "Yes. You can start without an account. Premium unlocks all 200 questions and four practice tests."
+      }
+    ],
+    "ctaHeading": "Try a PE Environmental question",
+    "ctaText": "Choose your answer and check the engineering behind it."
+  }
+}

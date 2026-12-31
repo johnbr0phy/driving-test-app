@@ -47,6 +47,57 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  inbcadv: {
+    answer:
+      "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Level", value: "Advanced certification, exam code 1037" },
+      { label: "Format", value: "Online, normally 100 multiple-choice questions" },
+      { label: "Time", value: "2 hours (120 minutes)" },
+      { label: "Pass mark", value: "50 out of 100 marks" },
+      { label: "Marking", value: "No negative marking" },
+      { label: "Language", value: "IIBF uses a bilingual format and offers English, Hindi and other Indian languages. Practice here is in English." },
+    ],
+    basedOn: "the IIBF BC/BF Rules and Syllabus 2026 and the Advanced exam schedule, checked 31 December 2026",
+    source: { name: "IIBF BC/BF Advanced schedule and syllabus", url: "https://www.iibf.org.in/certificate-examination-for-business-correspondents-facilitators-advanced" },
+  },
+  dp300: {
+    answer:
+      "DP-300 is the Microsoft exam for the Azure Database Administrator Associate certification. Microsoft lists 100 minutes for the proctored exam and may include interactive tasks. You need a scaled score of at least 700 on a 1 to 1,000 scale.",
+    rows: [
+      { label: "Exam", value: "DP-300, Administering Microsoft Azure SQL Solutions" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft DP-300 English skills outline effective October 27, 2026, the certification listing and the scoring guide, checked December 31, 2026",
+    source: { name: "Microsoft DP-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300" },
+  },
+  gcpml: {
+    answer:
+      "The standard Google Cloud Professional Machine Learning Engineer exam gives you two hours for 50 to 60 multiple-choice questions. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the June 1, 2026 English guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Machine Learning Engineer", url: "https://cloud.google.com/learn/certification/machine-learning-engineer" },
+  },
+  peenv: {
+    answer:
+      "PE Environmental covers water, waste, sustainability, air, site cleanup and health and safety. You have eight hours for 80 questions. Each 50-question practice test covers all six subjects.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+    ],
+    basedOn: "the PE Environmental specifications effective April 2026",
+    source: { name: "Nebraska engineering board on PE exam delivery", url: "https://ea.nebraska.gov/principles-and-practice-engineering-pe-exam" },
+  },
   usnicu: {
     answer:
       "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",

@@ -2,6 +2,64 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "peenv",
+      "name": "Principles and Practice of Engineering (PE) Environmental",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "feenv",
+        "pecivilwr"
+      ],
+      "search": [
+        "PE Environmental",
+        "NCEES Environmental",
+        "Environmental PE",
+        "Professional Engineer Environmental",
+        "PE Env",
+        "Environmental Engineering PE"
+      ],
+      "notDuplicate": "The standalone PE Environmental discipline covers air, waste, sustainability, site remediation and occupational health alongside water. The Civil Water Resources and Environmental exam follows a separate civil design outline. FE Environmental tests fundamentals."
+    },
+    {
+      "id": "gcpml",
+      "name": "Google Cloud Professional Machine Learning Engineer",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcppde",
+        "gcpace"
+      ],
+      "search": [
+        "GCP ML Engineer",
+        "Professional Machine Learning Engineer",
+        "Google PMLE",
+        "Google Cloud ML Engineer"
+      ],
+      "notDuplicate": "Google Cloud has a separate professional exam for building and maintaining machine learning systems. Professional Data Engineer covers the data pipeline. Professional Cloud Architect focuses on solution design."
+    },
+    {
+      "id": "inbcadv",
+      "name": "IIBF Advanced Business Correspondents and Facilitators",
+      "region": "IN",
+      "engine": "v1",
+      "owner": "Indian Institute of Banking and Finance",
+      "siblings": [
+        "indra",
+        "inamlkyc"
+      ],
+      "search": [
+        "IIBF BC Advanced",
+        "BCBF Advanced",
+        "IIBF Business Correspondents",
+        "BC BF Advanced",
+        "Bank Mitra Advanced",
+        "BC agent examination"
+      ],
+      "notDuplicate": "The advanced field banking certificate covers agent transactions, financial inclusion and customer service. Debt recovery agents and AML specialists have different examinations. The basic business correspondent certificate is separate."
+    },
+    {
       "id": "usnicu",
       "name": "Neonatal Intensive Care Nursing",
       "region": "US",

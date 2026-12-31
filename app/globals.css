@@ -12616,6 +12616,62 @@
     --brand-gradient-to: 335 40% 96%;
   }
 
+  /* PE Environmental in dark plum */
+  [data-theme="peenv"] {
+    --brand: 345 15% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 15% 5%;
+    --brand-dark: 345 15% 5%;
+    --brand-darker: 345 10% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* Google Cloud ML Engineer practice in deep plum */
+  [data-theme="gcpml"] {
+    --brand: 302.5 60% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 302.5 40% 96%;
+    --brand-hover: 302.5 60% 20%;
+    --brand-dark: 302.5 60% 18%;
+    --brand-darker: 302.5 55% 15%;
+    --brand-muted: 302.5 30% 68%;
+    --brand-border: 302.5 30% 80%;
+    --brand-border-light: 302.5 25% 90%;
+    --brand-gradient-to: 292.5 40% 96%;
+  }
+
+  /* DP-300 Azure database administration in dark violet */
+  [data-theme="dp300"] {
+    --brand: 263.3 15% 15%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 263.3 40% 96%;
+    --brand-hover: 263.3 15% 11%;
+    --brand-dark: 263.3 15% 9%;
+    --brand-darker: 263.3 10% 6%;
+    --brand-muted: 263.3 30% 68%;
+    --brand-border: 263.3 30% 80%;
+    --brand-border-light: 263.3 25% 90%;
+    --brand-gradient-to: 253.3 40% 96%;
+  }
+
+  /* Deep burgundy for IIBF BC/BF Advanced */
+  [data-theme="inbcadv"] {
+    --brand: 339 45% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 339 40% 96%;
+    --brand-hover: 339 45% 5%;
+    --brand-dark: 339 45% 5%;
+    --brand-darker: 339 40% 4%;
+    --brand-muted: 339 30% 68%;
+    --brand-border: 339 30% 80%;
+    --brand-border-light: 339 25% 90%;
+    --brand-gradient-to: 329 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12662,6 +12718,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="inbcadv"] {
+    --brand: 339 45% 50%;
+    --brand-hover: 339 45% 42%;
+    --brand-light: 339 40% 13%;
+    --brand-gradient-to: 329 40% 11%;
+    --brand-border-light: 339 25% 24%;
+    --brand-border: 339 30% 34%;
+    --brand-muted: 339 30% 45%;
+    --brand-dark: 339 45% 65%;
+    --brand-darker: 339 40% 78%;
+  }
+
+  .dark [data-theme="dp300"] {
+    --brand: 263.3 15% 50%;
+    --brand-hover: 263.3 15% 42%;
+    --brand-light: 263.3 40% 13%;
+    --brand-gradient-to: 253.3 40% 11%;
+    --brand-border-light: 263.3 25% 24%;
+    --brand-border: 263.3 30% 34%;
+    --brand-muted: 263.3 30% 45%;
+    --brand-dark: 263.3 15% 65%;
+    --brand-darker: 263.3 10% 78%;
+  }
+
+  .dark [data-theme="gcpml"] {
+    --brand: 302.5 60% 48.2%;
+    --brand-hover: 302.5 60% 40.2%;
+    --brand-light: 302.5 40% 13%;
+    --brand-gradient-to: 292.5 40% 11%;
+    --brand-border-light: 302.5 25% 24%;
+    --brand-border: 302.5 30% 34%;
+    --brand-muted: 302.5 30% 45%;
+    --brand-dark: 302.5 60% 65%;
+    --brand-darker: 302.5 55% 78%;
+  }
+
+  .dark [data-theme="peenv"] {
+    --brand: 345 15% 49.4%;
+    --brand-hover: 345 15% 41.4%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 15% 65%;
+    --brand-darker: 345 10% 78%;
   }
 
   .dark [data-theme="usnicu"] {

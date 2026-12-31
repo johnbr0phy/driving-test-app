@@ -1,0 +1,127 @@
+{
+  "id": "gcpml",
+  "stateCode": "GCPML",
+  "idBase": 5917200,
+  "slug": "/google-cloud-machine-learning-engineer",
+  "landingPath": "/google-cloud-machine-learning-engineer-practice-test",
+  "bankFile": "data/google-cloud-machine-learning-engineer-questions.json",
+  "sourcesDir": "tools/next100/gcpml",
+  "name": "Google Cloud Professional Machine Learning Engineer Practice Test",
+  "shortName": "Google Cloud ML Engineer",
+  "examLabel": "Professional Machine Learning Engineer exam",
+  "fullName": "Google Cloud Professional Machine Learning Engineer certification exam",
+  "questionIdPrefix": "GCPML-",
+  "icon": "cloud",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Google Cloud Professional Machine Learning Engineer, standard English exam guide effective June 1, 2026, checked December 31, 2026. The six approximate percentages are 13, 16, 21, 20, 18 and 13. Normalizing their sum of 101 to 50 items by largest remainder gives 6, 8, 10, 10, 9 and 7, with the tie between sections 1 and 6 going to monitoring. All four forms sample every objective. Google reports pass or fail without a numerical score.",
+  "categories": [
+    {"key": "gcpmlLowCode", "label": "Low-code AI solutions", "perTest": 6, "segment": "LOW"},
+    {"key": "gcpmlCollaboration", "label": "Data and model collaboration", "perTest": 8, "segment": "LAB"},
+    {"key": "gcpmlTraining", "label": "Model training and scaling", "perTest": 10, "segment": "TRN"},
+    {"key": "gcpmlServing", "label": "Model serving and scaling", "perTest": 10, "segment": "SRV"},
+    {"key": "gcpmlPipelines", "label": "ML pipelines and automation", "perTest": 9, "segment": "PIP"},
+    {"key": "gcpmlMonitoring", "label": "AI monitoring and safeguards", "perTest": 7, "segment": "MON"}
+  ],
+  "trainingSets": [
+    {"name": "Low-code AI and collaboration", "categories": ["gcpmlLowCode", "gcpmlCollaboration"]},
+    {"name": "Training and tuning", "categories": ["gcpmlTraining"]},
+    {"name": "Inference and deployment", "categories": ["gcpmlServing"]},
+    {"name": "Pipelines and automation", "categories": ["gcpmlPipelines"]},
+    {"name": "Monitoring and safeguards", "categories": ["gcpmlMonitoring"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Cloud ML Engineer practice scores and review missed questions",
+    "trainingSub": "Work through five sets covering the ML lifecycle. Start with data and model choices, then practice training, serving, automation and monitoring.",
+    "testsHeading": "Four 50-question practice tests · Raw scores",
+    "heroSubs": [
+      "Start with Low-code AI and collaboration, the first of five training sets.",
+      "Review the constraints behind each model choice before trying the next set.",
+      "Try a mixed test to see where you need more practice.",
+      "Revisit the scenarios you missed and compare the tradeoffs.",
+      "All sets and tests complete. Use your scores to plan a final review."
+    ],
+    "sourceLine": "Based on the June 2026 Google Cloud Professional Machine Learning Engineer exam guide and Google Cloud documentation. Tigertest wrote these questions independently. Google does not endorse this practice test."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 302.5, "saturation": 60, "lightness": 24, "comment": "Google Cloud ML Engineer practice in deep plum"},
+  "catalog": {
+    "blurb": "Practice for the Google Cloud Professional Machine Learning Engineer exam. Choose models in BigQuery ML, tune Gemini, scale inference, automate retraining and investigate drift on Google Cloud.",
+    "org": "Google Cloud · Professional Machine Learning Engineer",
+    "group": "IT certifications",
+    "aliases": "google cloud professional machine learning engineer gcp professional machine learning engineer google pmle gcp pmle gcp ml engineer google cloud ml engineer",
+    "searchCases": [
+      ["Google Cloud Professional Machine Learning Engineer", "US"],
+      ["Google PMLE", "UK"],
+      ["GCP ML Engineer", "US"],
+      ["Google Cloud ML Engineer", "IN"]
+    ],
+    "related": ["gcppde", "gcppca", "awsmla"]
+  },
+  "shareCard": {
+    "description": "Practice Google Cloud ML engineering decisions across 200 original questions, from selecting a model to detecting drift in production."
+  },
+  "facts": {
+    "answer": "The standard Google Cloud Professional Machine Learning Engineer exam gives you two hours for 50 to 60 multiple-choice questions. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    "rows": [
+      {"label": "Questions", "value": "50 to 60 multiple choice"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Languages", "value": "English and Japanese"},
+      {"label": "Delivery", "value": "Proctored online or at a test center"},
+      {"label": "Result", "value": "Pass or fail"}
+    ],
+    "basedOn": "the Google Cloud standard exam information, the June 1, 2026 English guide and the certification FAQ, checked December 31, 2026",
+    "source": {
+      "name": "Google Cloud Professional Machine Learning Engineer",
+      "url": "https://cloud.google.com/learn/certification/machine-learning-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud Professional Machine Learning Engineer Practice Test 2027",
+    "metaDescription": "Practice for the Google Cloud ML Engineer exam with 200 original questions on training, inference, pipelines and monitoring. Start free with no account.",
+    "description": "Study for the Google Cloud Professional Machine Learning Engineer certification with four independent practice tests. Work through decisions about training data, deployment, automation and AI safeguards. Each question has one best answer and an explanation.",
+    "keywords": "Google Cloud Professional Machine Learning Engineer practice test, Google PMLE exam prep 2027, GCP ML engineer practice exam, BigQuery ML, Gemini Enterprise Agent Platform",
+    "currency": "USD",
+    "subtitle": "Practice 200 Google Cloud ML engineering decisions, from splitting training data to diagnosing drift. Free to start, no account needed.",
+    "featureList": [
+      "200 original English practice questions",
+      "Four 50-question tests with no repeats between forms",
+      "Five training sets using the same question bank",
+      "Coverage of all six exam sections",
+      "Raw scores and an explanation for each answer"
+    ],
+    "howTrain": "Pick one of five training sets. For each scenario, identify the constraint that matters most, then check the explanation to see why one approach fits.",
+    "howTest": "Take a mixed test with 50 questions, one best answer per question. Each of the four forms draws a separate set of questions from the training bank. Use the number you got right to track your progress.",
+    "blueprintHeading": "What the ML Engineer exam covers",
+    "blueprintIntro": "The English exam guide dated June 1, 2026 covers six areas. The approximate weights total 101%. Each practice test uses 6, 8, 10, 10, 9 and 7 questions in the order shown.",
+    "contentAreas": [
+      {"name": "Designing low-code AI solutions", "weight": "About 13%"},
+      {"name": "Collaborating on data and models", "weight": "About 16%"},
+      {"name": "Scaling prototypes into ML models", "weight": "About 21%"},
+      {"name": "Serving and scaling models", "weight": "About 20%"},
+      {"name": "Automating and orchestrating ML pipelines", "weight": "About 18%"},
+      {"name": "Monitoring AI solutions", "weight": "About 13%"}
+    ],
+    "studyHeading": "How to prepare for the ML Engineer exam",
+    "studyTips": [
+      {"title": "Trace a split back to the data", "body": "For a forecast, mark the last date the model can see. For a new customer, check which customers appear in each partition. Both exercises help you spot leakage."},
+      {"title": "Compare training options", "body": "Choose a dataset you know. Decide when SQL in BigQuery ML would cover the task and what extra dependency might justify a custom training image."},
+      {"title": "Follow one request", "body": "Trace a prediction from the incoming record through feature lookup, preprocessing and inference. Identify which step could delay the response under load."},
+      {"title": "Choose the right baseline", "body": "Before investigating a drift alert, write down the two distributions being compared. Decide what more you would need to measure whether prediction quality has changed."}
+    ],
+    "faqHeading": "Google Cloud ML Engineer practice questions",
+    "faqs": [
+      {"q": "How long is the certification exam?", "a": "Google allows two hours for 50 to 60 multiple-choice questions on the standard exam. Tigertest uses 50 questions on each practice test."},
+      {"q": "What score do I need to pass?", "a": "Google reports pass or fail and does not give candidates a numerical score. Its published exam information gives no percentage cutoff. Tigertest shows your raw score so you can compare attempts."},
+      {"q": "Does the exam require writing code?", "a": "The guide says coding skills are not tested directly. You may need to interpret Python or SQL snippets. Practice following what goes into a model and what comes out."},
+      {"q": "Why does the guide refer to Agent Platform?", "a": "Google updated the guide when Vertex AI became Gemini Enterprise Agent Platform. This practice uses the guide's shorter name, Agent Platform, for those services."},
+      {"q": "Is the practice in English?", "a": "Yes. These questions follow the English guide for the standard certification exam. Google also offers the certification exam in Japanese."},
+      {"q": "Are these official exam questions?", "a": "Tigertest wrote all 200 questions independently using the public outline and technical documentation. Google does not sponsor or endorse this material. The scenarios and scores cannot predict your certification result."}
+    ],
+    "ctaHeading": "Try a Google Cloud ML scenario",
+    "ctaText": "Start free with data preparation and model selection, or try a mixed test."
+  }
+}

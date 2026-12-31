@@ -3,6 +3,7 @@
 
 export const ADMIN_EMAILS: string[] = [
   'john@johnbrophy.net',
+  'brophenator@gmail.com',
 ];
 
 export function isAdminEmail(email: string | null | undefined): boolean {

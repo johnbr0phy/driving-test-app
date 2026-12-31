@@ -46,6 +46,17 @@ Use further four-exam batches as needed. In cloud do not run
    be read, mark the pick failed with the reason. Never write from prep sites or memory.
 7. **Stop means stop.** Commit what is complete, push, and report done / half built / not started.
 
+### Minimum size for every new bank
+
+Plan **at least 200 distinct, reviewed questions per exam and per state version** in both
+engines. For a short exam, add forms or drills. If there is too little official material,
+defer the exam and select another. Reusing questions across forms, changing their IDs or
+reordering the choices cannot increase the count. Keep stems and answers short.
+
+The full fast-build check with `--new` checks the planned pool. Final private verification
+and the pre-push and CI evidence checks count the actual questions. The minimum applies to
+new banks. Existing exams can still receive corrections and translations.
+
 ## Codex fast-build for v1
 
 1. Check for an existing family and jurisdiction before reserving an ID. Run the duplicate

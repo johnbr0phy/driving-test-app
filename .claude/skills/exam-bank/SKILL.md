@@ -305,9 +305,13 @@ quick, fixing 180 is a rewrite.
 
 ## 3. Validate
 
+Every new bank, including a pilot or state version, needs at least 200 distinct reviewed
+questions. Use extra forms or drills for short papers. Defer any exam that cannot reach 200
+from official sources. This floor also applies across all files of a v2 exam.
+
 ```bash
 python3 -I .claude/skills/exam-bank/scripts/validate_bank.py data/<file>.json \
-  --pool forkBasics=40 --pool forkStability=48 ...      # add --rows N for a pilot smaller than 200
+  --pool forkBasics=40 --pool forkStability=48 ...      # use --rows N for a different full pool size
 ```
 
 It checks the schema, pools, ID sequence, key/index agreement, letter balance, banned phrases,

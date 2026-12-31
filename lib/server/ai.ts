@@ -1,6 +1,6 @@
 import type { Firestore } from 'firebase-admin/firestore';
 import { HAIKU_PRICES, SONNET_PRICES, PRICES, usageCostUsd } from '@/lib/apiBudget';
-import { AiUnavailable, mayFallback, type Provider } from '@/lib/ai/budget';
+import { AiRejected, AiUnavailable, mayFallback, type Provider } from '@/lib/ai/budget';
 import { toResponses, fromResponses, type Ask, type Reply } from '@/lib/ai/protocol';
 import { AiLedger } from '@/lib/server/aiBudget';
 
@@ -87,7 +87,7 @@ export class AiSession {
         if (res.status < 500 && res.status !== 408) { await settle(0); this.heldUsd -= reserveUsd; }
         const errorBody = await res.text();
         const creditError = res.status === 400 && /credit balance|insufficient.quota|billing/i.test(errorBody);
-        if (!mayFallback(res.status) && !creditError) throw new Error(`${provider} rejected the request (${res.status})`);
+        if (!mayFallback(res.status) && !creditError) throw new AiRejected(provider, res.status);
         this.disabled.add(provider); unavailable = `${provider} unavailable (${res.status})`; continue;
       }
       const raw = await res.json();

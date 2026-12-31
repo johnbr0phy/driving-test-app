@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gh200Build: "Workflow design",
+    gh200Debug: "Runs and troubleshooting",
+    gh200Create: "Custom actions",
+    gh200Manage: "Enterprise administration",
+    gh200Protect: "Security and efficiency",
     ms700Network: "Network Planning",
     ms700Security: "Security & Compliance",
     ms700Governance: "Governance & Lifecycle",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh200: {
+    answer:
+      "GH-200 is the GitHub Actions certification exam. Microsoft allows 100 minutes and lists 700 as the passing score. Each practice test shows your number correct out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-200, GitHub Actions" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-200 study guide for January 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-200 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200" },
+  },
   ms700: {
     answer:
       "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",

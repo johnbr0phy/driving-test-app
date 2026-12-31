@@ -2,6 +2,77 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ieppllaw",
+      "region": "IE",
+      "name": "Irish PPL(A) Air Law P10",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplmet",
+        "iepplnav",
+        "iepplperf"
+      ],
+      "search": [
+        "IAA P10",
+        "Irish PPL air law",
+        "Ireland PPL law"
+      ],
+      "notDuplicate": "P10 is a separately scheduled Irish PPL(A) law paper covering Irish and EU law. UK PPL Air Law covers a different jurisdiction."
+    },
+    {
+      "id": "iepplflight",
+      "region": "IE",
+      "name": "Irish PPL(A) Principles of Flight P50",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplmet",
+        "iepplnav",
+        "iepplperf"
+      ],
+      "search": [
+        "IAA P50",
+        "Irish principles of flight",
+        "Ireland PPL principles"
+      ],
+      "notDuplicate": "P50 is the separately scheduled Irish PPL(A) aerodynamics assessment. The Irish flight planning and navigation exams have their own subject codes."
+    },
+    {
+      "id": "gh100",
+      "region": "GLOBAL",
+      "name": "GitHub Administration (GH-100)",
+      "owner": "GitHub",
+      "engine": "v1",
+      "siblings": [
+        "gh200",
+        "gh300",
+        "gh900"
+      ],
+      "search": [
+        "GH-100",
+        "GitHub admin"
+      ],
+      "notDuplicate": "The GitHub Administration credential covers platform and organization operations, separate from Actions, Copilot and Foundations."
+    },
+    {
+      "id": "gh500",
+      "region": "GLOBAL",
+      "name": "GitHub Advanced Security (GH-500)",
+      "owner": "GitHub",
+      "engine": "v1",
+      "siblings": [
+        "gh200",
+        "gh300",
+        "gh900"
+      ],
+      "search": [
+        "GH-500",
+        "GHAS",
+        "GitHub security"
+      ],
+      "notDuplicate": "The GH-500 assessment covers managing repository safeguards and code security in GitHub. The Australian Security Licence Course is for physical security personnel."
+    },
+    {
       "id": "usmnn",
       "name": "Maternal Newborn Nursing (RNC-MNN)",
       "owner": "National Certification Corporation",

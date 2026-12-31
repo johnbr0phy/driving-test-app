@@ -185,6 +185,18 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    az140Network: "Network paths and session connectivity",
+    az140Storage: "Profile storage design and permissions",
+    az140Design: "Pool design, licensing and capacity",
+    az140Hosts: "Host deployment and assignment",
+    az140Images: "Image preparation and lifecycle",
+    az140Access: "Identity, access and sign-in",
+    az140Security: "Session host and data protection",
+    az140Profiles: "FSLogix profile configuration",
+    az140Devices: "Client devices and session behavior",
+    az140Apps: "RemoteApp and application delivery",
+    az140Insights: "Diagnostics and capacity management",
+    az140Recovery: "Servicing and disaster recovery",
     usmnnBirth: "Pregnancy and birth risks",
     usmnnRecovery: "Postpartum physical changes",
     usmnnCare: "Comfort and recovery care",

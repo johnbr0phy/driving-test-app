@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  az140: {
+    answer:
+      "AZ-140 is the exam for the Microsoft Azure Virtual Desktop Specialty certification. Microsoft lists 100 minutes for the proctored exam, which may include interactive tasks. Passing requires a scaled score of at least 700.",
+    rows: [
+      { label: "Exam", value: "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft AZ-140 English study guide effective July 20, 2026, certification listing and exam scoring guidance, checked December 31, 2026",
+    source: { name: "Microsoft AZ-140 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140" },
+  },
   usmnn: {
     answer:
       "The National Certification Corporation gives maternal newborn nursing candidates three hours for 175 multiple-choice questions. Candidates choose one answer from three options. The certifier scores 150 questions and includes 25 unscored questions for pretesting.",

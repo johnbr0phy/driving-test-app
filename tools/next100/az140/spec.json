@@ -1,0 +1,281 @@
+{
+  "id": "az140",
+  "stateCode": "AZ140",
+  "idBase": 7672500,
+  "slug": "/az-140",
+  "landingPath": "/az-140-practice-test",
+  "bankFile": "data/az140-questions.json",
+  "sourcesDir": "tools/next100/az140",
+  "name": "AZ-140 Practice Test",
+  "shortName": "AZ-140",
+  "examLabel": "Microsoft AZ-140 exam",
+  "fullName": "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop",
+  "questionIdPrefix": "AZ140-",
+  "icon": "cpu",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The July 20, 2026 English guide gives ranges of 40-45%, 15-20%, 20-25% and 10-15%. Four independent papers use 22/9/12/7 items, respectively. All four shares lie within the ranges. Practice scores are raw. Microsoft requires a scaled 700.",
+  "categories": [
+    {
+      "key": "az140Network",
+      "label": "Network paths and session connectivity",
+      "perTest": 5,
+      "segment": "NET"
+    },
+    {
+      "key": "az140Storage",
+      "label": "Profile storage design and permissions",
+      "perTest": 4,
+      "segment": "STO"
+    },
+    {
+      "key": "az140Design",
+      "label": "Pool design, licensing and capacity",
+      "perTest": 4,
+      "segment": "PLN"
+    },
+    {
+      "key": "az140Hosts",
+      "label": "Host deployment and assignment",
+      "perTest": 5,
+      "segment": "HST"
+    },
+    {
+      "key": "az140Images",
+      "label": "Image preparation and lifecycle",
+      "perTest": 4,
+      "segment": "IMG"
+    },
+    {
+      "key": "az140Access",
+      "label": "Identity, access and sign-in",
+      "perTest": 5,
+      "segment": "IAM"
+    },
+    {
+      "key": "az140Security",
+      "label": "Session host and data protection",
+      "perTest": 4,
+      "segment": "SEC"
+    },
+    {
+      "key": "az140Profiles",
+      "label": "FSLogix profile configuration",
+      "perTest": 4,
+      "segment": "FSL"
+    },
+    {
+      "key": "az140Devices",
+      "label": "Client devices and session behavior",
+      "perTest": 4,
+      "segment": "EXP"
+    },
+    {
+      "key": "az140Apps",
+      "label": "RemoteApp and application delivery",
+      "perTest": 4,
+      "segment": "APP"
+    },
+    {
+      "key": "az140Insights",
+      "label": "Diagnostics and capacity management",
+      "perTest": 4,
+      "segment": "MON"
+    },
+    {
+      "key": "az140Recovery",
+      "label": "Servicing and disaster recovery",
+      "perTest": 3,
+      "segment": "REC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Infrastructure",
+      "categories": [
+        "az140Network",
+        "az140Storage",
+        "az140Design",
+        "az140Hosts",
+        "az140Images"
+      ]
+    },
+    {
+      "name": "Identity and security",
+      "categories": [
+        "az140Access",
+        "az140Security"
+      ]
+    },
+    {
+      "name": "Profiles, devices and apps",
+      "categories": [
+        "az140Profiles",
+        "az140Devices",
+        "az140Apps"
+      ]
+    },
+    {
+      "name": "Monitoring and recovery",
+      "categories": [
+        "az140Insights",
+        "az140Recovery"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AZ-140 progress and review missed questions",
+    "trainingSub": "Pick one of four skill areas to study. Review the explanations, then return to the questions you missed.",
+    "testsHeading": "Four AZ-140 practice tests with 50 questions each",
+    "heroSubs": [
+      "Start with Infrastructure or try a mixed AZ-140 test.",
+      "Check how your host pool settings affect users.",
+      "Work through the cases you missed before your next test.",
+      "Try another mixed test to check your progress.",
+      "You finished every step. Review missed questions by topic."
+    ],
+    "sourceLine": "Independent AZ-140 practice using the July 2026 outline. Technical guidance adapted from Microsoft and contributors, MicrosoftDocs/azure-docs, CC BY 4.0. Original scenarios and explanations."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 18,
+    "saturation": 100,
+    "lightness": 6,
+    "comment": "Azure Virtual Desktop in dark rust"
+  },
+  "catalog": {
+    "blurb": "Prepare for Microsoft AZ-140 with 200 questions on Azure Virtual Desktop. Plan host pools, fix sign-in issues and troubleshoot slow sessions across four mixed tests.",
+    "org": "Microsoft Azure Virtual Desktop Specialty",
+    "group": "IT certifications",
+    "aliases": "az-140 az 140 az140 microsoft azure virtual desktop specialty administrator configuring and operating microsoft avd",
+    "searchCases": [
+      [
+        "az-140",
+        "GLOBAL"
+      ],
+      [
+        "az140",
+        "GLOBAL"
+      ],
+      [
+        "azure virtual desktop",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "az104",
+      "az305",
+      "dp300"
+    ]
+  },
+  "facts": {
+    "answer": "AZ-140 is the exam for the Microsoft Azure Virtual Desktop Specialty certification. Microsoft lists 100 minutes for the proctored exam, which may include interactive tasks. Passing requires a scaled score of at least 700.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop"
+      },
+      {
+        "label": "Time",
+        "value": "100 minutes listed by Microsoft"
+      },
+      {
+        "label": "Format",
+        "value": "Proctored, with possible interactive tasks"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 or higher on a 1 to 1,000 scale"
+      }
+    ],
+    "basedOn": "the Microsoft AZ-140 English study guide effective July 20, 2026, certification listing and exam scoring guidance, checked December 31, 2026",
+    "source": {
+      "name": "Microsoft AZ-140 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140"
+    }
+  },
+  "landing": {
+    "title": "Free AZ-140 Practice Test 2027",
+    "metaDescription": "Try 200 original AZ-140 practice questions for Microsoft Azure Virtual Desktop. Study by skill area or take four 50-question tests with explanations.",
+    "description": "Practice for the Microsoft Azure Virtual Desktop Specialty exam with four mixed AZ-140 tests. Work through deployment, access and recovery decisions with an explanation for every answer.",
+    "keywords": "AZ-140 practice test, AZ140, Microsoft Azure Virtual Desktop Specialty, AVD exam, AZ-140 questions",
+    "currency": "USD",
+    "subtitle": "From a missing app to a slow sign-in, solve Azure Virtual Desktop problems with 200 AZ-140 questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original AZ-140 questions in English",
+      "Four mixed tests with 50 questions each",
+      "Four training sets using the same questions",
+      "Explanations and raw practice scores",
+      "All four Microsoft skill areas on each test"
+    ],
+    "howTrain": "Start with a skill area. Follow a user from sign-in to the desktop and decide what to change when the connection, profile or app behaves unexpectedly. Review missed questions as you go.",
+    "howTest": "Each mixed test uses 50 different questions from the training sets. Choose one answer. Check your result and read the explanations for decisions you want to revisit.",
+    "blueprintHeading": "What AZ-140 covers",
+    "blueprintIntro": "The 2027 practice edition follows the Microsoft English outline effective July 20, 2026. Each test includes 22 questions on infrastructure, nine on identity and security, 12 on user environments and apps, and seven on monitoring and maintenance.",
+    "contentAreas": [
+      {
+        "name": "Azure Virtual Desktop infrastructure",
+        "weight": "40-45%"
+      },
+      {
+        "name": "Identity and security",
+        "weight": "15-20%"
+      },
+      {
+        "name": "User environments and apps",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Monitoring and maintenance",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to prepare for AZ-140",
+    "studyTips": [
+      {
+        "title": "Trace a connection",
+        "body": "Draw the path from the client to the gateway and session host. Mark where a firewall or proxy could interrupt the connection."
+      },
+      {
+        "title": "Separate access decisions",
+        "body": "Check who can see a published application and who can sign in to its host. Each decision has its own permissions."
+      },
+      {
+        "title": "Follow the profile",
+        "body": "Imagine a worker signing in to a different host after lunch. Identify which files must follow them and where those files live."
+      },
+      {
+        "title": "Check capacity before scaling",
+        "body": "Multiply available hosts by their session limit for nominal capacity. Repeat the calculation after taking one host offline."
+      }
+    ],
+    "faqHeading": "AZ-140 practice test questions",
+    "faqs": [
+      {
+        "q": "Which certification does AZ-140 cover?",
+        "a": "AZ-140 covers configuring and operating Microsoft Azure Virtual Desktop. It leads to the Microsoft Azure Virtual Desktop Specialty certification."
+      },
+      {
+        "q": "How long is the AZ-140 exam?",
+        "a": "Microsoft lists 100 minutes for the proctored assessment. Allow extra time for check-in. Your exam may include interactive tasks."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "Microsoft requires 700 or higher on a 1 to 1,000 scale. Your practice results show how many answers you got right. They cannot predict your scaled exam score."
+      },
+      {
+        "q": "How many practice questions are there?",
+        "a": "There are 200 distinct questions. The four mixed tests each contain 50 questions. Topic training arranges the same questions by skill."
+      },
+      {
+        "q": "Are these official Microsoft questions?",
+        "a": "No. Tigertest writes independent practice scenarios. The 2027 edition follows the English outline effective July 20, 2026. Check the Microsoft study guide for changes before your appointment."
+      }
+    ],
+    "ctaHeading": "Try an AZ-140 practice test",
+    "ctaText": "Choose a 50-question test or review one topic at a time."
+  }
+}

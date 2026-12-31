@@ -71,6 +71,16 @@ export const HAIKU_PRICES: typeof PRICES = {
   webSearch: 0.01,
 };
 
+/** Haiku 5.5 when the whole prompt, cached parts included, is over HAIKU_LONG_TOKENS. */
+export const HAIKU_LONG_TOKENS = 100_000;
+export const HAIKU_LONG_PRICES: typeof PRICES = {
+  input: 0.5,
+  output: 2.5,
+  cacheWrite: 0.625,
+  cacheRead: 0.05,
+  webSearch: 0.01,
+};
+
 export interface MonthSpend {
   totalUsd: number;
   jobs: Record<string, number>;

@@ -47,6 +47,55 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh500: {
+    answer:
+      "GH-500 is the GitHub Advanced Security certification exam. Microsoft allows 100 minutes and requires a scaled score of at least 700. Tigertest shows how many answers you got right out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-500, GitHub Advanced Security" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "July 2026 English GH-500 guide, Microsoft Learn certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-500 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500" },
+  },
+  gh100: {
+    answer:
+      "GH-100 is the GitHub Administration certification exam. You have 100 minutes for the proctored assessment. The passing score is 700 on a scale of 1 to 1,000.",
+    rows: [
+      { label: "Exam", value: "GH-100, GitHub Administration" },
+      { label: "Language", value: "English" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft Learn GH-100 study guide for July 2026, certification and scoring pages, and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-100 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100" },
+  },
+  iepplflight: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Principles of Flight questions. The pass mark is 75%. Aim for 15 correct answers on each practice paper.",
+    rows: [
+      { label: "Exam", value: "P50 Principles of Flight" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  ieppllaw: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 30 minutes for the PPL Air Law paper. The pass mark is 75%. Aim for at least 15 correct answers on each equally weighted practice paper.",
+    rows: [
+      { label: "Exam", value: "P10 Air Law" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   pcdbe: {
     answer:
       "Google allows two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Database Engineer exam. A proctor supervises the session online or at a test center. Google reports pass or fail.",

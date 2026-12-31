@@ -1,4 +1,6 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  gh500: { title: "GitHub Advanced Security GH-500", description: "Review GitHub security settings, prioritize alerts and choose how to fix them in four 50-question tests." },
+  gh100: { title: "GitHub Administration GH-100", description: "Practice access decisions, enterprise policies, runner management and usage reporting in four 50-question tests." },
   pcdbe: { description: "Practice 200 Google Cloud database decisions, from choosing a replica location to reversing a live migration." },
   pcse: { description: "Practice 200 Google Cloud security decisions, from approving temporary access to choosing an audit trail." },
   gcppcd: { description: "Practice for Google Cloud Professional Cloud Developer with 200 original questions on designing, building, deploying and troubleshooting applications." },

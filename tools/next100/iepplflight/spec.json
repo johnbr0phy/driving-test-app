@@ -1,0 +1,337 @@
+{
+  "id": "iepplflight",
+  "stateCode": "IEPPLFLIGHT",
+  "idBase": 2384300,
+  "slug": "/ireland-ppl-principles-of-flight",
+  "landingPath": "/ireland-ppl-principles-of-flight-practice-test",
+  "bankFile": "data/ireland-ppl-principles-of-flight-questions.json",
+  "sourcesDir": "tools/next100/iepplflight",
+  "name": "Ireland PPL Principles of Flight Practice Test",
+  "shortName": "Ireland PPL Principles of Flight",
+  "examLabel": "PPL(A) Principles of Flight P50",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Principles of Flight P50",
+  "questionIdPrefix": "IEPFLT-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations lists P50 Principles of Flight. FCL.025 sets a 75% pass mark. AMC1 FCL.210 and FCL.215, section 5.1, covers aeroplanes. Each practice paper draws one item from each of twenty subtopics. This is an editorial mix.",
+  "categories": [
+    {
+      "key": "iePofAirflow",
+      "label": "Airflow, lift and drag",
+      "perTest": 4,
+      "segment": "AER"
+    },
+    {
+      "key": "iePofStall",
+      "label": "Stalls and changes to the wing",
+      "perTest": 4,
+      "segment": "STL"
+    },
+    {
+      "key": "iePofControls",
+      "label": "Stability and control",
+      "perTest": 4,
+      "segment": "CTL"
+    },
+    {
+      "key": "iePofLimits",
+      "label": "Speed limits, loads and propellers",
+      "perTest": 4,
+      "segment": "LIM"
+    },
+    {
+      "key": "iePofMechanics",
+      "label": "Forces in flight",
+      "perTest": 4,
+      "segment": "MEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Airflow, lift and drag",
+      "categories": [
+        "iePofAirflow"
+      ]
+    },
+    {
+      "name": "Stalls and changes to the wing",
+      "categories": [
+        "iePofStall"
+      ]
+    },
+    {
+      "name": "Stability and control",
+      "categories": [
+        "iePofControls"
+      ]
+    },
+    {
+      "name": "Speed limits, loads and propellers",
+      "categories": [
+        "iePofLimits"
+      ]
+    },
+    {
+      "name": "Forces in flight",
+      "categories": [
+        "iePofMechanics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your P50 results and review missed questions",
+    "trainingSub": "Choose a topic and sketch the forces before revealing the answer.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with airflow over a wing.",
+      "Work out what changes at the stall.",
+      "Trace the effect of each control.",
+      "Try a complete P50 practice paper.",
+      "All fifteen steps complete. Review the forces behind each missed question."
+    ],
+    "sourceLine": "Based on the IAA P50 paper format and the EASA private pilot aeroplane syllabus."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 9,
+    "saturation": 100,
+    "lightness": 6,
+    "comment": "Deep red for Ireland PPL Principles of Flight"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise lift, stalls, control forces and turns with ten short papers for the Irish PPL(A) P50 exam.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl p50 principles of flight easa aeroplane aerodynamics private pilot licence lift drag",
+    "searchCases": [
+      [
+        "iaa p50",
+        "IE"
+      ],
+      [
+        "ppl principles of flight",
+        "IE"
+      ],
+      [
+        "irish ppl aerodynamics",
+        "IE"
+      ],
+      [
+        "ireland principles of flight",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplnav",
+      "iepplperf",
+      "iepplmet"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Principles of Flight questions. The pass mark is 75%. Aim for 15 correct answers on each practice paper.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P50 Principles of Flight"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Principles of Flight Practice Test 2027 - IAA P50",
+    "metaDescription": "Prepare for the Irish PPL(A) Principles of Flight exam with 200 original questions on lift, control, stalls and turns. Try ten 20-question practice papers.",
+    "description": "How does a steeper turn affect stall speed? Trace what changes when a pilot moves a control, adjusts power or banks an aeroplane.",
+    "keywords": "Irish PPL principles of flight practice test, Ireland P50, IAA aerodynamics questions, EASA PPL(A) principles of flight",
+    "currency": "EUR",
+    "subtitle": "Explore lift, drag and the forces in a turn with 200 original Irish PPL(A) P50 questions. Free to start, no account needed.",
+    "featureList": [
+      "Ten papers of 20 questions",
+      "Five topics for ground school revision",
+      "Explanations for all 200 answers"
+    ],
+    "howTrain": "Pick one area. Sketch the forces and predict the change before you choose an answer.",
+    "howTest": "Allow 30 minutes per paper. Aim for 15 correct answers, then check the reasoning behind each mistake.",
+    "blueprintHeading": "What each practice paper covers",
+    "blueprintIntro": "The IAA gives the time and number of questions. Tigertest groups the EASA aeroplane syllabus into five equally weighted study areas for practice.",
+    "contentAreas": [
+      {
+        "name": "Airflow, lift and drag",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Stalls and changes to the wing",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Stability and control",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Speed limits, loads and propellers",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Forces in flight",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to work through a flight problem",
+    "studyTips": [
+      {
+        "title": "Draw the relative airflow",
+        "body": "Mark the flight path and the wing chord. Measure the angle of attack from the relative airflow."
+      },
+      {
+        "title": "Identify what stays fixed",
+        "body": "Check whether the question holds speed, height or power constant. A level turn and a descending turn can require different lift."
+      },
+      {
+        "title": "Separate speed from direction",
+        "body": "An aeroplane can accelerate without gaining speed. Draw the force that changes its direction in a turn."
+      },
+      {
+        "title": "Check the units",
+        "body": "Use the same units throughout a calculation. Keep indicated airspeed, true airspeed and groundspeed separate."
+      }
+    ],
+    "faqHeading": "Irish PPL Principles of Flight questions",
+    "faqs": [
+      {
+        "q": "How long is the IAA P50 exam?",
+        "a": "The IAA lists 20 questions in 30 minutes for the aeroplane Principles of Flight paper. That allows about 90 seconds per question."
+      },
+      {
+        "q": "How many answers do I need to pass?",
+        "a": "FCL.025 requires 75% of the marks for each subject. That means 15 correct answers on each 20-question Tigertest paper."
+      },
+      {
+        "q": "Is P50 on the Irish 2027 schedule?",
+        "a": "The IAA publishes a 2027 PPL calendar and lists Principles of Flight as a separate subject. Check the current dates with your training organisation."
+      },
+      {
+        "q": "Should I use the example speeds when flying?",
+        "a": "These numbers are for practice only. Use the approved flight manual for your specific aeroplane and follow the guidance from your instructor."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these questions independently for ground school revision. They are separate from the IAA examination."
+      }
+    ],
+    "ctaHeading": "Try a P50 question",
+    "ctaText": "Predict what the aeroplane will do, then check the explanation.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL aeroplane principles of flight"
+  },
+  "cyclicTestPools": {
+    "iePofAirflow": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePofStall": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePofControls": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePofLimits": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePofMechanics": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

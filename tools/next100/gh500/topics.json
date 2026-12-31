@@ -1,0 +1,357 @@
+{
+  "_": "The July 2026 English GH-500 outline gives 15-20% each to domains 1, 2, 3 and 5 and 10-15% each to domains 4 and 6. Each 50-question form uses 9, 9, 9, 7, 9 and 7 questions in guide order. Practice scores count correct answers. Each of the four forms covers every topic once. The target is 40 applied cases per form and the minimum is 30. Count cases manually using decisions with two or more relevant constraints. The automated case check looks for clinical roles.",
+  "caseMinimumPerForm": 30,
+  "caseTargetPerForm": 40,
+  "topics": [
+    {
+      "name": "Product entitlements",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Public and private coverage",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Preventive controls and timing",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Alert handling and ownership",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Visibility in security overview",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Dashboard scope and trends",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Remediation priorities and results",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Prevention and policy checks",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Security event records",
+      "group": 1,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Secret Protection rollout",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Actions log protection",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Notification routing",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Validity checks and data handling",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Secret alert interpretation",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Remediation and disposition",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Push protection and review",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Custom pattern controls",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Pattern changes and exclusions",
+      "group": 2,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Dependency graph evidence",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Inventory and SBOM exchange",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Dependency review integrations",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "License and merge policy",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Risk scores and prioritization",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Dependabot triage and reopening",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Security update decisions",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Grouping and update boundaries",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Assignments and notifications",
+      "group": 3,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "CodeQL setup decisions",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Result exchange and external tools",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Interpreting tool health and coverage",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Alert grouping and classification",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Pull request reporting and merge rules",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Remediation records across branches",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Fix proposals and validation",
+      "group": 4,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Advisory records and alert eligibility",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "CVEs and publication",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Private report collaboration",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Authority over advisories and merges",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Code campaign scope",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Campaign ownership and workload",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Remediation progress and automation",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Dismissal and remediation decisions",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Risk controls before and after merge",
+      "group": 5,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Configuration rollout and defaults",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Enforcement limits",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Configuration status and recovery",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Repository groups and license usage",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Code Security administration",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Authority and exceptions",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Platform and service boundaries",
+      "group": 6,
+      "target": 4,
+      "min": 3,
+      "max": 5
+    }
+  ]
+}

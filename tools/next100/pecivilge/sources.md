@@ -38,6 +38,8 @@ Fact tags identify the document below and the one-based page in the linked PDF, 
 - [PAV - FHWA NHI-05-037, Geotechnical Aspects of Pavements, May 2006](https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf), fetched 2026-12-31. Pavement layers, moisture control, treatment, construction and field tests.
 - [SM - Department of Defense UFS 3-220-10, Soil Mechanics, January 16, 2026](https://www.wbdg.org/FFC/DOD/UFC/ufs_3_220_10_2026.pdf), fetched 2026-12-31. Stable mechanics, instrumentation, groundwater and slope analysis. This informational supplement sets no binding exam criteria.
 - [SM22 - Department of Defense archived UFC 3-220-10, Soil Mechanics, February 1, 2022](https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_220_10_2022.pdf), fetched 2026-12-31. Earlier treatment of soil mechanics and seepage. Used to check continuity of principles only.
+- [G4 mirror - FHWA IF-99-015, GEC 4, June 1999, FHWA publication server](https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf), fetched 2026-12-31. Same report as G4 above. Tributary anchor loads, vertical anchor components and bond length.
+- [USGS Water-Supply Paper 2220, Basic Ground-Water Hydrology, Heath, 1983 (revised printing)](https://pubs.usgs.gov/wsp/2220/report.pdf), fetched 2026-12-31. Darcy's law, layered conductivity and flow nets.
 
 ```source-review
 [

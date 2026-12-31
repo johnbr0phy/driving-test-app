@@ -11,10 +11,11 @@ Q = [
      "USD 18,910.67", ["USD 19,187.10", "USD 17,923.72", "USD 19,490.04"],
      "The first coupon earns seven years of interest and the eighth earns none. Add redemption to the accumulated coupons to get 12,000 + 750[(1.04)^8 - 1]/0.04 = 18,910.67.",
      "F085 FM 4(a,b) reinvestment, N p.1, C pp.9,19, D (2.1)"),
-    ("A new 12-year bond pays 6% annual coupons and redeems at 105% of face. What face value costs 14,000 at 7% yield?",
-     "USD 14,849.80", ["USD 15,207.92", "USD 14,938.56", "USD 14,755.98"],
-     "Each unit of face pays 0.06 annually and 1.05 at redemption. Divide 14,000 by 0.06[1 - (1.07)^(-12)]/0.07 + 1.05/(1.07)^12 to get 14,849.80. The coupon rate applies to face value.",
-     "F072 FM 4(a,b) coupon and redemption, N pp.1-2, C pp.19-20"),
+    ("Two bonds share the same term and annual yield, and each redeems at 10,000. Annual coupons of 500 and 800 give prices of 9,321.88 and 11,864.84 respectively. What is the yield?",
+     "5.800% per year",
+     ["5.364% per year", "5.000% per year", "6.500% per year"],
+     "The bonds differ only by 300 a year, so the annuity factor is (11,864.84 - 9,321.88)/300 = 8.476533. Then discounted redemption is 9,321.88 - 500(8.476533) = 5,083.61, a discount factor of 0.508361. The annuity factor also equals (1 - 0.508361)/i, so i = 5.800%.",
+     "F072 FM 4(a,b) coupon and redemption, N pp.1-2, C pp.19-20 and F071 price, F016 annuity factor"),
     ("At 5% yield, what premium amortizes on opening book value 18,750 with annual coupon 1,200?",
      "USD 262.50",
      ["USD 307.14", "USD 250.00", "USD 322.50"],
@@ -29,10 +30,11 @@ Q = [
      "USD 580.93", ["USD 556.00", "USD 538.93", "USD 577.51"],
      "The coupon covers 500 of annual yield on redemption plus an annuity worth 840. The coupon is 500 + 840(0.05)/[1 - (1.05)^(-15)] = 580.93.",
      "F073 FM 4(b) price and terms, C pp.19-20, D (2.1), i a(n)=1-v^n"),
-    ("At 6% purchase yield, book value after a 720 annual coupon is 12,650. What was opening book value?",
-     "USD 12,613.21", ["USD 12,653.96", "USD 12,689.00", "USD 12,611.00"],
-     "Reverse the book value update. Add back the coupon before discounting, giving (12,650 + 720)/1.06 = 12,613.21.",
-     "F079 FM 4(b) book value, B pp.15-16, C p.21, D (2.1)"),
+    ("A bond pays annual coupons of 800. Just after coupon two its book value is 12,000, and coupon three then amortizes 200 of premium. How much premium did the first two coupons amortize together?",
+     "USD 371.88",
+     ["USD 400.00", "USD 430.50", "USD 190.48"],
+     "Coupon three contains 800 - 200 = 600 of interest, so the yield is 600/12,000 = 5%. Amortization grows 5% each year, so coupon two amortized 200/1.05 = 190.48 and coupon one 200/1.05^2 = 181.41. Together they amortized 371.88 before rounding each part.",
+     "F079 FM 4(b) book value, B pp.15-16, C p.21, D (2.1) and F080 write-down, F082 growth of amortization"),
     ("An investor pays 7,280 for five annual coupons of 430 and redemption of 7,500. Reinvesting at 4%, what annual effective return results?",
      "6.188% per year", ["6.438% per year", "6.389% per year", "7.003% per year"],
      "Accumulate the five coupons at 4% and add 7,500 for a terminal value of 7,500 + 430[(1.04)^5 - 1]/0.04. Divide by 7,280, take the fifth root and subtract one to obtain 6.188%.",
@@ -46,10 +48,11 @@ Q = [
      ["USD 140.94", "USD 171.42", "USD 122.22"],
      "Seven payments remain at the start of year 3. Subtract the coupon from interest on that opening book value. The increase is [12,000(0.07) - 630]/(1.07)^7 = 130.78.",
      "F081 FM 4(b) accumulation, C p.21, B pp.15-16, D (2.1)"),
-    ("A 15-year bond pays 410 annually and redeems for 8,200 at maturity or any coupon date from year 6. To the nearest cent, what maximum price assures 7%?",
-     "USD 6,706.30", ["USD 7,418.29", "USD 6,765.74", "USD 6,557.70"],
-     "The coupon is below 7% of 8,200, so delaying redemption lowers value at the target yield. Maturity gives the smallest value, 410[1 - (1.07)^(-15)]/0.07 + 8,200/(1.07)^15 = 6,706.30.",
-     "F091 FM 4(c), C pp.19-20, D (2.1) difference of sums"),
+    ("A new ten-year 10,000 par bond pays 350 semiannually. It is callable at 10,400 on coupons 10 through 14, and at par from coupon 15 on. What greatest premium over par assures 6% nominal yield compounded semiannually?",
+     "USD 597",
+     ["USD 724", "USD 854", "USD 427"],
+     "The half-year yield is 3%. The coupon exceeds 3% of either redemption amount, so the earliest date in each block gives its lowest price. At coupon 10 the price is 350(8.530203) + 10,400(0.744094) = 10,724.15. At coupon 15 it is 350(11.937935) + 10,000(0.641862) = 10,596.90. The lower price binds, so the premium is 597.",
+     "F091 FM 4(c), C pp.19-20, D (2.1) difference of sums and F090 lowest price, F093 differing call amounts"),
     ("A bond costs 9,320 for eight annual coupons of 470 plus 10,000 redemption. What annual yield applies?",
      "5.786% per year", ["5.914% per year", "6.085% per year", "5.955% per year"],
      "Solve 9,320 = 470[1 - (1 + i)^(-8)]/i + 10,000/(1 + i)^8 for i. The yield is 5.786%. Spreading the discount evenly over eight years misses compound interest.",
@@ -68,10 +71,11 @@ Q = [
      "USD 11,099.17", ["USD 11,033.67", "USD 11,161.08", "USD 11,163.67"],
      "The half-year yield is j = (1.07)^(1/2) - 1. Value 12 coupons and redemption as 320[1 - (1 + j)^(-12)]/j + 12,000/(1.07)^6 = 11,099.17.",
      "F076 FM 4(b) yield and term, C pp.6-7,19-20, B p.15"),
-    ("A ten-year bond pays 850 annually and redeems at 12,000. At 5% purchase yield, how much premium amortizes in the first four years?",
-     "USD 661.51", ["USD 848.06", "USD 694.59", "USD 729.32"],
-     "At issue ten payments remain and after four coupons six remain. The coupon exceeds yield on redemption by 850 - 600 = 250. The book value falls by 250[(1.05)^(-6) - (1.05)^(-10)]/0.05 = 661.51.",
-     "F083 FM 4(b) amortization, B pp.15-16, C p.21"),
+    ("A new ten-year 20,000 par bond pays 8% nominal semiannual coupons and is bought to yield 6% nominal compounded semiannually. After premium amortization, how much interest income is earned in years 4 and 5 combined?",
+     "USD 2,647",
+     ["USD 3,200", "USD 2,400", "USD 3,753"],
+     "Coupons are 800 and required interest on par is 600, so premium with n coupons left is 200 times the 3% annuity factor. Six coupons precede year 4, leaving 14, and ten remain after year 5. Premium falls from 200(11.296073) = 2,259.21 to 200(8.530203) = 1,706.04, or 553.17. Interest income is 4(800) - 553.17 = 2,647.",
+     "F083 FM 4(b) amortization, B pp.15-16, C p.21 and F084 premium remaining, F076 semiannual coupons"),
     ("A bond pays 800 annually and redeems for 12,000 in year 9. At 5.5% yield, what year-4 call amount, excluding coupon four, leaves price unchanged?",
      "USD 12,597.84",
      ["USD 12,490.72", "USD 12,785.73", "USD 12,119.18"],
@@ -85,10 +89,11 @@ Q = [
      "66.585% of premium", ["58.333% of premium", "58.652% of premium", "49.756% of premium"],
      "The unamortized premium equals the excess coupon times the annuity factor for remaining payments. Divide the seven-payment factor by the original twelve-payment factor. The ratio is [1 - (1.06)^(-7)]/[1 - (1.06)^(-12)] = 66.585%.",
      "F084 FM 4(b) time and book value, B pp.15-16, D (2.1)"),
-    ("A bond pays 640 annually for eight years and redeems at 10,000. Coupons earn 4%. What total accumulates on sale immediately after coupon three at 6% yield?",
-     "USD 12,166.32", ["USD 12,206.00", "USD 13,066.26", "USD 12,194.52"],
-     "At sale, the three coupons have grown to 640[(1.04)^3 - 1]/0.04. Add the price of five remaining coupons and 10,000 redemption discounted at 6%. Total proceeds are 12,166.32.",
-     "F089 FM 4(b) reinvestment and market, N p.1, C pp.19-21"),
+    ("An investor pays par for a ten-year bond with 6% annual coupons, redeemable at par. Coupons are reinvested at 3%. The bond is sold just after coupon three to yield 5%. What annual effective return is earned?",
+     "7.529% per year",
+     ["5.835% per year", "8.111% per year", "4.084% per year"],
+     "Per 10,000 of par, seven coupons remain at the sale. At 5% the price is 600(5.786373) + 10,000(0.710681) = 10,578.63. The first three coupons have grown to 600(1.03^2 + 1.03 + 1) = 1,854.54. The total is 12,433.17, and (12,433.17/10,000)^(1/3) - 1 = 7.529%.",
+     "F089 FM 4(b) reinvestment and market, N p.1, C pp.19-21 and F086 compound return earned"),
     ("A seven-year bond pays 850 annually and redeems at 14,000. Yield stays at 6%. On the third coupon date, how much does value including that coupon exceed issue price?",
      "USD 828.83",
      ["USD 871.17", "USD 836.30", "USD 824.78"],
@@ -104,4 +109,23 @@ Q = [
      ["USD 546.92", "USD 616.00", "USD 892.35"],
      "Subtract discounted redemption from 11,200 and divide by the annuity factor for each date. The thresholds are about 546.9117 at the call and 722.6074 at maturity. Round the higher one up to 722.61 to cover both outcomes.",
      "F094 FM 4(b,c), D (2.1), C pp.19-20"),
+]
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+CHECKS = [
+    (round(100 * (1 - (9321.88 - 500 * (11864.84 - 9321.88) / 300) / 10000) / ((11864.84 - 9321.88) / 300), 3), 5.8),  # BND-004
+    (round(sum(200 / (1 + (800 - 200) / 12000)**k for k in (1, 2)), 2), 371.88),  # BND-008
+    (round(min(sum(350 * 1.03**-k for k in range(1, n + 1)) + (10400 if n < 15 else 10000) * 1.03**-n for n in range(10, 21)) - 10000), 597),  # BND-012
+    (round(4 * 800 - 200 * (sum(1.03**-k for k in range(1, 15)) - sum(1.03**-k for k in range(1, 11)))), 2647),  # BND-017
+    (round(100 * (((sum(600 * 1.05**-k for k in range(1, 8)) + 10000 * 1.05**-7 + sum(600 * 1.03**k for k in range(3))) / 10000)**(1 / 3) - 1), 3), 7.529),  # BND-021
 ]

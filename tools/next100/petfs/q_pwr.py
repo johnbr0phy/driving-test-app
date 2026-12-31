@@ -4,11 +4,13 @@ from math import pi, sqrt, log, exp
 
 Q = [
     # Form 1
-    ("A turbine admits 20 kg/s at 3300 kJ/kg, extracts 5 kg/s at 2900 and exhausts at 2400 kJ/kg. What adiabatic power results at negligible speeds?",
-     "15.5 MW",
-     ["18.0 MW", "13.5 MW", "16.0 MW"],
-     "All 20 kg/s pass the first stage, delivering 8 MW. The remaining 15 kg/s drop another 500 kJ/kg, adding 7.5 MW for 15.5 MW total.",
-     "F098 DOE Steam p 18, interstage take-offs, Yan 5.5"),
+    (
+        'An insulated steam turbine drives a 96%-efficient generator that must deliver 12.0 MW. Steam enters at 3350 kJ/kg. A process line takes 6.0 kg/s at 2900 kJ/kg, and the remainder exhausts at 2350 kJ/kg. With negligible velocities, what throttle flow is required?',
+        '15.8 kg/s',
+        ['14.8 kg/s', '12.5 kg/s', '18.5 kg/s'],
+        'The shaft must supply 12.0/0.96 = 12.5 MW. The extracted steam contributes 6.0 × (3350 − 2900)/1000 = 2.7 MW. Steam expanding fully delivers 1000 kJ/kg, so the other 9.8 MW needs 9.8 kg/s. Throttle flow is 9.8 + 6.0 = 15.8 kg/s. Treating the extracted steam as fully expanded gives 12.5 kg/s.',
+        'F098 DOE Steam p 18, interstage take-offs, Yan 5.5',
+    ),
     (
         'Gas expands isentropically from 1200 K total temperature at 8:1 total pressure ratio. For k=4/3 and cp=1.16 kJ/(kg·K), what specific work results?',
         '564 kJ/kg',
@@ -57,11 +59,11 @@ Q = [
         'F124 MIT 16.4, 18.5 and DOE Steam pp 7, 21, 54',
     ),
     (
-        'In a Rankine plant, successive enthalpies at pump inlet, pump outlet, turbine inlet and exhaust are 180, 200, 3200 and 2300 kJ/kg. What thermal efficiency results?',
-        '29.3%',
-        ['30.0%', '29.1%', '30.7%'],
-        'Net work is (3200 − 2300) − (200 − 180) = 880 kJ/kg. Boiler heat input starts at pump discharge, so efficiency is 880/(3200 − 200) = 29.3%.',
-        'F128 MIT 8.6, cycle efficiency',
+        'Steam enters a turbine at 3400 kJ/kg. Some is extracted at 2860 kJ/kg to an open heater, and the rest exhausts at 2300 kJ/kg. Condensate at 170 kJ/kg enters the heater, and 720 kJ/kg feedwater goes to the boiler. Neglecting pump work, what is the cycle efficiency?',
+        '36.8%',
+        ['41.0%', '34.1%', '30.5%'],
+        'The heater balance gives an extraction fraction of (720 − 170)/(2860 − 170) = 0.2045. Turbine work per kilogram of throttle steam is 540 + 0.7955 × 560 = 985.5 kJ/kg. Boiler heat is 3400 − 720 = 2680 kJ/kg, so efficiency is 36.8%. Letting all the steam reach the condenser in the work term gives 41.0%.',
+        'F128 MIT 8.6, cycle efficiency and F153 Yan 5.5, mixing chamber',
     ),
     (
         'An ideal constant-cp Brayton cycle operates between 300 and 1470 K. What condition maximizes net specific work?',
@@ -70,11 +72,13 @@ Q = [
         'At maximum net work the two intermediate temperatures equal the geometric mean of the limits. This gives √(300 × 1470) = 664 K. The arithmetic mean does not satisfy the ideal temperature ratios.',
         'F134 MIT 3.7.2, Eq 3.11 and maximum work',
     ),
-    ("A CHP plant uses 80 MW of fuel, generates 27 MW and consumes 3 MW internally. Customers use 30 of 40 MW recovered heat. What is net useful efficiency?",
-     "67.5%",
-     ["71.2%", "80.0%", "83.8%"],
-     "Count only net electricity and useful thermal delivery. The external outputs total 24 + 30 = 54 MW, so the plant uses 67.5% of fuel energy productively.",
-     "F136 EPA CHP, Total System Efficiency"),
+    (
+        'A cogeneration unit burns 50 MW of fuel to produce 16 MW net electricity and 25.5 MW recoverable heat. The process uses 20 MW of that heat. Separate supply would use a 40%-efficient power plant and an 80%-efficient boiler. How much fuel input does cogeneration save?',
+        '15.0 MW',
+        ['21.9 MW', '10.0 MW', '6.0 MW'],
+        'The electricity displaces 16/0.40 = 40 MW of fuel. Only the 20 MW actually used displaces boiler fuel, which is 20/0.80 = 25 MW. Separate supply therefore needs 65 MW, and cogeneration saves 65 − 50 = 15.0 MW. Crediting all 25.5 MW of recoverable heat gives 21.9 MW.',
+        'F136 EPA CHP, Total System Efficiency and F137 EPA CHP, Effective Electric Efficiency',
+    ),
     ("Propane burns with 25% excess dry air containing 21 mol% oxygen. How many kmol air enter per kmol C₃H₈?",
      "29.76 kmol",
      ["23.81 kmol", "26.79 kmol", "31.75 kmol"],
@@ -102,11 +106,13 @@ Q = [
         'Swept area is π × 20² m². Multiply half the air density by area, wind speed cubed and the power coefficient, giving 214 kW before generator losses.',
         'F103 DOE Wind, Power equation and Cp glossary',
     ),
-    ("Steam leaves a superheater at 1450 Btu/lbm. At that pressure, hf=400 and hg=1200 Btu/lbm. What duty is required for 8000 lbm/h entering as dry saturated steam?",
-     "2.0 million Btu/h",
-     ["8.4 million Btu/h", "6.4 million Btu/h", "11.6 million Btu/h"],
-     "Steam enters as dry vapor, so only the rise from 1200 to 1450 Btu/lbm belongs to the superheater. The duty is 8000 × 250 = 2.0 million Btu/h.",
-     "F109 DOE Steam pp 5-6, superheaters and MIT 8.6"),
+    (
+        'A boiler completely burns 0.40 kg/s of methane (16.04 kg/kmol) with 30% excess dry air (21 mol% O₂, 28.97 kg/kmol). Fuel and air enter at 25°C, and flue gas leaves at 230°C. With flue cp=1.10 kJ/(kg·K), what sensible heat is lost up the stack?',
+        '2.11 MW',
+        ['1.64 MW', '2.36 MW', '1.10 MW'],
+        'Each kmol of CH₄ needs 2 kmol O₂, or 2/0.21 = 9.524 kmol air. That is 9.524 × 28.97/16.04 = 17.20 kg air per kg fuel. Flue flow is 0.40 × (1 + 1.30 × 17.20) = 9.34 kg/s. The loss above 25°C is 9.34 × 1.10 × 205 = 2.11 MW. Leaving out the excess air gives 1.64 MW.',
+        'F111 DOE Steam p 6, Economizers, Yan 5.5 and F141 MIT 15.2, fuel-air ratio',
+    ),
     ("Flue gas enters an economizer at 310°C and 18 kg/s. The stack must stay 15 K above a 135°C dew point. With cp=1.1 kJ/(kg·K), what maximum sensible recovery results?",
      "3.17 MW",
      ["3.46 MW", "3.76 MW", "2.88 MW"],
@@ -210,11 +216,13 @@ Q = [
      ["2981 ft²", "4189 ft²", "3574 ft²"],
      "Count each physical tube once. Outside circumference is π/12 ft, giving 800 × 16 × π/12 = 3351 ft². Passes distribute the flow across the same tubes.",
      "F127 MIT 18.5, Eq 18.22 and geometry of tube exchanger"),
-    ("A reheat cycle receives 2800 kJ/kg in the boiler and 500 kJ/kg in reheat. Turbine stages deliver 550 and 800 kJ/kg. With 30 kJ/kg pump work, what is efficiency?",
-     "40.0%",
-     ["40.9%", "47.1%", "38.6%"],
-     "Both heaters supply external energy, totaling 3300 kJ/kg. Net work is 550 + 800 − 30 = 1320 kJ/kg, producing 40.0% thermal efficiency.",
-     "F130 MIT 8.6, Fig 8.15 and Yan 5.5"),
+    (
+        'In a reheat cycle, steam enters the high-pressure turbine at 3400 kJ/kg and the low-pressure turbine at 3500 kJ/kg. Isentropic exhaust enthalpies would be 2850 and 2450 kJ/kg, respectively. Both turbines are 90% efficient. Feedwater enters the boiler at 190 kJ/kg after 20 kJ/kg of pump work. What is the cycle efficiency?',
+        '37.3%',
+        ['44.2%', '40.9%', '24.3%'],
+        'Actual turbine outputs are 0.90 × 550 = 495 kJ/kg and 0.90 × 1050 = 945 kJ/kg, so net work is 1420 kJ/kg. Steam reaches the reheater at 3400 − 495 = 2905 kJ/kg. Heat input is (3400 − 190) + (3500 − 2905) = 3805 kJ/kg, giving 37.3%. Omitting the reheat duty gives 44.2%.',
+        'F130 MIT 8.6, Fig 8.15 and Yan 5.5 and F100 MIT 8.5',
+    ),
     (
         'A Brayton unit circulates 60 kg/s. Compressor input is 230 kJ/kg and turbine output 510 kJ/kg. What net power remains?',
         '16.8 MW',
@@ -223,11 +231,11 @@ Q = [
         'F132 MIT 3.7.1, Brayton work',
     ),
     (
-        'A CHP unit uses 100 MW fuel for 32 MW net electricity and 40 MW useful heat. At 80% reference boiler efficiency, what is effective electric efficiency?',
-        '64.0%',
-        ['53.3%', '47.1%', '72.0%'],
-        'The reference boiler would burn 40/0.80 = 50 MW of fuel. Credit that avoided input to heat production, leaving 50 MW attributable to electricity. Dividing 32 by 50 gives 64.0%.',
-        'F137 EPA CHP, Effective Electric Efficiency',
+        'A simple gas turbine has a pressure ratio of 10, with 300 K compressor inlet and 1400 K turbine inlet. Compressor and turbine isentropic efficiencies are 84% and 88%. Use cp=1.005 kJ/(kg·K) and k=1.4 throughout, neglecting fuel mass and pressure losses. What airflow produces 20 MW net?',
+        '76.1 kg/s',
+        ['63.2 kg/s', '50.3 kg/s', '33.5 kg/s'],
+        'The isentropic temperature ratio is 10^(0.4/1.4) = 1.931. The compressor rise is 300 × 0.931/0.84 = 332.4 K. The turbine drop is 0.88 × 1400 × (1 − 1/1.931) = 593.9 K. Net work is 1.005 × (593.9 − 332.4) = 262.8 kJ/kg, so 20 MW needs 76.1 kg/s. Assuming ideal machines gives 50.3 kg/s.',
+        'F132 MIT 3.7.1, Brayton work and F086 NASA Compressor and F100 NASA Power Turbine',
     ),
     (
         'With HHV=48 MJ/kg, 1.8 kg water per kilogram of fuel and hfg=2.44 MJ/kg, what LHV applies?',
@@ -294,11 +302,13 @@ Q = [
      ["Cool the steam between expansion stages", "Increase feedwater pressure before the boiler", "Lower exhaust pressure at unchanged inlet state"],
      "Reheating at the intermediate pressure increases steam temperature and entropy. At the same exhaust pressure the ideal low-pressure expansion then typically finishes with less liquid.",
      "F131 MIT 8.6, Figs 8.13-15"),
-    ("A gas turbine converts 38% of fuel energy to electricity. An unfired bottoming cycle receives 70% of the remainder and converts 30% of that input. What combined efficiency results?",
-     "51.0%",
-     ["59.0%", "56.6%", "46.0%"],
-     "After the gas turbine, 62% of the original energy remains. The second cycle contributes 0.62 × 0.70 × 0.30 of the original input, lifting overall efficiency to 51.0%.",
-     "F135 MIT 8.7, Eq 8.5"),
+    (
+        'A gas turbine burns 200 MW of fuel and generates 70 MW. The rest leaves as exhaust at 560°C in 15°C surroundings. An unfired recovery boiler cools the exhaust to 110°C at constant cp. The steam cycle converts 34% of the recovered heat to electricity. What is the combined efficiency?',
+        '53.2%',
+        ['57.1%', '63.1%', '38.9%'],
+        'Exhaust carries 200 − 70 = 130 MW above ambient. Cooling it to 110°C recovers (560 − 110)/(560 − 15) = 0.8257 of this, or 107.3 MW. The steam cycle adds 0.34 × 107.3 = 36.5 MW, so efficiency is 106.5/200 = 53.2%. Ignoring the heat left in the stack gas gives 57.1%.',
+        'F135 MIT 8.7, Eq 8.5 and F110 DOE Steam p 5, HRSGs',
+    ),
     (
         'An ideal Otto engine has 450 cm³ swept volume and 50 cm³ clearance per cylinder. For k=1.4, what efficiency follows?',
         '60.2%',
@@ -315,7 +325,6 @@ Q = [
 
 # Calculations use full precision until the answer is rounded.
 CHECKS = [
-    (round((20*400+15*500)/1000, 1), 15.5),  # PWR-001
     (round(1.16*1200*(1-8**(-.25)), 0), 564),  # PWR-002
     (round(9.81*12*42*.9/1000, 2), 4.45),  # PWR-003
     (round(100*12000*(1250-220)/15e6, 1), 82.4),  # PWR-004
@@ -323,14 +332,11 @@ CHECKS = [
     (round(11*(800-500)/2200, 2), 1.50),  # PWR-006
     (round(15*.88*2400/1000, 2), 31.68),  # PWR-007
     (round(100*2000*.00025, 0), 50),  # PWR-008
-    (round(100*(900-20)/(3200-200), 1), 29.3),  # PWR-009
     (round(sqrt(300*1470)), 664),  # PWR-010
-    (round(100*(27-3+30)/80, 1), 67.5),  # PWR-011
     (round(5*1.25/.21, 2), 29.76),  # PWR-012
     (round(10*(400+(50**2-250**2)/2000)/1000, 2), 3.70),  # PWR-013
     (round(100*(3400-2600)/(3400-2400), 1), 80.0),  # PWR-014
     (round(.39*.5*1.2*pi*20**2*9**3/1000, 0), 214),  # PWR-015
-    (8000*(1450-1200)/1e6, 2),  # PWR-016
     (round(18*1.1*(310-135-15)/1000, 2), 3.17),  # PWR-017
     (round(15*200/(2750-450), 2), 1.30),  # PWR-018
     (round(12540/(4.18*10), 0), 300),  # PWR-019
@@ -348,9 +354,7 @@ CHECKS = [
     (round(18*(3300-3050)/(3050-550), 2), 1.80),  # PWR-030
     (round(8000*log(35/15)/(2*20), 1), 169.5),  # PWR-031
     (round(800*pi*16/12, 0), 3351),  # PWR-032
-    (round(100*(550+800-30)/(2800+500), 1), 40.0),  # PWR-033
     (round(60*(510-230)/1000, 1), 16.8),  # PWR-034
-    (round(100*32/(100-40/.8), 1), 64.0),  # PWR-035
     (round(48-1.8*2.44, 1), 43.6),  # PWR-036
     (round(6*(2700-450)/1000, 1), 13.5),  # PWR-037
     (round((8*380-160)/1000, 2), 2.88),  # PWR-038
@@ -360,7 +364,13 @@ CHECKS = [
     (round(500*.8*33475/1e6, 2), 13.39),  # PWR-042
     (round(50-30*exp(-300/200), 1), 43.3),  # PWR-043
     (29-25, 4),  # PWR-044
-    (round(100*(.38+.62*.7*.3), 1), 51.0),  # PWR-046
     (round(100*(1-10**(-.4)), 1), 60.2),  # PWR-047
     (round(2800/4.8, 0), 583),  # PWR-048
+    (round((12000/.96-6*(3350-2900))/(3350-2350)+6, 1), 15.8),  # PWR-001
+    (round(100*((3400-2860)+(1-(720-170)/(2860-170))*(2860-2300))/(3400-720), 1), 36.8),  # PWR-009
+    (round(16/.40+20/.80-50, 1), 15.0),  # PWR-011
+    (round(.40*(1+1.30*2/.21*28.97/16.04)*1.10*(230-25)/1000, 2), 2.11),  # PWR-016
+    (round(100*(.9*(3400-2850)+.9*(3500-2450)-20)/((3400-190)+(3500-(3400-.9*(3400-2850)))), 1), 37.3),  # PWR-033
+    (round(20000/(1.005*(.88*1400*(1-10**(-.4/1.4))-300*(10**(.4/1.4)-1)/.84)), 1), 76.1),  # PWR-035
+    (round(100*(70+.34*(200-70)*(560-110)/(560-15))/200, 1), 53.2),  # PWR-046
 ]

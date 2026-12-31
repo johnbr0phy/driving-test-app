@@ -70,6 +70,14 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
+          name: "Are these questions as hard as the real exam?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "How long is the PE Environmental exam?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -149,7 +157,7 @@ export default function PeenvLandingPage() {
           <ExamLandingHero
             dashboardHref="/pe-environmental/dashboard"
             shortName="PE Environmental"
-            subtitle="Work through 200 original questions on water, waste, air quality, site cleanup, sustainability and health. Free to start, no account needed."
+            subtitle="Practice the fundamentals of water, waste, air, cleanup and health with 200 original questions, including multi-step problems. Free to start, no account needed."
             shots={{ mobile: "/landing/peenv-mobile.png", desktop: "/landing/peenv-desktop.png" }}
           />
         </div>
@@ -279,6 +287,12 @@ export default function PeenvLandingPage() {
           PE Environmental practice questions
         </h2>
         <div className="space-y-8">
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these questions as hard as the real exam?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.
+            </p>
+          </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is the PE Environmental exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">

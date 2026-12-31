@@ -1,0 +1,2483 @@
+{
+  "bank": "data/pe-machine-design-questions.json",
+  "sources": "tools/next100/pemdm/sources.md",
+  "items": {
+    "PEMDM-BAS-005": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Elastic stress divided by elastic strain gives Young's modulus.",
+          "url": "https://mechref.engr.illinois.edu/sol/material.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Material Properties, copy fetched 2026-12-31",
+          "locator": "Elastic behavior",
+          "quote": "$\\sigma = E\\varepsilon$ with Young's modulus $E$"
+        },
+        {
+          "claim": "A rectangular section has second moment bh³/12, so a square section's I varies with area squared.",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 2, Rectangle area moment",
+          "quote": "Rectangle h 1 bh3 12"
+        },
+        {
+          "claim": "A cantilever tip force P gives a tip deflection of magnitude PL³/(3EI), and a full uniform load w gives wL⁴/(8EI).",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 3, Beam deflection table, cantilever rows",
+          "quote": "x ymax − P L3 3E I − P L2 2E I x ymax − w L4 8E I"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-2.70/7.85*sqrt(207/(138/0.0020/1000)))*100",
+          "places": 0,
+          "result": "40",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "138/0.0020",
+          "result": "69,000",
+          "unit": "MPa",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "sqrt(207/69)",
+          "places": 3,
+          "result": "1.732",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.732*2.70/7.85",
+          "places": 3,
+          "result": "0.596",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1fba1b0fbc89f898d28900fb74c6b4e7885004533af39eb7195542d921f5c157",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Slope gives 69 GPa; equal EI on a square section gives area ratio 1.732 and mass ratio 0.596, so 40% lower. 66% is density alone, 50% uses a cube-root (fixed-width) scaling, 3% scales area with modulus. Hooke, bh3/12 and PL3/3EI passages support each step.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/material.html": "81492575fd336d47e0e80056e433f8dce39d3ca777a3243d45f0ad5b083f679f",
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011"
+      }
+    },
+    "PEMDM-STR-005": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The fatigue stress concentration factor is 1 + q(Kt − 1).",
+          "url": "https://www.me.psu.edu/sommer/me360/n10_shafts.pdf",
+          "edition": "Penn State, ME 360, n10 Shafts, copy fetched 2026-12-31",
+          "locator": "Page 1, fatigue stress concentration",
+          "quote": "static bending stress concentration Kf = 1 + q (Kt - 1)"
+        },
+        {
+          "claim": "The Goodman line adds alternating stress over endurance limit and mean stress over ultimate strength to one.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 9, Fatigue, Eq. 43",
+          "quote": "Goodman, σ alt σ mean + =1 Se Su (43)"
+        },
+        {
+          "claim": "Fatigue models use separate alternating and mean stresses.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 9, Fatigue",
+          "quote": "theories to define stress-life curves in terms of the alternating stress, σalt, the mean stress, σmean, the endurance limit, Se"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1/((1+0.80*(2.2-1))*(140-20)/2/210+(140+20)/2/620)",
+          "places": 2,
+          "result": "1.45",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "1+0.80*(2.2-1)",
+          "result": "1.96",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.96*60",
+          "result": "117.6",
+          "unit": "MPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "117.6/210+80/620",
+          "places": 3,
+          "result": "0.689",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d30ccad16f212518d75001041c7c19bf1230bebce7ee0b6a4406f536bdbfdf25",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Kf = 1.96, alternating 117.6 and mean 80 MPa give 0.689 and a factor of 1.45. The stem fixes the straight line to ultimate and concentration on alternating only. 1.32 uses Kt, 1.79 drops the mean, 2.41 drops Kf. Goodman and Kf equations are in the sources.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.me.psu.edu/sommer/me360/n10_shafts.pdf": "ddbac03f2b883754e98076d056fce07b23fadce77ab778e998b61e7fd8a5e67f",
+        "https://www.osti.gov/servlets/purl/929124": "ae5ef6557d91efaa82858d46f07b060cdb624fe4287125c9dbdce9848d621cdd"
+      }
+    },
+    "PEMDM-STR-007": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The stress intensity of a short edge crack is 1.12σ√(πa). PDF text drops the radical sign.",
+          "url": "https://web.mit.edu/course/3/3.11/www/modules/frac.pdf",
+          "edition": "Massachusetts Institute of Technology, Introduction to Fracture Mechanics, copy fetched 2026-12-31",
+          "locator": "The stress intensity approach, edge crack relation after Eqn. 4",
+          "quote": "KI = 1.12σ∞ πa for an edge crack of length a in the edge of a large sheet"
+        },
+        {
+          "claim": "The Paris relationship links cycles and stress intensity range to crack growth. Its constants are given in the question.",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo171068/pdf/GOVPUB-TD2-PURL-gpo171068.pdf",
+          "edition": "FHWA, Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges, March 2013, copy fetched 2026-12-31",
+          "locator": "Fracture mechanics approach, Figure 6",
+          "quote": "The Paris Law relates the number of cycles to the stress intensity parameter through the relationship shown in Figure 6."
+        },
+        {
+          "claim": "ΔK in the growth relation is the range of stress intensity factor.",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo171068/pdf/GOVPUB-TD2-PURL-gpo171068.pdf",
+          "edition": "FHWA, Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges, March 2013, copy fetched 2026-12-31",
+          "locator": "Fracture mechanics approach, symbols of Figure 6",
+          "quote": "∆K = the range in stress intensity factor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6.9*(1.12*110*sqrt(3.14159265*0.003))*(1.12*110*sqrt(3.14159265*0.003))*(1.12*110*sqrt(3.14159265*0.003))*20000/1000000000",
+          "places": 2,
+          "result": "0.24",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "1.12*110*sqrt(3.14159265*0.003)",
+          "places": 2,
+          "result": "11.96",
+          "unit": "MPa√m",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.12*150*sqrt(3.14159265*0.003)*1.12*150*sqrt(3.14159265*0.003)*1.12*150*sqrt(3.14159265*0.003)*6.9*20000/1000000000",
+          "places": 2,
+          "result": "0.60",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "128ba7f8cc8a63884f40fef8f665b351f94cbb8e2ac37d6b54f129476278c466",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "With the closed part excluded as stated, range is 11.96 MPa root m and growth 0.236 mm. 0.60 uses 150 MPa, 0.17 omits 1.12, 0.042 omits pi. The sources give the edge-crack factor and the Paris law definitions; the constants are in the stem.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/course/3/3.11/www/modules/frac.pdf": "172098ab764dcb55d5aa9a2479c817cdb9f22790d90207e59b5accc8aada57fe",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-TD2-PURL-gpo171068/pdf/GOVPUB-TD2-PURL-gpo171068.pdf": "a0483a6f30db526d454b2481ae3b7789343fc468c21adfd069e50fb1c0292e1d"
+      }
+    },
+    "PEMDM-JNT-002": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The bolt takes the stiffness fraction kb/(kb + km) of an external axial load.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 6, Eqs. 25 and 26",
+          "quote": "The stiffness constant, C, of the joint is defined to be the ratio of the load taken by the bolt to that of the joint as a whole"
+        },
+        {
+          "claim": "The bolt load change is C times the applied load while the joint stays closed.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 6, Eqs. 27 and 28",
+          "quote": "The part of externally applied load that is taken up by the bolt can be computed as"
+        },
+        {
+          "claim": "Bolt tension stress uses the tensile stress area.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 11, Combining loads, tensile strength relation",
+          "quote": "AT is the cross sectional tensile area"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300/(300+900)*24000/2/84.3",
+          "places": 1,
+          "result": "35.6",
+          "unit": "MPa",
+          "target": "answer"
+        },
+        {
+          "expression": "300/(300+900)",
+          "result": "0.25",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.75*24",
+          "result": "18",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "3000/84.3",
+          "places": 1,
+          "result": "35.6",
+          "unit": "MPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0676b5e6314d16953d1fd59f65ba923c13dd44f33e017f9834d27979909156de",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "C = 0.25, bolt range 6 kN, amplitude 3 kN, 35.6 MPa. The joint stays closed as stated. 71.2 is the full range, 107 uses the member share, 142 gives the bolt all the load. The stiffness fraction equations 25 to 27 are in the source.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.osti.gov/servlets/purl/929124": "ae5ef6557d91efaa82858d46f07b060cdb624fe4287125c9dbdce9848d621cdd"
+      }
+    },
+    "PEMDM-DRV-001": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Speed ratio of a gear pair equals the ratio of tooth counts.",
+          "url": "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-3_belt_and_gear_driven_systems/belt_and_gear_driven_systems.html",
+          "edition": "Mechanics Map, 12.3 Belt and Gear Driven Systems, copy fetched 2026-12-31",
+          "locator": "Gear trains, gear ratio",
+          "quote": "the number of teeth on the output gear divided by the number of teeth on the input gear"
+        },
+        {
+          "claim": "Shaft power equals torque times angular speed in radians per second.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Shear stress in the elastic range, power note",
+          "quote": "shaft under torque T rotating at angular speed w transmits power: \\[P=T\\omega\\]"
+        },
+        {
+          "claim": "Moment is force times perpendicular distance.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html",
+          "edition": "Mechanics Map, 3.1 Moment of a Force About a Point (Scalar Calculation), copy fetched 2026-12-31",
+          "locator": "Magnitude and direction of a moment",
+          "quote": "the magnitude of the moment will be equal to the perpendicular distance between the line of action of the force and the point we are taking the moment about"
+        },
+        {
+          "claim": "The load normal to a tooth surface has a transmitted (tangential) component and a radial component set by the pressure angle.",
+          "url": "https://fab.cba.mit.edu/classes/865.18/mechanisms/gears/nasa-gearing.pdf",
+          "edition": "NASA Reference Publication 1152, Gearing, copy fetched 2026-12-31",
+          "locator": "Symbols list, tooth load components",
+          "quote": "transmitted or tangential, component of load, N (lb)"
+        },
+        {
+          "claim": "The total tooth load acts normal to the tooth surface.",
+          "url": "https://fab.cba.mit.edu/classes/865.18/mechanisms/gears/nasa-gearing.pdf",
+          "edition": "NASA Reference Publication 1152, Gearing, copy fetched 2026-12-31",
+          "locator": "Symbols list, tooth load components",
+          "quote": "load normal to surface, N (lb)"
+        },
+        {
+          "claim": "Forces and moments balance on a body at rest.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html",
+          "edition": "Mechanics Map, 3.6 Equilibrium Analysis of a Rigid Body, copy fetched 2026-12-31",
+          "locator": "Rigid body equilibrium",
+          "quote": "the sum of both the forces and the moments acting on the body must be equal to zero"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9/(300*70/20*2*3.14159265/60)/0.040/cos(20)/2",
+          "places": 2,
+          "result": "1.09",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "300*70/20",
+          "result": "1,050",
+          "unit": "rpm",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "9000/(1050*2*3.14159265/60)",
+          "places": 1,
+          "result": "81.9",
+          "unit": "N·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "9000/(1050*2*3.14159265/60)/0.040",
+          "places": 0,
+          "result": "2,046",
+          "unit": "N",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2046/cos(20)",
+          "places": 0,
+          "result": "2,177",
+          "unit": "N",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "649644c2cc40e9fda6664e50598ac8ac2dfaca95ec02a0f7a99793200520b5eb",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Pinion torque 81.9 N-m gives 2,046 N tangential and 2,177 N resultant, 1.09 kN at each midway bearing. 1.02 omits the separating part, 2.18 is not shared, 3.81 uses the gear speed at the pinion. Bearing radial load is the resultant, so the wording is clear.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-3_belt_and_gear_driven_systems/belt_and_gear_driven_systems.html": "252aae941c5886a5a5908d215102ad457cd9accc987e2035f25e16b1b12473d4",
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html": "93ca5a1ccd70aed83075e94e03b175335dd57eebdcc3a222c0b9c7225a8dac53",
+        "https://fab.cba.mit.edu/classes/865.18/mechanisms/gears/nasa-gearing.pdf": "446ac29593235b809733abd6c129bc01d918a48ff3ba95c262d8eaf568a9f2f2",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html": "2b65f73817f38eab80421cc0d6aec9b427181e243e0c9e005415301e0a106f6d"
+      }
+    },
+    "PEMDM-MOT-006": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Net torque about a fixed axis equals inertia times angular acceleration.",
+          "url": "https://mechanicsmap.org/websites/13_newtons_rigid_body/13-2_fixed_axis_rotation/fixed_axis_rotation.html",
+          "edition": "Mechanics Map, 13.2 Fixed Axis Rotation Systems, copy fetched 2026-12-31",
+          "locator": "Balanced rotation",
+          "quote": "\\[\\sum M_{O}=I_{O}*\\alpha\\]"
+        },
+        {
+          "claim": "At constant angular acceleration the squared speed change equals 2α times the angle turned.",
+          "url": "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-1_fixed_axis_rotation_scalar/fixed_axis_rotation_scalar.html",
+          "edition": "Mechanics Map, 12.1 Fixed Axis Rotation Systems (Scalar), copy fetched 2026-12-31",
+          "locator": "Constant angular acceleration, without time",
+          "quote": "\\[\\omega^{2}-\\omega{_{0}}^{2}=2\\alpha(\\theta-\\theta_{0})\\]"
+        },
+        {
+          "claim": "Sliding friction force is the coefficient times normal force, acting at the contact radius.",
+          "url": "https://mechanicsmap.org/websites/7_friction/7-5_bearing_friction/bearingfriction.html",
+          "edition": "Mechanics Map, 7.5 Bearing Friction, copy fetched 2026-12-31",
+          "locator": "Bearing friction force",
+          "quote": "the friction force will be equal to kinetic coefficient of friction times the normal force"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(3.2*(900*3.14159265/30)*(900*3.14159265/30)/(2*25*2*3.14159265)-12)/(0.30*0.200)/1000",
+          "places": 2,
+          "result": "1.31",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "900*2*3.14159265/60",
+          "places": 2,
+          "result": "94.25",
+          "unit": "rad/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "25*2*3.14159265",
+          "places": 1,
+          "result": "157.1",
+          "unit": "rad",
+          "target": "explanation"
+        },
+        {
+          "expression": "94.25*94.25/(2*157.1)",
+          "places": 2,
+          "result": "28.27",
+          "unit": "rad/s²",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.2*28.27",
+          "places": 1,
+          "result": "90.5",
+          "unit": "N·m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "5a7c5c56388fcd77c2b2ecfde56a34c97bb5790161d7ae0c68a02a80811a483e",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Deceleration 28.27 rad/s2 needs 90.5 N-m; less 12 drag leaves 78.5, so 1.31 kN on a 0.2 m radius. 1.51 ignores drag, 1.71 adds it, 0.65 uses the diameter. One shoe is stated. Rotation and friction equations are sourced.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/13_newtons_rigid_body/13-2_fixed_axis_rotation/fixed_axis_rotation.html": "e6fcc549872fe17a48ff6725f711a561a209deed6a1e785fdfa3ace18e81107f",
+        "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-1_fixed_axis_rotation_scalar/fixed_axis_rotation_scalar.html": "e6f221ad6baa4b2f5a11fa4c35b2808b918228e8c307b34215a4789f53bf5dac",
+        "https://mechanicsmap.org/websites/7_friction/7-5_bearing_friction/bearingfriction.html": "c6b764008432008e2bab0466f5dfc5d1262996a42dbc5261f96880e98844bbf2"
+      }
+    },
+    "PEMDM-SYS-001": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Hoop stress in a thin cylinder is pr/t.",
+          "url": "https://mechref.engr.illinois.edu/sol/pressure.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Pressure Vessels, copy fetched 2026-12-31",
+          "locator": "Cylindrical vessels, hoop stress",
+          "quote": "\\[\\sigma_1 = \\sigma_h = \\frac{pr}{t}\\]"
+        },
+        {
+          "claim": "Longitudinal stress is half the hoop stress, so the longitudinal seam governs.",
+          "url": "https://mechref.engr.illinois.edu/sol/pressure.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Pressure Vessels, copy fetched 2026-12-31",
+          "locator": "Cylindrical vessels, axial stress",
+          "quote": "\\[\\sigma_2 = \\sigma_a = \\frac{pr}{2t}\\]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.4*1200/2/(0.85*120)",
+          "places": 1,
+          "result": "14.1",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.4*600/(0.85*120)+2",
+          "places": 1,
+          "result": "16.1",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.85*120",
+          "result": "102",
+          "unit": "MPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "12+2",
+          "result": "14",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4ab870f9f1555bd5db5457128b2c2ea4681946bbf46f2c3b709600cb3f812b0c",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Recomputed: 2.4 x 600/102 + 2 = 16.12 mm, so 18 mm is the thinnest adequate even plate, now stated in the explanation. 16 rounds down, 14 skips the seam factor, 10 uses longitudinal stress (9.06 rounded up). Hoop and axial stress passages support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/pressure.html": "73139e2868c6440e5af854e77647150ca071126a5936d948aabede141ff02af3"
+      }
+    },
+    "PEMDM-FAB-003": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Minimum clearance pairs the smallest hole with the largest shaft.",
+          "url": "https://www.tce.edu/sites/default/files/PDF/Mech-Assembly-Engineering.pdf",
+          "edition": "Thiagarajar College of Engineering, Assembly Engineering, 14MEPR0, copy fetched 2026-12-31",
+          "locator": "PDF page 24, Tolerancing fits",
+          "quote": "Minimum clearance: Cmin = Hmin – Smax"
+        },
+        {
+          "claim": "Free thermal growth is coefficient times temperature change times length.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "Thermal effects",
+          "quote": "Rod elongates by an amount \\[\\delta_{T} = \\alpha \\Delta T L\\]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50.040*(1+18*50/1000000)-50.000*(1+11.7*100/1000000)",
+          "places": 3,
+          "result": "0.027",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "50.040*18*50/1000000",
+          "places": 3,
+          "result": "0.045",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "50.000*11.7*100/1000000",
+          "places": 4,
+          "result": "0.0585",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "50.040-50.000",
+          "places": 3,
+          "result": "0.040",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.0400+0.0450-0.0585",
+          "result": "0.0265",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f64c50498baa72bf65299ccd3242f315d359e6f2f1a86b79e076b04ec86003a9",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "50.040 bore grows 0.0450 and 50.000 shaft grows 0.0585, leaving 0.0265, printed 0.027 mm. 0.040 is cold, 0.077 the maximum, 0.013 the radial value. Free expansion is stated. The fit and thermal growth relations are sourced.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.tce.edu/sites/default/files/PDF/Mech-Assembly-Engineering.pdf": "b862f84b3e79cd7ca5086c5588c61d29680486d0f0aab1b4d917f44c612444d4",
+        "https://mechref.engr.illinois.edu/sol/axial.html": "bee192e9c923292c004c05e1826d0f4e60f93f970cb1d4008753c4391e7ceffc"
+      }
+    },
+    "PEMDM-BAS-016": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "A global tolerance covers dimensions without their own tolerance.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf",
+          "edition": "DOE Fundamentals Handbook, Engineering Symbology, Prints, and Drawings, volume 2, 1016/2-93, copy fetched 2026-12-31",
+          "locator": "PR-06, expressing tolerances",
+          "quote": "state in the title block, or in a note, a global tolerance for all measurements on the drawing"
+        },
+        {
+          "claim": "Worst-case stacking adds each part's full tolerance.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf",
+          "edition": "DOE Fundamentals Handbook, Engineering Symbology, Prints, and Drawings, volume 2, 1016/2-93, copy fetched 2026-12-31",
+          "locator": "PR-06, page 11",
+          "quote": "the length of each smaller dimension plus its maximum error adds up to a value within the overall dimension plus its tolerance"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "61.90-40.20-2*10.65",
+          "places": 2,
+          "result": "0.40",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "62.00-40.00-2*10.60",
+          "places": 2,
+          "result": "0.80",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.10+0.20+2*0.05",
+          "places": 2,
+          "result": "0.40",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80-sqrt(0.10*0.10+0.20*0.20+2*0.05*0.05)",
+          "places": 2,
+          "result": "0.57",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "47219f89769dfcf3789540e6f6b4ee6a7e9849eab6fb3434d8328f4d82480f41",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Minimum depth 61.90 less maximum spacer 40.20 and two 10.65 bearings leaves 0.40 mm. The stem assigns the spacer the general tolerance. 0.57 is root sum square, 0.45 counts one bearing tolerance, 1.20 is the maximum gap. The DOE drawing text supports global tolerance and additive limits.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1016-93_VOL2.pdf": "ca2014c1f6757ffbb59a2e4ff5ed25af9559a2ef5e22686939970b9d8269bd21"
+      }
+    },
+    "PEMDM-LOD-010": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The critical load is π²EI divided by the square of effective length.",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 2, Buckling critical load",
+          "quote": "Buckling Critical Load"
+        },
+        {
+          "claim": "A fixed-free column has an effective length of twice its height.",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 2, Effective lengths",
+          "quote": "fixed-fixed Le = 0.5L fixed-free Le = 2L"
+        },
+        {
+          "claim": "The tube's polar moment is π(Do⁴ − Di⁴)/32, and the bending second moment is half of it.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Polar moment of inertia, hollow shaft",
+          "quote": "\\frac{\\pi}{32}(D_o^4-D_i^4)"
+        },
+        {
+          "claim": "For a circular section each bending second moment is half the polar moment.",
+          "url": "https://mechref.engr.illinois.edu/sol/bending.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Beams in Bending, copy fetched 2026-12-31",
+          "locator": "Polar moment relation",
+          "quote": "\\int_A (y^2 + z^2)dA = I_y + I_z"
+        },
+        {
+          "claim": "Average normal stress is force divided by the resisting area.",
+          "url": "https://mechref.engr.illinois.edu/sol/stress.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Stress, copy fetched 2026-12-31",
+          "locator": "Average normal stress",
+          "quote": "\\[\\sigma_{ave} = \\frac{F}{A}\\]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.14159265*3.14159265*200*832031/(5000*5000)/2.5",
+          "places": 0,
+          "result": "26",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "3.14159265*3.14159265*200*832031/(5000*5000)",
+          "places": 1,
+          "result": "65.7",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "250*3.14159265*(80*80-70*70)/4/1.67/1000",
+          "places": 0,
+          "result": "176",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.14159265*(80*80-70*70)/4",
+          "places": 0,
+          "result": "1,178",
+          "unit": "mm²",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "82662652a3a16bdd7eca50a083ff548e1c9a77cacaa3aa3beaaf8f403bc3a366",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "I = 832,031 mm4 and Le = 5 m give 65.7 kN, or 26 kN after the 2.5 factor; yield allows 176 kN, so buckling governs. 105 uses Le = L and 66 omits the factor. The sheet gives the critical load and fixed-free Le = 2L.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011",
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
+        "https://mechref.engr.illinois.edu/sol/stress.html": "e6cbd091b59e24310bbc95000e6d9e1269b3e6c19b8d95067800b072cbb26178"
+      }
+    },
+    "PEMDM-STR-008": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Shaft power equals torque times angular speed in radians per second.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Shear stress in the elastic range, power note",
+          "quote": "shaft under torque T rotating at angular speed w transmits power: \\[P=T\\omega\\]"
+        },
+        {
+          "claim": "Elastic torsional shear stress is torque times radius divided by polar moment.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Elastic torsion formula",
+          "quote": "\\[\\tau = \\frac{T\\rho}{J}\\]"
+        },
+        {
+          "claim": "A solid shaft has polar moment πD⁴/32.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Polar moment of inertia, solid shaft",
+          "quote": "= \\frac{\\pi R^4}{2} = \\frac{\\pi D^4}{32}\\]"
+        },
+        {
+          "claim": "Peak bending stress is Mc/I.",
+          "url": "https://mechref.engr.illinois.edu/sol/bending.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Beams in Bending, copy fetched 2026-12-31",
+          "locator": "Maximum normal stress",
+          "quote": "\\[\\sigma_{max} = \\frac{|M|c}{I_z}\\]"
+        },
+        {
+          "claim": "Maximum in-plane shear is the root sum square of half the normal stress difference and the shear stress.",
+          "url": "https://mechref.engr.illinois.edu/sol/transformation.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Stress Transformation, copy fetched 2026-12-31",
+          "locator": "Maximum shear stress",
+          "quote": "|\\tau_{max}| = \\sqrt{(\\frac{\\sigma_x - \\sigma_y}{2})^2 + \\tau_{xy}^2}"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30000/(480*2*3.14159265/60)",
+          "places": 1,
+          "result": "596.8",
+          "unit": "N·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(450*450+596.8*596.8)",
+          "places": 1,
+          "result": "747.4",
+          "unit": "N·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "root(16*747400/(3.14159265*55),3)",
+          "places": 1,
+          "result": "41.1",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "root(16*596800/(3.14159265*55),3)",
+          "places": 1,
+          "result": "38.1",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4fabc4f86b4bcbedcd2b614970ddeb80b47bb96685fb0ed24690db926ea8aa70",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "T = 596.8 and M = 450 N-m combine to 747.4, needing 41.06 mm. The stem lists the stock and asks for the smallest suitable, so 45 mm is the only answer. 40 is torsion alone, 35 bending alone, 50 a direct sum. Torsion, bending and maximum shear formulas are sourced.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
+        "https://mechref.engr.illinois.edu/sol/transformation.html": "5079a351115d5f0f496c536df5f12e307300d0c6b8357681ea6452a9a5c6798e"
+      }
+    },
+    "PEMDM-JNT-012": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Moment is force times perpendicular distance.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html",
+          "edition": "Mechanics Map, 3.1 Moment of a Force About a Point (Scalar Calculation), copy fetched 2026-12-31",
+          "locator": "Magnitude and direction of a moment",
+          "quote": "the magnitude of the moment will be equal to the perpendicular distance between the line of action of the force and the point we are taking the moment about"
+        },
+        {
+          "claim": "Forces and moments balance on a body at rest.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html",
+          "edition": "Mechanics Map, 3.6 Equilibrium Analysis of a Rigid Body, copy fetched 2026-12-31",
+          "locator": "Rigid body equilibrium",
+          "quote": "the sum of both the forces and the moments acting on the body must be equal to zero"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(20*0.250/(4*0.100)*0.8*20*0.250/(4*0.100)*0.8+(20/4+20*0.250/(4*0.100)*0.6)*(20/4+20*0.250/(4*0.100)*0.6))",
+          "places": 1,
+          "result": "16.0",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "5000/(4*0.100)",
+          "result": "12,500",
+          "unit": "N",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "sqrt(10*10+12.5*12.5)",
+          "places": 1,
+          "result": "16.0",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*0.250",
+          "result": "5,000",
+          "unit": "N·m",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "39ca635d3dda0b962f1b8c3cdaef14954edf9be4fc1c495af6aa57f216837f8b",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Each bolt is 100 mm out; direct 5 kN plus moment parts 7.5 vertical and 10 horizontal give 16.0 kN. Equal radii make the moment share follow from symmetry and equilibrium. 17.5 adds magnitudes, 12.5 is moment only, 13.5 treats them as perpendicular.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html": "93ca5a1ccd70aed83075e94e03b175335dd57eebdcc3a222c0b9c7225a8dac53",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html": "2b65f73817f38eab80421cc0d6aec9b427181e243e0c9e005415301e0a106f6d"
+      }
+    },
+    "PEMDM-JNT-013": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The throat of an equal-leg fillet is 0.707 times the leg.",
+          "url": "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf",
+          "edition": "University of Memphis, CIVL 3131, Steel Design, Connections 7.10 and 7.11, copy fetched 2026-12-31",
+          "locator": "Fillet weld throat definition",
+          "quote": "is equal to 0.707 times the size of the weld"
+        },
+        {
+          "claim": "Weld stress is load divided by throat area.",
+          "url": "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf",
+          "edition": "University of Memphis, CIVL 3131, Steel Design, Connections 7.10 and 7.11, copy fetched 2026-12-31",
+          "locator": "Fillet weld critical shearing stress",
+          "quote": "For a given length of weld L subjected to a load of P, the critical shearing stress is"
+        },
+        {
+          "claim": "Peak bending stress is moment divided by section modulus I/c.",
+          "url": "https://mechref.engr.illinois.edu/sol/bending.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Beams in Bending, copy fetched 2026-12-31",
+          "locator": "Elastic section modulus",
+          "quote": "This ratio is called the ELASTIC SECTION MODULUS and is denoted by S"
+        },
+        {
+          "claim": "A rectangular section has second moment bh³/12, so a square section's I varies with area squared.",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 2, Rectangle area moment",
+          "quote": "Rectangle h 1 bh3 12"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(12/16*12/16+(12*5*6/(2*8*8))*(12*5*6/(2*8*8)))/(0.707*5/16)",
+          "places": 1,
+          "result": "13.2",
+          "unit": "ksi",
+          "target": "answer"
+        },
+        {
+          "expression": "12/16",
+          "result": "0.75",
+          "unit": "kip/in",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*8*8/6",
+          "places": 2,
+          "result": "21.33",
+          "unit": "in²",
+          "target": "explanation"
+        },
+        {
+          "expression": "60/21.33",
+          "places": 2,
+          "result": "2.81",
+          "unit": "kip/in",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(0.75*0.75+2.81*2.81)",
+          "places": 2,
+          "result": "2.91",
+          "unit": "kip/in",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.707*0.3125",
+          "places": 3,
+          "result": "0.221",
+          "unit": "in",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e00edd292caf3561d05ab717de18846996feebc40e956d0a6d607080c575c469",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Line loads 0.75 and 2.81 kip/in combine to 2.91, over a 0.221 in throat gives 13.2 ksi. The stem fixes the line method and vector sum. 16.1 adds directly, 3.4 is direct only, 9.3 uses the leg. Throat and section modulus passages support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf": "31df6eb8a41b49842b70dabe9f4c3090077d82992b7d2291d5eabf889fd6cf16",
+        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011"
+      }
+    },
+    "PEMDM-DRV-008": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "At impending slip the tension ratio depends exponentially on friction coefficient times wrap angle in radians.",
+          "url": "https://mechanicsmap.org/websites/7_friction/7-7_belt_friction/beltfriction.html",
+          "edition": "Mechanics Map, 7.7 Belt Friction, copy fetched 2026-12-31",
+          "locator": "Friction in flat belts",
+          "quote": "the maximum value for T2 will depend on the value of T1, the static coefficient of friction between the belt and the surface, and the contact angle between the belt and the surface (Beta) given in radians"
+        },
+        {
+          "claim": "Belt torque is the tension difference times pulley radius.",
+          "url": "https://mechanicsmap.org/websites/7_friction/7-7_belt_friction/beltfriction.html",
+          "edition": "Mechanics Map, 7.7 Belt Friction, copy fetched 2026-12-31",
+          "locator": "Torque and power transmission",
+          "quote": "Maximum input torque before slipping \\[M_{max}=\\left ( T_{2max}-T_1 \\right )\\left ( r_{input} \\right )\\]"
+        },
+        {
+          "claim": "Shaft power equals torque times angular speed in radians per second.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Shear stress in the elastic range, power note",
+          "quote": "shaft under torque T rotating at angular speed w transmits power: \\[P=T\\omega\\]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15000/(0.150*1200*2*3.14159265/60)*2.37249/1.37249",
+          "places": 0,
+          "result": "1,376",
+          "unit": "N",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15000/(0.150*1200*2*3.14159265/60)",
+          "places": 0,
+          "result": "796",
+          "unit": "N",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.150*1200*2*3.14159265/60",
+          "places": 2,
+          "result": "18.85",
+          "unit": "m/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "165*3.14159265/180",
+          "places": 3,
+          "result": "2.880",
+          "unit": "rad",
+          "target": "explanation"
+        },
+        {
+          "expression": "796*2.373/1.373",
+          "places": 0,
+          "result": "1,376",
+          "unit": "N",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "9d7537699bc407a68660c5db2d2858af4cc43735cdef2176ff9b709d2fbc068b",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Recomputed: exp(0.30 x 2.87979) = 2.372485, so the corrected 2.37249 input is right and tension is 1,376 N. 796 is the difference, 580 the slack side, 688 uses the diameter as the arm. The source figure shows T2max = T1 e^(mu beta). The earlier objection is resolved.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/7_friction/7-7_belt_friction/beltfriction.html": "463ec6e3161c48ca6f0d3ed365a8c6b1d47abf0442471a7dc8099f434d8d069c",
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df"
+      }
+    },
+    "PEMDM-SYS-006": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "End thrust is pressure times the circular area on which it acts.",
+          "url": "https://mechref.engr.illinois.edu/sol/pressure.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Pressure Vessels, copy fetched 2026-12-31",
+          "locator": "Cylindrical vessels, longitudinal force",
+          "quote": "will be the internal pressure, $p$, times the area of the fluid within the vessel, $\\pi r^2$"
+        },
+        {
+          "claim": "External load relieves the clamped members by (1 − C)F, so contact is lost when this equals preload.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 6, Eq. 28",
+          "quote": "the load in the clamped material can be computed as Fm = (1 − C )F"
+        },
+        {
+          "claim": "The separation check applies a factor to the external load.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 3, preloaded joint requirements",
+          "quote": "The joint must demonstrate a separation factor of safety at limit load."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*3.14159265*240*240/4/12*1.5*(1-0.20)/1000",
+          "places": 1,
+          "result": "13.6",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "3*3.14159265*240*240/4/1000",
+          "places": 1,
+          "result": "135.7",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "135.7/12",
+          "places": 2,
+          "result": "11.31",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80*16.96",
+          "places": 1,
+          "result": "13.6",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*3.14159265*200*200/4/12*1.5*0.80/1000",
+          "places": 1,
+          "result": "9.4",
+          "unit": "kN",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "260e49b9d30baf4fedc3cf3e01a9d0a35f2dc368c65ef1222f8c0f2cca1340fd",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Thrust on 240 mm is 135.7 kN, 16.96 kN per bolt with 1.5, and 80% relieves the clamp, so 13.6 kN. 17.0 ignores load sharing, 9.4 uses the bore, 3.4 uses the bolt share. The member load equation and separation factor are in the source.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/pressure.html": "73139e2868c6440e5af854e77647150ca071126a5936d948aabede141ff02af3",
+        "https://www.osti.gov/servlets/purl/929124": "ae5ef6557d91efaa82858d46f07b060cdb624fe4287125c9dbdce9848d621cdd"
+      }
+    },
+    "PEMDM-FAB-009": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Minimum interference pairs the largest hole with the smallest shaft.",
+          "url": "https://www.tce.edu/sites/default/files/PDF/Mech-Assembly-Engineering.pdf",
+          "edition": "Thiagarajar College of Engineering, Assembly Engineering, 14MEPR0, copy fetched 2026-12-31",
+          "locator": "PDF page 24, Tolerancing fits",
+          "quote": "Minimum interference: Imin = Hmax – Smin"
+        },
+        {
+          "claim": "Sliding friction force is the coefficient times normal force, acting at the contact radius.",
+          "url": "https://mechanicsmap.org/websites/7_friction/7-5_bearing_friction/bearingfriction.html",
+          "edition": "Mechanics Map, 7.5 Bearing Friction, copy fetched 2026-12-31",
+          "locator": "Bearing friction force",
+          "quote": "the friction force will be equal to kinetic coefficient of friction times the normal force"
+        },
+        {
+          "claim": "Moment is force times perpendicular distance.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html",
+          "edition": "Mechanics Map, 3.1 Moment of a Force About a Point (Scalar Calculation), copy fetched 2026-12-31",
+          "locator": "Magnitude and direction of a moment",
+          "quote": "the magnitude of the moment will be equal to the perpendicular distance between the line of action of the force and the point we are taking the moment about"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.0010-1.9990",
+          "places": 4,
+          "result": "0.0020",
+          "unit": "in",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*5600",
+          "result": "11,200",
+          "unit": "psi",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3.14159265*2.0*2.5",
+          "places": 2,
+          "result": "15.71",
+          "unit": "in²",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.12*11200*15.71",
+          "places": 0,
+          "result": "21,114",
+          "unit": "lbf",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(2.0010-1.9990)/0.001*5600*3.14159265*2.0*2.5*0.12/12",
+          "places": 0,
+          "result": "1,759",
+          "unit": "lbf·ft",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "952bddd6025b32b1a37a968c6697959cad1bd9b4345c7f2b8cd98945830aa5a6",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Least interference 0.0020 in gives 11,200 psi and 21,112 lbf at 1 in, 1,759 lbf-ft. Every assembly means the loosest pair. 2,727 is the tightest pair, 3,519 uses the diameter, 560 omits pi. The source gives minimum interference as Hmax - Smin.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.tce.edu/sites/default/files/PDF/Mech-Assembly-Engineering.pdf": "b862f84b3e79cd7ca5086c5588c61d29680486d0f0aab1b4d917f44c612444d4",
+        "https://mechanicsmap.org/websites/7_friction/7-5_bearing_friction/bearingfriction.html": "c6b764008432008e2bab0466f5dfc5d1262996a42dbc5261f96880e98844bbf2",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html": "93ca5a1ccd70aed83075e94e03b175335dd57eebdcc3a222c0b9c7225a8dac53"
+      }
+    },
+    "PEMDM-BAS-017": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Net present value subtracts discounted outflows from discounted inflows.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf",
+          "edition": "NIST Advanced Manufacturing Series 200-5, Investment Analysis Methods, copy fetched 2026-12-31",
+          "locator": "Section 2.4, Net present value",
+          "quote": "Net present value is the difference between the present value of all cash inflows and the present value of all cash outflows over the period of the investment."
+        },
+        {
+          "claim": "Later cash flows are discounted with the given factors.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf",
+          "edition": "NIST Advanced Manufacturing Series 200-5, Investment Analysis Methods, copy fetched 2026-12-31",
+          "locator": "Section 2.3, Present value",
+          "quote": "the future cash flow is discounted to equate its value to cash flows received today"
+        },
+        {
+          "claim": "Compare only the differences in costs and benefits, so an unchanged rent drops out.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf",
+          "edition": "NIST Advanced Manufacturing Series 200-5, Investment Analysis Methods, copy fetched 2026-12-31",
+          "locator": "Table 2-2, note 2",
+          "quote": "the difference in costs/benefits between two investments"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1400*38-9200)*3.7908+12000*0.6209-130000",
+          "places": 0,
+          "result": "44,246",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1400*38-9200",
+          "result": "44,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "44000*3.7908+12000*0.6209",
+          "places": 0,
+          "result": "174,246",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "a6aee5c5ddad740163109c7c88abcb472558015a55f3ad13e250bddcf42556ad",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "44,000 x 3.7908 + 12,000 x 0.6209 - 130,000 = 44,246. Rent is stated as unchanged so it is not incremental. 21,501 charges rent, 79,121 skips upkeep, 36,795 skips resale; I reproduced all three. NIST supports NPV and incremental comparison.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf": "488842296f606fa963afef132fe3fc7665cbdb735643c14300143282ffc84a39"
+      }
+    },
+    "PEMDM-LOD-013": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Peak bending stress is moment divided by section modulus I/c.",
+          "url": "https://mechref.engr.illinois.edu/sol/bending.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Beams in Bending, copy fetched 2026-12-31",
+          "locator": "Elastic section modulus",
+          "quote": "This ratio is called the ELASTIC SECTION MODULUS and is denoted by S"
+        },
+        {
+          "claim": "Forces and moments balance on a body at rest.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html",
+          "edition": "Mechanics Map, 3.6 Equilibrium Analysis of a Rigid Body, copy fetched 2026-12-31",
+          "locator": "Rigid body equilibrium",
+          "quote": "the sum of both the forces and the moments acting on the body must be equal to zero"
+        },
+        {
+          "claim": "Moment is force times perpendicular distance.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html",
+          "edition": "Mechanics Map, 3.1 Moment of a Force About a Point (Scalar Calculation), copy fetched 2026-12-31",
+          "locator": "Magnitude and direction of a moment",
+          "quote": "the magnitude of the moment will be equal to the perpendicular distance between the line of action of the force and the point we are taking the moment about"
+        },
+        {
+          "claim": "Moment peaks where shear passes through zero.",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 1, distributed loads, shear and moment",
+          "quote": "Distributed Loads, Shear, & Bending Moments dV = −w dx dM =V dx"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1.5*10/2-3*4/10)*(1.5*10/2-3*4/10)/(2*1.5)*12/22",
+          "places": 1,
+          "result": "7.2",
+          "unit": "in³",
+          "target": "answer"
+        },
+        {
+          "expression": "1.5*10/2-3*4/10",
+          "result": "6.3",
+          "unit": "kip",
+          "target": "explanation"
+        },
+        {
+          "expression": "6.3*6.3/(2*1.5)",
+          "places": 2,
+          "result": "13.23",
+          "unit": "kip·ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "13.23*12",
+          "places": 1,
+          "result": "158.8",
+          "unit": "kip·in",
+          "target": "explanation"
+        },
+        {
+          "expression": "6.3/1.5",
+          "result": "4.2",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f5afcda85189714cd65bdbe59f312ac3659a3133fed1df54a6b9234722b8319b",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "RA = 6.3 kip, peak span moment 13.23 kip-ft exceeds 12 at B, giving 7.2 in3 at 22 ksi. 6.5 uses the support moment, 10.2 ignores the overhang, 16.8 adds the moments. Equal allowable either way removes any sign ambiguity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html": "2b65f73817f38eab80421cc0d6aec9b427181e243e0c9e005415301e0a106f6d",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html": "93ca5a1ccd70aed83075e94e03b175335dd57eebdcc3a222c0b9c7225a8dac53",
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011"
+      }
+    },
+    "PEMDM-STR-015": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "A hollow shaft has polar moment π(Do⁴ − Di⁴)/32.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Polar moment of inertia, hollow shaft",
+          "quote": "\\frac{\\pi}{32}(D_o^4-D_i^4)"
+        },
+        {
+          "claim": "Elastic torsional shear stress is torque times radius divided by polar moment.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Elastic torsion formula",
+          "quote": "\\[\\tau = \\frac{T\\rho}{J}\\]"
+        },
+        {
+          "claim": "Average shear stress is transverse force divided by the sheared area.",
+          "url": "https://mechref.engr.illinois.edu/sol/stress.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Stress, copy fetched 2026-12-31",
+          "locator": "Average shear stress",
+          "quote": "Obtained when transverse forces are applied to a member."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "70*3.14159265*(60*60*60*60-50*50*50*50)/32/30/(9*3.14159265*60*30)",
+          "places": 0,
+          "result": "30",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "3.14159265*(60*60*60*60-50*50*50*50)/32",
+          "places": 0,
+          "result": "658,753",
+          "unit": "mm⁴",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "9*3.14159265*60*30",
+          "places": 0,
+          "result": "50,894",
+          "unit": "N·mm",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7149083e9ea278118ed90019785d6cec5533999e17fc5040f61a767768287dd8",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Tube torque 1.537e6 N-mm over 50,894 N-mm per mm gives 30.2 mm, printed 30. 58 treats the tube as solid, 43 bonds the inner diameter, 15 doubles the arm. The stem says the tube end is inside the sleeve, fixing the bond at the outer surface.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechref.engr.illinois.edu/sol/stress.html": "e6cbd091b59e24310bbc95000e6d9e1269b3e6c19b8d95067800b072cbb26178"
+      }
+    },
+    "PEMDM-JNT-022": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Clamped layers combine as springs in series.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 5, Analytic modeling approaches, member stiffness",
+          "quote": "the clamped material can be viewed as a set of springs in series"
+        },
+        {
+          "claim": "External load relieves the clamped members by (1 − C)F, so contact is lost when this equals preload.",
+          "url": "https://www.osti.gov/servlets/purl/929124",
+          "edition": "Sandia National Laboratories, SAND2008-0371, Guideline for Bolted Joint Design and Analysis, version 1.0, copy fetched 2026-12-31",
+          "locator": "Section 6, Eq. 28",
+          "quote": "the load in the clamped material can be computed as Fm = (1 − C )F"
+        },
+        {
+          "claim": "An axially loaded layer has stiffness EA/L.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "Force-deformation relation",
+          "quote": "\\[\\delta = \\frac{PL}{EA}\\]"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30/(1-380/(380+1/(20/(200*500)+30/(70*500))))",
+          "places": 0,
+          "result": "42",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "200*500/20",
+          "result": "5,000",
+          "unit": "kN/mm",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "70*500/30",
+          "places": 0,
+          "result": "1,167",
+          "unit": "kN/mm",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1/(1/5000+30/35000)",
+          "places": 0,
+          "result": "946",
+          "unit": "kN/mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "946/(946+380)",
+          "places": 3,
+          "result": "0.713",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fdc51cf8226009fe641cd8b4db79e78c268140b9f9af5fa6d15af85773429db3",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Series member stiffness 946 kN/mm sheds 0.713 of the load, so separation is at 42 kN. 32 adds the layers, 105 divides by the bolt fraction, 21 multiplies. The source gives series layers and Fm = (1 - C)F.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.osti.gov/servlets/purl/929124": "ae5ef6557d91efaa82858d46f07b060cdb624fe4287125c9dbdce9848d621cdd",
+        "https://mechref.engr.illinois.edu/sol/axial.html": "bee192e9c923292c004c05e1826d0f4e60f93f970cb1d4008753c4391e7ceffc"
+      }
+    },
+    "PEMDM-DRV-013": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Speed ratio of a gear pair equals the ratio of tooth counts.",
+          "url": "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-3_belt_and_gear_driven_systems/belt_and_gear_driven_systems.html",
+          "edition": "Mechanics Map, 12.3 Belt and Gear Driven Systems, copy fetched 2026-12-31",
+          "locator": "Gear trains, gear ratio",
+          "quote": "the number of teeth on the output gear divided by the number of teeth on the input gear"
+        },
+        {
+          "claim": "Gears on one shaft link the stages, so stage ratios multiply.",
+          "url": "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-3_belt_and_gear_driven_systems/belt_and_gear_driven_systems.html",
+          "edition": "Mechanics Map, 12.3 Belt and Gear Driven Systems, copy fetched 2026-12-31",
+          "locator": "Compound gear trains",
+          "quote": "the blue and yellow gears are on the same shaft"
+        },
+        {
+          "claim": "Efficiency is useful output power over input power, applied once per loss stage.",
+          "url": "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-4_efficiency_rigid_body/efficiency_rigid_body.html",
+          "edition": "Mechanics Map, 14.4 Efficiency in Rigid Body Systems, copy fetched 2026-12-31",
+          "locator": "Definition of efficiency",
+          "quote": "efficiency can also be described as useful power out divided by the power in to a device"
+        },
+        {
+          "claim": "Shaft power equals torque times angular speed in radians per second.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Shear stress in the elastic range, power note",
+          "quote": "shaft under torque T rotating at angular speed w transmits power: \\[P=T\\omega\\]"
+        },
+        {
+          "claim": "Moment is force times perpendicular distance.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html",
+          "edition": "Mechanics Map, 3.1 Moment of a Force About a Point (Scalar Calculation), copy fetched 2026-12-31",
+          "locator": "Magnitude and direction of a moment",
+          "quote": "the magnitude of the moment will be equal to the perpendicular distance between the line of action of the force and the point we are taking the moment about"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7.5*33000*12/(2*3.14159265*1750)*63/18*80/16*0.96*0.96/6",
+          "places": 0,
+          "result": "726",
+          "unit": "lbf",
+          "target": "answer"
+        },
+        {
+          "expression": "63025*7.5/1750",
+          "places": 1,
+          "result": "270.1",
+          "unit": "lbf·in",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.5*5",
+          "result": "17.5",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.96*0.96",
+          "result": "0.9216",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "270.1*17.5*0.9216",
+          "places": 0,
+          "result": "4,356",
+          "unit": "lbf·in",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "6595ed2c949453ad4fa92d0d04953784afb94bbebdd4b883af88c40517ddf99f",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "270.1 lbf-in x 17.5 x 0.9216 / 6 in = 726 lbf. 788 omits losses, 855 divides by efficiency, 363 uses the drum diameter. The sources give tooth ratios, staged trains and efficiency; steady lift excludes acceleration.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/12_rigid_body_kinematics/12-3_belt_and_gear_driven_systems/belt_and_gear_driven_systems.html": "252aae941c5886a5a5908d215102ad457cd9accc987e2035f25e16b1b12473d4",
+        "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-4_efficiency_rigid_body/efficiency_rigid_body.html": "45541802c4d7658d30cfea62415efce160dbe3263563d8b332f5f866261e7e38",
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-1_moment_scalar/moment_scalar.html": "93ca5a1ccd70aed83075e94e03b175335dd57eebdcc3a222c0b9c7225a8dac53"
+      }
+    },
+    "PEMDM-MOT-015": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Natural angular frequency squared is stiffness over mass.",
+          "url": "https://mechanicsmap.org/websites/16_one_dof_vibrations/16-1_undamped_free/16-1_undamped_free.html",
+          "edition": "Mechanics Map, 16.1 Undamped Free Vibrations, copy fetched 2026-12-31",
+          "locator": "Angular natural frequency",
+          "quote": "\\[ \\omega_n^2 = \\frac{k}{m} \\]"
+        },
+        {
+          "claim": "Steady amplitude is static deflection times 1/(1 − r²), so force passed through springs is the same fraction of the applied force.",
+          "url": "https://mechanicsmap.org/websites/16_one_dof_vibrations/16-4_undamped_harmonic/16-4_undamped_harmonic.html",
+          "edition": "Mechanics Map, 16.4 Undamped Harmonic Forced Vibrations, copy fetched 2026-12-31",
+          "locator": "Magnification factor",
+          "quote": "The magnification factor, MF, is defined as the ratio of the amplitude of the steady-state vibration to the displacement that would be achieved by static deflection."
+        },
+        {
+          "claim": "A closely coiled spring has rate 4GJ/(nπD³) with J = πd⁴/32, which equals Gd⁴/(8D³n).",
+          "url": "https://pages.hmc.edu/dym/16-JMD2009SpringRates.pdf",
+          "edition": "Harvey Mudd College, Consistent Derivations of Spring Rates for Helical Springs, copy fetched 2026-12-31",
+          "locator": "Page 071004-3, after Eq. 25",
+          "quote": "for closely packed coil springs where the spring’s pitch is very small, the extensional stiffness becomes the “standard” spring rate"
+        },
+        {
+          "claim": "The coil count in the rate is the number of active coils.",
+          "url": "https://pages.hmc.edu/dym/16-JMD2009SpringRates.pdf",
+          "edition": "Harvey Mudd College, Consistent Derivations of Spring Rates for Helical Springs, copy fetched 2026-12-31",
+          "locator": "Wire properties, area and moments of area",
+          "quote": "Note that all coils are assumed to be active throughout"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100/((1500*3.14159265/30)*(1500*3.14159265/30)/(4*79000000*6*6*6*6/(8*48*48*48*8)/40)-1)",
+          "places": 1,
+          "result": "6.2",
+          "unit": "%",
+          "target": "answer"
+        },
+        {
+          "expression": "79000*6*6*6*6/(8*48*48*48*8)",
+          "places": 2,
+          "result": "14.47",
+          "unit": "N/mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(57900/40)",
+          "places": 1,
+          "result": "38.0",
+          "unit": "rad/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "1500*2*3.14159265/60",
+          "places": 1,
+          "result": "157.1",
+          "unit": "rad/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "1/(4.13*4.13-1)",
+          "places": 3,
+          "result": "0.062",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d6a3510acbe49b075b126a48a64d22e23e6e4e6e054b37e777edabcc8de0b97b",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Four springs give 57.9 kN/m and frequency ratio 4.13, so 1/(r2 - 1) = 6.2%. 1.5% uses one spring, 24% is 1/r, 32% omits the square. Undamped and rigid floor are stated. The spring rate and magnification factor passages support the relation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/16_one_dof_vibrations/16-1_undamped_free/16-1_undamped_free.html": "fda57171acb4060d6b1b1df905c34cec8f9766159318d8e968c9ff38d10f6352",
+        "https://mechanicsmap.org/websites/16_one_dof_vibrations/16-4_undamped_harmonic/16-4_undamped_harmonic.html": "b9bbf26c220286deb0bd1c9665f7de0f5563fb733fe45ec1f5254a37d84e3e8f",
+        "https://pages.hmc.edu/dym/16-JMD2009SpringRates.pdf": "0ea65a210e1502f38320878c16f22e8e87f0e07fb9e2bc83d1eb1437e6e72388"
+      }
+    },
+    "PEMDM-SYS-012": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The same fluid pressure acts on both pistons.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf",
+          "edition": "DOE Fundamentals Handbook, Mechanical Science, volume 2, 1018/2-93, copy fetched 2026-12-31",
+          "locator": "ME-05, Pressure and force",
+          "quote": "pressure in a fluid acts equally in all directions"
+        },
+        {
+          "claim": "Piston force is pressure times piston area.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf",
+          "edition": "DOE Fundamentals Handbook, Mechanical Science, volume 2, 1018/2-93, copy fetched 2026-12-31",
+          "locator": "ME-05, Pressure and force",
+          "quote": "The relationship between pressure and force is expressed mathematically. F = PxA"
+        },
+        {
+          "claim": "Efficiency is useful output power over input power, applied once per loss stage.",
+          "url": "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-4_efficiency_rigid_body/efficiency_rigid_body.html",
+          "edition": "Mechanics Map, 14.4 Efficiency in Rigid Body Systems, copy fetched 2026-12-31",
+          "locator": "Definition of efficiency",
+          "quote": "efficiency can also be described as useful power out divided by the power in to a device"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12000*(0.75/3.5)*(0.75/3.5)/0.85/12",
+          "places": 0,
+          "result": "54",
+          "unit": "lbf",
+          "target": "answer"
+        },
+        {
+          "expression": "(3.5/0.75)*(3.5/0.75)",
+          "places": 2,
+          "result": "21.78",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "12000/21.78",
+          "places": 0,
+          "result": "551",
+          "unit": "lbf",
+          "target": "explanation"
+        },
+        {
+          "expression": "551/0.85",
+          "places": 0,
+          "result": "648",
+          "unit": "lbf",
+          "target": "explanation"
+        },
+        {
+          "expression": "12000*0.75/3.5/0.85/12",
+          "places": 0,
+          "result": "252",
+          "unit": "lbf",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "799d6ed66311bf3aa4b27a865e6bfd626240ec1f6cf52bd7abe13c3815a8f990",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Area ratio 21.78, efficiency 0.85 and 12 to 1 handle give 54 lbf. 46 omits losses, 39 multiplies by efficiency, 252 uses the diameter ratio. Stroke is correctly irrelevant to force. Pressure and efficiency passages support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf": "f569f8de24e0c9b23fa8f5c965c3d0740daa5e41db0f029ad8e3893d3fd9e2fd",
+        "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-4_efficiency_rigid_body/efficiency_rigid_body.html": "45541802c4d7658d30cfea62415efce160dbe3263563d8b332f5f866261e7e38"
+      }
+    },
+    "PEMDM-FAB-015": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "The standard deviation of a difference of independent values combines as the root sum of squares.",
+          "url": "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm",
+          "edition": "NIST/SEMATECH e-Handbook of Statistical Methods, 2.5.5 Propagation of error considerations, copy fetched 2026-12-31",
+          "locator": "Propagation of error formula",
+          "quote": "gives the following estimate for the standard deviation of \\( Y \\)"
+        },
+        {
+          "claim": "Independent inputs have no covariance term.",
+          "url": "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm",
+          "edition": "NIST/SEMATECH e-Handbook of Statistical Methods, 2.5.5 Propagation of error considerations, copy fetched 2026-12-31",
+          "locator": "Treatment of covariance terms",
+          "quote": "are independent, the associated covariance term is zero"
+        },
+        {
+          "claim": "Cpk uses the nearer specification limit and three standard deviations.",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+          "edition": "NIST/SEMATECH e-Handbook of Statistical Methods, 6.1.6 What is Process Capability?, copy fetched 2026-12-31",
+          "locator": "Definitions of process capability indices",
+          "quote": "$$C_{pk} = \\min{\\left[ \\frac{\\mbox{USL} - \\mu} {3\\sigma}, \\frac{\\mu - \\mbox{LSL}} {3\\sigma}\\right]} $$"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(40.032-40.004-0.010)/(3*sqrt(0.003*0.003+0.004*0.004))",
+          "places": 2,
+          "result": "1.20",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "40.032-40.004",
+          "result": "0.028",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(0.003*0.003+0.004*0.004)",
+          "places": 3,
+          "result": "0.005",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.018/(3*0.005)",
+          "places": 2,
+          "result": "1.20",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.018/(3*(0.003+0.004))",
+          "places": 2,
+          "result": "0.86",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "444c799c94fcc29526bb0d6ebad50011221a2111f67f19dd9506e98b9a09aa90",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Mean 0.028, sigma 0.005, nearer limit 0.018 away, Cpk 1.20. 1.33 is Cp, 1.47 the far limit, 0.86 adds the deviations. Independence and random matching are stated. NIST gives both the propagation formula and the Cpk definition.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm": "0eafc1df463bcbf72bdd4ae38cc69935df8f888cf6638bdb74a1cb7f6327d490",
+        "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm": "94e3f196a754fb7fc3d54e4aafc4c5f1da9cc4e08ad445a057572d019f13c55f"
+      }
+    },
+    "PEMDM-BAS-026": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Free float is successor early start minus activity early finish.",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub%20615.pdf",
+          "edition": "Pennsylvania Department of Transportation, Publication 615, Scheduling Manual, copy fetched 2026-12-31",
+          "locator": "Section 2.1.14, Free float",
+          "quote": "It is the difference between the activity’s early finish time and its successor’s early start time."
+        },
+        {
+          "claim": "Early dates come from adding durations along the network.",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub%20615.pdf",
+          "edition": "Pennsylvania Department of Transportation, Publication 615, Scheduling Manual, copy fetched 2026-12-31",
+          "locator": "Section 2.3, Forward pass",
+          "quote": "Sequentially adding activity durations to determine early start and early finish dates."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5+6+3-(5+5)",
+          "result": "4",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "5+5",
+          "result": "10",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "11+3",
+          "result": "14",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "14-10",
+          "result": "4",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "5+9+3-(5+5)",
+          "result": "7",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b60a4adfdb20cd6384a421adfdff28a0119cf7951bf5f12a9e6078502d3a5bb4",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Re-solved from the new wording: programming ends day 10, fabrication day 11 controls assembly, which ends day 14, so free float is 4 days. 7 is the old motor date, 3 lets the motor control, 1 uses assembly start. The key no longer repeats a stem figure. Pub 615 defines free float this way.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub%20615.pdf": "e005c7622fcc34a7cf758a2a86d96ea19b8878a1ea67bc6c78195f46a2163703"
+      }
+    },
+    "PEMDM-LOD-017": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Free thermal growth is coefficient times temperature change times length.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "Thermal effects",
+          "quote": "Rod elongates by an amount \\[\\delta_{T} = \\alpha \\Delta T L\\]"
+        },
+        {
+          "claim": "Extensions of segments in series add.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "Superposition of segments",
+          "quote": "\\[\\delta = \\sum_i \\delta_i = \\sum_i \\frac{F_i L_i}{E_i A_i}\\]"
+        },
+        {
+          "claim": "Geometric constraints supply the equation that fixes the unknown reaction.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "General procedure",
+          "quote": "Compatibility equations: geometric constraints"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40*(12*400+23*300)/1000000/(400/(200000*500)+300/(70000*900))/500",
+          "places": 0,
+          "result": "107",
+          "unit": "MPa",
+          "target": "answer"
+        },
+        {
+          "expression": "40*(12*400+23*300)/1000000",
+          "places": 3,
+          "result": "0.468",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.468/8.762*1000",
+          "places": 1,
+          "result": "53.4",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000*12*40/1000000",
+          "places": 0,
+          "result": "96",
+          "unit": "MPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "269de9a9828ed3a985fe05bf26bf34fc5c02d5d8d88b49ff40d36ac0df8164c2",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Free growth 0.468 mm over flexibility 8.762e-6 mm/N gives 53.4 kN and 107 MPa in the steel. 96 restrains steel alone, 59 is the aluminum stress, 44 omits aluminum growth. Thermal, series and compatibility passages cover the method.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/axial.html": "bee192e9c923292c004c05e1826d0f4e60f93f970cb1d4008753c4391e7ceffc"
+      }
+    },
+    "PEMDM-LOD-019": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "A cantilever tip force P gives a tip deflection of magnitude PL³/(3EI), and a full uniform load w gives wL⁴/(8EI).",
+          "url": "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf",
+          "edition": "University of Illinois, TAM 251 Equation Sheet, April 2019, copy fetched 2026-12-31",
+          "locator": "Page 3, Beam deflection table, cantilever rows",
+          "quote": "x ymax − P L3 3E I − P L2 2E I x ymax − w L4 8E I"
+        },
+        {
+          "claim": "Geometric constraints supply the equation that fixes the unknown reaction.",
+          "url": "https://mechref.engr.illinois.edu/sol/axial.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Axial Loading, copy fetched 2026-12-31",
+          "locator": "General procedure",
+          "quote": "Compatibility equations: geometric constraints"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(2*1.2*1.2*1.2*1.2/(8*90)+1.5*1.2*1.2*1.2/(3*90)-0.008)*3*90/(1.2*1.2*1.2)",
+          "places": 2,
+          "result": "1.15",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "2*1.2*1.2*1.2*1.2/(8*90)*1000",
+          "places": 2,
+          "result": "5.76",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.5*1.2*1.2*1.2/(3*90)*1000",
+          "places": 2,
+          "result": "9.60",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "5.76+9.60-8",
+          "places": 2,
+          "result": "7.36",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "15.36/1000*3*90/(1.2*1.2*1.2)",
+          "places": 2,
+          "result": "2.40",
+          "unit": "kN",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b59b92e9bd61f3562c23093c77ef9b3baec74ba753ab2f622e93e092257a644c",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Free tip drop 5.76 + 9.60 = 15.36 mm exceeds the 8 mm gap by 7.36 mm, so the stop force is 1.15 kN. 2.40 ignores the gap, 0.25 omits the distributed load, 2.65 adds those errors. The sourced deflection rows match both loads.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011",
+        "https://mechref.engr.illinois.edu/sol/axial.html": "bee192e9c923292c004c05e1826d0f4e60f93f970cb1d4008753c4391e7ceffc"
+      }
+    },
+    "PEMDM-STR-022": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Twist is TL/(GJ), so equal twist divides torque by stiffness.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Angle of twist in the elastic range",
+          "quote": "\\[\\phi = \\frac{TL}{GJ}\\]"
+        },
+        {
+          "claim": "Elastic torsional shear stress is torque times radius divided by polar moment.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Elastic torsion formula",
+          "quote": "\\[\\tau = \\frac{T\\rho}{J}\\]"
+        },
+        {
+          "claim": "A solid shaft has polar moment πD⁴/32.",
+          "url": "https://mechref.engr.illinois.edu/sol/torsion.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Torsion, copy fetched 2026-12-31",
+          "locator": "Polar moment of inertia, solid shaft",
+          "quote": "= \\frac{\\pi R^4}{2} = \\frac{\\pi D^4}{32}\\]"
+        },
+        {
+          "claim": "Forces and moments balance on a body at rest.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html",
+          "edition": "Mechanics Map, 3.6 Equilibrium Analysis of a Rigid Body, copy fetched 2026-12-31",
+          "locator": "Rigid body equilibrium",
+          "quote": "the sum of both the forces and the moments acting on the body must be equal to zero"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "16*900000*6400/(6400+1350)/(3.14159265*40*40*40)",
+          "places": 0,
+          "result": "59",
+          "unit": "MPa",
+          "target": "answer"
+        },
+        {
+          "expression": "6.40/(6.40+1.35)",
+          "places": 3,
+          "result": "0.826",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "900*6.40/(6.40+1.35)",
+          "places": 0,
+          "result": "743",
+          "unit": "N·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "900-743",
+          "result": "157",
+          "unit": "N·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "16*157000/(3.14159265*30*30*30)",
+          "places": 0,
+          "result": "30",
+          "unit": "MPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "16*900000/(3.14159265*40*40*40)",
+          "places": 0,
+          "result": "72",
+          "unit": "MPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fc5d0b1747040d5aafddeab261ce19704901a4b8b6c71823bcf8ee89445852d9",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Equal twist gives 743 N-m in the 40 mm part and 157 in the 30 mm part, so 59 and 30 MPa. 72 puts all torque on the left, 85 splits it equally, 43 splits by length alone. Twist, shear and equilibrium passages support the split.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/torsion.html": "52fcc256094cbadf0085efb2c4ac2f84d9ccfd15bedbe6b66bef20690ce716df",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html": "2b65f73817f38eab80421cc0d6aec9b427181e243e0c9e005415301e0a106f6d"
+      }
+    },
+    "PEMDM-JNT-025": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Average shear stress is transverse force divided by the sheared area.",
+          "url": "https://mechref.engr.illinois.edu/sol/stress.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Stress, copy fetched 2026-12-31",
+          "locator": "Average shear stress",
+          "quote": "Obtained when transverse forces are applied to a member."
+        },
+        {
+          "claim": "Bearing load is stress times pin diameter times plate thickness.",
+          "url": "https://trace.tennessee.edu/server/api/core/bitstreams/f5d149e5-e464-4521-b7e8-ce9bdafeee9c/content",
+          "edition": "University of Tennessee, Knoxville, Strength and Reliability of Bolted Connections Susceptible to Tearout, copy fetched 2026-12-31",
+          "locator": "Eq. 1, bearing",
+          "quote": "P is the failure load, d is the diameter of the bolt, t is the thickness of the connected material"
+        },
+        {
+          "claim": "Average normal stress is force divided by the resisting area.",
+          "url": "https://mechref.engr.illinois.edu/sol/stress.html",
+          "edition": "University of Illinois, Introductory Solid Mechanics, Stress, copy fetched 2026-12-31",
+          "locator": "Average normal stress",
+          "quote": "\\[\\sigma_{ave} = \\frac{F}{A}\\]"
+        },
+        {
+          "claim": "Forces and moments balance on a body at rest.",
+          "url": "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html",
+          "edition": "Mechanics Map, 3.6 Equilibrium Analysis of a Rigid Body, copy fetched 2026-12-31",
+          "locator": "Rigid body equilibrium",
+          "quote": "the sum of both the forces and the moments acting on the body must be equal to zero"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.75*0.50*36",
+          "result": "13.5",
+          "unit": "kip",
+          "target": "answer"
+        },
+        {
+          "expression": "2*3.14159265*0.75*0.75/4*20",
+          "places": 1,
+          "result": "17.7",
+          "unit": "kip",
+          "target": "explanation"
+        },
+        {
+          "expression": "(2.0-0.75)*0.50*24",
+          "places": 1,
+          "result": "15.0",
+          "unit": "kip",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.75*2*0.30*36",
+          "result": "16.2",
+          "unit": "kip",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "35784018f2c5430b43abf98d8e505e263baacc76bfb48b643249142b5263b4c4",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Double shear 17.7, lug net tension 15.0, lug bearing 13.5 and ear bearing 16.2 kip; the least is 13.5. 8.8 is single shear. Ear tension and tearout are excluded in the stem. Bearing, shear and normal stress relations are sourced.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechref.engr.illinois.edu/sol/stress.html": "e6cbd091b59e24310bbc95000e6d9e1269b3e6c19b8d95067800b072cbb26178",
+        "https://trace.tennessee.edu/server/api/core/bitstreams/f5d149e5-e464-4521-b7e8-ce9bdafeee9c/content": "4712e85ce782ea4ad1e80c35b28916a069c703c6bbce86b8bf31bdcfa90feb82",
+        "https://mechanicsmap.org/websites/3_equilibrium_rigid_body/3-6_equilibrium_analysis_rigid_body/equilibrium_analysis_rigid_body.html": "2b65f73817f38eab80421cc0d6aec9b427181e243e0c9e005415301e0a106f6d"
+      }
+    },
+    "PEMDM-DRV-023": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Equivalent radial load is X times radial load plus Y times thrust.",
+          "url": "https://my.mech.utah.edu/~me7960/lectures/Topic10-RotaryRollingContactBearings.pdf",
+          "edition": "University of Utah, ME EN 7960, Rotary Rolling Contact Bearings, copy fetched 2026-12-31",
+          "locator": "Slide 10-24, Eq. 6",
+          "quote": "Pe1 = X d 1 Fr + Yd 1 Fa"
+        },
+        {
+          "claim": "Ball bearing life varies with the cube of rating over load.",
+          "url": "https://my.mech.utah.edu/~me7960/lectures/Topic10-RotaryRollingContactBearings.pdf",
+          "edition": "University of Utah, ME EN 7960, Rotary Rolling Contact Bearings, copy fetched 2026-12-31",
+          "locator": "Slide 10-20, life exponent",
+          "quote": "a = exponent (a = 3 for ball bearings and a = 10/3 for roller bearings)"
+        },
+        {
+          "claim": "Damage from each load phase adds linearly by revolutions.",
+          "url": "https://my.mech.utah.edu/~me7960/lectures/Topic10-RotaryRollingContactBearings.pdf",
+          "edition": "University of Utah, ME EN 7960, Rotary Rolling Contact Bearings, copy fetched 2026-12-31",
+          "locator": "Slide 10-34, Eq. 8",
+          "quote": "Palmgren-Miner linear damage rule, failure can be expected if"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "36*36*36/(0.6*6.8*6.8*6.8+0.4*3*3*3)*1000000/(1200*60)",
+          "places": 0,
+          "result": "3,249",
+          "unit": "hours",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.56*5+1.6*2.5",
+          "result": "6.8",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.6*6.8*6.8*6.8+0.4*3*3*3",
+          "places": 1,
+          "result": "199.5",
+          "unit": "kN³",
+          "target": "explanation"
+        },
+        {
+          "expression": "36*36*36/199.5",
+          "places": 1,
+          "result": "233.9",
+          "unit": "million",
+          "target": "explanation"
+        },
+        {
+          "expression": "1200*60",
+          "result": "72,000",
+          "unit": "revolutions",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7f39ecbceb7c03ee71c55fab4e63ec53fcf801ee6f7b0c1a48c4ec7cb9fdc314",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "P = 6.8 and 3 kN give a cubic mean term 199.5 and 233.9 million revolutions, 3,249 h. Constant speed makes time and revolution shares equal. 2,061 uses the heavy load only, 4,402 the average load, 7,552 omits thrust. Slides give the cube law and linear damage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://my.mech.utah.edu/~me7960/lectures/Topic10-RotaryRollingContactBearings.pdf": "0b44356812cb6710f1cd05515b396943e1fa61d7a9df123f0520e68c8bfdfe1e"
+      }
+    },
+    "PEMDM-MOT-024": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Rotational energy is half the inertia times angular speed squared.",
+          "url": "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-1_work_kinetic_and_potential_rigid/work_kinetic_and_potential_energy_rigid_body.html",
+          "edition": "Mechanics Map, 14.1 Work, Kinetic Energy, and Potential Energy for Rigid Bodies, copy fetched 2026-12-31",
+          "locator": "Kinetic energy, fixed axis",
+          "quote": "\\[KE=\\frac{1}{2}I_O\\omega^{2}\\]"
+        },
+        {
+          "claim": "Energy released is the difference between initial and final kinetic energies.",
+          "url": "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-1_work_kinetic_and_potential_rigid/work_kinetic_and_potential_energy_rigid_body.html",
+          "edition": "Mechanics Map, 14.1 Work, Kinetic Energy, and Potential Energy for Rigid Bodies, copy fetched 2026-12-31",
+          "locator": "Change in kinetic energy",
+          "quote": "we would simply take the final kinetic energy minus the initial kinetic energy"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*(4500-500)/((3.14159265/30)*(3.14159265/30)*(320*320-280*280))",
+          "places": 1,
+          "result": "30.4",
+          "unit": "kg·m²",
+          "target": "answer"
+        },
+        {
+          "expression": "4.5-0.5",
+          "places": 1,
+          "result": "4.0",
+          "unit": "kJ",
+          "target": "explanation"
+        },
+        {
+          "expression": "320*2*3.14159265/60",
+          "places": 2,
+          "result": "33.51",
+          "unit": "rad/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "280*2*3.14159265/60",
+          "places": 2,
+          "result": "29.32",
+          "unit": "rad/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "(3.14159265/30)*(3.14159265/30)*(320*320-280*280)",
+          "places": 1,
+          "result": "263.2",
+          "unit": "rad²/s²",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "01e06b42ad8ab4d9a15ce45dc6d8488081e169c6001a2eaa28d3a41617d5f6fb",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Flywheel supplies 4.0 kJ; half I times 263.2 gives 30.4 kg-m2. 34.2 ignores the motor, 38.0 adds it, 15.2 drops the half. The stem ties the motor energy to the working stroke. Kinetic energy passages support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://mechanicsmap.org/websites/14_work_energy_rigid_body/14-1_work_kinetic_and_potential_rigid/work_kinetic_and_potential_energy_rigid_body.html": "0167279a9da0475857493df1108916f737ddda4e864190d92480bded9b13f547"
+      }
+    },
+    "PEMDM-SYS-017": {
+      "author": "harder-writer-pemdm",
+      "citations": [
+        {
+          "claim": "Fluid horsepower is head times flow times specific gravity over 3,960.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+          "edition": "DOE, Improving Pumping System Performance, A Sourcebook for Industry, second edition, copy fetched 2026-12-31",
+          "locator": "Section 1, Fluid power equation",
+          "quote": "where H = head (ft) Q = flow rate (gallons per minute [gpm]) s.g. = specific gravity of the fluid 3,960 is a units conversion to state fluid power in terms of horsepower"
+        },
+        {
+          "claim": "Shaft power is fluid power over pump efficiency.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+          "edition": "DOE, Improving Pumping System Performance, A Sourcebook for Industry, second edition, copy fetched 2026-12-31",
+          "locator": "Section 1, pump efficiency",
+          "quote": "The efficiency of a pump is measured by dividing the fluid power by the pump shaft power"
+        },
+        {
+          "claim": "Head is a height of the pumped fluid, so pressure divides by the oil's own weight density.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+          "edition": "DOE, Improving Pumping System Performance, A Sourcebook for Industry, second edition, copy fetched 2026-12-31",
+          "locator": "Section 1, Fluid energy",
+          "quote": "refers to the height of a column of system fluid that has an equivalent amount of potential energy"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250*((85+4)*144/(62.4*0.86)+3)*0.86/3960/0.72",
+          "places": 0,
+          "result": "18",
+          "unit": "hp",
+          "target": "answer"
+        },
+        {
+          "expression": "62.4*0.86",
+          "places": 2,
+          "result": "53.66",
+          "unit": "lbf/ft³",
+          "target": "explanation"
+        },
+        {
+          "expression": "89*144/53.66",
+          "places": 1,
+          "result": "238.8",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "250*241.8*0.86/3960",
+          "places": 1,
+          "result": "13.1",
+          "unit": "hp",
+          "target": "explanation"
+        },
+        {
+          "expression": "250*(81*144/(62.4*0.86)+3)*0.86/3960/0.72",
+          "places": 0,
+          "result": "17",
+          "unit": "hp",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e358ba124a63f687d6cfc5816ed396f22cad8768c09f9183ba08c0eb6b5b1dd3",
+        "reviewer": "harder-reader-pemdm",
+        "reason": "Recomputed: 89 psi is 238.8 ft, plus 3 ft, giving 13.13 fluid hp and 18.24 shaft hp, 18 by either conversion. 13 is fluid power, 17 subtracts suction (16.58), 21 omits specific gravity (21.20). Whole-hp options remove the rounding edge. The DOE formula and efficiency definition support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf": "e8975ae00a5d74bfb9f1512f8b2cd85a56359f61d8109bbb18bfdc6d3eb52eb4"
+      }
+    }
+  }
+}

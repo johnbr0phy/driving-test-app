@@ -71,6 +71,14 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
+          name: "Are these questions as hard as the real exam?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 30-question test also has at least seven longer problems that take several steps. The real exam averages five minutes per question, so a high score here does not show that you are ready.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "How long is Exam FM?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -149,7 +157,7 @@ export default function SoafmLandingPage() {
           <ExamLandingHero
             dashboardHref="/soa-exam-fm/dashboard"
             shortName="SOA Exam FM"
-            subtitle="Practice with 120 original questions and worked solutions across all five Exam FM topics. Free to start, no account needed."
+            subtitle="Practice the fundamentals of all five Exam FM topics with 120 original questions, including multi-step problems. Free to start, no account needed."
             shots={{ mobile: "/landing/soafm-mobile.png", desktop: "/landing/soafm-desktop.png" }}
           />
         </div>
@@ -279,6 +287,12 @@ export default function SoafmLandingPage() {
           Questions about SOA Exam FM
         </h2>
         <div className="space-y-8">
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these questions as hard as the real exam?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 30-question test also has at least seven longer problems that take several steps. The real exam averages five minutes per question, so a high score here does not show that you are ready.
+            </p>
+          </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is Exam FM?</h3>
             <p className="text-gray-600 dark:text-gray-300">

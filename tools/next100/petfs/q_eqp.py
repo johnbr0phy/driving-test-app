@@ -48,11 +48,11 @@ Q = [
         'F075 HI 1.C, Operating point and EPA Network 12, Eq 12.2',
     ),
     (
-        'A suction tap at pump datum reads −4 psig. Atmospheric pressure is 14.5 psia, vapor pressure 1.5 psia and water velocity head 2 ft. What NPSH is available?',
-        '22.8 ft',
-        ['20.8 ft', '41.3 ft', '29.7 ft'],
-        'Suction pressure is 10.5 psia. Subtract vapor pressure before converting the 9 psi margin to water head, then add velocity head for 22.8 ft.',
-        'F078 HI 1.D, Eq 1.D.6 and HI 1.A, Eqs 1.A.3-6',
+        'A pump sits 2.0 m above the surface of an open sump at 95.0 kPa barometric pressure. The water has density 988 kg/m³ and vapor pressure 12.3 kPa. Suction loss is 0.0010Q² m and required NPSH is 2.0+0.0015Q² m, with Q in L/s. What maximum flow preserves a 0.6 m NPSH margin?',
+        '39.7 L/s',
+        ['45.6 L/s', '42.6 L/s', '51.2 L/s'],
+        'Net surface pressure head is (95.0 − 12.3) × 1000/(988 × 9.81) = 8.533 m. After the 2.0 m lift, available NPSH is 6.533 − 0.0010Q² m. Set this equal to 2.0 + 0.6 + 0.0015Q², so Q² = 3.933/0.0025 = 1573 and Q = 39.7 L/s. Leaving out vapor pressure overstates the limit at 45.6 L/s.',
+        'F078 HI 1.D, Eq 1.D.6 and HI 1.A, Eqs 1.A.3-6 and F079 HI NPSH Margin',
     ),
     (
         'A fan moves 14 m³/s with 800 Pa static rise and 150 Pa velocity pressure rise. At 18 kW shaft power, what is total efficiency?',
@@ -108,10 +108,10 @@ Q = [
         'F067 EPA Network 12, Eqs 12.3-4',
     ),
     (
-        'A fan supplies 3.8 inches of water total pressure rise. Other losses consume 2.6 inches. What should the damper dissipate?',
-        '1.2 in. of water',
-        ['6.4 in. of water', '3.8 in. of water', '2.6 in. of water'],
-        'At the selected operating point all losses must add to the fan rise. The damper takes the unused 3.8 − 2.6 = 1.2 in. of water.',
+        'A fan develops 1200−15Q² Pa and its duct system needs 25Q² Pa, with Q in m³/s. A damper holds the flow at 4 m³/s. With 70% fan efficiency in both cases, what shaft power would be saved by slowing the fan to deliver the same flow undamped?',
+        '3.20 kW',
+        ['2.24 kW', '4.57 kW', '1.57 kW'],
+        'At 4 m³/s the damped fan develops 1200 − 15 × 16 = 960 Pa, while the ducts need only 25 × 16 = 400 Pa. Slowing the fan removes the 560 Pa lost across the damper. The shaft power saved is 560 × 4/0.70 = 3200 W, or 3.20 kW. The 2.24 kW of air power alone leaves out the fan efficiency.',
         'F070 DOE Fans, Introduction, Airflow Control Devices and HI 1.A, Eq 1.A.7',
     ),
     (
@@ -191,11 +191,13 @@ Q = [
         'Divide by 24 units of 100 ft², then by the pressure raised to 0.65. The class is 285/(24 × 2^0.65) = 7.6.',
         'F069 DOE Fans, 6, Duct Leakage, leakage class equation',
     ),
-    ("A pump raises 40 L/s of water through 32 m of head. Pump and motor efficiencies are 80% and 92%. What electric power is needed?",
-     "17.1 kW",
-     ["15.7 kW", "12.6 kW", "18.6 kW"],
-     "Hydraulic power is 9.81 × 0.040 × 32 = 12.56 kW. Divide by both efficiencies to reach the motor terminals, giving 17.1 kW.",
-     "F073 HI 1.B, Eqs 1.B.3-5 and HI 1.A, head"),
+    (
+        'At 1800 rpm a pump develops 50−0.020Q² m, with Q in L/s. The system requires 26+0.010Q² m. A variable-speed drive replaces the throttling valve. What pump speed delivers 20 L/s?',
+        '1569 rpm',
+        ['1691 rpm', '1273 rpm', '1394 rpm'],
+        'The system needs 26 + 0.010 × 20² = 30 m at 20 L/s. At speed ratio r the pump curve becomes 50r² − 0.020Q². Set 50r² − 8 = 30, giving r = 0.872 and 1569 rpm. Scaling speed directly with flow gives 1273 rpm, which ignores the fixed 26 m of static head.',
+        'F075 HI 1.C, Operating point and EPA Network 12, Eq 12.2 and F074 HI 1.B, Eq 1.B.6',
+    ),
     (
         'Two series pumps have heads 32−0.02Q² and 28−0.01Q² m. System head is 15+0.02Q² m. What common flow Q results in L/s?',
         '30.0 L/s',
@@ -216,11 +218,11 @@ Q = [
         'F083 DOE Fans, Airflow Control Devices, fan laws',
     ),
     (
-        'A compressor uses 70 then 90 kJ/kg in successive stages. Of 8 kg/s entering, 2 kg/s bleeds off between stages. What total shaft power results?',
-        '1100 kW',
-        ['1280 kW', '960 kW', '1140 kW'],
-        'The first stage compresses the entire stream, including the bleed. The second stage sees only 6 kg/s, giving 8 × 70 + 6 × 90 = 1100 kW.',
-        'F088 Yan 5.5, mass balance and compressor, MIT 2.5',
+        'The first stage of an air compressor takes 2.0 kg/s from 98 to 300 kPa, starting at 295 K. An intercooler drops the pressure 20 kPa and delivers air at 345 K to the second stage, which discharges at 950 kPa. Both stages are 82% efficient. With cp=1.005 kJ/(kg·K) and k=1.4, what shaft power is required?',
+        '626 kW',
+        ['513 kW', '713 kW', '574 kW'],
+        'Stage pressure ratios are 300/98 = 3.061 and 950/280 = 3.393. Raised to 0.4/1.4 less one, they give ideal temperature rises of 0.3767 and 0.4177 times the inlet temperatures. First-stage power is 2.0 × 1.005 × 295 × 0.3767/0.82 = 272.4 kW, and the second stage needs 353.3 kW from its 345 K inlet. The total is 626 kW. Omitting efficiency gives 513 kW.',
+        'F086 NASA Compressor, work relation',
     ),
     (
         "A choked nozzle's throat area increases 10% and reservoir pressure increases 20% while absolute temperature rises 21%. What mass-flow increase follows?",
@@ -255,11 +257,11 @@ Q = [
         'F068 EPA Network 3, Table 3.1, Hazen-Williams',
     ),
     (
-        'Including 30 ft static lift, head totals 70 ft at 400 gpm. With quadratic friction, what head does 600 gpm require?',
-        '120 ft',
-        ['158 ft', '90 ft', '105 ft'],
-        'Only the 40 ft dynamic portion scales with flow squared. Add the unchanged 30 ft static lift to 40 × 1.5² for 120 ft.',
-        'F071 HI 1.A, Eq 1.A.7, system curves',
+        'Water flows by gravity between two reservoirs with a 30 m level difference. A common pipe loses 0.012Q² m, then splits into parallel branches losing 0.0625q² and 0.160q² m, with flows in L/s. What flow passes through the lower-resistance branch?',
+        '17.8 L/s',
+        ['29.0 L/s', '14.5 L/s', '11.2 L/s'],
+        'For a shared branch loss h, the flows are 4.0√h and 2.5√h, so the pair behaves as Q²/6.5² = 0.02367Q². The total loss is (0.012 + 0.02367)Q² = 30 m, giving Q = 29.0 L/s. The lower-resistance branch carries 4.0/6.5 of this, or 17.8 L/s.',
+        'F066 EPA Network 12, Eqs 12.1-4 and F071 HI 1.A, Eq 1.A.7',
     ),
     (
         'One of two parallel pipes carrying 60 gpm each closes. At unchanged total flow, how does quadratic head loss change?',
@@ -304,11 +306,11 @@ Q = [
         'F089 NASA Compressor, work relation',
     ),
     (
-        'Inlet and outlet blade speeds are 100 and 300 m/s. Corresponding absolute whirl velocities are 20 and 140 m/s with rotation. What specific Euler work enters the gas?',
-        '40.0 kJ/kg',
-        ['44.0 kJ/kg', '24.0 kJ/kg', '42.0 kJ/kg'],
-        'Form the blade speed times absolute tangential velocity at each station. Outlet minus inlet gives 300 × 140 − 100 × 20 = 40,000 J/kg, or 40.0 kJ/kg.',
-        'F096 MIT 12.3, Euler turbine equation',
+        'Still air at 600 kPa gauge and 127°C feeds an isentropic converging nozzle with a 5.0 cm² exit. It discharges to surroundings at 100 kPa absolute. With k=1.4 and R=287 J/(kg·K), what mass flow results?',
+        '0.707 kg/s',
+        ['0.445 kg/s', '0.646 kg/s', '1.222 kg/s'],
+        'Stagnation conditions are 700 kPa absolute and 400 K. Choking occurs below 0.528 × 700 = 370 kPa, so the exit is sonic at 370 kPa and 400/1.2 = 333 K, not at 100 kPa. There the speed is 366 m/s and the density is 3.864 kg/m³. Multiplying by 0.00050 m² gives 0.707 kg/s.',
+        'F092 NASA Isentropic, Eq 6, NASA Choking, sonic condition and F091 NASA Choking',
     ),
     (
         'An adiabatic diffuser slows gas from 250 to 50 m/s. What change in static enthalpy follows with no shaft work?',
@@ -328,7 +330,6 @@ CHECKS = [
     (15*2/(2+3), 6),  # EQP-005
     (round(900*140*1.15/(3960*.78), 1), 46.9),  # EQP-006
     (round(sqrt((54-18)/.03), 1), 34.6),  # EQP-007
-    (round(2.31*(14.5-4-1.5)+2, 1), 22.8),  # EQP-008
     (round(100*14*.95/18, 1), 73.9),  # EQP-009
     (round(1.005*290*(4**(.4/1.4)-1)/.82, 1), 172.7),  # EQP-010
     (round(600*(2/2.4)**3.5), 317),  # EQP-011
@@ -338,7 +339,6 @@ CHECKS = [
     ((64/1400)/(64/700), 0.5),  # EQP-015
     ((64/1400)/(64/700)*2**2, 2),  # EQP-015
     (round(6*(300/200)**2+6, 1), 19.5),  # EQP-016
-    (round(3.8-2.6, 1), 1.2),  # EQP-017
     (round(100*(1-(1500/1800)**2)), 31),  # EQP-018
     (round(100*(1-(1500/1800)**3)), 42),  # EQP-018
     (round(sqrt(40/(.04/4+.015)), 1), 40.0),  # EQP-019
@@ -349,20 +349,22 @@ CHECKS = [
     (round(1/(-2*log10(.004/3.7))**2, 4), 0.0284),  # EQP-027
     (round(60/9.81-2+(2**2-6**2)/19.62, 2), 2.49),  # EQP-028
     (round(285/24/2**.65, 1), 7.6),  # EQP-029
-    (round(9.81*.04*32/(.8*.92), 1), 17.1),  # EQP-030
     (round(sqrt((32+28-15)/.05), 1), 30.0),  # EQP-031
     (round(1800*sqrt(1600)/100**.75, 0), 2277),  # EQP-032
     (round(100*(1.06**3-1)), 19),  # EQP-033
-    (round(8*70+6*90, 0), 1100),  # EQP-034
     (round(100*(1.1*1.2/sqrt(1.21)-1), 1), 20.0),  # EQP-035
     (round(180*pi*8**2/4, 0), 9048),  # EQP-037
     (round(100*(1-(95/125)**1.852), 1), 39.8),  # EQP-039
-    (round(30+40*(600/400)**2, 0), 120),  # EQP-040
     ((120/60)**2, 4),  # EQP-041
     (round((24*1500+10*2500)/.9/1000, 1), 67.8),  # EQP-042
     (round(.8**2*(50-.03*(20/.8)**2), 1), 20.0),  # EQP-043
     (round(max(5.2+1,1.25*5.2), 2), 6.50),  # EQP-044
     (round(sqrt(100*1600), 0), 400),  # EQP-046
-    (round((300*140-100*20)/1000, 1), 40.0),  # EQP-047
     ((250**2-50**2)/2000, 30),  # EQP-048
+    (round(sqrt(((95-12.3)*1000/(988*9.81)-2.0-2.0-.6)/(.0010+.0015)), 1), 39.7),  # EQP-008
+    (round((1200-15*4**2-25*4**2)*4/.70/1000, 2), 3.20),  # EQP-017
+    (round(1800*sqrt((26+.010*20**2+.020*20**2)/50), 0), 1569),  # EQP-030
+    (round(2.0*1.005/.82*(295*((300/98)**(.4/1.4)-1)+345*((950/280)**(.4/1.4)-1)), 0), 626),  # EQP-034
+    (round(sqrt(30/(.012+1/(1/sqrt(.0625)+1/sqrt(.160))**2))*(1/sqrt(.0625))/(1/sqrt(.0625)+1/sqrt(.160)), 1), 17.8),  # EQP-040
+    (round(5e-4*700e3*sqrt(1.4/(287*400.15))*(2/2.4)**3, 3), 0.707),  # EQP-047
 ]

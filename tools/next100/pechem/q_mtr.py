@@ -1,3 +1,5 @@
+import math
+
 Q = [
     # Form 1
     ("A 2 mm film spans 5 m². With D = 2×10⁻⁹ m²/s and concentration drop 40 mol/m³, what's steady equimolar diffusion rate?",
@@ -15,11 +17,11 @@ Q = [
      ["450 kW", "250 kW", "2,520 kW"],
      "Including reflux, 30 × 2.8 = 84 kmol/h condenses. The duty is 84 × 30 = 2,520 MJ/h, or 700 kW.",
      "F145 d49 Chapter 5, reflux and condenser energy demand"),
-    ("A column requires 20 rectifying stages at reflux ratio 3. As reflux approaches minimum, what happens to the theoretical count?",
-     "Rises without bound",
-     ["Falls toward zero", "Stays at twenty", "Rises toward forty"],
-     "At minimum reflux an equilibrium-stage column needs infinitely many rectifying stages. Finite columns operate above this limiting ratio.",
-     "F149 d49 Chapter 5, equilibrium stages and reflux"),
+    ("A column receives 100 kmol/h of saturated liquid at 40 mol% light component. Distillate is 95 mol% light and bottoms 5 mol%. Relative volatility is 2.5 and reflux is 1.3 times minimum. With constant molar overflow, what is the overhead vapor flow?",
+     "112 kmol per hour",
+     ["73 kmol per hour", "95 kmol per hour", "186 kmol per hour"],
+     "Distillate is 100 × (0.40 - 0.05)/(0.95 - 0.05) = 38.9 kmol/h. Vapor in equilibrium with the feed is 2.5 × 0.40/(1 + 1.5 × 0.40) = 0.625. Minimum reflux is (0.95 - 0.625)/(0.625 - 0.40) = 1.444, so actual reflux is 1.878. Overhead vapor is 2.878 × 38.9 = 112 kmol/h. Running at minimum reflux would give 95 kmol/h.",
+     "F149 d49 Chapter 5, equilibrium stages and reflux and F145 d49 Chapter 5, reflux and condenser energy demand"),
     ("An RO membrane has 35 bar hydraulic and 15 bar osmotic differences. Osmotic difference rises 5 bar. What flux remains ideally?",
      "75% remains",
      ["86% remains", "67% remains", "80% remains"],
@@ -31,10 +33,10 @@ Q = [
      ["+1 mol/(m²·s)", "-5 mol/(m²·s)", "+7 mol/(m²·s)"],
      "Add the component share of bulk motion to its diffusive flux. The sum is -3 + 0.2 × 10 = -1.",
      "F138 d46 Chapter 2, total molar flux and Eqs. 1.1 and 1.2"),
-    ("A packed bed needs 5.5 overall transfer units, each 0.8 m high. What's the required packed depth?",
-     "4.4 meters",
-     ["6.9 meters", "5.5 meters", "3.6 meters"],
-     "Multiply the number of transfer units by the height per unit on the same basis. The packing occupies 5.5 × 0.8 m.",
+    ("A packed scrubber removes 95% of a dilute pollutant with pure water. Equilibrium is y = 1.2x, the molar liquid-to-gas ratio is 1.8 and the overall gas-phase transfer unit height is 0.70 m. What packed height is needed?",
+     "4.2 meters",
+     ["1.4 meters", "2.1 meters", "3.4 meters"],
+     "The equilibrium-to-operating slope ratio is 1.2/1.8 = 0.667. The logarithm's argument is (1 - 0.667) × 20 + 0.667 = 7.33, and ln(7.33) = 1.992. Transfer units are 1.992/0.333 = 5.98, so height is 5.98 × 0.70 = 4.2 m. Assuming no solute back pressure uses ln(20) and gives 2.1 m.",
      "F142 d48 Chapter 4, packed height"),
     ("A rectifying line has slope 0.75 under constant molar overflow. At distillate mole fraction 0.92, what's its intercept?",
      "0.23",
@@ -72,16 +74,16 @@ Q = [
      ["One half", "Two thirds", "One quarter"],
      "The cake and filter resistances add. Total resistance triples, reducing flux to a third.",
      "F151 d50 Chapter 6, filtration with cake"),
-    ("Carbon holds 0.28 kg/kg at breakthrough and 0.08 kg/kg after regeneration. How much can 600 kg capture next cycle?",
-     "120 kg captured",
-     ["168 kg captured", "216 kg captured", "48 kg captured"],
-     "Only 0.28 - 0.08 = 0.20 kg/kg of capacity is restored. Multiply by the carbon mass of 600 kg.",
-     "F155 adsorb Activated carbon, adsorption capacities"),
+    ("Air at 3,000 m³/h, 27°C and 100 kPa carries 600 ppmv toluene (92 kg/kmol). Carbon holds 0.26 kg/kg at breakthrough and 0.08 kg/kg after regeneration. What carbon mass captures all the toluene over an 8 h cycle?",
+     "295 kg",
+     ["93 kg", "204 kg", "328 kg"],
+     "Gas flow is 100 × 3,000/(8.314 × 300.15) = 120.2 kmol/h. Toluene is 120.2 × 0.0006 × 92 = 6.64 kg/h, or 53.1 kg in 8 h. Working capacity is 0.26 - 0.08 = 0.18 kg/kg, so 53.1/0.18 = 295 kg is needed. Ignoring the residual loading gives only 204 kg.",
+     "F155 adsorb Activated carbon, adsorption capacities and F035 d13 Chapter 27, ideal mixtures"),
     # Form 4
-    ("An absorber needs infinite ideal stages at 24 kg/s solvent. Which rate could meet the same target with finite stages?",
-     "27 kg/s",
-     ["24 kg/s", "21 kg/s", "18 kg/s"],
-     "At the limiting rate the separation requires infinitely many stages. A finite design needs additional solvent.",
+    ("An absorber cuts a gas from 0.050 to 0.005 mol solute per mole of solute-free gas. Solute-free gas flow is 200 kmol/h. Solvent enters with 0.004 mol solute per mole of solvent. Equilibrium in mole ratios is Y = 0.80X. What solute-free solvent rate is 1.4 times the minimum?",
+     "215 kmol per hour",
+     ["154 kmol per hour", "202 kmol per hour", "239 kmol per hour"],
+     "At minimum flow the leaving solvent is in equilibrium with the inlet gas, so X = 0.050/0.80 = 0.0625. Solute absorbed is 200 × 0.045 = 9 kmol/h. Minimum solvent is 9/(0.0625 - 0.004) = 153.8 kmol/h, and 1.4 times that is 215 kmol/h. Treating the solvent as clean gives 202 kmol/h.",
      "F140 d48 Chapter 4, minimum absorbent rate"),
     ("Scrubber pressure drop and liquid flow are monitored. Which additional EPA primary indicator assesses gas removal?",
      "Outlet liquid concentration",
@@ -103,4 +105,44 @@ Q = [
      ["1.39", "0.39", "3.57"],
      "The remaining 28% leaves in bottoms. Divide the overhead fraction by the bottoms fraction, 0.72/0.28.",
      "F156 d45 Chapter 1, species split metrics"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round((1.3*(.95-.625)/(.625-.4)+1)*35/.9), 112),  # MTR-004
+    (round(.7*math.log(22/3)*3,1), 4.2),  # MTR-007
+    (round(300000/(8.314*300.15)*6e-4*92*8/.18), 295),  # MTR-015
+    (round(1.4*9/(.05/.8-.004)), 215),  # MTR-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round((1.3*(.95-.625)/(.625-.4)+1)*35/.9), 112),  # MTR-004
+    (round(.7*math.log(22/3)*3,1), 4.2),  # MTR-007
+    (round(300000/(8.314*300.15)*6e-4*92*8/.18), 295),  # MTR-015
+    (round(1.4*9/(.05/.8-.004)), 215),  # MTR-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round((1.3*(.95-.625)/(.625-.4)+1)*35/.9), 112),  # MTR-004
+    (round(.7*math.log(22/3)*3,1), 4.2),  # MTR-007
+    (round(300000/(8.314*300.15)*6e-4*92*8/.18), 295),  # MTR-015
+    (round(1.4*9/(.05/.8-.004)), 215),  # MTR-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round((1.3*(.95-.625)/(.625-.4)+1)*35/.9), 112),  # MTR-004
+    (round(.7*math.log(22/3)*3,1), 4.2),  # MTR-007
+    (round(300000/(8.314*300.15)*6e-4*92*8/.18), 295),  # MTR-015
+    (round(1.4*9/(.05/.8-.004)), 215),  # MTR-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round((1.3*(.95-.625)/(.625-.4)+1)*35/.9), 112),  # MTR-004
+    (round(.7*math.log(22/3)*3,1), 4.2),  # MTR-007
+    (round(300000/(8.314*300.15)*6e-4*92*8/.18), 295),  # MTR-015
+    (round(1.4*9/(.05/.8-.004)), 215),  # MTR-016
 ]

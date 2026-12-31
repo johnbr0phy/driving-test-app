@@ -15,11 +15,11 @@ Q = [
      ["Basket", "Choker", "Vertical single"],
      "A bridle combines individual legs at a common upper connection. A basket supports a load by passing a sling underneath it.",
      "F145 rig Bridle Hitches p 52"),
-    ("A leg supplies 4,200 lb vertically at angle factor 1.4. What's its tension?",
-     "5,880 lb",
-     ["3,000 lb", "4,200 lb", "6,720 lb"],
-     "Multiply the assigned vertical share by the angle factor. That share already applies to one leg, so no further division is needed.",
-     "F149 rig Load Angle Factors, step 5"),
+    ("A crane chart lists 17,000 lb at the planned radius, and site rules cap the gross lift at 85% of that. The block and rigging weigh 1,200 lb. Two equal slings at 45° to horizontal are each rated at 10,000 lb. What is the heaviest load allowed?",
+     "13,250 lb",
+     ["7,070 lb", "14,140 lb", "15,800 lb"],
+     "The slings can lift 2 × 10,000 × sin 45° = 14,140 lb. The crane may lift 0.85 × 17,000 = 14,450 lb gross. Subtracting 1,200 lb of block and rigging leaves 13,250 lb. The crane governs once its own rigging is deducted.",
+     "F149 rig Load Angle Factors, step 5, and F146 rig Bridle Hitches p 52"),
     ("Delays let one lift stiffen before the next arrives. How can dispatch limit cold joints?",
      "Match deliveries to consolidation capacity",
      ["Size each delivery for a full shift", "Schedule trucks by final finishing speed", "Group deliveries at the end of shifts"],
@@ -36,11 +36,11 @@ Q = [
      ["144 yd³", "252 yd³", "375 yd³"],
      "Production occupies 48/60 = 0.8 of each hour. Apply this fraction once to the continuous rate to obtain 240 yd³.",
      "F138 fleet1 Efficiency Factor and Appendix A-11, hourly production"),
-    ("A scraper delivers 18 loose yd³ every six minutes without delays. Hourly production?",
-     "180 loose yd³",
-     ["108 loose yd³", "216 loose yd³", "300 loose yd³"],
-     "Sixty minutes allows ten complete cycles. Multiply ten cycles by 18 loose cubic yards per cycle.",
-     "F142 fleet1 Appendix A-10 Worksheet 8, hourly production"),
+    ("A scraper holds 24 loose yd³ heaped, but its payload limit is 54,000 lb. The loose soil weighs 2,700 lb/yd³. It hauls 3,960 ft at 12 mph, returns at 20 mph and spends 1.5 minutes loading and dumping. What is its output in a 45-minute working hour?",
+     "120 loose yd³",
+     ["144 loose yd³", "150 loose yd³", "160 loose yd³"],
+     "Payload limits each trip to 54,000/2,700 = 20 yd³. Hauling at 1,056 ft/min takes 3.75 minutes and returning at 1,760 ft/min takes 2.25. The cycle is 7.5 minutes, giving 45/7.5 = 6 trips. Output is 6 × 20 = 120 yd³.",
+     "F142 fleet1 Appendix A-10 Worksheet 8, hourly production, and F138 fleet1"),
     ("A symmetric two-leg lift supports 7,200 lb equally. What's the vertical force supplied by each inclined leg?",
      "3,600 lb",
      ["2,400 lb", "5,090 lb", "7,200 lb"],
@@ -62,11 +62,11 @@ Q = [
      "Pass through all 12 inches of the new layer and penetrate the previous plastic layer by 6 inches to blend them. That makes 18 inches from the top.",
      "F158 ci5 Internal Vibrators, Figure 5-14"),
     # Form 3
-    ("Loading takes 4 minutes, hauling 12, dumping and maneuvering 3, returning 8. Complete cycle time?",
-     "27 min",
-     ["19 min", "23 min", "31 min"],
-     "Count all stages from the start of one loading operation to readiness for the next. The total is 4 + 12 + 3 + 8 = 27 minutes.",
-     "F139 fleet1 Appendix A-11 Worksheet 9, components of travel"),
+    ("A loader fills each 14 yd³ truck in 4 minutes. Hauling, dumping and returning take another 16 minutes. Six trucks cost $95/hr each and the loader costs $200/hr. If the loader never stops, what is the direct cost per cubic yard?",
+     "$3.67",
+     ["$2.44", "$2.71", "$3.06"],
+     "The full cycle is 20 minutes, so five trucks keep the loader busy and the sixth waits. The loader fills 15 trucks an hour, or 210 yd³. Hourly cost is 6 × $95 + $200 = $770. The unit cost is $770/210 = $3.67.",
+     "F139 fleet1 Appendix A-11 Worksheet 9, components of travel, and F140 fleet1"),
     ("Doubling a crew raises output from 10 to 16 units hourly in a cramped vault. How does per-worker output change?",
      "Falls 20%",
      ["Rises 60%", "Falls 40%", "Rises 20%"],
@@ -103,11 +103,11 @@ Q = [
      ["16 yd³", "20 yd³", "22 yd³"],
      "Use the net delivery of 3.6 yd³ each time. Five passes give 18 yd³. Nominal capacity would overstate the load.",
      "F144 fleet1 Appendix A-11 Worksheet 9, net truck capacity, PDF 49"),
-    ("A 15-foot sling leg rises 12 feet vertically. What's the angle factor?",
-     "1.25",
-     ["0.80", "1.33", "1.67"],
-     "Divide sling length by vertical rise. The ratio 15/12 = 1.25 converts vertical load share into tension along this leg.",
-     "F148 rig Load Angle Factors, step 4"),
+    ("A beam weighing 18,000 lb hangs from two slings attached 20 ft apart. Its center of gravity is 8 ft from the left attachment. The hook is directly above that center and 15 ft higher than the attachments. What is the greater sling tension?",
+     "12,240 lb",
+     ["9,220 lb", "10,200 lb", "13,830 lb"],
+     "Moments put 18,000 × 12/20 = 10,800 lb on the left sling and 7,200 lb on the right. The left sling is 17 ft long, so its tension is 10,800 × 17/15 = 12,240 lb. The longer right sling carries about 9,220 lb.",
+     "F148 rig Load Angle Factors, step 4, and F149 rig Load Angle Factors, step 5"),
     ("A motor shifts a pump's balance toward one end. Where should the hook align?",
      "Over the combined center of gravity",
      ["Over the geometric center of the base", "Above the midpoint between the eyes", "Directly above the motor shaft"],
@@ -123,4 +123,13 @@ Q = [
      ["Thermal contraction after cooling", "Long-term drying shrinkage", "Settlement under sustained loading"],
      "Rapid evaporation removes surface water faster than bleeding replaces it. The fresh surface contracts and can crack before the concrete sets.",
      "F160 ci5 Rapid evaporation, plastic shrinkage"),
+]
+
+import math
+
+CHECKS = [
+    (round(min(2*10000*math.sin(math.pi/4),0.85*17000-1200), 4), 13250),  # OPS-004
+    (round(45/(3960/(12*88)+3960/(20*88)+1.5)*min(24,54000/2700), 6), 120),  # OPS-008
+    (round((6*95+200)/(min(60/4,6*60/20)*14), 3), 3.667),  # OPS-013
+    (round(max(18000*12/20*math.hypot(8,15)/15,18000*8/20*math.hypot(12,15)/15), 4), 12240),  # OPS-021
 ]

@@ -1,13 +1,25 @@
 Q = [
     ('An embankment model reports porosity of 0.36. Which void ratio belongs in the settlement calculation?', '0.563', ['0.265', '0.640', '1.778'], 'Take a unit bulk volume. The voids occupy 0.36 and solids occupy 0.64, so their ratio is 0.36 / 0.64.', 'F028 SF1 PDF p. 59'),
-    ('Sand has maximum, minimum and field void ratios of 0.95, 0.45 and 0.65. What relative density applies?', '60%', ['40%', '47%', '68%'], 'The field value lies 0.30 below the loosest state in a range of 0.50. Their ratio gives a relative density of 60 percent.', 'F029 SF1 PDF pp. 59-60'),
+    ('Sand fill has a total unit weight of 17.6 kN/m³ at 10% moisture. Grain specific gravity is 2.66 and limiting void ratios are 0.92 and 0.48. With water at 9.81 kN/m³, what relative density was achieved?',
+     '66%',
+     ['99%', '34%', '60%'],
+     'The dry unit weight is 17.6 / 1.10 = 16.0 kN/m³. The void ratio is then 2.66 × 9.81 / 16.0 − 1 = 0.631. Relative density is (0.92 − 0.631) / 0.44, or 66%. Skipping the moisture correction makes the sand look almost fully dense.',
+     'F029 SF1 PDF pp. 59-60 and F032 SF1 PDF pp. 61-62'),
     ('A 500 cm³ specimen contains 300 cm³ solids and 140 cm³ water. How saturated is it?', '70%', ['28%', '47%', '82%'], 'Subtract the solids volume to find 200 cm³ of voids. Water fills 140 / 200 of that space.', 'F030 SF1 PDF p. 60'),
     ('A 40 g tin weighs 280 g with wet soil and 240 g after drying. What water content results?', '20.0%', ['14.3%', '16.7%', '25.0%'], 'Drying removes 40 g of water. The dry soil alone weighs 200 g, so the gravimetric water content is 40 / 200.', 'F031 SF1 PDF p. 260'),
-    ('A compacted plug contains 18 N of solids in 1.2 L overall. What dry unit weight applies?', '15 kN/m³', ['12 kN/m³', '18 kN/m³', '22 kN/m³'], 'Use the full specimen volume of 0.0012 m³. The solids weigh 0.018 kN, giving 15 kN/m³.', 'F032 SF1 PDF pp. 61-62'),
+    ('An embankment needs 12,000 m³ of fill at 92% of an 18.8 kN/m³ maximum dry unit weight. Borrow in place weighs 17.5 kN/m³ in total at 12% moisture. With no handling losses, what borrow volume is required?',
+     '13,300 m³',
+     ['11,900 m³', '14,400 m³', '10,800 m³'],
+     'Solids are conserved, so compare dry unit weights. The fill needs 0.92 × 18.8 = 17.296 kN/m³ and the borrow supplies 17.5 / 1.12 = 15.625 kN/m³. The volume is 12,000 × 17.296 / 15.625 = 13,283 m³, or about 13,300 m³.',
+     'F032 SF1 PDF pp. 61-62'),
     ('A pycnometer gives 250 cm³ for 675 g of mineral grains. Water density is 1 g/cm³. What specific gravity results?', '2.70', ['1.70', '0.37', '3.70'], 'The grain density is 675 / 250 = 2.70 g/cm³. Dividing by water density cancels the units and gives 2.70.', 'F033 SF1 PDF pp. 62-63'),
     ('Clay has liquid and plastic limits of 58% and 22%. At 31% moisture, what liquidity index applies?', '0.25', ['0.36', '0.53', '0.75'], 'The natural moisture lies nine percentage points above the plastic limit. Divide by the full plastic range of 36 points.', 'F034 SF1 PDF pp. 72-73'),
     ('Most borrow fines pass the smallest sieve. How can the lab extend the size curve?', 'Track suspension density during settling', ['Measure suspension flow through a cone', 'Record paste shrinkage during drying', 'Determine sediment mass after filtration'], 'A hydrometer follows the concentration of particles remaining in suspension over time. Different settling rates let the lab estimate the fine size distribution.', 'F035 SF1 PDF p. 65'),
-    ('A proposed tunnel has 3 m of fill (18 kN/m³) over 5 m of clay (20 kN/m³). What total overburden applies?', '154 kPa', ['144 kPa', '160 kPa', '146 kPa'], 'Each layer adds its unit weight times thickness to the vertical stress. The fill adds 54 kPa and the clay adds 100 kPa.', 'F037 SF1 PDF pp. 75-76'),
+    ('Groundwater drops from 1 m to 4 m below a deep sand surface. The sand weighs 17.5 kN/m³ above the water table and 20 kN/m³ below it. With water at 9.81 kN/m³, how much does long-term effective vertical stress rise in clay at 9 m depth?',
+     '21.9 kPa',
+     ['29.4 kPa', '36.9 kPa', '7.5 kPa'],
+     'Over the drained 3 m, total stress falls by 3 × (20 − 17.5) = 7.5 kPa. Pore pressure at depth falls by 3 × 9.81 = 29.4 kPa. Effective stress therefore rises by 29.43 − 7.5 = 21.9 kPa.',
+     'F037 SF1 PDF pp. 75-76 and F038 SF1 PDF pp. 75-76, 87'),
     ('Total vertical stress is 240 kPa. Hydrostatic pressure is 80 kPa with 35 kPa excess. What effective stress remains?', '125 kPa', ['160 kPa', '205 kPa', '195 kPa'], 'The total pore pressure is 80 + 35 = 115 kPa. Subtracting it from 240 kPa leaves 125 kPa carried by the soil skeleton.', 'F038 SF1 PDF pp. 75-76, 87'),
     ('Drained soil has effective cohesion of 8 kPa and tan φ′ of 0.45. What shear strength accompanies 120 kPa effective compression?', '62 kPa', ['54 kPa', '58 kPa', '50 kPa'], 'The frictional contribution is 120 × 0.45 = 54 kPa. Add the 8 kPa cohesion intercept for the total shear strength.', 'F039 SF1 PDF p. 292'),
     ('An intact clay cylinder fails unconfined at 164 kPa. For zero undrained friction, what shear strength applies?', '82 kPa', ['116 kPa', '164 kPa', '328 kPa'], 'With zero confinement the failure stress difference is 164 kPa. The undrained shear strength is half that difference when the friction angle is zero.', 'F040 SF1 PDF p. 294'),
@@ -28,7 +40,17 @@ Q = [
      ["A fixed ring with two porous stones", "A taller fixed specimen ring", "A stiffer loading cap"],
      "A floating ring moves with the specimen as both ends compress. Shorter sliding distances reduce the effect of friction on the test.",
      "F050 SF1 PDF p. 274"),
-    ('Virgin compression reduces void ratio from 1.16 to 0.92 between 50 and 500 kPa. What is Cc?', '0.24', ['0.12', '0.48', '0.10'], 'Stress increases by a factor of ten, one common-log cycle. The compression index is the void ratio reduction of 0.24 divided by one.', 'F051 SF1 PDF pp. 276-278'),
+    ('A saturated clay specimen starts 20.0 mm high at 35% moisture with specific gravity 2.72. On its virgin curve, height falls from 19.0 mm at 100 kPa to 17.6 mm at 400 kPa. What compression index results?',
+     '0.227',
+     ['0.116', '0.137', '0.099'],
+     'The initial void ratio is 0.35 × 2.72 = 0.952. A 1.4 mm height loss changes void ratio by 1.952 × 1.4 / 20.0 = 0.1366. The base-ten logarithm of 400 / 100 is 0.602, so the index is 0.1366 / 0.602 = 0.227.',
+     'F051 SF1 PDF pp. 276-278'),
     ('A tube sample shows a rounded compression curve despite a sharp loading history. What bias can disturbance introduce?', 'Underestimated preconsolidation pressure', ['Overestimated preconsolidation pressure', 'Overestimated historical overburden thickness', 'Underestimated historical water pressure'], 'Disturbance can obscure the break between recompression and virgin compression. The interpreted yield stress may then fall below the actual past maximum.', 'F052 SF1 PDF p. 279'),
     ('An oedometer report gives t90 for one load increment. Which parameter can it establish with drainage length?', 'Coefficient of consolidation', ['Compression index', 'Recompression index', 'Preconsolidation pressure'], 'The time to a specified degree of consolidation relates to drainage distance and the rate coefficient. Compression indices instead require changes in stress and strain.', 'F053 SF1 PDF pp. 279, 445'),
+]
+CHECKS = [
+    (round(100 * (0.92 - (2.66 * 9.81 / (17.6 / 1.10) - 1)) / (0.92 - 0.48)), 66),  # 002
+    (round(12000 * 0.92 * 18.8 / (17.5 / 1.12), -2), 13300),  # 005
+    (round((17.5 * 4 + 20 * 5 - 9.81 * 5) - (17.5 * 1 + 20 * 8 - 9.81 * 8), 1), 21.9),  # 009
+    (round((1 + 0.35 * 2.72) * (19.0 - 17.6) / 20.0 / __import__("math").log10(400 / 100), 3), 0.227),  # 022
 ]

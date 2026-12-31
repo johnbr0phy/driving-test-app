@@ -4,11 +4,19 @@ Q = [
      ["5 m", "8 m", "−8 m"],
      "Pressure contributes 50 / 10 = 5 m of head. Adding the signed elevation gives 5 − 3 = 2 m above the datum.",
      "F118 SM PDF p. 312"),
-    ('A uniform sand bed has k = 6 m/day. What discharge crosses 20 m² under 3 m head loss over 12 m?', '30 m³/day', ['120 m³/day', '480 m³/day', '7.5 m³/day'], 'The hydraulic gradient is 3 / 12 = 0.25. Multiplying by the conductivity and gross cross section gives 6 × 0.25 × 20 = 30 cubic meters per day.', 'F119 SM PDF pp. 313-314'),
+    ('Water flows upward through 1.8 m of sand (3 m/day conductivity) and then 1.2 m of silty sand (0.4 m/day), losing 0.9 m of head. The silty sand weighs 19.5 kN/m³ and is just submerged. Using 9.81 kN/m³ for water, what effective vertical stress acts at its base?',
+     '4.3 kPa',
+     ['11.6 kPa', '8.1 kPa', '19.0 kPa'],
+     'Equal discharge splits head loss by thickness over conductivity, 0.6 days for the sand and 3.0 days for the silty sand. The silty sand therefore takes 0.9 × 3.0 / 3.6 = 0.75 m. Buoyant stress of 9.69 × 1.2 = 11.63 kPa falls by 0.75 × 9.81 = 7.36 kPa, leaving 4.3 kPa.',
+     'F119 SM PDF pp. 313-314 and F038 SF1 PDF pp. 75-76, 87'),
     ('Darcy velocity is 0.15 m/day in saturated gravel with 30% connected porosity. How fast does pore water travel on average?', '0.50 m/day', ['0.045 m/day', '0.15 m/day', '0.21 m/day'], 'Water moves through the connected voids. Divide the discharge per gross area by 0.30 to obtain 0.50 m/day.', 'F120 SM PDF p. 314'),
     ('A homogeneous isotropic dam foundation rests on impermeable rock. How should equipotentials meet that boundary?', 'At 90 degrees', ['At 30 degrees', 'At 45 degrees', 'At 60 degrees'], 'An impervious base forms a flow line because water cannot cross it. In isotropic soil, equipotentials intersect flow lines perpendicularly.', 'F121 SM PDF p. 316'),
     ('A square flow net drops from head 19 to 7 m in eight intervals. What head remains after three drops?', '14.5 m', ['4.5 m', '11.5 m', '16.0 m'], 'The 12 m loss divides into eight drops of 1.5 m. Starting upstream, subtract 3 × 1.5 from 19 to obtain 14.5 m.', 'F122 SM PDF pp. 317-319'),
-    ('A square net has four channels, ten drops and 6 m head loss. For conductivity 5 m/day, what seepage results per meter?', '12 m³/day', ['75 m³/day', '3 m³/day', '30 m³/day'], 'For each meter of width, multiply conductivity by head loss and the channel-to-drop ratio. The flow is 5 × 6 × 4 / 10 = 12 cubic meters per day.', 'F123 SM PDF p. 318'),
+    ('A square flow net covers one of two symmetric sides of a long cofferdam. It has 5 channels and 12 drops. Water levels are 8.4 m outside and 1.2 m inside, from the same datum. With conductivity of 3 × 10⁻³ cm/s, what pumping rate serves a 60 m length?',
+     '38.9 m³/h',
+     ['19.4 m³/h', '45.4 m³/h', '224 m³/h'],
+     'Head loss is 8.4 − 1.2 = 7.2 m. With conductivity of 0.00003 m/s, one side passes 0.00003 × 7.2 × 5 / 12 = 0.00009 m³/s per meter. Two sides of 60 m make 120 m, so inflow is 0.0108 m³/s, or 38.9 m³/h.',
+     'F123 SM PDF p. 318'),
     ('An erosion channel advances upstream from a levee toe outlet beneath intact clay. Which process explains this?', 'Backward erosion piping', ['Hydraulic fracturing', 'Concentrated leak erosion', 'Foundation consolidation'], 'Seepage removes material at the unprotected exit. The overlying clay supports a roof as the erosion channel lengthens against the flow.', 'F125 SM PDF p. 332'),
     ("Under UFS 3-220-10, a gravel filter loses fines internally without changing bulk volume. Which mechanism fits?",
      "Suffusion",
@@ -27,4 +35,8 @@ Q = [
      "Screening wells in the confined layer provides a vertical outlet through the blanket. Reducing piezometric head in the sand lowers uplift beneath the clay.",
      "F129 SM PDF p. 364"),
     ('A trench needs 8 m drawdown. One wellpoint header can lift 5 m. Which layout addresses the shortfall?', 'Add a lower tier during excavation', ['Halve spacing along the same header', 'Double the upper header diameter', 'Extend the existing points deeper'], 'The single header cannot sustain the required suction lift. Lowering the next header as excavation advances splits the drawdown into manageable stages.', 'F130 SM PDF p. 368'),
+]
+CHECKS = [
+    (round((19.5 - 9.81) * 1.2 - 9.81 * 0.9 * 3.0 / (0.6 + 3.0), 1), 4.3),  # 002
+    (round(3e-5 * (8.4 - 1.2) * 5 / 12 * 2 * 60 * 3600, 1), 38.9),  # 006
 ]

@@ -20,6 +20,7 @@ The 2024 GovInfo PDF has 2023 running headers. Its XML metadata identifies July 
 ## Soils and field control
 
 - soil. [FHWA Soils and Foundations I, NHI-06-088](https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf), fetched 2026-12-31.
+- ws11. [WSDOT Highway Surveying Manual M 22-97, Chapter 11 Geometrics](https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf), fetched 2026-12-31.
 - soil2. [FHWA Soils and Foundations II, NHI-06-089](https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf), fetched 2026-12-31.
 - lsi. [Caltrans Survey Manual](https://dot.ca.gov/programs/right-of-way/surveys-manual-and-interim-guidelines), fetched 2026-12-31.
 - ls4. [Caltrans Surveys Manual 4](https://dot.ca.gov/-/media/dot-media/programs/right-of-way/documents/ls-manual/04-surveys-a11y.pdf), fetched 2026-12-31.
@@ -43,6 +44,11 @@ The 2024 GovInfo PDF has 2023 running headers. Its XML metadata identifies July 
 ## Project controls
 
 - ev. [GAO-20-195G cost guide](https://www.gao.gov/assets/gao-20-195g.pdf), fetched 2026-12-31.
+- nasa. [NASA Schedule Management Handbook, Revision 2, March 15, 2024](https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf), fetched 2026-12-31.
+- ufc. [UFC 3-740-05 Construction Cost Estimating, 2022](https://www.wbdg.org/FFC/DOD/UFC/ufc_3_740_05_2022.pdf), fetched 2026-12-31.
+- gold. [DOE EVMS Gold Card, March 8, 2019](https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf), fetched 2026-12-31.
+- ndot. [Nebraska DOT Roadway Design Manual, Chapter 7 Earthwork](https://dot.nebraska.gov/media/5ghkotgd/j-chap-7-earthwork.pdf), fetched 2026-12-31.
+- fdot. [FDOT Design Manual, Chapter 216 Earthwork, 2019](https://fdot.gov/docs/default-source/roadway/fdm/current/2019FDM216Earthwork.pdf), fetched 2026-12-31.
 - lcc. [life-cycle economics](https://www.fhwa.dot.gov/pavement/lcca/), fetched 2026-12-31.
 - cpm. [FHWA CPM procedures](https://highways.fhwa.dot.gov/federal-lands/pddm/cfl/cfl-guide-develop-cpm.pdf), fetched 2026-12-31.
 - gaos. [GAO-16-89G schedule guide](https://www.gao.gov/assets/gao-16-89g.pdf), fetched 2026-12-31.

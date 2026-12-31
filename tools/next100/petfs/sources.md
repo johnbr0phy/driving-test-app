@@ -109,6 +109,12 @@ Each source tag in facts.py identifies a section, equation or page below. All de
 - [NIST Guide to the SI, Appendix B.9](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9) fetched 2026-12-30. Conversion factors by physical quantity. The stated Btu convention controls.
 - [NIST SI Units, Temperature](https://www.nist.gov/pml/owm/si-units-temperature) fetched 2026-12-30. Temperature scales and intervals.
 - [NIST, CODATA Stefan-Boltzmann constant](https://physics.nist.gov/cgi-bin/cuu/Value?sigma) fetched 2026-12-30. Radiation constant in SI.
+- [OpenStax Chemistry 2e, 4.1 Writing and Balancing Chemical Equations](https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations) fetched 2026-12-31. Mole ratio of methane to oxygen in complete combustion.
+- [Embry-Riddle, Thermodynamics of Propulsion Systems](https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/) fetched 2026-12-31. Compressor and turbine isentropic efficiency, back-work ratio and choking.
+- [LibreTexts, Bar-Meir Fluid Mechanics 11.4.1](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model) fetched 2026-12-31. Isentropic temperature and pressure ratios of an ideal gas.
+- [Penn State ME 320, Choking in Converging Ducts](https://www.me.psu.edu/cimbala/me320/Lesson_Notes/Fluid_Mechanics_Lesson_15B.pdf) fetched 2026-12-31. Choked mass flow from stagnation conditions.
+- [MIT 2.611, Brayton Cycle Summary](https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/e3a6dd1e493d6209b6537b55c5ea84a6_17brayton_cycle.pdf) fetched 2026-12-31. Isentropic compression and expansion with constant specific heat.
+- [IIT Madras, NPTEL, Simple Vapor Compression System](https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf) fetched 2026-12-31. Constant-enthalpy expansion valve and refrigeration COP.
 
 ```source-review
 [

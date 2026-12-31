@@ -70,6 +70,14 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
+          name: "Are these questions as hard as the real exam?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "How long is the PE Chemical exam?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -89,7 +97,7 @@ const jsonLd = {
           name: "How does this differ from FE Chemical?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "PE Chemical focuses on engineering practice. These problems ask you to choose operating conditions, size equipment and evaluate plant changes. FE Chemical covers a broader set of fundamentals.",
+            text: "PE Chemical focuses on engineering practice, such as choosing operating conditions, sizing equipment and evaluating plant changes. FE Chemical covers a broader set of fundamentals.",
           },
         },
         {
@@ -150,7 +158,7 @@ export default function PechemLandingPage() {
           <ExamLandingHero
             dashboardHref="/pe-chemical/dashboard"
             shortName="PE Chemical"
-            subtitle="Solve problems on process equipment, material balances and plant controls across 200 original questions. Free to start, no account needed."
+            subtitle="Practice the fundamentals of process equipment, material balances and plant controls with 200 original questions, including multi-step problems. Free to start, no account needed."
             shots={{ mobile: "/landing/pechem-mobile.png", desktop: "/landing/pechem-desktop.png" }}
           />
         </div>
@@ -281,6 +289,12 @@ export default function PechemLandingPage() {
         </h2>
         <div className="space-y-8">
           <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these questions as hard as the real exam?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.
+            </p>
+          </div>
+          <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is the PE Chemical exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
               You have eight hours to answer 80 questions in a nine-hour appointment. That averages six minutes per question.
@@ -295,7 +309,7 @@ export default function PechemLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How does this differ from FE Chemical?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              PE Chemical focuses on engineering practice. These problems ask you to choose operating conditions, size equipment and evaluate plant changes. FE Chemical covers a broader set of fundamentals.
+              PE Chemical focuses on engineering practice, such as choosing operating conditions, sizing equipment and evaluating plant changes. FE Chemical covers a broader set of fundamentals.
             </p>
           </div>
           <div>

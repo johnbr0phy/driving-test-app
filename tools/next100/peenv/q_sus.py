@@ -1,9 +1,9 @@
 Q = [
     # Form 1
-    ("Pump emissions (kg CO₂e) include parts 90, assembly 15, sales delivery 8, use 400. Cradle-to-gate total?",
-     "105 kg CO₂e",
-     ["90 kg CO₂e", "113 kg CO₂e", "513 kg CO₂e"],
-     "Add production of parts and final assembly. Delivery to buyers and use come after the factory gate.",
+    ("A low-carbon concrete cuts cradle-to-gate emissions from 310 to 265 kg CO₂e/m³. It travels 320 km instead of 40 km. Density is 2.4 metric tons/m³ and trucking emits 0.09 kg CO₂e per ton-kilometer. How do delivered emissions change?",
+     "Rise by 15.5 kg CO₂e/m³",
+     ["Rise by 24.1 kg CO₂e/m³", "Fall by 19.8 kg CO₂e/m³", "Fall by 45.0 kg CO₂e/m³"],
+     "Production saves 45 kg CO₂e/m³. The extra 280 km adds 280 × 2.4 × 0.09 = 60.48 kg CO₂e/m³. The delivered total rises by 15.5 kg CO₂e/m³, so stopping the comparison at the factory gate picks the wrong mix.",
      "F089 materials L59-66"),
     ("Two WARM scenarios differ mainly in trucking. Which route input can replace a default?",
      "Distance to the management site",
@@ -52,10 +52,10 @@ Q = [
      "Simple payback stops when savings recover the investment. The later rebuild can substantially reduce total savings.",
      "F106 ams L424"),
     # Form 3
-    ("A filter lasts four years. How many new units, including the first, provide 12 years of continuous service?",
-     "3 units",
-     ["2 units", "4 units", "5 units"],
-     "Install units at years zero, four and eight. No replacement is needed at the end of the study.",
+    ("Pump A embodies 900 kg CO₂e, lasts 10 years and uses 8,000 kWh/year. Pump B embodies 1,500 kg CO₂e, lasts 20 years and uses 7,400 kWh/year. Grid emissions are 0.40 kg CO₂e/kWh for ten years, then 0.20. What does B save over 20 years?",
+     "3,900 kg CO₂e",
+     ["3,000 kg CO₂e", "3,600 kg CO₂e", "5,100 kg CO₂e"],
+     "Twenty years of service needs two A pumps, 1,800 kg CO₂e, against 1,500 for one B. B uses 600 kWh/year less, saving 2,400 kg CO₂e in the first decade and 1,200 in the second. The total saving is 300 + 3,600 = 3,900 kg CO₂e.",
      "F091 materials L66-67"),
     ("A redesign cuts waste from 600 to 450 tons. How much enters WARM as source reduction?",
      "150 tons",
@@ -103,4 +103,9 @@ Q = [
      ["$54,000", "$66,000", "$52,000"],
      "Annual net savings are $7,000. Their present value of $42,000 is the most the project can justify paying upfront.",
      "F108 ams L525-548"),
+]
+
+CHECKS = [
+    (round((320-40)*2.4*0.09-(310-265), 1), 15.5),  # item 1
+    (round(2*900-1500+(8000-7400)*(10*0.40+10*0.20), 6), 3900),  # item 11
 ]

@@ -1,10 +1,10 @@
 Q = [
     # Form 1
-    ("A mixer costs $80,000. Using a valid capacity exponent of 0.6, what's the estimated cost at double capacity?",
-     "$121,300",
-     ["$128,000", "$160,000", "$106,700"],
-     "Raise the capacity ratio to the cost exponent before multiplying by the quote. The estimate is $80,000 × 2^0.6, about $121,300.",
-     "F157 d23 Chapter 46, effect of capacity"),
+    ("A 20 m² exchanger cost $60,000 when the cost index was 550. A new service needs 100 m², but no shell larger than 60 m² is available. The index is now 800 and the capacity exponent is 0.6. What will the fewest equal shells cost?",
+     "$302,000",
+     ["$208,000", "$229,000", "$436,000"],
+     "Two shells of 50 m² are needed. Each costs 60,000 × 2.5^0.6 × 800/550, where 2.5^0.6 = 1.733, or $151,000. Two shells cost $302,000. Pricing one 100 m² shell gives $229,000, but that size is unavailable.",
+     "F157 d23 Chapter 46, effect of capacity and F158 d23 Chapter 46, cost indexes"),
     ("Annual operating costs are $3 million. What annual sales yield 12% pretax profit on $5 million invested?",
      "$3.60 million",
      ["$3.36 million", "$3.41 million", "$3.75 million"],
@@ -61,10 +61,10 @@ Q = [
      ["$384,000", "$256,000", "$448,000"],
      "Use the new index divided by the old index. The multiplier is 200/160 = 1.25.",
      "F158 d23 Chapter 46, cost indexes"),
-    ("A $90,000 retrofit saves $24,000 annually but adds $6,000 annual maintenance. What's simple payback?",
-     "5 years",
-     ["3.75 years", "3 years", "6 years"],
-     "Net savings are $18,000 per year after maintenance. Divide $90,000 by $18,000 per year.",
+    ("A $300,000 heat recovery unit replaces 0.30 MW of heat from an 80% efficient boiler. It runs 8,000 h/year, fuel costs $6 per GJ and added maintenance is $12,000 per year. What is the simple payback?",
+     "5.7 years",
+     ["4.6 years", "7.5 years", "10.2 years"],
+     "Recovered heat is 0.30 × 8,000 × 3.6 = 8,640 GJ per year. The boiler would burn 8,640/0.80 = 10,800 GJ of fuel, worth $64,800. Net saving is $52,800 per year after maintenance, so payback is 300,000/52,800 = 5.7 years. Ignoring boiler efficiency gives 7.5 years.",
      "F162 ams PDF pp. 19–20, payback"),
     ("Which material property guides selection of a sacrificial anode for a submerged steel structure?",
      "More negative corrosion potential than steel",
@@ -132,11 +132,11 @@ Q = [
      ["Rising discharge pressure", "Falling seal flush flow", "Falling suction pressure"],
      "Mechanical vibration can increase as bearings deteriorate or coupling problems develop. The trend prompts inspection before assigning a cause.",
      "F171 pump PDF pp. 38–40, vibration analysis and PDF p. 115"),
-    ("Orifice differential pressure rises from 16 to 36 kPa at constant density. With unchanged discharge coefficient, how much does flow rise?",
-     "50%",
-     ["125%", "25%", "100%"],
-     "The flow ratio is the square root of 36/16, or 1.5. That gives a 50% increase.",
-     "F175 W3 Section 3.5, differential pressure flow measurement"),
+    ("A constant 3.0 bar drives water through piping and a control valve in series. Piping takes 1.6 bar at 80 m³/h. The wide-open valve passes 100 m³/h at a 1.0 bar drop. Flow is fully turbulent. What is the maximum flow?",
+     "93 m³ per hour",
+     ["53 m³ per hour", "118 m³ per hour", "173 m³ per hour"],
+     "Both drops vary with flow squared. The piping coefficient is 1.6/80² = 0.000250 and the valve coefficient is 1.0/100² = 0.000100. Together they use 0.000350 × Q² = 3.0 bar, so Q = 93 m³/h. Leaving the valve drop at its 80 m³/h value of 1.4 bar gives 118 m³/h, but piping loss grows as the valve opens.",
+     "F175 W3 Section 3.5, differential pressure flow measurement and F129 flow PDF p. 74, system characteristic"),
     ("A PI controller stays at maximum after prolonged saturation despite reversed error. What explains the delay?",
      "Integral windup",
      ["Measurement quantization", "Proportional offset", "Derivative kick"],
@@ -198,11 +198,11 @@ Q = [
      ["Integral term", "Proportional term", "Setpoint input"],
      "Differentiation magnifies rapid signal changes. Filtering that path reduces the response to high-frequency fluctuations.",
      "F180 W8 Section 9.6, noise problem"),
-    ("Additive-to-base mass ratio is 3 to 20. With 240 kg/h of base, what's additive flow?",
-     "36 kg per hour",
-     ["31.3 kg per hour", "40 kg per hour", "28.8 kg per hour"],
-     "The specified ratio uses base flow alone as denominator. Multiply 240 by 3/20.",
-     "F184 W13 Section 11.4, stream ratios"),
+    ("A ratio controller doses 30% by mass NaOH solution into waste containing 20 kg/m³ of H₂SO₄. Molar masses are 40 kg/kmol for NaOH and 98 for H₂SO₄. Full neutralization plus 10% excess NaOH is required. What solution-to-waste ratio should be set?",
+     "59.9 kg per m³",
+     ["18.0 kg per m³", "29.9 kg per m³", "54.4 kg per m³"],
+     "Each cubic meter holds 20/98 = 0.2041 kmol of acid, which needs two moles of NaOH per mole, or 0.4082 kmol. That is 16.33 kg, or 17.96 kg with 10% excess. Dividing by the 0.30 mass fraction gives 59.9 kg of solution per cubic meter. A 1:1 mole ratio would give half the required dose.",
+     "F184 W13 Section 11.4, stream ratios and F020 d7 Chapter 11, rate of formation"),
     ("Under OSHA rules, who must have specific knowledge and experience of the process on a hazard analysis team?",
      "An employee",
      ["An outside consultant", "An equipment supplier", "A corporate director"],
@@ -223,4 +223,44 @@ Q = [
      ["Third through fifth", "Fifth alone", "Second through fifth"],
      "The two most recent completed compliance audit reports must remain available. Until the sixth report is complete, those are the fourth and fifth.",
      "F200 psm 29 CFR 1910.119(o)(5)"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(2*60000*2.5**.6*800/550,-3), 302000),  # PLT-001
+    (round(300000/(.3*8000*3.6/.8*6-12000),1), 5.7),  # PLT-013
+    (round((3/(1.6/6400+1/8100))**.5), 90),  # PLT-027
+    (round(20/98*2*40*1.1/.3,1), 59.9),  # PLT-040
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(2*60000*2.5**.6*800/550,-3), 302000),  # PLT-001
+    (round(300000/(.3*8000*3.6/.8*6-12000),1), 5.7),  # PLT-013
+    (round((3/(1.6/6400+1/8100))**.5), 90),  # PLT-027
+    (round(20/98*2*40*1.1/.3,1), 59.9),  # PLT-040
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(2*60000*2.5**.6*800/550,-3), 302000),  # PLT-001
+    (round(300000/(.3*8000*3.6/.8*6-12000),1), 5.7),  # PLT-013
+    (round((3/(1.6/6400+1/8100))**.5), 90),  # PLT-027
+    (round(20/98*2*40*1.1/.3,1), 59.9),  # PLT-040
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(2*60000*2.5**.6*800/550,-3), 302000),  # PLT-001
+    (round(300000/(.3*8000*3.6/.8*6-12000),1), 5.7),  # PLT-013
+    (round((3/(1.6/6400+1/8100))**.5), 90),  # PLT-027
+    (round(20/98*2*40*1.1/.3,1), 59.9),  # PLT-040
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(2*60000*2.5**.6*800/550,-3), 302000),  # PLT-001
+    (round(300000/(.3*8000*3.6/.8*6-12000),1), 5.7),  # PLT-013
+    (round((3/(1.6/6400+1/10000))**.5), 93),  # PLT-027
+    (round(20/98*2*40*1.1/.3,1), 59.9),  # PLT-040
 ]

@@ -15,11 +15,11 @@ Q = [
      ["Full-shift personal dose", "Overall peak sound level", "Daily equivalent sound level"],
      "An octave band analysis separates acoustic energy by frequency. The dominant bands can guide control selection.",
      "F189 osnoise L360"),
-    ("At constant pump flow of 0.15 L/min, when does sampling reach a 24 L volume limit?",
-     "160 minutes",
-     ["96 minutes", "240 minutes", "120 minutes"],
-     "Divide the volume allowance by the rate. At 0.15 L/min the pump draws 24 liters in 160 minutes.",
-     "F193 ospers L293,301-303,611"),
+    ("A two-hour sample at 0.10 L/min represents the full shift. It collects 1.8 mg of solvent A (92 g/mol) and 2.6 mg of solvent B (106 g/mol). Their exposure limits are 50 and 100 ppm. Molar volume is 24.45 L. With additive effects, what is the combined exposure index?",
+     "1.30",
+     ["0.80", "0.60", "5.17"],
+     "The 12 L sample gives 150 mg/m³ of A and 216.7 mg/m³ of B. These convert to 39.9 and 50.0 ppm. The index is 39.9/50 + 50.0/100 = 1.30, above unity even though neither solvent exceeds its own limit.",
+     "F193 ospers L293,301-303,611 and cfr1000 paragraph (d)(2)"),
     ("A round duct centerline reading overstates flow. Which traverse better represents the section?",
      "Equal-area rings along crossed diameters",
      ["Equal radial intervals on one side", "Repeated readings around the centerline", "Equal spacing around the outer wall"],
@@ -57,11 +57,11 @@ Q = [
      ["0.0000018 mg/kg-day", "0.000002 mg/kg-day", "0.000018 mg/kg-day"],
      "The linear estimate multiplies dose by slope factor. Divide the target by 0.3 to recover the dose.",
      "F183 riskch L163-164"),
-    ("A point source measures 92 dB at 5 m. What level is expected at 20 m in a free field?",
-     "80 dB",
-     ["86 dB", "89 dB", "74 dB"],
-     "Two distance doublings reduce the level by about 6 dB each. Subtract 12 dB from the initial measurement.",
-     "F187 osnoise L303-305"),
+    ("In a free field, one point source measures 108 dBA at 1 m and an independent one 102 dBA at 2 m. A worker stands 4 m from both. Eight hours is allowed at 90 dBA, and the time halves for each 5 dB increase. How long may the worker stay daily?",
+     "2.3 hours",
+     ["3.5 hours", "1.0 hour", "0.6 hours"],
+     "Each doubling of distance removes 6 dB, so both sources arrive at 96 dBA. Two equal levels combine to 99 dBA. That is 9 dB over the limit, giving 8 / 2^1.8 = 8 / 3.482, or 2.3 hours. Treating the sources separately gives 3.5 hours.",
+     "F187 osnoise L303-305 and F188 osnoise L1863-1867 and cfr95 table G-16a"),
     ("Cleaning takes 15 minutes. Which sample best estimates personal solvent exposure during cleaning?",
      "Lapel, 15 minutes",
      ["Exhaust duct, 15 minutes", "Lapel, full shift", "Exhaust duct, full shift"],
@@ -78,11 +78,11 @@ Q = [
      "Actual flow uses the stream temperature and pressure. Standard flow expresses the same gas at reference conditions.",
      "F199 osvent L527-528"),
     # Form 4
-    ("Additive lifetime cancer risk budget is 10 per million. Soil and water contribute 3 and 4. What remains for air?",
-     "3 per million",
-     ["7 per million", "6 per million", "1 per million"],
-     "Subtract the combined existing contribution of seven per million from the target of ten per million.",
-     "F184 riskch L165-166"),
+    ("Total added cancer risk may reach 10 per million, and soil contributes 3. Residents weighing 80 kg drink 2.5 L/day at 0.0006 mg/L for 350 days/year over 26 years. Averaging time is 70 years and the oral slope factor is 0.25 per mg/kg-day. What risk remains for air?",
+     "5.3 per million",
+     ["2.3 per million", "8.3 per million", "1.7 per million"],
+     "Daily intake while exposed is 0.0006 × 2.5 / 80 = 0.00001875 mg/kg-day. Averaged over 70 years it is 0.3562 of that. Multiplying by 0.25 gives a water risk of 1.67 per million, leaving 10 − 3 − 1.67 = 5.3 per million. Skipping the averaging leaves only 2.3.",
+     "F184 riskch L165-166 and F183 riskch L163-164 and expobox ingestion"),
     ("Two equally loud independent pumps produce 88 dB together. What remains after one stops with negligible background?",
      "85 dB",
      ["82 dB", "44 dB", "91 dB"],
@@ -103,4 +103,10 @@ Q = [
      ["Reduce the size of the access port", "Increase airflow at the closed setting", "Add seals around the closed panel"],
      "An enclosure that obstructs routine handling may stay open during use. Plan access around the actual movements while maintaining capture.",
      "F200 osvent L473"),
+]
+
+CHECKS = [
+    (round(1.8/12*1000*24.45/92/50+2.6/12*1000*24.45/106/100, 2), 1.3),  # item 4
+    (round(8/2**((102-6+3-90)/5), 1), 2.3),  # item 12
+    (round(10-3-0.0006*2.5/80*350*26/(365*70)*0.25*1000000, 1), 5.3),  # item 16
 ]

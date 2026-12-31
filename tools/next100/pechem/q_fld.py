@@ -1,3 +1,5 @@
+import math
+
 Q = [
     # Form 1
     ("Gas pressure is 20 kPa gauge. Two liquid layers add 8 and 15 kPa. What's bottom gauge pressure?",
@@ -25,11 +27,11 @@ Q = [
      ["298 kPa", "250 kPa", "160 kPa"],
      "For equal nozzle elevations and speeds, pressure rise scales with density. Multiply 250 by 0.84.",
      "F125 flow PDF pp. 70–71, pump differential and L1 head balance"),
-    ("Static lift is 12 m. Turbulent friction takes 8 m with fixed loss coefficient. What head supports twice the flow?",
-     "44 meters",
-     ["40 meters", "80 meters", "28 meters"],
-     "Only the friction term scales with squared flow. Add the unchanged 12 m to 8 × 2² = 32 m.",
-     "F129 flow PDF p. 74, system characteristic and pump PDF p. 110"),
+    ("A pump moves liquid of density 900 kg/m³ at 40 L/s against 14 m static head and 6 m friction head. Flow must rise to 60 L/s through the same fully turbulent line. At 70% pump efficiency, what shaft power is needed?",
+     "20.8 kW",
+     ["14.6 kW", "17.4 kW", "34.1 kW"],
+     "Friction head rises with flow squared to 6 × 1.5² = 13.5 m, while static head stays at 14 m. Total head is 27.5 m. Shaft power is 900 × 9.81 × 0.060 × 27.5/0.70 = 20,811 W, or 20.8 kW. Scaling the static head as well gives 34.1 kW.",
+     "F129 flow PDF p. 74, system characteristic and pump PDF p. 110 and F124 L1 Important equations, fluid power"),
     ("A metering pump keeps stroking against a closed discharge. Which device directly limits pressure by diverting flow?",
      "Discharge relief valve",
      ["Discharge check valve", "Suction foot valve", "Pulsation dampener"],
@@ -56,11 +58,11 @@ Q = [
      ["750 ft", "900 ft", "450 ft"],
      "After fittings, 12 ft of head remains for straight pipe. Six lengths of 100 ft use this allowance.",
      "F122 flow PDF pp. 53–56, total head loss"),
-    ("Total absolute suction head is 12 m. Vapor pressure head is 3 m and required NPSH 5 m. What's excess NPSH?",
-     "4 meters",
-     ["7 meters", "9 meters", "2 meters"],
-     "Available net positive suction head is 12 - 3 = 9 m. Subtract the required 5 m to find the margin.",
-     "F126 flow PDF p. 71, net positive suction head"),
+    ("A tank at 60 kPa absolute holds liquid 3.5 m above a pump. Density is 800 kg/m³ and vapor pressure is 25 kPa. Suction piping is 12 m of 100 mm bore at 20 L/s, with Darcy factor 0.020 and fittings K of 4.0. Required NPSH is 4.5 m. What margin remains?",
+     "1.3 meters",
+     ["0.5 meters", "2.7 meters", "3.5 meters"],
+     "Pressure above vapor pressure gives 35,000/(800 × 9.81) = 4.46 m. Velocity is 2.55 m/s, so one velocity head is 0.331 m. Pipe friction is 2.4 velocity heads and fittings add 4.0, for a loss of 2.12 m. Available NPSH is 4.46 + 3.5 - 2.12 = 5.84 m, which leaves 1.3 m. Omitting the fittings gives 2.7 m.",
+     "F126 flow PDF p. 71, net positive suction head and F121 flow PDF p. 56, local losses"),
     ("Pump head is 50 - Q² and system head is 5 + 4Q² in meters for Q in L/s. What's steady flow?",
      "3 L per second",
      ["5 L per second", "9 L per second", "4 L per second"],
@@ -82,11 +84,11 @@ Q = [
      ["8 kPa", "18 kPa", "32 kPa"],
      "With no losses, the pressure drop supplies kinetic energy. Evaluate 1,000 × (6² - 2²)/2 in pascals.",
      "F115 flow PDF pp. 44–47, Bernoulli terms"),
-    ("An 80 mm bore has 120 micrometers of roughness. What's relative roughness?",
-     "0.0015",
-     ["0.00015", "0.00067", "0.0067"],
-     "The roughness is 0.120 mm. Divide by the 80 mm inside diameter to obtain the dimensionless ratio.",
-     "F119 flow PDF p. 54, friction factor selection"),
+    ("Liquid at 950 kg/m³ flows at 25 L/s through 150 m of 100 mm bore pipe with 0.15 mm roughness, rising 6.0 m. Fully rough Darcy factors are 0.020, 0.022 and 0.026 at relative roughness 0.0010, 0.0015 and 0.0030. What pressure drop occurs from inlet to outlet?",
+     "215 kPa",
+     ["159 kPa", "244 kPa", "374 kPa"],
+     "Relative roughness is 0.15/100 = 0.0015, so the Darcy factor is 0.022. Velocity is 3.183 m/s and dynamic pressure is 950 × 3.183²/2 = 4,813 Pa. Friction takes 0.022 × 1,500 × 4,813 = 158,800 Pa, or 159 kPa. The rise adds 950 × 9.81 × 6.0 = 55.9 kPa, giving 215 kPa.",
+     "F119 flow PDF p. 54, friction factor selection and F118 flow PDF pp. 53–54, Darcy equation and F117 L1 Important equations, energy balance"),
     ("A pump lifts liquid 18 m. Destination pressure head is 6 m below supply. With 4 m losses, what head is needed?",
      "16 meters",
      ["28 meters", "8 meters", "24 meters"],
@@ -108,16 +110,16 @@ Q = [
      "For a small trim, the estimated head ratio is 0.95² = 0.9025. Check the manufacturer's curves before selection.",
      "F135 pump PDF pp. 53–54, impeller trimming"),
     # Form 4
-    ("Density halves while flow area triples. What replaces 12 m/s inlet speed at constant mass flow?",
-     "8 m per second",
-     ["6 m per second", "18 m per second", "24 m per second"],
-     "Density times area increases by a factor of 1.5. Velocity must fall to 12/1.5 = 8 m/s.",
-     "F112 flow PDF pp. 33–36, continuity"),
-    ("At fixed height, which pair of descending and rising leg densities gives the greatest forward circulation head?",
-     "990 and 960 kg/m³",
-     ["970 and 950 kg/m³", "960 and 990 kg/m³", "950 and 970 kg/m³"],
-     "At fixed height, subtract rising density from descending density. The largest positive difference is 30 kg/m³.",
-     "F116 flow PDF pp. 58–61, driving head for natural circulation"),
+    ("A fire adds 2.5 MW to boiling liquid with latent heat 350 kJ/kg. Its vapor, at 44 kg/kmol, leaves the relief header at 320 K and 120 kPa absolute. Header velocity must not exceed 90 m/s. Which is the smallest suitable inside diameter?",
+     "250 mm",
+     ["150 mm", "200 mm", "300 mm"],
+     "Vapor forms at 2,500/350 = 7.143 kg/s. Its density is 120 × 44/(8.314 × 320) = 1.985 kg/m³. The minimum area is 7.143/(1.985 × 90) = 0.0400 m², which needs a 226 mm bore. A 200 mm header is too small, so 250 mm is the first that works.",
+     "F112 flow PDF pp. 33–36, continuity and F032 d16 Chapter 35, latent heat term and d13 Chapter 27, ideal gas law"),
+    ("A thermosiphon has a 6.0 m liquid leg at 850 kg/m³ and a 6.0 m riser at a mean 500 kg/m³. Total loop losses equal 12 velocity heads, based on liquid speed in the 100 mm bore liquid leg. What is the steady circulation rate?",
+     "13.4 kg per second",
+     ["7.9 kg per second", "9.5 kg per second", "20.9 kg per second"],
+     "The driving pressure is (850 - 500) × 9.81 × 6.0 = 20,601 Pa. It balances 12 × 850 × v²/2, so v = 2.01 m/s. With a flow area of 0.007854 m², circulation is 850 × 0.007854 × 2.01 = 13.4 kg/s. Ignoring the weight of the riser gives 20.9 kg/s.",
+     "F116 flow PDF pp. 58–61, driving head for natural circulation and F121 flow PDF p. 56, local losses"),
     ("Three elbows each add 25 diameters to a 12 m pipe with 80 mm bore. What's total equivalent length?",
      "18 meters",
      ["14 meters", "20 meters", "24 meters"],
@@ -143,4 +145,49 @@ Q = [
      ["10 L per second", "18 L per second", "20 L per second"],
      "Static lift remains at zero flow. Even the available head at shutoff falls short of the required elevation gain.",
      "F136 pump PDF pp. 55–56, variable speed drives and PDF p. 57"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(900*9.81*.06*(14+6*1.5**2)/.7/1000,1), 20.8),  # FLD-006
+    (round(35000/(800*9.81)+3.5-6.4*(.02/(math.pi*.0025))**2/19.62-4.5,1), 1.3),  # FLD-012
+    (round((.022*1500*950*(.025/(math.pi*.0025))**2/2+950*9.81*6)/1000), 215),  # FLD-017
+    (min(d for d in (150,200,250,300) if math.pi*(d/1000)**2/4>=2500/350/(120*44/(8.314*320))/90), 250),  # FLD-022
+    (round(850*math.pi*.0025*(2*350*9.81*6/12/850)**.5,1), 13.4),  # FLD-023
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(900*9.81*.06*(14+6*1.5**2)/.7/1000,1), 20.8),  # FLD-006
+    (round(35000/(800*9.81)+3.5-6.4*(.02/(math.pi*.0025))**2/19.62-4.5,1), 1.3),  # FLD-012
+    (round((.022*1500*950*(.025/(math.pi*.0025))**2/2+950*9.81*6)/1000), 215),  # FLD-017
+    (min(d for d in (150,200,250,300) if math.pi*(d/1000)**2/4>=2500/350/(120*44/(8.314*320))/90), 250),  # FLD-022
+    (round(850*math.pi*.0025*(2*350*9.81*6/12/850)**.5,1), 13.4),  # FLD-023
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(900*9.81*.06*(14+6*1.5**2)/.7/1000,1), 20.8),  # FLD-006
+    (round(35000/(800*9.81)+3.5-6.4*(.02/(math.pi*.0025))**2/19.62-4.5,1), 1.3),  # FLD-012
+    (round((.022*1500*950*(.025/(math.pi*.0025))**2/2+950*9.81*6)/1000), 215),  # FLD-017
+    (min(d for d in (150,200,250,300) if math.pi*(d/1000)**2/4>=2500/350/(120*44/(8.314*320))/90), 250),  # FLD-022
+    (round(850*math.pi*.0025*(2*350*9.81*6/12/850)**.5,1), 13.4),  # FLD-023
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(900*9.81*.06*(14+6*1.5**2)/.7/1000,1), 20.8),  # FLD-006
+    (round(35000/(800*9.81)+3.5-6.4*(.02/(math.pi*.0025))**2/19.62-4.5,1), 1.3),  # FLD-012
+    (round((.022*1500*950*(.025/(math.pi*.0025))**2/2+950*9.81*6)/1000), 215),  # FLD-017
+    (min(d for d in (150,200,250,300) if math.pi*(d/1000)**2/4>=2500/350/(120*44/(8.314*320))/90), 250),  # FLD-022
+    (round(850*math.pi*.0025*(2*350*9.81*6/12/850)**.5,1), 13.4),  # FLD-023
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(900*9.81*.06*(14+6*1.5**2)/.7/1000,1), 20.8),  # FLD-006
+    (round(35000/(800*9.81)+3.5-6.4*(.02/(math.pi*.0025))**2/19.62-4.5,1), 1.3),  # FLD-012
+    (round((.022*1500*950*(.025/(math.pi*.0025))**2/2+950*9.81*6)/1000), 215),  # FLD-017
+    (min(d for d in (150,200,250,300) if math.pi*(d/1000)**2/4>=2500/350/(120*44/(8.314*320))/90), 250),  # FLD-022
+    (round(850*math.pi*.0025*(2*350*9.81*6/12/850)**.5,1), 13.4),  # FLD-023
 ]

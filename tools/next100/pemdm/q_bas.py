@@ -1,14 +1,16 @@
+from math import sqrt
+
 Q = [
     # Form 1
     ("What is a $14,520 resale payment due in two years worth today at 10% annually?", "$12,000", ["$13,200", "$12,100", "$11,616"], "Discount both years at the annual rate. Dividing $14,520 by 1.10² gives $12,000. One year of discounting would give $13,200.", "F001 AMS PDF p. 13 + AMS PDF p. 14, Present value, Eq. 2"),
     ("A $50,000 retrofit returns $60,500 once after two years. What annual return breaks even?", "10.0% annually", ["10.5% annually", "21.0% annually", "9.1% annually"], "At zero net present value, (1 + r)² = 60,500/50,000 = 1.21. Take the square root before subtracting one to get 10% per year.", "F005 AMS PDF p. 15, Internal rate of return"),
     ("A guard meets all written requirements but blocks intended operation. Which checks succeeded?", "Verification passed, validation failed", ["Validation passed, verification failed", "Verification and validation both passed", "Verification and validation both failed"], "Meeting the specified requirements verifies the design. The guard fails validation because it prevents operators from doing the intended job.", "F009 NASA PDF p. 100 + NASA PDF p. 109, Verification and system validation"),
     ("Three independent stages must survive one shift without repair. Their reliabilities are 98%, 95% and 96%. What's line reliability?", "89.38%", ["89.00%", "93.10%", "91.20%"], "A successful shift requires all three stages. Multiply 0.98 × 0.95 × 0.96 = 0.89376, or about 89.38%.", "F013 ISER text lines 19-33, Series reliability"),
-    ("Linear elastic stress rises from 40 to 160 MPa over 0.00060 additional strain. What's Young's modulus?",
-     "200 GPa",
-     ["267 GPa", "167 GPa", "133 GPa"],
-     "Use the slope of the linear segment. The 120 MPa increase divided by 0.00060 gives 200,000 MPa, or 200 GPa.",
-     "F017 IMAT text lines 11-18, Elastic behavior"),
+    ("An aluminum coupon gains 138 MPa of elastic stress over 0.0020 additional strain. Its density is 2.70 g/cm³. A solid square steel cantilever (207 GPa, 7.85 g/cm³) is remade in this aluminum with the same length and tip stiffness. How does beam mass change?",
+     "About 40% lower",
+     ["About 3% higher", "About 66% lower", "About 50% lower"],
+     "The coupon slope is 138/0.0020 = 69,000 MPa, or 69 GPa. Equal tip stiffness needs equal EI, and a square section has I proportional to area squared, so area grows by √(207/69) = 1.732. Mass ratio is 1.732 × 2.70/7.85 = 0.596, about 40% lower. Scaling area directly with modulus, as for a tie rod, would wrongly show a 3% increase.",
+     "F017 IMAT text lines 11-18, Elastic behavior + F041 and F048 IFRM PDF pp. 2-3, square section and tip deflection"),
     ("An isotropic elastic alloy has E = 182 GPa and ν = 0.30. What's its shear modulus?", "70 GPa", ["91 GPa", "130 GPa", "140 GPa"], "For isotropic elasticity, G = E/[2(1 + ν)]. Dividing 182 GPa by 2.60 gives 70 GPa.", "F021 IMAT text lines 58-62, Isotropic elastic constants"),
     ("An ideal pendulum strikes with 180 J and rebounds with 52 J. What energy does fracture absorb?", "128 joules", ["232 joules", "116 joules", "64 joules"], "The pendulum starts with 180 J and retains 52 J after breaking the specimen. The difference of 128 J goes into the specimen.", "F025 MAT1 PDF p. 78, Notched impact tests"),
     ("A 135 mm part feature appears on an exact 2:5 drawing. What length appears on paper?",
@@ -32,17 +34,17 @@ Q = [
      "Convert the modulus to 8,000 MPa. Divide the shear stress by that modulus to obtain 24/8,000 = 0.0030 rad.",
      "F022 IMAT text lines 57-60, Shear elasticity"),
     ("An unloaded susceptible weld cracks in corrosive service. Which condition sustains stress corrosion cracking?", "Residual tension near the seam", ["Residual compression near the seam", "Uniform heating with free expansion", "Uniform cooling with free contraction"], "Welding can leave tensile stress even after external forces disappear. In a susceptible alloy and corrosive environment that tension can drive cracking.", "F026 MAT1 PDF p. 86, Stress corrosion cracking"),
-    ("Unspecified tolerances are ±0.20 mm. A shoulder measures 28.00 ±0.05 mm on the drawing. What's its upper limit?",
-     "28.05 mm",
-     ["28.20 mm", "28.25 mm", "28.15 mm"],
-     "The local tolerance controls this shoulder. Add 0.05 mm to 28.00 mm to get 28.05 mm. The general allowance applies to unmarked lengths.",
-     "F030 DRAW2 PDF p. 86, Local and general tolerances"),
+    ("A housing pocket is 62.00 ±0.10 mm deep. It holds a 40.00 mm spacer and two bearings, each 10.60 ±0.05 mm wide. The drawing's general tolerance is ±0.20 mm for dimensions without their own. What worst-case minimum axial gap remains?",
+     "0.40 mm",
+     ["0.57 mm", "0.45 mm", "1.20 mm"],
+     "The nominal gap is 62.00 − 40.00 − 2 × 10.60 = 0.80 mm. Only the spacer takes the general ±0.20 mm. Worst-case limits add as 0.10 + 0.20 + 2 × 0.05 = 0.40 mm, leaving 0.40 mm. Combining them as a root sum of squares gives 0.57 mm, which is not a worst case.",
+     "F030 DRAW2 PDF p. 86, Local and general tolerances + F031 DRAW2 PDF p. 89, Accumulated dimensional error"),
     # Form 3
-    ("Automation saves $42,000 annually but adds $8,000 annual service cost. Rent stays $6,000. What's the incremental annual benefit?",
-     "$34,000",
-     ["$28,000", "$40,000", "$50,000"],
-     "The change in cash flow is $42,000 saved minus $8,000 for service. The rent stays the same either way, so the project gains $34,000 annually.",
-     "F003 AMS PDF p. 15, Incremental cash flows"),
+    ("A $130,000 robot cell saves 1,400 labor hours a year at $38 an hour but adds $9,200 of yearly upkeep. It keeps its $6,000 yearly share of unchanged building rent. Resale is $12,000 after five years. Five-year factors at 10% are 3.7908 (annuity) and 0.6209 (single payment). What is the net present value?",
+     "$44,246",
+     ["$21,501", "$79,121", "$36,795"],
+     "Rent is unchanged by the project, so leave it out. Yearly benefit is 1,400 × 38 − 9,200 = $44,000. Present value is 44,000 × 3.7908 + 12,000 × 0.6209 = $174,246, and subtracting $130,000 leaves $44,246. Charging the allocated rent would cut the result to $21,501.",
+     "F003 AMS PDF p. 15, Incremental cash flows + F004 AMS PDF p. 14, Net present value + F001 present value, Eq. 2"),
     ("Two-day design precedes parallel five-day and eight-day builds. Both feed three-day testing. How soon can testing finish?", "13 days after start", ["10 days after start", "18 days after start", "11 days after start"], "The builds run concurrently and testing waits for both. The longer chain takes 2 + 8 + 3 = 13 days with no gaps.", "F007 STAT PDF p. 92, Driving path"),
     ("A hoist rating changes. Which record identifies affected component limits and shows why each was set?", "Links between parent and derived requirements", ["Revision histories for released drawings", "Serial numbers linked to inspection results", "Approvals for component substitutions"], "A two-way requirements trace leads from the changed rating to each dependent limit and back to the governing requirement. Drawing histories alone need not capture those dependencies.", "F011 NASA PDF p. 69, Requirements attributes, Traced from"),
     ("A seal has an exponential lifetime with 0.0004 failures per hour. What's the probability it lasts 750 hours?", "74.1%", ["70.0%", "25.9%", "81.9%"], "The accumulated exposure is 0.0004 × 750 = 0.30. Exponential survival is exp(−0.30) ≈ 0.741. Its complement is the failure probability.", "F015 IEXP text lines 18-24, Exponential survival function"),
@@ -56,11 +58,11 @@ Q = [
     ("Spacers total 75 mm nominally. Upper deviations are 0.08, 0.12 and 0.15 mm. What maximum height results?", "75.35 mm", ["75.21 mm", "75.15 mm", "75.27 mm"], "All three spacers can reach their upper limits together. Add 0.08 + 0.12 + 0.15 = 0.35 mm to the nominal stack.", "F031 DRAW2 PDF p. 89, Accumulated dimensional error"),
     # Form 4
     ("A press costs $86,000 today. Savings, upkeep and resale have present values of $104,000, $23,000 and $9,000. What's NPV?", "+$4,000", ["−$5,000", "−$14,000", "+$18,000"], "Savings and resale contribute $113,000 in present dollars. Purchase and upkeep cost $109,000, leaving a net present value of $4,000.", "F004 AMS PDF p. 14, Net present value"),
-    ("Early finish is hour 17. Two zero-lag finish-to-start successors have early starts 21 and 26. What's free float?",
-     "4 hours",
-     ["9 hours", "5 hours", "13 hours"],
-     "The immediate successors allow delays of 21 − 17 = 4 hours and 26 − 17 = 9 hours. The smaller gap governs because neither start may slip.",
-     "F008 STAT PDF p. 72 + STAT PDF p. 106, Free float"),
+    ("Fabrication (6 days), motor purchase (9 days) and programming (5 days) all follow a 5-day design. Assembly (3 days) needs fabrication and the motor. Testing needs assembly and programming. The supplier then cuts motor delivery to 5 days. With no lags, what is programming's new free float?",
+     "4 days",
+     ["7 days", "1 day", "3 days"],
+     "Programming finishes at day 5 + 5 = 10. With the faster motor, purchase ends at day 10 but fabrication ends at day 11, so assembly now runs to 11 + 3 = 14. Testing starts on day 14, leaving 14 − 10 = 4 days. The original 9-day motor gave 7 days of float.",
+     "F008 STAT PDF p. 72 + STAT PDF p. 106, Free float + F007 driving path + PENNDOT free float"),
     ("A risk register tracks seal failures. Which measure captures the severity of a spill?", "Estimated volume released", ["Annual occurrence probability", "Mechanism of seal failure", "Uncertainty in failure frequency"], "The leak volume measures the impact if the seal fails. A probability range describes uncertainty in how often the event occurs.", "F012 NASA PDF p. 150, Risk characterization"),
     ("Exponential lifetimes have failure rates of 0.25 and 0.40 per thousand hours. What separates their means?", "1,500 hours", ["2,500 hours", "4,000 hours", "1,000 hours"], "Invert each rate separately. The means are 1,000/0.25 = 4,000 hours and 1,000/0.40 = 2,500 hours. Their difference is 1,500 hours.", "F016 IEXP text lines 24-36, Exponential mean life"),
     ("A tensile specimen stretches elastically by 1,200 microstrain. With Poisson's ratio 0.32, what's its free transverse strain?",
@@ -71,4 +73,16 @@ Q = [
     ("A round specimen necks from 10 to 8 mm diameter. What's its area reduction?", "36 percent", ["20 percent", "44 percent", "56 percent"], "Circular area scales with diameter squared. The remaining fraction is (8/10)² = 0.64, so the lost area is 36% of the original.", "F024 MAT1 PDF p. 76, Ductility, Eq. 2-15"),
     ("A bracket contacts its nobler pin in brine. Which part suffers galvanic attack, and why?", "Bracket as anode", ["Pin as anode", "Bracket as cathode", "Pin as cathode"], "Electrical contact and brine complete the galvanic circuit. The more active bracket becomes the anode and corrodes preferentially.", "F028 MAT1 PDF p. 85, Galvanic corrosion"),
     ("Which single view shows a symmetric hub's internal shoulders and exterior contours side by side?", "Half section", ["Full section", "Revolved section", "Removed section"], "A half section cuts through one side of a symmetric view and leaves the opposite side exterior. A full section cuts across the whole view.", "F032 AMG PDF p. 125, Half section"),
+]
+
+
+CHECKS = [
+    # BAS-005
+    (round(100 * (1 - 2.70 / 7.85 * sqrt(207 / (138 / 0.0020 / 1000)))), 40),
+    # BAS-016
+    (round(61.90 - 40.20 - 2 * 10.65, 2), 0.4),
+    # BAS-017
+    (round((1400 * 38 - 9200) * 3.7908 + 12000 * 0.6209 - 130000), 44246),
+    # BAS-026
+    (5 + max(6, 5) + 3 - (5 + 5), 4),
 ]

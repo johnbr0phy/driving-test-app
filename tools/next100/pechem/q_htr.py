@@ -1,3 +1,5 @@
+import math
+
 Q = [
     # Form 1
     ("Insulation conducts 60 W/m² across 40 mm. With k = 0.08 W/(m·K), what's steady temperature drop?",
@@ -20,11 +22,11 @@ Q = [
      ["6", "2.4", "3.75"],
      "Use 0.002 Pa·s and 3,000 J/(kg·K). Multiplying them and dividing by 0.4 W/(m·K) gives 15.",
      "F077 ht Section 6.4, Prandtl number"),
-    ("Counterflow streams run 130 to 65°C and 40 to 95°C. What's the closest temperature approach?",
-     "25 K",
-     ["30 K", "35 K", "90 K"],
-     "Pair each inlet with the opposite stream's outlet. The end differences are 130 - 95 = 35 K and 65 - 40 = 25 K.",
-     "F081 heat PDF pp. 53–55, flow directions and ht section 3.2 PDF pp. 123-125"),
+    ("A single-pass counterflow exchanger cools 3.0 kg/s of oil from 130 to 60°C while water warms from 25 to 75°C. Oil Cp is 2.2 kJ/(kg·K). Clean U is 400 W/(m²·K) and total fouling resistance is 0.0006 m²·K/W. What area is needed?",
+     "32.4 m²",
+     ["26.1 m²", "40.9 m²", "19.8 m²"],
+     "Duty is 3.0 × 2.2 × 70 = 462 kW. End differences are 55 K and 35 K, giving a log mean of 44.2 K. Fouling makes 1/U = 0.0025 + 0.0006 = 0.0031 m²·K/W, so U = 322.6 W/(m²·K). Area is 462,000/(322.6 × 44.2) = 32.4 m². Clean U gives only 26.1 m².",
+     "F081 heat PDF pp. 53–55, flow directions and ht section 3.2 PDF pp. 123-125 and F082 heat PDF pp. 42 and 58, logarithmic mean and F074 ht Section 2.4, fouling resistance"),
     ("Maximum duty is 400 kW. At 75% effectiveness, what's the 6 kW/K cold stream's temperature rise?",
      "50 K",
      ["66.7 K", "37.5 K", "16.7 K"],
@@ -36,11 +38,11 @@ Q = [
      ["110°C", "130°C", "100°C"],
      "The first layer accounts for 30% of the total resistance. Subtract 30% of the 100°C drop from 180°C.",
      "F066 heat PDF pp. 31–33, series resistances"),
-    ("For a solid, h = 50 W/(m²·K), characteristic length 8 mm and conductivity 20 W/(m·K). What's Biot number?",
-     "0.02",
-     ["0.05", "0.20", "0.40"],
-     "Use solid conductivity and length in meters. The ratio is 50 × 0.008/20 = 0.02, supporting a lumped model.",
-     "F070 ht Section 1.3, Biot criterion"),
+    ("Steel balls 20 mm in diameter at 25°C enter a 500°C furnace with a film coefficient of 60 W/(m²·K). Steel has conductivity 40 W/(m·K), density 7,800 kg/m³ and Cp 500 J/(kg·K). How long until the balls reach 300°C?",
+     "187 seconds",
+     ["118 seconds", "281 seconds", "562 seconds"],
+     "Volume over area is 0.020/6 = 0.00333 m. The Biot number is 60 × 0.00333/40 = 0.005, so each ball stays nearly uniform in temperature. The time constant is 7,800 × 500 × 0.020/(6 × 60) = 216.7 s. The remaining difference is 200/475 = 0.421, and -ln(0.421) = 0.865, giving 187 s. Using the radius as the length gives 562 s.",
+     "F070 ht Section 1.3, Biot criterion and F071 ht Section 1.3, lumped capacity time response"),
     ("Fouling lowers U from 500 to 400 W/(m²·K). What area-specific resistance did deposits add?",
      "0.0005 m²·K/W",
      ["0.0020 m²·K/W", "0.0025 m²·K/W", "0.0045 m²·K/W"],
@@ -82,11 +84,11 @@ Q = [
      ["7/8", "3/4", "1/2"],
      "The returning absorbed power is (300/600)⁴ of emission. Subtract 1/16 from one for net loss.",
      "F079 ht PDF p. 47, Eqs. 1.34 and 1.35"),
-    ("An exchanger transfers 360 kW with U = 300 W/(m²·K) and effective mean difference 20 K. What's required area?",
-     "60 m²",
-     ["40 m²", "80 m²", "120 m²"],
-     "Convert 360 kW to 360,000 W. Dividing by 300 × 20 gives 60 m² of transfer surface.",
-     "F083 heat PDF pp. 44 and 58, exchanger area and ht section 3.2 PDF pp. 123-125"),
+    ("Steam condensing at 120°C heats water from 20 to 80°C in turbulent tube flow. The water film controls heat transfer, and its coefficient varies with velocity to the 0.8 power. Water flow then doubles at the same inlet and steam temperatures. What is the new outlet temperature?",
+     "75°C",
+     ["50°C", "57°C", "80°C"],
+     "Initially the steam-to-water difference falls from 100 to 40 K, so UA/(flow × Cp) = ln(2.5) = 0.916. Doubling flow raises U by 2^0.8 = 1.741, so the ratio becomes 0.916 × 1.741/2 = 0.798. The outlet difference is 100 × exp(-0.798) = 45 K, giving 75°C. Holding U constant gives 57°C.",
+     "F083 heat PDF pp. 44 and 58, exchanger area and ht section 3.2 PDF pp. 123-125 and F082 heat PDF pp. 42 and 58, logarithmic mean"),
     ("What effectiveness can an infinitely long parallel-flow exchanger approach with equal constant heat capacity rates?",
      "0.50",
      ["0.37", "0.63", "1.00"],
@@ -98,11 +100,11 @@ Q = [
      ["First resists twice as much", "Second resists twice as much", "First resists four times as much"],
      "Radial resistance scales with the logarithm of the radius ratio for fixed length and material. Both ratios are two.",
      "F068 heat PDF pp. 34–36, cylindrical wall"),
-    ("At fixed heat flux, the film coefficient rises 25%. What replaces a 30 K film drop?",
-     "24 K",
-     ["22.5 K", "37.5 K", "40 K"],
-     "The drop varies inversely with the coefficient. Dividing 30 by 1.25 gives 24 K.",
-     "F072 heat PDF p. 41, Eq. 2-9"),
+    ("Oil at 0.10 kg/s enters a uniformly heated tube at 60°C. The tube has a 20 mm bore and is 3.0 m long. Oil Cp is 2.0 kJ/(kg·K) and the film coefficient is 800 W/(m²·K). The oil cokes where the wall reaches 160°C. What is the limiting heat flux?",
+     "45.6 kW per m²",
+     ["58.1 kW per m²", "80.0 kW per m²", "106 kW per m²"],
+     "The wall is hottest at the outlet, where the oil is hottest. Heated area is π × 0.020 × 3.0 = 0.1885 m², so each kW/m² warms the oil by 0.1885/0.20 = 0.9425 K. The film adds 1/0.800 = 1.25 K per kW/m². The allowable flux is 100/(0.9425 + 1.25) = 45.6 kW/m². Ignoring the oil temperature rise gives an unsafe 80.0 kW/m².",
+     "F072 heat PDF p. 41, Eq. 2-9 and d38 Section 5.2, control-volume energy equation"),
     ("Nu is 24 in a 30 mm tube. Fluid conductivity is 0.15 W/(m·K). What's the film coefficient?",
      "120 W/(m²·K)",
      ["80 W/(m²·K)", "160 W/(m²·K)", "240 W/(m²·K)"],
@@ -123,4 +125,44 @@ Q = [
      ["Heating and cooling each fall 37.5 kW", "Heating falls 75 kW, cooling stays constant", "Cooling falls 75 kW, heating stays constant"],
      "The feed needs 75 kW less external heat. Removing the same energy from the product also saves 75 kW of cooling.",
      "F088 heat PDF pp. 56–57, regeneration"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(462000*.0031/(20/math.log(55/35)),1), 32.4),  # HTR-005
+    (round(7800*500*.02/360*math.log(475/200)), 187),  # HTR-008
+    (round(120-100*.4**(2**-.2)), 75),  # HTR-017
+    (round(100/(math.pi*.06/.2+1.25),1), 45.6),  # HTR-020
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(462000*.0031/(20/math.log(55/35)),1), 32.4),  # HTR-005
+    (round(7800*500*.02/360*math.log(475/200)), 187),  # HTR-008
+    (round(120-100*.4**(2**-.2)), 75),  # HTR-017
+    (round(100/(math.pi*.06/.2+1.25),1), 45.6),  # HTR-020
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(462000*.0031/(20/math.log(55/35)),1), 32.4),  # HTR-005
+    (round(7800*500*.02/360*math.log(475/200)), 187),  # HTR-008
+    (round(120-100*.4**(2**-.2)), 75),  # HTR-017
+    (round(100/(math.pi*.06/.2+1.25),1), 45.6),  # HTR-020
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(462000*.0031/(20/math.log(55/35)),1), 32.4),  # HTR-005
+    (round(7800*500*.02/360*math.log(475/200)), 187),  # HTR-008
+    (round(120-100*.4**(2**-.2)), 75),  # HTR-017
+    (round(100/(math.pi*.06/.2+1.25),1), 45.6),  # HTR-020
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(462000*.0031/(20/math.log(55/35)),1), 32.4),  # HTR-005
+    (round(7800*500*.02/360*math.log(475/200)), 187),  # HTR-008
+    (round(120-100*.4**(2**-.2)), 75),  # HTR-017
+    (round(100/(math.pi*.06/.2+1.25),1), 45.6),  # HTR-020
 ]

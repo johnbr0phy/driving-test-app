@@ -22,10 +22,10 @@ Q = [
      "F196 EPA What is a MERV rating, upgrade guidance, DOE Fan section 1, system characteristics"),
     ("A fan plus independent background measures 70 dB. Background alone measures 65 dB. What level comes from the fan?", "68.3 dB from the fan", ["67.5 dB from the fan", "71.2 dB from the fan", "69.5 dB from the fan"], "Subtract the linear contributions before taking the logarithm. The fan level is 10 log₁₀(10^7 − 10^6.5), about 68.3 dB. Averaging the two readings instead gives 67.5 dB.", "F198 UFC 3-450-01 A-2.3 and A-3.1, decibel subtraction"),
     ("Replacing 600 ft² of ceiling raises absorption coefficient from 0.10 to 0.65 at 500 Hz. How much absorption is added?", "330 sabins at 500 Hz", ["390 sabins at 500 Hz", "450 sabins at 500 Hz", "60 sabins at 500 Hz"], "Subtract the old absorption from the new. The net increase is 600 × (0.65 − 0.10) = 330 sabins. Counting the new finish alone gives 390 sabins.", "F202 UFC 3-450-01 C-3.1 and C-3.2"),
-    ("Controls save $3,600 each year-end for ten years. At a uniform present value factor of 7.36, what are savings worth now?",
-     "$26,496 in savings",
-     ["$36,000 in savings", "$22,896 in savings", "$28,800 in savings"],
-     "Multiply one year's savings by the factor for ten equal end-of-year payments. The undiscounted sum would be $36,000. No extra payment occurs at installation.",
+    ("Chiller A costs $180,000 and uses 420,000 kWh a year. Chiller B costs $252,000, uses 350,000 kWh and needs $1,500 more service each year. Power costs $0.12/kWh. The 15-year uniform present value factor is 9.712. Which chiller has the lower life-cycle cost?",
+     "Chiller A, by $4,987",
+     ["Chiller A, by $12,919", "Chiller B, by $9,581", "Chiller B, by $31,500"],
+     "Chiller B saves 70,000 × $0.12 = $8,400 of energy but costs $1,500 more to service, a net $6,900 a year. Its present value is 6,900 × 9.712 = $67,013. The extra price is $72,000, so chiller A is cheaper by $4,987. Without discounting, B would wrongly win by $31,500.",
      "F207 NIST HB 135e2025 section 3.2.2.1"),
     ("Power factor improves from 0.72 to 0.90 at constant real power and line voltage. What happens to balanced line current?", "It decreases by 20%", ["It increases by 25%", "It decreases by 18%", "It increases by 18%"], "Current varies inversely with power factor. The new current is 0.72 / 0.90 = 0.80 times the old value, so it falls by 20%.", "F212 DOE Determining Electric Motor Load and Efficiency, equation 1"),
     ("A six-pole induction motor runs at 1,164 rpm on 60 Hz power. What is its slip in rpm?", "36 rpm below synchronous speed", ["64 rpm below synchronous speed", "636 rpm below synchronous speed", "264 rpm below synchronous speed"], "Synchronous speed is 120 × 60 / 6 = 1,200 rpm. The difference from actual speed is 36 rpm. Using four poles would give a 1,800 rpm reference.", "F217 DOE Determining Electric Motor Load and Efficiency, The Slip Method, table 1"),
@@ -54,7 +54,11 @@ Q = [
      ["75% isolation efficiency", "80% isolation efficiency", "95% isolation efficiency"],
      "Force transmissibility is 45 / 300 = 0.15. Isolation efficiency is the fraction kept from the support, or 1 − 0.15 = 85%.",
      "F205 UFC 3-450-01 A-11 and A-11.1"),
-    ("A $48,000 retrofit saves $14,000 annually but adds $2,000 annual service cost. What is its simple payback?", "4.0 years", ["3.0 years", "3.4 years", "4.8 years"], "Net annual savings are $14,000 − $2,000 = $12,000. Divide the extra investment by this amount. Using energy savings alone gives about 3.4 years.", "F209 NIST HB 135e2025 sections 6.4 and 6.4.1"),
+    ("A fan draws 20 kW for 4,000 hours a year. An $18,500 speed drive would run it 1,000 hours at full flow, 2,000 at 80% and 1,000 at 60%. Duct resistance is purely quadratic, and efficiencies stay constant. At $0.15/kWh, what is the simple payback?",
+     "3.5 years",
+     ["4.5 years", "7.7 years", "1.5 years"],
+     "Power falls with the cube of flow, so the drive uses 20 × (1,000 + 2,000 × 0.512 + 1,000 × 0.216) = 44,800 kWh instead of 80,000. The 35,200 kWh saved is worth $5,280 a year. Payback is 18,500 / 5,280 = 3.5 years. Scaling power directly with flow gives 7.7 years.",
+     "F209 NIST HB 135e2025 sections 6.4 and 6.4.1 and F167 DOE Fan section 1, fan laws and system curve"),
     ("Motor input drops from 28 to 25 kW at unchanged shaft load. Over 3,600 annual hours, what energy is saved?",
      "10,800 kWh per year",
      ["9,800 kWh per year", "100,800 kWh per year", "9,000 kWh per year"],
@@ -72,7 +76,6 @@ CHECKS = [
     (round(10000/1.06**4), 7921),  # F206
     (round(3**.5*460*20*.85/1000,1), 13.5),  # F211
     (round(600*(.65-.10)), 330),  # F202
-    (round(3600*7.36), 26496),  # F207
     (round((1-.72/.9)*100), 20),  # F212
     (120*60/6-1164, 36),  # F217
     (76-2*6, 64),  # F199
@@ -82,9 +85,10 @@ CHECKS = [
     (round(100*(1800-1764)/(1800-1740)), 60),  # F218
     (round(100000*(1-.9997)), 30),  # F195
     (round(100*(1-45/300)), 85),  # F205
-    (48000/(14000-2000), 4.0),  # F209
     ((28-25)*3600, 10800),  # F214
     (15-13.5, 1.5),  # F215
+    (round(252000-180000-((420000-350000)*.12-1500)*9.712), 4987),  # SUP-010 F207
+    (round(18500/(20*(4000-(1000+2000*.8**3+1000*.6**3))*.15),1), 3.5),  # SUP-022 F209
 ]
 
 

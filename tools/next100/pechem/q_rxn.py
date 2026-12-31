@@ -1,3 +1,5 @@
+import math
+
 Q = [
     # Form 1
     ("Tripling A alone multiplies initial rate by 5.20. What power of A fits this rate law?",
@@ -10,11 +12,11 @@ Q = [
      ["72.2 kJ per mol", "114.9 kJ per mol", "24.9 kJ per mol"],
      "The slope equals -Ea/R. Multiply 6,000 by 8.314 and convert joules to kilojoules.",
      "F093 d10 Chapter 16, linear form"),
-    ("A 12 m³ gas reactor takes 4 m³/min and discharges 6 m³/min. What's space time?",
-     "3 minutes",
-     ["2 minutes", "2.4 minutes", "6 minutes"],
-     "Space time uses volumetric flow at inlet conditions. Divide reactor volume by 4 m³/min.",
-     "F097 d52 Chapter 2, space time"),
+    ("The gas-phase reaction A → 2B is first order in A with k = 0.50 min⁻¹. Feed of 60 mol% A and 40 mol% inert enters a CSTR at 4.0 m³/min. Temperature and pressure stay constant. What volume gives 70% conversion?",
+     "26.5 m³",
+     ["9.6 m³", "18.7 m³", "31.7 m³"],
+     "Each mole of A adds one net mole, so gas volume grows by 0.60 × 0.70 = 42%. Outlet concentration of A is 0.30/1.42 = 0.2113 of the inlet value. Volume is 4.0 × 0.70/(0.50 × 0.2113) = 26.5 m³. Ignoring expansion gives 18.7 m³.",
+     "F097 d52 Chapter 2, space time and F098 d52 Chapter 2, CSTR design equation"),
     ("In constant-density plug flow, irreversible first-order decay has k = 0.3 min⁻¹. What space time gives 90% conversion?",
      "7.68 minutes",
      ["3.00 minutes", "30.0 minutes", "3.33 minutes"],
@@ -36,10 +38,10 @@ Q = [
      ["Sixfold increase", "Ninefold increase", "Eighteenfold increase"],
      "Doubling absolute temperature multiplies the squared factor by four. Multiplying by the exponential ratio of three gives twelve.",
      "F094 rate Modified Arrhenius rate expression"),
-    ("A CSTR consumes 9 mol/s. Inlet and exit disappearance rates are 6 and 2 mol/(m³·s) respectively. What's steady volume?",
-     "4.5 cubic meters",
-     ["1.5 cubic meters", "2.25 cubic meters", "3.0 cubic meters"],
-     "Perfect mixing gives the outlet concentration throughout the vessel. Divide consumption by the outlet rate, 9/2.",
+    ("Liquids A and B react one to one at rate k[A][B] with k = 0.50 L/(mol·min). The mixed feed flows at 40 L/min and contains 2.0 mol/L A and 3.0 mol/L B. What CSTR volume gives 80% conversion of A?",
+     "229 liters",
+     ["21 liters", "107 liters", "533 liters"],
+     "The tank runs at outlet concentrations. A is 0.40 mol/L and B is 3.0 - 1.6 = 1.4 mol/L, so the rate is 0.50 × 0.40 × 1.4 = 0.28 mol/(L·min). A reacts at 40 × 1.6 = 64 mol/min, so the volume is 64/0.28 = 229 L. Using feed concentrations gives only 21 L.",
      "F098 d52 Chapter 2, CSTR design equation and d53 Chapter 8, liquid CSTR balance and d9 Chapter 14"),
     ("In plug flow, F₀/(-r) rises linearly from 4 to 10 m³ over conversion 0 to 0.6. What's reactor volume?",
      "4.2 cubic meters",
@@ -62,11 +64,11 @@ Q = [
      ["0.48 mol per liter", "0.06 mol per liter", "0.12 mol per liter"],
      "Equate production and consumption rates after the transient. Divide 0.12 mol/(L·s) by 4 s⁻¹.",
      "F095 d12 Chapter 18, intermediate balance"),
-    ("In a steady ideal CSTR, irreversible first-order k is 0.2 min⁻¹. What space time gives 75% conversion at constant density?",
-     "15 minutes",
-     ["6.9 minutes", "3.75 minutes", "20 minutes"],
-     "For irreversible first-order loss, k times space time equals X/(1 - X). At 75% conversion this is 3, so time is 15 minutes.",
-     "F099 d20 Chapter 41, mixed tank balance and d52 Chapter 2, conversion and CSTR equation and d53 Chapter 8 and d9 Chapter 14"),
+    ("Liquid A decomposes by a first-order reaction with k = 0.15 min⁻¹. An existing 1.5 m³ CSTR receives 0.10 m³/min. What plug flow volume added downstream at the same temperature raises overall conversion to 95%?",
+     "1.21 m³",
+     ["0.50 m³", "2.00 m³", "3.44 m³"],
+     "The tank space time is 15 min, so it leaves 1/(1 + 0.15 × 15) = 0.3077 of the A. The tubular reactor must cut that to 0.05, a ratio of 6.154. Its space time is ln(6.154)/0.15 = 12.11 min, giving 12.11 × 0.10 = 1.21 m³. A second stirred tank would need 3.44 m³.",
+     "F099 d20 Chapter 41, mixed tank balance and d52 Chapter 2, conversion and CSTR equation and d53 Chapter 8 and d9 Chapter 14 and F101 d52 Chapter 2, PFR equation"),
     ("Disappearance rate falls continuously with conversion. How does single stirred-tank volume compare with ideal plug flow under matching conditions?",
      "Larger at every positive conversion",
      ["Smaller at every positive conversion", "Equal at every positive conversion", "Smaller only at low conversions"],
@@ -78,11 +80,11 @@ Q = [
      "The denominator is the 60 mol of A consumed. Dividing 36 by 60 gives 0.60 mol B per mole consumed.",
      "F107 d53 Chapter 8, yield"),
     # Form 4
-    ("A batch follows -dC/dt = 0.1C² with C in M and t in minutes. From 2 M, what's C after 5 minutes?",
-     "1.0 M",
-     ["0.5 M", "1.2 M", "1.5 M"],
-     "The reciprocal concentration rises from 1/2 by 0.1 × 5. Its final value is 1 per molar, so concentration is 1 M.",
-     "F092 d9 Chapter 14, second-order reactions"),
+    ("A constant-volume batch reaction is second order in A. The rate constant is 0.030 L/(mol·min) at 60°C, and the activation energy is 60 kJ/mol. At 75°C, how long does A take to fall from 2.0 to 0.20 mol/L?",
+     "59 minutes",
+     ["30 minutes", "150 minutes", "381 minutes"],
+     "The Arrhenius factor is exp[(60,000/8.314)(1/333.15 - 1/348.15)] = 2.543, so k at 75°C is 0.0763 L/(mol·min). Reciprocal concentration must rise by 1/0.20 - 1/2.0 = 4.5 L/mol. The time is 4.5/0.0763 = 59 minutes. Keeping the 60°C constant gives 150 minutes.",
+     "F092 d9 Chapter 14, second-order reactions and F093 d10 Chapter 16, linear form"),
     ("For the elementary step 2A + B → C, doubling A and halving B changes the rate by what factor?",
      "2",
      ["4", "1", "0.5"],
@@ -103,4 +105,44 @@ Q = [
      ["Net production changes from negative to positive", "Formation rate is at its highest", "Consumption rate first becomes positive"],
      "The slope of B concentration is formation minus consumption. At a peak that difference passes from positive to negative.",
      "F108 d53 Chapter 8, series reaction in a batch reactor"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(4*.7*1.42/(.5*.3),1), 26.5),  # RXN-003
+    (round(64/(.5*.4*1.4)), 229),  # RXN-008
+    (round(math.log(1/3.25/.05)/.15*.1,2), 1.21),  # RXN-013
+    (round(4.5/(.03*math.exp(60000/8.314*(1/333.15-1/348.15)))), 59),  # RXN-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(4*.7*1.42/(.5*.3),1), 26.5),  # RXN-003
+    (round(64/(.5*.4*1.4)), 229),  # RXN-008
+    (round(math.log(1/3.25/.05)/.15*.1,2), 1.21),  # RXN-013
+    (round(4.5/(.03*math.exp(60000/8.314*(1/333.15-1/348.15)))), 59),  # RXN-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(4*.7*1.42/(.5*.3),1), 26.5),  # RXN-003
+    (round(64/(.5*.4*1.4)), 229),  # RXN-008
+    (round(math.log(1/3.25/.05)/.15*.1,2), 1.21),  # RXN-013
+    (round(4.5/(.03*math.exp(60000/8.314*(1/333.15-1/348.15)))), 59),  # RXN-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(4*.7*1.42/(.5*.3),1), 26.5),  # RXN-003
+    (round(64/(.5*.4*1.4)), 229),  # RXN-008
+    (round(math.log(1/3.25/.05)/.15*.1,2), 1.21),  # RXN-013
+    (round(4.5/(.03*math.exp(60000/8.314*(1/333.15-1/348.15)))), 59),  # RXN-016
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(4*.7*1.42/(.5*.3),1), 26.5),  # RXN-003
+    (round(64/(.5*.4*1.4)), 229),  # RXN-008
+    (round(math.log(1/3.25/.05)/.15*.1,2), 1.21),  # RXN-013
+    (round(4.5/(.03*math.exp(60000/8.314*(1/333.15-1/348.15)))), 59),  # RXN-016
 ]

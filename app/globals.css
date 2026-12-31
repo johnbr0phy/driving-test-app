@@ -12392,6 +12392,34 @@
     --brand-gradient-to: 240 40% 96%;
   }
 
+  /* Dark olive for IIBF Debt Recovery Agents */
+  [data-theme="indra"] {
+    --brand: 58 95% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 58 40% 96%;
+    --brand-hover: 58 95% 5%;
+    --brand-dark: 58 95% 5%;
+    --brand-darker: 58 90% 4%;
+    --brand-muted: 58 30% 68%;
+    --brand-border: 58 30% 80%;
+    --brand-border-light: 58 25% 90%;
+    --brand-gradient-to: 48 40% 96%;
+  }
+
+  /* IIBF AML/KYC deep green */
+  [data-theme="inamlkyc"] {
+    --brand: 130 100% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 100% 5%;
+    --brand-dark: 130 100% 5%;
+    --brand-darker: 130 95% 4%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12438,6 +12466,30 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="inamlkyc"] {
+    --brand: 130 100% 26.7%;
+    --brand-hover: 130 100% 18.7%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 100% 65%;
+    --brand-darker: 130 95% 78%;
+  }
+
+  .dark [data-theme="indra"] {
+    --brand: 58 95% 25%;
+    --brand-hover: 58 95% 17%;
+    --brand-light: 58 40% 13%;
+    --brand-gradient-to: 48 40% 11%;
+    --brand-border-light: 58 25% 24%;
+    --brand-border: 58 30% 34%;
+    --brand-muted: 58 30% 45%;
+    --brand-dark: 58 95% 65%;
+    --brand-darker: 58 90% 78%;
   }
 
   .dark [data-theme="series27"] {

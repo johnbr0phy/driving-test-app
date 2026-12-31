@@ -183,6 +183,15 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    inamlFramework: "Money Laundering & Global Standards",
+    inamlReporting: "FIU Reporting & Bank Controls",
+    inamlIdentity: "Individual Accounts & Digital KYC",
+    inamlOwnership: "Ownership & Enhanced Checks",
+    inamlMonitoring: "Account Reviews & Transfers",
+    indraBanking: "Banking basics",
+    indraLoans: "Loan products and recovery law",
+    indraRecovery: "Agent conduct and communication",
+    indraNbfcs: "NBFCs and fair practices",
     series27Reporting: "Financial Reporting",
     series27Operations: "Operations, Regulation and Records",
     series27Protection: "Customer Protection",

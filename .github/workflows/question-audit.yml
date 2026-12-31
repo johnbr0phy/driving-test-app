@@ -289,7 +289,7 @@ jobs:
           OPENAI_INPUT_USD_PER_MTOK: ${{ vars.OPENAI_INPUT_USD_PER_MTOK }}
           OPENAI_OUTPUT_USD_PER_MTOK: ${{ vars.OPENAI_OUTPUT_USD_PER_MTOK }}
           FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
-        run: npx tsx scripts/api-budget.ts check question-audit 2
+        run: npx tsx scripts/api-budget.ts check question-audit 4
 
       # A second read by a run that did not write the fixes. It may only object:
       # any objection (or no verdict file) leaves the PR for a person.
@@ -403,7 +403,7 @@ jobs:
         continue-on-error: true
         env:
           FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
-        run: npx tsx scripts/question-audit.ts --notes "$RUNNER_TEMP/resolutions.json"
+        run: npx tsx scripts/question-audit.ts --notes "$RUNNER_TEMP/resolutions.json" ${{ steps.verify.outcome == 'failure' && '--no-attempt' || '' }}
 
       - name: Open PR
         id: pr
@@ -458,9 +458,9 @@ jobs:
 
       # The fix step may fail without stopping the steps above, so say so here:
       # otherwise the run shows green while no finding is being fixed.
-      - name: Fail the run when the fix step failed
-        if: ${{ always() && steps.fix.outcome == 'failure' }}
+      - name: Fail the run when the fix step or its review failed
+        if: ${{ always() && (steps.fix.outcome == 'failure' || steps.verify.outcome == 'failure') }}
         run: |
           cat "$RUNNER_TEMP/ai-gateway.log" 2>/dev/null || true
-          echo "::error::Claude Code did not finish the fix step, so no finding was fixed in this run."
+          echo "::error::Claude Code did not finish the fix step or its second review, so no finding was fixed in this run."
           exit 1

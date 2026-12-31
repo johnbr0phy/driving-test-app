@@ -44,6 +44,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
+import { carryNow } from "@/lib/auditCarry";
 import { AiSession } from "@/lib/server/ai";
 import { AiUnavailable } from "@/lib/ai/budget";
 import { ALL_EXAMS } from "@/lib/exams";
@@ -199,7 +200,8 @@ if (NOTES) {
     // crashed or had no budget writes no notes, so it cannot close a finding unread.
     await ref.update({
       fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)),
-      attempts: ((snap.data()!.attempts as number | undefined) ?? 0) + 1,
+      // A second review that stopped early judged nothing, so the notes are kept but no attempt is used.
+      attempts: ((snap.data()!.attempts as number | undefined) ?? 0) + (args.includes("--no-attempt") ? 0 : 1),
     });
     n++;
   }
@@ -446,7 +448,7 @@ function render(q: IndexQuestion, withKey: boolean): string {
   // The candidate sees a picture the model cannot: say what it shows.
   if (q.figure) lines.push(`Figure shown with the question (described): ${q.figure}\n`);
   const sign = q.engine === "v1" ? SIGN_BY_QUESTION_ID[q.id] : undefined;
-  if (sign) lines.push(`The question shows a picture of a road sign: ${SIGN_DESCRIPTIONS[sign] ?? sign.split("/").pop()!.replace(/-/g, " ")}\n`);
+  if (sign) lines.push(`The question shows a picture, described here for you only (the wording is not in the bank): ${SIGN_DESCRIPTIONS[sign] ?? sign.split("/").pop()!.replace(/-/g, " ")}\n`);
   lines.push(`Question: ${q.stem}`);
   q.options.forEach((o, i) => lines.push(`${LETTERS[i]}) ${o}`));
   if (q.format === "multi") lines.push("(Select all that apply.)");
@@ -638,7 +640,9 @@ const summary = {
 // Earlier findings no fix settled go to the fix step again, beside today's.
 const ownerAskLine = (a: { kind: string; detail: string; at: string } | undefined) =>
   a ? [`- John decided (${a.at.slice(0, 10)}, the owner's call): ${a.kind === "change" ? "change the answer" : "reword the question"}. ${a.detail}`] : [];
-const carriedFindings = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
+const waiting = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
+const carriedFindings = carryNow(waiting, confirmed.length);
+if (waiting.length > carriedFindings.length) console.log(`[audit] ${waiting.length - carriedFindings.length} earlier findings wait for a later run`);
 writeFileSync(
   `${OUT}/${today}.json`,
   JSON.stringify({ ...summary, findings: [...confirmed, ...carriedFindings.map((c) => ({ ...c, carried: true }))] }, null, 1) + "\n",

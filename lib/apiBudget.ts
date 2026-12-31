@@ -27,7 +27,7 @@ export const JOB_BUDGETS_USD: Readonly<Record<string, number>> = {
   'daily-brief': 6,
   // Mon, Wed, Fri at up to $8; spend follows the pages that changed.
   'source-triage': 40,
-  // Daily signals ($2), Monday sweep ($8), fix ($5) and verify ($2) when there are findings.
+  // Daily signals ($2), Monday sweep ($8), fix ($5) and verify ($4) when there are findings.
   // Small-model blind pass, judge on anything less than a sure match, both batched at half price.
   'question-audit': 60,
   // Weekly (was Tue, Thu, Sat) at up to $8: about 2 test builds a month.

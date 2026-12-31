@@ -15,6 +15,8 @@ buyers and use the evidence score when data is sparse. Replace every deferred sl
 from the global ranking and apply the same quality checks to the replacement.
 
 1. Identify new builds versus corrections and the source builder for each bank.
+   Plan at least 200 distinct questions per new bank, including each state version.
+   Keep individual forms short. Defer a pick if the sources cannot support 200.
    Save the base bank before a correction. Edit sources and regenerate the bank.
 2. Prepare a private review with `python3 -I tools/codex/review_bank.py prepare` as
    documented in the guide. Include all inherited rows. Keep the keys and source

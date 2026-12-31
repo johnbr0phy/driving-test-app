@@ -298,6 +298,9 @@ def verify(bank, folder, options_only=False):
 def new_build(bank, exam, rows, scores):
     sys.path.insert(0, str(TOOLS / "evidence"))
     import build_review
+    import minimum
+
+    minimum.require_size(bank, len({minimum.identity(row) for row in rows}))
 
     root = TOOLS.parent
     path = bank.resolve().relative_to(root).as_posix()

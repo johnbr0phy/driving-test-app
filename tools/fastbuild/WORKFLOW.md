@@ -13,6 +13,13 @@ Before running the engine, apply the [priority guide](../../docs/exam-priorities
 After a deferral, keep the research and schedule the highest ranked eligible
 replacement through the full flow. Count only successful builds toward the target.
 
+## Minimum bank size
+
+Every new exam or state version needs **at least 200 distinct questions**. Check feasibility
+before drafting. Add forms or drills for shorter exams. Defer the pick if the official
+sources cannot support 200. Repeated questions, extra IDs and reshuffled choices add nothing
+to the count. A category or a draft sample can be smaller during review.
+
 ## The flow
 
 ```mermaid

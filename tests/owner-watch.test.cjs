@@ -75,7 +75,7 @@ test("held student reports are listed for John, and a zero count adds nothing", 
   const d = buildOwnerDigest({ ...empty, heldReports: 2 });
   assert.strictEqual(d.count, 1);
   assert.strictEqual(d.sections[0].title, "Student reports waiting for you");
-  assert.match(d.sections[0].lines[0].text, /^2 reports the audit could not settle\. No student is emailed until you pick a reply\.$/);
+  assert.match(d.sections[0].lines[0].text, /^2 reports\. No student is emailed until you pick a reply\.$/);
   assert.strictEqual(d.sections[0].href, "https://www.tigertest.io/admin?tab=ops&view=questions");
 });
 

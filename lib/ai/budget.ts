@@ -31,6 +31,10 @@ export function remainingUsd(window: BudgetWindow, data: { totalUsd?: number; jo
 }
 
 export class AiUnavailable extends Error {}
+/** The provider refused this request as written. Sending it again unchanged cannot work. */
+export class AiRejected extends Error {
+  constructor(readonly provider: Provider, readonly status: number) { super(`${provider} rejected the request (${status})`); }
+}
 export function mayFallback(status: number): boolean {
   return [401, 402, 403, 408, 429].includes(status) || status >= 500;
 }

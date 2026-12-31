@@ -195,7 +195,12 @@ if (NOTES) {
     const ref = db.collection("questionAuditFindings").doc(r.id);
     const snap = await ref.get();
     if (!snap.exists) continue;
-    await ref.update({ fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)) });
+    // Only a run that worked on the finding uses up one of its attempts. A run that
+    // crashed or had no budget writes no notes, so it cannot close a finding unread.
+    await ref.update({
+      fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)),
+      attempts: ((snap.data()!.attempts as number | undefined) ?? 0) + 1,
+    });
     n++;
   }
   console.log(`[audit] recorded ${n} fix notes from ${NOTES}`);
@@ -305,7 +310,7 @@ if (db) {
   for (const d of findings.docs) {
     const f = d.data();
     if (f.status !== "open") continue;
-    const attempts = (f.attempts as number | undefined) ?? 1;
+    const attempts = (f.attempts as number | undefined) ?? 0;
     if (attempts >= MAX_ATTEMPTS) {
       if (DRY) continue;
       const note = gaveUpNote(attempts, f.fixNotes);
@@ -388,11 +393,6 @@ if (DRY) {
 // Reports, flags and freshness are queued before the sweep, so they get the budget first.
 const { getAdminDb } = await import("@/lib/firebase-admin");
 const RUN_CAP_USD = SIGNALS ? 2 : 8;
-/** The workflow's per-run caps for the fix and verify steps (api-budget.ts check question-audit 5, then 2). */
-const FIX_RUN_CAP_USD = 5;
-const VERIFY_RUN_CAP_USD = 2;
-/** Below this a fix run cannot do real work and have it reviewed, so it does not use up an attempt. */
-const FIX_MIN_USD = 3;
 const ai = new AiSession(db ?? getAdminDb(), "question-audit", RUN_CAP_USD);
 let budgetUsd = 0;
 try {
@@ -712,21 +712,9 @@ if (db) {
       runId,
       status: "open",
       createdAt: summary.at,
-      attempts: 1,
+      attempts: 0,
     });
   }
-  // One more fix run is about to see each carried finding, but only when the
-  // budget lets the fix step run: a skipped fix must not use up an attempt, or
-  // a real finding would be closed "kept as it is" without ever being worked on.
-  let fixCanRun = false;
-  try {
-    // Enough for a real fix and its second review, not just the $1 a step needs to start.
-    fixCanRun = await new AiSession(db, "question-audit", FIX_RUN_CAP_USD + VERIFY_RUN_CAP_USD).allowance() >= FIX_MIN_USD;
-  } catch (err) {
-    console.error("[audit] could not read the API budget for the fix step; attempts left as they are:", err);
-  }
-  if (fixCanRun) for (const c of carriedFindings) batch.update(db.collection("questionAuditFindings").doc(String(c.id)), { attempts: Number(c.attempts) + 1 });
-  else if (carriedFindings.length) console.log(`[audit] no budget for the fix step: ${carriedFindings.length} carried findings keep their attempt count`);
   const log: Record<string, Record<string, string>> = {};
   for (const r of results) (log[r.examId] ??= {})[r.questionId] = summary.at;
   for (const [examId, entries] of Object.entries(log)) batch.set(db.collection("questionAuditLog").doc(examId), entries, { merge: true });

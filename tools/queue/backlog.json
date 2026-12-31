@@ -2,6 +2,61 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "usmnn",
+      "name": "Maternal Newborn Nursing (RNC-MNN)",
+      "owner": "National Certification Corporation",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "rncob",
+        "usnicu"
+      ],
+      "search": [
+        "RNC-MNN",
+        "NCC MNN",
+        "maternal newborn nurse",
+        "maternal newborn nursing exam"
+      ],
+      "notDuplicate": "RNC-MNN is the NCC maternal newborn credential for nurses caring for the mother and newborn. RNC-OB focuses on inpatient obstetric practice, and RNC-NIC on neonatal intensive care. The postpartum nurse alias alone is ambiguous."
+    },
+    {
+      "id": "pcse",
+      "name": "Google Cloud Professional Cloud Security Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcppde",
+        "gcppca",
+        "ausecurity"
+      ],
+      "search": [
+        "Google Cloud Security Engineer",
+        "GCP security engineer",
+        "professional cloud security engineer",
+        "PCSE Google"
+      ],
+      "notDuplicate": "Google Cloud certifies engineers who secure cloud resources. Its Professional Data Engineer covers data pipelines. Australian security licences concern physical security."
+    },
+    {
+      "id": "pcdbe",
+      "name": "Google Cloud Professional Cloud Database Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcppde",
+        "dp300"
+      ],
+      "search": [
+        "Cloud Database Engineer",
+        "GCP Database Engineer",
+        "Google Cloud database certification",
+        "PCDBE"
+      ],
+      "notDuplicate": "Google tests database design, migrations and operation across its own managed engines. Its Data Engineer credential covers data processing. DP-300 covers Microsoft Azure SQL."
+    },
+    {
       "id": "iepplmet",
       "region": "IE",
       "name": "Irish PPL(A) Meteorology P30",

@@ -12784,6 +12784,62 @@
     --brand-gradient-to: 109 40% 96%;
   }
 
+  /* Dark green for maternal newborn nursing practice */
+  [data-theme="usmnn"] {
+    --brand: 164 98% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 40% 96%;
+    --brand-hover: 164 98% 5%;
+    --brand-dark: 164 98% 5%;
+    --brand-darker: 164 93% 4%;
+    --brand-muted: 164 30% 68%;
+    --brand-border: 164 30% 80%;
+    --brand-border-light: 164 25% 90%;
+    --brand-gradient-to: 154 40% 96%;
+  }
+
+  /* Azure Virtual Desktop in dark rust */
+  [data-theme="az140"] {
+    --brand: 18 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 100% 5%;
+    --brand-dark: 18 100% 5%;
+    --brand-darker: 18 95% 4%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
+  /* Deep navy for Google Cloud Security Engineer practice */
+  [data-theme="pcse"] {
+    --brand: 233 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 233 40% 96%;
+    --brand-hover: 233 95% 5%;
+    --brand-dark: 233 95% 5%;
+    --brand-darker: 233 90% 4%;
+    --brand-muted: 233 30% 68%;
+    --brand-border: 233 30% 80%;
+    --brand-border-light: 233 25% 90%;
+    --brand-gradient-to: 223 40% 96%;
+  }
+
+  /* Google Cloud Database Engineer practice in deep red */
+  [data-theme="pcdbe"] {
+    --brand: 355 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 355 40% 96%;
+    --brand-hover: 355 95% 5%;
+    --brand-dark: 355 95% 5%;
+    --brand-darker: 355 90% 4%;
+    --brand-muted: 355 30% 68%;
+    --brand-border: 355 30% 80%;
+    --brand-border-light: 355 25% 90%;
+    --brand-gradient-to: 345 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12830,6 +12886,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pcdbe"] {
+    --brand: 355 95% 47.2%;
+    --brand-hover: 355 95% 39.2%;
+    --brand-light: 355 40% 13%;
+    --brand-gradient-to: 345 40% 11%;
+    --brand-border-light: 355 25% 24%;
+    --brand-border: 355 30% 34%;
+    --brand-muted: 355 30% 45%;
+    --brand-dark: 355 95% 65%;
+    --brand-darker: 355 90% 78%;
+  }
+
+  .dark [data-theme="pcse"] {
+    --brand: 233 95% 50%;
+    --brand-hover: 233 95% 42%;
+    --brand-light: 233 40% 13%;
+    --brand-gradient-to: 223 40% 11%;
+    --brand-border-light: 233 25% 24%;
+    --brand-border: 233 30% 34%;
+    --brand-muted: 233 30% 45%;
+    --brand-dark: 233 95% 69%;
+    --brand-darker: 233 90% 78%;
+  }
+
+  .dark [data-theme="az140"] {
+    --brand: 18 100% 41.7%;
+    --brand-hover: 18 100% 33.7%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 100% 65%;
+    --brand-darker: 18 95% 78%;
+  }
+
+  .dark [data-theme="usmnn"] {
+    --brand: 164 98% 26.4%;
+    --brand-hover: 164 98% 18.4%;
+    --brand-light: 164 40% 13%;
+    --brand-gradient-to: 154 40% 11%;
+    --brand-border-light: 164 25% 24%;
+    --brand-border: 164 30% 34%;
+    --brand-muted: 164 30% 45%;
+    --brand-dark: 164 98% 65%;
+    --brand-darker: 164 93% 78%;
   }
 
   .dark [data-theme="ukpplops"] {

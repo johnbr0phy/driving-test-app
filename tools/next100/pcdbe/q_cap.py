@@ -1,0 +1,223 @@
+"""Sizing, availability and connections. Four disjoint practice form slices."""
+
+Q = [
+    # Form A
+    (
+        "Checkout is moving to AlloyDB. Which peak-load metric compares capacity across systems with different storage designs?",
+        "Committed transactions per second", ["Physical disk reads per second", "Write operations per second", "Buffer evictions per second"],
+        "AlloyDB uses multiple cache layers, so disk operations translate poorly across systems. Benchmark the transaction rate required at peak load.",
+        "F001 allosize (2026-12-14), OLTP workload comparison, L21-27",
+    ),
+    (
+        "After a Spanner traffic spike, storage fits the proposed smaller instance. What can still prevent downsizing?",
+        "Too many active splits", ["Too many replica zones", "Too few backup slots", "Too few voting regions"],
+        "The instance needs enough compute to manage its existing splits. A smaller reduction may work before Spanner consolidates splits.",
+        "F006 spansize (2026-12-17), Reducing compute capacity, L35-40",
+    ),
+    (
+        "A 16-vCPU Cloud SQL N2 SSD instance moves to regional HA. Which write throughput ceiling now applies?",
+        "600 MiB/s", ["400 MiB/s", "1,200 MiB/s", "800 MiB/s"],
+        "For this N2 size, regional SSD writes top out at 600 MiB/s. The 1,200 MiB/s figure still applies to regional reads and to zonal writes.",
+        "F011 sqlstorage (2026-12-29), N2 zonal and regional SSD ceilings, L105-114",
+    ),
+    (
+        "Bigtable latency rises with stored bytes per node despite low CPU. What directly reduces background indexing pressure?",
+        "Add nodes to the cluster", ["Raise the storage target", "Add a second app profile", "Raise the CPU target"],
+        "Higher storage per node increases maintenance work. More nodes spread the same data across additional capacity, even when CPU looks healthy.",
+        "F013 btsize (2026-12-21), Storage per node and latency, L31-36,52-54",
+    ),
+    (
+        "A Cloud SQL HA commit disappears after recovery from a cross-region replica. Which replication model explains this?",
+        "Synchronous locally, asynchronous remotely", ["Asynchronous locally, synchronous remotely", "Synchronous locally and remotely", "Asynchronous locally and remotely"],
+        "A regional HA primary commits to both local zones synchronously. A cross-region read replica receives changes asynchronously and can trail the primary.",
+        "F021 sqldr (2026-12-29), Regional outage objectives, L4-10,17-21",
+    ),
+    (
+        "A Spanner witness joins an election. Which combination of voting rights and leadership eligibility applies?",
+        "Can vote but cannot lead", ["Can lead but cannot vote", "Can vote and become leader", "Cannot vote or become leader"],
+        "A witness votes in elections and on commits. It lacks a full data copy and cannot take leadership.",
+        "F028 spanrep (2026-12-17), Voting without a full replica, L53-59,73-76",
+    ),
+    (
+        "A Bigtable recovery cluster needs longer retention. What happens if you change its column family policy?",
+        "The policy propagates across clusters", ["The policy stays on the writer", "The policy follows the app profile", "The policy affects future clusters alone"],
+        "Bigtable replicates column family policy changes throughout the instance. Separate compaction schedules do not provide independent retention policies.",
+        "F032 btrep (2026-12-28), Full mesh replication scope, L14-22",
+    ),
+    (
+        "Two Cloud SQL environments need different rollout weeks but the same weekday and hour. Which setting should differ?",
+        "Maintenance timing", ["Maintenance window", "Maintenance notification", "Maintenance version"],
+        "Maintenance timing selects the rollout week. The window independently determines the weekday and hour for each instance.",
+        "F033 sqlmaint (2026-12-29), Staged rollout timing, L39-48,54-60",
+    ),
+    (
+        "Unrelated organizations need native private access to one Cloud SQL instance from separate VPCs. Which design fits?",
+        "Private Service Connect endpoints per VPC", ["Private services access peerings per VPC", "Shared authorized networks on private IP", "Transitive peering through a consumer VPC"],
+        "Private Service Connect serves consumers in multiple networks and organizations. Private services access establishes a peering relationship with one VPC.",
+        "F039 sqlconnect (2026-12-29), Private IP configuration options, L15-19",
+    ),
+    # Form B
+    (
+        "AlloyDB will run full-table aggregations with columnar acceleration. Which benchmark and resource should guide sizing?",
+        "Scan latency and memory", ["Commit latency and memory", "Scan latency and WAL space", "Commit latency and WAL space"],
+        "Time the analytical queries that dominate this workload. The columnar engine consumes instance memory, which must fit alongside the rest of the workload.",
+        "F002 allosize (2026-12-14), OLAP workload sizing, L60-62",
+    ),
+    (
+        "A Spanner pilot uses 300 processing units. Which data footprint exactly reaches its storage limit?",
+        "3,072 GiB", ["3,000 GiB", "3,200 GiB", "3,584 GiB"],
+        "Below a full node, each 100 processing units supports 1,024 GiB. Three such increments provide 3,072 GiB.",
+        "F004 spansize (2026-12-17), Data storage limits, L14-19",
+    ),
+    (
+        "Cloud SQL Hyperdisk Balanced reads at 320 MiB/s while writing at 180 MiB/s. What throughput does that consume?",
+        "500 MiB/s", ["320 MiB/s", "250 MiB/s", "640 MiB/s"],
+        "Reads and writes draw against a shared throughput allowance. Their simultaneous rates total 500 MiB/s.",
+        "F009 sqlstorage (2026-12-29), Hyperdisk Balanced I/O, L4-8",
+    ),
+    (
+        "Bigtable compresses 24 TB to 12 TB across six nodes. Which average footprint should guide storage planning?",
+        "2 TB per node", ["4 TB per node", "6 TB per node", "3 TB per node"],
+        "Plan around the expected compressed footprint. Dividing 12 TB by six nodes yields 2 TB per node before allowing for growth.",
+        "F012 btsize (2026-12-21), Capacity planning for stored data, L29-32",
+    ),
+    (
+        "Cloud SQL protects its primary with an HA replica in region two. What preserves remote protection immediately after promotion?",
+        "Cascading replica in region three", ["Cascading replica in region two", "Direct primary replica in region three", "Direct primary replica in region two"],
+        "An HA recovery replica can already have a downstream replica in a third region. Promotion then leaves a remote copy in place without a new regional build.",
+        "F022 sqldr (2026-12-29), Planning full DR after promotion, L32-42",
+    ),
+    (
+        "One zone fails in a base regional Spanner deployment. Which surviving quorum can still commit writes?",
+        "Two read-write replicas", ["One writer and a witness", "Two read-only replicas", "One reader and a witness"],
+        "Each of the three zones has a voting read-write replica. The two survivors provide a majority without a witness.",
+        "F025 spanregions (2026-12-17), Regional configuration quorum, L75-78 + spanrep (2026-12-17), L73",
+    ),
+    ("Two apps have different nearest Bigtable clusters. Which routing preserves strong consistency across both during normal operation?",
+     "Pin both to the same cluster",
+     ["Pin each to its nearest cluster", "Use row affinity across clusters", "Route reads to a separate cluster"],
+     "Use one serving cluster for all applications and leave the other clusters idle for failover. A different cluster may still be receiving recent writes.",
+     "F031 btrep (2026-12-28), Consistency and standby use, L42-46,52-54"),
+    (
+        "Cloud SQL ignores a recurring deny period after 14 months without patches. Which action restores eligibility?",
+        "Apply a current maintenance update", ["Restart during the next window", "Select a later maintenance week", "Replace the recurring deny period"],
+        "Cloud SQL stops honoring deny periods once the installed maintenance version exceeds twelve months. Updating the instance restores eligibility for a new deny period.",
+        "F036 sqlmaint (2026-12-29), Deny period age restriction, L140-145,150-152",
+    ),
+    (
+        "Clients with changing public IPs compare direct TLS with Cloud SQL Auth Proxy. Which paths need authorized networks?",
+        "Direct TLS alone", ["Auth Proxy alone", "Both access paths", "Neither access path"],
+        "The Auth Proxy manages identity verification and avoids authorized network entries. Direct public connections still require network authorization even with TLS.",
+        "F040 sqlconnect (2026-12-29), Connectors and direct access, L20-21,30-40",
+    ),
+    # Form C
+    ("AlloyDB reports can tolerate brief lag. Where should their queries and columnar acceleration run to spare a busy writer?",
+     "Queries and acceleration on read pools",
+     ["Queries and acceleration on the primary", "Queries on pools, acceleration on primary", "Queries on primary, acceleration on pools"],
+     "Route analytical reads to the read pools and enable the columnar engine there. Enabling it on the writer alone does not accelerate queries running on another instance.",
+     "F018 allosize (2026-12-14), Analytics alongside heavy writes, L70-77"),
+    (
+        "Spanner needs 1,150 processing units at peak. What's the smallest valid fixed allocation?",
+        "2,000 processing units", ["1,200 processing units", "1,500 processing units", "2,500 processing units"],
+        "Spanner accepts 100-unit steps below one node. Above 1,000 units, the next increment is a full node of another 1,000 units.",
+        "F003 spansize (2026-12-17), Compute capacity increments, L5-8",
+    ),
+    (
+        "Cloud SQL Hyperdisk Balanced has 4,800 IOPS and a 1,600 MiB/s machine limit. What custom throughput maximum applies?",
+        "1,200 MiB/s", ["1,600 MiB/s", "2,400 MiB/s", "1,400 MiB/s"],
+        "Dividing provisioned IOPS by four gives 1,200 MiB/s. The lower of that value and the machine limit governs throughput.",
+        "F008 sqlstorage (2026-12-29), Hyperdisk Balanced sizing, L5-8,88-95",
+    ),
+    (
+        "Bigtable HDD scans plateau below peak CPU. Which metric best tests for a storage bottleneck?",
+        "Disk load by cluster", ["Stored bytes per node", "Peak CPU by node", "Rows returned per scan"],
+        "HDD throughput can saturate before CPU does. Disk load indicates that pressure, while stored bytes describe capacity consumption.",
+        "F014 btdisk (2026-12-21), HDD throughput and disk load, L26-32",
+    ),
+    (
+        "An AlloyDB zone fails after commit but before data blocks materialize. What preserves the transaction?",
+        "WAL on regional storage", ["WAL on the local disk", "Data blocks in regional storage", "Data blocks on a standby"],
+        "AlloyDB persists the write-ahead log synchronously in a regional service. Storage workers can materialize the blocks later from that durable record.",
+        "F023 alloha (2026-12-16), Regional WAL persistence, L3-9",
+    ),
+    (
+        "Spanner loses one of two regions. How can manual failover affect total recovery compared with automatic failover?",
+        "Less time, unchanged RPO", ["Less time, higher RPO", "Same time, unchanged RPO", "Same time, higher RPO"],
+        "Manual intervention can avoid some service-wide verification time. Both approaches preserve a zero recovery point objective for a regional outage.",
+        "F027 spanregions (2026-12-17), Dual-region recovery objectives, L85-92,119-130",
+    ),
+    (
+        "Most writes shift east in multi-region Spanner. Which destination and operation can move the default leader there?",
+        "Read-write region, metadata update only", ["Read-only region, metadata update only", "Read-write region, full data transfer", "Read-only region, full data transfer"],
+        "An eligible read-write region can become the default leader through a metadata change. Directing reads elsewhere leaves write leadership unchanged.",
+        "F030 spanregions (2026-12-17), Leader region and latency, L147,289-292",
+    ),
+    ("Cloud SQL Week 5 maintenance was originally scheduled for March 10, three days away. What's the latest replacement date?",
+     "March 17",
+     ["March 14", "March 24", "April 7"],
+     "The request still meets the 24-hour notice requirement. Week 5 permits a seven-day delay from the original date, so March 17 is the limit.",
+     "F035 sqlmaint (2026-12-29), Rescheduling limits, L39-48,78-81,134-138"),
+    (
+        "Cloud SQL PostgreSQL clients rely on LISTEN between commits. Which managed pool mode and release point fit?",
+        "Session mode, release on disconnect", ["Session mode, release on commit", "Transaction mode, release on disconnect", "Transaction mode, release on commit"],
+        "LISTEN depends on a persistent backend session. A transaction pool can return the backend after commit, regardless of its timeout or prepared statement settings.",
+        "F042 sqlpool (2026-12-29), Transaction and session pooling, L34-44,72-79",
+    ),
+    # Form D
+    (
+        "Two AlloyDB databases compete for cache and require different read capacity. Which design addresses both pressures?",
+        "Separate pools sized by workload", ["Shared pool sized by combined load", "Shared pool sized like the primary", "Separate pools sized like the primary"],
+        "Distinct read pool instances can improve caching for different databases. Their sizes can follow each workload independently of the primary.",
+        "F019 allosize (2026-12-14), Read pool sizing and caching, L52-58,74-75",
+    ),
+    (
+        "Spanner allocates 900 processing units across three symmetric zones. What capacity serves each regional replica?",
+        "900 processing units", ["300 processing units", "450 processing units", "600 processing units"],
+        "Spanner provides the full configured capacity in each replica zone. Dividing the instance setting by the zone count would understate it.",
+        "F005 spansize (2026-12-17), Compute capacity by zone, L9-10",
+    ),
+    (
+        "Cloud SQL PostgreSQL uses N2 SSD below its machine limit. How can you raise IOPS without changing compute?",
+        "Increase allocated storage", ["Increase configured IOPS", "Increase provisioned throughput", "Increase shared buffer space"],
+        "N2 SSD performance scales with allocated disk capacity up to the machine limit. This storage type has no independent IOPS control.",
+        "F010 sqlstorage (2026-12-29), SSD on N2, L100-106,119",
+    ),
+    (
+        "Bigtable Enterprise Plus scales in-memory throughput vertically on SSD. Misses rise. Which change expands cache capacity?",
+        "Increase the node count", ["Increase throughput per node", "Increase disk space per node", "Increase the CPU target"],
+        "Vertical scaling adds in-memory read throughput without adding memory. Additional nodes expand the amount of data the memory tier can hold.",
+        "F016 btsize (2026-12-21), In-memory throughput and capacity, L18-20 + btrel (2026-12-21), L13-15 + btdisk (2026-12-21), L33",
+    ),
+    (
+        "Cloud SQL PostgreSQL uses regional persistent disk. What must finish before an HA transaction receives commit confirmation?",
+        "Disk writes in both zones", ["Disk writes in the active zone", "WAL replay in both zones", "WAL replay in the standby zone"],
+        "Regional HA synchronously writes to disks in both zones before reporting commit. The acknowledgment boundary concerns persistent writes, independent of query replay.",
+        "F020 sqlha (2026-12-29), Regional HA commit boundary, L4-6",
+    ),
+    (
+        "AlloyDB has 20 reader nodes. Data must stay in one region. How can query capacity grow further?",
+        "A same-region secondary cluster", ["A same-region primary standby", "Additional nodes in existing pools", "Additional pools on the primary"],
+        "A secondary cluster in the same region has its own read capacity. The original cluster has already reached its read-node limit.",
+        "F024 allocross (2026-12-14), Secondary cluster locality, L4-6,13-16",
+    ),
+    (
+        "Spanner loses voting quorum. What happens to stale reads on an optional read-only replica?",
+        "They stop shortly after the outage", ["They stop once the retention window closes", "They continue on existing connections", "They continue for retained timestamps"],
+        "Optional readers depend on the availability of the voting configuration. They go offline shortly after the instance, including for stale reads.",
+        "F029 spanregions (2026-12-17), Custom multi-region availability, L147,272-276",
+    ),
+    (
+        "A Cloud SQL primary has three read replicas and a maintenance window. Which update order should operators expect?",
+        "Replicas first, parallel work allowed", ["Primary first, parallel work allowed", "Replicas first, serial work required", "Primary first, serial work required"],
+        "Read replicas receive maintenance before the primary during its window. Cloud SQL can work on several replicas concurrently.",
+        "F038 sqlmaint (2026-12-29), Primary and replica maintenance, L165-172",
+    ),
+    (
+        "Two Cloud SQL poolers serve three database-user pairs each. With max_pool_size 12 and ample connections, what's the backend ceiling?",
+        "72 server connections", ["36 server connections", "24 server connections", "48 server connections"],
+        "Each pooler has a separate pool for each database and user pair. Two poolers times three pairs times twelve connections gives a ceiling of 72.",
+        "F043 sqlpool (2026-12-29), Pool size scope, L13-23,34-40,47-50,92-93",
+    ),
+]
+
+CHECKS = [(3 * 1024, 3072), (4800 / 4, 1200), (320 + 180, 500), (12 / 6, 2), (10 + 7, 17), (2 * 3 * 12, 72)]

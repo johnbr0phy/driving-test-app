@@ -1,0 +1,58 @@
+Q = [
+    (
+        "A jaundiced newborn is A positive and the mother O positive. Which mechanism could explain immune hemolysis?",
+        "Maternal anti-A antibodies",
+        ["Maternal anti-B antibodies", "Maternal anti-D antibodies", "Infant anti-B antibodies"],
+        "A type O mother's anti-A antibodies can cross the placenta and damage type A neonatal red cells. Matching Rh status does not exclude ABO incompatibility.",
+        "F211 H12_3 2025, Hyperbilirubinemia and Jaundice, ABO pairing",
+    ),
+    (
+        "A newborn starts phototherapy for jaundice. How does light lower the circulating bilirubin level?",
+        "Converts it to forms easier to excrete",
+        ["Suppresses production of new red cells", "Increases intestinal pigment reabsorption", "Stimulates liver enzyme production"],
+        "Phototherapy changes the structure of bilirubin. The infant can eliminate the resulting products more easily.",
+        "F216 H12_3 2025, Hyperbilirubinemia and Jaundice, phototherapy",
+    ),
+    (
+        "A jaundiced infant has a positive direct antiglobulin test. Which finding can this result reflect?",
+        "Antibodies on infant red cells",
+        ["Free antibodies in infant serum", "Antibodies on maternal red cells", "Free antibodies in maternal serum"],
+        "The direct test can detect antibodies attached to neonatal red cells. A positive result alone cannot establish active hemolysis, its severity or the need for treatment.",
+        "F212 H12_5 2025, Cord Blood Sampling, direct Coombs test",
+    ),
+    (
+        "A newborn with G6PD deficiency develops severe jaundice. Which neurologic complication can follow without treatment?",
+        "Kernicterus",
+        ["Hydrocephalus", "Meningitis", "Intraventricular hemorrhage"],
+        "Very high bilirubin can injure the developing brain and cause kernicterus. Severe jaundice requires urgent evaluation and treatment.",
+        "F218 G6 2026, Signs and Symptoms, neurologic injury",
+    ),
+    (
+        "A jaundiced newborn feeds poorly and stools infrequently. Which process can worsen the bilirubin elevation?",
+        "Reduced intestinal clearance",
+        ["Increased liver conjugation", "Increased stool pigment loss", "Reduced red cell turnover"],
+        "Inadequate intake can slow intestinal movement and reduce bilirubin removal in stool. Assess feeding, hydration and jaundice promptly.",
+        "F213 H12_3 2025, Hyperbilirubinemia and Jaundice, intake",
+    ),
+    (
+        "A newborn boy has G6PD deficiency. Which genetic finding can explain his condition?",
+        "One variant on his maternal X",
+        ["One variant on his paternal X", "One variant on his paternal Y", "Two variants on paired autosomes"],
+        "G6PD deficiency is X-linked. A boy can be affected after receiving a single nonworking copy on the X chromosome from his mother.",
+        "F219 G6 2026, Inheritance and Family Concerns",
+    ),
+    (
+        "A term newborn's total serum bilirubin is 13 mg/dL. Besides gestation and neurotoxicity risks, what guides interpretation for treatment?",
+        "Age in hours",
+        ["Birth weight", "Daily feed count", "Mode of delivery"],
+        "Interpret total serum bilirubin using postnatal age in hours, gestational age and neurotoxicity risk factors. A single number without that context cannot determine treatment.",
+        "F215 H12_3 2025, Hyperbilirubinemia and Jaundice, treatment assessment",
+    ),
+    (
+        "A newborn's bilirubin remains dangerously high despite intensive phototherapy. Which procedure can rapidly lower it?",
+        "Exchange transfusion",
+        ["Platelet transfusion", "Simple red cell transfusion", "Plasma infusion"],
+        "Exchange transfusion replaces the infant's blood with donor blood to reduce circulating bilirubin rapidly. Dangerous elevations require urgent escalation.",
+        "F217 H12_3 2025, Hyperbilirubinemia and Jaundice, exchange",
+    ),
+]

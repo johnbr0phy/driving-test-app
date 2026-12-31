@@ -47,6 +47,56 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pcdbe: {
+    answer:
+      "Google allows two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Database Engineer exam. A proctor supervises the session online or at a test center. Google reports pass or fail.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Online or at a test center with a proctor" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the standard Google Cloud exam listing, English exam guide v1.2 and certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Database Engineer", url: "https://cloud.google.com/learn/certification/cloud-database-engineer" },
+  },
+  pcse: {
+    answer:
+      "The standard Google Cloud Professional Cloud Security Engineer exam has 50 to 60 multiple-choice questions. You have two hours and can take the exam online or at a test center with a proctor. Google reports pass or fail for the whole exam.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the standard Google Cloud certification page, its English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Security Engineer", url: "https://cloud.google.com/learn/certification/cloud-security-engineer" },
+  },
+  az140: {
+    answer:
+      "AZ-140 is the exam for the Microsoft Azure Virtual Desktop Specialty certification. Microsoft lists 100 minutes for the proctored exam, which may include interactive tasks. Passing requires a scaled score of at least 700.",
+    rows: [
+      { label: "Exam", value: "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft AZ-140 English study guide effective July 20, 2026, certification listing and exam scoring guidance, checked December 31, 2026",
+    source: { name: "Microsoft AZ-140 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140" },
+  },
+  usmnn: {
+    answer:
+      "The National Certification Corporation gives maternal newborn nursing candidates three hours for 175 multiple-choice questions. Candidates choose one answer from three options. The certifier scores 150 questions and includes 25 unscored questions for pretesting.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scoring", value: "150 scored and 25 unscored questions" },
+      { label: "Choices per question", value: "3 on the exam and 4 in Tigertest practice" },
+      { label: "Passing standard", value: "The certifier uses an ability standard with no fixed passing percentage." },
+    ],
+    basedOn: "the 2026 maternal newborn nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, maternal newborn nursing exam details", url: "https://www.nccwebsite.org/certification-exams/details/4" },
+  },
   ukpplops: {
     answer:
       "Operational Procedures is paper 070 for the UK aeroplane PPL. It covers hazards such as smoke in the cockpit, windshear and poor runway braking. You need at least 75% of the marks on the paper.",

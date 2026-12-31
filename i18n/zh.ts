@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gh500Ecosystem: "Security features and access",
+    gh500Secrets: "Secret Protection",
+    gh500Dependencies: "Supply chain security",
+    gh500Code: "Code Security",
+    gh500Operations: "Security operations",
+    gh500Administration: "Security administration",
     gh100Identity: "Identity and access",
     gh100Operations: "Enterprise operations",
     gh100Security: "Security and compliance",

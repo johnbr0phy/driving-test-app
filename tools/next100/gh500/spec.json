@@ -1,0 +1,261 @@
+{
+  "id": "gh500",
+  "stateCode": "GH500",
+  "idBase": 3461300,
+  "slug": "/gh-500",
+  "landingPath": "/gh-500-practice-test",
+  "bankFile": "data/gh500-questions.json",
+  "sourcesDir": "tools/next100/gh500",
+  "name": "GitHub Advanced Security GH-500 Practice Test",
+  "shortName": "GH-500",
+  "examLabel": "GH-500 exam",
+  "fullName": "GitHub Advanced Security certification exam GH-500",
+  "questionIdPrefix": "GH500-",
+  "icon": "shield",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The July 2026 English GH-500 outline gives 15-20% each to domains 1, 2, 3 and 5 and 10-15% each to domains 4 and 6. Each 50-question form uses 9, 9, 9, 7, 9 and 7 questions in guide order. Practice scores count correct answers.",
+  "categories": [
+    {
+      "segment": "ECO",
+      "key": "gh500Ecosystem",
+      "label": "Security features and access",
+      "perTest": 9
+    },
+    {
+      "segment": "SEC",
+      "key": "gh500Secrets",
+      "label": "Secret Protection",
+      "perTest": 9
+    },
+    {
+      "segment": "DEP",
+      "key": "gh500Dependencies",
+      "label": "Supply chain security",
+      "perTest": 9
+    },
+    {
+      "segment": "COD",
+      "key": "gh500Code",
+      "label": "Code Security",
+      "perTest": 7
+    },
+    {
+      "segment": "OPS",
+      "key": "gh500Operations",
+      "label": "Security operations",
+      "perTest": 9
+    },
+    {
+      "segment": "ADM",
+      "key": "gh500Administration",
+      "label": "Security administration",
+      "perTest": 7
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Security features and access",
+      "categories": [
+        "gh500Ecosystem"
+      ]
+    },
+    {
+      "name": "Secret Protection",
+      "categories": [
+        "gh500Secrets"
+      ]
+    },
+    {
+      "name": "Supply chain security",
+      "categories": [
+        "gh500Dependencies"
+      ]
+    },
+    {
+      "name": "Code Security and administration",
+      "categories": [
+        "gh500Code",
+        "gh500Administration"
+      ]
+    },
+    {
+      "name": "Security operations",
+      "categories": [
+        "gh500Operations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your GH-500 progress and review missed questions.",
+    "trainingSub": "Pick a topic to practice GitHub security decisions at the repository, organization or enterprise level.",
+    "testsHeading": "GH-500 practice tests",
+    "heroSubs": [
+      "Start with Security features and access.",
+      "Check the explanations for settings you missed.",
+      "Try a mixed test covering all six domains.",
+      "Revisit the alert and policy decisions you missed.",
+      "You finished all five topic sets and four GH-500 tests."
+    ],
+    "sourceLine": "Independent practice based on the July 2026 GH-500 study guide and GitHub Docs.",
+    "analyticsKey": "gh500"
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "mascot": "aws",
+  "theme": {
+    "hue": 261,
+    "saturation": 95,
+    "lightness": 6,
+    "comment": "GitHub Advanced Security in deep violet"
+  },
+  "catalog": {
+    "blurb": "Plan GitHub security rollouts, review alert decisions and apply rules to pull requests and dependencies.",
+    "org": "GitHub Advanced Security",
+    "group": "IT certifications",
+    "aliases": "gh500 gh-500 gh 500 ghas github advanced security certification git hub advanced security",
+    "searchCases": [
+      [
+        "gh500",
+        "US"
+      ],
+      [
+        "gh-500",
+        "US"
+      ],
+      [
+        "github advanced security",
+        "US"
+      ]
+    ],
+    "related": [
+      "gh200",
+      "gh300",
+      "gh900"
+    ]
+  },
+  "shareCard": {
+    "title": "GitHub Advanced Security GH-500",
+    "description": "Review GitHub security settings, prioritize alerts and choose how to fix them in four 50-question tests."
+  },
+  "facts": {
+    "answer": "GH-500 is the GitHub Advanced Security certification exam. Microsoft allows 100 minutes and requires a scaled score of at least 700. Tigertest shows how many answers you got right out of 50.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "GH-500, GitHub Advanced Security"
+      },
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on a scale of 1 to 1,000"
+      },
+      {
+        "label": "Format",
+        "value": "Proctored exam with possible interactive tasks"
+      }
+    ],
+    "basedOn": "July 2026 English GH-500 guide, Microsoft Learn certification page and GitHub Docs, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn GH-500 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500"
+    }
+  },
+  "landing": {
+    "title": "Free GH-500 Practice Test 2027 - GitHub Advanced Security",
+    "metaDescription": "Prepare for GitHub Advanced Security GH-500 with 200 original questions on secret protection, Dependabot, code scanning, alert triage and security policy.",
+    "description": "Work through GitHub security decisions in five topic sets. Take a mixed test and review the explanation for each answer.",
+    "keywords": "GH-500 practice test, GitHub Advanced Security certification practice exam, GH500 questions, GHAS exam prep",
+    "currency": "USD",
+    "subtitle": "Practice deciding who can dismiss an alert, when a merge can proceed and which security settings a repository inherits. Tigertest is independent of GitHub and Microsoft. Neither company endorses this practice test. Free to start, no account needed.",
+    "featureList": [
+      "200 original GH-500 questions",
+      "Five focused training sets",
+      "Four 50-question practice tests",
+      "All six exam domains",
+      "An explanation for every answer"
+    ],
+    "howTrain": "Choose a topic and identify who owns the decision. Check the repository type, permissions and policies before choosing an answer.",
+    "howTest": "Answer 50 questions across the six GH-500 domains. Use each explanation to see which detail decided the answer.",
+    "blueprintHeading": "What GH-500 covers",
+    "blueprintIntro": "Each test follows the July 2026 guide. Security features and access, Secret Protection, supply chain security and security operations get nine questions apiece. Code Security and administration each get seven.",
+    "contentAreas": [
+      {
+        "name": "Security features and access",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Secret Protection",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Supply chain security",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Code Security",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Security operations",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Security administration",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to study for GH-500",
+    "studyTips": [
+      {
+        "title": "Trace a policy",
+        "body": "Start with an enterprise setting. Follow it through an organization to a repository and mark where an administrator can still change it."
+      },
+      {
+        "title": "Separate alert decisions",
+        "body": "For a leaked secret, list who can rotate the credential, who should get a notice and who can close the alert."
+      },
+      {
+        "title": "Read the merge rules",
+        "body": "For a proposed dependency change, compare what the review reports with what the branch rules require before a merge."
+      },
+      {
+        "title": "Check the reporting period",
+        "body": "Draw a timeline for an alert that closed and reopened. Mark its status at the end of the reporting period before interpreting a dashboard count."
+      }
+    ],
+    "faqHeading": "GitHub Advanced Security exam questions",
+    "faqs": [
+      {
+        "q": "What is GH-500?",
+        "a": "GH-500 is the GitHub Advanced Security certification exam. It covers how teams protect code, secrets and dependencies and manage security work across repositories."
+      },
+      {
+        "q": "What experience helps with GH-500?",
+        "a": "Microsoft describes candidates who have used GitHub Advanced Security and understand GitHub basics, continuous integration and delivery, and secure development."
+      },
+      {
+        "q": "Which outline does this 2027 practice test follow?",
+        "a": "The 2027 practice edition follows the English GH-500 skills outline for July 2026. Each practice test covers all six domains within their published ranges."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "Microsoft allows 100 minutes for the proctored assessment, which can include interactive tasks. Each Tigertest practice question has one correct answer."
+      },
+      {
+        "q": "How does the practice score compare with the exam score?",
+        "a": "Microsoft requires 700 or higher on a scale of 1 to 1,000. A practice result counts correct answers out of 50 and cannot predict the official scaled score."
+      },
+      {
+        "q": "Can I practice for free?",
+        "a": "Yes. You can start without an account. Premium unlocks all 200 questions."
+      }
+    ],
+    "ctaHeading": "Try a GH-500 practice question",
+    "ctaText": "Choose how to handle a GitHub security decision and check the explanation."
+  }
+}

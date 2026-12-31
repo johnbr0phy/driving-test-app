@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh500: {
+    answer:
+      "GH-500 is the GitHub Advanced Security certification exam. Microsoft allows 100 minutes and requires a scaled score of at least 700. Tigertest shows how many answers you got right out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-500, GitHub Advanced Security" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "July 2026 English GH-500 guide, Microsoft Learn certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-500 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500" },
+  },
   gh100: {
     answer:
       "GH-100 is the GitHub Administration certification exam. You have 100 minutes for the proctored assessment. The passing score is 700 on a scale of 1 to 1,000.",

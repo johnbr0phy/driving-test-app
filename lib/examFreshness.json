@@ -2268,6 +2268,14 @@
       "what": "Newly registered GitHub Apps and OAuth apps require expiring user tokens.",
       "action": "Recheck app permissions and retain the distinction between user tokens and installation tokens.",
       "source": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+    },
+    {
+      "exam": "gh500",
+      "date": "2027-02-01",
+      "kind": "review",
+      "what": "Dependabot updates on Docker-based self-hosted runners require Docker Engine 23.0.0 or newer from February 1.",
+      "action": "Recheck the current GH-500 guide and GitHub's Dependabot runner guidance. Keep version-specific runner prerequisites out of the practice questions.",
+      "source": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
     }
   ]
 }

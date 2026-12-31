@@ -1988,6 +1988,22 @@
       "what": "The bank procedure for highly suspicious accounts is due unless adopted earlier.",
       "action": "Check that no KYC update or reactivation scenario assumes the procedure for a fraud-related debit hold.",
       "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0"
+    },
+    {
+      "exam": "gcpadp",
+      "date": "2027-01-19",
+      "kind": "review",
+      "what": "Cloud Scheduler changes authentication for jobs that use legacy Pub/Sub credentials.",
+      "action": "Check the current release note and exam guide. Confirm the delivery and timing questions stay independent of authentication.",
+      "source": "https://docs.cloud.google.com/release-notes"
+    },
+    {
+      "exam": "gcpadp",
+      "date": "2027-04-01",
+      "kind": "review",
+      "what": "Check the Associate Data Practitioner guide and Managed Airflow naming during the Composer transition.",
+      "action": "Review current Google exam guidance and product release notes. Retain the supported generation for DAG questions.",
+      "source": "https://docs.cloud.google.com/composer/docs/composer-3/composer-overview"
     }
   ]
 }

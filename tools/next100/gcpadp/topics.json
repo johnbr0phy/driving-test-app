@@ -1,0 +1,25 @@
+{
+  "outline": "Google Cloud Associate Data Practitioner, English exam guide v1.0. Targets divide each section across all four forms. Google does not prescribe task weights.",
+  "caseShareMin": 0,
+  "application": "Use short workplace scenarios, data examples and configuration decisions throughout. The automated case counter only recognizes personal and clinical nouns, so check coverage of cloud cases by hand.",
+  "topics": [
+    {"name":"Transformation and transfer", "objective":"1.1", "segment":"ING", "target":12, "min":10, "max":14},
+    {"name":"Quality and cleaning", "objective":"1.1", "segment":"ING", "target":12, "min":10, "max":14},
+    {"name":"Formats and schemas", "objective":"1.2", "segment":"ING", "target":12, "min":10, "max":14},
+    {"name":"Storage selection and location", "objective":"1.2", "segment":"ING", "target":12, "min":10, "max":14},
+    {"name":"Extraction and loading", "objective":"1.2", "segment":"ING", "target":12, "min":10, "max":14},
+    {"name":"GoogleSQL reports", "objective":"2.1", "segment":"ANA", "target":12, "min":10, "max":14},
+    {"name":"Notebook analysis", "objective":"2.1", "segment":"ANA", "target":8, "min":6, "max":10},
+    {"name":"Dashboards and LookML", "objective":"2.2", "segment":"ANA", "target":16, "min":14, "max":18},
+    {"name":"Model training and evaluation", "objective":"2.3", "segment":"ANA", "target":12, "min":10, "max":14},
+    {"name":"Prediction and model management", "objective":"2.3", "segment":"ANA", "target":8, "min":6, "max":10},
+    {"name":"Pipeline design", "objective":"3.1", "segment":"PIP", "target":12, "min":10, "max":14},
+    {"name":"Scheduling and orchestration", "objective":"3.2", "segment":"PIP", "target":8, "min":6, "max":10},
+    {"name":"Pipeline monitoring", "objective":"3.2", "segment":"PIP", "target":8, "min":6, "max":10},
+    {"name":"Event delivery", "objective":"3.2", "segment":"PIP", "target":8, "min":6, "max":10},
+    {"name":"IAM and data sharing", "objective":"4.1", "segment":"MGT", "target":16, "min":14, "max":18},
+    {"name":"Lifecycle and archiving", "objective":"4.2", "segment":"MGT", "target":12, "min":10, "max":14},
+    {"name":"Availability and recovery", "objective":"4.3", "segment":"MGT", "target":12, "min":10, "max":14},
+    {"name":"Encryption and key custody", "objective":"4.4", "segment":"MGT", "target":8, "min":6, "max":10}
+  ]
+}

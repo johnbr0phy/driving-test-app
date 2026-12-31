@@ -47,6 +47,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcpadp: {
+    answer:
+      "The Google Cloud Associate Data Practitioner exam has 50 to 60 multiple-choice questions and lasts two hours. You choose how to prepare, analyze and manage data and how to run data pipelines.",
+    rows: [
+      { label: "Exam", value: "Google Cloud Associate Data Practitioner, standard exam" },
+      { label: "Format", value: "50 to 60 multiple-choice questions in 2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Scoring", value: "Google reports pass or fail. Tigertest shows your score out of 50." },
+      { label: "Experience", value: "Google recommends at least six months working with data on Google Cloud." },
+    ],
+    basedOn: "Google Cloud Associate Data Practitioner exam guide v1.0, standard exam information and certification FAQs, checked December 2026",
+    source: { name: "Google Cloud Associate Data Practitioner exam", url: "https://cloud.google.com/learn/certification/data-practitioner" },
+  },
   inbcadv: {
     answer:
       "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",

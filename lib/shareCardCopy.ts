@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  gcpadp: { title: "Google Cloud Associate Data Practitioner", description: "Follow data from a source file to a dashboard with 200 practice questions across four topic sets and four mixed tests." },
   gcpml: { description: "Practice Google Cloud ML engineering decisions across 200 original questions, from selecting a model to detecting drift in production." },
   gh200: { title: "GitHub Actions GH-200", description: "Practice workflow design, troubleshooting, runner management and custom actions with four 50-question tests." },
   az700: { title: "AZ-700 Azure Network Engineer", description: "Practice Azure network design and troubleshooting with four 50-question tests and explanations." },

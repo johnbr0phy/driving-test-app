@@ -183,6 +183,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcpadpIngest: "Data preparation and ingestion",
+    gcpadpAnalysis: "Data analysis and presentation",
+    gcpadpPipeline: "Data pipeline orchestration",
+    gcpadpManagement: "Data management",
     inbcadvAccounts: "Accounts and transfers",
     inbcadvLending: "Loans and repayment",
     inbcadvInclusion: "BC and BF roles and financial inclusion",

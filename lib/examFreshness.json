@@ -2068,6 +2068,38 @@
       "what": "Recheck clinical recommendations for US women\u2019s health practice.",
       "action": "Check the NCC guide, CDC contraception and STI guidance, SMFM consultations and VA/DoD pregnancy guidance for revisions.",
       "source": "https://www.nccwebsite.org/content/documents/cms/whnp-candidate_guide.pdf"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-01-12",
+      "what": "Targeted organization model rules are retiring.",
+      "action": "Check enterprise settings and the GH-300 objectives. The bank avoids the retiring preview.",
+      "source": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-01-29",
+      "what": "On-demand secret scanning defaults are changing.",
+      "action": "Keep GitHub.com review and the on-demand security check distinct. Check the command and permission scope.",
+      "source": "https://blog.github.com/changelog/2026-12-16-on-demand-secret-scanning-expands-to-vs-code-chat/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-02-01",
+      "what": "VS Code retires the Local harness in February.",
+      "action": "Review client routing and plan behavior against the supported Copilot harness. Exclude retiring Local controls.",
+      "source": "https://blog.github.com/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-04-01",
+      "what": "Check the GH-300 study guide and changes to cloud agent and CLI.",
+      "action": "Compare the active six-domain skills outline with the August 2026 guide. Refresh previews, settings and feature limits.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300"
     }
   ]
 }

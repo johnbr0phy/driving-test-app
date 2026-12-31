@@ -183,6 +183,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gh300Responsible: "Responsible AI",
+    gh300Features: "Copilot features",
+    gh300Data: "Data and architecture",
+    gh300Prompts: "Prompts and context",
+    gh300Development: "Development and testing",
+    gh300Privacy: "Privacy and safeguards",
     uswhnpExam: "History and physical examination",
     uswhnpDiagnostics: "Laboratory tests and imaging",
     uswhnpPrimary: "Primary care disorders",

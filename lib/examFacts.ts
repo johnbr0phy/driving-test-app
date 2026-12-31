@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh300: {
+    answer:
+      "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-300, GitHub Copilot" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-300 study guide for August 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300" },
+  },
   uswhnp: {
     answer:
       "The National Certification Corporation gives women's health care nurse practitioner candidates three hours for 175 multiple-choice questions. Each question has three choices and one correct answer. The certifier scores 150 questions and uses 25 for pretesting.",

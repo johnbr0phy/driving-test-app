@@ -1,0 +1,56 @@
+Q = [
+    (
+        "A probe shows 7°C total air temperature with 4°C ram rise. What is the static temperature?",
+        "3°C",
+        ["11°C", "7°C", "5°C"],
+        "Total air temperature includes heating from motion through the air. Subtract the ram rise to get 7 - 4 = 3°C.",
+        "F158 FAA-H-8083-31B p. 10-40",
+    ),
+    (
+        "What does the float arm move in a conventional DC fuel sender with a fixed resistance track?",
+        "Sliding contact",
+        ["Coil winding", "Magnetic core", "Condenser plate"],
+        "The float arm moves a wiper along the resistor. Its position changes the resistance in the gauge circuit as the fuel level changes.",
+        "F159 FAA-H-8083-31B p. 14-37",
+    ),
+    (
+        "How does rising oil pressure move the pointer in a Bourdon gauge?",
+        "Straightens a curved tube",
+        ["Tightens a coiled tube", "Expands an evacuated capsule", "Compresses a sealed bellows"],
+        "Pressure inside the curved tube makes it straighten slightly. The free end moves the pointer through a linkage.",
+        "F155 FAA-H-8083-31B p. 10-4",
+    ),
+    ("A flow gauge senses pressure just before the injectors. What combination can a partial nozzle blockage produce?",
+     "Lower flow, higher indication",
+     ["Lower flow, lower indication", "Higher flow, lower indication", "Higher flow, higher indication"],
+     "A blocked injector can restrict fuel flow yet raise pressure at the gauge. The instrument then overstates delivery.",
+     "F160 FAA-H-8083-31B p. 14-40"),
+    ("A thermocouple has junctions at 90°C and 20°C. Which change reduces the voltage magnitude to zero?",
+     "Warm the cooler junction to 90°C",
+     ["Cool the hotter junction to 70°C", "Warm the cooler junction to 70°C", "Raise both temperatures by 20°C"],
+     "A voltage develops when one junction is hotter than the other. It depends on the temperature difference between them.",
+     "F156 FAA-H-8083-31B p. 10-37 + FAA-H-8083-31B p. 10-38"),
+    (
+        "Which electrical device can transmit flap angle to a remote cockpit indicator?",
+        "Synchro",
+        ["Thermocouple", "Ammeter shunt", "Voltage regulator"],
+        "A synchro links a transmitter to an indicator electrically. The indicator can reproduce the position of the flaps.",
+        "F161 FAA-H-8083-31B p. 10-25",
+    ),
+    (
+        "What change in an electrical thermometer bulb unbalances the measuring bridge as oil temperature rises?",
+        "Resistance changes",
+        ["Capacitance changes", "Inductance changes", "Junction voltage changes"],
+        "A change in bulb resistance upsets the bridge balance. Current then flows through the measuring instrument and deflects its pointer.",
+        "F157 FAA-H-8083-31B p. 10-36",
+    ),
+    (
+        "What drives the pointer in a centrifugal engine tachometer?",
+        "Changing angle of flyweights",
+        ["Deflection of a magnetic cup", "Expansion of a pressure capsule", "Twisting of the drive cable"],
+        "As shaft speed changes, rotating weights move to a different angle. Gears carry this movement to the pointer.",
+        "F162 FAA-H-8083-31B p. 10-28",
+    ),
+]
+
+CHECKS = [(7 - 4, 3)]

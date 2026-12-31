@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplgen: {
+    answer:
+      "Aircraft General Knowledge is subject 020 of the UK private pilot theory exams. For the full aeroplane PPL, you need at least 75% of the marks on this paper. There is no penalty marking.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "020 Aircraft General Knowledge" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090A",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
   pechem: {
     answer:
       "PE Chemical covers seven areas, from mass and energy balances to plant design and operation. The full exam gives you eight hours to answer 80 questions. Each practice test covers all seven areas in 50 questions.",

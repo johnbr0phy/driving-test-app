@@ -183,6 +183,18 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukagAirframe: "Airframe loads and construction",
+    ukagControls: "Flight controls and ice protection",
+    ukagHydraulics: "Hydraulic systems",
+    ukagGear: "Undercarriage, wheels and brakes",
+    ukagElectrics: "Electrical circuits and power supplies",
+    ukagFuel: "Fuel systems and metering",
+    ukagEngine: "Piston engines and propellers",
+    ukagSensors: "Engine and system instruments",
+    ukagPressure: "Air data and pressure instruments",
+    ukagGyros: "Compass and gyroscopic instruments",
+    ukagRadio: "Radio and satellite communication",
+    ukagWarnings: "Warnings and electronic displays",
     peChemBalance: "Mass and energy balances",
     peChemThermo: "Thermodynamics",
     peChemHeat: "Heat transfer",

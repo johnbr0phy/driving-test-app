@@ -1,0 +1,301 @@
+{
+  "id": "ukpplgen",
+  "stateCode": "UKPPLGEN",
+  "idBase": 2327500,
+  "slug": "/uk-ppl-aircraft-general-knowledge",
+  "landingPath": "/uk-ppl-aircraft-general-knowledge-practice-test",
+  "bankFile": "data/uk-ppl-aircraft-general-knowledge-questions.json",
+  "sourcesDir": "tools/next100/ukpplgen",
+  "name": "UK PPL Aircraft General Knowledge Practice Test",
+  "shortName": "UK PPL 020",
+  "examLabel": "PPL(A) Aircraft General Knowledge (020)",
+  "fullName": "UK CAA Private Pilot Licence Aeroplane Aircraft General Knowledge (020)",
+  "questionIdPrefix": "UKPAG-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "UK CAA CAP2090A version 1, Aeroplane PPL column for full subject 020. Each test draws one question from each of 50 topics. The length and weights are editorial. FCL.025(b)(1) sets the pass mark.",
+  "categories": [
+    {
+      "key": "ukagAirframe",
+      "label": "Airframe loads and construction",
+      "perTest": 4,
+      "segment": "STR"
+    },
+    {
+      "key": "ukagControls",
+      "label": "Flight controls and ice protection",
+      "perTest": 4,
+      "segment": "CTL"
+    },
+    {
+      "key": "ukagHydraulics",
+      "label": "Hydraulic systems",
+      "perTest": 3,
+      "segment": "HYD"
+    },
+    {
+      "key": "ukagGear",
+      "label": "Undercarriage, wheels and brakes",
+      "perTest": 4,
+      "segment": "GEA"
+    },
+    {
+      "key": "ukagElectrics",
+      "label": "Electrical circuits and power supplies",
+      "perTest": 7,
+      "segment": "ELC"
+    },
+    {
+      "key": "ukagFuel",
+      "label": "Fuel systems and metering",
+      "perTest": 4,
+      "segment": "FUL"
+    },
+    {
+      "key": "ukagEngine",
+      "label": "Piston engines and propellers",
+      "perTest": 8,
+      "segment": "PWR"
+    },
+    {
+      "key": "ukagSensors",
+      "label": "Engine and system instruments",
+      "perTest": 2,
+      "segment": "SEN"
+    },
+    {
+      "key": "ukagPressure",
+      "label": "Air data and pressure instruments",
+      "perTest": 5,
+      "segment": "PIT"
+    },
+    {
+      "key": "ukagGyros",
+      "label": "Compass and gyroscopic instruments",
+      "perTest": 5,
+      "segment": "GYR"
+    },
+    {
+      "key": "ukagRadio",
+      "label": "Radio and satellite communication",
+      "perTest": 2,
+      "segment": "COM"
+    },
+    {
+      "key": "ukagWarnings",
+      "label": "Warnings and electronic displays",
+      "perTest": 2,
+      "segment": "WRN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Airframe, Controls and Hydraulics",
+      "categories": [
+        "ukagAirframe",
+        "ukagControls",
+        "ukagHydraulics"
+      ]
+    },
+    {
+      "name": "Undercarriage and Electrics",
+      "categories": [
+        "ukagGear",
+        "ukagElectrics"
+      ]
+    },
+    {
+      "name": "Fuel, Engines and Propellers",
+      "categories": [
+        "ukagFuel",
+        "ukagEngine",
+        "ukagSensors"
+      ]
+    },
+    {
+      "name": "Flight Instruments and Avionics",
+      "categories": [
+        "ukagPressure",
+        "ukagGyros",
+        "ukagRadio",
+        "ukagWarnings"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Aircraft General Knowledge results and revisit missed questions",
+    "trainingSub": "Follow each system from the cockpit control to the part it moves. Use the explanations to trace faults and check instrument readings.",
+    "testsHeading": "Four mixed tests of 50 questions, with a 75% target",
+    "heroSubs": [
+      "Start with airframe, controls and hydraulics.",
+      "Check the explanation for each unfamiliar instrument reading.",
+      "Try a mixed test covering all 12 topic groups.",
+      "Use your results to choose a system to revisit.",
+      "All eight steps complete. Try the questions you missed again."
+    ],
+    "sourceLine": "Based on the UK CAA syllabus for PPL(A) Aircraft General Knowledge, subject 020, CAP2090A."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 266,
+    "saturation": 33,
+    "lightness": 8,
+    "comment": "UK PPL aircraft systems, dark violet"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Study UK CAA PPL(A) Aircraft General Knowledge with original practice on piston engines, airframes, electrics and cockpit instruments.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk caa ppl agk 020 cap2090a ppl a agk ppl aircraft general knowledge ppl 020",
+    "searchCases": [
+      [
+        "ppl agk",
+        "UK"
+      ],
+      [
+        "uk ppl 020",
+        "UK"
+      ],
+      [
+        "cap2090a",
+        "UK"
+      ],
+      [
+        "uk caa ppl aircraft general knowledge",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplflight",
+      "ukpplperf",
+      "ukpplnav"
+    ]
+  },
+  "facts": {
+    "answer": "Aircraft General Knowledge is subject 020 of the UK private pilot theory exams. For the full aeroplane PPL, you need at least 75% of the marks on this paper. There is no penalty marking.",
+    "rows": [
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A), aeroplanes"
+      },
+      {
+        "label": "Paper",
+        "value": "020 Aircraft General Knowledge"
+      },
+      {
+        "label": "Delivery",
+        "value": "CAA GA e-Exams system"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% of the marks on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "4 tests of 50 questions, with 38 correct to meet the target"
+      }
+    ],
+    "basedOn": "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090A",
+    "source": {
+      "name": "UK Part-FCL, FCL.025",
+      "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Aircraft General Knowledge Practice Test 2027 - 020",
+    "metaDescription": "Practise UK CAA PPL(A) Aircraft General Knowledge with 200 original questions on engines, controls, electrics and instruments. Try a free set for subject 020.",
+    "description": "Study the systems of a light aeroplane for UK PPL subject 020. Trace a control input to the wing, compare engine indications with different propellers and work out which instruments a blocked pressure line affects.",
+    "keywords": "UK PPL Aircraft General Knowledge practice test, PPL AGK, CAA 020, CAP2090A, PPL(A) aircraft systems",
+    "currency": "GBP",
+    "subtitle": "Practise fault diagnosis and instrument readings for UK PPL(A) Aircraft General Knowledge, subject 020. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions for the full UK PPL(A) paper",
+      "Four mixed tests of 50 questions",
+      "Four training sets organised by aircraft system",
+      "Explanations for each answer",
+      "Review of questions you missed"
+    ],
+    "howTrain": "Choose a system and follow a fault from its cause to the cockpit indication. Read the explanation before moving on.",
+    "howTest": "Each practice test mixes 50 questions across the syllabus. Aim for at least 38 correct, then check which systems cost you marks.",
+    "blueprintHeading": "What does PPL Aircraft General Knowledge cover?",
+    "blueprintIntro": "The aeroplane column of CAP2090A covers aircraft systems and instruments. These counts show how Tigertest divides each 50-question practice test. The CAA does not give topic weights in this outline.",
+    "contentAreas": [
+      {
+        "name": "Airframe and flight controls",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Hydraulics and undercarriage",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Electrics",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Fuel, piston engines and propellers",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Engine and flight instruments",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Communications, warnings and displays",
+        "weight": "4 of 50"
+      }
+    ],
+    "studyHeading": "How to study aircraft systems for subject 020",
+    "studyTips": [
+      {
+        "title": "Trace the path of a load",
+        "body": "Sketch a wing and label the skin, ribs and spars. Follow a load from the skin into the spar, then mark which side of a bent member is in tension."
+      },
+      {
+        "title": "Check which propeller is fitted",
+        "body": "Compare the early signs of carburettor icing at steady settings. With a fixed-pitch propeller, rpm usually falls. With a constant-speed propeller still governing, manifold pressure can fall while rpm stays steady."
+      },
+      {
+        "title": "Draw the pressure lines",
+        "body": "Draw the pitot inlet, drain hole and static port separately. Block one opening at a time and mark which instruments still receive changing pressure."
+      },
+      {
+        "title": "Identify the power source",
+        "body": "Mark each instrument as electrical or air-driven for the panel described. Work out which indications remain available after a vacuum pump or alternator failure."
+      }
+    ],
+    "faqHeading": "UK PPL Aircraft General Knowledge FAQs",
+    "faqs": [
+      {
+        "q": "Which UK PPL paper is AGK?",
+        "a": "AGK stands for Aircraft General Knowledge. Subject 020 covers the airframe, equipment, piston engine and instruments for the full aeroplane PPL."
+      },
+      {
+        "q": "Is this the NPPL bridging paper?",
+        "a": "This practice follows the full PPL(A) column in CAP2090A. The CAA publishes a separate 020 bridging syllabus in CAP3175B."
+      },
+      {
+        "q": "What is the pass mark for subject 020?",
+        "a": "UK Part-FCL requires at least 75% of the marks on the paper. Wrong answers carry no penalty."
+      },
+      {
+        "q": "How many questions are in each practice test?",
+        "a": "Each Tigertest practice test has 50 questions. The length and topic mix are study choices. You need 38 correct to reach the 75% practice target."
+      },
+      {
+        "q": "Are these official CAA exam questions?",
+        "a": "Tigertest writes original practice questions using the published syllabus and technical references. The CAA conducts the real theory exams through its GA e-Exams system."
+      },
+      {
+        "q": "Can I start without an account?",
+        "a": "Yes. You can start free without an account. Premium unlocks the later training sets and mixed tests."
+      }
+    ],
+    "ctaHeading": "Try UK PPL Aircraft General Knowledge",
+    "ctaText": "Start with airframe loads, flight controls and hydraulic systems. Check the explanation after each answer."
+  }
+}

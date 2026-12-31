@@ -573,7 +573,7 @@
       }
     },
     "CT-014": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "16 and 17 year old drivers may not use any type of phone, hands-free included.",
@@ -583,29 +583,14 @@
           "quote": "drivers who are 16 or 17 years of age are not permitted to use any type of cell phone or mobile electronic device, including a hands-free device."
         },
         {
-          "claim": "The emergency exception applies to drivers of any age, so option C is also true.",
+          "claim": "The emergency exception applies to drivers of any age.",
           "url": "https://portal.ct.gov/dmv/-/media/dmv/dmv-pdfs/drivers-manual-english.pdf",
           "edition": "Rev. March 2023",
           "locator": "Connecticut Cell Phone Laws",
           "quote": "by a driver of any age, is an emergency situation, when contacting an emergency response operator"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "470968078b16c2660b0b7354715909ebb4cbb3dc2e690605ff0ed693a3ae2bfe",
-        "reviewer": "dmv-reader-dec31-1",
-        "reason": "The manual bars drivers aged 16 or 17 from any phone, including hands-free, giving B. The manual gives no exception for a parent aboard (A), stopping in traffic, which it expressly covers (C), or a mounted device (D). The emergency contact exception is stated correctly. Korean wording: same meaning as the English, natural, and the key letter points to the matching option.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://portal.ct.gov/dmv/-/media/dmv/dmv-pdfs/drivers-manual-english.pdf": "7f79ea70ac8771fa40d7df35641fdcabd4952b7175205e2245ba392853c3581c"
-      }
+      "calculations": []
     },
     "DE-021": {
       "author": "dmv-es-collector",
@@ -757,7 +742,7 @@
       }
     },
     "DE-033": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "Twelve calculated points require a course, or else a mandatory suspension.",
@@ -788,22 +773,7 @@
           "quote": "full point value for the first 12 months from the date of violation and half point value for the second 12 months from date of violation"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "4fe46fe447cfccdfbd5252403c86242743b877dbba5a03165acfab0a47fe8064",
-        "reviewer": "dmv-reader-dec31-1",
-        "reason": "The manual's action table sends only an advisory letter at 8 points and first requires a course or a 2 month suspension at 12, giving A. 10 has no action and 15 is above the first level. The 24 month window and the full then half value rule match the manual. Korean wording: same meaning as the English, natural, and the key letter points to the matching option.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf": "5c38a86535ccdf1df7f96afef4f7277146c1d4125daa847745e44b2eb5184e03"
-      }
+      "calculations": []
     },
     "DE-035": {
       "author": "dmv-es-collector",
@@ -2842,7 +2812,7 @@
       }
     },
     "SC-031": {
-      "author": "dmv-batch2-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "Headlights are required from a half hour after sunset to a half hour before sunrise and when wipers are in use because of rain, sleet or snow.",
@@ -2850,24 +2820,16 @@
           "edition": "S.C. Code Title 56 Chapter 5, current online text, read 2026-12-24",
           "locator": "Section 56-5-4450(A)",
           "quote": "from a half hour after sunset to a half hour before sunrise, and at any other time when windshield wipers are in use as a result of rain, sleet, or snow"
+        },
+        {
+          "claim": "The wiper rule does not cover intermittent use in misting rain, sleet or snow.",
+          "url": "https://www.scstatehouse.gov/code/t56c005.php",
+          "edition": "S.C. Code Title 56 Chapter 5, current online text, read 2026-12-24",
+          "locator": "Section 56-5-4450(A)",
+          "quote": "shall not apply to instances when windshield wipers are used intermittently in misting rain, sleet, or snow"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "9bb16c6410a1cdcd7fe46724e390cd81d7e29cfdd9254a816f1732eceae8bc2b",
-        "reviewer": "dmv-reader-dec31-3",
-        "reason": "56-5-4450(A) requires lights when wipers are in use because of rain, sleet or snow, giving C. It has no work zone, tunnel or highway-only trigger, so A, B and D fail. The proviso for intermittent wiper use in misting conditions is omitted but does not change the key. Korean keeps the same meaning as the English and the key letter points to the same option.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.scstatehouse.gov/code/t56c005.php": "36a6354a2776b7ce740520a1d6f2ef9fe759c00d586a306f013a0fdd5bf668a0"
-      }
+      "calculations": []
     },
     "WA-004": {
       "author": "dmv-batch2-collector",

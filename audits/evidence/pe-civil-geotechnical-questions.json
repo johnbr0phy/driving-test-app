@@ -1,0 +1,1953 @@
+{
+  "bank": "data/pe-civil-geotechnical-questions.json",
+  "sources": "tools/next100/pecivilge/sources.md",
+  "items": {
+    "PECIVILGE-RET-014": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Reinforcement section at the end of design life is reduced by expected corrosion.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif24002.pdf",
+          "edition": "FHWA-HIF-24-002, GEC 11, August 2023",
+          "locator": "Section 3.5.1, Equation 9",
+          "quote": "reducing the nominal cross-sectional area of the reinforcement at the time of construction by the anticipated corrosion losses over the design life period"
+        },
+        {
+          "claim": "Reinforcement tension is horizontal stress times tributary spacing.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif24002.pdf",
+          "edition": "FHWA-HIF-24-002, GEC 11, August 2023",
+          "locator": "Section 4.4, Equation 88",
+          "quote": "The maximum tensile force in the soil reinforcement is a function of the horizontal stress and the tributary spacing of the soil reinforcement"
+        },
+        {
+          "claim": "Discrete steel reinforcements serve a horizontal spacing.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif24002.pdf",
+          "edition": "FHWA-HIF-24-002, GEC 11, August 2023",
+          "locator": "Section 3.5.1.3",
+          "quote": "are deployed at some horizontal spacing (Sh) and therefore do not have continuous coverage"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "62*1.5*0.75*1000/(4*3.14159/4*(12-2*0.9)*(12-2*0.9))",
+          "result": "213",
+          "unit": "MPa",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "62*1.5*0.75",
+          "result": "69.75",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "12-2*0.9",
+          "result": "10.2",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.14159*10.2*10.2",
+          "result": "326.9",
+          "unit": "mm²",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "1135e0e749f138ba596dc073c4a68d3176050499d312b838338769eb48eaf68c",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 69.75 kN over four 10.2 mm bars (326.9 mm2) = 213.4 MPa; 'all around' fixes 1.8 mm diameter loss. 154 ignores corrosion, 180 takes it once, 285 omits the 0.75 m spacing.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/hif24002.pdf": "d996c3a646365ff39e009919052d6ac5593f92c2e5edeba7d5cdeab794fe6f80"
+      }
+    },
+    "PECIVILGE-LAB-002": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Relative density compares the field void ratio with the maximum and minimum void ratios.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.1, Equation 2-2a",
+          "quote": "Dr = (e max − e) x100 (e max − e min ) 2-2a At e = emax the soil is as loose as it can get and the relative density equals zero."
+        },
+        {
+          "claim": "Dry unit weight is total unit weight over one plus water content, and equals Gs times water unit weight over one plus void ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Table 2-2, weight-volume relations",
+          "quote": "Dry Unit Weight (No Water) γt 1+ w Gs γ w γd = 1+ e"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(0.92-(2.66*9.81/(17.6/1.1)-1))/(0.92-0.48)*100",
+          "result": "66",
+          "unit": "%",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "17.6/1.1",
+          "result": "16.0",
+          "unit": "kN/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.66*9.81/16-1",
+          "result": "0.631",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "a489e150b845ce39e9bf21a64a8fba2890164ee392cb99c6e08964a72f51df60",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: dry weight 16.0, e = 0.631, Dr = 65.7%. Table 2-2 and Eq 2-2a give both steps. 99% treats total weight as dry, 34% measures from the dense limit, 60% divides by the minimum void ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-LAB-005": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Dry unit weight is total unit weight over one plus water content, and equals Gs times water unit weight over one plus void ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Table 2-2, weight-volume relations",
+          "quote": "Dry Unit Weight (No Water) γt 1+ w Gs γ w γd = 1+ e"
+        },
+        {
+          "claim": "Relative compaction is field dry unit weight over the laboratory maximum.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 5.8, Equation 5-19",
+          "quote": "The RC is simply the ratio of the desired field dry unit weight, γd field, to the maximum dry density measured in the laboratory"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12000*0.92*18.8/(17.5/1.12)",
+          "result": "13,283",
+          "unit": "m³",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.92*18.8",
+          "result": "17.296",
+          "unit": "kN/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "17.5/1.12",
+          "result": "15.625",
+          "unit": "kN/m³",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ef200794cd85a985eb3e1278c6f63883d6a1dfdf9e076ce492907f9a8ab46c8a",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind by conserving solids: 17.296/15.625 x 12,000 = 13,283 m3. Table 2-2 and Eq 5-19 support it. 11,900 uses borrow total weight, 14,400 drops the 92%, 10,800 inverts the ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-EAR-002": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "The dry infinite slope factor depends only on friction angle and slope angle.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 6.3.1, Equation 6-5",
+          "quote": "For an infinite slope analysis, the FS is independent of the slope depth, h, and depends only on the angle of internal friction, φ, and the angle of the slope, β."
+        },
+        {
+          "claim": "Parallel seepage multiplies the factor by buoyant over saturated unit weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 6.3.2, Equation 6-10",
+          "quote": "the FS for the dry material is reduced by the factor γ'/γsat for saturated cohesionless materials to account for the effect of seepage."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.1*20/((20-9.81)*tan(34))",
+          "result": "3.2",
+          "unit": "",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "tan(34)/1.5",
+          "result": "0.450",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(20-9.81)/20*tan(34)/1.1",
+          "result": "0.312",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "0faba72b9456f34d2b4e7039cc0c89029025fe8ea7a37a1f0da9ddbb3148f0c6",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: dry limit 2.22H, seepage limit 3.2008H by Eq 6-10, so seepage controls. 2.2H checks dry only, 2.9H gives a seepage factor of 1.0, 4.4H applies the dry 1.5 to seepage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-SEE-002": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Discharge is proportional to hydraulic conductivity, area and hydraulic gradient.",
+          "url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+          "edition": "USGS Water-Supply Paper 2220",
+          "locator": "Hydraulic Conductivity, Darcy's law",
+          "quote": "K is the hydraulic conductivity and depends on the size and arrangement of the water-transmitting openings"
+        },
+        {
+          "claim": "Effective stress is total stress minus pore pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.2, Equation 2-13",
+          "quote": "The effective stress is the total stress minus the pore water pressure."
+        },
+        {
+          "claim": "Buoyant unit weight is saturated unit weight less water unit weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.1, Equation 2-7",
+          "quote": "the buoyant unit weight is frequently used where: γ b = γ sat − γ w"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(19.5-9.81)*1.2-9.81*0.9*(1.2/0.4)/(1.8/3+1.2/0.4)",
+          "result": "4.3",
+          "unit": "kPa",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.9*3/3.6",
+          "result": "0.75",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "9.69*1.2",
+          "result": "11.63",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.75*9.81",
+          "result": "7.36",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "0fffa3fcd0d46702e346cbe545dc8c3305120b550c92fd3a40facc56fb7fd3df",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Sign checked: upward flow raises pore pressure, so seepage subtracts. Silty sand loses 0.75 m; 11.628 - 7.358 = 4.27 kPa. Any ponded depth cancels. 19.0 treats flow as downward, 11.6 ignores it, 8.1 uses one uniform gradient.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://pubs.usgs.gov/wsp/2220/report.pdf": "a625f5637325040a804fb11e33aa126c3230c3652cca1b0179148e35fe5782b7",
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-RET-005": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "At-rest pressure applies where there is no lateral deformation.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 10.2",
+          "quote": "At-rest earth pressure is defined as the lateral earth pressure that exists in level ground for a condition of no lateral deformation."
+        },
+        {
+          "claim": "A uniform surcharge adds a constant lateral pressure of the coefficient times the surcharge.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 10.4.2, Equation 10-14",
+          "quote": "assumed to result in a uniform increase in lateral pressure over the entire height of the wall."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.47*(18.5*4*4/2+12*4)",
+          "result": "92",
+          "unit": "kN",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "0.47*18.5*4*4/2",
+          "result": "69.6",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "0.47*12*4",
+          "result": "22.6",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "23e0f7e578860cd3142913bce85a021e107d6b56f79b199a79d0a9a40f4015da",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: rigid braced wall needs K0, 0.47 x (148 + 48) = 92.1 kN. Section 10.2 defines at rest as no lateral deformation. 61 uses Ka, 70 omits surcharge, 81 makes the surcharge block triangular.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb"
+      }
+    },
+    "PECIVILGE-RET-007": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "An undrained wall carries water pressure as well as earth pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 10.3",
+          "quote": "the earth retaining structure must be designed for both lateral earth pressure and water pressure."
+        },
+        {
+          "claim": "Use buoyant unit weight below water and add water pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Figure 10-11 notes",
+          "quote": "Use buoyant unit weight for soils below water table. Add water pressure as appropriate to obtain total lateral pressure."
+        },
+        {
+          "claim": "Active pressure develops when the wall moves away from the soil.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 10.2",
+          "quote": "pressure is developed as the wall moves away from the backfill or the retained soil."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.3*(36*2/2+(36+36+4*10.19)/2*4)+9.81*4*4/2",
+          "result": "157",
+          "unit": "kN",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "36+4*10.19",
+          "result": "76.76",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "9.81*4*4/2",
+          "result": "78.5",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "64cb8d3a718ba167b70777999d69ba43a8b3145002467ead12574a6b76afc565",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: effective soil thrust 78.5 plus water 78.5 gives 156.9 kN; Ka on effective stress per Figure 10-11. 78 omits one component, 102 uses saturated weight without water, 180 adds water to saturated-weight thrust.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb"
+      }
+    },
+    "PECIVILGE-SHL-002": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "The footing dimension is reduced by twice the eccentricity.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4.3.1, Equations 8-7 and 8-8",
+          "quote": "reducing the width (Bf) and length (Lf) such that: B′f = Bf – 2eB 8-7"
+        },
+        {
+          "claim": "Eccentricity is the applied moment over the vertical load.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4.3.1",
+          "quote": "These eccentricities are computed by dividing the applied moment in each direction by the applied vertical load."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "640/(1350/(3*(3-2*(150+60*2)/1350)))",
+          "result": "3.70",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "150+60*2",
+          "result": "270",
+          "unit": "kN·m",
+          "target": "explanation"
+        },
+        {
+          "expression": "270/1350",
+          "result": "0.20",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "3-2*0.2",
+          "result": "2.6",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "1350/(3*2.6)",
+          "result": "173",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "8fd50a8c156bc436ef8ffbde013de509d3fcafabb0fe132f90005f1691ab12e1",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: moment 270, e = 0.20 m, effective area 7.8 m2, 4,992/1,350 = 3.698. Effective-area pressure is stated, so peak-pressure 3.05 is excluded; 4.27 ignores eccentricity and 3.95 omits one moment source.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb"
+      }
+    },
+    "PECIVILGE-SHL-004": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Strip footing capacity adds cohesion, surcharge and one-half weight terms.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4.2, Equation 8-1",
+          "quote": "c (N c ) + q (N q ) + 0.5 (γ)(Bf )(N γ )"
+        },
+        {
+          "claim": "Buoyant unit weight applies to soil below the water table in the bearing calculation.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4.3.2 and the Section 8.4.2 example",
+          "quote": "0.5(125 pcf - 62.4 pcf) (6 ft)(5.4)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(18*1.2*23.2+0.5*(20-9.81)*2*30.2)/3",
+          "result": "270",
+          "unit": "kPa",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "21.6*23.2",
+          "result": "501",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "0.5*10.19*2*30.2",
+          "result": "308",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "ee06df6f927242000834c7635fff3eba07150738a5f6244639ec1a011ae34b4d",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Re-solved: 501.1 + 307.7 = 808.9 kPa, /3 = 269.6. The stem now puts the factor on gross ultimate pressure, so the net-basis 284 is excluded. 368 ignores buoyancy, 209 uses 30 degree factors, 809 is unfactored.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb"
+      }
+    },
+    "PECIVILGE-LAB-009": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Effective stress is total stress minus pore pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.2, Equation 2-13",
+          "quote": "The effective stress is the total stress minus the pore water pressure."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(17.5*4+20*5-9.81*5)-(17.5*1+20*8-9.81*8)",
+          "result": "21.9",
+          "unit": "kPa",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "3*(20-17.5)",
+          "result": "7.5",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*9.81",
+          "result": "29.4",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "252219a0bd0c6bd05c9218cf697ed636715d477e248af03afe71569cfe7a35a8",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: pore pressure falls 29.43 kPa, total stress falls 7.5 kPa, net rise 21.93 kPa; long-term wording fixes the drained state. 29.4 ignores drainage weight loss, 36.9 adds it, 7.5 is total stress only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-SEE-006": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Discharge is proportional to hydraulic conductivity, area and hydraulic gradient.",
+          "url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+          "edition": "USGS Water-Supply Paper 2220",
+          "locator": "Hydraulic Conductivity, Darcy's law",
+          "quote": "K is the hydraulic conductivity and depends on the size and arrangement of the water-transmitting openings"
+        },
+        {
+          "claim": "Equal head drops separate equipotential lines.",
+          "url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+          "edition": "USGS Water-Supply Paper 2220",
+          "locator": "Ground-Water Flow Nets",
+          "quote": "Equipotential lines are drawn so that the drop in head is the same between adjacent pairs of lines."
+        },
+        {
+          "claim": "Flow is equally divided among channels in a net of squares.",
+          "url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+          "edition": "USGS Water-Supply Paper 2220",
+          "locator": "Ground-Water Flow Nets",
+          "quote": "Flow lines are drawn so that the flow is equally divided between adjacent pairs of lines"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.003/100*(8.4-1.2)*5/12*2*60*3600",
+          "result": "38.9",
+          "unit": "m³/h",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "8.4-1.2",
+          "result": "7.2",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.00003*7.2*5/12",
+          "result": "0.00009",
+          "unit": "m³/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.00009*120",
+          "result": "0.0108",
+          "unit": "m³/s",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "96db60c6ffc5deef63218fd76c066eae041d45104163761528db8178b0d2c6fe",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 3e-5 x 7.2 x 5/12 x 120 m x 3,600 = 38.88 m3/h; the net is stated to cover one of two sides. 19.4 counts one side, 45.4 uses 8.4 m head, 224 inverts channels and drops.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://pubs.usgs.gov/wsp/2220/report.pdf": "a625f5637325040a804fb11e33aa126c3230c3652cca1b0179148e35fe5782b7"
+      }
+    },
+    "PECIVILGE-RET-010": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Base eccentricity follows from moments about the toe and sets the peak and minimum base pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Figure 10-17",
+          "quote": "CRITERIA FOR ECCENTRICITY, e e=d− B ; e ≤ B/6 for soils"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300/3.6*(1+6*(1.8-(300*2.1-75*2-30*3)/300)/3.6)",
+          "result": "153",
+          "unit": "kPa",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "300*2.1-75*2-30*3",
+          "result": "390",
+          "unit": "kN·m/m",
+          "target": "explanation"
+        },
+        {
+          "expression": "390/300",
+          "result": "1.30",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.6/2-1.3",
+          "result": "0.50",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0d77a43b2fb637dca4b0e0cc8972b8cde95d198ff6ba9ad57e3545210426bad4",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: net toe moment 390, x = 1.30 m, e = 0.50 m under B/6 = 0.60 m, so full contact and qmax = 152.8 kPa. 'Linear' excludes the Meyerhof uniform 115 kPa; 83 is the average and 14 the heel.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb"
+      }
+    },
+    "PECIVILGE-SHL-005": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Net ultimate pressure is gross ultimate pressure less the original surcharge.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4, Equation 8-14",
+          "quote": "The net ultimate bearing pressure is the difference between the gross ultimate bearing pressure and the pressure that existed due to the ground surcharge at the bearing depth"
+        },
+        {
+          "claim": "Undrained shear strength is half the unconfined compressive strength.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 5.5, unconfined compression",
+          "quote": "the undrained shear strength (su) is equal to one-half the unconfined compressive strength (qu)."
+        },
+        {
+          "claim": "Strip footing capacity adds cohesion, surcharge and one-half weight terms.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.4.2, Equation 8-1",
+          "quote": "c (N c ) + q (N q ) + 0.5 (γ)(Bf )(N γ )"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "420/(5.14*(120/2)/3+19*1.5)",
+          "result": "3.2",
+          "unit": "m",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "5.14*60",
+          "result": "308.4",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "308.4/3",
+          "result": "102.8",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "102.8+19*1.5",
+          "result": "131.3",
+          "unit": "kPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "5f2ac2dc4c3881d51c048ec28274643c72cf5fe87f1e14d51a040f6fd00b6a1c",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: su = 60, net allowable 102.8, plus 28.5 overburden, 420/131.3 = 3.199 m. Net factor is stated, excluding the gross 3.7 m; 4.1 omits overburden and 1.8 uses qu as su.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb",
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-DEP-009": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Shaft and toe resistances are unit resistance times shaft and toe area.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.1.5, Equations 7-4 and 7-5",
+          "quote": "unit shaft resistance over the pile surface area (ksf). pile shaft surface area (ft2). unit toe resistance over the pile toe area (ksf)."
+        },
+        {
+          "claim": "Single pile resistance adds shaft and toe resistance.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.2.1.3",
+          "quote": "The nominal resistance of a single pile is taken as the sum of shaft and toe resistances (Rn = Rs + Rp)."
+        },
+        {
+          "claim": "Clay adhesion is the adhesion factor times undrained strength.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.2.1.3.2, Equation 7-10",
+          "quote": "fs, is equal to the adhesion which is the shear stress between the pile surface and the soil at failure. This may be expressed in equation form as: f s = C a = αs u"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(3.14159*0.4*(0.8*50*8+60*4)+3.14159*0.4*0.4/4*5000)/2.5",
+          "result": "533",
+          "unit": "kN",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "3.14159*0.4*(0.8*50*8+60*4)",
+          "result": "704",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "3.14159*0.4*0.4/4*5000",
+          "result": "628",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "91598bd420f8e98d5663dd2e93086280b84c1f80fd52bf66e56ac671446ae96b",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: clay side 402.1, sand side 301.6, closed toe 628.3, total 1,332/2.5 = 532.8 kN. 573 omits the adhesion factor, 281 omits the toe, 678 uses square geometry for a round pile.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6"
+      }
+    },
+    "PECIVILGE-DEP-012": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Permanent load plus drag balances resistance below the neutral plane.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Block 17, neutral plane",
+          "quote": "the location where the sum of the permanent structure load and drag force is balanced by the sum of the shaft and toe resistances occurring below the neutral plane."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400+45*(45*20+310-400)/(2*45)",
+          "result": "805",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "(45*20+310-400)/(2*45)",
+          "result": "9",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b8c91e19b24103e78930a7127b739481168334d7cb8c8ae81be9f575e82c269a",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 400 + 45z = 310 + 45(20 - z), z = 9 m, force 805 kN. Block 17 defines the balance with permanent load, so 885 with transient load is excluded; 650 and 1,300 do not satisfy equilibrium.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6"
+      }
+    },
+    "PECIVILGE-DEP-014": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Elastic pile compression is added to soil settlement.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.3.5.1",
+          "quote": "the elastic compression should also be computed and this settlement added to the group settlement estimates of soil settlement."
+        },
+        {
+          "claim": "Elastic compression uses axial load, length, area and modulus.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.3.5.1, Equation 7-48",
+          "quote": "unfactored axial load (kips). total pile length (inches). pile cross sectional area (in2). elastic modulus of pile material (ksi)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.0035*4000+(1000+400)/2*24/(0.01*200000000)*1000",
+          "result": "22.4",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "0.0035*4000",
+          "result": "14.0",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "700*24/(0.01*200000000)*1000",
+          "result": "8.4",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "bc9a528d5bc2a7f31665c397a1de5e19d3ba8ffa0255ba97cce14a89b5139ba7",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: average 700 kN shortens the pile 8.4 mm, clay adds 14.0 mm, total 22.4 mm. 26.0 uses the head load throughout, 18.8 the toe load, 14.0 omits elastic shortening.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6"
+      }
+    },
+    "PECIVILGE-DYN-012": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Cyclic stress ratio uses 0.65, peak acceleration, total-to-effective stress ratio and depth factor.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf",
+          "edition": "FHWA-NHI-11-032, GEC 3, August 2011 Rev. 1",
+          "locator": "Section 6.3.4, Equation 6-16",
+          "quote": "amax is the peak ground acceleration in units of g (the acceleration due to gravity)"
+        },
+        {
+          "claim": "The triggering factor is resistance ratio over demand ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf",
+          "edition": "FHWA-NHI-11-032, GEC 3, August 2011 Rev. 1",
+          "locator": "Section 6.3.4",
+          "quote": "the C/D ratio for liquefaction (i.e. the ratio CRR/CSR) can be computed."
+        },
+        {
+          "claim": "The magnitude 7.5 resistance is multiplied by the magnitude scaling factor.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf",
+          "edition": "FHWA-NHI-11-032, GEC 3, August 2011 Rev. 1",
+          "locator": "Section 6.3.4, Equation 6-10",
+          "quote": "is generally taken into account using a magnitude scaling factor, MSR, as follows: CRR = MSF ⋅ CRR M =7.5 6-10"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.24*1.15/(0.65*0.22*(17*2+19.6*4)/(17*2+19.6*4-9.81*4)*0.95)",
+          "result": "1.32",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "17*2+19.6*4",
+          "result": "112.4",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "112.4-9.81*4",
+          "result": "73.16",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.65*0.22*112.4/73.16*0.95",
+          "result": "0.209",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.24*1.15",
+          "result": "0.276",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "cdc756c053161180223517f8ef2627241002466d1184c07b5875a98b864538b5",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Rechecked: stresses 112.4/73.16 kPa, demand 0.2087, resistance 0.276, factor 1.322. Section 6.3.4 confirmed for Eq 6-10, Eq 6-16 and CRR/CSR. 1.15 omits scaling, 2.03 omits the stress ratio, 1.00 divides by the scaling factor.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf": "10d2c2b2d54a03f50f3fbb40c25ced5f8dc9ab19d54a5eddb24329285b8303a5"
+      }
+    },
+    "PECIVILGE-EAR-013": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Average applied energy is tamper weight, drop height, drops and passes over the grid spacing squared.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf",
+          "edition": "FHWA-NHI-16-027, GEC 13 Volume I, April 2017",
+          "locator": "Section 2.3.3.2, Equation 4-2",
+          "quote": "N = number of drops at each specific drop point location W = tamper mass in Mg"
+        },
+        {
+          "claim": "Ironing pass energy counts toward the sum of applied energy.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf",
+          "edition": "FHWA-NHI-16-027, GEC 13 Volume I, April 2017",
+          "locator": "Section 2.3.3.2",
+          "quote": "the average applied energy would be the sum of all the levels of effort."
+        },
+        {
+          "claim": "Required energy per unit volume is a planning basis, so thickness enters the total.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf",
+          "edition": "FHWA-NHI-16-027, GEC 13 Volume I, April 2017",
+          "locator": "Section 2.3.3.2, Table 4-3",
+          "quote": "an estimate of the required energy can be obtained using Table 4-3 in units of volume."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(250*6-300)*5*5/(150*20)",
+          "result": "10",
+          "unit": "drops",
+          "target": "answer"
+        },
+        {
+          "expression": "(250*6-300)*25",
+          "result": "30,000",
+          "unit": "kJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150*20",
+          "result": "3,000",
+          "unit": "kJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "a9a811903e7efc8b002fab09d21b0154b49565157b3c976ccca5a08aa18df28e",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 1,500 less 300 leaves 1,200 kJ/m2 x 25 m2 / 3,000 kJ = exactly 10. GEC 13 Eq 4-2 and its ironing-pass text support the sum. 13 ignores ironing, 15 adds it, 2 omits thickness.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi16027.pdf": "f2b5931d707ad4b08acae137040d4eaaec7475d5e41b906daaaf7e23d4c3e0bf"
+      }
+    },
+    "PECIVILGE-RET-020": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "An anchor carries the tributary area set by horizontal and vertical spacing.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.3.7",
+          "quote": "the anchor carries a tributary area of load based on the horizontal and vertical spacing between adjacent anchors."
+        },
+        {
+          "claim": "The subgrade reaction takes the pressure below midheight of the lowest span.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.3.3",
+          "quote": "the reaction force is equivalent to the load from the apparent pressure diagram from the base of the excavation to the midheight between the base of the excavation and the lowest anchor."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40*(2.5+(6-2.5)/2)*2.5",
+          "result": "425",
+          "unit": "kN",
+          "target": "answer"
+        },
+        {
+          "expression": "2.5+(6-2.5)/2",
+          "result": "4.25",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*4.25",
+          "result": "170",
+          "unit": "kN",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "89ee78cf9d9c86c7d6b69b02b8dfaa470f22afcde89747a803f0aff62486eb6e",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind and checked against Figure 34: T1 is load over H1 + H2/2 = 4.25 m, giving 170 kN/m and 425 kN. The tributary method is stated, excluding hinge results. 170 is per meter; 300 halves the cantilever part and 450 splits the full height equally.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf": "2501e171a90a1d169d1f3eba581551ebbe5279775a915bb9fd05fa3b95a1a5f2"
+      }
+    },
+    "PECIVILGE-RET-021": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "The vertical anchor component is tension times the sine of inclination.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.3.3, Equation 21",
+          "quote": "The vertical component of the total anchor load, Tv, is calculated as: Tv = T sin θ (Equation 21)"
+        },
+        {
+          "claim": "Vertical anchor components add to dead load on the wall.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.6.1",
+          "quote": "The sum of the vertical component of each ground anchor load and other vertical loads (e.g., dead weight of wall, permanent live loads) must be considered"
+        },
+        {
+          "claim": "Side friction and end bearing in the embedded portion resist all external vertical load.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.6.2",
+          "quote": "all external vertical loads are resisted by side friction and end bearing resistance in the embedded portion of the wall."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(3.14159*0.6*3*55+3.14159*0.6*0.6/4*900)/(50+2*380*sin(20))",
+          "result": "1.82",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "50+2*380*sin(20)",
+          "result": "309.9",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "3.14159*0.6*3*55",
+          "result": "311.0",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "3.14159*0.6*0.6/4*900",
+          "result": "254.5",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "8916fcced7e4ecc1a5edf7a68e984b886e461e290b1762947de25f93ce81ec9c",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: demand 50 + 760 sin 20 = 309.9 kN, capacity 311.0 + 254.5 = 565.5 kN, ratio 1.8245. Section 5.6.2 puts all vertical load below subgrade. 0.74 uses cosine, 2.18 omits dead load, 3.14 counts one tieback.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf": "2501e171a90a1d169d1f3eba581551ebbe5279775a915bb9fd05fa3b95a1a5f2"
+      }
+    },
+    "PECIVILGE-SHL-009": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "The 2:1 method spreads load over B plus z by L plus z.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.4.2",
+          "quote": "At a depth, z, the total load is assumed to be uniformly distributed over an area (B+z) by (L+z)."
+        },
+        {
+          "claim": "Normally consolidated settlement uses the compression index and base-ten logarithm of the stress ratio at the layer center.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.2.1, Equation 7-2",
+          "quote": "po+ ∆p = final effective vertical stress at the center of layer n."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3000*0.30*0.170/1.90",
+          "result": "81",
+          "unit": "mm",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "(2+3.5)*(3+3.5)",
+          "result": "35.75",
+          "unit": "m²",
+          "target": "explanation"
+        },
+        {
+          "expression": "1200/35.75",
+          "result": "33.6",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "6ecc55bc61439e886acf954153ac15bec8cb4da09d000441e7a02f8f552900af",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Own log: added stress 33.57 kPa at 3.5 m depth, log10(103.57/70) = 0.17013, settlement 80.58 mm. The stated 0.170 is right. 127 uses the clay top, 186 natural log, 278 no load spread.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-SHL-012": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Loading past the preconsolidation pressure uses both recompression and compression indices.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.2.2, Equation 7-4",
+          "quote": "the final stress, pf, is greater than the maximum past effective stress, pc. For this condition, the settlements for the case of n layers of overconsolidated soils will be computed from Equation 7-4"
+        },
+        {
+          "claim": "Reloading past the past maximum pressure returns to the virgin slope.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 5.4",
+          "quote": "the slope of the reload curve reverts back to the virgin compression slope, Cc."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4000*(0.06*0.176+0.36*0.160)/2.10",
+          "result": "130",
+          "unit": "mm",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1.5*60",
+          "result": "90",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "60+3.5*20",
+          "result": "130",
+          "unit": "kPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8e8d37ffe23dfae4955dbc2aa6675715268dcff7c182b35ae9a8b81614eb3ced",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Own logs: log10(1.5) = 0.17609 and log10(130/90) = 0.15970, both stated correctly; settlement 129.6 mm by Eq 7-4. 230 is all virgin, 38 all recompression, 110 omits the recompression part.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-DEP-015": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Block resistance adds perimeter shear and base bearing.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.2.2.3, Equation 7-36",
+          "quote": "Rng = 2 D(B + Z )su1 + BZsu 2 N c"
+        },
+        {
+          "claim": "The lesser of individual and block resistance governs.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.2.2.2",
+          "quote": "The lesser value of the nominal group resistance, calculated from Steps 1 to 4, should be used."
+        },
+        {
+          "claim": "With firm cap contact in clay under 2 ksf the individual pile sum needs no efficiency reduction.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.2.2.2, step 2",
+          "quote": "the pile cap in firm contact with the ground, a group efficiency of 1.0 may be used."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4*(3*0.9+0.3)*18*25+(3*0.9+0.3)*(3*0.9+0.3)*9*25",
+          "result": "7,425",
+          "unit": "kN",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "16*(4*0.3*18*25+0.3*0.3*9*25)",
+          "result": "8,964",
+          "unit": "kN",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4*3*18*25",
+          "result": "5,400",
+          "unit": "kN",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "8512796d32d6b5af740fa4a8bd57a11fe7cb3ad7ad71d2cc2a612510afb4e1b8",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 16 singles 8,964 kN; block 5,400 + 2,025 = 7,425 kN governs. Eq 7-37 caps Nc at 9 here (13.2 uncapped). 5,400 omits the base, 8,964 is not the lesser, 10,442 uses a 3.9 m block.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6"
+      }
+    },
+    "PECIVILGE-DEP-021": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "A p-multiplier modifies the single pile p-y curve by row.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.3.7, p-multiplier",
+          "quote": "be used to modify the p-y curve of an individual pile based upon the piles row position."
+        },
+        {
+          "claim": "One multiplier applies to every pile in a row.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf",
+          "edition": "FHWA-NHI-16-009, GEC 12 Volume I, July 2016",
+          "locator": "Section 7.3.7, p-multiplier",
+          "quote": "For piles in a given row, the same Pm value is applied to all p-y curves along the length of the pile."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4*5500*0.02*(0.8+0.4+0.3)",
+          "result": "660",
+          "unit": "kN/m",
+          "target": "answer"
+        },
+        {
+          "expression": "5500*0.02",
+          "result": "110",
+          "unit": "kN/m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "93044a5c3cd681d48479a63265933469a211a8c794780d52dd7740269e2e3588",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 4 x 5,500 x 0.02 x 1.50 = 660 kN/m. Section 7.3.7 applies one multiplier to every pile in a row. 1,320 omits multipliers, 1,056 uses the front value and 528 the middle value for all.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v1.pdf": "db75afd2ab72f23a496f4d9c8aae65e9068589561b0dadec334e66748951d7f6"
+      }
+    },
+    "PECIVILGE-LAB-022": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "The compression index is the virgin slope on a void ratio versus log pressure plot.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.2.1",
+          "quote": "the slope of the virgin portion of the e-log p curve is determined from the corrected one-dimensional consolidation curve"
+        },
+        {
+          "claim": "Strain equals void ratio change over one plus initial void ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 5.4.4",
+          "quote": "strain (ε) = ∆e/(1+eo)."
+        },
+        {
+          "claim": "Void ratio of saturated soil follows from water content and specific gravity.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Table 2-2 and Equation 5-18",
+          "quote": "setting S=1 and choosing arbitrary values of compaction moisture content"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1+0.35*2.72)*(19-17.6)/20/0.602",
+          "result": "0.227",
+          "unit": "",
+          "target": "answer",
+          "places": 3
+        },
+        {
+          "expression": "0.35*2.72",
+          "result": "0.952",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.952*1.4/20",
+          "result": "0.1366",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        }
+      ],
+      "review": {
+        "revision": "267743fef5d641a75ca87e22baab765e84dbd6078c5cd6388557f3ad988d2eaf",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Own logs: e0 = 0.952, change in e = 1.952 x 1.4/20 = 0.13664, log10(4) = 0.60206, Cc = 0.22695. The stated 0.602 is right. 0.116 is the strain index, 0.137 omits the log, 0.099 uses natural log.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-DYN-013": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Cyclic stress ratio uses 0.65, peak acceleration, total-to-effective stress ratio and depth factor.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf",
+          "edition": "FHWA-NHI-11-032, GEC 3, August 2011 Rev. 1",
+          "locator": "Section 6.3.4, Equation 6-16",
+          "quote": "amax is the peak ground acceleration in units of g (the acceleration due to gravity)"
+        },
+        {
+          "claim": "The triggering factor is resistance ratio over demand ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf",
+          "edition": "FHWA-NHI-11-032, GEC 3, August 2011 Rev. 1",
+          "locator": "Section 6.3.4",
+          "quote": "the C/D ratio for liquefaction (i.e. the ratio CRR/CSR) can be computed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.24/(0.65*0.25*1.4*0.98)",
+          "result": "1.08",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.27/(0.65*0.25*1.7*0.94)",
+          "result": "1.04",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.25/(0.65*0.25*1.9*0.85)",
+          "result": "0.95",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "6b2e3266f7af04d02f6fa361a60ff619f917659977c6457391139741b5dbcb26",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Rechecked: factors 1.076, 1.040 and 0.953, so only the bottom layer is under the stated 1.0; the other three options misclassify at least one layer. Section 6.3.4 confirmed for Eq 6-16 and the CRR/CSR ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi11032/nhi11032.pdf": "10d2c2b2d54a03f50f3fbb40c25ced5f8dc9ab19d54a5eddb24329285b8303a5"
+      }
+    },
+    "PECIVILGE-EAR-023": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Transmissivity is permeability times layer thickness.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf",
+          "edition": "FHWA NHI-05-037, May 2006",
+          "locator": "Section 7.2.14",
+          "quote": "transmissivity (i.e., permeability multiplied by the thickness)"
+        },
+        {
+          "claim": "The roadway slope serves as the gradient for drainage layer capacity.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf",
+          "edition": "FHWA NHI-05-037, May 2006",
+          "locator": "Section 7.2.14",
+          "quote": "For a typical roadway gradient of 0.02 (for a 2% grade), the open-graded base layer has a flow capacity"
+        },
+        {
+          "claim": "Discharge is proportional to hydraulic conductivity, area and hydraulic gradient.",
+          "url": "https://pubs.usgs.gov/wsp/2220/report.pdf",
+          "edition": "USGS Water-Supply Paper 2220",
+          "locator": "Hydraulic Conductivity, Darcy's law",
+          "quote": "K is the hydraulic conductivity and depends on the size and arrangement of the water-transmitting openings"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.10*(2*3.6+2.4)/(600/2*0.02)*1000",
+          "result": "160",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "2*3.6+2.4",
+          "result": "9.6",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.1*9.6",
+          "result": "0.96",
+          "unit": "m³/day",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d760fa32f5fd0a26de006937adebeb6d08118eb0b465798a7c881b43ae17ffdc",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 0.96 m3/day per m over 300 x 0.02 gives 0.160 m. Section 7.2.14 uses transmissivity times roadway slope the same way. 80 omits clogging, 120 omits the shoulder, 40 doubles conductivity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf": "5246c1143af08f08168c5935c035f9c967dbe72b391b0bf6853a01d3775379ec",
+        "https://pubs.usgs.gov/wsp/2220/report.pdf": "a625f5637325040a804fb11e33aa126c3230c3652cca1b0179148e35fe5782b7"
+      }
+    },
+    "PECIVILGE-RET-024": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Tendon load is horizontal load over the cosine of inclination.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.3.3, Equation 20",
+          "quote": "where θ is the angle of inclination of the anchor below the horizontal."
+        },
+        {
+          "claim": "Allowable anchor load is bond length times ultimate transfer load over the safety factor.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 5.3.6",
+          "quote": "multiplying the bond length by the ultimate transfer load and dividing by a factor of safety of 2.0."
+        },
+        {
+          "claim": "Bond length lies behind the critical failure surface.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf",
+          "edition": "FHWA-IF-99-015, GEC 4, June 1999",
+          "locator": "Section 2.2.1",
+          "quote": "The anchor bond length should be located behind the critical failure surface."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "210*2.4/cos(20)*2/125",
+          "result": "8.6",
+          "unit": "m",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "210*2.4",
+          "result": "504",
+          "unit": "kN",
+          "target": "explanation"
+        },
+        {
+          "expression": "504/cos(20)",
+          "result": "536",
+          "unit": "kN",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "dcba5b6d20f9372b30f3547ca35330898672754e4077035773b0bd347c4bef32",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Rechecked: 504/cos 20 = 536.3 kN, x 2/125 = 8.58 m. Section 2.2.1 confirmed for the bond zone sentence. 3.6 omits spacing, 4.3 omits the safety factor, 7.6 multiplies by the cosine.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/if99015.pdf": "2501e171a90a1d169d1f3eba581551ebbe5279775a915bb9fd05fa3b95a1a5f2"
+      }
+    },
+    "PECIVILGE-SHL-014": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Percent consolidation at any depth tracks dissipated excess pore pressure.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.3.1",
+          "quote": "the percent consolidation is zero. When ∆u= 0 (i.e., at the end of consolidation), the percent consolidation is 100. This relationship is valid at any depth"
+        },
+        {
+          "claim": "Initial excess pore pressure equals the applied stress increment.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.3.1",
+          "quote": "∆ui = the initial excess pore water pressure which, as indicated previously, equals the total stress increment ∆pt."
+        },
+        {
+          "claim": "Ambient pore pressure is water unit weight times water height.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 2.2",
+          "quote": "computed by multiplying the unit weight of water, γw, by the height of water above that depth."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(4*20-(85-9.81*(6-1)))/(4*20)*100",
+          "result": "55",
+          "unit": "%",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "9.81*5",
+          "result": "49.05",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "85-49.05",
+          "result": "35.95",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*20",
+          "result": "80",
+          "unit": "kPa",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "89ff746cc86fd07796068a472b8155717928b1b70863db6e3dbf6f93f4be6ef9",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: hydrostatic 49.05, excess 35.95 of 80 kPa, local consolidation 55.06%. Section 7.5.3.1 defines it at a given depth. 45 is the remaining share, 67 uses 6 m of water, 34 uses total instead of excess pressure.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-SHL-015": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Consolidation time depends on the time factor and drainage distance.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.3.1, Equation 7-8",
+          "quote": "The actual time, t, it takes for this percent of consolidation to occur is a function of the boundary drainage conditions"
+        },
+        {
+          "claim": "Double drainage halves the drainage distance.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.3.1, after Equation 7-8",
+          "quote": "the longest drainage distance of a soil layer confined by more permeable layers on both ends is equal to one-half of the layer thickness."
+        },
+        {
+          "claim": "Single drainage uses the full thickness.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.3.1, after Equation 7-8",
+          "quote": "an impermeable boundary on the other side, the longest drainage distance is equal to the layer thickness."
+        },
+        {
+          "claim": "Time factors are 0.197 at 50 percent and 0.848 at 90 percent.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Table 7-4",
+          "quote": "0.008 0.031 0.071 0.126 0.197 0.287 0.403 0.567 0.848"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5*(6000/10)*(6000/10)*0.848/0.197/1440/365",
+          "result": "14.7",
+          "unit": "years",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "5*600*600/1440",
+          "result": "1,250",
+          "unit": "days",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1250*0.848/0.197",
+          "result": "5,381",
+          "unit": "days",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "80f01e196cbedefeeeeaa873661e1c573a429774713d8066f3657b259142d1a1",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: drainage paths 10 mm and 6,000 mm, 5 x 600^2 x 0.848/0.197 = 5,381 days = 14.7 years. 3.4 is the 50% time, 3.7 assumes two-way field drainage, 0.8 inverts the time-factor ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-SHL-016": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Angular distortion is differential settlement over the span.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf",
+          "edition": "FHWA NHI-06-089, December 2006",
+          "locator": "Section 8.9",
+          "quote": "Angular Distortion, A = (2.0 in – 0.0 in)/(85 ft x 12 in/ft)"
+        },
+        {
+          "claim": "Total settlement is the sum of layer compressions.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Section 7.5.2.1",
+          "quote": "The total settlement will be the sum of the compressions of the n layers of soil."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(120*2/20+60*3/12-12)/7500",
+          "result": "1/500",
+          "unit": "",
+          "target": "answer",
+          "format": "fraction"
+        },
+        {
+          "expression": "120*2/20",
+          "result": "12",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "60*3/12",
+          "result": "15",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "12+15",
+          "result": "27",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a69f7e804e1e59e3b0350ffc499c6f8a40b5dd4d3a6be1cbb80609cce6cca181",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Solved blind: 12 + 15 = 27 mm, less 12 mm is 15 mm over 7,500 mm = 1/500. 1/278 uses total settlement, 1/192 adds the neighbor, 1/2500 counts one layer only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06089.pdf": "181a02c8c1ba7310d4c299f8bfb4f154d441d77f136f93879a0fd53ae2d64ccb",
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILGE-DEP-022": {
+      "author": "harder-writer-pecivilge",
+      "citations": [
+        {
+          "claim": "Pile movement is measured against an independently supported reference beam.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v2.pdf",
+          "edition": "FHWA-NHI-16-010, GEC 12 Volume II, July 2016",
+          "locator": "Section 9.2.2",
+          "quote": "measure movement between the pile head and independently supported reference beam."
+        },
+        {
+          "claim": "The offset limit line parallels the elastic deformation line.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v2.pdf",
+          "edition": "FHWA-NHI-16-010, GEC 12 Volume II, July 2016",
+          "locator": "Section 9.2.4",
+          "quote": "An offset limit line parallel to the elastic deformation line is plotted"
+        },
+        {
+          "claim": "Elastic deformation uses pile length, area and modulus.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v2.pdf",
+          "edition": "FHWA-NHI-16-010, GEC 12 Volume II, July 2016",
+          "locator": "Section 9.2.4",
+          "quote": "pile cross sectional area (in2). elastic modulus of pile material (ksi)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1600*15/(0.0125*200000000)*1000+7-(18-3)",
+          "result": "1.6",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "1600*15/(0.0125*200000000)*1000",
+          "result": "9.6",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "9.6+7",
+          "result": "16.6",
+          "unit": "mm",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c3c4d6e3f04a0639f2264264a46278b831d4a78134198694393ac0b94f293371",
+        "reviewer": "harder-reader-pecivilge",
+        "reason": "Re-solved: actual 18 - 3 = 15 mm against 9.6 + 7 = 16.6 mm, 1.6 mm below. New option 4.6 mm below subtracts the beam rise twice (12 mm); 1.4 above ignores it, 4.4 above adds it. Locators 9.2.2 and 9.2.4 confirmed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/gec12/nhi16009_v2.pdf": "a4eaa3e12671c80549f81bcc0970d8ebdce385c0ee6338bbd2ae285d9bdc8986"
+      }
+    }
+  }
+}

@@ -1,10 +1,10 @@
 Q = [
     # Form 1
-    ("A 40 g tin weighs 340 g with damp soil and 290 g after drying. What's the water content?",
-     "20.0%",
-     ["14.7%", "16.7%", "17.2%"],
-     "Drying removed 50 g of water. Subtract the tin from the final weight to get 250 g of solids. Water content is 50/250 = 20%.",
-     "F001 soil 2.1.2"),
+    ("A field density test removes 4.20 lb of moist fill. Sand calibrated at 100 pcf refills the hole with 3.50 lb. A 230 g sample of the fill dries to 205 g. The specification is 95% of 116 pcf. How far short is the dry density?",
+     "3.2 pcf",
+     ["2.0 pcf", "4.8 pcf", "9.0 pcf"],
+     "The hole volume is 3.50/100 = 0.035 ft³, so the moist fill weighs 120 pcf. Moisture is 25/205 = 12.2% of dry weight, giving 120/1.122 = 107.0 pcf dry. The minimum is 0.95 × 116 = 110.2 pcf, so the fill is 3.2 pcf short.",
+     "F001 soil 2.1.2, F002 soil 2.1.3 and F014 soil 5.8"),
     ("Saturated soil loses 18 kPa pore pressure under constant total stress. How does effective stress change?",
      "Rises 18 kPa",
      ["Falls 18 kPa", "Stays constant", "Rises 36 kPa"],
@@ -36,17 +36,17 @@ Q = [
      ["Reduce the head difference", "Increase the specimen length", "Extend the saturation period"],
      "A confined membrane conforms to the specimen and limits side leakage. Lowering the gradient also reduces flow through the clay and leaves the gap.",
      "F010 soil 5.6.2, pp 309-310"),
-    ("Field dry density is 117.6 pcf against a 125 pcf laboratory maximum. Percent compaction?",
-     "94.1%",
-     ["92.6%", "95.9%", "106.3%"],
-     "Divide field dry density by the specified laboratory maximum. The result is 117.6/125 × 100 = 94.08%, or 94.1% rounded.",
-     "F014 soil 5.8, end product specifications"),
+    ("A 24,000 yd³ embankment must reach 95% of a 120 pcf maximum dry density. The borrow soil weighs 110 pcf in place at 10% moisture. With no material lost, how much bank excavation is needed?",
+     "27,400 yd³",
+     ["21,100 yd³", "24,900 yd³", "28,800 yd³"],
+     "The fill needs 0.95 × 120 = 114 pcf of dry soil. The borrow supplies 110/1.10 = 100 pcf dry. Using the moist borrow weight would order too little. Balancing dry solids gives 24,000 × 114/100 = 27,360 yd³, or about 27,400.",
+     "F014 soil 5.8, end product specifications, and F002 soil 2.1.3"),
     # Form 3
-    ("A 2.0 ft³ core contains 1.2 ft³ of solids. What's its void ratio?",
-     "0.67",
-     ["0.40", "0.60", "1.50"],
-     "The voids occupy 0.8 ft³. Divide by solids volume to get 0.8/1.2 = 0.67. Dividing by total volume gives porosity.",
-     "F003 soil 2.1.1"),
+    ("A 12 ft layer of saturated clay has 35% moisture and a solids specific gravity of 2.70. Preloading drains it to 30% moisture. It stays saturated with no lateral strain. How much does it settle?",
+     "10.0 in",
+     ["5.3 in", "10.7 in", "20.6 in"],
+     "For saturated soil, void ratio is moisture times specific gravity. It falls from 0.945 to 0.810, a change of 0.135. Vertical strain is 0.135/1.945 = 6.94%, and that share of 144 in is 10.0 in. Dividing by the final 1.810 overstates it.",
+     "F003 soil 2.1.1 and 2.1.2, void ratio relations"),
     ("SPT N is 24 at 75% hammer efficiency. What's N60 using energy correction alone?",
      "30",
      ["19", "18", "32"],
@@ -83,4 +83,10 @@ Q = [
      ["3.0 tons", "3.5 tons", "8.8 tons"],
      "Both moisture contents refer to the same dry solids. Multiply 80 by the increase of 0.04 to get 3.2 tons of additional water.",
      "F016 soil 2.1.2 and 5.8"),
+]
+
+CHECKS = [
+    (round(0.95*116-4.20/(3.50/100)/(1+25/205), 3), 3.243),  # SOI-001
+    (round(24000*0.95*120/(110/1.10), 0), 27360),  # SOI-008
+    (round(144*(0.35-0.30)*2.70/(1+0.35*2.70), 3), 9.995),  # SOI-009
 ]

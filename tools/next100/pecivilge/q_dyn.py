@@ -10,8 +10,16 @@ Q = [
     ('A slope slice weighs 860 kN. What horizontal pseudostatic force corresponds to a coefficient of 0.12?', '103.2 kN', ['10.5 kN', '756.8 kN', '963.2 kN'], 'Multiply slice weight by the dimensionless horizontal coefficient. The result is 860 × 0.12 = 103.2 kN without an additional gravity conversion.', 'F082 G3 PDF p. 238'),
     ('A trial slide reaches unit safety at 0.18g horizontal acceleration. Which quantity has the analysis identified?', 'Yield acceleration', ['Peak surface acceleration', 'Peak bedrock acceleration', 'Spectral acceleration'], 'At a safety factor of one, available shear resistance balances demand along the trial surface. This loading defines the threshold for sliding.', 'F083 G3 PDF pp. 236-237'),
     ('A Newmark block is sliding when acceleration drops below yield. When does displacement stop accumulating?', 'When relative velocity reaches zero', ['At the downward yield crossing', 'When absolute velocity reaches zero', 'At the next acceleration peak'], 'Falling below yield slows the relative motion. The block continues to move until its velocity relative to the supporting ground vanishes.', 'F084 G3 PDF p. 244'),
-    ('Peak shaking is 0.25g. Initial total and effective overburden are 200 and 100 kPa. With rd = 0.8, what CSR results?', '0.26', ['0.13', '0.40', '0.65'], 'Use the total-to-effective stress ratio of two. The simplified cyclic stress ratio is 0.65 × 0.25 × 2 × 0.8 = 0.26.', 'F085 G3 PDF p. 270'),
-    ('At matching depth and magnitude, cyclic resistance ratio is 0.21 and demand ratio is 0.15. What liquefaction safety factor results?', '1.40', ['0.71', '1.06', '0.60'], 'Divide resistance by demand on the same basis. The ratio 0.21 / 0.15 gives a factor of 1.40 against triggering.', 'F086 G3 PDF pp. 263, 271'),
+    ('Sand weighs 17 kN/m³ above a water table at 2 m and 19.6 kN/m³ below. At 6 m, peak surface acceleration is 0.22g and the depth factor is 0.95. Cyclic resistance ratio is 0.24 at magnitude 7.5, with a 1.15 scaling factor for the design event. What triggering safety factor applies?',
+     '1.32',
+     ['2.03', '1.15', '1.00'],
+     'Total stress is 34 + 78.4 = 112.4 kPa and pore pressure is 39.24 kPa, leaving 73.16 kPa effective. The demand ratio is 0.65 × 0.22 × (112.4 / 73.16) × 0.95 = 0.209. Resistance is 0.24 × 1.15 = 0.276, so the factor is 1.32.',
+     'F085 G3 PDF p. 270 and F086 G3 PDF pp. 263, 271'),
+    ('Three saturated sand layers face 0.25g peak acceleration. From top to bottom, total-to-effective stress ratios are 1.4, 1.7 and 1.9. Depth factors are 0.98, 0.94 and 0.85. Adjusted cyclic resistance ratios are 0.24, 0.27 and 0.25. Which layers have a triggering safety factor below 1.0?',
+     'Bottom layer only',
+     ['Middle and bottom layers', 'All three layers', 'None of the layers'],
+     'Demand is 0.65 × 0.25 = 0.1625 times each stress ratio and depth factor. That gives 0.223, 0.260 and 0.262 from top to bottom. The safety factors are 1.08, 1.04 and 0.95, so only the bottom layer falls below 1.0.',
+     'F086 G3 PDF pp. 263, 271 and F085 G3 PDF p. 270'),
     ("Where is lateral spreading most likely on level fill over liquefiable sand?",
      "By a channel with a free face",
      ["By a channel with a braced wall", "At the center of a wide plain", "At the base of a closed basin"],
@@ -23,4 +31,8 @@ Q = [
      ["Flow liquefaction", "Shear dilation", "Frost consolidation"],
      "Shaking can rearrange loose grains into a denser packing. This volume loss can occur in dry fill without a rise in water pressure.",
      "F089 G3 PDF p. 275"),
+]
+CHECKS = [
+    (round(0.24 * 1.15 / (0.65 * 0.22 * (17 * 2 + 19.6 * 4) / (17 * 2 + 19.6 * 4 - 9.81 * 4) * 0.95), 2), 1.32),  # 012
+    ([r / (0.65 * 0.25 * s * d) < 1 for s, d, r in [(1.4, 0.98, 0.24), (1.7, 0.94, 0.27), (1.9, 0.85, 0.25)]], [False, False, True]),  # 013
 ]

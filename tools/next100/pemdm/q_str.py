@@ -1,3 +1,5 @@
+from math import pi, sqrt
+
 Q = [
     # Form 1
     ("A circular shaft twists uniformly 1.5° over 600 mm. What's engineering shear strain at 20 mm radius?",
@@ -8,23 +10,27 @@ Q = [
     ("A shaft surface carries 48 MPa pure torsional shear. Which principal stresses act at ±45°?", "Equal tension and compression of 48 MPa", ["Equal tension and compression of 24 MPa", "Biaxial tension of 48 MPa", "Biaxial compression of 24 MPa"], "With pure shear the in-plane principal directions lie at 45° to the axis. Their normal stresses have opposite signs and the magnitude of the applied shear.", "F057 ITOR text lines 57-65, Oblique planes in torsion"),
     ("Given plane stresses (σx,σy,τxy)=(20,10,5) ksi and unit normal (0.6,0.8), what's the traction vector?", "(16,11) ksi", ["(12,8) ksi", "(19,10) ksi", "(8,5) ksi"], "Multiply each tensor row by the unit normal. The x component is 20 × 0.6 + 5 × 0.8 = 16 ksi. The y component is 5 × 0.6 + 10 × 0.8 = 11 ksi.", "F061 ITRANS text lines 32-35 + ITRANS text lines 14-20, Traction on an inclined cut"),
     ("For (σx,σy,τxy)=(50,30,+10) MPa with positive tensor shear, which counterclockwise axis rotations give principal axes?", "22.5° and 112.5°", ["45.0° and 135.0°", "67.5° and 157.5°", "11.25° and 101.25°"], "The principal condition gives tan(2θ) = 2 × 10/(50 − 30) = 1. Halve 45° to get the first axis at 22.5°. Its perpendicular is at 112.5°.", "F065 ITRANS text lines 67-75, Principal directions"),
-    ("A shaft shoulder has Kt=2.5 and fatigue stress concentration factor Kf=1.9. What notch sensitivity follows?",
-     "0.60",
-     ["0.76", "0.36", "0.90"],
-     "The fatigue factor exceeds unity by 0.9, while Kt exceeds unity by 1.5. The sensitivity is their ratio, 0.9/1.5 = 0.60.",
-     "F069 SHAFT PDF p. 1, Notch sensitivity"),
+    ("Bending stress at a ductile steel shoulder cycles between 20 and 140 MPa nominal. Kt is 2.2 and notch sensitivity is 0.80. Corrected endurance strength is 210 MPa and ultimate strength is 620 MPa. Apply concentration to the alternating part only. With a straight-line limit from endurance to ultimate strength, what fatigue safety factor results for proportional loading?",
+     "1.45",
+     ["1.32", "1.79", "2.41"],
+     "The cycle has a 60 MPa amplitude and an 80 MPa mean. The fatigue factor is 1 + 0.80 × (2.2 − 1) = 1.96, so the local amplitude is 117.6 MPa. Then 117.6/210 + 80/620 = 0.689, and the reciprocal is 1.45. Using the full Kt of 2.2 would give 1.32.",
+     "F069 SHAFT PDF p. 1, Notch sensitivity + F071 BOLTS PDF p. 31, Fatigue, Eq. 43"),
     ("Gerber analysis uses 180 MPa endurance. What amplitude remains at mean tensile stress equal to half the ultimate strength?",
      "135 MPa amplitude",
      ["90 MPa amplitude", "45 MPa amplitude", "156 MPa amplitude"],
      "Square the mean-to-ultimate fraction before reducing the endurance limit. The available amplitude is 180 × (1 − 0.5²) = 135 MPa.",
      "F073 BOLTS PDF p. 31, Fatigue, Eq. 44"),
-    ("Tensile intensities at a panel crack cycle between 6 and 22 MPa√m. What's the range?", "16 MPa√m", ["8 MPa√m", "14 MPa√m", "28 MPa√m"], "Subtract the lower stress intensity from the peak to get ΔK = 22 − 6 = 16 MPa√m. Half that difference would give the amplitude.", "F077 NFRACT PDF p. 135, Stress intensity range, Eq. 7.3-2"),
+    ("A 3.0 mm edge crack sees stress cycling from −40 to +110 MPa. Compression closes the crack and adds no growth. The edge geometry factor is 1.12. Growth per cycle in meters is 6.9×10⁻¹² times the cubed stress intensity range in MPa√m. Holding that range constant, how much growth occurs in 20,000 cycles?",
+     "0.24 mm",
+     ["0.60 mm", "0.17 mm", "0.042 mm"],
+     "Only the tensile 110 MPa opens the crack. ΔK = 1.12 × 110 × √(π × 0.003) = 11.96 MPa√m, and its cube is about 1,711. Growth is 6.9×10⁻¹² × 1,711 = 1.18×10⁻⁸ m per cycle, or 0.24 mm over 20,000 cycles. Using the full 150 MPa range would give 0.60 mm.",
+     "F077 NFRACT PDF p. 135, Stress intensity range, Eq. 7.3-2 + F078 Paris relationship, Eq. 7.3-3 + FRAC edge crack stress intensity"),
     # Form 2
-    ("A solid round spindle carries 32 kip·in torque at 12 ksi maximum elastic shear. Theoretical diameter to nearest 0.01 inch?",
-     "2.39 inches",
-     ["1.90 inches", "3.01 inches", "4.04 inches"],
-     "At the limit, d³ = 16T/(π times allowable shear) = 16 × 32/(π × 12) = 13.58 in³. Take the cube root to obtain about 2.39 in.",
-     "F054 ITOR text lines 32-38, Solid shaft stresses"),
+    ("A solid steel shaft transmits 30 kW at 480 rpm and carries a 450 N·m bending moment at the critical section. Judge static strength only, with maximum shear stress limited to 55 MPa. Stock diameters are 35, 40, 45 and 50 mm. What is the smallest suitable shaft?",
+     "45 mm shaft",
+     ["35 mm shaft", "40 mm shaft", "50 mm shaft"],
+     "Torque is 30,000/50.27 = 596.8 N·m. Bending and torsion combine as √(450² + 596.8²) = 747.4 N·m. Setting 16 × 747,400/(πd³) to 55 MPa needs d = 41.1 mm, so choose 45 mm. Torsion alone needs only 38.1 mm and would wrongly allow the 40 mm shaft.",
+     "F054 ITOR text lines 32-38, Solid shaft stresses + F064 ITRANS principal values + IFRM PDF pp. 1-2, bending stress and maximum shear"),
     ("A thin circular tube encloses 5,000 mm² at midwall. At 300 N·m, what minimum thickness limits shear to 25 MPa?",
      "1.20 mm wall",
      ["2.40 mm wall", "0.60 mm wall", "1.50 mm wall"],
@@ -40,7 +46,11 @@ Q = [
     ("Miner damage totals 0.35. The next amplitude alone gives 80,000 cycles. How many further cycles exhaust predicted life?", "52,000 cycles", ["28,000 cycles", "80,000 cycles", "108,000 cycles"], "Linear accumulation leaves a damage allowance of 1 − 0.35 = 0.65. At the new amplitude that corresponds to 0.65 × 80,000 = 52,000 cycles.", "F074 BOLTS PDF p. 32, Fatigue, Eq. 46"),
     ("Paris growth follows da/dN=C(ΔK)³. With C=2×10⁻¹² in m/cycle per (MPa√m)³, what growth occurs at ΔK=10 MPa√m within this regime?", "2×10⁻⁹ m/cycle", ["2×10⁻¹¹ m/cycle", "6×10⁻¹¹ m/cycle", "2×10⁻¹⁰ m/cycle"], "Cube the stress intensity range in the specified units. The rate is 2 × 10⁻¹² × 10³ = 2 × 10⁻⁹ m per cycle.", "F078 NFRACT PDF p. 135, Paris relationship, Eq. 7.3-3"),
     # Form 3
-    ("A concentric bore spans 60% of shaft diameter. What percentage of original polar moment remains?", "87.04 percent", ["64.00 percent", "12.96 percent", "78.40 percent"], "The bore subtracts a fourth-power fraction of the solid shaft's polar moment. The fraction retained is 1 − 0.60⁴ = 0.8704.", "F055 ITOR text lines 34-36, Hollow shaft geometry"),
+    ("A 60 mm outside, 50 mm inside diameter aluminum tube is limited to 70 MPa torsional shear. Its end is bonded inside a close-fitting steel sleeve. Average adhesive shear is limited to 9 MPa. What overlap length makes the bond's torque capacity match the tube's?",
+     "30 mm",
+     ["58 mm", "15 mm", "43 mm"],
+     "The tube has J = π(60⁴ − 50⁴)/32 = 658,753 mm⁴, so it can carry 70 × 658,753/30 = 1,537,000 N·mm. Adhesive acts on the outer surface at a 30 mm arm, giving 9 × π × 60 × 30 = 50,894 N·mm per mm of overlap. The ratio is 30 mm. Treating the tube as a solid bar gives 58 mm.",
+     "F055 ITOR text lines 34-36, Hollow shaft geometry + F053 ITOR torsion formula + ISTR average shear stress"),
     ("A 16 kip compression acts 1.5 in off-center along a symmetry axis. A=8 in², S=6 in³. Peak elastic compressive stress?", "6 ksi compression", ["4 ksi compression", "2 ksi compression", "8 ksi compression"], "Away from load introduction, direct compression is 16/8 = 2 ksi. At the more compressed edge add bending of 16 × 1.5/6 = 4 ksi, giving 6 ksi total.", "F059 IBEND text lines 75-78 + ISTR text lines 37-40 + IBEND text lines 60-62, Eccentric force and moment"),
     ("Normal stresses start at +40 and −12 ksi. After in-plane rotation, one is +33 ksi. What's the other?", "5 ksi compression", ["5 ksi tension", "19 ksi compression", "7 ksi tension"], "The sum of normal stresses remains 40 − 12 = 28 ksi. Subtract the measured 33 ksi to obtain −5 ksi.", "F063 ITRANS text lines 62-65, Invariance of in-plane stress sum"),
     ("In plane stress, principal stresses are +24 and −16 ksi. What yield strength gives Tresca safety factor 1.5?", "60 ksi", ["36 ksi", "48 ksi", "72 ksi"], "Include the zero through-thickness principal stress. The extreme pair gives a 40 ksi difference and 20 ksi maximum shear. Tresca requires a yield strength of 1.5 × 40 = 60 ksi.", "F067 IFRM PDF p. 1, Tresca yield criterion"),
@@ -52,11 +62,11 @@ Q = [
     ("Weld-toe stress cycles from 30 to 110 MPa. What changes with stable 45 MPa residual compression?", "Peak falls, nominal range stays constant", ["Peak falls, nominal range falls", "Peak rises, nominal range stays constant", "Peak rises, nominal range rises"], "Subtract 45 MPa at both ends. Stress now spans −15 to 65 MPa, so the tensile peak drops while the nominal range remains 80 MPa.", "F075 FATIGUE PDF p. 35, Impact treatments"),
     ("A long crack has ΔK=4 MPa√m and threshold 5 MPa√m. What does the threshold model predict?", "No growth at the applied range", ["Growth at the extrapolated Paris rate", "A rate proportional to ΔK divided by threshold", "A rate based on ΔK plus threshold"], "This model assigns zero growth below the threshold under the specified conditions. Extending the Paris power law into that region would predict a positive rate.", "F079 NFRACT PDF p. 43, Cyclic threshold"),
     # Form 4
-    ("A uniform circular shaft transmits 360 N·m over 1.8 m. For GJ=54 kN·m², what elastic twist develops?",
-     "0.012 radians",
-     ["0.0067 radians", "0.0216 radians", "0.216 radians"],
-     "Express torque as 0.360 kN·m. The total angle is TL/(GJ) = 0.360 × 1.8/54 = 0.012 rad.",
-     "F056 ITOR text lines 46-51, Angle of twist"),
+    ("A solid steel shaft is fixed at both ends. Its left 400 mm is 40 mm in diameter and its right 600 mm is 30 mm in diameter. A 900 N·m torque acts at the step. Ignoring stress concentration, what is the highest elastic shear stress in the shaft?",
+     "59 MPa",
+     ["72 MPa", "43 MPa", "85 MPa"],
+     "Both segments twist equally at the step, so torque divides in proportion to d⁴/L. The left part takes 6.40/(6.40 + 1.35) = 0.826 of the torque, or 743 N·m, and the right part 157 N·m. Shear is 16T/(πd³), giving 59 MPa on the left and 30 MPa on the right. Putting all 900 N·m on the left gives 72 MPa.",
+     "F056 ITOR text lines 46-51, Angle of twist + F054 ITOR text lines 32-38, Solid shaft stresses"),
     ("A thin plate carries in-plane loads with z normal. Which stresses does plane stress neglect?", "σz, τxz and τyz", ["σz, τxy and τyz", "σx, σy and τxy", "σx, τxz and τyz"], "The thin faces carry negligible traction normal and tangential to those faces. That removes all three stress components involving z, while the in-plane shear can remain.", "F060 ITRANS text lines 26-30, Plane stress conditions"),
     ("At a lug, σx=90 MPa, σy=30 MPa and τxy=40 MPa. What's the major in-plane principal stress?", "110 MPa tension", ["100 MPa tension", "130 MPa tension", "150 MPa tension"], "The mean normal stress is 60 MPa. The radius is √(30² + 40²) = 50 MPa, placing the larger principal stress at 60 + 50 = 110 MPa.", "F064 ITRANS text lines 66-77, Principal values"),
     ("A plane-stress web has principal stresses +80 and −40 MPa. What's its von Mises stress?", "105.8 MPa", ["120.0 MPa", "89.4 MPa", "69.3 MPa"], "The opposite signs make the cross term positive. Evaluate √(80² − 80 × (−40) + 40²) = √11,200 ≈ 105.8 MPa.", "F068 IFRM PDF p. 1, Von Mises yield criterion"),
@@ -71,4 +81,18 @@ Q = [
      ["Applied ΔK against ΔK threshold", "Applied KII against KIIc", "Applied KIII against KIIIc"],
      "Under plane strain compare opening-mode intensity KI with plane-strain fracture toughness KIc. The cyclic threshold concerns growth during repeated loading.",
      "F080 NFRACT PDF p. 286, Through-crack critical intensity"),
+]
+
+
+CHECKS = [
+    # STR-005
+    (round(1 / ((1 + 0.80 * (2.2 - 1)) * 60 / 210 + 80 / 620), 2), 1.45),
+    # STR-007
+    (round(6.9e-12 * (1.12 * 110 * sqrt(pi * 0.003)) ** 3 * 20000 * 1000, 2), 0.24),
+    # STR-008
+    (min(d for d in (35, 40, 45, 50) if 16e3 * sqrt(450 ** 2 + (30000 / (480 * pi / 30)) ** 2) / (pi * d ** 3) <= 55), 45),
+    # STR-015
+    (round(70 * pi * (60 ** 4 - 50 ** 4) / 32 / 30 / (9 * pi * 60 * 30)), 30),
+    # STR-022
+    (round(16 * 900e3 * (40 ** 4 / 400) / (40 ** 4 / 400 + 30 ** 4 / 600) / (pi * 40 ** 3)), 59),
 ]

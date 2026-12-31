@@ -10,11 +10,11 @@ Q = [
      ["30 ft back, 90 ft ahead", "50 ft back, 70 ft ahead", "80 ft back, 40 ft ahead"],
      "The error grows with sight distance. Matching the two distances makes the errors cancel when the readings are subtracted.",
      "F021 ls8 8.2-1"),
-    ("Two ramps share station 12+00. What must accompany the offset to identify a stake?",
-     "The reference alignment",
-     ["The station interval", "The project benchmark", "The closure tolerance"],
-     "Station and offset describe position relative to a particular line. Identify that alignment when several lines share the same stationing.",
-     "F025 ls12 12.1-1, structure representative"),
+    ("A centerline curve of 250 ft radius passes through stations 12+00 and 13+50. Curb stakes sit 25 ft inside the curve on radial lines at those stations. What straight distance between the stakes checks the layout?",
+     "133.0 ft",
+     ["66.5 ft", "147.8 ft", "162.5 ft"],
+     "The 150 ft arc on the centerline subtends 150/250 = 0.600 rad, or 34.38°. The stakes lie on a 225 ft radius. Their chord is 2 × 225 × sin 17.19° = 133.0 ft. Using the centerline radius gives 147.8 ft.",
+     "F025 ls12 12.1-1, F029 ls12 12.3-2 and ws11 offset curves"),
     ("A bad backsight rotates all stakes together. What observation would reveal the rotation?",
      "A bearing tied to another control pair",
      ["An included angle between stake lines", "A diagonal distance across the layout", "A second range from the original setup"],
@@ -57,10 +57,10 @@ Q = [
      ["A painted station number", "A grade cut on the side", "A ribbon on the lath"],
      "A tack or punch mark fixes a precise point on the wide hub. The annotations describe the stake but do not specify the exact centerline position.",
      "F027 ls12 12.3-1"),
-    ("A 3H:1V ditch slope descends 18 horizontal feet from elevation 612 ft. Toe elevation?",
-     "606 ft",
-     ["558 ft", "594 ft", "618 ft"],
-     "The vertical drop is 18/3 = 6 ft. Subtract it from the higher elevation to obtain 606 ft.",
+    ("A cut slope starts 30 ft right of centerline at elevation 500 ft and rises at 2H:1V. Existing ground at that offset is 508 ft and climbs 10% away from the road. At what centerline offset does the cut meet the ground?",
+     "50.0 ft",
+     ["34.2 ft", "43.3 ft", "46.0 ft"],
+     "The slope climbs 0.50 ft per foot while the ground climbs 0.10, so the 8 ft gap closes at 0.40 ft per foot. That takes 20 ft, giving an offset of 30 + 20 = 50 ft. Treating the ground as level stops at 46 ft.",
      "F031 ls12 12.5, point to point slope staking"),
     # Form 4
     ("At unchanged latitude, what does increasing positive ellipsoid height do to the elevation factor?",
@@ -78,9 +78,17 @@ Q = [
      ["The instrument resolution", "The survey closure ratio", "The reading standard deviation"],
      "Tolerance limits deviation from the intended point. Repeat readings can agree closely while consistently measuring the wrong position.",
      "F028 ls12 12.3-1"),
-    ("A stake top reads 104.26 ft against projected pavement elevation 103.84 ft. Which mark applies?",
-     "Cut 0.42 ft",
-     ["Fill 0.42 ft", "Cut 0.58 ft", "Fill 0.58 ft"],
-     "The projected surface is 104.26 − 103.84 = 0.42 ft below the reference. The stake calls for a cut.",
-     "F032 ls12 12.5, final grade stakes, Figure 12-8A"),
+    ("A symmetrical 400 ft parabolic curve joins grades of +2.5% and −1.5%. The grades intersect at station 20+00, elevation 150.00 ft. A stake top at station 19+00 is at 147.85 ft. What should the stake show for finished grade?",
+     "Cut 0.85 ft",
+     ["Cut 0.35 ft", "Cut 2.35 ft", "Fill 0.15 ft"],
+     "The curve starts at station 18+00, elevation 145.00 ft. The tangent 100 ft later is 147.50 ft. The curve drops 0.04 × 100²/(2 × 400) = 0.50 ft below it, to 147.00 ft. The stake is 0.85 ft higher, so it shows a cut.",
+     "F032 ls12 12.5, final grade stakes, and ws11 vertical curves"),
+]
+
+import math
+
+CHECKS = [
+    (round(2*225*math.sin(150/250/2), 2), 132.98),  # LAY-003
+    (round(30+(508-500)/(1/2-0.10), 6), 50),  # LAY-012
+    (round(147.85-(150-0.025*200+0.025*100-0.04*100**2/800), 6), 0.85),  # LAY-016
 ]

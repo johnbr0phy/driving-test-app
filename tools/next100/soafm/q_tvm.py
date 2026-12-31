@@ -1,8 +1,9 @@
 Q = [
-    ("At 6% effective interest, what single payment at year 3 replaces 800 at year 1 and 1,500 at year 6?",
-     "USD 2,158.31", ["USD 2,233.87", "USD 2,212.24", "USD 2,140.95"],
-     "Move both payments to year 3. The earlier 800 earns two years of interest and the later 1,500 needs three years of discounting, giving 800(1.06)^2 + 1,500/(1.06)^3 = 2,158.31.",
-     "F003 FM 1(d), N p.1 Current Value, D (2.1)"),
+    ("Interest is 4% effective for six years, then 10% nominal compounded quarterly. Debts of 6,000 at year 4 and 20,000 at year 12 are replaced by equal payments now and at year 6. How much is each payment?",
+     "USD 7,746",
+     ["USD 9,842", "USD 10,478", "USD 6,540"],
+     "Growth over the first six years is 1.04^6 = 1.265319, and over the next 24 quarters it is 1.025^24 = 1.808726. Today the debts are worth 6,000/1.04^4 + 20,000/(1.265319 x 1.808726) = 13,867.73. The two payments are worth 1 + 1/1.265319 = 1.790315 per unit, so each is 13,867.73/1.790315 = 7,746.",
+     "F003 FM 1(d), N p.1 Current Value, D (2.1) and F004 successive rates, F007 nominal rate"),
     ("What nominal annual discount rate convertible quarterly equals 9% nominal annual interest compounded monthly?",
      "8.867% nominal", ["8.802% nominal", "8.707% nominal", "8.526% nominal"],
      "Three monthly periods make a quarter. The quarterly discount is 1 - (1 + 0.09/12)^(-3), so multiplying by four gives 8.867%.",
@@ -40,12 +41,29 @@ Q = [
      "5.635% per year", ["4.931% per year", "5.259% per year", "5.917% per year"],
      "The total interest is 6,220 - 4,800 = 1,420. Only the first deposit earns six years of interest, so divide 1,420 by 3,000(6) + 1,800(4) to get 5.635%.",
      "F001 FM 1(b,d), N p.2 Simple interest"),
-    ("At a 5.5% annual effective discount rate, how much compound interest does 8,500 earn over four years?",
-     "USD 2,158.39", ["USD 2,030.01", "USD 1,978.84", "USD 1,721.30"],
-     "A unit due next year costs 0.945 today. The four-year growth factor is 0.945^(-4), so subtracting principal gives 8,500[0.945^(-4) - 1] = 2,158.39.",
-     "F006 FM 1(c), N p.1 discount definitions, C pp.5-6"),
+    ("A 10,000 loan is fully repaid by payments of 6,000 at year 2 and 7,000 at year 4. What annual effective discount rate does the loan charge?",
+     "8.285% per year",
+     ["9.033% per year", "15.883% per year", "18.882% per year"],
+     "Let w be the two-year discount factor. Then 7,000w^2 + 6,000w = 10,000, whose positive root is w = 0.841171. One year's factor is its square root, 0.917154, so the annual discount rate is 1 - 0.917154 = 8.285%. The matching effective interest rate would be 9.033%.",
+     "F006 FM 1(c), N p.1 discount definitions, C pp.5-6 and F003 equation of value"),
     ("What constant annual force of interest matches 7.8% nominal annual interest compounded every two months?",
      "7.750% per year", ["7.725% per year", "7.511% per year", "7.652% per year"],
      "There are six two-month periods per year. Take the natural logarithm of annual growth to get 6 ln(1.013) = 7.750%.",
      "F011 FM 1(c), N p.1, C pp.6-7, D Appendix C p.14"),
+]
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+CHECKS = [
+    (round((6000 / 1.04**4 + 20000 / (1.04**6 * 1.025**24)) / (1 + 1.04**-6)), 7746),  # TVM-001
+    (round(100 * (1 - (((6000**2 + 4 * 7000 * 10000)**0.5 - 6000) / 14000)**0.5), 3), 8.285),  # TVM-011
 ]

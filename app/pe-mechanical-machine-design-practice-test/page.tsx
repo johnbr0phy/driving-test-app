@@ -71,6 +71,14 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
+          name: "Are these questions as hard as the real exam?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "How long is the PE Mechanical Machine Design and Materials exam?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -150,7 +158,7 @@ export default function PemdmLandingPage() {
           <ExamLandingHero
             dashboardHref="/pe-mechanical-machine-design/dashboard"
             shortName="PE Machine Design"
-            subtitle="Work through 200 original questions on loads, joints and machine performance. Free to start, no account needed."
+            subtitle="Practice the fundamentals of loads, joints and machine performance with 200 original questions, including multi-step problems. Free to start, no account needed."
             shots={{ mobile: "/landing/pemdm-mobile.png", desktop: "/landing/pemdm-desktop.png" }}
           />
         </div>
@@ -280,6 +288,12 @@ export default function PemdmLandingPage() {
           Questions about PE Mechanical Machine Design and Materials
         </h2>
         <div className="space-y-8">
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these questions as hard as the real exam?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least eight longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.
+            </p>
+          </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is the PE Mechanical Machine Design and Materials exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">

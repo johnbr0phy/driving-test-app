@@ -1,7 +1,13 @@
+from math import pi, sqrt
+
 Q = [
     # Form 1
     ("A 0.75 in bolt needs 12 kip preload. With nut factor 0.18, what's estimated tightening torque?", "135 lbf·ft", ["162 lbf·ft", "1,620 lbf·ft", "180 lbf·ft"], "Multiply 0.18 × 0.75 × 12,000 to get 1,620 lbf·in. Divide by 12 for a torque of 135 lbf·ft.", "F081 BOLTS PDF p. 13, Tightening torque, Eq. 1"),
-    ("A closed joint sees 16 kip separating load. Member stiffness triples bolt stiffness. What's added bolt tension?", "4 kip increase", ["12 kip increase", "8 kip increase", "16 kip increase"], "The bolt takes the fraction 1/(1 + 3) of the external load while contact remains. This adds 16/4 = 4 kip to its preload.", "F085 BOLTS PDF p. 26 + BOLTS PDF p. 27, Closed joint, Eqs. 25 and 26"),
+    ("Separating force on each bolt of a closed joint cycles between 0 and 24 kN. Bolt stiffness is 300 kN/mm and clamped member stiffness is 900 kN/mm. Preload is 40 kN and tensile stress area is 84.3 mm². What nominal alternating stress does the bolt see?",
+     "35.6 MPa",
+     ["71.2 MPa", "107 MPa", "142 MPa"],
+     "The bolt takes 300/(300 + 900) = 0.25 of the separating force, so its tension varies by 6 kN. The members keep contact, since they lose only 18 kN of the 40 kN clamp. Half the 6 kN range is 3 kN, and 3,000/84.3 = 35.6 MPa. Preload raises mean stress, not amplitude.",
+     "F085 BOLTS PDF p. 26 + BOLTS PDF p. 27, Closed joint, Eqs. 25 and 26 + F086 Member unloading, Eq. 28"),
     ("Opposite shank gauges diverge as a bolt tightens through a misaligned flange. What explains the difference?", "Bending during preload application", ["An increase in uniform axial strain", "Loss of contact under service tension", "Equal elongation around the shank"], "Misalignment can bend the bolt during tightening. Bending adds axial strain on one side and reduces it on the other before service loads arrive.", "F089 BOLTS PDF p. 30, Preload bending"),
     ("A 0.5 in pin bears on 0.25 in plate with 3 kip. What's nominal bearing stress?", "24 ksi bearing", ["12 ksi bearing", "15.3 ksi bearing", "30.6 ksi bearing"], "The loaded projection is pin diameter times plate thickness, or 0.5 × 0.25 = 0.125 in². The nominal bearing stress is 3/0.125 = 24 ksi.", "F093 TENN PDF p. 10, Bearing and tearout, Eq. 1"),
     ("A lug 3 inches wide and 0.5 inch thick has a 1-inch-diameter through-hole. Nominal net stress under 18 kip tension?",
@@ -24,12 +30,16 @@ Q = [
     ("Initial clamp force is 24 kN. Bolt load fraction is 0.20. What separating load releases contact?", "30 kN applied", ["120 kN applied", "19.2 kN applied", "28.8 kN applied"], "Each kilonewton applied removes 0.80 kN of member compression. Contact is lost when 0.80 times the applied load equals 24 kN, at 30 kN.", "F086 BOLTS PDF p. 26 + BOLTS PDF p. 27, Member unloading, Eq. 28"),
     ("Pipe bending acts across a preloaded flange. Which bolt-force pattern indicates moment transfer?", "Tension rises on one side and falls opposite", ["Tension rises equally around the circle", "Tension falls equally around the circle", "Tangential shear rises without axial changes"], "The moment tends to open one edge of the flange and close the other. Bolts near the opening edge take more tension as opposite bolts unload.", "F090 BOLTS PDF p. 30, Transferred bending moment"),
     ("A 5 mm plate has two 12 mm tearout paths at 180 MPa rupture shear. Predicted failure load?", "21.6 kN", ["10.8 kN", "43.2 kN", "32.4 kN"], "Each rupture plane has 12 × 5 = 60 mm² area. Both planes together resist 2 × 60 × 180 = 21,600 N.", "F094 TENN PDF p. 10 + TENN PDF p. 12, Bearing and tearout, Eq. 2"),
-    ("Six identical pins share 900 N·m pure torque equally on a 100 mm bolt-circle diameter. Neglect friction. Force per pin?",
-     "3,000 N tangential",
-     ["1,500 N tangential", "9,000 N tangential", "18,000 N tangential"],
-     "The torque arm is the 0.050 m radius of the bolt circle. Divide 900 by 6 × 0.050 to obtain 3,000 N per pin.",
-     "F098 BOLTS PDF p. 30 + MM20 text lines 14-17, Torque carried by pins"),
-    ("Two fillets each have 4 in effective length and 0.20 in throat. What direct shear load gives 15 ksi?", "24 kip total", ["12 kip total", "30 kip total", "48 kip total"], "Both effective throats resist shear, so the area is 2 × 4 × 0.20 = 1.60 in². Multiplying by 15 kip/in² gives 24 kip.", "F102 IAC PDF p. 2, Fillet weld nominal stress"),
+    ("Four identical bolts sit at the corners of a rectangle 120 mm wide and 160 mm high. A 20 kN vertical force acts in the bolt plane, 250 mm horizontally from the group center. Friction is neglected and response is elastic. What is the largest bolt shear?",
+     "16.0 kN",
+     ["17.5 kN", "13.5 kN", "12.5 kN"],
+     "Each bolt lies 100 mm from the center and takes 5 kN of direct vertical shear. The 5,000 N·m moment adds 5,000/(4 × 0.100) = 12,500 N, with components of 10 kN horizontal and 7.5 kN vertical. On the load side the vertical parts add to 12.5 kN, so the resultant is √(10² + 12.5²) = 16.0 kN. Adding 5 and 12.5 directly overstates it.",
+     "F098 BOLTS PDF p. 30 + MM20 text lines 14-17, Torque carried by pins + MM25 equilibrium of the group"),
+    ("A vertical bracket plate is attached to a column by two vertical fillet welds, each 8 in long with a 5/16 in leg. A 12 kip vertical load acts 5 in from the weld plane. Treat the welds as lines and combine stresses vectorially. What is the peak throat stress?",
+     "13.2 ksi",
+     ["9.3 ksi", "16.1 ksi", "3.4 ksi"],
+     "Direct load is 12/16 = 0.75 kip/in. The weld lines have a section modulus of 2 × 8²/6 = 21.33 in², so 60 kip·in adds 2.81 kip/in at the ends. The resultant is √(0.75² + 2.81²) = 2.91 kip/in. The throat is 0.707 × 0.3125 = 0.221 in, giving 13.2 ksi. Using the leg instead gives 9.3 ksi.",
+     "F102 IAC PDF p. 2, Fillet weld nominal stress + F101 IAC PDF p. 2, Fillet geometry + F043 IBEND section modulus"),
     ("A long elastic lap bond already shows negligible central shear. What happens if overlap length doubles?", "Small gain as end transfer still governs", ["Double strength from double bonded area", "Peak shear shifts to the center", "End shear halves at fixed load"], "Load transfers mainly near the ends once a low-shear interior has developed. Adding length there can add area with little extra capacity.", "F106 FCOMP PDF p. 84, Adhesive overlap length"),
     # Form 3
     ("Bolt preload spans 18–27 kN. At peak separating load, which preloads govern bolt strength and separation respectively?", "27 kN and 18 kN", ["18 kN and 27 kN", "27 kN and 27 kN", "18 kN and 18 kN"], "The largest starting tension leaves the least bolt strength in reserve. The smallest clamping force is easiest to overcome, so use the opposite extreme for separation.", "F083 BOLTS PDF p. 12, Preload extremes"),
@@ -52,10 +62,18 @@ Q = [
      "A shallow taper reduces tension acting across the adhesive. Spanning the same plate thickness at the smaller angle takes more length.",
      "F107 FCOMP PDF p. 159, Bonded scarf joints"),
     # Form 4
-    ("Two clamped layers act in series at 60 and 120 kN/mm. What's their combined axial stiffness?", "40 kN/mm", ["80 kN/mm", "90 kN/mm", "180 kN/mm"], "Both layers transmit the same force and their deflections add. Combined compliance is 1/60 + 1/120 = 1/40 mm/kN. Invert it to get 40 kN/mm.", "F084 BOLTS PDF p. 14, Layer stiffness, Eq. 2"),
+    ("A bolt of 380 kN/mm stiffness clamps a 20 mm steel layer and a 30 mm aluminum layer with 30 kN preload. Each layer has a 500 mm² effective area. Moduli are 200 GPa for steel and 70 GPa for aluminum. What external axial load just separates the joint?",
+     "42 kN",
+     ["105 kN", "32 kN", "21 kN"],
+     "The steel layer is 200 × 500/20 = 5,000 kN/mm and the aluminum 70 × 500/30 = 1,167 kN/mm. In series they give 946 kN/mm. The members therefore shed 946/(946 + 380) = 0.713 of the external load. Clamp force reaches zero at 30/0.713, about 42 kN. Adding the layer stiffnesses directly gives 32 kN.",
+     "F084 BOLTS PDF p. 14, Layer stiffness, Eq. 2 + F086 BOLTS PDF pp. 26-27, Member unloading, Eq. 28 + F035 IAXL axial stiffness"),
     ("An M16×2 screw has an M-form thread. What's its estimated tensile stress area?", "157 mm²", ["201 mm²", "178 mm²", "118 mm²"], "Use nominal diameter minus 0.9382 times pitch. The resulting diameter is 16 − 0.9382 × 2 = 14.1236 mm, giving π × 14.1236²/4 ≈ 157 mm².", "F088 BOLTS PDF p. 29, M-form tensile area, Eq. 37"),
     ("Factored tension uses 65% capacity. With linear interaction, how much of 40 kN shear capacity remains?", "14 kN shear", ["26 kN shear", "30.4 kN shear", "40 kN shear"], "Linear tension and shear utilization add to one at the limit. The remaining fraction is 1 − 0.65 = 0.35. Multiplying 40 kN by 0.35 permits 14 kN of factored shear.", "F092 BOLTS PDF p. 33 + BOLTS PDF p. 34, Interaction, Eqs. 50 and 51"),
-    ("A centered pin carries 36 kN in symmetric double shear. What minimum area per plane limits average shear to 90 MPa?", "200 mm² per plane", ["400 mm² per plane", "100 mm² per plane", "800 mm² per plane"], "Symmetry gives each section 36,000/2 = 18,000 N. Each must provide at least 18,000/90 = 200 mm² to meet the shear limit.", "F096 ISTR text lines 41-44 + MM25 text lines 5-13, Average pin shear and force balance"),
+    ("A 0.75 in pin joins a 0.50 in thick, 2.0 in wide lug between two 0.30 in thick clevis ears. Allowables are 20 ksi pin shear, 36 ksi bearing and 24 ksi lug net tension. The ears are adequate in tension, and tearout does not govern. What load can the joint carry?",
+     "13.5 kip",
+     ["15.0 kip", "17.7 kip", "8.8 kip"],
+     "Two shear planes of 0.442 in² carry 2 × 0.442 × 20 = 17.7 kip. Lug net tension allows (2.0 − 0.75) × 0.50 × 24 = 15.0 kip. Bearing on the lug allows 0.75 × 0.50 × 36 = 13.5 kip, less than the 16.2 kip on the two ears. The smallest value, 13.5 kip, governs.",
+     "F096 ISTR text lines 41-44 + MM25 text lines 5-13, Average pin shear and force balance + F093 TENN PDF p. 10, bearing + F097 net section"),
     ("Uniform plates share tension through six identical close-fitting bolts in one longitudinal row. Where might equal sharing underestimate load?", "At both ends of the row", ["At the middle pair of bolts", "At every position in the row", "At alternating interior bolt positions"], "The plates transfer load between them along the joint. The two end fasteners can attract larger forces than the interior fasteners even with uniform geometry.", "F100 FCOMP PDF p. 194, In-line fastener load sharing"),
     ("Inspection finds a groove thinning the parent plate along the weld toe. Which defect fits?",
      "Undercut",
@@ -63,4 +81,18 @@ Q = [
      "Undercut leaves a channel in the base metal along the weld toe. The loss of section at that location identifies the defect.",
      "F104 AC PDF p. 225, Weld undercutting"),
     ("A stiffener is uncured and its skin precured. Which adhesive bonding plan matches that sequence?", "Co-bond after preparing the skin", ["Co-bond after preparing the stiffener alone", "Secondary bond after preparing both parts", "Secondary bond after preparing the skin alone"], "Prepare the cured skin and use adhesive to co-bond the stiffener as it cures. Secondary bonding would start with two cured parts requiring surface preparation.", "F108 FCOMP PDF p. 160, Composite bonding sequence"),
+]
+
+
+CHECKS = [
+    # JNT-002
+    (round(300 / 1200 * 24000 / 2 / 84.3, 1), 35.6),
+    # JNT-012
+    (round(sqrt(10 ** 2 + (5 + 20 * 0.250 / (4 * 0.100) * 60 / 100) ** 2), 1), 16.0),
+    # JNT-013
+    (round(sqrt((12 / 16) ** 2 + (12 * 5 / (2 * 8 ** 2 / 6)) ** 2) / (0.707 * 5 / 16), 1), 13.2),
+    # JNT-022
+    (round(30 / (1 - 380 / (380 + 1 / (20 / (200 * 500) + 30 / (70 * 500))))), 42),
+    # JNT-025
+    (round(min(2 * pi * 0.75 ** 2 / 4 * 20, 0.75 * 0.50 * 36, 0.75 * 0.60 * 36, 1.25 * 0.50 * 24), 1), 13.5),
 ]

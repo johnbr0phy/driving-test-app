@@ -39,6 +39,10 @@ The 80-item domain ranges are 18 to 27, 20 to 30, 24 to 36 and 8 to 12. The midp
 - [OpenStax, University Physics 1, 14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics), fetched 2026-12-30. Mass and volume flow and continuity.
 - [OpenStax, University Physics 1, 14.6](https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation), fetched 2026-12-30. Velocity, pressure and elevation terms.
 - [OpenStax, University Physics 1, 14.7](https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence), fetched 2026-12-30. Viscosity, Reynolds number and laminar flow.
+- [OpenStax, University Physics 2, 1.4](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry), fetched 2026-12-31. Heat balance between hot and cold water streams.
+- [OpenStax, University Physics 2, 4.3](https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps), fetched 2026-12-31. Coefficient of performance of refrigerators and heat pumps and the cycle energy balance.
+- [MIT 6.9, Muddiest Points on Chapter 6](https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node52.html), fetched 2026-12-31. Enthalpy change as compressor work or heat added, and constant enthalpy in throttling.
+- [MIT 11.6, Performance of Jet Engines](https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node85.html), fetched 2026-12-31. Ideal work divided by actual work of a compressor.
 - [Astrom and Murray, Feedback Systems, chapter 10](https://www.cds.caltech.edu/~murray/books/AM08/pdf/am08-pid_28Sep12.pdf), fetched 2026-12-30. PID action, steady offsets, saturation and windup.
 
 ## Building and plant calculations

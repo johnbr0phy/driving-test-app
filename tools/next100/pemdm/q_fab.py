@@ -1,3 +1,5 @@
+from math import pi, sqrt
+
 Q = [
     # Form 1
     ("A hot steel blank needs varying sections along its length from matched die cavities. Which process fits?",
@@ -10,7 +12,11 @@ Q = [
      ["A taper tap", "A pipe-thread tap", "A plug tap"],
      "The short lead on a bottoming tap places full cutting threads close to its tip. The tapered lead on a starter leaves more incomplete threads at the end.",
      "F181 AMG PDF p. 429, Cutting threads in a blind hole"),
-    ("A sliding fit specifies a 40.00–40.03 mm bore and 39.94–39.98 mm shaft. Minimum diametral clearance?", "0.02 mm clearance", ["0.09 mm clearance", "0.05 mm clearance", "0.01 mm clearance"], "The tightest pair combines the smallest bore and largest shaft. Subtract 39.98 mm from 40.00 mm for 0.02 mm diametral clearance.", "F185 FITS PDF p. 24, Clearance limits"),
+    ("At 20°C a bronze bushing bore measures 50.040 to 50.065 mm and its steel shaft 49.975 to 50.000 mm. In service the bushing reaches 70°C and the shaft 120°C, both expanding freely. Expansion coefficients are 18 and 11.7×10⁻⁶/°C respectively. What is the minimum running diametral clearance?",
+     "0.027 mm",
+     ["0.040 mm", "0.077 mm", "0.013 mm"],
+     "The tightest pair is a 50.040 mm bore with a 50.000 mm shaft, 0.040 mm cold. The free bore grows 50.040 × 18×10⁻⁶ × 50 = 0.045 mm, while the shaft grows 50.000 × 11.7×10⁻⁶ × 100 = 0.0585 mm. Clearance falls to 0.0400 + 0.0450 − 0.0585 = 0.0265 mm, about 0.027 mm.",
+     "F185 FITS PDF p. 24, Clearance limits + F038 IAXL text lines 34-36, Free thermal expansion"),
     ("Excess penetrant is removed and a casting is dry. What role does developer play next?",
      "Draw penetrant from surface defects",
      ["Drive penetrant deeper into defects", "Seal defect openings before viewing", "Dissolve remaining dye inside defects"],
@@ -21,7 +27,11 @@ Q = [
     # Form 2
     ("Hot-rolled bar meets strength needs but misses finish and diameter tolerances. Which postprocess targets both?", "Cold draw through a sizing die", ["Temper the bar after hardening", "Carburize before final quenching", "Anneal and cool in still air"], "Cold drawing provides another controlled reduction after hot rolling. It can improve surface finish and dimensional accuracy in the same operation.", "F178 AMG PDF p. 256, Finishing rolled stock"),
     ("A hardened steel jaw is brittle and retains high internal strain. Which next treatment addresses both?", "Temper after hardening", ["Carburize the jaw surface", "Repeat the hardening quench", "Cold work the jaw further"], "Tempering after hardening relieves internal strain and reduces excessive brittleness. It suits a hardened component that still needs toughness.", "F182 AMG PDF p. 256, Tempering hardened steel"),
-    ("A hub bore spans 1.998–2.001 in. Which shaft's minimum diameter guarantees at least 0.002 in interference?", "2.003 in minimum", ["2.000 in minimum", "2.001 in minimum", "2.002 in minimum"], "The largest bore gives the weakest interference with the smallest shaft. Add the required 0.002 in to 2.001 in to set a 2.003 in lower shaft limit.", "F186 FITS PDF p. 24, Interference limits"),
+    ("A 2.5 in long hub has a bore of 1.9985 to 1.9990 in. Its shaft measures 2.0010 to 2.0016 in. Contact pressure rises 5,600 psi per 0.001 in of diametral interference. With friction coefficient 0.12, what torque can every assembly transmit without slipping?",
+     "1,759 lbf·ft",
+     ["2,727 lbf·ft", "3,519 lbf·ft", "560 lbf·ft"],
+     "The weakest fit pairs the smallest shaft and largest bore, 2.0010 − 1.9990 = 0.0020 in, giving 11,200 psi. Contact area is π × 2.0 × 2.5 = 15.71 in², so friction force is 0.12 × 11,200 × 15.71 = 21,114 lbf. At a 1 in radius this is 21,114 lbf·in, or about 1,759 lbf·ft. The tightest fit would show 2,727 lbf·ft.",
+     "F186 FITS PDF p. 24, Interference limits + MM53 text lines 9-14, friction torque at shaft radius"),
     ("A ferromagnetic shaft may have axial cracks. Which field best reveals them during magnetic particle inspection?",
      "Circumferential around the shaft",
      ["Longitudinal along the shaft", "Helical at 45° to the shaft", "Oblique at 20° to the shaft"],
@@ -36,7 +46,11 @@ Q = [
     # Form 3
     ("A bracket undergoes substantial forming below recrystallization temperature without annealing. Which change threatens the next bend?", "Greater hardness and lower ductility", ["Greater hardness and higher ductility", "Lower hardness and lower ductility", "Lower hardness and higher ductility"], "The cold work leaves strain hardening in the bracket. Reduced ductility limits the additional deformation it can accept during bending.", "F179 MAT1 PDF p. 82, Working and recrystallization"),
     ("A low-carbon gear needs hard teeth and a tougher core. Which sequence creates that gradient?", "Carburize the surface before hardening", ["Through-harden before uniform tempering", "Anneal before a slow furnace cool", "Cold roll before stress relief"], "Carburizing adds carbon near the surface. On subsequent hardening, that enriched zone develops a hard case while the lower-carbon interior retains greater toughness.", "F183 AMG PDF p. 264, Carburizing"),
-    ("Independent tolerances are +0.012/−0.008 mm on a bore and ±0.006 mm on its shaft. Worst-case clearance spread?", "0.032 mm span", ["0.026 mm span", "0.016 mm span", "0.008 mm span"], "The full bore tolerance is 0.012 + 0.008 = 0.020 mm. Add twice the shaft allowance of 0.006 mm to get 0.032 mm total variation.", "F187 FITS PDF p. 24, Fit tolerance"),
+    ("Bore diameters average 40.032 mm with a 0.003 mm standard deviation. Shaft diameters average 40.004 mm with a 0.004 mm standard deviation. Both processes are normal, stable and independent, and parts are matched at random. Clearance must stay between 0.010 and 0.050 mm. What is the clearance Cpk?",
+     "1.20",
+     ["0.86", "1.33", "1.47"],
+     "Mean clearance is 40.032 − 40.004 = 0.028 mm. Independent variation combines as √(0.003² + 0.004²) = 0.005 mm. The lower limit is nearer, at 0.018 mm from the mean, so Cpk is 0.018/(3 × 0.005) = 1.20. Adding the two deviations directly gives 0.86.",
+     "F187 FITS PDF p. 24, Fit tolerance + F197 GAU text lines 70-94, Error propagation + F194 ICAP text lines 31-43, Process capability, Cpk"),
     ("Only one face of a corroded tank is accessible. Which method measures remaining wall by reflection timing?", "Pulse-echo ultrasonic testing", ["Through-transmission ultrasonic testing", "Liquid penetrant inspection", "Magnetic particle inspection"], "A pulse travels through the wall and returns from the opposite face. Echo timing allows thickness measurement with access from one side.", "F191 AC PDF p. 267, Ultrasonic thickness measurements"),
     ("An X-bar chart has grand mean 24.00, average range 0.40 and A₂=0.58. What are its control limits?", "23.768 and 24.232", ["23.600 and 24.400", "23.420 and 24.580", "23.884 and 24.116"], "The subgroup coefficient times average range gives 0.58 × 0.40 = 0.232. Add and subtract this value from the grand mean of 24.00.", "F195 IXBAR text lines 94-109, Mean chart limits"),
     ("A flow simulation converges iteratively. Which study estimates spatial discretization error in predicted valve pressure drop?", "Compare drops across successively finer meshes", ["Increase iterations on the existing mesh", "Compare pressure drops from two solvers", "Change inlet flow at constant cell size"], "Keep the physical case fixed and track the same pressure drop as mesh spacing decreases. Changes between converged meshes reveal sensitivity to spatial resolution.", "F199 GRID text lines 7-16, Spatial convergence"),
@@ -59,4 +73,14 @@ Q = [
      ["Shaft moment across grid refinements", "Inlet pressure across solver iterations", "Inlet pressure across grid refinements"],
      "Different outputs can settle at different rates. Monitor the predicted torque on this mesh until its iteration history confirms stability for the design decision.",
      "F200 TCONV text lines 21-29, Iterative convergence"),
+]
+
+
+CHECKS = [
+    # FAB-003
+    (round(50.040 * (1 + 18e-6 * 50) - 50.000 * (1 + 11.7e-6 * 100), 3), 0.027),
+    # FAB-009
+    (round((2.0010 - 1.9990) / 0.001 * 5600 * pi * 2.0 * 2.5 * 0.12 * 1.0 / 12), 1759),
+    # FAB-015
+    (round(min(0.050 - 0.028, 0.028 - 0.010) / (3 * sqrt(0.003 ** 2 + 0.004 ** 2)), 2), 1.2),
 ]

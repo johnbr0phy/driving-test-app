@@ -4,7 +4,11 @@ Q = [
      ["The underlying clay's shear strength", "The fill-to-foundation interface strength", "The foundation sand's residual strength"],
      "The observed rupture stays within the embankment. An internal stability analysis should use the properties of the affected fill along that surface.",
      "F091 SF1 PDF pp. 351-352"),
-    ('A dry cohesionless infinite slope rises 1 in 3 horizontally. With tan φ = 0.60, what safety factor results?', '1.80', ['0.56', '2.00', '0.20'], 'The slope tangent is one third. Dividing the friction angle tangent by the slope tangent gives 0.60 × 3 = 1.80.', 'F092 SF1 PDF p. 356'),
+    ('A long cohesionless slope has a friction angle of 34° and saturated unit weight of 20 kN/m³. It needs safety factors of 1.5 dry and 1.1 under full parallel seepage. With water at 9.81 kN/m³, what is the steepest acceptable slope?',
+     '3.2H:1V',
+     ['2.2H:1V', '2.9H:1V', '4.4H:1V'],
+     'The dry case allows a slope tangent of tan 34° / 1.5 = 0.450. Seepage scales friction by 10.19 / 20, so the tangent cannot exceed 0.5095 × tan 34° / 1.1 = 0.312. Seepage controls, and 1 / 0.312 gives 3.2 horizontal to 1 vertical.',
+     'F092 SF1 PDF p. 356 and F093 SF1 PDF p. 358'),
     ("A cohesionless infinite slope has dry safety factor 2.4. For surface-level saturation and parallel seepage, γ′/γsat = 9/19. New factor?",
      "1.14",
      ["1.26", "2.17", "5.07"],
@@ -35,7 +39,11 @@ Q = [
      "The temporary surcharge raises the consolidation stress above the service level. More settlement occurs before the extra fill is stripped, provided stability is maintained.",
      "F102 G13A PDF p. 128"),
     ('A reclamation site needs deep densification of loose clean sand without imported columns. Which method fits?', 'Vibrocompaction', ['Vibroreplacement', 'Deep soil mixing', 'Prefabricated vertical drains'], 'A depth vibrator rearranges loose granular soil in place. Vibroreplacement builds aggregate columns and would require additional stone.', 'F103 G13A PDF p. 220'),
-    ('A 160 kN tamper drops 12 m onto loose fill. What energy is available per drop?', '1,920 kJ', ['196 kJ', '960 kJ', '18,835 kJ'], 'The given weight already includes gravity. Multiplying 160 kN by 12 m gives 1,920 kJ of potential energy before impact losses.', 'F104 G13A PDF pp. 229, 263'),
+    ('A 6 m thick loose fill needs 250 kJ/m³ of dynamic compaction energy. An ironing pass will supply 300 kJ/m² of that total. The main pass drops a 150 kN tamper 20 m on a 5 m square grid. How many drops are required at each point?',
+     '10 drops',
+     ['13 drops', '15 drops', '2 drops'],
+     'The fill needs 250 × 6 = 1,500 kJ/m² at the surface. After the ironing credit, the main pass must supply 1,200 kJ/m² over 25 m², or 30,000 kJ per point. Each drop delivers 150 × 20 = 3,000 kJ, so 10 drops are required.',
+     'F104 G13A PDF pp. 229, 263'),
     ("A clean sand lens needs sealing without disturbing its grain framework. Which treatment fits?",
      "Permeation grouting",
      ["Compaction grouting", "Jet grouting", "Hydraulic fracture grouting"],
@@ -61,10 +69,19 @@ Q = [
      ["Axle spacing and traffic volume", "Pavement grade and cross slope", "Surface texture and tire pressure"],
      "Subgrade reaction describes the response of the loaded system. Slab geometry and stiffness matter even where soil stiffness remains the same.",
      "F114 PAV PDF p. 245"),
-    ('A 150 mm drainage base has conductivity of 80 m/day. What transmissivity applies?', '12 m²/day', ['8 m²/day', '53 m²/day', '120 m²/day'], 'Convert the base thickness to 0.15 m. Conductivity times thickness gives 80 × 0.15 = 12 square meters per day.', 'F115 PAV PDF p. 378'),
+    ('A drainage base serves two 3.6 m lanes and a 2.4 m shoulder, all sloping 2% to one edge. Infiltration is 0.10 m/day. The stone conducts 600 m/day when clean, to be halved for clogging. What minimum saturated thickness carries the flow?',
+     '160 mm',
+     ['80 mm', '120 mm', '40 mm'],
+     'The drained width is 2 × 3.6 + 2.4 = 9.6 m, so each meter of road sends 0.10 × 9.6 = 0.96 m³/day to the edge. Clogged stone passes 300 × 0.02 = 6 m/day under the slope gradient. Thickness is 0.96 / 6 = 0.16 m, or 160 mm.',
+     'F115 PAV PDF p. 378 and F119 SM PDF pp. 313-314'),
     ("A saturated 30 L pavement base sample contains 9 L water. After gravity drainage, 3 L remains. Drainable porosity?",
      "20%",
      ["30%", "10%", "67%"],
      "Gravity releases 9 − 3 = 6 L. Dividing that drainable volume by the whole 30 L sample gives 20 percent.",
      "F116 PAV PDF p. 376"),
+]
+CHECKS = [
+    (round(1.1 * 20 / ((20 - 9.81) * 0.674509), 1), 3.2),  # 002
+    ((250 * 6 - 300) * 5 ** 2 / (150 * 20), 10),  # 013
+    (round(0.10 * (2 * 3.6 + 2.4) / (600 / 2 * 0.02) * 1000), 160),  # 023
 ]

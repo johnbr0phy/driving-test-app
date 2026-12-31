@@ -88,6 +88,22 @@ This allocation is editorial. Practice uses original data and independent engine
 - **wpiww** [Water Professionals International, Wastewater treatment, units and physical relationships, 2023](https://gowpi.org/download/6392/?tmstv=1711655312), fetched 2026-12-31.
 - **wrec** [Energy Recovery from the Combustion of Municipal Solid Waste (MSW)](https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw), fetched 2026-12-31.
 - **wwprim** [EPA Primer for Municipal Wastewater Treatment, 832-R-04-001](https://www.epa.gov/sites/default/files/2015-09/documents/primer.pdf), fetched 2026-12-31.
+- **nitman** [EPA Manual, Nitrogen Control](https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF), fetched 2026-12-31.
+- **wbinc** [World Bank, Municipal Solid Waste Incineration](https://documents1.worldbank.org/curated/en/886281468740211060/pdf/multi-page.pdf), fetched 2026-12-31.
+- **spyield** [USGS Water-Supply Paper 1662-D, specific yield](https://pubs.usgs.gov/wsp/1662d/report.pdf), fetched 2026-12-31.
+- **expobox** [EPA ExpoBox, ingestion route](https://www.epa.gov/expobox/exposure-assessment-tools-routes-ingestion), fetched 2026-12-31.
+- **pt** [EPA Design Guidelines for Conventional Pump-and-Treat Systems](https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf), fetched 2026-12-31.
+- **nutr** [EPA Nutrient Control Design Manual, State of Technology Review](https://19january2021snapshot.epa.gov/sites/static/files/2019-02/documents/nutrient-control-design-manual-state-tech.pdf), fetched 2026-12-31.
+- **disprof** [EPA Disinfection Profiling and Benchmarking Technical Guidance Manual](https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf), fetched 2026-12-31.
+- **isc3** [EPA ISC3 User's Guide, volume 2, Gaussian plume algorithms](https://gaftp.epa.gov/aqmg/SCRAM/models/other/isc3/isc3v2.pdf), fetched 2026-12-31.
+- **m19** [EPA Method 19](https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf), fetched 2026-12-31.
+- **m19faq** [EPA Method 19 Frequently Asked Questions](https://19january2017snapshot.epa.gov/sites/production/files/2016-08/documents/method19_faq.pdf), fetched 2026-12-31.
+- **cfr1000** [29 CFR 1910.1000, mixture exposure formula](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1000.pdf), fetched 2026-12-31.
+- **cfr95** [29 CFR 1910.95, noise reference durations](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-95.pdf), fetched 2026-12-31.
+- **fhadd** [FHWA Highway Traffic Noise, decibel addition](https://www.fhwa.dot.gov/environment/noise/regulations_and_guidance/polguide/polguide02.cfm), fetched 2026-12-31.
+- **fhterm** [FHWA Construction Noise Handbook, terminology](https://www.fhwa.dot.gov/environment/noise/construction_noise/handbook/handbook02.cfm), fetched 2026-12-31.
+- **deficit** [NIWA library, Estimating Dissolved Oxygen Depletion in Polluted Rivers](https://webstatic.niwa.co.nz/library/w&smp51.pdf), fetched 2026-12-31.
+- **therm** [DOE 1012, Thermodynamics, volume 1](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf), fetched 2026-12-31.
 
 ```source-review
 [

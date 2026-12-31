@@ -1,10 +1,12 @@
+from math import exp, log, pi
+
 Q = [
     # Form 1
-    ("A line processes 15 tons/hour. After 80% control it emits 6 kg/hour. What uncontrolled emission factor applies?",
-     "2 kg/ton",
-     ["0.4 kg/ton", "0.5 kg/ton", "1.6 kg/ton"],
-     "The outlet represents 20% of uncontrolled releases. Divide 6 by 0.20 and then by 15 tons per hour.",
-     "F109 airfact L67-74"),
+    ("After a 92% efficient scrubber, a kiln stack carries 900 dry m³/min with 85 ppmv SO₂. One mole of gas occupies 24.04 L at stack reference conditions, and SO₂ weighs 64 g/mol. The kiln processes 30 metric tons/h. What is its uncontrolled emission factor?",
+     "5.1 kg/ton",
+     ["0.41 kg/ton", "0.44 kg/ton", "1.9 kg/ton"],
+     "The stack concentration is 85 × 64 / 24.04 = 226.3 mg/m³. At 54,000 m³/h, controlled emissions are 12.2 kg/h or 0.407 kg/ton. Only 8% passes the scrubber, so divide by 0.08 to get 5.1 kg/ton. Dividing by 0.92 instead gives 0.44 kg/ton.",
+     "F109 airfact L67-74 and m19 table 19-1"),
     ("Coating use rises from 50 to 80 L/day as VOC content falls from 200 to 100 g/L. What daily reduction results?",
      "2 kg",
      ["5 kg", "8 kg", "10 kg"],
@@ -86,22 +88,22 @@ Q = [
      ["AERMET", "AERSURFACE", "AERMINUTE"],
      "AERMAP uses terrain data to derive elevations and hill information. AERMET prepares meteorological inputs.",
      "F138 mod L60,95-97"),
-    ("A 60 m stack has 4 m tip downwash and 22 m stable plume rise. What height results?",
-     "78 m",
-     ["82 m", "86 m", "34 m"],
-     "Reduce the physical height to 56 m for tip downwash. Add the 22 m plume rise.",
-     "F142 aermod L1741-1744"),
+    ("A 55 m stack has 3 m of tip downwash and 26 m of plume rise. It emits 40 g/s into a 5 m/s wind. Downwind, lateral and vertical dispersion coefficients are 95 and 45 m. With full ground reflection, what ground-level centerline concentration results?",
+     "133 µg/m³",
+     ["66 µg/m³", "30 µg/m³", "118 µg/m³"],
+     "Effective height is 55 − 3 + 26 = 78 m. The vertical factor is exp(−0.5 × (78/45)²) = 0.2226. Then 40,000,000 µg/s / (π × 5 × 95 × 45) × 0.2226 gives 133 µg/m³. Leaving out ground reflection halves this.",
+     "F142 aermod L1741-1744 and isc3 equations 1-1 and 1-50"),
     # Form 3
     ("A hood captures 85% of vapor. Oxidation destroys 96% captured. What share of total vapor escapes?",
      "18.4%",
      ["19.0%", "15.0%", "14.4%"],
      "The oxidizer destroys 0.85 × 0.96 or 81.6% of total vapors. The balance escapes through the stack or around the hood.",
      "F111 air2 L55,60,70"),
-    ("Treatment receives 16 kg/h while 4 kg/h escapes the booth. What is capture efficiency?",
-     "80%",
-     ["75%", "25%", "20%"],
-     "The source generates 20 kg/h. The duct receives 16 of those 20 kilograms each hour.",
-     "F115 air2 L55"),
+    ("A process releases 50 kg/h of dust. A hood captures 90% and the rest escapes to air. Captured dust passes a 70% efficient cyclone, then a baghouse. Total emissions, including hood losses, may not exceed 6.5 kg/h. What minimum baghouse efficiency is needed?",
+     "88.9%",
+     ["51.9%", "96.7%", "26.7%"],
+     "The hood misses 5 kg/h, leaving 1.5 kg/h allowed from the stack. The cyclone passes 30% of the captured 45 kg/h, or 13.5 kg/h. The baghouse must remove 12.0 of that 13.5 kg/h, which is 88.9%. Ignoring hood losses gives only 51.9%.",
+     "F115 air2 L55 and F111 air2 L55,60,70"),
     ("An ideal gas at 150 kPa contains 8 mol% solvent as its sole condensable. What saturation pressure marks initial pure-liquid formation?",
      "12 kPa",
      ["18.75 kPa", "8 kPa", "138 kPa"],
@@ -143,11 +145,11 @@ Q = [
      ["Combustion gas residence time", "Stack discharge velocity", "Catalyst inlet temperature"],
      "Fugitive vapors can bypass the oxidizer. Poor capture at the hood explains higher room emissions despite good downstream performance.",
      "F112 air2 L77-79"),
-    ("A source generates 5 kg/h for ten hours. A 90% control device operates for eight hours. What mass escapes?",
-     "14 kg",
-     ["5 kg", "10 kg", "36 kg"],
-     "Control leaves 0.5 kg/h for eight hours. Add 10 kg released during two hours of bypass.",
-     "F116 airfact L67-74"),
+    ("A boiler fires 80 MMBtu/h for 8,000 h/year. Dry NOx is 60 ppm normally and 150 ppm during 500 bypass hours, at 6% oxygen. Fuel yields 8,710 dscf/MMBtu at zero excess air, and 1 ppm is 1.194 × 10⁻⁷ lb/dscf. What annual NOx results?",
+     "30.6 short tons",
+     ["21.8 short tons", "26.3 short tons", "49.0 short tons"],
+     "Excess air raises the flue gas to 8,710 × 20.9 / (20.9 − 6) = 12,217 dscf/MMBtu. Operation totals 7,500 × 60 + 500 × 150 = 525,000 ppm-hours. Multiplying by 80 MMBtu/h and the ppm conversion gives 61,268 lb, or 30.6 short tons. Skipping the oxygen correction gives 21.8.",
+     "F116 airfact L67-74 and m19 equation 19-1"),
     ("Coolant supply is steady but VOC recovery has fallen. Which measurements best track condenser performance?",
      "Exit gas temperature and vapor concentration",
      ["Coolant inlet temperature and tank level", "Fan speed and electrical current", "Feed pressure and line diameter"],
@@ -183,4 +185,11 @@ Q = [
      ["19:00 at 90 km upwind", "13:00 at 90 km downwind", "19:00 at 90 km crosswind"],
      "An upwind peak three hours earlier aligns with the time needed to reach the rural monitor.",
      "F144 oz L66"),
+]
+
+CHECKS = [
+    (round(85*64/24.04*900*60/1000000/30/(1-0.92), 1), 5.1),  # item 1
+    (round(40*1000000/(pi*5*95*45)*exp(-0.5*((55-3+26)/45)**2), 0), 133),  # item 18
+    (round((1-(6.5-50*0.10)/(50*0.90*0.30))*100, 1), 88.9),  # item 20
+    (round(8710*1.194/10000000*20.9/(20.9-6)*80*(7500*60+500*150)/2000, 1), 30.6),  # item 29
 ]

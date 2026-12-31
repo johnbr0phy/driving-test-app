@@ -1,10 +1,10 @@
 Q = [
     # Form 1
-    ("Ambient pressure is 94 kPa. What absolute pressure corresponds to 32 kPa vacuum?",
-     "62 kPa",
-     ["69 kPa", "126 kPa", "133 kPa"],
-     "Vacuum measures how far pressure falls below local atmospheric pressure. Subtract 32 from 94 kPa.",
-     "F033 C22 Chapter 22, pressure reference and therm PDF p. 124"),
+    ("A vacuum pump draws gas from a condenser at 84 kPa vacuum while the barometer reads 95 kPa. Air leaks in at 8.7 kg/h (29 kg/kmol). The gas leaves saturated, with a water vapor pressure of 5.2 kPa. How much water vapor leaves with the air?",
+     "4.8 kg per hour",
+     ["2.6 kg per hour", "7.8 kg per hour", "0.4 kg per hour"],
+     "Absolute pressure is 95 - 84 = 11 kPa, so air exerts 11 - 5.2 = 5.8 kPa. Each mole of air carries 5.2/5.8 = 0.897 mol of water. Air flow is 8.7/29 = 0.30 kmol/h, giving 0.269 kmol/h of water, or 4.8 kg/h. Dividing by total pressure instead of air pressure gives 2.6 kg/h.",
+     "F033 C22 Chapter 22, pressure reference and therm PDF p. 124 and F035 d13 Chapter 27, ideal mixtures"),
     ("At equal temperature and pressure, A has twice B's molar mass and 80% of its Z. What's density ratio A/B?",
      "2.5",
      ["1.6", "2.0", "0.4"],
@@ -56,11 +56,11 @@ Q = [
      ["180°C", "250°C", "300°C"],
      "The base-ten logarithm of 100 is 2. Then T + 200 equals 900/(5 - 2) = 300.",
      "F042 C28 Chapter 28, Antoine equation"),
-    ("Bubble and dew temperatures are 78°C and 96°C respectively. What's the equilibrium state at 84°C?",
-     "Liquid and vapor",
-     ["Subcooled liquid", "Saturated vapor alone", "Superheated vapor"],
-     "The temperature lies between the two boundaries. Vaporization has begun and liquid remains.",
-     "F046 d15 Chapter 30, regions of a Txy diagram"),
+    ("A feed of 65 mol% benzene and 35 mol% toluene flashes at 90°C and 100 kPa. Vapor pressures at 90°C are 136 kPa for benzene and 54 kPa for toluene. Assuming ideal phases, what share of the feed benzene leaves in the vapor?",
+     "52%",
+     ["44%", "66%", "76%"],
+     "Liquid benzene is (100 - 54)/(136 - 54) = 0.561, and vapor benzene is 1.36 × 0.561 = 0.763. The vapor fraction is (0.650 - 0.561)/(0.763 - 0.561) = 0.441. Benzene in the vapor is 0.441 × 0.763/0.650 = 0.52 of the feed benzene. The 44% figure is the share of all moles vaporized.",
+     "F046 d15 Chapter 30, regions of a Txy diagram and F043 d14 Chapter 29, Raoult relation"),
     ("Slow expansion from 2 to 5 m³ lowers pressure linearly from 300 to 100 kPa. What's work output?",
      "600 kJ",
      ["300 kJ", "900 kJ", "1,000 kJ"],
@@ -71,11 +71,11 @@ Q = [
      ["750 kW", "938 kW", "200 kW"],
      "The actual enthalpy drop is 0.80 × 250 = 200 kJ/kg. At 3 kg/s that delivers 600 kW.",
      "F054 L10 Turbine efficiency and d39 section 5.3.1 and therm PDF p. 106"),
-    ("A refrigerator rejects 75 kW and draws 15 kW. What's its cooling COP?",
-     "4",
-     ["5", "6", "3"],
-     "The evaporator absorbs 75 - 15 = 60 kW. Divide cooling duty by the 15 kW input.",
-     "F058 d41 Section 6.2, refrigeration"),
+    ("A refrigeration cycle cools 210 kW. Refrigerant enthalpy is 100 kJ/kg entering the evaporator, 240 leaving it and 275 after isentropic compression. Adiabatic compressor efficiency is 70%. Cooling water has Cp 4.18 kJ/(kg·K) and may warm 6 K. What water flow does the condenser need?",
+     "11.4 kg per second",
+     ["8.4 kg per second", "10.5 kg per second", "3.0 kg per second"],
+     "Refrigerant flow is 210/(240 - 100) = 1.5 kg/s. Actual compression takes 1.5 × 35/0.70 = 75 kW. The condenser rejects 210 + 75 = 285 kW, which needs 285/(4.18 × 6) = 11.4 kg/s. Using ideal compressor work gives 10.5 kg/s.",
+     "F058 d41 Section 6.2, refrigeration and F055 L10 Compressor efficiency and d39 section 5.3.1"),
     ("Direct heat transfer between 600 and 300 K reservoirs is 60 kW. What's entropy generation?",
      "0.10 kW/K",
      ["0.20 kW/K", "0.30 kW/K", "0.05 kW/K"],
@@ -107,11 +107,11 @@ Q = [
      ["40.0 kJ", "55.5 kJ", "12.0 kJ"],
      "At constant temperature the ideal gas keeps PV constant. Work equals 40 ln(2) = 27.7 kJ.",
      "F051 d35 Section 4.3, isothermal expansion"),
-    ("Ideal compression requires 90 kJ/kg versus 120 kJ/kg for actual adiabatic compression. What's isentropic efficiency?",
-     "75% efficient",
-     ["25% efficient", "33% efficient", "67% efficient"],
-     "For matched inlet and outlet pressure conditions, divide ideal compressor work by actual work. The ratio is 90/120.",
-     "F055 L10 Compressor efficiency and d39 section 5.3.1"),
+    ("Nitrogen at 2.0 kg/s is compressed from 100 to 900 kPa in two stages of equal pressure ratio. Gas enters each stage at 300 K. Cp is 1.04 kJ/(kg·K), the heat capacity ratio is 1.4 and each stage is 80% isentropically efficient. What total shaft power is needed?",
+     "575 kW",
+     ["288 kW", "460 kW", "681 kW"],
+     "Each stage has a pressure ratio of 3, so the ideal temperature ratio is 3^(0.4/1.4) = 1.369 and the ideal rise is 110.6 K. The actual rise is 110.6/0.80 = 138.3 K. Two stages take 2 × 2.0 × 1.04 × 138.3 = 575 kW. A single stage without intercooling would take 681 kW.",
+     "F055 L10 Compressor efficiency and d39 section 5.3.1 and F056 L10 Reversible ideal-gas temperature relation"),
     ("A chiller has cooling COP 3.2. What's heating COP with full condenser recovery?",
      "4.2",
      ["2.2", "3.2", "5.2"],
@@ -128,11 +128,11 @@ Q = [
      ["4.7 L per mol", "3.15 L per mol", "4.6 L per mol"],
      "Compressibility factor is actual molar volume divided by ideal molar volume. Multiply 4 by 0.85.",
      "F036 d33 Section 3.2, real gas equation and d13 Chapter 27, molar Z relation"),
-    ("Liquid starts at 155°C and boils at 172°C. What subcooling remains after warming 6°C at constant pressure?",
-     "11°C",
-     ["17°C", "23°C", "6°C"],
-     "The outlet reaches 161°C. It still needs 172 - 161 = 11°C of sensible heating to reach saturation.",
-     "F040 therm PDF pp. 59–60, change of phase"),
+    ("Fire adds 900 kW to 8,000 kg of liquid at 40°C in a vessel. The relief valve holds a pressure at which the liquid boils at 110°C with latent heat 320 kJ/kg. Liquid Cp is 2.4 kJ/(kg·K). How long until a quarter of the liquid has vaporized?",
+     "37 minutes",
+     ["12 minutes", "25 minutes", "72 minutes"],
+     "The liquid is subcooled by 70 K, so warming takes 8,000 × 2.4 × 70 = 1,344,000 kJ. Vaporizing 2,000 kg takes 640,000 kJ. The total of 1,984,000 kJ at 900 kW takes 2,204 s, or 37 minutes. Warming alone takes 25 minutes, and boiling alone takes 12.",
+     "F040 therm PDF pp. 59–60, change of phase and F026 d16 Chapter 35, phase-change calculation steps"),
     ("An ideal mixture contains A with vapor pressure 120 kPa. At 75 kPa total, what's equilibrium yA/xA?",
      "1.60",
      ["0.625", "2.67", "0.375"],
@@ -163,4 +163,49 @@ Q = [
      ["16 kW", "64 kW", "100 kW"],
      "Minimum input occurs for reversible operation. Multiply 80 by the temperature lift of 60 K divided by 240 K.",
      "F064 d42 Section 6.4, reversed Carnot cycle"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(5.2/(95-84-5.2)*8.7/29*18,1), 4.8),  # THM-001
+    ((lambda x:round((.65-x)/(.36*x)*1.36*x/.65*100))(46/82), 52),  # THM-012
+    (round((210+210/140*35/.7)/(4.18*6),1), 11.4),  # THM-015
+    (round(2*2*1.04*300*(3**(.4/1.4)-1)/.8), 575),  # THM-022
+    (round((8000*2.4*70+2000*320)/900/60), 37),  # THM-026
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(5.2/(95-84-5.2)*8.7/29*18,1), 4.8),  # THM-001
+    ((lambda x:round((.65-x)/(.36*x)*1.36*x/.65*100))(46/82), 52),  # THM-012
+    (round((210+210/140*35/.7)/(4.18*6),1), 11.4),  # THM-015
+    (round(2*2*1.04*300*(3**(.4/1.4)-1)/.8), 575),  # THM-022
+    (round((8000*2.4*70+2000*320)/900/60), 37),  # THM-026
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(5.2/(95-84-5.2)*8.7/29*18,1), 4.8),  # THM-001
+    ((lambda x:round((.65-x)/(.36*x)*1.36*x/.65*100))(46/82), 52),  # THM-012
+    (round((210+210/140*35/.7)/(4.18*6),1), 11.4),  # THM-015
+    (round(2*2*1.04*300*(3**(.4/1.4)-1)/.8), 575),  # THM-022
+    (round((8000*2.4*70+2000*320)/900/60), 37),  # THM-026
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(5.2/(95-84-5.2)*8.7/29*18,1), 4.8),  # THM-001
+    ((lambda x:round((.65-x)/(.36*x)*1.36*x/.65*100))(46/82), 52),  # THM-012
+    (round((210+210/140*35/.7)/(4.18*6),1), 11.4),  # THM-015
+    (round(2*2*1.04*300*(3**(.4/1.4)-1)/.8), 575),  # THM-022
+    (round((8000*2.4*70+2000*320)/900/60), 37),  # THM-026
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (round(5.2/(95-84-5.2)*8.7/29*18,1), 4.8),  # THM-001
+    ((lambda x:round((.65-x)/(.36*x)*1.36*x/.65*100))(46/82), 52),  # THM-012
+    (round((210+210/140*35/.7)/(4.18*6),1), 11.4),  # THM-015
+    (round(2*2*1.04*300*(3**(.4/1.4)-1)/.8), 575),  # THM-022
+    (round((8000*2.4*70+2000*320)/900/60), 37),  # THM-026
 ]

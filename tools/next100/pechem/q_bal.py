@@ -10,11 +10,11 @@ Q = [
      ["180 kg per hour", "200 kg per hour", "350 kg per hour"],
      "If all 500 kg/h left at 10%, it would carry 50 kg/h of oil. The extra 90 requires 90/(0.70 - 0.10) = 150 kg/h.",
      "F005 L6 Separator balances and d49 introduction to distillation"),
-    ("Reactor throughput is 84 tons/day. Recycle equals 2.5 times fresh feed. What's the fresh rate?",
-     "24 tons per day",
-     ["33.6 tons per day", "50.4 tons per day", "60 tons per day"],
-     "Every ton of new feed brings 2.5 tons back. Divide total throughput by 3.5 to obtain fresh capacity.",
-     "F009 L9 Recycle ratio"),
+    ("Hydrogenation A + 2H₂ → C receives 50 kmol/h fresh A and 100 kmol/h fresh H₂. Reactor feed needs 4 mol H₂ per mole of A, and 80% of A converts per pass. All unreacted A and H₂ return without loss. What is the total reactor inlet flow?",
+     "313 kmol per hour",
+     ["188 kmol per hour", "250 kmol per hour", "463 kmol per hour"],
+     "With complete recycle, all 50 kmol/h of fresh A reacts. The reactor inlet therefore carries 50/0.80 = 62.5 kmol/h of A and 4 × 62.5 = 250 kmol/h of H₂. The total is 312.5 kmol/h. Leaving out recycled A gives only 250 kmol/h.",
+     "F009 L9 Recycle ratio and F012 L9 Single-pass and overall conversion"),
     ("Of 80 kg/h fresh reactant, 4 kg/h leaves in purge and 6 kg/h in product. What's overall conversion?",
      "87.5% conversion",
      ["92.5% conversion", "95.0% conversion", "83.3% conversion"],
@@ -35,11 +35,11 @@ Q = [
      ["120 kJ per kg", "180 kJ per kg", "90 kJ per kg"],
      "The average of the endpoint heat capacities is 2.5 kJ/(kg·K). Multiplying by 60 K gives 150 kJ/kg.",
      "F025 d16 Chapter 35, heat capacity at constant pressure"),
-    ("Stirring adds 65 kW to a lossless heater. What thermal input raises enthalpy flow by 210 kW?",
-     "145 kW",
-     ["275 kW", "210 kW", "80 kW"],
-     "For unchanged speed and elevation, shaft power and heater duty together supply the rise. Subtract 65 kW from 210 kW.",
-     "F029 d38 Section 5.2, control-volume energy equation"),
+    ("An evaporator concentrates 5,000 kg/h of solution from 10% to 25% solids. Feed at 60°C with Cp 4.0 kJ/(kg·K) boils at 100°C. A circulation pump adds 180 kW. Latent heats are 2,250 kJ/kg for the vapor and 2,100 for heating steam. Without heat losses, how much steam condenses?",
+     "3,287 kg per hour",
+     ["2,906 kg per hour", "3,595 kg per hour", "3,904 kg per hour"],
+     "Water evaporated is 5,000 × (1 - 0.10/0.25) = 3,000 kg/h. Heating the feed takes 800,000 kJ/h and evaporation takes 6,750,000 kJ/h. The pump supplies 180 × 3,600 = 648,000 kJ/h, so steam provides 6,902,000 kJ/h. Dividing by 2,100 gives 3,287 kg/h. Ignoring the pump gives 3,595 kg/h.",
+     "F029 d38 Section 5.2, control-volume energy equation and F002 L3 Important equations, steady material balance and F032 d16 Chapter 35, latent heat term"),
     # Form 2
     ("An evaporator concentrates 900 lb/h from 12% to 30% nonvolatile solids. What's the water removal rate?",
      "540 lb per hour",
@@ -51,11 +51,11 @@ Q = [
      ["18% escapes", "30% escapes", "12.5% escapes"],
      "The bypass carries 20% of the original grit. The filter passes another 10% of the remaining 80%, or eight percentage points.",
      "F006 L6 Splitting point and mixer balances"),
-    ("A splitter purges 60% of a 7 mol% inert gas mixture. What's the return concentration?",
-     "7 mol% inert",
-     ["2.8 mol% inert", "4.2 mol% inert", "17.5 mol% inert"],
-     "A splitter changes flow rates without separating species. Both streams retain the inlet mole fractions.",
-     "F010 L6 Component balance for splitting point"),
+    ("An ammonia loop receives 100 kmol/h of fresh gas containing 1 mol% argon, with nitrogen and hydrogen in a 1:3 ratio. Conversion is 20% per pass. All ammonia condenses. Argon leaves only in a purge gas containing 10 mol% argon. How much ammonia is produced?",
+     "45.0 kmol per hour",
+     ["49.5 kmol per hour", "90.0 kmol per hour", "9.9 kmol per hour"],
+     "Argon enters at 1 kmol/h, so the purge is 1/0.10 = 10 kmol/h and carries away 9 kmol/h of reactants. The other 99 - 9 = 90 kmol/h reacts. Four moles of N₂ + 3H₂ make two of ammonia, giving 45.0 kmol/h. The conversion per pass sets the recycle size, not the overall output.",
+     "F010 L6 Component balance for splitting point and F011 L7 Key points on impurity accumulation"),
     ("Each pass converts 50% of A. Recycling 80% of residual A gives what steady inlet for 60 mol/s fresh A?",
      "100 mol per second",
      ["120 mol per second", "150 mol per second", "75 mol per second"],
@@ -82,11 +82,11 @@ Q = [
      "With other energy terms negligible, input less work out and stream gain gives 240 - 35 - 180 = 25 kW.",
      "F030 d38 Section 5.2, rate of energy transfer"),
     # Form 3
-    ("Cake contains 35% water by mass. How much water accompanies each pound of dry solids?",
-     "0.54 lb",
-     ["0.35 lb", "0.65 lb", "1.86 lb"],
-     "A 100 lb batch contains 35 lb of water and 65 lb of solids. Dividing 35 by 65 gives 0.54.",
-     "F003 L3 Important equations, component balance"),
+    ("A dryer takes 1,000 kg/h of wet solids from 40% to 10% water, wet basis. Air humidity rises from 0.010 to 0.040 kg water per kg dry air. Inlet air occupies 0.87 m³ per kg dry air. What inlet fan capacity is needed?",
+     "9,667 m³ per hour",
+     ["8,700 m³ per hour", "7,250 m³ per hour", "5,220 m³ per hour"],
+     "Dry solids stay at 600 kg/h, so the product holds 600 × 0.10/0.90 = 66.7 kg/h of water. The air removes 400 - 66.7 = 333.3 kg/h. Each kilogram of dry air picks up 0.030 kg, so 11,111 kg/h is needed, or 9,667 m³/h. Taking 30% of the wet feed as evaporation gives only 8,700 m³/h.",
+     "F003 L3 Important equations, component balance and F002 L3 Important equations, steady material balance"),
     ("Inflow is 12 m³/h for five hours. Outflow is 9 m³/h for four. What's net accumulation?",
      "24 cubic meters",
      ["15 cubic meters", "12 cubic meters", "33 cubic meters"],
@@ -117,10 +117,10 @@ Q = [
      ["130 kJ per kg", "140 kJ per kg", "100 kJ per kg"],
      "With only stream enthalpy transfers, divide 3 × 80 + 2 × 180 kW by the combined 5 kg/s.",
      "F027 d38 Section 5.2, control-volume energy equation"),
-    ("Adiabatic reaction releases 360 kW. Outlet heat capacity rate totals 6 kW/K. What's the sensible rise?",
-     "60 K",
-     ["30 K", "90 K", "120 K"],
-     "With no work or other energy changes, the full release heats the outlet mixture. Divide 360 kW by 6 kW/K.",
+    ("Feed of 10 mol SO₂, 10 mol O₂ and 80 mol N₂ enters an adiabatic converter at 400°C. SO₂ + ½O₂ → SO₃ releases 98 kJ/mol SO₂ at 400°C, and 60% of the SO₂ reacts. Mean Cp in J/(mol·K) is 50 for SO₂, 32 for O₂, 31 for N₂ and 70 for SO₃. What is the outlet temperature?",
+     "577°C",
+     ["489°C", "693°C", "1,097°C"],
+     "Six moles of SO₂ react and release 6 × 98 = 588 kJ. The outlet holds 4 mol SO₂, 7 mol O₂, 80 mol N₂ and 6 mol SO₃, with total heat capacity 3,324 J/K. The rise is 588,000/3,324 = 177 K, so the outlet is 577°C. Assuming complete conversion gives 693°C.",
      "F031 d17 Chapter 36, energy balance by reaction enthalpy"),
     # Form 4
     ("Blending 12% and 42% syrup gives 22% by mass. What dilute-to-rich mass ratio works?",
@@ -143,11 +143,11 @@ Q = [
      ["7 mol per second", "3.5 mol per second", "10 mol per second"],
      "The stream carries 3 × 2 + 4 = 10 mol/s of oxygen atoms. Each oxygen molecule contributes two atoms.",
      "F016 L8 Key points, reactive balances"),
-    ("For 3A → 2B + C, B forms at 16 kmol/h. How fast is A consumed?",
-     "24 kmol per hour",
-     ["10.7 kmol per hour", "8 kmol per hour", "32 kmol per hour"],
-     "Every two moles of B require three of A. Multiply 16 by 3/2.",
-     "F020 d7 Chapter 11, rate of formation"),
+    ("2A → B + CO₂ releases 150 kJ per mole of A. A reactor vents CO₂ as it forms, at 3.0 m³/min measured at 300 K and 100 kPa. The jacket can remove 500 kW. What cooling margin or shortfall exists?",
+     "101 kW shortfall",
+     ["199 kW margin", "350 kW margin", "169 kW shortfall"],
+     "The vent carries 100 × 3.0/(8.314 × 300) = 0.1203 kmol/min of CO₂. Two moles of A react per mole of CO₂, so A disappears at 0.2406 kmol/min. That releases 0.2406 × 150,000/60 = 601 kW, which exceeds jacket capacity by 101 kW. A 1:1 mole ratio would wrongly show a 199 kW margin.",
+     "F020 d7 Chapter 11, rate of formation and F021 d17 Chapter 36, stoichiometric enthalpy change and d13 Chapter 27, ideal gas law"),
     ("Reference ΔH for A → B is -80 kJ/mol. Feed gains 15 and product 25 kJ/mol above reference. What's operating ΔH?",
      "-70 kJ per mol",
      ["-90 kJ per mol", "-40 kJ per mol", "-120 kJ per mol"],
@@ -163,4 +163,54 @@ Q = [
      ["0.45 kg per second", "0.55 kg per second", "0.40 kg per second"],
      "Each kilogram delivers 0.90 × 2,100 = 1,890 kJ. The required rate is 945/1,890 = 0.50 kg/s.",
      "F032 d16 Chapter 35, latent heat term and d38 section 5.2.3"),
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (50/.8*5, 312.5),  # BAL-003
+    (round((5000*4*40+3000*2250-180*3600)/2100,-1), 3290),  # BAL-008
+    ((99-(1/.1-1))*2/4, 45.0),  # BAL-011
+    (round((400-600/9)/.03*.87,-1), 9670),  # BAL-017
+    (round(400+6*98000/(4*50+7*32+80*31+6*70)), 577),  # BAL-024
+    (round(2*100*3/(8.314*300)*150000/60-500), 101),  # BAL-029
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (50/.8*5, 312.5),  # BAL-003
+    (round((5000*4*40+3000*2250-180*3600)/2100,-1), 3290),  # BAL-008
+    ((99-(1/.1-1))*2/4, 45.0),  # BAL-011
+    (round((400-600/9)/.03*.87,-1), 9670),  # BAL-017
+    (round(400+6*98000/(4*50+7*32+80*31+6*70)), 577),  # BAL-024
+    (round(2*100*3/(8.314*300)*150000/60-500), 101),  # BAL-029
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (50/.8*5, 312.5),  # BAL-003
+    (round((5000*4*40+3000*2250-180*3600)/2100), 3287),  # BAL-008
+    ((99-(1/.1-1))*2/4, 45.0),  # BAL-011
+    (round((400-600/9)/.03*.87), 9667),  # BAL-017
+    (round(400+6*98000/(4*50+7*32+80*31+6*70)), 577),  # BAL-024
+    (round(2*100*3/(8.314*300)*150000/60-500), 101),  # BAL-029
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (50/.8*5, 312.5),  # BAL-003
+    (round((5000*4*40+3000*2250-180*3600)/2100), 3287),  # BAL-008
+    ((99-(1/.1-1))*2/4, 45.0),  # BAL-011
+    (round((400-600/9)/.03*.87), 9667),  # BAL-017
+    (round(400+6*98000/(4*50+7*32+80*31+6*70)), 577),  # BAL-024
+    (round(2*100*3/(8.314*300)*150000/60-500), 101),  # BAL-029
+]
+
+# Keys of the multi-step items, recomputed from the stem data.
+CHECKS = [
+    (50/.8*5, 312.5),  # BAL-003
+    (round((5000*4*40+3000*2250-180*3600)/2100), 3287),  # BAL-008
+    ((99-(1/.1-1))*2/4, 45.0),  # BAL-011
+    (round((400-600/9)/.03*.87), 9667),  # BAL-017
+    (round(400+6*98000/(4*50+7*32+80*31+6*70)), 577),  # BAL-024
+    (round(2*100*3/(8.314*300)*150000/60-500), 101),  # BAL-029
 ]

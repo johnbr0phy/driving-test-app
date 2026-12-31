@@ -1,0 +1,2123 @@
+{
+  "bank": "data/pehvac-questions.json",
+  "sources": "tools/next100/pehvac/sources.md",
+  "items": {
+    "PEHVAC-LOD-004": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Central supply flow is sized on the coincident peak of the zones when the system peak is simultaneous.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "EndDay, coincident sizing",
+          "quote": "If the user has specified \\emph{coincident} system sizing then: \\emph{DesCoolVolFlow\\(_{sys}\\)} = \\emph{$\\rho$\\(_{air}\\)} *\\emph{CoinCoolMassFlow\\(_{sys}\\)}"
+        },
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        },
+        {
+          "claim": "Duct leakage uses part of the fan flow, so delivered flow is the remainder.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Common Fan System Problems, leakage",
+          "quote": "Depending on the length of the duct system, leakage can account for a significant portion of a fan’s capacity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "118800/(1.08*20)",
+          "result": "5,500",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "explanation"
+        },
+        {
+          "expression": "(43200+75600)/(1.08*(75-55))/0.9",
+          "places": 0,
+          "result": "6,111",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "8526c7eb64f5ea88a7a8aeb2a989d8ba57fdf0aff430afa74a89049ef7c7285e",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Reworded to one variable-volume fan, so flow shifts between zones and the coincident 4 p.m. load governs: 118,800/21.6/0.9 = 6,111 cfm. The coincident sizing passage now applies. 7,222 sums zone peaks that never coincide, 5,000 uses the morning, and 5,500 ignores leakage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    },
+    "PEHVAC-LOD-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "The zone heat balance adds infiltration to surface, internal and system heat flows.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/basis-for-the-zone-and-air-system-integration.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air heat balance terms",
+          "quote": "= heat transfer due to infiltration of outside air"
+        },
+        {
+          "claim": "Heat flows through wall and glass add as parallel paths.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "16.4, parallel thermal resistance",
+          "quote": "the total heat flow is made up of the heat flow in the two parallel paths"
+        },
+        {
+          "claim": "One kilowatt is about 3,412 Btu/h.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, British thermal unit per hour",
+          "quote": "British thermal unitIT per hour (BtuIT/h) watt (W) 2.930 711 E-01"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(2200-300)*0.08+300*0.45",
+          "result": "287",
+          "unit": "Btu/(h·°F)",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1900*0.08+300*0.45+1.08*200)*(70-5)",
+          "result": "32,695",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1900*0.08+300*0.45+1.08*200)*(70-5)-3*3412",
+          "result": "22,459",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "658c151aac8bda781108311a4a1e47e24995ae1e1f85311418d66b12ce27c876",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "The question now asks for output with the lights on, so their 10,236 Btu/h must be credited: 503x65 - 10,236 = 22,459 Btu/h. 32,695 is no longer defensible because it ignores a stated live gain; 24,019 uses gross wall area and 8,419 omits infiltration. The zone balance and parallel path passages support it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/basis-for-the-zone-and-air-system-integration.tex": "3cefcad62c2b40e63cef853904e597acd2bdb291813588dc94cf6cbaf44aad1f",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html": "cb4aa1c6ff6d00ce2961524f35db990d223367490dac3f2e574d243e3e83a227",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-LOD-015": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Cool dedicated outdoor air offsets part of the room sensible load.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "DOAS Control Strategy, ColdSupplyAir",
+          "quote": "In this case the DOAS can handle part of the sensible zone cooling load as well as meet part or all of the latent load."
+        },
+        {
+          "claim": "The zone heat balance adds infiltration to surface, internal and system heat flows.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/basis-for-the-zone-and-air-system-integration.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air heat balance terms",
+          "quote": "= heat transfer due to infiltration of outside air"
+        },
+        {
+          "claim": "A liquid stream's temperature change is its heat rate divided by mass flow and specific heat.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller, evaporator temperatures",
+          "quote": "EvapDeltaTemp = QEvaporator/EvapMassFlowRate/CPwater"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.08*120*(95-75)",
+          "result": "2,592",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.08*300*(75-52)",
+          "result": "7,452",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "28000+2592-7452",
+          "result": "23,140",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "(28000+2592-7452)/(500*5)",
+          "places": 1,
+          "result": "9.3",
+          "unit": "gpm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f2a8e0dd38052752cc829f4be5c0e28c2cff79eaf4172f462c17ec67095a22d1",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Zone balance: 28,000 + 1.08x120x20 - 1.08x300x23 = 23,140 Btu/h, over 500x5 gives 9.26 gpm. The DOAS passage supports crediting cool dedicated air and the zone balance supports adding infiltration, which the stem says is excluded. 8.2 drops infiltration, 12.2 drops the DOAS credit, 15.2 adds it as a load.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/basis-for-the-zone-and-air-system-integration.tex": "3cefcad62c2b40e63cef853904e597acd2bdb291813588dc94cf6cbaf44aad1f",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf"
+      }
+    },
+    "PEHVAC-LOD-018": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Latent gain from people is counted separately from their sensible gain.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-003/zone-internal-gains.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Heat Gain from People",
+          "quote": "LatentGain = MetabolicRate - SensibleGain"
+        },
+        {
+          "claim": "Outdoor and supply air each move moisture at mass flow times the humidity ratio difference from the room.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone moisture balance, last two terms",
+          "quote": "{{\\dot m}_{\\inf }}\\left( {{W_\\infty } - W_z^t} \\right) + {{\\dot m}_{sys}}\\left( {{W_{\\sup }} - W_z^t} \\right)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160*205",
+          "result": "32,800",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "4840*200*15*(0.0145-0.0095)",
+          "result": "72,600",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "160*205+4840*200*15*(0.0145-0.0095)",
+          "result": "105,400",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ef141e80be5640f9507000bafe6d09c9b3892ec22a2c42260bdf726157565ee8",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Occupant latent 160x205 = 32,800 plus 4,840x3,000x0.005 = 72,600 gives 105,400 Btu/h. The stem fixes ventilation per seat, so 3,000 cfm is unambiguous. The moisture balance supports flow times humidity ratio difference. 90,880 scales air with attendance, 113,600 counts all seats as occupied, 144,600 includes sensible heat.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-003/zone-internal-gains.tex": "8a3bcf70f4e707aefd73e8cc86dbf00f2a33f472aade259b24b7061889662266",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex": "d3aa5d1f22ad0c5faca0c889231bee481dfcadf720e51c935a0d0675e985060b"
+      }
+    },
+    "PEHVAC-AIR-002": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Mixed air state is the flow-weighted mean of outdoor and return air.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed air temperature",
+          "quote": "\\emph{T\\(_{mix}\\)} = \\emph{T\\(_{outside}\\)} * \\emph{FracOA} + \\emph{SysCoolRetTemp(i)}(1 - \\emph{FracOA})"
+        },
+        {
+          "claim": "Specific volume per pound of dry air converts local volume flow and dry-air mass flow.",
+          "url": "https://raw.githubusercontent.com/psychrometrics/psychrolib/2.5.0/src/python/psychrolib.py",
+          "edition": "PsychroLib 2.5.0",
+          "locator": "GetMoistAirVolume",
+          "quote": "Return moist air specific volume given dry-bulb temperature, humidity ratio, and pressure."
+        },
+        {
+          "claim": "Total coil load is air mass flow times the enthalpy drop.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Total heat transfer, wet coil",
+          "quote": "{Q_{Total}} = {\\dot{m}_{air}} \\times (EnthAi{r_{Inlet}} - EnthAi{r_{Outlet}})"
+        },
+        {
+          "claim": "One ton is 12,000 Btu/h, or 3.517 kW.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, ton of refrigeration",
+          "quote": "ton of refrigeration (12 000 BtuIT/h) watt (W) 3.516 853 E+03"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2840/14.2",
+          "result": "200",
+          "unit": "lb/min",
+          "target": "explanation"
+        },
+        {
+          "expression": "9450/13.5",
+          "result": "700",
+          "unit": "lb/min",
+          "target": "explanation"
+        },
+        {
+          "expression": "(200*(39.0-22.5)+700*(28.5-22.5))*60/12000",
+          "result": "37.5",
+          "unit": "tons",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "2cef1b8fa5cb9c737e65f04fa1f552611961ac8be2b9fc3f53eab03ca1f2df8b",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Separate specific volumes give 200 and 700 lb/min; (200x16.5+700x6)x60/12,000 = 37.5 tons. The coil passage gives flow times enthalpy drop, and mass weighting applies to enthalpy as to temperature. 27.0 ignores the outdoor state, 50.6 uses an unweighted mean, 63.8 swaps the streams.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224",
+        "https://raw.githubusercontent.com/psychrometrics/psychrolib/2.5.0/src/python/psychrolib.py": "ad3d584d35927b6318a374e44f9c51e45f336368f3531875de2585d1bc82cb40",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex": "bf94c0478190205a8ef0e59762aa882e266415bd58f992293a41c86b2e48ad44",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-AIR-012": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        },
+        {
+          "claim": "Specific volume per pound of dry air converts local volume flow and dry-air mass flow.",
+          "url": "https://raw.githubusercontent.com/psychrometrics/psychrolib/2.5.0/src/python/psychrolib.py",
+          "edition": "PsychroLib 2.5.0",
+          "locator": "GetMoistAirVolume",
+          "quote": "Return moist air specific volume given dry-bulb temperature, humidity ratio, and pressure."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.245*(76-56)",
+          "result": "4.9",
+          "unit": "Btu",
+          "target": "explanation"
+        },
+        {
+          "expression": "72000/4.9",
+          "places": 0,
+          "result": "14,694",
+          "format": "grouped-en",
+          "unit": "lb/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "72000/(0.245*(76-53-3))*16.1/60",
+          "places": 0,
+          "result": "3,943",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "155a388f1e4b3c7d4ca948dd4640aad6ad9d7172cb4c0e8c05f14389901c1981",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Supply reaches the room at 56 F, so 72,000/(0.245x20) = 14,694 lb/h, and at 16.1 ft3/lb that is 3,943 cfm. The zone flow equation uses sensible load only. 3,333 uses the sea-level 1.08, 4,639 deducts the 3 F twice, 5,257 adds latent load.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://raw.githubusercontent.com/psychrometrics/psychrolib/2.5.0/src/python/psychrolib.py": "ad3d584d35927b6318a374e44f9c51e45f336368f3531875de2585d1bc82cb40"
+      }
+    },
+    "PEHVAC-HUM-003": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        },
+        {
+          "claim": "The zone moisture balance includes internal releases, infiltration and the supply air.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone moisture balance",
+          "quote": "The transient air mass balance equation for the change in the zone humidity ratio = sum of internal scheduled latent loads + infiltration + system + multizone airflows + convection to the zone surfaces"
+        },
+        {
+          "claim": "Outdoor and supply air each move moisture at mass flow times the humidity ratio difference from the room.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone moisture balance, last two terms",
+          "quote": "{{\\dot m}_{\\inf }}\\left( {{W_\\infty } - W_z^t} \\right) + {{\\dot m}_{sys}}\\left( {{W_{\\sup }} - W_z^t} \\right)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "46080/(0.24*(72-56))",
+          "result": "12,000",
+          "format": "grouped-en",
+          "unit": "lb/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.0092-(60*0.40+1500*(0.0132-0.0092))/12000",
+          "result": "0.0067",
+          "unit": "lb/lb dry air",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ca7dd9745ed39948e15c6a8e5808193246721b77df39c834b3fa05d90d6f3202",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Sensible load fixes 12,000 lb/h; moisture is 24 + 6 = 30 lb/h, so supply is 0.0092 - 0.0025 = 0.0067. The cited zone moisture balance contains exactly these terms. 0.0072 omits infiltration, 0.0117 has the wrong sign, 0.0087 omits people.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex": "d3aa5d1f22ad0c5faca0c889231bee481dfcadf720e51c935a0d0675e985060b"
+      }
+    },
+    "PEHVAC-HUM-006": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Mixed humidity ratio is the flow-weighted mean of outdoor and return humidity ratios.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed air humidity ratio",
+          "quote": "\\emph{W\\(_{mix}\\)} = \\emph{W\\(_{outside}\\)} * \\emph{FracOA} + \\emph{SysCoolRetHumRat (i)}(1 - \\emph{FracOA})"
+        },
+        {
+          "claim": "Water added to the air equals air mass flow times the humidity ratio rise.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/air-system-humidifiers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Water addition rate",
+          "quote": "the water addition rate needed to meet the humidity setpoint"
+        },
+        {
+          "claim": "A pound holds 7,000 grains.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, grain",
+          "quote": "grain (gr) kilogram (kg) 6.479 891 E-05"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.30*12+0.70*50",
+          "result": "38.6",
+          "unit": "grains/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "(54-38.6)*45000/7000",
+          "result": "99",
+          "unit": "lb/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "(54-38.6)*45000/7000/0.90",
+          "result": "110",
+          "unit": "lb/h of steam",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "bf275298ee710b4cc5cdf3c62cd7867a8077a3975eed6040cddd9ed4fbeb64ef",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "The question now asks for steam generation rate, so the 10% condensed must be included: 15.4x45,000/7,000/0.9 = 110 lb/h. 99 is only the steam absorbed, 90 humidifies outdoor air alone, 29 starts from return air. The mixing and water addition passages support the steps.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/air-system-humidifiers.tex": "b1b3eecfa1d155bd89581cd33e70bbe7dd2337de080b08f7891be56fd8bee600",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-HUM-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Moisture removed from process air enters the regeneration air.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/heat-exchangers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Balanced flow desiccant exchanger",
+          "quote": "The process air stream outlet humidity ratio and temperatures are calculated based on a simple heat and moisture balance."
+        },
+        {
+          "claim": "Outdoor and supply air each move moisture at mass flow times the humidity ratio difference from the room.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone moisture balance, last two terms",
+          "quote": "{{\\dot m}_{\\inf }}\\left( {{W_\\infty } - W_z^t} \\right) + {{\\dot m}_{sys}}\\left( {{W_{\\sup }} - W_z^t} \\right)"
+        },
+        {
+          "claim": "Mixed humidity ratio is the flow-weighted mean of outdoor and return humidity ratios.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed air humidity ratio",
+          "quote": "\\emph{W\\(_{mix}\\)} = \\emph{W\\(_{outside}\\)} * \\emph{FracOA} + \\emph{SysCoolRetHumRat (i)}(1 - \\emph{FracOA})"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12000*(0.0120-0.0080)",
+          "result": "48",
+          "unit": "lb/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.0270-0.0120",
+          "result": "0.0150",
+          "unit": "lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "12000*(0.0120-0.0080)/(0.0270-0.0120)",
+          "result": "3,200",
+          "format": "grouped-en",
+          "unit": "dry lb/h",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "625e794237b9d1d10e66cb132b98faef914428d768e7e5815625d0f6a72d8ff9",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Overall water removal is 12,000x0.004 = 48 lb/h regardless of the bypass split, and each regeneration pound takes 0.015, giving 3,200 lb/h. The heat and moisture balance passage supports the transfer. 1,600 halves the duty for bypass again, 6,400 dries the whole stream, 1,778 ignores entering moisture.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/heat-exchangers.tex": "8ced2c70699cf0ca2ad1601d95e067ccb7581927bd3ca6257a57c60cf89448e9",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/integrated-solution-manager/moisture-predictor-corrector.tex": "d3aa5d1f22ad0c5faca0c889231bee481dfcadf720e51c935a0d0675e985060b",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224"
+      }
+    },
+    "PEHVAC-DCT-005": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        },
+        {
+          "claim": "A contaminant area is exhausted at more than its supply so that air flows inward.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/appenb.pdf",
+          "edition": "EPA Building Air Quality, Appendix B",
+          "locator": "Exhausts, Exhaust Fans, and Pressure Relief",
+          "quote": "For successful confinement and exhaust of identifiable sources, the exhausted area must be maintained at a lower overall pressure than surrounding areas."
+        },
+        {
+          "claim": "Exhaust in excess of supply is made up by inward leakage.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/appenb.pdf",
+          "edition": "EPA Building Air Quality, Appendix B",
+          "locator": "HVAC outdoor air intake",
+          "quote": "If more air is exhausted than is introduced through the outdoor air intake, then outdoor air will enter the building at any leakage sites in the shell."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6000*8/60",
+          "result": "800",
+          "unit": "cfm",
+          "target": "explanation"
+        },
+        {
+          "expression": "27000/(1.08*20)",
+          "result": "1,250",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "explanation"
+        },
+        {
+          "expression": "27000/(1.08*20)+150",
+          "result": "1,400",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "47f5a7983ecd5f1fb43bba27c3711f07cc4a9e0e1e63a71f283745b0fc406b8d",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Air change needs 800 cfm and cooling 1,250 cfm, so supply is 1,250 and total exhaust is 1,400 cfm, above the 900 cfm hood. The EPA text supports exhausting more than supply. 950 uses the air change flow, 1,100 reverses the offset, 1,250 omits it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://www.epa.gov/sites/default/files/2014-08/documents/appenb.pdf": "5beae053be98bcf1b308e770f8c84430d354871c14accb9cd75662fab298eafc"
+      }
+    },
+    "PEHVAC-DCT-012": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Path pressure loss is the sum of its component losses.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, system curve",
+          "quote": "the system curve is calculated by adding the losses of each system component (dampers, ducts, baffles, filters, tees, wyes, elbows, grills, louvers, etc.)"
+        },
+        {
+          "claim": "A fitting loses its coefficient times velocity pressure, which varies with velocity squared.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, component pressure loss",
+          "quote": "C = loss coefficient for the component V = velocity in feet per minute ρ = density of the airstream (0.075 pounds per cubic foot at standard conditions)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180/100*0.09",
+          "result": "0.162",
+          "unit": "inches",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1600/4005)*(1600/4005)",
+          "places": 3,
+          "result": "0.160",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.6*(1600/4005)*(1600/4005)",
+          "places": 3,
+          "result": "0.415",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "180/100*0.09+2.6*(1600/4005)*(1600/4005)+0.80+0.05+1.00",
+          "places": 2,
+          "result": "2.43",
+          "unit": "inches of water",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "186418e6bb50fe9a867e269ce7f8f0446f8a19ad89935d3bd4b8b597cad00f92",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "0.162 + 2.6x(1,600/4,005)^2 + 0.80 + 0.05 + 1.00 = 2.427 inches. DOE states that component losses add and gives the loss coefficient relation. The dirty filter governs 'all conditions'. 1.88 uses the clean filter, 2.01 omits fittings, 3.05 scales velocity pressure linearly.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    },
+    "PEHVAC-DCT-016": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Path pressure loss is the sum of its component losses.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, system curve",
+          "quote": "the system curve is calculated by adding the losses of each system component (dampers, ducts, baffles, filters, tees, wyes, elbows, grills, louvers, etc.)"
+        },
+        {
+          "claim": "A fitting loses its coefficient times velocity pressure, which varies with velocity squared.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, component pressure loss",
+          "quote": "C = loss coefficient for the component V = velocity in feet per minute ρ = density of the airstream (0.075 pounds per cubic foot at standard conditions)"
+        },
+        {
+          "claim": "A lower-loss branch takes too much air unless a damper adds loss to match the other branch.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Common fan system problems, branch flow",
+          "quote": "this branch may provide a low resistance flow path that robs airflow from other delivery points"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.2*0.10+1.9*0.14+0.08",
+          "result": "0.466",
+          "unit": "inches",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.4*0.12+0.9*0.10+0.05",
+          "result": "0.188",
+          "unit": "inches",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1.2*0.10+1.9*0.14+0.08)-(0.4*0.12+0.9*0.10+0.05)",
+          "places": 2,
+          "result": "0.28",
+          "unit": "inches of water",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "c518c299f970942f86672ff7c40ae812f99290d6c304b8f76c713c6bcb4dfb16",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Loss coefficients, velocity pressures and diffuser losses are now named with units. 0.466 - 0.188 = 0.278 inches, supported by the DOE component loss text. 0.07 compares straight duct only, 0.25 leaves out diffusers, 0.47 is all of path A. Long at 59 words but unambiguous.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    },
+    "PEHVAC-PIP-001": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Closed-loop pump head is set by friction, not by elevation.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Section 1, System Types",
+          "quote": "In closedloop systems, the frictional losses of system piping and equipment are the predominant pump load."
+        },
+        {
+          "claim": "Pressure and head convert through the liquid's weight per volume.",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+          "edition": "OpenStax University Physics 1, 14.1",
+          "locator": "Equation 14.4",
+          "quote": "The pressure at a depth in a fluid of constant density is equal to the pressure of the atmosphere plus the pressure due to the weight of the fluid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9.1*144/62.4",
+          "result": "21",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "22+6+9.1*144/62.4",
+          "result": "49",
+          "unit": "ft of water",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "1e53be23ddb3c1a288665c506ceeaee8a9632791b7b3066bbbd8a3fca5bf4b46",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Branch B needs 6 + 9.1x144/62.4 = 27 ft against 24 ft in A, so head is 22 + 27 = 49 ft. The DOE text says closed cooling loops do not normally face static head and friction governs. 46 follows branch A, 73 adds both branches, 109 adds the 60 ft rise.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf": "e8975ae00a5d74bfb9f1512f8b2cd85a56359f61d8109bbb18bfdc6d3eb52eb4",
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure": "23147ec69c10249f3076147c057a699d607c1b86051090762b98ba9177139830"
+      }
+    },
+    "PEHVAC-PIP-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Flow is conserved at the decoupler, so return water supplies the shortfall.",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics",
+          "edition": "OpenStax University Physics 1, 14.5",
+          "locator": "Equation of continuity",
+          "quote": "The mass of fluid entering the pipe has to be equal to the mass of fluid leaving the pipe."
+        },
+        {
+          "claim": "Heat gained by the cold primary water equals heat lost by the warm return water, which gives a flow-weighted mix temperature.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+          "edition": "OpenStax University Physics 2, 1.4",
+          "locator": "Equation 1.6",
+          "quote": "the heat gained by the colder object must equal the heat lost by the hotter object, due to conservation of energy"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "520-400",
+          "result": "120",
+          "unit": "gpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "(400*42+(520-400)*56)/520",
+          "places": 1,
+          "result": "45.2",
+          "unit": "°F at the coils",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f464a99008d11aa7c544da196f037bb0caef61f392ad9c98eb9e698891dc15ac",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Return water supplies 120 of 520 gpm, so (400x42+120x56)/520 = 45.23 F. The new OpenStax calorimetry passage equates heat gained and lost, which gives the flow-weighted mean for one liquid. 42.0 ignores reverse flow, 49.0 is unweighted, 52.8 swaps the weights.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics": "f77354617c106c6a65d03e71b239e77b4073abe9e056386fc6b9b2989a4a41ae",
+        "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry": "d0f1092458781c0d7d3e78108311abb1c39581103536b4d7b43ff4e20ef30448"
+      }
+    },
+    "PEHVAC-SYS-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Cooling COP is heat removed divided by work.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps",
+          "edition": "OpenStax University Physics 2, 4.3",
+          "locator": "Equation 4.3",
+          "quote": "of a refrigerator is measured by the heat removed from the cold reservoir divided by the work done by the working substance cycle by cycle"
+        },
+        {
+          "claim": "Compressor work per pound is its enthalpy rise.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node52.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "MP 6.3",
+          "quote": "For processes that just have shaft work (compressors or turbines) the change in stagnation enthalpy is the shaft work."
+        },
+        {
+          "claim": "Actual work is ideal isentropic work divided by efficiency.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node85.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "Compressor adiabatic efficiency",
+          "quote": "for the compressor the ratio is the ideal work needed divided by the actual work required"
+        },
+        {
+          "claim": "An adiabatic expansion valve keeps enthalpy fixed when velocity changes are neglected, so the subcooled liquid enthalpy also enters the evaporator.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node52.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "MP 6.14",
+          "quote": "for a steady adiabatic flow with no shaft work done the Steady Flow Energy Equation yields constant stagnation enthalpy"
+        },
+        {
+          "claim": "Evaporator cooling per pound is the refrigerant enthalpy rise.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node52.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "MP 6.3",
+          "quote": "For processes that just have heat addition or rejection at constant pressure, the change in stagnation enthalpy is the heat addition or rejection."
+        },
+        {
+          "claim": "Liquid subcooling before the expansion valve changes cooling capacity.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-004/refrigeration-equipment.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Compressor performance, subcooling adjustment",
+          "quote": "Adjustments must be made to these rated values to reflect the actual subcooling and superheat conditions."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.32*14",
+          "result": "4.48",
+          "unit": "Btu/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "108-(42-0.32*14)",
+          "result": "70.48",
+          "unit": "Btu/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "(120-108)/0.75",
+          "result": "16",
+          "unit": "Btu/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "(108-(42-0.32*14))/((120-108)/0.75)",
+          "places": 2,
+          "result": "4.41",
+          "unit": "cooling COP",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "a3c9ab18f4f8be05f1f583dc2f9e949e52604fbb5435cc991af2ebeb2d3c20f7",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Valve inlet 42-4.48 = 37.52, effect 70.48, actual work 12/0.75 = 16, COP 4.405. The MIT notes come from a propulsion course, but I read them in context: MP 6.3 and 6.14 state the general steady-flow energy equation (shaft work or heat equals enthalpy change, constant enthalpy with neither), which holds for any fluid, and node 85 defines compressor efficiency as ideal over actual work. That ratio does not depend on the gas. 4.13 omits subcooling, 5.41 is heating COP, 5.87 uses ideal work.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps": "cbbc8ec0c356d99e4e234023ecc54a28b3a135514342ed79224fc0fee4a15fad",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node52.html": "8ef97f27406bd01bd252dbcff434b53f25966d4aba0231673aed1c418de2d6bf",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node85.html": "97fb4a76614659648b20970bca2b3309ddbaa4002f02ed9f4047f1033d0c3796",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-004/refrigeration-equipment.tex": "f6415e2dcfe13acf0129f56abd953e4316acba39d1fa6dba9dc13f816b80185d"
+      }
+    },
+    "PEHVAC-SYS-014": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Mixed air must be colder than supply air by the fan temperature rise.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-004/setpoint-managers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed Air setpoint manager",
+          "quote": "subtracts the supply fan heat gain, and applies the result as the setpoint temperature at the mixed air node"
+        },
+        {
+          "claim": "A fan and motor in the airstream heat the air by their full input.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/air-system-fans.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Overview",
+          "quote": "If the motor and belt are in the air stream, waste heat from the motor and belt also acts to raise the air stream temperature."
+        },
+        {
+          "claim": "Mixed air state is the flow-weighted mean of outdoor and return air.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed air temperature",
+          "quote": "\\emph{T\\(_{mix}\\)} = \\emph{T\\(_{outside}\\)} * \\emph{FracOA} + \\emph{SysCoolRetTemp(i)}(1 - \\emph{FracOA})"
+        },
+        {
+          "claim": "One kilowatt is about 3,412 Btu/h.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, British thermal unit per hour",
+          "quote": "British thermal unitIT per hour (BtuIT/h) watt (W) 2.930 711 E-01"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12*3412",
+          "result": "40,944",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "40944/(1.08*10000)",
+          "places": 1,
+          "result": "3.8",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "55-40944/(1.08*10000)",
+          "places": 1,
+          "result": "51.2",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "(74-55+40944/(1.08*10000))/(74-48)*100",
+          "places": 0,
+          "result": "88",
+          "unit": "% outdoor air",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "c6a5284ffebe60e81dab0f2ee4b19e06c686ee673296b6203451489ccfccaf92",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Fan heat 40,944/(1.08x10,000) = 3.79 F, so mix is 51.21 F and the outdoor share (74-51.21)/26 = 87.7%. The setpoint manager passage subtracts the supply fan gain and the fan passage counts motor heat in the airstream. 73 ignores fan heat, 58 reverses it, 12 is the return share.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-004/setpoint-managers.tex": "f6fec3931184c795c2897e5a75d4223bb24c16015aa94cd0addb9353d9f134b2",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/air-system-fans.tex": "2a7f977640c901baf5e53ff25e99423b4fa9c4a49fec45a1327e4533b8dd0e03",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-SYS-021": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Humidity control can force a cold coil and reheat.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/hvac-controllers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Dual temperature and humidity control",
+          "quote": "If high humidity control is the limiting case then colder supply air will be delivered by the cooling coil to achieve proper dehumidification and some form of air reheat may be required to avoid overcooling of the zones"
+        },
+        {
+          "claim": "Reheat makes up the difference between available cooling and room load.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/air-system-distribution-terminals.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant volume single duct reheat",
+          "quote": "For zones with a smaller cooling load, a reheat coil is used to raise the temperature of the zone inlet air."
+        },
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.08*2000*(72-54)",
+          "result": "38,880",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.08*2000*(72-52-2)-18000",
+          "result": "20,880",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "1d691e06ce2ef5195b309483babbdbb36614281406ab4260f413d834bdba3612",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "At 54 F delivered, 2,000 cfm can remove 38,880 Btu/h against an 18,000 gain, leaving 20,880 Btu/h of reheat. The sources support reheat after cold dehumidifying supply. 25,200 forgets the fan rise, 38,880 ignores the room gain, 56,880 adds it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/hvac-controllers.tex": "9247bbd5d0ed567304d976b1dd5eff15c261e6058a598c06520715f1ca49e4a3",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/air-system-distribution-terminals.tex": "caea4f88f14656ddb0b0c22081c5cadb699306f4ae5093479c42f6634a741e2e",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498"
+      }
+    },
+    "PEHVAC-PLT-001": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Tower range is inlet minus outlet water temperature.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Variable speed tower variables",
+          "quote": "Tr is the range temperature (\\(^{\\circ}\\)C) which is the inlet water temperature minus the outlet water temperature"
+        },
+        {
+          "claim": "Evaporation carries the stated share of tower heat.",
+          "url": "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management",
+          "edition": "DOE FEMP Best Management Practice 10",
+          "locator": "Overview, evaporation",
+          "quote": "The primary function of the tower and the method that transfers heat from the cooling tower system to the environment."
+        },
+        {
+          "claim": "Blowdown equals evaporation divided by cycles minus one, less drift.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Concentration ratio method",
+          "quote": "{\\dot V_{blowdown,makeup}} = \\frac{{{{\\dot V}_{evaporation,makeup}}}}{{{R_{concentration}} - 1}} - {\\dot V_{drift,makeup}}"
+        },
+        {
+          "claim": "Makeup replaces evaporation, blowdown and drift.",
+          "url": "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management",
+          "edition": "DOE FEMP Best Management Practice 10",
+          "locator": "Overview, water balance",
+          "quote": "Make-Up = Evaporation + Blowdown + Drift"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200*500*(95-85)",
+          "result": "6,000,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80*6000000/1050",
+          "places": 0,
+          "result": "4,571",
+          "format": "grouped-en",
+          "unit": "lb/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80*6000000/1050/(8.33*60)",
+          "places": 2,
+          "result": "9.15",
+          "unit": "gpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80*6000000/1050/(8.33*60)/3",
+          "places": 2,
+          "result": "3.05",
+          "unit": "gpm",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.80*6000000/1050/(8.33*60)*4/3",
+          "places": 1,
+          "result": "12.2",
+          "unit": "gpm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f2d5d7f587b05e1aeceadd4f365f196a6ec8b8c25b1e739f3a6d9dfb48a22daa",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Recomputed evaporation 9.146 and blowdown 3.049 gpm, total 12.195. The explanation now prints 9.15 + 3.05 = 12.2, which adds up, and the blowdown equation supports one third at four cycles. 15.2 evaporates all heat, 11.4 adds a quarter, 9.1 omits blowdown.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex": "ec5e0a3159ed51cf56f81351092d01137387b0909cda62575eb265ade8d8a494",
+        "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management": "51e8f1a2494f3d8e33428787eb806c8d60c43db2b9c3fea4bd88ca2e050fd001"
+      }
+    },
+    "PEHVAC-PLT-005": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Tower range is inlet minus outlet water temperature.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Variable speed tower variables",
+          "quote": "Tr is the range temperature (\\(^{\\circ}\\)C) which is the inlet water temperature minus the outlet water temperature"
+        },
+        {
+          "claim": "Tower approach is leaving water temperature minus entering wet bulb.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Variable speed tower variables",
+          "quote": "Approach is the approach temperature (\\(^{\\circ}\\)C) which is equal to the outlet water temperature minus the inlet air wet-bulb temperature"
+        },
+        {
+          "claim": "Condenser heat is evaporator load plus compressor power.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller, condenser balance",
+          "quote": "QCondenser = Power + QEvaporator"
+        },
+        {
+          "claim": "A liquid stream's temperature change is its heat rate divided by mass flow and specific heat.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller, evaporator temperatures",
+          "quote": "EvapDeltaTemp = QEvaporator/EvapMassFlowRate/CPwater"
+        },
+        {
+          "claim": "One kilowatt is about 3,412 Btu/h.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, British thermal unit per hour",
+          "quote": "British thermal unitIT per hour (BtuIT/h) watt (W) 2.930 711 E-01"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400*(12000+0.65*3412)",
+          "result": "5,687,120",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "5687120/(500*1000)",
+          "places": 1,
+          "result": "11.4",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "97-400*(12000+0.65*3412)/(500*1000)-77",
+          "places": 1,
+          "result": "8.6",
+          "unit": "°F approach",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "19d7f3591262e073d20c3e9387783634a7af9e65ca3dab3671e6f3337367f183",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Heat rejected 400x(12,000+0.65x3,412) = 5,687,120 Btu/h gives an 11.37 F range, water at 85.63 F and approach 8.63 F. The tower text defines range and approach and the chiller text adds compressor power. 10.4 omits compressor heat, 11.4 is the range, 20.0 uses entering water.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/cooling-towers-and-evaporative-fluid-coolers.tex": "ec5e0a3159ed51cf56f81351092d01137387b0909cda62575eb265ade8d8a494",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-PLT-012": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Steam output is flow times steam minus feedwater enthalpy.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/steam15_benchmark.pdf",
+          "edition": "DOE Steam Tip Sheet 15",
+          "locator": "Table 1 note",
+          "quote": "Calculated from steam tables based on the difference between the enthalpies of saturated steam and feedwater."
+        },
+        {
+          "claim": "Fuel input is boiler load divided by thermal efficiency.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/boilers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Theoretical fuel use",
+          "quote": "TheoreticalFuelUse = \\frac{{BoilerLoad}}{{NominalThermalEfficiency}}"
+        },
+        {
+          "claim": "Combustion air is the stoichiometric amount per unit of fuel.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/steam4_boiler_efficiency.pdf",
+          "edition": "DOE Steam Tip Sheet 4",
+          "locator": "Combustion Efficiency",
+          "quote": "Given complete mixing, a precise or stoichiometric amount of air is required to completely react with a given quantity of fuel."
+        },
+        {
+          "claim": "Excess air is added to the stoichiometric amount.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/steam4_boiler_efficiency.pdf",
+          "edition": "DOE Steam Tip Sheet 4",
+          "locator": "Combustion Efficiency",
+          "quote": "additional or “excess” air must be supplied to completely burn the fuel"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5000*(1190-150)",
+          "result": "5,200,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "5200000/0.80",
+          "result": "6,500,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "6500*9.6*1.15",
+          "result": "71,760",
+          "format": "grouped-en",
+          "unit": "ft³/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "5000*(1190-150)/0.80/1000*9.6*1.15/60",
+          "result": "1,196",
+          "format": "grouped-en",
+          "unit": "cfm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "1d9cd10a243c3f6f2b0ee2c2614ca713f0fd4903ea924384a840247a9eb047c7",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Fuel is 5,000x1,040/0.80/1,000 = 6,500 ft3/h; times 9.6x1.15/60 is 1,196 cfm. The boiler text divides load by efficiency and Tip Sheet 4 adds excess to stoichiometric air. 765 multiplies by efficiency, 957 ignores it, 1,040 omits excess air.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/steam15_benchmark.pdf": "b942a713e65a0e12bcbac4aabcf15ad226c9c9dc693992246cbf00dec3524c61",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/boilers.tex": "b5d8ac251cfc288c1143ead9f59b67d278c42d320d8791a1f61308c874e568f0",
+        "https://www.energy.gov/sites/default/files/2014/05/f16/steam4_boiler_efficiency.pdf": "6ab24cffb4e9fa853a5646a39b319e19389c123931294a1d67af80ed840db91e"
+      }
+    },
+    "PEHVAC-HEX-003": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Chiller power is evaporator load divided by COP.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller",
+          "quote": "The chiller power is calculated from the load divided by the COP."
+        },
+        {
+          "claim": "One ton is 12,000 Btu/h, or 3.517 kW.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, ton of refrigeration",
+          "quote": "ton of refrigeration (12 000 BtuIT/h) watt (W) 3.516 853 E+03"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "480*3.517",
+          "places": 0,
+          "result": "1,688",
+          "format": "grouped-en",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "480*3.517/5.8",
+          "places": 0,
+          "result": "291",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "480*3.517/6.8",
+          "places": 0,
+          "result": "248",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "480*3.517/6.8+2*28-480*3.517/5.8",
+          "places": 0,
+          "result": "13",
+          "unit": "kW",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "267839ba6c11c3973bc7c38cd9fd8623ed5ff8860363556dbe6824c411b99fe2",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "1,688.2/5.8 = 291.1 kW against 1,688.2/6.8 + 56 = 304.3 kW, so one chiller wins by 13.2 kW. The source defines chiller power as load over COP, and the stem gives the two extra pumps. 15 counts one pump, 43 counts none, 56 compares pumps only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-HEX-005": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Heat lost by the hot stream equals heat gained by the cold stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "18.5.2, overall heat balance",
+          "quote": "write an overall heat balance between the two counterflowing streams"
+        },
+        {
+          "claim": "Counterflow duty is U times area times the log mean difference.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "18.5.2, counterflow heat transfer",
+          "quote": "we obtain a final expression for the total heat transfer for a counterflow heat exchanger"
+        },
+        {
+          "claim": "A log mean is the difference of the counterflow end differences divided by the logarithm of their ratio.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Log mean difference used in coil sizing",
+          "quote": "\\Delta {h_{lmd}} = \\frac{({h_{air,in}} - {h_{w,sat,out}}) - ({h_{air,out}} - {h_{w,sat,in}})}{log(\\frac{{h_{air,in}} - {h_{w,sat,out}}}{{h_{air,out}} - {h_{w,sat,in}}})}"
+        },
+        {
+          "claim": "Fouling resistance adds in series to the clean resistance.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html",
+          "edition": "MIT Unified Engineering Thermodynamics notes",
+          "locator": "16.4, series resistances",
+          "quote": "resistances are in series and sum to"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60*500*(100-60)",
+          "result": "1,200,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "160-1200000/(80*500)",
+          "result": "130",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "1/(1/250+0.001)",
+          "result": "200",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "1200000/(200*64.87)",
+          "places": 1,
+          "result": "92.5",
+          "unit": "ft²",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "c3ae5b57a82a69d3a1c79ac2738814f6c182322fb09899fbbd57f18e2d73915b",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Duty 1.2 million Btu/h, hot outlet 130 F, LMTD 10/ln(70/60) = 64.87 F, fouled U 1/(0.004+0.001) = 200, area 92.5 ft2. MIT 18.5.2 derives the counterflow result and 16.4 adds resistances in series. 74.0 ignores fouling, 103.2 uses parallel-flow ends, 60.0 uses the inlet difference.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html": "b7feea424ede23f84730fd1a14e4aee6cc407dc0c97b7cf648e8ed9b922d63cc",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex": "bf94c0478190205a8ef0e59762aa882e266415bd58f992293a41c86b2e48ad44",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html": "cb4aa1c6ff6d00ce2961524f35db990d223367490dac3f2e574d243e3e83a227"
+      }
+    },
+    "PEHVAC-HEX-012": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Cooling COP is heat removed divided by work.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps",
+          "edition": "OpenStax University Physics 2, 4.3",
+          "locator": "Equation 4.3",
+          "quote": "of a refrigerator is measured by the heat removed from the cold reservoir divided by the work done by the working substance cycle by cycle"
+        },
+        {
+          "claim": "Heat delivered at the condenser exceeds cooling by the work input.",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps",
+          "edition": "OpenStax University Physics 2, 4.3",
+          "locator": "Equation 4.4",
+          "quote": "of a heat pump is measured by the heat dumped to the hot reservoir divided by the work done to the engine on the working substance cycle by cycle"
+        },
+        {
+          "claim": "Condenser heat is evaporator load plus compressor power.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller, condenser balance",
+          "quote": "QCondenser = Power + QEvaporator"
+        },
+        {
+          "claim": "One ton is 12,000 Btu/h, or 3.517 kW.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, ton of refrigeration",
+          "quote": "ton of refrigeration (12 000 BtuIT/h) watt (W) 3.516 853 E+03"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30*12000",
+          "result": "360,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "30*12000*(1+1/3.0)",
+          "result": "480,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "600000-30*12000*(1+1/3.0)",
+          "result": "120,000",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "460563fe4a5161485dd3b69476ab5af32ef5be19eff896980510320f9d9caed7",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Condenser heat is 360,000x(1+1/3) = 480,000, leaving 120,000 Btu/h. The COP definition and condenser balance establish it, and the stem calls COP 3.0 a cooling COP. 240,000 ignores compressor heat, while 150,000 and 90,000 wrongly treat 3.0 as heating COP or size from the heating load.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps": "cbbc8ec0c356d99e4e234023ecc54a28b3a135514342ed79224fc0fee4a15fad",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-HEX-016": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Stored energy limits ice discharge.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/ice-thermal-storage.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Discharging limits",
+          "quote": "the discharge rate is limited to that required to completely deplete the ice in the tank"
+        },
+        {
+          "claim": "The tank also has a maximum discharge rate.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/ice-thermal-storage.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Discharging limits",
+          "quote": "The maximum discharge rate which the tank can deliver is calculated"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50+170+180+130",
+          "result": "530",
+          "unit": "ton-hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "460-250-180",
+          "result": "30",
+          "unit": "ton-hours unmet",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ad2578254647b11725bbfb41d5071060b51aee303141da37d498c344133d8a7d",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Ice demand is 50, 170, 210, 130; the 180-ton limit leaves 30 unmet in hour three, and 530 of 540 ton-hours are used, so storage never governs. The source states both limits. 10 is ice left over, 20 is total demand less storage, 50 adds the two shortfalls.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/ice-thermal-storage.tex": "7e703a97bd9037f9dd55d09f5d32c7fda01cc3a96c5f89a61fa8909ca571d6bf"
+      }
+    },
+    "PEHVAC-ROT-006": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Available suction head must exceed required head by the margin.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Centrifugal Pumps, Net Positive Suction Head",
+          "quote": "For satisfactory operation, the NPSHA margin over NPSHR must be provided by the system."
+        },
+        {
+          "claim": "Available suction head comes from the suction system's pressure, lift and friction.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Centrifugal Pumps, Net Positive Suction Head",
+          "quote": "the available system pressure (NPSHA) at the inlet, which is a function of the system and the flow rate"
+        },
+        {
+          "claim": "Suction pressure must stay above vapor pressure, so available head counts only pressure above vapor pressure.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Section 1, cavitation",
+          "quote": "Cavitation occurs when the static pressure in the pump drops below the vapor pressure of a fluid."
+        },
+        {
+          "claim": "Pressure and head convert through the liquid's weight per volume.",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+          "edition": "OpenStax University Physics 1, 14.1",
+          "locator": "Equation 14.4",
+          "quote": "The pressure at a depth in a fluid of constant density is equal to the pressure of the atmosphere plus the pressure due to the weight of the fluid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(12.2-0.82)*144/62.0",
+          "places": 1,
+          "result": "26.4",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "(12.2-0.82)*144/62.0-5-3",
+          "places": 1,
+          "result": "18.4",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "(12.2-0.82)*144/62.0-5-3-12-3",
+          "places": 1,
+          "result": "3.4",
+          "unit": "ft lower",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "2092d4ee60ee381cb95d9bf8a3dabfe92d2b9ce39df70f080377774dec8cb031",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "(12.2-0.82)x144/62 = 26.43 ft, less 5, 3 and 15 gives 3.43 ft. The added DOE cavitation passage states that liquid vaporizes below vapor pressure, which supports subtracting it. 5.3 omits vapor pressure, 6.4 omits the margin, 9.2 uses sea-level pressure.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf": "e8975ae00a5d74bfb9f1512f8b2cd85a56359f61d8109bbb18bfdc6d3eb52eb4",
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure": "23147ec69c10249f3076147c057a699d607c1b86051090762b98ba9177139830"
+      }
+    },
+    "PEHVAC-ROT-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "At constant efficiency, shaft power follows total pressure times airflow.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, Best Efficiency Point",
+          "quote": "Total Efficiency = Total Pressure x Airflow bhp x 6,362"
+        },
+        {
+          "claim": "System pressure loss varies with flow squared.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, duct resistance",
+          "quote": "The resistance of airflow through a duct is a function of the square of the velocity"
+        },
+        {
+          "claim": "Path pressure loss is the sum of its component losses.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, system curve",
+          "quote": "the system curve is calculated by adding the losses of each system component (dampers, ducts, baffles, filters, tees, wyes, elbows, grills, louvers, etc.)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(2.0+0.5)*1.2*1.2",
+          "result": "3.6",
+          "unit": "inches",
+          "target": "explanation"
+        },
+        {
+          "expression": "5.0*(12000/10000)*(2.5*1.2*1.2/2.0)",
+          "result": "10.8",
+          "unit": "shaft hp",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ff14368f43ac71155ea7e396b9cdf6e2b1bbc5353418997304cb04b1b60f7bf4",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "New system 2.5 inches at 10,000 cfm becomes 3.6 at 12,000, and power 5.0x1.2x3.6/2.0 = 10.8 hp at constant efficiency. The DOE efficiency equation and square law support it. 10.1 leaves the filter loss unscaled, 8.6 cubes flow without filters, 7.5 leaves pressure unscaled.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    },
+    "PEHVAC-ROT-013": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Parallel pump flows add, and the duty point stays on the system curve.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Multiple Pump Arrangements",
+          "quote": "Placing an additional pump on line adds flow to the system and shifts the operating point to the right along the system curve"
+        },
+        {
+          "claim": "Loop loss varies with flow squared.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf",
+          "edition": "DOE Improving Pumping System Performance, second edition",
+          "locator": "Section 1, dynamic losses",
+          "quote": "If the flow rate doubles, dynamic losses increase fourfold."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40*(400/300)*(400/300)",
+          "places": 0,
+          "result": "71",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*(600/300)*(600/300)",
+          "result": "160",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*200",
+          "result": "400",
+          "unit": "gpm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ec6d27d4197732c5fe0ba19d2d8860399bda5a32457a0073e92a3dd16dd4b116",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "System head at 400 gpm is 40x(4/3)^2 = 71.1 ft, matching two pumps at 200 gpm and 71 ft. The DOE text supports added flow along an unchanged system curve and square-law loss. 465 needs about 96 ft, 600 needs 160 ft, and at 300 the pumps develop far more than 40 ft.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/pump.pdf": "e8975ae00a5d74bfb9f1512f8b2cd85a56359f61d8109bbb18bfdc6d3eb52eb4"
+      }
+    },
+    "PEHVAC-REC-003": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Mixed air state is the flow-weighted mean of outdoor and return air.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Mixed air temperature",
+          "quote": "\\emph{T\\(_{mix}\\)} = \\emph{T\\(_{outside}\\)} * \\emph{FracOA} + \\emph{SysCoolRetTemp(i)}(1 - \\emph{FracOA})"
+        },
+        {
+          "claim": "Supply air flow equals the sensible load divided by specific heat and the supply-to-room temperature difference.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Zone air mass flow equation",
+          "quote": "The air flow rate corresponding to the load is just \\end{enumerate} \\begin{equation} {\\dot m_{sys}} = {Q_{sys}}/({C_{p,air}} \\cdot ({T_{in}} - {T_z}))"
+        },
+        {
+          "claim": "A liquid stream's temperature change is its heat rate divided by mass flow and specific heat.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller, evaporator temperatures",
+          "quote": "EvapDeltaTemp = QEvaporator/EvapMassFlowRate/CPwater"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.20*10+0.80*70",
+          "result": "58",
+          "unit": "°F",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.08*6000*37",
+          "result": "239,760",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.08*6000*(95-58)/(460*(180-160))",
+          "places": 1,
+          "result": "26.1",
+          "unit": "gpm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ab2ce0d99e1faeedebd20c2301ed82e5b41d6104be3653caf1bfc13129c0ae9b",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Mix 58 F, duty 1.08x6,000x37 = 239,760 Btu/h, over 460x20 gives 26.1 gpm. The mixing and stream heat balance passages support both steps. 17.6 heats from return air, 24.0 uses the water factor, 59.9 heats from outdoor air.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/system-design-loads-and-air-flow-rates.tex": "61aee8ece39020bd399731ed79e2c807c2145ea2d07df25a5c50af204c53e224",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/loop-equipment-sizing-and-other-design-data/zone-design-loads-and-air-flow-rates.tex": "2892f651a5a52d45c9f55f17584f7cd497f69656f6ee7d424d91fdf2cac94498",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf"
+      }
+    },
+    "PEHVAC-REC-006": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Bypass factor is leaving minus surface enthalpy over entering minus surface enthalpy.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Rated coil bypass factor",
+          "quote": "B{F_{rated}} = \\,\\frac{{{h_{out,rated}}\\,\\, - \\,{h_{ADP}}}}{{{h_{in,rated}}\\,\\, - \\,{h_{ADP}}}}"
+        },
+        {
+          "claim": "The sensible share compares dry cooling to the surface state with total cooling, and the remainder is latent.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Operating sensible heat ratio",
+          "quote": "SHR\\,\\, = \\,Min\\,\\left( {\\left( {\\frac{{{h_{Tin,wADP}}\\, - \\,{h_{ADP}}}}{{{h_{in}} - {h_{ADP}}}}} \\right),\\,\\,1} \\right)"
+        },
+        {
+          "claim": "Total coil load is air mass flow times the enthalpy drop.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Total heat transfer, wet coil",
+          "quote": "{Q_{Total}} = {\\dot{m}_{air}} \\times (EnthAi{r_{Inlet}} - EnthAi{r_{Outlet}})"
+        },
+        {
+          "claim": "One ton is 12,000 Btu/h, or 3.517 kW.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, ton of refrigeration",
+          "quote": "ton of refrigeration (12 000 BtuIT/h) watt (W) 3.516 853 E+03"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.82*(31.0-20.3)",
+          "places": 2,
+          "result": "8.77",
+          "unit": "Btu/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.82*0.244*(80-50)",
+          "places": 2,
+          "result": "6.00",
+          "unit": "Btu/lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "24000*0.82*((31.0-20.3)-0.244*(80-50))/12000",
+          "places": 1,
+          "result": "5.5",
+          "unit": "tons",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "c5637adca80aaa006efac50fd599b7de0ba693c122c6b892f0e99956bda78ea6",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "With 82% contact, total is 8.774 and sensible 0.82x0.244x30 = 6.002 Btu/lb; the 2.772 remainder at 24,000 lb/h is 5.54 tons. The coil text defines enthalpy bypass and the sensible share to the surface state. 6.8 ignores bypass, 12.0 is sensible, 17.5 is total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-001/coils.tex": "bf94c0478190205a8ef0e59762aa882e266415bd58f992293a41c86b2e48ad44",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-REC-019": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Recovered total cooling is supply mass flow times its enthalpy change.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/heat-exchangers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Total heat recovery rate",
+          "quote": "{\\dot{Q}_{Total}} = {\\dot{m}_{SupAir}}({h_{SupAirIn}} - {h_{SupAirOut}})"
+        },
+        {
+          "claim": "Chiller power is evaporator load divided by COP.",
+          "url": "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex",
+          "edition": "EnergyPlus Engineering Reference 26.2.0",
+          "locator": "Constant COP Chiller",
+          "quote": "The chiller power is calculated from the load divided by the COP."
+        },
+        {
+          "claim": "One ton is 12,000 Btu/h, or 3.517 kW.",
+          "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "edition": "NIST SP 811, Appendix B.8",
+          "locator": "Appendix B.8, ton of refrigeration",
+          "quote": "ton of refrigeration (12 000 BtuIT/h) watt (W) 3.516 853 E+03"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "36000*0.70*(40-28)",
+          "result": "302,400",
+          "format": "grouped-en",
+          "unit": "Btu/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "302400/12000",
+          "result": "25.2",
+          "unit": "tons",
+          "target": "explanation"
+        },
+        {
+          "expression": "25.2*0.65",
+          "places": 1,
+          "result": "16.4",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "36000*0.70*(40-28)/12000*0.65-2*2.4",
+          "places": 1,
+          "result": "11.6",
+          "unit": "kW saved",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "36405f27f1ec2ea5eb8d03c941e480947b5303a2e54b966e96f5391c006cd2d2",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Recovery 36,000x0.70x12 = 302,400 Btu/h = 25.2 tons, 16.38 kW avoided less 4.8 kW is 11.58 kW. The wheel heat rate passage and the ton conversion support it, and kW/ton is given. 14.0 charges one fan, 16.4 none, 18.6 assumes full effectiveness.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference-002/heat-exchangers.tex": "8ced2c70699cf0ca2ad1601d95e067ccb7581927bd3ca6257a57c60cf89448e9",
+        "https://raw.githubusercontent.com/NatLabRockies/EnergyPlus/v26.2.0/doc/engineering-reference/src/simulation-models-encyclopedic-reference/chillers.tex": "8c9e89375a83fba8928c2a74614000b4062d98026163652721f63797d5d34ebf",
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8": "104fbc650e2e9100c41266e5769651d84d0fc19e4b7d5a742d1fcde21f6accb6"
+      }
+    },
+    "PEHVAC-SUP-010": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "Equal annual amounts are discounted with the uniform present value factor.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf",
+          "edition": "NIST HB 135e2025",
+          "locator": "Section 3.2.2.1, Figure 3-1",
+          "quote": "factor is used to calculate the PV of a series of equal cash amounts"
+        },
+        {
+          "claim": "The preferred alternative has the lowest life-cycle cost.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf",
+          "edition": "NIST HB 135e2025",
+          "locator": "Life cycle cost method",
+          "quote": "choose the alternative with the lowest LCC"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(420000-350000)*0.12",
+          "result": "8,400",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "(8400-1500)*9.712",
+          "places": 0,
+          "result": "67,013",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "252000-180000-(8400-1500)*9.712",
+          "places": 0,
+          "result": "4,987",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "d1709bf75cefd97742fc0170804448b80f65cf2f2ba8e9b324aab83ecf866125",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "B's extra price 72,000 less (8,400-1,500)x9.712 = 67,013 leaves A cheaper by 4,987 dollars. NIST HB 135 supports the uniform factor and choosing the lowest life-cycle cost. 12,919 leaves service undiscounted, 9,581 ignores service, 31,500 ignores discounting.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf": "bf720c1427bf48cbe471d3acb752dbdfa4aa99f86330df32266ca1af387bf4ad"
+      }
+    },
+    "PEHVAC-SUP-022": {
+      "author": "harder-writer-pehvac",
+      "citations": [
+        {
+          "claim": "With quadratic resistance, fan power varies with the cube of flow.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Controlling fans, fan speed",
+          "quote": "speed has a linear relationship with airflow, a second-order relationship with pressure, and a third-order relationship with power"
+        },
+        {
+          "claim": "System pressure loss varies with flow squared.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE Improving Fan System Performance",
+          "locator": "Section 1, duct resistance",
+          "quote": "The resistance of airflow through a duct is a function of the square of the velocity"
+        },
+        {
+          "claim": "Simple payback is initial cost divided by constant annual savings.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf",
+          "edition": "NIST HB 135e2025",
+          "locator": "Section 6.4.1, Equation 6-13",
+          "quote": "the SPB can be computed as follows"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20*(1000+2000*0.8*0.8*0.8+1000*0.6*0.6*0.6)",
+          "result": "44,800",
+          "format": "grouped-en",
+          "unit": "kWh",
+          "target": "explanation"
+        },
+        {
+          "expression": "(80000-44800)*0.15",
+          "result": "5,280",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "18500/5280",
+          "places": 1,
+          "result": "3.5",
+          "unit": "years",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "d1f0273d4c7de2fde071d88912b6936aa5773cde68eb2c5bb5a8ffb0b7be9313",
+        "reviewer": "harder-reader-pehvac",
+        "reason": "Drive energy 20x(1,000+1,024+216) = 44,800 kWh against 80,000 saves 5,280 dollars, so payback is 3.50 years. The stem fixes quadratic resistance and constant efficiency, so the cited cube law applies. 4.5 uses the square, 7.7 scales linearly, 1.5 credits the whole energy bill.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28",
+        "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf": "bf720c1427bf48cbe471d3acb752dbdfa4aa99f86330df32266ca1af387bf4ad"
+      }
+    }
+  }
+}

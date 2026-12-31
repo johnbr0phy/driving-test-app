@@ -1,0 +1,2526 @@
+{
+  "bank": "data/pe-chemical-questions.json",
+  "sources": "tools/next100/pechem/sources.md",
+  "items": {
+    "PECHEM-BAL-003": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Reactor conversion is measured on the mixed reactor feed, fresh plus recycle.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "edition": "LearnChemE, Recycle mass balances, equations, read 2026-12-31",
+          "locator": "Important equations, single-pass conversion",
+          "quote": "Conversion in reactor (single-pass conversion) \\[reactor \\, conversion \\, = \\frac{F_{A,m} – F_{A,outlet}}{F_{A,m}}\\] where \\(F_{A,m}\\) = molar flowrate of reactant \\(A\\) in stream obtained by mixing fresh feed with recycle stream"
+        },
+        {
+          "claim": "Overall conversion compares fresh reactant with reactant leaving the process.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "edition": "LearnChemE, Recycle mass balances, equations, read 2026-12-31",
+          "locator": "Important equations, overall conversion",
+          "quote": "Overall conversion for a process with recycle \\[overall \\, conversion \\, = \\frac{F_{A0} -F_{A,f}}{F_{A0}}\\] where \\(F_{A0}\\) = molar flowrate of reactant \\(A\\) into process (fresh feed, mol/h), and \\(F_{A,f}\\) = molar flowrate of reactant \\(A\\) out of process (mol/h)"
+        },
+        {
+          "claim": "Balanced-equation coefficients fix the ratio of amounts reacting and forming.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, stoichiometric factors",
+          "quote": "The coefficients in the balanced equation are used to derive stoichiometric factors that permit computation of the desired quantity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50/0.8+4*50/0.8",
+          "result": "313",
+          "unit": "kmol per hour",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "50/0.80",
+          "result": "62.5",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*62.5",
+          "result": "250",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "62.5+250",
+          "result": "312.5",
+          "unit": "kmol/h",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c7c88c345e582054593357bfb7299a4539a7ada2592e88231d23ff656f893153",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 312.5. Single-pass conversion on the mixed feed (cited) with total recycle of A gives 62.5 A in and 250 H2. 188 uses stoichiometric H2, 250 skips recycled A, 463 counts fresh feed twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/": "c31ee1e53c8543de0c629a86602a56430ccd4a1fafb9f0cdbf46ec3203a22788",
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940"
+      }
+    },
+    "PECHEM-BAL-008": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "All solute in the feed leaves in the concentrated liquid.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/single-effect-evaporators/single-effect-evaporators-screencast/",
+          "edition": "LearnChemE, Single-effect evaporators, equations, read 2026-12-31",
+          "locator": "Important equations, mass balances",
+          "quote": "\\(x_f\\dot{m}_f = x_L\\dot{m}_L\\) \\(x_f\\) = mass fraction of solute in liquid feed \\(x_L\\) = mass fraction of solute in concentrated liquid leaving evaporator"
+        },
+        {
+          "claim": "Steam condensing without subcooling supplies its enthalpy of vaporization.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/single-effect-evaporators/single-effect-evaporators-screencast/",
+          "edition": "LearnChemE, Single-effect evaporators, equations, read 2026-12-31",
+          "locator": "Important equations, energy balance",
+          "quote": "\\(\\dot{Q} = \\dot{m}_s(H_s^V – H_s^L) = \\dot{m}_s\\Delta H_s^{vap}\\) \\(\\Delta H_s^{vap}\\) = enthalpy of vaporization of steam at temperature \\(T_s\\)"
+        },
+        {
+          "claim": "Shaft work added enters the steady energy balance beside heat added.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-reaction/energy-balances-with-reaction-screencasts/",
+          "edition": "LearnChemE, Energy balances with reaction, equations, read 2026-12-31",
+          "locator": "Important equations, energy balance",
+          "quote": "\\(\\dot{Q}\\) = heat added (J/s) \\(\\dot{W}_S\\) = shaft work added (J/s)"
+        },
+        {
+          "claim": "A warming step uses heat capacity and a phase change uses latent heat.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/",
+          "edition": "LearnChemE, Energy balances with phase changes, key points, read 2026-12-31",
+          "locator": "Key points",
+          "quote": "Sensible heat is the enthalpy change when temperature changes for single-phase systems (calculate using heat capacities). Latent heat is the enthalpy change associated with a phase change at constant temperature and pressure"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(5000*4*40+3000*2250-180*3600)/2100",
+          "result": "3,287",
+          "unit": "kg per hour",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5000*(1-0.10/0.25)",
+          "result": "3,000",
+          "unit": "kg/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5000*4*40",
+          "result": "800,000",
+          "unit": "kJ/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3000*2250",
+          "result": "6,750,000",
+          "unit": "kJ/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180*3600",
+          "result": "648,000",
+          "unit": "kJ/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "800000+6750000-648000",
+          "result": "6,902,000",
+          "unit": "kJ/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "7550000/2100",
+          "result": "3,595",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "92e3f93d754ca738ce3501622675f2b843af882e278eff577b323207d4d55d6f",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 3,286.7. The cited solute balance gives 3,000 kg/h vapor; sensible plus latent heat less 180 kW pump work, over 2,100, is the steam. 3,595 omits the pump, 3,904 adds it as a load, 2,906 omits feed heating.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/single-effect-evaporators/single-effect-evaporators-screencast/": "c551490f504c49331cb9a549262fdf7500e117c391b3cab0b0bb1e5f6f1f3326",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-reaction/energy-balances-with-reaction-screencasts/": "6427b0d28d832e492aa658c1eec898597b2dcdb8a0c11c0030d0f1b57acce891",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/": "e58223197216c096e055f1f4e47dd7f57e34f5f0575b6694e1126304664aeb6f"
+      }
+    },
+    "PECHEM-BAL-011": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "An inert passes through the reactor unchanged.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/purge-stream-in-a-system-with-recycle/purge-stream-in-a-system-with-recycle-screencasts/",
+          "edition": "LearnChemE, Purge stream in a system with recycle, equations, read 2026-12-31",
+          "locator": "Important equations, unreactive species and splitting point",
+          "quote": "For unreactive species \\(x_{i,2}\\,\\dot{n}_2 = x_{i,3}\\,\\dot{n}_3\\)"
+        },
+        {
+          "claim": "The purge and the recycle leave the splitting point with one composition.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/purge-stream-in-a-system-with-recycle/purge-stream-in-a-system-with-recycle-summary/",
+          "edition": "LearnChemE, Purge stream in a system with recycle, key points, read 2026-12-31",
+          "locator": "Key points, splitting point",
+          "quote": "streams after a splitting point are identical"
+        },
+        {
+          "claim": "At steady state the atoms fed leave in the product and purge.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/purge-stream-in-a-system-with-recycle/purge-stream-in-a-system-with-recycle-screencasts/",
+          "edition": "LearnChemE, Purge stream in a system with recycle, equations, read 2026-12-31",
+          "locator": "Important equations, overall atom balances",
+          "quote": "molar flow rate of atomic species in (stream 1) = molar flow rate of atomic species out (stream 4 + stream 6)"
+        },
+        {
+          "claim": "Two moles of ammonia form for every three of hydrogen.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, ammonia example",
+          "quote": "This equation shows ammonia molecules are produced from hydrogen molecules in a 2:3 ratio"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(99-9)*2/4",
+          "result": "45.0",
+          "unit": "kmol per hour",
+          "target": "answer"
+        },
+        {
+          "expression": "1/0.10",
+          "result": "10",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "10-1",
+          "result": "9",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "99-9",
+          "result": "90",
+          "unit": "kmol/h",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ed5d24783620bf05faf8ea54ffb0d2ffa320dab1fd6fcc91fc60f4c4c168bc41",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 45.0. Cited inert and splitter rules give a 10 kmol/h purge holding 9 reactants; 90 react at 4 mol to 2. 49.5 ignores purged reactants, 90.0 omits the mole change, 9.9 treats 20% as overall conversion.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/purge-stream-in-a-system-with-recycle/purge-stream-in-a-system-with-recycle-screencasts/": "20f6cf9c66194ef9d96c7973f0364c59fd7df8bdac3ab51cabc40d775a83a0fe",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/purge-stream-in-a-system-with-recycle/purge-stream-in-a-system-with-recycle-summary/": "0289fb84a043f52c7d35ea7c6d3973a9eb9975969c12ac6b492d4a8822922461",
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940"
+      }
+    },
+    "PECHEM-BAL-017": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Steady nonreacting balances are made on each component.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/material-balances/material-balances-screencast/",
+          "edition": "LearnChemE, Material balances, equations, read 2026-12-31",
+          "locator": "Important equations, component balances",
+          "quote": "At steady state with no reaction, material balances are done on individual components"
+        },
+        {
+          "claim": "Humidity is mass of vapor per mass of dry gas.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/humidity-and-water-air-vle-psychrometric-chart/humidity-and-water-air-vle-screencasts/",
+          "edition": "LearnChemE, Humidity and water-air VLE, equations, read 2026-12-31",
+          "locator": "Important equations, absolute humidity",
+          "quote": "The absolute humidity is defined as: \\[absolute\\,\\, humidity = \\frac{mass \\,of\\, vapor}{mass\\, of\\, dry\\, gas}"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(400-600*0.10/0.90)/0.030*0.87",
+          "result": "9,667",
+          "unit": "m³ per hour",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600*0.10/0.90",
+          "result": "66.7",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "400-600*0.10/0.90",
+          "result": "333.3",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "(400-600*0.10/0.90)/0.030",
+          "result": "11,111",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1000*0.30/0.030*0.87",
+          "result": "8,700",
+          "unit": "m³/h",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "2a329f004ba3cab80bbb4dec532af7cca2e6983793d7fa58a9211c1e36d936c3",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 9,666.7. Component balance on 600 kg/h dry solids gives 333.3 kg/h evaporated; cited dry-basis humidity gives 11,111 kg/h dry air. 8,700 subtracts wet-basis percentages, 7,250 uses 0.040, 5,220 applies 30% to dry solids.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/material-balances/material-balances-screencast/": "9d4376b691d2203abfc0dfa2eb792c69b8c99070976fe0a426a36d6495395faa",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/humidity-and-water-air-vle-psychrometric-chart/humidity-and-water-air-vle-screencasts/": "10fee2fafa34861958973579fe6452f9c2e5151614003dcbe9950dd435861fe6"
+      }
+    },
+    "PECHEM-BAL-024": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "The energy balance adds heat of reaction times extent to the outlet and inlet enthalpy flows.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-reaction/energy-balances-with-reaction-screencasts/",
+          "edition": "LearnChemE, Energy balances with reaction, equations, read 2026-12-31",
+          "locator": "Important equations, extent of reaction",
+          "quote": "Energy balance using heat of reaction (reference states are reactants and products at 25°C and 1 atm) \\[ \\xi\\Delta\\dot{H}^{\\circ}_{reaction} + \\Sigma\\dot{n}_{i,out} H_{i,out}\\, -\\, \\Sigma\\dot{n}_{i,in} H_{i,in} + \\Delta\\dot{E}_{K.E.} + \\Sigma\\dot{E}_{P.E.} = \\dot{Q} + \\dot{W}_S\\] where \\(\\xi\\) = extent of reaction (dimensionless)"
+        },
+        {
+          "claim": "Balanced-equation coefficients fix the ratio of amounts reacting and forming.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, stoichiometric factors",
+          "quote": "The coefficients in the balanced equation are used to derive stoichiometric factors that permit computation of the desired quantity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400+6*98000/3324",
+          "result": "577",
+          "unit": "°C",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "6*98",
+          "result": "588",
+          "unit": "kJ",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*50+7*32+80*31+6*70",
+          "result": "3,324",
+          "unit": "J/K",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "588000/3324",
+          "result": "177",
+          "unit": "K",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "400+10*98000/(5*32+80*31+10*70)",
+          "result": "693",
+          "unit": "°C",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "e646aae52f4ca60a7442a3a4635cb442543765787da9b5d470c2066b3763803a",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 576.9. Heat of reaction at the inlet temperature lets the cited extent balance heat products only: 588 kJ over 3,324 J/K. 693 is full conversion, 489 halves the extent, 1,097 drops nitrogen. The Cp list reads in one pass.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-reaction/energy-balances-with-reaction-screencasts/": "6427b0d28d832e492aa658c1eec898597b2dcdb8a0c11c0030d0f1b57acce891",
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940"
+      }
+    },
+    "PECHEM-BAL-029": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Heat released scales with the amount that reacts.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+          "edition": "OpenStax, Chemistry 2e, 5.3 Enthalpy, read 2026-12-31",
+          "locator": "Section 5.3, thermochemical equations",
+          "quote": "If the coefficients of the chemical equation are multiplied by some factor, the enthalpy change must be multiplied by that same factor (ΔH is an extensive property)"
+        },
+        {
+          "claim": "Balanced-equation coefficients fix the ratio of amounts reacting and forming.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, stoichiometric factors",
+          "quote": "The coefficients in the balanced equation are used to derive stoichiometric factors that permit computation of the desired quantity"
+        },
+        {
+          "claim": "Pressure, volume, amount and absolute temperature are tied by the ideal gas law.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+          "edition": "OpenStax, Chemistry 2e, 9.2 The Ideal Gas Law, read 2026-12-31",
+          "locator": "Section 9.2, ideal gas law",
+          "quote": "the ideal gas law, a relation between the pressure, volume, temperature, and number of moles of a gas: PV=nRTPV=nRT where P is the pressure of a gas, V is its volume, n is the number of moles of the gas, T is its temperature on the kelvin scale"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*100*3/(8.314*300)*150000/60-500",
+          "result": "101",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "100*3.0/(8.314*300)",
+          "result": "0.1203",
+          "unit": "kmol/min",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "2*0.1203",
+          "result": "0.2406",
+          "unit": "kmol/min",
+          "target": "explanation"
+        },
+        {
+          "expression": "2*100*3.0/(8.314*300)*150000/60",
+          "result": "601",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "500-0.1203*150000/60",
+          "result": "199",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "e024a72f144cf1461d8b7883fd1ee1255a1f067745468331fb3fe45dab98a061",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 101.4 kW short. Ideal gas law gives 0.1203 kmol/min CO2, cited coefficients double it for A, 601 kW released. 199 uses 1:1, 350 divides by two instead, 169 uses the molar volume at 0 C.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy": "34ebb34a1c7d69b28526df2ea7e1878ffd0ce069fb91f5fb3e1edc9bcce29ec1",
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940",
+        "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law": "947f49d55cb87cfa2ad646fcf8f4493f57c8bb1ec55b7b1a60243f5381065a7f"
+      }
+    },
+    "PECHEM-THM-001": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Absolute pressure is barometric pressure minus vacuum.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Pressure scales, Eqs. 1-9 and 1-10",
+          "quote": "Pabs = Patm - Pvac (1-10) Patm is atmospheric pressure, which is also called the barometric pressure"
+        },
+        {
+          "claim": "A saturated gas has a dry-gas pressure equal to total pressure minus water vapor pressure.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+          "edition": "OpenStax, Chemistry 2e, 9.3 Mixtures of Gases, read 2026-12-31",
+          "locator": "Section 9.3, collection of gases over water",
+          "quote": "it becomes saturated with water vapor and the total pressure of the mixture equals the partial pressure of the gas plus the partial pressure of the water vapor. The pressure of the pure gas is therefore equal to the total pressure minus the pressure of the water vapor"
+        },
+        {
+          "claim": "The mass ratio of water to dry air follows from the two partial pressures and molar masses.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/humidity-and-water-air-vle-psychrometric-chart/humidity-and-water-air-vle-screencasts/",
+          "edition": "LearnChemE, Humidity and water-air VLE, equations, read 2026-12-31",
+          "locator": "Important equations, absolute humidity",
+          "quote": "The absolute humidity is defined as: \\[absolute\\,\\, humidity = \\frac{mass \\,of\\, vapor}{mass\\, of\\, dry\\, gas} = \\frac{P_{H_2O}MW_{H_2O}}{(P-P_{H_2O})MW_{dry\\, air}}\\] where \\(P_{H_2O}\\) is the partial pressure of water, \\(P\\) is the total pressure and \\(MW\\) are molecular weights"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5.2/(95-84-5.2)*8.7/29*18",
+          "result": "4.8",
+          "unit": "kg per hour",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "95-84",
+          "result": "11",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "11-5.2",
+          "result": "5.8",
+          "unit": "kPa",
+          "target": "explanation"
+        },
+        {
+          "expression": "5.2/5.8",
+          "result": "0.897",
+          "unit": "mol",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "8.7/29",
+          "result": "0.30",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "5.2/5.8*0.30",
+          "result": "0.269",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "5.2/11*0.30*18",
+          "result": "2.6",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "0b3c55fa190f0e5443bbd25d7fd8afa24488604fcdf12b2aa25b54c7a78051a8",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 4.84. Cited Pabs = Patm - Pvac gives 11 kPa, and the cited humidity relation uses 5.2/5.8. 2.6 divides by total pressure, 7.8 treats mole ratio as mass ratio, 0.4 reads vacuum as absolute.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9",
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions": "9609e239806a93e15c84f7c07fdf7a0a3cd1ada6a24a0e34504c37835871a1c4",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/humidity-and-water-air-vle-psychrometric-chart/humidity-and-water-air-vle-screencasts/": "10fee2fafa34861958973579fe6452f9c2e5151614003dcbe9950dd435861fe6"
+      }
+    },
+    "PECHEM-THM-012": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Each component satisfies liquid fraction times vapor pressure equals vapor fraction times total pressure.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/",
+          "edition": "LearnChemE, Flash separations, equations, read 2026-12-31",
+          "locator": "Important equations, Raoult's law",
+          "quote": "\\[x_iP_i^{sat} \\, = y_iP\\] for each component \\(i,\\) where \\(x_i\\) is the liquid-phase mole fraction and \\(y_i\\) is the vapor phase mole fraction"
+        },
+        {
+          "claim": "Feed of a component equals the amounts in the vapor and liquid.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/",
+          "edition": "LearnChemE, Flash separations, equations, read 2026-12-31",
+          "locator": "Important equations, component mass balance",
+          "quote": "Component mass balance: \\[z_iF\\,=\\,y_iV\\,+\\,x_iL\\] where \\(z_i\\) is the mole fraction of component i in the feed, \\(y_i\\) is the vapor mole fraction of component i, and \\(x_i\\) is the liquid mole fraction of component i"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.441*0.763/0.650*100",
+          "result": "52",
+          "unit": "%",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "(100-54)/(136-54)",
+          "result": "0.561",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "1.36*(100-54)/(136-54)",
+          "result": "0.763",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(0.65-46/82)/(0.36*46/82)",
+          "result": "0.441",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.441*0.763/0.650",
+          "result": "0.52",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "8954eda044befbdc31514fbcf226bb91bc0ab42c3c1764167785d798f8036d64",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 51.7%. Raoult's law on both species and the cited component balance give x 0.561, y 0.763, V/F 0.441. 44% is total vapor fraction, 76% is vapor composition, 66% uses the liquid fraction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/": "ab3fab12b6f49136d1f34e79c5f0ec054a6d21dfa024f3c029df79fb41b45199"
+      }
+    },
+    "PECHEM-THM-015": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Cooling duty is the enthalpy rise across the evaporator.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/refrigeration-cycle/refrigeration-cycle-screencast/",
+          "edition": "LearnChemE, Refrigeration cycle, equations, read 2026-12-31",
+          "locator": "Important equations, evaporator",
+          "quote": "Energy balance for evaporator: \\[\\Delta H = Q_C\\] where \\(\\Delta H\\) is the enthalpy change across the evaporator"
+        },
+        {
+          "claim": "An adiabatic compressor raises refrigerant enthalpy by its work input.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/refrigeration-cycle/refrigeration-cycle-screencast/",
+          "edition": "LearnChemE, Refrigeration cycle, equations, read 2026-12-31",
+          "locator": "Important equations, adiabatic compressor",
+          "quote": "Energy balance for adiabatic compressor: \\[\\Delta H = W_S\\] where \\(\\Delta H\\) is the enthalpy change across the compressor"
+        },
+        {
+          "claim": "Compressor work is its enthalpy rise and condenser duty is the enthalpy fall across the condenser.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/refrigeration-cycle/refrigeration-cycle-screencast/",
+          "edition": "LearnChemE, Refrigeration cycle, equations, read 2026-12-31",
+          "locator": "Important equations, compressor and condenser",
+          "quote": "Energy balance for condenser: \\[\\Delta H = Q_H\\] where \\(\\Delta H\\) is the enthalpy change across the condenser and \\(Q_H\\) is the heat removed at high temperature"
+        },
+        {
+          "claim": "Compressor efficiency is reversible work divided by actual work.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/turbines-and-compressors/turbines-and-compressors-screencast/",
+          "edition": "LearnChemE, Turbines and compressors, equations, read 2026-12-31",
+          "locator": "Important equations, compressor efficiency",
+          "quote": "Compressible efficiency: \\[ \\eta = \\frac{W_{reversible}}{W_{irreversible}}"
+        },
+        {
+          "claim": "Heating duty is mass flow times specific heat times temperature change.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Heat capacity and specific heat, Eq. 1-17",
+          "quote": "By substituting mass flow rate in lbm/hr, ṁ , for m, we obtain Q̇ ṁcp∆T . This equation is used to calculate heat transfer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(210+1.5*35/0.70)/(4.18*6)",
+          "result": "11.4",
+          "unit": "kg per second",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "210/(240-100)",
+          "result": "1.5",
+          "unit": "kg/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.5*35/0.70",
+          "result": "75",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "210+75",
+          "result": "285",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "(210+1.5*35)/(4.18*6)",
+          "result": "10.5",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "76255a8f1b0469d62b3bcd8c82fcdc9d63d0515a60ba727e954bad9da0a29b3e",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 11.36. Evaporator, compressor and condenser balances plus reversible-over-actual efficiency are all cited: 1.5 kg/s, 75 kW, 285 kW. 8.4 omits work, 10.5 uses ideal work, 3.0 uses work alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/refrigeration-cycle/refrigeration-cycle-screencast/": "af2c249581ebce2a58f898bc0aefed5f3f897a6a0388bbace5b8d29a0f58a612",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/turbines-and-compressors/turbines-and-compressors-screencast/": "8d953bf2fa88e4829222e85b4f2235424d315eab82f8ccf07dc38025893eb29e",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9"
+      }
+    },
+    "PECHEM-THM-022": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "The absolute temperature ratio is the pressure ratio raised to R/Cp, which equals (k - 1)/k.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/turbines-and-compressors/turbines-and-compressors-screencast/",
+          "edition": "LearnChemE, Turbines and compressors, equations, read 2026-12-31",
+          "locator": "Important equations, reversible adiabatic ideal gas",
+          "quote": "For an ideal gas in an adiabatic reversible turbine or compressor: \\[\\frac{T_2}{T_1} = \\left(\\frac{P_2}{P_1}\\right)^{\\frac{R}{C_P}} \\] where \\(T_1\\) and \\(P_1\\) are the inlet temperature and pressure and \\(T_2\\) and \\(P_2\\) are the outlet temperature and pressure. Absolute temperature must be used in this equation"
+        },
+        {
+          "claim": "Compressor efficiency is reversible work divided by actual work.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/turbines-and-compressors/turbines-and-compressors-screencast/",
+          "edition": "LearnChemE, Turbines and compressors, equations, read 2026-12-31",
+          "locator": "Important equations, compressor efficiency",
+          "quote": "Compressible efficiency: \\[ \\eta = \\frac{W_{reversible}}{W_{irreversible}}"
+        },
+        {
+          "claim": "Heating duty is mass flow times specific heat times temperature change.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Heat capacity and specific heat, Eq. 1-17",
+          "quote": "By substituting mass flow rate in lbm/hr, ṁ , for m, we obtain Q̇ ṁcp∆T . This equation is used to calculate heat transfer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*2.0*1.04*300*(root(9,7)-1)/0.80",
+          "result": "575",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "root(9,7)",
+          "result": "1.369",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "300*(root(9,7)-1)",
+          "result": "110.6",
+          "unit": "K",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "300*(root(9,7)-1)/0.80",
+          "result": "138.3",
+          "unit": "K",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "2*1.04*300*(root(81,7)-1)/0.80",
+          "result": "681",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "15ee95c0ce12aa366e60494778897f952d54817635e9470b4ec2231806921c58",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 575.2. Equal ratios of 3, both inlets at 300 K, cited isentropic relation with R/Cp = 0.4/1.4 and efficiency division. 681 is one stage, 460 omits efficiency, 288 is one of two stages.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/turbines-and-compressors/turbines-and-compressors-screencast/": "8d953bf2fa88e4829222e85b4f2235424d315eab82f8ccf07dc38025893eb29e",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9"
+      }
+    },
+    "PECHEM-THM-026": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A liquid below saturation temperature is subcooled and must warm before it boils.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Saturated and subcooled liquids",
+          "quote": "If the temperature of the liquid is lower than the saturation temperature for the existing pressure, it is called either a subcooled liquid"
+        },
+        {
+          "claim": "A warming step uses heat capacity and a phase change uses latent heat.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/",
+          "edition": "LearnChemE, Energy balances with phase changes, key points, read 2026-12-31",
+          "locator": "Key points",
+          "quote": "Sensible heat is the enthalpy change when temperature changes for single-phase systems (calculate using heat capacities). Latent heat is the enthalpy change associated with a phase change at constant temperature and pressure"
+        },
+        {
+          "claim": "Heating duty is mass flow times specific heat times temperature change.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Heat capacity and specific heat, Eq. 1-17",
+          "quote": "By substituting mass flow rate in lbm/hr, ṁ , for m, we obtain Q̇ ṁcp∆T . This equation is used to calculate heat transfer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1344000+640000)/900/60",
+          "result": "37",
+          "unit": "minutes",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "110-40",
+          "result": "70",
+          "unit": "K",
+          "target": "explanation"
+        },
+        {
+          "expression": "8000*2.4*70",
+          "result": "1,344,000",
+          "unit": "kJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2000*320",
+          "result": "640,000",
+          "unit": "kJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1344000+640000",
+          "result": "1,984,000",
+          "unit": "kJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1984000/900",
+          "result": "2,204",
+          "unit": "s",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1344000/900/60",
+          "result": "25",
+          "unit": "minutes",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "d8faf93d338409283ef1a477db3070022d95c7c21d026cf43487550bcc212529",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 36.7 min. Cited sensible-then-latent split: 1,344,000 kJ warming plus 640,000 kJ for 2,000 kg at 900 kW. 25 and 12 are the separate parts, 72 vaporizes everything.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/": "e58223197216c096e055f1f4e47dd7f57e34f5f0575b6694e1126304664aeb6f"
+      }
+    },
+    "PECHEM-HTR-005": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Exchanger duty equals U times area times the logarithmic mean difference.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 3.2, Eq. 3.13",
+          "quote": "We call it the logarithmic mean temperature difference (LMTD). It allows us to write Q = U A(LMTD)"
+        },
+        {
+          "claim": "Fouling adds a resistance in series with the clean resistance.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 2.4, fouling resistance",
+          "quote": "Notice that fouling has the effect of adding a resistance in series"
+        },
+        {
+          "claim": "Heating duty is mass flow times specific heat times temperature change.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Heat capacity and specific heat, Eq. 1-17",
+          "quote": "By substituting mass flow rate in lbm/hr, ṁ , for m, we obtain Q̇ ṁcp∆T . This equation is used to calculate heat transfer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "462000*0.0031/44.249",
+          "result": "32.4",
+          "unit": "m²",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "3.0*2.2*70",
+          "result": "462",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.0025+0.0006",
+          "result": "0.0031",
+          "unit": "m²·K/W",
+          "target": "explanation"
+        },
+        {
+          "expression": "1/0.0031",
+          "result": "322.6",
+          "unit": "W/(m²·K)",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "462000/(400*44.249)",
+          "result": "26.1",
+          "unit": "m²",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "986a3cdd26f3286c1a645f104be191ea01f272ff82194831017ccdd232e440fe",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 32.37. Q = UA(LMTD) and series fouling resistance are cited; 462 kW, 44.25 K, U 322.6. 26.1 omits fouling, 40.9 uses the smaller end difference, 19.8 subtracts fouling.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf": "d318176a9cac997d415ec5ee95b30979dcdaed0392705185393735c7d59a447a",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9"
+      }
+    },
+    "PECHEM-HTR-008": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A small Biot number permits a uniform body temperature.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 1.3, Biot number",
+          "quote": "when Bi ≪ 1, the body temperature is nearly uniform"
+        },
+        {
+          "claim": "The time constant is the time for the temperature difference to fall to 1/e of its initial value.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 1.3, Eq. 1.22",
+          "quote": "It represents the time required for a body to cool to 1/e, or 37%, of the initial temperature difference above or below T"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7800*500*0.020/(6*60)*0.865",
+          "result": "187",
+          "unit": "seconds",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "0.020/6",
+          "result": "0.00333",
+          "unit": "m",
+          "target": "explanation",
+          "places": 5
+        },
+        {
+          "expression": "60*0.020/6/40",
+          "result": "0.005",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "7800*500*0.020/360",
+          "result": "216.7",
+          "unit": "s",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "200/475",
+          "result": "0.421",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "3*216.667*0.865",
+          "result": "562",
+          "unit": "s",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "8a42e34298ec7c3fd22aa43762082f3a0319ca3ba3422dcb4d95c3f52d2cc5da",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Computed ln(475/200) = 0.86500 and 216.67 s, giving 187.4 s. Read in context, section 1.3 derives Eq. 1.22 for a lumped body and Bi is 0.005. 562 uses the radius, 281 a cylinder length, 118 swaps the temperature difference.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf": "d318176a9cac997d415ec5ee95b30979dcdaed0392705185393735c7d59a447a"
+      }
+    },
+    "PECHEM-HTR-017": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A condensing stream stays at constant temperature, so any exchanger configuration behaves the same.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 3.3, single-stream limit",
+          "quote": "That would be the case if one fluid were boiling or condensing and underwent phase change at a constant temperature"
+        },
+        {
+          "claim": "With a constant wall temperature the effectiveness is 1 minus exp of minus NTU, where NTU is UA over flow times Cp.",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf",
+          "edition": "Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed., 2024, read 2026-12-31",
+          "locator": "Section 7.4, Eqs. 7.57 and 7.58",
+          "quote": "replace U with h; and note that P L = A, the heat exchanger surface area. Under these substitutions, hP L/ṁcp = U A/Cmin = NTU"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "120-45",
+          "result": "75",
+          "unit": "°C",
+          "target": "answer"
+        },
+        {
+          "expression": "root(16,5)",
+          "result": "1.741",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.9163*root(16,5)/2",
+          "result": "0.798",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "120-100*sqrt(0.4)",
+          "result": "57",
+          "unit": "°C",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "792d5a7ea5a1779aa0d1f42b314eb5af698fdfba9fd05c7297663073827a50a6",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Computed NTU 0.91629, times 2^-0.2 gives 0.79769, exp 0.45037, so 74.96 C. Eqs. 7.57 and 7.58 in context give the single-stream effectiveness. 57 holds U constant, 50 halves the rise, 80 assumes no change.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf": "d318176a9cac997d415ec5ee95b30979dcdaed0392705185393735c7d59a447a"
+      }
+    },
+    "PECHEM-HTR-020": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Heat flow is flux times heated area.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL2.pdf",
+          "edition": "US DOE 1012, Heat transfer, volume 2, read 2026-12-31",
+          "locator": "Heat transfer terminology, heat flux",
+          "quote": "The heat flux can be determined by dividing the heat transfer rate by the area through which the heat is being transferred"
+        },
+        {
+          "claim": "Flux through the film equals film coefficient times the wall-to-bulk difference.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL2.pdf",
+          "edition": "US DOE 1012, Heat transfer, volume 2, read 2026-12-31",
+          "locator": "Convection heat transfer, Eq. 2-9",
+          "quote": "relationship for heat transfer by convection has the same form as that for heat transfer by conduction: Q̇ h A ∆T Q̇ = rate of heat transfer (Btu/hr) h = convective heat transfer coefficient (Btu/hr-ft2-°F) A = surface area for heat transfer (ft2) (2-9)"
+        },
+        {
+          "claim": "Heating duty is mass flow times specific heat times temperature change.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "US DOE 1012, Thermodynamics, volume 1, read 2026-12-31",
+          "locator": "Heat capacity and specific heat, Eq. 1-17",
+          "quote": "By substituting mass flow rate in lbm/hr, ṁ , for m, we obtain Q̇ ṁcp∆T . This equation is used to calculate heat transfer"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100/(0.9425+1.25)",
+          "result": "45.6",
+          "unit": "kW per m²",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.1885/0.20",
+          "result": "0.9425",
+          "unit": "K",
+          "target": "explanation"
+        },
+        {
+          "expression": "3.14159265*0.020*3.0",
+          "result": "0.1885",
+          "unit": "m²",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "1/0.800",
+          "result": "1.25",
+          "unit": "K",
+          "target": "explanation"
+        },
+        {
+          "expression": "100/1.25",
+          "result": "80.0",
+          "unit": "kW/m²",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d1afdf9f8a0e82ede9874bc7b6617eebdc1f9f4dad08ee1cfb092c5e7c6be3bd",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 45.61. Cited flux, film and duty relations put the peak wall at the outlet: 0.9425 plus 1.25 K per kW/m2 against 100 K. 80.0 ignores oil warming, 58.1 uses mean oil temperature, 106 ignores the film.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL2.pdf": "1261936f3985477e85c694f27dd8ffd56ca95130e44f3f1bbc64d30de540e2b2",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9"
+      }
+    },
+    "PECHEM-RXN-003": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A steady CSTR balance uses the rate at the outlet concentration.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/",
+          "edition": "LearnChemE, Isothermal CSTR, equations, read 2026-12-31",
+          "locator": "Important equations, CSTR mole balance",
+          "quote": "Mass balances on an isothermal, steady-state CSTR for the irreversible reaction \\(A\\rightarrow2B\\) whose rate is \\(n^{th}\\) order in \\(C_A\\). \\[F_{A_{0}} – F_A – kC_{A}^{n}V=0\\] in – out + rate of generation = 0"
+        },
+        {
+          "claim": "Gas volumetric flow follows the total molar flow at constant temperature and pressure.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-plug-flow-reactor/isothermal-plug-flow-reactor-screencasts/",
+          "edition": "LearnChemE, Isothermal plug flow reactor, equations, read 2026-12-31",
+          "locator": "Important equations, gas-phase volumetric flow",
+          "quote": "Thus, the volumetric flow rate can increase or decrease (as a function of distance down the reactor) for a gas-phase reaction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.0*0.70*1.42/(0.50*0.30)",
+          "result": "26.5",
+          "unit": "m³",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.60*0.70*100",
+          "result": "42",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.30/1.42",
+          "result": "0.2113",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "4.0*0.70/(0.50*0.30)",
+          "result": "18.7",
+          "unit": "m³",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "a707aa180230f51217cb1ddf81f899c77faa731d8011a4409ba7ec175fb0296a",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 26.51. Outlet-concentration CSTR balance is cited and v = F_T RT/P stands beside the cited passage; expansion 0.6 x 0.7 = 42%. 18.7 omits expansion, 31.7 ignores inerts, 9.6 is plug flow without expansion.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/": "e1c59d8d79981ee44ce34ef8473183d58efac4e4042d2e065f5d37818f5d31d1",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-plug-flow-reactor/isothermal-plug-flow-reactor-screencasts/": "c7a83dfcd16564da6d71243da3e1a379b27e0abbd5bfc80f37147acc86d7f120"
+      }
+    },
+    "PECHEM-RXN-008": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A steady CSTR balance uses the rate at the outlet concentration.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/",
+          "edition": "LearnChemE, Isothermal CSTR, equations, read 2026-12-31",
+          "locator": "Important equations, CSTR mole balance",
+          "quote": "Mass balances on an isothermal, steady-state CSTR for the irreversible reaction \\(A\\rightarrow2B\\) whose rate is \\(n^{th}\\) order in \\(C_A\\). \\[F_{A_{0}} – F_A – kC_{A}^{n}V=0\\] in – out + rate of generation = 0"
+        },
+        {
+          "claim": "For a liquid the volumetric flow stays constant, so flow is volumetric rate times concentration.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/",
+          "edition": "LearnChemE, Isothermal CSTR, equations, read 2026-12-31",
+          "locator": "Important equations, concentrations and conversion",
+          "quote": "For a liquid-phase system, \\(v\\) can often be assumed constant"
+        },
+        {
+          "claim": "Balanced-equation coefficients fix the ratio of amounts reacting and forming.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, stoichiometric factors",
+          "quote": "The coefficients in the balanced equation are used to derive stoichiometric factors that permit computation of the desired quantity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "64/0.28",
+          "result": "229",
+          "unit": "liters",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "3.0-1.6",
+          "result": "1.4",
+          "unit": "mol/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.50*0.40*1.4",
+          "result": "0.28",
+          "unit": "mol/(L·min)",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*1.6",
+          "result": "64",
+          "unit": "mol/min",
+          "target": "explanation"
+        },
+        {
+          "expression": "64/(0.50*2.0*3.0)",
+          "result": "21",
+          "unit": "L",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "7ff8e18da0324bba45fb5f41479827850edb6159eb061b9594e9069771af9324",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 228.6. The cited CSTR balance uses outlet values, A 0.40 and B 1.4 mol/L, rate 0.28, 64 mol/min reacted. 21 uses feed concentrations, 107 leaves B at 3.0, 533 applies 80% conversion to B.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/": "e1c59d8d79981ee44ce34ef8473183d58efac4e4042d2e065f5d37818f5d31d1",
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940"
+      }
+    },
+    "PECHEM-RXN-013": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A steady CSTR balance uses the rate at the outlet concentration.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/",
+          "edition": "LearnChemE, Isothermal CSTR, equations, read 2026-12-31",
+          "locator": "Important equations, CSTR mole balance",
+          "quote": "Mass balances on an isothermal, steady-state CSTR for the irreversible reaction \\(A\\rightarrow2B\\) whose rate is \\(n^{th}\\) order in \\(C_A\\). \\[F_{A_{0}} – F_A – kC_{A}^{n}V=0\\] in – out + rate of generation = 0"
+        },
+        {
+          "claim": "For a liquid the volumetric flow stays constant, so flow is volumetric rate times concentration.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/",
+          "edition": "LearnChemE, Isothermal CSTR, equations, read 2026-12-31",
+          "locator": "Important equations, concentrations and conversion",
+          "quote": "For a liquid-phase system, \\(v\\) can often be assumed constant"
+        },
+        {
+          "claim": "The plug flow balance sets the change of molar flow with volume equal to minus the rate.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-plug-flow-reactor/isothermal-plug-flow-reactor-screencasts/",
+          "edition": "LearnChemE, Isothermal plug flow reactor, equations, read 2026-12-31",
+          "locator": "Important equations, PFR mole balance",
+          "quote": "The mass balance for the irreversible reaction A → 2B whose rate is \\(n^{th}\\) order in \\(C_A.\\) \\[\\frac{dF_A}{dV} = -kC_A^n\\] \\[\\frac{dF_B}{dV} = 2kC_A^n\\] where \\(F_A\\) and \\(F_B\\) are molar flow rates (mol/s) of A and B, respectiviely, \\(V\\) is the cummulative volume of the reactor (L), \\(k\\) is the rate constant"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12.11*0.10",
+          "result": "1.21",
+          "unit": "m³",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "1.5/0.10",
+          "result": "15",
+          "unit": "min",
+          "target": "explanation"
+        },
+        {
+          "expression": "1/(1+0.15*15)",
+          "result": "0.3077",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "1/3.25/0.05",
+          "result": "6.154",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(1/3.25/0.05-1)/0.15*0.10",
+          "result": "3.44",
+          "unit": "m³",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "e1170564e16a275b87e758c1d1ae1ca0cc8f3ad489289a1da78290c2fd7c1308",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 1.2114. Cited CSTR balance leaves 0.3077 and the cited plug flow balance needs ln(6.154)/0.15 = 12.11 min. 3.44 is a second CSTR, 2.00 ignores the existing tank, 0.50 treats that tank as plug flow.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/": "e1c59d8d79981ee44ce34ef8473183d58efac4e4042d2e065f5d37818f5d31d1",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-plug-flow-reactor/isothermal-plug-flow-reactor-screencasts/": "c7a83dfcd16564da6d71243da3e1a379b27e0abbd5bfc80f37147acc86d7f120"
+      }
+    },
+    "PECHEM-RXN-016": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Reciprocal concentration rises linearly with time at slope k.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws",
+          "edition": "OpenStax, Chemistry 2e, 12.4 Integrated Rate Laws, read 2026-12-31",
+          "locator": "Section 12.4, second-order reactions",
+          "quote": "For these second-order reactions, the integrated rate law is: 1[A]t=kt+1[A]01[A]t=kt+1[A]0 where the terms in the equation have their usual meanings"
+        },
+        {
+          "claim": "The rate constant follows k = A exp(-Ea/RT) with absolute temperature.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+          "edition": "OpenStax, Chemistry 2e, 12.5 Collision Theory, read 2026-12-31",
+          "locator": "Section 12.5, Arrhenius equation",
+          "quote": "The Arrhenius equation relates the activation energy and the rate constant, k, for many chemical reactions: k=Ae−Ea/RTk=Ae−Ea/RT In this equation, R is the ideal gas constant, which has a value 8.314 J/mol/K, T is temperature on the Kelvin scale, Ea is the activation energy in joules per mole"
+        },
+        {
+          "claim": "ln k falls linearly with 1/T with slope minus Ea over R.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+          "edition": "OpenStax, Chemistry 2e, 12.5 Collision Theory, read 2026-12-31",
+          "locator": "Section 12.5, Arrhenius equation",
+          "quote": "A plot of ln k versus 1T1T is linear with a slope equal to"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.5/(0.030*2.543)",
+          "result": "59",
+          "unit": "minutes",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "0.030*2.543",
+          "result": "0.0763",
+          "unit": "L/(mol·min)",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "1/0.20-1/2.0",
+          "result": "4.5",
+          "unit": "L/mol",
+          "target": "explanation"
+        },
+        {
+          "expression": "4.5/0.030",
+          "result": "150",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "82943d26adb0d4685375e046ec7cf8d6b7da32dc0a4d50dc9f8468c4a98eb35b",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Re-solved: Arrhenius factor 2.5430, k 0.07629, 58.99 min. The added passage now states k = A exp(-Ea/RT) in full with R and kelvin, and 12.4 gives the integrated law. 150 keeps 60 C, 381 inverts the correction, 30 is first order.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws": "07731e5850341aa7148d2a0528aedd66b1f77d2fdbe048cff2aa72a77ff84cd8",
+        "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory": "9275b2c54946cb2ebf76f6181f0419c6dbb98714a6acb48827de04a854e35c73"
+      }
+    },
+    "PECHEM-FLD-006": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Turbulent system losses vary with the square of volumetric flow.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "System characteristic curve",
+          "quote": "the system head loss must be directly proportional to the square of the volumetric flow rate"
+        },
+        {
+          "claim": "Fluid power is head times specific weight times volumetric flow.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/",
+          "edition": "LearnChemE, Calculating the pressure drop and power in pipe flow, equations, read 2026-12-31",
+          "locator": "Important equations, fluid power",
+          "quote": "\\[Power = h_P \\gamma Q \\] where \\(Q\\) is the volumetric flow rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900*9.81*0.060*27.5/0.70/1000",
+          "result": "20.8",
+          "unit": "kW",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "6*1.5*1.5",
+          "result": "13.5",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "14+13.5",
+          "result": "27.5",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "900*9.81*0.060*27.5/0.70",
+          "result": "20,811",
+          "unit": "W",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "900*9.81*0.060*45/0.70/1000",
+          "result": "34.1",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "6d0ce82fb84b0ddf476e242ea48deaf84095e92fc0e48ffdae03754a714ba5d9",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 20.81. Cited square law applies to the 6 m friction head only: 13.5 + 14 = 27.5 m, then head times specific weight times flow over efficiency. 34.1 scales static head, 17.4 scales friction linearly, 14.6 omits efficiency.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/": "06da9f39662320b888858537fd1aa2a63019b1e9165fdb8201db6867d6c2b733"
+      }
+    },
+    "PECHEM-FLD-012": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "NPSH is suction pressure less saturation pressure.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Net positive suction head",
+          "quote": "Net positive suction head (NPSH) for a pump is the difference between the suction pressure and the saturation pressure of the fluid being pumped"
+        },
+        {
+          "claim": "Pressure head change covers elevation gain and head loss.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/",
+          "edition": "LearnChemE, Calculating the pressure drop and power in pipe flow, equations, read 2026-12-31",
+          "locator": "Important equations, energy balance",
+          "quote": "\\[\\frac{P_1}{\\gamma} + \\alpha_1 \\frac{V^2_1}{2g} + z_1 +h_P = \\frac{P_2}{\\gamma} +\\alpha_2 \\frac{V^2_2}{2g} + z_2 + h_L \\] where \\(\\gamma\\) is the specific weight of the fluid \\(\\alpha\\) is the kinematic parameter \\(h_P\\) is the pump head \\(h_L\\) is the head loss"
+        },
+        {
+          "claim": "Pipe loss is friction factor times L/D times velocity head.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/",
+          "edition": "LearnChemE, Calculating the pressure drop and power in pipe flow, equations, read 2026-12-31",
+          "locator": "Important equations, head loss",
+          "quote": "\\[h_L = f\\frac{L}{D}\\frac{V^2}{2g} \\] where \\(f\\) is the friction factor \\(L\\) and \\(D\\) are the length and diameter of the pipe"
+        },
+        {
+          "claim": "Fitting loss is a coefficient times velocity head.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Minor losses, Eq. 3-15",
+          "quote": "For all minor losses in turbulent flow, the head loss varies as the square of the velocity. Thus a convenient method of expressing the minor losses in flow is by means of a loss coefficient (k)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.4597+3.5-6.4*0.33051-4.5",
+          "result": "1.3",
+          "unit": "meters",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "35000/(800*9.81)",
+          "result": "4.46",
+          "unit": "m",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.020/(3.14159265*0.0025)",
+          "result": "2.55",
+          "unit": "m/s",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "2.5465*2.5465/(2*9.81)",
+          "result": "0.331",
+          "unit": "m",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.020*12/0.100",
+          "result": "2.4",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "6.4*0.33051",
+          "result": "2.12",
+          "unit": "m",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "4.46+3.5-2.12",
+          "result": "5.84",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "4.4597+3.5-2.4*0.33051-4.5",
+          "result": "2.7",
+          "unit": "m",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "721062388653a31e55560fe17624b6341a9689127af156e1e228e1234269b64d",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 1.34 m. Cited energy balance and loss relations give 4.46 + 3.5 - 2.12 less 4.5. 3.5 omits all losses, 2.7 omits fittings, 0.5 uses water density. The data are dense but in calculation order and readable once.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/": "06da9f39662320b888858537fd1aa2a63019b1e9165fdb8201db6867d6c2b733"
+      }
+    },
+    "PECHEM-FLD-017": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Relative roughness is wall roughness divided by pipe diameter.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Friction factor, relative roughness",
+          "quote": "the relative roughness, which equals the average height of surface irregularities (ε) divided by the pipe diameter"
+        },
+        {
+          "claim": "Pipe loss is friction factor times L/D times velocity head.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/",
+          "edition": "LearnChemE, Calculating the pressure drop and power in pipe flow, equations, read 2026-12-31",
+          "locator": "Important equations, head loss",
+          "quote": "\\[h_L = f\\frac{L}{D}\\frac{V^2}{2g} \\] where \\(f\\) is the friction factor \\(L\\) and \\(D\\) are the length and diameter of the pipe"
+        },
+        {
+          "claim": "Pressure head change covers elevation gain and head loss.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/",
+          "edition": "LearnChemE, Calculating the pressure drop and power in pipe flow, equations, read 2026-12-31",
+          "locator": "Important equations, energy balance",
+          "quote": "\\[\\frac{P_1}{\\gamma} + \\alpha_1 \\frac{V^2_1}{2g} + z_1 +h_P = \\frac{P_2}{\\gamma} +\\alpha_2 \\frac{V^2_2}{2g} + z_2 + h_L \\] where \\(\\gamma\\) is the specific weight of the fluid \\(\\alpha\\) is the kinematic parameter \\(h_P\\) is the pump head \\(h_L\\) is the head loss"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(158800+55917)/1000",
+          "result": "215",
+          "unit": "kPa",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "0.15/100",
+          "result": "0.0015",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.025/(3.14159265*0.0025)",
+          "result": "3.183",
+          "unit": "m/s",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "950*3.1831*3.1831/2",
+          "result": "4,813",
+          "unit": "Pa",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.022*1500*4812.8/1000",
+          "result": "159",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "950*9.81*6.0/1000",
+          "result": "55.9",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "333fefabdfd013af5d6d773de776b8f6cf2b08e76433160f896bb34147f0e767",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 214.7. Cited relative roughness 0.0015 selects 0.022, Darcy loss is 158.8 kPa and the 6 m rise adds 55.9 kPa. 159 omits the rise, 244 uses 0.026, 374 omits the one half in velocity head.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/calculating-the-pressure-drop-and-power-in-pipe-flow/calculating-the-pressure-drop-and-power-in-pipe-flow-screencasts/": "06da9f39662320b888858537fd1aa2a63019b1e9165fdb8201db6867d6c2b733"
+      }
+    },
+    "PECHEM-FLD-022": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "A warming step uses heat capacity and a phase change uses latent heat.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/",
+          "edition": "LearnChemE, Energy balances with phase changes, key points, read 2026-12-31",
+          "locator": "Key points",
+          "quote": "Sensible heat is the enthalpy change when temperature changes for single-phase systems (calculate using heat capacities). Latent heat is the enthalpy change associated with a phase change at constant temperature and pressure"
+        },
+        {
+          "claim": "The ideal gas law gives gas density and molar mass.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+          "edition": "OpenStax, Chemistry 2e, 9.3 Mixtures of Gases, read 2026-12-31",
+          "locator": "Section 9.3, gas density",
+          "quote": "Use the ideal gas law to compute gas densities and molar masses"
+        },
+        {
+          "claim": "Pressure, volume, amount and absolute temperature are tied by the ideal gas law.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+          "edition": "OpenStax, Chemistry 2e, 9.2 The Ideal Gas Law, read 2026-12-31",
+          "locator": "Section 9.2, ideal gas law",
+          "quote": "the ideal gas law, a relation between the pressure, volume, temperature, and number of moles of a gas: PV=nRTPV=nRT where P is the pressure of a gas, V is its volume, n is the number of moles of the gas, T is its temperature on the kelvin scale"
+        },
+        {
+          "claim": "Mass flow is density times volumetric flow, which is area times velocity.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Mass flow rate and continuity, Eq. 3-2",
+          "quote": "The mass flow rate is related to the volumetric flow rate as shown in Equation 3-2 where ρ is the density of the fluid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2500/350",
+          "result": "7.143",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "120*44/(8.314*320)",
+          "result": "1.985",
+          "unit": "kg/m³",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "7.143/(1.985*90)",
+          "result": "0.0400",
+          "unit": "m²",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "sqrt(4*7.143/(1.985*90*3.14159265))*1000",
+          "result": "226",
+          "unit": "mm",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "b40d2afc5660788d6def945be6050e040be241227759c1a9584e015e1e612155",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 225.6 mm minimum bore. Latent heat, ideal gas density and continuity are cited: 7.143 kg/s, 1.985 kg/m3, 0.0400 m2. 150 and 200 exceed 90 m/s, 300 passes but is not the smallest.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/": "e58223197216c096e055f1f4e47dd7f57e34f5f0575b6694e1126304664aeb6f",
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions": "9609e239806a93e15c84f7c07fdf7a0a3cd1ada6a24a0e34504c37835871a1c4",
+        "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law": "947f49d55cb87cfa2ad646fcf8f4493f57c8bb1ec55b7b1a60243f5381065a7f",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974"
+      }
+    },
+    "PECHEM-FLD-023": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "The density difference and height supply the head that offsets loop losses.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Natural circulation, thermal driving head",
+          "quote": "The head required to compensate for the head losses is created by density gradients and elevation changes"
+        },
+        {
+          "claim": "A liquid leg exerts pressure proportional to its height and density.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Pressure of a liquid column",
+          "quote": "the pressure exerted by a column of water is directly proportional to the height of the column and the density of the water"
+        },
+        {
+          "claim": "Fitting loss is a coefficient times velocity head.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Minor losses, Eq. 3-15",
+          "quote": "For all minor losses in turbulent flow, the head loss varies as the square of the velocity. Thus a convenient method of expressing the minor losses in flow is by means of a loss coefficient (k)"
+        },
+        {
+          "claim": "Mass flow is density times volumetric flow, which is area times velocity.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Mass flow rate and continuity, Eq. 3-2",
+          "quote": "The mass flow rate is related to the volumetric flow rate as shown in Equation 3-2 where ρ is the density of the fluid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "850*0.007854*2.0098",
+          "result": "13.4",
+          "unit": "kg per second",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "(850-500)*9.81*6.0",
+          "result": "20,601",
+          "unit": "Pa",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "sqrt(2*20601/(12*850))",
+          "result": "2.01",
+          "unit": "m/s",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "3.14159265*0.0025",
+          "result": "0.007854",
+          "unit": "m²",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "850*0.007854*sqrt(2*850*9.81*6.0/(12*850))",
+          "result": "20.9",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "016b13ec0d206dedf9ff337050b96f1ad1007c50bf0d89d39b03a5d9bb2b1ff6",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 13.42. Cited natural circulation sets the 350 kg/m3 density head, 20,601 Pa, equal to 12 velocity heads on the liquid. 20.9 ignores riser weight, 9.5 omits the one half, 7.9 uses riser density for mass flow.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974"
+      }
+    },
+    "PECHEM-MTR-004": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Minimum reflux corresponds to an infinite stage count.",
+          "url": "https://iastate.pressbooks.pub/chemicalengineeringseparations/chapter/distillation/",
+          "edition": "Lamm and Jarboe, 5. Distillation, read 2026-12-31",
+          "locator": "Chapter 5, minimum reflux ratio",
+          "quote": "reflux ratio that requires an infinite number of stages in the rectifying section"
+        },
+        {
+          "claim": "Overhead vapor splits into reflux and distillate, with reflux ratio L/D.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/mccabe-thiele-diagrams/mccabe-thiele-diagrams-screencasts/",
+          "edition": "LearnChemE, McCabe-Thiele diagrams, equations, read 2026-12-31",
+          "locator": "Important equations, reflux and rectifying line",
+          "quote": "is the reflux ratio. Operating line in terms of reflux ratio: \\[y= \\left( \\frac{R}{R + 1} \\right) x +\\left( \\frac{1}{R + 1} \\right) x_D"
+        },
+        {
+          "claim": "The feed line depends on feed quality q.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/mccabe-thiele-diagrams/mccabe-thiele-diagrams-screencasts/",
+          "edition": "LearnChemE, McCabe-Thiele diagrams, equations, read 2026-12-31",
+          "locator": "Important equations, q-line",
+          "quote": "\\(q\\)-line equation: \\[y = \\frac{q}{q – 1} x – \\frac{z_F}{q -1}\\] where \\(z_F\\) is the mole fraction of the more volatile component in the feed"
+        },
+        {
+          "claim": "Each component satisfies liquid fraction times vapor pressure equals vapor fraction times total pressure.",
+          "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/",
+          "edition": "LearnChemE, Flash separations, equations, read 2026-12-31",
+          "locator": "Important equations, Raoult's law",
+          "quote": "\\[x_iP_i^{sat} \\, = y_iP\\] for each component \\(i,\\) where \\(x_i\\) is the liquid-phase mole fraction and \\(y_i\\) is the vapor phase mole fraction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.878*38.889",
+          "result": "112",
+          "unit": "kmol per hour",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "100*(0.40-0.05)/(0.95-0.05)",
+          "result": "38.9",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "2.5*0.40/(1+1.5*0.40)",
+          "result": "0.625",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(0.95-0.625)/(0.625-0.40)",
+          "result": "1.444",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "1.3*(0.95-0.625)/(0.625-0.40)",
+          "result": "1.878",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "2.4444*38.889",
+          "result": "95",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "046e8f6508f8337283d2f658c03b6b45389fe6c4e6b20dc4893c93a2f9d89257",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 111.9. Saturated liquid gives a vertical feed line, pinch y 0.625, Rmin 1.444, R 1.878 and V = (R+1)D. 95 is minimum reflux, 73 is reflux flow alone, 186 swaps the equilibrium direction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://iastate.pressbooks.pub/chemicalengineeringseparations/chapter/distillation/": "8d39ea718a444a257f7794cadae88e01d860dbf06b27645aec692ecd1df63bf2",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/mccabe-thiele-diagrams/mccabe-thiele-diagrams-screencasts/": "c74c014d4a1c5ab7f3a8f7afb995e16461814f80ba027fcc6bd8de51ef10dd0c",
+        "https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/": "ab3fab12b6f49136d1f34e79c5f0ec054a6d21dfa024f3c029df79fb41b45199"
+      }
+    },
+    "PECHEM-MTR-007": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Packing depth is the number of transfer units times the height of one.",
+          "url": "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas, read 2026-12-31",
+          "locator": "Section 1.3.4, tower height",
+          "quote": "The required depth of packing (Hpack) is determined from the theoretical number of overall transfer units (Ntu) needed to achieve a specific removal efficiency, and the height of the overall transfer unit"
+        },
+        {
+          "claim": "The transfer unit equation holds for dilute gas with a linear equilibrium line.",
+          "url": "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas, read 2026-12-31",
+          "locator": "Section 1.3.4, Eq. 1.26 conditions",
+          "quote": "the equilibrium curve is linear from xi to xo; and 3) the pollutant concentration in the solvent is dilute enough such that the operating line can be considered a straight line"
+        },
+        {
+          "claim": "The absorption factor is the liquid-to-gas ratio over the equilibrium slope m.",
+          "url": "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas, read 2026-12-31",
+          "locator": "Section 1.3.2, Eq. 1.11",
+          "quote": "is the slope of the equilibrium line on a mole fraction basis"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5.98*0.70",
+          "result": "4.2",
+          "unit": "meters",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "1.2/1.8",
+          "result": "0.667",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(1-1.2/1.8)*20+1.2/1.8",
+          "result": "7.33",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "1.992*3",
+          "result": "5.98",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "ed1fe24e3c574758948fdae9a12c1f6778acae858ae1bba8ca0d8a23b1a38d61",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Computed ln(7.3333) = 1.99243 and 5.977 transfer units, giving 4.184 m. EPA Eq. 1.26 read in context has this form with AF = 1.5. 2.1 ignores back pressure, 1.4 omits the denominator, 3.4 counts theoretical stages.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf": "c938c2d369ea7204886e36e9f4aa4a08918bfa3a1866eb055c47e6e1fd34697f"
+      }
+    },
+    "PECHEM-MTR-015": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Working capacity is loading after adsorption minus loading left after desorption.",
+          "url": "https://www.epa.gov/sites/default/files/2018-10/documents/final_carbonadsorberschapter_7thedition.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Carbon adsorbers, 7th ed., 2018, read 2026-12-31",
+          "locator": "Section 1.6.3.2, working capacity",
+          "quote": "This is the difference per unit mass of carbon between the amount of VOC on the carbon at the end of the adsorption cycle and the amount remaining on the carbon at the end of the desorption cycle"
+        },
+        {
+          "claim": "Carbon requirement follows from working capacity, adsorption time and inlet loading.",
+          "url": "https://www.epa.gov/sites/default/files/2018-10/documents/final_carbonadsorberschapter_7thedition.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Carbon adsorbers, 7th ed., 2018, read 2026-12-31",
+          "locator": "Section 1.6.3.2, Eq. 1.13",
+          "quote": "The working capacity, along with the adsorption time and VOC inlet loading, is used to compute the carbon requirement"
+        },
+        {
+          "claim": "Pressure, volume, amount and absolute temperature are tied by the ideal gas law.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+          "edition": "OpenStax, Chemistry 2e, 9.2 The Ideal Gas Law, read 2026-12-31",
+          "locator": "Section 9.2, ideal gas law",
+          "quote": "the ideal gas law, a relation between the pressure, volume, temperature, and number of moles of a gas: PV=nRTPV=nRT where P is the pressure of a gas, V is its volume, n is the number of moles of the gas, T is its temperature on the kelvin scale"
+        },
+        {
+          "claim": "Component amounts in an ideal gas mixture follow partial pressures.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+          "edition": "OpenStax, Chemistry 2e, 9.3 Mixtures of Gases, read 2026-12-31",
+          "locator": "Section 9.3, Dalton's law",
+          "quote": "The total pressure of a mixture of ideal gases is equal to the sum of the partial pressures of the component gases"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "53.1/0.18",
+          "result": "295",
+          "unit": "kg",
+          "target": "answer"
+        },
+        {
+          "expression": "100*3000/(8.314*300.15)",
+          "result": "120.2",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "120.22*0.0006*92",
+          "result": "6.64",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "6.636*8",
+          "result": "53.1",
+          "unit": "kg",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "0.26-0.08",
+          "result": "0.18",
+          "unit": "kg/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "53.089/0.26",
+          "result": "204",
+          "unit": "kg",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "b4bf2e8f2c085b7afb4e874c7c80c3a7806bb16205e061bfb04d423855c67b45",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Computed 120.22 kmol/h, 6.636 kg/h, 53.09 kg and 294.9 kg. EPA Eq. 1.13 is loading times time over working capacity 0.18. 204 ignores the residual loading, 328 uses the molar volume at 0 C, 93 uses the molar mass of air.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2018-10/documents/final_carbonadsorberschapter_7thedition.pdf": "a38ae3177309c02ac6ecc17fabb403ffe24e91fe3945c9d77c75d4d5974a8ff1",
+        "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law": "947f49d55cb87cfa2ad646fcf8f4493f57c8bb1ec55b7b1a60243f5381065a7f",
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions": "9609e239806a93e15c84f7c07fdf7a0a3cd1ada6a24a0e34504c37835871a1c4"
+      }
+    },
+    "PECHEM-MTR-016": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "The minimum solvent rate puts the leaving liquid in equilibrium with the entering gas.",
+          "url": "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas, read 2026-12-31",
+          "locator": "Section 1.2, minimum liquid rate",
+          "quote": "The minimum amount of liquid which can be used to absorb the pollutant in the gas stream corresponds to an operating line drawn from the outlet concentration in the gas stream (Yo) and the inlet concentration in the solvent stream (Xi) to the point on the equilibrium curve corresponding to the entering pollutant concentration in the gas stream"
+        },
+        {
+          "claim": "The minimum ratio uses solute-free solvent and gas flows.",
+          "url": "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas, read 2026-12-31",
+          "locator": "Section 1.2, minimum liquid-to-gas ratio",
+          "quote": "The slope of the operating line intersecting the equilibrium curve is equal to the minimum L/ G ratio on a moles of pollutant-free solvent (Ls) per moles of pollutant-free gas basis"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.4*9/0.0585",
+          "result": "215",
+          "unit": "kmol per hour",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "0.050/0.80",
+          "result": "0.0625",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "200*0.045",
+          "result": "9",
+          "unit": "kmol/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "9/(0.0625-0.004)",
+          "result": "153.8",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "1.4*9/0.0625",
+          "result": "202",
+          "unit": "kmol/h",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "7153c57d7031881960e33ca9470b2a22dbce0b72de679e357684ba1cafe9aef1",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Re-solved from the new wording: 9 kmol/h absorbed over 0.0625 - 0.004 is 153.8, times 1.4 is 215.4. The gas basis is now clear and matches EPA Eq. 1.2. 154 is the minimum itself, 202 treats solvent as clean, 239 absorbs all solute.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf": "c938c2d369ea7204886e36e9f4aa4a08918bfa3a1866eb055c47e6e1fd34697f"
+      }
+    },
+    "PECHEM-PLT-001": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Scaled cost is reference cost times the capacity ratio raised to the exponent.",
+          "url": "https://www.osti.gov/servlets/purl/1573493",
+          "edition": "US DOE NETL, Capital Cost Scaling Methodology, Revision 4, 2019, read 2026-12-31",
+          "locator": "Section 2, Eq. 3, page 16",
+          "quote": "For all categories, unless otherwise specified, Equation 3 is used to scale costs. 𝑆𝑃 𝐸𝑥𝑝 𝑆𝐶 = 𝑅𝐶 ∗ ( ) 𝑅𝑃 Equation 3 Where: Exp – Exponent RC– Reference cost RP – Reference parameter SC – Scaled cost SP – Scaling parameter"
+        },
+        {
+          "claim": "A cost exponent reflects economies of scale.",
+          "url": "https://www.osti.gov/servlets/purl/1573493",
+          "edition": "US DOE NETL, Capital Cost Scaling Methodology, Revision 4, 2019, read 2026-12-31",
+          "locator": "Section 2, Introduction",
+          "quote": "The primary purpose of the exponent is to account for economies of scale (i.e., as equipment size gets larger, it gets progressively cheaper to add additional capacity"
+        },
+        {
+          "claim": "A scaled estimate must respect equipment size limits.",
+          "url": "https://www.osti.gov/servlets/purl/1573493",
+          "edition": "US DOE NETL, Capital Cost Scaling Methodology, Revision 4, 2019, read 2026-12-31",
+          "locator": "Section 2.1, limitations of scaling",
+          "quote": "There can be step changes in pricing at certain equipment sizes that may not be captured by the scaling exponents"
+        },
+        {
+          "claim": "A price index ratio converts a base-year price to another year.",
+          "url": "https://www.epa.gov/sites/default/files/2017-12/documents/epaccmcostestimationmethodchapter_7thedition_2017.pdf",
+          "edition": "US EPA, Air Pollution Control Cost Manual, Cost estimation, 7th ed., 2017, read 2026-12-31",
+          "locator": "Section 2.5.3, Eq. 2.5",
+          "quote": "This adjustment factor is a price index (PI) that can then be used to adjust nominal prices to an equivalent base year value"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*151000",
+          "result": "302,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "root(15.625,5)",
+          "result": "1.733",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "2*151000",
+          "result": "302,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "480282483eb737717b13b6d0cddb7f33f24f55a4cf8080f01eddb149fde707ba",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Re-solved: 2.5^0.6 = 1.73286, two 50 m2 shells cost $302,463. The added NETL Eq. 3 passage states the scaling law and EPA Eq. 2.5 the index ratio. 229,000 is one oversize shell, 208,000 omits the index, 436,000 scales linearly.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.osti.gov/servlets/purl/1573493": "07fcc2e62a7ecfbc08e380bddb45d738c8cbbf42297ae7a13375aaac10afd54e",
+        "https://www.epa.gov/sites/default/files/2017-12/documents/epaccmcostestimationmethodchapter_7thedition_2017.pdf": "8880837985bf5ecbe6ab17972b6dc2480f9619fd7d45baac34906a14b863e8ee"
+      }
+    },
+    "PECHEM-PLT-013": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Payback is the undiscounted time to recover the outlay.",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf",
+          "edition": "NIST AMS 200-5, Investment Analysis Methods, read 2026-12-31",
+          "locator": "Section 3.3, payback period",
+          "quote": "Payback period is the time required to recoup the investment without discounting any cash flows"
+        },
+        {
+          "claim": "Fuel cost of steam depends on boiler efficiency.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/05/f16/steam15_benchmark.pdf",
+          "edition": "US DOE, Steam Tip Sheet 15, Benchmark the fuel cost of steam generation, read 2026-12-31",
+          "locator": "Page 1, suggested actions",
+          "quote": "This cost is dependent upon fuel type, unit fuel cost, boiler efficiency, feedwater temperature, and steam pressure"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000/52800",
+          "result": "5.7",
+          "unit": "years",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.30*8000*3.6",
+          "result": "8,640",
+          "unit": "GJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8640/0.80",
+          "result": "10,800",
+          "unit": "GJ",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10800*6",
+          "result": "64,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10800*6-12000",
+          "result": "52,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "300000/(8640*6-12000)",
+          "result": "7.5",
+          "unit": "years",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "adcc3078a5a5253cac91c417c1f50f8961c53453acf5c60e83532aa3c95d35d8",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 5.68. Undiscounted payback is cited and boiler efficiency raises displaced fuel to 10,800 GJ, net $52,800. 7.5 omits efficiency, 10.2 multiplies by it, 4.6 omits maintenance.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.200-5.pdf": "488842296f606fa963afef132fe3fc7665cbdb735643c14300143282ffc84a39",
+        "https://www.energy.gov/sites/prod/files/2014/05/f16/steam15_benchmark.pdf": "b942a713e65a0e12bcbac4aabcf15ad226c9c9dc693992246cbf00dec3524c61"
+      }
+    },
+    "PECHEM-PLT-027": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Losses through valves vary with the square of velocity, so with the square of flow.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "Head loss, Minor Losses, page 34",
+          "quote": "The losses that occur in pipelines due to bends, elbows, joints, valves, etc. are sometimes called minor losses. This is a misnomer because in many cases these losses are more important than the losses due to pipe friction, considered in the preceding section. For all minor losses in turbulent flow, the head loss varies as the square of the velocity"
+        },
+        {
+          "claim": "Turbulent system losses vary with the square of volumetric flow.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "US DOE 1012, Fluid flow, volume 3, read 2026-12-31",
+          "locator": "System characteristic curve",
+          "quote": "the system head loss must be directly proportional to the square of the volumetric flow rate"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(3.0/(1.6/6400+1/10000))",
+          "result": "93",
+          "unit": "m³ per hour",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1.6/6400",
+          "result": "0.000250",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.0/10000",
+          "result": "0.000100",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.000250+0.000100",
+          "result": "0.000350",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt(3.0/0.000350)",
+          "result": "93",
+          "unit": "m³/h",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "100*sqrt(1.4)",
+          "result": "118",
+          "unit": "m³/h",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "f92d2f1e4c4b618ae24133d001d3451c3275005c37ca3074560ed45f1d189b8d",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Re-solved with the 100 m3/h rating: sqrt(3.0/0.000350) = 92.58, and the key no longer repeats a stem figure. DOE names valves in the square law for minor losses. 118 fixes the valve drop at 1.4 bar, 173 ignores piping, 53 uses 1 bar total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974"
+      }
+    },
+    "PECHEM-PLT-040": {
+      "author": "harder-writer-pechem",
+      "citations": [
+        {
+          "claim": "Balanced-equation coefficients fix the ratio of amounts reacting and forming.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+          "edition": "OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry, read 2026-12-31",
+          "locator": "Section 4.3, stoichiometric factors",
+          "quote": "The coefficients in the balanced equation are used to derive stoichiometric factors that permit computation of the desired quantity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "17.96/0.30",
+          "result": "59.9",
+          "unit": "kg per m³",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "20/98",
+          "result": "0.2041",
+          "unit": "kmol",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "2*0.2041",
+          "result": "0.4082",
+          "unit": "kmol",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.4082*40",
+          "result": "16.33",
+          "unit": "kg",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "20/98*2*40*1.10",
+          "result": "17.96",
+          "unit": "kg",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "c1ac545e4eae95482d925b9c06d8f012e1fe462ab915f3bb97c65af9bc0186cf",
+        "reviewer": "harder-reader-pechem",
+        "reason": "Blind result 59.86. Two NaOH per H2SO4 gives 16.33 kg, 17.96 with excess, over 0.30 mass fraction. 29.9 uses a 1:1 ratio, 54.4 omits the excess, 18.0 omits the solution strength.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry": "3c6e13e879981bc8bc87cb073b8e6a06011d63f825840f914a3da5c9c19cd940"
+      }
+    }
+  }
+}

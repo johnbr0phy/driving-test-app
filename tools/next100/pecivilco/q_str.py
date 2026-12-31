@@ -1,10 +1,10 @@
 Q = [
     # Form 1
-    ("A post measures 6 by 8 inches and carries 36 kips of centered compression. Average direct stress?",
-     "750 psi",
-     ["563 psi", "1,000 psi", "1,333 psi"],
-     "The cross section is 6 × 8 = 48 in². Divide 36,000 lb by 48 in² for 750 psi of compression.",
-     "F105 fa 5-2.05, timber posts"),
+    ("A horizontal timber strut is 5.5 in wide and 7.5 in deep, spanning 12 ft between simple supports. It carries 20 kips of centered compression and a 120 lb/ft vertical load, including its own weight. Ignoring deflection effects, what is the peak compressive stress?",
+     "988 psi",
+     ["485 psi", "820 psi", "1,170 psi"],
+     "Direct stress is 20,000/41.25 = 485 psi. The midspan moment is 120 × 12²/8 = 2,160 lb-ft, or 25,920 lb-in. Section modulus is 5.5 × 7.5²/6 = 51.56 in³, so bending adds 503 psi. The top face carries 988 psi.",
+     "F105 fa 5-2.05, timber posts, and F106 fa 5-2.04B equation 1"),
     ("Double a simple beam's span at fixed uniform load intensity and EI. What replaces its 0.02-inch deflection?",
      "0.32 in",
      ["0.04 in", "0.08 in", "0.16 in"],
@@ -26,10 +26,10 @@ Q = [
      "Removing the slab can release lateral restraint and eliminate composite action. The lighter steel system may have less capacity during demolition.",
      "F121 steel Stability during deck removal, PDF 132"),
     # Form 2
-    ("A beam carries 18 kip-ft with section modulus 24 in³. Extreme fiber stress?",
-     "9 ksi",
-     ["0.75 ksi", "6 ksi", "12 ksi"],
-     "Convert 18 kip-ft to 216 kip-in so the length units match. Divide by 24 in³ to obtain 9 ksi.",
+    ("A steel beam rests on supports 14 ft apart and extends 6 ft past one of them. It carries 1.5 kips/ft along its full 20 ft length. Its section modulus is 15 in³. What is the peak bending stress?",
+     "21.6 ksi",
+     ["19.6 ksi", "29.4 ksi", "43.2 ksi"],
+     "The overhang moment is 1.5 × 6²/2 = 27.0 kip-ft. The far reaction is 30 × 4/14 = 8.57 kips, so the span moment peaks at 8.57²/(2 × 1.5) = 24.5 kip-ft. The overhang governs at 27.0 × 12/15 = 21.6 ksi.",
      "F106 fa 5-2.04B equation 1"),
     ("Increasing EI by 50% changes a simple beam's 0.30-inch deflection to what value under unchanged loading?",
      "0.20 in",
@@ -52,11 +52,11 @@ Q = [
      "Fresh concrete adds load before it provides full stiffness. Analyze the actual loaded areas and restraint available at each stage.",
      "F122 steel Construction sequencing, PDF 236 and 260"),
     # Form 3
-    ("A section has I = 960 in⁴. Bottom fiber distance is 8 inches. Bottom section modulus?",
-     "120 in³",
-     ["60 in³", "240 in³", "480 in³"],
-     "Divide the moment of inertia by the distance from the neutral axis to the specified fiber. Here 960/8 = 120 in³.",
-     "F107 fa 5-2.04B equation 1"),
+    ("A steel tee has a flange 8 in wide and 1 in thick on top of a stem 1 in wide and 8 in deep. Allowable stress is 18 ksi in tension and compression. Bending is about the horizontal axis. What moment can it carry?",
+     "29.8 kip-ft",
+     ["10.4 kip-ft", "41.4 kip-ft", "67.8 kip-ft"],
+     "The equal 8 in² areas put the neutral axis 6.25 in above the base. Moment of inertia is 43.33 + 2 × 8 × 2.25² = 124.3 in⁴. The bottom fiber governs with S = 124.3/6.25 = 19.89 in³. Capacity is 18 × 19.89/12 = 29.8 kip-ft.",
+     "F107 fa 5-2.04B equation 1, and F108 fa 5-2.04B equation 1"),
     ("A solid rectangle carries 12 kips of shear across 72 in². Peak shear stress?",
      "250 psi",
      ["111 psi", "167 psi", "333 psi"],
@@ -88,11 +88,11 @@ Q = [
      ["3 in", "6 in", "8 in"],
      "Bearing requires 18,000/600 = 30 in² of contact. Divide that area by the available 6-inch width to obtain 5 inches.",
      "F112 fa 5-2.04D, bearing"),
-    ("A 15 ft column has K = 0.8 and radius of gyration 1.6 in. What is KL/r?",
-     "90",
-     ["72", "113", "141"],
-     "Convert the length to 180 inches. The effective length is 0.8 × 180 = 144 inches, and 144/1.6 = 90.",
-     "F116 steel 4, Equation 4-3"),
+    ("A 30 ft steel column has radii of gyration of 4.0 in (strong axis) and 1.5 in (weak axis). One brace stops weak-axis movement 12 ft above the base. Treat each unbraced length as pinned. Area is 10 in² and E is 29,000 ksi. What is its elastic buckling load?",
+     "138 kips",
+     ["50 kips", "199 kips", "311 kips"],
+     "The strong axis gives 360/4.0 = 90. The longer weak-axis length is 18 ft, giving 216/1.5 = 144, which governs. Elastic stress is π² × 29,000/144² = 13.8 ksi. Multiplying by 10 in² gives 138 kips. Assuming a midheight brace gives 199 kips.",
+     "F116 steel 4, Equation 4-3, and F118 steel 4, Equations 4-2 and 4-3"),
     ("An 80-kip column load acts through 1.5 inches of sway. Additional moment?",
      "10 kip-ft",
      ["6.7 kip-ft", "53.3 kip-ft", "120 kip-ft"],
@@ -103,4 +103,13 @@ Q = [
      ["Tensile strength", "Fracture toughness", "Fatigue resistance"],
      "A brace must develop restoring force with sufficiently little movement. Passing the strength check alone does not establish adequate stiffness.",
      "F124 steel Bracing stiffness and strength, PDF 165"),
+]
+
+import math
+
+CHECKS = [
+    (round(20000/(5.5*7.5)+120*12**2/8*12/(5.5*7.5**2/6), 1), 987.5),  # STR-001
+    (round(max(1.5*6**2/2,(30*4/14)**2/3)*12/15, 6), 21.6),  # STR-006
+    (round(18*((512/12+8/12+2*8*2.25**2)/6.25)/12, 2), 29.84),  # STR-011
+    (round(math.pi**2*29000/max(360/4.0,18*12/1.5)**2*10, 1), 138.0),  # STR-018
 ]

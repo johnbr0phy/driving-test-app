@@ -12,10 +12,11 @@ Q = [
      "USD 73,171.43", ["USD 73,080.00", "USD 72,984.00", "USD 73,178.37"],
      "Use initial modified duration 6.4/1.05, since the question asks for a linear estimate. The yield rises by 0.004, giving 75,000[1 - 0.004(6.4/1.05)] = 73,171.43.",
      "F109 FM 5(b), D pp.2,5 (4.1), N p.2 Basis points"),
-    ("Liabilities are 5,000 in year 1 and 12,600 in year 2. A two-year 5% annual coupon bond redeems at par. What one-year zero face completes an exact match?",
-     "USD 4,400.00", ["USD 4,370.00", "USD 4,428.57", "USD 4,427.27"],
-     "Redemption plus the last coupon must cover 12,600, so the two-year face is 12,600/1.05 = 12,000. Its first coupon supplies 600. The one-year zero must pay the remaining 4,400.00.",
-     "F114 FM 5(c) exact match, C pp.19-20, D (2.1) dated coefficients"),
+    ("Liabilities of 9,000, 9,000 and 31,800 fall due in years 1, 2 and 3. They are matched exactly by a three-year bond with 6% annual coupons and par redemption, priced to yield 5%, and a two-year level annuity-immediate priced at 4%. What is the total cost?",
+     "USD 44,397",
+     ["USD 47,792", "USD 41,050", "USD 37,740"],
+     "The year 3 payment fixes the bond face at 31,800/1.06 = 30,000. Its coupon of 1,800 leaves 9,000 - 1,800 = 7,200 a year for the annuity. The bond costs 1,800(2.723248) + 30,000(0.863838) = 30,816.99 and the annuity costs 7,200(1.886095) = 13,579.88. The total is 44,397.",
+     "F114 FM 5(c) exact match, N p.1, D (2.1) dated coefficients and F071 bond price, F016 annuity value"),
     ("Two- and five-year spots are 4% and 5.5%. What three-year annual forward rate starts in two years?",
      "6.512% per year", ["6.500% per year", "4.845% per year", "6.309% per year"],
      "Match five-year growth to two years at 4% followed by three years at the forward rate. The rate is [(1.055)^5/(1.04)^2]^(1/3) - 1 = 6.512%.",
@@ -24,24 +25,25 @@ Q = [
      "28.119 years squared", ["26.101 years squared", "29.525 years squared", "31.002 years squared"],
      "Let X and Y be the present values of the year-3 and year-6 payments. The second derivative weights them by 3(4) and 6(7). Modified convexity is (12X + 42Y)/[(1.05)^2(X + Y)] = 28.119 years squared.",
      "F106 FM 5(b), N p.2, D (2.1),(5.1)"),
-    ("At a common yield, assets have Macaulay durations of 3 and 12 years. What share of present value goes into the shorter asset to match 8.5 years?",
-     "38.889% of value",
-     ["61.111% of value", "35.294% of value", "64.706% of value"],
-     "Use present value weights. If w goes into the shorter asset, the duration equation is 3w + 12(1 - w) = 8.5. This gives 38.889%.",
-     "F117 FM 5(c) duration matching, D (3.1) weighted average"),
+    ("A 500,000 portfolio combines four-year zeros and level annual perpetuities-immediate, all valued at 5%. Its modified duration must be 14. What total face amount of zeros is needed?",
+     "USD 225,226",
+     ["USD 250,251", "USD 185,294", "USD 382,527"],
+     "The zeros have modified duration 4/1.05 = 3.809524, and the perpetuity has 1/0.05 = 20. The share in zeros is (20 - 14)/(20 - 3.809524) = 0.370588, worth 185,294 today. Its face amount at year 4 is 185,294 x 1.05^4 = 225,226.",
+     "F117 FM 5(c) duration matching, D (3.1) weighted average and F104, F108 perpetuity duration, F119 maturity amount"),
     ("Successive one-year forward rates from today are 4%, 6% and 7%. What is 18,000 due in three years worth today?",
      "USD 15,259.82", ["USD 14,693.36", "USD 15,113.15", "USD 15,256.63"],
      "The payment crosses three one-year intervals. Discount once at each rate to get 18,000/(1.04 × 1.06 × 1.07) = 15,259.82. Using the last forward rate for all three years overstates discounting.",
      "F097 FM 5(b) forwards, N p.2, D (2.1) chained factors"),
-    ("Two holdings worth 36,000 and 54,000 have Macaulay durations of 4 and 9 years. At a common yield, what is portfolio duration?",
-     "7.000 years", ["6.500 years", "6.000 years", "7.416 years"],
-     "The holdings represent 40% and 60% of portfolio value. Weight each duration accordingly to get 0.4(4) + 0.6(9) = 7.000 years.",
-     "F103 FM 5(b), D (3.1)-(3.2)"),
-    ("At 4%, price is 64,000 and Macaulay duration is 7.5 years. What price does the first-order Macaulay power formula estimate at 5%?",
-     "USD 59,567.62",
-     ["USD 59,384.62", "USD 59,200.00", "USD 59,375.58"],
-     "Apply the ratio of the old to new growth factors raised to the initial Macaulay duration. The estimate is 64,000(1.04/1.05)^7.5 = 59,567.62. The linear method would use modified duration.",
-     "F110 FM 5(b), D pp.2,5 (4.2)"),
+    ("At 5%, a 100,000 portfolio has modified duration 6.2 years. The manager sells 40,000 of its two-year zeros and buys twelve-year zeros with the proceeds. What is the new modified duration?",
+     "10.01 years",
+     ["10.77 years", "2.39 years", "15.72 years"],
+     "Zeros have Macaulay durations of 2 and 12 years, so the traded money gains 10/1.05 = 9.5238 years of modified duration. That money is 40,000/100,000 = 0.4 of the portfolio, adding 0.4 x 9.5238 = 3.81 years. The new modified duration is 6.2 + 3.81 = 10.01 years.",
+     "F103 FM 5(b), D (3.1)-(3.2) and F104 modified duration"),
+    ("At 5%, payments in years 2 and 8 are each worth 40,000 today. The flat yield jumps to 7%. By how much does the first-order Macaulay approximation understate the new present value?",
+     "USD 117",
+     ["USD 533", "USD 914", "USD 417"],
+     "Equal present values give a duration of (2 + 8)/2 = 5 years. The approximation is 80,000(1.05/1.07)^5 = 72,797.69. Exact repricing gives 40,000[(1.05/1.07)^2 + (1.05/1.07)^8] = 72,914.35. The approximation is therefore low by 117.",
+     "F110 FM 5(b), D pp.2,5 (4.2) and F102 duration, D Appendix C"),
     ("Assets X and Y pay (60, 110) and (90, 40) per unit on two dates. How many X units exactly match liabilities (3,600, 4,100) using both assets?",
      "30.000 units of X", ["20.000 units of X", "21.333 units of X", "37.273 units of X"],
      "Match both dates with 60x + 90y = 3,600 and 110x + 40y = 4,100. Eliminate y to get x = 30.000. The other holding supplies the rest of both liabilities.",
@@ -67,14 +69,16 @@ Q = [
      "5.388 years", ["5.036 years", "4.706 years", "5.401 years"],
      "The negative price derivative divided by price gives modified duration. Multiply by 1.07 for Macaulay duration, giving 1.07(42,300/8,400) = 5.388 years.",
      "F104 FM 5(b), N p.2, D (3.2)-(3.3)"),
-    ("Assets worth 120,000 have modified duration 7 years. Liabilities worth 95,000 have modified duration 4 years. What linear surplus loss follows a 30-basis-point rate rise?",
-     "USD 1,380.00", ["USD 1,080.00", "USD 855.00", "USD 2,520.00"],
-     "Assets lose about 120,000(7)(0.003) = 2,520 and liabilities fall by about 95,000(4)(0.003) = 1,140. Subtract the liability decline from the asset decline to estimate a surplus loss of 1,380.00.",
-     "F111 FM 5(b), D pp.2,5 (4.1), subtraction"),
-    ("Two funds each match a liability's duration at flat 5%. Their modified convexities are 80 and 32 versus 50 for the liability. With values matched, what minimum whole percent in the higher-convexity fund gives Redington protection?",
-     "38% of assets", ["37% of assets", "39% of assets", "36% of assets"],
-     "With value and duration matched, asset modified convexity must exceed 50. For weight w in the higher-convexity fund, 80w + 32(1 - w) exceeds 50 when w exceeds 37.5%. The smallest whole percentage is 38%.",
-     "F116 FM 5(c) immunization, N p.2, D (3.2),(5.1), local minimum test"),
+    ("Assets worth 200,000 back liabilities worth 160,000 with Macaulay duration 9 years, all at one flat yield. Assets are three- and twelve-year zeros. How much in twelve-year zeros makes surplus insensitive to small yield changes?",
+     "USD 93,333",
+     ["USD 133,333", "USD 106,667", "USD 74,667"],
+     "Small changes cancel when value times duration agrees on both sides, so asset duration must be 160,000(9)/200,000 = 7.2 years. The twelve-year share is (7.2 - 3)/(12 - 3) = 0.466667, or 93,333 of 200,000. Matching durations at 9 years would overexpose the larger asset base.",
+     "F111 FM 5(b), D pp.2,5 (4.1), subtraction and F117 two-asset weights"),
+    ("At 5%, liabilities have present value 90,000, Macaulay duration 7 years and Macaulay convexity 61. Which pair of zero-coupon assets, stated by present value and maturity, gives Redington immunization?",
+     "54,000 in year 3 and 36,000 in year 13",
+     ["45,000 in year 4 and 45,000 in year 10", "60,000 in year 3 and 40,000 in year 13", "45,000 in year 2 and 45,000 in year 13"],
+     "Value and duration must match, and asset convexity must be larger. Placing 54,000 in year 3 and 36,000 in year 13 totals 90,000, with duration 0.6(3) + 0.4(13) = 7 and convexity 0.6(9) + 0.4(169) = 73. Equal amounts in years 4 and 10 have convexity of only 58. Equal amounts in years 2 and 13 have duration 7.5, and 60,000 plus 40,000 is the wrong value.",
+     "F116 FM 5(c) immunization, N p.2, D (3.2),(5.1), local minimum test and F102, F105 duration and convexity"),
     ("Unit zero prices for years 1 through 3 are 0.967, 0.918 and 0.862. What annual coupon rate prices a three-year bond at par?",
      "5.024% per year", ["5.075% per year", "5.011% per year", "5.336% per year"],
      "Each unit of par earns coupon r on three dates and returns one at maturity. Solve r(0.967 + 0.918 + 0.862) + 0.862 = 1 to get 5.024%.",
@@ -100,14 +104,16 @@ Q = [
      ["5.500% per year", "5.525% per year", "5.516% per year"],
      "The estimated new price is 96% of the old price. Solve [1.05/(1 + i)]^8 = 0.96 for i to obtain 5.537%. A linear estimate would use a different relationship.",
      "F113 FM 5(b), D pp.2,5 (4.2)"),
-    ("At flat 5%, assets and liabilities each have value 42,000 and duration 6 years. Their modified convexities are 58 and 47 respectively. What is the surplus second derivative?",
-     "USD 462,000 per yield unit squared", ["USD 419,048 per yield unit squared", "USD 440,000 per yield unit squared", "USD 509,355 per yield unit squared"],
-     "Multiply each modified convexity by its corresponding present value to get the second derivative. For assets less liabilities this gives 42,000(58) - 42,000(47) = 462,000. The given convexities already use the effective yield.",
-     "F120 FM 5(c) immunization, N p.2, D (5.1)"),
-    ("The two-year spot rate is 4%. A three-year forward rate starting in two years is 7%. What five-year annual spot rate follows?",
-     "5.790% per year", ["5.800% per year", "5.500% per year", "5.190% per year"],
-     "Accumulate two years at 4% and the next three at 7%. The constant five-year spot rate is [(1.04)^2(1.07)^3]^(1/5) - 1 = 5.790%.",
-     "F096 FM 5(a,b), N p.2 Forward rate, D (2.1) over consecutive intervals"),
+    ("At 5%, two-year zeros and an equal value of zeros at one later date match the value and 6-year Macaulay duration of some liabilities. Liability Macaulay convexity is 44. By how much does asset modified convexity exceed liability modified convexity?",
+     "7.256 years squared",
+     ["8.000 years squared", "7.619 years squared", "8.608 years squared"],
+     "Equal weights need (2 + T)/2 = 6, so the longer zeros mature in 10 years. Asset Macaulay convexity is (2^2 + 10^2)/2 = 52. Durations match, so the modified convexities differ by (52 - 44)/1.05^2 = 7.256 years squared.",
+     "F120 FM 5(c) immunization, N p.2, D (5.1) and F105, F107 convexity conversion"),
+    ("A three-year bond with 5% annual coupons and par redemption sells at par. One- and two-year spot rates are 3% and 4%. What one-year annual forward rate starts in two years?",
+     "7.242% per year",
+     ["5.070% per year", "7.865% per year", "6.120% per year"],
+     "Per 100 of par, the first two coupons are worth 5/1.03 + 5/1.04^2 = 9.477150. The last payment of 105 is worth 90.52285, so the three-year discount factor is 90.52285/105 = 0.862122. The two-year factor is 1/1.04^2 = 0.924556. The forward rate is 0.924556/0.862122 - 1 = 7.242%.",
+     "F096 FM 5(a,b), N p.2 Forward rate, D (2.1) over consecutive intervals and F098 spot from a bond price, F099 discount factors"),
     ("Payments of 4,500, 3,000 and X fall in years 2, 4 and 9. At 6%, their Macaulay duration is 5 years. What is X?",
      "USD 6,078.42",
      ["USD 4,125.00", "USD 5,074.75", "USD 6,202.47"],
@@ -118,4 +124,26 @@ Q = [
      ["USD 4,814.29", "USD 4,857.14", "USD 5,123.81"],
      "Year 3 requires face 10,500/1.05 = 10,000. Its 500 coupon in year 2 leaves 7,900 to cover, requiring face 7,900/1.05. In year 1 subtract both longer bonds' coupons from 6,000 and divide by 1.05 for a face amount of 4,879.82.",
      "F114 FM 5(c) exact match, C pp.19-20, D (2.1) dated coefficients"),
+]
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+CHECKS = [
+    (round(sum(1800 * 1.05**-k for k in (1, 2, 3)) + 30000 * 1.05**-3 + sum((9000 - 1800) * 1.04**-k for k in (1, 2))), 44397),  # ALM-004
+    (round(500000 * (1 / 0.05 - 14) / (1 / 0.05 - 4 / 1.05) * 1.05**4), 225226),  # ALM-007
+    (round(6.2 + 0.4 * (12 - 2) / 1.05, 2), 10.01),  # ALM-009
+    (round(40000 * ((1.05 / 1.07)**2 + (1.05 / 1.07)**8) - 80000 * (1.05 / 1.07)**5), 117),  # ALM-010
+    (round(200000 * (160000 * 9 / 200000 - 3) / (12 - 3)), 93333),  # ALM-017
+    ((54000 + 36000, 0.6 * 3 + 0.4 * 13, round(0.6 * 3**2 + 0.4 * 13**2, 9) > 61), (90000, 7.0, True)),  # ALM-018
+    (round(((2**2 + (2 * 6 - 2)**2) / 2 - 44) / 1.05**2, 3), 7.256),  # ALM-025
+    (round(100 * (1.04**-2 / ((100 - 5 / 1.03 - 5 / 1.04**2) / 105) - 1), 3), 7.242),  # ALM-026
 ]

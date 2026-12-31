@@ -106,6 +106,26 @@ A 50-item form uses a proportional allocation close to the range midpoints with 
 - **pump** [US DOE, Improving Pumping System Performance, second edition](https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf), fetched 2026-12-31.
 - **rate** [Cantera 3.2, Arrhenius expressions](https://www.cantera.org/3.2/reference/kinetics/rate-constants.html), fetched 2026-12-31.
 - **therm** [US DOE 1012, Thermodynamics, volume 1](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf), fetched 2026-12-31.
+- **ox4** [OpenStax, Chemistry 2e, 4.3 Reaction Stoichiometry](https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry), fetched 2026-12-31.
+- **ox5** [OpenStax, Chemistry 2e, 5.3 Enthalpy](https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy), fetched 2026-12-31.
+- **ox92** [OpenStax, Chemistry 2e, 9.2 The Ideal Gas Law](https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law), fetched 2026-12-31.
+- **ox93** [OpenStax, Chemistry 2e, 9.3 Mixtures of Gases](https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions), fetched 2026-12-31.
+- **ox124** [OpenStax, Chemistry 2e, 12.4 Integrated Rate Laws](https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws), fetched 2026-12-31.
+- **ox125** [OpenStax, Chemistry 2e, 12.5 Collision Theory](https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory), fetched 2026-12-31.
+- **lcflash** [LearnChemE, Flash separations, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/flash-separations/flash-separations-screencast/), fetched 2026-12-31.
+- **lchum** [LearnChemE, Humidity and water-air VLE, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/humidity-and-water-air-vle-psychrometric-chart/humidity-and-water-air-vle-screencasts/), fetched 2026-12-31.
+- **lccstr** [LearnChemE, Isothermal CSTR, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-cstr/isothermal-cstr-screencast/), fetched 2026-12-31.
+- **lcpfr** [LearnChemE, Isothermal plug flow reactor, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/isothermal-plug-flow-reactor/isothermal-plug-flow-reactor-screencasts/), fetched 2026-12-31.
+- **lcmt** [LearnChemE, McCabe-Thiele diagrams, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/mccabe-thiele-diagrams/mccabe-thiele-diagrams-screencasts/), fetched 2026-12-31.
+- **lcref** [LearnChemE, Refrigeration cycle, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/refrigeration-cycle/refrigeration-cycle-screencast/), fetched 2026-12-31.
+- **lcrxn** [LearnChemE, Energy balances with reaction, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-reaction/energy-balances-with-reaction-screencasts/), fetched 2026-12-31.
+- **lcevap** [LearnChemE, Single-effect evaporators, equations](https://learncheme.com/quiz-yourself/interactive-self-study-modules/single-effect-evaporators/single-effect-evaporators-screencast/), fetched 2026-12-31.
+- **lcphase** [LearnChemE, Energy balances with phase changes, key points](https://learncheme.com/quiz-yourself/interactive-self-study-modules/energy-balances-with-phase-changes/energy-balances-with-phase-changes-summary/), fetched 2026-12-31.
+- **epacost** [US EPA, Air Pollution Control Cost Manual, Cost estimation, 7th ed., 2017](https://www.epa.gov/sites/default/files/2017-12/documents/epaccmcostestimationmethodchapter_7thedition_2017.pdf), fetched 2026-12-31.
+- **epascrub** [US EPA, Air Pollution Control Cost Manual, Wet scrubbers for acid gas](https://www.epa.gov/sites/default/files/2020-07/documents/cs5-2ch1.pdf), fetched 2026-12-31.
+- **epacarbon** [US EPA, Air Pollution Control Cost Manual, Carbon adsorbers, 7th ed., 2018](https://www.epa.gov/sites/default/files/2018-10/documents/final_carbonadsorberschapter_7thedition.pdf), fetched 2026-12-31.
+- **netl** [US DOE NETL, Capital Cost Scaling Methodology, Revision 4, 2019](https://www.osti.gov/servlets/purl/1573493), fetched 2026-12-31.
+- **steam15** [US DOE, Steam Tip Sheet 15, Benchmark the fuel cost of steam generation](https://www.energy.gov/sites/prod/files/2014/05/f16/steam15_benchmark.pdf), fetched 2026-12-31.
 
 ```source-review
 [

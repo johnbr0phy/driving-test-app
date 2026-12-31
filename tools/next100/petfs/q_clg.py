@@ -57,11 +57,13 @@ Q = [
         'F171 DOE Absorption p 2, Technology Description, Yan 5.5',
     ),
     # Form 2
-    ("A tube exchanger has overall Ui=850 W/(m²·K) on 120 m² inside area. What overall U applies on the 150 m² outside area basis?",
-     "680.0 W/(m²·K)",
-     ["1062.5 W/(m²·K)", "850.0 W/(m²·K)", "544.0 W/(m²·K)"],
-     "The same exchanger has the same conductance UA on either area basis. Divide 850 × 120 by the outside area of 150 m² for 680.0 W/(m²·K).",
-     "F145 MIT 18.5, Eqs 18.21-22"),
+    (
+        'A counterflow exchanger has an 8.0 kW/K heat capacity rate on each side. Its clean U is 800 W/(m²·K) over 40 m². Fouling adds 0.0005 m²·K/W on the same area basis. Streams enter at 150°C and 30°C. What heat duty remains?',
+        '711 kW',
+        ['768 kW', '905 kW', '478 kW'],
+        'Fouled U is 1/(1/800 + 0.0005) = 571.4 W/(m²·K), so UA is 22.86 kW/K. Equal capacity rates in counterflow keep the temperature gap G uniform, so 22.86G = 8.0 × (120 − G). This gives G = 31.1 K and a duty of 711 kW. The clean exchanger would transfer 768 kW.',
+        'F148 MIT 18.5.2-3, equal-capacity limit and F149 EnergyPlus HX 16.839-44 and F124 MIT 18.5',
+    ),
     (
         'Equal constant capacity rates in counterflow cool oil from 160 to 100°C. Coolant enters at 50°C. Which lossless profile follows?',
         'Coolant leaves at 110°C with a constant 50 K gap',
@@ -91,11 +93,11 @@ Q = [
         'F160 EnergyPlus Towers 16.57-58',
     ),
     (
-        'Refrigerant at 0.7 kg/s enters a process evaporator at 240 kJ/kg, leaves at 390 and reaches the compressor at 410 kJ/kg. What useful process cooling results?',
-        '105 kW',
-        ['119 kW', '14 kW', '91 kW'],
-        'Only the enthalpy gain inside the evaporator cools the process. Multiply 0.7 by 390 − 240 to get 105 kW. Suction piping adds another 14 kW outside the useful boundary.',
-        'F165 Yan 5.5, heat exchanger, EnergyPlus Refrigeration 18.192',
+        'Refrigerant enters a 90 kW evaporator at 250 kJ/kg and leaves at 400 kJ/kg. Suction-line heat gain raises it to 415 kJ/kg at the compressor. Isentropic compression would end at 451 kJ/kg, but isentropic efficiency is 72%. With an adiabatic compressor and expansion valve, what heat does the condenser reject?',
+        '129.0 kW',
+        ['120.6 kW', '114.6 kW', '167.5 kW'],
+        'Refrigerant flow is 90/(400 − 250) = 0.60 kg/s. Actual compression adds (451 − 415)/0.72 = 50 kJ/kg, so discharge enthalpy is 465 kJ/kg. The valve is isenthalpic, so liquid leaves the condenser at 250 kJ/kg. Rejection is 0.60 × (465 − 250) = 129.0 kW. Ideal compression would give 120.6 kW.',
+        'F165 Yan 5.5, heat exchanger, EnergyPlus Refrigeration 18.192 and F164 Yan 5.5, expansion device',
     ),
     (
         'A heat pump supplies 90°C process heat from a 30°C source. Which heating COP is its reversible upper limit?',
@@ -207,11 +209,11 @@ Q = [
      "Thermal COP compares cooling with generator heat alone. Use 850/1200 = 0.708. The ancillary electric demand belongs in a separate utility balance.",
      "F170 DOE Absorption pp 2-3, Performance Characteristics"),
     (
-        'A liquid-suction heat exchanger reduces liquid enthalpy from 260 to 242 kJ/kg. Suction vapor enters at 405 kJ/kg. For equal flows without losses, what vapor enthalpy leaves?',
-        '423 kJ/kg',
-        ['387 kJ/kg', '414 kJ/kg', '405 kJ/kg'],
-        'Liquid gives up 18 kJ/kg to an equal mass of suction vapor. Add the full amount to 405 kJ/kg, giving 423 kJ/kg at the vapor outlet.',
-        'F173 EnergyPlus Refrigeration, subcoolers, Yan 5.5',
+        'Evaporator vapor leaves at 400 kJ/kg, and liquid reaches the expansion valve at 260 kJ/kg. Adding an insulated liquid-suction heat exchanger cools the liquid to 240 kJ/kg. Warmer suction gas then raises compressor work from 35 to 42 kJ/kg. How does the cooling COP change?',
+        'It falls from 4.00 to 3.81',
+        ['It rises from 4.00 to 4.57', 'It falls from 4.00 to 3.33', 'It rises from 4.00 to 4.29'],
+        'Originally COP is (400 − 260)/35 = 4.00. The valve is isenthalpic, so refrigerant now enters the evaporator at 240 kJ/kg and cooling becomes 400 − 240 = 160 kJ/kg. With 42 kJ/kg of work, COP is 3.81. The suction gas gains 20 kJ/kg from the liquid, not from the cooled load. Counting it as cooling gives 4.29.',
+        'F173 EnergyPlus Refrigeration, subcoolers, Yan 5.5 and F166 Yan 6.12, refrigerator',
     ),
 ]
 
@@ -226,13 +228,11 @@ CHECKS = [
     (round(100*(260-190)/(390-190), 1), 35.0),  # CLG-006
     (round(72*(300.15-250.15)/250.15, 1), 14.4),  # CLG-007
     (round(900+6+630-580, 0), 956),  # CLG-008
-    (round(850*120/150, 1), 680.0),  # CLG-009
     (50+(160-100), 110),  # CLG-010
     (160-(50+60), 50),  # CLG-010
     (round(100*(1-exp(-2*.6))/(1-.4*exp(-2*.6)), 1), 79.5),  # CLG-011
     (round(12000*.0002+145+32, 1), 179.4),  # CLG-012
     (round(160*7*4.18/34, 1), 137.7),  # CLG-013
-    (round(.7*(390-240), 0), 105),  # CLG-014
     (round((90+273.15)/60, 2), 6.05),  # CLG-015
     (round(120*3.516853*6/720, 2), 3.52),  # CLG-016
     (round(1/(1.2/2000+.012*log(1.2)/16+1/800), 0), 503),  # CLG-017
@@ -251,5 +251,8 @@ CHECKS = [
     (round((70*80+30*20)/100, 0), 62),  # CLG-029
     (round((135+45)/45, 1), 4.0),  # CLG-030
     (round(850/1200, 3), 0.708),  # CLG-031
-    (round(405+260-242, 0), 423),  # CLG-032
+    (round(8*120*(lambda n: n/(1+n))(40/(1/800+.0005)/8000), 0), 711),  # CLG-009
+    (round(90/(400-250)*(415+(451-415)/.72-250), 1), 129.0),  # CLG-014
+    (round((400-260)/35, 2), 4.00),  # CLG-032
+    (round((400-240)/42, 2), 3.81),  # CLG-032
 ]

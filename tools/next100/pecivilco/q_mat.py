@@ -36,11 +36,11 @@ Q = [
      ["Type C", "Type D", "Type F"],
      "Type E combines acceleration with water reduction. Specifying Type C alone provides for acceleration without requiring the water reduction.",
      "F042 ci2 Type C and Type E"),
-    ("Water and binder occupy 8.1 ft³ per yard with 5% air. Remaining aggregate volume?",
-     "17.55 ft³",
-     ["18.90 ft³", "18.50 ft³", "20.25 ft³"],
-     "Air occupies 0.05 × 27 = 1.35 ft³. Subtract air and the water-binder volume from 27 to leave 17.55 ft³.",
-     "F046 ci3 Absolute Volume Method pp 3-9 through 3-13"),
+    ("One cubic yard of concrete contains 564 lb of cement, 282 lb of water, 1,850 lb of coarse aggregate and 6% air. Specific gravities are cement 3.15, coarse 2.68 and sand 2.65. Water weighs 62.4 pcf. What sand weight fills the batch?",
+     "1,150 lb",
+     ["430 lb", "1,410 lb", "1,890 lb"],
+     "Cement takes 2.87 ft³, water 4.52, coarse aggregate 11.06 and air 0.06 × 27 = 1.62. They total 20.07 ft³ and leave 6.93 ft³ per cubic yard. Sand weighs 6.93 × 2.65 × 62.4 = 1,146 lb. Leaving out the air gives about 1,410 lb.",
+     "F046 ci3 Absolute Volume Method pp 3-9 through 3-13, and F045 ci3 p 3-10"),
     # Form 3
     ("A loaded column shortens slowly beyond initial elastic strain and measured free shrinkage. Which effect explains the difference?",
      "Compressive creep",
@@ -83,4 +83,8 @@ Q = [
      ["7.5 ft³", "10.0 ft³", "12.5 ft³"],
      "The measured volume equals 1.25 times the original dry bulk volume. Divide 10 by 1.25 to recover the dry equivalent.",
      "F048 ci4 Figure 4-5"),
+]
+
+CHECKS = [
+    (round((27-564/3.15/62.4-282/62.4-1850/2.68/62.4-0.06*27)*2.65*62.4, 1), 1145.8),  # MAT-008
 ]

@@ -1,9 +1,9 @@
 Q = [
-    ("At 5%, what is the present value of nine annual payments of 1,400 starting in year 4?",
-     "USD 8,596.01",
-     ["USD 8,186.67", "USD 8,653.00", "USD 7,816.43"],
-     "The payments fall at years 4 through 12. The ordinary annuity value sits at year 3, so the present value is 1,400[1 - (1.05)^(-9)]/(0.05 × 1.05^3) = 8,596.01.",
-     "F018 FM 2(b), N p.1, D (2.1) shifted sum"),
+    ("Eight semiannual tuition payments of 6,000 begin exactly five years from today. Equal deposits at the ends of years 1 through 4 must fund them. At 6% annual effective interest, what is each deposit?",
+     "USD 9,369",
+     ["USD 8,838", "USD 9,931", "USD 10,972"],
+     "The half-year rate is the square root of 1.06 less 1, or 0.029563. Eight payments are worth 6,000 x 7.032650 = 42,195.90 at year 4.5, half a year before the first. At year 4 that is 42,195.90/1.029563 = 40,984.28. Four year-end deposits accumulate to 4.374616 per unit, so each is 40,984.28/4.374616 = 9,369.",
+     "F018 FM 2(b), N p.1, D (2.1) shifted sum and F016 level deposits, F020 half-year rate"),
     ("Seven year-end grants start at 950 and rise by 120 annually. What is their present value at 6%?",
      "USD 7,157.23", ["USD 7,827.11", "USD 7,586.66", "USD 7,312.92"],
      "Payment k is 950 + 120(k - 1). Discount each of the seven amounts at 6% and add them to get 7,157.23. Using the average grant gives too much weight to the larger late grants.",
@@ -18,10 +18,11 @@ Q = [
      ["USD 15,226.01", "USD 14,512.47", "USD 16,000.00"],
      "Discount the first payment two years. Later payments are three years apart, so the geometric sum is 2,400(1.05)^(-2)/[1 - (1.05)^(-3)] = 15,987.31.",
      "F024 FM 2(a,b), D (2.1) infinite sum"),
-    ("What level year-end deposits accumulate to 60,000 in 12 years at 4.5%?",
-     "USD 3,879.97", ["USD 3,712.89", "USD 3,839.48", "USD 3,496.52"],
-     "The first deposit earns interest for 11 years and the last for zero. Divide 60,000 by [(1.045)^12 - 1]/0.045 to get 3,879.97 each year.",
-     "F016 FM 2(b), N p.1, D (2.1), C pp.9-10"),
+    ("Fifteen equal year-end deposits enter a fund earning 4% for eight years, then 7%. The fund holds 100,000 just after the last deposit. How much of that is interest?",
+     "USD 36,034",
+     ["USD 25,088", "USD 40,308", "USD 16,052"],
+     "Eight deposits of 1 are worth 9.214226 at year 8, and seven more years at 7% make that 9.214226 x 1.605781 = 14.796029. The last seven deposits of 1 are worth 8.654021, for 23.450050 in all. Each deposit is therefore 100,000/23.450050 = 4,264.38. Deposits total 15 x 4,264.38 = 63,965.70, so interest is 36,034.",
+     "F016 FM 2(b), N p.1, D (2.1), C p.9 and F004 successive rates"),
     ("Annual payments start at 450 next year and increase by 25 forever. What is their value today at 6.5%?",
      "USD 12,840.24", ["USD 13,224.85", "USD 13,634.47", "USD 13,674.85"],
      "The level 450 contributes 450/0.065. Each 25 increase starts another perpetuity, beginning in year 2, so the increases contribute 25/0.065². The sum is 12,840.24.",
@@ -52,14 +53,16 @@ Q = [
      ["USD 3,063.08", "USD 2,400.00", "USD 2,880.00"],
      "For a first grant in year 5, the perpetuity value equals the grant divided by 0.05 at year 4. The grant is 48,000(1.05)^4(0.05) = 2,917.22.",
      "F023 FM 2(b), N p.1, D (2.1) infinite sum"),
-    ("At 7% annual effective interest, what is the present value of 36 month-end payments of 420?",
-     "USD 13,645.72", ["USD 13,653.44", "USD 13,722.88", "USD 13,649.59"],
-     "The effective monthly rate is j = (1.07)^(1/12) - 1. Discounting 36 payments gives 420[1 - (1.07)^(-3)]/j = 13,645.72. Dividing the annual effective rate by 12 overstates monthly interest.",
-     "F020 FM 2(a,b), C pp.12-13, D (2.1) units"),
-    ("Year-end benefits start at 600 and rise by 100 annually to a permanent 1,000 cap. What is their present value at 7%?",
-     "USD 13,410.30", ["USD 12,743.96", "USD 12,697.32", "USD 12,320.45"],
-     "Discount 600, 700, 800, 900 and 1,000 to today. The remaining perpetuity starts in year 6, so add (1,000/0.07)/(1.07)^5 to get 13,410.30.",
-     "F034 FM 2(b) arithmetic and other flows, D (2.1)"),
+    ("Rent of 1,000 is received at each month-end during the first of ten years. The monthly rent rises 3% at the start of each later year. At 7% annual effective interest, what is the present value?",
+     "USD 98,058",
+     ["USD 104,923", "USD 91,643", "USD 86,954"],
+     "The monthly rate is 1.07^(1/12) - 1 = 0.00565415. The first year's rents are worth 1,000(0.07/0.00565415) = 12,380.29 at year 1, and this value grows 3% a year. With (1.03/1.07)^10 = 0.683179, the present value is 12,380.29(1 - 0.683179)/(0.07 - 0.03) = 98,058.",
+     "F020 FM 2(a,b), C pp.12-13, D (2.1) units and F035, F039 geometric blocks"),
+    ("A perpetuity-immediate costs 30,000 at 6%. Its annual payments start at 1,000, rise by X each year through payment five, then stay level. What is X?",
+     "USD 230.87",
+     ["USD 189.92", "USD 200.00", "USD 244.73"],
+     "A level 1,000 forever is worth 1,000/0.06 = 16,666.67, leaving 13,333.33 for the increases. Each of the four increases starts its own perpetuity, first paid in years 2 through 5, so together they are worth X/0.06 times the year 1 to 4 discount factors, 3.465106. Hence X = 0.06(13,333.33)/3.465106 = 230.87.",
+     "F034 FM 2(b) arithmetic and other flows, D (2.1) and F025 deferred perpetuities"),
     ("Year-end payments are level within three-year blocks. They start at 800 and rise 6% each new block forever. What is their present value at 5%?",
      "USD 25,833.55",
      ["USD 26,666.67", "USD 27,383.56", "USD 38,588.24"],
@@ -74,15 +77,16 @@ Q = [
      "USD 23,299.43", ["USD 22,664.57", "USD 22,804.44", "USD 23,296.50"],
      "Discount the payment rate at every instant from time 0 to 8. Integrating 3,600 exp(-0.055t) gives 3,600[1 - exp(-0.44)]/0.055 = 23,299.43.",
      "F021 FM 2(a,b), N p.1, D (2.1) and Appendix C p.14, continuous limit"),
-    ("Ten year-end deposits decrease from 2,000 to 200 in equal steps. At 5%, what accumulates by year 10?",
-     "USD 14,844.21", ["USD 13,835.68", "USD 14,300.00", "USD 14,137.35"],
-     "The deposits fall by 200 each year. Accumulate 2,000 for nine years, 1,800 for eight years and so on through 200 for zero years. The total is 14,844.21.",
-     "F030 FM 2(b) arithmetic, D (2.1), C pp.14-15"),
-    ("A 12-year annuity-immediate grows 6% annually, starting at 780. What is its present value at 6% interest?",
-     "USD 8,830.19",
-     ["USD 9,360.00", "USD 8,427.16", "USD 9,091.24"],
-     "Payment k is 780(1.06)^(k - 1). Discounting for k years leaves 780/1.06 each time, so the present value is 12(780)/1.06 = 8,830.19.",
-     "F036 FM 2(b) geometric, D (2.1) ratio one"),
+    ("Twelve quarter-end withdrawals start at 2,400 and fall by 200 each quarter. Interest is 9% nominal compounded monthly. What deposit today funds them exactly?",
+     "USD 14,080",
+     ["USD 15,069", "USD 12,970", "USD 10,754"],
+     "The quarterly rate is 1.0075^3 - 1 = 0.02266917. Twelve level units are worth 10.404043 at that rate. The falling payments equal 200 times the sequence 12, 11, ..., 1, whose present value is (12 - 10.404043)/0.02266917 = 70.402. The deposit is 200 x 70.402 = 14,080.",
+     "F030 FM 2(b) arithmetic, D (2.1), C pp.14-15 and F007 nominal rate"),
+    ("At 5%, twenty year-end payments have present value 100,000. They grow 5% annually through payment ten, then fall 5% annually. What is the first payment?",
+     "USD 6,559",
+     ["USD 5,250", "USD 6,247", "USD 10,500"],
+     "Growth at the interest rate gives each of the first ten payments present value X/1.05. After that, each present value is 0.95/1.05 of the one before. With (0.95/1.05)^10 = 0.367573, those ten add 9.5(1 - 0.367573) = 6.008057 further units of X/1.05. So X = 100,000(1.05)/16.008057 = 6,559.",
+     "F036 FM 2(b) geometric, D (2.1) ratio one and F041 changed growth rate"),
     ("Year-end payments are 1,000 for six years, then 1,650 forever. What is their present value at 8%?",
      "USD 17,620.13",
      ["USD 17,240.86", "USD 17,989.86", "USD 16,989.96"],
@@ -118,10 +122,11 @@ Q = [
      ["USD 21,115.69", "USD 21,099.97", "USD 20,320.44"],
      "The first five payments are worth 1,000[1 - (1.04/1.07)^5]/0.03 today. Payment six is 1,000(1.04)^4(1.02). Divide it by 0.07 - 0.02, discount five years and add the first block to get 21,433.61.",
      "F041 FM 2(b) geometric and other cash flows, D (2.1)"),
-    ("A perpetuity pays 1,350 each year-end except years 4 through 6. At 5%, what is its present value?",
-     "USD 23,824.20", ["USD 23,975.43", "USD 24,831.59", "USD 23,826.72"],
-     "Begin with 1,350/0.05 and subtract the three omitted payments. They are worth 1,350[(1.05)^(-4) + (1.05)^(-5) + (1.05)^(-6)] today, leaving 23,824.20.",
-     "F026 FM 2(b), D (2.1) finite subtraction"),
+    ("A perpetuity pays 1,000 at each quarter-end, except that nothing is paid at the end of each fourth quarter. At 10% annual effective interest, what is its value today?",
+     "USD 31,470",
+     ["USD 41,470", "USD 34,617", "USD 28,609"],
+     "The quarterly rate is 1.10^(1/4) - 1 = 0.02411369. A payment every quarter would be worth 1,000/0.02411369 = 41,470.22. The omitted payments form an annual perpetuity worth 1,000/0.10 = 10,000. The difference is 31,470.",
+     "F026 FM 2(b), D (2.1) finite subtraction and F020, F023 perpetual payments"),
     ("Eight deposits of 4,500 are made at semester starts, beginning now. At 3% per semester, what accumulates by the end of semester eight?",
      "USD 41,215.98",
      ["USD 40,015.51", "USD 35,515.51", "USD 41,121.60"],
@@ -139,4 +144,25 @@ Q = [
      "USD 7,903.60", ["USD 8,025.70", "USD 7,964.65", "USD 7,732.67"],
      "The first pair is worth 700/1.06 + 1,200/(1.06)^2 today. Sum six pairs with ratio (1.06)^(-2) between successive present values to get 7,903.60.",
      "F042 FM 2(b) other non-level, D (2.1)"),
+]
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+CHECKS = [
+    (round(6000 * (1 - 1.06**-4) / (1.06**0.5 - 1) / 1.06**0.5 * 0.06 / (1.06**4 - 1)), 9369),  # ANN-001
+    (round(100000 - 15 * 100000 / (sum(1.04**k for k in range(8)) * 1.07**7 + sum(1.07**k for k in range(7)))), 36034),  # ANN-005
+    (round(1000 * 0.07 / (1.07**(1 / 12) - 1) * (1 - (1.03 / 1.07)**10) / 0.04), 98058),  # ANN-013
+    (round(0.06 * (30000 - 1000 / 0.06) / sum(1.06**-k for k in range(1, 5)), 2), 230.87),  # ANN-014
+    (round(sum(200 * (13 - k) * 1.0075**(-3 * k) for k in range(1, 13))), 14080),  # ANN-018
+    (round(105000 / (10 + sum((0.95 / 1.05)**k for k in range(1, 11)))), 6559),  # ANN-019
+    (round(1000 / (1.1**0.25 - 1) - 1000 / 0.1), 31470),  # ANN-028
 ]

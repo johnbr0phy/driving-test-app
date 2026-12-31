@@ -1,3 +1,5 @@
+from math import exp, log, pi
+
 Q = [
     # Form 1
     ("Extraction clears sand but leaves solvent in wet silt. Which property most directly impedes gas movement?",
@@ -40,11 +42,11 @@ Q = [
      ["0.60 m", "0.18 m", "1.25 m"],
      "Divide specific discharge by effective porosity for a pore velocity of 0.40 m/day. Multiply by five days.",
      "F173 g5 L158-162"),
-    ("What concentration gives 10 g dissolved mass in a mixed cell containing 50 m³ water and 15 m³ solids?",
-     "0.20 mg/L",
-     ["0.15 mg/L", "0.67 mg/L", "5.0 mg/L"],
-     "Use the liquid volume alone. Divide 10,000 mg by 50,000 L to find the dissolved concentration.",
-     "F177 wpiww L189-191"),
+    ("A sealed treatment cell holds 40 m³ of water and 90 metric tons of dry aquifer solids. It contains 500 g of a nonvolatile contaminant at sorption equilibrium. The linear distribution coefficient is 0.8 L/kg. What dissolved concentration results?",
+     "4.46 mg/L",
+     ["12.50 mg/L", "3.85 mg/L", "6.94 mg/L"],
+     "The solids hold as much contaminant as 90,000 × 0.8 = 72,000 L of water, or 72 m³. Adding the actual 40 m³ gives 112 m³ of equivalent water. Dividing 500 g by 112 m³ gives 4.46 mg/L. Ignoring sorption gives 12.50 mg/L.",
+     "F177 wpiww L189-191 and pt appendix A"),
     # Form 2
     ("Air enters directly above a shallow extraction screen. Which change blocks that shortcut?",
      "Surface seal over the well",
@@ -81,16 +83,16 @@ Q = [
      ["Reconcile total delivered tonnage", "Measure overlying water chemistry", "Record vessel positions during placement"],
      "Cores reveal the installed layers at sampled points. Total mass and placement records cannot show local variation in thickness.",
      "F170 f10 L117"),
-    ("Specific discharge normal to a 50 m by 8 m plume section is 0.15 m/day. What throughflow results?",
-     "60 m³/day",
-     ["7.5 m³/day", "400 m³/day", "1.2 m³/day"],
-     "Multiply 0.15 m/day by the 400 m² section normal to flow. This gives 60 m³/day of natural groundwater flow.",
-     "F174 g5 L151-155"),
-    ("A saturated treatment block measures 12 by 8 by 5 m with total porosity 25%. What water volume fills its pores?",
-     "120 m³",
-     ["360 m³", "480 m³", "24 m³"],
-     "The gross volume is 480 m³. At saturation, water occupies the 25% pore fraction.",
-     "F178 g1 L124"),
+    ("A plume must travel 250 m to a stream. Hydraulic conductivity is 12 m/d, and head falls 3.2 m over 400 m. Porosity is 0.24, all effective. Bulk density is 1.8 kg/L and the distribution coefficient is 0.35 L/kg. Neglecting dispersion and decay, when does it arrive?",
+     "6.2 years",
+     ["1.7 years", "4.5 years", "25.9 years"],
+     "Specific discharge is 12 × 3.2 / 400 = 0.096 m/d, so groundwater moves at 0.096 / 0.24 = 0.40 m/d. The retardation factor is 1 + 1.8 × 0.35 / 0.24 = 3.625. Travel takes 250 × 3.625 / 0.40 = 2,266 days, or 6.2 years. Water alone would arrive in 1.7 years.",
+     "F174 g5 L151-155 and F173 g5 L158-162 and pt equation A-2"),
+    ("A 150 m by 80 m plume is 6 m thick with 30% porosity and a retardation factor of 2.5. A completely mixed flushing model applies. Wells withdraw 300 m³/d for 85% of the time. How long until 400 µg/L falls to 20 µg/L?",
+     "634 days",
+     ["254 days", "539 days", "2,115 days"],
+     "One pore volume is 150 × 80 × 6 × 0.30 = 21,600 m³. The needed flushing is 2.5 × ln(400/20) = 2.5 × 2.9957, or 7.49 pore volumes. Average withdrawal is 255 m³/d, so cleanup takes 634 days. Ignoring downtime gives 539 days.",
+     "F178 g1 L124 and pt pore volume section"),
     # Form 3
     ("Extraction flushes sandy channels. Vapor rebounds during shutdown. Which deposit most likely sustained a diffusion-limited source?",
      "Contaminated silt beside the channels",
@@ -127,10 +129,10 @@ Q = [
      ["Open gravel bypass trenches", "Uniformly permeable side extensions", "Widely spaced monitoring screens"],
      "Funnel walls restrict flow around the treatment gates. Groundwater passes through concentrated zones of reactive media.",
      "F171 f20 L54"),
-    ("At 25 m³/h, treatment reduces solvent from 8 to 2 mg/L. What mass is removed hourly?",
-     "150 g",
-     ["200 g", "50 g", "250 g"],
-     "Each cubic meter loses 6 grams. Multiply this by the 25 cubic meters treated each hour.",
+    ("A vapor extraction system draws 20 m³/min with 300 ppmv solvent (131 g/mol, 24.0 L/mol). Carbon lowers this to 15 ppmv. The 1,800 kg bed adsorbs 0.25 kg/kg at equilibrium but is changed at 60% of capacity. How often is it changed?",
+     "Every 6.0 days",
+     ["Every 10.0 days", "Every 24.1 days", "Every 32.9 days"],
+     "Removal is 285 × 131 / 24.0 = 1,556 mg/m³. At 28,800 m³/d the bed collects 44.8 kg/d. Usable capacity is 1,800 × 0.25 × 0.60 = 270 kg, reached in 6.0 days. Running to full equilibrium capacity would imply 10.0 days.",
      "F175 wpiww L184-186"),
     ("A 0.6 m cap must finish flush with the original bed over 800 m². What in-place dredge volume is needed?",
      "480 m³",
@@ -158,10 +160,10 @@ Q = [
      ["Aquifer thickness and well diameter", "Pumping rate and drawdown", "Screen elevation and casing depth"],
      "Oxygen and oxidation-reduction conditions help establish whether the proposed reactions are plausible at the site.",
      "F160 f9 L58-59,69-70"),
-    ("A pad receives 18 m³ drainage from polluted soil plus 4 m³ wheel rinse from hauling it. What volume needs evaluation?",
-     "22 m³",
-     ["4 m³", "14 m³", "18 m³"],
-     "Both streams have contacted the contaminated material. Collect and assess their combined volume of 18 + 4 m³ before selecting treatment.",
+    ("Excavation yields 1,200 m³ of saturated soil with 35% porosity. It drains on a pad until water fills 18% of soil volume. The 2,000 m² pad also catches 40 mm of rain, with 90% reaching the sump. Treatment runs at 2.5 m³/h, 80% of the time. How long is needed?",
+     "138 hours",
+     ["102 hours", "110 hours", "36 hours"],
+     "The soil drains 1,200 × (0.35 − 0.18) = 204 m³. Rain adds 2,000 × 0.040 × 0.90 = 72 m³, for 276 m³. Average treatment is 2.5 × 0.80 = 2.0 m³/h, so 138 hours are needed. Ignoring downtime gives 110 hours.",
      "F164 f14 L57-60,63"),
     ("A cap must retain dissolved organics while allowing seepage. Which layer suits that purpose?",
      "Granular activated carbon",
@@ -183,4 +185,12 @@ Q = [
      ["75 tons", "130 tons", "55 tons"],
      "Recovered gravel accounts for 175 tons. Subtract both clean fractions from the original 250 tons.",
      "F180 f21 L52-54"),
+]
+
+CHECKS = [
+    (round(500/(40+90*0.8), 2), 4.46),  # item 9
+    (round(250*(1+1.8*0.35/0.24)/(12*3.2/400/0.24)/365, 1), 6.2),  # item 17
+    (round(150*80*6*0.30*2.5*log(400/20)/(300*0.85), 0), 634),  # item 18
+    (round(1800*0.25*0.60/((300-15)*131/24.0*20*1440/1000000), 1), 6.0),  # item 26
+    (round((1200*(0.35-0.18)+2000*0.040*0.90)/(2.5*0.80), 6), 138),  # item 32
 ]

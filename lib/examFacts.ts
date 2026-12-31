@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  feind: {
+    answer:
+      "The FE Industrial and Systems exam covers 13 areas, from mathematics to systems design. Its six-hour appointment includes 110 questions, a tutorial and an optional scheduled break. Each Tigertest practice test has 50 questions and gives a raw score.",
+    rows: [
+      { label: "Exam format", value: "110 questions on a computer with an electronic reference" },
+      { label: "Appointment", value: "6 hours including the tutorial and optional scheduled break" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Practice tests", value: "4 tests of 50 single-answer questions" },
+      { label: "Practice score", value: "Number correct out of 50 and percentage correct" },
+    ],
+    basedOn: "the FE Industrial and Systems CBT specifications effective July 2020, pages 16 to 18",
+    source: { name: "FE exam specifications hosted by Professional Engineers in California Government (PDF)", url: "https://pecg.org/wp-content/uploads/FE_Exam_Specs.pdf" },
+  },
   ukpplgen: {
     answer:
       "Aircraft General Knowledge is subject 020 of the UK private pilot theory exams. For the full aeroplane PPL, you need at least 75% of the marks on this paper. There is no penalty marking.",

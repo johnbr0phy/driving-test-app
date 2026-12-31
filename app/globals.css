@@ -12588,6 +12588,20 @@
     --brand-gradient-to: 256 40% 96%;
   }
 
+  /* Dark olive for FE Industrial and Systems */
+  [data-theme="feind"] {
+    --brand: 58 40% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 58 40% 96%;
+    --brand-hover: 58 40% 5%;
+    --brand-dark: 58 40% 5%;
+    --brand-darker: 58 35% 4%;
+    --brand-muted: 58 30% 68%;
+    --brand-border: 58 30% 80%;
+    --brand-border-light: 58 25% 90%;
+    --brand-gradient-to: 48 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12634,6 +12648,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="feind"] {
+    --brand: 58 40% 34.2%;
+    --brand-hover: 58 40% 26.2%;
+    --brand-light: 58 40% 13%;
+    --brand-gradient-to: 48 40% 11%;
+    --brand-border-light: 58 25% 24%;
+    --brand-border: 58 30% 34%;
+    --brand-muted: 58 30% 45%;
+    --brand-dark: 58 40% 65%;
+    --brand-darker: 58 35% 78%;
   }
 
   .dark [data-theme="ukpplgen"] {

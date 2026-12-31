@@ -183,6 +183,19 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    feindMath: "Mathematics",
+    feindScience: "Engineering Sciences",
+    feindEthics: "Ethics and Professional Practice",
+    feindEconomics: "Engineering Economics",
+    feindStatistics: "Probability and Statistics",
+    feindModeling: "Modeling and Quantitative Analysis",
+    feindManagement: "Engineering Management",
+    feindProduction: "Manufacturing, Service, and Other Production Systems",
+    feindFacilities: "Facilities and Supply Chain",
+    feindErgonomics: "Human Factors, Ergonomics, and Safety",
+    feindWork: "Work Design",
+    feindQuality: "Quality",
+    feindSystems: "Systems Engineering, Analysis, and Design",
     ukagAirframe: "Airframe loads and construction",
     ukagControls: "Flight controls and ice protection",
     ukagHydraulics: "Hydraulic systems",

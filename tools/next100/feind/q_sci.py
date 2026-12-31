@@ -1,0 +1,58 @@
+Q = [
+    (
+        "Steady water flow averages 2.4 m/s in a 60-mm bore. What mean speed follows narrowing to 40 mm?",
+        "5.4 m/s",
+        ["3.6 m/s", "1.6 m/s", "1.1 m/s"],
+        "The area times speed stays constant for incompressible flow. Area scales with diameter squared, so the new speed is 2.4(60/40)² = 5.4 m/s.",
+        "F013 FLUID 12.1 continuity equation",
+    ),
+    (
+        "A replacement tie has double length and triple area. At equal axial load and modulus, how does elastic extension scale?",
+        "To two thirds",
+        ["To three halves", "To one sixth", "To six times"],
+        "Axial extension equals force times original length divided by area and Young's modulus. The length factor of 2 and area factor of 3 give a ratio of 2/3.",
+        "F017 ELAST 5.3 tensile deformation",
+    ),
+    (
+        "A 6-kg billet stays solid while absorbing 90 kJ at constant c=0.50 kJ/(kg·K). What temperature rise results?",
+        "30 kelvins",
+        ["15 kelvins", "60 kelvins", "7.5 kelvins"],
+        "The billet's heat capacity is 6(0.50) = 3 kJ/K. Divide 90 kJ by 3 kJ/K to obtain 30 K.",
+        "F014 TEMP 14.2 heat capacity",
+    ),
+    (
+        "Which expression gives the resistance of 5 Ω in series with parallel 6 Ω and 12 Ω resistors?",
+        "5 + 1/(1/6 + 1/12)",
+        ["1/(1/5 + 1/(6 + 12))", "6 + 1/(1/5 + 1/12)", "1/(1/6 + 1/(5 + 12))"],
+        "The parallel resistance is 1/(1/6+1/12) = 4 ohms. Adding the series resistor gives 9 ohms.",
+        "F018 OHM 21.1 series and parallel",
+    ),
+    (
+        "Downward loads act 2 ft left (90 lbf) and 3 ft right (40 lbf) of a pivot. What torque balances them?",
+        "60 lbf·ft clockwise",
+        ["60 lbf·ft counterclockwise", "300 lbf·ft clockwise", "300 lbf·ft counterclockwise"],
+        "The left load gives 180 lbf·ft counterclockwise and the right load gives 120 lbf·ft clockwise. Balance the 60 lbf·ft difference with clockwise torque.",
+        "F015 TORQUE 9.2 second equilibrium condition",
+    ),
+    (
+        "What energy does a 12-ohm heater dissipate at 2.5 A over 4 minutes?",
+        "18.0 kJ",
+        ["7.2 kJ", "4.5 kJ", "86.4 kJ"],
+        "Power is current squared times resistance, or 2.5²(12) = 75 W. Multiplying by 240 seconds gives 18,000 J.",
+        "F019 POWER 20.4 power and energy",
+    ),
+    (
+        "A 15-kg block slides from 8 to 4 m/s. What net work slows it?",
+        "−360 joules",
+        ["+360 joules", "−120 joules", "+120 joules"],
+        "Final kinetic energy is 120 J and initial kinetic energy is 480 J. Their difference is -360 J, using the change in squared speed.",
+        "F016 ENERGY 7.2 work-energy theorem",
+    ),
+    (
+        "Uncharged 3-µF and 9-µF capacitors connect in series across 24 V. What voltage appears across the 9-µF capacitor?",
+        "6 volts",
+        ["8 volts", "12 volts", "18 volts"],
+        "Both capacitors carry equal charge magnitudes, so the 3 µF capacitor takes three times the voltage of the 9 µF one. Dividing 24 V into four shares gives 6 V across 9 µF.",
+        "F020 CAPAC 19.6 series capacitors",
+    ),
+]

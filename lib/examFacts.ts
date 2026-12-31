@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pecivilco: {
+    answer:
+      "PE Civil Construction covers the decisions engineers make when planning and building a project. The exam has 80 questions and eight hours of testing. Each shorter practice test covers eleven topics in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item formats" },
+      { label: "Testing time", value: "8 hours within a 9-hour appointment" },
+      { label: "Reference update", value: "A new list of design standards applies in April 2027. The topic outline stays the same." },
+      { label: "Results", value: "The exam reports pass or fail. Practice reports the number correct." },
+    ],
+    basedOn: "the April 2024 PE Civil Construction outline and the April 2027 reference update",
+    source: { name: "Virginia Department of Transportation PE exam guide", url: "https://library.vdot.virginia.gov/examguide27/strategies" },
+  },
   pebctech: {
     answer:
       "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",

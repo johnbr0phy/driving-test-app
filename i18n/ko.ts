@@ -185,6 +185,17 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    peBuildSoils: "Soils and earth structures",
+    peBuildLayout: "Construction layout",
+    peBuildMaterials: "Construction materials",
+    peBuildCost: "Quantities and costs",
+    peBuildPlanning: "Planning and scheduling",
+    peBuildQuality: "Quality control",
+    peBuildMechanics: "Structural mechanics",
+    peBuildHydraulics: "Hydrology and hydraulics",
+    peBuildOperations: "Site operations",
+    peBuildTemporary: "Temporary supports",
+    peBuildSafety: "Construction safety",
     pebctCare: "Patient histories and follow-up",
     pebctOrders: "Orders and calculations",
     pebctPreparation: "Product selection and preparation",

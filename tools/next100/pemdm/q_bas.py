@@ -21,7 +21,7 @@ Q = [
      "Credit unused life at estimated resale",
      ["Credit unused life at initial cost", "Charge unused life at estimated resale", "Charge unused life at initial cost"],
      "Compare all purchases and replacements through year 12. The remaining fixture's recoverable value offsets cost, and its original purchase price need not equal its sale proceeds.",
-     "F002 AMS PDF p. 12, Investment comparison limitations"),
+     "F002 AMS PDF pp. 12 and 14, common period and net cash flows"),
     ("A $72,000 mill returns $18,000, $24,000, $30,000 then $36,000 at successive year-ends. When does simple payback occur?", "End of year three", ["End of year two", "End of year four", "End of year one"], "The first two receipts recover $42,000. The third adds $30,000 and exactly covers the purchase, with no discounting in simple payback.", "F006 AMS PDF p. 19, Payback period"),
     ("The design already passed qualification. Which check targets workmanship on each gearbox before shipment?", "Production acceptance testing", ["Prototype qualification testing", "Field validation testing", "Design verification analysis"], "Acceptance checks the individual manufactured unit against its established design. Qualification addresses the design's performance across expected conditions.", "F010 NASA PDF p. 100, Acceptance activities"),
     ("Either pump suffices. Independent pumps have 12% and 8% mission failure probabilities without repair. What's mission reliability?", "99.04%", ["80.96%", "99.20%", "90.00%"], "Both pumps must fail to lose service. The joint failure probability is 0.12 × 0.08 = 0.0096, so reliability is 1 − 0.0096 = 99.04%.", "F014 IPAR text lines 22-34, Parallel reliability"),

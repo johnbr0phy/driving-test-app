@@ -3,7 +3,7 @@
 FACTS = [
     # Planning and engineering economics
     ("F001", "BAS", "rule", "Discount one future receipt in year t by dividing it by (1 + r)^t for annual rate r.", "AMS PDF p. 13 + AMS PDF p. 14, Present value, Eq. 2"),
-    ("F002", "BAS", "condition", "Compare alternatives by net present value over a common study period.", "AMS PDF p. 12, Investment comparison limitations"),
+    ("F002", "BAS", "condition", "Compare alternatives over the same period by deducting outflows from inflows, including any proceeds at disposal.", "AMS PDF pp. 12 and 14, common period and net cash flows"),
     ("F003", "BAS", "rule", "Include only the cash flows that change because of the proposed investment.", "AMS PDF p. 15, Incremental cash flows"),
     ("F004", "BAS", "rule", "Subtract the present value of all project outflows from the present value of inflows to get net present value.", "AMS PDF p. 14, Net present value"),
     ("F005", "BAS", "rule", "For a conventional investment with a single initial outflow, the internal rate of return makes the net present value zero.", "AMS PDF p. 15, Internal rate of return"),

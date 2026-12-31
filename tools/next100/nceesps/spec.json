@@ -1,0 +1,113 @@
+{
+  "id": "nceesps",
+  "stateCode": "NCEESPS",
+  "idBase": 9074000,
+  "slug": "/principles-and-practice-of-surveying",
+  "landingPath": "/principles-and-practice-of-surveying-practice-test",
+  "bankFile": "data/nceesps-questions.json",
+  "sourcesDir": "tools/next100/nceesps",
+  "name": "Principles and Practice of Surveying (PS) Practice Test",
+  "shortName": "PS Surveying",
+  "examLabel": "Principles and Practice of Surveying exam",
+  "fullName": "NCEES Principles and Practice of Surveying (PS) exam",
+  "questionIdPrefix": "NCEESPS-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "NCEES PS, January 2019 specifications as updated for sittings through June 30, 2027. Ranges per 100 are 18 to 27, 22 to 33, 8 to 12, 13 to 19 and 24 to 36. Scale the midpoints to 50 by largest remainder. The July 2027 outline changes weights, adds a boundary division and replaces ALTA/NSPS 2021 with 2026. US customary units. Single-answer practice without official references, alternative item types or scaled scoring.",
+  "categories": [
+    {"key":"nceespsLegal","label":"Legal Principles","segment":"LEG","perTest":11},
+    {"key":"nceespsPractice","label":"Professional Survey Practices","segment":"PRF","perTest":13},
+    {"key":"nceespsStandards","label":"Standards & Specifications","segment":"STD","perTest":5},
+    {"key":"nceespsBusiness","label":"Business Practices","segment":"BUS","perTest":7},
+    {"key":"nceespsAreas","label":"Areas of Practice","segment":"SUR","perTest":14}
+  ],
+  "trainingSets": [
+    {"name":"Legal Principles","categories":["nceespsLegal"]},
+    {"name":"Professional Survey Practices","categories":["nceespsPractice"]},
+    {"name":"Standards & Business Practices","categories":["nceespsStandards","nceespsBusiness"]},
+    {"name":"Areas of Practice","categories":["nceespsAreas"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your PS surveying progress and return to missed questions",
+    "trainingSub": "Practice in four sets. Work through boundary evidence, field methods, survey standards and projects. Missed questions come back for another try.",
+    "testsHeading": "Four 50-question tests with scores by topic",
+    "heroSubs": [
+      "Start with Legal Principles.",
+      "Compare field notes with the record.",
+      "Try a mixed practice test.",
+      "Check how you did on each topic.",
+      "Return to a set for more practice."
+    ],
+    "sourceLine": "Original practice for the NCEES PS exam through June 30, 2027, using the 2021 ALTA/NSPS standard specified for those sittings."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {"hue":54, "saturation":13, "lightness":9, "comment":"Principles and Practice of Surveying in dark umber"},
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Reconcile deeds, check control networks and interpret flood elevations for the NCEES PS surveying exam through June 30, 2027.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "ncees ps exam nceesps ps surveying principles and practice of surveying",
+    "searchCases": [["ncees ps","US"],["principles and practice of surveying","US"],["ps surveying","US"]]
+  },
+  "facts": {
+    "answer": "The Principles and Practice of Surveying (PS) exam tests professional decisions about boundaries, measurements and survey projects. NCEES allows 6 hours for 100 questions. These four shorter practice tests follow the specifications for exams through June 30, 2027.",
+    "rows": [
+      {"label":"Questions","value":"100, including multiple choice and alternative item types"},
+      {"label":"Time","value":"6 hours of testing within a 7-hour appointment"},
+      {"label":"Units","value":"U.S. customary units"},
+      {"label":"References","value":"Electronic handbook and standards supplied during the exam"},
+      {"label":"Results","value":"Pass or fail. NCEES does not publish a passing score."},
+      {"label":"Edition","value":"The exam uses ALTA/NSPS 2021 through June 30, 2027. A revised outline and ALTA/NSPS 2026 apply from July 1, 2027."}
+    ],
+    "basedOn": "the NCEES PS specifications for exams before July 2027 and the November 2026 Examinee Guide",
+    "source": {"name":"NCEES PS exam","url":"https://ncees.org/exams/ps-exam/"}
+  },
+  "landing": {
+    "title":"Free Principles and Practice of Surveying (PS) Practice Test 2027",
+    "metaDescription":"Prepare for the NCEES PS exam through June 30, 2027, with 200 original questions on boundary evidence, survey methods, standards and field calculations. Free to start.",
+    "description":"Practice the decisions a surveyor makes when a deed conflicts with a monument, an elevation uses the wrong datum or a construction stake needs checking. The four practice tests follow the NCEES outline for sittings through June 30, 2027.",
+    "keywords":"NCEES PS practice test, Principles and Practice of Surveying, PS surveying exam, professional land surveyor questions, boundary retracement, survey standards",
+    "currency":"USD",
+    "subtitle":"Practice for the PS exam through June 30, 2027, with 200 original questions about boundary evidence, fieldwork, standards and survey projects. Free to start, no account needed.",
+    "featureList":[
+      "200 original surveying questions",
+      "Four 50-question practice tests",
+      "Four training sets across five exam areas",
+      "Calculations in U.S. customary units",
+      "Answer explanations and review of missed questions"
+    ],
+    "howTrain":"Choose a topic. Trace each boundary decision or calculation in the explanation, then try any missed questions again.",
+    "howTest":"Take a 50-question test across all five areas. Check your score by topic and revisit the evidence behind each answer.",
+    "blueprintHeading":"What the PS exam covers through June 30, 2027",
+    "blueprintIntro":"NCEES gives a range for each area of the 100-question exam. Each practice test uses 11 questions on legal principles, 13 on professional survey practices, 5 on standards, 7 on business and 14 on areas of practice.",
+    "contentAreas":[
+      {"name":"Legal principles","weight":"18 to 27 of 100"},
+      {"name":"Professional survey practices","weight":"22 to 33 of 100"},
+      {"name":"Standards and specifications","weight":"8 to 12 of 100"},
+      {"name":"Business practices","weight":"13 to 19 of 100"},
+      {"name":"Areas of practice","weight":"24 to 36 of 100"}
+    ],
+    "studyHeading":"How to check a surveying problem",
+    "studyTips":[
+      {"title":"Sketch the conveyances","body":"Mark the parent tract, the order of the deeds and each shared line. Check whether the lots were created together or at different times."},
+      {"title":"Trace the corner evidence","body":"List what the original notes describe. Compare marks, distances and witness ties before deciding whether a missing monument leaves a lost corner."},
+      {"title":"Match the datums","body":"Write the datum beside each elevation. Bring the flood data and surveyed heights onto the same reference before comparing them."},
+      {"title":"Check the requested scope","body":"Separate the fieldwork required by the land title survey standard from optional items negotiated with the client. Check which edition the question names."}
+    ],
+    "faqHeading":"PS surveying exam questions",
+    "faqs":[
+      {"q":"Which version of the PS exam does this cover?","a":"Use these sets for sittings through June 30, 2027. NCEES specifies ALTA/NSPS 2021 for those exams, even though the surveying organizations have issued a newer edition. From July 1, 2027, NCEES specifies ALTA/NSPS 2026 and a revised six-area outline with a separate boundary division."},
+      {"q":"How long is the PS exam?","a":"The 7-hour appointment includes 6 hours for 100 questions, 2 minutes for the nondisclosure agreement, an 8-minute tutorial and an optional 50-minute break."},
+      {"q":"Can I use my own survey manuals?","a":"The exam is closed book. NCEES supplies an electronic handbook and the standards listed in the specifications. The PS exam uses U.S. customary units."},
+      {"q":"How do these tests compare with the NCEES exam?","a":"Each Tigertest practice test has 50 single-answer questions. The official computer-based exam includes alternative item types and electronic references. This practice focuses on the national PS exam and leaves state-specific licensing exams and the separate PLSS exam out."},
+      {"q":"What score do I need to pass?","a":"NCEES scales scores, reports pass or fail and does not publish a passing score. Tigertest shows the number correct and your percentage for practice."},
+      {"q":"What can I try for free?","a":"Start without an account and take the first practice test for free. Premium unlocks the remaining practice steps and full statistics."}
+    ],
+    "ctaHeading":"Try a surveying problem",
+    "ctaText":"Start for free and check your reasoning against the explanation."
+  }
+}

@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nceespsLegal: "Legal Principles",
+    nceespsPractice: "Professional Survey Practices",
+    nceespsStandards: "Standards & Specifications",
+    nceespsBusiness: "Business Practices",
+    nceespsAreas: "Areas of Practice",
     hkSixPrinciples: "Insurance principles",
     hkSixAgents: "Agents and professional conduct",
     hkSixCover: "Trip cover and personal benefits",

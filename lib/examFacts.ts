@@ -47,6 +47,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nceesps: {
+    answer:
+      "The Principles and Practice of Surveying (PS) exam tests professional decisions about boundaries, measurements and survey projects. NCEES allows 6 hours for 100 questions. These four shorter practice tests follow the specifications for exams through June 30, 2027.",
+    rows: [
+      { label: "Questions", value: "100, including multiple choice and alternative item types" },
+      { label: "Time", value: "6 hours of testing within a 7-hour appointment" },
+      { label: "Units", value: "U.S. customary units" },
+      { label: "References", value: "Electronic handbook and standards supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+      { label: "Edition", value: "The exam uses ALTA/NSPS 2021 through June 30, 2027. A revised outline and ALTA/NSPS 2026 apply from July 1, 2027." },
+    ],
+    basedOn: "the NCEES PS specifications for exams before July 2027 and the November 2026 Examinee Guide",
+    source: { name: "NCEES PS exam", url: "https://ncees.org/exams/ps-exam/" },
+  },
   hkiiqe6: {
     answer:
       "Hong Kong's Travel Insurance Agents Examination is Paper VI of the Insurance Intermediaries Qualifying Examination (IIQE). Candidates have two hours to answer 80 compulsory multiple-choice questions in English and Chinese. The pass mark is 70%.",

@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukppllaw: {
+    answer:
+      "Air Law is subject 010 of the UK private pilot theory exams. You need at least 75% of the marks on this paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "010 Air Law" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(a), and CAA syllabus CAP2090J",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
   gcpadp: {
     answer:
       "The Google Cloud Associate Data Practitioner exam has 50 to 60 multiple-choice questions and lasts two hours. You choose how to prepare, analyze and manage data and how to run data pipelines.",

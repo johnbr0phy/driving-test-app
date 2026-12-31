@@ -185,6 +185,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukalLaw: "Law, aircraft and licensing",
+    ukalAir: "Rules of the air",
+    ukalNav: "Altimetry and transponders",
+    ukalAts: "Air traffic services",
+    ukalAid: "Flight information and aerodromes",
+    ukalSaf: "Emergencies and safety",
     gcpadpIngest: "Data preparation and ingestion",
     gcpadpAnalysis: "Data analysis and presentation",
     gcpadpPipeline: "Data pipeline orchestration",

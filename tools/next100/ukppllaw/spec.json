@@ -1,0 +1,269 @@
+{
+  "id": "ukppllaw",
+  "stateCode": "UKPPLLAW",
+  "idBase": 1890900,
+  "slug": "/uk-ppl-air-law",
+  "landingPath": "/uk-ppl-air-law-practice-test",
+  "bankFile": "data/uk-ppl-air-law-questions.json",
+  "sourcesDir": "tools/next100/ukppllaw",
+  "name": "UK PPL Air Law Practice Test",
+  "shortName": "UK PPL 010",
+  "examLabel": "PPL(A) Air Law (010)",
+  "fullName": "UK CAA Private Pilot Licence Aeroplane Air Law (010)",
+  "questionIdPrefix": "UKPAL-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "UK CAA CAP2090J version 1, full PPL(A) subject 010. Each practice test has 9 questions on law and licensing, 12 on rules of the air, 6 on pressure and transponders, 8 on air traffic services, 8 on aeronautical information and aerodromes and 7 on safety. Counts are study choices. UK FCL.025 sets the pass mark.",
+  "categories": [
+    {
+      "key": "ukalLaw",
+      "label": "Law, aircraft and licensing",
+      "perTest": 9,
+      "segment": "LAW"
+    },
+    {
+      "key": "ukalAir",
+      "label": "Rules of the air",
+      "perTest": 12,
+      "segment": "AIR"
+    },
+    {
+      "key": "ukalNav",
+      "label": "Altimetry and transponders",
+      "perTest": 6,
+      "segment": "NAV"
+    },
+    {
+      "key": "ukalAts",
+      "label": "Air traffic services",
+      "perTest": 8,
+      "segment": "ATS"
+    },
+    {
+      "key": "ukalAid",
+      "label": "Flight information and aerodromes",
+      "perTest": 8,
+      "segment": "AID"
+    },
+    {
+      "key": "ukalSaf",
+      "label": "Emergencies and safety",
+      "perTest": 7,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Law, aircraft and licensing",
+      "categories": [
+        "ukalLaw"
+      ]
+    },
+    {
+      "name": "Rules of the air",
+      "categories": [
+        "ukalAir"
+      ]
+    },
+    {
+      "name": "Altimetry and transponders",
+      "categories": [
+        "ukalNav"
+      ]
+    },
+    {
+      "name": "Air traffic services",
+      "categories": [
+        "ukalAts"
+      ]
+    },
+    {
+      "name": "Flight information and aerodromes",
+      "categories": [
+        "ukalAid"
+      ]
+    },
+    {
+      "name": "Emergencies and safety",
+      "categories": [
+        "ukalSaf"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Air Law results and revisit missed questions",
+    "trainingSub": "Work through a topic before trying a mixed test. Check which airspace, weather or clearance changes each answer.",
+    "testsHeading": "Four mixed tests of 50 questions, with a 75% target",
+    "heroSubs": [
+      "Start with licences, aircraft papers and international flights.",
+      "Check which aircraft gives way in a crossing situation.",
+      "Try a mixed test with all six Air Law topics.",
+      "Review the rules you missed before your next attempt.",
+      "All ten steps complete. Revisit the questions you missed."
+    ],
+    "sourceLine": "Based on the UK CAA syllabus for PPL(A) Air Law, subject 010, CAP2090J."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 36,
+    "saturation": 5,
+    "lightness": 8,
+    "comment": "UK PPL Air Law, charcoal"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise UK PPL(A) Air Law with short decisions on airspace, right of way, pilot privileges and aerodrome signals.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk ppl air law uk caa 010 cap2090j ppl a 010 ppl airlaw",
+    "searchCases": [
+      [
+        "ppl air law",
+        "UK"
+      ],
+      [
+        "uk ppl 010",
+        "UK"
+      ],
+      [
+        "cap2090j",
+        "UK"
+      ],
+      [
+        "uk caa air law",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplnav",
+      "ukpplgen",
+      "ukpplperf"
+    ]
+  },
+  "facts": {
+    "answer": "Air Law is subject 010 of the UK private pilot theory exams. You need at least 75% of the marks on this paper. Wrong answers carry no penalty.",
+    "rows": [
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A), aeroplanes"
+      },
+      {
+        "label": "Paper",
+        "value": "010 Air Law"
+      },
+      {
+        "label": "Delivery",
+        "value": "CAA GA e-Exams system"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% of the marks on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "4 tests of 50 questions, with 38 correct to meet the target"
+      }
+    ],
+    "basedOn": "UK Part-FCL FCL.025(b)(1) and FCL.215(a), and CAA syllabus CAP2090J",
+    "source": {
+      "name": "UK Part-FCL, FCL.025",
+      "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Air Law Practice Test 2027 - 010",
+    "metaDescription": "Practise UK PPL(A) Air Law with 200 original questions on airspace, clearances, right of way and aerodrome markings. Try subject 010 free.",
+    "description": "Prepare for UK PPL(A) Air Law with 200 original questions. Decide who gives way, when to call air traffic control and which pressure setting to use.",
+    "keywords": "UK PPL Air Law practice test, UK CAA 010, CAP2090J, PPL(A) theory, UK airspace",
+    "currency": "GBP",
+    "subtitle": "Practise airspace, clearances and right of way for UK PPL(A) Air Law, subject 010. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions for the full UK PPL(A) paper",
+      "Four mixed tests of 50 questions",
+      "Six training sets by subject area",
+      "Explanations for each answer",
+      "Review of questions you missed"
+    ],
+    "howTrain": "Choose a topic and identify the detail that decides each case. Read the explanation before moving to the next one.",
+    "howTest": "Each practice test mixes all six topics. Aim for 38 out of 50 and revisit the rules behind your misses.",
+    "blueprintHeading": "What does UK PPL Air Law cover?",
+    "blueprintIntro": "The CAA lists learning objectives for aeroplane pilots in CAP2090J. These counts show how Tigertest groups them for practice. The syllabus gives no official topic weights.",
+    "contentAreas": [
+      {
+        "name": "Law, aircraft and licensing",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Rules of the air",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Altimetry and transponders",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Air traffic services",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Flight information and aerodromes",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Emergencies and safety",
+        "weight": "7 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for Air Law 010",
+    "studyTips": [
+      {
+        "title": "Draw crossing tracks",
+        "body": "Sketch both aeroplanes at the same height. Mark which pilot sees traffic on the right. Then change one track to make it an overtaking case."
+      },
+      {
+        "title": "Label the airspace",
+        "body": "Write down the class, flight rules and weather. Check what you need before entering and which service to expect inside."
+      },
+      {
+        "title": "Sketch the vertical profile",
+        "body": "Mark the transition altitude and transition level on a climb and descent. Add QNH and standard pressure where each applies."
+      },
+      {
+        "title": "Read the whole sign",
+        "body": "Picture a taxiway junction and a runway holding position. Compare the colours and lettering before deciding whether a clearance lets you proceed."
+      }
+    ],
+    "faqHeading": "UK PPL Air Law FAQs",
+    "faqs": [
+      {
+        "q": "Which paper is Air Law?",
+        "a": "Air Law is subject 010. It covers pilot responsibilities, airspace, rules of the air, air traffic services and aerodrome procedures."
+      },
+      {
+        "q": "Is this for the UK aeroplane PPL?",
+        "a": "Yes. The practice follows the full PPL(A) column in CAP2090J. Helicopter and bridging papers have their own scope."
+      },
+      {
+        "q": "What is the pass mark for Air Law?",
+        "a": "UK Part-FCL requires at least 75% of the marks on this paper. There is no penalty for a wrong answer."
+      },
+      {
+        "q": "How many questions are in each practice test?",
+        "a": "Each Tigertest practice test has 50 questions. The length and topic mix are study choices. You need 38 correct to reach the 75% practice target."
+      },
+      {
+        "q": "Are these official CAA exam questions?",
+        "a": "Tigertest writes original practice questions using the published syllabus and technical references. The CAA conducts the real theory exams through its GA e-Exams system."
+      },
+      {
+        "q": "Can I start without an account?",
+        "a": "Yes. You can start free without an account. Premium unlocks the later training sets and mixed tests."
+      }
+    ],
+    "ctaHeading": "Try UK PPL Air Law",
+    "ctaText": "Start with a licence or aircraft documents question. Check the reasoning after each answer."
+  }
+}

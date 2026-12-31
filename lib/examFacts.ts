@@ -47,6 +47,57 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplops: {
+    answer:
+      "Operational Procedures is paper 070 for the UK aeroplane PPL. It covers hazards such as smoke in the cockpit, windshear and poor runway braking. You need at least 75% of the marks on the paper.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "070 Operational Procedures" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with a target of 38 correct on each" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090F",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  gcppcd: {
+    answer:
+      "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Developer exam. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "Standard exam information, English exam guide and certification FAQ from Google Cloud, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Developer", url: "https://cloud.google.com/learn/certification/cloud-developer" },
+  },
+  iepplmet: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P30 Meteorology. The pass mark is 75%. On an equally weighted practice paper, aim for at least 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P30 Meteorology" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  gcppne: {
+    answer:
+      "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Network Engineer exam. Take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the linked English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Network Engineer", url: "https://cloud.google.com/learn/certification/cloud-network-engineer" },
+  },
   gh300: {
     answer:
       "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",

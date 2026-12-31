@@ -2,6 +2,83 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "iepplmet",
+      "region": "IE",
+      "name": "Irish PPL(A) Meteorology P30",
+      "search": [
+        "Irish PPL weather",
+        "IAA P30",
+        "P30 Meteorology",
+        "Ireland PPL Meteorology",
+        "PPL Met Ireland"
+      ],
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iepplnav",
+        "iepplperf",
+        "ukpplmet"
+      ],
+      "notDuplicate": "The IAA examines P30 Meteorology as its own PPL(A) paper with Irish exam timing and EU reporting conventions. The Irish navigation and performance papers test other subjects. UK Meteorology follows the UK CAA syllabus."
+    },
+    {
+      "id": "gcppcd",
+      "region": "GLOBAL",
+      "name": "Google Cloud Professional Cloud Developer",
+      "search": [
+        "Google Cloud Developer",
+        "GCP Cloud Developer",
+        "Google PCD",
+        "Professional Cloud Developer"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppca",
+        "gcpml"
+      ],
+      "notDuplicate": "This Google credential tests development, testing, deployment and integration of cloud-native applications. Google Cloud Architect covers systems design, and Microsoft AI-200 covers a different platform."
+    },
+    {
+      "id": "gcppne",
+      "region": "GLOBAL",
+      "name": "Google Cloud Professional Cloud Network Engineer",
+      "search": [
+        "Professional Cloud Network Engineer",
+        "Google Cloud Network Engineer",
+        "PCNE",
+        "GCP network engineer"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppca",
+        "az700"
+      ],
+      "notDuplicate": "Google tests hybrid connectivity, routing and troubleshooting in a dedicated Professional Network Engineer exam. Associate Cloud Engineer is a separate generalist credential and AZ-700 uses Azure."
+    },
+    {
+      "id": "ukpplops",
+      "region": "UK",
+      "name": "UK PPL Operational Procedures",
+      "search": [
+        "UK PPL 070",
+        "PPL Operational Procedures",
+        "UK CAA Operational Procedures",
+        "CAP2090F"
+      ],
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplperf",
+        "ukpplgen",
+        "ukpplnav"
+      ],
+      "notDuplicate": "The UK CAA examines full PPL(A) subject 070 independently. It covers operational hazards and precautions. Subject 010 covers Air Law. The UK road theory test covers driving."
+    },
+    {
       "id": "ukppllaw",
       "region": "UK",
       "name": "UK PPL Air Law",

@@ -12728,6 +12728,62 @@
     --brand-gradient-to: 297 40% 96%;
   }
 
+  /* Google Cloud Network Engineer practice in dark olive */
+  [data-theme="gcppne"] {
+    --brand: 88 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 88 40% 96%;
+    --brand-hover: 88 10% 5%;
+    --brand-dark: 88 10% 5%;
+    --brand-darker: 88 5% 4%;
+    --brand-muted: 88 30% 68%;
+    --brand-border: 88 30% 80%;
+    --brand-border-light: 88 25% 90%;
+    --brand-gradient-to: 78 40% 96%;
+  }
+
+  /* Deep green for Irish PPL Meteorology */
+  [data-theme="iepplmet"] {
+    --brand: 134 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 134 40% 96%;
+    --brand-hover: 134 10% 5%;
+    --brand-dark: 134 10% 5%;
+    --brand-darker: 134 5% 4%;
+    --brand-muted: 134 30% 68%;
+    --brand-border: 134 30% 80%;
+    --brand-border-light: 134 25% 90%;
+    --brand-gradient-to: 124 40% 96%;
+  }
+
+  /* Google Cloud Developer practice in charcoal */
+  [data-theme="gcppcd"] {
+    --brand: 223 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 223 40% 96%;
+    --brand-hover: 223 5% 5%;
+    --brand-dark: 223 5% 5%;
+    --brand-darker: 223 0% 4%;
+    --brand-muted: 223 30% 68%;
+    --brand-border: 223 30% 80%;
+    --brand-border-light: 223 25% 90%;
+    --brand-gradient-to: 213 40% 96%;
+  }
+
+  /* UK PPL Operational Procedures, dark green */
+  [data-theme="ukpplops"] {
+    --brand: 119 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 119 40% 96%;
+    --brand-hover: 119 10% 5%;
+    --brand-dark: 119 10% 5%;
+    --brand-darker: 119 5% 4%;
+    --brand-muted: 119 30% 68%;
+    --brand-border: 119 30% 80%;
+    --brand-border-light: 119 25% 90%;
+    --brand-gradient-to: 109 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12774,6 +12830,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukpplops"] {
+    --brand: 119 10% 43.8%;
+    --brand-hover: 119 10% 35.8%;
+    --brand-light: 119 40% 13%;
+    --brand-gradient-to: 109 40% 11%;
+    --brand-border-light: 119 25% 24%;
+    --brand-border: 119 30% 34%;
+    --brand-muted: 119 30% 45%;
+    --brand-dark: 119 10% 65%;
+    --brand-darker: 119 5% 78%;
+  }
+
+  .dark [data-theme="gcppcd"] {
+    --brand: 223 5% 46.9%;
+    --brand-hover: 223 5% 38.9%;
+    --brand-light: 223 40% 13%;
+    --brand-gradient-to: 213 40% 11%;
+    --brand-border-light: 223 25% 24%;
+    --brand-border: 223 30% 34%;
+    --brand-muted: 223 30% 45%;
+    --brand-dark: 223 5% 65%;
+    --brand-darker: 223 0% 78%;
+  }
+
+  .dark [data-theme="iepplmet"] {
+    --brand: 134 10% 43.7%;
+    --brand-hover: 134 10% 35.7%;
+    --brand-light: 134 40% 13%;
+    --brand-gradient-to: 124 40% 11%;
+    --brand-border-light: 134 25% 24%;
+    --brand-border: 134 30% 34%;
+    --brand-muted: 134 30% 45%;
+    --brand-dark: 134 10% 65%;
+    --brand-darker: 134 5% 78%;
+  }
+
+  .dark [data-theme="gcppne"] {
+    --brand: 88 10% 43%;
+    --brand-hover: 88 10% 35%;
+    --brand-light: 88 40% 13%;
+    --brand-gradient-to: 78 40% 11%;
+    --brand-border-light: 88 25% 24%;
+    --brand-border: 88 30% 34%;
+    --brand-muted: 88 30% 45%;
+    --brand-dark: 88 10% 65%;
+    --brand-darker: 88 5% 78%;
   }
 
   .dark [data-theme="gh300"] {

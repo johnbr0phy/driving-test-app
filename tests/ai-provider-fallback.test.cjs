@@ -175,3 +175,33 @@ test('existing Anthropic SDK consumes gateway streams, including a tool round tr
     const final = await client.messages.create({ ...ask, messages: [{ role: 'assistant', content: [{ type: 'tool_use', id: 'call-read', name: 'Read', input: {} }] }, { role: 'user', content: [{ type: 'tool_result', tool_use_id: 'call-read', content: 'Official source' }] }] });
     assert.equal(final.content[0].text, 'Hello');
 });
+
+test('the gateway passes a refused request on with its own status, not as a server error', () => configured(async () => {
+  const { createAiGateway } = require('../lib/server/aiGateway.ts');
+  const post = async (upstreamStatus) => {
+    const l = ledger();
+    const ai = new AiSession(l, 'question-audit', 5, async () => new Response('{"error":{"message":"private detail"}}', { status: upstreamStatus }));
+    const handler = createAiGateway(ai, 'local-test-token').listeners('request')[0];
+    let status = 200, text = '';
+    const res = { writeHead(code) { status = code; return this; }, setHeader() {}, end(body = '') { text = body; } };
+    const payload = Buffer.from(JSON.stringify(ask));
+    await handler({ url: '/v1/messages', headers: { 'x-api-key': 'local-test-token' }, async *[Symbol.asyncIterator]() { yield payload; } }, res);
+    return { status, body: JSON.parse(text), charged: l.charged };
+  };
+  const refused = await post(400);
+  assert.equal(refused.status, 400);
+  assert.equal(refused.body.error.type, 'invalid_request_error');
+  assert.doesNotMatch(refused.body.error.message, /private detail/);
+  assert.deepEqual(refused.charged, { claude: 0, openai: 0 }, 'a refused request costs nothing');
+  assert.equal((await post(429)).status, 402, 'with both providers out, the CLI is told so');
+}));
+
+test('only a fix run that recorded what it found uses up an attempt, and a failed one shows red', () => {
+  const fs = require('node:fs');
+  const src = fs.readFileSync('scripts/question-audit.ts', 'utf8');
+  const notes = src.slice(src.indexOf('if (NOTES) {'), src.indexOf('recorded ${n} fix notes'));
+  assert.match(notes, /attempts: \(\(snap\.data\(\)!\.attempts as number \| undefined\) \?\? 0\) \+ 1/);
+  assert.equal(src.match(/attempts:[^,\n]*\+ 1/g).length, 1, 'attempts are counted in one place');
+  const yml = fs.readFileSync('.github/workflows/question-audit.yml', 'utf8');
+  assert.match(yml, /always\(\) && steps\.fix\.outcome == 'failure'/);
+});

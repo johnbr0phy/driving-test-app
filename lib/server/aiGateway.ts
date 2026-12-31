@@ -1,6 +1,6 @@
 import { createServer } from 'node:http';
 import type { AiSession } from '@/lib/server/ai';
-import { AiUnavailable } from '@/lib/ai/budget';
+import { AiRejected, AiUnavailable } from '@/lib/ai/budget';
 import type { Reply } from '@/lib/ai/protocol';
 
 function events(reply: Reply): string {
@@ -39,6 +39,15 @@ export function createAiGateway(ai: Pick<AiSession, 'create'>, token: string) {
       res.setHeader('Content-Type', body.stream ? 'text/event-stream' : 'application/json');
       res.end(body.stream ? events(reply) : JSON.stringify(reply));
     } catch (e) {
+      // Pass a refusal on with its own status. The CLI sends features that need beta
+      // headers this gateway drops, and on a 400 it resends the request without them;
+      // behind a 500 it only repeats the same request until it gives up.
+      if (e instanceof AiRejected) {
+        console.error(`[ai-gateway] ${e.message}`);
+        res.writeHead(e.status, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ type: 'error', error: { type: 'invalid_request_error', message: e.message } }));
+        return;
+      }
       const budget = e instanceof AiUnavailable;
       res.writeHead(budget ? 402 : 500, { 'Content-Type': 'application/json' });
       // Do not emit provider responses or prompts into logs.

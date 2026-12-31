@@ -47,6 +47,57 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh300: {
+    answer:
+      "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-300, GitHub Copilot" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-300 study guide for August 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300" },
+  },
+  uswhnp: {
+    answer:
+      "The National Certification Corporation gives women's health care nurse practitioner candidates three hours for 175 multiple-choice questions. Each question has three choices and one correct answer. The certifier scores 150 questions and uses 25 for pretesting.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scoring", value: "150 scored questions and 25 unscored questions" },
+      { label: "Choices per question", value: "3 on the exam and 4 in Tigertest practice" },
+      { label: "Passing standard", value: "The certifier compares estimated ability with a standard. It sets no fixed passing percentage." },
+    ],
+    basedOn: "the 2026 candidate guide and exam details for women's health care nurse practitioners from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, women's health care nurse practitioner exam details", url: "https://www.nccwebsite.org/certification-exams/details/8" },
+  },
+  ukppllaw: {
+    answer:
+      "Air Law is subject 010 of the UK private pilot theory exams. You need at least 75% of the marks on this paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "010 Air Law" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(a), and CAA syllabus CAP2090J",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  gcpadp: {
+    answer:
+      "The Google Cloud Associate Data Practitioner exam has 50 to 60 multiple-choice questions and lasts two hours. You choose how to prepare, analyze and manage data and how to run data pipelines.",
+    rows: [
+      { label: "Exam", value: "Google Cloud Associate Data Practitioner, standard exam" },
+      { label: "Format", value: "50 to 60 multiple-choice questions in 2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Scoring", value: "Google reports pass or fail. Tigertest shows your score out of 50." },
+      { label: "Experience", value: "Google recommends at least six months working with data on Google Cloud." },
+    ],
+    basedOn: "Google Cloud Associate Data Practitioner exam guide v1.0, standard exam information and certification FAQs, checked December 2026",
+    source: { name: "Google Cloud Associate Data Practitioner exam", url: "https://cloud.google.com/learn/certification/data-practitioner" },
+  },
   inbcadv: {
     answer:
       "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",

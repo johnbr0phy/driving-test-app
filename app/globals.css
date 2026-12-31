@@ -12672,6 +12672,62 @@
     --brand-gradient-to: 329 40% 96%;
   }
 
+  /* Associate Data Practitioner in warm charcoal */
+  [data-theme="gcpadp"] {
+    --brand: 14 7% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 14 40% 96%;
+    --brand-hover: 14 7% 5%;
+    --brand-dark: 14 7% 5%;
+    --brand-darker: 14 2% 4%;
+    --brand-muted: 14 30% 68%;
+    --brand-border: 14 30% 80%;
+    --brand-border-light: 14 25% 90%;
+    --brand-gradient-to: 4 40% 96%;
+  }
+
+  /* UK PPL Air Law, charcoal */
+  [data-theme="ukppllaw"] {
+    --brand: 36 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 36 40% 96%;
+    --brand-hover: 36 5% 5%;
+    --brand-dark: 36 5% 5%;
+    --brand-darker: 36 0% 4%;
+    --brand-muted: 36 30% 68%;
+    --brand-border: 36 30% 80%;
+    --brand-border-light: 36 25% 90%;
+    --brand-gradient-to: 26 40% 96%;
+  }
+
+  /* Dark plum for women's health nurse practitioner practice */
+  [data-theme="uswhnp"] {
+    --brand: 316 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 316 40% 96%;
+    --brand-hover: 316 5% 5%;
+    --brand-dark: 316 5% 5%;
+    --brand-darker: 316 0% 4%;
+    --brand-muted: 316 30% 68%;
+    --brand-border: 316 30% 80%;
+    --brand-border-light: 316 25% 90%;
+    --brand-gradient-to: 306 40% 96%;
+  }
+
+  /* GitHub Copilot in dark charcoal */
+  [data-theme="gh300"] {
+    --brand: 307 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 307 40% 96%;
+    --brand-hover: 307 5% 5%;
+    --brand-dark: 307 5% 5%;
+    --brand-darker: 307 0% 4%;
+    --brand-muted: 307 30% 68%;
+    --brand-border: 307 30% 80%;
+    --brand-border-light: 307 25% 90%;
+    --brand-gradient-to: 297 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12718,6 +12774,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="gh300"] {
+    --brand: 307 5% 46.9%;
+    --brand-hover: 307 5% 38.9%;
+    --brand-light: 307 40% 13%;
+    --brand-gradient-to: 297 40% 11%;
+    --brand-border-light: 307 25% 24%;
+    --brand-border: 307 30% 34%;
+    --brand-muted: 307 30% 45%;
+    --brand-dark: 307 5% 65%;
+    --brand-darker: 307 0% 78%;
+  }
+
+  .dark [data-theme="uswhnp"] {
+    --brand: 316 5% 46.9%;
+    --brand-hover: 316 5% 38.9%;
+    --brand-light: 316 40% 13%;
+    --brand-gradient-to: 306 40% 11%;
+    --brand-border-light: 316 25% 24%;
+    --brand-border: 316 30% 34%;
+    --brand-muted: 316 30% 45%;
+    --brand-dark: 316 5% 65%;
+    --brand-darker: 316 0% 78%;
+  }
+
+  .dark [data-theme="ukppllaw"] {
+    --brand: 36 5% 45.2%;
+    --brand-hover: 36 5% 37.2%;
+    --brand-light: 36 40% 13%;
+    --brand-gradient-to: 26 40% 11%;
+    --brand-border-light: 36 25% 24%;
+    --brand-border: 36 30% 34%;
+    --brand-muted: 36 30% 45%;
+    --brand-dark: 36 5% 65%;
+    --brand-darker: 36 0% 78%;
+  }
+
+  .dark [data-theme="gcpadp"] {
+    --brand: 14 7% 46.6%;
+    --brand-hover: 14 7% 38.6%;
+    --brand-light: 14 40% 13%;
+    --brand-gradient-to: 4 40% 11%;
+    --brand-border-light: 14 25% 24%;
+    --brand-border: 14 30% 34%;
+    --brand-muted: 14 30% 45%;
+    --brand-dark: 14 7% 65%;
+    --brand-darker: 14 2% 78%;
   }
 
   .dark [data-theme="inbcadv"] {

@@ -2,6 +2,85 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ukppllaw",
+      "region": "UK",
+      "name": "UK PPL Air Law",
+      "search": [
+        "UK Air Law",
+        "Air Law 010",
+        "CAP2090J",
+        "PPL Air Law",
+        "UK PPL 010",
+        "UK CAA Air Law"
+      ],
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplgen",
+        "ukpplflight",
+        "ukpplnav",
+        "ukpplperf"
+      ],
+      "notDuplicate": "The UK CAA separately examines aeroplane subject 010 on air law and national procedures. UK Theory Test Practice (ukcar) covers road driving and the existing PPL papers cover other subjects."
+    },
+    {
+      "id": "uswhnp",
+      "region": "US",
+      "name": "Women's Health Care Nurse Practitioner",
+      "search": [
+        "WHNP-BC",
+        "NCC WHNP",
+        "Women's Health Nurse Practitioner",
+        "WHNP",
+        "WHNPBC"
+      ],
+      "engine": "v1",
+      "owner": "National Certification Corporation",
+      "siblings": [
+        "fnp",
+        "rncob"
+      ],
+      "notDuplicate": "This US advanced practice nursing examination covers obstetric, reproductive and primary care. The UK Care Certificate concerns UK support workers. The family nurse practitioner and inpatient obstetrics exams cover other roles."
+    },
+    {
+      "id": "gcpadp",
+      "region": "GLOBAL",
+      "name": "Google Cloud Associate Data Practitioner",
+      "search": [
+        "Google Cloud Data Practitioner",
+        "Associate Data Practitioner",
+        "GCP ADP",
+        "Cloud ADP"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppde",
+        "gcpml"
+      ],
+      "notDuplicate": "The Associate Data Practitioner exam covers data preparation, analysis, orchestration and management. It is a separate credential from Cloud Engineer and the professional Data Engineer and ML Engineer exams."
+    },
+    {
+      "id": "gh300",
+      "region": "GLOBAL",
+      "name": "GitHub Copilot GH-300",
+      "search": [
+        "Copilot",
+        "GitHub Copilot",
+        "GH 300",
+        "GH300",
+        "GH-300"
+      ],
+      "engine": "v1",
+      "owner": "GitHub",
+      "siblings": [
+        "gh200",
+        "gh900"
+      ],
+      "notDuplicate": "GitHub Copilot GH-300 covers responsible use of the coding assistant, developer context and feature configuration. GH-200 tests automation and GH-900 tests GitHub fundamentals."
+    },
+    {
       "id": "peenv",
       "name": "Principles and Practice of Engineering (PE) Environmental",
       "region": "US",

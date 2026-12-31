@@ -1988,6 +1988,118 @@
       "what": "The bank procedure for highly suspicious accounts is due unless adopted earlier.",
       "action": "Check that no KYC update or reactivation scenario assumes the procedure for a fraud-related debit hold.",
       "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0"
+    },
+    {
+      "exam": "gcpadp",
+      "date": "2027-01-19",
+      "kind": "review",
+      "what": "Cloud Scheduler changes authentication for jobs that use legacy Pub/Sub credentials.",
+      "action": "Check the current release note and exam guide. Confirm the delivery and timing questions stay independent of authentication.",
+      "source": "https://docs.cloud.google.com/release-notes"
+    },
+    {
+      "exam": "gcpadp",
+      "date": "2027-04-01",
+      "kind": "review",
+      "what": "Check the Associate Data Practitioner guide and Managed Airflow naming during the Composer transition.",
+      "action": "Review current Google exam guidance and product release notes. Retain the supported generation for DAG questions.",
+      "source": "https://docs.cloud.google.com/composer/docs/composer-3/composer-overview"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-01-14",
+      "kind": "law",
+      "what": "Environmental legislation takes effect.",
+      "action": "Verify no change to Part 21 certification facts.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/1327/made"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-01-25",
+      "kind": "law",
+      "what": "Security law transitions to domestic definitions.",
+      "action": "Check commencement, consolidation and scope of all four security questions.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/230/made"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-02-01",
+      "kind": "law",
+      "what": "First tranche of Aircrew and operating law amendments.",
+      "action": "Check pilot privileges, passenger recency and medical conditions against the amended text.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/1331/made"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-02-01",
+      "kind": "law",
+      "what": "Air Navigation Order amendments.",
+      "action": "Check domestic rules and ORS4 permissions with the CAA.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/1360/made"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-04-01",
+      "kind": "law",
+      "what": "PPL theory rules on resits and validity change.",
+      "action": "Recheck the pass mark and CAA Air Law e-Exam listing.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/1331/made"
+    },
+    {
+      "exam": "ukppllaw",
+      "date": "2027-07-01",
+      "kind": "law",
+      "what": "Deferred regulations take effect.",
+      "action": "Review UK operating rules and any intervening syllabus or manual amendments.",
+      "source": "https://www.legislation.gov.uk/uksi/2026/1331/made"
+    },
+    {
+      "exam": "uswhnp",
+      "kind": "review",
+      "date": "2027-01-01",
+      "what": "The WHNP-BC practice edition uses the current 2026 NCC candidate guide and rolling registration.",
+      "action": "Check the NCC exam directory for a replacement plan. Compare weights and recommendations before referring to an official 2027 edition.",
+      "source": "https://www.nccwebsite.org/certification-exams/details/8"
+    },
+    {
+      "exam": "uswhnp",
+      "kind": "review",
+      "date": "2027-04-01",
+      "what": "Recheck clinical recommendations for US women\u2019s health practice.",
+      "action": "Check the NCC guide, CDC contraception and STI guidance, SMFM consultations and VA/DoD pregnancy guidance for revisions.",
+      "source": "https://www.nccwebsite.org/content/documents/cms/whnp-candidate_guide.pdf"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-01-12",
+      "what": "Targeted organization model rules are retiring.",
+      "action": "Check enterprise settings and the GH-300 objectives. The bank avoids the retiring preview.",
+      "source": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-01-29",
+      "what": "On-demand secret scanning defaults are changing.",
+      "action": "Keep GitHub.com review and the on-demand security check distinct. Check the command and permission scope.",
+      "source": "https://blog.github.com/changelog/2026-12-16-on-demand-secret-scanning-expands-to-vs-code-chat/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-02-01",
+      "what": "VS Code retires the Local harness in February.",
+      "action": "Review client routing and plan behavior against the supported Copilot harness. Exclude retiring Local controls.",
+      "source": "https://blog.github.com/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027/"
+    },
+    {
+      "exam": "gh300",
+      "kind": "review",
+      "date": "2027-04-01",
+      "what": "Check the GH-300 study guide and changes to cloud agent and CLI.",
+      "action": "Compare the active six-domain skills outline with the August 2026 guide. Refresh previews, settings and feature limits.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300"
     }
   ]
 }

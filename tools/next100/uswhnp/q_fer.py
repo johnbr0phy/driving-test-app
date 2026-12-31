@@ -1,0 +1,58 @@
+Q = [
+    (
+        "A healthy 38-year-old tries to conceive through regular unprotected intercourse. When should fertility evaluation start if unsuccessful?",
+        "After six months",
+        ["After three months", "After nine months", "After twelve months"],
+        "At 38, six months without conception warrants evaluation even when no other risk factor is evident.",
+        "F113 H18_14 2025, Infertility, timing",
+    ),
+    (
+        "A man has congenital absence of both vasa deferentia. Which mechanism explains his infertility?",
+        "Obstructed sperm transport",
+        ["Impaired spermatogenesis", "Abnormal sperm motility", "Suppressed testosterone production"],
+        "Absent sperm ducts can prevent sperm from entering the ejaculate even when the testes produce them normally.",
+        "F115 H18_14 2025, Issues With Sperm Transport",
+    ),
+    (
+        "A patient tracks irregular cycles. Which serum hormone provides evidence of recent ovulation when measured midluteally?",
+        "Progesterone",
+        ["Prolactin", "Follicle-stimulating hormone", "Anti-Mullerian hormone"],
+        "Progesterone rises after ovulation. A sample timed to the luteal phase helps determine whether an egg was released.",
+        "F117 NIF 2017, Female fertility testing, progesterone",
+    ),
+    (
+        "A woman with infertility has a fluid-filled, obstructed fallopian tube. Which pregnancy complication is more likely?",
+        "Ectopic implantation",
+        ["Placenta previa", "Gestational diabetes", "Molar pregnancy"],
+        "Hydrosalpinx disrupts transport through the tube and raises the risk of pregnancy outside the uterus.",
+        "F119 H18_14 2025, Hydrosalpinx",
+    ),
+    (
+        "A patient with PCOS needs ovulation induction. Which option inhibits aromatase?",
+        "Letrozole",
+        ["Clomiphene citrate", "Bromocriptine", "Metformin"],
+        "Letrozole is an aromatase inhibitor used to induce ovulation in patients with PCOS. Metformin primarily improves insulin sensitivity.",
+        "F120 H18_14 2025, Fertility medications, aromatase inhibitors",
+    ),
+    (
+        "A man has scant ejaculate and sperm in urine after orgasm. Which disorder explains this?",
+        "Retrograde ejaculation",
+        ["Obstructive azoospermia", "Primary testicular failure", "Bilateral varicocele"],
+        "During retrograde ejaculation, semen travels into the bladder. This explains the urinary finding and the small amount expelled.",
+        "F116 H18_14 2025, Issues With Sperm Transport, retrograde ejaculation",
+    ),
+    (
+        "A woman has anovulatory infertility from elevated prolactin. Which dopamine agonist can address the cause?",
+        "Bromocriptine",
+        ["Clomiphene", "Letrozole", "Gonadotropin"],
+        "Bromocriptine is an option for anovulation driven by excess prolactin. Dopamine agonist treatment targets the hormonal cause.",
+        "F122 H18_14 2025, Fertility medications, bromocriptine",
+    ),
+    (
+        "A patient has mature follicles after ovarian stimulation. Which hormone can trigger final oocyte maturation and release?",
+        "Human chorionic gonadotropin",
+        ["Follicle-stimulating hormone", "Estradiol", "Progesterone"],
+        "Human chorionic gonadotropin can trigger ovulation after follicle development. Follicle-stimulating hormone promotes growth earlier in the cycle.",
+        "F121 H18_14 2025, Fertility medications, gonadotropins",
+    ),
+]

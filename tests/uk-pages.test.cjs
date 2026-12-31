@@ -15,7 +15,7 @@ test("UK page inventory includes every UK exam from both registries", () => {
     .map((e) => e.id)
     .sort();
   assert.deepEqual(m.exams.map((e) => e.id).sort(), expected);
-  assert.equal(m.exams.length, 65);
+  assert.equal(m.exams.length, 66);
   assert.ok(m.exams.some((e) => e.id === "ukpplflight"));
   assert.ok(m.exams.some((e) => e.id === "ukpplmet"));
   assert.ok(m.exams.some((e) => e.id === "ukpplnav"));
@@ -23,6 +23,7 @@ test("UK page inventory includes every UK exam from both registries", () => {
   assert.ok(m.exams.some((e) => e.id === "ukmott"));
   assert.ok(m.exams.some((e) => e.id === "ukpplperf"));
   assert.ok(m.exams.some((e) => e.id === "ukpplgen"));
+  assert.ok(m.exams.some((e) => e.id === "ukppllaw"));
   assert.ok(m.exams.some((e) => e.id === "ciilm1"));
   assert.ok(m.exams.some((e) => e.id === "apmpfq"));
   assert.equal(new Set(m.routes.map((r) => r.path)).size, m.routes.length);

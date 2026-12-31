@@ -2252,6 +2252,22 @@
       "what": "The published closing date for the January PPL sitting arrives.",
       "action": "Check the IAA calendar and confirm the P50 paper still has 20 questions and a 30-minute limit.",
       "source": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    },
+    {
+      "exam": "gh100",
+      "date": "2027-01-01",
+      "kind": "review",
+      "what": "GitHub limits billing usage report REST responses to the past 24 months.",
+      "action": "Recheck usage reporting and keep historical REST limits outside the generated-report items.",
+      "source": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/"
+    },
+    {
+      "exam": "gh100",
+      "date": "2027-01-05",
+      "kind": "review",
+      "what": "Newly registered GitHub Apps and OAuth apps require expiring user tokens.",
+      "action": "Recheck app permissions and retain the distinction between user tokens and installation tokens.",
+      "source": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
     }
   ]
 }

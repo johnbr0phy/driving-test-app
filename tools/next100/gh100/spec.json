@@ -1,0 +1,254 @@
+{
+  "id": "gh100",
+  "stateCode": "GH100",
+  "idBase": 8800900,
+  "slug": "/gh-100",
+  "landingPath": "/gh-100-practice-test",
+  "bankFile": "data/gh100-questions.json",
+  "sourcesDir": "tools/next100/gh100",
+  "name": "GitHub Administration GH-100 Practice Test",
+  "shortName": "GH-100",
+  "examLabel": "GH-100 exam",
+  "fullName": "GitHub Administration certification exam GH-100",
+  "questionIdPrefix": "GH100-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "July 2026 English GH-100 study guide. Four independent 50-question practice forms allocate 9, 7, 15, 12 and 7 questions in domain order. These choices fit the official ranges of 15-20%, 10-15%, 25-30%, 20-25% and 10-15%. Scores show the number correct.",
+  "categories": [
+    {
+      "segment": "IAM",
+      "key": "gh100Identity",
+      "label": "Identity and access",
+      "perTest": 9
+    },
+    {
+      "segment": "ENT",
+      "key": "gh100Operations",
+      "label": "Enterprise operations",
+      "perTest": 7
+    },
+    {
+      "segment": "SEC",
+      "key": "gh100Security",
+      "label": "Security and compliance",
+      "perTest": 15
+    },
+    {
+      "segment": "ACT",
+      "key": "gh100Actions",
+      "label": "Actions administration",
+      "perTest": 12
+    },
+    {
+      "segment": "USE",
+      "key": "gh100Usage",
+      "label": "Usage and costs",
+      "perTest": 7
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Identity and access",
+      "categories": [
+        "gh100Identity"
+      ]
+    },
+    {
+      "name": "Enterprise operations",
+      "categories": [
+        "gh100Operations"
+      ]
+    },
+    {
+      "name": "Security and compliance",
+      "categories": [
+        "gh100Security"
+      ]
+    },
+    {
+      "name": "Actions administration",
+      "categories": [
+        "gh100Actions"
+      ]
+    },
+    {
+      "name": "Usage and costs",
+      "categories": [
+        "gh100Usage"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your GH-100 progress and review the questions you missed.",
+    "trainingSub": "Choose an area of GitHub Enterprise administration to practice.",
+    "testsHeading": "GH-100 practice tests",
+    "heroSubs": [
+      "Start with Identity and access.",
+      "Check which roles grant each permission.",
+      "Try a test across all five domains.",
+      "Review the policies behind missed questions.",
+      "You finished all five training sets and four tests."
+    ],
+    "sourceLine": "Independent practice based on the July 2026 GH-100 study guide and GitHub Docs.",
+    "analyticsKey": "gh100"
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "mascot": "aws",
+  "theme": {
+    "hue": 155,
+    "saturation": 85,
+    "lightness": 6,
+    "comment": "GitHub Administration in deep green"
+  },
+  "catalog": {
+    "blurb": "Practice GitHub Enterprise decisions about team access, repository rules, runner groups and usage reports.",
+    "org": "GitHub Administration",
+    "group": "IT certifications",
+    "aliases": "gh100 gh-100 gh 100 github administration github admin certification git hub administration",
+    "searchCases": [
+      [
+        "gh100",
+        "US"
+      ],
+      [
+        "gh-100",
+        "US"
+      ],
+      [
+        "github administration",
+        "US"
+      ]
+    ],
+    "related": [
+      "gh900",
+      "gh200",
+      "gh300"
+    ]
+  },
+  "shareCard": {
+    "title": "GitHub Administration GH-100",
+    "description": "Practice access decisions, enterprise policies, runner management and usage reporting in four 50-question tests."
+  },
+  "facts": {
+    "answer": "GH-100 is the GitHub Administration certification exam. You have 100 minutes for the proctored assessment. The passing score is 700 on a scale of 1 to 1,000.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "GH-100, GitHub Administration"
+      },
+      {
+        "label": "Language",
+        "value": "English"
+      },
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Format",
+        "value": "Proctored, with possible interactive tasks"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on a scale of 1 to 1,000"
+      }
+    ],
+    "basedOn": "Microsoft Learn GH-100 study guide for July 2026, certification and scoring pages, and GitHub Docs, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn GH-100 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100"
+    }
+  },
+  "landing": {
+    "title": "Free GH-100 Practice Test 2027 - GitHub Administration",
+    "metaDescription": "Prepare for GitHub Administration GH-100 with 200 original questions on access, enterprise policies, Actions and usage reports. Review every answer.",
+    "description": "Practice decisions about GitHub Enterprise Cloud and Server in five topic sets and four mixed tests.",
+    "keywords": "GH-100 practice test, GitHub Administration certification, GH100 questions, GitHub Enterprise Administrator exam",
+    "currency": "USD",
+    "subtitle": "Work through 200 original questions on GitHub Enterprise administration. Tigertest is independent of GitHub and Microsoft. Neither company endorses this practice test. Free to start, no account needed.",
+    "featureList": [
+      "200 original GH-100 questions",
+      "Five topic sets",
+      "Four 50-question practice tests",
+      "GitHub Enterprise Cloud and Server scenarios",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with an area you manage at work. For each case, identify the account type and decide which policy applies.",
+    "howTest": "Answer 50 questions across the five domains. Check your total and review the explanations for missed answers.",
+    "blueprintHeading": "What GH-100 covers",
+    "blueprintIntro": "The July 2026 study guide gives ranges for five domains. Each practice test uses 9 questions on access, 7 on enterprise operations, 15 on security, 12 on Actions and 7 on usage.",
+    "contentAreas": [
+      {
+        "name": "Identity and access",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Enterprise operations",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Security and compliance",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Actions administration",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Usage and costs",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to study for GH-100",
+    "studyTips": [
+      {
+        "title": "Trace one person's access",
+        "body": "Start with the account type, then list organization membership, team access and repository roles. Check which permissions remain if membership changes."
+      },
+      {
+        "title": "Separate Cloud and Server",
+        "body": "Compare who manages the infrastructure, where users sign in and how an administrator collects information for a support request."
+      },
+      {
+        "title": "Follow a policy",
+        "body": "Pick a repository and identify the enterprise and organization settings that affect it. Check which decisions its administrator can still make."
+      },
+      {
+        "title": "Read a usage report",
+        "body": "Find the repository and product behind a charge. Compare gross usage with discounts and the amount billed."
+      }
+    ],
+    "faqHeading": "GitHub Administration exam questions",
+    "faqs": [
+      {
+        "q": "What is GH-100?",
+        "a": "GH-100 is the GitHub Administration certification exam. It covers identity, enterprise operations, security, GitHub Actions and usage monitoring."
+      },
+      {
+        "q": "Does the exam cover GitHub Enterprise Server?",
+        "a": "Yes. The guide describes administrators who support both GitHub Enterprise Cloud and GitHub Enterprise Server. The practice questions identify the deployment when it affects the answer."
+      },
+      {
+        "q": "How long is the GH-100 exam?",
+        "a": "Microsoft lists 100 minutes for the proctored assessment, which can include interactive tasks. Each Tigertest practice test has 50 questions with one correct answer each."
+      },
+      {
+        "q": "Is 700 the same as 70% correct?",
+        "a": "Microsoft uses a scale of 1 to 1,000. The passing score of 700 does not specify a fixed percentage of correct answers. Tigertest shows the number correct out of 50."
+      },
+      {
+        "q": "How does GH-100 differ from the GitHub Actions certification?",
+        "a": "GH-100 covers administration across GitHub Enterprise, including who can run workflows and use runners. The GitHub Actions certification focuses on workflow automation."
+      },
+      {
+        "q": "Can I start without an account?",
+        "a": "Yes. You can start for free without creating an account. Premium unlocks all 200 questions and all four practice tests."
+      }
+    ],
+    "ctaHeading": "Try a GH-100 question",
+    "ctaText": "Make an administration decision and check the explanation."
+  }
+}

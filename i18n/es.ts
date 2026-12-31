@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gh100Identity: "Identity and access",
+    gh100Operations: "Enterprise operations",
+    gh100Security: "Security and compliance",
+    gh100Actions: "Actions administration",
+    gh100Usage: "Usage and costs",
     iePofAirflow: "Airflow, lift and drag",
     iePofStall: "Stalls and changes to the wing",
     iePofControls: "Stability and control",

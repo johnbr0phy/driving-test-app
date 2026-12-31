@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gh100: {
+    answer:
+      "GH-100 is the GitHub Administration certification exam. You have 100 minutes for the proctored assessment. The passing score is 700 on a scale of 1 to 1,000.",
+    rows: [
+      { label: "Exam", value: "GH-100, GitHub Administration" },
+      { label: "Language", value: "English" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft Learn GH-100 study guide for July 2026, certification and scoring pages, and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-100 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100" },
+  },
   iepplflight: {
     answer:
       "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Principles of Flight questions. The pass mark is 75%. Aim for 15 correct answers on each practice paper.",

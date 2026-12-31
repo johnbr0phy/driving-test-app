@@ -12420,6 +12420,34 @@
     --brand-gradient-to: 120 40% 96%;
   }
 
+  /* AZ-700 Azure Network Engineer in deep navy */
+  [data-theme="az700"] {
+    --brand: 224.5 70% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 224.5 40% 96%;
+    --brand-hover: 224.5 70% 8%;
+    --brand-dark: 224.5 70% 6%;
+    --brand-darker: 224.5 65% 4%;
+    --brand-muted: 224.5 30% 68%;
+    --brand-border: 224.5 30% 80%;
+    --brand-border-light: 224.5 25% 90%;
+    --brand-gradient-to: 214.5 40% 96%;
+  }
+
+  /* MS-700 Teams Administrator, violet */
+  [data-theme="ms700"] {
+    --brand: 257.5 90% 64%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 257.5 40% 96%;
+    --brand-hover: 257.5 90% 60%;
+    --brand-dark: 257.5 90% 58%;
+    --brand-darker: 257.5 85% 55%;
+    --brand-muted: 257.5 30% 68%;
+    --brand-border: 257.5 30% 80%;
+    --brand-border-light: 257.5 25% 90%;
+    --brand-gradient-to: 247.5 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12466,6 +12494,28 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ms700"] {
+    --brand-light: 257.5 40% 13%;
+    --brand-gradient-to: 247.5 40% 11%;
+    --brand-border-light: 257.5 25% 24%;
+    --brand-border: 257.5 30% 34%;
+    --brand-muted: 257.5 30% 45%;
+    --brand-dark: 257.5 90% 79%;
+    --brand-darker: 257.5 85% 89%;
+  }
+
+  .dark [data-theme="az700"] {
+    --brand: 224.5 70% 50%;
+    --brand-hover: 224.5 70% 42%;
+    --brand-light: 224.5 40% 13%;
+    --brand-gradient-to: 214.5 40% 11%;
+    --brand-border-light: 224.5 25% 24%;
+    --brand-border: 224.5 30% 34%;
+    --brand-muted: 224.5 30% 45%;
+    --brand-dark: 224.5 70% 65%;
+    --brand-darker: 224.5 65% 78%;
   }
 
   .dark [data-theme="inamlkyc"] {

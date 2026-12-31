@@ -47,6 +47,30 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ms700: {
+    answer:
+      "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "MS-700, Managing Microsoft Teams" },
+      { label: "Time", value: "100 minutes for the Microsoft exam" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Practice", value: "Four tests of 50 questions each, with raw scores" },
+    ],
+    basedOn: "the MS-700 study guide effective October 27, 2026, the Microsoft certification page and Microsoft's exam scoring guidance",
+    source: { name: "Microsoft Learn MS-700 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700" },
+  },
+  az700: {
+    answer:
+      "AZ-700 is the exam for Microsoft Certified: Azure Network Engineer Associate. Microsoft allows 100 minutes and sets a passing score of 700 on a scale of 1 to 1,000. Tigertest reports how many questions you answered correctly.",
+    rows: [
+      { label: "Exam", value: "AZ-700, Designing and Implementing Microsoft Azure Networking Solutions" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Format", value: "Proctored exam that may include interactive tasks" },
+    ],
+    basedOn: "Microsoft's AZ-700 study guide effective July 27, 2026, certification page and exam scoring guide, checked December 2026",
+    source: { name: "Microsoft Learn AZ-700 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700" },
+  },
   inamlkyc: {
     answer:
       "The Indian Institute of Banking & Finance (IIBF) tests anti-money laundering and know your customer procedures in one English paper. You have two hours for 120 multiple-choice questions worth 100 marks. You need 60 marks to pass. Wrong answers carry no penalty.",

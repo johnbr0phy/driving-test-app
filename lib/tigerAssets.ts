@@ -77,7 +77,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
 const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   pebctech: "ptcb",
   nceesps: "osha",
-  hkiiqe6: "hkiiqe1",
+  hkiiqe6: "insurance",
   gh200: "aws",
   ms700: "aws",
   az700: "aws",

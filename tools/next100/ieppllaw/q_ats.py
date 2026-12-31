@@ -64,7 +64,7 @@ Q = [
     ("Climbing through transition altitude after leaving Cork, what value should the pilot set for flight levels?", "1013.2 hPa", ["1012.3 hPa", "1031.2 hPa", "1023.1 hPa"], "The reference changes to standard pressure as the aircraft climbs through transition altitude. Positions in the transition layer on climb use flight levels.", "F127 enr17 ENR 1.7 paras 2.1.4 and 2.2.5 L38-39 L52-57"),
     ("After a pilot acknowledges ATIS, which item must the appropriate ATS unit still supply?", "Current altimeter setting", ["Runway designation in use", "Surface wind direction", "Prevailing visibility"], "The pressure setting remains a required transmission even after ATIS acknowledgement. For arrivals the authority may specify when the unit supplies it.", "F130 sera SERA.9010(a)(2)-(3) L5231-5243"),
     ("An Irish aerodrome calculates a departure QNH of 1012.8 hPa. Which setting should it supply?", "1012 hPa", ["1013 hPa", "1012.8 hPa", "1011 hPa"], "Irish departure settings are rounded down to a whole hectopascal before issue. Rounding to the nearest whole value would give 1013 and use the wrong direction.", "F121 enr17 ENR 1.7 para 2.1 L7-15"),
-    ("Which airport supplies Ireland’s Northern QNH over land outside the Dublin CTA and regional airports?",
+    ("Which airport supplies Ireland's Northern QNH over land outside the Dublin CTA and regional airports?",
      "Sligo",
      ["Donegal", "Shannon", "Dublin"],
      "The Irish AIP uses Sligo Airport QNH for the northern land area. Shannon supplies the southern regional setting.",

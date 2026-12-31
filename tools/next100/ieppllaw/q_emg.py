@@ -9,7 +9,7 @@ Q = [
      ["At Mill alone", "At either point", "At both points"],
      "An AIRAC amendment applies from its stated effective date. The earlier reporting point at Lake remains in use on Wednesday, with Mill replacing it on Thursday.",
      "F196 gen31 GEN 3.1 paras 3.2-3.3 L33-36"),
-    ("A supplement changes AIP service hours from 0600–1800 to 0700–1900 UTC. Which proposed call falls within the revised hours?",
+    ("A supplement changes AIP service hours from 0600-1800 to 0700-1900 UTC. Which proposed call falls within the revised hours?",
      "1830 UTC",
      ["0630 UTC", "1930 UTC", "0530 UTC"],
      "The current supplement takes precedence. At 1830 UTC service is still open under the 0700 to 1900 period.",
@@ -51,7 +51,7 @@ Q = [
     # Search, rescue and investigations
     ("No accident occurred, but the circumstances during flight showed a high probability of one. How does Ireland classify this event?", "Serious incident", ["Minor incident", "Aircraft accident", "Substantial damage"], "A high probability of an accident is the distinguishing feature of a serious incident. An actual accident need not occur.", "F234 accd Reg 2 L190-190"),
     ("Which Irish body conducts independent technical investigations of serious incidents involving civil aeroplanes?", "Air Accident Investigation Unit", ["Irish Aviation Authority", "Department of Justice", "Irish Air Corps"], "The AAIU conducts technical investigations independently of authorities responsible for licensing, operations, air traffic control and airport management.", "F235 accd Reg 4(1)-(2) L215-218 + ecinv Investigation framework L91-92"),
-    ("After a civil accident in Ireland, the commander is incapacitated. Who takes over the commander’s duty to notify the AAIU?",
+    ("After a civil accident in Ireland, the commander is incapacitated. Who takes over the commander's duty to notify the AAIU?",
      "Aircraft operator",
      ["Flight plan originator", "Maintenance engineer", "Departure controller"],
      "The operator must notify the Chief Inspector at the AAIU as soon as practicable by the fastest practicable means. Send available details promptly and supply missing information as soon as possible.",

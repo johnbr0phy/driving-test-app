@@ -169,7 +169,7 @@ Q = [
      ["Inwards towards the root", "Directly aft along the chord", "Forwards towards the leading edge"],
      "Pressure is higher underneath the wing. Air curls around the tip towards the lower pressure above it.",
      "F040 p5 PHAK 25C ch. 5, L484-501,542-549"),
-    ("Downwash tilts a wing’s local lifting force. Which component relative to the free stream accounts for induced drag?",
+    ("A finite wing produces downwash. Relative to the free stream, which component of local lift appears alongside vertical lift?",
      "Rearward component",
      ["Forward component", "Vertical component", "Spanwise component"],
      "The local force acts perpendicular to the deflected airflow. Its rearward component along the free-stream direction is induced drag.",

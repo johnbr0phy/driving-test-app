@@ -18,7 +18,7 @@ const path = "/ireland-ppl-principles-of-flight-practice-test";
 
 const title = "Free Ireland PPL Principles of Flight Practice Test 2027 - IAA P50";
 const metaDescription =
-  "Prepare for Ireland’s PPL(A) Principles of Flight exam with 200 original questions on lift, control, stalls and turns. Try ten 20-question practice papers.";
+  "Prepare for the Irish PPL(A) Principles of Flight exam with 200 original questions on lift, control, stalls and turns. Try ten 20-question practice papers.";
 const description =
   "How does a steeper turn affect stall speed? Trace what changes when a pilot moves a control, adjusts power or banks an aeroplane.";
 
@@ -96,7 +96,7 @@ const jsonLd = {
           name: "Should I use the example speeds when flying?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "These numbers are for practice only. Use the approved flight manual for your specific aeroplane and follow your instructor’s guidance.",
+            text: "These numbers are for practice only. Use the approved flight manual for your specific aeroplane and follow the guidance from your instructor.",
           },
         },
         {
@@ -290,7 +290,7 @@ export default function IepplflightLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Should I use the example speeds when flying?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              These numbers are for practice only. Use the approved flight manual for your specific aeroplane and follow your instructor’s guidance.
+              These numbers are for practice only. Use the approved flight manual for your specific aeroplane and follow the guidance from your instructor.
             </p>
           </div>
           <div>

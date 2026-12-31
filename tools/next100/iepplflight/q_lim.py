@@ -154,7 +154,7 @@ Q = [
      ["Right wing down", "Nose right without roll", "Nose left without roll"],
      "The airframe reacts in the opposite rotational sense to the propeller. From the cockpit this tends to lower the left wing.",
      "F181 p5 PHAK 25C ch. 5, L2219-2229"),
-    ("During take-off a tractor propeller turns clockwise from the pilot’s viewpoint. How does reaction torque affect the main wheels?",
+    ("During take-off a tractor propeller turns clockwise from the pilot's viewpoint. How does reaction torque affect the main wheels?",
      "Increases load on the left",
      ["Increases load on the right", "Increases both loads equally", "Reduces both loads equally"],
      "The reaction tends to lower the left side. The runway restrains the roll, increasing the load on the left main wheel.",

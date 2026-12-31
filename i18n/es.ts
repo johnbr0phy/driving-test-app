@@ -183,6 +183,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukopOps: "Flight operations and precautions",
+    ukopLoc: "Noise and runway incursions",
+    ukopFir: "Fire and smoke",
+    ukopShr: "Windshear and microbursts",
+    ukopWak: "Wake turbulence",
+    ukopLdg: "Emergency and precautionary landings",
+    ukopRwy: "Contaminated runways",
     gcppcdDesign: "Application and API design",
     gcppcdSecurity: "Application security",
     gcppcdData: "Data design and consistency",

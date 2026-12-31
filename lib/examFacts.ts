@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpplops: {
+    answer:
+      "Operational Procedures is paper 070 for the UK aeroplane PPL. It covers hazards such as smoke in the cockpit, windshear and poor runway braking. You need at least 75% of the marks on the paper.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "070 Operational Procedures" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with a target of 38 correct on each" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090F",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
   gcppcd: {
     answer:
       "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Developer exam. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",

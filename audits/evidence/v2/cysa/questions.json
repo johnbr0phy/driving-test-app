@@ -1,0 +1,54 @@
+{
+  "bank": "data/v2/cysa/questions.json",
+  "sources": "tools/cysa/sources.md",
+  "items": {
+    "CYSA-T1-015": {
+      "author": "report-fix-collector",
+      "citations": [
+        {
+          "claim": "An offset is local time minus UTC, so UTC minus 5 hours gives the local hour.",
+          "url": "https://www.rfc-editor.org/rfc/rfc3339.txt",
+          "edition": "RFC 3339, July 2002",
+          "locator": "Section 4.2",
+          "quote": "Numeric offsets are calculated as \"local time minus UTC\"."
+        },
+        {
+          "claim": "Using UTC across systems avoids local time conversion.",
+          "url": "https://www.rfc-editor.org/rfc/rfc3339.txt",
+          "edition": "RFC 3339, July 2002",
+          "locator": "Section 4.1",
+          "quote": "true interoperability is best achieved by using Coordinated Universal Time (UTC)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18-5",
+          "result": "13",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "18-5",
+          "result": "13",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4584eab1d4ab4cf5a56d35ffcca3a334b1314ad3d4550fe8c3edc5e338b8ad54",
+        "reviewer": "report-fix-reader-1",
+        "reason": "RFC 3339 section 4.2 defines the offset as local time minus UTC, so an offset of minus 5 hours gives 18:20 - 5:00 = 13:20 on the same day, hour 13. Recomputed. The stem fixes the offset, rules out daylight saving and asks for the hour only from 0 to 23, so 1 (12-hour clock), 18 (unconverted) and 23 (offset added) are wrong. Accepting 1320 is lenient, not a second answer: the input box strips the colon from 13:20, and the stem and the displayed key both give 13. Section 4.1 recommends UTC for interoperability, which supports normalizing sources to UTC, and with one time base the conversion in the stem is not needed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.rfc-editor.org/rfc/rfc3339.txt": "53df90d436b3c515a7b7b1e3dfce0303d705ef801e8ed75b5d4b50f1e9516349"
+      }
+    }
+  }
+}

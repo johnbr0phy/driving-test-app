@@ -752,62 +752,6 @@
         "https://www.investright.org/news-and-insights/investing-articles/contracts-for-difference/": "87b6c00a1fdd3eefacb1c0a8c2b4316e9c34055b7a25e4a61e7b78cba9631464"
       }
     },
-    "CADE-TYP-032": {
-      "author": "collector-cade",
-      "citations": [
-        {
-          "claim": "Early exit can cost a fee and the guarantee.",
-          "url": "https://www.getsmarteraboutmoney.ca/learning-path/more-complex-investments/principal-protected-notes-ppns/",
-          "edition": "OSC GetSmarterAboutMoney, September 26, 2023",
-          "locator": "4 disadvantages of PPNs, Your money is locked in",
-          "quote": "If you want to get your money out sooner, you could pay a penalty and you could lose the guarantee on your principal."
-        },
-        {
-          "claim": "A second regulator page says the same.",
-          "url": "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/",
-          "edition": "BCSC InvestRight, July 7, 2006",
-          "locator": "Some PPNs Lock Up Your Money for Several Years",
-          "quote": "if you take your money out early, you can lose the guarantee on your principal and be charged a fee"
-        }
-      ],
-      "calculations": [
-        {
-          "expression": "10000-(9400-125)",
-          "result": "725",
-          "unit": "$",
-          "target": "answer"
-        },
-        {
-          "expression": "9400-125",
-          "result": "9,275",
-          "unit": "$",
-          "target": "explanation",
-          "format": "grouped-en"
-        },
-        {
-          "expression": "10000-(9400-125)",
-          "result": "725",
-          "unit": "$",
-          "target": "explanation"
-        }
-      ],
-      "review": {
-        "revision": "4a8e9cfa5688c872dd4e1b6ed505c38dfb7c4c765a81ff40a63586935eae9eae",
-        "reviewer": "reader-cade-1",
-        "reason": "Regulator pages confirm that early exit can forfeit the guarantee and incur a fee. 10,000 - (9,400 - 125) = 725. A adds the fee to proceeds, B omits it, C counts the fee alone.",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.getsmarteraboutmoney.ca/learning-path/more-complex-investments/principal-protected-notes-ppns/": "5476bd9118e2d1decde7d165e0af3fcd0e8423a4087df71750bcb49d046b7724",
-        "https://www.investright.org/news-and-insights/investing-articles/investor-watch-principal-protected-notes-ppns/": "86067c6431e3ea5861a53b4ba5fca6ab8cde561f3e739c0e60dfef7fd50c8db8"
-      }
-    },
     "CADE-TYP-033": {
       "author": "collector-cade",
       "citations": [
@@ -1162,11 +1106,11 @@
       "author": "collector-cade",
       "citations": [
         {
-          "claim": "The benefit goes to the holder of inventory.",
+          "claim": "The benefit belongs to whoever stores the commodity, not to the holder of a forward contract.",
           "url": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/d71a728fb263f2f84b57b400efd6ebde_1543323Commodities.pdf",
           "edition": "MIT OCW 15.433 Investments, Spring 2003, Class 23",
           "locator": "p. 7, Convenience Value of Commodities",
-          "quote": "Convenience is the benefit from storage of the physical commodity, but not from holding the forward contract on the physical commodity."
+          "quote": "but not from holding the forward contract on the physical commodity."
         },
         {
           "claim": "A high convenience yield puts forward prices below spot.",
@@ -1185,9 +1129,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "272e802d0aa5cf8d930aee89d38cad3e5cb597ccfe9d0530601c66897278c298",
-        "reviewer": "reader-cade-1",
-        "reason": "MIT notes: convenience accrues to the holder of the physical commodity, and a high one puts forwards below spot. With spot unchanged the forward falls. B reverses it; C and D name insurance, a carrying cost, not the holding benefit.",
+        "revision": "56ccde23f141bd19ada9be90f3b1747a2ecc24319527e32c0c3b3df7852e08a9",
+        "reviewer": "reader-cade-3",
+        "reason": "Page 7 defines convenience as the benefit from storage of the physical commodity, 'but not from holding the forward contract on the physical commodity', and gives avoiding suspension of production as an example, which matches the stem's factory. It then says that when convenience is high the curve goes into backwardation, with forward prices below spot. With spot held unchanged, a greater benefit from holding inventory therefore lowers the forward price, so A follows. B reverses the direction. C and D name the wrong mechanism: insurance is a cost of holding, not the benefit described, and in the cost of carry formulas on pages 5 and 6 holding costs raise the forward price, so C also has the wrong direction for a rise in such costs. D's direction would need higher insurance costs, which the stem does not give. The trimmed quote is accurate in context: the words just before it on the page supply the first half of its claim, that the benefit comes from storing the commodity. The third quote also fits, and 'with spot unchanged' removes the effect of a shortage on spot. The explanation follows from the same page.",
         "math": "none",
         "official": true,
         "question": true,

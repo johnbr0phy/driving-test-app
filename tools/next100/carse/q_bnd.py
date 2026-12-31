@@ -71,13 +71,13 @@ Q = [
      "The zero-coupon bond pays its entire value at maturity. Earlier coupons bring forward some cash flows on the other bonds, reducing duration at the same yield and maturity. Changing position size leaves this percentage sensitivity unchanged.",
      "F056 Bank of Canada, The Canadian market for zero-coupon bonds, p. 61, discussion following equation A4."),
 
-    ("A 3% Canada Real Return Bond's principal has been adjusted from $80,000 to $86,400. What semi-annual coupon is due?",
+    ("On its coupon date, a 3% Canada Real Return Bond has $86,400 adjusted principal, originally $80,000. What full semi-annual coupon is due?",
      "$1,296",
      ["$1,200", "$2,592", "$2,400"],
      "Apply half the annual coupon rate to the adjusted principal. Multiplying $86,400 by 1.5% gives $1,296. Using the original principal would give $1,200.",
      "F057 OSC, How bonds work, Complex bonds, 3. Real return bonds, semi-annual payment calculation."),
 
-    ("A $50,000 floater pays the Treasury bill rate plus 80 basis points. Bills fall from 4.10% to 3.50%. How does annualized interest change?",
+    ("A $50,000 floater resets at the three-month Treasury bill rate plus 80 basis points, without a floor. Bills fall from 4.10% to 3.50%. How does annualized interest change?",
      "Falls by $300",
      ["Falls by $400", "Rises by $300", "Rises by $400"],
      "The coupon falls from 4.90% to 4.30% as the spread stays fixed. The annualized reduction is $50,000 × 0.006 = $300.",

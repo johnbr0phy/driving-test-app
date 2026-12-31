@@ -101,7 +101,7 @@ Q = [
      "An RRSP is designed to accumulate savings for retirement. A TFSA can also hold long-term investments but serves a wider range of savings goals.",
      "F169 CRA Registered Retirement Savings Plan (RRSP), opening paragraph, and CIRO Types of Investments and Types of Accounts, RRSP"),
 
-    ("A client holds a stock fund in a TFSA and needs the money next spring. Which change most reduces exposure to falling prices?",
+    ("A client holds a stock fund in a TFSA and needs the money next spring. Which change most reduces exposure to falling share prices?",
      "Move the full balance to cash",
      ["Transfer the shares out of the TFSA", "Keep half the balance in cash", "Take fund distributions in cash"],
      "A TFSA changes the tax treatment, while the investments determine market exposure. Holding cash removes the direct exposure to falling equity prices.",

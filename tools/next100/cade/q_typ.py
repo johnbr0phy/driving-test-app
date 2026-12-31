@@ -185,7 +185,7 @@ Q = [
      "The lower floor leaves 10% of the investment exposed to loss. A note guaranteeing the full initial investment at maturity qualifies as principal protected.",
      "F058 IDPC 5130(8), structured product, principal at risk note and principal protected note"),
 
-    ("Early redemption voids a note's principal guarantee. A $10,000 note is quoted at $9,400, less a $125 fee. What is the loss?",
+    ("Early redemption voids a note's principal guarantee. A $10,000 investment quotes at $9,400 before a $125 fee. With no interim payments, what's the loss?",
      "$725",
      ["$475", "$600", "$125"],
      "The investor receives $9,275 after the fee. Subtracting those proceeds from the $10,000 investment gives a $725 loss.",

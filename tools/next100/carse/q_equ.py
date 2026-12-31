@@ -107,7 +107,7 @@ Q = [
      "Dealers trading unlisted shares with one another outside an exchange form an over-the-counter market. These transactions are resales of existing shares.",
      "F078 OSC, Factors that can affect stock prices, Where are stocks traded?, 2. Other marketplaces, Over-the-counter markets."),
 
-    ("Jules buys 350 shares at $28 and sells at $31, paying commissions of $15 and $25. What is the pre-tax gain?",
+    ("Jules buys 350 shares at $28 and sells at $31. With commissions of $15 and $25 respectively and no other cash flows, what is the pre-tax gain?",
      "$1,010",
      ["$1,025", "$1,035", "$1,050"],
      "The gross price gain is 350 × $3 = $1,050. Both commissions reduce that amount, leaving $1,050 − $15 − $25 = $1,010.",

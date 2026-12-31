@@ -2,48 +2,6 @@
   "bank": "data/uk-ppl-human-performance-questions.json",
   "sources": "tools/next100/ukpplhpl/sources.md",
   "items": {
-    "UKPPLHPL-OXY-002": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Essential flight crew must use oxygen continuously when impairment is expected",
-          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "NCO.OP.190(a)",
-          "quote": "all flight crew members engaged in performing duties essential to the safe operation of an aircraft in flight use supplemental oxygen continuously"
-        },
-        {
-          "claim": "For passengers the duty is availability, not use",
-          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "NCO.OP.190(a)",
-          "quote": "shall ensure that supplemental oxygen is available to passengers when lack of oxygen might harmfully affect passengers"
-        },
-        {
-          "claim": "The time-based fallback applies only when effects cannot be determined",
-          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "NCO.OP.190(b)",
-          "quote": "In any other case when the pilot-in-command cannot determine how the lack of oxygen might affect all occupants on board"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "5828cb9f1db3912eb03816d7475746e4f2c332a3efb82e3ab15b53e41f12fed4",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "NCO.OP.190(a) requires essential flight crew to use oxygen continuously when impairment is expected and oxygen to be available to passengers who might be harmed. A reverses the duties, C turns availability into use for passengers, and D imports the 30 minute rule from (b), which covers only cases the pilot cannot determine.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2012/965/annex/VII": "c9cc94eade7133c1c1af88bea1de0661bc6509534577e3d4aa41553ca14f5177"
-      }
-    },
     "UKPPLHPL-OXY-007": {
       "author": "collector-ukpplhpl",
       "citations": [
@@ -84,48 +42,6 @@
       "verified_on": "2026-12-30",
       "documents": {
         "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Altitude-Induced_Decompression_Sickness.pdf": "d84666fd96c948dd73681e33d4232c9d15428663915e1ecfb7f7a32b22217cdf"
-      }
-    },
-    "UKPPLHPL-OXY-015": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Fallback applies when effects on all occupants cannot be determined",
-          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "NCO.OP.190(b)",
-          "quote": "when the pilot-in-command cannot determine how the lack of oxygen might affect all occupants on board"
-        },
-        {
-          "claim": "Oxygen is required for time beyond 30 minutes between 10,000 and 13,000 ft",
-          "url": "https://www.legislation.gov.uk/eur/2012/965/annex/VII",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "NCO.OP.190(b)(1)",
-          "quote": "for any period in excess of 30 minutes when the pressure altitude in the the passenger compartment will be between 10 000 ft and 13 000 ft"
-        }
-      ],
-      "calculations": [
-        {
-          "expression": "45 - 30",
-          "result": "15",
-          "unit": "minutes",
-          "target": "answer"
-        }
-      ],
-      "review": {
-        "revision": "7ffa717006f467bccdf2bbf71c90a8f115acbeddd3a3833de9d74deb927df1b1",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "NCO.OP.190(b)(1) applies when effects cannot be determined and requires oxygen for any period beyond 30 minutes between 10,000 and 13,000 ft. 45 - 30 = 15 final minutes. 45 minutes ignores the allowance; 30 is the allowance itself and 25 is not derived from the rule.",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2012/965/annex/VII": "c9cc94eade7133c1c1af88bea1de0661bc6509534577e3d4aa41553ca14f5177"
       }
     },
     "UKPPLHPL-OXY-016": {
@@ -382,48 +298,6 @@
         "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Acceleration.pdf": "02bd9c390c1f80cba2c2c3a520fe2397bab401ff880ec16dfe42d7e3e3deca57"
       }
     },
-    "UKPPLHPL-FIT-021": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "The time limit is without undue delay and before exercising privileges",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)",
-          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
-        },
-        {
-          "claim": "A significant illness that stopped flight crew duties triggers the duty",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)(4)",
-          "quote": "have been suffering from any significant illness involving incapacity to function as a member of the flight crew"
-        },
-        {
-          "claim": "Class 2 holders go to an aeromedical centre or examiner",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(c)(1)",
-          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "0cab944e217f129c7ecbdaecd678a8f1058d3c938c0f76a83f90a7d8eb872fb7",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.A.020(b)(4) with (c)(1) requires advice without undue delay and before exercising privileges after a significant illness that stopped crew duties. The rule has no 24 hour limit, passenger condition or wait until renewal, so B, C and D fail.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
-      }
-    },
     "UKPPLHPL-FIT-023": {
       "author": "collector-ukpplhpl",
       "citations": [
@@ -572,41 +446,6 @@
         "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
       }
     },
-    "UKPPLHPL-VIS-018": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Distance correction must be worn",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.B.070(g)(3)",
-          "quote": "For distant vision, spectacles or contact lenses shall be worn when exercising the privileges of the applicable licence(s)."
-        },
-        {
-          "claim": "Near spectacles must be available",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.B.070(g)(4)",
-          "quote": "For near vision, a pair of spectacles shall be kept available when exercising the privileges of the applicable licence(s)."
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "4e57d5f37b03879f8531b41425951bd15274456c59667525038e3f7256cf2f44",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.B.070(g)(3) says distance correction shall be worn and (g)(4) that near spectacles shall be kept available. A swaps them, C fails to have the distance correction worn and D makes near spectacles compulsory wear.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070": "ddc61b434517cf8a5a2b615e10909a05c539293096945fa47d70e9dba7de7abc"
-      }
-    },
     "UKPPLHPL-VIS-019": {
       "author": "collector-ukpplhpl",
       "citations": [
@@ -640,41 +479,6 @@
       "verified_on": "2026-12-30",
       "documents": {
         "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
-      }
-    },
-    "UKPPLHPL-VIS-021": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "The spare must be spectacles with similar correction, ready for immediate use",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.B.070(g)(5)",
-          "quote": "A spare set of similarly correcting spectacles, for distant or near vision as applicable, shall be readily available for immediate use"
-        },
-        {
-          "claim": "Contact lenses are an accepted way to correct distance vision",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.B.070(g)(3)",
-          "quote": "For distant vision, spectacles or contact lenses shall be worn"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "6e20169e55bdfb71ea6c955ff1c3c91358008b2c574fc96495630d2149b2ef5f",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.B.070(g)(5) requires a spare set of similarly correcting spectacles readily available. B and D offer contact lenses, not spectacles, and C corrects near vision, not distance.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+B/section/2/division/MED.B.070": "ddc61b434517cf8a5a2b615e10909a05c539293096945fa47d70e9dba7de7abc"
       }
     },
     "UKPPLHPL-VIS-022": {
@@ -1156,141 +960,6 @@
         "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
       }
     },
-    "UKPPLHPL-MED-001": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Advice must be sought without undue delay and before exercising privileges",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)",
-          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
-        },
-        {
-          "claim": "Starting regular use of any medication is a trigger",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)(2)",
-          "quote": "have commenced the regular use of any medication"
-        },
-        {
-          "claim": "Class 2 holders go to an aeromedical centre or examiner",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(c)(1)",
-          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "de7cd16f65163609b6956298f6cd9b4196503ea6155d32c612382459bd7ee5f9",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.A.020(b)(2) is triggered by commencing the regular use of any medication, prescribed or not. A single dose (B), an occasional remedy (C) and a continuing treatment (D) do not commence regular use, and the stem rules out side effects.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
-      }
-    },
-    "UKPPLHPL-MED-004": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Needing correcting lenses for the first time is a trigger",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)(7)",
-          "quote": "first require correcting lenses"
-        },
-        {
-          "claim": "Class 2 holders use an aeromedical centre or examiner",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(c)(1)",
-          "quote": "holders of class 1 and class 2 medical certificates shall seek the aero-medical advice of an AeMC or AME"
-        },
-        {
-          "claim": "Those bodies decide on resuming",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(c)(1)",
-          "quote": "the AeMC or AME shall assess their medical fitness and decide whether they are fit to resume the exercise of their privileges"
-        },
-        {
-          "claim": "The time limit in the explanation",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(b)",
-          "quote": "holders of a medical certificate shall, without undue delay and before exercising the privileges of their licence, seek aero-medical advice"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "48e909d53529ee2ad9926ddbdc3c24cd1adb2b05d6367b610028890cc27a9135",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.A.020(b)(7) and (c)(1) send Class 2 holders first needing lenses to an AeMC or AME, who assess and decide. A GP route exists only for LAPL holders in (c)(2), and an optometrist has no such power, so A, B and C fail.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
-      }
-    },
-    "UKPPLHPL-MED-005": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Impairment by drink is an offence in itself",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/92",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 92(1)(a)",
-          "quote": "he performs an aviation function at a time when his ability to perform the function is impaired because of drink or drugs"
-        },
-        {
-          "claim": "The alcohol limit is a separate offence",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/93",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 93(1)(a)",
-          "quote": "he performs an aviation function at a time when the proportion of alcohol in his breath, blood or urine exceeds the prescribed limit"
-        },
-        {
-          "claim": "Acting as a pilot is an aviation function",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 94(1)(a)",
-          "quote": "acting as a pilot of an aircraft during flight"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "36ab8322762b9a2325572b211d8134152577603a0f201d6a6d46fc476de563ea",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "Railways and Transport Safety Act 2003 s. 92(1)(a) makes impairment through drink an offence separate from the s. 93 limit. Any detectable alcohol, a drink within 24 hours or a gap under eight hours is not an element of either offence.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/ukpga/2003/20/section/92": "a07be10bd83552c26d06be30d954a373648e7797227add04c92add03c8cfaa65",
-        "https://www.legislation.gov.uk/ukpga/2003/20/section/93": "a0b5fd09a88abbd684602941952890eefdafa0f7821ecafaa6e93dced45655ba",
-        "https://www.legislation.gov.uk/ukpga/2003/20/section/94": "1d3e6eb033d5292bb4d33cd182e55370f14162c73024308cb43bf668215cec44"
-      }
-    },
     "UKPPLHPL-MED-006": {
       "author": "collector-ukpplhpl",
       "citations": [
@@ -1324,84 +993,6 @@
       "verified_on": "2026-12-30",
       "documents": {
         "https://www.caa.co.uk/publication/download/14984": "fec3346f0e9fdc43eb50c12ee65f69556ef3ca8986f1284e7de4a5613474b2e1"
-      }
-    },
-    "UKPPLHPL-MED-007": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "The rule covers student pilots flying solo",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(a)",
-          "quote": "student pilots shall not fly solo, at any time when they:"
-        },
-        {
-          "claim": "It covers prescribed and non-prescribed medication",
-          "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "MED.A.020(a)(2)",
-          "quote": "take or use any prescribed or non-prescribed medication which is likely to interfere with the safe exercise of the privileges"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "5838894a16aba72e76413bf980bbc473f0cf0141c88ea0d0dc6b9de33738f830",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "MED.A.020(a)(2) stops student pilots flying solo when using any prescribed or non-prescribed medication likely to interfere. A and D narrow the source of the medicine, and B and D refer to dual lessons, which the rule does not mention.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/eur/2011/1178/annex/IV/division/SUBPART+A/section/1/division/MED.A.020": "607350a5b7c1da1b2567b9717d3a196293a715aa7c9232d8f5e2824862077073"
-      }
-    },
-    "UKPPLHPL-MED-008": {
-      "author": "collector-ukpplhpl",
-      "citations": [
-        {
-          "claim": "Preparation counts once a person sets out to fly",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 94(6)",
-          "quote": "Where a person sets out to perform an aviation function, anything which he does by way of preparing to perform the function shall be treated as an activity ancillary to it."
-        },
-        {
-          "claim": "The limit applies to ancillary activity",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/93",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 93(1)(b)",
-          "quote": "he carries out an activity which is ancillary to an aviation function at a time when the proportion of alcohol in his breath, blood or urine exceeds the prescribed limit"
-        },
-        {
-          "claim": "Payment does not matter",
-          "url": "https://www.legislation.gov.uk/ukpga/2003/20/section/94",
-          "edition": "Latest revised version, read 2026-12-30",
-          "locator": "s. 94(7)",
-          "quote": "it is immaterial whether a person performs a function or carries out an activity in the course of an employment or trade or otherwise"
-        }
-      ],
-      "calculations": [],
-      "review": {
-        "revision": "b47d081c5d2e111b3c222029108a20f3e57683b71af3596e42101893ee6e0b59",
-        "reviewer": "reader-ukpplhpl-1",
-        "reason": "Section 94(6) treats preparation as ancillary once a person sets out to perform the function, s. 93(1)(b) applies the limits to it and s. 94(7) makes payment immaterial. Engine start, taxi and take-off are all later than preparation.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://www.legislation.gov.uk/ukpga/2003/20/section/94": "1d3e6eb033d5292bb4d33cd182e55370f14162c73024308cb43bf668215cec44",
-        "https://www.legislation.gov.uk/ukpga/2003/20/section/93": "a0b5fd09a88abbd684602941952890eefdafa0f7821ecafaa6e93dced45655ba"
       }
     },
     "UKPPLHPL-MED-013": {

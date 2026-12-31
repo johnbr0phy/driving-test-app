@@ -35,7 +35,7 @@ Q = [
      "Slower collections tie up cash in receivables. EBITDA includes the credit sales but leaves out the cash absorbed by the increase in working capital.",
      "F106 CFA Institute 2026, Market-Based Valuation, Price and Enterprise Value Multiples, Summary, limitations of CF and EBITDA"),
 
-    ("Deliveries, orders and cash collections are flat, but reported profit and receivables both rise. Which policy change could explain it?",
+    ("Deliveries and orders are stable. Reported profit and receivables both rise, but cash collections are unchanged. Which policy change could raise both reported figures?",
      "Recognize revenue sooner",
      ["Extend equipment life", "Increase bad debt reserves", "Capitalize more borrowing costs"],
      "Recognizing revenue earlier can raise sales, income and receivables for the period without changing the underlying transactions. A change in depreciation alone would not shift reported sales.",

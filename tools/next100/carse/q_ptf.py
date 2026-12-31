@@ -17,7 +17,7 @@ Q = [
      "Each US dollar now buys six fewer Canadian cents. The holding falls from C$20,700 to C$19,800, a loss of C$900.",
      "F135 OSC What diversification means for your investments, risks of international diversification, Currency risk"),
 
-    ("A $100,000 portfolio holds $80,000 in bank shares. The investor adds $25,000 in grocery shares. What is the new bank weight?",
+    ("A $100,000 portfolio holds $80,000 in bank shares. The investor contributes $25,000 of new money to buy grocery shares. What is the resulting bank weight?",
      "64%",
      ["44%", "55%", "80%"],
      "The bank holdings stay at $80,000 while the portfolio rises to $125,000. Their weight falls to 64%. The dollar amount at risk in banks is unchanged.",
@@ -29,19 +29,19 @@ Q = [
      "A long horizon allows more time for recovery from a downturn. A willingness to bear fluctuations also supports a higher equity allocation.",
      "F137 OSC Choosing your asset mix as an investor, What is an asset mix?"),
 
-    ("A portfolio is 60% equities and 40% bonds. Equities gain 20% and bonds stay flat. What is the new equity weight?",
+    ("A portfolio holds 60% equities and 40% bonds. Equities gain 20% and bonds stay flat. Without cash flows, what is the new equity weight to two decimals?",
      "64.29%",
      ["72.00%", "66.67%", "68.00%"],
      "For each $100 initially invested, equities grow to $72 and bonds stay at $40. Dividing $72 by the new total of $112 gives 64.29%.",
      "F138 OSC The benefits of re-balancing, example of equities rising while bond values stay unchanged"),
 
-    ("A client holds $36,000 in stocks and $14,000 in bonds. How should a $10,000 deposit be split to reach 65% stocks?",
+    ("A client holds $36,000 in stocks and $14,000 in bonds. How should a $10,000 deposit be invested to reach 65% stocks without selling?",
      "$3,000 stocks and $7,000 bonds",
      ["$7,000 stocks and $3,000 bonds", "$6,500 stocks and $3,500 bonds", "$3,500 stocks and $6,500 bonds"],
      "The contribution brings the total to $60,000. A 65% stock target requires $39,000 in stocks, so $3,000 goes to stocks and the remaining $7,000 to bonds.",
      "F139 OSC The benefits of re-balancing, How to re-balance, first approach"),
 
-    ("A portfolio holds $84,000 in equities and $36,000 in bonds. How much should move into bonds to reach 60% equities?",
+    ("Equities total $84,000 and bonds $36,000. With no costs, flows or price changes, how much should move into bonds to reach 60% equities?",
      "$12,000",
      ["$14,400", "$8,400", "$33,600"],
      "At a total value of $120,000 the target equity holding is $72,000. Moving the $12,000 excess into bonds restores the target.",
@@ -95,13 +95,13 @@ Q = [
      "Weak-form efficiency assumes current prices already reflect historical market prices and volume. Consistent success based on those records would challenge that assumption.",
      "F148 OpenStax Principles of Finance 11.5, Informational Efficiency, weak form"),
 
-    ("A client uses $440 of monthly fund distributions to cover a $365 loan payment. What is the monthly shortfall after a 25% cut?",
+    ("A client uses $440 monthly fund distributions to cover a $365 loan payment. What monthly shortfall follows a 25% distribution cut?",
      "$35",
      ["$75", "$110", "$90"],
      "After the cut the fund pays $440 times 0.75, or $330. The unchanged payment exceeds that income by $35.",
      "F149 CIRO Risk of Borrowing to Invest, Is it right for you?, loan repayment"),
 
-    ("Shares bought for $30,000 on margin fall to $14,500. The loan is still $18,000. What equity remains?",
+    ("Shares bought for $30,000 on margin fall to $14,500. The loan stays at $18,000. Ignoring interest and costs, what equity remains?",
      "Negative $3,500",
      ["Positive $3,500", "Negative $15,500", "Positive $15,500"],
      "Equity is the market value less the loan balance. The $15,500 decline exceeds the original $12,000 cash investment by $3,500.",

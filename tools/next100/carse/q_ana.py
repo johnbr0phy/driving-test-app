@@ -1,5 +1,5 @@
 Q = [
-    ("A retailer has $144 million in assets, $54 million in liabilities and only common shares, six million in all. What is book value per share?",
+    ("A retailer has $144 million in assets, $54 million in liabilities and six million identical common shares as its sole equity. What is book value per share?",
      "$15.00",
      ["$24.00", "$9.00", "$33.00"],
      "Subtracting liabilities from assets gives $90 million in common equity. Dividing by six million shares gives $15 per share. The $24 figure uses assets before deducting liabilities.",
@@ -17,10 +17,10 @@ Q = [
      "Exclude both inventory and prepayments. The remaining $100,000 divided by $80,000 gives 1.25. Including prepayments would raise the rounded result to 1.38.",
      "F083 OpenStax Principles of Finance 6.3, Quick Ratio, equation 6.17."),
 
-    ("A mill has $54 million in loans, $36 million in payables and $60 million in equity. What is debt-to-equity if all liabilities count?",
+    ("A mill's liabilities comprise $54 million in loans and $36 million in payables. With $60 million in equity, what debt-to-equity ratio applies under a covenant counting all liabilities?",
      "1.50",
      ["0.90", "0.60", "2.50"],
-     "Counting all liabilities adds the $36 million of payables to the $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90.",
+     "The covenant includes $36 million of payables alongside $54 million of loans. Dividing total liabilities of $90 million by $60 million of equity gives 1.50. Using loans alone gives 0.90.",
      "F084 OpenStax Principles of Finance 6.4, Debt-to-Equity Ratio, equation 6.23. OSC, 10 reasons to read the notes to financial statements, 8. Debt obligations & covenants."),
 
     ("Pre-tax earnings are $1.2 million after $300,000 in interest expense. What is the times interest earned ratio?",
@@ -29,9 +29,9 @@ Q = [
      "Add the interest expense back to pre-tax earnings to get EBIT of $1.5 million. Dividing by $300,000 gives interest coverage of 5.0 times.",
      "F085 OpenStax Principles of Finance 6.4, Times Interest Earned (TIE) Ratio, equation 6.25."),
 
-    ("A supplier makes a profitable credit sale in December and collects in February. How does it affect December results?",
+    ("A supplier records a profitable December credit sale collected in February. How does it affect December results?",
      "Income rises, customer receipts unchanged",
-     ["Income rises, customer receipts rise", "Income unchanged, customer receipts rise", "Income and customer receipts unchanged"],
+     ["Income rises, customer receipts rise", "Income unchanged, customer receipts rise", "Income unchanged, customer receipts unchanged"],
      "The sale increases income and creates a receivable in December. Operating cash from the customer arrives in February when the invoice is paid.",
      "F086 OSC, 10 reasons to read the notes to financial statements, 1. Revenue. OSC, Financial statement basics, Statement of Cash Flows."),
 
@@ -41,7 +41,7 @@ Q = [
      "Selling equipment held for production generates an investing inflow equal to the cash proceeds. The $15,000 accounting loss is separate from the $70,000 received.",
      "F087 OSC, Financial statement basics, Statement of Cash Flows, investing activities. OSC, 10 reasons to read the notes to financial statements, 6. Distinct items."),
 
-    ("A builder issues $8 million in shares and $3 million in bonds, then repays $5 million of loan principal. What is net financing cash flow?",
+    ("A builder raises $8 million issuing shares and $3 million issuing bonds, then repays $5 million of loan principal. What net financing cash flow results?",
      "$6 million inflow",
      ["$3 million inflow", "$2 million outflow", "$11 million inflow"],
      "Both security issues supply financing cash, while principal repayment uses it. The net inflow is $8 million + $3 million − $5 million = $6 million.",
@@ -59,7 +59,7 @@ Q = [
      "The average asset base is ($80 million + $120 million) ÷ 2 = $100 million. Dividing $6 million by that base gives 6.00%. Using closing assets alone would give 5.00%.",
      "F090 OpenStax Principles of Finance 6.6, Return on Total Assets, equations 6.37 and 6.38."),
 
-    ("A stock trades at $42. EPS was $3 last year and is forecast at $3.50 next year. What are the trailing and forward P/E ratios?",
+    ("A stock trades at $42. EPS was $3 over the past 12 months and is forecast at $3.50 for the next 12. What are the trailing and forward P/E ratios?",
      "Trailing 14, forward 12",
      ["Trailing 12, forward 14", "Trailing 14, forward 14", "Trailing 12, forward 12"],
      "The trailing multiple uses reported earnings, so $42 ÷ $3 = 14. The forward multiple uses forecast earnings, so $42 ÷ $3.50 = 12.",
@@ -131,7 +131,7 @@ Q = [
      "Annual interest rises from $1.2 million to $1.95 million. The $750,000 increase in expense reduces pre-tax earnings by that amount.",
      "F102 OSC, Factors that can affect stock prices, 4. Economic factors, Interest rates."),
 
-    ("An exporter keeps its price at C$80,000 while the Canadian dollar rises from US$0.72 to US$0.76. How does the US buyer's cost change?",
+    ("A Canadian exporter keeps its price at C$80,000. One Canadian dollar rises from US$0.72 to US$0.76. How does the US buyer's cost change?",
      "Rises by US$3,200",
      ["Falls by US$3,200", "Rises by US$5,848", "Falls by US$5,848"],
      "The buyer's cost rises from 80,000 × US$0.72 = US$57,600 to 80,000 × US$0.76 = US$60,800. The stronger Canadian dollar adds US$3,200 at the unchanged Canadian price.",

@@ -59,7 +59,7 @@ Q = [
      "The manager pays the trailing commission from the management fee, which forms part of the MER. Adding it as a separate dealer charge would count it twice.",
      "F114 Form 81-101F3, Part II, Item 1.3(2) and (6), fund expense table and trailing commissions"),
 
-    ("Series A costs 1.85% a year. Series F costs 0.95% plus a 0.75% advice fee. On $40,000, which costs less and by how much?",
+    ("Series A costs 1.85% annually. Series F costs 0.95% plus a 0.75% advice fee. On a constant $40,000 balance with no other charges, which costs less and by how much?",
      "Series F by $60",
      ["Series A by $60", "Series F by $360", "Series A by $360"],
      "Series F costs 1.70% including advice. The 0.15 percentage point saving against Series A equals $40,000 times 0.0015, or $60.",
@@ -107,7 +107,7 @@ Q = [
      "The Canadian investment risk table assigns medium to standard deviations from 11% up to, but excluding, 16%. A reasonable upward adjustment is a separate decision.",
      "F122 NI 81-102, Appendix F, Item 1(1) to (2), standard deviation table"),
 
-    ("An index gains 15%, then loses 10% the next day. What does an ETF earning exactly twice each day's return gain overall?",
+    ("An index gains 15% then loses 10% the next day. What does an ETF earning exactly twice each day's return gain over both days?",
      "4.0%",
      ["7.0%", "3.5%", "10.0%"],
      "The ETF gains 30% and then loses 20% on its new value. Starting at $100, it rises to $130 and finishes at $104, a 4% gain.",
@@ -161,7 +161,7 @@ Q = [
      "At maturity the guaranteed floor is 75% of $20,000, or $15,000. The insurer adds $2,000 to the $13,000 market value to reach that floor.",
      "F131 CIRO Types of Investments and Types of Accounts, Segregated Funds"),
 
-    ("Two $6,000 GICs protect principal and pay half of any index gain, with no minimum interest. The index falls 8%. What do they pay at maturity together?",
+    ("Two $6,000 GICs protect principal with no minimum interest and pay half any positive index gain. The index falls 8%. What is their combined maturity value?",
      "$12,000",
      ["$11,520", "$12,480", "$11,040"],
      "The negative index return produces no interest under these terms. Each GIC returns $6,000 of principal at maturity, for a total of $12,000.",

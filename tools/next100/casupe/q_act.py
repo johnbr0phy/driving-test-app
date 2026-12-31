@@ -65,7 +65,7 @@ Q = [
      "Excessive cancellations and transaction transfers can indicate trades made without authority. Looking across tickets can reveal a pattern that no single trade shows.",
      "F109 CIRO IDPC, August 11, 2026, 3945(2)(vi) and CIRO GN-3900-20-001, Retail account activity supervision policies and procedures"),
 
-    ("A retail bond portfolio holds its value. Which trend signals that issuers are less likely to repay?",
+    ("A retail bond portfolio holds its value. Each trade looks suitable. Which trend signals that issuers are less likely to repay their debts?",
      "Declining credit quality",
      ["Rising average maturity", "Falling average coupon", "More floating-rate bonds"],
      "Supervisors must look for a decline in the quality of holdings over time. A steady market value and individually suitable trades can mask a shift into weaker credits.",

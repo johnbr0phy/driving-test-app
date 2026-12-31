@@ -12742,6 +12742,20 @@
     --brand-gradient-to: 78 40% 96%;
   }
 
+  /* Deep green for Irish PPL Meteorology */
+  [data-theme="iepplmet"] {
+    --brand: 134 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 134 40% 96%;
+    --brand-hover: 134 10% 5%;
+    --brand-dark: 134 10% 5%;
+    --brand-darker: 134 5% 4%;
+    --brand-muted: 134 30% 68%;
+    --brand-border: 134 30% 80%;
+    --brand-border-light: 134 25% 90%;
+    --brand-gradient-to: 124 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12788,6 +12802,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="iepplmet"] {
+    --brand: 134 10% 43.7%;
+    --brand-hover: 134 10% 35.7%;
+    --brand-light: 134 40% 13%;
+    --brand-gradient-to: 124 40% 11%;
+    --brand-border-light: 134 25% 24%;
+    --brand-border: 134 30% 34%;
+    --brand-muted: 134 30% 45%;
+    --brand-dark: 134 10% 65%;
+    --brand-darker: 134 5% 78%;
   }
 
   .dark [data-theme="gcppne"] {

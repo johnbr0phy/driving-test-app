@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieMetAtmosphere: "The atmosphere and altimetry",
+    ieMetWind: "Winds and vertical motion",
+    ieMetCloud: "Clouds, fronts and visibility",
+    ieMetHazards: "Weather hazards along a route",
+    ieMetReports: "Reports, forecasts and observations",
     gcppneDesign: "Network design and planning",
     gcppneVpc: "VPC implementation",
     gcppneServices: "Managed network services",

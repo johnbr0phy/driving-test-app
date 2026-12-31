@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplmet: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P30 Meteorology. The pass mark is 75%. On an equally weighted practice paper, aim for at least 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P30 Meteorology" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   gcppne: {
     answer:
       "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Network Engineer exam. Take it online with a proctor or at a test center. Google reports a pass or fail result.",

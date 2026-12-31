@@ -1,0 +1,329 @@
+{
+  "id": "usnicu",
+  "stateCode": "USNICU",
+  "idBase": 3041600,
+  "slug": "/us-nicu-nursing",
+  "landingPath": "/neonatal-intensive-care-nursing-practice-test",
+  "bankFile": "data/us-nicu-nursing-questions.json",
+  "sourcesDir": "tools/next100/usnicu",
+  "name": "Neonatal Intensive Care Nursing Practice Test",
+  "shortName": "NICU Nursing",
+  "examLabel": "neonatal intensive care nursing exam",
+  "fullName": "Neonatal Intensive Care Nursing for US registered nurses",
+  "questionIdPrefix": "USNICU-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The 2026 National Certification Corporation candidate guide for neonatal intensive care nursing, pp. 6-8 and 21, lists 175 questions in three hours with 150 scored, three options and no fixed passing percentage. The five weights of 9%, 39%, 44%, 5% and 3% scale to 4, 20, 22, 2 and 2 per 50 by largest remainder, with ties favoring management and professional practice. Independent US review uses four options and raw scores.",
+  "categories": [
+    {
+      "key": "usnicuAssessment",
+      "label": "Perinatal risk and newborn exam",
+      "perTest": 4,
+      "segment": "ASM"
+    },
+    {
+      "key": "usnicuStabilization",
+      "label": "Stabilization at birth",
+      "perTest": 5,
+      "segment": "RES"
+    },
+    {
+      "key": "usnicuBreathing",
+      "label": "Gas exchange and breathing support",
+      "perTest": 3,
+      "segment": "GAS"
+    },
+    {
+      "key": "usnicuFluids",
+      "label": "Fluids, electrolytes and glucose",
+      "perTest": 3,
+      "segment": "FLD"
+    },
+    {
+      "key": "usnicuNutrition",
+      "label": "Nutrition and feeding",
+      "perTest": 3,
+      "segment": "NUT"
+    },
+    {
+      "key": "usnicuTemperature",
+      "label": "Temperature and skin",
+      "perTest": 2,
+      "segment": "THM"
+    },
+    {
+      "key": "usnicuMedicines",
+      "label": "Medication safety",
+      "perTest": 2,
+      "segment": "MED"
+    },
+    {
+      "key": "usnicuDevelopment",
+      "label": "Development and comfort",
+      "perTest": 2,
+      "segment": "DEV"
+    },
+    {
+      "key": "usnicuCardiac",
+      "label": "Cardiovascular disorders",
+      "perTest": 3,
+      "segment": "CVS"
+    },
+    {
+      "key": "usnicuRespiratory",
+      "label": "Respiratory disorders",
+      "perTest": 3,
+      "segment": "LNG"
+    },
+    {
+      "key": "usnicuDigestive",
+      "label": "Digestive and urinary disorders",
+      "perTest": 3,
+      "segment": "DIG"
+    },
+    {
+      "key": "usnicuBlood",
+      "label": "Blood disorders and jaundice",
+      "perTest": 3,
+      "segment": "BLD"
+    },
+    {
+      "key": "usnicuNeurologic",
+      "label": "Neurologic and motor disorders",
+      "perTest": 3,
+      "segment": "NEU"
+    },
+    {
+      "key": "usnicuMetabolic",
+      "label": "Genetic and endocrine disorders",
+      "perTest": 3,
+      "segment": "MET"
+    },
+    {
+      "key": "usnicuSensory",
+      "label": "Head, eyes, ears and airway",
+      "perTest": 2,
+      "segment": "HED"
+    },
+    {
+      "key": "usnicuInfection",
+      "label": "Infection and immunity",
+      "perTest": 2,
+      "segment": "INF"
+    },
+    {
+      "key": "usnicuFamilies",
+      "label": "Family support and discharge",
+      "perTest": 2,
+      "segment": "FAM"
+    },
+    {
+      "key": "usnicuPractice",
+      "label": "Professional practice",
+      "perTest": 2,
+      "segment": "PRF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Birth and breathing",
+      "categories": [
+        "usnicuAssessment",
+        "usnicuStabilization",
+        "usnicuBreathing"
+      ]
+    },
+    {
+      "name": "Daily intensive care",
+      "categories": [
+        "usnicuFluids",
+        "usnicuNutrition",
+        "usnicuTemperature",
+        "usnicuMedicines",
+        "usnicuDevelopment"
+      ]
+    },
+    {
+      "name": "Heart, lung, gut and blood disorders",
+      "categories": [
+        "usnicuCardiac",
+        "usnicuRespiratory",
+        "usnicuDigestive",
+        "usnicuBlood"
+      ]
+    },
+    {
+      "name": "Other disorders and family care",
+      "categories": [
+        "usnicuNeurologic",
+        "usnicuMetabolic",
+        "usnicuSensory",
+        "usnicuInfection",
+        "usnicuFamilies",
+        "usnicuPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NICU nursing progress and review missed questions",
+    "trainingSub": "Practice interpreting changes in a newborn's condition, checking treatment effects and preparing families for discharge. Questions you miss come back for review.",
+    "testsHeading": "Four NICU practice tests with 50 questions and a raw score on each",
+    "heroSubs": [
+      "Start with Birth and breathing, the first of four training sets.",
+      "Check what changed in the newborn's condition before choosing an answer.",
+      "Review the explanations for the decisions you found difficult.",
+      "Take another practice test and check which topics still need work.",
+      "You finished all four sets and four tests. Revisit any decisions you want to practice."
+    ],
+    "sourceLine": "Original US nursing exercises informed by the published neonatal intensive care nursing outline and clinical references. Tigertest is independent of the certifying organization. For study only."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 345,
+    "saturation": 30,
+    "lightness": 8,
+    "comment": "Deep burgundy for US neonatal intensive care nursing"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice spotting respiratory distress, interpreting bilirubin trends and planning family teaching for premature and critically ill newborns. Independent US exercises for NICU nurses.",
+    "org": "Independent US specialty nursing practice",
+    "group": "Healthcare certification exams",
+    "aliases": "usnicu",
+    "searchCases": [
+      [
+        "USNICU",
+        "US"
+      ],
+      [
+        "Neonatal Intensive Care Nursing",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a neonatal intensive care nursing review course",
+  "facts": {
+    "answer": "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",
+    "rows": [
+      {
+        "label": "Exam length",
+        "value": "175 questions in 3 hours"
+      },
+      {
+        "label": "Scored questions",
+        "value": "150 scored and 25 unscored"
+      },
+      {
+        "label": "Answer choices",
+        "value": "3 on the certification exam, 4 in this practice"
+      },
+      {
+        "label": "Passing standard",
+        "value": "The certifier uses an ability standard with no fixed percentage."
+      }
+    ],
+    "basedOn": "the 2026 neonatal intensive care nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    "source": {
+      "name": "National Certification Corporation, neonatal intensive care nursing exam details",
+      "url": "https://nccwebsite.org/certification-exams/details/5/neonatal-intensive-care-nursing"
+    }
+  },
+  "landing": {
+    "title": "Free Neonatal Intensive Care Nursing Practice Test 2027 - NICU Review",
+    "metaDescription": "Practice US neonatal intensive care nursing with 200 original questions. Review stabilization, respiratory support and family care. Start free.",
+    "description": "Review decisions US nurses face when caring for critically ill newborns. Practice with four 50-question tests on stabilization, ongoing care, neonatal disorders, families and professional responsibilities. Every answer has an explanation. Tigertest reports raw practice scores.",
+    "keywords": "neonatal intensive care nursing practice test, NICU nursing review, neonatal nursing questions, US NICU nurse practice",
+    "currency": "USD",
+    "subtitle": "Review NICU nursing with 200 original questions. Each practice question has four choices, compared with three on the certification exam. Free to start, no account needed.",
+    "featureList": [
+      "200 original US neonatal nursing questions",
+      "Four training sets by topic",
+      "Four practice tests of 50 questions each",
+      "Four choices and one correct answer per question",
+      "Raw scores and explanations for review"
+    ],
+    "howTrain": "Start with Birth and breathing. Then work through daily care, neonatal disorders and family support. Revisit missed questions to practice the decision that gave you trouble.",
+    "howTest": "Each 50-question test uses four choices per question. Check your raw score and read the explanation for each answer. The certification exam uses three choices and a separate passing standard.",
+    "blueprintHeading": "What the neonatal intensive care nursing exam covers",
+    "blueprintIntro": "The percentages below come from the 2026 certification outline. Each practice test includes 4 questions on assessment, 20 on care, 22 on disorders, 2 on family support and 2 on professional practice. Rounding to whole questions makes these proportions approximate.",
+    "contentAreas": [
+      {
+        "name": "Perinatal risks and newborn assessment",
+        "weight": "9%"
+      },
+      {
+        "name": "Stabilization and ongoing nursing care",
+        "weight": "39%"
+      },
+      {
+        "name": "Recognizing and managing neonatal disorders",
+        "weight": "44%"
+      },
+      {
+        "name": "Family support and discharge",
+        "weight": "5%"
+      },
+      {
+        "name": "Professional responsibilities",
+        "weight": "3%"
+      }
+    ],
+    "studyHeading": "How to review NICU nursing decisions",
+    "studyTips": [
+      {
+        "title": "Check the time of onset",
+        "body": "Note the gestational age and hours since birth. Compare jaundice in the first day with jaundice that appears later."
+      },
+      {
+        "title": "Separate oxygenation from ventilation",
+        "body": "Read oxygen saturation alongside the breathing pattern and blood gas trend. Decide what each measurement tells you."
+      },
+      {
+        "title": "Connect a treatment to its purpose",
+        "body": "For each medicine, name the expected response and a sign of trouble. Consider which findings matter when a newborn depends on ductal blood flow."
+      },
+      {
+        "title": "Practice explaining care to a family",
+        "body": "Pick a discharge task and explain it in everyday words. Decide whether you would ask the caregiver to explain the plan or demonstrate a skill."
+      }
+    ],
+    "faqHeading": "Questions about neonatal intensive care nursing practice",
+    "faqs": [
+      {
+        "q": "Who is this practice test for?",
+        "a": "It is for registered nurses reviewing intensive care of premature or critically ill newborns in the United States. The certification exam is for experienced nurses. Check the certifier's current eligibility requirements before applying."
+      },
+      {
+        "q": "How long is the certification exam?",
+        "a": "The National Certification Corporation allows three hours for 175 multiple-choice questions. It scores 150 and uses the other 25 to evaluate questions for future exams."
+      },
+      {
+        "q": "How does practice differ from the certification exam?",
+        "a": "Each Tigertest form has 50 questions with four choices each. The certification exam uses three choices per question. Both ask you to select one answer."
+      },
+      {
+        "q": "What does my practice score mean?",
+        "a": "It tells you how many of the 50 questions you answered correctly. The certifier compares your estimated ability with a standard and adjusts for differences in exam difficulty. There is no fixed passing percentage, so a practice score cannot predict a pass."
+      },
+      {
+        "q": "Are these official exam questions?",
+        "a": "No. Tigertest writes original exercises and has no affiliation with or endorsement from the National Certification Corporation. It uses the published topic weights to plan practice coverage."
+      },
+      {
+        "q": "Can I use the explanations for patient care?",
+        "a": "These exercises are for study only. Use the treating team's orders, current clinical guidance and your unit's procedures when caring for an infant."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start without an account. Premium unlocks the remaining practice content."
+      }
+    ],
+    "ctaHeading": "Ready to review NICU nursing?",
+    "ctaText": "Start with a newborn assessment and work through the reasons for each answer.",
+    "teachClass": "a neonatal nursing review class",
+    "teachWhat": "care decisions"
+  }
+}

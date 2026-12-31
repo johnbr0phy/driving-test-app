@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  usnicu: {
+    answer:
+      "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scored questions", value: "150 scored and 25 unscored" },
+      { label: "Answer choices", value: "3 on the certification exam, 4 in this practice" },
+      { label: "Passing standard", value: "The certifier uses an ability standard with no fixed percentage." },
+    ],
+    basedOn: "the 2026 neonatal intensive care nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, neonatal intensive care nursing exam details", url: "https://nccwebsite.org/certification-exams/details/5/neonatal-intensive-care-nursing" },
+  },
   feind: {
     answer:
       "The FE Industrial and Systems exam covers 13 areas, from mathematics to systems design. Its six-hour appointment includes 110 questions, a tutorial and an optional scheduled break. Each Tigertest practice test has 50 questions and gives a raw score.",

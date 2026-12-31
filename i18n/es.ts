@@ -183,6 +183,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcpmlLowCode: "Low-code AI solutions",
+    gcpmlCollaboration: "Data and model collaboration",
+    gcpmlTraining: "Model training and scaling",
+    gcpmlServing: "Model serving and scaling",
+    gcpmlPipelines: "ML pipelines and automation",
+    gcpmlMonitoring: "AI monitoring and safeguards",
     peEnvWater: "Water",
     peEnvWaste: "Solid and hazardous waste",
     peEnvSustain: "Sustainability",

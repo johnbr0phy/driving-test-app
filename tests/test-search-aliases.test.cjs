@@ -7,6 +7,10 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["Google Cloud Professional Machine Learning Engineer", "US", "gcpml"],
+  ["Google PMLE", "UK", "gcpml"],
+  ["GCP ML Engineer", "US", "gcpml"],
+  ["Google Cloud ML Engineer", "IN", "gcpml"],
   ["peenv", "US", "peenv"],
   ["PE Environmental", "US", "peenv"],
   ["NCEES PE Environmental", "US", "peenv"],

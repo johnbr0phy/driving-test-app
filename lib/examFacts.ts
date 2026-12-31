@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcpml: {
+    answer:
+      "The standard Google Cloud Professional Machine Learning Engineer exam gives you two hours for 50 to 60 multiple-choice questions. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the June 1, 2026 English guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Machine Learning Engineer", url: "https://cloud.google.com/learn/certification/machine-learning-engineer" },
+  },
   peenv: {
     answer:
       "PE Environmental covers water, waste, sustainability, air, site cleanup and health and safety. You have eight hours for 80 questions. Each 50-question practice test covers all six subjects.",

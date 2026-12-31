@@ -1,0 +1,23 @@
+{
+  "outline": "Google Cloud Professional Machine Learning Engineer, English guide dated June 1, 2026. Each form samples all 14 objectives in sections 1 through 6.",
+  "caseShareMin": 0,
+  "professionalCases": 0.6,
+  "caseReview": "Set before drafting. The automated case filter looks for people in clinical scenarios. Independent readers must confirm at least 30 of 50 items on each form require a decision under two or more concrete technical constraints. Count these manually by item ID in the private review.",
+  "style": "Use at most 22 words per stem and eight per choice. Target a median stem length of 12 to 16 words.",
+  "topics": [
+    {"name": "1.1 BigQuery ML and AutoML", "min": 12, "max": 16},
+    {"name": "1.2 AI APIs and foundation models", "min": 8, "max": 12},
+    {"name": "2.1 Data preparation, privacy and features", "min": 10, "max": 16},
+    {"name": "2.2 Notebook collaboration", "min": 6, "max": 10},
+    {"name": "2.3 Experiments and evaluation", "min": 10, "max": 14},
+    {"name": "3.1 Model selection", "min": 6, "max": 12},
+    {"name": "3.2 Training and tuning", "min": 18, "max": 26},
+    {"name": "3.3 Compute and distributed training", "min": 8, "max": 14},
+    {"name": "4.1 Inference, packaging and rollout", "min": 20, "max": 28},
+    {"name": "4.2 Online features, networking and scale", "min": 12, "max": 20},
+    {"name": "5.1 Pipeline design and validation", "min": 18, "max": 24},
+    {"name": "5.2 Retraining and delivery", "min": 12, "max": 18},
+    {"name": "6.1 AI safeguards, bias and explanations", "min": 10, "max": 16},
+    {"name": "6.2 Monitoring and troubleshooting", "min": 12, "max": 18}
+  ]
+}

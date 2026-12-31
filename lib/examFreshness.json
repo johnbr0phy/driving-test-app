@@ -1884,6 +1884,38 @@
       "what": "Check the linked PE Environmental outline and current air modeling guidance.",
       "action": "Verify the April 2026 specification is still current before April. Review EPA guidance and AERMOD errata for changes to model capabilities.",
       "source": "https://ea.nebraska.gov/principles-and-practice-engineering-pe-exam"
+    },
+    {
+      "exam": "gcpml",
+      "date": "2027-01-12",
+      "kind": "review",
+      "what": "Google announces new cache controls and cache write pricing for some Gemini models.",
+      "action": "Recheck implicit and explicit cache behavior. Keep model-specific pricing and exact retention periods out of practice.",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/capabilities/context-caching"
+    },
+    {
+      "exam": "gcpml",
+      "date": "2027-01-15",
+      "kind": "review",
+      "what": "Google plans a Model Armor Stable filter promotion by this date, with an exception for asia-northeast3.",
+      "action": "Verify threshold, logging and enforcement behavior. Avoid filter versions and regional defaults.",
+      "source": "https://docs.cloud.google.com/model-armor/release-notes"
+    },
+    {
+      "exam": "gcpml",
+      "date": "2027-02-17",
+      "kind": "review",
+      "what": "Google plans to shut down Vertex AI Feature Store (Legacy) and Optimized online serving.",
+      "action": "Check the current Feature Store guide for changes to BigQuery sources and Bigtable online serving. Keep both retiring offerings out of the bank.",
+      "source": "https://docs.cloud.google.com/vertex-ai/docs/deprecations"
+    },
+    {
+      "exam": "gcpml",
+      "date": "2027-03-16",
+      "kind": "review",
+      "what": "Google plans to shut down the Vertex Explainable AI APIs.",
+      "action": "Recheck the exam guide and the separate BigQuery ML explanation functions. Keep questions independent of the retiring APIs.",
+      "source": "https://docs.cloud.google.com/vertex-ai/docs/deprecations"
     }
   ]
 }

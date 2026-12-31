@@ -1,0 +1,124 @@
+{
+  "id": "pcse",
+  "stateCode": "PCSE",
+  "idBase": 8147200,
+  "slug": "/google-cloud-security-engineer",
+  "landingPath": "/google-cloud-security-engineer-practice-test",
+  "bankFile": "data/google-cloud-security-engineer-questions.json",
+  "sourcesDir": "tools/next100/pcse",
+  "name": "Google Cloud Professional Cloud Security Engineer Practice Test",
+  "shortName": "Google Cloud Security Engineer",
+  "examLabel": "Professional Cloud Security Engineer exam",
+  "fullName": "Google Cloud Professional Cloud Security Engineer certification exam",
+  "questionIdPrefix": "PCSE-",
+  "icon": "shield",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Standard Professional Cloud Security Engineer, English guide checked December 31, 2026. Approximate weights of 25%, 22%, 23%, 19% and 11% give 12.5, 11, 11.5, 9.5 and 5.5 questions per 50. Assign the two remaining places to access and data protection, the two largest tied areas. Each form covers all 14 numbered objectives. Google reports pass or fail without publishing a percentage cutoff in its exam information.",
+  "categories": [
+    {"key": "pcseAccess", "label": "Identity and access controls", "perTest": 13, "segment": "IAM"},
+    {"key": "pcseNetwork", "label": "Communications and network boundaries", "perTest": 11, "segment": "NET"},
+    {"key": "pcseData", "label": "Data protection and AI security", "perTest": 12, "segment": "DAT"},
+    {"key": "pcseOperations", "label": "Security operations", "perTest": 9, "segment": "OPS"},
+    {"key": "pcseCompliance", "label": "Compliance controls", "perTest": 5, "segment": "GOV"}
+  ],
+  "trainingSets": [
+    {"name": "Identity and access controls", "categories": ["pcseAccess"]},
+    {"name": "Communications and network boundaries", "categories": ["pcseNetwork"]},
+    {"name": "Data protection and AI security", "categories": ["pcseData"]},
+    {"name": "Operations and compliance", "categories": ["pcseOperations", "pcseCompliance"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Cloud Security Engineer scores and review missed questions",
+    "trainingSub": "Practice access decisions, boundary protection, data controls and security operations in four sets.",
+    "testsHeading": "Four 50-question practice tests · Raw scores",
+    "heroSubs": [
+      "Begin with Identity and access controls, the first of four training sets.",
+      "Check which identity needs access and which policy applies.",
+      "Take a mixed test to practice all five areas together.",
+      "Review the conditions that changed the right answer in each case.",
+      "You finished all sets and tests. Use your scores to choose what to revisit."
+    ],
+    "sourceLine": "Tigertest wrote this practice independently using Google's public exam guide and product documentation. Google and Google Cloud are trademarks of Google LLC. Google does not sponsor or endorse Tigertest."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 233, "saturation": 95, "lightness": 6, "comment": "Deep navy for Google Cloud Security Engineer practice"},
+  "catalog": {
+    "blurb": "Prepare for the Google Cloud Professional Cloud Security Engineer exam. Review access policies, service perimeters, sensitive data controls and audit logs.",
+    "org": "Google Cloud · Professional Cloud Security Engineer",
+    "group": "IT certifications",
+    "aliases": "google cloud professional cloud security engineer professional cloud security engineer google cloud security engineer gcp security engineer google pcse gcp pcse google cloud pcse gcp professional security engineer",
+    "searchCases": [
+      ["Google Cloud Professional Cloud Security Engineer", "US"],
+      ["Google PCSE", "UK"],
+      ["GCP Security Engineer", "US"],
+      ["Google Cloud Security Engineer", "IN"]
+    ],
+    "related": ["gcpace", "gcppca", "gcppde"]
+  },
+  "shareCard": {
+    "description": "Practice 200 Google Cloud security decisions, from approving temporary access to choosing an audit trail."
+  },
+  "facts": {
+    "answer": "The standard Google Cloud Professional Cloud Security Engineer exam has 50 to 60 multiple-choice questions. You have two hours and can take the exam online or at a test center with a proctor. Google reports pass or fail for the whole exam.",
+    "rows": [
+      {"label": "Questions", "value": "50 to 60 multiple choice"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Languages", "value": "English and Japanese"},
+      {"label": "Delivery", "value": "Proctored online or at a test center"},
+      {"label": "Result", "value": "Pass or fail"}
+    ],
+    "basedOn": "the standard Google Cloud certification page, its English exam guide and the certification FAQ, checked December 31, 2026",
+    "source": {
+      "name": "Google Cloud Professional Cloud Security Engineer",
+      "url": "https://cloud.google.com/learn/certification/cloud-security-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud Professional Cloud Security Engineer Practice Test 2027",
+    "metaDescription": "Try 200 Google Cloud Security Engineer practice questions on IAM, network boundaries, data protection and audit logs. Start free without an account.",
+    "description": "Prepare for the Google Cloud Professional Cloud Security Engineer exam with four practice tests. Decide how long an administrator needs access, where a perimeter blocks a request and which records show that Google personnel accessed customer data. Every question has one best answer and an explanation. Google and Google Cloud are trademarks of Google LLC. Tigertest is independent of Google and has no endorsement from Google.",
+    "keywords": "Google Cloud Professional Cloud Security Engineer practice test, Google PCSE 2027, GCP security engineer practice exam, IAM, VPC Service Controls, Cloud KMS, audit logs",
+    "currency": "USD",
+    "subtitle": "Practice 200 Google Cloud security questions on identities, network boundaries, data and operations. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Four 50-question tests with no repeats between tests",
+      "Four training sets covering the same questions by topic",
+      "All five sections of the exam guide on each test",
+      "Raw scores and an explanation for each answer"
+    ],
+    "howTrain": "Pick a set and work through one control at a time. Identify the principal, the resource and the action. Check the explanation for the detail that makes the answer fit.",
+    "howTest": "Take a mixed test of 50 questions. Choose the best answer to each one, then review your misses by section. Each of the four tests uses a different quarter of the training questions.",
+    "blueprintHeading": "What the Cloud Security Engineer exam covers",
+    "blueprintIntro": "Google gives approximate weights for five areas. In the order shown, each practice test has 13, 11, 12, 9 and 5 questions.",
+    "contentAreas": [
+      {"name": "Identity and access controls", "weight": "About 25%"},
+      {"name": "Secure communications and network boundaries", "weight": "About 22%"},
+      {"name": "Data protection and AI workloads", "weight": "About 23%"},
+      {"name": "Security operations and monitoring", "weight": "About 19%"},
+      {"name": "Compliance requirements", "weight": "About 11%"}
+    ],
+    "studyHeading": "How to prepare for the Cloud Security Engineer exam",
+    "studyTips": [
+      {"title": "Trace access through the hierarchy", "body": "Draw an organization, a folder and a project. Add a group grant at the folder and a deny policy at the project. Decide which actions still work for a group member."},
+      {"title": "Follow a request across a perimeter", "body": "Mark the caller, the source network and the destination resource. Check which ingress and egress rules apply when the destination moves behind a second perimeter."},
+      {"title": "Separate key duties", "body": "List who can manage a key and who can use it. Check what happens to existing data when you rotate the key."},
+      {"title": "Match the record to the actor", "body": "Trace a request in Access Approval. Then examine Access Transparency logs for evidence that Google personnel actually used the approved access."}
+    ],
+    "faqHeading": "Google Cloud Security Engineer practice questions",
+    "faqs": [
+      {"q": "How many questions are on the exam?", "a": "The standard Google exam has 50 to 60 multiple-choice questions in two hours. Each Tigertest form has 50 questions."},
+      {"q": "What is the passing score?", "a": "Google reports pass or fail for the exam as a whole and gives no percentage cutoff in its public exam information. Tigertest shows how many questions you answered correctly."},
+      {"q": "Do I need a prior certification?", "a": "Google lists no prerequisite certification. It recommends at least three years of industry experience, including more than one year designing and managing solutions on Google Cloud."},
+      {"q": "Which version does this practice cover?", "a": "The 2027 practice edition follows the English guide linked from Google's standard certification page on December 31, 2026. The standard exam is available in English and Japanese."},
+      {"q": "Will I see training questions again?", "a": "Yes. Training groups the same 200 questions by topic. The four mixed tests divide them into separate groups of 50 with no repeats between tests."},
+      {"q": "Are these official Google questions?", "a": "Tigertest creates its own questions from public documentation. Google and Google Cloud are trademarks of Google LLC. Google has no affiliation with Tigertest and does not endorse this practice."}
+    ],
+    "ctaHeading": "Try a Google Cloud security decision",
+    "ctaText": "Start free with access controls or try a mixed practice test."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "outline": "Google Cloud Professional Cloud Security Engineer, standard English exam guide checked 2026-12-31. Cover all 14 numbered objectives in each form and all 5 sections in guide order.",
+  "caseShareMin": 0,
+  "professionalCases": 0.6,
+  "caseReview": "Set before drafting. The built-in case detector looks for patients and other people. Count cloud cases separately by ID. Require at least 30 in each 50-question form. Each case must turn on at least two technical constraints, such as the principal and resource scope, or the service boundary and direction of access.",
+  "style": "Use short scenarios and plain, parallel options. Keep every condition needed to select a single answer. Aim for a median of 12 to 18 words per stem.",
+  "topics": [
+    {"name": "1.1 Cloud Identity and workforce federation", "min": 7, "max": 10},
+    {"name": "1.2 Service accounts and workload federation", "min": 10, "max": 14},
+    {"name": "1.3 Authentication and sessions", "min": 6, "max": 10},
+    {"name": "1.4 Authorization and privileged access", "min": 14, "max": 18},
+    {"name": "1.5 Resource hierarchy and organization policies", "min": 7, "max": 10},
+    {"name": "2.1 Network and application perimeter controls", "min": 14, "max": 18},
+    {"name": "2.2 Segmentation and service perimeters", "min": 14, "max": 18},
+    {"name": "2.3 Private connections and outbound traffic", "min": 10, "max": 14},
+    {"name": "3.1 Sensitive data and storage permissions", "min": 10, "max": 14},
+    {"name": "3.1 Secrets and instance metadata", "min": 6, "max": 10},
+    {"name": "3.2 Key management and data lifecycle", "min": 14, "max": 18},
+    {"name": "3.3 AI workload security", "min": 10, "max": 14},
+    {"name": "4.1 Deployment controls and security automation", "min": 12, "max": 16},
+    {"name": "4.2 Audit logs, routing and log access", "min": 10, "max": 14},
+    {"name": "4.2 Network evidence and security findings", "min": 8, "max": 12},
+    {"name": "5.1 Compliance scope, regional controls and shared duties", "min": 10, "max": 14},
+    {"name": "5.1 Provider access and oversight", "min": 6, "max": 10}
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "usmnn",
+  "stateCode": "USMNN",
+  "idBase": 6693600,
+  "slug": "/us-mnn",
+  "landingPath": "/maternal-newborn-nursing-practice-test",
+  "bankFile": "data/us-mnn-questions.json",
+  "sourcesDir": "tools/next100/usmnn",
+  "name": "Maternal Newborn Nursing Practice Test",
+  "shortName": "Maternal Newborn",
+  "examLabel": "maternal newborn nursing exam",
+  "fullName": "Maternal Newborn Nursing certification in the United States",
+  "questionIdPrefix": "USMNN-",
+  "icon": "heart",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The National Certification Corporation 2026 maternal newborn nursing guide, pp. 6-8 and 18, and core registration catalog, p. 16, give five weights of 7%, 26%, 20%, 25% and 22%. Each 50-question test uses 3, 13, 10, 13 and 11 questions. The rounding tie favors postpartum complications. The exam uses three choices and an ability standard. Independent practice uses four choices and raw scores.",
+  "categories": [
+    {
+      "key": "usmnnBirth",
+      "label": "Pregnancy and birth risks",
+      "perTest": 3,
+      "segment": "BIR"
+    },
+    {
+      "key": "usmnnRecovery",
+      "label": "Postpartum physical changes",
+      "perTest": 3,
+      "segment": "PHY"
+    },
+    {
+      "key": "usmnnCare",
+      "label": "Comfort and recovery care",
+      "perTest": 3,
+      "segment": "REC"
+    },
+    {
+      "key": "usmnnMedication",
+      "label": "Medicines and family planning",
+      "perTest": 2,
+      "segment": "MED"
+    },
+    {
+      "key": "usmnnFamily",
+      "label": "Family adjustment and support",
+      "perTest": 2,
+      "segment": "FAM"
+    },
+    {
+      "key": "usmnnFeeding",
+      "label": "Lactation and infant nutrition",
+      "perTest": 3,
+      "segment": "FED"
+    },
+    {
+      "key": "usmnnTransition",
+      "label": "Adaptation after birth",
+      "perTest": 2,
+      "segment": "TRN"
+    },
+    {
+      "key": "usmnnExamination",
+      "label": "Newborn examination",
+      "perTest": 3,
+      "segment": "EXM"
+    },
+    {
+      "key": "usmnnNursery",
+      "label": "Newborn care and screening",
+      "perTest": 3,
+      "segment": "NUR"
+    },
+    {
+      "key": "usmnnResuscitation",
+      "label": "Stabilization after birth",
+      "perTest": 2,
+      "segment": "RES"
+    },
+    {
+      "key": "usmnnBleeding",
+      "label": "Bleeding and clotting disorders",
+      "perTest": 3,
+      "segment": "BLD"
+    },
+    {
+      "key": "usmnnCirculation",
+      "label": "Maternal heart and lung problems",
+      "perTest": 3,
+      "segment": "CVP"
+    },
+    {
+      "key": "usmnnMaternalInfection",
+      "label": "Postpartum infection",
+      "perTest": 2,
+      "segment": "MIN"
+    },
+    {
+      "key": "usmnnDiabetes",
+      "label": "Diabetes after pregnancy",
+      "perTest": 2,
+      "segment": "DIA"
+    },
+    {
+      "key": "usmnnMentalHealth",
+      "label": "Mental health and substance use",
+      "perTest": 3,
+      "segment": "PSY"
+    },
+    {
+      "key": "usmnnNewbornHeart",
+      "label": "Heart and breathing disorders",
+      "perTest": 3,
+      "segment": "AIR"
+    },
+    {
+      "key": "usmnnNerves",
+      "label": "Neurologic and digestive disorders",
+      "perTest": 2,
+      "segment": "NGI"
+    },
+    {
+      "key": "usmnnJaundice",
+      "label": "Jaundice and blood disorders",
+      "perTest": 2,
+      "segment": "HEM"
+    },
+    {
+      "key": "usmnnNewbornInfection",
+      "label": "Neonatal infection",
+      "perTest": 2,
+      "segment": "NIN"
+    },
+    {
+      "key": "usmnnMetabolic",
+      "label": "Metabolic and genetic conditions",
+      "perTest": 2,
+      "segment": "MET"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Birth and maternal recovery",
+      "categories": [
+        "usmnnBirth",
+        "usmnnRecovery",
+        "usmnnCare",
+        "usmnnMedication",
+        "usmnnFamily"
+      ]
+    },
+    {
+      "name": "Feeding and newborn care",
+      "categories": [
+        "usmnnFeeding",
+        "usmnnTransition",
+        "usmnnExamination",
+        "usmnnNursery",
+        "usmnnResuscitation"
+      ]
+    },
+    {
+      "name": "Postpartum complications",
+      "categories": [
+        "usmnnBleeding",
+        "usmnnCirculation",
+        "usmnnMaternalInfection",
+        "usmnnDiabetes",
+        "usmnnMentalHealth"
+      ]
+    },
+    {
+      "name": "Newborn complications",
+      "categories": [
+        "usmnnNewbornHeart",
+        "usmnnNerves",
+        "usmnnJaundice",
+        "usmnnNewbornInfection",
+        "usmnnMetabolic"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your maternal newborn nursing scores and revisit missed questions",
+    "trainingSub": "Review maternal recovery, infant feeding and newborn assessment. Missed questions return for another try.",
+    "testsHeading": "Four maternal newborn nursing tests with 50 questions each",
+    "heroSubs": [
+      "Start with Birth and maternal recovery, the first of four sets.",
+      "Follow the family from the delivery room to the first weeks at home.",
+      "Review how the timing of a symptom changes your assessment.",
+      "Check missed questions by topic before your next test.",
+      "You finished all four sets and tests. Revisit the decisions you want to practice."
+    ],
+    "sourceLine": "Independent practice based on the US maternal newborn nursing outline and clinical references. Tigertest has no affiliation with the certifier. For education only."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 164,
+    "saturation": 98,
+    "lightness": 6,
+    "comment": "Dark green for maternal newborn nursing practice"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice assessing postpartum recovery, supporting infant feeding and recognizing complications in mothers and newborns.",
+    "org": "Independent US specialty nursing review",
+    "group": "Healthcare certification exams",
+    "aliases": "mnn usmnn",
+    "searchCases": [
+      [
+        "MNN",
+        "US"
+      ],
+      [
+        "USMNN",
+        "US"
+      ],
+      [
+        "Maternal Newborn Nursing",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a maternal newborn nursing program",
+  "facts": {
+    "answer": "The National Certification Corporation gives maternal newborn nursing candidates three hours for 175 multiple-choice questions. Candidates choose one answer from three options. The certifier scores 150 questions and includes 25 unscored questions for pretesting.",
+    "rows": [
+      {
+        "label": "Exam length",
+        "value": "175 questions in 3 hours"
+      },
+      {
+        "label": "Scoring",
+        "value": "150 scored and 25 unscored questions"
+      },
+      {
+        "label": "Choices per question",
+        "value": "3 on the exam and 4 in Tigertest practice"
+      },
+      {
+        "label": "Passing standard",
+        "value": "The certifier uses an ability standard with no fixed passing percentage."
+      }
+    ],
+    "basedOn": "the 2026 maternal newborn nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    "source": {
+      "name": "National Certification Corporation, maternal newborn nursing exam details",
+      "url": "https://www.nccwebsite.org/certification-exams/details/4"
+    }
+  },
+  "landing": {
+    "title": "Free Maternal Newborn Nursing Practice Test 2027 - US RN Review",
+    "metaDescription": "Practice with 200 original maternal newborn nursing questions on postpartum recovery, infant feeding, newborn assessment and complications after birth.",
+    "description": "Work through four sets by topic or take a 50-question practice test. Review why an answer fits the findings, from the first breaths after delivery to a postpartum visit at home.",
+    "keywords": "maternal newborn nursing practice test, mother baby nursing review, postpartum nursing, newborn assessment, US specialty nursing",
+    "currency": "USD",
+    "subtitle": "Study maternal newborn nursing with 200 original questions. Each practice question has four choices. The US certification exam has three. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with explanations",
+      "Four training sets by topic",
+      "Four practice tests of 50 questions each",
+      "Four choices with one correct answer",
+      "Raw scores and review of missed questions"
+    ],
+    "howTrain": "Start with pregnancy risks and maternal recovery. Review feeding and newborn care, then work through complications affecting mothers and babies.",
+    "howTest": "Choose one answer for each question. Check your score out of 50 and review the findings that guide each decision.",
+    "blueprintHeading": "What the maternal newborn nursing exam covers",
+    "blueprintIntro": "The 2026 candidate guide gives the approximate weights below. Each practice test follows that order with 3, 13, 10, 13 and 11 questions after rounding.",
+    "contentAreas": [
+      {
+        "name": "Risks in pregnancy and during birth",
+        "weight": "7%"
+      },
+      {
+        "name": "Postpartum assessment, care and teaching",
+        "weight": "26%"
+      },
+      {
+        "name": "Newborn assessment and care",
+        "weight": "20%"
+      },
+      {
+        "name": "Postpartum complications",
+        "weight": "25%"
+      },
+      {
+        "name": "Newborn complications",
+        "weight": "22%"
+      }
+    ],
+    "studyHeading": "How to review maternal and newborn care",
+    "studyTips": [
+      {
+        "title": "Read the timeline",
+        "body": "Note the day since delivery and the newborn's age in hours. A finding that fits the first day may mean something different in the third week."
+      },
+      {
+        "title": "Connect the two histories",
+        "body": "Link a maternal condition or medication in labor to what you would check in the newborn."
+      },
+      {
+        "title": "Track changes",
+        "body": "Compare swelling, pain, bleeding and vital signs with earlier observations. Look for the change that calls for urgent assessment."
+      },
+      {
+        "title": "Practice discharge teaching",
+        "body": "Explain a feeding cue, a screening result or a warning sign in words a parent could use at home."
+      }
+    ],
+    "faqHeading": "Questions about maternal newborn nursing practice",
+    "faqs": [
+      {
+        "q": "Who is this practice for?",
+        "a": "Registered nurses studying for US maternal newborn nursing certification can review care of the family from birth through six weeks, in the hospital and community."
+      },
+      {
+        "q": "What experience does the certifier require?",
+        "a": "Applicants need an active, unencumbered US or Canadian RN license and at least 24 months and 2,000 hours of specialty experience as a US or Canadian RN. The certifier also requires employment in the specialty within the past 24 months. Check its current criteria before applying."
+      },
+      {
+        "q": "What does 2027 mean?",
+        "a": "It identifies the Tigertest practice edition. We used the 2026 candidate guide available from the certifier on December 31, 2026."
+      },
+      {
+        "q": "How does a practice test compare with the exam?",
+        "a": "Each Tigertest practice test has 50 questions with four choices. The certification exam has 175 questions with three choices and a three-hour time limit. You select one answer in both formats."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "The certifier uses an ability standard and adjusts for differences in exam difficulty. There is no fixed passing percentage. Your practice score shows how many questions you answered correctly and cannot predict an exam result."
+      },
+      {
+        "q": "Who writes the questions?",
+        "a": "Tigertest creates the practice questions independently. The National Certification Corporation has no affiliation with Tigertest and does not endorse this practice."
+      },
+      {
+        "q": "Can I use these explanations for patient care?",
+        "a": "These exercises are for education only. Patient care requires individual assessment, current guidance and local protocols."
+      },
+      {
+        "q": "Can I practice for free?",
+        "a": "Yes. Start without an account. Premium unlocks the remaining questions."
+      }
+    ],
+    "ctaHeading": "Ready to practice maternal newborn nursing?",
+    "ctaText": "Start with birth risks and follow the family through recovery.",
+    "teachClass": "a maternal newborn nursing class",
+    "teachWhat": "maternal and newborn care"
+  }
+}

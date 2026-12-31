@@ -6,17 +6,18 @@
 // - kept: the audit could not settle a doubt either way; the question stays.
 // - removed: the question left the bank (rewritten or retired).
 //
-// Except "kept" ("Not confirmed" in /admin): since John, Dec 12 2026, those
-// wait for him. No student is emailed until he picks a reply on the /admin
-// Questions tab (or closes it with no email). His pick is ownerDecision on the
-// report, with ownerDecidedAt.
+// No reply goes out on its own (John, Dec 30 2026: "Dont send emails without
+// me okaying things"; "kept" ones have waited for him since Dec 12). Every
+// closed report with an email waits until he picks a reply on the /admin
+// Questions tab or his review dashboard, or closes it with no email. His pick
+// is ownerDecision on the report, with ownerDecidedAt.
 
 export type ReplyOutcome = "fixed" | "right" | "kept" | "removed";
 
 /** What John picked for a held report: send that reply, or "none" to close it with no email. */
-export type OwnerReplyDecision = "fixed" | "right" | "kept" | "none";
+export type OwnerReplyDecision = ReplyOutcome | "none";
 
-export const OWNER_REPLY_DECISIONS: readonly OwnerReplyDecision[] = ["kept", "right", "fixed", "none"];
+export const OWNER_REPLY_DECISIONS: readonly OwnerReplyDecision[] = ["kept", "right", "fixed", "removed", "none"];
 
 export const NOT_IN_BANK_REASON = "The question is no longer in the bank.";
 
@@ -27,6 +28,7 @@ type ReportFields = {
   ownerDecision?: string | null;
   ownerDecidedAt?: string | null;
   emailedAt?: string | null;
+  email?: string | null;
 };
 
 const isOutcome = (v: unknown): v is ReplyOutcome => v === "fixed" || v === "right" || v === "kept" || v === "removed";
@@ -45,14 +47,22 @@ export function replyOutcomeOf(r: ReportFields): ReplyOutcome | null {
   return auditOutcomeOf(r);
 }
 
-/** A report the audit could not settle, not emailed yet, that John has not decided: it waits for him. */
+/**
+ * A closed report that waits for John: one the audit could not settle ("kept"),
+ * or one whose student left an email, since no reply is sent without his okay.
+ */
 export function isHeldForOwner(r: ReportFields): boolean {
-  return auditOutcomeOf(r) === "kept" && !r.ownerDecidedAt && !r.emailedAt;
+  const outcome = auditOutcomeOf(r);
+  if (!outcome || r.ownerDecidedAt || r.emailedAt) return false;
+  return outcome === "kept" || Boolean(r.email);
 }
 
-/** The reply the daily run may send now, or null: still open, held for John, or closed by John with no email. */
+/** John okayed exactly this reply. The send itself checks it (lib/server/reportReply.ts). */
+export function replyApproved(r: ReportFields, outcome: ReplyOutcome): boolean {
+  return Boolean(r.ownerDecidedAt) && r.ownerDecision === outcome;
+}
+
+/** The reply the daily run may send now: only one John okayed (his own send failed earlier). Otherwise null. */
 export function replyDueOutcome(r: ReportFields): ReplyOutcome | null {
-  if (isHeldForOwner(r)) return null;
-  if (r.ownerDecidedAt && r.ownerDecision === "none") return null;
-  return replyOutcomeOf(r);
+  return r.ownerDecidedAt && isOutcome(r.ownerDecision) ? r.ownerDecision : null;
 }

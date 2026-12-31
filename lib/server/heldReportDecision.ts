@@ -1,20 +1,22 @@
 import { FieldValue, type Firestore } from "firebase-admin/firestore";
 import { HELD_DECISIONS, type HeldDecision } from "@/lib/heldReportCard";
-import { isHeldForOwner } from "@/lib/reportOutcome";
+import { isHeldForOwner, replyOutcomeOf, type ReplyOutcome } from "@/lib/reportOutcome";
 import { fixMergedAfter, loadQuestionFindings } from "@/lib/server/heldReportCards";
-import { emailReporter } from "@/lib/server/reportReply";
+import { buildReporterEmail, emailReporter } from "@/lib/server/reportReply";
 
 // John's call on a held student report (lib/heldReportCard.ts), from the
 // /admin Questions tab or the review dashboard. One place, so both act the same.
 //
 // - kept, right: email the student that reply now (when they left an address).
 // - fixed: only once a fix to the question has merged; emails "we fixed it".
+// - removed: only when the question left the bank; emails that.
 // - none: close it with no email.
 // - change, reword: John decided the question should change. The report
 //   reopens with no email, and the question's audit finding reopens with his
 //   call (ownerAsk) and a fresh 3 attempts, so the next audit fix run makes the
 //   change, the second reviewer checks it and it merges like any fix. The
-//   merge closes the report "fixed" and the daily reply run emails the student.
+//   merge closes the report "fixed", and it comes back here for John to okay
+//   the email (nothing is sent without him, Dec 30 2026).
 
 export interface DecisionResult {
   status: number;
@@ -22,6 +24,7 @@ export interface DecisionResult {
 }
 
 const ID_RE = /^[A-Za-z0-9_-]{1,200}$/;
+const REPLIES: readonly ReplyOutcome[] = ["fixed", "right", "kept", "removed"];
 
 export function parseDecision(body: unknown): { id: string; decision: HeldDecision; detail: string } | null {
   const b = (body ?? {}) as Record<string, unknown>;
@@ -30,6 +33,17 @@ export function parseDecision(body: unknown): { id: string; decision: HeldDecisi
   const detail = typeof b.detail === "string" ? b.detail.replace(/\s+/g, " ").trim().slice(0, 500) : "";
   if (!ID_RE.test(id) || !decision) return null;
   return { id, decision, detail };
+}
+
+/** The email a decision would send, for John to read first. Sends and changes nothing. */
+export async function previewReply(db: Firestore, id: string, decision: unknown): Promise<{ status: number; body: { to?: string; subject?: string; html?: string; error?: string } }> {
+  const outcome = REPLIES.find((o) => o === decision);
+  if (!ID_RE.test(id) || !outcome) return { status: 400, body: { error: "id and decision required" } };
+  const r = (await db.doc(`questionReports/${id}`).get()).data();
+  if (!r) return { status: 404, body: { error: "Report not found" } };
+  if (!r.email) return { status: 409, body: { error: "The student left no email" } };
+  const { subject, html } = buildReporterEmail(r, outcome);
+  return { status: 200, body: { to: r.email, subject, html } };
 }
 
 export async function decideHeldReport(db: Firestore, id: string, decision: HeldDecision, detail = ""): Promise<DecisionResult> {
@@ -72,18 +86,26 @@ export async function decideHeldReport(db: Firestore, id: string, decision: Held
         ownerAsk,
       });
     }
-    // Open again, so the merged fix closes it "fixed" (lib/server/reportClose.ts) and the daily run emails the student.
+    // Open again, so the merged fix closes it "fixed" (lib/server/reportClose.ts). The
+    // dashboard question and notice are dropped, so John is asked again to okay that email.
     await ref.update({
       status: "open",
       ownerAsk,
       closedAt: FieldValue.delete(),
       closedReason: FieldValue.delete(),
       replyOutcome: FieldValue.delete(),
+      dashQuestionId: FieldValue.delete(),
+      dashButtons: FieldValue.delete(),
+      ownerNotifiedAt: FieldValue.delete(),
     });
     return { status: 200, body: { ok: true, reply: "after_fix" } };
   }
 
-  if (decision === "fixed") {
+  const outcome = replyOutcomeOf(r);
+  if (decision === "removed" && outcome !== "removed") {
+    return { status: 409, body: { error: "This question is still in the bank, so the student can't be told it was removed" } };
+  }
+  if (decision === "fixed" && outcome !== "fixed") {
     const findings = await loadQuestionFindings(db, [r.questionId]);
     if (!fixMergedAfter(findings.get(r.questionId), r.closedAt ?? "")) {
       return { status: 409, body: { error: "No fix to this question has merged yet, so the student can't be told it's fixed" } };

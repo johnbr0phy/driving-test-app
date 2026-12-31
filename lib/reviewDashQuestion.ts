@@ -22,7 +22,7 @@ export const DASH_SESSION = "tigertest-held-reports";
 export const DASH_LANE = "Tigertest student reports";
 
 /** Which buttons a card gets, in this order, at most 4. The rest are typed. */
-const BUTTON_ORDER: HeldDecision[] = ["change", "right", "kept", "fixed", "reword", "none"];
+const BUTTON_ORDER: HeldDecision[] = ["change", "right", "kept", "fixed", "removed", "reword", "none"];
 
 export interface DashChoice {
   decision: HeldDecision;
@@ -41,7 +41,10 @@ const oneLine = (s: string) => s.replace(/\s+/g, " ").trim();
 const plain = (s: string) => oneLine(s).replace(/\*\*/g, "*").replace(/`/g, "'");
 
 export function toDashQuestion(card: HeldReportCard, lastProblem?: string): DashQuestion {
-  const text = cut(`${card.examName}, question ${card.questionId}: a student says it's wrong. What should we do?`, DASH_LIMITS.text);
+  // The audit settled it: he is only asked to okay the email.
+  const okayOnly = card.outcome !== "kept";
+  const ask = okayOnly ? "okay the reply to the student who reported it?" : "a student says it's wrong. What should we do?";
+  const text = cut(`${card.examName}, question ${card.questionId}: ${ask}`, DASH_LIMITS.text);
 
   const usable = card.choices.filter((c) => !c.needsDetail || c.detail);
   const picked = BUTTON_ORDER.map((d) => usable.find((c) => c.decision === d)).filter((c): c is NonNullable<typeof c> => Boolean(c));
@@ -72,7 +75,7 @@ export function toDashQuestion(card: HeldReportCard, lastProblem?: string): Dash
     L.push("", "**I've researched and found:**");
     if (dropped) L.push(`- (${dropped} older ${dropped === 1 ? "note" : "notes"} left out to fit; all are on the Ops tab)`);
     for (const f of found) L.push(`- ${plain(f)}`);
-    L.push("", `**I still don't know:** ${plain(card.unclear)}`);
+    L.push("", `**${okayOnly ? "What is left" : "I still don't know"}:** ${plain(card.unclear)}`);
     L.push("", "**Should we do this, this or this?**");
     for (const c of card.choices) {
       if (!shown.has(c.decision)) continue;

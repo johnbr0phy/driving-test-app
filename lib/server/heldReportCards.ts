@@ -48,7 +48,9 @@ export async function buildHeldReportCards(db: Firestore, held: (ClosedReport & 
   if (!held.length) return [];
   const findings = await loadQuestionFindings(db, held.map((r) => r.questionId));
   await Promise.all([...new Set(held.map((r) => r.examId))].map((e) => loadClassBank(e)));
-  return held.map((r) => {
+  // A guest's report whose question was fixed since: no email to okay and nothing left to decide.
+  const waiting = held.filter((r) => r.hasEmail || !fixMergedAfter(findings.get(r.questionId), r.at));
+  return waiting.map((r) => {
     const list = findings.get(r.questionId);
     const q = classQuestionLookup(r.examId)(r.questionId);
     return buildHeldReportCard({

@@ -1,18 +1,18 @@
 /**
- * Cron: replies to "Report this question". Schedule: daily 14:20 UTC
- * (vercel.json), after the morning question audit has judged the day's reports.
+ * Cron: tells John about "Report this question" reports waiting for him.
+ * Schedule: daily 14:20 UTC (vercel.json), after the morning question audit
+ * has judged the day's reports.
  *
  * The audit closes each report itself (lib/server/reportClose.ts) and records
- * the reply (lib/reportOutcome.ts): fixed, right, kept or removed. Every
- * closed report gets one, once, at the account email or the email a guest
- * left (emailReporter in lib/server/reportReply.ts, in the language they
- * reported in). Only a report with no email gets nothing. Transactional: they asked us,
+ * the reply (lib/reportOutcome.ts): fixed, right, kept or removed. No student
+ * is emailed without John's okay (Dec 30 2026). He gives it on his review
+ * dashboard (/api/cron/review-dash posts each one there) or the /admin
+ * Questions tab (POST /api/admin/questions), and the reply goes out then
+ * (emailReporter in lib/server/reportReply.ts). The only student email this
+ * run sends is one he okayed whose send failed. Transactional: they asked us,
  * so it is not a campaign and does not count in CAMPAIGN_CRON_COUNT.
  *
- * Except "kept" ("Not confirmed", including low-confidence doubts). Since John,
- * Dec 12 2026, those are held: no student email until John picks a reply, on
- * his review dashboard (/api/cron/review-dash posts each one there) or the
- * /admin Questions tab (POST /api/admin/questions). This run emails John
+ * This run emails John
  * once about each newly held report (heldReportsEmail in lib/ownerWatch.ts,
  * ownerNotifiedAt on the report), and the Monday digest counts what still waits.
  * `?dry=1` lists what it would send.

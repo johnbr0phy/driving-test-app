@@ -47,6 +47,56 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  usnicu: {
+    answer:
+      "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scored questions", value: "150 scored and 25 unscored" },
+      { label: "Answer choices", value: "3 on the certification exam, 4 in this practice" },
+      { label: "Passing standard", value: "The certifier uses an ability standard with no fixed percentage." },
+    ],
+    basedOn: "the 2026 neonatal intensive care nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, neonatal intensive care nursing exam details", url: "https://nccwebsite.org/certification-exams/details/5/neonatal-intensive-care-nursing" },
+  },
+  feind: {
+    answer:
+      "The FE Industrial and Systems exam covers 13 areas, from mathematics to systems design. Its six-hour appointment includes 110 questions, a tutorial and an optional scheduled break. Each Tigertest practice test has 50 questions and gives a raw score.",
+    rows: [
+      { label: "Exam format", value: "110 questions on a computer with an electronic reference" },
+      { label: "Appointment", value: "6 hours including the tutorial and optional scheduled break" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Practice tests", value: "4 tests of 50 single-answer questions" },
+      { label: "Practice score", value: "Number correct out of 50 and percentage correct" },
+    ],
+    basedOn: "the FE Industrial and Systems CBT specifications effective July 2020, pages 16 to 18",
+    source: { name: "FE exam specifications hosted by Professional Engineers in California Government (PDF)", url: "https://pecg.org/wp-content/uploads/FE_Exam_Specs.pdf" },
+  },
+  ukpplgen: {
+    answer:
+      "Aircraft General Knowledge is subject 020 of the UK private pilot theory exams. For the full aeroplane PPL, you need at least 75% of the marks on this paper. There is no penalty marking.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "020 Aircraft General Knowledge" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090A",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  pechem: {
+    answer:
+      "PE Chemical covers seven areas, from mass and energy balances to plant design and operation. The full exam gives you eight hours to answer 80 questions. Each practice test covers all seven areas in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+    ],
+    basedOn: "the PE Chemical exam specifications effective January 2020",
+    source: { name: "California engineering board exam schedule for 2027", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
   pebcpharm: {
     answer:
       "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",

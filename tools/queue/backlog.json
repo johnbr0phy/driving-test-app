@@ -2,6 +2,82 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "usnicu",
+      "name": "Neonatal Intensive Care Nursing",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Certification Corporation",
+      "siblings": [
+        "rncob"
+      ],
+      "search": [
+        "NICU",
+        "neonatal intensive care nursing",
+        "neonatal ICU nurse",
+        "NICU RN",
+        "NICU nursing",
+        "newborn intensive care"
+      ],
+      "notDuplicate": "US intensive care of newborn infants is a separate nursing specialty. The inpatient obstetric nursing bank concerns labor and delivery. The UK Care Certificate is an introductory care qualification."
+    },
+    {
+      "id": "pechem",
+      "name": "PE Chemical",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "fechem",
+        "petfs"
+      ],
+      "search": [
+        "PE Chemical",
+        "NCEES PE Chemical",
+        "Chemical PE exam",
+        "Chemical Engineering PE"
+      ],
+      "notDuplicate": "PE Chemical tests practising engineers in chemical processes and plant design. FE Chemical is a fundamentals exam. PE Thermal and Fluid Systems belongs to mechanical engineering."
+    },
+    {
+      "id": "feind",
+      "name": "FE Industrial and Systems",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "feother",
+        "femech"
+      ],
+      "search": [
+        "NCEES Industrial and Systems",
+        "FE Industrial",
+        "FE IE",
+        "FE ISE",
+        "FE Industrial Engineering"
+      ],
+      "notDuplicate": "Industrial and Systems is its own FE discipline. Other Disciplines and Mechanical are separate fundamentals papers."
+    },
+    {
+      "id": "ukpplgen",
+      "name": "UK PPL Aircraft General Knowledge 020",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "ukpplperf",
+        "ukpplnav"
+      ],
+      "search": [
+        "UK PPL General Knowledge",
+        "PPL AGK",
+        "Aircraft General Knowledge",
+        "CAP2090A",
+        "PPL 020"
+      ],
+      "notDuplicate": "CAA subject 020 is a separate pilot theory paper on aeroplane systems and instruments. UK Theory Test Practice covers learner drivers. The other UK PPL banks cover different papers, including 081 for aerodynamics."
+    },
+    {
       "id": "pebcpharm",
       "name": "PEBC Pharmacist Qualifying Examination Part I (MCQ)",
       "region": "CA",

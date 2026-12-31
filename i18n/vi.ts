@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieLawLicensing: "Aircraft and pilot licensing",
+    ieLawAirspace: "Rules of the air and VFR",
+    ieLawServices: "Flight plans and air traffic services",
+    ieLawAerodromes: "Aerodromes and ground signals",
+    ieLawEmergency: "Information, emergencies and rescue",
     pcdbePlanning: "Sizing, availability and connections",
     pcdbeDesign: "Database selection and security",
     pcdbeAccess: "Database users and permissions",

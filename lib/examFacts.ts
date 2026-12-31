@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ieppllaw: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 30 minutes for the PPL Air Law paper. The pass mark is 75%. Aim for at least 15 correct answers on each equally weighted practice paper.",
+    rows: [
+      { label: "Exam", value: "P10 Air Law" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   pcdbe: {
     answer:
       "Google allows two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Database Engineer exam. A proctor supervises the session online or at a test center. Google reports pass or fail.",

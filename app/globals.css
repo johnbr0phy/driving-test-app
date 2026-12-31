@@ -12840,6 +12840,20 @@
     --brand-gradient-to: 345 40% 96%;
   }
 
+  /* Deep violet for Irish PPL Air Law */
+  [data-theme="ieppllaw"] {
+    --brand: 252 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 252 40% 96%;
+    --brand-hover: 252 95% 5%;
+    --brand-dark: 252 95% 5%;
+    --brand-darker: 252 90% 4%;
+    --brand-muted: 252 30% 68%;
+    --brand-border: 252 30% 80%;
+    --brand-border-light: 252 25% 90%;
+    --brand-gradient-to: 242 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12886,6 +12900,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ieppllaw"] {
+    --brand: 252 95% 50%;
+    --brand-hover: 252 95% 42%;
+    --brand-light: 252 40% 13%;
+    --brand-gradient-to: 242 40% 11%;
+    --brand-border-light: 252 25% 24%;
+    --brand-border: 252 30% 34%;
+    --brand-muted: 252 30% 45%;
+    --brand-dark: 252 95% 70%;
+    --brand-darker: 252 90% 78%;
   }
 
   .dark [data-theme="pcdbe"] {

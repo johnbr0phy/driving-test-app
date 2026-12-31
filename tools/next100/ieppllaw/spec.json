@@ -1,0 +1,337 @@
+{
+  "id": "ieppllaw",
+  "stateCode": "IEPPLLAW",
+  "idBase": 3716300,
+  "slug": "/ireland-ppl-air-law",
+  "landingPath": "/ireland-ppl-air-law-practice-test",
+  "bankFile": "data/ireland-ppl-air-law-questions.json",
+  "sourcesDir": "tools/next100/ieppllaw",
+  "name": "Ireland PPL Air Law Practice Test",
+  "shortName": "Ireland PPL Air Law",
+  "examLabel": "PPL(A) Air Law P10",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Air Law P10",
+  "questionIdPrefix": "IEPLAW-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations, P10 Air Law, 20 questions in 30 minutes. FCL.025 sets 75% per paper. AMC1 FCL.210 and FCL.215 section 1, PPL aeroplane column. Four questions per study area on each practice paper is an editorial choice. The separate sailplane paper has a different time limit.",
+  "categories": [
+    {
+      "key": "ieLawLicensing",
+      "label": "Aircraft and pilot licensing",
+      "perTest": 4,
+      "segment": "LIC"
+    },
+    {
+      "key": "ieLawAirspace",
+      "label": "Rules of the air and VFR",
+      "perTest": 4,
+      "segment": "AIR"
+    },
+    {
+      "key": "ieLawServices",
+      "label": "Flight plans and air traffic services",
+      "perTest": 4,
+      "segment": "ATS"
+    },
+    {
+      "key": "ieLawAerodromes",
+      "label": "Aerodromes and ground signals",
+      "perTest": 4,
+      "segment": "ADG"
+    },
+    {
+      "key": "ieLawEmergency",
+      "label": "Information, emergencies and rescue",
+      "perTest": 4,
+      "segment": "EMG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Aircraft and pilot licensing",
+      "categories": [
+        "ieLawLicensing"
+      ]
+    },
+    {
+      "name": "Rules of the air and VFR",
+      "categories": [
+        "ieLawAirspace"
+      ]
+    },
+    {
+      "name": "Flight plans and air traffic services",
+      "categories": [
+        "ieLawServices"
+      ]
+    },
+    {
+      "name": "Aerodromes and ground signals",
+      "categories": [
+        "ieLawAerodromes"
+      ]
+    },
+    {
+      "name": "Information, emergencies and rescue",
+      "categories": [
+        "ieLawEmergency"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPL air law results and review missed questions",
+    "trainingSub": "Choose a topic and practise a decision, from entering controlled airspace to crossing a runway.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with pilot privileges.",
+      "Check the airspace and weather limits.",
+      "Read the signs at an aerodrome.",
+      "Try a full P10 practice paper.",
+      "All fifteen steps complete. Review the decisions you found hardest."
+    ],
+    "sourceLine": "Based on the IAA P10 format, the EASA aeroplane syllabus and Irish flight rules."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 252,
+    "saturation": 95,
+    "lightness": 6,
+    "comment": "Deep violet for Irish PPL Air Law"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise airspace entries, flight plans and runway signals for the Irish PPL(A) P10 Air Law paper.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl air law airlaw p10 010 easa aeroplane private pilot licence rules of the air vfr",
+    "searchCases": [
+      [
+        "iaa p10",
+        "IE"
+      ],
+      [
+        "irish ppl air law",
+        "IE"
+      ],
+      [
+        "ireland ppl law",
+        "IE"
+      ],
+      [
+        "p10 air law",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplmet",
+      "iepplnav",
+      "iepplperf"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority lists 20 questions in 30 minutes for the PPL Air Law paper. The pass mark is 75%. Aim for at least 15 correct answers on each equally weighted practice paper.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P10 Air Law"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Air Law Practice Test 2027 - IAA P10",
+    "metaDescription": "Prepare for the Irish PPL(A) P10 Air Law exam with 200 original questions. Work through airspace entries, flight plans and runway signals across ten tests.",
+    "description": "Decide whether you need a flight plan for a coastal trip, check a clearance or interpret a light signal from the tower. Review the reason for each answer.",
+    "keywords": "Ireland PPL air law practice test, Irish private pilot licence, IAA P10 mock exam, EASA PPL(A) air law",
+    "currency": "EUR",
+    "subtitle": "Check the rules for a flight across Ireland and practise decisions in the circuit. Try 200 original P10 questions. Free to start, no account needed.",
+    "featureList": [
+      "Ten practice papers of 20 questions",
+      "Five study areas for focused revision",
+      "Explanations for all 200 answers"
+    ],
+    "howTrain": "Choose a topic. Identify the pilot, airspace or stage of flight that matters before checking the explanation.",
+    "howTest": "Set aside 30 minutes for a full P10 practice paper. Aim for 15 correct answers out of 20 and review any decisions you missed.",
+    "blueprintHeading": "What each practice paper covers",
+    "blueprintIntro": "The IAA sets the length and time for P10. Tigertest groups the EASA aeroplane syllabus into five study areas and includes four questions from each area per practice paper.",
+    "contentAreas": [
+      {
+        "name": "Aircraft and pilot licensing",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Rules of the air and VFR",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Flight plans and air traffic services",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Aerodromes and ground signals",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Information, emergencies and rescue",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to apply an air law rule",
+    "studyTips": [
+      {
+        "title": "Mark the route",
+        "body": "Trace where the aircraft crosses a border, flies over water or enters controlled airspace. Each can affect flight planning."
+      },
+      {
+        "title": "Identify the flight rules",
+        "body": "Check whether the pilot is flying under ordinary or special VFR. Distinguish flight visibility from ground visibility."
+      },
+      {
+        "title": "Read the whole signal",
+        "body": "Check the colour and whether the light is steady or flashing. The same signal can mean different things in the air and on the ground."
+      },
+      {
+        "title": "Separate the time limits",
+        "body": "Write down the dates of the last flights, the medical expiry and the rating expiry. Check passenger recency separately."
+      }
+    ],
+    "faqHeading": "Irish PPL air law questions",
+    "faqs": [
+      {
+        "q": "How long is the IAA P10 Air Law exam?",
+        "a": "The IAA allows 30 minutes for 20 PPL Air Law questions. Its separate sailplane table gives a different time."
+      },
+      {
+        "q": "How many answers do I need to pass?",
+        "a": "EASA requires at least 75% of the marks on each theory paper. On these equally weighted practice papers that means 15 correct answers out of 20."
+      },
+      {
+        "q": "Can I take P10 in 2027?",
+        "a": "The IAA lists Air Law among nine PPL subjects and publishes provisional 2027 dates for Dublin and Cork. Check the current schedule with the IAA before booking."
+      },
+      {
+        "q": "What do I need before sitting a theory paper?",
+        "a": "Your approved or declared training organisation must recommend you after satisfactory completion of the relevant theory instruction. The recommendation is valid for 12 months."
+      },
+      {
+        "q": "Are the situations and questions official?",
+        "a": "Tigertest wrote these fictional exercises independently for revision. For an actual flight, consult the current rules, AIP Ireland and relevant NOTAM."
+      }
+    ],
+    "ctaHeading": "Try an air law question",
+    "ctaText": "Work through a flight decision and check the rule behind the answer.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL aeroplane air law"
+  },
+  "cyclicTestPools": {
+    "ieLawLicensing": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieLawAirspace": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieLawServices": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieLawAerodromes": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieLawEmergency": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

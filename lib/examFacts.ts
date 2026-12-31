@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplflight: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Principles of Flight questions. The pass mark is 75%. Aim for 15 correct answers on each practice paper.",
+    rows: [
+      { label: "Exam", value: "P50 Principles of Flight" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   ieppllaw: {
     answer:
       "The Irish Aviation Authority lists 20 questions in 30 minutes for the PPL Air Law paper. The pass mark is 75%. Aim for at least 15 correct answers on each equally weighted practice paper.",

@@ -183,6 +183,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iePofAirflow: "Airflow, lift and drag",
+    iePofStall: "Stalls and changes to the wing",
+    iePofControls: "Stability and control",
+    iePofLimits: "Speed limits, loads and propellers",
+    iePofMechanics: "Forces in flight",
     ieLawLicensing: "Aircraft and pilot licensing",
     ieLawAirspace: "Rules of the air and VFR",
     ieLawServices: "Flight plans and air traffic services",

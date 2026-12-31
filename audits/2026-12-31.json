@@ -1,0 +1,76 @@
+{
+ "runId": "2026-12-31-506b65",
+ "at": "2026-12-31T06:21:48.014Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 7,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "crat",
+   "questionId": "CRAT-VEN-006",
+   "verdict": "typo",
+   "confidence": "medium",
+   "reason": "The key is right. A PVC that falls between two sinus beats, with the sinus beats keeping their usual spacing and no compensatory pause, is an interpolated PVC. Option A (compensatory PVC) is wrong by definition, since a compensatory pause would be present. The only defect is the image description, which calls the ECG strip 'a picture of a road sign', a labeling error the independent examiner also flagged.",
+   "fix": "Change the image description from 'The question shows a picture of a road sign:' to 'The question shows a rhythm strip:'. Leave the stem, options, key (D) and explanation unchanged.",
+   "correctAnswer": [
+    "D"
+   ],
+   "modelAnswer": "D",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "crat",
+   "runId": "2026-12-28-ad31ad",
+   "status": "open",
+   "createdAt": "2026-12-28T16:50:45.532Z",
+   "attempts": 0,
+   "sheetNote": {
+    "action": "reword",
+    "why": "The picture description, which screen readers use, calls the heart rhythm strip a road sign.",
+    "change": "Change the description to: The question shows a rhythm strip. Leave everything else.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "id": "crat__CRAT-VEN-006",
+   "file": "data/crat-questions.json",
+   "question": "The question shows a picture of a road sign: A narrow rhythm with P waves. One wide beat falls between two normal beats. The normal beats around it stay close to their usual spacing, with no pause.\n\nQuestion: Look at the timing of the sinus beats around the wide beat on this strip. What is the wide beat?\nA) Compensatory PVC\nB) Ventricular fusion beat\nC) Escape beat\nD) Interpolated PVC\n\nAnswer key: D\nExplanation: An interpolated PVC is sandwiched between two normally timed sinus beats with no pause after it.",
+   "carried": true
+  },
+  {
+   "examId": "hklesfi1",
+   "questionId": "HKLE1-LIC-008",
+   "verdict": "unclear",
+   "confidence": "medium",
+   "reason": "Key D is correct. SFO Part V (s.113 definitions, s.120) uses the term 'principal' for the licensed corporation to which a licensed representative is accredited, and the representative may act only for that principal. Option A is wrong because a representative cannot act for a corporation to which they are not accredited. However, the explanation wrongly says an individual licence is accredited to only one principal: the SFO and the SFC Licensing Handbook allow a licensed representative to be accredited to more than one licensed corporation at the same time.",
+   "fix": "Keep key D. Replace the explanation with: \"Under the SFO, a licensed representative is accredited to a licensed corporation, called their 'principal', and may carry on regulated activities only on behalf of a principal to which they are accredited. A representative can be accredited to more than one principal, but cannot simply act for any licensed corporation they choose.\" Optionally reword D to: \"The licensed corporation(s) to which they are accredited (their principal)\".",
+   "correctAnswer": [
+    "D"
+   ],
+   "modelAnswer": "D",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "hklesfi1",
+   "runId": "2026-12-30-d137b0",
+   "status": "open",
+   "createdAt": "2026-12-30T12:20:51.599Z",
+   "attempts": 1,
+   "sheetNote": {
+    "action": "explain",
+    "why": "The answer is right, but the explanation says a representative can have only one principal. The bot says more than one is allowed.",
+    "change": "Correct the explanation: a representative can be accredited to more than one principal, but cannot act for any firm they choose.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "id": "hklesfi1__HKLE1-LIC-008",
+   "file": "data/hk-le-paper-1-questions.json",
+   "question": "Question: A licensed representative carries on regulated activities on behalf of:\nA) Any licensed corporation they choose\nB) Themselves, as a sole trader\nC) SFC, as their regulator\nD) Their accredited principal\n\nAnswer key: D\nExplanation: An individual licence is accredited to one principal, a licensed corporation, and the representative acts only for that principal.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 10
+}

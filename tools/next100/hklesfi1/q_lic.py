@@ -23,7 +23,7 @@ Q = [
  "Every executive director of a licensed corporation who is an individual must be approved as a responsible officer for the regulated activity the corporation carries on."),
 ("A licensed representative carries on regulated activities on behalf of:",
  "Their accredited principal", ["Any licensed corporation they choose", "Themselves, as a sole trader", "SFC, as their regulator"],
- "An individual licence is accredited to one principal, a licensed corporation, and the representative acts only for that principal."),
+ "A licensed representative can act only for a licensed corporation to which they are accredited, called their principal. A representative may be accredited to more than one principal, but cannot act for any other licensed corporation."),
 ("A licensed representative leaves her firm and has not yet joined a new one. Her licence:",
  "Cannot be used until re-accredited", ["Stays fully usable meanwhile", "Passes to her old firm's account", "Becomes a corporate licence"],
  "When accreditation to a principal ends the individual may not carry on regulated activities until the SFC approves a transfer of accreditation to a new principal; a licence left unaccredited too long is revoked."),

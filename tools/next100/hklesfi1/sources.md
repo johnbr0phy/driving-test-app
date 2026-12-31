@@ -118,6 +118,13 @@ and PDPO direct marketing facts were rewritten. No money figures, no officeholde
   https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Codes
 - INEDs at least three and at least one third of the board: Main Board Listing Rules 3.10 and
   3.10A, checked 2026-11-05: https://en-rules.hkex.com.hk/rulebook/310a
+- Licensed representatives and their principals: SFC Licensing Handbook, July 2025 edition (the one
+  the SFC's handbook page serves), read 2026-12-31. Paragraph 7.11.4: a licensed representative
+  "can only act for the licensed corporation(s) to which you are accredited, i.e. your
+  principal(s)". Its fee table lists "Addition of accreditation (Section 122)", one fee "regardless
+  of the number of new principals proposed in an application", so accreditation to more than one
+  principal is possible (HKLE1-LIC-008 explanation corrected; the key did not change):
+  https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Guidelines/licensing-handbook
 - Landing FAQ on papers: HKSI LE overview lists LE Paper 1 plus "LE Papers 7+8" as the recognised
   industry qualification for Type 1, 4 and 8 representatives (Paper 9 for Types 2 and 5, Paper 12
   for Type 9...), checked 2026-11-05 (link above); the landing sentence now says Paper 7 with a

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "crat__CRAT-VEN-006",
+    "status": "dismissed",
+    "note": "Nothing to fix in the question: the words \"road sign\" are added by our audit script when it describes any picture, and students never see them.",
+    "found": "The description students and screen readers get is of the heart rhythm strip and does not mention a road sign. The University of Arkansas EKG handbook, the source on file for this question, says an interpolated PVC falls between two normal sinus beats without a compensatory pause, which supports the answer.",
+    "sources": [
+      "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/"
+    ]
+  },
+  {
+    "id": "hklesfi1__HKLE1-LIC-008",
+    "status": "fixed",
+    "note": "Explanation corrected: a representative may be accredited to more than one principal, but can act only for those they are accredited to. The answer and options did not change.",
+    "found": "The Hong Kong regulator's Licensing Handbook (July 2025) says a licensed representative can act only for the licensed corporation or corporations they are accredited to, their principal or principals. It also lists a fee for adding accreditation that covers any number of new principals, so the old wording \"one principal\" was wrong.",
+    "sources": [
+      "https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Guidelines/licensing-handbook"
+    ]
+  }
+]

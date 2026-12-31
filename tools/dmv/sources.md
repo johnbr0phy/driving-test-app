@@ -146,6 +146,8 @@ Official texts read on 2026-12-24, unless an entry gives another date, for the c
   https://dmv.nv.gov/pdfforms/dlbook.pdf
 - Current web page, read 2026-12-24 (NY-018).
   https://dmv.ny.gov/tickets/cell-phone-use-and-texting
+- 49 CFR 392.82, October 1, 2025 edition, read 2026-12-31 (NY-018).
+  https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec392-82.pdf
 - April 2023 (OH-010, OH-016).
   https://content.govdelivery.com/attachments/OHIOGOVERNOR/2023/04/03/file_attachments/2455443/Phones-Down-Fact-Sheet%20%281%29.pdf
 - As enrolled, effective October 29, 2018 (OH-010, OH-016).
@@ -222,8 +224,10 @@ Official texts read on 2026-12-24, unless an entry gives another date, for the c
   https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx
 - West Virginia Code online, bill history through 2025 HB 2871 (WV-014).
   https://code.wvlegislature.gov/17C-14-15/
-- West Virginia Code online, bill history through 2026 SB 558 (WV-029).
-  https://code.wvlegislature.gov/17C-12-7/
+- West Virginia Code 17C-12-7 as last amended by Senate Bill 238 (2019), enrolled act, read
+  2026-12-31 (WV-029). The code page prints the date and its load time, so its text changes on
+  every visit. 2026 SB 558 did not change the code text.
+  https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf
 - Current page, read 2026-12-24 (WY-028, WY-033).
   https://dot.state.wy.us/home/travel/winter/chain_law.html
 - Current page, read 2026-12-24 (WY-028, WY-033).
@@ -251,8 +255,10 @@ Read 2026-12-29 unless noted.
   https://content.leg.colorado.gov/sites/default/files/2024a_1021_signed.pdf
 - New Hampshire RSA 265-A:14, versions before and from January 1, 2027 (NH-022, NH-023).
   https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm
-- Code of Virginia 46.2-324.1, version effective January 1, 2027 (VA-010).
-  https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-324.1/
+- Virginia Acts of Assembly 2026, chapter 754 (House Bill 1224), amending 46.2-324.1 from
+  January 1, 2027, read 2026-12-31 (VA-010). The code page prints the date, so its text changes
+  every day.
+  https://lis.blob.core.windows.net/files/1222550.PDF
 - 2026 Minnesota Statutes, revocation periods and test refusal (MN-022). In force now.
   https://www.revisor.mn.gov/statutes/cite/171.178
   https://www.revisor.mn.gov/statutes/cite/169A.20

@@ -2454,39 +2454,24 @@
       }
     },
     "NY-018": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
-          "claim": "A commercial driver may not call or text while stopped in traffic.",
-          "url": "https://dmv.ny.gov/tickets/cell-phone-use-and-texting",
-          "edition": "Current web page, read 2026-12-24",
-          "locator": "Restrictions for Motor Carriers and Commercial Vehicle Drivers",
-          "quote": "A commercial vehicle driver is not allowed to make a phone call or use a texting device while the vehicle is temporarily stationary because of traffic, a traffic control device, or other momentary delays."
+          "claim": "Commercial drivers may not use a hand-held phone while driving.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec392-82.pdf",
+          "edition": "49 CFR 392.82, October 1, 2025 edition",
+          "locator": "392.82(a)(1)",
+          "quote": "No driver shall use a hand-held mobile telephone while driving a CMV."
         },
         {
-          "claim": "Holding a phone near the ear while stopped counts as a call.",
-          "url": "https://dmv.ny.gov/tickets/cell-phone-use-and-texting",
-          "edition": "Current web page, read 2026-12-24",
-          "locator": "Restrictions for Motor Carriers and Commercial Vehicle Drivers",
-          "quote": "A commercial vehicle driver who holds a mobile telephone to, or in the immediate proximity of, an ear while the vehicle is temporarily stationary"
+          "claim": "Driving includes being stopped in traffic.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec392-82.pdf",
+          "edition": "49 CFR 392.82, October 1, 2025 edition",
+          "locator": "392.82(b)",
+          "quote": "including while temporarily stationary because of traffic, a traffic control device, or other momentary delays"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "c37475daa79340d34e67f94d0e3e7b3a3ea37c3a22cc8064d3a2382b35c165f4",
-        "reviewer": "dmv-reader-dec31-3",
-        "reason": "NY DMV commercial driver section bars calls and texting devices while temporarily stationary for traffic, and presumes use from holding the device. That rules out A (until traffic moves), C (brief calls) and D (calls allowed). Spanish keeps the same meaning as the English and the key letter points to the same option.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://dmv.ny.gov/tickets/cell-phone-use-and-texting": "95b245245fc6c11b28c51fa7258ff95ca7c06f1f104dd09a6a0fb8fc9049d611"
-      }
+      "calculations": []
     },
     "OH-010": {
       "author": "dmv-es-collector",
@@ -3265,7 +3250,7 @@
       }
     },
     "WA-003": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "The supervisor must be a course instructor or a licensed driver with at least five years of experience; no minimum age is stated.",
@@ -3273,32 +3258,9 @@
           "edition": "RCW, as amended by 2025 c 299",
           "locator": "RCW 46.20.055(3)(c)",
           "quote": "or a licensed driver with at least five years of driving experience, occupies the seat beside the driver."
-        },
-        {
-          "claim": "DOL states the same condition without an age.",
-          "url": "https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/get-your-learner-permit",
-          "edition": "Current page, read 2026-12-24",
-          "locator": "Requirements for driving on public roads",
-          "quote": "Drive with a licensed driver with at least 5 years of driving experience"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "bbf6f6868326008a8f23d51b8d6c563ccaf70bd1ff36f4a6c9bfd820c1098c9f",
-        "reviewer": "dmv-reader-dec31-4",
-        "reason": "RCW 46.20.055(3)(c) requires a course instructor or a licensed driver with at least five years of driving experience beside the permit holder, giving C. One and three years are too few and ten exceeds the minimum. The three-year figure in RCW 46.20.075 concerns certified practice hours, not who may accompany a permit holder. 'Experiencia mínima' matches 'at least five'.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.055": "01bc5cb036d05a94c7386cb684b2cb40567941e6615171227ef6e2ee2ca3c099",
-        "https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/get-your-learner-permit": "fa152a735d130cef526e17f8206bf4bfc09c72f72868f06d5247e140c5fd9d9a"
-      }
+      "calculations": []
     },
     "WA-011": {
       "author": "dmv-es-collector",
@@ -3329,7 +3291,7 @@
       }
     },
     "WA-030": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "The right lane is the rule; passing and left turns are two of four exceptions.",
@@ -3337,32 +3299,9 @@
           "edition": "RCW, as amended by 2025 c 58",
           "locator": "RCW 46.61.100(2)",
           "quote": "all vehicles shall be driven in the right-hand lane then available for traffic, except (a) when overtaking and passing another vehicle proceeding in the same direction, (b) when traveling at a speed greater than the traffic flow, (c) when moving left to allow traffic to merge, or (d) when preparing for a left turn at an intersection, exit, or into a private road or driveway when such left turn is legally permitted."
-        },
-        {
-          "claim": "The driver guide gives the lane rule in plain words.",
-          "url": "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides/washington-state-driver-guide-text-only",
-          "edition": "Current page, read 2026-12-24",
-          "locator": "Keep right except to pass",
-          "quote": "When there are multiple lanes traveling in the same direction, drive in the right lane. Use the left lane to pass slower traffic."
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "aca46e6a99d5c7e1c4605a90767e229f6ccb9b008723407e4808c448265713fc",
-        "reviewer": "dmv-reader-dec31-4",
-        "reason": "RCW 46.61.100(2) requires the right-hand lane except for passing, going faster than traffic flow, moving left for merging traffic, or preparing for a left turn. B names two of these. Preference, rush hour and driving at the speed limit are not exceptions, and the explanation lists all four. 'Autopista' is a little narrow for highway, but the rule is unchanged.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-30",
-      "documents": {
-        "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.100": "fb2cedfd7493f3d12703955b6d7259b1c6bfb93d05e2ceb3c2213bdf1b457479",
-        "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides/washington-state-driver-guide-text-only": "10ec74e23fa6dcd2ded2b43e7cad26eb7025b6e2e27a92d4eb11e808b3c6d17a"
-      }
+      "calculations": []
     },
     "WI-012": {
       "author": "dmv-es-collector",
@@ -4147,7 +4086,7 @@
           "url": "https://www.chp.ca.gov/siteassets/policy/hpm/hpm-100.68/hpm-100.68-ch-5-new.pdf",
           "edition": "CHP HPM 100.68, chapter 5, child passenger safety",
           "locator": "Paragraph 2.a.(4)",
-          "quote": "Effective January 1, 2027, a child or ward in this age group shall be properly secured"
+          "quote": "a child or ward in this age group shall be properly secured either in an"
         },
         {
           "claim": "Step one.",
@@ -4356,28 +4295,76 @@
       "calculations": []
     },
     "VA-010": {
-      "author": "rules-2027-editor",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
         {
           "claim": "Ages 18 to 20 are a separate group.",
-          "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-324.1/",
-          "edition": "Code of Virginia 46.2-324.1, version effective January 1, 2027",
-          "locator": "Subsection A",
+          "url": "https://lis.blob.core.windows.net/files/1222550.PDF",
+          "edition": "2026 Acts of Assembly, chapter 754 (HB 1224)",
+          "locator": "46.2-324.1(A)",
           "quote": "For any applicant who is at least 18 years old and less than 21 years old"
         },
         {
-          "claim": "They must hold a permit for 90 days as well as take the course.",
-          "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-324.1/",
-          "edition": "Code of Virginia 46.2-324.1, version effective January 1, 2027",
-          "locator": "Subsection A",
-          "quote": "issued by the Department for at least 90 days"
+          "claim": "They must complete a driver education course.",
+          "url": "https://lis.blob.core.windows.net/files/1222550.PDF",
+          "edition": "2026 Acts of Assembly, chapter 754 (HB 1224)",
+          "locator": "46.2-324.1(A), clause (a)",
+          "quote": "unless he (a) provides written evidence of having satisfactorily completed a course of driver instruction"
         },
         {
-          "claim": "From 21, the course or 60 days with a permit.",
-          "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-324.1/",
-          "edition": "Code of Virginia 46.2-324.1, version effective January 1, 2027",
-          "locator": "Subsection A",
-          "quote": "has held a learner's permit issued by the Department for at least 60 days"
+          "claim": "They must also hold a permit for 90 days.",
+          "url": "https://lis.blob.core.windows.net/files/1222550.PDF",
+          "edition": "2026 Acts of Assembly, chapter 754 (HB 1224)",
+          "locator": "46.2-324.1(A), clause (b)",
+          "quote": "and (b) has held a learner's permit issued by the Department for at least 90 days"
+        },
+        {
+          "claim": "From 21, the course or 60 days with a permit is enough.",
+          "url": "https://lis.blob.core.windows.net/files/1222550.PDF",
+          "edition": "2026 Acts of Assembly, chapter 754 (HB 1224)",
+          "locator": "46.2-324.1(A), clause (ii)",
+          "quote": "or (ii) has held a learner's permit issued by the Department for at least 60 days"
+        },
+        {
+          "claim": "The act takes effect on January 1, 2027.",
+          "url": "https://lis.blob.core.windows.net/files/1222550.PDF",
+          "edition": "2026 Acts of Assembly, chapter 754 (HB 1224)",
+          "locator": "Enactment clause 2",
+          "quote": "the provisions of this act shall become effective on January 1, 2027"
+        }
+      ],
+      "calculations": []
+    },
+    "WV-029": {
+      "author": "dmv-evidence-collector-dec31",
+      "citations": [
+        {
+          "claim": "Drivers meeting or overtaking the bus from either direction must stop.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf",
+          "edition": "West Virginia Code 17C-12-7 as last amended by SB 238 (2019), enrolled act",
+          "locator": "17C-12-7(a)",
+          "quote": "upon meeting or overtaking from either direction any school"
+        },
+        {
+          "claim": "They wait until the bus moves, its driver signals, or the lights go off.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf",
+          "edition": "West Virginia Code 17C-12-7 as last amended by SB 238 (2019), enrolled act",
+          "locator": "17C-12-7(a)",
+          "quote": "until the school bus resumes motion, or is signaled by the school bus driver to proceed or the"
+        },
+        {
+          "claim": "The only exception is a controlled access highway.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf",
+          "edition": "West Virginia Code 17C-12-7 as last amended by SB 238 (2019), enrolled act",
+          "locator": "17C-12-7(a), proviso",
+          "quote": "That the driver of a vehicle upon a controlled access highway need not"
+        },
+        {
+          "claim": "The exception also requires a different roadway where pedestrians may not cross.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf",
+          "edition": "West Virginia Code 17C-12-7 as last amended by SB 238 (2019), enrolled act",
+          "locator": "17C-12-7(a), proviso",
+          "quote": "where pedestrians are not permitted to cross the roadway"
         }
       ],
       "calculations": []

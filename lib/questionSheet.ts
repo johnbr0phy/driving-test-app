@@ -122,7 +122,7 @@ export function lettered(text: string, options: string[]): string {
 const verdictAction = (verdict: string | undefined): SheetAction => (verdict === "wrong_key" || verdict === "outdated" ? "change" : "reword");
 
 /** A finding nobody settled: still open, or closed unchanged after the audit gave up. */
-const unsettled = (f: SheetFinding | undefined): f is SheetFinding => !!f && (f.status === "open" || (Boolean(f.gaveUp) && f.status !== "fixed"));
+const unsettled = (f: SheetFinding): boolean => f.status === "open" || (Boolean(f.gaveUp) && f.status !== "fixed");
 
 const WHO: Record<SheetAction, string> = {
   change: "Student",
@@ -141,7 +141,7 @@ export function reportAction(r: SheetReport, f: SheetFinding | undefined): Sheet
   const note = parseSheetNote(r.sheetNote);
   if (note) return note.action;
   if (r.ownerAsk) return r.ownerAsk.kind === "change" ? "change" : "reword";
-  if (unsettled(f)) return verdictAction(f.verdict);
+  if (f && unsettled(f)) return verdictAction(f.verdict);
   if (!r.outcome) return "checking";
   return r.outcome === "right" ? "keep" : "look";
 }
@@ -176,7 +176,7 @@ export function reportRow(base: Base, r: SheetReport, f: SheetFinding | undefine
   const options = q?.options ?? [];
   // Stored as a position in the options, so it means nothing once a fix has reordered or reworded them.
   const picked = action === "fixed" ? "Changed since" : typeof r.picked === "number" && r.picked >= 0 && options[r.picked] ? `${LETTERS[r.picked]}) ${options[r.picked]}` : "Not recorded";
-  const audit = unsettled(f) || f?.status === "fixed" ? f : undefined;
+  const audit = f && (unsettled(f) || f.status === "fixed") ? f : undefined;
   const change =
     action === "fixed" ? clean(note?.change) || clean(audit?.closedNote) || clean(r.closedReason) || "Done."
     : action === "keep" || action === "removed" ? clean(note?.change) || "Nothing."

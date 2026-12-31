@@ -41,7 +41,7 @@ test('the card reads: question, marked answer, the student in quotes, what we fo
   assert.deepEqual(Object.keys(by), ['kept', 'right', 'change', 'reword', 'none']);
   assert.equal(by.change.label, 'Change the answer to C) 4 seconds');
   assert.equal(by.change.detail, 'Change the answer to C) 4 seconds');
-  assert.match(by.change.email, /once the change merges/);
+  assert.match(by.change.email, /Once the change merges you are asked to okay/);
   assert.equal(by.reword.detail, 'Ask for the minimum distance at under 40 mph.');
   assert.match(by.kept.email, /^Emails the student now/);
   assert.equal(by.none.email, 'No email.');
@@ -55,6 +55,15 @@ test('"fixed" is offered only once a fix has merged, and a guest gets no email f
   const merged = buildHeldReportCard({ ...base, fixMerged: true });
   assert.ok(merged.choices.some((c) => c.decision === 'fixed'));
   for (const c of merged.choices) assert.ok(!/Emails the student/.test(c.email), c.decision);
+});
+
+test('a settled report offers its own reply first, and says only the okay is left', () => {
+  const pick = (outcome, over = {}) => buildHeldReportCard({ report: { ...report, outcome }, examName: 'CDL', question, fixMerged: false, ...over });
+  assert.deepEqual(pick('right').choices.map((c) => c.decision), ['right', 'change', 'reword', 'none']);
+  // Fixed offers "fixed" even though the finding closed a moment before the report did.
+  assert.deepEqual(pick('fixed').choices.map((c) => c.decision), ['fixed', 'none']);
+  assert.deepEqual(pick('removed', { question: undefined }).choices.map((c) => c.decision), ['removed', 'none']);
+  for (const o of ['right', 'fixed', 'removed']) assert.match(pick(o).unclear, /only emailed if you okay it/);
 });
 
 test('an old report with nothing recorded says so plainly, never "No note recorded"', () => {
@@ -107,6 +116,11 @@ test('the audit keeps fix notes, leaves unsettled findings open and never dismis
   assert.match(wf, /--notes "\$RUNNER_TEMP\/resolutions\.json"/);
   assert.match(wf, /"unsettled"/);
   assert.match(wf, /John decided/);
+});
+
+test('a call to change the question drops its old dashboard card, so the later email is asked about again', () => {
+  const src = readFileSync('lib/server/heldReportDecision.ts', 'utf8');
+  for (const f of ['dashQuestionId', 'dashButtons', 'ownerNotifiedAt']) assert.match(src, new RegExp(`${f}: FieldValue\\.delete\\(\\)`));
 });
 
 test('a decision from the Ops tab is checked before it is used', async () => {

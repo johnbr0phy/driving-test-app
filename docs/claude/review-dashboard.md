@@ -24,3 +24,7 @@ No change to the Worker. Its questions API already asks John questions for agent
 ## Setup
 
 Set `REVIEW_DASH_CLIENT_ID` and `REVIEW_DASH_CLIENT_SECRET` on Vercel (Production) to the dashboard's Access service token, the one its `API_CLIENT_ID` names. Until both are set the cron does nothing and held reports stay on the Ops tab only. The student's words stay between this site, Firestore and the dashboard's Access login; never put them in GitHub (the repository is public).
+
+## Reports that only need his okay
+
+Since Dec 30 2026 no student is emailed without John's okay, so a report the audit did settle (right, fixed or removed) is posted here too when the student left an email. Its title asks him to okay the reply, and its buttons are that reply, any way to overrule it, and close with no email. A call to change or reword drops the old question id from the report, so he is asked again to okay the "we fixed it" email once the change merges.

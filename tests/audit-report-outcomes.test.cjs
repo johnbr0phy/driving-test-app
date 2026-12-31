@@ -46,7 +46,7 @@ test('uncertain findings wait for an owner decision without claiming the answer 
   }
 });
 
-test('confirmed issues stay open until resolved and explicit ok still queues a reply', async () => {
+test('confirmed issues stay open until resolved and explicit ok closes it with a reply only John can release', async () => {
   const { db, first, others } = reports();
   const before = structuredClone(others);
   for (const confidence of ['medium', 'high']) {
@@ -55,6 +55,7 @@ test('confirmed issues stay open until resolved and explicit ok still queues a r
     assert.equal(replyDueOutcome(first), null);
   }
   assert.equal(await closeReviewedReports(db, 'sample', { verdict: 'ok', confidence: 'high', reason: 'Confirmed' }, cutoff), 1);
-  assert.equal(replyDueOutcome(first), 'right');
+  assert.equal(replyDueOutcome(first), null);
+  assert.equal(replyDueOutcome({ ...first, ownerDecision: 'right', ownerDecidedAt: cutoff }), 'right');
   assert.deepEqual(others, before);
 });

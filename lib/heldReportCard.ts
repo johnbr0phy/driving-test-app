@@ -1,4 +1,5 @@
 import { REPORT_REASONS } from "@/lib/questionQuality";
+import type { ReplyOutcome } from "@/lib/reportOutcome";
 
 // One student report the question audit could not settle, laid out for John
 // to decide (John, Dec 14 2026: "Question said this. Answer is this, student
@@ -23,9 +24,9 @@ export interface FixNote {
 }
 
 /** John's choices on a held report. change and reword send the question back to the audit's fix step with his call. */
-export type HeldDecision = "kept" | "right" | "fixed" | "none" | "change" | "reword";
+export type HeldDecision = ReplyOutcome | "none" | "change" | "reword";
 
-export const HELD_DECISIONS: readonly HeldDecision[] = ["kept", "right", "fixed", "none", "change", "reword"];
+export const HELD_DECISIONS: readonly HeldDecision[] = ["kept", "right", "fixed", "removed", "none", "change", "reword"];
 
 export interface HeldChoice {
   decision: HeldDecision;
@@ -51,6 +52,8 @@ export interface HeldReportCard {
   /** The language the student reported in (their reply goes out in it). */
   lang: string;
   hasEmail: boolean;
+  /** How the audit ended it. "kept": it could not settle it, so John decides. Anything else only waits for his okay on the email. */
+  outcome: ReplyOutcome;
   /** The question as it stands, or null when it is no longer in the bank. */
   question: string | null;
   options: string[];
@@ -65,7 +68,7 @@ export interface HeldReportCard {
 }
 
 export interface HeldReportInput {
-  report: { id: string; examId: string; questionId: string; reason: string; note: string; checked: string; hasEmail: boolean; lang: string; at: string; createdAt?: string };
+  report: { id: string; examId: string; questionId: string; reason: string; note: string; checked: string; hasEmail: boolean; lang: string; at: string; createdAt?: string; outcome?: ReplyOutcome };
   examName: string;
   question?: { question: string; options: string[]; answer: string; explanation: string };
   /** The audit finding on this question, newest one, if it has any. */
@@ -102,6 +105,17 @@ export function answerText(letters: string[] | string | undefined, options: stri
 const GENERIC_GAVE_UP = /^Not settled after \d+ fix runs/;
 const clean = (s: string | undefined) => (s ?? "").replace(/\s+/g, " ").trim();
 
+const OKAY_ONLY: Record<Exclude<ReplyOutcome, "kept">, string> = {
+  right: "Nothing. The audit found the marked answer right. The student is only emailed if you okay it.",
+  fixed: "Nothing. The question has been fixed. The student is only emailed if you okay it.",
+  removed: "Nothing. The question has left the bank. The student is only emailed if you okay it.",
+};
+const OFFERED: Partial<Record<ReplyOutcome, HeldDecision[]>> = {
+  right: ["right", "change", "reword", "none"],
+  fixed: ["fixed", "none"],
+  removed: ["removed", "none"],
+};
+
 export function buildHeldReportCard(input: HeldReportInput): HeldReportCard {
   const { report, question, finding, review } = input;
   const options = question?.options ?? [];
@@ -119,18 +133,21 @@ export function buildHeldReportCard(input: HeldReportInput): HeldReportCard {
   if (clean(report.checked) && !GENERIC_GAVE_UP.test(report.checked) && !found.some((l) => l.includes(clean(report.checked)))) found.push(clean(report.checked));
   if (!found.length) found.push("The audit kept no note on this report: it was closed before the audit recorded what it checked.");
 
+  const outcome = report.outcome ?? "kept";
   const lastUnclear = [...(finding?.fixNotes ?? [])].reverse().find((n) => clean(n.unclear));
-  const unclear = lastUnclear
+  const unclear = outcome !== "kept"
+    ? OKAY_ONLY[outcome]
+    : lastUnclear
     ? clean(lastUnclear.unclear)
     : finding?.gaveUp || GENERIC_GAVE_UP.test(report.checked)
       ? "No fix run could confirm a change on an official source, so the question was kept as it is. Nobody has decided whether the student is right."
       : "The audit did not settle whether the student is right.";
 
   const emailed = (what: string) => (report.hasEmail ? `Emails the student now: ${what}` : "No email: the student left no address.");
-  const later = report.hasEmail ? "No email now. The student gets the \"we fixed it\" email once the change merges." : "No email: the student left no address.";
+  const later = report.hasEmail ? "No email now. Once the change merges you are asked to okay the \"we fixed it\" email." : "No email: the student left no address.";
   const changeTo = finding?.correctAnswer?.length ? answerText(finding.correctAnswer, options) : finding?.verdict === "wrong_key" ? blind : "";
 
-  const choices: HeldChoice[] = [
+  const all: HeldChoice[] = [
     { decision: "kept", label: "Keep it as is", email: emailed("we checked it and kept the question as it is."), question: "Stays as it is." },
     { decision: "right", label: "The marked answer is right", email: emailed("the answer matches the official source, with its explanation."), question: "Stays as it is." },
     ...(question
@@ -153,9 +170,13 @@ export function buildHeldReportCard(input: HeldReportInput): HeldReportCard {
           },
         ]
       : []),
-    ...(input.fixMerged ? [{ decision: "fixed" as const, label: "Tell the student it's fixed", email: emailed("you were right, we fixed it."), question: "Already fixed: the fix has merged." }] : []),
+    ...(input.fixMerged || outcome === "fixed" ? [{ decision: "fixed" as const, label: "Tell the student it's fixed", email: emailed("you were right, we fixed it."), question: "Already fixed: the fix has merged." }] : []),
+    ...(outcome === "removed" ? [{ decision: "removed" as const, label: "Tell the student it was removed", email: emailed("we took the question out."), question: "Already gone from the bank." }] : []),
     { decision: "none", label: "Close with no email", email: "No email.", question: "Stays as it is." },
   ];
+  // The audit settled it: offer that reply first, then the ways to overrule it.
+  const offered = OFFERED[outcome];
+  const choices = offered ? offered.flatMap((d) => all.filter((c) => c.decision === d)) : all;
 
   return {
     id: report.id,
@@ -166,6 +187,7 @@ export function buildHeldReportCard(input: HeldReportInput): HeldReportCard {
     closedAt: report.at,
     lang: report.lang,
     hasEmail: report.hasEmail,
+    outcome,
     question: question?.question ?? null,
     options,
     markedAnswer: marked,

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pechem: {
+    answer:
+      "PE Chemical covers seven areas, from mass and energy balances to plant design and operation. The full exam gives you eight hours to answer 80 questions. Each practice test covers all seven areas in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+    ],
+    basedOn: "the PE Chemical exam specifications effective January 2020",
+    source: { name: "California engineering board exam schedule for 2027", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
   pebcpharm: {
     answer:
       "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",

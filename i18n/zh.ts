@@ -185,6 +185,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    peChemBalance: "Mass and energy balances",
+    peChemThermo: "Thermodynamics",
+    peChemHeat: "Heat transfer",
+    peChemReaction: "Chemical reaction engineering",
+    peChemFluids: "Fluids",
+    peChemSeparation: "Mass transfer",
+    peChemPlant: "Plant design and operation",
     pebcpCare: "Treatment selection",
     pebcpFollow: "Monitoring and interactions",
     pebcpDispense: "Dispensing and calculations",

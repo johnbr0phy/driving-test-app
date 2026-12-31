@@ -753,3 +753,4 @@ import "./pecivilco";
 import "./pecivilge";
 import "./pemdm";
 import "./pebcpharm";
+import "./pechem";

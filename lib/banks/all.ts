@@ -769,3 +769,4 @@ import "./gcppne";
 import "./iepplmet";
 import "./gcppcd";
 import "./ukpplops";
+import "./usmnn";

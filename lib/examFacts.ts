@@ -47,6 +47,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  inbcadv: {
+    answer:
+      "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Level", value: "Advanced certification, exam code 1037" },
+      { label: "Format", value: "Online, normally 100 multiple-choice questions" },
+      { label: "Time", value: "2 hours (120 minutes)" },
+      { label: "Pass mark", value: "50 out of 100 marks" },
+      { label: "Marking", value: "No negative marking" },
+      { label: "Language", value: "IIBF uses a bilingual format and offers English, Hindi and other Indian languages. Practice here is in English." },
+    ],
+    basedOn: "the IIBF BC/BF Rules and Syllabus 2026 and the Advanced exam schedule, checked 31 December 2026",
+    source: { name: "IIBF BC/BF Advanced schedule and syllabus", url: "https://www.iibf.org.in/certificate-examination-for-business-correspondents-facilitators-advanced" },
+  },
   dp300: {
     answer:
       "DP-300 is the Microsoft exam for the Azure Database Administrator Associate certification. Microsoft lists 100 minutes for the proctored exam and may include interactive tasks. You need a scaled score of at least 700 on a 1 to 1,000 scale.",

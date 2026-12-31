@@ -12658,6 +12658,20 @@
     --brand-gradient-to: 253.3 40% 96%;
   }
 
+  /* Deep burgundy for IIBF BC/BF Advanced */
+  [data-theme="inbcadv"] {
+    --brand: 339 45% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 339 40% 96%;
+    --brand-hover: 339 45% 5%;
+    --brand-dark: 339 45% 5%;
+    --brand-darker: 339 40% 4%;
+    --brand-muted: 339 30% 68%;
+    --brand-border: 339 30% 80%;
+    --brand-border-light: 339 25% 90%;
+    --brand-gradient-to: 329 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12704,6 +12718,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="inbcadv"] {
+    --brand: 339 45% 50%;
+    --brand-hover: 339 45% 42%;
+    --brand-light: 339 40% 13%;
+    --brand-gradient-to: 329 40% 11%;
+    --brand-border-light: 339 25% 24%;
+    --brand-border: 339 30% 34%;
+    --brand-muted: 339 30% 45%;
+    --brand-dark: 339 45% 65%;
+    --brand-darker: 339 40% 78%;
   }
 
   .dark [data-theme="dp300"] {

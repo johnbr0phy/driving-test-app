@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    inbcadvAccounts: "Accounts and transfers",
+    inbcadvLending: "Loans and repayment",
+    inbcadvInclusion: "BC and BF roles and financial inclusion",
+    inbcadvPayments: "Assisted and digital payments",
+    inbcadvService: "Customer service and counselling",
     dp300Platform: "Platform and migration",
     dp300Security: "Security and compliance",
     dp300Performance: "Monitoring and tuning",

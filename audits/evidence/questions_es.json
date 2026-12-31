@@ -4422,7 +4422,22 @@
           "quote": "for a period of 180 days"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "5244e5e42bdef1875f568b3bc372dfc1faad12ed53e3856ee068c83ec65dda2b",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "The Spanish stem asks about refusing a blood alcohol test 'por primera vez', the case in RSA 265-A:14, I(a)(1), whose version effective January 1, 2027 sets 9 months, matching B 'Suspensión de licencia de 9 meses'. 'Sin penalidad hasta condena' is wrong because the director suspends without waiting for a conviction, 'un año' is not a period in the section, and 'Tiempo de cárcel obligatorio' has no basis in it. I checked 'Sin una condena previa por DWI' and 'Con una condena previa por DWI, es de tres años' against I(a) and I(b), and 'Antes del 1 de enero de 2027 ... 180 días' against the superseded paragraph. All three sentences say the same as the English and the law.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "NH-023": {
       "author": "rules-2027-editor",
@@ -4442,7 +4457,22 @@
           "quote": "for a period of 2 years"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "aef63151b309abcb4d35ba7569492f089f7f708a492c9363aa908b6fd3609d36",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "'Rechazar por segunda vez' presupposes an earlier refusal, so RSA 265-A:14, I(b), effective January 1, 2027, applies and gives 3 years, the keyed 'Suspensión de tres años'. '90 días', 'un año' and 'seis meses' are not suspension periods for a repeat refusal in either version on the page. In the explanation, 'que ya rechazó una prueba, o que tiene una condena previa por DWI' keeps the statute's alternative between a prior refusal and a prior conviction, and 'la suspensión era de dos años' with the date January 1, 2027 agrees with the version it replaced. The Spanish neither adds nor drops a condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "VA-010": {
       "author": "dmv-evidence-collector-dec31",

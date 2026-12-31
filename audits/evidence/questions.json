@@ -3382,7 +3382,22 @@
           "quote": "for a period of 180 days"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "b3febae2ade7cdf1c59ea0817bcf23b06e212fc32dcc1e6ce3ef754a470031d3",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "RSA 265-A:14, I(a)(1), in the version effective January 1, 2027, says that for a first refusal with no prior DWI or aggravated DWI convictions the director shall suspend the license for a period of 9 months, so B is right. A fails because the suspension is imposed by the director under RSA 265-A:14 and 265-A:30 on the officer's report, not on conviction. C fails because the paragraph contains no one-year period. D fails because the section imposes no jail for refusing. The stem does not say there is no prior conviction, but the explanation does, and the 3-year period for that case under I(b) is not offered, so no other option competes. The explanation matches I(b) (3 years with a prior conviction) and the version effective until January 1, 2027 (180 days). The periods are quoted, not computed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "NH-023": {
       "author": "rules-2027-editor",
@@ -3402,7 +3417,22 @@
           "quote": "for a period of 2 years"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "d869661332b5643f189c0d4ebdf35f720a1cc80fd91d29ec0c9ebdfa6666a832",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "A second refusal means there is a prior refusal of consent, which RSA 265-A:14, I(b), effective January 1, 2027, lists as a trigger for a suspension of 3 years, so C is right. A (90 days), B (one year) and D (six months) match no refusal period in either version: the first-refusal figure is now 9 months and the earlier figures were 180 days and 2 years. The explanation is right that a prior DWI conviction is an alternative trigger, since I(b) joins convictions and prior refusals with 'or', and right that the superseded I(b) set 2 years until January 1, 2027. Paragraph III counts several refused tests after one arrest as one refusal, which does not disturb the ordinary meaning of a second time.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "VA-010": {
       "author": "dmv-evidence-collector-dec31",

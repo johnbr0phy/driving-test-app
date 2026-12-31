@@ -3424,7 +3424,22 @@
           "quote": "for a period of 180 days"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "fe4359cd5dee76329b69926c6468d7cedcb74871969866e42769c6e527051029",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "The Vietnamese stem 'từ chối xét nghiệm BAC lần đầu' is a first refusal under RSA 265-A:14, I(a)(1), for which the text effective January 1, 2027 sets 9 months, matching B 'Đình chỉ bằng lái 9 tháng'. 'Không phạt cho đến khi bị kết tội' is excluded because the director suspends regardless of conviction, 'một năm' because the section has no one-year period, and 'Bắt buộc ngồi tù' because it imposes no jail. I checked 'Nếu chưa từng bị kết án DWI' (never convicted) against the condition in I(a), 'đã từng bị kết án DWI ... ba năm' against I(b), and the sentence that before January 1, 2027 the period was 180 days against the superseded text. Each is accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "NH-023": {
       "author": "rules-2027-editor",
@@ -3444,7 +3459,22 @@
           "quote": "for a period of 2 years"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "504635d8ac2070bf91b8b43b7f42eca25b8b856f595b3b23aa714939b3fe3d6f",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "'Từ chối xét nghiệm BAC lần thứ hai' is a refusal by a person who already has a prior refusal, so RSA 265-A:14, I(b), as effective January 1, 2027, requires 3 years and 'Đình chỉ ba năm' is right. '90 ngày', 'một năm' and 'sáu tháng' correspond to no repeat-refusal period in the old or new text. The explanation's 'đã từng từ chối xét nghiệm, hoặc đã từng bị kết án DWI' keeps 'hoặc' (or) between the two triggers in I(b), and 'thời hạn này là hai năm' before January 1, 2027 matches the replaced version. It uses both 'xét nghiệm' and 'kiểm tra' for the test, a harmless variation in wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "VA-010": {
       "author": "dmv-evidence-collector-dec31",

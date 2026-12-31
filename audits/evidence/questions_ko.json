@@ -3424,7 +3424,22 @@
           "quote": "for a period of 180 days"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "8c96f2a92ce3c8c20b270874553bf1eabfa5cb9718a9812e450285bbcca6c19d",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "The Korean stem '처음 거부하면' is a first refusal, governed by RSA 265-A:14, I(a)(1), which from January 1, 2027 requires suspension for 9 months, matching B '9개월 면허 정지'. '유죄 판결 전까지는 처벌 없음' fails because the suspension is administrative and needs no conviction, '1년' is not a period in the section, and '의무 구금' (mandatory confinement) is not a consequence it imposes. I checked that '이전에 DWI 유죄 판결을 받은 적이 없으면' states the no-prior-conviction condition, that '있으면 3년입니다' matches I(b), and that '2027년 1월 1일 전에는 9개월이 아니라 180일' correctly means before, not on, that date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "NH-023": {
       "author": "rules-2027-editor",
@@ -3444,7 +3459,22 @@
           "quote": "for a period of 2 years"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "532e1053b3309a357aabd77dad0653cf52c642293ca73c25669c77faaabeedd9",
+        "reviewer": "dmv-reader-0101-nh",
+        "reason": "'두 번째로 거부하면' describes someone with a prior refusal of consent, for whom RSA 265-A:14, I(b), effective January 1, 2027, sets a 3-year suspension, so '3년 정지' is right. '90일', '1년' and '6개월' appear nowhere in the section as refusal periods. The explanation's '이전에 검사를 거부했거나 DWI 유죄 판결을 받은 적이 있는' uses '-거나' (or), which preserves the either-or trigger in I(b), and '3년간 정지' is the correct duration. '2027년 1월 1일 전에는 2년' accurately reports the version effective until that date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm": "36277e1d1e854ddf7ee1f879795c07334c7a92ed03e62d06b390d9a1c99c4533"
+      }
     },
     "VA-010": {
       "author": "dmv-evidence-collector-dec31",

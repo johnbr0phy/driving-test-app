@@ -395,6 +395,8 @@ def main():
     args = parser.parse_args()
     if args.action == "changed":
         from changes import gate
+        from minimum import check_new_banks
+        check_new_banks(ROOT, args.base)
         return gate(ROOT, args.base, allow_unreachable=args.allow_unreachable)
     paths = banks.discover(ROOT)
     if args.action == "next":

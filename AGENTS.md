@@ -33,6 +33,10 @@ For new questions outside the private build flow, run the [blind difficulty revi
 
 ## Question writing: rules that were broken before
 
+- **Every new exam bank needs at least 200 distinct questions**, including each state version
+  and short exam. Add more forms or drills when needed. If sources cannot support 200, defer
+  the exam. Never pad a bank with repeated questions.
+
 - **Every question has its own four options.** Never generate questions in groups that share one
   option set ("families" or "quartets", each option keyed once). `tools/check_option_reuse.py`
   fails a bank where more than 10% of questions share an exact option set.

@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pemdmDesign: "Design Decisions",
+    pemdmLoads: "Loads and Deformation",
+    pemdmStrength: "Stress and Failure",
+    pemdmJoints: "Bolts, Pins and Bonds",
+    pemdmDrives: "Power Transmission",
+    pemdmMotion: "Structures and Motion",
+    pemdmSystems: "Fluid and Control Systems",
+    pemdmProduction: "Production and Testing",
     pecivilgeSit: "Site investigation",
     pecivilgeLab: "Soil mechanics and lab tests",
     pecivilgeObs: "Field monitoring, quality and safety",

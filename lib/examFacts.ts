@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pemdm: {
+    answer:
+      "The PE Mechanical Machine Design and Materials exam covers how parts carry loads and how machines transmit power. You have 8 hours to answer 80 questions. These four shorter practice tests each use 50 single-answer questions and report a raw score.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item types" },
+      { label: "Time", value: "8 hours of testing during a 9-hour appointment" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Scheduling", value: "Computer-based testing throughout 2027" },
+      { label: "Practice score", value: "Number correct out of 50 and percent correct" },
+    ],
+    basedOn: "the PE Mechanical Machine Design and Materials outline effective October 2025 and the 2027 PE Mechanical testing schedule",
+    source: { name: "California engineering board exam schedule (PDF)", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
   pecivilge: {
     answer:
       "The PE Civil Geotechnical exam has 80 questions and eight hours of testing in a nine-hour appointment. Tigertest gives a raw score for each 50-question practice test.",

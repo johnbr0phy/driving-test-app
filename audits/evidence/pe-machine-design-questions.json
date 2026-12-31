@@ -905,18 +905,18 @@
       "author": "harder-writer-pemdm",
       "citations": [
         {
-          "claim": "The throat of an equal-leg fillet is 0.707 times the leg.",
-          "url": "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf",
-          "edition": "University of Memphis, CIVL 3131, Steel Design, Connections 7.10 and 7.11, copy fetched 2026-12-31",
-          "locator": "Fillet weld throat definition",
-          "quote": "is equal to 0.707 times the size of the weld"
+          "claim": "The throat of an equal-leg fillet is 0.707 times the leg, which here equals the sheet thickness in the manual's lap weld.",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf",
+          "edition": "FAA AC 43.13-1B, Change 1, copy fetched 2026-12-31",
+          "locator": "Paragraph 4-83, lap welds",
+          "quote": "The weld throat of the fillet weld is considered the plane 45 degrees to the surface plane of the sheet being welded and is equal to 0.707 times the thickness of the sheet stock."
         },
         {
-          "claim": "Weld stress is load divided by throat area.",
-          "url": "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf",
-          "edition": "University of Memphis, CIVL 3131, Steel Design, Connections 7.10 and 7.11, copy fetched 2026-12-31",
-          "locator": "Fillet weld critical shearing stress",
-          "quote": "For a given length of weld L subjected to a load of P, the critical shearing stress is"
+          "claim": "Weld strength is throat times length times shear strength, so stress is load divided by throat area.",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf",
+          "edition": "FAA AC 43.13-1B, Change 1, copy fetched 2026-12-31",
+          "locator": "Paragraph 4-83, lap weld strength equation",
+          "quote": "PWS = 0.707xtx1xFwsu"
         },
         {
           "claim": "Peak bending stress is moment divided by section modulus I/c.",
@@ -976,22 +976,22 @@
           "target": "explanation"
         }
       ],
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf": "8dc99dd41334381b287ae02d03dc29928d9eacb1035b67aa24c5a0525324ee73",
+        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
+        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011"
+      },
       "review": {
-        "revision": "e00edd292caf3561d05ab717de18846996feebc40e956d0a6d607080c575c469",
+        "revision": "783c1109111b7ed4b32bf30c82c066fc9b7937f1360d9e15d5ee0dbbb084e72f",
         "reviewer": "harder-reader-pemdm",
-        "reason": "Line loads 0.75 and 2.81 kip/in combine to 2.91, over a 0.221 in throat gives 13.2 ksi. The stem fixes the line method and vector sum. 16.1 adds directly, 3.4 is direct only, 9.3 uses the leg. Throat and section modulus passages support it.",
+        "reason": "Read AC 43.13-1B paragraph 4-83 in context: a 45 degree lap fillet as thick as the sheet has leg t, so throat is 0.707 x leg, and strength = 0.707 t l Fwsu inverts to stress = load/(throat x length). Line loads 0.75 and 2.81 kip/in combine to 2.91 over a 0.221 in throat, 13.2 ksi. The stem fixes the line method and vector sum. 16.1 adds directly, 3.4 is direct shear only, 9.3 uses the leg.",
         "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
         "alternatives": true,
         "explanation": true
-      },
-      "verified_on": "2026-12-31",
-      "documents": {
-        "https://www.ce.memphis.edu/3131/notes/pdfs/Chapter_7.11_connections.pdf": "31df6eb8a41b49842b70dabe9f4c3090077d82992b7d2291d5eabf889fd6cf16",
-        "https://mechref.engr.illinois.edu/sol/bending.html": "809c13ca910d890cbd56d70180bd3e9ccf9f3823454a279767f13c6b9f5136ad",
-        "https://mechref.engr.illinois.edu/sol/FormulaSheet.pdf": "38ff93e4074a8a0b39cc4338d53bde6d3be298f03fec7d666e70a57ebf2a0011"
       }
     },
     "PEMDM-DRV-008": {

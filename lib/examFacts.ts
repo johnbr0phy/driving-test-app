@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pcse: {
+    answer:
+      "The standard Google Cloud Professional Cloud Security Engineer exam has 50 to 60 multiple-choice questions. You have two hours and can take the exam online or at a test center with a proctor. Google reports pass or fail for the whole exam.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the standard Google Cloud certification page, its English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Security Engineer", url: "https://cloud.google.com/learn/certification/cloud-security-engineer" },
+  },
   az140: {
     answer:
       "AZ-140 is the exam for the Microsoft Azure Virtual Desktop Specialty certification. Microsoft lists 100 minutes for the proctored exam, which may include interactive tasks. Passing requires a scaled score of at least 700.",

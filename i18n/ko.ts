@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pcseAccess: "Identity and access controls",
+    pcseNetwork: "Communications and network boundaries",
+    pcseData: "Data protection and AI security",
+    pcseOperations: "Security operations",
+    pcseCompliance: "Compliance controls",
     az140Network: "Network paths and session connectivity",
     az140Storage: "Profile storage design and permissions",
     az140Design: "Pool design, licensing and capacity",

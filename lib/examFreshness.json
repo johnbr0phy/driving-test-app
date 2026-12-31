@@ -2188,6 +2188,22 @@
       "source": "https://learn.microsoft.com/en-us/azure/virtual-desktop/teams-on-avd",
       "what": "Classic Teams is scheduled to stop working in VDI environments.",
       "action": "Confirm the current Teams installation and media optimization requirements. Retain only supported new Teams scenarios."
+    },
+    {
+      "exam": "pcse",
+      "date": "2027-01-05",
+      "kind": "review",
+      "what": "Cloud DNS changes CNAME resolution and responses to ANY queries.",
+      "action": "Recheck the DNS policy cases and maintain the exclusion of version-specific behavior.",
+      "source": "https://docs.cloud.google.com/dns/docs/release-notes"
+    },
+    {
+      "exam": "pcse",
+      "date": "2027-01-15",
+      "kind": "review",
+      "what": "Google plans to promote Model Armor v4 to Stable in most regions by this date.",
+      "action": "Confirm the logging and data handling guidance still applies across versions.",
+      "source": "https://docs.cloud.google.com/model-armor/release-notes"
     }
   ]
 }

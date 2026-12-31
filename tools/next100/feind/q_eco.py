@@ -1,11 +1,9 @@
 Q = [
-    (
-        "What effective annual rate corresponds to 12% nominal interest compounded quarterly?",
-        "12.55%",
-        ["12.36%", "12.68%", "12.00%"],
-        "Each quarter earns 12%/4 = 3%. Compounding four times gives 1.03⁴ - 1 = 12.55% after rounding.",
-        "F029 ECO pp. 9-10 Compounding",
-    ),
+    ("Loan A charges 8% nominal compounded quarterly. B charges 8.18% effective annually. Which rate is lower and by approximately how much?",
+     "B by 6 basis points",
+     ["A by 6 basis points", "B by 18 basis points", "A by 18 basis points"],
+     "Loan A costs 1.02⁴ − 1 = 8.2432% per year. B costs 0.0632 percentage points less, about six basis points.",
+     "F029 ECO pp. 9-10 Compounding"),
     (
         "Which year-end payment recovers a present investment P over four years at 8% annually?",
         "0.08P/(1-1.08⁻⁴)",

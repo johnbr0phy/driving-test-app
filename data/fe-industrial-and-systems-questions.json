@@ -396,14 +396,14 @@
     "state": "ALL",
     "questionId": "FEIND-ECO-001",
     "category": "feindEconomics",
-    "question": "What effective annual rate corresponds to 12% nominal interest compounded quarterly?",
-    "optionA": "12.55%",
-    "optionB": "12.36%",
-    "optionC": "12.68%",
-    "optionD": "12.00%",
+    "question": "Loan A charges 8% nominal compounded quarterly. B charges 8.18% effective annually. Which rate is lower and by approximately how much?",
+    "optionA": "B by 6 basis points",
+    "optionB": "A by 6 basis points",
+    "optionC": "B by 18 basis points",
+    "optionD": "A by 18 basis points",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Each quarter earns 12%/4 = 3%. Compounding four times gives 1.03⁴ - 1 = 12.55% after rounding."
+    "explanation": "Loan A costs 1.02⁴ − 1 = 8.2432% per year. B costs 0.0632 percentage points less, about six basis points."
   },
   {
     "type": "FEIND",

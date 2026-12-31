@@ -1,0 +1,252 @@
+{
+  "id": "pebcpharm",
+  "stateCode": "PEBCPHARM",
+  "idBase": 7928500,
+  "slug": "/pebc-pharmacist",
+  "landingPath": "/pebc-pharmacist-practice-test",
+  "bankFile": "data/pebc-pharmacist-questions.json",
+  "sourcesDir": "tools/next100/pebcpharm",
+  "name": "PEBC Pharmacist Part I Practice Test",
+  "shortName": "PEBC Pharmacist",
+  "examLabel": "PEBC Pharmacist Part I",
+  "fullName": "PEBC Pharmacist Qualifying Examination Part I (MCQ)",
+  "questionIdPrefix": "PEBCP-",
+  "icon": "pill",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "PEBC pharmacist blueprint effective May 2026. The six Part I weights of about 50%, 20%, 11%, 4%, 3% and 12% give 25, 10, 5, 2, 2 and 6 per 50 by largest remainder with the tie going to stewardship. Clinical care splits into 13 treatment and 12 monitoring questions. Four independent English practice tests use raw scores. The official sitting uses individual forms, linked cases and pretest items.",
+  "categories": [
+    {
+      "key": "pebcpCare",
+      "label": "Treatment selection",
+      "perTest": 13,
+      "segment": "CLI"
+    },
+    {
+      "key": "pebcpFollow",
+      "label": "Monitoring and interactions",
+      "perTest": 12,
+      "segment": "MON"
+    },
+    {
+      "key": "pebcpDispense",
+      "label": "Dispensing and calculations",
+      "perTest": 10,
+      "segment": "DSP"
+    },
+    {
+      "key": "pebcpEvidence",
+      "label": "Interpreting evidence",
+      "perTest": 5,
+      "segment": "EVI"
+    },
+    {
+      "key": "pebcpTeam",
+      "label": "Communication and teamwork",
+      "perTest": 2,
+      "segment": "COM"
+    },
+    {
+      "key": "pebcpPublic",
+      "label": "Prevention and stewardship",
+      "perTest": 2,
+      "segment": "PUB"
+    },
+    {
+      "key": "pebcpPractice",
+      "label": "Professional practice and safety",
+      "perTest": 6,
+      "segment": "PRO"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Treatment Selection",
+      "categories": [
+        "pebcpCare"
+      ]
+    },
+    {
+      "name": "Monitoring and Interactions",
+      "categories": [
+        "pebcpFollow"
+      ]
+    },
+    {
+      "name": "Dispensing and Evidence",
+      "categories": [
+        "pebcpDispense",
+        "pebcpEvidence"
+      ]
+    },
+    {
+      "name": "Teamwork and Professional Practice",
+      "categories": [
+        "pebcpTeam",
+        "pebcpPublic",
+        "pebcpPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your pharmacist practice and review missed questions",
+    "trainingSub": "Choose a set to practise treatment choices, follow-up, dispensing or professional duties. Missed questions return for another try.",
+    "testsHeading": "Four 50-question pharmacist practice tests",
+    "heroSubs": [
+      "Start with a patient case in Treatment Selection.",
+      "Review monitoring plans and drug interactions.",
+      "Check doses and interpret treatment effects.",
+      "Try a mixed test across all six areas.",
+      "Revisit the questions you missed."
+    ],
+    "sourceLine": "Independent practice based on the PEBC pharmacist Part I blueprint, Canadian clinical guidelines and federal rules. Provincial requirements vary."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 341,
+    "saturation": 60,
+    "lightness": 8,
+    "comment": "Dark burgundy for pharmacist practice"
+  },
+  "mascot": "ptcb",
+  "catalog": {
+    "blurb": "Practise PEBC Pharmacist Part I with patient cases, dose calculations and treatment decisions.",
+    "org": "Pharmacy Examining Board of Canada",
+    "group": "Canada healthcare and first aid",
+    "aliases": "pebc pharmacist part i pebc pharmacist part 1 pebc pharmacist mcq pebc pharmacist qualifying examination bepc pharmacien qcm",
+    "searchCases": [
+      [
+        "PEBC pharmacist",
+        "CA"
+      ],
+      [
+        "PEBC pharmacist Part I",
+        "CA"
+      ],
+      [
+        "PEBC pharmacist MCQ",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a pharmacy degree program",
+  "facts": {
+    "answer": "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "150 scored and 50 unscored pretest questions"
+      },
+      {
+        "label": "Time",
+        "value": "260 minutes of testing. The full sitting lasts 4 hours and 30 minutes."
+      },
+      {
+        "label": "Result",
+        "value": "Pass or fail. The number of correct answers needed varies by form."
+      }
+    ],
+    "basedOn": "the PEBC pharmacist blueprint, candidate information and scoring guidance, checked December 2026",
+    "source": {
+      "name": "PEBC Pharmacist Qualifying Examination Part I",
+      "url": "https://pebc.ca/pharmacists/qualifying-examination/about-the-examination/part-1/"
+    }
+  },
+  "landing": {
+    "title": "Free PEBC Pharmacist Part I Practice Test 2027",
+    "metaDescription": "Prepare for PEBC Pharmacist Part I with 200 original questions on treatment choices, drug interactions and calculations. Free to start.",
+    "description": "Work through 200 original English questions for the Canadian Pharmacist Qualifying Examination Part I. Each short test covers all six areas, with half the questions devoted to clinical care.",
+    "keywords": "PEBC pharmacist practice test, PEBC pharmacist MCQ, Pharmacist Qualifying Examination Part I Canada, PEBC pharmacist exam 2027",
+    "currency": "CAD",
+    "subtitle": "Choose treatments, check doses and plan follow-up care in 200 original questions for Canadian pharmacists. Free to start, no account needed.",
+    "featureList": [
+      "Four practice tests of 50 questions each",
+      "Patient cases and pharmacy calculations",
+      "All six pharmacist Part I competency areas",
+      "Explanations for every answer",
+      "Topic practice that repeats missed questions"
+    ],
+    "howTrain": "Choose a topic set and work through the patient details before you answer. Read the explanation and try the questions you missed again.",
+    "howTest": "Take a mixed test of 50 questions. Use your score and missed questions to choose a topic for your next study session.",
+    "blueprintHeading": "What does the pharmacist MCQ cover?",
+    "blueprintIntro": "The PEBC blueprint gives an approximate weight to each of six areas. In each practice test, 25 questions cover clinical care and 10 cover dispensing and calculations. The other 15 cover evidence, communication, stewardship and professional practice.",
+    "contentAreas": [
+      {
+        "name": "Clinical care",
+        "weight": "50%"
+      },
+      {
+        "name": "Distribution",
+        "weight": "20%"
+      },
+      {
+        "name": "Knowledge and expertise",
+        "weight": "11%"
+      },
+      {
+        "name": "Communication and collaboration",
+        "weight": "4%"
+      },
+      {
+        "name": "Leadership and stewardship",
+        "weight": "3%"
+      },
+      {
+        "name": "Professionalism",
+        "weight": "12%"
+      }
+    ],
+    "studyHeading": "How to study for pharmacist Part I",
+    "studyTips": [
+      {
+        "title": "Find the detail that changes treatment",
+        "body": "Read the indication, current medicines and kidney function together. Decide which detail changes the choice of drug or dose."
+      },
+      {
+        "title": "Work out the dose with units",
+        "body": "Write down the required dose and the available concentration. Check whether the order gives a daily amount or a single dose."
+      },
+      {
+        "title": "Choose a follow-up measure",
+        "body": "When a medicine changes, identify what to measure, when to measure it and which finding calls for action."
+      },
+      {
+        "title": "Compare benefits over the same period",
+        "body": "When reading trial results, check the outcome and time frame before comparing absolute and relative risks."
+      }
+    ],
+    "faqHeading": "PEBC Pharmacist Part I questions",
+    "faqs": [
+      {
+        "q": "Which PEBC exam does this cover?",
+        "a": "These questions cover the multiple-choice part of the Canadian pharmacist qualifying exam. Part II is a separate clinical exam called the OSCE. Pharmacy technicians take a different examination."
+      },
+      {
+        "q": "How long is the real pharmacist MCQ?",
+        "a": "PEBC allows 260 minutes for 200 questions in one section. The full sitting lasts four hours and 30 minutes. Each Tigertest practice test has 50 questions."
+      },
+      {
+        "q": "How does the real exam differ from practice?",
+        "a": "PEBC assembles a form for each candidate, with standalone questions and groups of questions about a shared case. Of the 200 questions, 150 count toward the result. On Tigertest, each question stands alone and counts toward your score."
+      },
+      {
+        "q": "What percentage do I need to pass?",
+        "a": "PEBC adjusts the number of correct answers needed to account for differences in difficulty. Your practice result shows how many you answered correctly out of 50. It cannot predict your PEBC result."
+      },
+      {
+        "q": "Are these official PEBC questions?",
+        "a": "Tigertest writes original English practice questions using Canadian guidance and pharmacy standards. Tigertest is independent of PEBC. The official exam is available in English and French."
+      },
+      {
+        "q": "What can I try for free?",
+        "a": "Start training and take the first practice test without an account. Premium unlocks the other sets and tests."
+      }
+    ],
+    "ctaHeading": "Practise for pharmacist Part I",
+    "ctaText": "Choose a topic or try a 50-question test.",
+    "teachClass": "a pharmacy degree program",
+    "teachWhat": "pharmacy students"
+  }
+}

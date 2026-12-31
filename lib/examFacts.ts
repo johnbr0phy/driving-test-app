@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pebcpharm: {
+    answer:
+      "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",
+    rows: [
+      { label: "Questions", value: "150 scored and 50 unscored pretest questions" },
+      { label: "Time", value: "260 minutes of testing. The full sitting lasts 4 hours and 30 minutes." },
+      { label: "Result", value: "Pass or fail. The number of correct answers needed varies by form." },
+    ],
+    basedOn: "the PEBC pharmacist blueprint, candidate information and scoring guidance, checked December 2026",
+    source: { name: "PEBC Pharmacist Qualifying Examination Part I", url: "https://pebc.ca/pharmacists/qualifying-examination/about-the-examination/part-1/" },
+  },
   pemdm: {
     answer:
       "The PE Mechanical Machine Design and Materials exam covers how parts carry loads and how machines transmit power. You have 8 hours to answer 80 questions. These four shorter practice tests each use 50 single-answer questions and report a raw score.",

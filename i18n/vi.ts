@@ -183,6 +183,13 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pebcpCare: "Treatment selection",
+    pebcpFollow: "Monitoring and interactions",
+    pebcpDispense: "Dispensing and calculations",
+    pebcpEvidence: "Interpreting evidence",
+    pebcpTeam: "Communication and teamwork",
+    pebcpPublic: "Prevention and stewardship",
+    pebcpPractice: "Professional practice and safety",
     pemdmDesign: "Design Decisions",
     pemdmLoads: "Loads and Deformation",
     pemdmStrength: "Stress and Failure",

@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    az700Core: "Core Networking Infrastructure",
+    az700Connectivity: "Connectivity Services",
+    az700Delivery: "Application Delivery",
+    az700Private: "Private Access to Azure Services",
+    az700Security: "Network Security",
     inamlFramework: "Money Laundering & Global Standards",
     inamlReporting: "FIU Reporting & Bank Controls",
     inamlIdentity: "Individual Accounts & Digital KYC",

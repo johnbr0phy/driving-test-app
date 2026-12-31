@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  az700: { title: "AZ-700 Azure Network Engineer", description: "Practice Azure network design and troubleshooting with four 50-question tests and explanations." },
   warst: { title: "WA Skipper's Ticket", description: "Practise WA boating theory with 40 questions and a pass mark of 34." },
   soafm: { title: "SOA Exam FM", description: "Work through 30 financial mathematics questions on interest, annuities, loans, bonds and portfolios." },
   ukmott: { title: "MOT Tester Annual Assessment Group B", description: "Practise for the 2026/27 Group B assessment with four 30-question tests and explanations of each inspection decision." },

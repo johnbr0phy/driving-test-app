@@ -47,6 +47,55 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pebcpharm: {
+    answer:
+      "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",
+    rows: [
+      { label: "Questions", value: "150 scored and 50 unscored pretest questions" },
+      { label: "Time", value: "260 minutes of testing. The full sitting lasts 4 hours and 30 minutes." },
+      { label: "Result", value: "Pass or fail. The number of correct answers needed varies by form." },
+    ],
+    basedOn: "the PEBC pharmacist blueprint, candidate information and scoring guidance, checked December 2026",
+    source: { name: "PEBC Pharmacist Qualifying Examination Part I", url: "https://pebc.ca/pharmacists/qualifying-examination/about-the-examination/part-1/" },
+  },
+  pemdm: {
+    answer:
+      "The PE Mechanical Machine Design and Materials exam covers how parts carry loads and how machines transmit power. You have 8 hours to answer 80 questions. These four shorter practice tests each use 50 single-answer questions and report a raw score.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item types" },
+      { label: "Time", value: "8 hours of testing during a 9-hour appointment" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Scheduling", value: "Computer-based testing throughout 2027" },
+      { label: "Practice score", value: "Number correct out of 50 and percent correct" },
+    ],
+    basedOn: "the PE Mechanical Machine Design and Materials outline effective October 2025 and the 2027 PE Mechanical testing schedule",
+    source: { name: "California engineering board exam schedule (PDF)", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
+  pecivilge: {
+    answer:
+      "The PE Civil Geotechnical exam has 80 questions and eight hours of testing in a nine-hour appointment. Tigertest gives a raw score for each 50-question practice test.",
+    rows: [
+      { label: "Discipline", value: "Civil Geotechnical" },
+      { label: "Exam questions", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Practice", value: "4 tests of 50 questions" },
+    ],
+    basedOn: "the Virginia Department of Transportation exam guides and the Washington licensing board's April 2027 reference notice. The California board explains the national exam's role in civil engineering licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
+  pecivilco: {
+    answer:
+      "PE Civil Construction covers the decisions engineers make when planning and building a project. The exam has 80 questions and eight hours of testing. Each shorter practice test covers eleven topics in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item formats" },
+      { label: "Testing time", value: "8 hours within a 9-hour appointment" },
+      { label: "Reference update", value: "A new list of design standards applies in April 2027. The topic outline stays the same." },
+      { label: "Results", value: "The exam reports pass or fail. Practice reports the number correct." },
+    ],
+    basedOn: "the April 2024 PE Civil Construction outline and the April 2027 reference update",
+    source: { name: "Virginia Department of Transportation PE exam guide", url: "https://library.vdot.virginia.gov/examguide27/strategies" },
+  },
   pebctech: {
     answer:
       "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",

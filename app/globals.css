@@ -12504,6 +12504,62 @@
     --brand-gradient-to: 79 40% 96%;
   }
 
+  /* PE Civil Construction in warm charcoal */
+  [data-theme="pecivilco"] {
+    --brand: 27 5% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 27 40% 96%;
+    --brand-hover: 27 5% 8%;
+    --brand-dark: 27 5% 6%;
+    --brand-darker: 27 0% 4%;
+    --brand-muted: 27 30% 68%;
+    --brand-border: 27 30% 80%;
+    --brand-border-light: 27 25% 90%;
+    --brand-gradient-to: 17 40% 96%;
+  }
+
+  /* PE Civil Geotechnical in slate */
+  [data-theme="pecivilge"] {
+    --brand: 336 5% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 336 40% 96%;
+    --brand-hover: 336 5% 10%;
+    --brand-dark: 336 5% 8%;
+    --brand-darker: 336 0% 5%;
+    --brand-muted: 336 30% 68%;
+    --brand-border: 336 30% 80%;
+    --brand-border-light: 336 25% 90%;
+    --brand-gradient-to: 326 40% 96%;
+  }
+
+  /* Dark violet for Machine Design */
+  [data-theme="pemdm"] {
+    --brand: 276 35% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 276 40% 96%;
+    --brand-hover: 276 35% 5%;
+    --brand-dark: 276 35% 5%;
+    --brand-darker: 276 30% 4%;
+    --brand-muted: 276 30% 68%;
+    --brand-border: 276 30% 80%;
+    --brand-border-light: 276 25% 90%;
+    --brand-gradient-to: 266 40% 96%;
+  }
+
+  /* Dark burgundy for pharmacist practice */
+  [data-theme="pebcpharm"] {
+    --brand: 341 60% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 341 40% 96%;
+    --brand-hover: 341 60% 5%;
+    --brand-dark: 341 60% 5%;
+    --brand-darker: 341 55% 4%;
+    --brand-muted: 341 30% 68%;
+    --brand-border: 341 30% 80%;
+    --brand-border-light: 341 25% 90%;
+    --brand-gradient-to: 331 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12550,6 +12606,54 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pebcpharm"] {
+    --brand: 341 60% 50%;
+    --brand-hover: 341 60% 42%;
+    --brand-light: 341 40% 13%;
+    --brand-gradient-to: 331 40% 11%;
+    --brand-border-light: 341 25% 24%;
+    --brand-border: 341 30% 34%;
+    --brand-muted: 341 30% 45%;
+    --brand-dark: 341 60% 65%;
+    --brand-darker: 341 55% 78%;
+  }
+
+  .dark [data-theme="pemdm"] {
+    --brand: 276 35% 50%;
+    --brand-hover: 276 35% 42%;
+    --brand-light: 276 40% 13%;
+    --brand-gradient-to: 266 40% 11%;
+    --brand-border-light: 276 25% 24%;
+    --brand-border: 276 30% 34%;
+    --brand-muted: 276 30% 45%;
+    --brand-dark: 276 35% 65%;
+    --brand-darker: 276 30% 78%;
+  }
+
+  .dark [data-theme="pecivilge"] {
+    --brand: 336 5% 47%;
+    --brand-hover: 336 5% 39%;
+    --brand-light: 336 40% 13%;
+    --brand-gradient-to: 326 40% 11%;
+    --brand-border-light: 336 25% 24%;
+    --brand-border: 336 30% 34%;
+    --brand-muted: 336 30% 45%;
+    --brand-dark: 336 5% 65%;
+    --brand-darker: 336 0% 78%;
+  }
+
+  .dark [data-theme="pecivilco"] {
+    --brand: 27 5% 45.7%;
+    --brand-hover: 27 5% 37.7%;
+    --brand-light: 27 40% 13%;
+    --brand-gradient-to: 17 40% 11%;
+    --brand-border-light: 27 25% 24%;
+    --brand-border: 27 30% 34%;
+    --brand-muted: 27 30% 45%;
+    --brand-dark: 27 5% 65%;
+    --brand-darker: 27 0% 78%;
   }
 
   .dark [data-theme="pebctech"] {

@@ -1,0 +1,264 @@
+{
+  "id": "pemdm",
+  "stateCode": "PEMDM",
+  "idBase": 1833400,
+  "slug": "/pe-mechanical-machine-design",
+  "landingPath": "/pe-mechanical-machine-design-practice-test",
+  "bankFile": "data/pe-machine-design-questions.json",
+  "sourcesDir": "tools/next100/pemdm",
+  "name": "PE Mechanical Machine Design and Materials Practice Test",
+  "shortName": "PE Machine Design",
+  "examLabel": "PE Mechanical Machine Design and Materials exam",
+  "fullName": "Principles and Practice of Engineering exam in Mechanical Engineering, Machine Design and Materials",
+  "questionIdPrefix": "PEMDM-",
+  "icon": "calculator",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "US PE Mechanical, Machine Design and Materials. Practice allocation for the outline in effect since October 2025 uses the normalized midpoints of the six ranges, rounded by largest remainder. Allocate 8, 12, 7, 6, 11 and 6 questions. Split strength into 5 for loads and 7 for stresses, and components into 6 for motion and 5 for systems. Each practice test uses 50 single-answer problems in SI and US customary units and gives a raw score only. The official exam has 80 questions with 8 hours to answer and includes alternative item types.",
+  "categories": [
+    {
+      "key": "pemdmDesign",
+      "label": "Design Decisions",
+      "perTest": 8,
+      "segment": "BAS"
+    },
+    {
+      "key": "pemdmLoads",
+      "label": "Loads and Deformation",
+      "perTest": 5,
+      "segment": "LOD"
+    },
+    {
+      "key": "pemdmStrength",
+      "label": "Stress and Failure",
+      "perTest": 7,
+      "segment": "STR"
+    },
+    {
+      "key": "pemdmJoints",
+      "label": "Bolts, Pins and Bonds",
+      "perTest": 7,
+      "segment": "JNT"
+    },
+    {
+      "key": "pemdmDrives",
+      "label": "Power Transmission",
+      "perTest": 6,
+      "segment": "DRV"
+    },
+    {
+      "key": "pemdmMotion",
+      "label": "Structures and Motion",
+      "perTest": 6,
+      "segment": "MOT"
+    },
+    {
+      "key": "pemdmSystems",
+      "label": "Fluid and Control Systems",
+      "perTest": 5,
+      "segment": "SYS"
+    },
+    {
+      "key": "pemdmProduction",
+      "label": "Production and Testing",
+      "perTest": 6,
+      "segment": "FAB"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Materials & Loads",
+      "categories": [
+        "pemdmDesign",
+        "pemdmLoads"
+      ]
+    },
+    {
+      "name": "Stress & Connections",
+      "categories": [
+        "pemdmStrength",
+        "pemdmJoints"
+      ]
+    },
+    {
+      "name": "Drives & Motion",
+      "categories": [
+        "pemdmDrives",
+        "pemdmMotion"
+      ]
+    },
+    {
+      "name": "Systems & Production",
+      "categories": [
+        "pemdmSystems",
+        "pemdmProduction"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your machine design practice and review the problems you missed",
+    "trainingSub": "Practice in four sets. Work from material selection to machine performance, then try missed problems again.",
+    "testsHeading": "Four 50-question tests with scores by topic",
+    "heroSubs": [
+      "Start with Materials & Loads.",
+      "Check a shaft or a joint under load.",
+      "Work through a mixed test.",
+      "Review each step of the calculation.",
+      "Try missed problems again."
+    ],
+    "sourceLine": "Independent practice for the PE Mechanical Machine Design and Materials exam. Technical references include the University of Illinois, NIST and the US Department of Energy."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 276,
+    "saturation": 35,
+    "lightness": 8,
+    "comment": "Dark violet for Machine Design"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Size shafts, check bolted joints and compare drives for the PE Mechanical Machine Design and Materials exam.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "pe mechanical machine design and materials pe mdm mechanical pe machine design pe mechanical mdm ncees pe mdm pemdm",
+    "searchCases": [
+      [
+        "pe mdm",
+        "US"
+      ],
+      [
+        "PE Mechanical Machine Design and Materials",
+        "US"
+      ],
+      [
+        "pe mechanical mdm",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The PE Mechanical Machine Design and Materials exam covers how parts carry loads and how machines transmit power. You have 8 hours to answer 80 questions. These four shorter practice tests each use 50 single-answer questions and report a raw score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80, with multiple choice and other item types"
+      },
+      {
+        "label": "Time",
+        "value": "8 hours of testing during a 9-hour appointment"
+      },
+      {
+        "label": "Units",
+        "value": "SI and US customary units"
+      },
+      {
+        "label": "Scheduling",
+        "value": "Computer-based testing throughout 2027"
+      },
+      {
+        "label": "Practice score",
+        "value": "Number correct out of 50 and percent correct"
+      }
+    ],
+    "basedOn": "the PE Mechanical Machine Design and Materials outline effective October 2025 and the 2027 PE Mechanical testing schedule",
+    "source": {
+      "name": "California engineering board exam schedule (PDF)",
+      "url": "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free PE Mechanical Machine Design and Materials Practice Test 2027",
+    "metaDescription": "Practice for the PE Mechanical Machine Design and Materials exam with 200 original problems on stress, fasteners, drives and more. Free to start.",
+    "description": "Choose a material, check a shaft under combined loads or find the torque at a gearbox output. Four short tests mix SI and US customary units. Review the reasoning and calculations after each problem.",
+    "keywords": "PE Mechanical Machine Design and Materials practice test, PE MDM, NCEES mechanical PE, machine design questions, materials engineering",
+    "currency": "USD",
+    "subtitle": "Work through 200 original questions on loads, joints and machine performance. Free to start, no account needed.",
+    "featureList": [
+      "200 original machine design and materials problems",
+      "Four 50-question practice tests",
+      "Four training sets with eight categories",
+      "SI and US customary calculations",
+      "Worked explanations and a review of missed questions"
+    ],
+    "howTrain": "Choose a topic, sketch the forces and solve for the missing value. Check your steps against the explanation.",
+    "howTest": "Answer 50 questions across six areas. Review your raw score by topic and try the problems you missed again.",
+    "blueprintHeading": "How each practice test divides the 50 questions",
+    "blueprintIntro": "Each test covers six areas. We use the midpoint of each range in the PE Mechanical outline to estimate the share of practice questions for that area.",
+    "contentAreas": [
+      {
+        "name": "Design choices and engineering practice",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Strength and deformation",
+        "weight": "12 of 50"
+      },
+      {
+        "name": "Joints and connections",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Power transmission",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Machine components and systems",
+        "weight": "11 of 50"
+      },
+      {
+        "name": "Manufacturing and analysis",
+        "weight": "6 of 50"
+      }
+    ],
+    "studyHeading": "How to check a machine design calculation",
+    "studyTips": [
+      {
+        "title": "Isolate the part",
+        "body": "Draw the free body before you choose a formula. Include each reaction and mark the distance from its line of action to your moment center."
+      },
+      {
+        "title": "Choose the critical section",
+        "body": "Look for a change in diameter, a hole or a large moment. Check which loads act together at the same point."
+      },
+      {
+        "title": "Trace the drive",
+        "body": "Write the speed and torque beside each shaft. Keep track of which gear drives the next and where the drive loses power."
+      },
+      {
+        "title": "Keep the units visible",
+        "body": "Pair a force in pounds with a length in inches for a moment in pound-inches. Convert to pound-feet before using a formula that calls for feet."
+      }
+    ],
+    "faqHeading": "Questions about PE Mechanical Machine Design and Materials",
+    "faqs": [
+      {
+        "q": "How long is the PE Mechanical Machine Design and Materials exam?",
+        "a": "Your appointment lasts 9 hours. You have 8 hours for 80 questions, an average of 6 minutes per question."
+      },
+      {
+        "q": "Which units should I practice?",
+        "a": "Practice both SI and US customary units. Keep length, force and stress units consistent through each calculation."
+      },
+      {
+        "q": "What does the practice score tell me?",
+        "a": "It shows the number and percentage of questions you answered correctly. Tigertest does not predict your official pass or fail result."
+      },
+      {
+        "q": "How close is this to the official exam?",
+        "a": "These independent tests are shorter and use one correct answer per question. The official exam includes other response formats. This practice does not reproduce the testing software or the electronic reference."
+      },
+      {
+        "q": "Does this cover the other Mechanical PE exams?",
+        "a": "This practice targets machine design and materials. HVAC and refrigeration and thermal and fluid systems have separate exam outlines."
+      },
+      {
+        "q": "Can I try a test for free?",
+        "a": "You can take the first practice test free without an account. Premium unlocks the rest of the practice and full statistics."
+      }
+    ],
+    "ctaHeading": "Try a machine design problem",
+    "ctaText": "Start free and compare your calculation with the worked explanation."
+  }
+}

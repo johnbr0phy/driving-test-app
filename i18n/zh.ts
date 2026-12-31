@@ -185,6 +185,16 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pecivilgeSit: "Site investigation",
+    pecivilgeLab: "Soil mechanics and lab tests",
+    pecivilgeObs: "Field monitoring, quality and safety",
+    pecivilgeDyn: "Earthquake effects",
+    pecivilgeEar: "Earthworks, ground treatment and pavement",
+    pecivilgeSee: "Groundwater and seepage",
+    pecivilgePrb: "Difficult soils and rock",
+    pecivilgeRet: "Retaining structures",
+    pecivilgeShl: "Shallow foundations",
+    pecivilgeDep: "Deep foundations",
     peBuildSoils: "Soils and earth structures",
     peBuildLayout: "Construction layout",
     peBuildMaterials: "Construction materials",

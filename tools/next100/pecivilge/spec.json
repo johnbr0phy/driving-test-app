@@ -1,0 +1,298 @@
+{
+  "id": "pecivilge",
+  "stateCode": "PECIVILGE",
+  "idBase": 7822900,
+  "slug": "/pe-civil-geotechnical",
+  "landingPath": "/pe-civil-geotechnical-practice-test",
+  "bankFile": "data/pe-civil-geotechnical-questions.json",
+  "sourcesDir": "tools/next100/pecivilge",
+  "questionIdPrefix": "PECIVILGE-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "categories": [
+    {
+      "key": "pecivilgeSit",
+      "segment": "SIT",
+      "label": "Site investigation",
+      "perTest": 6
+    },
+    {
+      "key": "pecivilgeLab",
+      "segment": "LAB",
+      "label": "Soil mechanics and lab tests",
+      "perTest": 6
+    },
+    {
+      "key": "pecivilgeObs",
+      "segment": "OBS",
+      "label": "Field monitoring, quality and safety",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilgeDyn",
+      "segment": "DYN",
+      "label": "Earthquake effects",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilgeEar",
+      "segment": "EAR",
+      "label": "Earthworks, ground treatment and pavement",
+      "perTest": 6
+    },
+    {
+      "key": "pecivilgeSee",
+      "segment": "SEE",
+      "label": "Groundwater and seepage",
+      "perTest": 3
+    },
+    {
+      "key": "pecivilgePrb",
+      "segment": "PRB",
+      "label": "Difficult soils and rock",
+      "perTest": 3
+    },
+    {
+      "key": "pecivilgeRet",
+      "segment": "RET",
+      "label": "Retaining structures",
+      "perTest": 7
+    },
+    {
+      "key": "pecivilgeShl",
+      "segment": "SHL",
+      "label": "Shallow foundations",
+      "perTest": 4
+    },
+    {
+      "key": "pecivilgeDep",
+      "segment": "DEP",
+      "label": "Deep foundations",
+      "perTest": 7
+    }
+  ],
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 336,
+    "saturation": 5,
+    "lightness": 14,
+    "comment": "PE Civil Geotechnical in slate"
+  },
+  "mascot": "osha",
+  "name": "PE Civil Geotechnical Practice Test",
+  "shortName": "PE Geotechnical",
+  "examLabel": "PE Civil Geotechnical exam",
+  "fullName": "Principles and Practice of Engineering Civil Geotechnical exam",
+  "blueprintComment": "Independent PE Civil Geotechnical practice for 2027. The April 2024 topic ranges continue after the April 2027 reference change. Each 50-question practice form allocates these counts to the ten areas in order. The counts are 6, 6, 4, 4, 6, 3, 3, 7, 4 and 7. Four forms use raw scores and focus on applied methods. Reference searches, design code lookups and alternate response formats are outside this practice.",
+  "trainingSets": [
+    {
+      "name": "Site Investigation and Lab Tests",
+      "categories": [
+        "pecivilgeSit",
+        "pecivilgeLab"
+      ]
+    },
+    {
+      "name": "Earthworks, Monitoring and Seismic",
+      "categories": [
+        "pecivilgeObs",
+        "pecivilgeDyn",
+        "pecivilgeEar"
+      ]
+    },
+    {
+      "name": "Water, Ground Hazards and Walls",
+      "categories": [
+        "pecivilgeSee",
+        "pecivilgePrb",
+        "pecivilgeRet"
+      ]
+    },
+    {
+      "name": "Shallow and Deep Foundations",
+      "categories": [
+        "pecivilgeShl",
+        "pecivilgeDep"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Geotechnical results and resume your practice",
+    "trainingSub": "Read field data, check soil behavior and choose a foundation or wall design for the site.",
+    "testsHeading": "Four mixed tests with 50 questions each",
+    "heroSubs": [
+      "Start with Site Investigation and Lab Tests.",
+      "Try a mixed test after each topic set.",
+      "Check your assumptions against each explanation.",
+      "Review the ground conditions in the questions you missed.",
+      "Revisit a topic or take another test."
+    ],
+    "sourceLine": "Independent practice based on public engineering manuals. These single-answer problems focus on applied methods. Study the reference editions listed for your exam date separately."
+  },
+  "catalog": {
+    "blurb": "Practice soil tests, groundwater flow, retaining walls and foundations for PE Civil Geotechnical.",
+    "org": "NCEES",
+    "group": "Workplace & job certifications",
+    "aliases": "pe civil geotechnical geotech ncees",
+    "searchCases": [
+      [
+        "PE Civil Geotechnical",
+        "US"
+      ],
+      [
+        "NCEES Geotechnical",
+        "US"
+      ],
+      [
+        "PE Geotech",
+        "US"
+      ],
+      [
+        "Civil Geotechnical PE exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The PE Civil Geotechnical exam has 80 questions and eight hours of testing in a nine-hour appointment. Tigertest gives a raw score for each 50-question practice test.",
+    "rows": [
+      {
+        "label": "Discipline",
+        "value": "Civil Geotechnical"
+      },
+      {
+        "label": "Exam questions",
+        "value": "80"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours"
+      },
+      {
+        "label": "Appointment",
+        "value": "9 hours"
+      },
+      {
+        "label": "Practice",
+        "value": "4 tests of 50 questions"
+      }
+    ],
+    "basedOn": "the Virginia Department of Transportation exam guides and the Washington licensing board's April 2027 reference notice. The California board explains the national exam's role in civil engineering licensure",
+    "source": {
+      "name": "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer",
+      "url": "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free PE Civil Geotechnical Practice Test 2027",
+    "metaDescription": "Try a free PE Civil Geotechnical practice test for 2027. Work through 200 original soil, groundwater, wall and foundation problems across four mixed tests.",
+    "description": "Use boring logs, lab results and field measurements to solve PE Civil Geotechnical problems. Check each decision with an explanation.",
+    "keywords": "PE Civil Geotechnical practice test, PE Geotech practice questions, soil mechanics, retaining structures, deep foundations",
+    "currency": "USD",
+    "subtitle": "Use field readings and lab results to solve problems about slopes, walls and foundations. Free to start, no account needed.",
+    "featureList": [
+      "200 original engineering questions",
+      "Four mixed tests of 50 questions",
+      "Four training sets across ten topics",
+      "Explanations for each answer",
+      "Raw scores and topic breakdowns"
+    ],
+    "howTrain": "Start with a field or lab problem. Sketch the soil layers, mark the water level and choose the values you need. Check your method against the explanation.",
+    "howTest": "Try 50 problems across all ten areas. Use the topic breakdown to find errors in your assumptions, calculations or choice of method.",
+    "blueprintHeading": "What does a PE Civil Geotechnical practice test cover?",
+    "blueprintIntro": "Each mixed test follows this plan. The questions focus on methods you can apply to site data. Study code provisions and electronic reference searches separately for your exam date.",
+    "contentAreas": [
+      {
+        "name": "Site investigation",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Soil mechanics and lab tests",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Field monitoring, quality and safety",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Earthquake effects",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Earthworks, ground treatment and pavement",
+        "weight": "6 questions"
+      },
+      {
+        "name": "Groundwater and seepage",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Difficult soils and rock",
+        "weight": "3 questions"
+      },
+      {
+        "name": "Retaining structures",
+        "weight": "7 questions"
+      },
+      {
+        "name": "Shallow foundations",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Deep foundations",
+        "weight": "7 questions"
+      }
+    ],
+    "studyHeading": "How to study for PE Civil Geotechnical",
+    "studyTips": [
+      {
+        "title": "Draw the ground profile",
+        "body": "Mark layer boundaries, water levels and the elevation where you need the stress. Use one datum for all depths."
+      },
+      {
+        "title": "Check drainage conditions",
+        "body": "Compare the loading time with the time pore pressure takes to dissipate. Choose strength data for that stage of loading."
+      },
+      {
+        "title": "Follow the load",
+        "body": "Sketch how a footing, pile or wall transfers force to the ground. Mark each force and its lever arm before checking stability."
+      },
+      {
+        "title": "Track units",
+        "body": "Keep the units beside each quantity. Check whether the result is a pressure, a force or a force per unit length."
+      }
+    ],
+    "faqHeading": "PE Civil Geotechnical practice questions",
+    "faqs": [
+      {
+        "q": "How long is the real exam?",
+        "a": "The appointment lasts nine hours. You have eight hours of testing time for 80 questions."
+      },
+      {
+        "q": "What do I get in a practice test?",
+        "a": "Each test has 50 single-answer questions. You get a raw score, a breakdown by topic and explanations for your answers."
+      },
+      {
+        "q": "Does this practice include design standards?",
+        "a": "Work through applied engineering problems here. Use the handbook and design standards for your exam date to practice finding and applying code provisions."
+      },
+      {
+        "q": "What changes in April 2027?",
+        "a": "The PE Civil design standards change in April 2027. The exam topics stay the same. Check the reference list for your sitting."
+      },
+      {
+        "q": "Is this an official exam?",
+        "a": "Tigertest provides independent practice. These original questions do not reproduce the official exam or its electronic reference system."
+      },
+      {
+        "q": "Can I try a test for free?",
+        "a": "Yes. Start the first training set and the first mixed test without an account. Premium unlocks the later steps."
+      }
+    ],
+    "ctaHeading": "Try a PE Geotechnical problem",
+    "ctaText": "Choose a topic or start a mixed test. Check your work with the explanation."
+  }
+}

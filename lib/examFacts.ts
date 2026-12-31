@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  pecivilge: {
+    answer:
+      "The PE Civil Geotechnical exam has 80 questions and eight hours of testing in a nine-hour appointment. Tigertest gives a raw score for each 50-question practice test.",
+    rows: [
+      { label: "Discipline", value: "Civil Geotechnical" },
+      { label: "Exam questions", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Practice", value: "4 tests of 50 questions" },
+    ],
+    basedOn: "the Virginia Department of Transportation exam guides and the Washington licensing board's April 2027 reference notice. The California board explains the national exam's role in civil engineering licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
   pecivilco: {
     answer:
       "PE Civil Construction covers the decisions engineers make when planning and building a project. The exam has 80 questions and eight hours of testing. Each shorter practice test covers eleven topics in 50 questions.",

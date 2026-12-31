@@ -12518,6 +12518,20 @@
     --brand-gradient-to: 17 40% 96%;
   }
 
+  /* PE Civil Geotechnical in slate */
+  [data-theme="pecivilge"] {
+    --brand: 336 5% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 336 40% 96%;
+    --brand-hover: 336 5% 10%;
+    --brand-dark: 336 5% 8%;
+    --brand-darker: 336 0% 5%;
+    --brand-muted: 336 30% 68%;
+    --brand-border: 336 30% 80%;
+    --brand-border-light: 336 25% 90%;
+    --brand-gradient-to: 326 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12564,6 +12578,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="pecivilge"] {
+    --brand: 336 5% 47%;
+    --brand-hover: 336 5% 39%;
+    --brand-light: 336 40% 13%;
+    --brand-gradient-to: 326 40% 11%;
+    --brand-border-light: 336 25% 24%;
+    --brand-border: 336 30% 34%;
+    --brand-muted: 336 30% 45%;
+    --brand-dark: 336 5% 65%;
+    --brand-darker: 336 0% 78%;
   }
 
   .dark [data-theme="pecivilco"] {

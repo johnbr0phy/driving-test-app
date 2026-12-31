@@ -16,6 +16,7 @@ No state-specific prescription period, priority statute, property disposition, z
 
 ## Exam, schedule and edition change
 
+- txps. [Texas Board of Professional Engineers and Land Surveyors, Land Surveying Exams](https://pels.texas.gov/lsexams.htm), fetched 2026-12-31. The licensing board distinguishes the national PS exam from the separate state exam. Public overview link only.
 - ps. [NCEES Principles and Practice of Surveying](https://ncees.org/exams/ps-exam/), fetched 2026-12-31. Exam audience, year-round administration, official reference access and separate outlines for exams before and from July 2027.
 - ps1. [NCEES PS CBT specifications, effective January 2019, 2024 update](https://ncees.org/wp-content/uploads/2026/08/PS_Jan2019_CBT_final_2024_update.pdf), fetched 2026-12-31. Pages 1 to 4 give the five domains and 29 lettered topics. Page 5 identifies the versions scored through June 2027.
 - ps2. [NCEES PS specifications, effective July 2027](https://ncees.org/wp-content/uploads/2026/11/PS-2027-Specs22.pdf), fetched 2026-12-31. Pages 1 to 6 give the new weights and boundary division. Page 7 changes the ALTA/NSPS reference to 2026.

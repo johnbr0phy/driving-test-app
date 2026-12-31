@@ -7,7 +7,7 @@ Q = [
         "F073 10 CFR 20.1003, definitions of Controlled area and Restricted area",
     ),
     (
-        "An adult can approach an external source to 30 cm. Which one-hour dose equivalent must be exceeded for NRC high radiation area status?",
+        "An adult can come within 30 cm of an external source. What one-hour dose must be exceeded for an NRC high radiation area?",
         "1 mSv",
         ["0.05 mSv", "0.1 mSv", "5 mSv"],
         "The NRC criterion is a potential dose equivalent above 1 mSv in one hour at 30 cm. The distance can also be measured from a surface penetrated by the radiation.",
@@ -28,7 +28,7 @@ Q = [
         "F076 IAEA Radiation Oncology Physics (2005), sec. 16.17.3, p. 599",
     ),
     (
-        "An adult works for an NRC licensee. Above what percentage of an annual occupational limit does likely external dose require individual monitoring?",
+        "Above what percentage of an adult's annual occupational limit does likely external dose require individual monitoring under NRC rules?",
         "10%",
         ["5%", "20%", "25%"],
         "The NRC threshold for an adult is likely external exposure above 10% of any applicable occupational limit in one year. The licensee must provide and require use of a monitor.",
@@ -101,7 +101,7 @@ Q = [
         "F087 IAEA Radiation Oncology Physics p. 86, 3.5.2",
     ),
     (
-        "A vented chamber reads 24 nC at 96 kPa and reference temperature. For 100 kPa reference pressure, what is the corrected reading?",
+        "A vented chamber reads 24 nC at 96 kPa and reference temperature. What is the reading corrected to 100 kPa?",
         "25.00 nC",
         ["23.04 nC", "24.00 nC", "26.04 nC"],
         "At the reference temperature the air density correction is reference pressure divided by measured pressure. Multiplying 24 nC by 100/96 gives 25 nC. Reversing the ratio gives 23.04 nC.",

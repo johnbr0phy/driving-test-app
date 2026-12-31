@@ -29,9 +29,9 @@ Q = [
      "Staff record the names of those conducting the drill and their applicable certificate numbers. A building identifier does not establish who led the session.",
      "F101 3 RCNY 401-07(g)(2) to (4), pp. 202-203"),
 
-    ("A visitor requests help relocating during a drill. Which detail about the response does 3 RCNY 401-07(g)(6) require in the record?",
+    ("A visitor asks for help relocating in a drill. What must the record show under 3 RCNY 401-07(g)(6)?",
      "What staff did for the visitor",
-     ["When staff received the request", "Where staff met the visitor", "Who received the request"],
+     ["When staff got the request", "Where staff met the visitor", "Who got the request"],
      "The rule requires a record of what staff did to address the need. The time and recipient of a request alone leave the assistance given unclear.",
      "F102 3 RCNY 401-07(g)(6), p. 203"),
 
@@ -41,9 +41,9 @@ Q = [
      "The evacuation entry includes weather conditions and the time needed to evacuate. The scheduled start alone tells a reviewer little about elapsed time.",
      "F103 3 RCNY 401-07(g)(9), p. 203"),
 
-    ("An outside drill leader has logged each problem and outlined the content. What else must the leader record about the presentations?",
-     "Where each talk took place",
-     ["How many questions came up", "How long each talk lasted", "Who distributed each handout"],
+    ("An outside drill leader has logged problems and outlined the content. What else must be recorded about the presentations?",
+     "Where each took place",
+     ["How many questions came up", "How long each lasted", "Who gave out each handout"],
      "A conductor outside the building's preparedness staff keeps a separate record of each drill. Include where each presentation occurred, the issues and a content outline.",
      "F104 3 RCNY 401-07(g), final paragraph, p. 203"),
 

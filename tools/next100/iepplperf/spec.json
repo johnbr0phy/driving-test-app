@@ -1,0 +1,315 @@
+{
+  "id": "iepplperf",
+  "stateCode": "IEPPLPERF",
+  "idBase": "auto",
+  "slug": "/ireland-ppl-flight-planning",
+  "landingPath": "/ireland-ppl-flight-planning-practice-test",
+  "bankFile": "data/ireland-ppl-flight-planning-questions.json",
+  "sourcesDir": "tools/next100/iepplperf",
+  "name": "Ireland PPL Flight Performance and Planning Practice Test",
+  "shortName": "Ireland PPL Performance",
+  "examLabel": "PPL Flight Performance and Planning",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Flight Performance and Planning P70",
+  "questionIdPrefix": "IEPPLPERF-",
+  "icon": "book",
+  "passPct": 75,
+  "testCount": 6,
+  "questionsPerTest": 20,
+  "blueprintComment": "Irish Aviation Authority PPL exams, P70 Flight Performance and Planning for aeroplanes. EASA AMC1 to FCL.210 and FCL.215 section 7, pp. 251-253, aeroplane column only. PPL papers require 75% under FCL.025. Six practice tests use 20 equal marks each, a 60 minute target, and an editorial split of 5 mass, 6 performance, 5 planning and monitoring, and 4 ATS flight plan questions.",
+  "categories": [
+    {
+      "key": "iePlanMass",
+      "label": "Mass and balance",
+      "perTest": 5,
+      "segment": "MAS"
+    },
+    {
+      "key": "iePlanPerf",
+      "label": "Aeroplane performance",
+      "perTest": 6,
+      "segment": "PER"
+    },
+    {
+      "key": "iePlanPrep",
+      "label": "Pre-flight checks and fuel",
+      "perTest": 5,
+      "segment": "PLN"
+    },
+    {
+      "key": "iePlanForm",
+      "label": "ATS flight plans",
+      "perTest": 4,
+      "segment": "ATS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Mass and balance",
+      "categories": [
+        "iePlanMass"
+      ]
+    },
+    {
+      "name": "Aeroplane performance",
+      "categories": [
+        "iePlanPerf"
+      ]
+    },
+    {
+      "name": "Pre-flight checks and fuel",
+      "categories": [
+        "iePlanPrep"
+      ]
+    },
+    {
+      "name": "ATS flight plans",
+      "categories": [
+        "iePlanForm"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to track your P70 scores and review missed questions",
+    "trainingSub": "Work through a loading or flight planning problem, then check the method.",
+    "testsHeading": "Six practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with the load sheet.",
+      "Work out take-off and climb performance.",
+      "Check fuel and reserve calculations.",
+      "Try a 20-question practice paper.",
+      "All ten steps complete. Revisit any calculations you missed."
+    ],
+    "sourceLine": "Based on the Irish Aviation Authority P70 format and the EASA PPL aeroplane syllabus."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 100,
+    "saturation": 5,
+    "lightness": 16,
+    "comment": "Irish PPL flight performance"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise for the Irish PPL(A) P70 exam. Check balance, compare runway distances, plan fuel and practise VFR flight plan entries.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland iaa irish ppl performance planning flight performance and planning p70 070 private pilot licence aeroplane mass balance fuel endurance flight plan",
+    "searchCases": [
+      [
+        "iaa ppl performance",
+        "IE"
+      ],
+      [
+        "p70",
+        "IE"
+      ],
+      [
+        "ireland ppl flight planning",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplnav",
+      "faapvt",
+      "iedtt"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority lists 20 questions in 60 minutes for P70 Flight Performance and Planning. The Part-FCL pass mark is 75% per paper. In these practice tests you need 15 correct answers out of 20.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P70 Flight Performance and Planning"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-(eu-regulations)/examination-dates---multiple-choice-questions-(mcq)/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Flight Planning Practice Test 2027 - IAA P70",
+    "metaDescription": "Practise for the Irish PPL Flight Performance and Planning paper with six 20-question tests. Check mass, balance, runway performance and fuel with explanations.",
+    "description": "Find the centre of gravity after a baggage change. Calculate how much runway remains after landing and how much extra fuel a headwind costs. Each answer explains the method.",
+    "keywords": "IAA P70 practice test, Irish PPL(A) flight performance and planning, Ireland PPL 070 mock exam, aeroplane mass and balance, EASA fuel planning",
+    "currency": "EUR",
+    "subtitle": "Six 20-question papers for the Irish PPL(A) Flight Performance and Planning exam. Free to start, no account needed.",
+    "featureList": [
+      "120 original questions with explanations",
+      "Six 20-question practice papers",
+      "Four topic sets for focused revision"
+    ],
+    "howTrain": "Start with a load sheet. Mark the datum and the sign of each arm, then check the total mass and moment before you calculate the balance point.",
+    "howTest": "Allow 60 minutes per paper. That gives you about three minutes per question. Use your review to find where a wrong unit or assumption changed the answer.",
+    "blueprintHeading": "What P70 covers",
+    "blueprintIntro": "The aeroplane syllabus covers mass and balance, performance, planning and monitoring. These counts show our practice mix. The IAA publishes the length of the paper without a fixed count per topic.",
+    "contentAreas": [
+      {
+        "name": "Mass and balance",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "Aeroplane performance",
+        "weight": "6 of 20"
+      },
+      {
+        "name": "Pre-flight checks and fuel",
+        "weight": "5 of 20"
+      },
+      {
+        "name": "ATS flight plans",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to check a flight plan",
+    "studyTips": [
+      {
+        "title": "Check both limits",
+        "body": "An aircraft can be light enough to take off and still have its centre of gravity too far aft."
+      },
+      {
+        "title": "Read the chart notes",
+        "body": "Check the runway surface, wind and technique assumed by the flight manual before using a distance."
+      },
+      {
+        "title": "Protect the reserve",
+        "body": "Keep the fuel for an expected delay separate from final reserve fuel."
+      },
+      {
+        "title": "Check each time entry",
+        "body": "Distinguish estimated off-block time from elapsed time and endurance on the flight plan."
+      }
+    ],
+    "faqHeading": "IAA P70 questions",
+    "faqs": [
+      {
+        "q": "How long is P70?",
+        "a": "The IAA gives PPL candidates 60 minutes to answer 20 questions on Flight Performance and Planning."
+      },
+      {
+        "q": "What mark do I need?",
+        "a": "Part-FCL sets a minimum of 75% for each paper. On an equally weighted 20-question test that means 15 correct answers."
+      },
+      {
+        "q": "Is this for helicopters?",
+        "a": "This practice uses the aeroplane column of the syllabus. Helicopter performance is covered separately in the EASA syllabus."
+      },
+      {
+        "q": "Can I use these figures for a flight?",
+        "a": "The figures in the problems are for practice. Use the applicable flight manual, current charts and operational briefing for a real flight."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote the questions independently for revision. Use the IAA website for the current examination schedule."
+      }
+    ],
+    "ctaHeading": "Practise a loading problem",
+    "ctaText": "Try a mass and balance question, then check the calculation.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "flight performance and planning"
+  },
+  "cyclicTestPools": {
+    "iePlanMass": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "iePlanPerf": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "iePlanPrep": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "iePlanForm": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ]
+  }
+}

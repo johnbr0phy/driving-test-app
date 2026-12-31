@@ -1,0 +1,1083 @@
+{
+  "bank": "data/cco-rigger-level-2-questions.json",
+  "sources": "tools/next100/ccorig2/sources.md",
+  "items": {
+    "CCORIG2-SEL-009": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Lay length is measured along the rope for one full revolution of a strand around the axis. It is not a wire's turn, crown spacing or a length along the strand.",
+          "url": "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C Rev. 5",
+          "locator": "p. 2 of 86",
+          "quote": "The lay-length is the distance measured along a rope in which a strand makes one complete revolution around the axis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "805dab07cf648efc4995b7a12352877129f5774e5678e3ebf2255e6caa9daf52",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "DOE TR244C p. 2 defines lay length as the distance along the rope in which a strand makes one complete revolution around the axis. A matches. B follows a wire within a strand, which is a different lay. C is only the crown-to-crown spacing. D measures along the spiral strand, which is longer than the distance along the rope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "CCORIG2-SCO-002": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Total volume comes from breaking the object into rectangles and adding them.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 7",
+          "quote": "break the object into two or more smaller rectangles"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18+12-4",
+          "result": "26",
+          "unit": "cubic feet",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "6b503bee1272f28e53da6d8ef3ce39e9b00cf604c8fc669954d6d2f5e00c6fef",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 7 builds a volume from parts added together, so shared volume must count once. 18+12-4=26 cubic feet. A subtracts the overlap twice (22), C ignores it (30), and D adds it (34).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-003": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Metal volume of a tube is 3.14 x length x wall x (diameter minus wall).",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 7",
+          "quote": "Hollow cylinder: Volume = 3.14 x Length x Wall thickness x (Diameter wall thickness)"
+        },
+        {
+          "claim": "The formula subtracts one wall thickness from the outside diameter.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 9",
+          "quote": "Using the formula: V = 3.14 x L x T x (D - T)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.14*20*1*(10-1)",
+          "result": "565.2",
+          "unit": "cubic inches",
+          "target": "answer"
+        },
+        {
+          "expression": "10-1",
+          "result": "9",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "33fae3e07865000f6fce34c7f21303b57a65af10161a9a62feae56ecf05e36bc",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook pp. 7 and 9 give V = 3.14 x L x T x (D - T). 3.14 x 20 x 1 x 9 = 565.2 cubic inches. A uses the outside diameter of 10 (628.0), B uses the inside diameter of 8 (502.4), and D uses 9.5 (596.6).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-005": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Steel weighs 490 lb per cubic foot.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 8",
+          "quote": "Pounds per cubic foot 165 Concrete 150 Copper 560 Lead 710 Paper 60 Steel 490"
+        },
+        {
+          "claim": "Weight is unit weight times volume.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 8",
+          "quote": "Multiply the weight per unit volume times the calculated volume to get the calculated weight of the object."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(11-2)*490",
+          "result": "4,410",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(11-2)*490",
+          "result": "4,410",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "11-2",
+          "result": "9",
+          "unit": "cubic feet",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "683b35210c5bca07649f6730037699f89740ef27bdeeb1736873819bf7bc9c36",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 8 multiplies unit weight by volume and lists steel at 490. Solid steel is 11-2=9 cubic feet, and 9 x 490 = 4,410 lb. B counts the cavity as steel (5,390), C adds it (6,370), and D subtracts it twice (3,430).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-006": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Aluminum is 165 and copper 560 lb per cubic foot.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 8",
+          "quote": "Pounds per cubic foot 165 Concrete 150 Copper 560"
+        },
+        {
+          "claim": "Weight is unit weight times volume.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 8",
+          "quote": "Multiply the weight per unit volume times the calculated volume to get the calculated weight of the object."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4*(560-165)",
+          "result": "1,580",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "560-165",
+          "result": "395",
+          "unit": "lb",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*(560-165)",
+          "result": "1,580",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "1ef61df19d9b2b8d097c27dd2c82e77532aa21f4164dc4b88aff509876e2b35b",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 8 lists aluminum at 165 and copper at 560. The added weight is 4 x (560-165) = 4 x 395 = 1,580 lb. A is the full copper weight (2,240), C adds the two densities (2,900), and D uses five cubic feet (1,975).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-013": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Each part's own center of gravity is found first.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "divide the object into rectangles and determine the center of gravity for each first"
+        },
+        {
+          "claim": "The combined center then lies along the line between the two centers, placed by the weight shares.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "Draw a line connecting the two centers of gravity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "856db4aff0882019b5771d45893e8d050335b60779e20e419ae9c393fddfcd1e",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 12 finds each part's center of gravity first and then divides the line between them by weight share. With the weights known, positions from a common reference are what is missing. Bolt spacing, lug-to-end distances and overall skid length do not locate either component's center.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-014": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "With one part twice as heavy, the combined center lies two thirds of the way toward it, so it sits nearer the heavier part and between the two.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "measure 2/3 of the way from center of gravity A to center of gravity B"
+        },
+        {
+          "claim": "B is the heavier part in the example.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "1/3 of the object's weight is concentrated at the left center of gravity (labeled \"A\"), while 2/3 is concentrated at the right (labeled \"B\")"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12aa22f10f04abdf81b03177548b362f9df1627985a5eb95a86fbc517cdf7e25",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "By the weight-share method on workbook p. 12, the center lies nearer the heavier part, so adding weight there moves it further that way. A reverses the direction. C would need equal weights. D cannot happen while the lighter mass still has weight on the other end.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-015": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "With a 2 to 1 weight ratio, the balance point is two thirds of the way from the lighter center to the heavier one.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "measure 2/3 of the way from center of gravity A to center of gravity B"
+        },
+        {
+          "claim": "The heavier part has 2/3 of the weight.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 12",
+          "quote": "Since the right-hand rectangle is twice as large as the smaller on the left"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "54/3",
+          "result": "18",
+          "unit": "inches",
+          "target": "answer"
+        },
+        {
+          "expression": "54/3",
+          "result": "18",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "190ca444d5ad6c6ee394a1118d6a2836932bddd7c320285c074d01227685e534",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 12 puts the balance point two thirds of the way from the lighter center to one twice as heavy. That is 36 inches from the pump and 54/3=18 from the motor. Moment check: 2 x 18 = 1 x 36. A assumes equal weights, B is the distance from the pump, and D assumes a 3 to 1 ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-SCO-016": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The fall zone is where material could foreseeably fall in an accident, and is not limited to the area straight below.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1401, Fall zone",
+          "quote": "the area (including but not limited to the area directly beneath the load) in which it is reasonably foreseeable that partially or completely suspended materials could fall in the event of an accident"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "835a35b4ceefa57ab02876a36804e66f08287af3f76df290dda1c0ee839c2ad0",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1401 defines the fall zone as the area where suspended materials could foreseeably fall in an accident, including but not limited to directly beneath the load. D states this. B is only the area beneath. Counterweight travel and hook radius are not part of the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1401.pdf": "5de0f878c528c74f2384dad3ddb95370ad585a39f8ae2cbe7088815761aab6b0"
+      }
+    },
+    "CCORIG2-SCO-017": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Where routes are available, the one that minimizes employee exposure must be used, subject to public safety.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1425(a)",
+          "quote": "Where available, hoisting routes that minimize the exposure of employees to hoisted loads must be used, to the extent consistent with public safety."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b449929ecba020cb3407bf1489a06be7915f151c51754b1e49cc9a7c0c3eb4c2",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1425(a) requires available routes that minimize employee exposure to hoisted loads, consistent with public safety. Public safety and length are equal in the stem, so fewest workers under the load decides. Radius changes, operator travel and obstruction clearance are not the criterion in this rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf": "c69c84703649041b4b3ee7909cced622fed69acb2a9a5a973ac046a26922b4d8"
+      }
+    },
+    "CCORIG2-SCO-018": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Only employees needed to receive the load may be in the zone during landing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1425(d)",
+          "quote": "Only employees needed to receive a load are permitted to be within the fall zone when a load is being landed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3d6e1cdf3043fa2360f8d9210b9504198e7635178fce2f80074b9f0de961d69",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1425(d) allows only employees needed to receive the load in the fall zone while it is being landed. B matches. A, C and D describe people waiting, recording or working on a later task, none of whom is needed to receive this beam.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1425.pdf": "c69c84703649041b4b3ee7909cced622fed69acb2a9a5a973ac046a26922b4d8"
+      }
+    },
+    "CCORIG2-SCO-020": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Where barriers are infeasible, warning signs must be combined with high visibility markings on the equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1424(a)(2)(ii), exception",
+          "quote": "the hazard areas must be clearly marked by a combination of warning signs (such as ‘‘Danger—Swing/Crush Zone’’) and high visibility markings on the equipment that identify the hazard areas"
+        },
+        {
+          "claim": "Employees must be trained on the markings.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1424(a)(2)(ii), exception",
+          "quote": "the employer must train each employee to understand what these markings signify"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e148a8b0aa0c10ee705c534a932d92171eb147e4f5d73de1f9e1b36aa9d7358f",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "The exception in 29 CFR 1926.1424(a)(2)(ii) requires warning signs combined with high visibility markings on the equipment, plus training. Signs and training are given, so the equipment markings are missing. Walkway paint, jobsite lights and rigging tags are not markings on the equipment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1424.pdf": "c59b98f4c7e3b8c713969b6cb91ebf1837ab0086dc0b177627c610708438cbc7"
+      }
+    },
+    "CCORIG2-PLN-006": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The indicator method stops at 75 percent of capacity at the longest radius to be used in the lift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1417(o)(3)(ii)",
+          "quote": "if it exceeds 75 percent of the maximum rated capacity at the longest radius that will be used during the lift operation"
+        },
+        {
+          "claim": "Above that the weight must be verified first.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1417(o)(3)(ii)",
+          "quote": "the operator must not proceed with the lift until he/she verifies the weight of the load in accordance with paragraph (o)(3)(i)"
+        },
+        {
+          "claim": "Verification uses a recognized source or equally reliable means.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1417(o)(3)(i)",
+          "quote": "or by other equally reliable means"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000*0.75",
+          "result": "15,000",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*0.75",
+          "result": "15,000",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c7e83eaf6396373917d53c3e08edee4eea9edd4a4774836b3133c69aea795343",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1417(o)(3)(ii) stops the lift for separate verification if the indicator shows more than 75 percent of capacity at the longest planned radius. 20,000 x 0.75 = 15,000 lb. The others are 80, 90 and 70 percent, which are not the threshold in this paragraph.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1417.pdf": "7c4d9f6690e8c42647fbf118d32af5314d32453b24240d94f4e7f389b65658f1"
+      }
+    },
+    "CCORIG2-PLN-014": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The angle factors are 1.155 at 60 degrees and 1.414 at 45 degrees.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "Sling Angle Sling Angle Factor 90° 1.000 60° 1.155 45° 1.414 30° 2.000"
+        },
+        {
+          "claim": "The factor is applied to each sling's equal share of the load.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "The load is equally distributed between the two pick points."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4800/2*1.155",
+          "result": "2,772",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4800/2",
+          "result": "2,400",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4800/2*1.155",
+          "result": "2,772",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "54ac9ee162bc0b4e8fff0b4e370cbeb25489b2548bf338b7fff08ec7754d1fb5",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 16 multiplies each leg's equal share by the angle factor, listed as 1.155 at 60 degrees. 4,800/2=2,400, and 2,400 x 1.155 = 2,772 lb. A omits the factor, C applies it to the whole load (5,544), and D divides by it (about 2,078).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-PLN-015": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The angle factors are 1.155 at 60 degrees and 1.414 at 45 degrees.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "Sling Angle Sling Angle Factor 90° 1.000 60° 1.155 45° 1.414 30° 2.000"
+        },
+        {
+          "claim": "The factor is applied to each sling's equal share of the load.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "The load is equally distributed between the two pick points."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6000-7000/2*1.414",
+          "result": "1,051",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "7000/2",
+          "result": "3,500",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "7000/2*1.414",
+          "result": "4,949",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "6000-7000/2*1.414",
+          "result": "1,051",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "355d669942026d43155171bec4814905e73a8ce22c93361f03339c588e97beb1",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 16 gives share times factor. 7,000/2=3,500, 3,500 x 1.414 = 4,949 lb tension, and 6,000-4,949=1,051 lb. A omits the angle factor (2,500). B and D do not follow from the given 1.414 factor.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-PLN-016": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The angle factors are 1.155 at 60 degrees and 1.414 at 45 degrees.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "Sling Angle Sling Angle Factor 90° 1.000 60° 1.155 45° 1.414 30° 2.000"
+        },
+        {
+          "claim": "The share before the factor is the same at every angle, so only tension rises.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 16",
+          "quote": "= 1,000 x 1.000 = 1,000 x 1.155 = 1,000 x 1.414"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98128865096aa01497bf10dcc840f4d4fc9023ec9fdef649beb2a05b57b6acb7",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "The factor on workbook p. 16 rises from 1.155 at 60 degrees to 1.414 at 45 while each leg's vertical share stays at half the load. Tension therefore rises in both legs. A has the wrong direction. B and C fail because the vertical shares must still total the same weight.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-PLN-019": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "A sling may not be pulled out while the load rests on it, whatever the hook tension or pull direction.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(c)(12)",
+          "quote": "A sling shall not be pulled from under a load when the load is resting on the sling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f7781a9cf55bda1ed8c7ead5a6b300c51f6a276d972242811535e6ef8d5a9f0",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(c)(12) forbids pulling a sling from under a load that is resting on it. Only C takes the weight off the slings. Slack at the hook, detached eyes and a straight pull all leave the machine resting on them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "CCORIG2-SEL-002": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "In general industry the weakest component limits the sling.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(e)(2)(i)",
+          "quote": "or the sling shall not be used in excess of the rated capacity of the weakest component"
+        },
+        {
+          "claim": "In construction, attachments must be rated at least equal to the chain.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.251(b)(2)",
+          "quote": "when used with alloy steel chains, shall have a rated capacity at least equal to that of the chain"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "210872a0f663c708f4566e070479822534d4b0601ca6669a8ddca16331d1b699",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(e)(2)(i) limits a chain sling with a lower-rated attachment to the rated capacity of the weakest component, here the 7,100 lb coupling. A and C exceed it. D is about the average of the three. 1926.251(b)(2) confirms the explanation's contrast with construction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf": "466a1ee953961ba673ffc5ffe4509e810aab4407c6c3e2117f545e0fe8db1443"
+      }
+    },
+    "CCORIG2-SEL-030": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Web sling fittings need a breaking strength equal to the sling's, not its rating or a proof load.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(i)(3)(i)",
+          "quote": "Fittings shall be: (i) Of a minimum breaking strength equal to that of the sling"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45a0dbd66761b3edd8bba445e8f60042ed6ec2e9b84b395eecd545d4a9e18ceb",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(i)(3)(i) requires web sling fittings to have a minimum breaking strength equal to that of the sling, 24,000 lb. A is the rated load, C is twice the rating, and D is half the breaking strength. All three fall short.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "CCORIG2-SEL-031": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The capacity marked on the shackle replaces the size table.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 22",
+          "quote": "If different from capacities listed above, use rated capacity marked on the shackle."
+        },
+        {
+          "claim": "A shackle may not be loaded beyond the limit in the maker's permanent markings.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.251(f)(1)",
+          "quote": "Employers must not use shackles with loads in excess of the rated capacities (i.e., working load limits) indicated on the shackle by permanently affixed and legible identification markings prescribed by the manufacturer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "162fa1cab5ca721fb21459d59e500a9a08bc74f7febfacb4ad701b28bbe32566",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 22 says to use the capacity marked on the shackle if it differs from the table, and 29 CFR 1926.251(f)(1) bars loads above the maker's marked limit. That is 4 tons. A exceeds it, B averages the two, and D has no basis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-251.pdf": "466a1ee953961ba673ffc5ffe4509e810aab4407c6c3e2117f545e0fe8db1443"
+      }
+    },
+    "CCORIG2-TEC-002": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The loaded platform plus hook, load line and rigging may use at most half the rating.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1431(d)(1)",
+          "quote": "The total load (with the platform loaded, including the hook, load line and rigging) must not exceed 50 percent of the rated capacity for the radius and configuration of the equipment, except during proof testing."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8000*0.5-600",
+          "result": "3,400",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8000*0.5",
+          "result": "4,000",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8000*0.5-600",
+          "result": "3,400",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b27fec1d7b67bf981ec9ef4ac286c0fc627b96d6db1874673dfcfcf91d66b89b",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1431(d)(1) limits the total load, including loaded platform, hook, load line and rigging, to 50 percent of rated capacity. 8,000 x 0.5 = 4,000, less 600 = 3,400 lb. A forgets the gear, C deducts only half of it, and D subtracts the gear from the full rating.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf": "8cbf3b900366cad74e414c19d6861ec423c55c45a5a76abd9482792f360d031a"
+      }
+    },
+    "CCORIG2-TEC-008": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "With rotation resistant rope the slings need ten times the maximum intended load, not the usual five.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1926.1431(g)(3)",
+          "quote": "Where rotation resistant rope is used, the slings must be capable of supporting without failure at least ten times the maximum intended load."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "850*10",
+          "result": "8,500",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "dc3a88fc05a843cc1a027efb1aea56f4059084452baa9f19eadd4c22fc748858",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1926.1431(g)(3) requires slings with rotation resistant rope to support at least ten times the maximum intended load. 850 x 10 = 8,500 lb. A uses the ordinary factor of five, and B and C use six and eight, so all are below the minimum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1431.pdf": "8cbf3b900366cad74e414c19d6861ec423c55c45a5a76abd9482792f360d031a"
+      }
+    },
+    "CCORIG2-INS-003": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "A sling may not be used without attached, legible markings, so a posted record, color chart or log is not enough.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(c)(14)",
+          "quote": "Employers must not use slings without affixed and legible identification markings."
+        },
+        {
+          "claim": "The markings carry the manufacturer's safe working load.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(c)(13)",
+          "quote": "safe working load as prescribed by the sling manufacturer on the identification markings permanently affixed to the sling"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4055c812e701a16bad08021287f3ce064c047975c74d7b34de025d9e893e689",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(c)(14) forbids using a sling without affixed and legible identification markings, and (c)(13) ties the safe load to them. Only C puts legible markings back on the sling. A posted record, a color chart and a log entry are not markings affixed to it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "CCORIG2-INS-009": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Wear of one third of an outer wire's original diameter requires removal.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(f)(5)(ii)",
+          "quote": "Wear or scraping of one-third the original diameter of outside individual wires."
+        },
+        {
+          "claim": "Slings in that condition come out of service at once.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(f)(5)",
+          "quote": "shall be immediately removed from service if any of the following conditions are present"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.060-0.060/3",
+          "result": "0.040",
+          "unit": "inch",
+          "target": "answer",
+          "places": 3
+        },
+        {
+          "expression": "0.060/3",
+          "result": "0.020",
+          "unit": "inch",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.060-0.060/3",
+          "result": "0.040",
+          "unit": "inch",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "60189a18b9c939563001a4e82bca3beef208876813909eb0a6a507545cbdb2ed",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(f)(5)(ii) requires removal at wear of one third of the original outside wire diameter. 0.060/3=0.020 inch lost, leaving 0.040 inch. B gives the loss instead of the diameter left. C is half worn, past the point where removal begins. D is one quarter worn, short of the limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "CCORIG2-EXE-002": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "Slings must be padded or protected from sharp edges.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.184(c)(7)",
+          "quote": "Slings shall be padded or protected from the sharp edges of their loads."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5148c0f6a0c4f8ac7bc17517a70e316e8f6fdc937f96017393c5806f7732438e",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.184(c)(7) requires slings to be padded or protected from sharp edges of the load. B puts protection where the edge touches. A larger eye, a higher hook and a wider leg spread leave the same edge bearing on the sling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-184.pdf": "691911003d0cdbb51642f0d5b0a51a0abeee6bcaae36d7feeea57cdd904f9f49"
+      }
+    },
+    "CCORIG2-EXE-014": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The hoist moves in both directions while tipping a load.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 38",
+          "quote": "When tipping a load, be sure to move the hoist both vertically and horizontally."
+        },
+        {
+          "claim": "Vertical movement alone drags the pivot.",
+          "url": "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf",
+          "edition": "Brookhaven National Laboratory, Basic Rigging Workbook",
+          "locator": "p. 38",
+          "quote": "If the hoist is moved vertically only, the tip point will drag across the floor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92ccbb2a58c8a2e5b53b7f2668d27509bef9f3be1b21fb53111e37c12bd94117",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "Workbook p. 38 says to move the hoist both vertically and horizontally when tipping a load, because vertical movement alone drags the tip point. B matches. A and D are vertical only. C never raises the load.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf": "a685adb13a23f3c3eddc83432415d104d4a9010b8fe045f930226824951d22c5"
+      }
+    },
+    "CCORIG2-EXE-018": {
+      "author": "collector-ccorig2",
+      "citations": [
+        {
+          "claim": "The brakes are tested each time a near-rated load is handled.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.179(n)(3)(vii)",
+          "quote": "The operator shall test the brakes each time a load approaching the rated load is handled."
+        },
+        {
+          "claim": "The test raises the load itself a few inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025 (latest annual edition online; eCFR amendment history shows no later change)",
+          "locator": "1910.179(n)(3)(vii)",
+          "quote": "The brakes shall be tested by raising the load a few inches and applying the brakes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36e6bb50130846d14f208e277ff961791128a712625365b1317940b6a7b39515",
+        "reviewer": "reader-ccorig2-1",
+        "reason": "29 CFR 1910.179(n)(3)(vii) requires a brake test each time a load approaching the rated load is handled, by raising the load a few inches and applying the brakes. \"It\" in B is the near-rated load. A uses an empty hook. C and D test bridge or trolley travel, not the hoist holding the load.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-179.pdf": "85958c70e5f7d0bf815399b5770f01f0ba773424ae987cd5002f0c83bc251a00"
+      }
+    }
+  }
+}

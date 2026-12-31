@@ -11,9 +11,9 @@ Q = [
      "Raising the elevator changes the force on the tail downwards. Acting behind the centre of gravity, this change pitches the nose up.",
      "F138 CAP2090G 081.16.01.01 and PHAK 6-5 to 6-6, Elevator"),
 
-    ("Wing downwash angle increases at a tailplane in the wake. Tail incidence and aeroplane angle of attack stay fixed. What changes?",
-     "Effective angle of attack falls",
-     ["Effective angle of attack rises", "Effective angle of attack stays fixed", "Effective angle of attack becomes zero"],
+    ("Downwash increases at a tailplane. Tail incidence and aeroplane angle of attack stay fixed. How does the tail's effective angle of attack change?",
+     "It falls",
+     ["It rises", "It stays the same", "It becomes zero"],
      "The wing turns the air farther downwards. This subtracts more from the angle at which the tailplane meets its local airflow.",
      "F139 CAP2090G 081.16.01.02 and PHAK 5-16, longitudinal stability and 6-6, T-tail"),
 
@@ -71,7 +71,7 @@ Q = [
      "More of the lift acts vertically as the wings level. Less total lift is needed for its vertical component to balance the weight.",
      "F148 CAP2090G 081.17 roll control and PHAK 5-22 to 5-23, Forces in Turns and 6-4, roll-out"),
 
-    ("For the same roll demand, what happens to adverse yaw and coordinating rudder demand in slow flight at high angle of attack?",
+    ("For the same roll demand, how do adverse yaw and rudder needed change in slow flight at high angle of attack?",
      "More yaw, more rudder",
      ["Less yaw, less rudder", "More yaw, less rudder", "Less yaw, more rudder"],
      "Adverse yaw is stronger at low airspeed and high angle of attack. The pilot generally needs more rudder to keep the roll coordinated.",

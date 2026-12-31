@@ -9,9 +9,9 @@ own sources.
   https://www.dmv.virginia.gov/sites/default/files/forms/dmv39.pdf
   Warning diamonds, the right turn illustration, guide colours and the difference
   between construction warnings and temporary regulations (U-002, U-008).
-- North Carolina Division of Motor Vehicles, Driver Handbook, May 2025,
-  Chapter 5, pp. 83-85, fetched 2026-12-17.
-  https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/driver-handbook.pdf
+- North Carolina Division of Motor Vehicles, Driver Handbook, December 2026,
+  Chapter 5, pp. 83-85, read 2026-12-31.
+  https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/nc-driver-handbook.pdf
   The stop, yield, railroad crossing, school, work zone and no-passing signs
   (U-001, U-003 to U-005, U-008 and U-012).
 - Illinois Secretary of State, Illinois Rules of the Road 2026, Chapter 9,
@@ -27,10 +27,13 @@ own sources.
   [Bicycle guide signs, chapter 9D](https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf),
   sections 9D.02, 9D.09 and 9D.11, figure 9D-1. The bicycle route guide sign
   in U-028 can also be used on shared-use paths.
+- FHWA, Manual on Uniform Traffic Control Devices, 11th Edition, Part 3, sections 3B.01 and 3B.03,
+  read 2026-12-31: center line and no-passing zone markings used in every state (U-056).
+  https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part3.pdf
 
 ## State rules
 
-Official texts read on 2026-12-24 for the corrections of December 2026, with the questions each supports.
+Official texts read on 2026-12-24, unless an entry gives another date, for the corrections of December 2026, with the questions each supports.
 
 - Arizona Revised Statutes, current online text (AZ-002, AZ-006, AZ-007, AZ-008, AZ-010).
   https://www.azleg.gov/ars/28/03174.htm
@@ -76,12 +79,11 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://www.honolulupd.org/information/motor-vehicle-safety/
 - 2023 edition (HI-023).
   https://hidot.hawaii.gov/highways/files/2024/11/2023-Hawaii-Drivers-Manual_5.375x8.375_Final-r3-Digital-071924web.pdf
-- Current edition on iowadot.gov, read 2026-12-24 (IA-029, IA-031).
-  https://iowadot.gov/media/7308/download?inline=
 - Iowa Code 2027 (IA-029).
   https://www.legis.iowa.gov/docs/code/321.372.pdf
-- Web page read 2026-12-24 (IA-031).
-  https://iowadot.gov/drivers-licenses-ids/commercial-drivers/farmer-guidance
+- Iowa Administrative Code 761, chapter 605, effective November 19, 2025, definition of "Nearby",
+  read 2026-12-31 (IA-031).
+  https://www.legis.iowa.gov/docs/iac/chapter/761.605.pdf
 - Current Iowa Code, read 2026-12-24 (IA-031).
   https://www.legis.iowa.gov/docs/code/321.176.pdf
 - Indiana Code 2026 (IN-018).
@@ -144,9 +146,9 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://dmv.nv.gov/pdfforms/dlbook.pdf
 - Current web page, read 2026-12-24 (NY-018).
   https://dmv.ny.gov/tickets/cell-phone-use-and-texting
-- April 2023 (OH-010).
+- April 2023 (OH-010, OH-016).
   https://content.govdelivery.com/attachments/OHIOGOVERNOR/2023/04/03/file_attachments/2455443/Phones-Down-Fact-Sheet%20%281%29.pdf
-- As enrolled, effective October 29, 2018 (OH-010).
+- As enrolled, effective October 29, 2018 (OH-010, OH-016).
   https://search-prod.lis.state.oh.us/api/v2/general_assembly_132/legislation/hb95/05_EN/pdf
 - October 20, 2026 (OK-028).
   https://content.govdelivery.com/accounts/OKOID/bulletins/42fb9cf
@@ -164,7 +166,7 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://webserver.rilegislature.gov/Statutes/TITLE31/31-13/31-13-6.htm
 - Current code, read 2026-12-24 (RI-040).
   https://webserver.rilegislature.gov/Statutes/TITLE31/31-17/31-17-4.htm
-- Current code, read 2026-12-24 (SC-017).
+- Current code, read 2026-12-24 (SC-017, SC-018).
   https://www.scstatehouse.gov/code/t56c005.php
 - Current code, read 2026-12-24 (SC-039).
   https://www.scstatehouse.gov/code/t61c004.php
@@ -208,7 +210,7 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.055
 - Current page, read 2026-12-24 (WA-003).
   https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/get-your-learner-permit
-- RCW, current online text (WA-011).
+- RCW, current online text (WA-004, WA-011).
   https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.075
 - RCW, as amended by 2025 c 58 (WA-030).
   https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.100
@@ -228,3 +230,11 @@ Official texts read on 2026-12-24 for the corrections of December 2026, with the
   https://www.dot.state.wy.us/chainlaw
 - Wyoming Legislature current compilation, read 2026-12-24 (WY-038).
   https://wyoleg.gov/statutes/compress/title31.pdf
+- California Driver's Handbook, web edition read 2026-12-31, Section 2 (CA-002, CA-011).
+  https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/
+- California Driver's Handbook, web edition read 2026-12-31, Section 8, Cell Phones and Texting (CA-010).
+  https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/
+- Vehicle Code section 23124 as amended by Senate Bill 194 (2013), Legislature text read 2026-12-31 (CA-010).
+  https://www.leginfo.ca.gov/pub/13-14/bill/sen/sb_0151-0200/sb_194_bill_20131011_chaptered.htm
+- Oklahoma enrolled House Bill 4143, effective November 1, 2026, read 2026-12-31 (OK-028).
+  https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hB/HB4143%20ENR.PDF

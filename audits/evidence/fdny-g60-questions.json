@@ -1,0 +1,364 @@
+{
+  "bank": "data/fdny-g60-questions.json",
+  "sources": "tools/next100/fdnyg60/sources.md",
+  "items": {
+    "G60-AUT-013": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "The dental laboratory exception requires personal supervision and regulation of pressure and flow of both gases to each torch. It names neither temperature nor purity.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3503.4.1, exception 1",
+          "quote": "in a dental laboratory may be conducted under the personal supervision of a certificate of fitness holder, who shall be responsible to regulate the pressure and flow of oxygen and natural gas to each torch."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a176f07173bc032e4884b698acb0c0b318182a162e39f5db7843acebc06923a2",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3503.4.1 exception 1 allows oxygen and piped natural gas torch work in a dental laboratory under a certificate holder's personal supervision, and makes that holder responsible to regulate pressure and flow of both gases to each torch (A). Temperature (B, D) and purity (C, D) are not in the duty. The explanation states the supervision and regulation duties as the exception does. The G-60 booklet mentions dental lab torch work and lists FC Chapter 35 among its references; the item does not say which certificate the holder needs, so it makes no wrong G-60/G-61 claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-SAF-003": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "One guard may cover several torches on a level only within 50 feet by actual path of travel, with all horizontal exposures in view.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.1",
+          "quote": "if each torch operation is not more than 50 feet (15 240 mm) from the fire guard, as measured by the actual path of travel, and the field of view of such fire guard encompasses all of the horizontal fire exposures of such torch operations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46c3f1a1597ac77c09d5b7b5540ebac4f8703d6709491b0af8cb223fa0d79754",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3504.2.7.1.1 lets one guard cover several torches on the same floor only if each is not more than 50 feet away by actual path of travel and the guard sees all horizontal exposures. The stem supplies the view condition and 'travel path', so 50 feet (C). 30 and 35 feet are below the permitted maximum and 75 feet exceeds it. The G-60 booklet p. 21 repeats the 50-foot figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-SAF-007": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "The rule covers repair garages for more than one vehicle.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "Title 3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 3504-01(c)",
+          "quote": "In a repair garage with a capacity for more than one (1) motor vehicle, hot work shall be conducted in an area protected in one (1) of the following manners"
+        },
+        {
+          "claim": "The protective curtain is noncombustible.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "Title 3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 3504-01(c)(2), p. 466",
+          "quote": "Such protection may be provided by a noncombustible draw curtain affixed by rollers to an overhead monorail."
+        },
+        {
+          "claim": "The curtain forms two sides and exterior walls form the other two.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "Title 3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 3504-01(c)(2), p. 466",
+          "quote": "The curtain shall form the third and fourth sides of the enclosure, with the exterior wall of the building forming the first and second sides."
+        },
+        {
+          "claim": "On a property with a motor-fuel dispensing facility a fire-rated enclosure is required, so the curtain option depends on having no fuel station there.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.1.5.1",
+          "quote": "located on a property upon which a motor-fuel dispensing facility is situated shall be conducted within a fire-rated enclosure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31c8d9433a03c74deb0dafff1fe9f2a8a7861a85cc67e24f1059ed1d6cbe5098",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "3 RCNY 3504-01(c)(2) says the draw curtain forms the third and fourth sides, with the building's exterior wall forming the first and second, so the curtain forms two (C). One, three and four contradict that allocation. The rule covers garages for more than one vehicle. The stem's no-fuel-station condition is needed because FC 3504.1.5.1 requires a fire-rated enclosure on a property with a fuel station.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-SAF-012": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "Rule applies where sparks may reach lower floors; a watch covers levels with combustibles within 35 feet of the exposed area.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2",
+          "quote": "a fire guard shall conduct a fire watch on each lower floor or level containing combustible surfaces or materials within 35 feet (10 668 mm) of the area of such floor or level that potentially would be exposed to such sparks or slag."
+        },
+        {
+          "claim": "The lower levels must be inspected before work.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2",
+          "quote": "shall inspect the lower floors or levels and take all necessary and appropriate precautions"
+        },
+        {
+          "claim": "A floor opening within 35 feet of the torch defeats the exception from the watch below.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1.3",
+          "quote": "there are no floor or exterior building openings within 35 feet (10 668 mm) of the torch operation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9610f2344d124b3295a218f54fe3f21ee40d814a095a698aa39ab5bb0c4b5938",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3504.2.7.1.2 requires a watch on each lower level with combustibles within 35 feet of the area potentially exposed to sparks or slag, and an inspection below before work. Crews must therefore look 35 feet around each landing area (D). 20 feet only repeats the opening distance in the stem, 30 feet falls short, and 50 feet is the separate guard travel limit. The 35-foot opening distance in the explanation matches exception 1.3.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-SAF-020": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "Sparks beyond 35 feet require an immediate stop and an inspection below.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 2",
+          "quote": "the torch operation shall be immediately discontinued, and the floors or levels below shall be inspected for any fire condition."
+        },
+        {
+          "claim": "Noncombustible barriers and precautions come next.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 2",
+          "quote": "noncombustible barriers shall be provided and any other necessary or appropriate precautions shall be taken."
+        },
+        {
+          "claim": "If they fail, the required response is a watch on the levels below.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 2",
+          "quote": "If such barriers and precautions fail to block the passage of sparks and slag, a fire watch shall be established on the floors or levels below."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56e815bf14087a4802f0074fe6254953c2451a2126abe8399e1b40a04d66bae0",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3504.2.7.1.2 exception 2 covers sparks seen beyond 35 feet: stop, inspect below, provide barriers and precautions, and if those fail establish a fire watch on the floors below (D). The stem's 40 feet and combustibles below meet the trigger. Half-hourly checks (A) and a longer final inspection (B) are not a continuous watch, and a second guard on the work floor (C) does not cover the levels below.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-SAF-024": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "The exception is limited to construction sites.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1",
+          "quote": "A fire watch is not required on the floors or levels below a torch operation on a construction site when"
+        },
+        {
+          "claim": "Work must be away from unenclosed edges.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1.1",
+          "quote": "the torch operation is not being conducted at or near the edge of an unenclosed floor of a building"
+        },
+        {
+          "claim": "The work floor must be noncombustible.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1.2",
+          "quote": "the floor upon which the torch operation is being conducted is of noncombustible construction"
+        },
+        {
+          "claim": "The openings that count are floor and exterior building openings.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1.3",
+          "quote": "there are no floor or exterior building openings within 35 feet (10 668 mm) of the torch operation"
+        },
+        {
+          "claim": "Inspection and precautions are required before work.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3504.2.7.1.2, exception 1.4",
+          "quote": "conducts an inspection and takes the precautions required pursuant to FC 3504.2.7.1.2."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e00a3cd9d46c59d4ddfcfe6ea00b3417a2e459e874167164bd2c3ab9131f3fe",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3504.2.7.1.2 exception 1.3 requires no floor or exterior building openings within 35 feet of the torch (D). Ceiling openings (A, B) and partition openings (B, C) are not in the exception, and A and C each omit one required type. The explanation lists the other conditions correctly: noncombustible floor, away from unenclosed edges, and prior inspection and precautions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-TOR-014": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "Piping acetylene is prohibited except in approved manifolds and their connections, which excludes risers, outlets, mains and branch lines.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 35",
+          "locator": "FC 3505.4",
+          "quote": "Acetylene gas shall not be piped except in approved container manifolds and container manifold connections"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4242a211d86d4defeb10a58e0326aa0e95e1b4eb63e68adb8c5e360a30c6ea7",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3505.4 prohibits piping acetylene except in approved container manifolds and manifold connections, so only B is allowed. Building risers (A), fixed risers with outlets (C) and mains with branch lines (D) are general distribution piping outside the exception. The shortened key drops the connections, but the explanation keeps them and the answer stays true.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-35-2022.pdf": "f6d905db8dba21ab12e7e2c5ff0a8c5cc724bfa3d1ca85b6b596b4c99c17aa9b"
+      }
+    },
+    "G60-GAS-001": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "A gas name stamped on the container, typically near the neck, is valid identification.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf",
+          "edition": "FDNY G-60 study material, revised January 2026",
+          "locator": "p. 37, 3.1.1(1)",
+          "quote": "Gas identification should be stenciled or stamped on the container or a label."
+        },
+        {
+          "claim": "The neck is the usual place.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf",
+          "edition": "FDNY G-60 study material, revised January 2026",
+          "locator": "p. 37, 3.1.1(1)",
+          "quote": "typically applied near the neck of the container."
+        },
+        {
+          "claim": "Color alone does not identify the gas.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf",
+          "edition": "FDNY G-60 study material, revised January 2026",
+          "locator": "p. 37, 3.1.1(1)",
+          "quote": "Do not rely solely on the color of the container to identify the contents."
+        },
+        {
+          "claim": "Unmarked cylinders and conflicting markings are rejected.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf",
+          "edition": "FDNY G-60 study material, revised January 2026",
+          "locator": "p. 37, 3.1.1(1)",
+          "quote": "Do not use any container that is unmarked or has conflicting marking or labels."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c188fe83bfcb9a131e260cb106b387151fbb13a59732f968e90e44c37758ee5",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "G-60 booklet p. 37 requires contents to be clearly identified by a stencil, stamp or label, typically near the neck, so a legible gas name on the neck meets it even with faded paint (A). B relies on color with an unreadable label, which the booklet forbids. C has conflicting identification, which must be rejected. D gives only a fitting and an inventory number, neither of which names the gas.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g60-noe-study-materials.pdf": "7773e1a15c90ef5064f743d1d2a8c6fcbf1292811d1c86c20ec31152ed379e0d"
+      }
+    },
+    "G60-GAS-003": {
+      "author": "collector-fdnyg60",
+      "citations": [
+        {
+          "claim": "Work-floor storage needs both an unoccupied building and an approved storage area.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-33-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 33",
+          "locator": "FC 3306.3.1",
+          "quote": "may be stored on the floors on which the torch work is being conducted only in an unoccupied building and only in an approved storage area."
+        },
+        {
+          "claim": "Only the day's supply may be stored there.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-33-2022.pdf",
+          "edition": "2022 NYC Fire Code, Chapter 33",
+          "locator": "FC 3306.3.1",
+          "quote": "other than those necessary for the day’s torch operations, shall be considered as reserve storage, and shall not be stored on such floors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "faecac7cc6f739688178a243feda5cd68f1775cc023f5829c28ebeb4e6364997",
+        "reviewer": "reader-fdnyg60-1",
+        "reason": "FC 3306.3.1 allows oxygen and flammable gas containers on the torch work floor only in an unoccupied building and only in an approved storage area, and limits them to the day's needs (C). A and B fail on occupancy; B and D also fail because a marked work bay is not an approved storage area. The explanation states both conditions and the day's-supply limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-33-2022.pdf": "502c0acb286297b42d43300244100db7bc41f905ef5a68fd98d79a9e53f01dab"
+      }
+    }
+  }
+}

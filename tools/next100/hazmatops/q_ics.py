@@ -16,7 +16,7 @@ Q = [
      ["Senior officer of the lead agency", "Planning section chief", "Liaison officer for the incident"],
      "Unity of command gives each responder one supervisor for direction. Bringing more agencies to the scene does not add supervisors for that responder.",
      "F068 ICS 300, April 2019, SM-22 and SM-31, visuals 2.8 and 2.26"),
-    ("Local plant workers control a spill immediately in their area without danger or risk of escalation. How does HAZWOPER classify it?",
+    ("Plant workers control a spill at once in their own area, with no danger of escalation. What is this under HAZWOPER?",
      "Incidental release",
      ["Uncontrolled release", "Potential release", "Post-emergency cleanup"],
      "The nearby workers can control the spill as it occurs and it poses no further danger. HAZWOPER excludes incidental releases like this from emergency response.",

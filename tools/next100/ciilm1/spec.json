@@ -1,0 +1,304 @@
+{
+  "id": "ciilm1",
+  "stateCode": "CIILM1",
+  "idBase": "auto",
+  "slug": "/cii-lm1",
+  "landingPath": "/cii-lm1-practice-test",
+  "bankFile": "data/cii-lm1-questions.json",
+  "sourcesDir": "tools/next100/ciilm1",
+  "name": "CII LM1 London Market Insurance Essentials Practice Test",
+  "shortName": "CII LM1",
+  "examLabel": "CII LM1 exam",
+  "fullName": "Chartered Insurance Institute London Market Insurance Essentials (LM1) exam",
+  "questionIdPrefix": "CIILM1-",
+  "icon": "shield",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "CII LM1 London Market Insurance Essentials 2027, syllabus published October 2026, checked 2026-12-30. English law and practice. Each of four 50-question tests uses indicative counts 6, 10, 4, 1, 3, 5, 10, 2, 2, 4, 3 for outcomes 1 to 11. CII generally varies each by up to two. Standard pass mark 70%, subject to adjustment by CII.",
+  "categories": [
+    {
+      "key": "ciilm1Terms",
+      "label": "Insurance terms",
+      "perTest": 6,
+      "segment": "TRM"
+    },
+    {
+      "key": "ciilm1Risk",
+      "label": "Risk and insurance",
+      "perTest": 10,
+      "segment": "RSK"
+    },
+    {
+      "key": "ciilm1Classes",
+      "label": "Classes of business",
+      "perTest": 4,
+      "segment": "CLS"
+    },
+    {
+      "key": "ciilm1Cycle",
+      "label": "Insurance cycle",
+      "perTest": 1,
+      "segment": "CYC"
+    },
+    {
+      "key": "ciilm1Reinsurance",
+      "label": "Reinsurance",
+      "perTest": 3,
+      "segment": "REI"
+    },
+    {
+      "key": "ciilm1Market",
+      "label": "London Market structure",
+      "perTest": 5,
+      "segment": "MKT"
+    },
+    {
+      "key": "ciilm1Regulation",
+      "label": "Regulation and law",
+      "perTest": 10,
+      "segment": "REG"
+    },
+    {
+      "key": "ciilm1Controls",
+      "label": "Systems and controls",
+      "perTest": 2,
+      "segment": "CTL"
+    },
+    {
+      "key": "ciilm1Data",
+      "label": "Data and money laundering",
+      "perTest": 2,
+      "segment": "DAT"
+    },
+    {
+      "key": "ciilm1Broking",
+      "label": "Insurance brokers",
+      "perTest": 4,
+      "segment": "BRK"
+    },
+    {
+      "key": "ciilm1Underwriting",
+      "label": "Underwriting",
+      "perTest": 3,
+      "segment": "UND"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Terms and classes of insurance",
+      "categories": [
+        "ciilm1Terms",
+        "ciilm1Classes"
+      ]
+    },
+    {
+      "name": "Risk and insurance",
+      "categories": [
+        "ciilm1Risk"
+      ]
+    },
+    {
+      "name": "The London Market and reinsurance",
+      "categories": [
+        "ciilm1Cycle",
+        "ciilm1Reinsurance",
+        "ciilm1Market"
+      ]
+    },
+    {
+      "name": "Regulation and law",
+      "categories": [
+        "ciilm1Regulation"
+      ]
+    },
+    {
+      "name": "Controls, broking and underwriting",
+      "categories": [
+        "ciilm1Controls",
+        "ciilm1Data",
+        "ciilm1Broking",
+        "ciilm1Underwriting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CII LM1 progress and revisit any questions you miss",
+    "trainingSub": "Five sets cover all 11 LM1 outcomes. Follow a risk from the first quotation through placement and settlement. Questions you miss come back for another try.",
+    "testsHeading": "Practice tests · 50 questions each, 70% practice pass mark",
+    "heroSubs": [
+      "Five training sets and four practice tests. Start with Terms and classes of insurance.",
+      "Build your knowledge of risk, cover and claims.",
+      "Use the explanations to check why each answer fits.",
+      "Review the questions you missed before your next test.",
+      "All four tests complete. Review your weakest topics before exam day."
+    ],
+    "sourceLine": "Independent practice based on the CII LM1 2027 syllabus and English law and practice. All questions are original."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {"hue": 85, "saturation": 95, "lightness": 8, "comment": "CII LM1 London Market Insurance Essentials (UK), dark green"},
+  "mascot": "insurance",
+  "catalog": {
+    "blurb": "CII LM1 questions on risk, reinsurance, London Market placements, regulation, claims and underwriting.",
+    "org": "Chartered Insurance Institute · London Market Insurance Essentials (LM1)",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "cii lm1 lm 1 chartered insurance institute lm1",
+    "searchCases": [
+      [
+        "CII LM1",
+        "UK"
+      ],
+      [
+        "LM1",
+        "UK"
+      ],
+      [
+        "London Market Insurance Essentials",
+        "UK"
+      ]
+    ]
+  },
+  "teacherLed": "a London Market insurance course",
+  "facts": {
+    "answer": "The Chartered Insurance Institute gives you one hour to answer 50 multiple-choice questions in London Market Insurance Essentials (LM1). Choose one answer from four. The standard pass mark is 70%, which the CII can adjust for differences in paper difficulty.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour"
+      },
+      {
+        "label": "Standard pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Legal basis",
+        "value": "English law and practice unless stated otherwise"
+      }
+    ],
+    "basedOn": "the CII LM1 unit page, 2027 syllabus and examination guide, checked December 2026",
+    "source": {
+      "name": "CII London Market Insurance Essentials (LM1)",
+      "url": "https://www.cii.co.uk/learning/qualifications/unit-london-market-insurance-essentials-lm1/"
+    }
+  },
+  "landing": {
+    "title": "Free CII LM1 Practice Test 2027 - London Market Insurance Essentials",
+    "metaDescription": "Practise CII LM1 London Market Insurance Essentials with 200 original questions, four 50-question tests and explanations across all 11 syllabus outcomes.",
+    "description": "Practise placing a cargo risk, calculating how much a syndicate will pay and deciding who can approve a change in cover. These 200 original questions cover all 11 outcomes in the CII London Market Insurance Essentials (LM1) syllabus for 2027. Each of the four practice tests has 50 questions and uses the CII standard pass mark of 70%.",
+    "keywords": "CII LM1 practice test, London Market Insurance Essentials 2027, LM1 mock exam, Chartered Insurance Institute LM1, London Market insurance questions, Lloyd's underwriting practice",
+    "currency": "GBP",
+    "subtitle": "200 original questions for London Market Insurance Essentials (LM1). Free to start, no account needed.",
+    "featureList": [
+      "200 original CII LM1 practice questions",
+      "4 tests of 50 questions each",
+      "All 11 outcomes in the 2027 syllabus",
+      "5 training sets with focused review",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Start with insurance terms and classes of business. Then work through risk, market structure, regulation and the work of brokers and underwriters. Questions you miss return for another attempt.",
+    "howTest": "Take a fresh set of 50 questions and aim for 35 correct. For a timed rehearsal, allow yourself one hour. Read the explanations for any decisions you found difficult.",
+    "blueprintHeading": "What the CII LM1 syllabus covers",
+    "blueprintIntro": "Risk and insurance principles account for 10 questions in the CII guide. Regulation and law account for another 10. Each practice test follows the published counts below. The CII says the number on a live paper generally varies by up to two questions per outcome.",
+    "contentAreas": [
+      {
+        "name": "1. Insurance terms",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "2. Risk and insurance",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "3. Classes of business",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "4. Insurance cycle",
+        "weight": "1 of 50"
+      },
+      {
+        "name": "5. Reinsurance",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "6. London Market structure",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "7. Regulation and law",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "8. Systems and controls",
+        "weight": "2 of 50"
+      },
+      {
+        "name": "9. Data and money laundering",
+        "weight": "2 of 50"
+      },
+      {
+        "name": "10. Insurance brokers",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "11. Underwriting",
+        "weight": "3 of 50"
+      }
+    ],
+    "studyHeading": "How to prepare for the LM1 exam",
+    "studyTips": [
+      {
+        "title": "Identify the client",
+        "body": "A shop owner insuring stock and the same person insuring a family car have different disclosure duties. Identify the purpose of the cover before you decide what the proposer must tell the insurer."
+      },
+      {
+        "title": "Sketch the placement",
+        "body": "Draw the route from the client to the broker and each participating insurer. Write the final share beside each name. Use those signed shares when you divide an agreed loss."
+      },
+      {
+        "title": "Separate three ways of sharing a loss",
+        "body": "Ask who owes money to whom. A reinsurer pays its cedant, contribution divides a loss between insurers and subrogation lets an insurer pursue the insured's rights against a responsible third party."
+      },
+      {
+        "title": "Practise with a clock",
+        "body": "One hour for 50 questions gives you 72 seconds each on average. As you review, mark which detail decided each close call, such as who authorised an amendment or when the loss happened."
+      }
+    ],
+    "faqHeading": "CII LM1 exam questions",
+    "faqs": [
+      {
+        "q": "How long is the LM1 exam?",
+        "a": "You have one hour for 50 multiple-choice questions. Each question has four options and one correct or best answer. A correct answer earns one mark."
+      },
+      {
+        "q": "What is the pass mark for CII LM1?",
+        "a": "The CII publishes a standard pass mark of 70% for LM1 and can adjust for the difficulty of a particular paper. On these practice tests, 35 correct answers out of 50 earns a pass."
+      },
+      {
+        "q": "Which law applies to LM1?",
+        "a": "The CII uses English law and practice unless the question says otherwise. Check the qualification updates on the LM1 unit page before your sitting. The CII generally allows at least three months before examining a legislative or industry change."
+      },
+      {
+        "q": "Does passing LM1 earn the Award in London Market Insurance?",
+        "a": "You need both LM1 and LM2 for the Award. Completing LM3 as well leads to the Certificate in London Market Insurance."
+      },
+      {
+        "q": "Which syllabus do these questions follow?",
+        "a": "The 2027 syllabus applies to exams from 1 January to 31 December 2027. Practice covers all 11 outcomes, including the cycle, reinsurance, broking, underwriting and controls on London Market business."
+      },
+      {
+        "q": "Are these official CII questions?",
+        "a": "No. Tigertest wrote these practice questions independently using the published syllabus and public sources. The CII does not provide or endorse this question bank."
+      }
+    ],
+    "ctaHeading": "Ready to practise LM1?",
+    "ctaText": "Try a London Market insurance question for free. No account required.",
+    "teachClass": "a London Market insurance class",
+    "teachWhat": "syllabus outcomes"
+  }
+}

@@ -11,7 +11,7 @@ Q = [
      "The payment reduces current assets to $500,000 and current liabilities to $300,000. Dividing gives 1.67 rounded, up from 1.50 despite the cash outflow.",
      "F082 OpenStax Principles of Finance 6.3, Current Ratio, equation 6.15, current assets divided by current liabilities."),
 
-    ("Cash and net current receivables total $100,000, inventory $40,000 and prepayments $10,000. Using liquid assets and $80,000 in current liabilities, what is the quick ratio?",
+    ("A firm has $100,000 in cash and receivables, $40,000 in inventory, $10,000 in prepayments and $80,000 in current liabilities. What is the quick ratio?",
      "1.25",
      ["1.38", "1.75", "1.88"],
      "Exclude both inventory and prepayments. The remaining $100,000 divided by $80,000 gives 1.25. Including prepayments would raise the rounded result to 1.38.",
@@ -71,7 +71,7 @@ Q = [
      "Annual common dividends total $1.60 per share. Dividing $1.60 by $4 earnings per share gives 40%. The company retains the remaining 60%.",
      "F092 OSC, How to monitor stock performance, What financial indicators are used to assess stocks?, Dividend payout ratio (DPR)."),
 
-    ("An investor expects a $2 dividend and a $53 ex-dividend sale price in one year. At a 10% required return, what is today's value?",
+    ("An investor expects a $2 dividend and a $53 sale price in one year. At a 10% required return, what is today's value?",
      "$50.00",
      ["$48.18", "$50.18", "$55.00"],
      "Both cash flows arrive at year-end. Discount their sum by dividing $55 by 1.10 to get $50. Discounting the sale proceeds alone gives $48.18 rounded.",

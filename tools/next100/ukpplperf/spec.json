@@ -1,0 +1,113 @@
+{
+  "id": "ukpplperf",
+  "stateCode": "UKPPLPERF",
+  "idBase": 5416800,
+  "slug": "/uk-ppl-flight-performance-and-planning",
+  "landingPath": "/uk-ppl-flight-performance-and-planning-practice-test",
+  "bankFile": "data/uk-ppl-flight-performance-and-planning-questions.json",
+  "sourcesDir": "tools/next100/ukpplperf",
+  "name": "UK PPL Flight Performance and Planning Practice Test",
+  "shortName": "UK PPL Flight Performance and Planning",
+  "examLabel": "PPL(A) Flight Performance and Planning",
+  "fullName": "UK CAA Private Pilot Licence (Aeroplanes) Flight Performance and Planning (030)",
+  "questionIdPrefix": "UKPPLPERF-",
+  "icon": "plane",
+  "testCount": 8,
+  "questionsPerTest": 20,
+  "passPct": 75,
+  "blueprintComment": "UK CAA CAP2090B v1 and corrected ORS9 0053 Schedule 2, PPL aeroplane column. Tigertest uses 5 questions on 031, 7 on 032 and 8 on 033. The practice length and mix are editorial. UK FCL.025(b)(1) sets the 75% paper pass mark.",
+  "categories": [
+    {"key":"ukPerfMass","label":"Mass and balance","perTest":5,"segment":"MAS"},
+    {"key":"ukPerfRunway","label":"Take-off and landing","perTest":5,"segment":"RWY"},
+    {"key":"ukPerfClimb","label":"Climb and cruise","perTest":2,"segment":"CLB"},
+    {"key":"ukPerfFuel","label":"Fuel planning and monitoring","perTest":3,"segment":"FUL"},
+    {"key":"ukPerfPlan","label":"VFR planning and replanning","perTest":5,"segment":"PLN"}
+  ],
+  "trainingSets": [
+    {"name":"Mass and balance","categories":["ukPerfMass"]},
+    {"name":"Take-off and landing","categories":["ukPerfRunway"]},
+    {"name":"Climb, cruise and fuel","categories":["ukPerfClimb","ukPerfFuel"]},
+    {"name":"VFR planning and replanning","categories":["ukPerfPlan"]}
+  ],
+  "copy": {
+    "guestPrompt":"to save your UK PPL(A) Flight Performance and Planning progress and revisit missed questions",
+    "trainingSub":"Work through four sets on loading, runway performance, fuel and VFR planning. Missed questions return for another try.",
+    "testsHeading":"Eight practice tests of 20 questions, with 75% to pass",
+    "heroSubs":[
+      "Start with Mass and balance, then take a mixed practice test.",
+      "Check the units before you work through a loading sheet.",
+      "Compare the distance required with the runway available.",
+      "Review the calculations you missed and try another test.",
+      "You have finished all four topics and eight practice tests."
+    ],
+    "sourceLine":"Original aeroplane questions based on the UK CAA's CAP2090B, corrected ORS9 0053 and pilot guidance. Use current flight manuals and official briefings for real flights."
+  },
+  "region":"UK",
+  "nonDriving":true,
+  "theme":{"hue":214,"saturation":10,"lightness":9,"comment":"UK PPL Flight Performance and Planning"},
+  "mascot":"faapvt",
+  "catalog":{
+    "blurb":"Practise UK CAA PPL(A) 030 with loading sheets, runway limits, climb gradients, VFR fuel plans and diversion calculations.",
+    "org":"UK Civil Aviation Authority",
+    "group":"UK workplace and trade certificates",
+    "aliases":"uk caa ppl 030 cap2090b ukpplperf uk ppl flight planning uk ppl a performance aeroplane",
+    "searchCases":[["UK PPL 030","UK"],["UK CAA Flight Performance and Planning","UK"],["CAP2090B","UK"]],
+    "related":["ukpplnav","ukpplmet","ukpplflight"]
+  },
+  "teacherLed":"a UK PPL(A) ground school course",
+  "facts":{
+    "answer":"Flight Performance and Planning is UK CAA PPL subject 030. For aeroplanes, it covers mass and balance, aircraft performance and planning and monitoring a VFR flight. The pass mark for each theory paper is 75%.",
+    "rows":[
+      {"label":"Licence","value":"UK Part-FCL PPL(A), aeroplanes"},
+      {"label":"Paper","value":"030 Flight Performance and Planning"},
+      {"label":"Pass mark","value":"75% of the marks on the paper"},
+      {"label":"Tigertest practice","value":"8 tests of 20 questions, 15 correct to pass each one"}
+    ],
+    "basedOn":"UK CAA CAP2090B, Standards Document 11 and UK Part-FCL, checked 30 December 2026",
+    "source":{"name":"UK CAA CAP2090B learning objectives","url":"https://www.caa.co.uk/data-and-publications/publications/documents/content/cap2090b/"}
+  },
+  "landing":{
+    "title":"Free UK PPL Flight Performance and Planning Practice Test 2027 - CAA 030",
+    "metaDescription":"Practise UK PPL(A) Flight Performance and Planning 030 with 160 original questions on mass and balance, climb, runway distances, fuel and VFR planning.",
+    "description":"Prepare for UK CAA PPL(A) subject 030 with eight 20-question practice tests. Calculate loading limits, interpret performance data and update a flight plan when groundspeed or fuel burn changes. Each answer comes with an explanation.",
+    "keywords":"UK PPL Flight Performance and Planning practice test, UK CAA 030, CAP2090B, PPL(A) mass and balance, UK PPL fuel planning, PPL aeroplane theory 2027",
+    "currency":"GBP",
+    "subtitle":"Work through 160 original questions for UK CAA PPL(A) subject 030, from loading an aeroplane to planning a diversion. Free to start, no account needed.",
+    "featureList":[
+      "160 original UK PPL(A) Flight Performance and Planning questions",
+      "Eight 20-question practice tests with a 75% pass mark",
+      "Four training sets covering the aeroplane syllabus",
+      "Self-contained loading, runway and fuel calculations",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain":"Start with mass and balance. The other three sets cover take-off and landing, climb and fuel, and VFR planning. Each set has 40 questions. You can return to mistakes and work through the calculation again.",
+    "howTest":"Each of the eight tests mixes 20 questions from the four sets. You need 15 right to reach 75%. Review the explanations to see where a missed allowance or a unit conversion changed the answer.",
+    "blueprintHeading":"What the aeroplane paper covers",
+    "blueprintIntro":"The CAA lists learning objectives for subject 030 in CAP2090B. These are the topics in the aeroplane column. Tigertest chose the number of questions and the mix below for each practice test.",
+    "contentAreas":[
+      {"name":"031 Mass and balance","weight":"5 of 20"},
+      {"name":"032 Aeroplane performance","weight":"7 of 20"},
+      {"name":"033 Flight planning and monitoring","weight":"8 of 20"}
+    ],
+    "studyHeading":"How to check a flight plan",
+    "studyTips":[
+      {"title":"Start with the right empty mass","body":"Use the weighing schedule for the individual aeroplane. Check which equipment and fluids it includes before adding the crew, baggage and usable fuel."},
+      {"title":"Plot both ends of the flight","body":"Work out the take-off centre of gravity, then subtract the mass and moment of the fuel you expect to burn. Check the envelope at the new mass and consider any intermediate tank changes."},
+      {"title":"Match the runway figures","body":"Compare the ground run with the take-off run available. Compare the distance to clear the specified height with the take-off distance available. Check which surface corrections the flight manual already includes."},
+      {"title":"Update your fuel log","body":"Use actual time and fuel at a checkpoint to revise the estimate for landing. Keep the final reserve separate when you work out how much time a diversion will take."}
+    ],
+    "faqHeading":"UK PPL(A) Flight Performance and Planning FAQs",
+    "faqs":[
+      {"q":"Which UK PPL paper does this cover?","a":"This practice is for the aeroplane version of UK CAA subject 030, Flight Performance and Planning. It covers the PPL(A) objectives in CAP2090B. Helicopter performance and the combined NPPL bridging paper are outside this set."},
+      {"q":"What is the pass mark?","a":"UK Part-FCL sets a pass mark of at least 75% of the marks on each theoretical knowledge paper. On each 20-question Tigertest practice test, 15 correct answers reach that mark."},
+      {"q":"How long is a practice test?","a":"Tigertest uses 20 questions per test. The length and topic split are practice choices. Your ground examiner confirms the number of questions and time limit for the CAA sitting in the exam briefing."},
+      {"q":"Do I need a chart or flight manual for these questions?","a":"Each practice calculation includes the aircraft or route data it needs. You can work on paper. The exercises use invented figures for study. For a real flight, use your aeroplane's current documents, charts and briefing information."},
+      {"q":"Is Flight Performance and Planning the same as Navigation?","a":"The CAA lists Navigation separately as subject 060. In 030 you use route information to plan loads, distances, time and fuel, then check how the flight is progressing."},
+      {"q":"Are these official CAA questions?","a":"Tigertest writes its own questions from published learning objectives and pilot guidance. You can start for free without an account. Premium unlocks the later training and test steps."}
+    ],
+    "ctaHeading":"Practise UK PPL(A) subject 030",
+    "ctaText":"Start for free with a loading calculation or a mixed practice test.",
+    "teachClass":"a UK PPL(A) ground school class",
+    "teachWhat":"flight performance and planning"
+  }
+}

@@ -126,10 +126,25 @@ test("a non-USD balance, unmatched partial refund or mismatched charge cannot su
 test("test language follows the paid exam, its own defaults and supported translations", () => {
   const { payerLanguages } = require("../lib/server/conversion.ts");
   const account = { language: "fr", testLanguages: { dmv: "ko", az900: "ar" } };
-  assert.deepEqual(payerLanguages(account, "az900"), { siteLanguage: "French", testLanguage: "Arabic" });
+  assert.deepEqual(payerLanguages(account, "az900"), { siteLanguage: "French", siteLanguageIsDefault: false, testLanguage: "Arabic" });
   assert.equal(payerLanguages({ language: "fr" }, "az900").testLanguage, "English");
   assert.equal(payerLanguages(account, "dmv").testLanguage, "English");
   assert.equal(payerLanguages({ language: "es" }, "dmv").testLanguage, "Spanish");
   assert.equal(payerLanguages(account, "unknown").testLanguage, null);
-  assert.deepEqual(payerLanguages(undefined, "dmv"), { siteLanguage: null, testLanguage: null });
+  assert.deepEqual(payerLanguages(undefined, "dmv"), { siteLanguage: null, siteLanguageIsDefault: false, testLanguage: null });
+});
+
+test("a buyer who never picked a language shows the site default, and Unknown only when nothing was saved", () => {
+  const { payerLanguages } = require("../lib/server/conversion.ts");
+  const { EXAMS } = require("../lib/exams.ts");
+  const german = { siteLanguage: "German", siteLanguageIsDefault: true, testLanguage: "English" };
+  assert.deepEqual(payerLanguages({ emailLanguage: "de" }, "dmv"), german);
+  assert.deepEqual(payerLanguages({ region: "DE" }, "dmv"), german);
+  assert.equal(payerLanguages({ emailLanguage: "es" }, "dmv").testLanguage, "Spanish");
+  assert.equal(payerLanguages({ language: "en", languageChosen: true }, "dmv").siteLanguageIsDefault, false);
+  assert.equal(payerLanguages({ language: "en", emailLanguage: "en" }, "dmv").siteLanguageIsDefault, true);
+  // Nothing saved: a multi-language test stays unknown, a one-language test does not.
+  assert.deepEqual(payerLanguages({}, "dmv"), { siteLanguage: null, siteLanguageIsDefault: false, testLanguage: null });
+  const single = EXAMS.find(exam => !exam.translations && !exam.language);
+  assert.equal(payerLanguages({}, single.id).testLanguage, "English");
 });

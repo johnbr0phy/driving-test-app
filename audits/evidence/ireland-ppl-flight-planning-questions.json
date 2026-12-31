@@ -1,0 +1,936 @@
+{
+  "bank": "data/ireland-ppl-flight-planning-questions.json",
+  "sources": "tools/next100/iepplperf/sources.md",
+  "items": {
+    "IEPPLPERF-MAS-009": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Zero fuel mass excludes usable fuel only, so unusable fuel stays in.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "Annex I (Definitions), (t), p 210",
+          "quote": "means the maximum permissible mass of an aeroplane with no usable fuel."
+        },
+        {
+          "claim": "Fuel in particular tanks counts only if the flight manual says so.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "Annex I (Definitions), (t), p 210",
+          "quote": "The mass of the fuel contained in particular tanks should be included in the zero fuel mass when it is explicitly mentioned in the aircraft flight manual."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "945-(85-5)",
+          "result": "865",
+          "unit": "kg",
+          "target": "answer"
+        },
+        {
+          "expression": "85-5",
+          "result": "80",
+          "unit": "kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "945-(85-5)",
+          "result": "865",
+          "unit": "kg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a1fab5345e12813b075350e5d2ccdec763f37e418caff1bba4c79655bad8b4b6",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Air Ops Annex I (t) defines maximum zero fuel mass as the mass 'with no usable fuel', and the EASA Aircrew terms place unusable fuel in basic empty mass, so it stays in. 945 - (85 - 5) = 865 kg. B removes all 85 kg, C removes the unusable fuel twice, and D removes only the unusable fuel.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-016": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "With no alternate, carry fuel to the landing site plus final reserve.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.125(c)(1), p 2086",
+          "quote": "when no destination alternate is required, to fly to the aerodrome or operating site of intended landing, plus the final reserve fuel/energy; or"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "38+12-43",
+          "result": "7",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "38+12",
+          "result": "50",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "38+12-43",
+          "result": "7",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d81422743e1f066667098cfe8dc538f7ceee1a85622d966a9f20750caf30459f",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. NCO.OP.125(c)(1): with no alternate required, carry fuel to the landing site plus final reserve. 38 + 12 - 43 = 7 L short. A (43 - 38) is the surplus over trip fuel, B is the whole reserve, and C adds that 5 L surplus to the reserve.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-018": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Final reserve must not serve as contingency fuel.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC3 NCO.OP.125(b), p 2087",
+          "quote": "The FRF/energy should not be used as contingency fuel in normal operations."
+        },
+        {
+          "claim": "Expected contingencies must be covered.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.125(a), p 2086",
+          "quote": "any contingencies that may reasonably be expected to affect the flight."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72+9",
+          "result": "81",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "72+9",
+          "result": "81",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d491e50d45e19a53c815717699e1c02b22cf8f7c36fe2a86eb4000fee8b3d11c",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. NCO.OP.125(a) requires expected contingencies to be covered and AMC3 NCO.OP.125(b) says final reserve 'should not be used as contingency fuel', so the 9 L is added: 72 + 9 = 81 L. A lets the reserve cover it, C adds 9 to the 58 L without reserve, and D counts the 14 L reserve twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-019": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Ten minutes applies only to a day VFR return to the same field, always within sight.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC1 NCO.OP.125(b), (a)(1), p 2087",
+          "quote": "under VFR by day, taking off and landing at the same aerodrome/landing site, and always remaining within sight of that aerodrome/landing site"
+        },
+        {
+          "claim": "The figure is ten minutes at cruise power.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC1 NCO.OP.125(b), (a)(1), p 2087",
+          "quote": "for 10 minutes at maximum continuous cruise power at 1 500 ft (450 m) above the destination"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1f414f076c39b6906ec35333f7c0872390bcc43a21d5cdf010eb15e1893bafe",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. AMC1 NCO.OP.125(b)(a)(1), p 2087, allows 10 minutes for day VFR 'taking off and landing at the same aerodrome/landing site, and always remaining within sight' of it. A fails the sight condition, B fails the same-site condition and D fails both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-021": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Other day VFR aeroplane flights need 30 minutes at holding speed 1,500 ft above destination.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC1 NCO.OP.125(b), (a)(2), p 2087",
+          "quote": "for 30 minutes at holding speed at 1 500 ft (450 m) above the destination under VFR by day"
+        },
+        {
+          "claim": "45 minutes is for night VFR and IFR.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC1 NCO.OP.125(b), (a)(3), p 2087",
+          "quote": "for 45 minutes at holding speed at 1 500 ft (450 m) above the destination or destination alternate aerodrome under VFR flights by night and IFR"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "22*30/60",
+          "result": "11",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "22*30/60",
+          "result": "11",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1db725be2314ae590a77034b4b330c2895c8a2bd0ee30b808d016e7ef78cfdb2",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. AMC1 NCO.OP.125(b)(a)(2) gives 30 minutes at holding speed 1,500 ft above destination for day VFR: 22 x 0.5 = 11 L. Landing at another field excludes the 10-minute local case. B is 45 minutes (night VFR or IFR), C is an hour and D is 20 minutes.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-026": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "The declaration on a controlled flight is MINIMUM FUEL.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.185(b), p 2098",
+          "quote": "‘minimum fuel/energy’ state by declaring ‘MINIMUM FUEL’ when the pilot-in-command has: (1) committed to land at a specific aerodrome or operating site"
+        },
+        {
+          "claim": "The trigger is that further delay may cut into final reserve.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.185(b)(2), p 2098",
+          "quote": "or other air traffic delays, may result in landing with less than the planned final reserve fuel/energy."
+        },
+        {
+          "claim": "The emergency call needs a predicted landing below reserve.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.185(c), p 2098",
+          "quote": "when the usable fuel/energy estimated to be available upon landing at the nearest aerodrome or operating site where a safe landing can be made is less than the planned final reserve fuel/energy."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "df3ccaf92467df2d83d2e2429da45f9d11f9e56f98bed172fc570e615a414d3d",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. NCO.OP.185(b): on a controlled flight, declare 'MINIMUM FUEL' when committed to one aerodrome and any clearance change or other delay may mean landing below final reserve. Both conditions are in the stem. A fails because the emergency test in (c) needs a predicted landing below reserve, and its call is MAYDAY FUEL. C and D are not calls in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-027": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "The emergency trigger is landing fuel below final reserve, so exactly the reserve is not enough.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "NCO.OP.185(c), p 2098",
+          "quote": "when the usable fuel/energy estimated to be available upon landing at the nearest aerodrome or operating site where a safe landing can be made is less than the planned final reserve fuel/energy."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "25-12",
+          "result": "13",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "25-11",
+          "result": "14",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4a7e39fc75dd2a7714320f9c0105e7473adb58617b5d3ea6ce8616365013cae6",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. NCO.OP.185(c) triggers the emergency call when fuel on landing at the nearest safe site is 'less than' final reserve. Remainders recomputed: 12 L leaves 13 (below 14); 11 leaves 14 (equal, so not less); 10 leaves 15; 9 leaves 16. Only C meets the test.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-PLN-030": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Once the reserve cannot be protected, declare an emergency and look at any landing option.",
+          "url": "https://www.easa.europa.eu/en/downloads/20342/en",
+          "edition": "EASA Easy Access Rules for Air Operations, March 2026",
+          "locator": "AMC3 NCO.OP.125(b), p 2087",
+          "quote": "When the FRF/energy can no longer be protected, then a fuel/energy emergency should be declared and any landing option explored"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1568d504ccc82e4ee2d8a9722da7cfe2ea722deee3d3d7714c627d36ecf265c2",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "Regulation 965/2012 checked for changes after the March 2026 edition: 2026/1979 does not touch these points and 2026/2758 is not yet in force (6 January 2027) and leaves them alone. AMC3 NCO.OP.125(b), p 2087: when final reserve can no longer be protected, 'a fuel/energy emergency should be declared and any landing option explored'. A and D use the lesser minimum fuel report, and C and D wait instead of exploring options. The advice not to wait for fuel to fall below reserve follows from that wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/20342/en": "71e9264f25a8d5b24e74f64b52fc91db63c0472ad1d974fc8e61ab3a829870f1"
+      }
+    },
+    "IEPPLPERF-ATS-004": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "The timing rules cover flights across international borders.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d), p 56",
+          "quote": "a flight plan for any flight planned to operate across international borders or to be provided with air traffic control service or air traffic advisory service shall be submitted as follows"
+        },
+        {
+          "claim": "The earliest filing is 120 hours before off-block time.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d)(1), p 56",
+          "quote": "not more than 120 hours before the estimated off-block time"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18-120/24",
+          "result": "13",
+          "unit": "June",
+          "target": "answer"
+        },
+        {
+          "expression": "18-120/24",
+          "result": "13",
+          "unit": "June",
+          "target": "explanation"
+        },
+        {
+          "expression": "120/24",
+          "result": "five",
+          "unit": "full days",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "3a74d22df71a92a7457571d206bb7f1eda668d5430920296db79d4367fd8969d",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "The EU Publications Office record shows no SERA amendment after the 1 May 2025 consolidation, so the August 2025 text is current. SERA.4001(d)(1): a plan for a flight across international borders may be submitted not more than 120 hours before off-block time. My date count: 1400 on 18 June less 120 h (5 days) is 1400 on 13 June. 12 June is 144 h and too early; 14 and 15 June are permitted but not the first moment.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLPERF-ATS-005": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "The timing rules cover flights across international borders.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d), p 56",
+          "quote": "a flight plan for any flight planned to operate across international borders or to be provided with air traffic control service or air traffic advisory service shall be submitted as follows"
+        },
+        {
+          "claim": "Flights that may meet flow measures need three hours.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d)(2), p 56",
+          "quote": "at least 3 hours before the estimated off-block time for flights that may be subject to air traffic flow management measures"
+        },
+        {
+          "claim": "One hour is for all other flights.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d)(3), p 56",
+          "quote": "at least 60 minutes before departure for all other flights not covered in point (2)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "788be1c960283855f7cdd36c62d02eab73699a891404cfa766d86f3ea794ed59",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "The EU Publications Office record shows no SERA amendment after the 1 May 2025 consolidation, so the August 2025 text is current. SERA.4001(d)(2) requires at least 3 hours before off-block time for flights that may be subject to flow management. B is the 60-minute rule in (3) for other flights, C is less than required, and D is more than the rule asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLPERF-ATS-006": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "A plan filed in flight must arrive at least ten minutes ahead.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d)(4), p 57",
+          "quote": "if submitted during flight, at a time which ensures its receipt by the appropriate ATS unit, at least 10 minutes before the aircraft is estimated to reach: (i) the intended point of entry into a control area or advisory area"
+        },
+        {
+          "claim": "A shorter period can be set for domestic VFR.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4001(d), p 56",
+          "quote": "Unless a shorter period of time has been prescribed by the competent authority for domestic VFR flights"
+        },
+        {
+          "claim": "Class C flights all receive air traffic control service.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.6001(a)(3)",
+          "quote": "(3) Class C. IFR and VFR flights are permitted. All flights are provided with air traffic control service"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1524-10",
+          "result": "1514",
+          "unit": "UTC",
+          "target": "answer"
+        },
+        {
+          "expression": "1524-10",
+          "result": "1514",
+          "unit": "UTC",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6cf359b82a228240509e53fc6295a65e7b8cceec4f8563cec33950d8c9995ea1",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "The EU Publications Office record shows no SERA amendment after the 1 May 2025 consolidation, so the August 2025 text is current. SERA.4001(d)(4)(i): a plan filed in flight must be received at least 10 minutes before estimated entry to a control area, unless a shorter period is set for domestic VFR, which 'by default' excludes. 1524 - 10 = 1514. A allows 5 minutes, and C (15) and D (30) are earlier than required.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLPERF-ATS-019": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "A controlled flight delayed 30 minutes past off-block time needs its plan amended or replaced, so 1140 leads to 1210.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4015(b), p 60",
+          "quote": "In the event of a delay of 30 minutes in excess of the estimated off-block time for a controlled flight or a delay of 1 hour for an uncontrolled flight for which a flight plan has been submitted"
+        },
+        {
+          "claim": "The action is to amend, or cancel and file again.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4015(b), p 60",
+          "quote": "the flight plan shall be amended, or a new flight plan submitted, and the old flight plan cancelled, whichever is applicable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9904a257d49c470418fe4fc3fe42fffa0c221036e8f99c63f599ff42b474e603",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "The EU Publications Office record shows no SERA amendment after the 1 May 2025 consolidation, so the August 2025 text is current. SERA.4015(b), as amended by 2024/1111 from 1 May 2025: a delay of 30 minutes beyond off-block time for a controlled flight means amending or replacing the plan. My clock sum, which the packet does not list: 1140 + 0:30 = 1210. A is the 15-minute IFR notice, B the one-hour uncontrolled threshold, and D (45 minutes) is not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLPERF-ATS-022": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "A plan covering the whole flight normally needs an arrival report.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4020(a), p 61",
+          "quote": "by any flight for which a flight plan has been submitted covering the entire flight"
+        },
+        {
+          "claim": "No report is needed where ATS shows it saw the landing.",
+          "url": "https://www.easa.europa.eu/en/downloads/68174/en",
+          "edition": "EASA Easy Access Rules for SERA, August 2025",
+          "locator": "SERA.4020(a)(1), p 61",
+          "quote": "Submission of an arrival report is not required after landing on an aerodrome where air traffic services are provided on condition that radio communication or visual signals indicate that the landing has been observed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8b00665de5e6f165115030f46095552fbd24931509493ada6473309f27f06f0",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "The EU Publications Office record shows no SERA amendment after the 1 May 2025 consolidation, so the August 2025 text is current. SERA.4020(a)(1): no arrival report is needed at an aerodrome with ATS when 'radio communication or visual signals indicate that the landing has been observed'. Confirming touchdown does that. Runway (A), stand (C) and sequence (D) messages do not show an observed landing and can come before it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.easa.europa.eu/en/downloads/68174/en": "8e20dff807760c51d9f1b492d5cd6e0a6c0344c84d26fe3a2b76c92453c082b9"
+      }
+    },
+    "IEPPLPERF-MAS-008": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Useful load is maximum gross weight less basic empty weight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-5, Useful load",
+          "quote": "It is the basic empty weight subtracted from the maximum allowable gross weight."
+        },
+        {
+          "claim": "Basic empty weight already includes installed extras, so the standard figure is too low.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-4, Basic empty weight",
+          "quote": "the standard empty weight plus the weight of optional and special equipment that have been installed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1120-690",
+          "result": "430",
+          "unit": "kg",
+          "target": "answer"
+        },
+        {
+          "expression": "1120-690",
+          "result": "430",
+          "unit": "kg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "34b1e4fab8908e4fc30442ad596824b81d468d9d753ed7abc93dd646a14b3b85",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "FAA-H-8083-25C pp 10-4 to 10-5: useful load is basic empty weight subtracted from maximum gross weight, and basic empty includes installed optional equipment. 1,120 - 690 = 430 kg. A uses the standard empty mass, and B and C do not follow from the figures.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "IEPPLPERF-MAS-014": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Aft is plus and forward of the datum is minus.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-4, Arm",
+          "quote": "The algebraic sign is plus (+) if measured aft of the datum and minus (–) if measured forward of the datum."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.4-0.7",
+          "result": "-0.3",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "0.4-0.7",
+          "result": "-0.3",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f47d9d946fa78072eb3f80bc22dc7e786853f1dee0c0ebe61721a6924095c716",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "General principle with no Irish or EASA difference. The stem sets arms increasing aft, so moving 0.7 m forward subtracts: 0.4 - 0.7 = -0.3 m. FAA-H-8083-25C p 10-4 confirms minus means forward of the datum. A drops the sign, D adds the distance, and C has the magnitude of the sum with a minus sign.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "IEPPLPERF-MAS-022": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "CG is total moment over total weight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-6",
+          "quote": "To determine the CG, divide the total moment by the total weight."
+        },
+        {
+          "claim": "Moment is weight times arm.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-4, Moment",
+          "quote": "the product of the weight of an item multiplied by its arm."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(760*2.0+40*3.0)/(760+40)",
+          "result": "2.05",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "760*2.0+40*3.0",
+          "result": "1,640",
+          "unit": "kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "760+40",
+          "result": "800",
+          "unit": "kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "(760*2.0+40*3.0)/(760+40)",
+          "result": "2.05",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "(760*2.0+40*3.0)/760",
+          "result": "2.16",
+          "unit": "m",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "3713b98d87b8ad7661ae54523e5b49298c6922b99d273f7eb9f53d68060f57a1",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "General principle with no Irish or EASA difference. CG is total moment over total mass (FAA-H-8083-25C p 10-6). 1,520 + 120 = 1,640 kg m; / 800 kg = 2.05 m. A (2.158) divides by the old mass, D averages the two arms, and C moves the CG forward although the load is aft of it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "IEPPLPERF-MAS-025": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Nose-heavy loading makes it hard to raise the nose at take-off.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-3, Stability",
+          "quote": "Loading in a nose-heavy condition causes problems in controlling and raising the nose, especially during takeoff and landing."
+        },
+        {
+          "claim": "Light, over-responsive control belongs to tail-heavy loading.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 10",
+          "locator": "Chapter 10, p 10-3, Stability",
+          "quote": "Tail heavy loading also produces very light control forces, another undesirable characteristic."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b00643dd363e5d0e7422447f56e1da015b596ce7f29ded3bc95be788c05c0992",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "General principle with no Irish or EASA difference. FAA-H-8083-25C p 10-3: nose-heavy loading 'causes problems in controlling and raising the nose, especially during takeoff and landing', which is too little elevator to rotate. B belongs to an aft CG, which the same page links to light control forces. C and D concern yaw and roll, not a fore and aft CG shift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf": "98937bdab88302aa779a9e53d07c829e6ef0dbc358d4e2dd4455fd9a7b407c1b"
+      }
+    },
+    "IEPPLPERF-PER-018": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Landing charts give plain landing data and data over a 50 ft obstacle separately.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-26, Landing Charts",
+          "quote": "landing distance information is available as normal landing information, as well as landing distance over a 50 foot obstacle."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "850-510",
+          "result": "340",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "850-510",
+          "result": "340",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "510-295",
+          "result": "215",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "dff6e6de2e803906ddb422b837fbabebcc9b79a20488177ae721dc6a2d1da824",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "FAA-H-8083-25C p 11-26 gives landing distance over a 50 ft obstacle as a total, separate from the ground roll, and its worked example has 1,105 ft total against a 457.5 ft roll. So 850 - 510 = 340 m remains and 510 - 295 = 215 m is the airborne part. A subtracts only the roll, C subtracts both figures, and D subtracts only the 215 m.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "IEPPLPERF-PLN-012": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Time is distance over groundspeed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-11, Time",
+          "quote": "To find the time (T) in flight, divide the distance (D) by the GS"
+        },
+        {
+          "claim": "A 20 kt headwind takes 20 kt off groundspeed and leaves airspeed alone.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-9, Effect of Wind",
+          "quote": "the airspeed of the aircraft remains the same, but GS becomes 120 minus 20 or 100 knots."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240/(120-20)*25-240/120*25",
+          "result": "10",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "240/120*25",
+          "result": "50",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "120-20",
+          "result": "100",
+          "unit": "kt",
+          "target": "explanation"
+        },
+        {
+          "expression": "240/(120-20)",
+          "result": "2.4",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "240/(120-20)*25",
+          "result": "60",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "240/(120-20)*25-240/120*25",
+          "result": "10",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "34cd00deb63a179b66cebd7dd8f7af2ec99fb1bf7b93f8e3eee511cebff0fbc6",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "General principle with no Irish or EASA difference. FAA-H-8083-25C ch 16: time is distance over groundspeed, and a 20 kt headwind cuts groundspeed from 120 to 100. 240 / 120 x 25 = 50 L; 240 / 100 x 25 = 60 L; difference 10 L. A, B and C would need 12, 28.8 and 19.2 extra minutes, but the delay is 24.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "IEPPLPERF-PLN-029": {
+      "author": "collector-iepplperf",
+      "citations": [
+        {
+          "claim": "Hours are turned into minutes by multiplying by 60.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-11",
+          "quote": "To convert hours to minutes, multiply by 60."
+        },
+        {
+          "claim": "Fuel use is a rate per hour, so time is fuel divided by flow.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-11, Fuel Consumption",
+          "quote": "Typically, fuel consumption in gasoline-fueled aircraft is measured in gallons per hour."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(41-13)/24*60",
+          "result": "70",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "41-13",
+          "result": "28",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "(41-13)/24*60",
+          "result": "70",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a3b001e19d96a659c512c449b1f7bacb65da93d3c5276c22c909dc67fed01bff",
+        "reviewer": "reader-iepplperf-1",
+        "reason": "41 - 13 = 28 L above reserve; 28 / 24 x 60 = 70 minutes. The inference is enough: litres per hour is by definition fuel divided by time, so time is fuel divided by flow, and FAA-H-8083-25C p 16-11 supplies the hourly rate and the hours to minutes step. No rule or practice is involved. B would use 26 L, C 30 L, and D (102.5) uses all 41 L including the protected fuel.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    }
+  }
+}

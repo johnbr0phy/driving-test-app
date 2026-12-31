@@ -1,0 +1,1975 @@
+{
+  "bank": "data/faa-mcn-questions.json",
+  "sources": "tools/next100/faamcn/sources.md",
+  "items": {
+    "MCN-PRV-058": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The aircraft may be authorized for up to seven occupants.",
+          "url": "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+          "edition": "FAA page last updated June 3, 2026",
+          "locator": "Aircraft Requirements",
+          "quote": "Any aircraft authorized under federal law to carry not more than 7 occupants"
+        },
+        {
+          "claim": "12,000 pounds is within the weight limit.",
+          "url": "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+          "edition": "FAA page last updated June 3, 2026",
+          "locator": "Aircraft Requirements",
+          "quote": "Has a maximum certificated takeoff weight of not more than 12,500 pounds"
+        },
+        {
+          "claim": "No more than six passengers may be carried.",
+          "url": "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+          "edition": "FAA page last updated June 3, 2026",
+          "locator": "Operating Requirements",
+          "quote": "Carries not more than six passengers"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7986c69e09fec40af430ea1b3a3f4ef0996170e9bb0f9334d410d34613f9e877",
+        "reviewer": "reader-faamcn-1",
+        "reason": "The FAA BasicMed page allows an aircraft authorized for not more than 7 occupants, at most 12,500 pounds, carrying not more than six passengers, so 12,000 pounds qualifies and 7 and 6 are the limits. A and D are lower than the limits. C exceeds both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med": "caf18a10ca5c2b3a2ac9aa3f4d1dab1fc01098540a3cafb218af3ae034c87ee3"
+      }
+    },
+    "MCN-ATC-059": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The lower aircraft normally has the right-of-way.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "4-3-4",
+          "quote": "the pilot of the aircraft at the lower altitude has the right-of-way over the pilot of the aircraft at the higher altitude"
+        },
+        {
+          "claim": "It may not cut in front of or overtake one on final.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "4-3-4",
+          "quote": "should not take advantage of another aircraft, which is on final approach to land, by cutting in front of, or overtaking that aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "64f668cb3cab38ffd6c8612334217b4d385145d4c208a9fa1573e2c872f1a956",
+        "reviewer": "reader-faamcn-1",
+        "reason": "AIM 4-3-4 gives the lower aircraft the right-of-way but it may not cut in front of or overtake one on final. Only C puts the higher airplane on final ahead. In A it is behind, and downwind (B) and crosswind (D) are not final approach.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html": "fcc2565cc6c8d5eae351b396262fee4cf50df20ed0d07c2ba794bbd3d2937445"
+      }
+    },
+    "MCN-NTS-001": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The period runs from boarding with intent to fly until all have disembarked.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Definitions, Aircraft accident",
+          "quote": "takes place between the time any person boards the aircraft with the intention of flight and all such persons have disembarked"
+        },
+        {
+          "claim": "Serious injury qualifies, in connection with operation of the aircraft.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Definitions, Aircraft accident",
+          "quote": "an occurrence associated with the operation of an aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fb04a16cd12a12011171957c2bf3e7a6b7d3a5b9860eea11e0b2c4c4f9be2e1",
+        "reviewer": "reader-faamcn-1",
+        "reason": "The accident definition on the NTSB page and in 49 CFR 830.2 runs from boarding with the intention of flight until all such persons have disembarked. B stops at shutdown, and C and D start at engine start. Neither engine event appears in the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.ntsb.gov/Pages/aviationreport.aspx": "68fcc167d16a313f0d8f5891a54b2e1ac1ea2802822f6a60c26c7d7f4a41bf15"
+      }
+    },
+    "MCN-NTS-002": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The stay must exceed 48 hours and begin within 7 days of the injury date.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Definitions, Serious injury",
+          "quote": "Requires hospitalization for more than 48 hours, commencing within 7 days from the date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "403a2a3be0cc765802ed293f36dce096320133322893ef30e4e7c05b000fbbe3",
+        "reviewer": "reader-faamcn-1",
+        "reason": "49 CFR 830.2, as reproduced by the NTSB, requires more than 48 hours in hospital commencing within 7 days. Fifty hours from day six meets both. A and D are exactly 48 hours, and C and D start on day eight. 'Alone' excludes the other injury tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.ntsb.gov/Pages/aviationreport.aspx": "68fcc167d16a313f0d8f5891a54b2e1ac1ea2802822f6a60c26c7d7f4a41bf15"
+      }
+    },
+    "MCN-NTS-003": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Landing gear damage is excluded, with no cost or repair-time test.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Definitions, Substantial damage",
+          "quote": "damage to landing gear, wheels, tires, flaps, engine accessories, brakes, or wingtips are not considered “substantial damage” for the purpose of this part"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a7420e0cea5905cd21d91b93118b0ce25793829a7058a93739a424a5959d280",
+        "reviewer": "reader-faamcn-1",
+        "reason": "The NTSB definition says damage to landing gear is not substantial damage and sets no cost or repair time test. A and B wrongly include it ($25,000 belongs to other property damage in 830.5), and D adds a repair time condition that does not exist.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.ntsb.gov/Pages/aviationreport.aspx": "68fcc167d16a313f0d8f5891a54b2e1ac1ea2802822f6a60c26c7d7f4a41bf15"
+      }
+    },
+    "MCN-NTS-006": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The trigger is inability to perform normal duties through illness.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-7-2 a, Occurrences Requiring Notification",
+          "quote": "Inability of any required flight crew member to perform their normal flight duties as a result of injury or illness."
+        },
+        {
+          "claim": "Notification is immediate.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-7-2 a",
+          "quote": "must immediately, and by the most expeditious means available, notify the nearest National Transportation Safety Board (NTSB) Field Office"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "edaf6ddf27590f2bb3c5b5e8977d34a9d7338ae156e73973b93bf0312f3e3c64",
+        "reviewer": "reader-faamcn-1",
+        "reason": "AIM 7-7-2 and 830.5 require immediate notice when a required flight crewmember is unable to perform normal flight duties because of injury or illness. Hospital admission (A), a doctor's decision (C) and a diversion (D) are not in that trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html": "222463bbc004c0e5747a25733e8e6ee4c259a37558cc3f2673b35ccf631f5eda"
+      }
+    },
+    "MCN-NTS-015": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Wreckage may be moved only for the three listed reasons, one being its own protection. Cargo and uninvolved aircraft are not among them.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Step 1: Preserve the Scene",
+          "quote": "Wreckage may be disturbed only to:"
+        },
+        {
+          "claim": "The listed reasons are rescue, protecting the wreckage and protecting the public.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Step 1: Preserve the Scene",
+          "quote": "protect the wreckage from further damage; or protect the public from injury"
+        },
+        {
+          "claim": "The duty lasts until the NTSB takes custody.",
+          "url": "https://www.ntsb.gov/Pages/aviationreport.aspx",
+          "edition": "NTSB page updated April 9, 2025",
+          "locator": "Step 1: Preserve the Scene",
+          "quote": "until such time as the NTSB or its authorized representative takes custody of such items"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4d92cb526be02807588a114ad4c7ee2d4bfa52a7638674949e68ea93c9053fa",
+        "reviewer": "reader-faamcn-1",
+        "reason": "The NTSB page allows wreckage to be disturbed only to remove people, protect the wreckage from further damage or protect the public. The stem removes the people reasons. The crashed airplane's engine is part of the wreckage, so C applies the second reason directly and needs no further inference. 830.10(b) lists wreckage, mail and cargo separately but permits movement only to protect the wreckage, which excludes the cargo in B and D. The parked airplane in A is not wreckage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.ntsb.gov/Pages/aviationreport.aspx": "68fcc167d16a313f0d8f5891a54b2e1ac1ea2802822f6a60c26c7d7f4a41bf15"
+      }
+    },
+    "MCN-NTS-019": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "An incident report is filed only on request by an authorized NTSB representative.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-7-2 d, Follow-up Reports",
+          "quote": "must be filed only as requested by an authorized representative of the NTSB"
+        },
+        {
+          "claim": "The ten-day deadline is for accidents.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-7-2 d, Follow-up Reports",
+          "quote": "Within 10 days after an accident"
+        },
+        {
+          "claim": "The seven-day trigger is for overdue aircraft.",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+          "edition": "AIM, Basic edition dated December 24, 2026",
+          "locator": "7-7-2 d, Follow-up Reports",
+          "quote": "When, after 7 days, an overdue aircraft is still missing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82902ba3356d10e5d2b6555fb3b383d4772ee3b65858c17f8e1ec66b136e197b",
+        "reviewer": "reader-faamcn-1",
+        "reason": "AIM 7-7-2 and 830.15(a) require an incident report only as requested by an authorized NTSB representative. Seven days (B) applies to an overdue aircraft, ten days (D) to an accident, and an airport manager (A) has no role in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html": "222463bbc004c0e5747a25733e8e6ee4c259a37558cc3f2673b35ccf631f5eda"
+      }
+    },
+    "MCN-PRV-002": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A class rating is needed to act as PIC of an aircraft operated for hire.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.31(c)",
+          "quote": "Unless a person holds a category, class, and type rating (if a class and type rating is required) that applies to the aircraft, that person may not act as pilot in command of an aircraft that is carrying another person, or is operated for compensation or hire."
+        },
+        {
+          "claim": "A solo endorsement authorizes solo flight in that aircraft only.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.31(d)(2)",
+          "quote": "have received an endorsement for solo flight in that aircraft from an authorized instructor"
+        },
+        {
+          "claim": "Carrying property for hire requires being qualified under Part 61.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.133(a)(1)(i)",
+          "quote": "Carrying persons or property for compensation or hire, provided the person is qualified in accordance with this part"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b53e8bc8811325bdd4a93d47cab93b3a9f695f35529663018337b8700dd9f22a",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.31(c) bars acting as PIC of an aircraft operated for hire without the category and class rating, and the 61.31(d)(2) solo endorsement does not lift that. Renewing the endorsement (A), an instrument check (C) or instructor status (D) does not supply the multiengine class rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-007": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The limitation is removed by meeting the instrument rating requirements in the same category and class, which excludes a proficiency check, a helicopter rating and a multiengine test.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.133(b)(1)",
+          "quote": "The limitation may be removed when the person satisfactorily accomplishes the requirements listed in § 61.65 of this part for an instrument rating in the same category and class of aircraft listed on the person’s commercial pilot certificate."
+        },
+        {
+          "claim": "The limitation is on carrying passengers for hire.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.133(b)(1)",
+          "quote": "The carriage of passengers for hire in (airplanes) (powered-lifts) on cross-country flights in excess of 50 nautical miles or at night is prohibited."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cf764de70208a49491c609381cb6e64218985344b5069536d536adfd2b3fec2",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.133(b)(1) removes the limitation when the pilot meets 61.65 for an instrument rating in the same category and class. A proficiency check (A) earns no rating, a helicopter rating (B) is another category, and a multiengine commercial test (D) is not an instrument rating.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-009": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Physical possession or ready accessibility in the aircraft both satisfy the rule.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.3(a)(1)",
+          "quote": "Has in the person’s physical possession or readily accessible in the aircraft when exercising the privileges of that pilot certificate or authorization"
+        },
+        {
+          "claim": "The item is the pilot certificate itself, not a copy.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.3(a)(1)(i)",
+          "quote": "A pilot certificate issued under this part and in accordance with § 61.19"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2ff467118f44d309371d0758a0d8b1703688e008345509d3aae948ceb1d42eac",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.3(a)(1) accepts physical possession or ready accessibility in the aircraft, so a bag beside the seat complies. B is only one of two ways to comply. Neither a document holder (C) nor a logbook copy (D) is in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-012": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Receipt of the permanent certificate ends the temporary one.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.17(b)(2)",
+          "quote": "(2) Upon receipt of the permanent certificate"
+        },
+        {
+          "claim": "The printed date is a separate, alternative expiry.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.17(b)(1)",
+          "quote": "On the expiration date shown on the certificate"
+        },
+        {
+          "claim": "The section governs temporary pilot certificates.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.17(b)",
+          "quote": "(b) A temporary pilot, flight instructor, or ground instructor certificate or rating expires"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8b59859298e66efe887e53d5aa48642be4d31aa834af64ead54e33488a2b68d",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.17(b)(2) ends the temporary certificate upon receipt of the permanent one, here April 9. May 20 is the other expiry in (b)(1), reached only if nothing arrives first. April 20 and May 9 match no event in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-019": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The logbook separates actual from simulated instrument conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(b)(3)(ii)-(iii)",
+          "quote": "(ii) Actual instrument. (iii) Simulated instrument conditions in flight"
+        },
+        {
+          "claim": "Both count when flown solely by reference to instruments.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(g)(1)",
+          "quote": "that flight time when the person operates the aircraft solely by reference to instruments under actual or simulated instrument flight conditions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "965d6c69eb3f2bb7abd921f1bdd8672fb9bcf5ef142bd4713671fef141ee9570",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.51(b)(3) records actual instrument and simulated instrument conditions separately, and (g)(1) counts both when flown solely by instruments. Cloud is actual (18) and the hood in clear air simulated (24). A swaps them, and B and D merge both into one type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-021": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Only time as sole occupant is solo time.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(d)",
+          "quote": "a pilot may log as solo flight time only that flight time when the pilot is the sole occupant of the aircraft"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80-35",
+          "result": "45",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "80-35",
+          "result": "45",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "53a546d928138ece5a470909c1d573f0a63ec4a3b006343566eb1c1df7c1568b",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.51(d) limits solo time to time as sole occupant, so 80 - 35 = 45 minutes. 35 is the time with a passenger, 80 ignores the passenger, and zero ignores the 45 minutes flown alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-022": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A rated sole manipulator may log PIC time.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(e)(1)(i)",
+          "quote": "when the pilot is the sole manipulator of the controls of an aircraft for which the pilot is rated"
+        },
+        {
+          "claim": "The rule covers commercial pilots.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(e)(1)",
+          "quote": "A sport, recreational, private, commercial, or airline transport pilot may log pilot in command flight time for flights"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e595477664f0a5ac18c0203e8cb3a620b01a100354f63c8b3b1e5aa7c50368b2",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.51(e)(1)(i) lets a rated pilot log PIC as sole manipulator regardless of who acts as PIC. A single-pilot airplane under Part 91 gives no SIC basis (A), another person aboard rules out solo (C), and the stem says no instruction is given (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-023": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Acting as PIC where more than one pilot is required supports logging the whole flight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.51(e)(1)(iii)",
+          "quote": "acts as pilot in command of an aircraft for which more than one pilot is required under the type certification of the aircraft or the regulations under which the flight is conducted"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45+55",
+          "result": "100",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "45+55",
+          "result": "100",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6c60c1cb365b88e6d5c4d5799986f2a1074342c238a8cffb5e72474fd386cb88",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.51(e)(1)(iii) lets the acting PIC log PIC where more than one pilot is required, so the whole flight counts: 45 + 55 = 100. 55 and 45 credit only one portion and 10 is just their difference.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-028": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The endorsement must come from the instructor who gave the review.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(c)(2)",
+          "quote": "A logbook endorsed from an authorized instructor who gave the review certifying that the person has satisfactorily completed the review."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7db28081424f316d1c5e50b21263d61429d59ff783499674fb8defadcb2bd0b6",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.56(c)(2) requires a logbook endorsement from the authorized instructor who gave the review. A school manager (A), an aircraft owner (B) and the pilot reviewed (C) are not that instructor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-029": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A U.S. Armed Force proficiency check for an operating privilege replaces the flight review. Checkouts, ground training and familiarization flights are not listed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(d)(1)",
+          "quote": "A pilot proficiency check or practical test conducted by an examiner, an approved pilot check airman, or a U.S. Armed Force, for a pilot certificate, rating, or operating privilege."
+        },
+        {
+          "claim": "The check must be passed within the review period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(d)",
+          "quote": "has, within the period specified in paragraph (c) of this section, passed any of the following need not accomplish the flight review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e18c91e5ebd59e4fbc94b7c81b60a8e0da33e3cf59351c29e84c96ca0e19dc48",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.56(d)(1) credits a pilot proficiency check by a U.S. Armed Force for a pilot certificate, rating or operating privilege. A colleague's checkout (B), ground training (C) and a familiarization flight (D) are not such a check. 'Recent' covers the review period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-032": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Only the hour of ground training is waived.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(f)",
+          "quote": "A person who holds a flight instructor certificate need not accomplish the one hour of ground training specified in paragraph (a) of this section"
+        },
+        {
+          "claim": "Meeting 61.197 recent experience is the trigger.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(f)(1)",
+          "quote": "Satisfactorily completed the recent experience requirements for a flight instructor certificate under § 61.197"
+        },
+        {
+          "claim": "The review otherwise includes flight training and a review of Part 91 rules.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(a)",
+          "quote": "a flight review consists of a minimum of 1 hour of flight training and 1 hour of ground training"
+        },
+        {
+          "claim": "The endorsement still applies.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.56(c)(2)",
+          "quote": "A logbook endorsed from an authorized instructor who gave the review"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "425d9f23ea75989b5a6a8615c5c80d521814f3f9ad09e5fd62f55fd4b3f47501",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.56(f)(1) waives only the hour of ground training for a CFI who met 61.197 recent experience within the period. The flight hour (A) and the rules review (C) in 61.56(a) and the endorsement (B) in 61.56(c)(2) remain.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-038": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Night landings must be to a full stop in the qualifying period, with no nosewheel exception.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(b)(1)",
+          "quote": "has made at least three takeoffs and three landings to a full stop during the period beginning 1 hour after sunset and ending 1 hour before sunrise"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "53ef6821e2c3adf487d7aed6ebbf3267d23f2de02e87a99a0bcd54fb1c3b26fa",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.57(b)(1) counts landings to a full stop in the night period, with no exception for nosewheel airplanes, so only one counts. Two counts the touch-and-goes, three counts everything, and zero drops the valid full stop.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-040": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The simulator must be approved for takeoffs and landings and set to the night period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(b)(2)(i)",
+          "quote": "Approved by the Administrator for takeoffs and landings, if the visual system is adjusted to represent the period described in paragraph (b)(1) of this section"
+        },
+        {
+          "claim": "It must be used in an approved Part 142 course.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.57(b)(2)(ii)",
+          "quote": "Used in accordance with an approved course conducted by a training center certificated under part 142 of this chapter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50fa357637131f1ac0b248b6ed18a9cf19000c74d3d0d1deb438b09652bd6bdc",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.57(b)(2) needs the visual system set to the night period and use in an approved Part 142 course. A and C have day visuals. B and C are independent practice. Only D has both conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-042": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A third-class medical supports private privileges.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(a)(3)(i)",
+          "quote": "Must hold at least a third-class medical certificate— (i) When exercising the privileges of a private pilot certificate"
+        },
+        {
+          "claim": "Commercial privileges need at least second class.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(a)(2)",
+          "quote": "Must hold at least a second class medical certificate when exercising"
+        },
+        {
+          "claim": "The second-class rule covers airplanes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(a)(2)(ii)",
+          "quote": "Privileges of a commercial pilot certificate in an aircraft other than a balloon or glider"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b6155ff4ece1629fcb46fd7c3b0255812667db90577e0cb8f59a3146a3314fb",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.23(a)(3)(i) allows private privileges on a third-class medical, and (a)(2)(ii) requires second class for commercial privileges in anything but a balloon or glider. A and C wrongly support commercial airplane privileges, and D denies the private ones.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-045": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "First class, age 40 or older, ATP command: end of the 6th month after the exam month. The duration table extracts out of row order, so the quote is a whole cell and its row must be confirmed in the PDF.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d)(1)(ii), table",
+          "quote": "6th month after the month of the date of examination shown on the medical certificate"
+        },
+        {
+          "claim": "First class, any age, commercial privileges: end of the 12th month after the exam month. The duration table extracts out of row order, so the quote is a whole cell and its row must be confirmed in the PDF.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d)(1)(iii), table",
+          "quote": "12th month after the month of the date of examination shown on the medical certificate"
+        },
+        {
+          "claim": "Expiry falls on the last day of the month.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d), table heading",
+          "quote": "Then your medical certificate expires, for that operation, at the end of the last day of the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cbceec7cedc59f920e940eaf85596462de3f368b0dafb2aab13d7037646c9db",
+        "reviewer": "reader-faamcn-1",
+        "reason": "I read the table in the PDF itself (p. 481) and checked it against the eCFR rows. Row (1)(ii), age 40 or older with ATP PIC, gives the 6th month, and row (1)(iii), any age commercial, the 12th. From March 2026 those are September 2026 and March 2027. C and D use the under 40 ATP period, and B and D give commercial 24 months.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-047": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Third class, under age 40: 60th month after the exam month. The duration table extracts out of row order, so the quote is a whole cell and its row must be confirmed in the PDF.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d)(3)(i), table",
+          "quote": "60th month after the month of the date of examination shown on the medical certificate"
+        },
+        {
+          "claim": "Age on the examination date controls.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d), table heading",
+          "quote": "And on the date of examination for your most recent medical certificate you were"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75674c9cb06d59c65488354088834c61d5712fff2f0ef346e111503200833c47",
+        "reviewer": "reader-faamcn-1",
+        "reason": "I read the table in the PDF itself (p. 482) and checked it against the eCFR rows. Row (3)(i), third class under age 40 on the date of examination, gives the 60th month, and the column heading fixes age at the examination. 24 is row (3)(ii) for 40 or older. 36 and 48 are not in the current table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-048": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Second class, age 40 or older, private privileges: 24th month after the exam month. The duration table extracts out of row order, so the quote is a whole cell and its row must be confirmed in the PDF.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d)(2)(iii), table",
+          "quote": "24th month after the month of the date of examination shown on the medical certificate"
+        },
+        {
+          "claim": "Expiry falls on the last day of the month.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(d), table heading",
+          "quote": "Then your medical certificate expires, for that operation, at the end of the last day of the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "478f3246783e86122e600e8cee7c91fef5d8760079ed263c9bfe4662fa875ec3",
+        "reviewer": "reader-faamcn-1",
+        "reason": "I read the table in the PDF itself (p. 482) and checked it against the eCFR rows. Row (2)(iii), second class, 40 or older, private privileges, gives the end of the 24th month: February 28, 2027. A ends on the anniversary day instead of month end. B and C use the 60 month period for pilots under 40.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-050": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The bar starts when the pilot knows or has reason to know of a condition that defeats the medical standard.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.53(a)(1)",
+          "quote": "Knows or has reason to know of any medical condition that would make the person unable to meet the requirements for the medical certificate necessary for the pilot operation"
+        },
+        {
+          "claim": "It applies to a pilot who already holds a certificate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.53(a)",
+          "quote": "no person who holds a medical certificate issued under part 67 of this chapter may act as pilot in command"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83dd195a17a5867487dfa95980fdcb07b4957393f31bb3e4b99d51a360f9dcae",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.53(a)(1) bars command once the pilot knows or has reason to know of a condition that defeats the required medical. A doctor's note (A), an FAA notice (C) or a later failed exam (D) may come after that point and none is needed to start the bar.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-052": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The threshold is a condition that makes the pilot unable to operate safely.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.53(b)",
+          "quote": "knows or has reason to know of any medical condition that would make the person unable to operate the aircraft in a safe manner"
+        },
+        {
+          "claim": "Glider privileges in a glider need no medical certificate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(b)(3)",
+          "quote": "When exercising the privileges of a pilot certificate with a glider category rating in a glider"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "067eb2b1694f64f22dc946ea462c71bfb4f885dbf1eafb5a4d8e212224b591fb",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.23(b)(3) exempts glider privileges from a medical, so 61.53(b) governs: known or reasonably known conditions that make the pilot unable to operate safely. Third-class vision (A) and second-class hearing (B) standards do not apply to the exempt flight, and expiry of a past medical (C) does not matter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-053": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The exception is for a current U.S. military pilot with pilot flight status.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.3(c)(2)(xii)",
+          "quote": "Is a pilot of the U.S. Armed Forces, has an up-to-date U.S. military medical examination, and holds military pilot flight status"
+        },
+        {
+          "claim": "The examination must authorize pilot flight status.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(b)(11)",
+          "quote": "can show evidence of an up-to-date medical examination authorizing pilot flight status issued by the U.S. Armed Forces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "780d858f4407bee55e6395131093a6513b7d9b8bd723458c514a1e55b56db337",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.3(c)(2)(xii) covers a person who is a U.S. Armed Forces pilot and holds military pilot flight status, in the present tense. B and D are former status. C and D are nonpilot aircrew.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-054": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The evidence is a current military exam authorizing pilot flight status, not a civilian exam or nonpilot clearance.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(b)(11)",
+          "quote": "When a military pilot of the U.S. Armed Forces can show evidence of an up-to-date medical examination authorizing pilot flight status issued by the U.S. Armed Forces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "734262ac23b93869002b3acd3bc2b6e8e46f905d92e656fe67d8d3cb0dd8f020",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.23(b)(11) requires evidence of an up-to-date medical examination authorizing pilot flight status issued by the U.S. Armed Forces. A and D clear nonpilot duties. C and D rest on a civilian exam.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-055": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The flight must be domestic and within U.S. airspace.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(b)(11)(ii)",
+          "quote": "The flight conducted is a domestic flight operation within U.S. airspace"
+        },
+        {
+          "claim": "The paragraph is the military examination exception.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(b)(11)",
+          "quote": "up-to-date medical examination authorizing pilot flight status issued by the U.S. Armed Forces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "053dcade54cf97bb84296757abafc6e3223ff8d471423608605096d8327470e2",
+        "reviewer": "reader-faamcn-1",
+        "reason": "61.23(b)(11)(ii) requires a domestic flight operation within U.S. airspace. A leaves U.S. airspace over Canada. B and D are international flights.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-PRV-057": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "BasicMed covers private pilot privileges.",
+          "url": "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+          "edition": "FAA page last updated June 3, 2026",
+          "locator": "Who can Fly under BasicMed?",
+          "quote": "Pilots exercising Private pilot privileges as Pilot in Command (PIC)"
+        },
+        {
+          "claim": "A flight for hire is outside BasicMed.",
+          "url": "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+          "edition": "FAA page last updated June 3, 2026",
+          "locator": "Operating Requirements",
+          "quote": "Flight not operated for compensation or hire"
+        },
+        {
+          "claim": "Commercial airplane privileges need at least a second-class medical.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(a)(2)",
+          "quote": "Must hold at least a second class medical certificate when exercising"
+        },
+        {
+          "claim": "The second-class rule covers commercial airplane privileges.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "61.23(a)(2)(ii)",
+          "quote": "Privileges of a commercial pilot certificate in an aircraft other than a balloon or glider"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e29c13bf58942687a056767fd78dc72b9aaf15665b86cf6a2608ee333ccc452c",
+        "reviewer": "reader-faamcn-1",
+        "reason": "The FAA BasicMed page covers private pilot privileges and flights not operated for compensation or hire, and 61.23(a)(2)(ii) requires second class for commercial airplane privileges. B and C allow the delivery for hire. D wrongly blocks the qualifying personal trip.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med": "caf18a10ca5c2b3a2ac9aa3f4d1dab1fc01098540a3cafb218af3ae034c87ee3",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf": "1f86e8b4e46cfd1f00ca757b0bbc5fb366010cc3f957889a2dc6f507b3991b5b"
+      }
+    },
+    "MCN-ATC-022": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Notice goes to the facility named in the NOTAM.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.137(c)(4)",
+          "quote": "notification is given to the Flight Service Station (FSS) or ATC facility specified in the NOTAM to receive advisories concerning disaster relief aircraft operations"
+        },
+        {
+          "claim": "The flight must be direct to or from the airport.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.137(c)(4)",
+          "quote": "The operation is conducted directly to or from an airport within the area"
+        },
+        {
+          "claim": "It must not hamper relief or be for observing the disaster.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.137(c)(4)",
+          "quote": "the operation does not hamper or endanger relief activities and is not conducted for the purpose of observing the disaster"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82bc246174ede919137dca748403fe1b75e12447d66720934d2edd96f5918e41",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.137(c)(4) requires notice to the FSS or ATC facility specified in the NOTAM when flying directly to or from an airport in the area. The nearest FSS (A), nearest tower (C) and departure center (D) may not be the specified facility. The explanation states the remaining (c)(4) conditions correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-ATC-024": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Flights must follow the TFR terms unless otherwise authorized.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.145(d)",
+          "quote": "except in accordance with the authorizations, terms, and conditions of the temporary flight restriction published in the NOTAM, unless otherwise authorized by"
+        },
+        {
+          "claim": "The alternative to ATC is a Flight Standards certificate issued for the event.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.145(d)(2)",
+          "quote": "A Flight Standards Certificate of Waiver or Authorization issued for the demonstration or event"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "270d169e779d6280c93ee6aec955d58b174dcdb59d9a3454b5f985b4c85ea2bc",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.145(d) lists two authorities for deviating: ATC, and a Flight Standards Certificate of Waiver or Authorization issued for the event. An airport manager (A), the organizer (B) and Flight Service plan acceptance (C) are not on that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-ATC-026": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "1,000 feet above the highest obstacle within 2,000 feet horizontally.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.119(b)",
+          "quote": "an altitude of 1,000 feet above the highest obstacle within a horizontal radius of 2,000 feet of the aircraft"
+        },
+        {
+          "claim": "The rule covers congested areas of a city.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.119(b)",
+          "quote": "Over any congested area of a city, town, or settlement"
+        },
+        {
+          "claim": "Helicopters may fly lower.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.119(d)(1)",
+          "quote": "A helicopter may be operated at less than the minimums prescribed in paragraph (b) or (c) of this section"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1650+1000",
+          "result": "2,650",
+          "unit": "feet MSL",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1650+1000",
+          "result": "2,650",
+          "unit": "feet MSL",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "27770b7d7b469d3ace2a5cf96bcef10374a753bd61b02f77058d05d513604848",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.119(b) requires 1,000 feet above the highest obstacle within 2,000 feet horizontally: 1,650 + 1,000 = 2,650 feet MSL. A adds 500, C 1,500, and D wrongly adds the 2,000-foot horizontal radius as height.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-ATC-046": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Tower contact, basic VFR weather and a landing clearance are the conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.129(d)(2)",
+          "quote": "land if weather conditions are at or above basic VFR weather minimums, visual contact with the tower is maintained, and a clearance to land is received"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cdf2fba47948e16f0380dea1e109ca67783b9aa792c50304d2ff57a1d9dae1b4",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.129(d)(2) sets three conditions: basic VFR weather, a landing clearance and visual contact with the tower. The stem supplies the first two. Runway (A), wind indicator (C) and beacon (D) are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-ATC-053": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Special VFR applies below 10,000 feet MSL in the upward extension of the surface area boundaries.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.157(a)",
+          "quote": "below 10,000 feet MSL within the airspace contained by the upward extension of the lateral boundaries of the controlled airspace designated to the surface for an airport"
+        },
+        {
+          "claim": "An ATC clearance is required.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.157(b)(1)",
+          "quote": "Special VFR operations may only be conducted— (1) With an ATC clearance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c52bf9b6655f40881d8a46728d628982a390ce0007c693cadc336dd022219b6a",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.157(a) applies special VFR below 10,000 feet MSL within the upward extension of the surface area. B includes 10,000 itself. C and D use AGL, but the rule uses MSL.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-006": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Runway lengths and takeoff and landing distance data are needed for any flight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.103(b)",
+          "quote": "For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information"
+        },
+        {
+          "claim": "Data come from the required approved manual.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.103(b)(1)",
+          "quote": "containing takeoff and landing distance data is required, the takeoff and landing distance data contained therein"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbff510504919fe9d001274ce48b42d33759aa58d63661428396ee0953855211",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.103(b) requires runway lengths for any flight, plus the approved manual's takeoff and landing distance data when that manual is required. A and D substitute recent rolls for the manual data. C and D give widths, which the section does not list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-007": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Fuel must reach the first intended landing, allowing for wind and forecast weather.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(a)",
+          "quote": "(considering wind and forecast weather conditions) there is enough fuel to fly to the first point of intended landing and, assuming normal cruising speed"
+        },
+        {
+          "claim": "The day reserve for airplanes is 30 minutes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(a)(1)",
+          "quote": "During the day, to fly after that for at least 30 minutes"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "70+30",
+          "result": "100",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "70+30",
+          "result": "100",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9e3387641503708782b7717390d6850119bc5040737e5983e9ce03e2a1753fec",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.151(a)(1) adds 30 minutes at normal cruise for day VFR in an airplane: 70 + 30 = 100. 115 uses the 45-minute night reserve, 90 the rotorcraft 20 minutes, and 130 adds an hour.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-008": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The rotorcraft reserve is 20 minutes, with no separate night figure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(b)",
+          "quote": "assuming normal cruising speed, to fly after that for at least 20 minutes"
+        },
+        {
+          "claim": "The paragraph covers rotorcraft under VFR.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.151(b)",
+          "quote": "No person may begin a flight in a rotorcraft under VFR conditions unless"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "55+20",
+          "result": "75",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "55+20",
+          "result": "75",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a21585c8126473eae81ee846e987d755b5b277f5081ad14e49fe8c52d019c162",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.151(b) gives rotorcraft a 20-minute reserve with no separate night figure: 55 + 20 = 75. 85 and 100 use the airplane day and night reserves, and 70 adds only 15.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-015": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Harnesses stay fastened for takeoff and landing.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.105(b)",
+          "quote": "during takeoff and landing, keep his or her shoulder harness fastened while at his or her assigned duty station"
+        },
+        {
+          "claim": "The exception is inability to perform required duties. Discomfort, radio watch and seat side are not listed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.105(b)(2)",
+          "quote": "The crewmember would be unable to perform required duties with the shoulder harness fastened"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0664ee427a319d62bff121bff32534e474adc918ef6f9c9a8c8e9edb3498c5c6",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.105(b)(2) excuses the harness when the crewmember would be unable to perform required duties with it fastened. Discomfort (A), radio monitoring (B) and seat position (D) are not exceptions. The other exception, a seat with no harness, does not apply to a harness left unfastened.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-017": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "In this band oxygen is needed for the part beyond 30 minutes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.211(a)(1)",
+          "quote": "uses supplemental oxygen for that part of the flight at those altitudes that is of more than 30 minutes duration"
+        },
+        {
+          "claim": "The band is above 12,500 through 14,000 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.211(a)(1)",
+          "quote": "At cabin pressure altitudes above 12,500 feet (MSL) up to and including 14,000 feet (MSL)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "48-30",
+          "result": "18",
+          "unit": "minutes",
+          "target": "answer"
+        },
+        {
+          "expression": "48-30",
+          "result": "18",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9699036452c86f6db3e6db762f0679974a52d0da1a46c6bc2333f67834ef5bf1",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.211(a)(1) requires oxygen for the part of the flight above 12,500 through 14,000 feet that exceeds 30 minutes: 48 - 30 = 18. 30 is the allowance itself, 48 ignores it, and zero ignores the excess. The 13,500 peak keeps the flight in that band.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-028": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Approved manual material, markings and placards are the listed sources. School notes and dispatch worksheets are not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.9(b)(2)",
+          "quote": "a current approved Airplane or Rotorcraft Flight Manual, approved manual material, markings, and placards, or any combination thereof"
+        },
+        {
+          "claim": "The paragraph applies when no flight manual is required.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.9(b)(2)",
+          "quote": "For which an Airplane or Rotorcraft Flight Manual is not required by § 21.5 of this chapter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22e5fe550bf0489b892117149e95bdce8540ac2ce15efa95a9cefd435247983d",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.9(b)(2) accepts an approved flight manual, approved manual material, markings and placards or any combination. School notes (A, C) and dispatch worksheets (B, C) are not listed, so D is the only set made up wholly of listed sources.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-032": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A recurring directive needs the time and date of the next action.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.417(a)(2)(v)",
+          "quote": "If the AD involves recurring action, the time and date when the next action is required."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38d33812d4de5dc27111b4df2de5c27d1d9ca4acea1c19940bca8e1344a9405a",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.417(a)(2)(v) requires the time and date when the next action is required for a recurring AD. A shop visit (A), the next annual (B) and a compliance review (C) are not that action and may fall on other dates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-033": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The inspection must fall within the preceding 12 calendar months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(a)",
+          "quote": "within the preceding 12 calendar months, it has had"
+        },
+        {
+          "claim": "The item is an annual inspection approved for return to service. The month-end expiry follows from \"calendar months\".",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(a)(1)",
+          "quote": "An annual inspection in accordance with part 43 of this chapter and has been approved for return to service"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7eaf26aac5e7ff81a773c2e5be7d71669cc37250b8f48ed2b3273da7771a924",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.409(a) looks back 12 calendar months, so an annual approved in August 2026 supports flight through August 31, 2027. B counts 12 months by the day. C and D fall short of the window.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-034": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The rule needs both instruction for hire and an aircraft the instructor provides.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(b)",
+          "quote": "no person may give flight instruction for hire in an aircraft which that person provides, unless within the preceding 100 hours of time in service"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5fbdac6d3d43e7d9f501325d66e45526747afbad6625f9513daef1e8397f5efb",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.409(b) applies to flight instruction for hire in an aircraft which that person provides. A and D have no hire. C and D use the student's airplane, which the instructor did not provide. Only B meets both parts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-036": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Excess time counts against the next 100 hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(b)",
+          "quote": "must be included in computing the next 100 hours of time in service"
+        },
+        {
+          "claim": "Up to 10 excess hours are allowed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.409(b)",
+          "quote": "limitation may be exceeded by not more than 10 hours while en route"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-6",
+          "result": "94",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "100-6",
+          "result": "94",
+          "unit": "hours",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e353a2cc4f42b8d35c806e06be25bb1934448e1be9ebf16f862b39d082a2ad6c",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.409(b) allows up to 10 excess hours to reach the inspection and counts them in the next 100, so 100 - 6 = 94. 100 ignores the excess, 106 adds it, and 90 deducts the full 10-hour allowance.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-038": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "A rated pilot with at least a private certificate flies the check and logs it in the aircraft records.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.407(b)",
+          "quote": "flies the aircraft, makes an operational check of the maintenance performed or alteration made, and logs the flight in the aircraft records"
+        },
+        {
+          "claim": "The pilot qualification is stated.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.407(b)",
+          "quote": "until an appropriately rated pilot with at least a private pilot certificate"
+        },
+        {
+          "claim": "The flight is excused only when ground checks are conclusive.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.407(c)",
+          "quote": "ground tests, inspection, or both show conclusively that the maintenance, preventive maintenance, rebuilding, or alteration has not appreciably changed the flight characteristics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e54953945ccca09b7ddfe79df05cc6ac8a4ddeb5979efd3dddf246e328ffaf4f",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.407(b) has a rated pilot with at least a private certificate fly the check and log the flight in the aircraft records, and (c) does not excuse it when ground checks are inconclusive. The personal logbook (A), work schedule (C) and training file (D) are not the aircraft records.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-039": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The test must fall within the preceding 24 calendar months. The month-end expiry follows from \"calendar months\".",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.413(a)",
+          "quote": "within the preceding 24 calendar months, the ATC transponder has been tested and inspected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "55fdbb1e258a28d9959bfdff58a805edc1b324a346b1515f88aab40718c9f120",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.413(a) requires the test within the preceding 24 calendar months, so November 2025 covers use through November 30, 2027. A ends on the day instead of month end. B and D use only 12 months.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-050": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "The source must cover all installed electrical and radio equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.205(c)(5)",
+          "quote": "An adequate source of electrical energy for all installed electrical and radio equipment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90b794e6058226fdf9d06510d351635418307d96ded529248c8b710ee83609d0",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.205(c)(5) requires an adequate source for all installed electrical and radio equipment. A, C and D each cover only selected items and so understate the required load.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-055": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "An item an airworthiness directive requires to be operational cannot be deferred.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.213(d)(2)(iv)",
+          "quote": "Required to be operational by an airworthiness directive"
+        },
+        {
+          "claim": "The list bars deferral of the items on it.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.213(d)(2)",
+          "quote": "The inoperative instruments and equipment are not"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "584cf0e18f6d4a02a4a2336c847b92695b794ded444fc9972aba0d0e696a7f6f",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.213(d)(2)(iv) excludes from no-MEL deferral an item required to be operational by an airworthiness directive. A service bulletin (A), a training center standard (B) and an owner's list (D) are not named in (d)(2).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-056": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Items left installed are deactivated and placarded Inoperative.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.213(d)(3)(ii)",
+          "quote": "Deactivated and placarded ‘‘Inoperative.’’ If deactivation of the inoperative instrument or equipment involves maintenance, it must be accomplished and recorded in accordance with part 43 of this chapter"
+        },
+        {
+          "claim": "The no-hazard decision belongs to a certificated and appropriately rated pilot or mechanic.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.213(d)(4)",
+          "quote": "A determination is made by a pilot, who is certificated and appropriately rated under part 61 of this chapter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95aa1f57d9ddc2e7f2ce5ac923b673d09993f1183cfb1890858fe374f1f675bb",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.213(d)(3)(ii) requires an item left installed to be deactivated and placarded Inoperative. A and C use the wrong placard. B and C leave the item active. The stem supplies the (d)(4) hazard decision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-OPS-057": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Replace after more than 1 cumulative hour of use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.207(c)(1)",
+          "quote": "When the transmitter has been in use for more than 1 cumulative hour"
+        },
+        {
+          "claim": "Nonrechargeable batteries are replaced.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf",
+          "edition": "14 CFR, revised as of January 1, 2026",
+          "locator": "91.207(c)",
+          "quote": "must be replaced (or recharged, if the batteries are rechargeable)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60-38",
+          "result": "22",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "38+27",
+          "result": "65",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1fe36e87874fee63c3dd753c5edc28f799b4cefefc1b097261b3deef2d2928de",
+        "reviewer": "reader-faamcn-1",
+        "reason": "91.207(c)(1) triggers at more than 1 cumulative hour. After 38 minutes, 22 remain, so the threshold is crossed during the 27-minute second use (65 total). B is wrong at 38 minutes. C and D wait although the limit has already been passed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf": "ba317cd8bb4cc0ddd68f2175e0b820dc52959c249b0cb150be34be6c4357f0f6"
+      }
+    },
+    "MCN-NTS-016": {
+      "author": "collector-faamcn",
+      "citations": [
+        {
+          "claim": "Record original positions, condition and significant impact marks, if possible.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part830.pdf",
+          "edition": "49 CFR, revised as of October 1, 2025",
+          "locator": "830.10(c)",
+          "quote": "sketches, descriptive notes, and photographs shall be made, if possible, of the original positions and condition of the wreckage and any significant impact marks"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3269cebec8b694465c33ef08898a742f31110b4f2246ab29848e6fc461c329a5",
+        "reviewer": "reader-faamcn-1",
+        "reason": "49 CFR 830.10(c) calls for the original positions and condition of the wreckage and any significant impact marks. A and C record storage positions. B and C record repair costs, which the rule does not mention.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part830.pdf": "60776aebf01a9117a11d2ecf8e7d46f3dd139a7a11bc9896706ab36bb3fce284"
+      }
+    }
+  }
+}

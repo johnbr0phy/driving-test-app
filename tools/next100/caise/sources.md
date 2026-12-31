@@ -509,3 +509,16 @@ Each legal effective date identifies the reviewed edition or the implementation 
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [IDPC Rules clean copy dated November 24, 2022](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf) (fetched 2026-12-30).
+- [Final IDPC text published January 18, 2024, effective September 28, 2024 (Bulletin 24-0014)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf) (fetched 2026-12-30).
+- [IIROC Notice 19-0071, April 18, 2019](https://www.osc.ca/sites/default/files/2020-12/iiroc_20190418_notice-amendments-respecting-client-identifiers.pdf) (fetched 2026-12-30).
+- [UMIR full text in a May 2008 OSC-published copy](https://www.osc.ca/sites/default/files/2020-12/sro-iiroc_20080530_sch-a1-rule1_0.pdf) (fetched 2026-12-30).
+- [UMIR changes published by the CSA November 2022](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2vb_UniversalMarketIntegrityRulesBlacklinedtoMay12_2022publication.pdf) (fetched 2026-12-30).
+- [IIROC Notice 19-0134, August 8, 2019](https://www.osc.ca/sites/default/files/2020-12/iiroc_20190808_notice-amendments-respecting-provision-of-price-improvement-by-a-dark-order_0.pdf) (fetched 2026-12-30).
+- [IIROC Notice 12-0130, April 13, 2012, effective October 10, 2012](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20120413_amendments-umir-dl.pdf) (fetched 2026-12-30).
+- [Final UMIR text published July 17, 2025, effective January 13, 2026 (Bulletin 25-0200)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/Marketplaces/Exchanges/2025/CIRO--Appendix-3-Clean-Proposed-Amendments-to-UMIR-July-17-2025.pdf) (fetched 2026-12-30).
+- [IIROC Notice 13-0184, July 4, 2013](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20130704_notice-amd-third-party-electronic-access.pdf) (fetched 2026-12-30).
+- [IIROC Notice 12-0363, December 7, 2012](https://www.osc.ca/sites/default/files/2021-01/srr-iiroc_20121207_amd-electronic-trading.pdf) (fetched 2026-12-30).

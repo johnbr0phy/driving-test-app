@@ -17,7 +17,7 @@ Q = [
      "A shelter may spread the material across sessions. All required topics must be covered within the calendar year.",
      "F043 3 RCNY 401-07(a) and (b)(2) p. 192"),
 
-    ("The plan calls for evacuation in a real fire. How many people must leave the building during a drill that teaches the procedures?",
+    ("The plan calls for evacuation in a real fire. How many people must leave the building in a drill that teaches it?",
      "No one",
      ["One person from each room", "One person per floor", "All residents on one floor"],
      "The drill can familiarize occupants with fire procedures without actual evacuation. The plan's requirements for a real alarm still apply.",
@@ -47,9 +47,9 @@ Q = [
      "Examples show occupants what each kind of emergency can look like. A list of names alone leaves that part of the instruction incomplete.",
      "F048 3 RCNY 401-07(f)(1) p. 200"),
 
-    ("In the FDNY model drill, a team checks its floor after guiding people out. What should it report to the coordinator?",
-     "Clearance status and difficulties",
-     ["Clearance status and team arrival time", "Arrival time and proposed changes", "Difficulties and proposed changes"],
+    ("In the FDNY model drill, a team checks its floor after guiding people out. What should it report?",
+     "Clearance status, difficulties",
+     ["Clearance status, arrival time", "Arrival time, proposed changes", "Difficulties, proposed changes"],
      "Staff report whether everyone has left the floor and what problems arose. The coordinator needs to know about any remaining occupants.",
      "F049 FDNY F-80 7.1 step 6 p. 35"),
 
@@ -71,7 +71,7 @@ Q = [
      "Only the interval from 1:55 pm to 2:20 pm covers the full drill. Under this sign-in procedure, staff can treat the resident as away throughout the exercise.",
      "F052 FDNY F-80 7.1 step 8 p. 36"),
 
-    ("Under the F-80 guide, whose duty is it to secure employee and resident participation in a Group R-1 homeless shelter drill?",
+    ("Under the F-80 guide, who must secure staff and resident participation in a Group R-1 homeless shelter drill?",
      "Shelter coordinator",
      ["F-02 fire guard", "Shelter director", "Shift supervisor"],
      "Securing participation is the coordinator's responsibility. It covers the required occupants in both groups.",

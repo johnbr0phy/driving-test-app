@@ -1,0 +1,247 @@
+{
+  "id": "soafm",
+  "idBase": 2717100,
+  "stateCode": "SOAFM",
+  "bankFile": "data/soa-exam-fm-questions.json",
+  "sourcesDir": "tools/next100/soafm",
+  "questionIdPrefix": "SOAFM-",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": null,
+  "categories": [
+    {
+      "key": "soafmTime",
+      "label": "Time Value of Money",
+      "perTest": 3,
+      "segment": "TVM"
+    },
+    {
+      "key": "soafmAnnuities",
+      "label": "Annuities and Cash Flows",
+      "perTest": 8,
+      "segment": "ANN"
+    },
+    {
+      "key": "soafmLoans",
+      "label": "Loans",
+      "perTest": 6,
+      "segment": "LNS"
+    },
+    {
+      "key": "soafmBonds",
+      "label": "Bonds",
+      "perTest": 6,
+      "segment": "BND"
+    },
+    {
+      "key": "soafmPortfolio",
+      "label": "Portfolios and Asset Liability Management",
+      "perTest": 7,
+      "segment": "ALM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Time Value of Money and Annuities",
+      "categories": [
+        "soafmTime",
+        "soafmAnnuities"
+      ]
+    },
+    {
+      "name": "Loans",
+      "categories": [
+        "soafmLoans"
+      ]
+    },
+    {
+      "name": "Bonds",
+      "categories": [
+        "soafmBonds"
+      ]
+    },
+    {
+      "name": "Portfolios and Immunization",
+      "categories": [
+        "soafmPortfolio"
+      ]
+    }
+  ],
+  "slug": "/soa-exam-fm",
+  "landingPath": "/soa-exam-fm-practice-test",
+  "name": "SOA Exam FM Financial Mathematics Practice Test",
+  "shortName": "SOA Exam FM",
+  "examLabel": "SOA Exam FM",
+  "fullName": "Society of Actuaries Financial Mathematics Exam (Exam FM)",
+  "icon": "calculator",
+  "blueprintComment": "SOA Exam FM syllabus, December 2026, pp. 1 to 5. February and April 2027 retain the same ranges. Each form covers time value of money (3, 5% to 15%), annuities (8, 20% to 30%), loans and bonds (6 each, 15% to 25% each) and portfolios (7, 20% to 30%). Practice uses four choices per item and raw scores. Exam FM allows 150 minutes for 30 five-choice questions, including unscored pilots. Practice omits the clock, pilots and statistical scaling.",
+  "copy": {
+    "guestPrompt": "to save your Exam FM progress and revisit any calculations you missed",
+    "trainingSub": "Start with payment dates and interest rates. Then work through loans, bonds and portfolios. Missed questions come back for another try.",
+    "testsHeading": "Practice tests · 30 questions each, scored out of 30",
+    "heroSubs": [
+      "Start with Time Value of Money and Annuities, then try Test 1.",
+      "Mark the payment dates before you start calculating.",
+      "Try a mixed test and see which topics need more work.",
+      "Review your missed questions before the next test.",
+      "You've finished all four sets and tests. Try your missed questions again."
+    ],
+    "sourceLine": "Original Tigertest questions follow the SOA Exam FM syllabus. Practice questions have four choices. The official exam has five."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 110,
+    "saturation": 10,
+    "lightness": 14,
+    "comment": "SOA Exam FM Financial Mathematics, dark sage"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Value annuities, split loan payments into principal and interest, price callable bonds and match assets to future cash flows.",
+    "org": "Society of Actuaries",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "soa exam fm soa fm actuarial exam fm actuarial fm society of actuaries financial mathematics exam",
+    "searchCases": [
+      [
+        "soa exam fm",
+        "US"
+      ],
+      [
+        "actuarial fm",
+        "US"
+      ],
+      [
+        "exam fm",
+        "CA"
+      ]
+    ],
+    "related": [
+      "soap",
+      "cfal1"
+    ]
+  },
+  "shareCard": {
+    "title": "SOA Exam FM",
+    "description": "Work through 30 financial mathematics questions on interest, annuities, loans, bonds and portfolios."
+  },
+  "facts": {
+    "answer": "The Society of Actuaries gives you 2 hours and 30 minutes for 30 questions on Exam FM. Each question has five choices and one correct answer. You calculate the value of payments over time and apply it to loans, bonds and portfolios.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "30 multiple choice, including unscored pilot questions"
+      },
+      {
+        "label": "Time",
+        "value": "150 minutes"
+      },
+      {
+        "label": "Choices",
+        "value": "5 per question on Exam FM, 4 in practice here"
+      },
+      {
+        "label": "Scoring",
+        "value": "The SOA scales exam forms. An unanswered scored question counts as incorrect."
+      },
+      {
+        "label": "Background",
+        "value": "The syllabus assumes basic calculus."
+      }
+    ],
+    "basedOn": "the Society of Actuaries Exam FM syllabuses for December 2026, February 2027 and April 2027, checked December 2026",
+    "source": {
+      "name": "Society of Actuaries Exam FM syllabuses",
+      "url": "https://www.soa.org/education/exam-req/edu-exam-fm-detail/study/"
+    }
+  },
+  "landing": {
+    "title": "Free SOA Exam FM Practice Test 2027 - Financial Mathematics",
+    "metaDescription": "Practice SOA Exam FM with 120 original financial mathematics questions. Take four 30-question tests and check the calculations in each solution. Start free.",
+    "description": "Work through 120 original questions based on the Society of Actuaries Financial Mathematics syllabus. Calculate loan balances, price bonds and build portfolios that cover future payments. Each of the four practice tests has 30 questions with four choices and a worked explanation. The official exam uses five choices.",
+    "keywords": "SOA Exam FM practice test, financial mathematics exam, actuarial FM practice questions, SOA FM annuities, bond pricing, loan amortization, portfolio immunization",
+    "currency": "USD",
+    "subtitle": "Practice with 120 original questions and worked solutions across all five Exam FM topics. Free to start, no account needed.",
+    "featureList": [
+      "120 original financial mathematics questions",
+      "Four practice tests of 30 questions",
+      "Four training sets organized by topic",
+      "Worked explanations for every calculation",
+      "Raw scores and a review of missed questions"
+    ],
+    "howTrain": "Start with time value of money and annuities. Then tackle loans, bonds and portfolios in separate sets. Check each calculation against the worked solution and try missed questions again.",
+    "howTest": "Each test draws 30 questions from the same practice bank and covers all five SOA topics. You get four choices per question and a score out of 30. To practice pacing, set your own timer for 150 minutes.",
+    "blueprintHeading": "How the Exam FM topics fit into 30 questions",
+    "blueprintIntro": "The SOA gives a typical range for each topic. An official exam can fall outside those ranges, and some questions cover more than one topic. Each practice test uses the counts shown here.",
+    "contentAreas": [
+      {
+        "name": "Time value of money (3 questions)",
+        "weight": "5% to 15%"
+      },
+      {
+        "name": "Annuities and non-contingent cash flows (8 questions)",
+        "weight": "20% to 30%"
+      },
+      {
+        "name": "Loans (6 questions)",
+        "weight": "15% to 25%"
+      },
+      {
+        "name": "Bonds (6 questions)",
+        "weight": "15% to 25%"
+      },
+      {
+        "name": "General cash flows, portfolios and asset liability management (7 questions)",
+        "weight": "20% to 30%"
+      }
+    ],
+    "studyHeading": "How to check your Exam FM calculations",
+    "studyTips": [
+      {
+        "title": "Draw a payment timeline",
+        "body": "Mark today, the first payment, the last payment and the date you need to value. If an annuity starts in year four, its ordinary annuity factor gives a value at year three."
+      },
+      {
+        "title": "Match rates to payment dates",
+        "body": "For monthly payments, find the effective monthly rate first. Check that compounding it for 12 months gives the annual growth you expect."
+      },
+      {
+        "title": "Check a loan balance two ways",
+        "body": "Discount the payments still due at the loan rate. Then start with the amount borrowed, add interest and subtract payments through the same date. The balances should agree."
+      },
+      {
+        "title": "Separate price from book value",
+        "body": "At a coupon date, value the remaining bond payments at the original yield to get book value. Use the current market yield to maturity for market price. Check which one the question asks for."
+      }
+    ],
+    "faqHeading": "Questions about SOA Exam FM",
+    "faqs": [
+      {
+        "q": "How long is Exam FM?",
+        "a": "You have 150 minutes for 30 questions, or five minutes per question on average. These practice tests are untimed, so you can check your setup as you go."
+      },
+      {
+        "q": "Is there a fixed passing percentage for Exam FM?",
+        "a": "The SOA sets pass marks for calibrated exam forms. A published average for one sitting does not give a fixed cutoff for future sittings. Tigertest shows how many questions you got right out of 30."
+      },
+      {
+        "q": "What should I study for the 2027 sittings?",
+        "a": "The February and April 2027 syllabuses keep the December 2026 topics and weights. Study the time value of money, annuities, loans, bonds and portfolio calculations, including how to match cash flows and immunize liabilities."
+      },
+      {
+        "q": "Does Exam FM require calculus?",
+        "a": "The SOA assumes basic calculus. For example, you can integrate a changing force of interest to find how much a deposit grows over a given period."
+      },
+      {
+        "q": "Are these official SOA questions?",
+        "a": "Tigertest writes its own questions from the published syllabus and is independent of the Society of Actuaries. Practice questions have four choices and all count toward your score. Exam FM uses five choices and includes unscored pilot questions."
+      },
+      {
+        "q": "Which parts can I try for free?",
+        "a": "Start with the first two training sets and the first two practice tests. Premium opens the bond and portfolio training sets and practice tests 3 and 4."
+      }
+    ],
+    "ctaHeading": "Start with an annuity timeline",
+    "ctaText": "Work through time value of money and annuities, then put all five topics together in your first practice test."
+  }
+}

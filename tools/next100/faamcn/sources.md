@@ -340,3 +340,9 @@ Limit reporting examples to civil aircraft. Preserve the difference between an a
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [14 CFR Part 61, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf) (fetched 2026-12-30).
+- [14 CFR Part 91, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf) (fetched 2026-12-30).
+- [49 CFR Part 830, official annual text](https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part830.pdf) (fetched 2026-12-30).

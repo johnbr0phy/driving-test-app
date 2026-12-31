@@ -1,5 +1,5 @@
 Q = [
-    ("A propeller has a geometric pitch of 1.8 m and advances 1.5 m per revolution. What is its slip per revolution?",
+    ("A propeller has a geometric pitch of 1.8 m but advances 1.5 m per revolution. What is its slip?",
      "0.30 m",
      ["0.15 m", "1.65 m", "3.30 m"],
      "Slip is the difference between geometric and actual advance. Subtracting 1.5 m from 1.8 m leaves 0.30 m per revolution.",
@@ -11,15 +11,15 @@ Q = [
      "Blade angle uses the plane in which the propeller rotates. Measuring from the local relative airflow gives the section's angle of attack.",
      "F178 CAP2090G 081.24.01.01 and PHAK 5-28 to 5-29, Basic Propeller Principles"),
 
-    ("A blade section 0.4 m from the shaft moves tangentially at 90 m/s. What speed applies at 1.0 m on that blade?",
+    ("A blade section 0.4 m from the shaft has a tangential speed of 90 m/s. What is it at 1.0 m?",
      "225 m/s",
      ["36 m/s", "180 m/s", "135 m/s"],
      "Both sections turn through the same angle each second. The radius increases by a factor of 2.5, so the tangential speed is 90 times 2.5.",
      "F179 CAP2090G 081.24.01.02 and PHAK 5-29 to 5-30, blade twist"),
 
-    ("Why is the blade angle usually smaller near the propeller tip during forward flight?",
-     "Keep section angles of attack similar",
-     ["Equalise section tangential speeds", "Increase the tip angle of attack sharply", "Make every section travel the same distance"],
+    ("Why is blade angle smaller near the propeller tip?",
+     "To keep angles of attack similar",
+     ["To equalise tangential speeds", "To raise the tip angle of attack", "To make sections travel equal distances"],
      "Outer sections have higher tangential speed, so their relative airflow has a different direction. Blade twist helps keep angles of attack similar.",
      "F180 CAP2090G 081.24.01.02 and PHAK 5-29 to 5-30, blade twist"),
 
@@ -65,7 +65,7 @@ Q = [
      "The airflow pushes the fin to the right. Its position aft of the centre of gravity creates a yawing moment to the left about the vertical axis.",
      "F187 CAP2090G 081.26.01.02 and PHAK 5-31 to 5-32, Corkscrew Effect"),
 
-    ("At high positive angle of attack, a tractor propeller turns clockwise from the cockpit. Where does asymmetric loading move the centre of thrust?",
+    ("A tractor propeller turns clockwise from the cockpit. At high angle of attack, where does the centre of thrust move?",
      "Right, towards the descending blade",
      ["Left, towards the ascending blade", "Left, towards the descending blade", "Right, towards the ascending blade"],
      "The descending blade on the right develops greater thrust under these conditions. The resultant thrust therefore acts to the right of the shaft.",

@@ -231,3 +231,16 @@ Checked the current regulation text, version histories and published changes. Li
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [14 CFR Part 91, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf) (fetched 2026-12-30).
+- [AIM Chapter 3 Section 1, airspace general and basic VFR weather minimums](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 6](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch06.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch03.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 2](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 4](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 10](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch10.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 11](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf) (fetched 2026-12-30).
+- [Helicopter Flying Handbook, Chapter 7](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf) (fetched 2026-12-30).

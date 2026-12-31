@@ -134,7 +134,7 @@ Confirmed from primary text (kept):
 - R.A. 10175 Sec. 4(a)(1) illegal access and Sec. 6 one degree higher
   (https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html).
 - Rules of Court (https://lawphil.net/courts/rules/rc_110-127_crim.html): Rule 112 Sec. 1
-  (4 years, 2 months and 1 day), Rule 113 Sec. 5(b), Rule 114 Sec. 7, Rule 117 Sec. 1,
+  (4 years, 2 months and 1 day, replaced in 2024, see the last section), Rule 113 Sec. 5(b), Rule 114 Sec. 7, Rule 117 Sec. 1,
   Rule 126 Sec. 10 (ten days).
 - 2019 Amendments to the Revised Rules on Evidence (https://lawphil.net/courts/rules/am_19-08-15-sc_2019.html):
   original document rule; Rule 133 extrajudicial confession needs corroboration by the corpus delicti.
@@ -171,3 +171,12 @@ Still unconfirmed (not in the bank, landing or examFacts):
   December 2026 contradict the PRC February and August 2026 programs. The landing says only to check
   prc.gov.ph.
 - Board Resolution No. 01, s. 2021: known only by title; weights are taken from the 2026 programs.
+
+## Preliminary investigation threshold (PRO-010, corrected 2026-12-30 after a student report)
+- G.R. No. 258563 (April 2025), concurring opinion of Chief Justice Gesmundo (https://lawphil.net/judjuris/juri2025/apr2025/pdf/gr_258563_gesmundo.pdf):
+  DOJ Department Circular No. 015 (July 16, 2024) requires a preliminary investigation where the penalty
+  is at least six years and one day without regard to fine. Department Circular No. 028 covers one day to
+  six years (summary investigation up to one year, expedited preliminary investigation above it).
+- G.R. No. 280455, Meking v. Remulla (November 11, 2025, en banc, https://lawphil.net/judjuris/juri2025/nov2025/pdf/gr_280455_2025.pdf):
+  upholds the circular and confirms the inconsistent provisions of Rule 112 are deemed repealed.
+- The circular itself (doj.gov.ph) refused automated reading on 2026-12-30, so the figure rests on the opinion.

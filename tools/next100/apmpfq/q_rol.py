@@ -1,0 +1,48 @@
+"""APM Project Fundamentals Qualification. Four practice forms in sequence."""
+
+Q = [
+    # Form 1
+    ("Several project managers want a shared reporting service and consistent templates. Which group is designed to support them?",
+     "Project management office",
+     ["Project steering committee", "Corporate finance office", "Operations steering group"],
+     "A project management office can provide shared methods and reporting support across a number of projects.",
+     "F044 APM PMO, Definition"),
+    ("A council buys a system for librarians to issue books. Which group is the direct end user?",
+     "Library counter staff",
+     ["Procurement officers", "Software designers", "Council sponsors"],
+     "The staff operating the system use the delivered product. The council's procurement team buys it on their behalf.",
+     "F045 APM glossary, End user"),
+    # Form 2
+    ("Which role manages day-to-day delivery of an individual project against its agreed objectives?",
+     "Project manager",
+     ["Project sponsor", "Portfolio analyst", "End user"],
+     "The manager coordinates delivery. The sponsor takes accountability for the continuing investment case.",
+     "F042 APM glossary, Project manager"),
+    ("A designer accepts responsibility for a drawing assigned by the project manager. Which role is the designer performing?",
+     "Project team member",
+     ["Project assurance adviser", "Programme sponsor", "Portfolio manager"],
+     "A team member carries responsibility for assigned work. Overall coordination remains with the project manager.",
+     "F046 APM glossary, Team member"),
+    # Form 3
+    ("A team needs to know who may approve spending beyond the manager's limit. What establishes this authority?",
+     "Governance framework",
+     ["Cost control report", "Procurement strategy", "Stakeholder analysis"],
+     "Governance assigns decision rights. A report may flag overspending without giving anyone authority to approve it.",
+     "F043 APM governance, Definition"),
+    ("Who remains accountable for ordering the Product Backlog in Scrum?",
+     "Product Owner",
+     ["Scrum Master", "Developers as a group", "Product users as a group"],
+     "The Product Owner can delegate parts of backlog management but retains accountability for ordering the work.",
+     "F047 Scrum Guide 2020, Product Owner"),
+    # Form 4
+    ("A project's expected benefits fall sharply. Who remains accountable for the continued validity of its business case?",
+     "Project sponsor",
+     ["Project manager", "Lead estimator", "Project assurance lead"],
+     "The sponsor owns the investment justification and must consider whether it still holds. The manager provides delivery information.",
+     "F041 APM sponsorship, Definition"),
+    ("In Scrum, which responsibility stays with the Product Owner even when another person manages backlog entries?",
+     "Maximising the value delivered",
+     ["Estimating backlog items", "Removing barriers to progress", "Preparing the Sprint Backlog"],
+     "The Product Owner remains accountable for value. The Developers decide how they will carry out the work.",
+     "F048 Scrum Guide 2020, Product Owner"),
+]

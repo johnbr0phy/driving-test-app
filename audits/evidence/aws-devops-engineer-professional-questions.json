@@ -1,0 +1,2395 @@
+{
+  "bank": "data/aws-devops-engineer-professional-questions.json",
+  "sources": "tools/next100/awsdop/sources.md",
+  "items": {
+    "AWSDOP-SDL-001": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The deployment still succeeds when only the last instance fails, because one instance at a time may be offline.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Predefined deployment configurations for an EC2/on-premises compute platform",
+          "quote": "The exception to this rule is that if deployment to the last instance fails, the overall deployment still succeeds. This is because CodeDeploy allows only one instance at a time to be taken offline with the CodeDeployDefault.OneAtATime configuration."
+        },
+        {
+          "claim": "Failure on any earlier instance would fail the deployment.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "CodeDeployDefault.OneAtATime",
+          "quote": "The overall deployment fails as soon as the application revision fails to be deployed to any but the last instance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce27f1e89ea24b0ebe46bae1eeb5c70276cc6cb6321d84ca7dec01ee8dc8a907",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Deployment configurations page: with OneAtATime a failure on the last instance is the stated exception and the overall deployment still succeeds. Failed (B) applies to any earlier instance; Stopped needs a manual or alarm stop, and Ready belongs to blue/green waiting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html": "4f918f1f2629953405593f0a858ab16820651669107cd114d35eb7702e300c20"
+      }
+    },
+    "AWSDOP-SDL-002": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "ApplicationStop uses the scripts of the previous successfully deployed revision, so not the incoming, a failed or the oldest one.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/reference-appspec-file-structure-hooks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "List of lifecycle event hooks, ApplicationStop",
+          "quote": "The AppSpec file and scripts used for this deployment lifecycle event are from the previous successfully deployed application revision."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "690619dca1c3d53f64c352aeed2e7f5e40a9085730928ac2ffd55d03931efc33",
+        "reviewer": "reader-awsdop-1",
+        "reason": "AppSpec hooks page: ApplicationStop uses the AppSpec file and scripts of the previous successfully deployed revision, and the deployments troubleshooting page confirms it. So the incoming fix does not run, and a failed or the oldest revision is not the one used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/reference-appspec-file-structure-hooks.html": "ed3427ba4183ee342e1b1ab49df8dc842256dbf6ae7f6abaf951e4551d7b9c4e"
+      }
+    },
+    "AWSDOP-SDL-004": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "One bucket in the pipeline Region plus one per action Region.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-cross-region.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Add a cross-Region action in CodePipeline",
+          "quote": "you must have an artifact bucket in the pipeline Region and then you must have one artifact bucket per Region where you plan to execute an action."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+2",
+          "result": "3",
+          "unit": "buckets",
+          "target": "answer"
+        },
+        {
+          "expression": "1+2",
+          "result": "3",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0003b7a7f88c6aa6d271715b6bacf2f402ab8df3ebf9f0257396966cc0ae6a73",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Cross-Region actions page: one artifact bucket in the pipeline Region plus one per Region with an action. us-east-1, eu-west-1 and ap-south-1 give 1+2=3. 1 and 2 leave a Region without a bucket and 4 has one too many.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codepipeline/latest/userguide/actions-create-cross-region.html": "a3cb6e9d34b4c4b9a76764ce53522133f0fa2d2a94c8b5518809d71667ed75be"
+      }
+    },
+    "AWSDOP-SDL-009": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The shared settings are the execution role and the dead-letter queue configuration. Runtime, memory and variables are not among the criteria.",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/configuring-alias-routing.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Implement Lambda canary deployments using a weighted alias",
+          "quote": "You can point an alias to a maximum of two Lambda function versions. The versions must meet the following criteria: Both versions must have the same execution role. Both versions must have the same dead-letter queue configuration, or no dead-letter queue configuration. Both versions must be published. The alias cannot point to $LATEST."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a9df92c114510263758a9de84a83eece75245f9a9a580504cd03f0ee5a0c6cb",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Alias routing page: both versions must have the same execution role and the same dead-letter queue configuration (or none), and be published. Runtime, handler, memory, timeout, environment and layers are not criteria, which excludes B, C and D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/lambda/latest/dg/configuring-alias-routing.html": "f99c748bb58900f18f156d3ecc4ea6a9513fcf5c8f8fad7bb8cd4b4fede8ae76"
+      }
+    },
+    "AWSDOP-SDL-011": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Up to half of all instances go at a time, whatever Auto Scaling group they are in.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "CodeDeployDefault.HalfAtATime note",
+          "quote": "If you're deploying to instances in multiple Auto Scaling groups, CodeDeploy will deploy to up to half of the instances at a time regardless of the Auto Scaling group they're in."
+        },
+        {
+          "claim": "One batch can sit wholly in one group.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "CodeDeployDefault.HalfAtATime note",
+          "quote": "CodeDeploy might deploy to 10 instances in just ASG1"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(8+4)/2",
+          "result": "6",
+          "unit": "instances",
+          "target": "answer"
+        },
+        {
+          "expression": "(8+4)/2",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c75fdfc68ce282712cbd0354c64cfb59e02ea884dcac0a144445d250416f3556",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Deployment configurations page: across several Auto Scaling groups up to half of all instances go at once whichever group they are in, and its example puts a full batch in one group. (8+4)/2=6 and the larger group has 8. 4 halves only that group, 2 only the smaller, 8 exceeds half.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html": "4f918f1f2629953405593f0a858ab16820651669107cd114d35eb7702e300c20"
+      }
+    },
+    "AWSDOP-SDL-016": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "New instances get the previously deployed revision, and a follow-on deployment then updates them.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-aws-auto-scaling.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Scale-out events during a deployment",
+          "quote": "If an Auto Scaling scale-out event occurs while a deployment is underway, the new instances will be updated with the application revision that was previously deployed, not the newest application revision. If the deployment succeeds, the old instances and the newly scaled-out instances will be hosting different application revisions. To bring the instances with the older revision up to date, CodeDeploy automatically starts a follow-on deployment (immediately after the first) to update any outdated instances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a3e2d3bfed8b5e95a3f9d72b94c79d711265fabeb9af4d9d9d131e55449a716",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Auto Scaling integration page: instances added during a deployment get the previously deployed revision, K, and a follow-on deployment updates them afterwards. That rules out R first, both, or neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-aws-auto-scaling.html": "1b21127e1c659c07a45ef95d0a20c1a4dc5ecf1e214e28396c8973086d46c40b"
+      }
+    },
+    "AWSDOP-SDL-017": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Skipped scheduled actions are not run later, and scaling policies still scale out.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-aws-auto-scaling.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Scale-out events during a deployment",
+          "quote": "Amazon EC2 Auto Scaling skips scheduled actions that start during the deployment and doesn't run them later. This doesn't stop scale-out events from scaling policies."
+        },
+        {
+          "claim": "CodeDeploy can suspend ScheduledActions for the deployment.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-aws-auto-scaling.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Scale-out events during a deployment",
+          "quote": "you can have CodeDeploy suspend the ScheduledActions process."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7371bb51d19ed4d22d50fefea12aa952750d9ed0a490db14e45f9458d2c3c4d9",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Same page: with ScheduledActions suspended, due actions are skipped and not run later, while scale-out from scaling policies still happens. B and D assume a delay; C and D assume policies are blocked.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-aws-auto-scaling.html": "1b21127e1c659c07a45ef95d0a20c1a4dc5ecf1e214e28396c8973086d46c40b"
+      }
+    },
+    "AWSDOP-SDL-020": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Original instances are deregistered all at once whatever configuration was selected.",
+          "url": "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-groups-create-blue-green.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Deployment settings, note",
+          "quote": "After traffic is successfully routed to the replacement environment, instances in the original environment are deregistered all at once no matter which deployment configuration was selected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "655265b6c631b829f69dfad2182cf81b7794b508daa1e3740de09cab31938f74",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Blue/green setup page: after traffic is routed, original instances are deregistered all at once whatever configuration was selected. OneAtATime governs registration of replacements, so one by one and both batch options are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-groups-create-blue-green.html": "c9f0b6eab1878121e783f0c0f92afac15da65d53f5e9bbcd282e239570184aad"
+      }
+    },
+    "AWSDOP-SDL-024": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The key is customer managed and account B is granted permission to use it.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/pipelines-create-cross-account.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Create a pipeline that uses resources from another AWS account",
+          "quote": "Create or use an AWS KMS customer managed key in the Region for the pipeline, and grant permissions to use that key to the service role (CodePipeline_Service_Role) and AccountB."
+        },
+        {
+          "claim": "It replaces the default key.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/pipelines-create-cross-account.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Create a pipeline that uses resources from another AWS account",
+          "quote": "Edit the pipeline to use the customer managed AWS KMS key instead of the default key."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83fae479b67cecd76d9630e5efeb7367dfc2ebb65a24c7b0d1f768bebb723353",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Cross-account pipeline page: use a customer managed key and grant AccountB permission to use it, in place of the default key. A withholds that permission; B and C keep the default key, which cannot be opened to another account this way.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codepipeline/latest/userguide/pipelines-create-cross-account.html": "a21db1f0d3faf089b685c5168f067ea4cefce08786071b98ced1c130ca9cab87"
+      }
+    },
+    "AWSDOP-SDL-025": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "SUPERSEDED is the default. QUEUED and PARALLEL need type V2.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/concepts-how-it-works.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How pipeline executions work, execution modes",
+          "quote": "SUPERSEDED mode: A more recent execution can overtake an older one. This is the default. QUEUED mode: Executions are processed one by one in the order that they are queued. This requires pipeline type V2. PARALLEL mode: In PARALLEL mode, executions run simultaneously and independently of one another. Executions don't wait for other runs to complete before starting or finishing. This requires pipeline type V2."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7663f02058091879c5c7b8b20bfe34c7727e84344b264c4b4f8d3f6eee298c5f",
+        "reviewer": "reader-awsdop-1",
+        "reason": "How pipeline executions work: SUPERSEDED is the default, and QUEUED and PARALLEL each require type V2. That excludes QUEUED as default (B, D) and V1 (C, D). The execution modes page shows nothing contrary.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codepipeline/latest/userguide/concepts-how-it-works.html": "8cce65a290009f93c8642c7cd66d5e7041442d46d8f7bf8fa5756912e61648db"
+      }
+    },
+    "AWSDOP-SDL-027": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Rollback makes a new execution with the source revisions and variables of the chosen successful one.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/stage-rollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Configuring stage rollback",
+          "quote": "The rolled back operation will result in a new execution. The target pipeline execution chosen for rollback is used to retrieve source revisions and variables."
+        },
+        {
+          "claim": "The target must have succeeded in that stage.",
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/stage-rollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Configuring stage rollback",
+          "quote": "You can roll back a stage to an execution that was successful in that stage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c09a8d397d04ab0c7b3d61db123631ac3c2d57df98e0cd6a5d1101f0dd5af3e3",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Stage rollback page: rollback results in a new execution that takes its source revisions and variables from the chosen successful one. So it does not reopen the old execution, retry the current actions or use the newest commit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codepipeline/latest/userguide/stage-rollback.html": "bdce2b5a3562eaee65396ea4b45c2ed01beacc4c005c6920d2d94e83db6c48b9"
+      }
+    },
+    "AWSDOP-SDL-036": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A repository cannot be moved to a different domain.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/codeartifact-concepts.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Domain",
+          "quote": "Each repository is a member of a single domain and can't be moved to a different domain."
+        },
+        {
+          "claim": "An upstream relationship is possible.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/codeartifact-concepts.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Upstream repository",
+          "quote": "Using CodeArtifact, you can create an upstream relationship between two repositories."
+        },
+        {
+          "claim": "Domain access can be given to chosen accounts, which supports sharing a domain by inference.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/codeartifact-concepts.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Domain",
+          "quote": "you determine which accounts can access repositories in the domain"
+        },
+        {
+          "claim": "Copying between repositories of one domain is possible.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/copy-package.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Copy packages between repositories",
+          "quote": "The source and destination repositories must be in the same domain to copy package versions."
+        },
+        {
+          "claim": "Other principals can be given access to a domain.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/domain-policies.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Domain policies",
+          "quote": "You can apply a policy document to a domain to allow other IAM principals to access it."
+        },
+        {
+          "claim": "This covers another account.",
+          "url": "https://docs.aws.amazon.com/codeartifact/latest/ug/domain-policies.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Enable cross-account access to a domain",
+          "quote": "To create a repository in a domain owned by another account, the principal must be granted the CreateRepository permission on the domain resource."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3061acac528583ce7b8920e49d0acf11ab65de6401591e14e6612ca02e11c0b",
+        "reviewer": "reader-awsdop-1",
+        "reason": "CodeArtifact concepts page: a repository belongs to one domain and can't be moved to another. Upstream relationships are supported, the copy page allows copying within a domain, and the domain policy page allows access by other accounts, so A, B and C are possible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/codeartifact/latest/ug/codeartifact-concepts.html": "02729bc258d9a7b1526deb69c7c0d96295cbd4c5729c4d368cbeaf7b3af3b843",
+        "https://docs.aws.amazon.com/codeartifact/latest/ug/copy-package.html": "3fce0af1b56ddbd9baefbb9e80eeefd52f8adf78079b095f098792f5df492d95",
+        "https://docs.aws.amazon.com/codeartifact/latest/ug/domain-policies.html": "540df7fa92b623073a2af6fa24e7e87c013847236aa6698ee3681498e1fb40df"
+      }
+    },
+    "AWSDOP-SDL-042": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "An incompatible platform version requires blue/green.",
+          "url": "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Blue/Green deployments with Elastic Beanstalk",
+          "quote": "A blue/green deployment is also required if you want to update an environment to an incompatible platform version."
+        },
+        {
+          "claim": "Blue/green finishes with a CNAME swap.",
+          "url": "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Blue/Green deployments with Elastic Beanstalk",
+          "quote": "deploy the new version to a separate environment, and then swap the CNAMEs of the two environments to redirect traffic to the new version instantly."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "324dc7c941882c4bd11344e464de53381dc115140e8c0edbdd8eff1803e4746f",
+        "reviewer": "reader-awsdop-1",
+        "reason": "CNAME swap page: a blue/green deployment is required to move to an incompatible platform version. The platform upgrade page also allows an in-place branch change, but only once the application is verified to work there, so it does not cover the incompatible case. Rebuild, immutable and traffic splitting are not the required method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html": "a0fe92d919e100a099fcd0bfdb2b76a806d9901a251515d91933ea3e143cf493"
+      }
+    },
+    "AWSDOP-SDL-043": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Blue/green needs the environment to run independently of the production database.",
+          "url": "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Blue/Green deployments with Elastic Beanstalk",
+          "quote": "Blue/green deployments require that your environment runs independently of your production database, if your application uses one."
+        },
+        {
+          "claim": "A database inside the environment is not preserved otherwise.",
+          "url": "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Blue/Green deployments with Elastic Beanstalk",
+          "quote": "the database and connection of the environment isn't preserved unless you take specific actions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56572328a6e7571b889792b368733d6afd7d4bb33246d379ec3015800ee0e64d",
+        "reviewer": "reader-awsdop-1",
+        "reason": "CNAME swap page: blue/green requires the environment to run independently of the production database, since the swap leaves the old environment's database behind. Immutable, traffic-splitting and rolling updates keep the same environment and carry no such requirement on the deployment pages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.CNAMESwap.html": "a0fe92d919e100a099fcd0bfdb2b76a806d9901a251515d91933ea3e143cf493"
+      }
+    },
+    "AWSDOP-SDL-044": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The most recent COMPLETED deployment is used, so 7, not the older 6 or the failed 8.",
+          "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-circuit-breaker.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Example",
+          "quote": "When the deployment circuit breaker determines that a deployment failed, it looks for the most recent deployment that is in a COMPLETED state. This is the deployment that it uses as the roll-back deployment. When the rollback starts, the deployment changes from a COMPLETED to IN_PROGRESS. This means that the deployment is not eligible for another rollback until it reaches a COMPLETED state. When the deployment circuit breaker does not find a deployment that is in a COMPLETED state, the circuit breaker does not launch new tasks and the deployment is stalled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26a6a7413b3b2c63e4c52472ea759eeb42af2b58f379e7b243e567170830da8a",
+        "reviewer": "reader-awsdop-1",
+        "reason": "ECS circuit breaker page: it rolls back to the most recent deployment in COMPLETED state. That is 7; 6 is older, 8 is FAILED, and an eligible one exists, so C fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-circuit-breaker.html": "b796f1f0de3a0e460b94164df195e036680707aa50977cc1bdc15cb7caf483b3"
+      }
+    },
+    "AWSDOP-CFG-004": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The default timeout is 3600 seconds, after which the stack operation fails.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-custom-resources.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Response timeout",
+          "quote": "The default timeout for your custom resource is 3600 seconds (1 hour). If no response is received during this time, the stack operation fails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "becb561f3f1b0e2985cf956aa2dd680336bcff1257f75599db300656d450642b",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Custom resources page: default timeout is 3600 seconds, after which the operation fails without a response. 300 is only its example of a custom value; 900 and 7200 are not the default.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-custom-resources.html": "8854be7e6a8dd75bc65d5106baf3afbcdacca09af55a661e40b3461e28522862"
+      }
+    },
+    "AWSDOP-CFG-007": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "No automatic rollback happens when actions are disabled on the alarm.",
+          "url": "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Monitoring deployments for automatic rollback, note",
+          "quote": "A deployment doesn't automatically roll back if actions have been disabled in an associated CloudWatch alarm."
+        },
+        {
+          "claim": "With actions enabled an ALARM state would roll the deployment back.",
+          "url": "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Monitoring deployments for automatic rollback",
+          "quote": "AWS AppConfig automatically rolls back your configuration data to the previous version"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "93b03cca25c14242ae5bfa61a912504db107fd44e54954931f17d6faaefefc47",
+        "reviewer": "reader-awsdop-1",
+        "reason": "AppConfig monitoring page note: a deployment doesn't roll back automatically if actions are disabled on the alarm. So A fails, and no pause or hold at the current percentage is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html": "24dcebde6d6ed7e66c86d93d1bf63a07194531808fea674853cfc22c5ee56c2c"
+      }
+    },
+    "AWSDOP-CFG-009": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Neither deleting the exporting stack nor modifying the exported value is possible until all imports are removed.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-exports.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Get exported outputs from a deployed CloudFormation stack",
+          "quote": "After another stack imports an output value, you can't delete the stack that is exporting the output value or modify the exported output value. All the imports must be removed before you can delete the exporting stack or modify the output value."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37b271643100eb360526dac2e51931e549f3f5dd75ca7764589519306e57966d",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Exports page: once imported, you can't delete the exporting stack or modify the exported value until imports are removed. Both are blocked, so B and C are incomplete and D is contradicted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-stack-exports.html": "03b7da8a67560989fe82152717ce1df011f81fac070e20565cd3a4d247215a72"
+      }
+    },
+    "AWSDOP-CFG-011": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A stack policy cannot be removed.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Setting a stack policy; Updating protected resources",
+          "quote": "After you apply a stack policy, you can't remove it from the stack, but you can use the AWS CLI to modify it."
+        },
+        {
+          "claim": "A temporary override policy is passed with the update.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Setting a stack policy; Updating protected resources",
+          "quote": "To update protected resources, create a temporary policy that overrides the stack policy and allows updates on those resources. Specify the override policy when you update the stack. The override policy doesn't permanently change the stack policy."
+        },
+        {
+          "claim": "The policy applies to every user, so another role does not get around it.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Setting a stack policy",
+          "quote": "Stack policies apply to all CloudFormation users who attempt to update the stack."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bca9436db2a2a31794dbaf558639150c85307b78340455e826e55a633e1e7a2",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Stack policy page: specify a temporary override policy with the update. A policy can't be removed once applied (A) and applies to every user (B), and DeletionPolicy does not affect update permission (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/protect-stack-resources.html": "ccaa2fb131596b09cdeaa44d8ef6f544cd225584d0a6271ac2eb31f931e7fb95"
+      }
+    },
+    "AWSDOP-CFG-012": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The default monitoring time is 0 minutes and the maximum 180.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-rollback-triggers.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Roll back your CloudFormation stack on alarm breach",
+          "quote": "You can set a monitoring time from the default of 0 up to 180 minutes."
+        },
+        {
+          "claim": "The console default for direct stack creation or updating is also 0.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-rollback-triggers.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Add rollback triggers during stack creation or updating",
+          "quote": "Enter a monitoring time between 0 – 180 minutes. The default value is 0."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf6824e89d51cf0b6e35d5f69af95b885d39f32ba1aac773cf7a7c930cc045f4",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Rollback triggers page: the default monitoring time for direct create or update is 0 minutes, and the API reference agrees. 180 is the maximum. The console default of 5 minutes applies only to change sets, which the stem excludes; 60 is not a stated value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-rollback-triggers.html": "a1cb3d4d722449e39c59ab4fd730fb2c5aa320fda818b5dc5417ae91bc5c3f37"
+      }
+    },
+    "AWSDOP-CFG-013": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The longest monitoring time is 180 minutes, below the 240 wanted.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-rollback-triggers.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Roll back your CloudFormation stack on alarm breach",
+          "quote": "You can set a monitoring time from the default of 0 up to 180 minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b912e45820c1e26bdf53248e2170b0ee50a81b87014581484037f95f6549d7b8",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Rollback triggers page and the RollbackConfiguration API both cap monitoring time at 180 minutes. The wanted 240 and 720 exceed it, and 60 is below the maximum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-rollback-triggers.html": "a1cb3d4d722449e39c59ab4fd730fb2c5aa320fda818b5dc5417ae91bc5c3f37"
+      }
+    },
+    "AWSDOP-CFG-023": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Removal from a target OU triggers automatic deployment.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-orgs-manage-auto-deployment.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How automatic deployments work",
+          "quote": "When automatic deployments are enabled, they're triggered when accounts are added to a target organization or OU, removed from a target organization or OU, or moved between target OUs."
+        },
+        {
+          "claim": "With Retain stacks the resources stay but leave the StackSet.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-orgs-manage-auto-deployment.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How automatic deployments work",
+          "quote": "For Account removal behavior, choose Delete stacks or Retain stacks. Retained resources stay in their current state, but will no longer be part of the StackSet."
+        },
+        {
+          "claim": "Retained stacks keep running outside the StackSet.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Retain stacks",
+          "quote": "When you retain stacks, CloudFormation leaves stacks in individual accounts and Regions intact."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f90104efd1ddb26573f15110f75d581ae52a98800ba88e0bfcd503ba5c39e136",
+        "reviewer": "reader-awsdop-1",
+        "reason": "StackSets auto-deployment page: leaving a target OU triggers account removal, and with Retain stacks the resources stay but are no longer part of the StackSet; the concepts page says the stack is kept. A keeps membership, B and D assume deletion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-orgs-manage-auto-deployment.html": "2b6765b8c1ec6beebaa2bf7c76d0ad31caa868fa879e59b59acd1bea3b6d72c5",
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-concepts.html": "879960fddb8131029d4ed72f38392c0f740eee2a2a89a07fd23b0f7b93edade2"
+      }
+    },
+    "AWSDOP-CFG-026": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "No portfolio-level constraint exists. Each product needs its own, so 12 for 12 products.",
+          "url": "https://docs.aws.amazon.com/servicecatalog/latest/adminguide/constraints-launch.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Service Catalog Launch Constraints",
+          "quote": "Launch constraints do not apply at the portfolio level or to a product across all portfolios. To associate a launch constraint with all products in a portfolio, you must apply the launch constraint to each product individually."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12*1",
+          "result": "12",
+          "unit": "constraints",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "86e2997e2023ac9fc74fe7b25e8c7f50e85f73aeb88c0083ef09cb87c3c85795",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Launch constraints page: they don't apply at portfolio level, so each product needs its own: 12 x 1 = 12. One constraint is the excluded portfolio-level idea; 6 and 24 have no basis.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/servicecatalog/latest/adminguide/constraints-launch.html": "ee26a76148ff75e80677c4edf9140f815013edae9dbf24e87119344ed79f4817"
+      }
+    },
+    "AWSDOP-CFG-028": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Organization rules from the management account are not modifiable by member accounts.",
+          "url": "https://docs.aws.amazon.com/config/latest/developerguide/config-rule-multi-account-deployment.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Managing AWS Config Rules Across All Accounts in Your Organization",
+          "quote": "Use the APIs from the management account in AWS Organizations to enforce governance by ensuring that the underlying AWS Config rules are not modifiable by your organization’s member accounts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05c986cd76884ddaf95bada75073aa531958d05a3256e541285244d8c5d1f007",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Organization rules page: rules deployed from the management account are not modifiable by member accounts. No exception for resource ownership (A) is given, and neither local (B) nor temporary (C) edits are allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/config/latest/developerguide/config-rule-multi-account-deployment.html": "b86c4bacb95cd44ec23d9c3898182f520426045c5e8e0fe4c0231d8bd4175098"
+      }
+    },
+    "AWSDOP-CFG-031": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "An advanced parameter cannot be changed to standard.",
+          "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-advanced-parameters.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Tier for an individual parameter",
+          "quote": "You can change a standard parameter to an advanced parameter, but you can't change an advanced parameter to a standard parameter."
+        },
+        {
+          "claim": "The way back is to delete and recreate it.",
+          "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-advanced-parameters.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Limitations on changing tiers for individual parameters",
+          "quote": "delete it and recreate it as a new standard parameter."
+        },
+        {
+          "claim": "The default tier only matters for new parameters.",
+          "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-advanced-parameters.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Default tier and individual parameter tier settings",
+          "quote": "This setting controls what tier Parameter Store uses when you create a new parameter"
+        },
+        {
+          "claim": "Standard holds up to 4 KB, so a 1 KB value fits.",
+          "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-advanced-parameters.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Limitations on changing tiers for individual parameters",
+          "quote": "Changing the parameter to the standard tier would truncate the parameter value from 8 KB to 4 KB"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8117c688e018ba56d201bea50db65baf9665957bc74368e8dcec75c796718ed7",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Advanced parameters page: advanced can't be changed to standard; delete it and recreate it as standard. The default tier affects only new parameters, so B fails, A is the forbidden change, and Intelligent-Tiering only upgrades (D). 1 KB fits the 4 KB standard limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-advanced-parameters.html": "208efb83c0304cf71637484e69437444dd2a367063ae34045ba174962ed5c0f1"
+      }
+    },
+    "AWSDOP-CFG-032": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Alarms are still watched after 100% of targets, and a triggered alarm rolls the deployment back if permissions are configured.",
+          "url": "https://docs.aws.amazon.com/appconfig/latest/userguide/appconfig-creating-deployment-strategy.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Bake time",
+          "quote": "This setting specifies the amount of time AWS AppConfig monitors for Amazon CloudWatch alarms after the configuration has been deployed to 100% of its targets, before considering the deployment to be complete. If an alarm is triggered during this time, AWS AppConfig rolls back the deployment. You must configure permissions for AWS AppConfig to roll back based on CloudWatch alarms."
+        },
+        {
+          "claim": "Rollback does not happen when alarm actions are disabled.",
+          "url": "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Monitoring deployments for automatic rollback, note",
+          "quote": "A deployment doesn't automatically roll back if actions have been disabled in an associated CloudWatch alarm."
+        },
+        {
+          "claim": "Rollback returns the previous version.",
+          "url": "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Monitoring deployments for automatic rollback",
+          "quote": "AWS AppConfig automatically rolls back your configuration data to the previous version"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26f1b67dd20db3c57fc243c4142dd44a9b8132fa63db7c1b76697ee218945982",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Deployment strategy page: during bake time after 100% of targets, a triggered alarm rolls the deployment back if permissions are set, and the monitoring page says that restores the previous version. The stem has actions enabled. No timer pause or second interval is described, and C contradicts it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/appconfig/latest/userguide/appconfig-creating-deployment-strategy.html": "9a9bd0c542c4c6518cea2bc2a3bdce40c89afd402050d4891c7379115657b501",
+        "https://docs.aws.amazon.com/appconfig/latest/userguide/monitoring-deployments.html": "24dcebde6d6ed7e66c86d93d1bf63a07194531808fea674853cfc22c5ee56c2c"
+      }
+    },
+    "AWSDOP-CFG-034": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The view is read-only, comes from replicated data and gives no mutating access.",
+          "url": "https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Multi-Account Multi-Region Data Aggregation, note",
+          "quote": "Aggregators provide a read-only view into the source accounts and Regions that the aggregator is authorized to view by replicating data from the source accounts into the aggregator account. Aggregators do not provide mutating access into a source account"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bde94aa03f0fb27d7c28d2687f14de3718d62f1cc22ac08ae0f25ff02a7ed615",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Aggregator page: a read-only view made by replicating data into the aggregator account, with no mutating access. That excludes live queries in the sources (A) and both write options (C, D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html": "44046bdf786f8937e727a6f8374661a587ece9bb32e3228e5b3c6303d9b6d5f1"
+      }
+    },
+    "AWSDOP-RES-001": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The removed secondary becomes a standalone cluster with full read/write capability.",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Performing a manual unplanned failover",
+          "quote": "Removing a secondary DB cluster from an Aurora global database immediately stops the replication from the primary to this secondary and promotes it to a standalone provisioned Aurora DB cluster with full read/write capabilities."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "925d2ec9d5d9fb3e6e764227d6ffd970b7af8daa1e1a582ce7cdd8ba557e4f73",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Aurora global database pages (recovery and detaching): a removed secondary becomes a standalone cluster with full read/write capability. Not read-only (B), not part of the global database (C), not stopped (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html": "17ed306feeb6e39ef51140b1f3cff3afdca79950efa98844fd13653be9c4d763"
+      }
+    },
+    "AWSDOP-RES-004": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "With all targets unhealthy in all enabled zones the load balancer fails open.",
+          "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Health checks for Application Load Balancer target groups",
+          "quote": "if all targets fail health checks at the same time in all enabled Availability Zones, the load balancer fails open."
+        },
+        {
+          "claim": "Fail-open means all targets get traffic.",
+          "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Health checks for Application Load Balancer target groups",
+          "quote": "The effect of the fail-open is to allow traffic to all targets in all enabled Availability Zones, regardless of their health status"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "481eac48c05faa809b95bfc20716afef78575d36f46fe032a8a7fb0ecefbc55f",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Target group health checks page: if all targets fail in all enabled zones the load balancer fails open and allows traffic to all targets regardless of health. That rules out none, one target or one zone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html": "11bab4bddc2117e6f580aa10dd8edde68411915644dd756184235afbd05875a9"
+      }
+    },
+    "AWSDOP-RES-005": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "An abandoned termination hook leads to termination at once.",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/lifecycle-hooks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Amazon EC2 Auto Scaling lifecycle hooks",
+          "quote": "If a termination lifecycle hook times out, or is abandoned, Amazon EC2 Auto Scaling proceeds with terminating the instance immediately."
+        },
+        {
+          "claim": "ABANDON stops the other hooks and CONTINUE lets them complete.",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/lifecycle-hooks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Amazon EC2 Auto Scaling lifecycle hooks",
+          "quote": "If an instance is terminating, both abandon and continue allow the instance to terminate. However, abandon stops any remaining actions, such as other lifecycle hooks, and continue allows any other lifecycle hooks to complete."
+        },
+        {
+          "claim": "A retention policy is a separate feature that can change this, so the stem excludes it.",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/lifecycle-hooks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Considerations and limitations",
+          "quote": "You can combine termination lifecycle hooks with an instance lifecycle policy for instance retention."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b5eb284a577831ad59b289cd56b83d646a50ac8ba1e325c1ebbcb6ec38fec57",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Lifecycle hooks page: for a terminating instance abandon stops remaining hooks and termination proceeds. Continue is what lets other hooks finish (B); neither result returns to service (C) or enters standby (D). The stem excludes a retention policy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/autoscaling/ec2/userguide/lifecycle-hooks.html": "611253b329a749790eb7b2636d359e9f8085d76a00f905d7bb0130eb14ef26ae"
+      }
+    },
+    "AWSDOP-RES-010": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "MREC is the default and replicas cannot differ in mode.",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/V2globaltables_HowItWorks.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Consistency modes",
+          "quote": "When creating a global table, choose multi-Region eventual consistency (MREC) or multi-Region strong consistency (MRSC). MREC is the default if you do not specify a mode. A global table cannot contain replicas with different consistency modes, and you cannot change its consistency mode in place. To use a different consistency mode, first return a replica to a single-Region table, then create a new global table with the desired consistency mode."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a35b7936cb65f00233128fa5223bb2c65427a2cfd4335a32a9d5a8e5b252453",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Global tables page: MREC is the default when no mode is specified, and replicas can't have different modes. A needs an explicit choice, and C and D assume per-Region differences.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/V2globaltables_HowItWorks.html": "1363da2993de2c51b82832f663d5e1a771f64c8bc71a4e14d6eab88dae5db3cc"
+      }
+    },
+    "AWSDOP-RES-012": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Live replication skips objects that were there before setup.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Replicating objects within and across Regions",
+          "quote": "Live replication doesn't replicate any objects that existed in the bucket before you set up replication."
+        },
+        {
+          "claim": "Existing objects need S3 Batch Replication on demand.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Replicating objects within and across Regions",
+          "quote": "To replicate existing objects from the source bucket to one or more destination buckets on demand, use S3 Batch Replication."
+        },
+        {
+          "claim": "Replication copies objects automatically.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Replicating objects within and across Regions",
+          "quote": "You can use replication to enable automatic, asynchronous copying of objects across Amazon S3 buckets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49851925c35c107c414761a1961e04832123273196d496a480434581f29e4988",
+        "reviewer": "reader-awsdop-1",
+        "reason": "S3 replication page: live replication copies objects as they are written and doesn't replicate objects that existed before setup, which need Batch Replication. A and B include existing objects; C wrongly delays new uploads too.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html": "bcd6f3264e522fd0cfb7f6dfcbd9b542d392bcb07144bc7a875990782b374a93"
+      }
+    },
+    "AWSDOP-RES-013": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A delete without a version ID adds a delete marker.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-what-is-isnot-replicated.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How delete operations affect replication",
+          "quote": "If you make a DELETE request without specifying an object version ID, Amazon S3 adds a delete marker."
+        },
+        {
+          "claim": "Markers from user actions can replicate, those from lifecycle actions do not.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-what-is-isnot-replicated.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How delete operations affect replication",
+          "quote": "However, you can add delete marker replication to non-tag-based rules. For more information, see Replicating delete markers between buckets. If you don't specify the Filter element, Amazon S3 assumes that the replication configuration is version V1, and it replicates delete markers that resulted from user actions. However, if Amazon S3 deletes an object due to a lifecycle action, the delete marker is not replicated to the destination buckets."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30+50*0",
+          "result": "30",
+          "unit": "markers",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "6ad07a4da35e750b34998d486e034a6d2f718d1ccabbc51f4697641f93b9cebb",
+        "reviewer": "reader-awsdop-1",
+        "reason": "S3 replication and delete marker pages: a delete without a version ID adds a marker that can replicate, while markers added by Lifecycle expiration aren't replicated. 30+0=30. 50 and 80 count Lifecycle markers and 20 is a difference with no meaning.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-what-is-isnot-replicated.html": "ac0c1b84c7d28948d6b83c50412e87eb45521c150ba9d0bd511537265d8214a5"
+      }
+    },
+    "AWSDOP-RES-015": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A governance mode lock can be removed by users with sufficient IAM permissions.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Backup Vault Lock",
+          "quote": "Vaults locked in governance mode can have the lock removed by users with sufficient IAM permissions. Vaults locked in compliance mode cannot be deleted once the cooling-off period (\"grace time\") expires"
+        },
+        {
+          "claim": "The immutable case is a compliance mode lock after grace time.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Backup Vault Lock, Warning",
+          "quote": "Once the grace time expires, the vault and its lock are immutable and cannot be changed or deleted by any user or by AWS."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddaee287824bcf51dd3529cf0866a749cbb3414c3fd0a0ab81e1f7547cee2f39",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Vault Lock page: governance locks can be removed by users with sufficient IAM permissions. It is not limited to root (A) or AWS Support (B), and immutability after grace time (D) is a compliance mode property.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html": "d963bc74037fc96d7337d2aad798e1104b2081158bdcf41fd0c269ad89bb2cbf"
+      }
+    },
+    "AWSDOP-RES-018": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Governance mode locks can be removed by users with permissions.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Backup Vault Lock",
+          "quote": "Vaults locked in governance mode can have the lock removed by users with sufficient IAM permissions."
+        },
+        {
+          "claim": "A compliance mode lock cannot be deleted by any user.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Vault lock modes",
+          "quote": "A vault lock in Compliance mode cannot be altered or deleted by any user or by AWS."
+        },
+        {
+          "claim": "Until grace time ends the lock can still be removed.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Backup Vault Lock",
+          "quote": "During grace time, you can still remove the vault lock and change the lock configuration."
+        },
+        {
+          "claim": "It becomes immutable when grace time expires.",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "AWS Backup Vault Lock, Warning",
+          "quote": "Once the grace time expires, the vault and its lock are immutable"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "096bc590f747fbdedacec4f8e2171fda7ed771eaf96cb465599f131c59d15c6e",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Vault Lock page: a compliance lock can't be altered or deleted by any user once grace time expires, though it can be removed during it, so A is too early. Governance locks can be removed by permitted users at any time (C, D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html": "d963bc74037fc96d7337d2aad798e1104b2081158bdcf41fd0c269ad89bb2cbf"
+      }
+    },
+    "AWSDOP-RES-019": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "No health check is created. Evaluate Target Health is set to Yes.",
+          "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-types.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Active-active and active-passive failover",
+          "quote": "don't create health checks for those resources. When you create the alias records, you set Evaluate Target Health to Yes instead."
+        },
+        {
+          "claim": "This covers AWS resources that alias records can point to.",
+          "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-types.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Active-active and active-passive failover, note",
+          "quote": "If you're routing traffic to any AWS resources that you can create alias records for"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9070445bbece526e4fc3dd378ade37942dbf23be686f8df75bf6a1f13cf28351",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Route 53 failover types page: for resources that alias records can point to, don't create health checks and set Evaluate Target Health to Yes. A and B add a health check; D leaves nothing evaluating health. The failover alias page allows a health check but does not advise it here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-types.html": "373848c334904f12dd7a27020a3de1b376e72955225e990fcdb7a6267d8e8e07"
+      }
+    },
+    "AWSDOP-MON-002": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Two breaches in the latest three periods, not necessarily consecutive, give ALARM. 12, 6, 14 has two above 10 and 6, 14, 8 has one.",
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Alarm evaluation",
+          "quote": "Evaluation Periods is the number of the most recent periods, or data points, to evaluate when determining alarm state. Datapoints to Alarm is the number of data points within the Evaluation Periods that must be breaching to cause the alarm to go to the ALARM state. The breaching data points don't have to be consecutive, but they must all be within the last number of data points equal to Evaluation Period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82d171f70eb2f49fbfba3ed8b14836acb5307de65062b982f13c901a28aec5a5",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Alarm evaluation page: Datapoints to Alarm counts breaches within the last Evaluation Periods, not necessarily consecutive. 12, 6, 14 has two above 10, so ALARM; 6, 14, 8 has one, so OK. The other options misjudge one or both windows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarm-evaluation.html": "4cf12bff4a59cb2b5e324e9267993cfd8aad767debfb5bff652e04f7dc1b49a9"
+      }
+    },
+    "AWSDOP-MON-007": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Instance store data is lost with a CloudWatch recover action.",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-recover.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Automatic instance recovery",
+          "quote": "with CloudWatch action based recovery, data on instance store volumes will also be lost."
+        },
+        {
+          "claim": "Instance ID and IP addresses are kept.",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-recover.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Automatic instance recovery",
+          "quote": "Preserved elements: Instance ID Public, private, and Elastic IP addresses"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "903a5a8fcd053f36b40fab4384720af6f0867bece8d6e852620d40cd5782ceaa",
+        "reviewer": "reader-awsdop-1",
+        "reason": "EC2 recovery page: instance ID and IP addresses are preserved and instance store data is lost with CloudWatch action based recovery; the CloudWatch actions page also confirms the same ID. A and D keep the store data; B and D change the ID.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-recover.html": "e731c89f72f7a1b730cb8584e3b799d307b936f548a52d36075ef18d5ed6aae2"
+      }
+    },
+    "AWSDOP-MON-010": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Each unique name and value pair makes a new variation, so 50 instance IDs make 50 whatever the number of data points.",
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Dimensions",
+          "quote": "whenever you add a unique name/value pair to one of your metrics, you are creating a new variation of that metric."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50*1",
+          "result": "50",
+          "unit": "variations",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ca3dbbfbef5b9e5fc7eb62d92abde4a5b62f1e2b39840f256b77ad4440ac6a81",
+        "reviewer": "reader-awsdop-1",
+        "reason": "CloudWatch concepts page: each unique name/value pair on a metric creates a new variation. 50 distinct InstanceId values give 50 x 1 = 50. Data points don't matter, which excludes 100 and 2, and 1 ignores the dimension.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html": "8d21e205d1ea060f7dfd3abd6fe54b7bf41a0fd64cd2fea7aa7f66603840e451"
+      }
+    },
+    "AWSDOP-MON-011": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "ignore keeps the current state. missing goes to INSUFFICIENT_DATA only when every data point in the evaluation range is missing.",
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Configuring how CloudWatch alarms treat missing data",
+          "quote": "ignore – The current alarm state is maintained missing – If all data points in the alarm evaluation range are missing, the alarm transitions to INSUFFICIENT_DATA."
+        },
+        {
+          "claim": "With enough real data points left the alarm is still judged on them.",
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How alarm state is evaluated when data is missing",
+          "quote": "In this case, the value you set for how to treat missing data is not needed and is ignored."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef3aeeda7c287d918f0209ece118c0fd6ac38f1ecf0b136285feac6330028f1c",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Missing data page: ignore maintains the current state, so ALARM; missing moves to INSUFFICIENT_DATA when all points in the evaluation range are missing, as stated in the stem. Only C pairs these in the order asked.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html": "0205ee95ee57346f98d1934c6ebab5cedc24311a037876da30090dc443ce45e4"
+      }
+    },
+    "AWSDOP-MON-017": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The default is reported when logs arrive without a match. No value is reported for a minute without logs.",
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Concepts, default value",
+          "quote": "The value reported to the metric filter during a period when logs are ingested but no matching logs are found. By setting this to 0, you ensure that data is reported during every such period, preventing \"spotty\" metrics with periods of no matching data. If no logs are ingested during a one-minute period, then no value is reported. If you assign dimensions to a metric created by a metric filter, you can't assign a default value for that metric."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75c4f87371f5ac1f73f3c9c1c3db9f304977de4d63fe2f07012e9cc3abd4b6b5",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Metric filter page: the default is reported when logs are ingested with no match, and no value is reported when no logs are ingested in the minute. So zero then no value; B reverses it, and C and D treat both minutes alike.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html": "3fd9c479d06d79b0416b6a02f6755221078a890898e5a58c1244de06eadd7a30"
+      }
+    },
+    "AWSDOP-MON-021": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Each consumer pipe gets up to 2 MB per second per shard, independent of other consumers.",
+          "url": "https://docs.aws.amazon.com/streams/latest/dev/enhanced-consumers.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Develop enhanced fan-out consumers with dedicated throughput",
+          "quote": "An enhanced fan-out pipe provides up to 2 MB/sec of data per shard, independently of any other pipes or of the total number of consumers."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*4",
+          "result": "8",
+          "unit": "MB per second",
+          "target": "answer"
+        },
+        {
+          "expression": "2*4",
+          "result": "8",
+          "unit": "MB per second",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "c68d3279fc86a8b1232d2ec9ae4cb471b6a9c43225f4b2f2d2754d7439711273",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Enhanced fan-out page: up to 2 MB/s per shard for each consumer, independent of other consumers: 2 x 4 = 8. 2 is one shard, 2.67 splits the total among consumers, and 24 is all three consumers together.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/streams/latest/dev/enhanced-consumers.html": "1162e9cbd83a9ac252daf03ee97e37033a3ea0c06185315c9b1d4c3651436986"
+      }
+    },
+    "AWSDOP-MON-028": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "S3 event notifications are designed for at least once delivery.",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventNotifications.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Amazon S3 Event Notifications",
+          "quote": "Amazon S3 event notifications are designed to be delivered at least once. Typically, event notifications are delivered in seconds but can sometimes take a minute or longer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9777d6e9a835176d4513bbaa247141f0b3ef9484ec079d59ea2c69ff615dc389",
+        "reviewer": "reader-awsdop-1",
+        "reason": "S3 event notifications page: designed to be delivered at least once. That allows duplicates, which excludes at most once and exactly once, and no order promise is made.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventNotifications.html": "9e9a8e19e32ff4d13fdc38a36f3c82650466f0a1caa89ab0a858754e4f5187ff"
+      }
+    },
+    "AWSDOP-INC-001": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "By default Lambda tries two more times after the first run.",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How Lambda handles errors and retries with asynchronous invocation",
+          "quote": "If the function returns an error, by default Lambda attempts to run it two more times, with a one-minute wait between the first two attempts, and two minutes between the second and third attempts."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+2",
+          "result": "3",
+          "unit": "times",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "37d4013d16c965c4c4b07d1c548c09865838ce67374d280179f00015deb47dd8",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Lambda async error handling page: after a function error Lambda tries two more times by default, 1+2=3 runs. 1 ignores retries, 2 counts retries only, and 5 has no source.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html": "4fed8f2c67ee44c37c5551c2e102ad06147cc6b52c041ce6c634524724683eb0"
+      }
+    },
+    "AWSDOP-INC-002": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Events from a sender account are not sent on to a third account.",
+          "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-cross-account.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Sending and receiving events between AWS accounts",
+          "quote": "sets up a rule that sends events received from a sender account on to a third account, these events are not sent to the third account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c24aafbc32e6862a6171507e0f10822d87ac2a62bdc055015e84210ecef6625d",
+        "reviewer": "reader-awsdop-1",
+        "reason": "EventBridge cross-account page: events received from a sender account are not sent on to a third account by a receiver rule; the same-account bus page has the matching limit. So C never gets them, with or without a source, and no return to A is described.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-cross-account.html": "45c09d76bc974cb115ce5b041a58ace9513a59a39856fc656a0096cff6b2d871"
+      }
+    },
+    "AWSDOP-INC-004": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Express Workflows support only Request Response. Wait for Callback is listed for Standard Workflows.",
+          "url": "https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Integration pattern support",
+          "quote": "Certain services support Run a Job (.sync), or Wait for Callback (.waitForTaskToken) , and both in some cases. See the following optimized integrations table for details. Express Workflows only support Request Response integrations."
+        },
+        {
+          "claim": "Express does not support the callback pattern.",
+          "url": "https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Standard and Express workflow comparison",
+          "quote": "Express Workflows do not support Job-run (.sync) or Callback (.waitForTaskToken) service integration patterns."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fa1eb21cfb330a6c951a1aeebe9a3e4ec915b3d5b7dab4d771d83a15cb61f15",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Step Functions integration and workflow type pages: Express supports only Request Response and not .waitForTaskToken, while Standard supports Wait for Callback. That excludes A, B and C.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html": "82fd4ccd436af65c2114fd2180ff5eb61a5d7944417d1293f43ea4671da27197",
+        "https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html": "cd27b033f626ac8a0980e81123778813be20125a9738a434929bdc28c0e74e5d"
+      }
+    },
+    "AWSDOP-INC-005": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A stack in UPDATE_ROLLBACK_FAILED cannot be updated, which rules out the two update options.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Continue rolling back an update",
+          "quote": "A stack in the UPDATE_ROLLBACK_FAILED state can't be updated, but it can be rolled back to a working state (UPDATE_ROLLBACK_COMPLETE)."
+        },
+        {
+          "claim": "Resources that cannot be rolled back can be skipped.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Continue rolling back an update",
+          "quote": "you can use the advanced option to skip the resources that CloudFormation can't successfully roll back."
+        },
+        {
+          "claim": "Only resources that failed during rollback may be listed.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Continue rolling back an update",
+          "quote": "Specify only resources that went into the UPDATE_FAILED state during the UpdateRollback and not during the forward update."
+        },
+        {
+          "claim": "ResourcesToSkip is the name of that list.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Continue rolling back an update",
+          "quote": "in the ResourcesToSkip list"
+        },
+        {
+          "claim": "Skipped resources must be made consistent before the next update.",
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Continue rolling back an update",
+          "quote": "Before performing another stack update, you must update the stack or resources to be consistent with each other."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "289edc049ebbd770f6bdb2f62d9050f6895f93ceaa7bb583564c1cd5775a04b4",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Continue update rollback page: a stack in this state can't be updated (C, D), but the rollback can be continued while skipping resources that failed during it, using ResourcesToSkip. RetainResources is a stack deletion parameter, so B fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-continueupdaterollback.html": "ecdac9f6041ac12cca9267d355b6bfd3d113a8c4ad38f2f20ac4fbd88d65e2e8"
+      }
+    },
+    "AWSDOP-INC-009": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "With organizational view on, only the management account or a delegated administrator gets the organization feed.",
+          "url": "https://docs.aws.amazon.com/health/latest/ug/aggregating-health-events.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Aggregating AWS Health events using organizational view and delegated administrator access",
+          "quote": "When organizational view is turned on in AWS Health, then the management account or a delegated administrator account receives a single feed of AWS Health events from all accounts within your organization in AWS Organizations."
+        },
+        {
+          "claim": "An ordinary rule sees only its own account, so a wildcard pattern does not widen it.",
+          "url": "https://docs.aws.amazon.com/health/latest/ug/cloudwatch-events-health.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Monitoring AWS Health events with EventBridge",
+          "quote": "Any EventBridge rules that you create can only receive notifications for your AWS account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2730c07081a839b367c65805bd0ed737b287dfb2981a7d22286829ac7e1fc9c",
+        "reviewer": "reader-awsdop-1",
+        "reason": "AWS Health aggregation page: with organizational view on, the management account or a delegated administrator receives the organization feed, so a member needs delegation. The EventBridge page says ordinary rules see only their own account (B), and CloudTrail organization trails (C, D) are not this feed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/health/latest/ug/aggregating-health-events.html": "db7598789cc4cf334255be866877f7db2030359c77f98ec03df7cd03a1c87f5f",
+        "https://docs.aws.amazon.com/health/latest/ug/cloudwatch-events-health.html": "c3d562206400259679713b173ed877eb6a219de7cedff1834534bde150a2f6b4"
+      }
+    },
+    "AWSDOP-INC-011": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Expiry follows the original enqueue time in standard queues.",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Understanding message retention periods for dead-letter queues",
+          "quote": "For standard queues, the expiration of a message is always based on its original enqueue timestamp."
+        },
+        {
+          "claim": "Moving the message does not reset it.",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Understanding message retention periods for dead-letter queues",
+          "quote": "When a message is moved to a dead-letter queue, the enqueue timestamp is unchanged."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4-72/24",
+          "result": "1",
+          "unit": "day",
+          "target": "answer"
+        },
+        {
+          "expression": "4-3",
+          "result": "1",
+          "unit": "day",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fdb69b4d4fa02cda3dc90b8244a55ca23743f5d12309e4613e50717546402aa3",
+        "reviewer": "reader-awsdop-1",
+        "reason": "SQS dead-letter queue page: for standard queues expiry follows the original enqueue time, which a move doesn't change. 72 hours is 3 days, 4-3=1 day. 4 assumes a reset, 3 is the elapsed time and 7 adds them.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html": "b320a6d6365266287e37b2f49f456847a814cf8671bbc405cdd3efad6b94c5c7"
+      }
+    },
+    "AWSDOP-INC-012": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Sends repeated within the 5-minute interval add no duplicate. The 10:12 send falls outside it.",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Exactly-once processing in Amazon SQS",
+          "quote": "If you retry the SendMessage action within the 5-minute deduplication interval, Amazon SQS doesn't introduce any duplicates into the queue."
+        },
+        {
+          "claim": "Deduplication works per message group or per queue, so the group matters.",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SetQueueAttributes.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "DeduplicationScope",
+          "quote": "DeduplicationScope – Specifies whether message deduplication occurs at the message group or queue level."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+1",
+          "result": "2",
+          "unit": "copies",
+          "target": "answer"
+        },
+        {
+          "expression": "1+1",
+          "result": "2",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "705a031e844992791936891eaa8eb466eb27d4d609d0ccdf5e5a0169cab18ba0",
+        "reviewer": "reader-awsdop-1",
+        "reason": "SQS exactly-once page: resends within the 5-minute deduplication interval add no duplicate. 10:02 and 10:04 fall within it, and 10:12 is outside it from any earlier send, so 1+1=2. 1 assumes permanent deduplication, 3 and 4 ignore it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html": "04b4e4be94fd877ddbcbf1dbf41327a9cfb2cc85e73db9ad7153ddabf19a8741",
+        "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SetQueueAttributes.html": "0d6dff36780a631059e7832730a6fbbd9c6f0e37eed4bb2ed30d1e7232b36026"
+      }
+    },
+    "AWSDOP-INC-016": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Splitting a batch does not use the retry quota, so 3 remain.",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/kinesis-on-failure-destination.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Configuring error handling for Kinesis event source mappings",
+          "quote": "you can also configure BisectBatchOnFunctionError, which splits a failed batch into two smaller batches, isolating bad records and avoiding timeouts. Splitting batches doesn't consume the retry quota."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0f160bbce945ad24c616085aa855c4474114652b0fcd7b6193ef39dee4749cc1",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Lambda Kinesis error handling page: splitting batches doesn't consume the retry quota, so all 3 remain. 2, 1 and 0 each charge the split against the quota.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/lambda/latest/dg/kinesis-on-failure-destination.html": "7a7298f1b7d3e0f0dde76a34e084a000197d808248ec93b639b4616293fb428a"
+      }
+    },
+    "AWSDOP-INC-027": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Without a decrement a replacement is launched, so 4 are in service.",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-enter-exit-standby.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Considerations",
+          "quote": "If you choose not to decrement the desired capacity of the Auto Scaling group, Amazon EC2 Auto Scaling launches an instance to replace the one on standby."
+        },
+        {
+          "claim": "The standby instance stays in the group.",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-enter-exit-standby.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Temporarily remove instances from your Auto Scaling group",
+          "quote": "Instances that are on standby are still part of the Auto Scaling group"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57974d9c9c5d4a536eece5b6e8f9b9da2888a22933146c43f1516f800aeae08b",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Standby page: without a decrement Auto Scaling launches a replacement, and the standby instance is still part of the group: 4 in service plus 1 on standby. A is the decrement result, and B and D drop the standby instance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-enter-exit-standby.html": "5323d96c61cc16ed894311c91a7cb5e95e2e661fde342ddf3b93153ed52618ef"
+      }
+    },
+    "AWSDOP-SEC-001": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "SCPs affect only member accounts, not the management account.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "SCPs don't affect users or roles in the management account",
+          "quote": "SCPs don't affect users or roles in the management account. They affect only the member accounts in your organization."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "943b6a07f53153a31513033c679fb4699ae71eaebe1576fb29a6de10507d469c",
+        "reviewer": "reader-awsdop-1",
+        "reason": "SCP page: SCPs don't affect the management account and affect only member accounts. That excludes B and C; a root-level SCP reaches accounts in OUs too, so D is wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html": "263e5fd3ae8d6f446ecfe9fbb3094f71a2ce562b51c7e9bc5849de74f190ed9d"
+      }
+    },
+    "AWSDOP-SEC-002": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "An explicit Allow is needed at every level, the OU included.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How SCPs work with Allow",
+          "quote": "there must be an explicit Allow statement at every level from the root through each OU in the direct path to the account (including the target account itself)."
+        },
+        {
+          "claim": "An OU that allows only one service limits its accounts to that service.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Scenario 2: Allow policies must exist at every level",
+          "quote": "For a service to be accessible, there must be an explicit allow at every level from the root down to the account."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f960b38cf0aea9095d1c768b97724dba12e3a09e86cfe3adbb387278c541feb2",
+        "reviewer": "reader-awsdop-1",
+        "reason": "SCP evaluation page: an explicit Allow is needed at every level from root through each OU to the account. The OU allows only S3, so EC2 is blocked; C and D rely on one level, and A is false because FullAWSAccess can be attached to an account.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html": "52cb277300d29414d8a7342d89012665723a7fa5b8513f21883aeda3250e823d"
+      }
+    },
+    "AWSDOP-SEC-011": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "One SCP must always stay attached to the OU, so the replacement goes on before the default comes off.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/APIReference/API_DetachPolicy.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "DetachPolicy, service control policies",
+          "quote": "Every root, OU, and account must have at least one SCP attached. If you want to replace the default FullAWSAccess policy with an SCP that limits the permissions that can be delegated, you must attach the replacement SCP before you can remove the default SCP."
+        },
+        {
+          "claim": "FullAWSAccess is an AWS managed policy, so its content is not the customer's to edit. Supported by inference.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "How SCPs work with Allow",
+          "quote": "AWS Organizations attaches an AWS managed SCP policy named FullAWSAccess which allows all services and actions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90a723c8ce0da53dd97c534ef9d6dd61ef38bd747c0279e4b18bab3283e64ee8",
+        "reviewer": "reader-awsdop-1",
+        "reason": "DetachPolicy API: every root, OU and account needs at least one SCP, so attach the replacement before removing the default. A breaks that, B fails since FullAWSAccess is AWS managed, and D leaves the OU without its own replacement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/organizations/latest/APIReference/API_DetachPolicy.html": "2cf58324d8a2485aeda8f1258e97acea8f14d0eb9f7d7855e5e197e68441632f",
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html": "52cb277300d29414d8a7342d89012665723a7fa5b8513f21883aeda3250e823d"
+      }
+    },
+    "AWSDOP-SEC-012": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A key pending deletion cannot be used in cryptographic operations.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "About the waiting period",
+          "quote": "A KMS key pending deletion cannot be used in any cryptographic operations."
+        },
+        {
+          "claim": "It is deleted only after the waiting period ends.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "About the waiting period",
+          "quote": "After the waiting period ends, AWS KMS deletes the KMS key"
+        },
+        {
+          "claim": "Deletion is stopped by cancelling it, not by using the key.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "About the waiting period",
+          "quote": "To recover the KMS key, you can cancel key deletion before the waiting period ends."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c367401c55754692c77d303b5c82f196933ef7417f22760b702b5ac2b7672438",
+        "reviewer": "reader-awsdop-1",
+        "reason": "KMS deletion page: a key pending deletion can't be used in any cryptographic operation, so Decrypt fails on day 10. The key exists until the waiting period ends (A), is not usable meanwhile (B), and only an explicit cancellation stops deletion (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/kms/latest/developerguide/deleting-keys.html": "c3ea40a8f7a9f2f2df61a194491bb910a75fcaa1e1ff17be0875eef6a87cdfb8"
+      }
+    },
+    "AWSDOP-SEC-015": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "SCPs affect all users and roles, the root user included.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Testing effects of SCPs",
+          "quote": "SCPs affect all users and roles in attached accounts, including the root user."
+        },
+        {
+          "claim": "Service-linked roles are exempt.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Testing effects of SCPs",
+          "quote": "SCPs do not affect any service-linked role."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+1+1",
+          "result": "3",
+          "unit": "calls",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ab00dd02453fa80ac6ec32718c228504de4cb150e95fb089b9c6de3d39f1d185",
+        "reviewer": "reader-awsdop-1",
+        "reason": "SCP page: SCPs affect all users and roles in member accounts including the root user, with service-linked roles exempt. An IAM user, an application role and root are 1+1+1=3 blocked calls; lower counts wrongly exempt a caller.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html": "263e5fd3ae8d6f446ecfe9fbb3094f71a2ce562b51c7e9bc5849de74f190ed9d"
+      }
+    },
+    "AWSDOP-SEC-016": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "An identity-based policy on the caller and a resource-based policy naming it are both needed.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic-cross-account.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Cross-account policy evaluation logic",
+          "quote": "You must also attach an identity-based policy to the identity that acts as the principal in the request. The resource-based policy in the trusting account must specify the principal of the trusted account that will have access to the resource."
+        },
+        {
+          "claim": "SCPs grant nothing.",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Introduction",
+          "quote": "No permissions are granted by an SCP."
+        },
+        {
+          "claim": "A role trust policy only controls who can assume the role.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic-cross-account.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Cross-account policy evaluation logic",
+          "quote": "you can attach a resource-based policy to an IAM role to allow principals in other accounts to assume that role."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22fed5b11ff3be81a5131756fe4d7be5f4ef09b5a261674ce02ebbd6115a2c5e",
+        "reviewer": "reader-awsdop-1",
+        "reason": "IAM cross-account page: the resource policy must name the principal and the principal's identity policy must allow the access. A trust policy only governs who assumes the role (A, C), and SCPs grant no permissions (B, C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic-cross-account.html": "b92cd82f448a9d9d3a66964f026467cd240194f16ee0da76a62aeb29be1eac09",
+        "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html": "263e5fd3ae8d6f446ecfe9fbb3094f71a2ce562b51c7e9bc5849de74f190ed9d"
+      }
+    },
+    "AWSDOP-SEC-019": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Source conditions are recommended wherever an AWS service principal is granted access.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Cross-service confused deputy prevention",
+          "quote": "We recommend using aws:SourceArn, aws:SourceAccount, aws:SourceOrgID, or aws:SourceOrgPaths in your resource policies wherever an AWS service principal is granted permission to access one of your resources."
+        },
+        {
+          "claim": "The keys carry information for requests made by service principals, not other principal types.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Cross-service confused deputy prevention",
+          "quote": "for requests made by AWS service principals."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06ea9de1748e9528e72e9ae019ca9deaf0fc691fb941ab06fc560d00dce54069",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Confused deputy page: use aws:SourceAccount and related keys wherever an AWS service principal is granted access. Only s3.amazonaws.com is a service principal; account, role and federated principals do not carry these keys for this purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html": "9c315cfcf5b9c15515a47fd42b760b55d7c43f8f27d407756adecbe2d15e1f51"
+      }
+    },
+    "AWSDOP-SEC-020": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "With RBAC the policies must be updated when new resources are added.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Comparison of ABAC to the traditional RBAC model",
+          "quote": "The disadvantage to using the traditional RBAC model is that when you or your users add new resources to your environment, you have to update the policies to allow access to those resources."
+        },
+        {
+          "claim": "The policies name resources.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Comparison of ABAC to the traditional RBAC model",
+          "quote": "Each job function policy lists the specific resources that identities assigned that policy can access."
+        },
+        {
+          "claim": "With ABAC new resources are covered through attributes.",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Comparison of ABAC to the traditional RBAC model",
+          "quote": "permissions for new resources are automatically granted based on attributes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "89db659068679f60e718b4b862dbebf0f2d6f199f569e104173a0cf08df0887c",
+        "reviewer": "reader-awsdop-1",
+        "reason": "ABAC introduction page: with traditional RBAC, policies list specific resources and must be updated when new resources are added. Trust policies (A, C) control who assumes the role, and principal tags (B, C) belong to ABAC.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html": "214bd6baf5e96a5c49c554a55de12f77ec08457aa87ce7ccf71bc681eb96976d"
+      }
+    },
+    "AWSDOP-SEC-024": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "On-demand rotation leaves the automatic schedule as it was.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Rotate AWS KMS keys",
+          "quote": "On-demand rotations do not change existing automatic rotation schedules."
+        },
+        {
+          "claim": "The rotation period is the number of days between automatic rotations.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Rotate AWS KMS keys",
+          "quote": "the number of days between each automatic rotation thereafter."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180-45",
+          "result": "135",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "180-45",
+          "result": "135",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d4c9a231fd05bf279de7a62b57f6f209fb8786d856a8bafd6fb9c83e521a7334",
+        "reviewer": "reader-awsdop-1",
+        "reason": "KMS rotation pages: on-demand rotation doesn't change the automatic schedule, and the on-demand page's dated example keeps the original date. 180-45=135 days. 180 assumes a reset, 45 is elapsed time, and 225 adds instead of subtracting.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html": "5fe1d5c86a2ca531ab02628a61279710c0fba9dd54d24fddca2b88643bbb4332"
+      }
+    },
+    "AWSDOP-SEC-028": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "On-demand rotation works whether or not automatic rotation is on.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Rotate AWS KMS keys",
+          "quote": "you can perform on-demand rotation, regardless of whether or not automatic key rotation is enabled."
+        },
+        {
+          "claim": "It does not alter the automatic schedule.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Rotate AWS KMS keys",
+          "quote": "On-demand rotations do not change existing automatic rotation schedules."
+        },
+        {
+          "claim": "It covers symmetric encryption keys with AWS_KMS origin.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Rotate AWS KMS keys",
+          "quote": "On-demand key rotation is supported on symmetric encryption KMS keys with key material that AWS KMS generates (AWS_KMS origin) and symmetric encryption KMS keys with imported key material (EXTERNAL origin)."
+        },
+        {
+          "claim": "It starts at once.",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "On-demand rotation",
+          "quote": "Immediately initiate rotation of the key material associated with your KMS key"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ff4d103ed15a935e1f51840306450c530f4ac4e08b647156aa4bb3a9850cb82",
+        "reviewer": "reader-awsdop-1",
+        "reason": "KMS rotation pages: on-demand rotation is supported for symmetric AWS_KMS-origin keys whether or not automatic rotation is on, starts immediately and doesn't alter schedules. That excludes enabling annual rotation, failing, and waiting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html": "5fe1d5c86a2ca531ab02628a61279710c0fba9dd54d24fddca2b88643bbb4332"
+      }
+    },
+    "AWSDOP-SEC-032": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "The trail logs the management account and all member accounts.",
+          "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Creating a trail for an organization",
+          "quote": "Organization trails log events for the management account and all member accounts in the organization."
+        },
+        {
+          "claim": "Members must have an opt-in home Region enabled to be covered.",
+          "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Creating a trail for an organization",
+          "quote": "If the organization trail is multi-Region and the home Region is an opt-in Region, member accounts will not send activity to the organization trail unless they opt into the AWS Region where the multi-Region trail was created."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "25+1",
+          "result": "26",
+          "unit": "accounts",
+          "target": "answer"
+        },
+        {
+          "expression": "25+1",
+          "result": "26",
+          "unit": "accounts",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "952d59a57e111db142b8ab62de8d7c0341cadc024a6e5a1b81945986fdaf47c7",
+        "reviewer": "reader-awsdop-1",
+        "reason": "CloudTrail organization trail page: it logs events for the management account and all member accounts, and the opt-in home Region exception is removed by the stem. 25+1=26. 25 omits management, 24 omits more and 1 covers management only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html": "50fa27241a43f2bba8475db5521a3fc27de233994194b8117d2ce313a1333c33"
+      }
+    },
+    "AWSDOP-SEC-034": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "A self-managed member configures its own settings separately in each Region.",
+          "url": "https://docs.aws.amazon.com/securityhub/latest/userguide/central-configuration-intro.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Understanding central configuration in Security Hub",
+          "quote": "If the delegated administrator designates a member account or OU as self-managed, the member can configure its own settings separately in each Region."
+        },
+        {
+          "claim": "Only centrally managed accounts are configured by the delegated administrator.",
+          "url": "https://docs.aws.amazon.com/securityhub/latest/userguide/central-configuration-intro.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Understanding central configuration in Security Hub",
+          "quote": "If the delegated administrator designates a member account or OU as centrally managed, only the delegated administrator can configure the member account or OU across Regions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dfcf92d7c350ac325b2cf9c837ca8b2875a629bef81dbfdcfebe5ec8991d9558",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Security Hub central configuration and management type pages: a self-managed account's owner must configure settings separately in each Region. A is wrong on Region scope; the delegated administrator configures only centrally managed targets (C), and the management account is not given this role (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/securityhub/latest/userguide/central-configuration-intro.html": "3a8485b22f284e7a637e51d4c899ab555baf04794a554225bd51756da70905d7"
+      }
+    },
+    "AWSDOP-SEC-036": {
+      "author": "collector-awsdop",
+      "citations": [
+        {
+          "claim": "Rotation runs in the primary Region and the new value propagates to the replicas.",
+          "url": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Replicate AWS Secrets Manager secrets across Regions",
+          "quote": "If you turn on rotation for your primary secret, Secrets Manager rotates the secret in the primary Region, and the new secret value propagates to all of the associated replica secrets."
+        },
+        {
+          "claim": "Replicas need no rotation of their own.",
+          "url": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html",
+          "edition": "AWS documentation, read 2026-12-30",
+          "locator": "Replicate AWS Secrets Manager secrets across Regions",
+          "quote": "You don't have to manage rotation individually for all of the replica secrets."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00fe7513a408478535bfeff02ca44e06d70598dbf094fab2e360b482b1483090",
+        "reviewer": "reader-awsdop-1",
+        "reason": "Replicate secrets page: rotation runs in the primary Region and the new value propagates to all replicas, with no separate rotation to manage. That excludes rotation in all Regions (A), stale copies (B) and rotation in replicas (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html": "b5de991064e2390682528301b9e8796d83f15b1a3c6a9d7270955f6c0f5cd88b"
+      }
+    }
+  }
+}

@@ -269,3 +269,17 @@ The focus is small single-engine piston aeroplanes in ordinary private day VFR o
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 2](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8](https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6](https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5](https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11](https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-13B, Glider Flying Handbook, chapter 5](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 9](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf) (fetched 2026-12-30).
+- [AP3456 Central Flying School Manual of Flying, volume 9, Navigation (UK Ministry of Defence)](https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17](https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf) (fetched 2026-12-30).
+- [FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 2](https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf) (fetched 2026-12-30).

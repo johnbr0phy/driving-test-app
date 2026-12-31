@@ -53,9 +53,9 @@ Q = [
      "Encourage occupants to join drills, including those who may need help. Taking part lets staff address potential difficulties before an emergency.",
      "F117 3 RCNY 401-07(c)(4), p. 193"),
 
-    ("An occupant who needs assistance cannot attend a drill. What should preparedness staff arrange promptly?",
-     "Review the material and assess support",
-     ["Send the slides and record attendance", "Schedule the next drill and notify the tenant", "Review the roster and confirm attendance"],
+    ("An occupant who needs assistance cannot attend a drill. What should staff arrange promptly?",
+     "Review the material, assess support",
+     ["Send the slides, record attendance", "Schedule the next drill, notify the tenant", "Review the roster, confirm attendance"],
      "Staff must communicate the information in a suitable way and evaluate how to meet the person's needs. Sending material alone misses that second task.",
      "F118 3 RCNY 401-07(c)(4), p. 193"),
 

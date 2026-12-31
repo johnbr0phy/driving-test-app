@@ -1,7 +1,7 @@
 Q = [
-    ("No fire safety director is required. Who oversees the alarm log for a defined system when a technician records a visit?",
-     "Person designated by the owner",
-     ["Person designated by the technician", "Person designated by the station", "Person who signed the entry"],
+    ("No fire safety director is required. Who oversees a defined system's alarm log when a technician visits?",
+     "Person named by the owner",
+     ["Person named by the technician", "Person named by the station", "Person who signed the entry"],
      "The owner designates the person responsible for supervising the log. A service technician records work without taking over that responsibility.",
      "F067 FDNY S-95 section 10.2 p. 36, 3 RCNY 907-01(d)(1)-(2) p. 429"),
 
@@ -17,13 +17,13 @@ Q = [
      "FDNY calls for the name and Certificate of Fitness number of the person making the entry. A company number identifies the firm.",
      "F069 FDNY S-95 section 10.2 p. 36"),
 
-    ("A defined system lacks secure log storage at the main panel. When may staff lock the book elsewhere on site with access for FDNY?",
+    ("There is no secure place for the log at the main panel. When may staff lock it elsewhere on site, with FDNY access?",
      "Outside business hours",
      ["During business hours", "During the annual service visit", "Throughout a scheduled outage"],
      "Outside business hours the log may be secured elsewhere on the premises if secure space at the main panel is unavailable. It must remain available to responding FDNY personnel.",
      "F070 3 RCNY 907-01(d)(3) pp. 429-430, FDNY S-95 section 10.2(1) p. 36"),
 
-    ("The alarm log shares a binding with the fire safety and evacuation plan log. What does FDNY guidance call for inside the book?",
+    ("The alarm log shares a binding with the fire safety plan log. What does FDNY guidance call for inside?",
      "Separate labeled sections",
      ["A combined index by date", "A combined index by entry type", "Alternating pages for both logs"],
      "Keep the records divided and label each log even when the two share a binding. A single series of entries by date would mix the records.",
@@ -53,13 +53,13 @@ Q = [
      "The study guide includes manual station testing by qualified alarm personnel among the suggested entries for activated alarms. A planned test can produce an activation too.",
      "F075 FDNY S-95 section 10.2(3)(C) p. 38"),
 
-    ("An off-line entry lists the reason and the date and time a defined system left service. What restoration information completes that timeline?",
+    ("A log entry gives the reason and time a defined system left service. What must it record about restoration?",
      "Actual return date and time",
      ["Scheduled return date and time", "Technician's arrival and departure", "Supervisor's arrival and departure"],
      "Record when the system actually returned to service. A scheduled end time can differ from the real end of an outage.",
      "F076 3 RCNY 907-01(d)(5)(B) p. 430, FDNY S-95 section 10.2(3)(B) p. 38"),
 
-    ("A defined system goes off line. What may replace the station contact's name and certificate number as proof of notification in the log?",
+    ("A defined system goes off line. What may replace the station contact's name and certificate number as proof in the log?",
      "Other evidence satisfactory to FDNY",
      ["Other evidence satisfactory to the owner", "The service contractor's job number", "The maintenance supervisor's initials"],
      "FDNY can accept other evidence that the central station was notified. An internal job reference by itself establishes no such approval.",
@@ -101,19 +101,19 @@ Q = [
      "An unwarranted alarm results from the system failing to function as designed. The unsuitable setting caused that failure in this case.",
      "F083 NYC FC 202 Unwarranted Alarm p. 52, FDNY S-95 section 1.1 p. 14"),
 
-    ("A person maliciously sends a false alarm using a manual box. Which category specifically excludes that act under 3 RCNY 907-01?",
+    ("Someone maliciously sends a false alarm from a manual box. Which category excludes that act under 3 RCNY 907-01?",
      "Unnecessary alarm",
      ["Supervisory signal", "Unwarranted alarm", "Trouble signal"],
      "The exclusion concerns a malicious false alarm sent by operating a manual box. An accidental activation does not meet the malicious intent condition.",
      "F084 3 RCNY 907-01(c)(7) p. 429, FDNY S-95 section 6.8 item 7 p. 31"),
 
-    ("A building transmits alarms automatically to a central station. Whom does the rule expressly include as an owner for preventing avoidable alarms?",
+    ("A building sends alarms automatically to a central station. Who else counts as an owner for preventing avoidable alarms?",
      "A lessee of the premises",
      ["A monitoring station dispatcher", "A contractor servicing the panel", "A supplier leasing the equipment"],
      "The owner provision specifically includes a lessee. An outside company's role in monitoring or servicing the equipment is a different responsibility.",
      "F085 3 RCNY 907-01(c)(1) p. 428, FDNY S-95 section 6.8 item 1 p. 30"),
 
-    ("A voluntary subsystem transmits alarms automatically to a central station. When does the owner's duty to prevent unnecessary and unwarranted alarms apply?",
+    ("A voluntary subsystem sends alarms automatically to a central station. When does the owner's duty to prevent avoidable alarms apply?",
      "While automatic reporting is active",
      ["After the first avoidable alarm", "After a second avoidable alarm", "When installation becomes mandatory"],
      "Automatic transmission brings this voluntary installation within the prevention duty. It applies before the first incident.",

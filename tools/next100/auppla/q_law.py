@@ -11,13 +11,13 @@ Q = [
      "Each of the three take-offs must include a climb to at least 500 ft above ground. The pilot also needs three landings.",
      "F002 CASR 61.395(1), (3)-(4)"),
 
-    ("A pilot passed an aeroplane flight review in an approved simulator last month. What minimum must it include for day passenger recency?",
-     "One take-off and one landing",
-     ["Two take-offs and two landings", "Three take-offs and three landings", "One take-off and two landings"],
+    ("A pilot passed a flight review in an approved simulator last month. What must it include at minimum for day passenger recency?",
+     "One take-off, one landing",
+     ["Two take-offs, two landings", "Three take-offs, three landings", "One take-off, two landings"],
      "A successful review within 90 days qualifies with at least one take-off and one landing. The usual three of each are unnecessary under this provision.",
      "F003 CASR 61.395(4)(a)(i), (6)(e) and 61.400(3)(b)"),
 
-    ("A class rating review expires on 30 June 2027. The pilot passes another on 16 April 2027. When does its validity end?",
+    ("A class rating review expires on 30 June 2027. The pilot passes another on 16 April 2027. When does the new one expire?",
      "30 June 2029",
      ["30 April 2029", "16 April 2029", "30 June 2028"],
      "The existing review has less than three months left. Its June expiry anchors the next 24 months.",
@@ -35,7 +35,7 @@ Q = [
      "The local day VFR exemption for the technical log or maintenance release extends to 50 NM from departure.",
      "F006 CASR 91.110(1)(a), (2), (3)(b)"),
 
-    ("A required gauge has failed. It remains within reach and the crew are likely to use it. What must identify its status before flight?",
+    ("A required gauge has failed but is still within reach and likely to be used. What must show its status before flight?",
      "An inoperative placard",
      ["A flight log entry", "A written crew brief", "A maintenance booking"],
      "A required instrument that is accessible and likely to be used needs a placard showing that it is inoperative. Other records cannot replace the placard.",
@@ -47,15 +47,15 @@ Q = [
      "A worn timepiece qualifies if it accurately shows the time down to seconds throughout the flight.",
      "F008 Part 91 MOS 26.05, 26.06(1)(d), Table 26.06(2) item 3"),
 
-    ("A Class G VFR pilot at 2,000 ft AMSL sees land and keeps clear of cloud. What normal minimum flight visibility applies?",
+    ("A VFR pilot in Class G at 2,000 ft AMSL sees the ground and is clear of cloud. What minimum visibility applies?",
      "5,000 m",
      ["1,600 m", "3,000 m", "8,000 m"],
      "The low Class G criteria require 5,000 m visibility with ground or water in sight and the aeroplane clear of cloud.",
      "F009 CASR 91.280(1) and Part 91 MOS Table 2.07(3) item 4"),
 
-    ("In Class G at 6,500 ft AMSL and 3,000 ft AGL, what horizontal and vertical cloud clearances apply under day VFR?",
-     "1,500 m and 1,000 ft",
-     ["600 m and 1,000 ft", "600 m and 500 ft", "1,500 m and 500 ft"],
+    ("In Class G at 6,500 ft AMSL and 3,000 ft AGL, what cloud clearances apply under day VFR?",
+     "1,500 m across, 1,000 ft vertically",
+     ["600 m across, 1,000 ft vertically", "600 m across, 500 ft vertically", "1,500 m across, 500 ft vertically"],
      "The flight is above both low-level boundaries and below 10,000 ft AMSL. The minima are 1,500 m horizontally and 1,000 ft vertically.",
      "F010 CASR 91.280(1) and Part 91 MOS Table 2.07(3) items 2 and 4"),
 
@@ -83,7 +83,7 @@ Q = [
      "In uncontrolled airspace at or above 3,000 ft AMSL, this exception applies below 1,500 ft above ground.",
      "F014 CASR 91.275(1), (2)(b)"),
 
-    ("Over a public gathering the highest feature or obstacle within 600 m reaches 1,340 ft AMSL. What minimum normal cruise altitude applies?",
+    ("Over a public gathering, the highest feature or obstacle within 600 m reaches 1,340 ft AMSL. What is the minimum cruise altitude?",
      "2,340 ft AMSL",
      ["1,840 ft AMSL", "1,940 ft AMSL", "3,340 ft AMSL"],
      "The public gathering rule adds 1,000 ft to the highest feature or obstacle within the 600 m radius. Adding that margin gives 2,340 ft AMSL.",
@@ -101,7 +101,7 @@ Q = [
      "With the Class C service operating, the pilot needs clearance before entry. Radio contact alone is insufficient.",
      "F017 CASR 91.255(1)-(2) and Part 91 MOS 11.15(1), (3)"),
 
-    ("Cloud base is 3,200 ft AMSL in Class D. Under ordinary day VFR, how high may an aeroplane fly directly beneath it?",
+    ("Cloud base is 3,200 ft AMSL in Class D. Under day VFR, how high may an aeroplane fly beneath it?",
      "2,700 ft AMSL",
      ["2,200 ft AMSL", "2,600 ft AMSL", "2,900 ft AMSL"],
      "Class D requires 500 ft below cloud. Subtracting 500 ft from the base at 3,200 ft gives 2,700 ft AMSL.",
@@ -119,7 +119,7 @@ Q = [
      "The pilot must promptly inform ATS or the authority controlling that area and fly out of it.",
      "F020 CASR 91.260(1)(a)(ii), (1)(b), (2)(a)-(b)"),
 
-    ("A northerly-tracking powered aeroplane has another powered aeroplane on its right. They risk collision while converging at the same level. Who normally gives way?",
+    ("A northbound aeroplane risks collision while converging with another on its right at the same level. Who normally gives way?",
      "The northbound pilot",
      ["The pilot approaching from the right", "Both pilots equally", "The pilot with the higher airspeed"],
      "The pilot who has the other aeroplane on the right must normally give way. Here that is the northbound pilot.",
@@ -149,13 +149,13 @@ Q = [
      "A spoken frequency instruction is one of the items the crew must read back to ATC.",
      "F025 Part 91 MOS 11.12(1), (2), (3)(f)"),
 
-    ("Safety forces a level change before the pilot can seek clearance. When must the pilot advise ATC?",
-     "As soon as practicable once unable to comply",
-     ["When passing the next position reporting point", "On regaining the previously cleared level", "At the next scheduled position report"],
+    ("Safety forces a level change before the pilot can get clearance. When must the pilot tell ATC?",
+     "As soon as practicable",
+     ["At the next reporting point", "On regaining the cleared level", "At the next scheduled report"],
      "If seeking prior authority is impracticable, notice is due as soon as practicable once the pilot cannot comply.",
      "F026 CASR 91.257(1), (2)(a)-(c)"),
 
-    ("The radio fails on a domestic Class C VFR flight in VMC. If VMC is assured, where must the pilot land?",
+    ("The radio fails on a domestic VFR flight in Class C. If VMC is assured, where must the pilot land?",
      "Most suitable aerodrome available",
      ["Nearest controlled aerodrome", "Planned destination aerodrome", "Original departure aerodrome"],
      "Stay in visual conditions and choose the most suitable aerodrome for landing. Separate radio failure requirements also apply.",

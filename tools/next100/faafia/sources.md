@@ -135,3 +135,21 @@ Use the current handbooks together with their MOSAIC addenda. The consolidated r
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [14 CFR Part 61, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part61.pdf) (fetched 2026-12-30).
+- [14 CFR Part 91, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol2/pdf/CFR-2026-title14-vol2-part91.pdf) (fetched 2026-12-30).
+- [14 CFR Part 43, official annual text](https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol1/pdf/CFR-2026-title14-vol1-part43.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 5](https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 8](https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 11](https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 10](https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 16](https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 12](https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf) (fetched 2026-12-30).
+- [Airplane Flying Handbook, Chapter 9](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf) (fetched 2026-12-30).
+- [Pilot's Handbook of Aeronautical Knowledge, Chapter 6](https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf) (fetched 2026-12-30).
+- [Airplane Flying Handbook, Chapter 5](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf) (fetched 2026-12-30).
+- [Airplane Flying Handbook, Chapter 2](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf) (fetched 2026-12-30).
+- [Airplane Flying Handbook, Chapter 6](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf) (fetched 2026-12-30).
+- [Airplane Flying Handbook, Chapter 13](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/14_afh_ch13.pdf) (fetched 2026-12-30).

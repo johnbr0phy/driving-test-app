@@ -63,3 +63,11 @@ documentation); PSI 03 pressure ulcer, 06 iatrogenic pneumothorax, 13 postoperat
 composite (AHRQ); HAC-POA pays the CC/MCC for Y and W. The HAC pressure ulcer category is cited as
 stages III and IV only (whether unstageable codes are in CMS HAC 04 was not confirmed, so it is not
 asserted; AHRQ PSI 03 does count unstageable ulcers).
+
+## Hand-assisted laparoscopy (PCS-014, corrected 2026-12-30 after a student report)
+- ICD-10-PCS Official Guidelines, guideline B5.2b, read 2026-12-30 in the April 1, 2026 update
+  (https://www.cms.gov/files/document/april-1-2026-official-icd-10-pcs-coding-guidelines.pdf)
+  and the FY2027 edition (https://www.cms.gov/files/document/2027-official-icd-10-pcs-coding-guidelines.pdf):
+  a percutaneous endoscopic procedure with hand-assistance is coded Percutaneous Endoscopic, and a
+  hand-assisted laparoscopic sigmoid colon resection is the first example. B5.2a (open approach with
+  percutaneous endoscopic assistance) stays Open. FY2023 did not mention hand-assistance.

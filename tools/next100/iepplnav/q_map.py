@@ -36,8 +36,8 @@ Q = [
      "F030 Part-FCL AMC1 §9.1 p 263, Compass deviation, and PHAK 8-25, compass swing and Figure 8-35"),
 
     ("How do meridians appear on a direct Mercator chart?",
-     "Parallel straight lines at 90° to latitude lines",
-     ["Straight lines converging towards the pole", "Curved lines crossing latitude lines at 90°", "Straight lines crossing latitudes obliquely"],
+     "Parallel lines at 90° to latitude lines",
+     ["Straight lines meeting towards the pole", "Curved lines at 90° to latitude lines", "Straight lines slanting across latitudes"],
      "The Mercator grid has straight meridians and straight parallels crossing at right angles. Meridians converge on the globe but stay parallel on this chart.",
      "F031 Part-FCL AMC1 §9.1 p 264, Direct Mercator, and IHO C-13 §2.5.3.1 p 46, direct cylindrical projection"),
 
@@ -89,13 +89,13 @@ Q = [
      "Each contour interval represents the same change in elevation. The smallest horizontal gap puts that change over the shortest distance and gives the steepest slope.",
      "F039 Part-FCL AMC1 §9.1 p 264, Relief, EASA Aircrew 061 02 02 01(11)-(13) p 716 and PHAK 12-12, contour spacing"),
 
-    ("Mast labels show elevation AMSL (height AGL) in feet. Comparing 960 (250) with 910 (310), which top is higher above sea level and by how much?",
+    ("Mast labels give elevation AMSL (height AGL) in feet. Which top is higher above sea level, 960 (250) or 910 (310), and by how much?",
      "960 (250) by 50 ft",
      ["910 (310) by 60 ft", "960 (250) by 110 ft", "910 (310) by 10 ft"],
      "The figures outside brackets use the same sea-level datum, so the tops differ by 960 minus 910, or 50 ft. The 310 ft mast is taller above its own site but stands on lower ground.",
      "F040 Part-FCL AMC1 §9.1 p 264, Conventional signs, EASA Aircrew 061 04 03 01(01), PHAK 8-6 to 8-7, Types of Altitude, and 16-18, terrain and obstructions"),
 
-    ("On a square true-north grid, a fix lies 12 km north and 12 km west of departure. What track leads there?",
+    ("A fix lies 12 km north and 12 km west of departure. What track leads there?",
      "315° true",
      ["045° true", "225° true", "135° true"],
      "Equal north and west offsets put the destination 45° west of north. Measured clockwise from true north the track is 315°.",

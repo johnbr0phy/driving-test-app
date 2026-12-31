@@ -1,0 +1,2568 @@
+{
+  "bank": "data/casa-ppla-questions.json",
+  "sources": "tools/next100/auppla/sources.md",
+  "items": {
+    "AUPPLA-LAW-003": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Ordinarily three take-offs and three landings are needed.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.395(1)",
+          "quote": "conducted, by day or night: (a) at least 3 take-offs; and (b) at least 3 landings"
+        },
+        {
+          "claim": "A completed check or review within 90 days in an approved simulator meets the day rule.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.395(4)(a)(i)",
+          "quote": "within the previous 90 days, in an aircraft of that category or an approved flight simulator for the purpose, the holder has: (i) successfully completed a relevant check or review"
+        },
+        {
+          "claim": "It must include one take-off and one landing.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.395(4)(a)",
+          "quote": "that includes at least one take-off and at least one landing; or"
+        },
+        {
+          "claim": "A flight review is a relevant check or review.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.395(6)(e)",
+          "quote": "(d) an operator proficiency check; (e) a flight review."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42596d8476a2d4501d2dbb714474e52e38a373add013ec9611fdcb23466c49bb",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. CASR 61.395(4)(a) treats day passenger recency as met by a relevant check or review completed within 90 days in the category or an approved simulator, 'that includes at least one take-off and at least one landing'; (6)(e) lists a flight review. Last month is inside 90 days. Three and three (B) is only the ordinary subregulation (1) route; two and two (A) and one plus two landings (D) both ask for more than the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-004": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The rule covers a new review completed within three months before the old one expires.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.745(1A)(b)(i) and (ii)",
+          "quote": "the validity of the previous flight review is due to expire within 3 months after the holder successfully completes the flight review"
+        },
+        {
+          "claim": "The new period runs to the end of the 24th month after the old expiry, so June 2027 leads to 30 June 2029.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.745(1A)(b)",
+          "quote": "at the end of the 24th month after the validity of the previous flight review expires."
+        },
+        {
+          "claim": "April 2029 would follow only from the ordinary rule, which this case displaces.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "61.745(1A)(a)",
+          "quote": "at the end of the 24th month after the month in which the holder completes the review; or"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b2675ded43522154512fc4274612d422b77d9eb4077959b60db9129fc2062dd",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 61.745(1A)(b) applies because the old review is valid on 16 April 2027 and expires 75 days later, within three months. The new period ends at the end of the 24th month after the old expiry: June 2027 + 24 months = 30 June 2029 (my own date count). April 2029 (A) is the ordinary rule in (1A)(a), which this case displaces; 16 April 2029 (B) ignores the end-of-month wording; June 2028 (C) is only 12 months.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The placard duty covers required equipment.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.150(1)(a) and (b)",
+          "quote": "is required to be fitted to, or carried on, the aircraft by the certification basis for the aircraft or by or under these Regulations"
+        },
+        {
+          "claim": "It applies to accessible equipment likely to be used, and only a placard satisfies it.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.150(1)(b)(ii) and (iii)",
+          "quote": "is accessible, and likely to be used, by a person during the flight; and (iii) is not placarded as inoperative."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6562eb133efdc34e8560eef36f496e2c86dcbd2dda678d648e3ae070a3ec739",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.150(1)(b) makes it a contravention to begin a flight with required inoperative equipment that is accessible, likely to be used and 'not placarded as inoperative'. The stem states all three conditions. A log entry, crew brief or maintenance booking does not remove the element 'not placarded', so A, B and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-009": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A VFR flight must meet the VMC criteria for its airspace.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.280(1)",
+          "quote": "the aircraft is not flown in accordance with a requirement of the VMC criteria for the aircraft and the airspace in which the flight is conducted."
+        },
+        {
+          "claim": "Low-level Class G needs 5,000 m, clear of cloud.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 2.07(3) item 4",
+          "quote": "4 Aircraft G At or below whichever is the higher of: (a) 3 000 ft AMSL; (b) 1 000 ft AGL 5 000 m Clear of cloud"
+        },
+        {
+          "claim": "Ground or water must be in sight.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 2.07(3) item 4, column 6",
+          "quote": "Aircraft must be operated in sight of ground or water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e094046239e5ac3661433f2a05103915777cdcc85b52c90f68b782a0ec08ffc6",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. Table 2.07(3) item 4 covers Class G at or below the higher of 3,000 ft AMSL and 1,000 ft AGL: 5,000 m, clear of cloud, in sight of ground or water. 2,000 ft AMSL is inside it. 8,000 m (D) applies only at or above 10,000 ft; 3,000 m (C) needs a CASA NVIS approval under item 2B; 1,600 m (B) is not an aeroplane VMC figure in the table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4",
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-LAW-010": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A VFR flight must meet the VMC criteria for its airspace.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.280(1)",
+          "quote": "the aircraft is not flown in accordance with a requirement of the VMC criteria for the aircraft and the airspace in which the flight is conducted."
+        },
+        {
+          "claim": "Below 10,000 ft in Class G the clearances are 1,500 m and 1,000 ft.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 2.07(3) item 2",
+          "quote": "2 Aircraft A, B, C, E or G Below 10 000 ft AMSL 5 000 m 1 500 m horizontal 1 000 ft vertical"
+        },
+        {
+          "claim": "The clear-of-cloud alternative stops at the higher of 3,000 ft AMSL and 1,000 ft AGL, both below this flight.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 2.07(3) item 4",
+          "quote": "4 Aircraft G At or below whichever is the higher of: (a) 3 000 ft AMSL; (b) 1 000 ft AGL"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "982e8fd5314de822e4dea8c7926008ea60dc4e6b267638f5a52cbd0adcdc7ab6",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. 6,500 ft AMSL and 3,000 ft AGL are above both limits in item 4, so Table 2.07(3) item 2 applies: 1,500 m horizontal and 1,000 ft vertical. 600 m and the 500 ft below-cloud figure belong to Class D (item 3), so A, C and D each mix in a value from the wrong class.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4",
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-LAW-015": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The rule covers public gatherings.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.265(1)",
+          "quote": "This regulation applies if an aircraft is flown over a populous area or a public gathering."
+        },
+        {
+          "claim": "The minimum is 1,000 ft above the highest feature or obstacle within 600 m.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.265(2)(a)",
+          "quote": "the aeroplane is flown below 1,000 ft above the highest feature or obstacle within a horizontal radius of 600 m of the point on the ground or water immediately below the aeroplane"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1340+1000",
+          "result": "2,340",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1340+1000",
+          "result": "2,340",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "507c8b619004d4ed10e0089814acbf39f925f7c15de03856473cf54535bccd99",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.265(2)(a) bars an aeroplane from flying below 1,000 ft above the highest feature or obstacle within 600 m over a public gathering, and none of the (4) exceptions is cruise flight. 1,340 + 1,000 = 2,340 ft. A adds only 500 ft, B adds the 600 radius figure as feet, D adds 2,000 ft.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-018": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Class D needs 500 ft below cloud at all heights.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 2.07(3) item 3",
+          "quote": "3 Aircraft D All heights 5 000 m 600 m horizontal 1 000 ft vertical above cloud 500 ft vertical below cloud"
+        },
+        {
+          "claim": "A VFR flight must meet the VMC criteria.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.280(1)",
+          "quote": "the aircraft is not flown in accordance with a requirement of the VMC criteria for the aircraft and the airspace in which the flight is conducted."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3200-500",
+          "result": "2,700",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3200-500",
+          "result": "2,700",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "9703b4bdaa800d1cfd04d69ef0a9d9ceceeecb721b2219d4998dad764b47e780",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. Table 2.07(3) item 3 sets 500 ft vertically below cloud in Class D at all heights. 3,200 - 500 = 2,700 ft. A uses the 1,000 ft above-cloud figure, C subtracts the 600 m horizontal figure, D subtracts only 300 ft and is too close to cloud.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5",
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-021": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The aircraft with the other on its right gives way.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.330(1) table item 6",
+          "quote": "Two aircraft are on converging headings at approximately the same altitude The aircraft that has the other aircraft on its right must give way to the other aircraft"
+        },
+        {
+          "claim": "The rule applies where there is a collision risk.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.330(1)(a)",
+          "quote": "there is a risk of collision between the aircraft and another aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de45bb883d7716325d612242201a0384a9da83f5a903f7562f17275986f0093e",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.330(1) item 6: on converging headings at about the same altitude the aircraft with the other on its right gives way, and the regulation applies where there is a collision risk. The northbound aeroplane has the other on its right. B reverses the rule, C is not the rule, and D fails because item 6 does not depend on speed. Overtaking and head-on cases are excluded by 'converging'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-026": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Departing from a clearance for safety is allowed when authority cannot be sought first.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.257(2)(a) and (b)",
+          "quote": "it is not practicable to seek authorisation for the non-compliance before it occurs; and (b) the non-compliance is necessary for the safety of the aircraft"
+        },
+        {
+          "claim": "ATC must be told as soon as practicable, not at a later routine report.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.257(2)(c)",
+          "quote": "informs air traffic control about the non-compliance as soon as practicable after the pilot in command is unable to comply with the clearance or instructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a0c553934d01daefb9c2dc88ecf000e5b4b05b79247f85161a8218f92a1a56f2",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.257(2)(c) excuses a safety departure made without prior authority only if the pilot tells ATC 'as soon as practicable after the pilot in command is unable to comply'. Waiting for a reporting point (A), the cleared level (C) or a scheduled report (D) can each be later than practicable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-LAW-027": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The rule covers domestic airspace.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.10(1)",
+          "quote": "within an Australian FIR and is not specified in the AIP as an oceanic control area."
+        },
+        {
+          "claim": "It covers VFR in Class C.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.10(2)(b)",
+          "quote": "if operating under the VFR in Class A, B, C or D airspace or in a restricted area"
+        },
+        {
+          "claim": "With VMC assured, stay in VMC and land at the most suitable aerodrome.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.10(2)(b)(iii)",
+          "quote": "if the aircraft is in VMC and certain of maintaining VMC — remain in VMC and land at the most suitable aerodrome"
+        },
+        {
+          "claim": "Separate radio failure steps also apply.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.10(2)(b)(i)",
+          "quote": "select code 7600 on the aircraft transponder (if fitted)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3aae7a22332a1fef0e5e5c0342efdf845828a37d802c2503a07021935d57df8e",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 11.10(2)(b)(iii) covers VFR in Class C: if in VMC and certain of maintaining it, 'remain in VMC and land at the most suitable aerodrome'. The rule does not name the nearest controlled aerodrome (A), destination (B) or departure point (D). Subparagraphs (i) and (ii), code 7600 and blind broadcasts, support the last sentence of the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-OPS-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The take-off track is held to 500 ft AGL.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.390(1)(b)",
+          "quote": "the pilot does not, after take-off, maintain the same track from the take-off until the aircraft is 500 ft AGL."
+        },
+        {
+          "claim": "The exception is avoiding terrain.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.390(3)",
+          "quote": "does not apply to the pilot in command of an aircraft if a change to the track is necessary to avoid the terrain."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200+500",
+          "result": "1,700",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1200+500",
+          "result": "1,700",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "125400d02109678557bf2ed98e899c2ad97bf78ef3d367ec36df516d158427b7",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.390(1)(b) requires the take-off track to be held until 500 ft AGL, with only a terrain exception for a landplane. On a flat plateau 1,200 + 500 = 1,700 ft AMSL. A gives 300 ft AGL (too low); B gives 1,000 ft and D gives 600 ft, both later than the first permitted point.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-OPS-008": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Manoeuvring to final must be complete at least 3 NM from the threshold.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.395(2)(c)",
+          "quote": "all manoeuvring must be carried out, to establish the aircraft on the final approach, at least 3 nautical miles from the threshold of the runway intended to be used for the landing."
+        },
+        {
+          "claim": "The exceptions are instrument approaches in IMC and certain Part 103 aircraft, not a day VFR standard aeroplane.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.395(2A)",
+          "quote": "(a) the approach is carried out in IMC using an instrument approach procedure; or (b) the approach is by a Part 103 aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a49d73618efdbd516058864ef3d31800cd7c148eaff1f66856841ba9ef3da191",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: compilation 103 (in force 29 Sep 2026) is current. 91.395(2)(c) requires all manoeuvring to establish on final at least 3 NM from the threshold; the (2A) exceptions are IMC instrument approaches and certain Part 103 aircraft, which the stem rules out. 1 and 2 NM breach the rule, and 5 NM is more than the regulation asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4"
+      }
+    },
+    "AUPPLA-OPS-009": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The duty applies at non-controlled aerodromes with a working VHF radio and a qualified pilot.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "21.04(1)",
+          "quote": "(b) the aircraft is equipped with an operative VHF radio; and (c) the pilot is qualified to use the radio."
+        },
+        {
+          "claim": "The only trigger is the pilot considering a broadcast reasonably necessary to avoid collision risk.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 21.04(1) item 1",
+          "quote": "When the pilot in command considers it reasonably necessary to broadcast to avoid the risk of a collision with another aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e820fcce02d765e2b9569d31665899b63325ea4acbedf410c1abc67edbc22ed",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. Table 21.04(1) has one item: when the pilot considers a broadcast reasonably necessary to avoid a collision risk, and 21.04(1)(b) and (c) match the working VHF and qualified pilot. A request for position (B), someone else's circuit call (C) and losing sight of traffic (D) are not triggers in the table, although any could contribute to the pilot's judgement in A.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-OPS-010": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Table 21.09(1) governs when no SFIS is active.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "21.09(1)(a)(i)",
+          "quote": "if an SFIS is not active for the MBA — Table 21.09 (1)"
+        },
+        {
+          "claim": "The call may be made before or immediately after entry, so immediately after is the latest.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 21.09(1) item 1",
+          "quote": "Before or immediately after entering an MBA Broadcast the pilot’s intended use of the MBA"
+        },
+        {
+          "claim": "SFIS is the surveillance flight information service.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "1.07, definition of SFIS",
+          "quote": "SFIS means Surveillance Flight Information Service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "205f93f6543df37eebe3ef060823214eade61c8ba13837c4f622c248caad75f0",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. With no active SFIS, 21.09(1)(a)(i) sends the pilot to Table 21.09(1), whose item 1 allows the intentions broadcast 'before or immediately after entering an MBA', so immediately after entry is the latest. A and C are permitted but earlier. D is the separate item 2 circuit broadcast and is too late for item 1.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-OPS-013": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The rule covers VFR flights in a designated remote area.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "9.02(2)(c)",
+          "quote": "a flight in a designated remote area"
+        },
+        {
+          "claim": "A flight plan, arrival SARTIME or flight note with a responsible person each satisfies it.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "9.02(2)(e) to (g)",
+          "quote": "(e) the submission of a flight plan; (f) the nomination of a SARTIME for arrival; (g) the leaving of a flight note with a responsible person."
+        },
+        {
+          "claim": "A plan is compulsory only for IFR and for VFR in Class C or D, not Class G.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "9.02(1)(b)",
+          "quote": "(b) a VFR flight in Class C or Class D airspace; then the pilot in command must submit a flight plan"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12748a478a55516f12fb036299f33e557ca1e111f7d7974e569220ee52cbb9f9",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 9.02(2)(c) with (e) to (g): a VFR flight in a designated remote area needs a flight plan, an arrival SARTIME or a flight note left with a responsible person. Class G keeps it out of the compulsory plan rule in 9.02(1). A log entry (B), position report (C) or departure broadcast (D) is not among the three permitted methods.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-OPS-019": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The adult belt must not go around the infant.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "20.03(1)(a) and (b)",
+          "quote": "the infant is carried in the arms or on the lap (the relevant position) of an adult occupying a seat; and (b) the adult’s seatbelt is not fastened around the infant"
+        },
+        {
+          "claim": "Holding by hand is not enough. An effective device is needed.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "20.03(1)(c)",
+          "quote": "the infant is restrained in the relevant position by an effective restraining device."
+        },
+        {
+          "claim": "An infant belt is the usual device.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "20.03(1) note",
+          "quote": "use a supplemental loop belt, also referred to as an infant belt."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a500da90baa3f4c305a25d7ec80f5dcfb77dbc163937ff36c9d31b0e60cfe0c",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 20.03(1)(b) and (c): the adult's belt must not be fastened around the infant, and the infant must be held by an effective restraining device; the note names the infant loop belt. A and B put the adult belt round both. D has the infant held by hand, with no device.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-OPS-023": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Adults in a single-engine aircraft beyond gliding range must wear life jackets.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "26.58(1)",
+          "quote": "must wear a life jacket if the flight is over water that is further than the distance from which, with the engine inoperative, the aircraft could reach land."
+        },
+        {
+          "claim": "The rule stops applying above 2,000 ft over the water.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "26.58(3)(b)",
+          "quote": "for any aeroplane — the aeroplane is being flown higher than 2 000 ft above the water."
+        },
+        {
+          "claim": "The section is about wearing the jacket.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "26.58, heading",
+          "quote": "Wearing life jackets — aircraft generally"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a3939a9af38c5124cbd9cd1e3e07ccd9ae5529588758e877d4f7968e68ebd61",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 26.58(1) requires non-infants in a single-engine aircraft beyond gliding range to wear life jackets, and (3)(b) lifts this for an aeroplane 'higher than 2 000 ft above the water'. 1,000 and 1,500 ft are still inside the duty; 3,000 ft is above, not at, the threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-AER-015": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Ice raises stall speed.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Effects on aviation",
+          "quote": "increase the stall speed by increasing its weight and changing the aerodynamics of the wing and tail"
+        },
+        {
+          "claim": "Ice disturbs the wing profile and airflow.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Effects on aviation",
+          "quote": "alter the smooth flow of air over the aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a214f467a6c2246288b8a3d3c2a222e17f67a001afb1f1fd7d44cb3d6d8c27a",
+        "reviewer": "reader-auppla-1",
+        "reason": "The Bureau's Icing guide (4 June 2025) says ice can 'increase the stall speed' through weight and changed wing aerodynamics. With the approach speed fixed at 60 KIAS, a stall speed above 50 KIAS leaves less than the clean 10 kt margin. A contradicts itself, and B and D lower the stall speed, against the source.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/icing.pdf": "123d20d4221457b6a018ab301a3b285ab46f08e328acf1cf2a2c55f001df6c3d"
+      }
+    },
+    "AUPPLA-NAV-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The VFR limits are 100 ft, or 110 ft above 3,300 ft.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "10.05(1)",
+          "quote": "the system reads site elevation to within: (a) 100 ft; or (b) at test sites above 3 300 ft — 110 ft."
+        },
+        {
+          "claim": "Site elevation comes from survey data.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "10.06(3)",
+          "quote": "Site elevation must be derived from aerodrome survey data"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1ee28c9334fcf711f1aead1cb79e29b9c9ca2de4a969cc183ced312b530c2fa",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 10.05(1)(b) allows 110 ft at test sites above 3,300 ft; 3,600 ft qualifies. 100 ft (A) is the limit at or below 3,300 ft. 75 ft (B) comes from the IFR check in 10.04. 125 ft (D) is not a limit in the section. 10.06 supports the surveyed site and accurate QNH premises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-NAV-013": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Visual fixes from charted features are needed at least every 30 minutes, so 02:47 leads to 03:17.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "13.02(1)",
+          "quote": "at intervals of not more than 30 minutes, positively fix the aircraft’s position by visual reference to features marked on topographical charts."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83219236026469c81d6ba0922ae7f8d16705db9a431360e811bc9e0e5e566634",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 13.02(1) requires positive visual fixes 'at intervals of not more than 30 minutes'. My own clock sum: 02:47 + 0:30 = 03:17 UTC. 03:02 is only 15 minutes on, while 03:32 (45) and 03:47 (60) exceed the interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-NAV-014": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Fixed man-made objects at sea count.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "13.02(2)",
+          "quote": "when navigating by visual reference over the sea, visual reference features may include rocks, reefs and fixed human-made objects"
+        },
+        {
+          "claim": "They must be both charted and readily identifiable, which excludes tower B.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "13.02(2)(a) and (b)",
+          "quote": "(a) marked on topographical charts appropriate for the flight; and (b) readily identifiable from the air."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd556d3cdb62bb02cadc6ff245a7435df9733a6253a9eac07fa4ff155d300331",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 13.02(2) lets fixed human-made objects at sea serve as visual references only if they are both marked on appropriate topographical charts and readily identifiable. Both towers are identifiable but only A is charted, so B fails test (a). That excludes A (tower B alone) and C (either); D fails because tower A meets both tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-NAV-016": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A dead reckoning position uses the latest track and groundspeed.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.5.3(e), p 486",
+          "quote": "establish a DR position using latest TR and GS"
+        },
+        {
+          "claim": "Groundspeed and drift come from airspeed and wind, so heading and airspeed alone omit the wind.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.4.5(b), p 486",
+          "quote": "HDG, GS and drift given TAS, W/V, TR"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d7152991cefe7a2c827cce20f5eb9b0b5fcaa009d5469f16b4c36ca0637e31b",
+        "reviewer": "reader-auppla-1",
+        "reason": "Part 61 MOS compilation 6 (rectified text registered 19 Aug 2026) is current. PNVC 2.5.3(e) says 'establish a DR position using latest TR and GS', which is option D applied from the last fix. A uses the air vector and leaves out wind; B plots from a future checkpoint along the plan rather than from known progress; C gives one position line without a distance along it, so no position.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-NAV-019": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Revise the arrival time from the latest groundspeed or time and distance proportion.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.5.3(d), p 486",
+          "quote": "revise/confirm estimates or ETA using latest ground speed or time/distance proportion"
+        },
+        {
+          "claim": "Time follows from groundspeed and distance.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.4.1(a), p 485",
+          "quote": "time interval using estimated GS and distance, for example, 120 kt = 2 nm/min"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24/16",
+          "result": "1.5",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "39/(24/16)",
+          "result": "26",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "b35d045b5b47356ee7dada3bc0d53154171861134e78947c9bc2d3cf59ecee33",
+        "reviewer": "reader-auppla-1",
+        "reason": "Recomputed including the clock step, which the packet does not list: 24 NM / 16 min = 1.5 NM a minute (90 kt); 39 / 1.5 = 26 min; 03:42 + 26 = 04:08 UTC. Part 61 MOS PNVC 2.5.3(d) supports revising an ETA by latest groundspeed or time and distance proportion. 04:03 is 21 min, 04:18 is 36 min and 04:21 is 39 min (1 NM a minute), none of which fits 90 kt.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-NAV-022": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The descent point is worked out from speed, wind and descent rate.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.4.5(e), p 486",
+          "quote": "TOPC and TOPD positions using average airspeed, W/V and rates of climb and descent."
+        },
+        {
+          "claim": "At 120 kt the aeroplane covers 2 NM a minute.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.4.1(a), p 485",
+          "quote": "time interval using estimated GS and distance, for example, 120 kt = 2 nm/min"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(8500-2500)/600*(120/60)+4",
+          "result": "24",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "8500-2500",
+          "result": "6,000",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(8500-2500)/600",
+          "result": "10",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "120/60",
+          "result": "2",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "(8500-2500)/600*(120/60)",
+          "result": "20",
+          "unit": "NM",
+          "target": "explanation"
+        },
+        {
+          "expression": "(8500-2500)/600*(120/60)+4",
+          "result": "24",
+          "unit": "NM",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4bbbde845c15389493ece586a9818ead492cbec948439e6ece51e822eb3f166c",
+        "reviewer": "reader-auppla-1",
+        "reason": "Recomputed: 8,500 - 2,500 = 6,000 ft; at 600 ft/min that is 10 min; 120 kt is 2 NM a minute (MOS PNVC 2.4.1(a)), so 20 NM; the level-off point is itself 4 NM out, giving 24 NM. C omits the 4 NM, A subtracts it, and D does not follow from the figures. PNVC 2.4.5(e) covers top-of-descent calculation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-NAV-027": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The duty covers flights that must keep regular ATS contact.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.04(1)(b)(i)",
+          "quote": "required to maintain regular contact with an ATS"
+        },
+        {
+          "claim": "In the terminal phase any loss must be reported.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.04(2)(b)",
+          "quote": "during a terminal phase of flight — there is RAIM loss or loss of GNSS integrity;"
+        },
+        {
+          "claim": "The five-minute threshold is for the en route phase.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "11.04(2)(a)",
+          "quote": "during an en route phase of flight — there is RAIM loss or loss of GNSS integrity for more than 5 minutes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d99e8500a049bbd98f728eb9ba29ed1c1b08ca4b716295f146f5d6340128865",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 11.04(1)(b)(i) covers a flight that must keep regular ATS contact, and (2)(b) requires advice if RAIM or integrity is lost in a terminal phase, with no delay allowance. Five minutes (A) is the en route test in (2)(a). Waiting for a scheduled call (B) is not allowed, and notice on restoration (D) is the separate, later duty in (3).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-MET-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "FM starts a complete new forecast that applies from its time.",
+          "url": "https://www.bom.gov.au/aviation/data/education/taf.pdf",
+          "edition": "Bureau of Meteorology, TAF and TAF3, updated 26 November 2026",
+          "locator": "p 3, Significant changes and variations",
+          "quote": "The indicator is the beginning of a self-contained forecast, with the new conditions applying until the end period of the forecast or until the commencement time of another FM or BECMG group."
+        },
+        {
+          "claim": "The FM group is read as time on a given day in UTC.",
+          "url": "https://www.bom.gov.au/aviation/data/education/taf.pdf",
+          "edition": "Bureau of Meteorology, TAF and TAF3, updated 26 November 2026",
+          "locator": "Forecast decode example",
+          "quote": "expected to commence from 0800 UTC on the 3rd, and to persist (at least) until the end of the forecast period."
+        },
+        {
+          "claim": "Direction is in degrees true.",
+          "url": "https://www.bom.gov.au/aviation/data/education/taf.pdf",
+          "edition": "Bureau of Meteorology, TAF and TAF3, updated 26 November 2026",
+          "locator": "Wind",
+          "quote": "The wind direction is given in degrees true, rounded to the nearest 10 degrees."
+        },
+        {
+          "claim": "Speed is in knots.",
+          "url": "https://www.bom.gov.au/aviation/data/education/taf.pdf",
+          "edition": "Bureau of Meteorology, TAF and TAF3, updated 26 November 2026",
+          "locator": "Wind",
+          "quote": "The wind speed is given in knots (KT)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0fa4eaf5f2463e44096ef27a576c7ba3c1aa0a7b83be544e22c8d4ecbe0dc15d",
+        "reviewer": "reader-auppla-1",
+        "reason": "Bureau TAF guide, updated 26 Nov 2026: FM starts 'a self-contained forecast' that applies until the period ends or another FM or BECMG. FM041230 is 12:30 UTC on the 4th, so 12:45 on the 4th falls after it, and 21015KT is 210 degrees true at 15 kt. A is the superseded group; B and D mix one element of each group.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/taf.pdf": "3bce828f70a6718142290aa1a58b0b1971dff05d27047cdddb5167ffbe1b3259"
+      }
+    },
+    "AUPPLA-MET-009": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A sub area only marks local differences from its parent area.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gaf.pdf",
+          "edition": "Bureau of Meteorology, Graphical Area Forecast, updated 14 February 2023",
+          "locator": "p 4, Sub Areas",
+          "quote": "A sub area is used to highlight conditions that are slightly different to that of the associated area"
+        },
+        {
+          "claim": "The B1 entry applies to B1 only, so its 5 km replaces the 8 km there.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gaf.pdf",
+          "edition": "Bureau of Meteorology, Graphical Area Forecast, updated 14 February 2023",
+          "locator": "p 4, Sub Areas",
+          "quote": "the information that the text refers to only applies to the sub area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b735a5d2ad6e1ba3688c5fe4037c2b0feb5241488e6769fa97bbf58c8158463a",
+        "reviewer": "reader-auppla-2",
+        "reason": "The BoM GAF guide (updated 14 February 2023, still the file served today) says a sub area highlights conditions slightly different from the associated area, and that its text applies only to the sub area. Sub areas are referenced within the visibility and cloud columns. B1's listed 5 km therefore applies in B1 in place of B's 8 km. The stem says the 3,000 ft cloud covers all of B, which includes B1, and gives no different B1 cloud, so A is complete. Cloud heights are in feet AMSL. B and D ignore the B1 visibility entry. C and D rely on 'no cloud': the guide leaves the cloud cell blank when no cloud is expected, but the stem expressly places cloud over all of B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/gaf.pdf": "857ad50ab23acfe772c2d6fb6e5b9fed1fd3c5da527126deaa507de431f187fa"
+      }
+    },
+    "AUPPLA-MET-010": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "GAF cloud heights are above mean sea level.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gaf.pdf",
+          "edition": "Bureau of Meteorology, Graphical Area Forecast, updated 14 February 2023",
+          "locator": "Cloud",
+          "quote": "any cloud with a base below 10,000FT AMSL"
+        },
+        {
+          "claim": "Cloud height is given in feet AMSL.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gaf.pdf",
+          "edition": "Bureau of Meteorology, Graphical Area Forecast, updated 14 February 2023",
+          "locator": "Critical locations",
+          "quote": "Cloud amount and type are given with the cloud height in feet AMSL"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5500-3200",
+          "result": "2,300",
+          "unit": "ft",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5500-3200",
+          "result": "2,300",
+          "unit": "ft",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "adffebbda79c1a879ac7d59957d3be677b867814d55e7b7653d0ff1928efccd6",
+        "reviewer": "reader-auppla-1",
+        "reason": "The GAF guide says 'Cloud base and tops are given in feet AMSL', so the 5,500 ft base and 3,200 ft plateau share a datum: 5,500 - 3,200 = 2,300 ft. A is the terrain height, C treats the base as height above ground, and D adds the two.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/gaf.pdf": "857ad50ab23acfe772c2d6fb6e5b9fed1fd3c5da527126deaa507de431f187fa"
+      }
+    },
+    "AUPPLA-MET-012": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The sign comes before the temperature.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gpwt.pdf",
+          "edition": "Bureau of Meteorology, Grid Point Wind and Temperature forecasts, updated 14 February 2023",
+          "locator": "p 1, ddffftTT format",
+          "quote": "t gives the sign of the temperature (+ or -)"
+        },
+        {
+          "claim": "The last two digits are whole degrees Celsius.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gpwt.pdf",
+          "edition": "Bureau of Meteorology, Grid Point Wind and Temperature forecasts, updated 14 February 2023",
+          "locator": "p 1, ddffftTT format",
+          "quote": "TT gives the temperature in whole degrees celsius"
+        },
+        {
+          "claim": "Each height has its own group.",
+          "url": "https://www.bom.gov.au/aviation/data/education/gpwt.pdf",
+          "edition": "Bureau of Meteorology, Grid Point Wind and Temperature forecasts, updated 14 February 2023",
+          "locator": "p 1",
+          "quote": "The values given represent the wind and temperature at specific heights for the mid point of each square."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "19eaa1ba7db217cbcc5bfac8e7e532baacd90e76bb1a83f75b230a7d3782437d",
+        "reviewer": "reader-auppla-1",
+        "reason": "The Bureau GPWT guide gives the format ddffftTT, with t the sign and TT whole degrees Celsius, one group per level. 20032-02 at 7,000 ft decodes to 200 degrees, 32 kt, minus 2. B (+3) is the 5,000 ft group; A and C take the wrong sign or mix the two groups.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/gpwt.pdf": "51054f56f997f8dae8a3a41f0b441748480932dda8263c31f62738cbfb342068"
+      }
+    },
+    "AUPPLA-MET-019": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Supercooled droplets freeze on impact.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Aircraft icing categories",
+          "quote": "Occurs when water droplets (cloud or liquid precipitation) at temperatures below the freezing point (i.e. they are supercooled) freeze on impact with aircraft surfaces."
+        },
+        {
+          "claim": "This is the icing that forms on the airframe.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Structural icing",
+          "quote": "Forms on the exterior parts of the airframe"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f72da21fe13df69c5df528e35443e691423e1b87ba7c7af5282e910307ff72c",
+        "reviewer": "reader-auppla-1",
+        "reason": "The Bureau Icing guide says airframe icing 'occurs when water droplets ... at temperatures below the freezing point (i.e. they are supercooled) freeze on impact'. At minus 6 C liquid droplets are supercooled. Dry snow (A) and solid pellets (B) are already frozen, and vapour without droplets (D) does not meet that mechanism or the stem's visible moisture.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/icing.pdf": "123d20d4221457b6a018ab301a3b285ab46f08e328acf1cf2a2c55f001df6c3d"
+      }
+    },
+    "AUPPLA-MET-020": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Even thin, rough ice cuts lift and raises drag.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Effects on aviation",
+          "quote": "increase drag and decrease lift (tests have shown that icing no thicker or rougher than a piece of coarse sandpaper can reduce lift by 30% and increase drag by 40%)"
+        },
+        {
+          "claim": "Ice disrupts the airflow.",
+          "url": "https://www.bom.gov.au/aviation/data/education/icing.pdf",
+          "edition": "Bureau of Meteorology, Icing, updated 4 June 2025",
+          "locator": "p 1, Effects on aviation",
+          "quote": "alter the smooth flow of air over the aircraft"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "831ce8341a67a72225591e171d87d59034031260e42e393ad15e8456eec5229d",
+        "reviewer": "reader-auppla-1",
+        "reason": "The Bureau Icing guide says ice can 'increase drag and decrease lift', with roughness like coarse sandpaper cutting lift by 30% and raising drag by 40%. That is option D and supports the explanation's point that weight is not needed for the effect. A, B and C each reverse at least one of the two effects.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/icing.pdf": "123d20d4221457b6a018ab301a3b285ab46f08e328acf1cf2a2c55f001df6c3d"
+      }
+    },
+    "AUPPLA-MET-027": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "AIRMET covers specified en route hazards below 10,000 ft missing from the GAF.",
+          "url": "https://www.bom.gov.au/aviation/data/education/airmet.pdf",
+          "edition": "Bureau of Meteorology, AIRMET, updated 13 December 2024",
+          "locator": "p 1",
+          "quote": "specified en-route weather phenomena below 10,000 feet above mean sea level (AMSL), which may affect the safety of low-level aircraft operations, and which are not already included in the graphical area forecast (GAF)."
+        },
+        {
+          "claim": "Moderate turbulence is a listed phenomenon outside convective cloud.",
+          "url": "https://www.bom.gov.au/aviation/data/education/airmet.pdf",
+          "edition": "Bureau of Meteorology, AIRMET, updated 13 December 2024",
+          "locator": "p 1, weather element table",
+          "quote": "Moderate turbulence (not issued separately when turbulence occurs in convective clouds)"
+        },
+        {
+          "claim": "SIGMET is for more severe phenomena.",
+          "url": "https://www.bom.gov.au/aviation/data/education/airmet.pdf",
+          "edition": "Bureau of Meteorology, AIRMET, updated 13 December 2024",
+          "locator": "p 1",
+          "quote": "AIRMET may include phenomena of a lesser degree of severity than that of a SIGMET."
+        },
+        {
+          "claim": "SPECI reports conditions observed at an aerodrome.",
+          "url": "https://www.bom.gov.au/aviation/data/education/metar-speci.pdf",
+          "edition": "Bureau of Meteorology, METAR and SPECI, updated 21 July 2026",
+          "locator": "Visibility section, SPECI",
+          "quote": "A SPECI is a special report of meteorological conditions, issued when one or more elements meet specified criteria significant to aviation."
+        },
+        {
+          "claim": "TAF3 is an aerodrome forecast.",
+          "url": "https://www.bom.gov.au/aviation/data/education/taf.pdf",
+          "edition": "Bureau of Meteorology, TAF and TAF3, updated 26 November 2026",
+          "locator": "p 1",
+          "quote": "The TAF3 is formatted the same as a traditional aerodrome forecast (TAF) and is issued routinely every 3 hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "007b78ef5f9e0c8fc916def72a50d77e0288a5fcc3cb92753e3824db570f4799",
+        "reviewer": "reader-auppla-1",
+        "reason": "The Bureau AIRMET guide covers specified en route phenomena below 10,000 ft AMSL not already in the GAF and lists moderate turbulence, except where it is implied by convective cloud. 6,000 ft outside convective cloud fits. SIGMET (A) is for more severe phenomena, SPECI (B) is an aerodrome observation report, and TAF3 (D) is an aerodrome forecast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bom.gov.au/aviation/data/education/airmet.pdf": "f3cc64e4d436abc38f5b51928462136e224ce6af8b4ac6e5cdbf1bd796255cf4",
+        "https://www.bom.gov.au/aviation/data/education/metar-speci.pdf": "04955d6801e52edfb2c280faf3b67ab756b373ea6988ac779699028d142e08ed",
+        "https://www.bom.gov.au/aviation/data/education/taf.pdf": "3bce828f70a6718142290aa1a58b0b1971dff05d27047cdddb5167ffbe1b3259"
+      }
+    },
+    "AUPPLA-PLN-002": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Zero fuel weight never includes fuel.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+          "edition": "FAA-H-8083-1B, Weight and Balance Handbook, 2016",
+          "locator": "Glossary, Zero fuel weight",
+          "quote": "Zero fuel weight. The weight of an aircraft without fuel."
+        },
+        {
+          "claim": "The limit is set on that same weight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+          "edition": "FAA-H-8083-1B, Weight and Balance Handbook, 2016",
+          "locator": "Glossary, Maximum zero fuel weight",
+          "quote": "The maximum authorized weight of an aircraft without fuel."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "932-920",
+          "result": "12",
+          "unit": "kg",
+          "target": "answer"
+        },
+        {
+          "expression": "932-920",
+          "result": "12",
+          "unit": "kg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a6d96385634cb53c63e1a14e512d89ded65d23bad551f3a6e21b75fedd4e9d06",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-1B defines zero fuel weight as the weight without fuel. This is general loading practice and Australian use does not differ. Removing 15 kg of fuel cannot change it, so 932 - 920 = 12 kg over. A comes from wrongly taking the 15 kg off (917, 3 under), D from adding it, and C just repeats the fuel removed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf": "84015042cdf8f4ab46cfec8a55fd47e9c96cbe95b423f0f6cab14e4425079a10"
+      }
+    },
+    "AUPPLA-PLN-003": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Landing weight is zero fuel weight plus the fuel left, so only the fuel burned comes off.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+          "edition": "FAA-H-8083-1B, Weight and Balance Handbook, 2016",
+          "locator": "Chapter 9, p 9-19, Determine the landing weight",
+          "quote": "This is the zero fuel weight plus the weight of fuel at landing."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1170-(115-48)",
+          "result": "1,103",
+          "unit": "kg",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "115-48",
+          "result": "67",
+          "unit": "kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "1170-(115-48)",
+          "result": "1,103",
+          "unit": "kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5589c90bb653eda9f7bb059fd951104c92a47d879b9df530b6993c197dbda226",
+        "reviewer": "reader-auppla-1",
+        "reason": "Only fuel burned leaves the aeroplane: 115 - 48 = 67 kg, and 1,170 - 67 = 1,103 kg. The handbook's landing weight method (zero fuel weight plus remaining fuel) agrees: 1,055 + 48 = 1,103. A removes all the usable fuel, B removes the fuel that remains, and D adds it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf": "84015042cdf8f4ab46cfec8a55fd47e9c96cbe95b423f0f6cab14e4425079a10"
+      }
+    },
+    "AUPPLA-PLN-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "CG change is weight times distance over total weight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+          "edition": "FAA-H-8083-1B, Weight and Balance Handbook, 2016",
+          "locator": "Chapter 2",
+          "quote": "∆ CG = Weight shifted × Distance it is shifted Total weight"
+        },
+        {
+          "claim": "The CG follows the weight aft.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf",
+          "edition": "FAA-H-8083-1B, Weight and Balance Handbook, 2016",
+          "locator": "Chapter 9, Figure 9-20",
+          "quote": "Since the weight was shifted aft, the CG moved aft and the CG change is positive."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20*1.2/800*1000",
+          "result": "30",
+          "unit": "mm",
+          "target": "answer"
+        },
+        {
+          "expression": "20*1.2/800",
+          "result": "0.03",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9382ab3abfd9e0606a3e6a801a171c6764b4acf65628bf01f734277dcd547bf7",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-1B gives CG change = weight shifted x distance / total weight, with the CG moving the way the weight moves. 20 x 1.2 / 800 = 0.03 m = 30 mm aft. A and B have the wrong direction; 24 mm (B, D) is the moment of 24 kg m misread as the shift.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf": "84015042cdf8f4ab46cfec8a55fd47e9c96cbe95b423f0f6cab14e4425079a10"
+      }
+    },
+    "AUPPLA-PLN-020": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The aeroplane must stay within its weight limits.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.805(2)",
+          "quote": "the aircraft ceases to be operated in accordance with the aircraft’s weight and balance limits."
+        },
+        {
+          "claim": "Flight manual limits, including a climb limit, must be followed.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 2",
+          "locator": "91.095(2)(a)",
+          "quote": "does not comply with either or both of the following: (a) the aircraft flight manual instructions for the aircraft"
+        },
+        {
+          "claim": "Weight limits are those in the flight manual instructions, so every one applies.",
+          "url": "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/5",
+          "edition": "CASR 1998, compilation 103, F2026C01047, 29 September 2026, volume 5",
+          "locator": "Dictionary, weight and balance limits",
+          "quote": "means the weight and balance limits set out in the aircraft flight manual instructions for the aircraft."
+        },
+        {
+          "claim": "A climb weight limit is a separate limit from the structural limit.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, aircraft weight limits",
+          "quote": "structural take-off and landing weight; (b) climb weight limit."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1115-1085",
+          "result": "30",
+          "unit": "kg",
+          "target": "answer"
+        },
+        {
+          "expression": "1115-1085",
+          "result": "30",
+          "unit": "kg",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "111407103d5339130c3dd60c0e5897164d97b6e95517191965fad39b5e99866d",
+        "reviewer": "reader-auppla-1",
+        "reason": "CASR 91.805 and 91.095(2)(a) (compilation 103, current) require the flight manual weight limits and instructions to be met, and the Part 61 MOS treats structural and climb limits separately. The lower limit governs: 1,115 - 1,085 = 30 kg. B is the structural margin only (1,180 - 1,085), A is the gap between the two limits, and C does not follow from the figures.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/2": "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4",
+        "https://www.legislation.gov.au/F1998B00220/2026-09-29/2026-09-29/text/original/pdf/5": "392d7c9b5598415677d713ff6b2aa6f5cdba2b2f5c59ac92805cd79b248c17c9",
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-PLN-023": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Holding fuel can replace an alternate for intermittent or temporary weather.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "8.04(6)(a)",
+          "quote": "relevant weather conditions are forecast to occur on an intermittent or temporary basis"
+        },
+        {
+          "claim": "INTER needs 30 minutes and TEMPO 60.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "8.04(6)(b)",
+          "quote": "(i) 30 minutes — when the forecast is based on a change indicator of INTER; or (ii) 60 minutes — when the forecast is based on a change indicator of TEMPO."
+        },
+        {
+          "claim": "With both, the most limiting applies and they are not added.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "8.04(7)",
+          "quote": "the fuel for holding that is required under paragraph (6) (b) must be that for the most limiting requirement."
+        },
+        {
+          "claim": "The day VFR exception stops at 50 NM.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "8.04(4)",
+          "quote": "operating an aircraft under the VFR by day within 50 NM of the departure aerodrome."
+        },
+        {
+          "claim": "Visibility below alternate minima is a relevant condition.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "8.02(1)(b)(i)",
+          "quote": "(b) for visibility — either: (i) less than the alternate minima"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "004b69a4bc73ae44507a6c50343a0ea9720eed80bea07899db00241f147ab4c5",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 8.04(6)(b) sets 30 min holding fuel for INTER and 60 min for TEMPO in place of an alternate; (7) applies the most limiting where both appear. 120 NM is outside the 50 NM day VFR exception in (4), and visibility below alternate minima is a relevant condition under 8.02. A meets only INTER, D adds the two, and B matches neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-PLN-024": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The rule covers a flight without an available forecast.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "7.03(1)(a)",
+          "quote": "an authorised weather forecast or an authorised weather report for the flight is not available"
+        },
+        {
+          "claim": "The departure weather must allow a safe return within one hour of take-off, so 0910 leads to 1010.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "7.03(1)(b)",
+          "quote": "the weather conditions at the departure aerodrome will permit the aircraft to return and land safely at the departure aerodrome within 1 hour after take-off."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7985dd382162c81b3f37021188564f40ed408166ccbdcff5129563b0de9800a9",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 7.03(1)(b): without a forecast, a flight may start if departure conditions will permit a safe return and landing 'within 1 hour after take-off'. My clock sum, which the packet does not list: 0910 + 1:00 = 1010. 0940 (A) is the 30 min limit in 7.03(2) for obtaining the forecast; 0955 is 45 min and 1040 is 90 min, neither in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-PLN-025": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A light piston aeroplane under VFR needs 30 minutes.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 19.02(2) item 1",
+          "quote": "1 Aeroplane with MTOW <= 5 700 kg (piston engine or turboprop) VFR 30 minutes N/A"
+        },
+        {
+          "claim": "The 45-minute figure is for night VFR.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "Table 19.02(2) item 2",
+          "quote": "2 Aeroplane with MTOW <= 5 700 kg (piston engine or turboprop) Night VFR 45 minutes N/A"
+        },
+        {
+          "claim": "For an aeroplane the reserve is worked out at holding speed.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "1.07, final reserve fuel (a)(ii)",
+          "quote": "or an aeroplane, or an airship — at holding speed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "32*30/60",
+          "result": "16",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "32*30/60",
+          "result": "16",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f2b624d314d0a547a50327d6b59b6c3cea69d854ba3c9b331b1b390651c71eaa",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. Table 19.02(2) item 1 gives 30 min final reserve for a piston aeroplane up to 5,700 kg under VFR, calculated at holding speed by the section 1.07 definition. 32 x 0.5 = 16 L. B is 45 min (night VFR or IFR), C a full hour, and D 22.5 min.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-PLN-027": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Planned and actual fuel use must be compared.",
+          "url": "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf",
+          "edition": "Part 91 MOS 2020, compilation 8, F2026C00587, 9 July 2026",
+          "locator": "19.05(2)(a)",
+          "quote": "compare planned fuel consumption with actual fuel consumption"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(120-68)-48",
+          "result": "4",
+          "unit": "L",
+          "target": "answer"
+        },
+        {
+          "expression": "120-68",
+          "result": "52",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "(120-68)-48",
+          "result": "4",
+          "unit": "L",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e489dd8bacd148e933648d1976191c95e74bbb9cd7dd4769185c6ab11bc422af",
+        "reviewer": "reader-auppla-1",
+        "reason": "Register checked 30 Dec 2026: Part 91 MOS compilation 8 (9 Jul 2026) is current. MOS 19.05(2)(a) requires planned and actual fuel use to be compared. Actual use is 120 - 68 = 52 L against 48 L planned, so 4 L more. A has the wrong direction; the 20 L in B and D is 68 - 48, which compares fuel remaining with planned use.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.legislation.gov.au/F2020L01514/2026-07-09/2026-07-09/text/original/pdf": "88c0bdff4d80b85ec8e1b103aecb59425214a31ee8da86f3cb13c11fbdf5edf5"
+      }
+    },
+    "AUPPLA-SYS-007": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "An avgas engine on jet fuel can start, run and get airborne before failing, so a normal ground run proves nothing.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf",
+          "edition": "FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 2",
+          "locator": "Chapter 2, p 2-7, Fuel and Oil",
+          "quote": "A reciprocating engine operating on jet fuel may start, run, and power the airplane long enough for the airplane to become airborne, only to have the engine fail catastrophically after takeoff."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d16bcd337bc4c5c7136a00af84f9d53654eb88e1b35279ec2975145c6af83739",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-3C p 2-7: a reciprocating engine on jet fuel 'may start, run, and power the airplane long enough for the airplane to become airborne, only to have the engine fail'. This is engine behaviour, not a local rule. That directly refutes A and D. B is wrong because a filter does not separate one fuel from the other, and the source offers no such protection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf": "83d499db7a4b2ff1f5f90241d53ec80a83514241291de94051a2b0c3c4fe7142"
+      }
+    },
+    "AUPPLA-SYS-021": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "With both openings blocked, pitot pressure is trapped.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-10, Blocked Pitot System",
+          "quote": "If both the pitot tube opening and the drain hole should become clogged simultaneously, then the pressure in the pitot tube is trapped."
+        },
+        {
+          "claim": "Outside static pressure still changes with height.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-10 to 8-11",
+          "quote": "The total pressure in the pitot tube does not change due to the blockage; however, the static pressure will change."
+        },
+        {
+          "claim": "In a climb the falling static pressure makes the indication rise.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 8",
+          "locator": "Chapter 8, p 8-11, Figure 8-10",
+          "quote": "if the aircraft were to climb, the static pressure would decrease allowing the diaphragm to expand, thereby showing an indication of greater airspeed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "44c921e99d3f6cf925be00559a65e71207beaceba3dda6373894e1ce605e9107",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C pp 8-10 to 8-11: with inlet and drain both blocked, pitot pressure is trapped while static still changes, and in a climb falling static pressure lets the diaphragm expand and show a higher airspeed. This is instrument physics. B is the descent case, C applies at constant height, and D is the case where only the inlet is blocked and the drain is open.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf": "9117a43d144ea04eec44fc456a6a8d00934fba5e7b4a34431150f82e62deef9b"
+      }
+    },
+    "AUPPLA-AER-002": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A plain flap raises camber and lift coefficient at a given angle of attack.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6",
+          "locator": "Chapter 6, p 6-8, Flaps",
+          "quote": "It increases the airfoil camber, resulting in a significant increase in the coefficient of lift (CL) at a given AOA."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a70522a496a337cadaf44425c0950bbf842092d3a186b4ac1101b874f16927ec",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 6-8: a plain flap increases camber, 'resulting in a significant increase in the coefficient of lift at a given AOA'. With the same speed and angle and attached flow, lift rises with the coefficient. A, C and D contradict that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf": "0a96b7ea01fe975dceef40f0bab184030a886eb3373db810ce8f8da3506c0d5b"
+      }
+    },
+    "AUPPLA-AER-003": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Induced drag varies as one over airspeed squared.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-8, Induced Drag",
+          "quote": "The amount of induced drag varies inversely with the square of the airspeed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180*(120/90)*(120/90)",
+          "result": "320",
+          "unit": "N",
+          "target": "answer"
+        },
+        {
+          "expression": "180*(120/90)*(120/90)",
+          "result": "320",
+          "unit": "N",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "8e539594d862456be6b1640c135a6ddac9e4362d17ae6642b5bfdb0e785d7981",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 5-8: induced drag varies inversely with the square of airspeed. 180 x (120/90)^2 = 180 x 16/9 = 320 N. A applies the ratio once without squaring, B applies it the wrong way round, and D simply doubles.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "AUPPLA-AER-008": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A T-tail needs more elevator movement at low speed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6",
+          "locator": "Chapter 6, p 6-6, T-Tail",
+          "quote": "the elevator on a T-tail aircraft must be moved a greater distance to raise the nose a given amount when traveling at slow speeds."
+        },
+        {
+          "claim": "The conventional tail is helped by propeller flow.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6",
+          "locator": "Chapter 6, p 6-6, T-Tail",
+          "quote": "the conventional-tail aircraft has the downwash from the propeller pushing down on the tail to assist in raising the nose."
+        },
+        {
+          "claim": "Up elevator raises the nose.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6",
+          "locator": "Chapter 6, p 6-5, Elevator",
+          "quote": "Aft movement of the control column deflects the trailing edge of the elevator surface up."
+        },
+        {
+          "claim": "Up elevator pitches the nose up.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 6",
+          "locator": "Chapter 6, p 6-5, Elevator",
+          "quote": "The overall effect causes the tail of the aircraft to move down and the nose to pitch up."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "491150470403d26115dfd82aab27e771a96709749cad1932d2905cd39e82a6b7",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 6-6: a T-tail elevator 'must be moved a greater distance to raise the nose a given amount' at slow speed because it lacks propeller downwash; p 6-5 has the trailing edge up raising the nose. So more upward deflection. A is less than needed, and B and C deflect down, which lowers the nose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf": "0a96b7ea01fe975dceef40f0bab184030a886eb3373db810ce8f8da3506c0d5b"
+      }
+    },
+    "AUPPLA-AER-009": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Best rate of climb is at the greatest excess power.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-8, Climb Performance",
+          "quote": "Maximum ROC occurs at an airspeed and AOA combination that produces the maximum excess power."
+        },
+        {
+          "claim": "Climb uses the power left over from level flight.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-8, Climb Performance",
+          "quote": "a pilot can increase the climb rate by using any power not used to maintain level flight."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "107-74",
+          "result": "33",
+          "unit": "kW",
+          "target": "explanation"
+        },
+        {
+          "expression": "113-82",
+          "result": "31",
+          "unit": "kW",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "7d991f652d4345574e8ebcaab74e16fe78cc4e8b6b70b2c888f74b044de18330",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 11-8: maximum climb rate comes at maximum excess power. Surpluses recomputed: 70 kt 107 - 74 = 33; 60 kt 98 - 68 = 30; 80 kt 113 - 82 = 31; 90 kt 117 - 99 = 18 kW. A is the largest, so B, C and D give lower rates for the same aeroplane.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "AUPPLA-AER-011": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A headwind reduces the ground covered in a glide.",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf",
+          "edition": "FAA-H-8083-13B, Glider Flying Handbook, chapter 5",
+          "locator": "Chapter 5, p 5-5",
+          "quote": "A headwind during an approach results in greater altitude loss per distance traveled. The glider descends at a constant rate, but a lower groundspeed increases the observed approach angle."
+        },
+        {
+          "claim": "The licence syllabus covers this effect on glide distance over the ground.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, 3.4.2",
+          "quote": "State the effect of headwind/tailwind on the glide path and glide distance (relevant to the earth’s surface)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6-0.8",
+          "result": "5.2",
+          "unit": "NM",
+          "target": "answer"
+        },
+        {
+          "expression": "6-0.8",
+          "result": "5.2",
+          "unit": "NM",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e459445ef90b66d9e4547a5a2d1dfd09ef96c6218da80d72a44d9c4df02cedd1",
+        "reviewer": "reader-auppla-1",
+        "reason": "Part 61 MOS Schedule 3, 3.4.2 lists the effect of headwind on glide distance over the ground, and the FAA glider handbook says a headwind lowers groundspeed and costs more height per distance. The correction is therefore subtracted: 6 - 0.8 = 5.2 NM. A adds it (a tailwind), B takes off only 0.2, and D subtracts it twice.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf": "e4ba07c8bfff1795bbea6f8536d870609541ab87ce08fe1e045acae94bd6412a",
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-AER-013": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A coordinated level turn at 60 degrees gives 2 g in any aircraft.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-35, Load Factors in Steep Turns",
+          "quote": "The load factor for any aircraft in a coordinated level turn at 60° bank is 2 Gs."
+        },
+        {
+          "claim": "Airspeed changes the rate of turn, not the load factor at a given bank.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-33 to 5-34, Load Factors in Steep Turns",
+          "quote": "For any given bank angle, the ROT varies with the airspeed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1/cos(60)",
+          "result": "2",
+          "unit": "g",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1/cos(60)",
+          "result": "2",
+          "unit": "g",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "224149193bb3bcc86338e2cd6962b516bc0953237edbe1354a8211ba1429dc63",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 5-35: 'The load factor for any aircraft in a coordinated level turn at 60 degrees bank is 2 Gs'; 1/cos 60 = 2. Speed changes only turn rate and radius, so both are 2 g. 1.4 g belongs to 45 degrees, which rules out B, C and D.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "AUPPLA-AER-014": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Stall speed rises with the square root of the load factor.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-33 to 5-34, Load Factors and Stalling Speeds",
+          "quote": "an aircraft’s stalling speed increases in proportion to the square root of the"
+        },
+        {
+          "claim": "Worked example: 4 g doubles a 50 kt stall speed.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-35",
+          "quote": "This means that an aircraft with a normal unaccelerated stalling speed of 50 knots can be stalled at 100 knots by inducing a load factor of 4 Gs."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45*sqrt(1.44)",
+          "result": "54",
+          "unit": "kt",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "45*sqrt(1.44)",
+          "result": "54",
+          "unit": "kt",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "sqrt(1.44)",
+          "result": "1.2",
+          "unit": "",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "e973186bed2cf8aeb34f07832b2bfce0fd90b8912ed63530e8739b97fa5e4eaf",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C ch 5: stall speed rises with the square root of load factor, checked by its 4 g doubling example. 45 x sqrt(1.44) = 45 x 1.2 = 54 kt. A multiplies by the full 1.44 (64.8), C divides by 1.2 (37.5), and D is short of the square root result.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "AUPPLA-AER-017": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Too little airspeed can allow lift-off but not flight above ground effect.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-12, Ground Effect",
+          "quote": "a deficiency of airspeed during takeoff may permit the aircraft to become airborne but be incapable of sustaining flight out of ground effect."
+        },
+        {
+          "claim": "The aeroplane may then settle back.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 5",
+          "locator": "Chapter 5, p 5-12, Ground Effect",
+          "quote": "the aircraft may become airborne initially with a deficiency of speed and then settle back to the runway."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58ee1085244791af542be2b715ea619b7beaf0de1b2022ec8457f306c78fc401",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-25C p 5-12: too little airspeed 'may permit the aircraft to become airborne but be incapable of sustaining flight out of ground effect' and it may 'settle back to the runway'. That matches A exactly. B reverses the effect, C would not explain the lift-off, and D would not explain the settling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf": "672c1a05653b628c20eef81cc42afaafbde98bf54c7e09f9c7ad1349292c1a37"
+      }
+    },
+    "AUPPLA-AER-018": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "In a quartering headwind the upwind aileron goes up.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf",
+          "edition": "FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 2",
+          "locator": "Chapter 2, p 2-19, Taxiing",
+          "quote": "the wing on the upwind side (the side that the wind is coming from) tends to be lifted by the wind unless the aileron control is held in that direction (upwind aileron UP)."
+        },
+        {
+          "claim": "That reduces lift on the upwind wing.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf",
+          "edition": "FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 2",
+          "locator": "Chapter 2, p 2-19, Taxiing",
+          "quote": "Moving the aileron into the UP position reduces the effect of the wind striking that wing, thus reducing the lifting action."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "335f88996c6879411532e8609da93d3a8427b701a4699bc8bd7550b5f97d908e",
+        "reviewer": "reader-auppla-1",
+        "reason": "Heading north with wind from the north-west, the wind comes from ahead on the left, so the left wing is upwind. FAA-H-8083-3C p 2-19 calls for upwind aileron up in a quartering headwind because it reduces that wing's lift. A and D name the wrong wing; C is the quartering tailwind position and adds lift here. General handling, not a local rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf": "83d499db7a4b2ff1f5f90241d53ec80a83514241291de94051a2b0c3c4fe7142"
+      }
+    },
+    "AUPPLA-AER-019": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Flaps permit lower landing speeds.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 9",
+          "locator": "Chapter 9, p 9-1, Use of Flaps",
+          "quote": "Producing greater lift and permitting lower approach and landing speeds"
+        },
+        {
+          "claim": "Flaps shorten the landing roll, so the roll without them is longer.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+          "edition": "FAA-H-8083-3C, Airplane Flying Handbook, 2021, chapter 9",
+          "locator": "Chapter 9, p 9-1, Use of Flaps",
+          "quote": "Reducing the length of the landing roll."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "310+50",
+          "result": "360",
+          "unit": "m",
+          "target": "answer"
+        },
+        {
+          "expression": "310+50",
+          "result": "360",
+          "unit": "m",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d03a8d996670d5204a8195962dcadbef2bf5a43ba50a6b951ed5b7781de3cd79",
+        "reviewer": "reader-auppla-1",
+        "reason": "General aerodynamics that applies equally in Australia. FAA-H-8083-3C p 9-1: flaps permit lower landing speeds and reduce the landing roll, so the flapless roll is the longer one. 310 + 50 = 360 m. A subtracts the difference (260), and B and D apply it twice, up and down.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf": "6ffdf93b601c3de993dcc664be0dd91455b634e7def2991a859039ce621a6853"
+      }
+    },
+    "AUPPLA-NAV-003": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Westerly deviation makes the compass figure larger than the magnetic one.",
+          "url": "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf",
+          "edition": "AP3456 Central Flying School Manual of Flying, volume 9, Navigation (UK Ministry of Defence)",
+          "locator": "9-1 para 31",
+          "quote": "Deviation East, compass least, Deviation West, compass best."
+        },
+        {
+          "claim": "Deviation is the only correction between magnetic and compass heading.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-8, Deviation",
+          "quote": "To determine compass heading, a correction for deviation must be made."
+        },
+        {
+          "claim": "A magnetic heading corrected for deviation is the compass heading.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-9",
+          "quote": "The magnetic heading, when corrected for deviation, is known as compass heading."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180+2",
+          "result": "182",
+          "unit": "°",
+          "target": "answer"
+        },
+        {
+          "expression": "180+2",
+          "result": "182",
+          "unit": "°",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "9a3bdcbd623833e06205853b3556538ba3794b7b0b20c3bbff3ef90fdfd713b6",
+        "reviewer": "reader-auppla-1",
+        "reason": "Magnetic heading already includes variation, so only deviation is applied. AP3456 9-1 para 31: 'Deviation West, compass best', so westerly deviation is added going from magnetic to compass: 180 + 2 = 182. B subtracts it, A applies 7E less 2W to a heading that is already magnetic, and D is the same net 5 the other way. The convention is the same in Australia.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://assets.publishing.service.gov.uk/media/5e18b94740f0b65dcaba9817/Volume_09_Navigation.pdf": "c8b85ec2e086e8d879071b8004e70f2f403b60b0ed08b79fab236f6388bd3ce2",
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1"
+      }
+    },
+    "AUPPLA-NAV-015": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "A checkpoint should be confirmed by other features around it.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 16",
+          "locator": "Chapter 16, p 16-12, Pilotage",
+          "quote": "Choose checkpoints that can be readily identified by other features, such as roads, rivers, railroad tracks, lakes, and power lines."
+        },
+        {
+          "claim": "Position is established from chosen ground features.",
+          "url": "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3",
+          "edition": "Part 61 MOS 2014, compilation 6, F2025C00050, rectified version registered 19 August 2026, volume 3",
+          "locator": "Schedule 3, PNVC 2.5.1(d), p 486",
+          "quote": "select appropriate ground features to establish position when flying"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43aba2cc34a0a2af316785ac62e0f59205eb3abc261a51ff2c074ddfbc9e569b",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C p 16-12 says to choose checkpoints 'readily identified by other features, such as roads, rivers'; C is the only option with two charted features meeting at one point. A, B and D each describe a line with nothing to fix the position along it, and the stem says similar roads are nearby. I decided the inference is enough because AP3456 volume 9 (chapter 9-24, para 6f and 6i, already a listed source) says a line feature gives a pin-point where it has a unique aspect such as a junction or bridge, or where lines cross. Pilotage does not differ in Australia.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/18_phak_ch16.pdf": "b05f3e52e64ce91d3a1e8bf6152d530b808f0f2ccb664a4ac4494ecbf7c530c1",
+        "https://www.legislation.gov.au/F2014L01102/2024-11-19/2024-11-19/text/2/pdf/3": "b50b97a59200472e3ed298c6b25e75741b4169d18435822229546a51b3b8e1b2"
+      }
+    },
+    "AUPPLA-PLN-015": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The chart is entered with outside air temperature.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-20 to 11-21, Figure 11-22",
+          "quote": "locate the outside air temperature on the scale along the bottom of the graph."
+        },
+        {
+          "claim": "The temperature line is taken to the pressure altitude line, after correcting field elevation.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-20 to 11-21, Figure 11-22",
+          "quote": "draw a line up to the 5,718 feet pressure altitude line"
+        },
+        {
+          "claim": "Field elevation is first converted to pressure altitude.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-20",
+          "quote": "it is necessary to subtract 165 from the airport elevation giving a pressure altitude of 5,718 feet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a0f295eea0051e4fb05b915cea21207156d6ab76920f05d6ac898a98237c0a7",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C pp 11-20 to 11-21 first converts airport elevation to pressure altitude, then runs a line from outside air temperature to that pressure altitude line. So 1,450 ft and 26 C. A and B use field elevation, which the worked example corrects before entry; B and D use standard 15 C instead of the actual temperature. Density height charts work the same way in Australia.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "AUPPLA-PLN-019": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "An uphill runway slows acceleration and lengthens the ground run.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 11",
+          "locator": "Chapter 11, p 11-13, Runway Surface and Gradient",
+          "quote": "An upsloping runway impedes acceleration and results in a longer ground run during takeoff."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e17e4d7943460dce30f23bc29ea1a2831d0721fafa7f421781786dfd0eb5e5eb",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C p 11-13: 'An upsloping runway impedes acceleration and results in a longer ground run during takeoff.' That is C. A and D have faster acceleration, which is the downslope case, and B pairs slower acceleration with a shorter run, against the source. General performance physics.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf": "4b3c3ba37db7c27a95aaaeeabf5b44c65edf39472ab2c317d495df93c0c2f452"
+      }
+    },
+    "AUPPLA-HUM-004": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Fatigue reduces attention and concentration.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17",
+          "locator": "Chapter 17, p 17-13, Fatigue",
+          "quote": "Some of the effects of fatigue include degradation of attention and concentration, impaired coordination, and decreased ability to communicate."
+        },
+        {
+          "claim": "That undermines decisions.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17",
+          "locator": "Chapter 17, p 17-13, Fatigue",
+          "quote": "These factors seriously influence the ability to make effective decisions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cdeda041dc1c316a6cfb2435269996f516b848d0d65da88030e6d5bb620189e",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C ch 17 lists 'degradation of attention and concentration' as a fatigue effect. Overlooking a new warning while reading a forecast is a lapse of attention. A is yielding to passenger pressure, B is confirmation bias (the report was noticed and rejected), and C is a deliberate choice of plan. Human factors, no local difference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "AUPPLA-HUM-009": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "The percentage stays the same while partial pressure falls.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17",
+          "locator": "Chapter 17, p 17-3, Hypoxic Hypoxia",
+          "quote": "Although the percentage of oxygen in the atmosphere is constant, its partial pressure decreases proportionately as atmospheric pressure decreases."
+        },
+        {
+          "claim": "This happens as the aircraft climbs.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17",
+          "locator": "Chapter 17, p 17-3, Hypoxic Hypoxia",
+          "quote": "As an aircraft ascends during flight, the percentage of each gas in the atmosphere remains the same"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69a24c86ff98e13faca314a77028c98c5e7b1563a90c1b3c05b8070235abd69c",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C p 17-3: the percentage of oxygen is constant while 'its partial pressure decreases proportionately as atmospheric pressure decreases'. B reverses the two, C wrongly lowers the percentage, and D ignores the pressure fall. Physics, no local difference.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "AUPPLA-HUM-011": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Carbon monoxide binds haemoglobin far more easily than oxygen and blocks oxygen transport.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 17",
+          "locator": "Chapter 17, p 17-12, Carbon Monoxide (CO) Poisoning",
+          "quote": "Attaching itself to the hemoglobin in the blood about 200 times more easily than oxygen, CO prevents the hemoglobin from carrying oxygen to the cells"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04e9274360fe212bd164cd3b6aba111cdc1f5d39892f35575fcf4dd8dcfab8e1",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C p 17-12: carbon monoxide attaches to haemoglobin 'about 200 times more easily than oxygen' and stops it carrying oxygen to the cells. A, B and D describe lung ventilation, cabin pressure and carbon dioxide retention, none of which is the mechanism given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/19_phak_ch17.pdf": "f58e38a614095ac39d025d648c3749768b3517de1e7ffc77ddffad5389dbc5f5"
+      }
+    },
+    "AUPPLA-HUM-018": {
+      "author": "collector-auppla",
+      "citations": [
+        {
+          "claim": "Prepare during quiet periods.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 2",
+          "locator": "Chapter 2, p 2-24, Workload Management",
+          "quote": "can prepare for high workload periods during times of low workload."
+        },
+        {
+          "claim": "Reviewing charts early lightens the load near the aerodrome.",
+          "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf",
+          "edition": "FAA-H-8083-25C, Pilot's Handbook of Aeronautical Knowledge, 2023, chapter 2",
+          "locator": "Chapter 2, p 2-24, Workload Management",
+          "quote": "Reviewing the appropriate chart and setting radio frequencies well in advance of when they are needed helps reduce workload as the flight nears the airport."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ad3d1461e5a5c0a38a772136d7d35665a7cfa86a953399161b091044e714a5f",
+        "reviewer": "reader-auppla-1",
+        "reason": "FAA-H-8083-25C p 2-24: prepare for high workload during low workload, and review the chart well in advance. Level cruise at 10:18 is the only listed point without a competing task. 10:12 is the radio call, 10:24 the descent checks and 10:30 the circuit, where lookout is needed. General workload management.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf": "3ba88fcb9d0d7fae81df25e4c4b23500d154b6acc83bfbf8c1d570a913a761cd"
+      }
+    }
+  }
+}

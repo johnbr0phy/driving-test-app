@@ -23,9 +23,9 @@ Q = [
      "A personal account for an approved employee of a related entity falls within the non-client definition. The stated facts exclude a principal account.",
      "F020 UMIR 1.1, non-client order (b)"),
 
-    ("A firm offers staff shares. Which condition prevents reliance on the employee distribution exemption in NI 45-106?",
+    ("A firm offers staff shares. Which condition rules out the NI 45-106 employee exemption?",
      "Keeping a job depends on subscribing",
-     ["Dividend rights depend on subscribing", "Receiving bonus shares requires subscribing", "Getting a discount requires subscribing"],
+     ["Dividend rights depend on subscribing", "Bonus shares require subscribing", "A discount requires subscribing"],
      "A purchase induced by the expectation of obtaining or keeping employment fails the voluntary condition. Consider why the employee agreed to participate.",
      "F021 NI 45-106 ss. 2.23(2)(a), 2.24(1)"),
 
@@ -89,7 +89,7 @@ Q = [
      "Cancel newest removes the incoming order without affecting the resting order. When both specify self-trade prevention but instructions differ, the incoming instruction controls.",
      "F031 TMX Order Types and Features, Self Trade Prevention, and TMX Order Types and Functionality Guide s. 3.7.1, Cancel Newest"),
 
-    ("Regular TSX orders for 900 and 600 shares match by broker, key and decrement setting. What survives a potential self-match in continuous trading?",
+    ("TSX orders for 900 and 600 shares have the same broker, key and decrement setting. What survives a potential self-match in continuous trading?",
      "300 shares on the larger side",
      ["300 shares on the smaller side", "600 shares on the smaller side", "900 shares on the larger side"],
      "In continuous trading with matching broker, key and prevention setting, 600 shares are removed from each side without execution. The original 900-share order retains 300.",
@@ -101,7 +101,7 @@ Q = [
      "With Self Trade Management on both orders, the trade takes place and its public message is suppressed. Prevention would stop the self-match.",
      "F033 TMX Order Types and Features, Self Trade Management and Self Trade Prevention, and TMX Order Types and Functionality Guide ss. 3.7.1-3.7.2"),
 
-    ("The public last sale is $31.20. Identical keys trigger TSX Self Trade Management at $31.25. What price does the public feed now show?",
+    ("The public last sale is $31.20. Identical keys trigger TSX Self Trade Management at $31.25. What does the public feed now show?",
      "$31.20",
      ["$31.25", "$31.23", "$31.15"],
      "Self Trade Management allows execution but suppresses the trade message. The public last sale price stays at $31.20.",

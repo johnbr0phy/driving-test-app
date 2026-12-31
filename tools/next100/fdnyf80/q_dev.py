@@ -17,7 +17,7 @@ Q = [
      "FDNY specifies the detector manufacturer's published instructions. Instructions for the connected alarm panel cover a different piece of equipment.",
      "F115 FDNY F-80 section 10.6 p. 49"),
 
-    ("A system smoke detector tests outside its listed and marked sensitivity range. It isn't listed for field adjustment. What work can avoid replacement?",
+    ("A smoke detector tests outside its marked sensitivity range and is not field adjustable. What can avoid replacing it?",
      "Cleaning and recalibration",
      ["Cleaning and visual inspection", "Retesting and recalibration", "Retesting and visual inspection"],
      "Qualified personnel must clean and recalibrate the detector or replace it. The rule excludes single-station smoke alarms and provides a separate option for detectors listed for field adjustment.",

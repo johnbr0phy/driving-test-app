@@ -1,7 +1,7 @@
 Q = [
-    ("Several similar bridges cross a river. What would best confirm the planned checkpoint by pilotage?",
-     "Matching a nearby rail junction to the chart",
-     ["Matching the bridge to the planned arrival time", "Checking the charted length of the river", "Checking the heading flown since departure"],
+    ("Several similar bridges cross a river. What best confirms the planned checkpoint?",
+     "A nearby rail junction matching the chart",
+     ["Arrival at the planned time", "The charted length of the river", "The heading flown since departure"],
      "Confirm a prominent checkpoint with a second nearby charted feature. A rail junction can help distinguish similar crossings.",
      "F118 FAA-H-8083-25C p. 16-12, Pilotage"),
 

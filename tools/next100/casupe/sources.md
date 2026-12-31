@@ -304,3 +304,18 @@ All questions for this independent English practice bank are original. This revi
   }
 ]
 ```
+
+## Added when questions were rechecked, December 30, 2026
+
+- [IDPC Rules, clean copy, November 24, 2022 (CSA)](https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 24-0014 Appendix A, clean copy of the approved derivatives amendments (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 24-0199 Appendix A, clean copy of the clarifying amendments (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf) (fetched 2026-12-30).
+- [CIRO proficiency model approval bulletin with amended text, April 17, 2025 (ASC)](https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf) (fetched 2026-12-30).
+- [UMIR housekeeping amendments, clean copy, July 10, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/CIRO--Housekeeping-Amendments-to-UMIR-Clean-copy-of-Amendments--Appendix-2-July-10-2025.pdf) (fetched 2026-12-30).
+- [Factors that affect bond prices, GetSmarterAboutMoney.ca (OSC)](https://www.getsmarteraboutmoney.ca/learning-path/bonds/factors-that-affect-bond-prices-and-how-to-monitor-them/) (fetched 2026-12-30).
+- [OSC CIRO rule review page](https://www.osc.ca/en/industry/market-regulation/self-regulatory-organizations-sro/canadian-investment-regulatory-organization-ciro/ciro-rule-review) (fetched 2026-12-30).
+- [Enhanced cost reporting, amended text, July 3, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/Appendix-A-IDPC-Rules-Clean-Proposed-Amendments-July-3-2025.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 26-0061, fully paid lending, March 26, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-03/ciro_20260326_bulletin-26-0061.pdf) (fetched 2026-12-30).
+- [Fully paid lending, revised text, October 16, 2025 (BCSC)](https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/2025/CIRO--Revised-Proposed-Amendments-to-IDPC-Rules-Clean-copy--Appendix-A-October-16-2025.pdf) (fetched 2026-12-30).
+- [CIRO Bulletin 26-0067, short sale settlement, April 2, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-04/ciro_20260402_bulletin-amendments-respecting-reasonable-expectations-to-settle-short-sales.pdf) (fetched 2026-12-30).
+- [Continuing education amendments, phase 1, January 8, 2026 (OSC)](https://www.osc.ca/sites/default/files/2026-01/ciro_20260108_implementation-bulletin.pdf) (fetched 2026-12-30).

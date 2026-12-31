@@ -95,13 +95,13 @@ Q = [
      "Multiplying 600 by 0.80 gives 480 N of lift per square metre. Dividing 8640 by 480 gives 18 m². Omitting the coefficient would give 14.4 m².",
      "F044 CAP2090G 081.03.01.01 and NASA Lift Equation, Lift Coefficient and Density"),
 
-    ("Drag measures 360 N at 500 Pa dynamic pressure over a reference area of 12 m². What is the drag coefficient?",
+    ("Drag is 360 N at 500 Pa dynamic pressure over a 12 m² reference area. What is the drag coefficient?",
      "0.06",
      ["0.12", "0.72", "0.03"],
      "Divide the drag by dynamic pressure times area. The denominator is 500 times 12, or 6,000 N, giving 0.06. Dividing by pressure alone omits the reference area.",
      "F045 CAP2090G 081.03.01.02 and NASA Drag Coefficient, Determining Value for Drag Coefficient"),
 
-    ("A pilot divides lift coefficient by drag coefficient for one flight condition. What must match for this to give lift-to-drag ratio?",
+    ("Dividing lift coefficient by drag coefficient gives the lift-to-drag ratio only if what matches?",
      "Reference area used for each force",
      ["Lever arm used for each force", "Axis along which each force acts", "Point where each force acts"],
      "The dynamic pressure and reference area must cancel when the coefficients are divided. Using wing area for lift and frontal area for drag would leave an extra area ratio.",

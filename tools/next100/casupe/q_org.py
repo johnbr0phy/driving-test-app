@@ -1,19 +1,19 @@
 Q = [
-    ("What must the dealer record from sales and supervisory staff about policies relevant to their duties?",
-     "Confirmation of reading and understanding",
-     ["Confirmation of receipt and storage", "Confirmation of attendance at orientation", "Confirmation of access to the policy portal"],
+    ("What must a dealer record from sales and supervisory staff about policies that apply to them?",
+     "They read and understood them",
+     ["They received and stored them", "They attended an orientation", "They can access the policy portal"],
      "The dealer needs acknowledgements that staff read and understood the procedures applying to their work. Evidence of delivery alone falls short.",
      "F021 CIRO IDPC, August 11, 2026, 3904(3)(i)-(ii), staff acknowledgements"),
 
     ("A securities rule changes. When should a firm update its procedures and tell affected staff?",
-     "Revise in reasonable time, tell staff promptly",
-     ["Revise annually, tell staff promptly", "Revise in reasonable time, tell staff annually", "Revise annually, tell staff annually"],
+     "Update in reasonable time, tell staff promptly",
+     ["Update annually, tell staff promptly", "Update in reasonable time, tell staff annually", "Update annually, tell staff annually"],
      "The dealer has a reasonable time to update the procedures after a change in law. Once it makes the revisions, it communicates them promptly.",
      "F022 CIRO IDPC, August 11, 2026, 3904(2)(iv) and (3)(vi), revision and communication"),
 
-    ("The dealer has filed its governance document. Which update requires notice to CIRO under IDPC 3916?",
-     "Sales now reports to Finance across Canada",
-     ["Finance now meets Sales every quarter", "Sales receives weekly reports from Finance", "Finance gives Sales a new reporting form"],
+    ("Which later change to a filed governance document requires notice to CIRO under IDPC 3916?",
+     "Sales now reports to Finance",
+     ["Finance now meets Sales quarterly", "Sales gets weekly Finance reports", "Finance gives Sales a new form"],
      "Material changes to the organization's structure or reporting relationships require notice. A change to the document's appearance alone does not.",
      "F023 CIRO IDPC, August 11, 2026, 3916(1)(i)-(ii), governance filings"),
 
@@ -23,9 +23,9 @@ Q = [
      "The supervisory review must take place at least annually. The dealer must also identify and correct deficiencies found in the review.",
      "F024 CIRO IDPC, August 11, 2026, 3917(1), supervisory review and correction"),
 
-    ("Larch holds accounts for Birch as carrying broker and advises its own clients. Where does its carrying role excuse product due diligence?",
+    ("Larch is Birch's carrying broker and also advises its own clients. For which accounts is Larch excused from product due diligence?",
      "Accounts it carries for Birch",
-     ["Its advisory accounts in the same assets", "Its own accounts and those of Birch", "Accounts of both firms in one branch"],
+     ["Its advisory accounts in the same assets", "Its own accounts and Birch's", "Both firms' accounts in one branch"],
      "The exception follows the account for which Larch acts as carrying broker. Its separate advisory business neither removes nor expands that exception.",
      "F025 CIRO IDPC, August 11, 2026, 3301(1) and 3303(1), and CIRO GN-3300-21-001, PDD Exemptions"),
 
@@ -83,13 +83,13 @@ Q = [
      "The dealer visits the branch to review how it supervises activity and maintains evidence of those reviews. A central review alone misses the on-site requirement.",
      "F034 CIRO IDPC, August 11, 2026, 3908(3)-(4), branch supervision records"),
 
-    ("A Supervisor may delegate a filing check. A candidate lacks separate registration but has done this work before. What can qualify the candidate?",
+    ("A Supervisor may delegate a filing check to someone who is not separately registered. What can qualify that person?",
      "Relevant practical experience",
      ["Seniority within the branch", "Reporting to the same Executive", "An indefinite employment contract"],
      "For a delegable task, registration, training or relevant experience can establish competence. The Supervisor still needs a person qualified for that particular assignment.",
      "F035 CIRO IDPC, August 11, 2026, 1103(1) and 3907(2)-(3) and (6), permitted tasks and qualifications"),
 
-    ("A manager delegates a permitted check with written instructions. The dealer records the terms. What further evidence of continuing oversight must it keep?",
+    ("A manager delegates a permitted check in writing and the dealer records the terms. What evidence of oversight must it also keep?",
      "The Supervisor's follow-up and review",
      ["The delegate's annual salary assessment", "The department's monthly staffing plan", "The client's approval of the allocation"],
      "Responsibility stays with the Supervisor. The dealer must preserve a record showing how the Supervisor followed up and reviewed the delegated work.",

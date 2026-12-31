@@ -11,9 +11,9 @@ Q = [
      "Initial training addresses the fire hazards of the actual occupancy. Generic measures alone can miss risks particular to a shelter.",
      "F030 NYC FC 401.5.5.2.1(1)-(2) p. 11, FDNY F-80 6.1 pp. 31-32"),
 
-    ("Who can give the incoming coordinator a plan orientation on the owner's behalf under FDNY guidance?",
-     "On-site personnel responsible for the plan",
-     ["On-site personnel who schedule the shifts", "Off-site personnel who prepared the plan", "Off-site personnel who train coordinators"],
+    ("Under FDNY guidance, who may give a new coordinator a plan orientation on the owner's behalf?",
+     "On-site staff responsible for the plan",
+     ["On-site staff who schedule shifts", "Off-site staff who prepared the plan", "Off-site staff who train coordinators"],
      "FDNY recommends an orientation from the owner or people on site who know the plan and are responsible for it. Experience elsewhere cannot substitute for that knowledge.",
      "F031 FDNY F-80 5 p. 28"),
 
@@ -23,7 +23,7 @@ Q = [
      "Staff should know how to respond if an actual emergency interrupts a drill. Training should address both fire and non-fire events.",
      "F032 FDNY F-80 6.1 p. 31 and 7 p. 33"),
 
-    ("Staff use the main entrance every day and a side exit only for exercises. Which routes deserve special emphasis in staff training?",
+    ("Staff use the main entrance daily and a side exit only in drills. Which routes need special emphasis in training?",
      "Those seldom used in daily work",
      ["Those with the heaviest daily traffic", "Those nearest the front desk", "Those used for routine deliveries"],
      "Routes rarely used in everyday operations may be unfamiliar when needed. Give them particular attention even when staff know the main entrance well.",

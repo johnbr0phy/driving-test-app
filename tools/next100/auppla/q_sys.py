@@ -35,9 +35,9 @@ Q = [
      "Free water settles below avgas. In a sample containing only those two liquids, the bottom layer is water.",
      "F058 Part 61 MOS Sch 3 BAKC 3.2.1(a) and PHAK 7-28, Fuel Contamination"),
 
-    ("An avgas engine fails just after becoming airborne. Could it have passed a ground run despite accidental jet fuelling?",
+    ("An avgas engine fails just after take-off. Could it have passed a ground run if fuelled with jet fuel by mistake?",
      "Yes, it may run briefly on the mixture",
-     ["No, the engine could not have started", "Yes, the filter separates jet fuel at idle", "No, the engine would stop during run-up"],
+     ["No, it could not have started", "Yes, the filter separates jet fuel at idle", "No, it would stop during run-up"],
      "An avgas engine supplied with jet fuel can run long enough to get airborne before it fails. An apparently normal ground run cannot exclude misfuelling.",
      "F059 Part 61 MOS Sch 3 BAKC 3.2.1(d)(ii) and AFH 2-7, Fuel and Oil"),
 
@@ -119,7 +119,7 @@ Q = [
      "A circuit breaker opens only its own branch. Radio B keeps receiving power from the common busbar.",
      "F072 Part 61 MOS Sch 3 BAKC 3.1.3(g) and PHAK 7-31 to 7-32, Figure 7-34"),
 
-    ("The pitot inlet and drain are blocked but the static port is clear. What happens to indicated airspeed in a constant-TAS climb?",
+    ("The pitot inlet and drain are blocked but the static port is clear. What does indicated airspeed do in a constant-TAS climb?",
      "Increases with height",
      ["Decreases with height", "Stays at the original value", "Drops quickly to zero"],
      "The blocked inlet and drain trap pitot pressure. As outside static pressure falls in the climb, the indicated airspeed rises despite the unchanged true airspeed.",

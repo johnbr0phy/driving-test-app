@@ -47,7 +47,7 @@ Q = [
      "The right side is downhill in this case. The downhill side gives the greatest clearance beneath the blades.",
      "F053 FAA-H-8083-21B pp. 8-5 to 8-6, Fig. 8-3 and Passengers"),
 
-    ("Besides takeoff and landing, when must seated adult passengers in a U.S.-registered wheeled helicopter wear belts and installed shoulder harnesses under Part 91?",
+    ("Besides takeoff and landing, when must seated adults in a U.S. wheeled helicopter wear belts and harnesses under Part 91?",
      "During ground taxi",
      ["During engine start", "Throughout cruise", "During shutdown"],
      "The restraint requirement covers movement on the surface as well as takeoff and landing. Ground taxi counts as surface movement.",

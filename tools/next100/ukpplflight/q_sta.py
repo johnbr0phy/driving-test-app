@@ -1,17 +1,17 @@
 Q = [
-    ("In steady level flight, weight is 8,500 N and tailplane downforce is 350 N. What wing lift balances these forces alone?",
+    ("In steady level flight, weight is 8,500 N and tailplane downforce is 350 N. What wing lift is needed?",
      "8,850 N",
      ["8,150 N", "8,500 N", "9,200 N"],
      "Both weight and tailplane downforce act downwards. Wing lift must equal their sum, 8,850 N.",
      "F117 CAP2090G 081.11.01.02(a), 081.27.01.01, CAA Safety Sense 09 p 6, Balance diagram, and NASA Trimmed Aircraft, Vector Sum"),
 
-    ("Horizontal thrust is 640 N in steady straight level flight in still air. Drag rises by 75 N. What thrust maintains speed?",
+    ("Thrust is 640 N in steady level flight. Drag then rises by 75 N. What thrust maintains speed?",
      "715 N",
      ["565 N", "640 N", "790 N"],
      "The thrust increase must match the extra drag. Adding 75 N to 640 N gives 715 N.",
      "F118 CAP2090G 081.11.01.02(b), 081.27.01.01 and PHAK 5-2, forward and backward components of forces"),
 
-    ("Forces balance. Moments about the centre of gravity are 410 N m nose-down and 260 N m nose-up. What additional moment holds pitch steady?",
+    ("Moments about the centre of gravity are 410 N m nose-down and 260 N m nose-up. What extra moment holds pitch steady?",
      "150 N m nose-up",
      ["150 N m nose-down", "670 N m nose-down", "670 N m nose-up"],
      "Steady pitch requires zero net pitching moment. The existing nose-down excess is 410 minus 260, or 150 N m, so the balancing moment acts nose-up.",
@@ -41,7 +41,7 @@ Q = [
      "The elevator varies the aerodynamic force at the tail. This changes its pitching moment without moving the centre of gravity.",
      "F123 CAP2090G 081.12.01.02, NASA Trimmed Aircraft, Lift and Torque, and PHAK 6-5 to 6-6, Elevator"),
 
-    ("A 790 kg aeroplane needs its centre of gravity moved 20 mm forwards. Where relative to the original centre should an extra 10 kg of ballast be added?",
+    ("A 790 kg aeroplane needs its centre of gravity moved 20 mm forwards. Where, relative to the original centre, should an extra 10 kg of ballast go?",
      "1.60 m ahead",
      ["1.58 m ahead", "1.60 m aft", "1.58 m aft"],
      "The new mass is 800 kg. The extra forward moment needed is 800 times 0.020, or 16 kg m. Dividing by 10 kg gives an arm of 1.60 m.",
@@ -77,9 +77,9 @@ Q = [
      "The rear limit preserves a minimum tendency to restore pitch even when the aeroplane is light.",
      "F129 CAP2090G 081.13.01.02(a), CAA Safety Sense 09 p 6, CG limits, and PHAK 5-43, rearward CG limit"),
 
-    ("An aeroplane is loaded beyond its forward centre of gravity limit. What difficulty may arise during the flare?",
-     "Too little nose-up elevator authority",
-     ["Too little nose-down elevator authority", "Insufficient rudder travel for alignment", "Insufficient aileron travel to level the wings"],
+    ("An aeroplane is loaded beyond its forward centre of gravity limit. What may go wrong in the flare?",
+     "Too little nose-up elevator",
+     ["Too little nose-down elevator", "Too little rudder for alignment", "Too little aileron to level the wings"],
      "With the centre of gravity too far forward the elevator may be unable to raise the nose enough to complete the flare.",
      "F130 CAP2090G 081.13.01.02(b), 081.16.01.03 and CAA Safety Sense 09 pp 6 to 7, Exceeding forward limit"),
 

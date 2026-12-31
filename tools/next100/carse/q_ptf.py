@@ -47,7 +47,7 @@ Q = [
      "At a total value of $120,000 the target equity holding is $72,000. Moving the $12,000 excess into bonds restores the target.",
      "F140 OSC The benefits of re-balancing, How to re-balance, second approach, and OSC Choosing your asset mix as an investor, asset allocation"),
 
-    ("A stock's return variance is 0.040 and the market's is 0.016. Their covariance is 0.024. What is beta to two decimals?",
+    ("A stock's variance is 0.040, the market's is 0.016 and their covariance is 0.024. What is beta?",
      "1.50",
      ["0.60", "0.67", "2.50"],
      "Divide covariance with the market by market variance. The calculation is 0.024 divided by 0.016, or 1.50. Using the stock's own variance would give 0.60.",
@@ -59,13 +59,13 @@ Q = [
      "The expected market premium is 9% less 3%, or 6%. Multiply that premium by 1.3 and add the 3% risk-free rate to get 10.8%.",
      "F142 MIT Investments, CAPM and APT Part 1, equation 13, and OpenStax Principles of Finance 15.3, CAPM"),
 
-    ("A share has a beta of 1.35. What does this suggest about its behaviour relative to the market?",
-     "Greater sensitivity in the same direction",
-     ["Lower sensitivity in the same direction", "Greater sensitivity in the opposite direction", "Lower sensitivity in the opposite direction"],
+    ("What does a beta of 1.35 suggest about a share relative to the market?",
+     "More sensitive, same direction",
+     ["Less sensitive, same direction", "More sensitive, opposite direction", "Less sensitive, opposite direction"],
      "Positive beta indicates a tendency to move with the market. A beta above one indicates greater sensitivity, though an individual day's move can differ.",
      "F143 OpenStax Principles of Finance 15.3, Interpreting Beta"),
 
-    ("Stocks make up 70% of a portfolio and should earn 8.5%. Bonds should earn 4.5% on the balance. What is the portfolio's expected return?",
+    ("A portfolio is 70% stocks earning an expected 8.5% and 30% bonds earning 4.5%. What is its expected return?",
      "7.3%",
      ["6.5%", "5.7%", "6.8%"],
      "The stock contribution is 0.70 times 8.5%, or 5.95%. Bonds add 0.30 times 4.5%, or 1.35%, bringing the total to 7.3%.",

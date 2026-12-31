@@ -1,0 +1,629 @@
+{
+  "bank": "data/fdny-f80-questions.json",
+  "sources": "tools/next100/fdnyf80/sources.md",
+  "items": {
+    "F80-ROL-001": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "A homeless shelter alarm without a required FLSD calls for F-80; a one-way announcement system needing neither FLSD nor F-80 calls for F-53.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "pp. 14-15, certificate table",
+          "quote": "Fire alarm system in a homeless shelter not requiring a F-80 FLSD Fire alarm system with one way communication system F-53 (public announcement system), not requiring an FLSD/F-80"
+        },
+        {
+          "claim": "S-95 is for systems without voice communication, so it does not fit the office.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "pp. 14-15, certificate table",
+          "quote": "Fire alarm system without voice communication system S-95 and not requiring an FLSD/F-80/F-53"
+        },
+        {
+          "claim": "F-53 is the one-way voice announcement certificate.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+          "edition": "FDNY S-95 study material, revised October 2026",
+          "locator": "p. 10",
+          "quote": "F-53: Emergency One-Way Voice Announcement Personnel"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42ac11f3babe30fe7b5f921e9ceaf499b251ecd13f8234b02395b0f56e0b1723",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "The table on F-80 pp. 14-15 (repeated in S-95 p. 10) assigns F-80 to a homeless shelter alarm not requiring an FLSD, and F-53 to a one-way voice system requiring neither FLSD nor F-80. The stem rules out an FLSD at both sites. B and D fail because S-95 is only for alarms without voice. C and D fail because F-02 is the shelter fire guard certificate, absent from the alarm supervision table.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf": "d6e0ebd01e82513ddc42893ce4ec03e1dcf8a6a5875b55537abcc7489cbae887"
+      }
+    },
+    "F80-ROL-006": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "A manager or another responsible FEP staff member employed at the premises may be coordinator, so management rank is unnecessary while site employment and team membership are.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.5.5.1, p. 10",
+          "quote": "A manager or other responsible FEP staff member employed at the premises shall be designated in the fire and emergency preparedness plan as the FEP coordinator and shall hold an FEP coordinator certificate of fitness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96d9ed3cfacc35b7e199ca2c11ba69c39bdaeaaf2dc493befcc098181d0cf5b9",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 401.5.5.1 lets a manager or another responsible FEP staff member employed at the premises be the coordinator, with the certificate. FC 405.4.4.1(1) carries those duties into shelters. Certification is given, so site employment and FEP staff membership remain. A and D offer a guard post, which the section does not treat as FEP membership. C and D fail the employed-at-the-premises condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-ROL-007": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "No staff need be hired solely for these duties; existing workers are designated.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.5.5, p. 10",
+          "quote": "An owner of such a premises shall not be required to employ or otherwise retain staff solely for purposes of complying with the requirements of this chapter, but shall designate persons employed or otherwise working at the premises to serve as FEP staff"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5a7675047c12615a984580e888e5e157595449e788469bab8f9d0c4cc0e57ae0",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 401.5.5 says an owner is not required to employ or retain staff solely to comply with the chapter and instead designates people already employed or working there. So the code requires zero extra hires. A, B and D each state a hiring quota that the section contradicts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-PLN-012": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "The plan identifies prevention measures and the staff responsible for addressing unsafe conditions.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.5.3(7), p. 8",
+          "quote": "Identification of fire prevention measures appropriate to the occupancy, to be included in staff training and drills, and the FEP staff or building staff responsible for addressing any unsafe conditions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58155579d68b37753db5339a6d7d9dd67efb1e7f7babbfafd49a69197e89eb93",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 401.5.3(7) requires the plan to identify prevention measures and the FEP or building staff responsible for addressing unsafe conditions. Item 8 separately covers monitoring staff, which matches the premise. Violation classification, inspection certificates and repair estimates are not plan assignments in this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-EDU-003": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "The orientation comes from the owner or on-site personnel familiar with and responsible for the plan. This excludes off-site staff and staff without plan responsibility.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 5, p. 28",
+          "quote": "They should be provided with an orientation from the building owner or other on-site personnel familiar with and responsible for the emergency preparedness plan before starting to perform their duties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4aa522ffadb6303191f1547af9d34d431e042eab32ce216cc3c0f1aefc741ee2",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 5, p. 28 says orientation comes from the owner or other on-site personnel familiar with and responsible for the plan. A lacks plan responsibility. B and D are off site, so neither fits even with experience preparing plans or training.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f"
+      }
+    },
+    "F80-EDU-005": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "Staff training covers all exits and gives special emphasis to those not in regular use.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 6.1, p. 31",
+          "quote": "Location of all exits and escape routes, especially those not in use on a regular basis"
+        },
+        {
+          "claim": "Drills likewise stress exits outside normal use.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7, p. 33",
+          "quote": "particularly exits that are not normally used during regular occupancy of the building"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8afcc3aeb98a641d9dbfa4359dc5d4bac85946f868229b7fdfdc20aef653074b",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 6.1, p. 31 lists all exits and routes, especially those not in regular use, and section 7 repeats this for drills. The side exit used only in drills is such a route. B, C and D all describe familiar or conveniently placed routes, which receive no special emphasis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f"
+      }
+    },
+    "F80-DRL-004": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "A plan that requires evacuation in an alarm does not make evacuation part of every fire drill, so no minimum number must leave.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.1, p. 34",
+          "quote": "fire drills conducted to meet the requirements of the FDNY do not require that drill participants partially evacuate or fully evacuate the building"
+        },
+        {
+          "claim": "The condition is that the drill teaches the procedures.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.1, p. 34",
+          "quote": "This is the case provided the drill conducted familiarizes the building occupants with the procedures to follow in the event of a fire."
+        },
+        {
+          "claim": "The code's purpose for drills is familiarization with proper actions.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.7.1, p. 12",
+          "quote": "Drills shall serve to familiarize building occupants as to the proper actions to take in the event of a fire or other emergency"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "13e11fe19c5ae97b8ddfa2fb1afd388f3bdfeadad0d9aacc35b06eae128f3de8",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 7.1, p. 34 addresses this exact case. Where the plan calls for evacuation in an alarm, required drills need not partially or fully evacuate participants, provided they teach the procedures. The stem states that condition. No one must leave, so the per-room, per-floor and whole-floor minimums in A, B and C are unsupported. I found nothing contrary in 3 RCNY 401-07.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-DRL-009": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "Staff confirm to the coordinator that everyone is off the floor.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.1 step 6, p. 35",
+          "quote": "confirm with the Coordinator of Fire Safety & Alarm Systems in Homeless Shelters that all building occupants are off the floor"
+        },
+        {
+          "claim": "They also report difficulties. Arrival time and proposed changes are not part of this step.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.1 step 6, p. 35",
+          "quote": "Any difficulties encountered during this process should also be reported to the Coordinator of Fire Safety & Alarm Systems in Homeless Shelters."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a988bd5a838d4558d855e6b7069cd69acb76fce85b2abf989fcd0ec6e9efd271",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "Step 6 on F-80 p. 35 has FEP staff search the floor, confirm everyone is off it, and report difficulties. B and C include arrival time, and C and D include proposed changes. Neither is a report in this step, and feedback on changes is gathered later under section 7.2.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f"
+      }
+    },
+    "F80-DRL-013": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "The coordinator must ensure participation. The fire guard, director and shift supervisor are not given that duty.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.2, p. 37",
+          "quote": "Coordinators of Fire Safety & Alarm Systems in Homeless Shelters are responsible for ensuring that all those required to participate in a drill do so."
+        },
+        {
+          "claim": "Both residents and employees must take part.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.2, p. 36",
+          "quote": "All building occupants, including shelter residents and employees, shall participate in fire and non-fire emergency drills."
+        },
+        {
+          "claim": "Group R-1 homeless shelter drills require all building occupants.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "Table 401.7.6, p. 13",
+          "quote": "Group R-1 homeless shelters and All building occupants"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d9ace1d46e37cd77553e3040c97f7e24e2bcc14374e95e0a63b11e78e84f59a",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 7.2, p. 37 makes the coordinator responsible for ensuring that everyone required to participate does so. FC Table 401.7.6 requires all occupants in Group R-1 homeless shelters. The director is only informed of persistent non-participation, and the guide gives this duty to neither the F-02 guard nor a shift supervisor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-RSP-005": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "The example drill uses both channels, not one or a choice between them.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 7.1 step 5, p. 35",
+          "quote": "Communication should be via the primary and secondary means of communication designated in the emergency preparedness plan for the shelter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e832a656d3489bc90f89dad894141c7b6c6111270cf0c37fc42a7d54c7283823",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "Step 5 of the example drill on F-80 p. 35 says communication should be via the primary and secondary means in the plan. That is both. B and C drop one channel, and D makes it a choice the step does not offer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f"
+      }
+    },
+    "F80-RSP-012": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "After learning of an injury the coordinator calls 911.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 17.3, p. 72",
+          "quote": "becomes aware of an injury or other medical emergency at the premises, they should call 911"
+        },
+        {
+          "claim": "The group to alert is the CPR-qualified employees named in the plan, not first aid staff generally, dispatchers or team leaders.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 17.3, p. 73",
+          "quote": "should alert trained employees who are CPR qualified, as noted in the emergency preparedness plan"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8e505943920a64f89796c2212955ef04048b0f16293724c5b7b5d37653f5fff",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 17.3, pp. 72-73 directs the coordinator to call 911 and alert trained employees who are CPR qualified, as noted in the plan. A names a different qualification. Dispatchers are reached by the 911 call rather than alerted under the plan, and evacuation leaders are not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f"
+      }
+    },
+    "F80-REC-003": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "Every session is recorded, so a repeated lesson counts each time.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf",
+          "edition": "FDNY F-80 study material, revised January 2026",
+          "locator": "section 6, p. 31",
+          "quote": "Each training session must be noted in the log book."
+        },
+        {
+          "claim": "Staff training is a required log entry.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 4",
+          "locator": "FC 401.8.3, p. 14",
+          "quote": "Entries shall be made in the log book to document drills, education, staff training"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2+1",
+          "result": "Three",
+          "unit": "",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "2+1",
+          "result": "three",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "f8775a1cedd8d44518997fb0d437034d2f67e1ac8320c78f1672c973e79a578e",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "F-80 section 6, p. 31 requires each training session to be noted in the log. Two deliveries of one lesson plus one delivery of the other is 2+1=3. One ignores the separate sessions, two counts lessons rather than sessions, and four would assume the second lesson was repeated.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f80-noe-study-materials.pdf": "623e8f07a763a7204c7d075d907a667aecbe4df79c5c1b530e9d9ab62e0db92f",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf": "d957ca1b15bd94213a740d155ca2a8723e766706963f1b53c955513f3ba9e07e"
+      }
+    },
+    "F80-ALM-012": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "Presignal systems need personal supervision at an approved location.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.8, p. 38",
+          "quote": "Where a presignal system is installed, personal supervision shall be provided at an approved location"
+        },
+        {
+          "claim": "General supervision differs because the holder may be away.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 2",
+          "locator": "FC 202, General Supervision",
+          "quote": "need not be personally present on the premises at all times"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bae1c686e0122579094a9bf0a2118a294f127b7db92dd6a757099bb1e96d309c",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 907.8 requires personal supervision at an approved location for a presignal system. FC 202 lets a general supervisor be away, so A and C fail. The service office in B and C is not the location the code names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35",
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf": "93feb07960f9cecabc1fb308a435000930643c33f6d2f83fcfed84946bbe2c22"
+      }
+    },
+    "F80-DEV-004": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "Out-of-range detectors are cleaned and recalibrated or replaced, so both cleaning and recalibration are needed to avoid replacement.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.20.4, p. 39",
+          "quote": "detectors found to have a sensitivity outside the listed and marked sensitivity range shall be cleaned and recalibrated or replaced"
+        },
+        {
+          "claim": "Only field-adjustable detectors have the adjustment option.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.20.4, exception 1, p. 39",
+          "quote": "Detectors listed as field adjustable shall be allowed to be either adjusted within the listed and marked sensitivity range and cleaned and recalibrated or they shall be replaced."
+        },
+        {
+          "claim": "Single-station smoke alarms are excluded.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.20.4, exception 2, p. 39",
+          "quote": "This requirement shall not apply to single-station smoke alarms."
+        },
+        {
+          "claim": "The work is for qualified service personnel.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 907.20.5, p. 40",
+          "quote": "Service personnel shall possess the qualifications set forth in NFPA 72"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7574181c08e260e1fe3b9d93ce8d3c530ea4721334a758ee5cba11c6b905a6cb",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 907.20.4 requires an out-of-range detector to be cleaned and recalibrated or replaced. Exception 1 is excluded because the detector is not field adjustable. Cleaning and recalibration together avoid replacement. A and C omit recalibration, and B omits cleaning. Exception 2 and the 907.20.5 qualification rule support the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "F80-NTF-005": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "One-way or two-way voice both meet the definition, so no return link is needed.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 2",
+          "locator": "FC 202, Voice Communication Capability, p. 52",
+          "quote": "The ability to communicate to the occupants of a building or occupancy by means of a fire alarm system with one-way or two-way voice communication."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1d3a5fe7b1ce604aaca5e5467149c3366b4240cfe4fbbe92feffd9f5f54ff87",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 202 defines voice communication capability as one-way or two-way voice through the fire alarm system. One-way speech already meets it, so no return link is needed. The warden phone, intercom and radio are return devices the definition does not require.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf": "93feb07960f9cecabc1fb308a435000930643c33f6d2f83fcfed84946bbe2c22"
+      }
+    },
+    "F80-EXT-012": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "A trainee works under the personal supervision of a holder of the same servicing certificate. General supervision and a fire guard do not meet this.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 901.6.3.1, p. 4",
+          "quote": "except that a person training for such certificate of fitness may service portable fire extinguishers under the personal supervision of a certificate of fitness holder"
+        },
+        {
+          "claim": "Annual servicing is done by an approved company and a technician meeting 901.6.3.1.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+          "edition": "NYC Fire Code, Local Law 47 of 2022, Chapter 9",
+          "locator": "FC 906.2.1.2, p. 33",
+          "quote": "by an approved portable fire extinguisher servicing company and a technician meeting the requirements of FC 901.6.3.1"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e560d2207703884dbe111af87e56aa53ecb62e9e8062d18aadc9b8e7e45faafa",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "FC 901.6.3.1 permits a person training for the servicing certificate to work under the personal supervision of a certificate holder. A and C use general supervision, under which the holder may be absent. B and C name a fire guard, who holds a different certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf": "7c29ce4814f07780c321b94464019f46d5872f8bfe59958d865d571fae2f0d35"
+      }
+    },
+    "F80-TMP-005": {
+      "author": "collector-fdnyf80",
+      "citations": [
+        {
+          "claim": "The ratio is one container per 50 people in each occupied area, with at least two in each sleeping and dining area.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 901-04(d)(2), p. 420",
+          "quote": "At least one (1) container shall be provided for each 50 persons in each occupied area of the emergency shelter, but not less than two (2) containers shall be provided in each sleeping area, dining area and other gathering place."
+        },
+        {
+          "claim": "The containers are for combustible waste.",
+          "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+          "edition": "3 RCNY, July 1, 2026 compilation",
+          "locator": "3 RCNY 901-04(d)(2), p. 420",
+          "quote": "The emergency shelter shall be provided with noncombustible combustible waste containers with tight fitting lids."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2+100/50",
+          "result": "Four",
+          "unit": "containers",
+          "target": "answer",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "100/50",
+          "result": "two",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "cd633b6c20760339da947fa9a697243f99d5be7c6c80e11793623d7a83294c46",
+        "reviewer": "reader-fdnyf80-1",
+        "reason": "3 RCNY 901-04(d)(2) requires one container per 50 people in each occupied area and at least two in each sleeping and dining area. Dining room: 20 people gives one, raised to two. Dormitory: 100/50=2. Total 4. Three skips the dining minimum, and five and six exceed the minimum needed. The stem states that the rule covers the shelter.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf": "57a4632e7968e94c61284793f0e0324bac1cb7ff08f2ffe9dde5a437394e2cd7"
+      }
+    }
+  }
+}

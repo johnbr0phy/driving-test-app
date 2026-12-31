@@ -1,0 +1,48 @@
+"""FE Other Disciplines. Four practice forms in sequence."""
+
+Q = [
+    # Form 1
+    ("What is the oxidation number of sulfur in SO₄²⁻ if each oxygen has oxidation number −2?",
+     "+6",
+     ["+4", "−4", "−6"],
+     "The four oxygens contribute −8. The sulfur contribution must bring the total to −2, so sulfur has oxidation number +6.",
+     "F029 OpenStax Chemistry 2e, 4.2"),
+    ("A dilute solution has hydronium concentration 2.5 × 10⁻⁴ mol/L. What is its approximate pH?",
+     "3.60",
+     ["4.40", "2.50", "10.40"],
+     "Take the negative base-ten logarithm of 0.00025. The result is 3.602. This is consistent with a value between 3 and 4 for this concentration.",
+     "F033 OpenStax Chemistry 2e, 14.2"),
+    # Form 2
+    ("For 2Al + 3Cl₂ → 2AlCl₃, how much product forms from 4.5 mol of chlorine with excess aluminum?",
+     "3.00 mol",
+     ["6.75 mol", "4.00 mol", "9.00 mol"],
+     "Three moles of chlorine molecules give two moles of aluminum chloride. Multiply 4.5 by the product-to-reactant ratio 2/3.",
+     "F030 OpenStax Chemistry 2e, 4.3"),
+    ("A buffer has pKa = 5.20 and four times as much conjugate base as acid. What is its approximate pH?",
+     "5.80",
+     ["4.60", "5.50", "3.81"],
+     "The base-to-acid ratio is 4. Add log₁₀(4), about 0.60, to 5.20 to get 5.80.",
+     "F034 OpenStax Chemistry 2e, 14.6"),
+    # Form 3
+    ("In Zn + Cu²⁺ → Zn²⁺ + Cu, which species acts as the oxidizing agent?",
+     "Cu²⁺",
+     ["Zn²⁺", "Zn", "Cu"],
+     "The copper ion accepts two electrons to become neutral copper. Its reduction allows zinc to lose electrons.",
+     "F031 OpenStax Chemistry 2e, 4.2"),
+    ("For the gas reaction 2X ⇌ Y, equilibrium concentrations are 0.40 M X and 0.12 M Y. What is Kc?",
+     "0.75",
+     ["0.30", "1.33", "2.50"],
+     "The product contributes 0.12 to the numerator. Square the reactant concentration because its coefficient is two, giving 0.12/0.16 = 0.75.",
+     "F035 OpenStax Chemistry 2e, 13.2"),
+    # Form 4
+    ("A buried steel pipe is bonded to a magnesium block in moist soil. What protects the pipe?",
+     "Magnesium loses electrons more readily",
+     ["Iron oxidizes at the bonded surface", "Magnesium seals pores in the steel", "Iron releases ions into the soil"],
+     "Magnesium acts as a sacrificial anode. Its oxidation supplies electrons, making the pipe the cathode of the pair.",
+     "F032 OpenStax Chemistry 2e, 17.6"),
+    ("A reversible reaction has K = 0.025. What is K for the reverse reaction at the same temperature?",
+     "40",
+     ["25", "400", "50"],
+     "Reversing the equation interchanges numerator and denominator in the equilibrium expression. Take 1/0.025 to get 40.",
+     "F036 OpenStax Chemistry 2e, 13.2"),
+]

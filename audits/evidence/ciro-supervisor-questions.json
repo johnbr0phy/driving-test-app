@@ -1,0 +1,2150 @@
+{
+  "bank": "data/ciro-supervisor-questions.json",
+  "sources": "tools/next100/casupe/sources.md",
+  "items": {
+    "CASUPE-REG-001": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Jurisdiction lasts six years from ceasing the role, not from discovery.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8107(1)(v)",
+          "quote": "A Regulated Person remains subject to Rule 8100 for six years following the date on which they cease to be"
+        },
+        {
+          "claim": "It covers a former employee of a dealer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8107(1)(v)",
+          "quote": "an employee, partner, Director, officer or any other representative designated in the Corporation requirements of a Dealer Member"
+        },
+        {
+          "claim": "Rule 8100 holds the investigation powers.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "8103(1)",
+          "quote": "In connection with an investigation, Enforcement Staff may, by written or electronic request, require a Regulated Person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c84e463a1cf811d5e3fc0d6110394aff37ceb265186789f63cc6425a64e1d1d8",
+        "reviewer": "reader-casupe-1b",
+        "reason": "8107(1)(v) keeps an employee of a dealer subject to Rule 8100 for six years 'following the date on which they cease to be' one, so the clock starts at departure (A). Seven years (B, D) matches the record retention period, not jurisdiction, and discovery (C, D) is not mentioned. No later approved notice touches Rule 8100.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-005": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The report is due within two business days.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3702(1)",
+          "quote": "An Approved Person must report to the Dealer Member any of the following matters within two business days"
+        },
+        {
+          "claim": "An oral complaint about another Approved Person alleging forgery is reportable.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3702(1)(iv)",
+          "quote": "if the Approved Person becomes aware of a client complaint, in writing or other form, about another Approved Person involving allegations of theft, fraud, misappropriation of funds, securities or other property, forgery"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c67b0e11f855052e7f599e695907c3dbca78e9af450274e7128bf6a23a026c5a",
+        "reviewer": "reader-casupe-2",
+        "reason": "3702(1)(iv) covers a complaint \"in writing or other form\" about another Approved Person alleging forgery, and 3702(1) allows two business days. Monday event, Tuesday day 1, Wednesday day 2. Tuesday is one day; Thursday and Friday are late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-REG-006": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The Approved Person reports their own suspected breach.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3702(1)(ii)",
+          "quote": "if the Approved Person has reason to believe that he or she has or may currently be contravening any Corporation requirements, securities laws, or any applicable laws"
+        },
+        {
+          "claim": "The designated person or department receives and records the reports.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3702(3)",
+          "quote": "A Dealer Member must designate an individual or department to receive, and maintain records of, the reports required by subsection 3702(1)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "811fecb1b9e2f07182dd395253db0d8163c6d6edafa5cd859d093c1e6057f108",
+        "reviewer": "reader-casupe-2",
+        "reason": "3702(1)(ii) puts the report on the Approved Person who has reason to believe she is contravening; 3702(3) has the designated individual or department receive and keep records. Risk is designated, so Noor and Risk. Eli and Audit have no such role. 3702(3) is untouched by the 2024 text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-007": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Service complaints are the exclusion from complaint reporting.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(i)",
+          "quote": "all client complaints, against the Dealer Member or any current or former Approved Person, except service complaints"
+        },
+        {
+          "claim": "The service issue must fall outside both domestic and foreign securities laws.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(i)",
+          "quote": "is one that is related to service issues and is not the subject of any domestic or foreign securities laws"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58b29e26e6ad17f4dfdfc94985464bfcc6fc6e69849d168ab50995331943c7a7",
+        "reviewer": "reader-casupe-2",
+        "reason": "3703(2)(i) excludes a service complaint only if it relates to service issues and is not the subject of any domestic or foreign securities laws. Coverage by either or both defeats the exclusion, so A, B and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-008": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Covers former Approved Persons, any jurisdiction, and matters during employment.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(iv)",
+          "quote": "current or former Approved Person is subject to one of the following in any jurisdiction inside or outside of Canada, while in the employ of the Dealer Member or concerning matters that occurred while in the employ of the Dealer Member"
+        },
+        {
+          "claim": "Denial of a licence is reportable.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(iv)(d)",
+          "quote": "denial of registration or license by any regulatory or self‐regulatory organization, professional licensing or registration body"
+        },
+        {
+          "claim": "The later resolution is reportable too.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(v)",
+          "quote": "the resolution of any matters set out in clause 3703(2)(iv)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa79be6d8e4877d379b9b5503f63f44f2e40d7e374216f8511d02d2c59d531af",
+        "reviewer": "reader-casupe-2",
+        "reason": "3703(2)(iv)(d) makes a licence denial by any professional licensing body reportable, inside or outside Canada, for a former Approved Person on matters during employment; 3703(2)(v) adds the resolution. A delays the report, B drops the denial, C adds a Canadian refusal condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-009": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The duty covers former Approved Persons for conduct while employed, inside or outside Canada.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)",
+          "quote": "A Dealer Member must conduct an internal investigation if it appears that the Dealer Member or a current or former Approved Person while employed by the Dealer Member engaged in any of the following types of activities in any jurisdiction inside or outside of Canada"
+        },
+        {
+          "claim": "Unauthorized trading is a listed activity.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)(ix)",
+          "quote": "(viii) misrepresentation, or (ix) unauthorized trading"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c52aee4234ae99146829ee169effcdf870aafd2ed4550c53eb22dda83e25c459",
+        "reviewer": "reader-casupe-2",
+        "reason": "3706(1) requires an internal investigation when it appears a current or former Approved Person, while employed, engaged in unauthorized trading in any jurisdiction. Nothing there needs a local order, a client complaint or a CIRO referral, so B, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-REG-010": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Apparent misrepresentation triggers an internal investigation.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)",
+          "quote": "A Dealer Member must conduct an internal investigation if it appears that the Dealer Member or a current or former Approved Person while employed by the Dealer Member engaged in"
+        },
+        {
+          "claim": "Misrepresentation is a listed activity.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(1)(viii)",
+          "quote": "(viii) misrepresentation, or (ix) unauthorized trading"
+        },
+        {
+          "claim": "An omission counts when it makes a statement misleading in the circumstances.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3706(2)(ii)",
+          "quote": "an omission to state a fact that is required to be stated or that is necessary to make a statement not misleading in light of the circumstances in which it was made"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ec4a07bca88a12c0e053c185dcb292c2a67212ac6788a877058a562d8122d46",
+        "reviewer": "reader-casupe-2",
+        "reason": "3706(1)(viii) triggers an investigation for apparent misrepresentation, defined in 3706(2)(ii) to include omitting a fact necessary to make a statement not misleading in the circumstances. Number of periods, holding size and product newness are not tests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-013": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Part E covers retail client complaints.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3721(1)",
+          "quote": "Part E of Rule 3700 applies to complaints submitted by a retail client or a person authorized to act on behalf of a retail client"
+        },
+        {
+          "claim": "Frequent, repetitive complaints that together indicate a serious problem trigger action.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3723(3)",
+          "quote": "when a Dealer Member detects frequent and repetitive complaints made with respect to the same or similar matters which may on a cumulative basis indicate a serious problem"
+        },
+        {
+          "claim": "The dealer reviews its procedures and sends recommendations to management.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3723(3)(i)-(ii)",
+          "quote": "review its internal procedures and practices, and (ii) ensure recommendations to remedy the problem are submitted to the appropriate management level"
+        },
+        {
+          "claim": "Institutional complaints carry the same duty, so losing 'retail' does not matter.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3715(3)",
+          "quote": "review its internal policies and procedures, and (ii) ensure recommendations to remedy the problem are submitted to the appropriate management level"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "21c934c4a511f0df4dfd461a0e25bb453d690177b04ff83378a03749e514d1a9",
+        "reviewer": "reader-casupe-3",
+        "reason": "IDPC 3723(3) applies when a dealer detects frequent and repetitive complaints on the same or similar matters that may cumulatively indicate a serious problem. The dealer must (i) review its internal procedures and practices and (ii) ensure recommendations to remedy the problem are submitted to the appropriate management level. The stem supplies the trigger and step (i), so A is step (ii). Written forgery complaints meet 3721(1)-(2), and 3715(3) gives the same duty for institutional clients. B: no complaint rule calls for a revised fee scale. C: Part E requires investigation, assessment and a response, not releases. D: rule 4467 has insured losses identified and the insurer notified, but that concerns identified losses, not a pattern of complaints, and does not mention referral to a broker. I checked the OSC CIRO rule review list (latest entry October 29, 2026, a proposal) and the approval bulletins from March 2023 on. 3721(1) matches the January 2024 derivatives text. 3715 and 3723 do not appear in it. The 2022 proposal to change Rule 3700 was withdrawn on March 27, 2025, and the October 29, 2026 complaint timeline change is only a proposal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-015": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "A recorded retail complaint alleging misconduct is covered.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3721(1)(i)",
+          "quote": "a recorded expression of dissatisfaction with a Dealer Member or employee alleging misconduct"
+        },
+        {
+          "claim": "The dealer's procedures must address the listed matters.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3723(2)",
+          "quote": "policies and procedures must specfically address: (i) procedures for a fair and thorough investigation of complaints"
+        },
+        {
+          "claim": "Serious misconduct goes to an appropriate Executive.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3723(2)(viii)",
+          "quote": "procedures to inform an appropriate Executive of any serious misconduct"
+        },
+        {
+          "claim": "An Executive holds office at the dealer, not the issuer.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1201(2), Executive",
+          "quote": "partner, Director or officer who is involved in the Dealer Member’s senior management"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a50818d630f616a85eb075de93261991e460b7078551b0c4f29309ec5c15cb7",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3723(2)(viii) requires procedures to inform an appropriate Executive of serious misconduct, and 1201(2) defines Executive as someone in the Dealer Member's senior management (C). A is at the issuer, B at a custodian and D at a transfer agent, none of which is the dealer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-016": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Documents on matters reported under 3703 are kept seven years from resolution and given to CIRO on request.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3785(1)",
+          "quote": "copies of all documents associated with matters reported to the Corporation under section 3703 for a minimum of seven years from the date of resolution of the matter"
+        },
+        {
+          "claim": "Client complaints are reported under 3703.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3703(2)(i)",
+          "quote": "all client complaints, against the Dealer Member or any current or former Approved Person, except service complaints"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2027+7",
+          "result": "2034",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "b289e7daf385b48d575770995113fe1c3b23af00c8500cbb93b10e74f9fd3c0d",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3785(1) requires documents on matters reported under 3703 for at least seven years from resolution. July 2027 plus seven years is July 2034 (D). A counts from the May report, B is six years from resolution, C is six years from the report.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-REG-019": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Acting as a client's executor is normally barred.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3115(2)(v)(a)",
+          "quote": "Acting as a Power of Attorney, trustee, executor, or otherwise having full or partial control or authority over the financial affairs of a client, unless"
+        },
+        {
+          "claim": "The exception needs a tax-law Related Person and the firm's procedures.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3115(2)(v)(a)(I)",
+          "quote": "the client is a Related Person as defined by the Income Tax Act (Canada) and the existence of such control is addressed in accordance with the Dealer Member’s policies and procedures"
+        },
+        {
+          "claim": "It also needs disclosure and prior written approval.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3115(2)(v)(a)(II)",
+          "quote": "is disclosed to and approved in writing by the Dealer Member, prior to entering into the arrangement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c71c6e982a3c4174da488abceafaee61daf5813081c1a841ce957f64e3c88f53",
+        "reviewer": "reader-casupe-2",
+        "reason": "3115(2)(v)(a) bars acting as a client's executor unless the client is a tax-law Related Person handled under firm procedures and, for an Investment Representative, the arrangement is disclosed to and approved in writing by the dealer before it is entered. Oral (A, D) and later (B, D) approval fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ORG-001": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The dealer obtains and records acknowledgements of reading and understanding.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3904(3)(ii)",
+          "quote": "obtain and record acknowledgements from all sales and supervisory employees and Approved Persons that they have read and understood the policies and procedures relevant to their respective roles and responsibilities"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "77f7ae4c01499c2ca1b4c26a5e28a79fefb7232a139164ae98ea7e116f04673e",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3904(3)(ii) requires recorded acknowledgements that sales and supervisory staff 'have read and understood' the relevant policies (A). Receipt (B), attendance (C) and access (D) show delivery or training, not understanding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ORG-002": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Procedures are updated within a reasonable time of a law change.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3904(2)(iv)",
+          "quote": "within a reasonable time after changes in Corporation requirements, or securities laws are made"
+        },
+        {
+          "claim": "Changes are communicated promptly.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3904(3)(vi)",
+          "quote": "promptly communicate changes in its policies and procedures to all relevant employees and Approved Persons"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "300e04f17919cd9f7919b6b3d158108d93a616f21a87500815108d43e43d6ef4",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3904(2)(iv) gives 'a reasonable time' to amend procedures after a law change and 3904(3)(vi) requires changes to be communicated 'promptly' (B). A and D put updates on an annual cycle; C and D put communication on one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ORG-003": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The document sets out structure and reporting relationships.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3916(1)(i)",
+          "quote": "a copy of a current governance document that sets out the organizational structure and reporting relationships required under Rule 3900"
+        },
+        {
+          "claim": "Material changes to them require notice.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3916(1)(ii)",
+          "quote": "notice of any material changes to the organizational structure and reporting relationships set out in the governance document"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09d1e92148f5188a7ee81406641e8f15d103d3c51ca72189790e9e2ae78713c0",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3916(1)(ii) requires notice of material changes to structure and reporting relationships. Sales reporting to Finance is a new reporting line (C). Meeting frequency (A), report frequency (B) and a form (D) leave the structure and reporting lines as they were.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ORG-005": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Product due diligence applies generally.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3301(1)",
+          "quote": "A Dealer Member must not make securities or derivatives available to clients unless the Dealer Member has taken reasonable steps to"
+        },
+        {
+          "claim": "The exemption follows the account for which the dealer is carrying broker.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3303(1)",
+          "quote": "Section 3301 does not apply in respect to an account maintained at a Dealer Member who is a carrying broker for that account"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05a4bee3cf3550dbf6fd290f037d8a147d5215987c0aff0e4636accc1864f0cf",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3303(1), restated in 24-0014, lifts section 3301 only for an account at a dealer that 'is a carrying broker for that account'. That is the accounts carried for Birch (A). Larch's own advisory accounts (B, C) and a shared branch (D) do not meet that test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-ORG-015": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Tasks may be delegated unless prohibited.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1103(1)",
+          "quote": "that individual may delegate the tasks or activities involved in performing the function unless the Corporation requirements specifically prohibit such delegation"
+        },
+        {
+          "claim": "Registration, training or experience qualifies a delegate.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3907(3)",
+          "quote": "A delegate must be qualified to perform the assigned tasks by virtue of registration, training or experience"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5aed43428e513c8e6cbc70da34a1a9a36e59af9e81e0156b294f125f179ef50",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3907(3) requires a delegate to be qualified 'by virtue of registration, training or experience', so experience can qualify someone without registration (C). Seniority (A), a shared reporting line (B) and contract length (D) are none of the three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ORG-016": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The Supervisor keeps responsibility.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3907(1)",
+          "quote": "A Supervisor may delegate supervisory tasks and procedures, but not the responsibility for their performance"
+        },
+        {
+          "claim": "The dealer records the terms and the Supervisor's follow-up and review.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3907(5)",
+          "quote": "The Dealer Member must maintain a record of the terms of the delegation, as well as the Supervisor’s follow up and review of the delegated tasks"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18a0820bf81611e2ac8633259712456220e282922d3b275535b6d3fc7503633f",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3907(5) requires a record of the delegation terms and of the Supervisor's follow-up and review (D). The stem already covers the terms. Salary (A), staffing (B) and client approval (C) appear nowhere in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-OPS-005": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Notice of an investigation by CIRO or another securities regulator is the trigger.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2304(7)(vii)(a)(I)",
+          "quote": "the Corporation or another securities regulatory authority has advised the Dealer Member that it has started an investigation relating to allegations of misconduct by the agent"
+        },
+        {
+          "claim": "The dealer may take over at once without notice.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2304(7)(vii)(a)",
+          "quote": "the Dealer Member may immediately and without notice to the agent, assume responsibility for the client to the exclusion of the agent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf4006437c477281b8d9425333e9cd0b20e9ae8968503d2318b1486922fe4b44",
+        "reviewer": "reader-casupe-2",
+        "reason": "2304(7)(vii)(a)(I): once a securities regulator advises of an investigation into alleged misconduct, the dealer may \"immediately and without notice to the agent\" assume responsibility. Notice, charges or a finding are not preconditions. The January 2024 amendments changed other parts of 2304(7), not (vii).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-OPS-006": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The agent may not deal or communicate with the client.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2304(7)(vii)(b)",
+          "quote": "The agent may not have any dealings or communications with the client as long as the Dealer Member has assumed this responsibility"
+        },
+        {
+          "claim": "The dealer may appoint another qualified person.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2304(7)(vii)(c)",
+          "quote": "The Dealer Member may designate another qualified person to provide services to the client"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "82ead8ec83f6f26daf6ee8f2ca11063c2416e9777422ba28953838d57171bdca",
+        "reviewer": "reader-casupe-2",
+        "reason": "2304(7)(vii)(b) bars the agent from any dealings or communications while the dealer has responsibility, and (c) lets the dealer designate another qualified person. A allows calls; C and D keep the agent serving.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-OPS-015": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Service and administrative fees are covered.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3504(1)(ii)-(iii)",
+          "quote": "(ii) service fees, (iii) administrative fees, and (iv) other account charges"
+        },
+        {
+          "claim": "An increase needs 60 days' notice.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3504(2)",
+          "quote": "may not charge a higher fee unless it has given 60 days’ notice of this change to its clients"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30+30",
+          "result": "60",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "06f798cf2c254733ff0166fe3e95ab10d1ee9a65117b1698d62c2ac4a4f55462",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3504(2) needs 60 days' notice before a higher service or administrative fee. Counting from 1 March, day 30 is 31 March and day 60 is 30 April (C). 31 March gives 30 days, 29 April gives 59 and 1 May is one day later than necessary.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-OPS-016": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Institutional accounts are outside both requirements.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3504(3)",
+          "quote": "The requirements set out in subsections 3504(1) and (2) do not apply to accounts of institutional clients"
+        },
+        {
+          "claim": "Account interest is outside the disclosure requirements.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3504(4)",
+          "quote": "The disclosure requirements set out in subsections 3504(1) and (2) do not apply to interest charged by a Dealer Member in respect of an account"
+        },
+        {
+          "claim": "Retail service fees stay inside.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3504(1)(ii)",
+          "quote": "(ii) service fees, (iii) administrative fees, and (iv) other account charges"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cf4638fad9f4861f008c6482fee86f2fe249211ec8d044a96055692cfcbfef2",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3504(3) takes institutional accounts out of both requirements and 3504(4) takes out interest charged on an account, so D is the only pair fully outside. A, B and C each include a retail service or account charge covered by 3504(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-OPS-018": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Fee-based accounts need their own supervision procedures.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3945(3)",
+          "quote": "specifically address supervising retail client accounts where a commission is not charged for trades placed by or for a client, such as fee based accounts"
+        },
+        {
+          "claim": "Selection criteria must be other than commission levels.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3945(3)(ii)",
+          "quote": "use criteria other than commission levels"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f38f510f69ef0c334c03a749f46dd8821696918b06c7c73898a901acaf6db25c",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3945(3)(ii) requires fee-based accounts to be selected by 'criteria other than commission levels', and trading volume is one such criterion (B). A uses commissions, C converts the fee to a trade charge, and D does not address account activity as 3945(3)(i) requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-002": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The application is due by the following business day.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3214(1)",
+          "quote": "the complete account application must be received no later than the following business day"
+        },
+        {
+          "claim": "Weekends and local statutory holidays are not business days.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "1201(2), business day",
+          "quote": "A day other than Saturday, Sunday and any statutory holiday in the relevant District"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c6da3dfe117c5a01c522909872d146fc3c8638fcc4393933e364bc9387da2b0",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3214(1) requires the complete application no later than the following business day, and 1201(2) excludes weekends and local statutory holidays. After Friday that skips Saturday, Sunday and Monday to Tuesday (B). Monday is a holiday; Wednesday and Friday are late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-003": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "No approval until all client account records are collected.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3214(2)",
+          "quote": "The designated Supervisor must not approve a new account unless all client account records have been collected"
+        },
+        {
+          "claim": "Client account records include required agreements.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3210(1)",
+          "quote": "Any information, disclosure statement or agreement the Dealer Member is required to provide to or obtain from the client"
+        },
+        {
+          "claim": "The dealer tracks and follows up missing documents.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3213(2)(ii)",
+          "quote": "have a system for recording pending account documentation and following up where it is not received within a reasonable time"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c804017bf7a7f08a03124084ec8934ddb1b1d4ae44031d8662be284783413241",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3214(2) bars approval 'unless all client account records have been collected', and 3210(1) includes required agreements in those records (C). 25 business days (A) only triggers action under 3213(2)(iii). A phone call (B) or logged reminders (D) do not supply the agreement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-004": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The default trigger is 25 business days from opening.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3213(2)(iii)",
+          "quote": "take specific action to obtain required documents that have not been received within 25 business days of opening the account, unless a shorter period is prescribed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "335a9b5cee8970b6918c957e082afb8b316b882b2f02d2e7c066163af5e5db0b",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3213(2)(iii) requires specific action on documents not received within 25 business days of opening, unless a shorter period is prescribed, which 'by default' reflects (D). 15, 20 and 30 are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-007": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "A copy may be used for 36 months from approval.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3215(3)",
+          "quote": "if the client’s account application was approved within the past 36 months, the Dealer Member may use a copy of a client’s current account application to record any changes"
+        },
+        {
+          "claim": "The representative and their Supervisor initial the changes.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3215(3)",
+          "quote": "must have the Registered Representative, Portfolio Manager or Associate Portfolio Manager and their Supervisor initial any changes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f4d56e38310f5f757d46a9a409b039d81be38010321babac4d9d90bd118e07a",
+        "reviewer": "reader-casupe-2",
+        "reason": "3215(3) allows initialled changes on a copy if the application was approved within the past 36 months. The 12-month limit in 3215(4) is only for managed or discretionary accounts and the stem says advisory. 24 and 48 months appear nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-008": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Managed account applications have a 12-month limit.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3215(4)",
+          "quote": "If the client’s managed account or discretionary account application was approved within the past 12 months, the Dealer Member may use a copy"
+        },
+        {
+          "claim": "Both people initial changes.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3215(4)",
+          "quote": "must have the Portfolio Manager or Associate Portfolio Manager and their Supervisor initial any changes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63ddc6db5a8f694cbdb87e4bcc1cc021f24cb64b79bf019760276bae918f702c",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3215(4) limits managed account copies to approvals within the past 12 months. Eight months qualifies and 15 does not, so only the newer copy (D). A picks the expired file, B ignores the limit and C rejects a valid file.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-011": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The assessment comes before opening and puts the client first.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3211(1)",
+          "quote": "Before a Dealer Member opens an account for a person, the Dealer Member must determine, on a reasonable basis and putting the person’s interest first, that"
+        },
+        {
+          "claim": "Product scope must also be appropriate.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3211(1)(ii)",
+          "quote": "the scope of products, services and account relationships which the person would have access to within the account are appropriate for the person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "534900a638277e41d0d1c52d2219c810e41792ccd9167656a210498cbf390c24",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3211(1)(ii) requires the dealer to decide that the products and services available in the account are appropriate 'before' it opens the account (C). First order (A), first review (B) and first settlement (D) all come after opening. The exemptions for execution-only and direct access accounts do not cover an advisory account.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-012": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The assessment applies by default.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3211(1)",
+          "quote": "Before a Dealer Member opens an account for a person, the Dealer Member must determine"
+        },
+        {
+          "claim": "The exemption is for an account held by a bank.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3211(3)(ii)",
+          "quote": "an account held by a Dealer Member, regulated entity, exempt market dealer, portfolio manager, bank, trust company or insurance company"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "684cf727f43a17caa971ba3a5f0ef940a9624a18a0db4b0bfbd94b80ee48170d",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3211(3)(ii) exempts 'an account held by' a bank. The lender holds one account and is exempt (D). The furniture maker is an ordinary company, so A and B fail, and C ignores the bank's exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-019": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The agreement must define both sides' obligations.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3252(1)",
+          "quote": "derivatives trading agreement must define the rights and obligations of the Dealer Member and the client"
+        },
+        {
+          "claim": "Dealing with errors and omissions is listed among the dealer's obligations.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3252(1)(v)(c)",
+          "quote": "address situations when errors and omissions occur"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9320c42b7bb9fe008fb12b2a5635b9062ed81d3c13515439f54218dc6c7ef79a",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3252(1)(v)(c) in the 24-0014 clean text lists addressing situations when errors and omissions occur among 'the Dealer Member's obligation to' (C). The client's own list in (viii) covers compliance, margin, commission and interest, not errors, so B fails. The clearing agency (A) and issuer (D) are not given the duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-APR-026": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The client receives the fair allocation policy.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3277(1)(vi)",
+          "quote": "the Dealer Member must provide the client with a copy of its policy ensuring fair allocation of investment opportunities"
+        },
+        {
+          "claim": "Allocation must be fair among managed accounts, with no limit to new issues.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3280(4)",
+          "quote": "A Dealer Member must fairly allocate investment opportunities among its managed accounts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e39a1e19f2dde5a69216ff21b24c9ab79e9e436f94e9d11794e5dd1fbde41049",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3277(1)(vi) requires giving the client the policy 'ensuring fair allocation of investment opportunities' (B). The clause has no new-issue limit, and neither does 3280(4). Bond pricing (A), dealer selection (C) and trading costs (D) are not policies the section requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APR-030": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Prior written client consent is needed, and the bar is on knowingly allowing it.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3280(2)",
+          "quote": "must not, without the prior written consent of the client, knowingly allow a managed account to"
+        },
+        {
+          "claim": "It covers an issuer whose director manages the account, unless disclosed to the client.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3280(2)(ii)",
+          "quote": "is an officer or director of the issuer, unless the position with the issuer is disclosed to the client"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a27d6b54f9ce2e11ea2f593ac1f3feda4202c69f743222228b26069704d28782",
+        "reviewer": "reader-casupe-2",
+        "reason": "3280(2)(ii): without prior written client consent the dealer must not knowingly let a managed account invest in an issuer whose director manages the account, unless the position is disclosed to the client. The stem states knowledge and non-disclosure. Issuer clearance, verbal consent and board approval do not satisfy it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-017": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The client authorizes the hold in writing.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(1)(i)",
+          "quote": "obtain written authorization from the client to “hold mail”"
+        },
+        {
+          "claim": "The limit is six months in any 12.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(1)(ii)",
+          "quote": "may remain in force for no longer than six months, in any 12 month period"
+        },
+        {
+          "claim": "A Supervisor controls and reviews it.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(1)(iii)",
+          "quote": "a rule requiring the control and regular review of “hold mail” accounts by a Supervisor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6-2",
+          "result": "Four",
+          "unit": "months",
+          "target": "answer",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "8fde73fc2c0ff6b54527e70efdf4ad0de6d5f977ac0ad93888330b2e7c92bc6f",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3219(1)(ii) caps a mail hold at six months in any 12-month period. Six minus two leaves four (A). B restarts the limit, C totals five months and D uses the 12-month window as the limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-018": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The longer period must be permitted by procedures.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(2)(i)",
+          "quote": "it is permitted by the Dealer Member’s policies and procedures"
+        },
+        {
+          "claim": "Procedures must address close supervision.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(2)(ii)",
+          "quote": "the Dealer Member has policies and procedures that specifically address the close supervision of such accounts"
+        },
+        {
+          "claim": "The appropriate Supervisor pre-approves.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3219(2)(iii)",
+          "quote": "the appropriate Supervisor pre‐approves the extended period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "812b4d4d16948e34e5b019a80a7f2817e2ee09df60f18010def98898cc4244bc",
+        "reviewer": "reader-casupe-2",
+        "reason": "3219(1)(ii) caps a hold at six months in any 12; 3219(2) allows longer if procedures permit it, procedures address close supervision, and the appropriate Supervisor pre-approves. The stem supplies the first two. A is later, C is the wrong person, D is confirmation and not prior approval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-021": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Reviews must detect delivery exposure on forwards held into the delivery month.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3963(1)(xi)",
+          "quote": "exposures to delivery obligations through the holding of futures contracts, forward contracts and similar derivatives into the delivery month"
+        },
+        {
+          "claim": "Accounts are selected by criteria that can detect improper trading.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3963(2)",
+          "quote": "Accounts must be selected for review using criteria that provides reasonable assurance of detecting improper trading activity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42e328d1a4ea72c6006e376290e9485e94f0ba7db5c13c7e5cc3ba6e2f9ebccf",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3963(1)(xi) in the 24-0014 clean text requires review for exposure to delivery obligations from holding forwards into the delivery month (A). Rolling cost (B), price differences (C) and storage charges (D) are not listed items.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-022": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Uncovered option positions are a separate review item.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3963(1)(x)",
+          "quote": "exposures arising out of uncovered option positions"
+        },
+        {
+          "claim": "Margin and credit checks are listed separately.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3963(1)(ii)-(iii)",
+          "quote": "transacting while the account is under-margined, (iii) transacting beyond margin or credit limits"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83531072a99ecbc4aa46baeee230283b092fa1e6c698121994a68e6ca6d1170e",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3963(1)(x) lists exposure from uncovered option positions separately from the margin and credit items in (ii) and (iii), so passing those checks does not remove it (B). The stem gives no sign of heavy trading (A), a short sale of the shares (C) or a restricted security (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-ACT-027": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Each managed account is reviewed quarterly.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3973(1)",
+          "quote": "must review each managed account quarterly to provide reasonable assurance that"
+        },
+        {
+          "claim": "The review covers objectives and CIRO requirements.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3973(1)(i)-(ii)",
+          "quote": "the client’s investment objectives are being pursued, and (ii) the handling of each of the managed accounts complies with Corporation requirements"
+        },
+        {
+          "claim": "Aggregate review is only for centrally made decisions.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3973(2)",
+          "quote": "If the investment decisions for a managed account are made centrally and apply to a number of managed accounts, the quarterly review may be done at an aggregate level"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fc582fc1daf3593d1d75700572e2f2cf7e128aa449e464ece8e2ec273cc1c45",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3973(1) requires the designated Supervisor to review 'each managed account quarterly', and the aggregate route in (2) needs centrally made decisions, which the stem excludes (C). Monthly (A) applies to discretionary accounts under 3970(1). Annual and semi-annual are too infrequent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-028": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Aggregate review needs centrally made decisions across accounts.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3973(2)",
+          "quote": "If the investment decisions for a managed account are made centrally and apply to a number of managed accounts, the quarterly review may be done at an aggregate level"
+        },
+        {
+          "claim": "Only these minor variations are allowed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3973(2)",
+          "quote": "subject to minor variations to allow for client directed investment restrictions and the timing of client cash flows into the managed account"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7278ad8c6125c77b034e94c433feb5aad3c041e523ae515a4137db15dce51aeb",
+        "reviewer": "reader-casupe-2",
+        "reason": "3973(2) allows the quarterly review at an aggregate level when decisions are made centrally across accounts, subject to minor variations for client restrictions and cash-flow timing. Sampling, deposits only and rotation would leave accounts unreviewed in the quarter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-029": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The outside manager needs discretionary authority and must be past close supervision.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3971(4)(i)",
+          "quote": "a Portfolio Manager at the Dealer Member or another Dealer Member who is authorized to provide discretionary management to managed accounts and who is not in the period of close supervision"
+        },
+        {
+          "claim": "Associates exercising discretion need direct supervision.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3971(3)",
+          "quote": "the direct supervision of any Associate Portfolio Manager that provides discretionary management to managed accounts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14cb9ce3bc211c049dc99ff65f204d903a02e7dc5cae22311d1d28c77b0de25f",
+        "reviewer": "reader-casupe-2",
+        "reason": "3971(4)(i) requires a Portfolio Manager, at this or another Dealer Member, authorized for discretionary management and not in the period of close supervision. Authority is given, so only the end of close supervision is missing. B is the reverse; C and D are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-ACT-030": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "A contracted registered adviser may supervise.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3971(4)(ii)",
+          "quote": "a person registered as an advisor under securities laws who has entered into a contract with the Dealer Member to provide the supervision"
+        },
+        {
+          "claim": "A Portfolio Manager at the dealer must still approve advice first.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3971(3)",
+          "quote": "unless the advice has been approved by a Portfolio Manager at the Dealer Member prior to the Associate Portfolio Manager providing the advice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96281dacc782b169cc0521e9993960febe7c19ee2b2117fd6bb28865d11bfa4b",
+        "reviewer": "reader-casupe-2",
+        "reason": "3971(4)(ii) lets a contracted registered adviser supervise, but 3971(3) still bars advice unless approved beforehand by a Portfolio Manager at the Dealer Member. The adviser, another firm's manager and an analyst do not meet (3).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-001": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "CIRO must approve the client type first.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2553(3)(i) (2553(2)(i) in this copy)",
+          "quote": "seek the Corporation’s prior approval on whether the Registered Representative, Investment Representative, Portfolio Manager or Associate Portfolio Manager will deal with either retail clients or institutional clients"
+        },
+        {
+          "claim": "Institutional approval covers institutional orders only.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2553(3)(iii)(b) (2553(2)(iii)(b) in this copy)",
+          "quote": "institutional clients, may take orders from institutional clients only"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd24f705b129ff7b28d1dc7fa93952eaddd6142bf52c128f0e346c967c13778b",
+        "reviewer": "reader-casupe-1b",
+        "reason": "2553(3)(i) requires CIRO's prior approval of the client type and (iii)(b) limits an institutional Investment Representative to institutional orders, so retail approval is what is missing (A). A Supervisor (B) or client (D) cannot grant it, and the order is for bonds, so more products (C) would not help.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-002": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Index-linked deposits are excluded even if only part of the return is linked.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2553(3)(iv)(a) (2553(2)(iv)(a) in this copy)",
+          "quote": "except those for which all or part of the interest or return is indexed to the performance of another financial instrument or index"
+        },
+        {
+          "claim": "The category covers mutual funds, government debt and deposits.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2553(3)(iv)(a) (2553(2)(iv)(a) in this copy)",
+          "quote": "only mutual funds, government or government-guaranteed debt instruments, and deposit instruments issued by a federally regulated bank"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78cb3774494d3560ba46db90abf5a5778e20b6cc4abfe0232ca8e409c398a06c",
+        "reviewer": "reader-casupe-1b",
+        "reason": "2553(3)(iv)(a) excludes deposits where 'all or part' of the return is indexed to another instrument or index, so a stock index bonus takes the deposit out (B). A renewal bonus (A), scheduled rate steps (C) and a fixed rate in another currency (D) are not indexed. The 2025 proficiency text changes (b) and (c) but not (a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-APV-003": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Close supervision lasts six months from approval.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3947(1)",
+          "quote": "dealing with retail clients for six months after approval, as set out in the Registered Representative / Investment Representative Monthly Supervision Report"
+        },
+        {
+          "claim": "Six months of prior approval removes the requirement.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved June 27, 2024, effective September 28, 2024 (CIRO Bulletin 24-0199, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3947(2)(i)",
+          "quote": "the Registered Representative was previously approved, for six months or more, to advise on trades for retail clients for a securities firm that is a member of a SRO"
+        },
+        {
+          "claim": "Every monthly report is completed and kept.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; cited clause unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3947(3)",
+          "quote": "A Dealer Member must complete and keep a copy of every Registered Representative / Investment Representative Monthly Supervision Report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98c06ee6e8522ed576e1cd46b718601c30f2f67609e8bdfbebb9e1cb2be75eed",
+        "reviewer": "reader-casupe-3",
+        "reason": "IDPC 3947(1) requires close supervision of Registered Representatives dealing with retail clients for six months after approval, and 3947(3) requires the dealer to complete and keep a copy of every Monthly Supervision Report for the Corporation's inspection. The stem's 'no prior approval' removes the 3947(2)(i) exception. That makes C complete. A and D have the wrong period. B and D replace every monthly report with one final report, contrary to 3947(3). I checked the OSC CIRO rule review list (latest entry October 29, 2026, a proposal) and the approval bulletins from March 2023 on. The June 2024 clarifying text amends only 3947(2), with elisions around it, and takes effect September 28, 2024. The April 2025 proficiency table says the post-approval supervision requirement 'continues to apply. Remains in 3947', so the edition lines hold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a",
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf": "ef3edfeb07109f5aa6f5854c6af919915c74cfd40db618a745fcc107acaa70bd"
+      }
+    },
+    "CASUPE-APV-004": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "A Registered Representative needs prior approval to advise.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved June 27, 2024, effective September 28, 2024 (CIRO Bulletin 24-0199, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3947(2)(i)",
+          "quote": "the Registered Representative was previously approved, for six months or more, to advise on trades for retail clients for a securities firm that is a member of a SRO"
+        },
+        {
+          "claim": "For an Investment Representative, approval to trade is enough, at an SRO member firm.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved June 27, 2024, effective September 28, 2024 (CIRO Bulletin 24-0199, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3947(2)(ii)",
+          "quote": "the Investment Representative was previously approved for six months or more to advise on trades or to trade for retail clients for a securities firm that is a member of a SRO"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30352c4f573f36b4b113a5e7491e7fe852c03fc6f8e6cc7d4bdd3bdc872a4fea",
+        "reviewer": "reader-casupe-2",
+        "reason": "3947(2)(ii) exempts an Investment Representative with six months of prior approval to advise or to trade for retail clients at an SRO member; 3947(2)(i) needs prior approval to advise for a Registered Representative. Eight months of trade-only approval meets only the first.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-Registration-and-proficiency-clarifying-amendments-Appendix-A-Clarifying-Amendments--Clean-June-27-2024.pdf": "ef3edfeb07109f5aa6f5854c6af919915c74cfd40db618a745fcc107acaa70bd"
+      }
+    },
+    "CASUPE-APV-005": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The assigned Portfolio Manager is primarily responsible.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3406(1)",
+          "quote": "is primarily the responsibility of the Registered Representative, Portfolio Manager or Associate Portfolio Manager assigned to the client account"
+        },
+        {
+          "claim": "That responsibility cannot be delegated.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3406(2)",
+          "quote": "must not delegate their responsibility for suitability assessment obligations to any other person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d33855430c7da98df903c7dbd476ed70a3da6af7312d6ec92e3e476b2390084",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3406(1) places suitability primarily on the Portfolio Manager assigned to the account and 3406(2) bars delegating it (A). The review team leader (B), branch Supervisor (C) and Chief Compliance Officer (D) are not the assigned person.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-006": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The determination comes before accepting an order.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3403(1)(i)",
+          "quote": "a suitability determination must be made for an institutional client: (i) before any order is accepted from the client"
+        },
+        {
+          "claim": "The dealer supervises representatives' compliance.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3951(1)",
+          "quote": "to confirm their compliance with their responsibilities relating to the suitability determination to institutional clients under section 3403"
+        },
+        {
+          "claim": "Exemptions in 3404 are the limit the stem excludes.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3403(1)",
+          "quote": "Subject to the applicable exemptions and exceptions set out in section 3404"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b131ef3d15123edf132211e38c661b67178e76440da9a303f79d6f107674590d",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3403(1)(i) requires the institutional determination 'before any order is accepted', and the stem excludes the 3404 exemptions (B). After acceptance (A), execution (C) and settlement (D) are all too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6",
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-008": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The Supervisor decides whether the representative should keep trading the account, based on its performance.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3970(2)",
+          "quote": "should continue to do so, based on the designated Supervisor’s assessment of the discretionary account’s financial performance"
+        },
+        {
+          "claim": "The Supervisor may not delegate the review.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3970(3)",
+          "quote": "must not delegate the performance of the reviews required in subsections 3970(1) and 3970(2) to any other person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5a5335efcb2a35902fee1149642e0eaf61951e9219e1a552831f4abeff80d61",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3970(2) has the designated Supervisor decide, from the account's financial performance, whether the Registered Representative should continue trading it (D). Account opening (A), personal limits (B) and fee splits (C) are not part of that review.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-009": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Training is due within 90 days of approval and fits client and product type.",
+          "url": "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf",
+          "edition": "IDPC Rules, final amended text approved April 17, 2025, effective January 1, 2026 (Appendix 1); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2604(1)(i)",
+          "quote": "within 90 days after approval considering the type of client and product the Approved Person will be dealing with"
+        },
+        {
+          "claim": "CIRO must be notified within the same 90 days.",
+          "url": "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf",
+          "edition": "IDPC Rules, final amended text approved April 17, 2025, effective January 1, 2026 (Appendix 1); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2604(1)(i)(a)",
+          "quote": "The Dealer Member must notify the Corporation of completion of the training within 90 days after approval"
+        },
+        {
+          "claim": "Mutual-fund-only Investment Representatives have 18 months instead.",
+          "url": "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf",
+          "edition": "IDPC Rules, final amended text approved April 17, 2025, effective January 1, 2026 (Appendix 1); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2605(2)(iii)",
+          "quote": "Complete the training requirement in clause 2604(1)(i) within 18 months after initial approval date, notwithstanding the timeline set out in clause 2604(1)(i)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90-50",
+          "result": "40",
+          "unit": "days",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "7a2949d4d5bebb7576b26a697730b7d2fb617da45e84b0a23c9f872d5f337c3f",
+        "reviewer": "reader-casupe-2",
+        "reason": "2604(1)(i) and (i)(a), final text effective January 1, 2026: training and notice to CIRO are both due within 90 days after approval. 90 - 50 = 40. The 18-month period in 2605(2) is for mutual-fund-only representatives and the stem says general securities. 30, 90 and 10 do not follow.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf": "2b5b2358401a65fb87350aa375cf8f0a6779efd23155d04c40125aa9acd92442"
+      }
+    },
+    "CASUPE-APV-010": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Conduct training is due within 30 days of approval.",
+          "url": "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf",
+          "edition": "IDPC Rules, final amended text approved April 17, 2025, effective January 1, 2026 (Appendix 1); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2604(2)(i)",
+          "quote": "Each Approved Person must complete the conduct training prescribed by the Corporation within 30 days after approval"
+        },
+        {
+          "claim": "Notice is due within the same 30 days.",
+          "url": "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf",
+          "edition": "IDPC Rules, final amended text approved April 17, 2025, effective January 1, 2026 (Appendix 1); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "2604(2)(i)(a)",
+          "quote": "The Dealer Member must notify the Corporation of completion of the training within 30 days after approval"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30-12",
+          "result": "18",
+          "unit": "days",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "a00550f7a96af7e867632894bde9fd9cf492e305edd07bcf002244274c23e4e6",
+        "reviewer": "reader-casupe-1b",
+        "reason": "2604(2)(i) and (i)(a) require conduct training and notice to CIRO within 30 days after approval. 30 minus 12 is 18 (B). A restarts the period, C uses the 90-day training rule and D repeats the days used.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.asc.ca/-/media/ASC-Documents-part-1/Rule-Review/2025/04/Proficiency-Model-for-Approved-Persons-04-17-2025.pdf": "2b5b2358401a65fb87350aa375cf8f0a6779efd23155d04c40125aa9acd92442"
+      }
+    },
+    "CASUPE-APV-015": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The duty arises on first becoming aware of the borrowing plan.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(1)",
+          "quote": "when first becoming aware of a retail client’s intention to purchase securities using borrowed money, a Dealer Member must"
+        },
+        {
+          "claim": "Positive acknowledgement of receipt is needed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(1)(ii)",
+          "quote": "obtain the retail client’s positive acknowledgement that they are in receipt of the disclosure statement"
+        },
+        {
+          "claim": "The exception lasts six months.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(2)",
+          "quote": "leverage risk disclosure statement in accordance with subsection 3217(1) within the last six months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2db9186efc14739734722f68e93da35333560948c9d661c2a4351bb75c142368",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3217(1) applies 'when first becoming aware' that a retail client intends to borrow to buy securities (C), and 3217(2) excuses only disclosure within the last six months, so eight months is too old. Loan approval (A), funding (B) and order acceptance (D) come after that point. The rule does not depend on who lends.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-APV-016": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "The duty comes before the first leveraged recommendation to a retail client.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(1)",
+          "quote": "prior to making an initial recommendation to a retail client to purchase securities using borrowed money"
+        },
+        {
+          "claim": "Positive acknowledgement is needed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(1)(ii)",
+          "quote": "obtain the retail client’s positive acknowledgement that they are in receipt of the disclosure statement"
+        },
+        {
+          "claim": "The exception lasts six months.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3217(2)",
+          "quote": "leverage risk disclosure statement in accordance with subsection 3217(1) within the last six months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d79f13b58c4e911da3a6665d82714c06d3f0f2d9b9c06b32444bc508e60325c0",
+        "reviewer": "reader-casupe-2",
+        "reason": "3217(1) requires the statement and positive acknowledgement before an initial leveraged recommendation to a retail client; 3217(2) excuses only the last six months, so seven months is too old. Acceptance, loan advance and order all come after the recommendation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-COM-001": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Market letters need approval before use.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3602(3)(ii)",
+          "quote": "A Dealer Member must ensure that the following items are approved by a designated Supervisor before use or publication"
+        },
+        {
+          "claim": "Market letters are on that list.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3602(3)(ii)",
+          "quote": "(ii) market letters, (iii) telemarketing scripts"
+        },
+        {
+          "claim": "Other correspondence may be reviewed or sampled after use.",
+          "url": "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf",
+          "edition": "IDPC Rules, final amended text approved January 18, 2024, effective September 28, 2024 (CIRO Bulletin 24-0014, Appendix A); section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3602(4)",
+          "quote": "all advertising, sales literature or correspondence not listed in subsection 3602(3) is reviewed in a manner appropriate to the type of material"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9236c69d539761ee1b2aa7aa4cd23a657d88166493fc8ad7f95daac07b111ba8",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3602(3)(ii) lists market letters among items a Supervisor approves before use, with no condition that they contain a recommendation. Reminders are correspondence, which 3602(4) allows to be reviewed or sampled afterwards. So only the market letter needs it (A); B, C and D get at least one item wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.bcsc.bc.ca/-/media/PWS/New-Resources/Industry/Marketplaces-SROs-and-Market-Infrastructure/SROs/CIRO-DMP--Phase-1--Appendix-A--Amendments-Proposed-Amendments-January-18-2024.pdf": "516ed4a7f620805451cf62cb0d3a4f4e7dc94e9868db26bc5206b3a795ea84b6"
+      }
+    },
+    "CASUPE-COM-009": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Both disclosures apply to third-party reports sent under the publisher's name.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3611(1)",
+          "quote": "The disclosures required by sections 3608 and 3609 are applicable to research reports prepared by an independent third party that is distributed by a Dealer Member to its clients under the independent third party’s name"
+        },
+        {
+          "claim": "The issuer exemption covers FINRA members and other approved regulators.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3611(2)(i)",
+          "quote": "issued by members of the Financial Industry Regulatory Authority or persons governed by other regulators approved by the Corporation"
+        },
+        {
+          "claim": "Section 3608 is the conflicts disclosure.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3608(1)",
+          "quote": "must disclose any matter which might reasonably indicate an existing or potential conflict of interest"
+        },
+        {
+          "claim": "Section 3609 covers the rating system.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3609(1)(i)",
+          "quote": "system for rating investment opportunities and how each recommendation fits within the system"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ce991c7fbf47c2ca3a9799ee7b58d3303c61c3d94f4f7bb70a9b2a0c445afde",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3611(1) applies the 3608 conflict and 3609 rating disclosures to third-party reports sent under the publisher's name (A). The stem rules out the approved-regulator exemption in (2)(i) and the on-request route in (2)(ii). B, C and D each drop a required disclosure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-COM-010": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Supply at a client's request can be exempt.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3611(2)(ii)",
+          "quote": "supplying an independent third party research report at the request of a client, and"
+        },
+        {
+          "claim": "The dealer must disclose that Canadian disclosure requirements were not followed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3611(2)(iii)",
+          "quote": "the independent third party research report was not prepared in accordance with Canadian disclosure requirements relating to research reports"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "440f02b2e4cd40d905efaa3219da87de076d79b74c4fb6ef00c0bdd082d1f15e",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3611(2)(ii)-(iii) exempts research supplied at a client's request if the dealer discloses it was not prepared in accordance with Canadian research disclosure requirements (B). Notices about rating scales (A), tax (C) or auditing (D) do not say that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-COM-012": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Controls cover issuers of current or prospective reports.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3621(2)(iv)",
+          "quote": "establishing systems to control and record the flow of information between analysts and investment banking department staff, regarding issuers that are the subject of current or prospective research reports"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed322a84450e5e43393d197dfb0b77893d578852412fe70268cc500686ee8030",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3621(2)(iv) requires controls on information about issuers that are the subject of 'current or prospective' research reports, so they begin when coverage is being considered (D). Drafting (A), fact checking (B) and rating (C) are later stages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    },
+    "CASUPE-COM-014": {
+      "author": "collector-casupe",
+      "citations": [
+        {
+          "claim": "Managers and co-managers face a quiet period.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3622(1)",
+          "quote": "for which the Dealer Member has acted as manager or co‐manager"
+        },
+        {
+          "claim": "It is three days for a secondary offering.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3622(1)(ii)",
+          "quote": "for three days after the date of the offering of a secondary offering of equity securities of the subject issuer"
+        },
+        {
+          "claim": "Research on significant news or events is allowed.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3622(2)",
+          "quote": "issuing a research report on the effects of significant news about or a significant event affecting the issuer"
+        },
+        {
+          "claim": "A stabilization exemption is separate.",
+          "url": "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf",
+          "edition": "IDPC Rules, CSA clean copy, November 24, 2022; section unchanged in regulator amendment notices through October 29, 2026",
+          "locator": "3622(3)",
+          "quote": "under provisions relating to market stabilization set out in Corporation requirements and securities laws"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d013dfb0b11a3a17acbdfd627db794d91190bcd35bb6dd0dde0ead4aec61d66a",
+        "reviewer": "reader-casupe-1b",
+        "reason": "3622(1)(ii) bars a co-manager's equity research for three days after a secondary offering, and day two is inside that. 3622(2) allows research on the effects of significant news or events affecting the issuer, such as a fire at its main plant (B). A routine price update (A), a rival's office (C) and a peer's auditor (D) are not significant events for the issuer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.securities-administrators.ca/wp-content/uploads/2022/11/Schedule_2ib_InvestmentDealerandPartiallyConsolidatedRulesClean.pdf": "0d7356d5e787623eaba72c394c69414f9e2062ab0169e618a9de369906c7b63a"
+      }
+    }
+  }
+}

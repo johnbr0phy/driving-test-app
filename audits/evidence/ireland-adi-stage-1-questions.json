@@ -1,0 +1,463 @@
+{
+  "bank": "data/ireland-adi-stage-1-questions.json",
+  "sources": "tools/next100/ieadi/sources.md",
+  "items": {
+    "IEADI-DOC-006": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "Records are kept two years from the last instruction to that pupil, whether or not the course was finished.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/172/made/en/print",
+          "edition": "SI 172/2011, as made",
+          "locator": "reg 5(5)",
+          "quote": "A driving instructor shall retain the records for a pupil for 2 years after the date of the last instruction he or she gives to the pupil."
+        },
+        {
+          "claim": "The duty covers every pupil given instruction.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/172/made/en/print",
+          "edition": "SI 172/2011, as made",
+          "locator": "reg 5(1)",
+          "quote": "for each pupil to whom he or she gives instruction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c794c0fee338e24c0e1e699f0ab409897d0e29c37ca168e78425cf1a6300122d",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 172/2011 reg 5(5) requires an instructor to keep a pupil's records for 2 years after the last instruction to that pupil. Reg 5(1) covers every pupil given instruction, so leaving EDT early changes nothing. The effects table to 14 December 2026 shows no change to reg 5. One year is too short, and three and five years are not the period set.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2011/si/172/made/en/print": "ad724168fe9fdc322dbeabab068957a4ec6c0d5ce1e1964daa9483be905891d2"
+      }
+    },
+    "IEADI-DOC-011": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "The logbook goes back immediately after the page is completed and stamped, for the learner to keep.",
+          "url": "https://www.irishstatutebook.ie/eli/2018/si/406/made/en/print",
+          "edition": "SI 406/2018, as made",
+          "locator": "reg 2, substituting reg 4(4)",
+          "quote": "at the conclusion of the lesson, indicate this in the person’s logbook by completing and stamping the relevant page, and shall immediately furnish the logbook to the person to retain"
+        },
+        {
+          "claim": "The instructor completes, signs and stamps the pages.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/172/made/en/print",
+          "edition": "SI 172/2011, as made",
+          "locator": "reg 4(2)",
+          "quote": "shall complete, sign and stamp the relevant pages of the person’s logbook"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37cb4e10abb941698399de27918476a3ff9660401eabce57b755b0e508688b58",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 172/2011 reg 4(4), as substituted by SI 406/2018 from 5 November 2018, says the instructor shall immediately furnish the logbook to the person to retain after completing and stamping the page. A and D delay the return. B adds a sponsor signature the regulation does not require. The effects table shows no later change.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2018/si/406/made/en/print": "4380a48b5e7085a29cc1dd23e67fcb18fbf8b296d3a6c49bd38e8f8dc4ca2c38",
+        "https://www.irishstatutebook.ie/eli/2011/si/172/made/en/print": "ad724168fe9fdc322dbeabab068957a4ec6c0d5ce1e1964daa9483be905891d2"
+      }
+    },
+    "IEADI-DOC-013": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "Lesson 1 comes first.",
+          "url": "https://www.irishstatutebook.ie/eli/2019/si/9/made/en/print",
+          "edition": "SI 9/2019, as made",
+          "locator": "reg 2(b)(iii), new reg 4(3)(a)",
+          "quote": "shall take lesson 1 first and thereafter shall take lessons 2 to 8 and lessons 9 to 12"
+        },
+        {
+          "claim": "Lessons 9 to 12 wait until 2 to 8 are done, which rules out the orders with 9 or 10 before 6, 7 and 8 are complete.",
+          "url": "https://www.irishstatutebook.ie/eli/2019/si/9/made/en/print",
+          "edition": "SI 9/2019, as made",
+          "locator": "reg 2(b)(iii), new reg 4(3)(b)",
+          "quote": "Lessons 9 to 12 may not be taken until lessons 2 to 8 have been completed."
+        },
+        {
+          "claim": "Order inside each group is free.",
+          "url": "https://www.irishstatutebook.ie/eli/2019/si/9/made/en/print",
+          "edition": "SI 9/2019, as made",
+          "locator": "reg 2(b)(iii), new reg 4(3)(c)",
+          "quote": "Lessons 2 to 8 and lessons 9 to 12 are not required to be taken in sequence."
+        },
+        {
+          "claim": "Signed and stamped pages are needed before the last group.",
+          "url": "https://www.irishstatutebook.ie/eli/2012/si/4/made/en/print",
+          "edition": "SI 4/2012, as made",
+          "locator": "reg 2(b), reg 4(3A)",
+          "quote": "an instructor has signed and stamped the pages relating to lesson 8"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4a4298f5c28e9a0b2ecdb8cec260a73900c07d31ebd301478f93e25f3d22622",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 9/2019 replaced reg 4(3) of SI 173/2011. Lesson 1 comes first, 2 to 8 in any order, then 9 to 12 in any order once 2 to 8 are complete. After 1 to 5, lessons 6, 7 and 8 must all come before 9 or 10. A does this. B takes 9 before 6, C takes 9 before 8 and 7, and D takes 10 before 6. The effects table shows no later change.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2019/si/9/made/en/print": "80cf30508d3c52e9a8ded4241a51fa70ea4d769d76aeb300b0640b3b0e393b1f",
+        "https://www.irishstatutebook.ie/eli/2012/si/4/made/en/print": "a5f33dcc03544a3362f160acccc37681f338cb31854d0af7168bda662e416232"
+      }
+    },
+    "IEADI-DOC-015": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "After four years or more, the test must fall in the two years before applying.",
+          "url": "https://www.irishstatutebook.ie/eli/2025/si/527/made/en/print",
+          "edition": "SI 527/2025, in force 1 November 2026",
+          "locator": "reg 2(b), new reg 19(1)(a)",
+          "quote": "has held a learner permit in respect of vehicles in that category for a period of 4 years or more unless, within the period of 2 years ending on the date of application, that person underwent a driving test in relation to vehicles of that category and produces evidence to that effect"
+        },
+        {
+          "claim": "A booking is not enough for category B.",
+          "url": "https://www.irishstatutebook.ie/eli/2025/si/527/made/en/print",
+          "edition": "SI 527/2025, in force 1 November 2026",
+          "locator": "reg 2(b), new reg 19(1)(b)",
+          "quote": "(other than category A, A1, A2, AM, B or W) where such application is accompanied by evidence that a driving test has been arranged"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e005e37a7fc5cb8541d5da6566a8487e34b68f025b8d9adb123e39260f551b4f",
+        "reviewer": "reader-ieadi-1",
+        "reason": "Reg 19(1)(a) of SI 537/2006, substituted by SI 527/2025 from 1 November 2026, requires a driving test within the 2 years ending on the application date once permits total 4 years. SI 543/2026 left that paragraph alone. A and B are stricter than the rule and D is too long. Reg 19(1)(b) excludes category B from the booking route, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2025/si/527/made/en/print": "01adc403182bbff123d39a54001c73d0c55675b4b39a3f8bdacad68de1f088b9"
+      }
+    },
+    "IEADI-DOC-016": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "The application is regarded as one for a first permit.",
+          "url": "https://www.irishstatutebook.ie/eli/2026/si/543/made/en/print",
+          "edition": "SI 543/2026, in force 1 November 2026",
+          "locator": "reg 2(c)(ii), new reg 19(3)",
+          "quote": "shall be regarded as an application for a first learner permit in respect of that category of vehicle where"
+        },
+        {
+          "claim": "This applies after seven or more years on permits in that category at expiry.",
+          "url": "https://www.irishstatutebook.ie/eli/2026/si/543/made/en/print",
+          "edition": "SI 543/2026, in force 1 November 2026",
+          "locator": "reg 2(c)(ii), new reg 19(3)(c)",
+          "quote": "the person had held the learner permit in respect of the relevant category for a period of 7 or more years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90012151e77fc314bf210ed162207c7cbd2890fda794ea5085fe604f113d53a1",
+        "reviewer": "reader-ieadi-1",
+        "reason": "Reg 19(3)(c) of SI 537/2006, substituted by SI 543/2026 from 1 November 2026, treats an application as one for a first learner permit if the last category B permit expired after 7 or more years on permits in that category. A and B are renewals, which this rule displaces. C concerns a lost or changed permit, not an expired one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2026/si/543/made/en/print": "6ec24c4a0d30137e9f38c49163ec60e2bbb1d6b0d66959c5210d67e4e2f0445c"
+      }
+    },
+    "IEADI-SAF-003": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "At RTS 003 the driver yields to every vehicle on the adjacent cycle track approaching the junction.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 30(3)(c)",
+          "quote": "subject to yielding right of way to all vehicles using an adjacent cycle track that are approaching the junction. (4)"
+        },
+        {
+          "claim": "The same applies at RTS 004 with a stop line.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 30(5)(b)",
+          "quote": "where traffic sign number RTS 004 is provided in association with traffic sign number RRM 017 (stop line), a driver of a vehicle may proceed past the traffic light"
+        },
+        {
+          "claim": "The duty is to all approaching, not only those level with the car or past the line.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 30(5)(b)",
+          "quote": "when it is illuminated on an intermittent basis, subject to yielding right of way to all vehicles using an adjacent cycle track that are approaching the junction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43320e477ddfd6a4e68ac7b5e1af717e910f1d88ddca45262534a338008dcf14",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 revised, art 30(3)(c) and 30(5)(b), lets a driver follow a flashing amber arrow subject to yielding to all vehicles on an adjacent cycle track that are approaching the junction. C matches that scope. A and B cover only some of those riders. D wrongly depends on the rider also turning. The text is current to 14 December 2026.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-SAF-013": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "The driver on the ending road yields to traffic and pedestrians on the other road, with no limit to one side.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 8(5)(a)",
+          "quote": "where the road on which he or she is driving terminates at the junction, yield the right of way to traffic and pedestrians on the other road"
+        },
+        {
+          "claim": "The right-only rule is for a road that does not end.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 8(5)(b)",
+          "quote": "does not terminate at the junction, yield the right of way to traffic and pedestrians approaching the junction from the right on the other road"
+        },
+        {
+          "claim": "The rule applies where no sign or line sets priority.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 8(5)",
+          "quote": "any traffic sign indicating which of the roads is the major road has not been provided"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95d3027c91ba5495085511d7b5a6aff0a4a9b37d08cd1016e58666bc13c1936b",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 art 8(5)(a) applies where no sign or line sets priority. A driver whose road ends yields to traffic and pedestrians on the other road, with no limit to one side. B states the art 8(5)(b) rule for a road that does not end. C and D leave out pedestrians, and D also limits traffic to the right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-SAF-017": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "Passing on the left is allowed in slow traffic when the lane on the right is slower. It need not have stopped.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 10(5)(a)(iii)",
+          "quote": "in slow-moving traffic, when vehicles in the traffic lane on the driver’s right are moving more slowly than the overtaking vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e6ccbc4c2727e1384bd65e18518dc9f94131d092d42913c16e6e11c5eeabad82",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 art 10(5)(a)(iii), as substituted in October 2025, allows overtaking on the left in slow-moving traffic when vehicles in the lane to the right are moving more slowly. B adds a stop the rule does not require. C and D add junction or merging conditions not found there. The stem removes any overtaking ban.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-SAF-018": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "The two exceptions are passengers boarding or alighting, and loading or unloading.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 10(5)(b)(ii)",
+          "quote": "is stationary for the purposes of— (I) permitting a passenger or passengers to alight or board the vehicle, or (II) loading or unloading the vehicle"
+        },
+        {
+          "claim": "Otherwise a cyclist may pass stationary vehicles on the left, including those held by traffic or lights.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 10(5)(b)",
+          "quote": "may overtake on the left where vehicles to the pedal cyclist’s, the e-moped driver’s or the electric scooter driver’s right are stationary or are moving more slowly"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de744e0a51ebb794d3c220d10ddb6f43b5288a4b47469064c011fb3b3ae897bf",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 art 10(5)(b)(ii) excludes vehicles stationary to let passengers alight or board, or for loading or unloading. B pairs one of each. A, C and D each include waiting for traffic or stopping at lights, which are ordinary stationary vehicles a cyclist may pass on the left.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-SAF-023": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "Pedestrians may cross anywhere in the zone.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 45A(2)",
+          "quote": "pedestrians are allowed to enter or cross the road at any location in a shared zone"
+        },
+        {
+          "claim": "Drivers must yield to them.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 45A(3)",
+          "quote": "A driver of a vehicle in a shared zone shall yield the right of way to pedestrians"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "72a17fa5e7979938b98d719afcdb0d3f985e2464fa886cc94e5f7144f3d2b2d6",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 art 45A, inserted October 2025, lets pedestrians cross at any location in a shared zone and requires drivers in the zone to yield to them. C matches. A, B and D confine the duty to entrances, marked routes or junctions, none of which appears in the article. The stem removes other controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-SAF-026": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "The same place is barred for one hour from removal while the restriction is in force.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 37(2)(b)",
+          "quote": "it may not be parked again in that place within 1 hour of its removal during the period when the restriction is in force"
+        },
+        {
+          "claim": "This is the rule for signed restricted parking.",
+          "url": "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html",
+          "edition": "SI 182/1997 revised, updated to 13 May 2026",
+          "locator": "art 37(2)(a)",
+          "quote": "where traffic sign number RUS 018 [Restricted Parking] is provided a vehicle may only be parked for the length of time"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9da77eb5cfff6672b47c95c6736d43af6d911e9b67014960da4dddc20b7d08e2",
+        "reviewer": "reader-ieadi-1",
+        "reason": "SI 182/1997 art 37(2)(b) says a vehicle removed from a signed restricted parking place may not be parked there again within 1 hour of its removal while the restriction is in force. Fifteen and thirty minutes are too short, and two hours is longer than the rule. The effects table shows no change to 37(2)(b) since 2011.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1997/si/182/revised/en/html": "b44190f79db51b6eba8914e1ebfdcc4ad6e42d1912a14e001306d20f41755d40"
+      }
+    },
+    "IEADI-CAR-034": {
+      "author": "collector-ieadi",
+      "citations": [
+        {
+          "claim": "Turnabout and stopping in a confined space are both in lesson 5.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/173/made/en/print",
+          "edition": "SI 173/2011, as made",
+          "locator": "Schedule, lesson 5",
+          "quote": "reversing; performing a turnabout; parking; stopping in a confined space; stopping in traffic"
+        },
+        {
+          "claim": "Lesson 5 is the second positioning lesson.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/173/made/en/print",
+          "edition": "SI 173/2011, as made",
+          "locator": "Schedule, lesson 5",
+          "quote": "LESSON 5 CORRECT POSITIONING 2 Covering correctly positioning the vehicle when"
+        },
+        {
+          "claim": "Route choice belongs to lesson 9, the second lesson on changing direction.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/173/made/en/print",
+          "edition": "SI 173/2011, as made",
+          "locator": "Schedule, lesson 9",
+          "quote": "while making independent decisions about which route to take"
+        },
+        {
+          "claim": "Stall recovery belongs to lesson 11.",
+          "url": "https://www.irishstatutebook.ie/eli/2011/si/173/made/en/print",
+          "edition": "SI 173/2011, as made",
+          "locator": "Schedule, lesson 11",
+          "quote": "simulating the stalling and re-starting of the vehicle"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20d8f0bfb6e791aa5aa673ac99c176cccd9336ec8870f409b67e611f2c4f3e6d",
+        "reviewer": "reader-ieadi-1",
+        "reason": "The SI 173/2011 Schedule lists performing a turnabout and stopping in a confined space in lesson 5, Correct Positioning 2. Independent route choice is in lesson 9, which rules out C and D. Simulated stalling and restarting is in lesson 11, which rules out A and D. The effects table shows no change to the Schedule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-30",
+      "documents": {
+        "https://www.irishstatutebook.ie/eli/2011/si/173/made/en/print": "aa54351cfb4cd953d5f265a0333f345e82a4a0e4ac7296a125de220c3503aaee"
+      }
+    }
+  }
+}

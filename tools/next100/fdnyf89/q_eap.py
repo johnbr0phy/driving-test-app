@@ -11,7 +11,7 @@ Q = [
      "The group moves from danger to a protected area inside the same building. Relocation can take place without changing floors.",
      "F150 FDNY FLSD curriculum 15.2.2, pp. 283-284 and 3 RCNY 404-02(f)(2)(B)-(C), p. 331"),
 
-    ("Everyone on two floors leaves a tower. The other two floors stay at their desks. How does the office EAP classify the action?",
+    ("Everyone on two floors leaves a tower, and the other two floors stay. What is this under the office EAP?",
      "Partial evacuation",
      ["Full evacuation", "In-building relocation", "Phased full evacuation"],
      "The distinction turns on who leaves the building as a whole. Every person on the affected floors can leave during a partial evacuation.",
@@ -47,7 +47,7 @@ Q = [
      "Employers account for their employees. The plan also specifies who sends results to the fire command center and how.",
      "F156 3 RCNY 404-02(f)(2)(E), p. 331 and FDNY FLSD curriculum 15.2.2 item 3, p. 284"),
 
-    ("A floor has 60 employees and 8 visitors on a typical day. A one-off event brings 20 visitors total. Which population does the EAP use?",
+    ("A floor typically has 60 employees and 8 visitors. A one-off event brings 20 visitors. Which population does the EAP use?",
      "68 people",
      ["60 people", "80 people", "88 people"],
      "The plan uses an estimate of visitors on a typical day. Adding 8 to the 60 employees gives 68, while the special event count would give 80.",

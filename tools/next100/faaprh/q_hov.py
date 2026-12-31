@@ -5,7 +5,7 @@ Q = [
      "A smooth hard surface restricts the downward flow more effectively. Tall grass and uneven ground reduce the efficiency gain.",
      "F073 FAA-H-8083-21B p. 2-12, In Ground Effect"),
 
-    ("A main rotor has a radius of 18 feet. Roughly how high above ground can the disk still benefit from ground effect?",
+    ("A main rotor has an 18-foot radius. Up to about what height can the disk benefit from ground effect?",
      "36 feet",
      ["27 feet", "54 feet", "72 feet"],
      "The effect normally extends about one rotor diameter from the surface to the disk. Twice the 18-foot radius gives a 36-foot diameter.",
@@ -65,7 +65,7 @@ Q = [
      "The higher side of the slope meets the uphill skid first. The pilot then lowers the other skid while maintaining position.",
      "F083 FAA-H-8083-21B p. 10-8, Slope Landing"),
 
-    ("A helicopter cannot hold position as both skids settle across a steep slope. Which control limit can make the landing unsuitable?",
+    ("A helicopter cannot hold position as both skids settle across a steep slope. Which control limit has it reached?",
      "Lateral cyclic travel",
      ["Collective pitch range", "Pedal travel", "Longitudinal cyclic range"],
      "The pilot needs lateral cyclic to hold position as the helicopter settles across the slope. Running out of that control makes the site unsuitable.",

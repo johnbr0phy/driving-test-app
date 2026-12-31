@@ -65,9 +65,9 @@ Q = [
      "The handbook gives about 13 to 15 degrees for a steep approach. A 14-degree descent lies within that range.",
      "F095 FAA-H-8083-21B p. 10-5, Steep Approach"),
 
-    ("A pilot descends behind a tree line on a steep approach into strong wind. How can airspeed and power required change?",
+    ("On a steep approach into strong wind, a pilot descends behind trees. How can airspeed and power required change?",
      "Airspeed falls, power rises",
-     ["Airspeed rises, power falls", "Airspeed falls, power falls", "Airspeed rises, power rises"],
+     ["Airspeed rises, power falls", "Both fall", "Both rise"],
      "The trees can shield the helicopter from the headwind. As airspeed and translational lift decrease, more power may be needed to control the descent.",
      "F096 FAA-H-8083-21B p. 10-6, Steep Approach"),
 
@@ -95,7 +95,7 @@ Q = [
      "Poles or towers can mark the route and approximate height of wires. The wires themselves may blend into the background.",
      "F100 FAA-H-8083-21B p. 10-9, Confined Area Operations"),
 
-    ("During a pedal turn in a confined hover, which part may swing near trees outside the pilot's view despite clearance for the main disk?",
+    ("In a pedal turn in a confined hover, the main disk is clear. Which part may still swing into trees out of view?",
      "Tail rotor",
      ["Rotor mast", "Forward skid tips", "Upper cabin doors"],
      "The tail rotor may be out of view in a confined area. Check that it can clear obstacles throughout a turn.",

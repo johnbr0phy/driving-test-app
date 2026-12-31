@@ -183,6 +183,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    pcdbePlanning: "Sizing, availability and connections",
+    pcdbeDesign: "Database selection and security",
+    pcdbeAccess: "Database users and permissions",
+    pcdbeOperations: "Operations, tuning and recovery",
+    pcdbeMigration: "Migration and validation",
+    pcdbeDeployment: "Replication and failover",
     pcseAccess: "Identity and access controls",
     pcseNetwork: "Communications and network boundaries",
     pcseData: "Data protection and AI security",

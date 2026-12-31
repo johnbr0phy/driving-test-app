@@ -2,6 +2,80 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "pebcpharm",
+      "name": "PEBC Pharmacist Qualifying Examination Part I (MCQ)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Pharmacy Examining Board of Canada",
+      "siblings": [
+        "pebctech",
+        "ptcb"
+      ],
+      "search": [
+        "PEBC Pharmacist Part I",
+        "PEBC Pharmacist MCQ",
+        "Canadian pharmacist qualifying exam",
+        "pharmacist qualifying examination part 1",
+        "BEPC pharmacien QCM"
+      ]
+    },
+    {
+      "id": "pecivilge",
+      "name": "PE Civil Geotechnical",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "peciviltr",
+        "pecivilwr",
+        "fecivil"
+      ],
+      "search": [
+        "PE Civil Geotechnical",
+        "NCEES Geotechnical",
+        "PE Geotech",
+        "Civil Geotechnical PE exam"
+      ]
+    },
+    {
+      "id": "pemdm",
+      "name": "PE Mechanical Machine Design and Materials",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "pehvac",
+        "petfs",
+        "femech"
+      ],
+      "search": [
+        "NCEES PE MDM",
+        "PE Machine Design and Materials",
+        "PE Mechanical MDM",
+        "PE mechanical machine design"
+      ]
+    },
+    {
+      "id": "pecivilco",
+      "name": "PE Civil Construction",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "peciviltr",
+        "pecivilwr",
+        "fecivil"
+      ],
+      "search": [
+        "PE Civil Construction",
+        "PE Construction exam",
+        "PE Civil CON",
+        "NCEES Construction",
+        "Civil CON"
+      ],
+      "notDuplicate": "The US PE Civil Construction exam tests professional engineers in temporary works and construction operations. PE Civil Transportation and Water Resources are separate disciplines. FE Civil is the fundamentals exam. The Philippine civil service exam and Spain's Guardia Civil exam are public service recruitment tests."
+    },
+    {
       "id": "hkiiqe6",
       "name": "Hong Kong IIQE Paper VI Travel Insurance",
       "region": "HK",

@@ -19,9 +19,9 @@ const path = "/snhd-food-handler-practice-test";
 
 const title = "Free SNHD Food Handler Practice Test 2027 - Las Vegas Card";
 const metaDescription =
-  "Study for your first SNHD Food Handler Safety Training Card in Las Vegas. Try four 20-question practice tests with explanations and a 70% pass mark.";
+  "Study for your first SNHD Food Handler Safety Training Card in Las Vegas. Try eight 20-question practice tests with explanations and a 70% pass mark.";
 const description =
-  "Prepare for the Southern Nevada Health District food handler test with 80 original questions. Practice checking deliveries, choosing cooking temperatures, storing food on the right shelves and sanitizing kitchen equipment. Each practice test has 20 questions and a passing score of 14.";
+  "Prepare for the Southern Nevada Health District food handler test with 160 original questions. Practice checking deliveries, choosing cooking temperatures, storing food on the right shelves and sanitizing kitchen equipment. Each practice test has 20 questions and a passing score of 14.";
 
 export const metadata: Metadata = {
   title,
@@ -59,8 +59,8 @@ const jsonLd = {
       operatingSystem: "Any",
       offers: examOffers("snhd", "USD"),
       featureList: [
-        "80 original questions based on the SNHD Food Handler Training Book",
-        "Four full-length practice tests of 20 questions each",
+        "160 original questions based on the SNHD Food Handler Training Book and Food Regulations",
+        "Eight full-length practice tests of 20 questions each",
         "Four training sets by topic",
         "The first-time test's passing score of 14 out of 20",
         "Explanations and review of missed questions",
@@ -149,7 +149,7 @@ export default function SnhdLandingPage() {
           <ExamLandingHero
             dashboardHref="/snhd-food-handler/dashboard"
             shortName="SNHD Food Handler Card"
-            subtitle="Study for your first SNHD food handler card with 80 original questions. Free to start, no account needed."
+            subtitle="Study for your first SNHD food handler card with 160 original questions. Free to start, no account needed."
             shots={{ mobile: "/landing/snhd-mobile.png", desktop: "/landing/snhd-desktop.png" }}
           />
         </div>
@@ -180,7 +180,7 @@ export default function SnhdLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Each of the four tests mixes 20 questions across the topics. Aim for at least 14 correct. Practice is untimed, so set a 30-minute timer if you want to match SNHD&apos;s pace.
+                Each of the eight tests mixes 20 questions across the topics. Aim for at least 14 correct. Practice is untimed, so set a 30-minute timer if you want to match SNHD&apos;s pace.
               </p>
             </div>
           </div>

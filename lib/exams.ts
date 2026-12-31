@@ -23256,10 +23256,10 @@ const snhd: ExamConfig = {
   fullName: "Southern Nevada Health District Food Handler Safety Training Card test for first-time applicants",
   questionIdPrefix: "SNHD-",
   icon: "utensils",
-  testCount: 4,
+  testCount: 8,
   questionsPerTest: 20,
   passPct: 70,
-  // SNHD Food Handler Safety Training Card Program, checked December 16, 2026. First-time applicants
+  // SNHD Food Handler Safety Training Card Program, checked December 31, 2026. First-time applicants
   // have 20 multiple-choice questions, 30 minutes and a 70% passing score. The October 2023 Food
   // Handler Training Book lists five chapters without question counts. Tigertest groups approved
   // sources with refrigerated storage and assigns 4 questions to personal hygiene, 5 to receiving
@@ -23271,10 +23271,10 @@ const snhd: ExamConfig = {
     snhdContamination: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 8936001, name: "Personal Hygiene & Illness", categories: ["snhdHygiene"], size: 16, weightLabel: "4 of 20 test questions" },
-    { setNumber: 2, id: 8936002, name: "Receiving & Storage", categories: ["snhdReceiving"], size: 20, weightLabel: "5 of 20 test questions" },
-    { setNumber: 3, id: 8936003, name: "Time & Temperature", categories: ["snhdTemperatures"], size: 24, weightLabel: "6 of 20 test questions" },
-    { setNumber: 4, id: 8936004, name: "Preventing Contamination", categories: ["snhdContamination"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 1, id: 8936001, name: "Personal Hygiene & Illness", categories: ["snhdHygiene"], size: 32, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 8936002, name: "Receiving & Storage", categories: ["snhdReceiving"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 8936003, name: "Time & Temperature", categories: ["snhdTemperatures"], size: 48, weightLabel: "6 of 20 test questions" },
+    { setNumber: 4, id: 8936004, name: "Preventing Contamination", categories: ["snhdContamination"], size: 40, weightLabel: "5 of 20 test questions" },
   ],
   categoryLabels: {
     snhdHygiene: "Personal Hygiene & Illness",
@@ -23286,15 +23286,15 @@ const snhd: ExamConfig = {
     guestPrompt: "to save your SNHD food handler progress and review questions you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Practice the rules in the SNHD Food Handler Training Book. Start with handwashing and reporting illness, then work through deliveries, temperature checks and cleaning. Questions you miss come back for review.",
-    testsHeading: "Four SNHD practice tests of 20 questions each. Get 14 right to pass.",
+    testsHeading: "Eight SNHD practice tests of 20 questions each. Get 14 right to pass.",
     heroSubs: [
       "Start with Personal Hygiene & Illness, then try a 20-question test.",
       "Check the explanation for each answer you miss.",
       "Try a mixed test to see which kitchen tasks need more practice.",
       "Review your weakest topic before you retake a test.",
-      "You've finished all four sets and tests. Review any questions you missed.",
+      "You've finished all the sets and tests. Review any questions you missed.",
     ],
-    sourceLine: "Original practice questions based on the SNHD Food Handler Training Book for first-time card applicants. Tigertest chose the topic weights.",
+    sourceLine: "Original practice questions based on the SNHD Food Handler Training Book and 2023 Food Regulations for first-time card applicants. Tigertest chose the topic weights.",
     analyticsKey: "snhd",
   },
 };

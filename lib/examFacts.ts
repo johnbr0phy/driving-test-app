@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  gcppne: {
+    answer:
+      "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Network Engineer exam. Take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the linked English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Network Engineer", url: "https://cloud.google.com/learn/certification/cloud-network-engineer" },
+  },
   gh300: {
     answer:
       "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",

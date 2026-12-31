@@ -1,0 +1,127 @@
+{
+  "id": "gcppne",
+  "stateCode": "GCPPNE",
+  "idBase": 3719400,
+  "slug": "/google-cloud-network-engineer",
+  "landingPath": "/google-cloud-network-engineer-practice-test",
+  "bankFile": "data/google-cloud-network-engineer-questions.json",
+  "sourcesDir": "tools/next100/gcppne",
+  "name": "Google Cloud Professional Cloud Network Engineer Practice Test",
+  "shortName": "Google Cloud Network Engineer",
+  "examLabel": "Professional Cloud Network Engineer exam",
+  "fullName": "Google Cloud Professional Cloud Network Engineer certification exam",
+  "questionIdPrefix": "GCPPNE-",
+  "icon": "cloud",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Google Cloud Professional Cloud Network Engineer, standard English guide 042426, checked December 31, 2026. The six approximate weights of 21%, 20%, 16%, 16%, 14% and 13% yield 10.5, 10, 8, 8, 7 and 6.5 questions at 50 per form. The tie goes to network security so each form uses 10, 10, 8, 8, 7 and 7. Cover all 22 numbered objectives on each form. Google reports pass or fail and publishes no percentage cutoff in the exam information.",
+  "categories": [
+    {"key": "gcppneDesign", "label": "Network design and planning", "perTest": 10, "segment": "DSN"},
+    {"key": "gcppneVpc", "label": "VPC implementation", "perTest": 10, "segment": "VPC"},
+    {"key": "gcppneServices", "label": "Managed network services", "perTest": 8, "segment": "SVC"},
+    {"key": "gcppneHybrid", "label": "Hybrid and multicloud connectivity", "perTest": 8, "segment": "HYB"},
+    {"key": "gcppneOperations", "label": "Network operations and troubleshooting", "perTest": 7, "segment": "OPS"},
+    {"key": "gcppneSecurity", "label": "Network security", "perTest": 7, "segment": "SEC"}
+  ],
+  "trainingSets": [
+    {"name": "Network design and planning", "categories": ["gcppneDesign"]},
+    {"name": "VPC implementation", "categories": ["gcppneVpc"]},
+    {"name": "Load balancing, CDN and DNS", "categories": ["gcppneServices"]},
+    {"name": "Hybrid and multicloud connectivity", "categories": ["gcppneHybrid"]},
+    {"name": "Troubleshooting and security", "categories": ["gcppneOperations", "gcppneSecurity"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Cloud Network Engineer scores and review missed questions",
+    "trainingSub": "Work through five sets on network design, VPC routing, managed services, hybrid connections and secure operations.",
+    "testsHeading": "Four 50-question practice tests · Raw scores",
+    "heroSubs": [
+      "Start with Network design and planning, the first of five training sets.",
+      "Trace a packet from source to destination as you review each route choice.",
+      "Try a mixed test to check where you need more practice.",
+      "Review the routes, logs and policies behind the answers you missed.",
+      "All sets and tests complete. Use your scores to plan a final review."
+    ],
+    "sourceLine": "Tigertest wrote this practice using the public exam guide and technical documentation. Google and Google Cloud are trademarks of Google LLC. Tigertest is independent of Google, which does not endorse this practice."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 88, "saturation": 10, "lightness": 8, "comment": "Google Cloud Network Engineer practice in dark olive"},
+  "catalog": {
+    "blurb": "Prepare for the Google Cloud Professional Cloud Network Engineer exam. Plan VPC address space, select load balancers, connect branch networks and diagnose traffic drops.",
+    "org": "Google Cloud · Professional Cloud Network Engineer",
+    "group": "IT certifications",
+    "aliases": "google cloud professional cloud network engineer professional cloud network engineer google cloud network engineer google pcne gcp pcne google cloud pcne gcp professional network engineer gcp network engineer",
+    "searchCases": [
+      ["Google Cloud Professional Cloud Network Engineer", "US"],
+      ["Google PCNE", "UK"],
+      ["GCP Network Engineer", "US"],
+      ["Google Cloud Network Engineer", "IN"]
+    ],
+    "related": ["gcpace", "gcppca", "az700"]
+  },
+  "shareCard": {
+    "description": "Practice 200 Google Cloud networking decisions, from sizing a GKE subnet to tracing a failed hybrid connection."
+  },
+  "facts": {
+    "answer": "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Network Engineer exam. Take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    "rows": [
+      {"label": "Questions", "value": "50 to 60 multiple choice"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Languages", "value": "English and Japanese"},
+      {"label": "Delivery", "value": "Proctored online or at a test center"},
+      {"label": "Result", "value": "Pass or fail"}
+    ],
+    "basedOn": "the Google Cloud standard exam information, the linked English exam guide and the certification FAQ, checked December 31, 2026",
+    "source": {
+      "name": "Google Cloud Professional Cloud Network Engineer",
+      "url": "https://cloud.google.com/learn/certification/cloud-network-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud Professional Cloud Network Engineer Practice Test 2027",
+    "metaDescription": "Practice for the Google Cloud Network Engineer exam with 200 questions on VPCs, routing, load balancing, hybrid links and security. Start free with no account.",
+    "description": "Practice for the Google Cloud Professional Cloud Network Engineer certification with four tests. Work out which route carries a packet, how a branch stays connected during maintenance and where to check for a blocked request. Each question has one best answer and an explanation. Google and Google Cloud are trademarks of Google LLC. Tigertest is independent of Google and has no endorsement from Google.",
+    "keywords": "Google Cloud Professional Cloud Network Engineer practice test, Google PCNE 2027, GCP network engineer practice exam, Cloud Interconnect, Cloud VPN, VPC routing",
+    "currency": "USD",
+    "subtitle": "Practice 200 Google Cloud networking decisions, from planning IP ranges to diagnosing dropped traffic. Free to start, no account needed.",
+    "featureList": [
+      "200 original English practice questions",
+      "Four 50-question tests with no repeats between forms",
+      "Five training sets using the same questions",
+      "All six exam sections on each test",
+      "Raw scores and explanations for every answer"
+    ],
+    "howTrain": "Choose a training set. For each case, identify the source, destination and network boundary. Check the explanation to see how those details affect your choice.",
+    "howTest": "Answer 50 mixed questions with one best answer each. The four tests divide the same 200 training questions into four groups with no repeats between tests. Compare how many you got right and revisit the topics you missed.",
+    "blueprintHeading": "What the Network Engineer exam covers",
+    "blueprintIntro": "Google's English guide gives approximate weights for six areas. Each Tigertest form uses 10, 10, 8, 8, 7 and 7 questions in the order below.",
+    "contentAreas": [
+      {"name": "Network architecture and VPC planning", "weight": "About 21%"},
+      {"name": "VPC implementation and routing", "weight": "About 20%"},
+      {"name": "Managed network services", "weight": "About 16%"},
+      {"name": "Hybrid and multicloud connectivity", "weight": "About 16%"},
+      {"name": "Network operations and troubleshooting", "weight": "About 14%"},
+      {"name": "Network security", "weight": "About 13%"}
+    ],
+    "studyHeading": "How to prepare for the Network Engineer exam",
+    "studyTips": [
+      {"title": "Sketch the address plan", "body": "Draw a GKE cluster and label the ranges for nodes, Pods and Services. Double the node count and check which range would run short first."},
+      {"title": "Trace both directions", "body": "Follow a connection from a branch to a VM and back. Write down the prefixes each router learns and check which networks receive those routes."},
+      {"title": "Plan for a failed link", "body": "Remove one tunnel or VLAN attachment from your diagram. Check whether a second path remains and how much traffic it can carry."},
+      {"title": "Choose evidence for a fault", "body": "Decide what a firewall record, a sampled flow and a live probe can each tell you. Explain how a packet could appear in one view and be absent from another."}
+    ],
+    "faqHeading": "Google Cloud Network Engineer practice questions",
+    "faqs": [
+      {"q": "How long is the certification exam?", "a": "Google allows two hours for 50 to 60 multiple-choice questions. Each Tigertest practice form has 50 questions."},
+      {"q": "What score do I need to pass?", "a": "Google reports pass or fail and gives no percentage cutoff in its published exam information. The result depends on the whole exam. Tigertest shows the number you got right to help you track progress."},
+      {"q": "Do I need another certification first?", "a": "Google requires no earlier certification. It recommends at least three years of industry experience, including at least one year designing and managing solutions on Google Cloud."},
+      {"q": "Which exam does this practice follow?", "a": "This 2027 practice edition follows the English guide linked from the standard certification page on December 31, 2026. Google also offers the standard exam in Japanese."},
+      {"q": "How do the training sets relate to the tests?", "a": "Both use the same 200 questions. Training groups them by topic. Each test mixes all six areas and uses a separate set of 50 questions."},
+      {"q": "Are these official exam questions?", "a": "Tigertest wrote these questions independently from public information. Google and Google Cloud are trademarks of Google LLC. Tigertest has no affiliation with Google, and Google does not endorse this practice."}
+    ],
+    "ctaHeading": "Try a Google Cloud networking scenario",
+    "ctaText": "Start free with network design or take a mixed practice test."
+  }
+}

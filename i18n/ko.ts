@@ -185,6 +185,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcppneDesign: "Network design and planning",
+    gcppneVpc: "VPC implementation",
+    gcppneServices: "Managed network services",
+    gcppneHybrid: "Hybrid and multicloud connectivity",
+    gcppneOperations: "Network operations and troubleshooting",
+    gcppneSecurity: "Network security",
     gh300Responsible: "Responsible AI",
     gh300Features: "Copilot features",
     gh300Data: "Data and architecture",

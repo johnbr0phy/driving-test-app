@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  gcppcd: { description: "Practice for Google Cloud Professional Cloud Developer with 200 original questions on designing, building, deploying and troubleshooting applications." },
   gcppne: { description: "Practice 200 Google Cloud networking decisions, from sizing a GKE subnet to tracing a failed hybrid connection." },
   gh300: { title: "GitHub Copilot GH-300", description: "Practice prompt design, code review, testing and privacy decisions with four 50-question GitHub Copilot tests." },
   gcpadp: { title: "Google Cloud Associate Data Practitioner", description: "Follow data from a source file to a dashboard with 200 practice questions across four topic sets and four mixed tests." },

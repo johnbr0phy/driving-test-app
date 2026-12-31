@@ -2116,6 +2116,30 @@
       "what": "The published closing date for the January PPL sitting arrives.",
       "action": "Check the IAA calendar and confirm the P30 paper still has 20 questions and a 60-minute limit.",
       "source": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    },
+    {
+      "exam": "gcppcd",
+      "date": "2027-01-19",
+      "kind": "review",
+      "what": "Cloud Scheduler begins changing authentication for Pub/Sub jobs.",
+      "action": "Recheck the HTTP job examples and standard developer exam guide.",
+      "source": "https://docs.cloud.google.com/scheduler/docs/release-notes"
+    },
+    {
+      "exam": "gcppcd",
+      "date": "2027-01-31",
+      "kind": "review",
+      "what": "The renewal period for annual Gemini Code Assist subscriptions closes.",
+      "action": "Verify that the developer examples remain independent of the older subscription entitlements.",
+      "source": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset"
+    },
+    {
+      "exam": "gcppcd",
+      "date": "2027-08-31",
+      "kind": "review",
+      "what": "The older BigQuery Storage Write v1beta1 endpoint shuts down.",
+      "action": "Check the v1 streams used in the developer examples against the current documentation.",
+      "source": "https://docs.cloud.google.com/bigquery/docs/release-notes"
     }
   ]
 }

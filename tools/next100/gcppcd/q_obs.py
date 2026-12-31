@@ -1,0 +1,86 @@
+Q = [
+    # Form 1
+    (
+        "One checkout invokes pricing twice in a single distributed trace. Which identifiers should those calls receive?",
+        "Shared trace ID and distinct span IDs",
+        ["Separate trace IDs with one shared span ID", "Shared trace ID and one shared span ID", "Distinct trace IDs and distinct span IDs"],
+        "Both invocations belong to the same end-to-end request. Each operation still needs its own span ID.",
+        "F230 TRACE #how-context-propagation-works, Trace and span identity, 2026-12-31",
+    ),
+    (
+        "GKE collects JSON containing severity and invoiceId from stdout. Where does Cloud Logging store those values?",
+        "LogEntry.severity and jsonPayload.invoiceId",
+        ["jsonPayload.severity and jsonPayload.invoiceId", "LogEntry.severity and labels.invoiceId", "jsonPayload.severity and labels.invoiceId"],
+        "Built-in collection recognizes severity and promotes it to the log entry. The application-specific invoiceId stays in the structured payload.",
+        "F236 LOG #special-payload-fields, Severity promotion, 2026-12-31",
+    ),
+    (
+        "A structured error contains valid traces in message, exception and stack_trace. Which evaluation order does Error Reporting use?",
+        "stack_trace, exception, message",
+        ["exception, message, stack_trace", "message, stack_trace, exception", "exception, stack_trace, message"],
+        "Error Reporting checks stack_trace first, followed by exception and then message. JSON field order does not decide precedence.",
+        "F242 ER #log-error, Stack field priority, 2026-12-31",
+    ),
+    # Form 2
+    (
+        "A Cloud Trace service accepts W3C and legacy HTTP context. Which header should it prioritize?",
+        "traceparent",
+        ["X-Cloud-Trace-Context", "tracestate", "X-Request-ID"],
+        "Google recommends prioritizing the standard traceparent header. The older Google header can support clients that still send it.",
+        "F232 TRACE #http-requests, HTTP propagation preference, 2026-12-31",
+    ),
+    (
+        "Three resource identities each emit four distinct label combinations for one counter metric. How many time series result?",
+        "12 time series",
+        ["7 time series", "4 time series", "3 time series"],
+        "Each distinct pairing of resource labels and metric labels forms its own series. Three resources contributing four combinations each produce twelve.",
+        "F238 LOGMET #how, Time series cardinality, 2026-12-31",
+    ),
+    (
+        "A structured log has a plain error message without a stack trace. How can it explicitly request Error Reporting capture?",
+        "Set @type to the ReportedErrorEvent type",
+        ["Set severity to ERROR on the entry", "Store the message under a trace ID", "Set the log name to ReportedErrorEvent"],
+        "The typed JSON payload tells Error Reporting to treat the message as an error event. A supported stack trace can be detected without that marker.",
+        "F243 ER #log-text, Typed text error, 2026-12-31",
+    ),
+    # Form 3
+    (
+        "A gRPC hop breaks trace continuity between two instrumented services. Where should the caller send traceparent?",
+        "Outgoing RPC request metadata",
+        ["Serialized application request body", "RPC status returned to the caller", "Client log record for the request"],
+        "The participating services must propagate trace context. gRPC metadata can carry traceparent across the call boundary.",
+        "F233 TRACE #grpc-requests, gRPC metadata, 2026-12-31",
+    ),
+    ("Cloud Run adds an instance during a rollout and traffic spike. Which log explicitly records the start reason?",
+     "Instance system log",
+     ["HTTP request log", "Container stderr log", "Deployment audit log"],
+     "Cloud Run records a start reason in its system log. That entry can distinguish a rollout from autoscaling for capacity.",
+     "F234 RUNLOG #instance-scaling-reason-logs, Instance start reason, 2026-12-31"),
+    ("A billed project excludes matching entries from all log buckets. Which user-defined counter can still include them?",
+     "Project-scoped only",
+     ["Bucket-scoped only", "Both scopes", "Neither scope"],
+     "A project-scoped user-defined metric can process matching entries even when an exclusion prevents storage. Bucket-scoped metrics require entries stored in that bucket.",
+     "F239 LOGMET #user-defined_metrics, Project scope and exclusions, 2026-12-31"),
+    # Form 4
+    (
+        "Cloud Run logs to stdout without a client library. Which value links logging.googleapis.com/trace to the request?",
+        "projects/PROJECT/traces/TRACE_ID",
+        ["projects/PROJECT/spans/SPAN_ID", "projects/PROJECT/traces/SPAN_ID", "projects/PROJECT/requests/TRACE_ID"],
+        "Extract the trace ID from the incoming context and supply the project's trace resource name. This lets Logging group container messages under their request.",
+        "F237 RUNLOG #writing_structured_logs and #correlate-logs, Request log correlation, 2026-12-31",
+    ),
+    (
+        "Independent tasks collide on a global metric series. No specific resource fits. Which design separates their data?",
+        "Assign distinct generic_task resource labels",
+        ["Use one generic_task identity across workers", "Use the global resource with shorter intervals", "Create another descriptor under the same type"],
+        "The global resource identifies only the project. Distinct generic task identities keep otherwise identical metric series separate.",
+        "F241 MON #global-v-generic, Task resource identity, 2026-12-31",
+    ),
+    (
+        "In a project with chat access, Explain log suggests a cause. Which evidence did Gemini Cloud Assist use?",
+        "JSON of the single selected entry",
+        ["Every entry under the same trace ID", "Nearby entries from the current query", "Resource metrics and project configuration"],
+        "Explain log receives only that entry's JSON. Check the proposed cause against other records before acting on it.",
+        "F244 SUMMARY #log-summary, Single-entry context, 2026-12-31",
+    ),
+]

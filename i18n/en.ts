@@ -183,6 +183,17 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    gcppcdDesign: "Application and API design",
+    gcppcdSecurity: "Application security",
+    gcppcdData: "Data design and consistency",
+    gcppcdEnvironment: "Development environments",
+    gcppcdBuild: "Builds and artifacts",
+    gcppcdTesting: "Unit and integration tests",
+    gcppcdRun: "Cloud Run and event delivery",
+    gcppcdGke: "GKE workloads and scaling",
+    gcppcdServices: "Storage and messaging clients",
+    gcppcdApis: "Calling Google Cloud APIs",
+    gcppcdObservability: "Troubleshooting and observability",
     ieMetAtmosphere: "The atmosphere and altimetry",
     ieMetWind: "Winds and vertical motion",
     ieMetCloud: "Clouds, fronts and visibility",

@@ -1,0 +1,121 @@
+{
+  "id": "gcppcd",
+  "stateCode": "GCPPCD",
+  "idBase": 1362400,
+  "slug": "/google-cloud-developer",
+  "landingPath": "/google-cloud-developer-practice-test",
+  "bankFile": "data/google-cloud-developer-questions.json",
+  "sourcesDir": "tools/next100/gcppcd",
+  "name": "Google Cloud Professional Cloud Developer Practice Test",
+  "shortName": "Google Cloud Developer",
+  "examLabel": "Professional Cloud Developer exam",
+  "fullName": "Google Cloud Professional Cloud Developer certification exam",
+  "questionIdPrefix": "GCPPCD-",
+  "icon": "cloud",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Google Cloud Professional Cloud Developer, current standard English guide checked December 31, 2026. Approximate section weights of 32%, 23%, 24% and 21% give 16, 12, 12 and 10 items by largest remainder, breaking the tie in favor of building and testing. Each practice form covers all 11 numbered objectives. Google reports pass or fail without a numeric score.",
+  "categories": [
+    {"key":"gcppcdDesign","label":"Application and API design","perTest":7,"segment":"APP"},
+    {"key":"gcppcdSecurity","label":"Application security","perTest":5,"segment":"SEC"},
+    {"key":"gcppcdData","label":"Data design and consistency","perTest":4,"segment":"DAT"},
+    {"key":"gcppcdEnvironment","label":"Development environments","perTest":4,"segment":"ENV"},
+    {"key":"gcppcdBuild","label":"Builds and artifacts","perTest":5,"segment":"BLD"},
+    {"key":"gcppcdTesting","label":"Unit and integration tests","perTest":3,"segment":"TST"},
+    {"key":"gcppcdRun","label":"Cloud Run and event delivery","perTest":7,"segment":"RUN"},
+    {"key":"gcppcdGke","label":"GKE workloads and scaling","perTest":5,"segment":"GKE"},
+    {"key":"gcppcdServices","label":"Storage and messaging clients","perTest":4,"segment":"INT"},
+    {"key":"gcppcdApis","label":"Calling Google Cloud APIs","perTest":3,"segment":"API"},
+    {"key":"gcppcdObservability","label":"Troubleshooting and observability","perTest":3,"segment":"OBS"}
+  ],
+  "trainingSets": [
+    {"name":"Application design and security","categories":["gcppcdDesign","gcppcdSecurity"]},
+    {"name":"Storage, development and builds","categories":["gcppcdData","gcppcdEnvironment","gcppcdBuild"]},
+    {"name":"Testing and deployment","categories":["gcppcdTesting","gcppcdRun","gcppcdGke"]},
+    {"name":"Integration and troubleshooting","categories":["gcppcdServices","gcppcdApis","gcppcdObservability"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Cloud Developer scores and revisit missed questions",
+    "trainingSub": "Work through four sets on application design, builds, deployment and integration. Review each decision with an explanation.",
+    "testsHeading": "Four 50-question practice tests · Raw scores",
+    "heroSubs": [
+      "Start with Application design and security, the first of four sets.",
+      "Check the requirements behind each design choice before moving on.",
+      "Try a mixed test covering the full development cycle.",
+      "Review missed questions and trace what happens when a request fails.",
+      "All sets and tests complete. Revisit the topics you want to practice."
+    ],
+    "sourceLine": "Tigertest wrote these questions independently using the Google Cloud Professional Cloud Developer exam guide and Google Cloud documentation. Google does not endorse this practice test."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue":223,"saturation":5,"lightness":8,"comment":"Google Cloud Developer practice in charcoal"},
+  "catalog": {
+    "blurb":"Tigertest practice for the Google Cloud Professional Cloud Developer exam. Design APIs, automate builds and tests, deploy to Cloud Run and GKE, and trace requests across services.",
+    "org":"Google Cloud · Professional Cloud Developer",
+    "group":"IT certifications",
+    "aliases":"google cloud professional cloud developer gcp professional cloud developer google pcd gcp pcd google cloud developer gcp cloud developer google cloud certified professional cloud developer",
+    "searchCases":[["Google Cloud Professional Cloud Developer","US"],["Google PCD","UK"],["GCP Cloud Developer","IN"],["Google Cloud Developer","US"]],
+    "related":["gcpace","gcppca","awsdva"]
+  },
+  "shareCard": {
+    "description":"Practice for Google Cloud Professional Cloud Developer with 200 original questions on designing, building, deploying and troubleshooting applications."
+  },
+  "facts": {
+    "answer":"Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Developer exam. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    "rows":[
+      {"label":"Questions","value":"50 to 60 multiple choice"},
+      {"label":"Time","value":"2 hours"},
+      {"label":"Languages","value":"English and Japanese"},
+      {"label":"Delivery","value":"Proctored online or at a test center"},
+      {"label":"Result","value":"Pass or fail"}
+    ],
+    "basedOn":"Standard exam information, English exam guide and certification FAQ from Google Cloud, checked December 31, 2026",
+    "source":{"name":"Google Cloud Professional Cloud Developer","url":"https://cloud.google.com/learn/certification/cloud-developer"}
+  },
+  "landing": {
+    "title":"Free Google Cloud Professional Cloud Developer Practice Test 2027",
+    "metaDescription":"Practice for the Google Cloud Developer exam with 200 original questions on APIs, Cloud Build, Cloud Run, GKE and troubleshooting. Start free with no account.",
+    "description":"Prepare for the Google Cloud Professional Cloud Developer certification. Work through application design choices, test failures, container deployments and service integrations in four practice tests. Each question has one best answer and an explanation.",
+    "keywords":"Google Cloud Professional Cloud Developer practice test, Google PCD exam prep 2027, GCP Cloud Developer practice exam, Cloud Build, Cloud Run, GKE",
+    "currency":"USD",
+    "subtitle":"Practice 200 Google Cloud Developer questions, from choosing a runtime to tracing a failed request. Free to start, no account needed.",
+    "featureList":[
+      "200 original practice questions in English",
+      "Four 50-question tests with no repeats between tests",
+      "Four training sets using the same questions",
+      "All 11 objectives in the English exam guide",
+      "Raw scores and explanations for each question"
+    ],
+    "howTrain":"Choose a set and work through one decision at a time. Use the explanation to check how the requirements affect your choice.",
+    "howTest":"Each mixed test draws 50 questions from the training bank. Choose one answer per question, review your raw score and return to the topics you missed.",
+    "blueprintHeading":"What the Cloud Developer exam covers",
+    "blueprintIntro":"Google lists approximate weights for four sections. Each 50-question practice test uses 16 questions on design, 12 on building and testing, 12 on deployment and 10 on integration.",
+    "contentAreas":[
+      {"name":"Designing scalable, secure and reliable applications","weight":"About 32%"},
+      {"name":"Building and testing applications","weight":"About 23%"},
+      {"name":"Configuring applications for deployment","weight":"About 24%"},
+      {"name":"Integrating applications with Google Cloud services","weight":"About 21%"}
+    ],
+    "studyHeading":"How to prepare for the Cloud Developer exam",
+    "studyTips":[
+      {"title":"Sketch the workload","body":"Write down what starts the work, whether it has to answer an HTTP request and when it stops. Compare a Cloud Run service, a job and a GKE workload against those needs."},
+      {"title":"Follow a build artifact","body":"Pick a test report and trace it from the step that creates it to the step that reads it. Check what happens if a test fails or two steps run in parallel."},
+      {"title":"Rehearse a rollout","body":"Use a small service to plan how you would test a revision, send it a share of traffic and move requests back if latency rises."},
+      {"title":"Trace a retry","body":"Follow one write through a timeout. Decide how your client can tell whether the write succeeded and what keeps a second request from changing the data twice."}
+    ],
+    "faqHeading":"Google Cloud Developer practice questions",
+    "faqs":[
+      {"q":"How long is the standard exam?","a":"Google allows two hours for 50 to 60 multiple-choice questions. Each Tigertest practice test has 50 questions and asks you to choose one best answer."},
+      {"q":"What score do I need to pass?","a":"Google reports pass or fail. Its published exam information gives no percentage cutoff. Tigertest shows how many questions you answered correctly so you can compare your attempts."},
+      {"q":"Do I need another certification first?","a":"Google lists no prerequisite certification. It recommends at least three years of industry experience, including at least one year designing and managing solutions on Google Cloud."},
+      {"q":"Which guide does the practice follow?","a":"The 2027 practice edition follows the standard English exam guide that Google linked on December 31, 2026. It covers the full development cycle, including AI-assisted testing and troubleshooting."},
+      {"q":"Do the tests repeat the training questions?","a":"The four training sets and the four tests use the same 200 questions. Each question appears on one mixed test. Start with a test if you want to try those questions before studying them by topic."},
+      {"q":"Are these official exam questions?","a":"Tigertest wrote these questions independently using the public exam guide and technical documentation. Google does not sponsor or endorse this practice test. Practice scores cannot predict your certification result."}
+    ],
+    "ctaHeading":"Try a Google Cloud Developer scenario",
+    "ctaText":"Start free with application design and security or try the first mixed test."
+  }
+}

@@ -18,7 +18,9 @@ Siete formas de 30 requerían al menos 30 fichas para preferencia y 30 para segu
 | SEG | 7 | 3 | 45 | 29 | 9 | 38 |
 | Total | 30 | 20 | 200 | 128 | 19 | 147 |
 
-La distribución pertenece a Tigertest. El archivo de prueba contiene solo los parámetros para comprobar la cobertura. No está registrado en el sitio. Se necesitan al menos 53 tareas más antes de considerar la redacción. Volver a verificar fuentes y fichas en una nueva evaluación.
+## Piloto autorizado
+
+John autorizó una excepción exclusiva para mxgto de exactamente 120 preguntas distintas. Las 128 fichas revisadas permiten estimar hasta 147 tareas. Cuatro simulacros de 30 reproducen la extensión del examen sin reutilizar fichas. Cada uno incluye 7 preguntas MOV, 7 VIA, 9 SEN y 7 SEG. La distribución es editorial. La tabla anterior documenta la propuesta inicial de 200, descartada por falta de cobertura. Se mantienen las demás verificaciones.
 
 ## Fichas que permiten dos decisiones
 
@@ -44,11 +46,11 @@ La distribución pertenece a Tigertest. El archivo de prueba contiene solo los p
 | F424 | Cuándo se exhiben documentos | Constancia que acompaña la tarjeta y licencia |
 | F427 | Ubicación ordinaria de la calcomanía | Ubicación si falta el cristal posterior |
 
-No se contó dos veces una distancia por cambiar de vehículo. Invertir la pregunta sobre una señal y su significado tampoco aporta otra tarea. No hubo revisión ciega de reactivos, prueba de opciones, verificación de la aplicación ni habilitación de Premium para esta propuesta.
+No se contó dos veces una distancia por cambiar de vehículo. Invertir la pregunta sobre una señal y su significado tampoco aporta otra tarea.
 
 Desde la raíz se pueden comprobar las fuentes y la distribución reducida.
 
 ```sh
-python3 -I tools/check_sources.py --file docs/research/mxgto/sources.md --new
-python3 -I tools/fastbuild/check_facts.py docs/research/mxgto
+python3 -I tools/check_sources.py --file tools/next100/mxgto/sources.md --new
+python3 -I tools/fastbuild/check_facts.py tools/next100/mxgto
 ```

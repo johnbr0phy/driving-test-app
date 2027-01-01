@@ -185,6 +185,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mxgtoMov: "Right of way",
+    mxgtoVia: "Driving and parking",
+    mxgtoSen: "Traffic signs and signals",
+    mxgtoSeg: "Vehicle safety",
     gh500Ecosystem: "Security features and access",
     gh500Secrets: "Secret Protection",
     gh500Dependencies: "Supply chain security",

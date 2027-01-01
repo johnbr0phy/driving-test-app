@@ -1,6 +1,6 @@
 # Licencias de conducir en México
 
-Corte del 1 de enero de 2027. No hay un examen nacional en esta propuesta. Los cinco candidatos pasaron la búsqueda de duplicados. Ninguno está habilitado en el catálogo.
+Corte del 1 de enero de 2027. No hay un examen nacional en esta propuesta. Los cinco candidatos pasaron la búsqueda de duplicados. Solo Guanajuato tipo A se incluye en el piloto de 120 preguntas.
 
 ## Jalisco, automovilista B2
 
@@ -32,7 +32,7 @@ La [Secretaría de Administración y Finanzas](https://www.finanzas.cdmx.gob.mx/
 
 ## Otras entidades
 
-- **Guanajuato, tipo A.** La [autoridad de licencias](https://seguridad.guanajuato.gob.mx/licencias_conducir/normativa/) sigue publicando los lineamientos de 2022 junto con las disposiciones de 2026. Su [página de licencias](https://seguridad.guanajuato.gob.mx/licencias_conducir/) enlaza la revisión de junio de 2025 del manual. La [segunda revisión](mxgto/README.md) confirma el formato y documenta por qué las fuentes revisadas no alcanzan para 200 reactivos distintos.
+- **Guanajuato, tipo A.** La [autoridad de licencias](https://seguridad.guanajuato.gob.mx/licencias_conducir/normativa/) sigue publicando los lineamientos de 2022 junto con las disposiciones de 2026. Su [página de licencias](https://seguridad.guanajuato.gob.mx/licencias_conducir/) enlaza la revisión de junio de 2025 del manual. La [segunda revisión](../../tools/next100/mxgto/README.md) confirma el formato y documenta por qué las fuentes revisadas no alcanzan para 200 reactivos distintos.
 - **Puebla.** Los [lineamientos, p. 7](https://ojp.puebla.gob.mx/media/k2/attachments/Lineamientos_que_regulan_los_Protocolos_y_Procedimientos_para_la_obtenci%C3%B3n_de_Licencias_y_Permisos_para_Conducir_EV_15102025.pdf) especifican tres opciones y dos bloques, uno con imágenes de señales. El tiempo total es de diez minutos y el mínimo es de seis puntos. El [temario publicado el 15 de junio de 2026](https://www.puebla.gob.mx/index.php/noticias/item/24038-presenta-gobierno-estatal-guia-de-estudio-para-obtencion-de-licencias-de-conducir) remite a la [ley](https://ojp.puebla.gob.mx/legislacion-del-estado/item/6177-ley-de-movilidad-y-seguridad-vial-del-estado-de-puebla) y su [reglamento](https://ojp.puebla.gob.mx/legislacion-del-estado/item/8019-reglamento-de-la-ley-de-movilidad-y-seguridad-vial-del-estado-de-puebla). La plantilla de cuatro opciones no reproduce ese formato.
 - **Estado de México.** Los [requisitos de 2026](https://smovilidad.edomex.gob.mx/sites/smovilidad.edomex.gob.mx/files/files/SEMOV%202026/Licencias%20costos%20y%20requisitos/Requisitos%20para%20el%20Tr%C3%A1mite%20de%20Licencias%20de%20Conducir%20de%20Servicio%20Particular%20y%20Permisos.pdf#page=1) exigen aprobar el examen de conocimientos para un trámite nuevo de automovilista particular. La [página de Movilidad](https://smovilidad.edomex.gob.mx/guia_examen) enlaza una [guía actualizada](https://smovilidad.edomex.gob.mx/sites/smovilidad.edomex.gob.mx/files/files/pdf/Licencias/guia/GuiadeExamenalReglamentodeTransito.pdf) conforme a la reforma del 10 de noviembre de 2025. Sustituye como referencia al archivo anterior. Es un cuestionario de cuatro páginas. Excluir tanto sus reactivos como las paráfrasis.
 
@@ -53,7 +53,7 @@ Se probaron copias temporales de la distribución con los mismos 73 registros. E
 | 121 | 30, 33, 28, 30 | Pasa | Falla por tamaño |
 | 146 | 36, 40, 34, 36 | Falla en las cuatro áreas | Falla por tamaño |
 
-[El mínimo de 200](../../tools/evidence/minimum.py) rige por banco, no por simulacro. Se comprueba al planearlo, en la verificación independiente y al enviar cambios. No se generaron reactivos para probar estos límites.
+[El mínimo de 200](../../tools/evidence/minimum.py) rige por banco, no por simulacro. Se comprueba al planearlo, en la verificación independiente y al enviar cambios. El piloto aprobado para Guanajuato tipo A permite exactamente 120 preguntas como única excepción.
 
 Se consultaron también el [manual de ciclismo urbano estatal](https://info.jalisco.gob.mx/sites/default/files/leyes/manual_de_ciclismo_urbano.pdf) y la [Ley General, art. 49](https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_General_de_Movilidad_y_Seguridad_Vial.pdf). El archivo del manual es de 2016, anterior a las reformas ciclistas de 2026. Los mínimos federales no determinan por sí solos las reglas locales ni resuelven las discrepancias sobre velocidad.
 

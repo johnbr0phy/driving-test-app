@@ -36,6 +36,8 @@ For new questions outside the private build flow, run the [blind difficulty revi
 - **Every new exam bank needs at least 200 distinct questions**, including each state version
   and short exam. Add more forms or drills when needed. If sources cannot support 200, defer
   the exam. Never pad a bank with repeated questions.
+  John approved one exception for Guanajuato A (mxgto), exactly 120 distinct items
+  in four 30-question papers. All other gates still apply. See tools/next100/mxgto/README.md.
 
 - **Every question has its own four options.** Never generate questions in groups that share one
   option set ("families" or "quartets", each option keyed once). `tools/check_option_reuse.py`

@@ -1236,14 +1236,14 @@
     "state": "ALL",
     "questionId": "HUHORG-REN-021",
     "category": "hhHorgaszrend",
-    "question": "Az Országos Horgászrend szerint eltérő helyi szabály nélkül legalább milyen távol kell maradni csónakkal egy másik csónaktól?",
-    "optionA": "20 méterre",
-    "optionB": "5 méterre",
-    "optionC": "10 méterre",
-    "optionD": "50 méterre",
+    "question": "Az Országos Horgászrend szerint hány méternél közelebb tilthatja meg a helyi horgászrend egy másik csónak megközelítését?",
+    "optionA": "20 méternél",
+    "optionB": "5 méternél",
+    "optionC": "10 méternél",
+    "optionD": "50 méternél",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Csónakkal 20 méternél jobban nem szabad megközelíteni a partot, más csónakot vagy vízi műtárgyat, ha a helyi horgászrend másként nem rendelkezik."
+    "explanation": "A part, a más csónakok és a vízügyi műtárgyak 20 méternél kisebb távolságra való megközelítését a halgazdálkodási hasznosító a helyi horgászrendben korlátozhatja vagy megtilthatja."
   },
   {
     "type": "HUHORGASZ",
@@ -2735,13 +2735,13 @@
     "questionId": "HUHORG-ELL-012",
     "category": "hhHalorzes",
     "question": "Az Országos Horgászrend szerint milyen eltiltással jár a tilalmi időben való horgászás?",
-    "optionA": "6 hónaptól 2 évig",
+    "optionA": "3 hónaptól 1 évig",
     "optionB": "1 évtől 5 évig",
     "optionC": "1 hónaptól 3 hónapig",
-    "optionD": "3 hónaptól 1 évig",
+    "optionD": "6 hónaptól 2 évig",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Az Országos Horgászrend szerint a tilalmi időben való horgászás 3 hónaptól 1 évig terjedő eltiltással jár."
+    "explanation": "Az Országos Horgászrend 2027 táblázata szerint a halfogási tilalom alatt végzett horgászat 6 hónaptól 2 évig terjedő eltiltással jár."
   },
   {
     "type": "HUHORGASZ",
@@ -2749,27 +2749,27 @@
     "questionId": "HUHORG-ELL-013",
     "category": "hhHalorzes",
     "question": "Az Országos Horgászrend szerint milyen eltiltással jár egy védett hal megtartása?",
-    "optionA": "6 hónaptól 2 évig",
+    "optionA": "1 évtől 3 évig",
     "optionB": "3 hónaptól 1 évig",
-    "optionC": "1 évtől 5 évig",
+    "optionC": "6 hónaptól 2 évig",
     "optionD": "2 évtől 10 évig",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Az Országos Horgászrend szerint a védett vagy nem fogható hal megtartása 6 hónaptól 2 évig terjedő eltiltással jár."
+    "explanation": "Az Országos Horgászrend 2027 szerint a védett vagy nem fogható hal megtartása 1 évtől 3 évig terjedő eltiltással jár."
   },
   {
     "type": "HUHORGASZ",
     "state": "ALL",
     "questionId": "HUHORG-ELL-014",
     "category": "hhHalorzes",
-    "question": "Az Országos Horgászrend szerint milyen eltiltással jár a méretkorlátozás első megszegése?",
+    "question": "Az Országos Horgászrend szerint milyen eltiltással jár a felső méretkorlátozás első megszegése?",
     "optionA": "6 hónaptól 1 évig",
     "optionB": "1 évtől 5 évig",
     "optionC": "3 hónaptól 2 évig",
     "optionD": "2 évtől 8 évig",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Az Országos Horgászrend szerint a méret- vagy mennyiségi korlát megszegése 1-5 év eltiltással jár."
+    "explanation": "A felső méretkorlát vagy a mennyiségi korlát megszegése 1-5 év, az alsó méretkorlát megszegése 1-3 év eltiltással jár."
   },
   {
     "type": "HUHORGASZ",

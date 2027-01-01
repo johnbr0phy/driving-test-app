@@ -55,3 +55,7 @@ imaging), CPC-DIG-005/006 (hernia), CPC-EM-011 (inpatient/observation) and CPC-M
 ## Official recheck for 2027
 
 - AAPC, https://www.aapc.com/certifications/cpc/taking-the-cpc-exam, read 2027-01-01: 100 questions, 4 hours, 70%, 17 areas (4/4/3/7/5/3, six series of 6, 6/6/6/6, 4) plus 10 cases, current or preceding year code books. AMA, https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes, read 2027-01-01: global maternity codes 59400 to 59622 deleted effective January 1, 2027; antepartum and postpartum visits are E/M, labor management is reported per date and delivery separately. CPC-URO-001, 006 and 009 need replacing.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Three maternity questions rewritten for the CPT 2027 code set, which deleted the global obstetric codes. Source: https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes

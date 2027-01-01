@@ -346,3 +346,51 @@ Read 2026-12-29 unless noted.
 ## Official recheck for 2027
 
 - 2027-01-01: WYDOT, Rules of the Road 2021 (98 pages, still the posted edition), https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Driver_Services/Help%20Documents%20and%20Manuals/2021_DriverManual_web_ClassC_w%20cover.pdf, and Wyoming Statutes Title 31: intermediate licence at 16 with 50 hours, curfew 11 p.m. to 5 a.m., restraints under 9, 80 mph interstate maximum, written test twice in one day. Matches our bank and landing; question count and pass mark not stated there.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Rhode Island. 40 questions and an 8 day retest wait from https://dmv.ri.gov/licenses-permits-ids/permits-tests/knowledge-exams and the April 2024 manual; 70 percent pass mark from the Community College of Rhode Island, whose final exam serves as the DMV knowledge test, https://www.ccri.edu/workforce/transportation/DriverEd.html. Page, RI-006 and the manual link corrected.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): New Jersey NJ-022 reworded in five languages to match the penalty table in the 2026 Driver Manual.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Wisconsin WI-001 corrected to 15 years in four languages from the 2026 Motorists' Handbook.
+
+## Official recheck for 2027
+
+- 2027-01-01: Virginia DMV, https://www.dmv.virginia.gov/news/new-drivers-license-requirements-young-adults-take-effect-january-1-2027 and https://www.dmv.virginia.gov/licenses-ids/exams/know-exam: 90 days plus driver education for ages 18 to 20; 10 of 10 signs, then 24 of 30; 15 days before a retest under 18. Matches VA-010 and the page.
+
+## Official recheck for 2027
+
+- 2027-01-01: New Hampshire RSA 265-A:14, https://gc.nh.gov/rsa/html/xxi/265-a/265-a-14.htm, the Driver's Manual p. 2, https://www.dmv.nh.gov/sites/g/files/ehbemt416/files/inline-documents/nhdm.pdf, and https://www.dmv.nh.gov/drivers-licensenon-driver-ids/driver-licensing-testing-requirements: 40 questions, 40 minutes, ends after more than 8 wrong, 80 percent, ten day wait. Matches NH-022, NH-023 and the page.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): CA-036 carries the five-step belt fit rule in every language, as in chapter 5 of the CHP manual read 2027-01-01. The 46 question, 38 to pass figure on our page was not found on a current DMV page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): CO-008 carries the January 2027 driver education rule in every language, read again 2027-01-01. The 25 question count on our page was not found on an official page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): DE-024 corrected 2027-01-01 to the staged child seat rule in the July 2026 manual, in every language. The 30 question, 24 to pass figure is not in the manual, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): IN-005 (age 16 with driver education) and IN-010 (passenger limits) corrected 2027-01-01 to the July 2026 manual, in every language. The 34 question count on our page was not found on an official page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): MI-038 corrected 2027-01-01: move over and slow down, both, in every language. The 50 question, 40 to pass figure was not found on an official page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): MT-007, MT-024 and MT-035 corrected 2027-01-01 in every language. The 33 question, 27 to pass figure was not found on an official page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): SD-032 (stop for red lights) and SD-037 (amber, yellow or blue lights) corrected 2027-01-01 in every language. The 80 percent pass mark is official; the 25 question count was not found on an official page, so no badge.

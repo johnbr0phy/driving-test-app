@@ -451,7 +451,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   OH: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos de Ohio, debes esperar al menos 24 horas antes de repetirlo.",
-    handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
+    handbookUrl: "https://www.bmv.ohio.gov/forms-general.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
       "Los titulares de permiso temporal deben mantener el permiso por al menos 6 meses y registrar 50 horas de conducción supervisada (10 de noche).",
@@ -498,9 +498,9 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "No. El examen de conocimientos de Pennsylvania se administra en los centros de licencias de conducir de PennDOT."
   },
   RI: {
-    retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/licenses-permits/drivers-manual",
+    retakeWaitTime: "8 días",
+    retakeInfo: "Si repruebas el examen de conocimientos, debes esperar al menos 8 días antes de repetirlo.",
+    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/permits-tests/operator-manuals",
     handbookName: "Rhode Island Driver's Manual",
     notableRules: [
       "Rhode Island requiere que los titulares de permiso de aprendizaje tengan al menos 16 años.",

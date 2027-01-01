@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on the Platform Administrator exam and what is the passing score?",
-    a: "Guides quoting the current exam guide give 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, with a 68% passing score for the English exam. Each practice test here has 60 questions in the exam guide's proportions and uses the same 68 percent line. Check the official exam guide on Trailhead before you book, as Salesforce updates it.",
+    a: "The official exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, with a 68% passing score for the English exam. Each practice test here has 60 questions in the exam guide's proportions and uses the same 68 percent line. Check the official exam guide on Trailhead before you book, as Salesforce updates it.",
   },
   {
     q: "What does the 2026 Platform Administrator exam cover?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these real Salesforce exam questions?",
-    a: "No. Every question is original, written by Tigertest from the published exam sections and current product behaviour, including Flow, Dynamic Forms and Agentforce subagents. It is free practice, not affiliated with or endorsed by Salesforce, and it does not replace hands-on practice in a free Developer Edition org or the Trailhead modules.",
+    a: "No. Every question is original, written by Tigertest from the published exam sections and current product behaviour, including Flow, Dynamic Forms and Agentforce topics. It is free practice, not affiliated with or endorsed by Salesforce, and it does not replace hands-on practice in a free Developer Edition org or the Trailhead modules.",
   },
 ];
 
@@ -244,7 +244,7 @@ export default function SalesforceAdminLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Give data and Agentforce real time</h3>
               <p>
-                Data and analytics is the largest section, so know the import tools, report formats, report types and dashboards well. Agentforce is smaller but new: know subagents, instructions, actions, Prompt Builder, the agent user&apos;s permissions and how to test. Aim for 85% or better on every practice test before you book.
+                Data and analytics is the largest section, so know the import tools, report formats, report types and dashboards well. Agentforce is smaller but new: know topics, instructions, actions, Prompt Builder, the agent user&apos;s permissions and how to test. Aim for 85% or better on every practice test before you book.
               </p>
             </div>
           </div>

@@ -4384,17 +4384,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   sfpd1: {
     answer:
-      "The Salesforce Certified Platform Developer exam, formerly Platform Developer I (PDI), tests building custom business logic and interfaces on the Salesforce Platform with Apex, SOQL, triggers and Lightning Web Components. Guides quoting the current exam guide give 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass. Salesforce's Trailhead cert prep weights its four sections Developer Fundamentals 27%, Process Automation and Logic 28%, User Interface 25%, and Testing, Debugging, and Deployment 20%.",
+      "The Salesforce Certified Platform Developer exam, formerly Platform Developer I (PDI), tests building custom business logic and interfaces on the Salesforce Platform with Apex, SOQL, triggers and Lightning Web Components. The official exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass. It weights its four sections Developer Fundamentals 27%, Process Automation and Logic 28%, User Interface 25%, and Testing, Debugging, and Deployment 20%.",
     rows: [
-      { label: "Questions", value: "60 scored, plus up to 5 unscored (guides say)" },
-      { label: "Time", value: "105 minutes (guides say)" },
-      { label: "Passing score", value: "68% (guides say)" },
+      { label: "Questions", value: "60 scored, plus up to 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "Passing score", value: "68%" },
       { label: "Largest section", value: "Process Automation and Logic, 28%" },
       { label: "Formerly", value: "Platform Developer I (PDI)" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "Salesforce's Trailhead Platform Developer cert prep section weights, and the exam guide as quoted by study guides, checked November 2026",
-    source: { name: "Trailhead: Salesforce Certified Platform Developer", url: "https://trailhead.salesforce.com/credentials/platformdeveloperi" },
+    basedOn: "the official Salesforce Certified Platform Developer exam guide (Summer '25), checked January 2027",
+    source: { name: "Salesforce Help: Platform Developer exam guide", url: "https://help.salesforce.com/s/articleView?id=005298965&type=1" },
   },
   carshair: {
     answer:
@@ -10911,7 +10911,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   esvigilante: {
     answer:
-      "To work as a private security guard (vigilante de seguridad) in Spain you need a licence (habilitación) and the professional ID card (TIP) issued through the Ministry of the Interior, which means passing the selection tests the Secretaría de Estado de Seguridad calls each year and the Policía Nacional runs. In 2026 there are three calls (01, 02 and 03/2026) under rules published in the BOE on 14 January 2026. Candidates first need the diploma of a pre-licence training course of at least 180 hours at an accredited centre. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one and blank answers score nothing; the result is out of 10 and 5 is the pass mark. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
+      "To work as a private security guard (vigilante de seguridad) in Spain you need a licence (habilitación) and the professional ID card (TIP) issued through the Ministry of the Interior, which means passing the selection tests the Secretaría de Estado de Seguridad calls each year and the Policía Nacional runs. In 2027 there are three calls (01, 02 and 03/2027) under rules published in the BOE on 26 December 2026. Candidates first need the diploma of a pre-licence training course of at least 180 hours at an accredited centre. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one and blank answers score nothing; the result is out of 10 and 5 is the pass mark. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
     rows: [
       { label: "Run by", value: "Ministry of the Interior (Secretaría de Estado de Seguridad), tests run by the Policía Nacional" },
       { label: "Questions", value: "100, three options, one correct" },
@@ -10920,12 +10920,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "5 out of 10" },
       { label: "Other tests", value: "Physical tests, pass or fail" },
       { label: "Before the test", value: "Training course of at least 180 hours" },
-      { label: "Calls (2026)", value: "Three: 01, 02 and 03/2026" },
+      { label: "Calls (2027)", value: "Three: 01, 02 and 03/2027" },
       { label: "Language", value: "Spanish" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in Spanish, 34 to pass" },
     ],
-    basedOn: "Resolución de 9 de enero de 2026 of the Secretaría de Estado de Seguridad (BOE 14 January 2026), Ley 5/2014 de Seguridad Privada and the laws in the Anexo III programme as in force, checked November 2026",
-    source: { name: "BOE: rules for the 2026 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-813" },
+    basedOn: "Resolución de 21 de diciembre de 2026 of the Secretaría de Estado de Seguridad (BOE 26 December 2026), Ley 5/2014 de Seguridad Privada and the laws in the Anexo III programme as in force, checked January 2027",
+    source: { name: "BOE: rules for the 2027 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301" },
   },
   sbipo: {
     answer:
@@ -11725,7 +11725,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Learner conditions", value: "No pillion, rear L plate, no riding 10 pm to 5 am, LAMS bike" },
       { label: "Run by", value: "NZTA Waka Kotahi, at licensing agents" },
     ],
-    basedOn: "drive.govt.nz learner test page, ACC Ride Forever licensing and LAMS pages, and Wikipedia's summary of NZ licensing, checked November 2026 (NZTA's motorcycle pages could not be read)",
+    basedOn: "NZTA's motorcycle learner licence and LAMS pages, the drive.govt.nz learner test page and ACC Ride Forever's licensing pages, checked January 2027",
     source: { name: "drive.govt.nz: Doing the learner licence test", url: "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test" },
   },
   nzheavy: {
@@ -12661,7 +12661,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   sfadmin: {
     answer:
-      "The Salesforce Certified Platform Administrator exam, formerly Salesforce Certified Administrator, is Salesforce's core admin certification. Guides quoting the current exam guide give 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass the English exam. Its eight sections were refreshed for 2026: Configuration and Setup 15%, Object Manager and Lightning App Builder 15%, Sales and Marketing Applications 10%, Service and Support Applications 10%, Productivity and Collaboration 10%, Data and Analytics Management 17%, Automation 15% and Agentforce 8%.",
+      "The Salesforce Certified Platform Administrator exam, formerly Salesforce Certified Administrator, is Salesforce's core admin certification. The official exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass the English exam. Its eight sections were refreshed for 2026: Configuration and Setup 15%, Object Manager and Lightning App Builder 15%, Sales and Marketing Applications 10%, Service and Support Applications 10%, Productivity and Collaboration 10%, Data and Analytics Management 17%, Automation 15% and Agentforce 8%.",
     rows: [
       { label: "Questions", value: "60 scored, plus up to 5 unscored" },
       { label: "Time", value: "105 minutes" },
@@ -12670,8 +12670,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "New section", value: "Agentforce, 8%" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "Salesforce Platform Administrator exam guide as quoted by study guides, checked November 2026",
-    source: { name: "Trailhead: Salesforce Certified Platform Administrator", url: "https://trailhead.salesforce.com/credentials/platformadministrator" },
+    basedOn: "the official Salesforce Certified Platform Administrator exam guide (Summer '25), checked January 2027",
+    source: { name: "Salesforce Help: Platform Administrator exam guide", url: "https://help.salesforce.com/s/articleView?id=005298966&type=1" },
   },
   frm1: {
     answer:

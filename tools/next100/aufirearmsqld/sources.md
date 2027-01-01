@@ -90,3 +90,7 @@ assessment, practice quiz or any prep site.
 ## Official recheck for 2027
 
 - Queensland Legislation, Fighting Antisemitism and Keeping Guns out of the Hands of Terrorists and Criminals Amendment Act 2026 (No. 4) Part 8, https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004 , and Weapons Regulation 2016 current version, fetched 2027-01-01: timber containers are removed from ss 92 and 94 on a day to be proclaimed; timber still allowed in the version in force today. Bank items STO-002, STO-003 and STO-012 and the landing storage FAQ go stale on commencement.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): AUFAQLD-STO-002, 003 and 012 reworded 2027-01-01 so they hold before and after Act No. 4 of 2026 removes solid timber; the page explains the change. training.gov.au could not be read, so the course accreditation is unconfirmed and there is no badge. Recheck when Part 8 is proclaimed.

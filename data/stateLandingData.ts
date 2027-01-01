@@ -543,7 +543,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   OH: {
     retakeWaitTime: "1 day",
     retakeInfo: "If you fail the Ohio knowledge test, you must wait at least 24 hours before you retest.",
-    handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
+    handbookUrl: "https://www.bmv.ohio.gov/forms-general.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
       "Temporary permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
@@ -590,9 +590,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "No. The Pennsylvania knowledge test is given at PennDOT Driver License Centers."
   },
   RI: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/licenses-permits/drivers-manual",
+    retakeWaitTime: "8 days",
+    retakeInfo: "If you fail the knowledge exam, you must wait at least 8 days before you retake it.",
+    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/permits-tests/operator-manuals",
     handbookName: "Rhode Island Driver's Manual",
     notableRules: [
       "Rhode Island requires learner's permit holders to be at least 16 years old.",

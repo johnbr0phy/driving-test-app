@@ -2567,27 +2567,27 @@
     "questionId": "SFADM-AGT-001",
     "category": "sfadminAgentforce",
     "question": "In an Agentforce agent, what groups related actions with the instructions for one kind of job, such as order status?",
-    "optionA": "Subagent",
+    "optionA": "Topic",
     "optionB": "Permission set group",
     "optionC": "Record type",
     "optionD": "List view",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Subagents, formerly called topics, bundle a description, instructions and the actions the agent can use for one area of work."
+    "explanation": "A topic bundles a description, instructions and the actions the agent can use for one area of work. Salesforce renamed topics to subagents after the release this exam tests."
   },
   {
     "type": "SFADMIN",
     "state": "ALL",
     "questionId": "SFADM-AGT-002",
     "category": "sfadminAgentforce",
-    "question": "How does an agent decide which subagent should handle a customer's message?",
+    "question": "How does an agent decide which topic should handle a customer's message?",
     "optionA": "Record owner",
-    "optionB": "Subagent descriptions",
+    "optionB": "Topic descriptions",
     "optionC": "User's role",
     "optionD": "Page layout",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The agent's reasoning engine compares the request with each subagent's description and scope, so clear descriptions route requests well."
+    "explanation": "The agent's reasoning engine compares the request with each topic's description and scope, so clear descriptions route requests well."
   },
   {
     "type": "SFADMIN",
@@ -2612,10 +2612,10 @@
     "optionA": "Org-wide defaults",
     "optionB": "Page layout",
     "optionC": "Fiscal year settings",
-    "optionD": "Subagent instructions",
+    "optionD": "Topic instructions",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Instructions are natural-language rules within a subagent that tell the agent what to do and what not to do."
+    "explanation": "Instructions are natural-language rules within a topic that tell the agent what to do and what not to do."
   },
   {
     "type": "SFADMIN",
@@ -2692,14 +2692,14 @@
     "state": "ALL",
     "questionId": "SFADM-AGT-010",
     "category": "sfadminAgentforce",
-    "question": "Before activating an agent, how can the admin try a few conversations and see which subagent and actions it chose?",
+    "question": "Before activating an agent, how can the admin try a few conversations and see which topic and actions it chose?",
     "optionA": "Dashboard filter",
     "optionB": "Conversation preview",
     "optionC": "Login History",
     "optionD": "Recycle Bin",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Agentforce Builder's conversation preview lets the admin chat with the agent and inspect its reasoning, chosen subagent and actions."
+    "explanation": "Agentforce Builder's conversation preview lets the admin chat with the agent and inspect its reasoning, chosen topic and actions."
   },
   {
     "type": "SFADMIN",
@@ -2713,7 +2713,7 @@
     "optionD": "Report subscriptions",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The Testing Center runs batches of test cases against an agent and reports whether the subagents, actions and responses match expectations."
+    "explanation": "The Testing Center runs batches of test cases against an agent and reports whether the topics, actions and responses match expectations."
   },
   {
     "type": "SFADMIN",
@@ -2727,21 +2727,21 @@
     "optionD": "Deterministic logic",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Rules that must never vary belong in deterministic steps, such as Agent Script conditions or a flow, rather than in the model's judgement alone."
+    "explanation": "Rules that must never vary belong in deterministic steps, such as a flow or a filter on the action, rather than in the model's judgement alone."
   },
   {
     "type": "SFADMIN",
     "state": "ALL",
     "questionId": "SFADM-AGT-013",
     "category": "sfadminAgentforce",
-    "question": "In the new Agentforce Builder, what is Agent Script used for?",
-    "optionA": "Mixing rules and reasoning",
-    "optionB": "Importing records",
-    "optionC": "Building reports",
-    "optionD": "Setting login hours",
+    "question": "An admin cannot create an Agentforce agent because AI features are off in the org. What must be turned on in Setup first?",
+    "optionA": "Einstein generative AI",
+    "optionB": "Multiple currencies",
+    "optionC": "Person accounts",
+    "optionD": "State and country picklists",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Agent Script defines agent behaviour, mixing deterministic logic such as conditions and transitions with LLM reasoning."
+    "explanation": "Generative AI has to be turned on in Einstein Setup before Agentforce can be enabled and an agent created."
   },
   {
     "type": "SFADMIN",
@@ -2764,7 +2764,7 @@
     "category": "sfadminAgentforce",
     "question": "A service agent cannot solve a customer's problem. How can the conversation reach a person?",
     "optionA": "Freeze the agent user",
-    "optionB": "Delete the subagent",
+    "optionB": "Delete the topic",
     "optionC": "Omni-Channel transfer",
     "optionD": "Email a report",
     "correctAnswer": "C",

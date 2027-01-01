@@ -18251,7 +18251,7 @@ const huhorgasz: ExamConfig = {
       "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
       "Minden témakört és próbavizsgát teljesítettél.",
     ],
-    sourceLine: "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2026 alapján. Nem a hivatalos vizsgakérdések.",
+    sourceLine: "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2027 alapján. Nem a hivatalos vizsgakérdések.",
     analyticsKey: "huhorgasz",
   },
 };
@@ -41058,8 +41058,8 @@ const esvigilante: ExamConfig = {
     fullName: "Spanish private security guard (vigilante de seguridad) licence exam, knowledge test, in Spanish",
   },
   review: { es: "model" },
-  // Real exam (Resolución de 9 de enero de 2026, Secretaría de Estado de Seguridad, BOE 14 Jan
-  // 2026, BOE-A-2026-813; checked 2026-11-06): calls 01, 02 and 03/2026; cuestionario of 100
+  // Real exam (Resolución de 21 de diciembre de 2026, Secretaría de Estado de Seguridad, BOE 26 Dec
+  // 2026, BOE-A-2026-27301; checked 2027-01-01): calls 01, 02 and 03/2027; cuestionario of 100
   // questions, 3 alternatives, one valid, 50 minutes, on the Anexo III common programme;
   // [A - E/(n-1)] x 10/P with n = 3, 0 to 10, minimum 5; physical tests apto / no apto.
   // Categories follow Anexo III's four areas (jurídica split in five); the 4/8/5/8/3/5/9/8 split
@@ -41105,7 +41105,7 @@ const esvigilante: ExamConfig = {
       "Repasa tus fallos y vuelve a hacer el test.",
       "Todo en verde. A por la prueba de conocimientos.",
     ],
-    sourceLine: "Según el programa del anexo III de las bases de 2026 y la Ley 5/2014 de Seguridad Privada, vigentes en noviembre de 2026. Preguntas propias, no de exámenes oficiales; cuatro respuestas y sin la penalización de medio acierto por error.",
+    sourceLine: "Según el programa del anexo III de las bases de 2027 y la Ley 5/2014 de Seguridad Privada, vigentes en enero de 2027. Preguntas propias, no de exámenes oficiales; cuatro respuestas y sin la penalización de medio acierto por error.",
     analyticsKey: "esvigilante",
   },
 };

@@ -1638,9 +1638,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c3950036a59851eab6ab78d0c6187a5271eb8697daa6d435c686b3036b294ac1",
-        "reviewer": "dmv-reader-0101-6",
-        "reason": "R.C. 4511.205(A) bars probationary license holders from using a device in any manner while driving, and the state fact sheet names hands-free features. (B) excepts emergencies and hands-free navigation, as the explanation says. There is no age 17 (C) or short call (D) exception and A contradicts (A). codes.ohio.gov shows the October 29, 2018 text still current. Korean: 어떤 방식으로든 carries in any manner; the English license name is given.",
+        "revision": "eb2cd363a13878b16e80bb238bce0bc3e93f5fa4ba0e75e669d4d588668e3cee",
+        "reviewer": "ko-license-reader-1",
+        "reason": "R.C. 4511.205(A), still the version effective October 29, 2018, bars a probationary license holder from driving while using a wireless device in any manner, and the state fact sheet says this includes hands-free features. B holds. A and D allow calls the law bans, and C invents an exception at 17. The stem sets aside emergencies, and the explanation's two exceptions match divisions (B)(1) and (B)(3); the stationary-vehicle exception is not driving in traffic and is not denied. The Korean is clear. 수습 면허 is consistent, and the English gloss appears only in this item but helps.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1648,7 +1648,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-31",
+      "verified_on": "2027-01-01",
       "documents": {
         "https://search-prod.lis.state.oh.us/api/v2/general_assembly_132/legislation/hb95/05_EN/pdf": "6a0c2865897893c7083dd5e49c6f0eb33f4fd4471e238ff18875f1649aff76f5",
         "https://content.govdelivery.com/attachments/OHIOGOVERNOR/2023/04/03/file_attachments/2455443/Phones-Down-Fact-Sheet%20%281%29.pdf": "8f7a3f6c2805df7982b9506ce0d5deb2abfee7110d36f1f9db5bc6280bc9a7a2"
@@ -3607,9 +3607,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "da0ba3c507998c7e368c0659b244ae7c18eff5c823c8e78a925a774d654021cb",
-        "reviewer": "source-reader-2027-e2",
-        "reason": "The BMV manual published July 2026 sets 16 with a BMV licensed driver education program, so A. I checked the conflict with the old rule: Indiana's 2026 legislative changes summary says IC 9-24-3-2.5 now uses 16 rather than 16 years and 90 days, so B is out of date. C is below the minimum, D above it. 16 years and 270 days without the program matches the manual. Korean read on its own: 보호관찰 면허 is the term the whole bank uses for this license.",
+        "revision": "c95631e50b15729486eb88ea84c1e96798378a59500b7d8ca30668028811448e",
+        "reviewer": "ko-license-reader-1",
+        "reason": "The manual's age list gives 16 with a BMV licensed driver education program and 16 years 270 days without it, and the current BMV driver's license page repeats both figures. So A holds. B (16 and 90 days) is not a current threshold, C is under 16, and D (17) is later than the minimum. The under-21 passage supports calling this license probationary. The Korean is clear; 수습 면허 reads as a new driver's license and is used in both stem and explanation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4190,6 +4190,711 @@
       "documents": {
         "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm": "a9e4982e27c540102758293e31365c9bfb838d04cf718f680cccf28ce914303d"
       }
+    },
+    "IN-006": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "No driving from 10 p.m. to 5 a.m. for the first 180 days.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "license, you may not drive between 10 p.m. and 5 a.m."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d4c9cb46d7f3cfcf8a6570a2c9250c78658fa77f668cd13dbdb40ac88f5d0ff",
+        "reviewer": "ko-license-reader-1",
+        "reason": "The Time Restrictions section bars driving between 10 p.m. and 5 a.m. for the first 180 days after obtaining the license, which is B exactly. A (11 p.m. to 6 a.m.) and C (midnight to 5 a.m.) give other hours, and D denies a limit the manual states. The explanation gives the general rule as the manual does; the manual lists work, school, religious and accompanied exceptions separately, and IN-011 covers exceptions. The Korean is natural and 수습 면허 is consistent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "IN-007": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "After 180 days the Sunday to Thursday limit starts at 11 p.m.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "Sunday through Thursday after 11 p.m."
+        },
+        {
+          "claim": "It lasts until 5 a.m. the next morning.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "Monday through Friday before 5 a.m."
+        },
+        {
+          "claim": "10 p.m. applies only in the first 180 days.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "license, you may not drive between 10 p.m. and 5 a.m."
+        }
+      ],
+      "calculations": []
+    },
+    "IN-008": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "The remaining hour limits apply only under 18.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "than 18 years of age, you may not drive during the following hours:"
+        }
+      ],
+      "calculations": []
+    },
+    "IN-011": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "The hour limits have exceptions, listed next in the manual as lawful employment, a school-sanctioned activity or a religious event.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "You may drive during the periods described above if you are participating in, going to, or returning from:"
+        },
+        {
+          "claim": "School activities are on the list.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "A school-sanctioned activity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae346792a008fdf35bfa5cdaa370758dae3fc1c6973c2e72a605c7260988cbfe",
+        "reviewer": "ko-license-reader-1",
+        "reason": "After listing the restricted hours the manual allows driving when participating in, going to or returning from lawful employment or a school-sanctioned activity, so C is an exception. Visiting friends (A), a movie (B) and shopping (D) are not on the list. The explanation says work and school are an exception and does not claim they are the only ones, so leaving out religious events and accompanied driving is not an error. The Korean is understandable and 수습 운전자 fits. Option D, 주로 쇼핑 외출, is stiff (쇼핑하러 가기 is more natural) but its meaning is clear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "IN-039": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "A license obtained before 21 stays probationary until 21.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "license is considered probationary until you turn 21 years of age."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9695eb700565afa8338256563c549379ff5d2d3ebd422099941b25db4b280387",
+        "reviewer": "ko-license-reader-1",
+        "reason": "The Validity section says a license obtained when younger than 21 is considered probationary until the holder turns 21, which is C. A (18) is only the end of the later night-hour limits, and B (19) and D (22) appear nowhere. The card staying valid to 21 years and 30 days does not change the age asked about. The explanation restates the rule accurately. The Korean is clear and 수습 면허 is consistent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "NJ-003": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Six months of supervised driving come first.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "First Driver License, age 16 steps",
+          "quote": "Practice supervised driving for 6 months"
+        },
+        {
+          "claim": "The road test is set 6 months after the knowledge test.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "First Driver License, age 16 steps",
+          "quote": "Make an appointment for your road test for 6 months after you pass your knowledge test."
+        }
+      ],
+      "calculations": []
+    },
+    "NJ-004": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "No driving from about 11 p.m. to 5 a.m.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "May not operate a motor vehicle after 11:01 p.m. and before 5:00 a.m."
+        }
+      ],
+      "calculations": []
+    },
+    "NJ-005": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "A GDL violation is subject to a $100 fine.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "Failure to abide by any GDL restriction during operation of a vehicle by a learner’s permit, an examination permit or probationary license holder, who is subject to the GDL requirements, is a violation subject to a $100 fine."
+        }
+      ],
+      "calculations": []
+    },
+    "NJ-006": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "One passenger beyond parents, guardians and dependents.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "One additional passenger unless accompanied by a parent or guardian."
+        }
+      ],
+      "calculations": []
+    },
+    "NJ-008": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Permit and probationary drivers under 21 show a reflectorized decal on both plates.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "drivers under age 21 must display a reflectorized decal on each license plate (front/back) of any motor vehicle they operate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5f8b898e1f0413c34dad14ba57984a5f9482dc9fb55db5c705c8c8cdd2b38e7e",
+        "reviewer": "ko-license-reader-2",
+        "reason": "The MVC page requires drivers under 21 with a permit or probationary license to show a reflectorized decal on each plate, front and back, which is D. It calls for no special colored plate or student driver sign, so A and C fail, and B contradicts the decal duty. 반사 스티커 is clear everyday Korean for the decal and the under 21 condition is stated. 수습 면허 reads as a new driver's license, matches the New Jersey Korean manual and is used consistently.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.nj.gov/mvc/about/gdlsafety.htm": "f2477922b969e3c7898e8d9c4986ecee53c0387fa1a52b6f4a89f6e676f80429"
+      }
+    },
+    "NJ-010": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "The curfew hours and the employment or religious exemption.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "First Driver License, age 16 steps",
+          "quote": "Prohibited from driving between 11:01pm – 5:00am. (claiming employment/religious exemptions with proof)"
+        },
+        {
+          "claim": "The letter must be on official letterhead.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "First Driver License, age 16 steps",
+          "quote": "motorist must carry a legible certification to indicate this need from his/her employer or religious official on official letterhead"
+        }
+      ],
+      "calculations": []
+    },
+    "NJ-011": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "One year of unsupervised driving comes before the basic license.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "First Driver License, age 16 steps",
+          "quote": "Practice unsupervised driving for 1 year"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "092022f52e89157e1330d4593285b39f5a167ce48aa9c778ed058220ee192081",
+        "reviewer": "ko-license-reader-2",
+        "reason": "The MVC page requires 1 year of unsupervised driving on the probationary license before the upgrade to a basic license, and the manual says at least one year, which is 12 months, C. Six and nine months are too short, and 18 months is longer than the minimum asked for. The separate age 18 condition does not change the holding period. 상위 단계 and 정식 면허 are understandable for the basic license. 수습 면허 reads as a new driver's license, matches the New Jersey Korean manual and is used consistently.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.nj.gov/mvc/license/youngadult.htm": "d9afaac838bb6e4778b25f5cb64bec67a7aba2d7c4f8052c465b2b799b05b802"
+      }
+    },
+    "NJ-015": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Hand-held and hands-free devices are both banned.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "May not use a hand-held or hands-free interactive, wireless communication device"
+        }
+      ],
+      "calculations": []
+    },
+    "OH-002": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "The permit must be held for at least six months.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "shall not issue a driver's license to any person under eighteen years of age, except that the registrar or a deputy registrar may issue a probationary license to a person who is at least sixteen years of age and has held a temporary instruction permit for a period of at least six months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "83521b471700b81121efa82bac162882e093ed2d7e2ee0cdd70c6c4416d4eb18",
+        "reviewer": "ko-license-reader-1",
+        "reason": "R.C. 4507.071(A) allows a probationary license for a person who has held a temporary instruction permit for at least six months, and the Ohio BMV page repeats it. So B holds; A (3 months) is too short, and C (1 year) and D (9 months) exceed the minimum asked for. The explanation matches. 수습 면허 reads correctly as the new driver's license. 임시 교습 면허 for the permit is a literal, slightly stiff term, but it is used consistently here and context makes it clear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.071": "f1432af5d7e1660ad3cbfaaad5e3d651cb38995fa0f246296d64cac8f268f8cb"
+      }
+    },
+    "OH-004": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Fifty hours with ten at night.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.21",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.21(B)",
+          "quote": "has acquired at least fifty hours of actual driving experience, with at least ten of those hours being at night"
+        }
+      ],
+      "calculations": []
+    },
+    "OH-005": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Midnight to 6 a.m. in the first twelve months unless with a parent or guardian.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "between the hours of midnight and six a.m. unless the holder is accompanied by the holder's parent or guardian"
+        },
+        {
+          "claim": "Work travel is excepted.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "Traveling to or from work between the hours of midnight and six a.m."
+        },
+        {
+          "claim": "School travel is excepted.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "Traveling to or from an official function sponsored by the school the holder attends between the hours of midnight and six a.m."
+        }
+      ],
+      "calculations": []
+    },
+    "OH-006": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "No more than one non-family passenger.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "with more than one person who is not a family member occupying the vehicle"
+        }
+      ],
+      "calculations": []
+    },
+    "OH-007": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Twenty-four hours of course instruction, then eight behind the wheel.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4508.02",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4508.02",
+          "quote": "followed by eight hours of actual behind-the-wheel instruction conducted on public streets and highways of this state"
+        },
+        {
+          "claim": "The classroom part is twenty-four hours.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4508.02",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4508.02",
+          "quote": "the required eight hours of actual behind-the-wheel instruction upon completing all twenty-four hours of course instruction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1628f76dc624493cc744d69318a05a56472b55d20a54b5ef7a2299464de1ad64",
+        "reviewer": "ko-license-reader-1",
+        "reason": "R.C. 4508.02(C) requires twenty-four hours of classroom instruction or an approved equivalent online course, followed by eight hours behind the wheel, and the BMV page lists 24 and 8 hours for a probationary license. C matches. A leaves out the driving, B leaves out the course, and D has the wrong hours and no driving. 이론 교육 covers both classroom and online study, so the Korean is accurate. The explanation is supported and 수습 면허 is consistent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4508.02": "e1e27e8fa8fe48639c203c3b4f97cb27e6405367fb8377dbbe2222c4f39e7044"
+      }
+    },
+    "OH-009": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "The probationary license is the license for drivers under 18.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "shall not issue a driver's license to any person under eighteen years of age, except that the registrar or a deputy registrar may issue a probationary license to a person who is at least sixteen years of age and has held a temporary instruction permit for a period of at least six months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22f109212ec158da83f732f9c3278dadbf9ba21addc40df2b9c138a94c0a06c6",
+        "reviewer": "ko-license-reader-1",
+        "reason": "R.C. 4507.071(A) gives the probationary license to people under eighteen, and R.C. 4507.01 defines it as the license issued to a person between sixteen and eighteen. The Ohio BMV page puts all these restrictions under the heading Under Age 18, and describes those after twelve months as applying under age 18. That supports A. B (17) is only the end of a court-ordered accompaniment rule, and C (19) and D (21) match no end of these restrictions; 21 is when the card expires. The cited quote supports this only by inference, so the BMV page would be a stronger citation. The Korean is clear and 수습 면허 is consistent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.071": "f1432af5d7e1660ad3cbfaaad5e3d651cb38995fa0f246296d64cac8f268f8cb"
+      }
+    },
+    "OH-011": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "At least sixteen years of age.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, version of July 1, 2015, current when read 2027-01-01",
+          "locator": "R.C. 4507.071",
+          "quote": "shall not issue a driver's license to any person under eighteen years of age, except that the registrar or a deputy registrar may issue a probationary license to a person who is at least sixteen years of age and has held a temporary instruction permit for a period of at least six months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab637998e4f054492001ff4e236da6d379a3731677be7b2a297918d490c9646a",
+        "reviewer": "ko-license-reader-1",
+        "reason": "R.C. 4507.071(A) allows a probationary license for a person who is at least sixteen, so C is the minimum. A (15) and D (15 years 6 months) are too young, the latter being the permit age, and B (17) is above the minimum. The explanation restates the rule. 수습 운전면허 is the full form of 수습 면허, is used in both stem and explanation, and both forms appear in New Jersey's official Korean manual.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.071": "f1432af5d7e1660ad3cbfaaad5e3d651cb38995fa0f246296d64cac8f268f8cb"
+      }
+    },
+    "WI-004": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Midnight to 5 a.m.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Between the hours of 12 midnight and 5 a.m., unless the licensee"
+        },
+        {
+          "claim": "Travel between home, school and work is excepted.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "unless the licensee is traveling between his or her place of residence, school, and place of employment"
+        },
+        {
+          "claim": "The first nine months.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "restrictions are required for the first nine months, unless you turn 18 years old before then"
+        }
+      ],
+      "calculations": []
+    },
+    "WI-005": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Midnight to 5 a.m.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Between the hours of 12 midnight and 5 a.m., unless the licensee"
+        },
+        {
+          "claim": "Travel between home, school and work is excepted.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "unless the licensee is traveling between his or her place of residence, school, and place of employment"
+        },
+        {
+          "claim": "The first nine months.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "restrictions are required for the first nine months, unless you turn 18 years old before then"
+        }
+      ],
+      "calculations": []
+    },
+    "WI-006": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Family members may ride in any number.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "Any number of immediate family members can ride along"
+        },
+        {
+          "claim": "The limit lasts for the first nine months.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "restrictions are required for the first nine months, unless you turn 18 years old before then"
+        }
+      ],
+      "calculations": []
+    },
+    "WI-007": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Fifty hours in total.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "have driven a total of 50 hours, 10 of which must be during hours of darkness"
+        }
+      ],
+      "calculations": []
+    },
+    "WI-008": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "A driver education program is required under 18.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "provide proof that you completed a driver training/driver education program."
+        },
+        {
+          "claim": "Fifty hours, ten in darkness.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "have driven a total of 50 hours, 10 of which must be during hours of darkness"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f8074b5e8b9b1e3714b313fce8024084780bb5fd36f9168d3ae9c6a521038e47",
+        "reviewer": "ko-license-reader-2",
+        "reason": "The handbook requires proof of a completed driver education program and a sponsor's verification of 50 hours, 10 in darkness, for applicants under 18, and s. 343.06(1)(c) and (cm) agree, which is D. First aid and an advanced defensive course are not required, and a knowledge test alone is not enough, so A, B and C fail. 젊은 운전자 is loose but the explanation pins it to under 18, and the wording is natural. 수습 면허 reads as a new driver's license, matches the New Jersey Korean manual and is used consistently.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf": "543778bfa998e99808d8e8d2a19116e538262475ccbfc3f650f7d26d2bb3250e"
+      }
+    },
+    "WI-009": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Expiry is 2 years from the next birthday.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.20",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.20(1)(a)",
+          "quote": "shall expire 2 years from the date of the applicant’s next birthday"
+        },
+        {
+          "claim": "The restrictions can be extended, at most to 18.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "shall extend the restrictions under par. (a) for an additional 6-month period or until the licensee’s 18th birthday, whichever occurs earlier"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57b796844241c6abc510b2179eee77a6469a0a15ad08bb7249612a6f036cbf0a",
+        "reviewer": "ko-license-reader-2",
+        "reason": "Section 343.20(1)(a) makes probationary licenses expire 2 years from the applicant's next birthday, which is A. Nothing ties expiry to age 21 or five years, and nine months is the length of the driving restrictions, not the license. Issued at 16, the next birthday is the 17th and two years later is the 19th, as explained. Section 343.085(2m)(b) supports the extension up to 18. The Korean separates license and restrictions clearly. 수습 면허 reads as a new driver's license, matches the New Jersey Korean manual and is used consistently.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/343.20": "ae404b6c58805e2e14ce486a382bc5100e78c2b563b39648bbefb70e69377d74",
+        "https://docs.legis.wisconsin.gov/document/statutes/343.085": "d9bdafcb8d1109ce40f44df712c37c062ff02e81657cdcb59e3a3e80cd450dd5"
+      }
+    },
+    "WI-010": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "A conviction extends the restrictions by 6 months.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "shall extend the restrictions under par. (a) for an additional 6-month period or until the licensee’s 18th birthday, whichever occurs earlier"
+        },
+        {
+          "claim": "The handbook says the same.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, file read 2027-01-01",
+          "locator": "Section 2.C, Probationary License",
+          "quote": "The graduated driver license restrictions will be extended six months if:"
+        }
+      ],
+      "calculations": []
+    },
+    "WI-015": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/sources.md",
+      "citations": [
+        {
+          "claim": "Any cell phone use is banned except to report an emergency.",
+          "url": "https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx",
+          "edition": "WisDOT web page, read 2027-01-01",
+          "locator": "Driving and the law",
+          "quote": "Using a cell phone while driving is against the law in Wisconsin for any driver with a probationary license or instruction permit, except to report an emergency."
+        },
+        {
+          "claim": "Hands-free is included.",
+          "url": "https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx",
+          "edition": "WisDOT web page, read 2027-01-01",
+          "locator": "Driving and the law",
+          "quote": "The law applies to handheld and hands-free operation of a cell phone."
+        }
+      ],
+      "calculations": []
+    },
+    "WV-010": {
+      "author": "ko-license-term-collector",
+      "sources": "tools/dmv/2027-ko-license/wv/sources.md",
+      "citations": [
+        {
+          "claim": "The rule applies on the second conviction.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5238%20sub%20enr.pdf",
+          "edition": "Enrolled Committee Substitute for HB 5238, 2024 regular session",
+          "locator": "17B-2-3a(d)(2)(H)",
+          "quote": "Upon the second conviction for a moving traffic violation or a violation of the terms and"
+        },
+        {
+          "claim": "The license is revoked or suspended.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5238%20sub%20enr.pdf",
+          "edition": "Enrolled Committee Substitute for HB 5238, 2024 regular session",
+          "locator": "17B-2-3a(d)(2)(H)",
+          "quote": "or suspend the licensee’s privilege to operate a motor vehicle for the applicable statutory period"
+        },
+        {
+          "claim": "It lasts until 18, or longer if the statutory period is longer.",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5238%20sub%20enr.pdf",
+          "edition": "Enrolled Committee Substitute for HB 5238, 2024 regular session",
+          "locator": "17B-2-3a(d)(2)(H)",
+          "quote": "or until the licensee’s 18th birthday, whichever is longer, unless a greater penalty is required by"
+        }
+      ],
+      "calculations": []
     }
   }
 }

@@ -18,7 +18,7 @@ import { SeasonTiger } from "@/components/home/SeasonTiger";
 import { asNotifyEmail } from "@/lib/test-requests";
 import { catalogHitName, catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { searchCopy, type SearchCopy } from "./searchCopy";
-import { REVIEW_PILL, REVIEWS_PATH } from "@/lib/reviewPill";
+import { REVIEW_PILL, REVIEWS_PATH } from "@/components/reviewPill";
 
 /** Set at build time by allTestsReviewed (lib/practiceReviewBuild.ts). */
 const allReviewed = process.env.ALL_TESTS_REVIEWED_2027 === "1";

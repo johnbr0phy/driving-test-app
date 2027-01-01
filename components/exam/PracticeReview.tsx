@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { TestLanguage } from "@/i18n";
-import { REVIEW_PILL, REVIEWS_PATH } from "@/lib/reviewPill";
+import { REVIEW_PILL, REVIEWS_PATH } from "@/components/reviewPill";
 
 const copy: Record<TestLanguage, [string, string]> = {
   en: ["Reviewed for 2027", "Updated for 2027"],

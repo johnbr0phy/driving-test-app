@@ -4,7 +4,7 @@ import { practiceReviews, reviewAudit } from "@/lib/practiceReviewBuild";
 import reviews from "@/lib/practiceReviews.json";
 import { SITE_URL } from "@/lib/siteUrl";
 
-// Opened by the green pill on the homepages and exam pages (lib/reviewPill.ts).
+// Opened by the green pill on the homepages and exam pages (components/reviewPill.ts).
 // Built once per deploy from the same records as the pills themselves.
 export const dynamic = "force-static";
 
@@ -24,7 +24,9 @@ const day = (iso: string) =>
 
 export default function ReviewedFor2027Page() {
   const labels: Record<string, string> = JSON.parse(practiceReviews());
-  const names = new Map(reviewAudit().map((row) => [row.exam, row.name]));
+  const audit = reviewAudit();
+  const names = new Map(audit.map((row) => [row.exam, row.name]));
+  const unconfirmed = audit.filter((row) => row.review === "source blocked").length;
   const marked = reviews
     .filter((row) => labels[`${row.exam}:${row.lang}`])
     .map((row) => ({ ...row, name: names.get(row.exam) ?? row.exam, updated: labels[`${row.exam}:${row.lang}`] === "updated" }))
@@ -40,12 +42,12 @@ export default function ReviewedFor2027Page() {
             notice. We compare the number of questions, the time, the pass mark and the topics, and fix what differs.
           </p>
           <p className={p}>
-            The {marked.length} test pages below match their official source and carry the 2027 mark. &quot;Updated&quot; means we
+            The {marked.length.toLocaleString("en-US")} test pages below match their official source and carry the 2027 mark. &quot;Updated&quot; means we
             changed questions or details to match it. A mark comes off when a test is edited, until we check it again.
           </p>
           <p className={p}>
-            A test that is not listed has no mark. Some owners do not publish enough for us to confirm every detail, and we would
-            rather leave the mark off than guess. Always check dates, fees and rules with the exam&apos;s owner before you book.
+            A test that is not listed has no mark. We checked {unconfirmed} more tests, but their owners do not publish every detail
+            or their pages could not be read, and we would rather leave the mark off than guess. Always check dates, fees and rules with the exam&apos;s owner before you book.
           </p>
         </div>
         <ul className="mt-8 divide-y divide-gray-200 dark:divide-gray-800">

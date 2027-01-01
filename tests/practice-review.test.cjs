@@ -78,3 +78,10 @@ print(json.dumps(list(csv.DictReader(open('audits/exam-changes/2027-review.csv')
   assert.deepEqual(rows, python);
   assert.equal(new Set(rows.map((row) => row.exam)).size, rows.length);
 });
+
+test("the 2027 pill's classes live in a folder Tailwind scans", () => {
+  const { content } = require("../tailwind.config.ts").default;
+  const file = "components/reviewPill.ts";
+  assert.ok(require("node:fs").existsSync(file));
+  assert.ok(content.some((glob) => glob.startsWith(`./${file.split("/")[0]}/`)));
+});

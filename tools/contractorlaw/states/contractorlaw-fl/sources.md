@@ -235,3 +235,7 @@ Code, read at the Legal Information Institute.
 | CBLFL-STF-005 | 2026 Florida Statutes, chapter 440, Section 440.185(2); 2026 Florida Statutes, chapter 440, Section 440.185(1) |
 | CBLFL-STF-006 | 2026 Florida Statutes, chapter 440, Section 440.12(1) |
 | CBLFL-STF-007 | 15 U.S.C. 1681b, 2023 edition, 15 U.S.C. 1681b(b)(2)(A)(i); 15 U.S.C. 1681b, 2023 edition, 15 U.S.C. 1681b(b)(2)(A)(ii) |
+
+## Official recheck for 2027
+
+- - Florida DBPR, https://www2.myfloridalicense.com/servop/testing/documents/const_cib.pdf, bus_fin_eci.pdf and the 2027 reference list, fetched 2027-01-01: 120 questions, 6.5 hours, open book, 70 percent, areas 11/26/10/32/6/15. Chapter 455 (2026) applies from March 1, 2027. No change.

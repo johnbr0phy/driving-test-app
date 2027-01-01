@@ -124,3 +124,7 @@ Other national items were left out only for weight, not conflict.
 - Justia Miss. Code 89-1-503 (2025); FindLaw Miss. Code 89-1-527; MREC PCDS informational page.
 
 Build: `python3 -I tools/statefamily/build.py realestate`, from `tools/realestate/states/ms.json` (scratch generator /root/tt-work/re-states/ms/build.py and items.py).
+
+## Official recheck for 2027
+
+- 2027-01-01: PSI Mississippi Candidate Information Bulletin (10/1/2023), https://www.mrec.ms.gov/sites/mrec/files/PSI/MREC_PSI_Candidate_Information_Bulletin_10-01-2023.pdf, still linked from the MREC applicant page. 80 + 40 items, 2.5 h + 1.5 h, pass 56 and 30, state items 4/4/4/8/4/4/6/3/3. Three-month wait after two failures applies to the state portion only. Conclusion: format unchanged, our retake line needs correcting. Statutes not re-read.

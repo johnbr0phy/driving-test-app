@@ -90,3 +90,7 @@ Checked and left alone: life incontestability two years (§ 27-15-4); A&H notice
 | healthProvisions | 14 | 1 | 15 |
 | healthPolicyTypes | 19 | 3 | 22 |
 | Total | 130 | 20 | 150 |
+
+## Official recheck for 2027
+
+- - Alabama Department of Insurance, Life and Health outline, https://aldoi.gov/PDF/Licensing/LHOutline.pdf, and University of Alabama testing page, fetched 2027-01-01: 150 questions, 180 minutes, 105 correct to pass, parts 30/55/45/20. No change.

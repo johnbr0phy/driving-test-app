@@ -86,3 +86,7 @@ no published percent.
 - Left out on purpose: exam fees, state licensing rules (pre-licensing hours, insurance minimums,
   report retention, statutes of limitation), which vary by state, and anything about the test
   itself.
+
+## Official recheck for 2027
+
+- 2027-01-01: EBPHI FAQ, https://nationalhomeinspectorexam.org/frequently-asked-questions-2/, and Exam Overview Packet (2023, updated 9.13.24). 200 MC (25 pretest), 4 hours, scaled 500 of 800, domains 70/20/10, 35 states. Conclusion: unchanged.

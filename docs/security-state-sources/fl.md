@@ -107,3 +107,7 @@ Other national items left out only to fit the category counts (no conflict): SG-
 - Concealed carry by Class D and G licensees on special assignment (s. 493.6305(3), (4)) is a Class G topic; no item.
 
 On Dec 12, 2026 twelve role, observation, report and emergency picks were swapped for other national items in the same categories, and five Florida items got a longer or shorter option, so the key is not most often the second-longest option (tools/check_length_rank.py). The swapped-in items are general guard practice that Florida law does not change.
+
+## Official recheck for 2027
+
+- 

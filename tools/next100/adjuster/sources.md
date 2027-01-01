@@ -171,3 +171,7 @@ rewording, all from the sources listed above:
   outside the form.
 - CON-012 no longer says the occupant "moves out", which read as vacancy; ADJ-012 and LIA-017 are
   option rewrites only.
+
+## Official recheck for 2027
+
+- 

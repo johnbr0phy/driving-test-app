@@ -39,3 +39,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Tennessee bank: the 10 Tennessee items cover those areas from Tennessee law instead.
 - The reused national items that touch Tennessee law agree with it: CNA-BNS-024 (side rails a resident cannot lower are a restraint) with rule 0720-18-.12(1)(h); CNA-EMH-018 (honor a refused shower, offer later and tell the nurse) with rule 0720-18-.12(1)(n). No national care-skill rule found that Tennessee law changes.
+
+## Official recheck for 2027
+
+- 2027-01-01: Credentia Tennessee handbook, https://kb-tn.credentia.com/en/article/exam-overview and /eligibility-criteria. Pass mark 70% from December 9, 2026; four attempts each at knowledge and skills; 75 MC (10 unscored), 2 hours, 5 skills in 30 minutes. Conclusion: pass mark and attempts changed.

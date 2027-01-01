@@ -89,3 +89,7 @@ Checked and left alone: workers compensation as no-fault and exclusive remedy (P
 | pcLiability | 24 | 1 | 25 |
 | pcOther | 12 | 1 | 13 |
 | Total | 130 | 20 | 150 |
+
+## Official recheck for 2027
+
+- - Alabama Department of Insurance, Property and Casualty outline, https://aldoi.gov/PDF/Licensing/PCOutline.pdf, fetched 2027-01-01: 150 questions, 180 minutes, 105 correct to pass, parts 30/34/66/20. No change. The outline names no homeowners form edition.

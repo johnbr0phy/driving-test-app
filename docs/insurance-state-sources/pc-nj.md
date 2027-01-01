@@ -136,3 +136,7 @@ ISO homeowners and dwelling form items are framed as ISO forms and do not confli
 | pcLiability | 15 | 3 | 18 |
 | pcOther | 3 | 2 | 5 |
 | Total | 92 | 58 | 150 |
+
+## Official recheck for 2027
+
+- - PSI, New Jersey insurance bulletin https://test-takers.psiexams.com/api/content/bulletin/1640 (updated 9/8/2026) and linked Property and Casualty outlines, fetched 2027-01-01: 79 and 91 items, 3.5 hours, 70 percent, same sections. No change.

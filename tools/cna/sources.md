@@ -17,3 +17,7 @@ Each state's sources are in [the state notes](../../docs/cna-state-sources/).
 ## CNAOH-OHLAW-005
 
 - [Ohio Administrative Code 3701-17-07.3(B)](https://codes.ohio.gov/ohio-administrative-code/rule-3701-17-07.3), checked 2026-12-13. Verified paid nursing or nursing-related work may total 7.5 consecutive hours or 8 hours within 48 hours during the relevant 24 months. The question asks only about a single continuous period.
+
+## Official recheck for 2027
+
+- 2027-01-01: Credentia, 2024 NNAAP knowledge and oral examination content outline, https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline. ADL 22%, basic nursing 35%, self-care/independence 7%, emotional/mental health 8%, spiritual/cultural 2%, communication 7%, client rights 8%, legal/ethical 5%, care team 6%. Conclusion: our 61/13/26 split and 39/14/8 detail are out of date.

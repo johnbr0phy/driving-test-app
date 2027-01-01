@@ -154,3 +154,7 @@ The real scored form is 100 + 52 = 152 items, over the 150 cap, so it is scaled 
 ## Caveats
 - PSI and GREC do not publish the time or pass mark; the 100 + 52 item split appears only in the bulletin's sample score form. 4 hours and 75% per portion are the course providers' figures.
 - 44-14-162.2 (30-day foreclosure notice) and 44-7-36 (ten-unit exemption, covering 44-7-31, -32, -33 and -35 only, lost when a third party manages for a fee) were read in the 2022 and 2010 bound volumes. The 2025 and 2026 session status reports show no enacted change to either (HB 948, 2026, on foreclosure notices died in the Senate).
+
+## Official recheck for 2027
+
+- 2027-01-01: PSI Georgia bulletin 4672 (7/1/2026): $175, 75 hours, state items 16/21/15, no time or pass mark printed. GREC newsletter July 2019, https://grec.state.ga.us/wp-content/uploads/pdfs/About/newsarticles/2019GRECRENewsJULY.pdf: 152 scored (100 + 52), 4 hours, 109 of 152 (72%). Conclusion: our 75% per portion has no official source and conflicts with GREC.

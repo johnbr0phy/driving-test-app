@@ -239,3 +239,7 @@ stems and keys with data/adjuster-questions.json, data/texas-adjuster-questions.
 data/florida-adjuster-questions.json and data/property-casualty-questions.json.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+## Official recheck for 2027
+
+- 

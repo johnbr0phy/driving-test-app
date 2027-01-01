@@ -83,3 +83,7 @@ leginfo.legislature.ca.gov could not be read from this session, so statute text 
 | SECCA-CAINS-002 | Manual Part A s.2 (Inspections) |
 
 Thirteen role, observation, report, emergency and safety picks were swapped on Dec 12, 2026 for other national items in the same categories, so the key is not most often the second-longest option (tools/check_length_rank.py). The swapped-in items are general guard practice that California law does not change.
+
+## Official recheck for 2027
+
+- - California BSIS, Powers to Arrest and Appropriate Use of Force Written Examination, https://www.bsis.ca.gov/forms_pubs/poa_appropriate_force.pdf, fetched 2027-01-01: 52 questions, 100 percent to pass. Our form has 60 and said no count is published. Only the count and pass mark were used; no exam question was copied.

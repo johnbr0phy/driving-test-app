@@ -33,3 +33,7 @@ The official 70% threshold applies to each 50-question exam. The combined review
 | Kentucky health insurance law | 4 |
 
 Review the [item references](../../tools/insurance/states/insurance-ky/sources.md) and [editable rows](../../tools/insurance/states/ky.json). Rebuild with `python3 -I tools/statefamily/build.py insurance`.
+
+## Official recheck for 2027
+
+- - Kentucky Department of Insurance, Life and Health outlines linked from https://insurance.ky.gov/PPC/new_docs.aspx?cat=188, and 806 KAR 9:025, fetched 2027-01-01: 50 items each (47 plus 3, 46 plus 4), 70 percent. No change.

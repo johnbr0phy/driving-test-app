@@ -126,3 +126,7 @@ not name that state or its agency.
   Supports REBR-PRACT-021.
 - [Launch your business, business insurance, SBA web page, read 2026-12-22](https://www.sba.gov/counseling/launch-your-business/), fetched 2026-12-22.
   Supports REBR-PRACT-028.
+
+## Official recheck for 2027
+
+- 2027-01-01: Pearson VUE National/General Broker outline, 094401 (effective March 1, 2025), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/094401.pdf. 80 scored + 5 pretest, eight areas. Conclusion: unchanged.

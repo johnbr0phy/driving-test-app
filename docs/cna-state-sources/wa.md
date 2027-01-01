@@ -42,3 +42,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Washington bank: the 10 Washington items cover those areas from Washington law instead.
 - National items that touch Washington law agree with it: CNA-BNS-022 and CNA-BNS-024 (restraints need a physician's order; side rails a resident cannot lower are a restraint) with RCW 70.129.120; CNA-TEAM-015 (12 hours a year) matches the 12 hours of continuing education in WAC 388-112A-0611; CNA-TEAM-016 (24 months without paid nursing work) matches the 24-month OBRA registry break in the Board's handbook. The rest are care skills that Washington law does not change.
+
+## Official recheck for 2027
+
+- 2027-01-01: Washington State Board of Nursing NAC Candidate Handbook (DOH 669-453 July 2026), https://nursing.wa.gov/sites/default/files/2025-11/Nursing-Assistant-Certified-Candidate-Handbook_0.pdf, and Credentia Washington. 70 MC, 2 h, 5 skills in 35 min, 4 attempts. Conclusion: unchanged. WAC items not re-read.

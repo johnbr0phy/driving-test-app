@@ -192,3 +192,7 @@ The department's maximum fine under Real Property Law 441-c is left out because 
 rise in May 2027. License and exam fees are left out because they change. Laws that take
 effect January 1, 2027 were not checked. Recheck the license law booklet when the department
 posts one newer than March 2026.
+
+## Official recheck for 2027
+
+- 2027-01-01: New York Department of State, https://dos.ny.gov/become-real-estate-broker. Multiple choice, 152-hour curriculum, 2 1/2 hours, pass/fail only, valid two years; no count or pass mark published. Conclusion: unchanged.

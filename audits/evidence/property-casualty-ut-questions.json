@@ -63,9 +63,9 @@
         }
       ],
       "review": {
-        "revision": "13468e8e1fb4c0de90c9ab5f3e0c61c0f78623fb2dfdf05b63cfb027a9ddf0ca",
-        "reviewer": "property-policy-reader",
-        "reason": "Utah's national HO-3 example specifies a completed repair of the dwelling itself. D.2.b–d uses 80% of the stated policy value, or $320,000. The $240,000 limit gives a 75% share of the $50,000 repairs. C's $37,500 wins the comparison with the lower ACV (A) and stays below the limit. B prorates the ACV and D divides by $400,000, each producing less than ACV.",
+        "revision": "8429877e739049b5e45f42cc77d8b641e144f14d167d6caa1b5e37298acad467",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Condition D.2.b pays the greater of ACV and the insured-to-80% share. 80% of $400,000 is $320,000, and $240,000/$320,000 x $50,000 = $37,500, which exceeds the $35,000 ACV and is under the limit, so C. A is ACV only, B applies the 75% share to ACV, and D uses 100% of replacement cost ($240,000/$400,000). Repairs are complete, so the D.2.d holdback does not apply. An older FC&S survey of ISO state endorsements lists no change to this 80% formula for Utah.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -73,7 +73,3166 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-HO-003": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The basic dwelling form does not insure theft of property. It covers only damage burglars do to the building.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Perils Insured Against",
+          "quote": "By pilferage, theft, burglary or larceny, but we will be liable for damage to the building covered caused by burglars"
+        },
+        {
+          "claim": "The broad dwelling form covers burglar damage but not theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 02 07 14, Perils Insured Against, paragraph 9",
+          "quote": "This peril means damage to covered property caused by burglars. This peril does not include: a. Theft of property;"
+        },
+        {
+          "claim": "The special dwelling form insures contents only for listed perils.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C",
+          "quote": "We insure for direct physical loss to the property described in Coverage C caused by a peril listed below unless the loss is excluded in the General Exclusions."
+        },
+        {
+          "claim": "In the special form the burglar damage peril excludes theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C, Damage By Burglars",
+          "quote": "This peril does not include: (1) Theft of property;"
+        },
+        {
+          "claim": "Under the open perils building coverage of the special form, theft of property that is not part of the building is also excluded.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, A. Coverages A and B",
+          "quote": "Theft of property not part of a covered building or structure;"
+        },
+        {
+          "claim": "The dwelling form covers fair rental value for a location rented to others, which fits rental property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Coverage D, paragraph 1",
+          "quote": "we cover the fair rental value of that part of the Described Location rented to others or held for rental by you"
+        },
+        {
+          "claim": "Theft coverage is an addition to a dwelling policy, not part of it. Off-premises theft is not built in.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A",
+          "quote": "may be extended, for an additional premium, to provide On and Off-Premises Coverage for the perils of Theft and Vandalism and Malicious Mischief"
+        },
+        {
+          "claim": "The Broad Theft endorsement adds theft for owner-occupied dwellings, so owner occupancy alone does not provide it.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.1.d",
+          "quote": "Use Broad Theft Coverage Endorsement DP 04 72."
+        },
+        {
+          "claim": "The Limited Theft endorsement adds theft for other dwellings.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2.c",
+          "quote": "Use Limited Theft Coverage Endorsement DP 04 73."
+        },
+        {
+          "claim": "A dollar limit on theft of jewelry is a homeowners form provision.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The manual sets theft rules for dwellings the owner does not live in, so the forms are used for rental property.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2",
+          "quote": "Non-Owner-Occupied Dwellings, Co-op Or Condo Units; And Apartments Occupied By Tenant (Other Than Named Insured)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed1263702ec14b56df7cacc23ca022c37e4d1f7ee829cdfd4bc3932ac9b80ea6",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "PCUT-HO-003: read all three ISO 07 14 forms in the Rate Bureau filing. DP 00 01 excludes pilferage, theft, burglary or larceny under vandalism; DP 00 02 peril 9 and the DP 00 03 Coverage C burglar peril cover burglar damage but not theft of property; DP 00 03 contents are named perils with no theft peril. That gives B. A fails because no form has a theft peril on or off premises. D fails because occupancy is only an eligibility test for the theft endorsement. C fails because $1,500 is the HO 00 03 05 11 jewelry theft sublimit, paragraph 3.e. Rule 510 of the multistate manual adds theft by DP 04 72 or DP 04 73 for an additional premium; the only deletion of that rule in the cited manual is North Carolina's. The item states standard form wording, and nothing in the documents I read makes an exception for UT; I did not read a UT company filing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0",
+        "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open": "e026af709ec17e0f68fba63a84a0623520a64e3f1caf3b5988d3be25c517c5c2",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-HO-013": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2011 theft limit for firearms and related equipment is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$2,500 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2011 theft limit for silverware is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$2,500 for loss by theft of silverware,"
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 theft limit for firearms is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$3,000 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2022 theft limit for silverware is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$3,000 for loss by theft of silverware,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b056533b70eb0e8ea8f8e58bf9997e3295aa1dca305c01574476a9e22276c6fa",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.e limits theft of jewelry, watches, furs and precious stones to $1,500, so C. A ($2,500) is the limit for firearms (3.f) and silverware (3.g). B ($500) and D ($1,000) are not limits for this property in the 2011 form. HO 00 03 03 22 3.e to 3.g show $2,000 for jewelry and $3,000 for the other two. The stem names the form, and an older FC&S survey of ISO state endorsements lists no Utah change to this provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PCUT-POL-004": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Earthquake is excluded.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Exclusions, A.2.a",
+          "quote": "Earthquake, including land shock waves or tremors before, during or after a volcanic eruption;"
+        },
+        {
+          "claim": "A natural cause does not lift the exclusion.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Exclusions, A.2",
+          "quote": "is caused by an act of nature or is otherwise caused."
+        },
+        {
+          "claim": "Fire that results from the earthquake is covered.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Exclusions, A.2",
+          "quote": "However, direct loss by fire, explosion or theft resulting from any of the above, in A.2.a. through A.2.d., is covered."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb4dbaa421dd51e9a3f4e3859e8430535da7b0184c6bcd302478807759796f32",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "HO-3 exclusion A.2 removes earthquake whether caused by nature or otherwise, then states that direct loss by fire resulting from it is covered. So shaking damage is barred and the fire is paid. A ignores the fire give-back, B invents a split between house and contents, and C contradicts the 'act of nature' wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-POL-006": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "An endorsement controls over conflicting printed policy terms.",
+          "url": "https://www.ca5.uscourts.gov/Opinions/unpub/13/13-10537.0.pdf",
+          "edition": "No. 13-10537, US Court of Appeals for the Fifth Circuit, April 22, 2014 (unpublished)",
+          "locator": "Opinion, Part II, page 4",
+          "quote": "endorsements to a policy generally supersede and control over conflicting printed terms within the main policy."
+        },
+        {
+          "claim": "The endorsement controls when its meaning conflicts with the body of the policy.",
+          "url": "https://scocal.stanford.edu/opinion/mcconnell-v-underwriters-lloyds-29803",
+          "edition": "McConnell v. Underwriters at Lloyds, 56 Cal.2d 637, Supreme Court of California, 1961",
+          "locator": "Opinion, principle [4]",
+          "quote": "if there is a conflict in meaning between an endorsement and the body of the policy, the endorsement controls."
+        },
+        {
+          "claim": "Specially prepared parts of the contract control over the printed form.",
+          "url": "https://scocal.stanford.edu/opinion/mcconnell-v-underwriters-lloyds-29803",
+          "edition": "McConnell v. Underwriters at Lloyds, 56 Cal.2d 637, Supreme Court of California, 1961",
+          "locator": "Opinion, principle [5]",
+          "quote": "the written or specially prepared portions of the policy control over those which are printed or taken from a form."
+        },
+        {
+          "claim": "Ambiguity is read against the insurer, which excludes B.",
+          "url": "https://scocal.stanford.edu/opinion/mcconnell-v-underwriters-lloyds-29803",
+          "edition": "McConnell v. Underwriters at Lloyds, 56 Cal.2d 637, Supreme Court of California, 1961",
+          "locator": "Opinion, principle [1]",
+          "quote": "[A]ny ambiguity or uncertainty in an insurance policy is to be resolved against the insurer."
+        },
+        {
+          "claim": "An endorsement is a written change to the original contract.",
+          "url": "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf",
+          "edition": "Kentucky Department of Insurance, Understanding Your Insurance Policy",
+          "locator": "Endorsements and Riders",
+          "quote": "Endorsements and riders are written provisions that add to, delete or modify the provisions in the original insurance contract."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0871f2990dbb84f0a64ecff72d8ad3f62b1e57f0f13903d1607d47988508741b",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "The Fifth Circuit opinion (quoting TIG v. North American Van Lines) and McConnell principle 4 both say the endorsement controls when it conflicts with the policy body, so D and not C. McConnell principle 1 reads doubt against the insurer, which defeats B. The application (A) is not the later change to the policy. These are general contract rules and the stem states no Utah exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ca5.uscourts.gov/Opinions/unpub/13/13-10537.0.pdf": "af7845a8116f4fecdc1998c468776baa53c5cd2ef7a31d3c0072bd2a8a018b9a",
+        "https://scocal.stanford.edu/opinion/mcconnell-v-underwriters-lloyds-29803": "f542d33fc0cbcb530fc77df043ac53e9e5e51c0e4a9dec16dca2602a376fa532",
+        "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf": "5caf964761d400afec51a0cfbbf67f2f4444fbb0472d9f9c4ac2bae9ab272a6f"
+      }
+    },
+    "PCUT-POL-008": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Under open perils the insured shows a loss occurred.",
+          "url": "https://www.ca5.uscourts.gov/Opinions/unpub/24/24-60178.0.pdf",
+          "edition": "Barger v. State Farm, No. 24-60178, US Court of Appeals for the Fifth Circuit, March 7, 2025 (unpublished)",
+          "locator": "Opinion, page 8",
+          "quote": "Under such coverage, “the insured has the initial burden to prove that the loss occurred.”"
+        },
+        {
+          "claim": "The insurer must then prove that an exclusion applies.",
+          "url": "https://www.ca5.uscourts.gov/Opinions/unpub/24/24-60178.0.pdf",
+          "edition": "Barger v. State Farm, No. 24-60178, US Court of Appeals for the Fifth Circuit, March 7, 2025 (unpublished)",
+          "locator": "Opinion, page 9, quoting Corban",
+          "quote": "are required to prove a “direct, physical loss to property described.” Thereafter, USAA assumes the burden to prove, by a preponderance of the evidence, that the causes of the losses are excluded by the policy"
+        },
+        {
+          "claim": "Under named perils the insured must prove that a listed peril caused the loss, which describes C.",
+          "url": "https://www.ca5.uscourts.gov/Opinions/unpub/24/24-60178.0.pdf",
+          "edition": "Barger v. State Farm, No. 24-60178, US Court of Appeals for the Fifth Circuit, March 7, 2025 (unpublished)",
+          "locator": "Opinion, page 9",
+          "quote": "coverage, the burden of proof rests with the insured “to prove that the damages sustained were covered by the peril insured against."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d076eb8bbbaa0d91154562dcde7c33c6349f971ddce4058469bcd3a78c7c8080",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Barger, quoting Corban, has the insured show direct physical loss and then puts the burden of proving an exclusion on the insurer, so B. C states the named perils rule in the same passage. A and D name people who are not parties to the coverage dispute. The opinion applies Mississippi law, and a search excerpt of a Utah federal decision (National Union v. CML Metals, page itself blocked to me) puts the burden of an exclusion on the insurer too.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ca5.uscourts.gov/Opinions/unpub/24/24-60178.0.pdf": "cfba07349e9880d378ab2d1d3002c8d121e9e4264dbf05fab6351ef328285090"
+      }
+    },
+    "PCUT-POL-010": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The proximate cause is the peril that sets the other events in motion in an unbroken sequence.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CourtCaseSafecoInsCoVsHirschmann1989Washington.pdf",
+          "edition": "Safeco Insurance v. Hirschmann, 112 Wn.2d 621, Supreme Court of Washington, May 18, 1989",
+          "locator": "Headnote [1]",
+          "quote": "The efficient proximate cause of an insured's loss is that event which sets other events in motion which produce the loss in a natural and unbroken sequence."
+        },
+        {
+          "claim": "The covered peril that starts an unbroken chain is treated as the cause of the whole loss, so the later rain damage is not a separate uncovered cause.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CourtCaseSafecoInsCoVsHirschmann1989Washington.pdf",
+          "edition": "Safeco Insurance v. Hirschmann, 112 Wn.2d 621, Supreme Court of Washington, May 18, 1989",
+          "locator": "Opinion, quoting Graham",
+          "quote": "in an unbroken sequence and connection between the act and final loss, produce the result for which recovery is sought, the insured peril is regarded as the \"proximate cause\" of the entire loss."
+        },
+        {
+          "claim": "The windstorm peril includes rain damage inside after wind opens the roof.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, B.2",
+          "quote": "This peril does not include loss to the property contained in a building caused by rain, snow, sleet, sand or dust unless the direct force of wind or hail damages the building causing an opening in a roof or wall and the rain, snow, sleet, sand or dust enters through this opening."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "656611bfec6ed4f2e980d63ddf6433484284a34a067b8a1d8dae0cbff056a61d",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Hirschmann defines the proximate cause as the event that sets the others in motion in an unbroken sequence, which is the wind, so C. Wind is a peril and not a hazard (A), and HO-3 peril 2 covers rain entering an opening the wind made, which defeats B and D. Secondary sources report that Utah lets a policy contract out of the doctrine (Alf v. State Farm), but the HO-3 wording itself covers this loss, so the item does not depend on that point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CourtCaseSafecoInsCoVsHirschmann1989Washington.pdf": "ffdd9770741eacea8939451ce2249bfe1b9ac8b15fb1b44a81a0ce7c7b54ffec",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-POL-013": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Coinsurance gives insureds a reason to insure fully and promotes fairness among them.",
+          "url": "https://www.casact.org/library/studynotes/anderson5.pdf",
+          "edition": "Casualty Actuarial Society study note, Insurance to Value, Fourth Edition, July 2006",
+          "locator": "Introduction to the illustrations",
+          "quote": "how coinsurance provides incentive for policyholders to maintain full coverage on insured property, and how coinsurance serves to promote equity among insureds."
+        },
+        {
+          "claim": "The clause induces policyholders to keep adequate coverage.",
+          "url": "https://www.casact.org/library/studynotes/anderson5.pdf",
+          "edition": "Casualty Actuarial Society study note, Insurance to Value, Fourth Edition, July 2006",
+          "locator": "Coinsurance: Definitions",
+          "quote": "the property coinsurance clause will clearly induce them to maintain adequate coverage against insured perils."
+        },
+        {
+          "claim": "The clause reduces payment when the limit is below the required share of value.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "Insurance Services Office, Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Additional Conditions, Coinsurance, paragraph a",
+          "quote": "We will not pay the full amount of any loss if the value of Covered Property at the time of loss times the Coinsurance percentage shown for it in the Declarations is greater than the Limit of Insurance for the property."
+        },
+        {
+          "claim": "Sharing a loss between insurers is the subject of the other insurance condition.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.c",
+          "quote": "Under this approach each insurer contributes equal amounts until it has paid its applicable limit of insurance or none of the loss remains, whichever comes first."
+        },
+        {
+          "claim": "The worked example shows the clause reducing payment on partial losses.",
+          "url": "https://www.casact.org/library/studynotes/anderson5.pdf",
+          "edition": "Casualty Actuarial Society study note, Insurance to Value, Fourth Edition, July 2006",
+          "locator": "Illustration, 100% coinsurance requirement",
+          "quote": "She would coinsure half of every partial loss below the policy face"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c135718eb6a8915d0aeed4aaa9ba5e66215ef499e7ca9d8d8de3ee752a71304",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "The actuarial study note says the property clause induces policyholders to maintain full coverage and promotes equity, so C. CP 00 10 condition a shows it works by reducing payment when the limit is too low. A is health coinsurance, B is the other insurance condition, and D confuses the clause with the policy limit: at a total loss the limit already caps payment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.casact.org/library/studynotes/anderson5.pdf": "2001238cd2c71791403d6ca198b644341afcb3c9289c6fe83fc0150694ca7277",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-POL-015": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Insurers pay equally until a limit is used up or the loss is paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.c",
+          "quote": "Under this approach each insurer contributes equal amounts until it has paid its applicable limit of insurance or none of the loss remains, whichever comes first."
+        },
+        {
+          "claim": "Sharing in proportion to limits is the separate contribution by limits method.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.c",
+          "quote": "Under this method, each insurer's share is based on the ratio of its applicable limit of insurance to the total applicable limits of insurance of all insurers."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250000-100000",
+          "result": "150,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "250000-100000",
+          "result": "150,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "250000-100000-100000",
+          "result": "50,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fa598560845772f5613c41952d526fb8814c2af7007af09a61d420b7a9014c96",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "CG 4.c: equal amounts until a limit or the loss is exhausted. Each pays $100,000, then B pays the last $50,000, giving $100,000 and $150,000 (D). A exceeds insurer A's limit, B is contribution by limits and C leaves $50,000 unpaid within B's limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-POL-019": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A written waiver before a loss is allowed.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Sections I and II, Conditions, F",
+          "quote": "may waive in writing before a loss all rights of recovery against any person."
+        },
+        {
+          "claim": "Without that waiver the insurer may take over the rights.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Sections I and II, Conditions, F",
+          "quote": "If not waived, we may require an assignment of rights of recovery for a loss to the extent that payment is made by us."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fb7513e1e753eb7b5cfb1ca292949bef7996ddbb53e37ca1c7f843a7c802545",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "HO-3 Conditions F lets an insured 'waive in writing before a loss all rights of recovery against any person'. A fails because the time before payment can be after the loss; C is after the loss and the condition has no notice route; D contradicts the express permission given to the insured. The explanation tracks the assignment sentence that follows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-POL-020": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Either side may demand an appraisal when the amount is disputed.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Conditions, F. Appraisal",
+          "quote": "If you and we fail to agree on the amount of loss, either may demand an appraisal of the loss."
+        },
+        {
+          "claim": "Subrogation is the recovery of the claim payment from the liable party.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Subrogation",
+          "quote": "The process of recovering the amount of claim damages paid out to a policyholder from the legally liable party."
+        },
+        {
+          "claim": "Arbitration uses arbitrators and is a different clause.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Arbitration Clause",
+          "quote": "A clause in an insurance policy that allows the insured and the insurer to each appoint an arbitrator if they cannot agree upon an appropriate claim settlement."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "71e7896c6c16f3355995946c5f9e5c50e41de652a1128a675be3e5fe56dc3567",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "HO-3 condition F lets either side demand an appraisal when the amount is disputed (C). The form has no arbitration or mediation condition for this, and subrogation concerns recovery from the responsible party. The stem names the HO-3, so the form edition controls.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5"
+      }
+    },
+    "PCUT-POL-027": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Assignment needs the insurer's written consent.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Sections I and II, Conditions, E. Assignment",
+          "quote": "Assignment of this policy will not be valid unless we give our written consent."
+        },
+        {
+          "claim": "Transferring the property without that consent does not carry the insurance with it.",
+          "url": "https://www.nhd.uscourts.gov/sites/default/files/Opinions/97/97SD006.pdf",
+          "edition": "Doyle v. Hoyle Insurance, CV-94-244-SD, US District Court, D. New Hampshire, January 15, 1997",
+          "locator": "Opinion, discussion of assignment",
+          "quote": "This failure to obtain written consent renders any assignment of rights under the insurance policy invalid."
+        },
+        {
+          "claim": "The identity of the insured matters to the insurer because the insured protects the property.",
+          "url": "https://law.resource.org/pub/us/case/reporter/F.Cas/0003.f.cas/0003.f.cas.0388.2.pdf",
+          "edition": "Bilson v. Manufacturers' Insurance Co., Case No. 1,410, US Circuit Court, E.D. Pennsylvania, July 9, 1859",
+          "locator": "Opinion, page 3",
+          "quote": "He thereby ceases to be a protector of the property insured against fire from fraud, or from any other cause for which the personal identity of a party insured can be material to an insurer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb94f9c785cdf68d800502b2441fb24cfef3cd0b01a62914c89fc3649bd90a97",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO-3 Sections I and II condition E makes assignment of the policy invalid without the insurer's written consent, so A. Doyle shows a deed to a new owner did not carry the policy, which defeats B and D. No passage sets a one-year wait (C). Bilson explains that the identity of the insured is material to the insurer. I found no contrary property rule in Utah Code 31A-21.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.nhd.uscourts.gov/sites/default/files/Opinions/97/97SD006.pdf": "2d1875108c23663e99189d056a81f3c9035fa3cf92a24046106b9b5b63af0c88",
+        "https://law.resource.org/pub/us/case/reporter/F.Cas/0003.f.cas/0003.f.cas.0388.2.pdf": "852782f3f966896f40f1058da1ba7b4247cb9827123126f2005cc59e6ca7d32c"
+      }
+    },
+    "PCUT-UTLIC-007": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "An individual applicant must be at least 18.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-107(4)",
+          "quote": "if a natural person, the applicant is at least 18 years of age."
+        },
+        {
+          "claim": "Good faith intent is required.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-107(1)",
+          "quote": "the applicant has the intent in good faith, to engage in the type of business that the license applied for would permit;"
+        },
+        {
+          "claim": "Competence and trustworthiness are required.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-107(2)(a)",
+          "quote": "if a natural person, the applicant is: (i) competent; and (ii) trustworthy;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80c9f9536a0af76c27e47fb5c0d4747139e4d830550e75abd82a06e145feae98",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-107(4) requires a natural person to be at least 18, so B. 17 is under the minimum, and 20 and 21 are higher than the statute asks. Subsections (1) and (2) list good faith intent, competence and trustworthiness as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-008": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "A suspension may last 12 months or less.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-111(5)(a)(ii)",
+          "quote": "suspend for a specified period of 12 months or less: (A) a license;"
+        },
+        {
+          "claim": "The 24-month limit applies to probation.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-112(1)",
+          "quote": "The commissioner may place a licensee on probation for a period not to exceed 24 months"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09116ac10de944f25ef4ddd772b18bbb1465edb1e63c3009365a962639a20429",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-111(5)(a)(ii) lets the commissioner suspend a license for a specified period of 12 months or less, so C. 3 and 6 months (A, B) are allowed lengths but not the maximum, and 24 months (D) is the probation ceiling in 31A-23a-112(1).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-009": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Probation after an admitted 18 USC 1033 violation is limited to 24 months.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-112(2)",
+          "quote": "The commissioner may place a licensee on probation for a specified period no longer than 24 months if the licensee has admitted to a violation under 18 U.S.C. Sec. 1033."
+        },
+        {
+          "claim": "Breaking the probation terms is a ground for revocation.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-112(4)",
+          "quote": "A violation of the probation is grounds for revocation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8434325a312cd9b591be053c58934b5d11fe165010a3154bb75a6cf6304419c8",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-112(2) limits probation after an admitted 18 USC 1033 violation to no longer than 24 months, so C. 9 and 18 months (A, B) are below the maximum and 60 months (D) exceeds it. Subsection (4) makes a probation violation grounds for revocation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-010": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The exam is waived for a person who applies within 90 days of establishing residence.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-108(2)(a)",
+          "quote": "applies for an insurance producer license in this state within 90 days of establishing legal residence in this state;"
+        },
+        {
+          "claim": "The commissioner must waive the exam when the conditions are met.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-108(2)",
+          "quote": "The commissioner shall waive the requirement of an examination for a nonresident applicant who:"
+        },
+        {
+          "claim": "The waiver covers a line held in the other state.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-108(2)(b)",
+          "quote": "has been licensed for the same line of authority in another state;"
+        },
+        {
+          "claim": "The other state license must be current or recently cancelled.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-108(2)(c)(i)",
+          "quote": "is licensed in the state described in Subsection (2)(b) at the time the applicant applies for an insurance producer license in this state;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ccb2227191ff159fa1e97f7c278c7e7d61826f53df08ef334c5539c2081948b4",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-108(2)(a) waives the exam for a person licensed elsewhere who applies within 90 days of establishing legal residence, so D. 30 and 45 days (A, B) are shorter than the statute gives and one year (C) is too late. The good standing and same-line conditions in (2)(b) and (c) fit the facts and the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-011": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "A surplus lines applicant needs three years as a property or casualty producer in the last four.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(1)(b)",
+          "quote": "has been a producer with property or casualty or both lines of authority for at least three years during the four years immediately preceding the date of application;"
+        },
+        {
+          "claim": "The exam is also required.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(1)(a)",
+          "quote": "has passed the applicable surplus lines producer examination;"
+        },
+        {
+          "claim": "The fee is also required.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(1)(c)",
+          "quote": "has paid the applicable fee under Section 31A-3-103."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3c88f3798c06975377ee68cd9a7cb72a6c4b7b57b4f03908f3515c5f273c584",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-203(1)(b) requires at least three years as a property or casualty producer during the four years just before applying, so B. A, C and D use a different number of years or a different look-back. Subsections (1)(a) and (c) add the exam and the fee. The section was amended in 2026 and I read that version.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-012": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "At least three hours of flood training must come before selling National Flood Insurance Program coverage.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(3)(a)",
+          "quote": "completes a minimum of three hours of flood insurance training related to the National Flood Insurance Program before selling flood insurance coverage."
+        },
+        {
+          "claim": "The course may count toward continuing education.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(3)(b)",
+          "quote": "may be used toward satisfying a producer continuing education requirement."
+        },
+        {
+          "claim": "The rule applies to a resident producer with a property line.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-203(3)(a)",
+          "quote": "A resident producer with a property line of authority may only sell flood insurance coverage under the National Flood Insurance Program if the producer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1f8a7bf82ff78af5366a974c9d9f59e6bf4375b0dfd44734c416bcc433ad286",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-203(3)(a) requires a minimum of three hours of National Flood Insurance Program training before a resident producer sells that coverage, so B. One hour (A) is short, and 8 and 12 (C, D) exceed the minimum asked for. Subsection (3)(b) lets the course count toward continuing education.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTLIC-013": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The nonresident signs an agreement accepting Utah jurisdiction.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-109(2)",
+          "quote": "an agreement to be subject to the jurisdiction of the Utah commissioner and courts on any matter related to the applicant's insurance activities in this state"
+        },
+        {
+          "claim": "Home state continuing education is enough.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-202(7)",
+          "quote": "if the nonresident producer or consultant satisfies the nonresident producer's or consultant's home state's continuing education requirements"
+        },
+        {
+          "claim": "The Utah branch rule for trust accounts covers residents only.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(2)(a)(i)(A)",
+          "quote": "has a branch in this state, if the licensee is a resident licensee"
+        },
+        {
+          "claim": "Other license requirements are waived for a qualified nonresident.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-109(1)(a)(i)",
+          "quote": "waive the license requirements for a license under this section"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78044e274b0e1ffadc64599c73852ac2ff9335e9291a4af7942e52739618a453",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "31A-23a-109(2) makes the nonresident applicant sign an agreement to Utah commissioner and court jurisdiction (D). 202(7) deems Utah CE met by the home state's, with no further condition (A out); the Utah branch rule in 409(2)(a)(i)(A) is for residents and 409(7) leaves nonresidents to home state trust rules (B out); nothing in 109 asks for a sponsor (C out).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-005": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Trust funds may not be mixed with the licensee's own money.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(1)(b)(i)",
+          "quote": "a licensee may not commingle trust funds with: (A) the licensee's own money"
+        },
+        {
+          "claim": "Amounts for bank charges are excepted.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(1)(b)(ii)(A)",
+          "quote": "amounts necessary to pay bank charges"
+        },
+        {
+          "claim": "The only other exception is money paid by insureds that includes the licensee's fee or commission.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(1)(b)(ii)(B)",
+          "quote": "money paid by insureds and belonging in part to the licensee as a fee or commission."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "228b23b957c396af956167ce7fec2551b4ae9fe661613a645066ca492c96dd84",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "409(1)(b)(i) bans mixing the licensee's own money with trust funds; the exception for the licensee's own deposit is amounts necessary for bank charges (C). The only other exception is insureds' payments that include a fee or commission, so covering a late premium, earning interest or parking payroll money are all commingling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-006": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The account may earn interest.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(4)(a)",
+          "quote": "A trust account into which a licensee deposits money may be interest bearing."
+        },
+        {
+          "claim": "The licensee may receive it by following the section and the insurer contract.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-409(4)(b)",
+          "quote": "The interest accrued on the account may be paid to the licensee, if the licensee otherwise complies with this section and with the contract with the insurer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f24ec93292749e55b043193d95b6a0ac532ed31a5e912ca0251c0c98b40fcda2",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "409(4)(b) lets accrued interest be paid to the licensee who complies with the section and the insurer contract (A). It has no yearly approval (B) or 30 day holding test (D), and it directly contradicts never (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-007": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Insurance on the producer's own property or organization is controlled business.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-502(1)(a)",
+          "quote": "an insurance producer who is a natural person upon the life, person, or property of himself, his relative within the second degree by blood or marriage, his employer, employees, or organization;"
+        },
+        {
+          "claim": "Pay is allowed only if other premiums in the preceding 12 months exceeded the controlled premiums.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-502(2)",
+          "quote": "No producer may receive any compensation from an insurer for effecting insurance upon controlled business unless during the preceding 12 months the producer had effected other insurance with aggregate premiums exceeding the premiums on the controlled business."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "740742f0ac4c4d5563879eba4e1011c18ce178d5a644fce0187626ecdd008268",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-502(1)(a) makes insurance on the producer's own organization controlled business, and (2) allows compensation only if other premiums in the preceding 12 months exceeded the controlled premiums, so B. The section has no commissioner approval (A), renewal (C) or claim-free (D) test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-008": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A consulting fee may be shared only with another licensed consultant.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-504(2)(b)",
+          "quote": "A consultant may share a consultant fee or other compensation received for consulting services performed within Utah only: (i) with another consultant licensed under this chapter; and (ii) to the extent that the other consultant contributed to the services performed."
+        },
+        {
+          "claim": "Producer and consultant are separate licenses.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-504(1)(a)",
+          "quote": "(i) a producer; (ii) a limited line producer; (iii) a consultant;"
+        },
+        {
+          "claim": "The referral exception needs a person not licensed to sell.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-504(3)(b)(i)",
+          "quote": "the person is not licensed to sell insurance;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7efad76e3e44c8916ab97ea5d5f38adea90fd4e09d427f209be4b371f2795c79",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "31A-23a-504(2)(b) lets a consultant share a fee only with another licensed consultant, to the extent of contribution. She holds only a producer license, so the share is nil. A meets the contribution test but not the license test; B relies on client consent, which the statute does not recognize; C fails because she did work rather than refer, and (3)(b)(i) needs a person not licensed to sell. 31A-23a-501 gives no exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-009": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Breaking the license rule does not invalidate the insurance contract.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-103(3)",
+          "quote": "An insurance contract is not invalid as a result of a violation of this section."
+        },
+        {
+          "claim": "The rule broken is the one requiring a license to act as a producer.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-103(1)(a)",
+          "quote": "a person may not perform, offer to perform, or advertise any service as a producer"
+        },
+        {
+          "claim": "Utah law provides penalties for acting without a license.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-111(6)",
+          "quote": "subject to the penalties for acting as a licensee without a license"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e8b68a48cbd354d5db0e28406c38fa8e49738dbd31c9fb74e92582a2ff10b7e",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-23a-103(3) says an insurance contract is not invalid because the licensing section was violated, so C. That rules out void from the start (A), and nothing in the section ends the policy at 30 days (B) or trims it to liability (D). Section 111(6) refers to penalties for acting without a license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-010": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Records belong at the registered principal place of business.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-412(2)(a)",
+          "quote": "shall keep at the principal place of business address registered under Subsection (1), separate and distinct books and records"
+        },
+        {
+          "claim": "Immediate online access at that address meets the rule, wherever the records are stored.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-412(3)",
+          "quote": "can be obtained immediately from a central storage place or elsewhere by on-line computer terminals located at the registered address."
+        },
+        {
+          "claim": "Records kept by the insurer are enough only for a licensee with a single insurer.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 23a, current version read January 1, 2027",
+          "locator": "31A-23a-412(4)",
+          "quote": "A licensee who represents only a single insurer satisfies Subsection (2) if the insurer maintains the books and records"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad7ab8ef7e8cbdc36d81f63dff94b4a47b427847508f690f40b8bafdad897854",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "412(3) satisfies the record rule when records are immediately obtainable by online terminal at the registered address (B), from a central storage place or elsewhere, so server location (C) is irrelevant. No approval is called for (A), and insurer-held records help only a single-insurer licensee under 412(4), not this one (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf": "539ad921743e7cc3da6ecdaf69e3c5484a9c743f25282495004c5955b8a17ded"
+      }
+    },
+    "PCUT-UTREG-011": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The stop date is at least 15 days after the order.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-201(3)(b)(i)",
+          "quote": "the commissioner may order that, on or before a date not less than 15 days after the day on which the commissioner issues the order, the use of the form be discontinued."
+        },
+        {
+          "claim": "The form returns only after changes are filed and reviewed.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-201(3)(b)(ii)",
+          "quote": "the form may not be used until appropriate changes are filed with and reviewed by the commissioner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fe5abefd9cf7b56f57e0516cdd63bfde647a9a05a9b800e627f6162b8122869e",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "31A-21-201(3)(b)(i) lets the commissioner set a stop date not less than 15 days after the order, so B. 5 days (A) is below the floor, and 45 and 60 (C, D) are longer than the least time asked for. Subsection (3)(b)(ii) supports the refiling point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf": "2baf3669e902f6567b58e048aaa09d4abc575f46f2d70eb658f621a83e17effc"
+      }
+    },
+    "PCUT-UTREG-012": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Each such act is an unfair practice.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter26/C31A-26_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 26, current version read January 1, 2027",
+          "locator": "31A-26-303(2)",
+          "quote": "Each of the following acts is an unfair claim settlement practice"
+        },
+        {
+          "claim": "Stalling one clear claim to influence another is on that list.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter26/C31A-26_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 26, current version read January 1, 2027",
+          "locator": "31A-26-303(2)(c)",
+          "quote": "failing to settle a claim promptly under one portion of the insurance policy coverage, where liability and the amount of loss are reasonably clear, in order to influence settlements under other portions of the insurance policy coverage"
+        },
+        {
+          "claim": "Subsection (3) acts need frequency.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter26/C31A-26_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 26, current version read January 1, 2027",
+          "locator": "31A-26-303(3)",
+          "quote": "if committed or performed with such frequency as to indicate a general business practice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e81bc8252d4f62fdec299e30b84fee85fb11bdac1d3449067ca4c00ea84e1e5e",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "303(2) says each listed act is an unfair practice and (2)(c) is this stalling tactic; the insured is in privity as it requires. So one act is enough (A). The general business practice test (B) belongs to subsection (3) only, and no court order (C) or complaint (D) is a condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter26/C31A-26_1800010118000101.pdf": "4d9a7e7cdca8b949dd5b82693690d768e30c3d6cc35b9fc8ca9ac6f6322696c5"
+      }
+    },
+    "PCUT-POL-002": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The insuring agreement holds promises to pay and to defend.",
+          "url": "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf",
+          "edition": "Kentucky Department of Insurance, Understanding Your Insurance Policy, June 2022",
+          "locator": "The Basics of an Insurance Contract",
+          "quote": "In the insuring agreement, the insurer agrees to do certain things such as paying losses for covered perils, providing certain services, or agreeing to defend the insured in a liability lawsuit."
+        },
+        {
+          "claim": "The policy period is in the declarations.",
+          "url": "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf",
+          "edition": "Kentucky Department of Insurance, Understanding Your Insurance Policy, June 2022",
+          "locator": "The Basics of an Insurance Contract",
+          "quote": "It identifies who is an insured, what risks or property are covered, the policy limits, and the policy period"
+        },
+        {
+          "claim": "Duties after a loss are conditions.",
+          "url": "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf",
+          "edition": "Kentucky Department of Insurance, Understanding Your Insurance Policy, June 2022",
+          "locator": "The Basics of an Insurance Contract",
+          "quote": "Common conditions in a policy include the requirement to file a proof of loss with the company, to protect property after a loss, and to cooperate during the company"
+        },
+        {
+          "claim": "Exclusions take coverage away.",
+          "url": "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf",
+          "edition": "Kentucky Department of Insurance, Understanding Your Insurance Policy, June 2022",
+          "locator": "The Basics of an Insurance Contract",
+          "quote": "The exclusions take coverage away from the insuring agreement."
+        },
+        {
+          "claim": "Intentional damage is an exclusion.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Exclusions, A.1",
+          "quote": "Who intentionally causes \"bodily injury\" or \"property damage\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48c2bc424d5a9ef4151af73ebdbfd7a5df9dd346e693ee4f2d4d7292f1acad67",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Kentucky guide places the promise to defend in the insuring agreement (D). Sending suit papers is a duty, hence a condition (A); the intentional damage wording is an exclusion (B); the policy period is in the declarations (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://insurance.ky.gov/ppc/Documents/KDOI%20ConsumerAlertUnderstandingInsPolicy061022mn.pdf": "5caf964761d400afec51a0cfbbf67f2f4444fbb0472d9f9c4ac2bae9ab272a6f",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-UTWC-001": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "An employer may insure with an authorized carrier.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 2, current version read January 1, 2027",
+          "locator": "34A-2-201(1)",
+          "quote": "insuring, and keeping insured, the payment of this compensation with an insurer authorized under Title 31A, Insurance Code"
+        },
+        {
+          "claim": "The other route is the division's approval to self-insure.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 2, current version read January 1, 2027",
+          "locator": "34A-2-201(2)",
+          "quote": "obtaining approval from the division in accordance with Section 34A-2-201.5 to pay direct compensation as a self-insured employer"
+        },
+        {
+          "claim": "The division is the Division of Industrial Accidents, so no other agency gives the approval.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P1_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 1, current version read January 1, 2027",
+          "locator": "34A-2-102, definition of division",
+          "quote": "\"Division\" means the Division of Industrial Accidents."
+        },
+        {
+          "claim": "The Division of Occupational Safety and Health is a separate Labor Commission division with another job.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter1/C34A-1-P2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 1, Part 2, current version read January 1, 2027",
+          "locator": "34A-1-202(1)",
+          "quote": "the Division of Occupational Safety and Health that shall administer the regulatory requirements of Chapter 6"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7909815f942037784c0a7a431585b89404dd3b25050d35ff361607d436d302f4",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "34A-2-201(2) needs approval from the division to pay direct compensation, and 34A-2-102 defines it as the Division of Industrial Accidents (A). The Insurance Department only authorizes carriers, UOSH administers Chapter 6 safety rules, and Workforce Services has no role in this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P2_1800010118000101.pdf": "5fddcd370ed003c67a6cd050bba527555cc658111b475801c72c0d04f8d76d39",
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P1_1800010118000101.pdf": "9873800f6c7917fa7a91afcf0ae6726bfb4ca76f939f7bd5e29a6816a3d5ed58",
+        "https://le.utah.gov/xcode/Title34A/Chapter1/C34A-1-P2_1800010118000101.pdf": "63bc7b94deb7cfd304a3ee6642ac842b596f19ffaf9e5010a2c51e6b32c3a548"
+      }
+    },
+    "PCUT-COM-022": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "A BOP combines property, general liability and business interruption.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "What Is a Business Owners Policy?",
+          "quote": "a Business Owners Policy (BOP) is a combination commercial policy that covers property, general liability and business interruption."
+        },
+        {
+          "claim": "A barbershop is a typical BOP business.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "What Is a Business Owners Policy?",
+          "quote": "hardware stores, barbershops, greeting card shops"
+        },
+        {
+          "claim": "Work injuries fall under workers compensation.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Workers Compensation",
+          "quote": "an injured employee does not need to prove that the injury or illness was someone else"
+        },
+        {
+          "claim": "General liability cover excludes workers compensation obligations.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, exclusion d",
+          "quote": "Any obligation of the insured under a workers' compensation, disability benefits or unemployment compensation law or any similar law."
+        },
+        {
+          "claim": "General liability cover excludes injury to an employee in the course of employment.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, exclusion e",
+          "quote": "An \"employee\" of the insured arising out of and in the course of"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca59301d112eb7e2aff6b4038909946c04ba8a8dab7448ab69a1398f7f4219fc",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "California guide: a BOP combines property, general liability and business interruption, matching the furniture, customer and lost income options. An employee's job injury goes to workers compensation and is excluded from general liability cover (D). Utah employers must secure that cover too.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-LIA-006": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The injury must occur during the policy period.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, 1.b(2)",
+          "quote": "The \"bodily injury\" or \"property damage\" occurs during the policy period."
+        },
+        {
+          "claim": "Later care flowing from the injury does not change the date of the injury.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, 1.c",
+          "quote": "claimed by any person or organization for care, loss of services or death resulting at any time from the \"bodily injury\"."
+        },
+        {
+          "claim": "The claim date does not matter under an occurrence policy.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Occurrence",
+          "quote": "A liability insurance policy that covers claims arising out of occurrences that take place during the policy period, regardless of when the claim is filed."
+        },
+        {
+          "claim": "The claim date matters under a claims-made policy.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Claims Made",
+          "quote": "A liability insurance policy where coverage applies to claims filed during the policy period no matter when the loss occurred subject to a retroactive inception date."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "32dd92c04a0a5765e223be40577a920728ca012efb5ba816004535147efd8d0f",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "CG 00 01 requires the injury to occur in the policy period, which was 2023 (D). Later care resulting from that injury does not move its date, so 2024 fails; claim and suit dates, 2025 and 2026, matter only on a claims-made form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51",
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5"
+      }
+    },
+    "PCUT-GEN-003": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "A hazard raises the chance or size of a loss.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Hazard",
+          "quote": "A circumstance that increases the likelihood or potential severity of a loss."
+        },
+        {
+          "claim": "A dangerous condition next to the insured property is an adjacent physical hazard.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-500-2117.pdf",
+          "edition": "Michigan Insurance Code of 1956, MCL 500.2117, read January 1, 2027",
+          "locator": "MCL 500.2117(2)(h)",
+          "quote": "The existence of an adjacent physical hazard, if the hazard presents a significant risk of loss directly related to the perils insured or to be insured against"
+        },
+        {
+          "claim": "A peril is the cause of loss.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Peril",
+          "quote": "Peril Cause of loss."
+        },
+        {
+          "claim": "Moral and morale hazard concern changed behavior.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, E.2, Moral Hazard",
+          "quote": "having insurance causes insureds to change their behavior; i.e., either to intentionally cause losses or expend less effort to avoid losses."
+        },
+        {
+          "claim": "Morale hazard needs weaker incentives to prevent losses.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, E.2, Moral Hazard",
+          "quote": "Morale hazard arises when an insured has diminished incentives to prevent losses but would not gain financially from an insured event"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "32caa0914c248cfc973aa6b32418baaf056272a87676e20f4c8966c75afc7358",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "The neighbor's fireworks are a physical condition raising the chance of fire, the adjacent physical hazard of the Michigan text (D). Peril is the cause of loss, here fire (C). Moral and morale hazard concern the insured's conduct and the stem makes the owner careful and honest (A, B). Terms only, no Utah variation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5",
+        "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-500-2117.pdf": "bd12293a9cb8f7541f3d5ac74a0939b0e709686deecbd73c0aeb7f26ed4cd758",
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264"
+      }
+    },
+    "PCUT-AUTO-010": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "A temporary substitute for a car out of use is a covered auto.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions, J.4",
+          "quote": "you do not own while used as a temporary substitute for any other vehicle described in this definition which is out of normal use because of its: a. Breakdown; b. Repair; c. Servicing; d. Loss; or e. Destruction."
+        },
+        {
+          "claim": "The definition applies to liability, since only physical damage coverage is carved out.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions, J.4",
+          "quote": "This Provision (J.4.) does not apply to Coverage For Damage To Your Auto."
+        },
+        {
+          "claim": "A car furnished for regular use is treated as other than your covered auto.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Exclusions, B.2",
+          "quote": "Any vehicle, other than \"your covered auto\", which is: a. Owned by you; or b. Furnished or available for your regular use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fcc405d6618ba8ef08d395846a1c6ae8626b4715cd9d50d25e4d9f4c285bca6",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Definition J.4 covers a non-owned auto as a temporary substitute while a covered car is out of normal use for servicing (A). A bigger car (B) or trip rental with the own car usable (C) is not such a substitute, and a commuter car furnished by an employer (D) is outside J as well.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-UTCAN-005": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Reliance plus materiality or intent is enough, or contribution to the loss.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-105(2)",
+          "quote": "the insurer relies on it and it is either material or is made with intent to deceive; or (b) the fact misrepresented or falsely warranted contributes to the loss."
+        },
+        {
+          "claim": "Other false answers have no effect.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-105(2)",
+          "quote": "no misrepresentation or breach of an affirmative warranty affects the insurer's obligations under the policy unless"
+        },
+        {
+          "claim": "Timely notice preserves the defense.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-105(5)",
+          "quote": "the defense is only available if the insurer notifies the insured within 60 days after acquiring the knowledge"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7199a718ebcae477ddada95de43c5ab510addf1989b06261ddf2aa3890a30a5f",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "31A-21-105(2)(a) needs reliance plus materiality or intent to deceive; both reliance and intent are given, and timely notice meets (5) (B). Contribution to the loss is a separate alternative, so A fails; materiality is not also needed, so C fails; (2) denies effect to false answers in general, so D fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf": "2baf3669e902f6567b58e048aaa09d4abc575f46f2d70eb658f621a83e17effc"
+      }
+    },
+    "PCUT-COM-029": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Employee Theft covers theft by an employee and includes forgery.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "Insurance Services Office, Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "Insuring Agreement A.1.a",
+          "quote": "resulting directly from \"theft\" committed by an \"employee\", whether identified or not, acting alone or in collusion with other persons. For the purposes of this Insuring Agreement, \"theft\" includes forgery."
+        },
+        {
+          "claim": "Employees' dishonest acts are excluded from the other agreements.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "Insurance Services Office, Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "Exclusions, D.1.b",
+          "quote": "Loss resulting from \"theft\" or any other fraudulent or dishonest act committed by any of your \"employees\""
+        },
+        {
+          "claim": "The exclusion is lifted only for the fidelity agreements.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "Insurance Services Office, Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "Exclusions, D.1.b",
+          "quote": "except when covered under Insuring Agreement A.1.a., A.1.b. or A.1.c."
+        },
+        {
+          "claim": "Forgery or Alteration is a separate agreement.",
+          "url": "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf",
+          "edition": "Insurance Services Office, Commercial Crime Policy (Discovery Form), CR 00 22 06 22",
+          "locator": "Insuring Agreement A.2.a",
+          "quote": "We will pay for loss resulting directly from \"forgery\" or alteration of checks"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3068345ac3f4f60ed24cb349fb285226b8c609446d936674d2f24d6bbc1ff56f",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "CR 00 22 06 22 A.1.a covers theft by an employee and says theft includes forgery (A). Exclusion D.1.b takes employees' dishonest acts out of the other agreements, so Forgery or Alteration (B), computer fraud (C) and robbery or safe burglary (D) do not respond.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf": "d78f1324912f634424c04e4a06f4f03d69917b4debd027d91a0662b234cdadae"
+      }
+    },
+    "PCUT-AUTO-017": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Underinsured means insured, but not for enough to pay the damages in full.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305.3(1)(b)(i)",
+          "quote": "which has insufficient liability coverage to compensate fully the injured party for all special and general damages."
+        },
+        {
+          "claim": "The coverage is added on top and is not reduced by the driver limit.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305.3(3)(k)(ii)",
+          "quote": "may not be set off against the liability coverage of the owner or operator of an underinsured motor vehicle, but shall be added to, combined with, or stacked upon the liability coverage of the owner or operator of the underinsured motor vehicle to determine the limit of coverage available to the injured person."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000-30000",
+          "result": "70,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "e0f46b04931b7e7bcc5ded2220cfff76122394107c97f697d922982de9f0fff9",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "31A-22-305.3(3)(k)(ii) bars setting underinsured coverage off against the driver's liability limit and stacks it on top. Unpaid damages are $100,000 - $30,000 = $70,000, so the full $50,000 limit is payable. A fails because (1)(b)(i) tests insufficiency to compensate, not the state minimum; B is the limits-reduction method Utah bars; D exceeds her $50,000 limit.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf": "f31bdcd91f45ae67a484805e3c51ae88934241450c76202a2545a580c5dde378"
+      }
+    },
+    "PCUT-GEN-008": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Avoidance ends the possibility of loss by giving up an activity or asset.",
+          "url": "https://das.nebraska.gov/accounting/risk-assesment.html",
+          "edition": "Nebraska Department of Administrative Services, Risk Assessment Methods and Measures, revised November 1, 2014",
+          "locator": "Risk Control Methods, Avoidance",
+          "quote": "This method eliminates any possibility of loss. It is achieved either by abandoning or never undertaking an activity or asset."
+        },
+        {
+          "claim": "Prevention only lowers how often a loss happens.",
+          "url": "https://oa.mo.gov/sites/default/files/ERM%20Risk%20Treatment%20Definitions_0.pdf",
+          "edition": "Missouri Office of Administration, ERM Risk Treatment Definitions, read January 1, 2027",
+          "locator": "ERM Risk Treatment definitions, Prevention",
+          "quote": "A control technique that reduce the frequency of a particular loss."
+        },
+        {
+          "claim": "Reduction only lowers severity.",
+          "url": "https://oa.mo.gov/sites/default/files/ERM%20Risk%20Treatment%20Definitions_0.pdf",
+          "edition": "Missouri Office of Administration, ERM Risk Treatment Definitions, read January 1, 2027",
+          "locator": "ERM Risk Treatment definitions, Reduce",
+          "quote": "A control technique that reduces the severity of a particular loss."
+        },
+        {
+          "claim": "Retention means keeping the risk.",
+          "url": "https://oa.mo.gov/sites/default/files/ERM%20Risk%20Treatment%20Definitions_0.pdf",
+          "edition": "Missouri Office of Administration, ERM Risk Treatment Definitions, read January 1, 2027",
+          "locator": "ERM Risk Treatment definitions, Retain",
+          "quote": "A risk financing technique that involves assumption of risk in which gains and losses are retained within the organization."
+        },
+        {
+          "claim": "Transfer shifts the cost to another party.",
+          "url": "https://oa.mo.gov/sites/default/files/ERM%20Risk%20Treatment%20Definitions_0.pdf",
+          "edition": "Missouri Office of Administration, ERM Risk Treatment Definitions, read January 1, 2027",
+          "locator": "ERM Risk Treatment definitions, Transfer",
+          "quote": "shifting the financial responsibility for losses to another party."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ec80fce367303355bfa33c94e653d94e30b0304153757686b977a2297513828",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Permanently filling the pool abandons the asset and removes the drowning exposure, matching Nebraska's definition of avoidance (B). Reduction only lowers severity, retention keeps the risk and transfer moves its cost to another party.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://das.nebraska.gov/accounting/risk-assesment.html": "b4eb00fd1e11b6eb88f072001d88d40d1ad9a4fa7f7a1503950be2985194262d",
+        "https://oa.mo.gov/sites/default/files/ERM%20Risk%20Treatment%20Definitions_0.pdf": "ab26dace099a9097d233bd2706de2e08b2566721b8404f51a98d629f888c8142"
+      }
+    },
+    "PCUT-LIA-020": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Benefits are owed for accidents in the course of employment, wherever they occur, unless self-inflicted.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P4_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 4, current version read January 1, 2027",
+          "locator": "34A-2-401(1)",
+          "quote": "by accident arising out of and in the course of the employee's employment, wherever such injury occurred, if the accident was not purposely self-inflicted, shall be paid"
+        },
+        {
+          "claim": "Benefits include both compensation and medical care.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P4_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 4, current version read January 1, 2027",
+          "locator": "34A-2-401(1)(a)",
+          "quote": "compensation for loss sustained on account of the injury or death"
+        },
+        {
+          "claim": "The system is no-fault.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Workers Compensation",
+          "quote": "Workers compensation is based on a no-fault system"
+        },
+        {
+          "claim": "The 15% reduction needs a willful failure.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2, Part 3, current version read January 1, 2027",
+          "locator": "34A-2-302(3)(a)",
+          "quote": "shall be reduced 15% when injury is caused by the willful failure of the employee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1117557b69977468e512929dcaa3bc4c5819bc3a964c54a08e874fbbc5184be",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "34A-2-401 pays compensation and medical care for accidents in the course of employment unless purposely self-inflicted, so a momentary lapse changes nothing (D). That excludes a bar (A) and medical only (C); the 15% cut in 34A-2-302(3) needs a willful safety failure or the substance use conduct, neither present (B).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P4_1800010118000101.pdf": "217cfe553ac7577e7fbab6f9ae097b10989b2379711088961248843a0eed7db0",
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5",
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2-P3_1800010118000101.pdf": "830a1b2e17cb3e2f52c2e085838757accee66e6a150ba48a900dbce203d09af9"
+      }
+    },
+    "PCUT-AUTO-006": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A combined single limit is one sum for injury and property damage.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Glossary, Combined Single Limit",
+          "quote": "When bodily injury liability and property damage liability is expressed as a single sum (limit) of coverage."
+        },
+        {
+          "claim": "Utah law describes a single limit per accident the same way.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-304(1)(b)",
+          "quote": "in any one accident whether arising from bodily injury to or the death of others, or from destruction of, or damage to, the property of others."
+        },
+        {
+          "claim": "Defense costs are paid on top of the limit.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, insuring agreement A",
+          "quote": "In addition to our limit of liability, we will pay all defense costs we incur."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "300000-280000",
+          "result": "20,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "300000-280000",
+          "result": "20,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f3450e7109e161d53108cf0b5695a3aa73a0ea3d01609b6e9f028f850fb936e7",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "PP 00 01 Part A pays all defense costs 'in addition to our limit of liability', and the glossary and 31A-22-304 treat a combined single limit as one sum for injury and property damage. So $300,000 - $280,000 = $20,000 is left. A ($60,000) ignores the limit, B ($5,000) wrongly deducts the $15,000 defense cost, and C ($45,000) is the truck damage less defense cost. Utah's minimums do not alter this.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5",
+        "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf": "f31bdcd91f45ae67a484805e3c51ae88934241450c76202a2545a580c5dde378",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-LIA-013": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The exclusion reaches only insureds in the alcohol business, including distributors.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, exclusion c",
+          "quote": "This exclusion applies only if you are in the business of manufacturing, distributing, selling, serving or furnishing alcoholic beverages."
+        },
+        {
+          "claim": "It covers liability for causing or contributing to intoxication.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, exclusion c(1)",
+          "quote": "Causing or contributing to the intoxication of any person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a46904559b643238aa8ad58a2c95e3debd3092498ea529c174920d155bf9de31",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Exclusion c applies only if the insured is in the business of manufacturing, distributing, selling, serving or furnishing alcohol, so the wine distributor (A). A law firm's party, a landlord leasing space and a bookstore allowing a guest's own wine are not alcohol businesses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-LIA-010": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The hazard covers injury away from the premises from your product or work, except goods still held.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, definition 16.a",
+          "quote": "occurring away from premises you own or rent and arising out of \"your product\" or \"your work\" except: (1) Products that are still in your physical possession"
+        },
+        {
+          "claim": "Unfinished work is outside the hazard.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, definition 16.a(2)",
+          "quote": "Work that has not yet been completed or abandoned."
+        },
+        {
+          "claim": "Work is complete when everything in the contract is done.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, definition 16.a(2)(a)",
+          "quote": "When all of the work called for in your contract has been completed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4915f3608f6fc7e14fdafe4b2072f1b65366c802088643253119c87825e1a10a",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Definition 16 covers injury away from the insured's premises from its product or completed work, so last year's heater at a home (A). The roofer's job and the unfinished wall are work not completed (B, D); the vase is on the insured's premises and in its possession (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-GEN-010": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "An insurable interest must exist when the loss occurs.",
+          "url": "https://ndlegis.gov/cencode/t26-1c29.pdf",
+          "edition": "North Dakota Century Code, Chapter 26.1-29, read January 1, 2027",
+          "locator": "N.D.C.C. 26.1-29-06",
+          "quote": "An insurable interest must exist when the insurance takes effect and when the loss occurs but need not exist in the meantime."
+        },
+        {
+          "claim": "The insured must suffer a loss from the event.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, F, Principles of Indemnity and Insurable Interest",
+          "quote": "According to this principle, the insured must suffer some form of loss or harm if the insured event occurs"
+        },
+        {
+          "claim": "Utah defines insurable interest in property as an economic interest in avoiding the event.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-104(1)(c)",
+          "quote": "means any lawful and substantial economic interest in the nonoccurrence of the event insured against."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "27f115cf2fc075dc173a11ac6168a7c64f3b17f04e5ec0cc38a126f895c74b26",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "After a cash sale Ana has no economic interest in the warehouse and no loss to indemnify, so nothing is payable (C). Read Utah 31A-21-104 too: (1)(c) needs a substantial economic interest, only life insurance is excused at payment time in (2)(c), and (6) saves a policy's validity without creating a loss for Ana. Premium paid (A), past ownership (B) and the buyer's shortfall (D) give her no interest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ndlegis.gov/cencode/t26-1c29.pdf": "9da1992bf5e4d036aca1402c767e786a7103328ea5b7b116cf18f8e03149ec75",
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264",
+        "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf": "2baf3669e902f6567b58e048aaa09d4abc575f46f2d70eb658f621a83e17effc"
+      }
+    },
+    "PCUT-HO-036": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Separately insured articles are not covered by Coverage C, whatever the limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, 4.a",
+          "quote": "Articles separately described and specifically insured, regardless of the limit for which they are insured, in this or other insurance"
+        },
+        {
+          "claim": "The ordinary jewelry theft limit is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef2986554ccf668fb323495ee2c502eb8330fc89f7bb10c5b65688c3182019e6",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "HO-3 Coverage C 4.a does not cover articles separately described and specifically insured, regardless of their limit (C). That removes the $1,500 theft sublimit (A), excess payment (B) and any split by peril (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-GEN-006": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "More exposures bring actual results closer to expected results.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Glossary, Law of Large Numbers",
+          "quote": "as the number of exposures increases, the closer actual results will approach the probable results expected from an infinite number of exposures."
+        },
+        {
+          "claim": "A large pool makes total losses more certain.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, B, Pooling and Diversification",
+          "quote": "there is greater certainty about the total losses that the pool will suffer."
+        },
+        {
+          "claim": "Actual losses tend toward expected losses.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, B, Pooling and Diversification",
+          "quote": "its actual losses will tend to come closer to its expected or predicted loss"
+        },
+        {
+          "claim": "Similar exposures each keep the same probability of loss.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "quote": "Identically distributed means each exposure faces the same probability distribution of potential losses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b43977712878b33760a2d9ddcc6646a024fa5492339909a26a98e449a3d1dc95",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "The NAIC text says actual results approach expected results as exposures increase, and the stem keeps the risk unchanged with 50,000 similar independent homes, so the forecast is about the expected number. A is the gambler's fallacy, as independent homes do not make up for a light year; B treats one year as a changed rate; D ignores the greater certainty about a large pool's total losses.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264"
+      }
+    },
+    "PCUT-UTSL-001": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "A surplus lines producer must place the insurance.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter15/C31A-15_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 15, current version read January 1, 2027",
+          "locator": "31A-15-103(3)(b)",
+          "quote": "Insurance placed with a nonadmitted insurer shall be placed by a surplus lines producer licensed under Chapter 23a"
+        },
+        {
+          "claim": "No one may solicit in Utah for an insurer without a certificate of authority.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter15/C31A-15_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 15, current version read January 1, 2027",
+          "locator": "31A-15-103(3)(a)",
+          "quote": "do not permit a person to solicit business in this state on behalf of an insurer that has no certificate of authority."
+        },
+        {
+          "claim": "The reliable list is about insurers.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter15/C31A-15_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 15, current version read January 1, 2027",
+          "locator": "31A-15-103(6)(d)(ii)",
+          "quote": "The commissioner shall issue one or more lists of nonadmitted foreign insurers the commissioner considers to be reliable and solid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23658bcfddbd77b59c301141a84ec7fde1a37f22fc54003c3ed443406a4530db",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "31A-15-103(3)(b) says nonadmitted placements shall be made by a licensed surplus lines producer (B). Appointment (A) or the reliable list in (6)(d) (C) gives an ordinary producer no authority, and (3)(a) bars soliciting in Utah for an insurer without a certificate (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter15/C31A-15_1800010118000101.pdf": "e4edfaa830fcb852f911503c11d0015abd02310015b81366c98ba10105a06a94"
+      }
+    },
+    "PCUT-GEN-018": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Concealment is failing to tell what one knows and ought to tell.",
+          "url": "https://ndlegis.gov/cencode/t26-1c29.pdf",
+          "edition": "North Dakota Century Code, Chapter 26.1-29, read January 1, 2027",
+          "locator": "N.D.C.C. 26.1-29-14",
+          "quote": "\"Concealment\" means a neglect to communicate that which a party knows and ought to communicate."
+        },
+        {
+          "claim": "Utah gives no defense for silence on matters the insurer did not ask about, with no exception for material facts or for the cause of loss.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 21, current version read January 1, 2027",
+          "locator": "31A-21-105(4)",
+          "quote": "Nondisclosure of information not requested by the insurer is not a defense to an action against the insurer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "819ef7e3b4bbc749562996a797a47b86e9c7b0ff41b265c37b194ecc310fc590",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "31A-21-105(4) says nondisclosure of information not requested by the insurer is not a defense, and the stem says nobody asked. The subsection has no exception for materiality (B) or cause of loss (D), and it defeats A. Its second sentence covers only representations that become incorrect, and none was made here. The materiality rule in (2) is for misrepresentations. The North Dakota text is used only for the general meaning of concealment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ndlegis.gov/cencode/t26-1c29.pdf": "9da1992bf5e4d036aca1402c767e786a7103328ea5b7b116cf18f8e03149ec75",
+        "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf": "2baf3669e902f6567b58e048aaa09d4abc575f46f2d70eb658f621a83e17effc"
+      }
+    },
+    "PCUT-POL-023": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Denial of the owner's claim does not apply to the mortgagee.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Conditions, L.2",
+          "quote": "If we deny your claim, that denial will not apply to a valid claim of the mortgagee, if the mortgagee"
+        },
+        {
+          "claim": "Payment follows the interests.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Conditions, L.1",
+          "quote": "any loss payable under Coverage A or B will be paid to the mortgagee and you, as interests appear."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f98eea703743bf34c39a15fe4187918cb9aaa74c145920bad7a817280cc7f8a7",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "HO-3 mortgage clause: denial of the owner's claim does not apply to a complying named mortgagee, and payment is as interests appear, so $120,000 (C). A contradicts L.2; B exceeds the debt; D is the owner's remainder, which she forfeited.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-LIA-021": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "An umbrella pays above basic limits.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Commercial Umbrella",
+          "quote": "A commercial umbrella covers the amount of loss above the limits of a basic liability policy."
+        },
+        {
+          "claim": "It can fill gaps in basic policies.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Commercial Umbrella",
+          "quote": "commercial umbrellas can provide coverage for gaps in coverage under basic liability policies."
+        },
+        {
+          "claim": "The insured pays the retention first.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Commercial Umbrella",
+          "quote": "you must pay the first $10,000 of the loss before the umbrella policy respond"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60000-10000",
+          "result": "50,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "60000-10000",
+          "result": "50,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "420523db9c5ff888cd8557d3dc22dd2ef32e871cafb14055a626f420a888b83a",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "California guide: with no underlying policy the insured pays the retention before the umbrella responds, so 60,000-10,000 = $50,000 (B). $0 ignores the gap cover the stem grants, $60,000 ignores the retention and $10,000 is the insured's own part.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5"
+      }
+    },
+    "PCUT-GEN-001": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Pure risk has no possibility of gain.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Glossary, Pure Risk",
+          "quote": "only the possibilities of loss or no loss and there is no possibility of gain."
+        },
+        {
+          "claim": "Speculative risk can bring gain or loss.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, A, Risk and Uncertainty",
+          "quote": "Speculative risk involves the chance of gain or loss and, in theory, is not insurable."
+        },
+        {
+          "claim": "Gambling is a speculative risk.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, A, Risk and Uncertainty",
+          "quote": "Gambling is an example of speculative risk."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "922374c9f261d54c4ebbe8cbf6bc6ec075c7ccf3533d8c8486c490c512c9ef17",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "The NAIC glossary defines pure risk as only loss or no loss with no possibility of gain, which is B. A and C fail because gambling also turns on chance outside the player's control, yet the text calls it speculative; the text mentions those features only when describing a home fire. D, a single cause, is no part of the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264"
+      }
+    },
+    "PCUT-GEN-011": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Indemnity restores the insured to no better than the position before the loss.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, F, Principles of Indemnity and Insurable Interest",
+          "quote": "insureds should not profit from a covered loss but should be restored to no better than their financial position prior to the loss"
+        },
+        {
+          "claim": "The insured should not gain from the loss.",
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Glossary, Indemnity Principle",
+          "quote": "but should not allow the insured to gain financially from the loss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e751d3395c3d3b1c920a70c8e1f779330e9daf5be3d47b8dffded4f84741582",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "NAIC: indemnity restores the insured to no better than the position before the loss, and the sofa was worth $400 (B). Original cost $1,000, replacement cost $1,200 and $800 all leave a gain. The stem asks for the principle, so replacement cost contracts do not compete.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264"
+      }
+    },
+    "PCUT-POL-016": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "An excess policy pays only the part above a sum.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.b",
+          "quote": "we will pay only our share of the amount of the loss, if any, that exceeds the sum of"
+        },
+        {
+          "claim": "The sum counts what the other insurance would pay.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.b(1)",
+          "quote": "The total amount that all such other insurance would pay for the loss in the absence of this insurance"
+        },
+        {
+          "claim": "The sum also counts the deductible under the other insurance.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.b(2)",
+          "quote": "The total of all deductible and self-insured amounts under all that other insurance."
+        },
+        {
+          "claim": "Primary policies share the loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, condition 4.a",
+          "quote": "our obligations are not affected unless any of the other insurance is also primary. Then, we will share with all that other insurance by the method described in c. below."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "130000-(100000+5000)",
+          "result": "25,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "130000-(100000+5000)",
+          "result": "25,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0d20baffe9fd8a648dcf129e54305546544c56940c3f2ace087af8528199f6f0",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "Condition 4.b pays only loss above the sum of (1) what the other insurance would pay, $100,000, and (2) its deductible, $5,000: $130,000 - $105,000 = $25,000, within B's $200,000 limit. A ($30,000) omits the deductible; C ($65,000) is equal shares and D ($86,667) is 130,000 x 200/300 by limits, methods that 4.a and 4.c use only when both policies are primary.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-AUTO-019": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Collision is upset or impact with a vehicle or object.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Insuring Agreement B",
+          "quote": "\"Collision\" means the upset of \"your covered auto\" or a \"non-owned auto\" or their impact with another vehicle or object."
+        },
+        {
+          "claim": "Missiles and falling objects are other than collision.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Insuring Agreement B.1",
+          "quote": "Missiles or falling objects"
+        },
+        {
+          "claim": "Contact with a bird or animal is other than collision.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Insuring Agreement B.9",
+          "quote": "Contact with bird or animal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40eeb2b98944efcfa47a626311280f182b08dd3e02df84f27fb73f752daef529",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Part D defines collision as impact with another vehicle or object, so striking a limb on the road fits (D). A falling limb and a thrown rock are missiles or falling objects, and a turkey is contact with a bird, all listed as other than collision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-AUTO-008": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "The policyholder is insured for owning or using any auto.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Insuring Agreement B.1",
+          "quote": "You or any \"family member\" for the ownership, maintenance or use of any auto or \"trailer\"."
+        },
+        {
+          "claim": "Any person using the covered auto is insured.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Insuring Agreement B.2",
+          "quote": "Any person using \"your covered auto\"."
+        },
+        {
+          "claim": "The exclusion is for use without a reasonable belief of being entitled.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Exclusions, A.8",
+          "quote": "Using a vehicle without a reasonable belief that that \"insured\" is entitled to do so."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "612b71a805cdd46fbedfcbec897528892232bb446c13647365fc79af5e4aadb1",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Part A B.1 insures Kim for ownership or use of any auto and B.2 insures any person using the covered auto; permission defeats the reasonable belief exclusion. Both are insureds (A), which rules out Kim only, friend only and neither. No listing is required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-HO-018": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Expenses must be incurred or ascertained within three years.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Coverage F",
+          "quote": "We will pay the necessary medical expenses that are incurred or medically ascertained within three years from the date of an accident"
+        },
+        {
+          "claim": "Household residents are left out, except residence employees.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Coverage F",
+          "quote": "This coverage does not apply to you or regular residents of your household except \"residence employees\"."
+        },
+        {
+          "claim": "On the premises it covers a person there with permission.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Coverage F, 1",
+          "quote": "To a person on the \"insured location\" with the permission of an \"insured\""
+        },
+        {
+          "claim": "Legal liability is a condition of Coverage E, not Coverage F.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Coverage E",
+          "quote": "for the damages for which an \"insured\" is legally liable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c83748c562046a0509f6fc91c92c94c60b45273b4b48dab1cedfd7e3af3a4077",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Coverage F pays for a person on the insured location with permission and has no fault condition, so the guest (A). A resident son is a regular household resident (B), a trespasser has no permission (C), and expenses first ascertained at four years miss the three year limit (D).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCUT-GEN-007": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "There are four conditions. A clean loss history, C, is not among the four listed.",
+          "quote": "The four conditions for insurability are:"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "Condition 1, which D paraphrases.",
+          "quote": "Many independent and identically distributed exposure units"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "Condition 2, which A paraphrases.",
+          "quote": "The premium should be economically feasible"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "A feasible premium is one buyers find attractive.",
+          "quote": "but still low enough to be attractive to potential insureds"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "Condition 3.",
+          "quote": "Losses should be unintentional and accidental"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 2, D, Conditions for Insurability",
+          "claim": "Condition 4, which B paraphrases.",
+          "quote": "Losses should be easily determinable"
+        },
+        {
+          "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+          "edition": "National Association of Insurance Commissioners, A Regulator's Introduction to the Insurance Industry, 2nd Edition, 2005",
+          "locator": "Chapter 3, key points on underwriting",
+          "claim": "Judging and accepting an individual buyer is underwriting, a separate step.",
+          "quote": "Underwriting entails the risk assessment, classification and selection of"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5ab9cf43ba857a6ca354d74d7829139971604d831d464cc7c1ed9ba7418b780",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "The NAIC text lists exactly four conditions: many independent, identically distributed units; an economically feasible premium; accidental losses; easily determinable losses. D paraphrases the first, A the second (the text says low enough to attract insureds) and B the fourth, so each is a condition. C, a buyer with no earlier losses, is not listed; judging individual insureds is underwriting, which the text treats as a separate step. No Utah provision read changes this general list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf": "7d6e4fce110253b59c6c38f3abfa4e38c561d4f521c24fdc65e0884718e0f264"
+      }
+    },
+    "PCUT-COM-019": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Extra Expense is a necessary cost that the loss created.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.2.b",
+          "quote": "that you would not have incurred if there had been no direct physical loss or damage to property caused by or resulting from a Covered Cause of Loss."
+        },
+        {
+          "claim": "It includes the cost to operate a temporary location.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.2.b(1)",
+          "quote": "including relocation expenses and costs to equip and operate the replacement location or temporary location."
+        },
+        {
+          "claim": "Business Income replaces net income and continuing expenses.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.1",
+          "quote": "Net Income (Net Profit or Loss before income taxes) that would have been earned or incurred"
+        },
+        {
+          "claim": "Rental Value is income from tenants.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section F, definition of Rental Value",
+          "quote": "that would have been earned or incurred as rental income from tenant occupancy of the premises"
+        },
+        {
+          "claim": "Civil Authority applies when access is prohibited.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.5.a",
+          "quote": "caused by action of civil authority that prohibits access to the described premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "582f3dee2145d2d3c946d190e61ceea390bd539afc681b99b6774cc873fb0f88",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Extra Expense pays necessary costs of operating at a temporary location that would not arise without the loss (D). Income did not drop, so Business Income has no loss (B); there is no tenant rent (A) and no order barring access (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf": "08443351df1dcda627007e65fc22209d36f00c4ca58b788280188cef7c1c9ac2"
+      }
+    },
+    "PCUT-GEN-025": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Express authority is stated directly.",
+          "url": "https://cases.justia.com/utah/supreme-court/2021-20190695.pdf",
+          "edition": "Drew v. Pacific Life Insurance Co., 2021 UT 55, Utah Supreme Court",
+          "locator": "2021 UT 55, paragraph 54",
+          "quote": "Express authority exists whenever the principal directly states that its agent has the authority to perform a particular act on the principal"
+        },
+        {
+          "claim": "Implied authority covers incidental, usual and necessary acts.",
+          "url": "https://cases.justia.com/utah/supreme-court/2021-20190695.pdf",
+          "edition": "Drew v. Pacific Life Insurance Co., 2021 UT 55, Utah Supreme Court",
+          "locator": "2021 UT 55, paragraph 54",
+          "quote": "acts which are incidental to, or are necessary, usual, and proper to accomplish or perform, the main authority expressly delegated to the agent."
+        },
+        {
+          "claim": "Apparent authority rests on what the principal shows a third party.",
+          "url": "https://cases.justia.com/utah/supreme-court/2021-20190695.pdf",
+          "edition": "Drew v. Pacific Life Insurance Co., 2021 UT 55, Utah Supreme Court",
+          "locator": "2021 UT 55, paragraph 55",
+          "quote": "manifestations to a third party."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a738eba59b7043672135ff3e9432765146885f388bdd90d18b12edd40997a386",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "Drew, 2021 UT 55 paras 54-55: direct statement is express authority; usual, necessary acts are implied authority, so binding then collecting is B. A and C misname the contract grant; D fails because the stem shows no insurer manifestation to a third party, which apparent authority needs.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://cases.justia.com/utah/supreme-court/2021-20190695.pdf": "49e4abf68e32af07b165149d2d8bd09d01a62f02150dcd2ffc4c64660dab2b25"
+      }
+    },
+    "PCUT-COM-016": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/sources.md",
+      "citations": [
+        {
+          "claim": "Business Income includes the net income that would have been earned.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.1.a",
+          "quote": "Net Income (Net Profit or Loss before income taxes) that would have been earned or incurred"
+        },
+        {
+          "claim": "It adds continuing normal operating expenses, including payroll.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.1.b",
+          "quote": "Continuing normal operating expenses incurred, including payroll."
+        },
+        {
+          "claim": "Coverage starts after 72 hours in the unendorsed form, which the question sets aside.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "Insurance Services Office, Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section F, definition of period of restoration",
+          "quote": "72 hours after the time of direct physical loss or damage for Business Income Coverage"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9000+4000",
+          "result": "13,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "9000+4000",
+          "result": "13,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fbfd9e792a2027e1a21c6c462cf044e34df8a8abfacd143c03bbee69069f8b3f",
+        "reviewer": "source-reader-2027-p4pc",
+        "reason": "CP 00 30 A.1 adds net income that would have been earned to continuing normal operating expenses including payroll: 9,000+4,000 = $13,000 (A). $9,000 and $4,000 each drop a part, and $5,000 subtracts.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf": "08443351df1dcda627007e65fc22209d36f00c4ca58b788280188cef7c1c9ac2"
+      }
+    },
+    "PCUT-AUTO-026": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Notice must be prompt, with no number of days given.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part E, A",
+          "quote": "We must be notified promptly of how, when and"
+        },
+        {
+          "claim": "The test is whether the failure is prejudicial to the insurer.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part E, introduction",
+          "quote": "We have no duty to provide coverage under this policy if the failure to comply with the following duties is"
+        },
+        {
+          "claim": "Police notice applies to a hit-and-run.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part E, C.1",
+          "quote": "Promptly notify the police if a hit-and-run driver"
+        },
+        {
+          "claim": "Police notice applies to a stolen auto.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part E, D.2",
+          "quote": "Promptly notify the police if \"your covered auto\""
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "81eec54028264531a4cb39fedcc0a0d8cc2667bea24cac7ad83190df44f9bcf4",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "The Part E introduction removes the duty to cover only if the failure to comply is prejudicial to the insurer, which is A, and Utah 31A-21-312(2) likewise requires the insurer to show prejudice. B: Part E says 'promptly' and sets no six-month cut-off. C: fault is not part of the notice duty. D: police notice is asked only for a hit-and-run (C.1) or a stolen auto (D.2), and the stem reports neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-AUTO-015": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Part C pays for bodily injury.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part C, insuring agreement A",
+          "quote": "We will pay compensatory damages which an \"insured\" is legally entitled to recover from the owner or operator of an \"uninsured motor vehicle\" because of \"bodily injury\":"
+        },
+        {
+          "claim": "An unidentified hit-and-run vehicle counts as uninsured.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part C, definition of uninsured motor vehicle, 3",
+          "quote": "hit-and-run vehicle whose operator or owner cannot be identified and which hits:"
+        },
+        {
+          "claim": "Collision pays for the car.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "Insurance Services Office, Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, definition of collision",
+          "quote": "their impact with another vehicle or object."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b33ea8e3d63b4b05cff69b6e0d4d65c08f7d6a8fb9d49c4cb322eea01aeeda3",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "Part C pays damages because of 'bodily injury' only, and definition C.3 counts a hit-and-run vehicle that hits the insured or his car and cannot be identified. That excludes A and B, which include the car, and C, since an unidentified driver is the covered case. Utah 31A-22-305(2)(b) agrees, and the separate Utah property damage coverage in 305.5 is bought on request, outside an unendorsed Part C.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "PCUT-COM-001": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A package combines two or more commercial coverage parts, and the named parts are examples.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Commercial Property Coverage",
+          "quote": "Package Policy (CPP), which combines two or more commercial coverage parts such as commercial property, general liability, and commercial auto."
+        },
+        {
+          "claim": "Inland marine and crime are commercial coverage lines of their own.",
+          "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm",
+          "edition": "California Department of Insurance, Commercial Insurance Guide and glossary, read January 1, 2027",
+          "locator": "Property Insurance",
+          "quote": "Inland Marine, Boiler and Machinery, and Crime are the most common commercial property coverage lines."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3df71c9625900bc397af6a55e835dd8208cb3af5524ab98e8376ba32ff6235c",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "The guide defines a CPP as combining 'two or more commercial coverage parts such as' property, general liability and auto, so those are examples, and it lists inland marine and crime as commercial lines. Two parts therefore suffice. A, B and C each make one of the example parts compulsory, which the definition does not. No Utah provision read requires one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/09-comm/commercialguide.cfm": "488569bd0f0cb182dcbce1dd46b69a9ecfe236f40ae13c4e024637e566832ab5"
+      }
+    },
+    "PCUT-OTH-001": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Private insurers may offer flood coverage under the program.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part62.pdf",
+          "edition": "44 CFR Part 62, October 1, 2024 edition",
+          "locator": "44 CFR 62.23(a)",
+          "quote": "such companies or other insurers may offer flood insurance coverage under the program to eligible applicants."
+        },
+        {
+          "claim": "The policy carries the private company name.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, October 1, 2024 edition",
+          "locator": "44 CFR 61.13(h)",
+          "quote": "a WYO company must substitute its own name therefore."
+        },
+        {
+          "claim": "Only the Federal Insurance Administrator may approve a change.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, October 1, 2024 edition",
+          "locator": "44 CFR 61.13(d)",
+          "quote": "no provision of the said documents shall be altered, varied, or waived other than by the express written consent of the Federal Insurance Administrator"
+        },
+        {
+          "claim": "That official is part of FEMA.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part62.pdf",
+          "edition": "44 CFR Part 62, October 1, 2024 edition",
+          "locator": "44 CFR 62.22(b)",
+          "quote": "the Federal Insurance Administrator of the Federal Emergency Management Agency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3791352d05d0694b5a4eccc42ad7643539cfa44f6b4bdfaf0f299aff0dffd9f1",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "44 CFR 61.13(d) bars any change without the express written consent of the Federal Insurance Administrator, whom 62.22(b) places in FEMA, while 62.23(a) and 61.13(h) let private companies issue the policy in their name. This excludes the insurer (A), a state department (B) and HUD (D). The eCFR history shows 61.13 unchanged since 2021, and 62.23(a) still reads the same, so the 2024 edition is current on this point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part62.pdf": "69902f432af350c423c8231c0ea1b47edecae60f77130a534eaf04eadf1b3a5b",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf": "b26193f375e2f1a047076ceed18b9ef73995bc3d60c0af0ffec84c2ec753e350"
+      }
+    },
+    "PCUT-UTAUT-004": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Coverage is rejected by signing a form from the insurer.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305(4)(a)",
+          "quote": "rejects or purchases coverage in a lesser amount by signing an acknowledgment form that:"
+        },
+        {
+          "claim": "The rejection continues until a written request.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305(4)(b)",
+          "quote": "continues for that issuer of the liability coverage until the insured requests, in writing, a change of uninsured motorist coverage from that liability insurer."
+        },
+        {
+          "claim": "The equal-limits rule is for new policies.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305(4)(a)",
+          "quote": "For new policies written on or after January 1, 2001, the limits of uninsured motorist coverage shall be equal to the lesser of the limits of"
+        },
+        {
+          "claim": "A renewal is not a new policy.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf",
+          "edition": "Utah Code Title 31A, Chapter 22, Part 3, current version read January 1, 2027",
+          "locator": "31A-22-305(4)(d)(i)",
+          "quote": "any policy that is issued which does not include a renewal or reinstatement of an existing policy"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dfeb281c296246ce24b901deb0893eb5b0df23a875047ecdab7a044ae6f0158",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "31A-22-305(4)(a) lets a named insured reject the coverage on the insurer's form, and (4)(b) continues the rejection with that insurer until a written request. She sent nothing and only renewed, and (4)(d)(i) excludes a renewal from 'new policy'. So A and C, which restore coverage at renewal, fail; C's equal limits apply to new policies without a rejection. D fails as 31A-22-302(1)(b) also allows a waiver.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-P3_1800010118000101.pdf": "f31bdcd91f45ae67a484805e3c51ae88934241450c76202a2545a580c5dde378"
+      }
+    },
+    "PCUT-LIA-005": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Continuous or repeated exposure counts as an accident.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, definition of occurrence",
+          "quote": "means an accident, including continuous or repeated exposure to substantially the same general harmful conditions."
+        },
+        {
+          "claim": "An occurrence may cause injury or property damage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, 1.b(1)",
+          "quote": "The \"bodily injury\" or \"property damage\" is caused by an \"occurrence\" that takes place in the \"coverage territory\""
+        },
+        {
+          "claim": "What matters is when the damage occurs, not when it is found.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, 1.b(2)",
+          "quote": "The \"bodily injury\" or \"property damage\" occurs during the policy period."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6521fca2c5a7bd2d1da48983e79153b652d2b5f49a36e526569ac2354d95592b",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "CG 00 01 defines occurrence as an accident 'including continuous or repeated exposure to substantially the same general harmful conditions', which fits an unknown slow leak. A adds a suddenness test that the definition contradicts; B fails because 1.b(1) lists property damage as an alternative to bodily injury; D fails because 1.b(2) looks to when damage occurs, not discovery.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "PCUT-HO-021": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The HO-5 covers building and contents for any loss not excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf",
+          "edition": "Insurance Services Office, Homeowners 5 Comprehensive Form, HO 00 05 10 00",
+          "locator": "Section I, Perils Insured Against",
+          "quote": "We insure against risk of direct physical loss to property described in Coverages A, B and C."
+        },
+        {
+          "claim": "The HO-3 is open perils for Coverages A and B.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, A.1",
+          "quote": "We insure against direct physical loss to property described in Coverages A and B."
+        },
+        {
+          "claim": "HO-3 contents are covered for listed perils.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, B",
+          "quote": "We insure for direct physical loss to the property described in Coverage C caused by any of the following perils"
+        },
+        {
+          "claim": "HO-3 falling objects do not cover contents unless the roof or wall is hit first.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, B.10",
+          "quote": "Falling Objects This peril does not include loss to property contained in a building unless the roof or an outside wall of the building is first damaged by a falling object."
+        },
+        {
+          "claim": "The HO-2 is named perils for building and contents.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00021000.pdf",
+          "edition": "Insurance Services Office, Homeowners 2 Broad Form, HO 00 02 10 00",
+          "locator": "Section I, Perils Insured Against",
+          "quote": "We insure for direct physical loss to the property described in Coverages A, B and C caused by any of the following perils"
+        },
+        {
+          "claim": "HO-2 falling objects do not cover the inside or contents unless the roof or wall is hit first.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00021000.pdf",
+          "edition": "Insurance Services Office, Homeowners 2 Broad Form, HO 00 02 10 00",
+          "locator": "Section I, Perils Insured Against, 10",
+          "quote": "Falling Objects This peril does not include loss to the inside of a building or property contained in the building unless the roof or an outside wall of the building is first damaged by a falling object."
+        },
+        {
+          "claim": "The HO-6 is named perils for building and contents.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00060511.pdf",
+          "edition": "Insurance Services Office, Homeowners 6 Unit-Owners Form, HO 00 06 05 11",
+          "locator": "Section I, Perils Insured Against",
+          "quote": "We insure for direct physical loss to the property described in Coverages A and C caused by any of the following perils"
+        },
+        {
+          "claim": "HO-6 falling objects have the same limit.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00060511.pdf",
+          "edition": "Insurance Services Office, Homeowners 6 Unit-Owners Form, HO 00 06 05 11",
+          "locator": "Section I, Perils Insured Against, 10",
+          "quote": "Falling Objects This peril does not include loss to the inside of a building or property contained in the building unless the roof or an outside wall of the building is first damaged by a falling object."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "977156f7cbbcb668a2642f66065c6d602370f8ad56e373b5895f4b384ddc78a9",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "HO-5 insures Coverages A, B and C against risk of direct physical loss, and no exclusion read reaches a dropped toolbox; its fragile-articles limit covers glassware and the like, not a laptop, and applies to Coverage C only. HO-3 (D) covers the floor but its named falling-objects peril excludes contents unless the roof or outside wall is hit first. HO-2 (A) and HO-6 (B) apply that limit to both the inside of the building and contents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf": "a477a94ebcc06e4c5a23362dcae0086bf2086afbe40263cf05ed6b8459292fac",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00021000.pdf": "b70aa8d3111e1da84d620a47d9950b84e224000dea779447789957bbea0c4104",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00060511.pdf": "fbbeeedfa423308bf1b38cb46a8aef1db2757e72daec374c3233939505178678"
+      }
+    },
+    "PCUT-GEN-028": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round3/sources.md",
+      "calculations": [],
+      "citations": [
+        {
+          "claim": "A binder gives temporary coverage until the policy is issued. It is replaced by the policy, so A fails.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code, current text read 2027-01-01",
+          "locator": "31A-21-102(1)",
+          "quote": "temporarily binds insurance coverage pending the issuance of an insurance policy"
+        },
+        {
+          "claim": "A binder names the subject and amount of insurance. It does not promise that the policy will be issued at a quoted price.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code, current text read 2027-01-01",
+          "locator": "31A-21-102(1)",
+          "quote": "\"Binder\" means a writing which describes the subject and amount of insurance"
+        },
+        {
+          "claim": "A binder ends when the policy is issued or after 150 days, whichever comes first.",
+          "url": "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf",
+          "edition": "Utah Code, current text read 2027-01-01",
+          "locator": "31A-21-102(3)",
+          "quote": "No binder is valid beyond the issuance of the policy as to which the binder was given, or beyond 150 days from the binder's effective date, whichever occurs first."
+        }
+      ],
+      "review": {
+        "revision": "ac495b49fb8dbddf93f80f3c7e851ddb20c25f1fb50fb98c124c49d25d242566",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "31A-21-102(1) defines a binder as a writing that temporarily binds coverage pending issuance of the policy, which is D. A fails because (3) ends the binder when the policy is issued; B because the stem gives the producer authority to bind, so no later approval is needed; C because the section promises neither issuance nor a premium. The explanation now matches the writing requirement in (1), the 150-day limit in (3) and the extension allowed by (4).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://le.utah.gov/xcode/Title31A/Chapter21/C31A-21_1800010118000101.pdf": "2baf3669e902f6567b58e048aaa09d4abc575f46f2d70eb658f621a83e17effc"
+      }
+    },
+    "PCUT-HO-015": {
+      "author": "author-2027-ut-pc",
+      "sources": "tools/pnc/states/pnc-ut/round3/sources.md",
+      "calculations": [],
+      "citations": [
+        {
+          "claim": "The payment period is the shortest time to repair, replace or settle elsewhere, not a number of days or months.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO HO 00 03 05 11",
+          "locator": "Section I, Coverage D, Loss of Use",
+          "quote": "Payment will be for the shortest time required to repair or replace the damage or, if you permanently relocate, the shortest time required for your household to settle elsewhere."
+        },
+        {
+          "claim": "The end of the policy does not end the payment period.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO HO 00 03 05 11",
+          "locator": "Section I, Coverage D, Loss of Use",
+          "quote": "not limited by expiration of this policy"
+        }
+      ],
+      "review": {
+        "revision": "31fc52d26c8da7aa2805c742f3e41c44200766290a0058aee26a5baddfd20292",
+        "reviewer": "source-reader-2027-r2pc",
+        "reason": "HO-3 Coverage D.1 pays for the shortest time required to repair or replace the damage or, on permanent relocation, for the household to settle elsewhere, which is C, subject to the Coverage D limit. A fails because the form says these periods are not limited by expiration of the policy. B and D set fixed 12-month and 30-day caps that the additional living expense wording does not contain. No Utah provision read in Chapter 21 sets another period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }

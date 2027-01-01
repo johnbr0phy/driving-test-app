@@ -15,9 +15,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c071ea25d7370171fcad109ed71436ae4b3bf34b179f9eeea97bdabfb0a8cbff",
-        "reviewer": "independent-legreview0",
-        "reason": "Rule 3280 covers actual or potential sale-related compensation. Already paid and written guarantees narrow it, while all outside work extends beyond the transaction.",
+        "revision": "172d719aa3f6186c60a574f65dd16a74c9e1cea55f1a3e2d6029c8ae2a3e2d5b",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Rule 3280(b), in force on 2027-01-01, requires stating whether the person \"has received or may receive selling compensation\" in the transaction, so C holds. A omits possible pay, B adds a written guarantee, D reaches unrelated work. Rule 3290 is not effective until Oct. 25, 2027.",
         "math": "none",
         "official": true,
         "question": true,
@@ -25,37 +25,51 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2027-01-01",
       "documents": {
-        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280": "40b5e34e7791b9666c62eb9d2ae9fe5d6de6c8f15428026ffc68b64d07e36cfe"
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280": "8ff59c07e0c27816e90a421a699bbc7c64b69f5db6f4fe59e1e0d143175db2ab"
       }
     },
     "FN26-PER-021": {
-      "author": "repair-series26",
+      "author": "builder-2027-finra",
       "citations": [
         {
-          "claim": "Rule 1240 permits trail or residual commissions on transactions completed before inactivity unless the firm prohibits them. A June proposal alone is insufficient.",
-          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240",
-          "edition": "www.finra.org primary text, accessed 2026-12-20",
-          "locator": "FINRA 1240(a)(2)",
-          "quote": "such covered person may receive trail or residual commissions resulting from transactions completed before the inactive status, unless the member with which such covered person is associated has a policy prohibiting such trail or residual commissions"
+          "claim": "Trails are allowed for transactions completed before inactivity or in the 30 calendar days after it, unless the firm bars them.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "such covered person may receive trail or residual commissions resulting from transactions completed before the inactive status or during the 30 calendar days after the inactive status, unless the member with which such covered person is associated has a policy prohibiting such trail or residual commissions"
+        },
+        {
+          "claim": "New sales pay ends after 30 calendar days.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "such covered person may not accept or solicit business or receive any compensation for the purchase or sale of securities after 30 calendar days"
         }
       ],
-      "calculations": [],
+      "calculations": [
+        {
+          "expression": "1+30",
+          "result": "31",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
       "review": {
-        "revision": "b36f54a01304351c37dccf19bbabbe0fd0cb9678b4e9fa96ba55d78e2157deeb",
-        "reviewer": "independent-legreview0",
-        "reason": "FINRA permits residual compensation for a completed pre-inactivity sale. Both July completions are late and August solicitation is new work.",
-        "math": "none",
+        "revision": "19243cc1124b063b505ac27579ec4370fa5c479e8b4b7423c9bcd4f43d329f7a",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Exhibit 5 text of 1240(a)(2), same as the rule in force since Jan. 1, 2027, allows trails on transactions completed before inactivity or in the 30 calendar days after. The filing itself has a missed December 31 deadline go inactive January 1; 30 days on is January 31. December (A) qualifies; the February fill (B) and signing (C) fall outside, and March solicitation (D) is barred.",
+        "math": "checked",
         "official": true,
         "question": true,
         "answer": true,
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2027-01-01",
       "documents": {
-        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240": "fd55fcfea841900e211cc9e954fe2631476fc551e40ff387fbff1a2caab25767"
+        "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf": "fc4730b875afc1b3d9123412b624f7201dccd6686c0459ae9572ca34a909965e"
       }
     },
     "FN26-RPT-006": {
@@ -71,9 +85,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "1dce81d1374ac4a8665282d601f03ca7498d7fa73b91f7ab47b2fa84d9d30a9e",
-        "reviewer": "independent-legreview0",
-        "reason": "Rule 4530 specifies more than $15,000 for the individual case. $10,000 understates the boundary, $20,000 overstates it and $25,000 concerns member cases.",
+        "revision": "797fbfa543fc50ee7ef1d8ec4d491d339aff2b51c80afc654728bd7042ec398c",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Rule 4530(a)(1)(G), version in force since Oct. 29, 2020 and read 2027-01-01, sets \"exceeding $15,000\" for an associated person, so B holds. $25,000 applies when the member is the respondent; $10,000 and $20,000 are not thresholds. Exactly $15,000 does not exceed it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -81,9 +95,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2027-01-01",
       "documents": {
-        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "9d05f8dd9253dfc0bc93cf828c8d08d52ca9e02a540b329f69c8292a03170083"
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "8b6685c5347d4dc51220d9db73e9921a3219fd2b28f7ce209da79a6cdd67ba01"
       }
     },
     "FN26-RPT-007": {
@@ -99,9 +113,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "99ae804ea7938d8ff6ed22c53e7f3c783df5126690c77e824b1cb7f735350923",
-        "reviewer": "independent-legreview0",
-        "reason": "FINRA requires fines over $2,500. A $1,000 boundary captures smaller fines and $5,000 or $10,000 misses reportable fines.",
+        "revision": "62968301bc897b8a584f88c657fe56a39b838aa2e417ab0e97f2e6f614f20582",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Rule 4530(a)(2), version in force since Oct. 29, 2020 and read 2027-01-01, reports member discipline with \"fines in excess of $2,500\", so C holds. $1,000, $5,000 and $10,000 are not the threshold, and the stem limits the discipline to a fine. Exactly $2,500 is not in excess.",
         "math": "none",
         "official": true,
         "question": true,
@@ -109,9 +123,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-20",
+      "verified_on": "2027-01-01",
       "documents": {
-        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "9d05f8dd9253dfc0bc93cf828c8d08d52ca9e02a540b329f69c8292a03170083"
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "8b6685c5347d4dc51220d9db73e9921a3219fd2b28f7ce209da79a6cdd67ba01"
       }
     },
     "FN26-CTR-004": {
@@ -141,9 +155,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9075906a7ee9433525256f3fe6c89422bbe5a07b4202bd65fa920085c7e1ffcc",
-        "reviewer": "source-reader-2027-world",
-        "reason": "Rule 3130(b) has the chief executive officer certify annually, and the 3130(c) text is signed by the CEO. The CCO only takes part in the required meeting, and the CFO and COO have no signing role in the rule.",
+        "revision": "5b73f4406cac8795fe9a2fa0279127887c7f7103e4500bff43674cc750780617",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Rule 3130(b) and (c), version in force since Dec. 21, 2026, have the chief executive officer certify annually and name the CEO as the undersigned, so D holds. The compliance officer (A) meets with the CEO and reviews the report but does not sign; the rule gives the CFO (B) and COO (C) no signing role.",
         "math": "none",
         "official": true,
         "question": true,
@@ -176,9 +190,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bcdd2e41800141ceb26b9e43134829842aafeb27fc6a066a748da2b6920ef95d",
-        "reviewer": "source-reader-2027-world",
-        "reason": "Rule 3130(b) and item 2 of the certification require one or more meetings between the CEO and the chief compliance officer in the preceding 12 months. CFO, COO and CIO meetings are not named, so neither they nor an audit meeting can satisfy it.",
+        "revision": "4cc012c588ff5cccb3817590c1e59cc7e09f59dd07fcf05273631bc8eabeed3c",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Rule 3130(b) and item 2 of the certification, version in force since Dec. 21, 2026, require one or more CEO meetings with the chief compliance officer in the preceding 12 months, so A holds. The rule requires no meeting with a CFO (B), COO (C) or investment officer (D), and an audit meeting is not a substitute.",
         "math": "none",
         "official": true,
         "question": true,

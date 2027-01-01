@@ -13,7 +13,7 @@ FACTS = [
     ('F014', 'PER', 'role', 'A non-OSJ branch can have an appropriately registered representative in charge, while each OSJ requires an appropriately registered principal.', 'FINRA 3110(a)(4)'),
     ('F015', 'PER', 'number', 'Absent different FINRA instructions, a first-time registrant first owes Regulatory Element training by December 31 of the next calendar year.', 'FINRA 1240(a)(1)'),
     ('F016', 'PER', 'rule', 'A registered person holding multiple registration categories must complete Regulatory Element content for each category.', 'FINRA 1240(a)(1)'),
-    ('F017', 'PER', 'condition', 'During ordinary continuing education inactivity a person may receive trails on earlier trades unless firm policy bars payment.', 'FINRA 1240(a)(2)'),
+    ('F017', 'PER', 'condition', 'During ordinary continuing education inactivity a person may receive trails on trades completed before it or in its first 30 calendar days, unless firm policy bars payment.', 'FINRA 1240(a)(2)'),
     ('F018', 'PER', 'number', 'FINRA administratively terminates a registration that remains inactive for two consecutive years for missing Regulatory Element training.', 'FINRA 1240(a)(2)'),
     ('F019', 'PER', 'number', 'Extra education assigned by FINRA for a suspension is due within 120 days after the disciplinary action becomes final.', 'FINRA 1240(a)(3)(B)'),
     ('F020', 'PER', 'condition', 'Permissively registered people are covered by the Firm Element even if their job does not require registration.', 'FINRA 1240(b)(1)'),

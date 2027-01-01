@@ -116,14 +116,14 @@
     "state": "ALL",
     "questionId": "SERIES24-REG-009",
     "category": "s24Registration",
-    "question": "A representative misses the deadline for the Continuing Education Regulatory Element. Until it is completed, the representative:",
+    "question": "A representative's registration has been inactive for 60 days over a missed Continuing Education Regulatory Element. Until it is completed, the representative:",
     "optionA": "May keep working but owes FINRA a late fee",
     "optionB": "Must retake the qualification exam at once",
     "optionC": "Loses all trail commissions on past sales",
-    "optionD": "Is CE inactive: no registered business",
+    "optionD": "May not do any registered business",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Under Rule 1240(a), a person who does not complete the Regulatory Element by the deadline is CE inactive: no registered activity and no new transaction-based pay. Trailing commissions on earlier sales may continue unless the firm forbids them."
+    "explanation": "Under Rule 1240(a), registered activity and new sales pay must stop 30 calendar days after the registration becomes inactive. Trailing commissions on sales completed before then may continue unless the firm forbids them."
   },
   {
     "type": "SERIES24",

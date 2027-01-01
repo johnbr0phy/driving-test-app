@@ -12276,7 +12276,7 @@
     "outcome": "verified repair",
     "repair": "Moved to the new PSI outline that applies from January 4 2027: 15 Utah insurance law questions added, and the topic mix, exam company, unscored question count and retake rule updated.",
     "checkedFiles": {
-      "data/property-casualty-ut-questions.json": "ee3d3b9367e657d50f5c023f6d9365ef86fa9cb2a3dfda5934682c0e1ddefc53",
+      "data/property-casualty-ut-questions.json": "d82924f76367669e07e04dae7cdc5b7e8bf33d22e9a6cb7861a83cf89ca06fad",
       "lib/stateExamFacts.json": "1596263288f259945246febd508872e5f56065a48c89e564a7cc0212594cec80"
     }
   },
@@ -12326,9 +12326,10 @@
     "reviewed": "2027-01-01",
     "effective": "",
     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series24",
-    "outcome": "verified unchanged",
+    "outcome": "verified repair",
+    "repair": "Updated a question for FINRA's January 1, 2027 change to Rule 1240: registered work and sales pay stop 30 calendar days after continuing education inactivity, not at once.",
     "checkedFiles": {
-      "data/series-24-questions.json": "d6f14ef408d873e915a675bac148d1b4624de09000dba6c73810537a5ec65a8d",
+      "data/series-24-questions.json": "fe90478c24088d40c4f1e032680714acdb5fff1e0c0c94383c82fd5ddba346a7",
       "app/series-24-practice-test/page.tsx": "5837a23adf7aece242cb5392e43957ecbe4af630794308da80ff6e9dba7f9d52"
     }
   },
@@ -12366,9 +12367,9 @@
     "effective": "",
     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series26",
     "outcome": "verified repair",
-    "repair": "Reworded two questions on the yearly compliance certification so they name FINRA Rule 3130 instead of a wrong date.",
+    "repair": "Reworded two questions on the yearly compliance certification so they name FINRA Rule 3130 instead of a wrong date. Also updated a question on trail commissions for FINRA's January 1, 2027 change to Rule 1240 (30 calendar days).",
     "checkedFiles": {
-      "data/series26-questions.json": "27621fb84361f7dd7fb280a75c7187d1e72bb22b3fed2191600985b3da87565f",
+      "data/series26-questions.json": "6e5d054ae0e80ad729d7176e6ee7db0c89604667f3bc216125c02a52e4aeac74",
       "app/series-26-practice-test/page.tsx": "25810b923f4d68f53050fb714df607f43606a3d6229339c74e04f655ce8a6779"
     }
   },

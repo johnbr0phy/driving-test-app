@@ -1,0 +1,208 @@
+{
+  "bank": "data/cna-wa-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAWA-RST-011": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Enlarged handles help a poor grasp so the resident can eat independently. Plate guards help too.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.60(g)",
+          "quote": "improving poor grasp by enlarging silverware handles with foam padding, aiding residents with impaired coordination or tremor by installing plate guards, or specialized cups."
+        },
+        {
+          "claim": "Built-up handles and plate guards promote independence. A straw or a larger plate does not address grip.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Assisting resident to eat, 5",
+          "quote": "provide resident with appropriate assistive devices to promote resident independence a. plate guard b. silverware with built-up handles"
+        },
+        {
+          "claim": "Arthritis makes joints painful and stiff.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 195, Arthritis, 2.a",
+          "quote": "painful inflammation of joints i. stiff, swollen joints"
+        },
+        {
+          "claim": "Residents stay independent at meals, so the aide does not feed her at every meal.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e329847470c0dc17538d47302fe1bd227121242c52b8426eabc41a55e1e724e3",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "CMS guidance on 483.60(g) names enlarged silverware handles for poor grasp and Virginia page 179 lists built-up handles for independence, so A. A straw (B) and a larger plate (D) do nothing for grip on silverware, and feeding her (C) ends the independence asked about. Plate guards in the explanation appear in both sources. Washington: choosing built-up utensils is ordinary mealtime help and does not depend on Washington scope rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAWA-EMH-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Wandering is answered with a safe place to walk and redirection to an activity.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 243, Responses to wandering or pacing, b",
+          "quote": "appropriate responses to wandering or pacing i. provide safe place for wandering/pacing ii. maintain toileting schedule iii. offer snacks iv. redirect to other activities"
+        },
+        {
+          "claim": "Staff walk with the resident.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 39, Alternatives to restraints",
+          "quote": "take resident for walk"
+        },
+        {
+          "claim": "Federal rules bar involuntary seclusion and verbal abuse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(1)",
+          "quote": "Not use verbal, mental, sexual, or physical abuse, corporal punishment, or involuntary seclusion;"
+        },
+        {
+          "claim": "Locking her in her room is involuntary seclusion.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Section 483.12(a)(1), Definitions",
+          "quote": "“Involuntary seclusion” is defined as separation of a resident from other residents or from her/his room or confinement to her/his room (with or without roommates) against the resident’s will"
+        },
+        {
+          "claim": "Restraints may not be used for convenience, so tying her in a chair is wrong.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(2)",
+          "quote": "Ensure that the resident is free from physical or chemical restraints imposed for purposes of discipline or convenience and that are not required to treat the resident’s medical symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cea80420f22ba562a0b6cbd456e8c98c3276708b43e7cfdea99120beb80df909",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 243 answers wandering with a safe place to walk and redirection to activities, and page 39 lists taking the resident for a walk, so D. Tying her to a chair (A) is a restraint for convenience barred by 483.12(a)(2), locking her in (B) meets the CMS definition of involuntary seclusion, and scolding (C) is not among the responses and risks verbal abuse under 483.12(a)(1). Washington: the federal seclusion and restraint bars bind certified facilities in Washington; a state rule can add protection, not permit A or B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    },
+    "CNAWA-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "927039b8cbb24459bdeb93cb2edd2d898a47122dd6c2ad3a4af065989b48fd02",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Washington: hearing aid care is basic personal care and I see no delegation or scope rule in Washington that could change it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAWA-TEAM-001": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Florida lets an aide give medication only after extra training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Ohio is another state that lets certified medication aides do it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(A)",
+          "quote": "a medication aide who holds a current, valid medication aide certificate issued under this chapter may administer prescription medications to the residents of nursing homes and residential care facilities"
+        },
+        {
+          "claim": "Federal rules allow it only where state law permits, so delegation or a later nurse signature does not make up for missing training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "A nurse may delegate only what the aide can do properly and safely, so the untrained aide declines.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 8, Delegation, C.1",
+          "quote": "nurse aide can properly and safely perform task"
+        },
+        {
+          "claim": "Medication is kept away from the bedside because it can poison someone.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "measures to prevent poisoning a. keep cleaning chemicals in locked cabinet b. check drawers for hoarded food that may have spoiled c. keep medications away from the bedside"
+        },
+        {
+          "claim": "Drugs stay locked so that other people, including other residents, cannot take them.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(h)(1)",
+          "quote": "the facility must store all drugs and biologicals in locked compartments under proper temperature controls, and permit only authorized personnel to have access to the keys."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec782e82564e099f92c2d0825471064e67a4c0bedccca33cfbe9a9915c829a2f",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 8 lets a nurse delegate only what the aide can do properly and safely, and the stem says this aide has no medication training, so she declines, A. Delegation alone (B) or a later nurse signature (C) does not supply the training, and pills left at the bedside (D) conflict with Virginia page 36 and the locked storage in 483.45(h)(1). Ohio 4723.67 and Florida 464.2035 show some states do allow trained aides; Florida's section covers home health and county detention patients, which the explanation does not misstate. Washington law protects an aide who refuses a delegated task over patient safety (RCW 18.88A.230, in the state bank).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    }
+  }
+}

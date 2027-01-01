@@ -7,7 +7,7 @@ import subprocess
 import banks
 import build_review
 from passages import Sources
-from verify import LEDGERS, check, digest, ledger, load, require, settled, summary
+from verify import LEDGERS, check, digest, ledger, load, require, settled, source_lists, summary
 
 
 UNIVERSAL = "data/universal/"
@@ -125,7 +125,7 @@ def gate(root, base, allow_unreachable=False):
                    ("sources.md", "facts.py", "keysources.json", "spec.json")}
     if source_dirs:
         for path in paths:
-            if ledger(root, path).is_file() and Path(load(root, path)["sources"]).parent in source_dirs:
+            if ledger(root, path).is_file() and source_dirs & {Path(s).parent for s in source_lists(load(root, path))}:
                 affected.add(path)
 
     # A sibling state's bank reached only through a list is checked for the listed questions.

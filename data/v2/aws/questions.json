@@ -2708,7 +2708,7 @@
     "format": "multi",
     "skill": "Consolidated billing",
     "select": 2,
-    "stem": "A company with 15 AWS accounts turns on consolidated billing in AWS Organizations. Which benefits does it gain? (Choose two.)",
+    "stem": "A company has 15 AWS accounts, all with the same AWS seller of record. It turns on consolidated billing in AWS Organizations. Which benefits does it gain? (Choose two.)",
     "options": [
       "One bill for all member accounts",
       "Free Business Support+ for every account",
@@ -2720,7 +2720,7 @@
       0,
       2
     ],
-    "explanation": "Consolidated billing gives one bill for the organization and combines usage across accounts, so tiered prices and Reserved Instance or Savings Plans discounts apply more widely. It does not include a Support plan. Each account still subscribes to one separately."
+    "explanation": "Consolidated billing gives one bill for accounts with the same AWS seller of record and combines usage across accounts, so tiered prices and Reserved Instance or Savings Plans discounts apply more widely. It does not include a Support plan. Each account still subscribes to one separately."
   },
   {
     "id": "AWS-T2-063",

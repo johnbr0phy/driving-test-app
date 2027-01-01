@@ -1,0 +1,79 @@
+{
+  "bank": "data/es-vigilante-seguridad-questions.json",
+  "sources": "tools/next100/esvigilante/sources.md",
+  "items": {
+    "ESVIG-TEC-017": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "La Orden INT/1068/2026 publica la Directriz Básica estatal de autoprotección",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144",
+          "edition": "BOE no. 252, 2026-10-10, read 2027-01-01",
+          "locator": "Título y anexo",
+          "quote": "se aprueba la Directriz Básica de Planificación de Protección Civil de autoprotección de los centros, establecimientos y dependencias"
+        },
+        {
+          "claim": "La Directriz fija los requisitos mínimos de los planes de autoprotección",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144",
+          "edition": "BOE no. 252, 2026-10-10, read 2027-01-01",
+          "locator": "Directriz, funciones",
+          "quote": "Definir criterios y fijar requisitos mínimos que guíen la elaboración de los planes de autoprotección"
+        },
+        {
+          "claim": "Publicada y con efectos el 10 de octubre de 2026",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144",
+          "edition": "BOE no. 252, 2026-10-10, read 2027-01-01",
+          "locator": "Análisis",
+          "quote": "Efectos desde el 10 de octubre de 2026."
+        },
+        {
+          "claim": "La Norma Básica del RD 393/2007 quedó sin efecto",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144",
+          "edition": "BOE no. 252, 2026-10-10, read 2027-01-01",
+          "locator": "Análisis, referencias anteriores",
+          "quote": "DEJA SIN EFECTO la Norma Básica publicada por el Real Decreto 393/2007"
+        },
+        {
+          "claim": "El RD 137/1993 es el Reglamento de Armas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202",
+          "edition": "BOE consolidated text, read 2027-01-01",
+          "locator": "Título",
+          "quote": "Real Decreto 137/1993, de 29 de enero, por el que se aprueba el Reglamento de Armas."
+        },
+        {
+          "claim": "La Ley 39/2015 regula el procedimiento administrativo",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+          "edition": "BOE consolidated text, read 2027-01-01",
+          "locator": "Artículo 1",
+          "quote": "La presente Ley tiene por objeto regular los requisitos de validez y eficacia de los actos administrativos"
+        },
+        {
+          "claim": "La Ley 5/2014 regula los servicios de seguridad privada",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+          "edition": "BOE consolidated text, read 2027-01-01",
+          "locator": "Artículo 1",
+          "quote": "Esta ley tiene por objeto regular la realización y la prestación por personas privadas, físicas o jurídicas, de actividades y servicios de seguridad privada"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f632799fc04f1b0b8d59c279ad9c853b765309a1340a512680fceb3666b07610",
+        "reviewer": "source-reader-2027-world",
+        "reason": "La Orden INT/1068/2026 publica la Directriz Básica, que fija los requisitos mínimos de los planes. El apartado cuarto del Acuerdo deja de aplicar el RD 393/2007 desde la publicación, el 10 de octubre de 2026. El RD 137/1993 es el Reglamento de Armas, la Ley 39/2015 es de procedimiento y el art. 7 de la Ley 5/2014 excluye la autoprotección.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144": "a5fb40b68aed28285db124b4d20a6bd6ffbfb8998525b7f3355309a4baac2f93",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202": "295deac2d335016c72cee973325d5dfa510e05c526412447636a9650f6ca9a5e",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565": "a845243b90650b94a3c21cdecf2766d27f0b6f89f1d8aa8c9c435183616ab881",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649": "992405e554e98ebe3b5146482e2c1e3f211740da72a53d0c1c7abd4a7ce2d83d"
+      }
+    }
+  }
+}

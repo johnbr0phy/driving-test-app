@@ -63,9 +63,9 @@
         }
       ],
       "review": {
-        "revision": "73191fdcb60b23bfe72fad13b0cb606e425a932a4cc9d8912fb9f747d6c87519",
-        "reviewer": "property-policy-reader",
-        "reason": "Minnesota's national form example specifies covered structural damage and completed repairs. ISO D.2.b–d compares ACV with repair cost times $240,000 divided by $320,000, the 80% requirement. That yields $37,500 (C), greater than A's $35,000 and within the dwelling limit. B takes 75% of ACV. D takes 60% of repair cost by omitting the 80% factor. Both are below the required ACV comparison amount.",
+        "revision": "56634232f5c711936a35e37b16a166c051868275009dd020a9d95f662a9c9739",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "Read HO 00 03 05 11 Condition D.2. 80% of $400,000 is $320,000, above the $240,000 limit, so D.2.b applies: 240,000/320,000 = 0.75, times $50,000 = $37,500. That exceeds the $35,000 ACV and is under the limit, and repairs are complete, so D.2.d does not hold payment to ACV. $35,000 is the lesser D.2.b amount, $30,000 wrongly divides by full replacement cost, and $26,250 wrongly applies 75% to ACV. The stem fixes the unendorsed ISO wording, so Minnesota form changes do not alter it.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -73,9 +73,137 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2027-01-01",
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PCMN-HO-012": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 form limits money, bank notes, precious metals and coins to $200. The limit is not tied to a named peril.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.a",
+          "quote": "$200 on money, bank notes, bullion, gold other than goldware, silver other than silverware, platinum other than platinumware, coins, medals, scrip, stored value cards and smart cards."
+        },
+        {
+          "claim": "The 2011 securities limit is $1,500, so B describes other property.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.b",
+          "quote": "$1,500 on securities, accounts, deeds, evidences of debt, letters of credit, notes other than bank notes"
+        },
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 form limits money, bank notes, precious metals and coins to $300. The limit is not tied to a named peril.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.a",
+          "quote": "$300 on money, bank notes, bullion, gold other than goldware, silver other than silverware, platinum other than platinumware, coins, medals, scrip, stored value cards and smart cards."
+        },
+        {
+          "claim": "The 2022 securities limit is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.b",
+          "quote": "$2,000 on securities, accounts, deeds, evidences of debt, letters of credit, notes other than bank notes"
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e75d1257c6950c3b906252becb41e5268ca9f84da15e76dba022fe6e70d9dbec",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.a caps money, bank notes, coins and precious metals at $200 per loss with no peril named, so A. B ($1,500) is the 3.b securities and 3.e jewelry theft figure, C ($2,500) is the firearms and silverware theft figure, and D ($500) is not a special limit for this category. HO 00 03 03 22 3.a, 3.b and 3.e show $300, $2,000 and $2,000, as the explanation says. The stem names the form, and an older FC&S survey of ISO state endorsements lists no Minnesota change to this provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PCMN-HO-013": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2011 theft limit for firearms and related equipment is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$2,500 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2011 theft limit for silverware is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$2,500 for loss by theft of silverware,"
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 theft limit for firearms is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$3,000 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2022 theft limit for silverware is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$3,000 for loss by theft of silverware,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5511b6db85b014d8e58af3c41adbfc80a5f0220407d8a3d7c863060a27e94eb0",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.e limits theft of jewelry, watches, furs and precious stones to $1,500, so C. A ($2,500) is the limit for firearms (3.f) and silverware (3.g). B ($500) and D ($1,000) are not limits for this property in the 2011 form. HO 00 03 03 22 3.e to 3.g show $2,000 for jewelry and $3,000 for the other two. The stem names the form, and an older FC&S survey of ISO state endorsements lists no Minnesota change to this provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
       }
     }
   }

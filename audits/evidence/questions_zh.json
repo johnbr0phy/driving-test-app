@@ -1098,6 +1098,56 @@
       "documents": {
         "https://lis.blob.core.windows.net/files/1222550.PDF": "3793de7814d75bf56896ec7fc47a46e169fe1f7a89ad2274c2cc0332fd8b8251"
       }
+    },
+    "NJ-022": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The court must order an interlock for a first alcohol offender. No camera, GPS or speed limiter is ordered.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.a(1)(a)",
+          "quote": "or who was otherwise under the influence of intoxicating liquor, the court shall order, in addition to any other penalty imposed by that section, the installation of an ignition interlock device in one motor vehicle owned, leased, or principally operated by the offender"
+        },
+        {
+          "claim": "The same applies to repeat offenders.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.b",
+          "quote": "In sentencing a second or subsequent offender under R.S.39:4-50 or section 2 of P.L.1981, c.512 (C.39:4-50.4a), the court shall order, in addition to any other penalty imposed by that section, the installation of an ignition interlock device"
+        },
+        {
+          "claim": "The device stops the car from starting above a set alcohol level.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.d",
+          "quote": "a blood alcohol equivalence measuring device which will prevent a motor vehicle from starting if the operator's blood alcohol concentration exceeds a predetermined level"
+        },
+        {
+          "claim": "A driver with no vehicle forfeits the license for that period.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.c",
+          "quote": "The driver's license of an offender who attests to not owning, leasing, or operating a motor vehicle shall be forfeited for the ignition interlock installation period required"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "e3b14afe27960ae57fa0985ea411b8f1ca0529889388015dadc74d357a33f2bc",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "C.39:4-50.17 as amended by P.L.2023 c.191 has the court order an ignition interlock for first and repeat alcohol offenders, so B. It orders no camera (A), GPS (C) or speed limiter (D). Subsections c and d support the no-vehicle forfeiture and the starting block, and the amendments run to January 1, 2029, so they are in force. Chinese read on its own: 点火联锁装置 is the interlock and the forfeiture sentence is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/bills/2022/PL23/191_.PDF": "ecbfcd184d5675ab36c94a20666e353965ca9f1cad29d87ecf5e8b19226d5afd"
+      }
     }
   }
 }

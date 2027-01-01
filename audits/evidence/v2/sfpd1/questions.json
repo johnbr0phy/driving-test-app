@@ -1,0 +1,83 @@
+{
+  "bank": "data/v2/sfpd1/questions.json",
+  "sources": "tools/build-run-2026-11-18/sfpd1/sources.md",
+  "items": {
+    "SFPD1-D-007": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Before 67.0 a class with no declaration otherwise runs without sharing",
+          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
+          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
+          "locator": "Sharing keywords",
+          "quote": "Otherwise, the class runs in without sharing mode."
+        },
+        {
+          "claim": "From 67.0 the default is with sharing",
+          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
+          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
+          "locator": "Sharing keywords",
+          "quote": "In API version 67.0 and later, classes without an explicit sharing declaration run in with sharing mode."
+        },
+        {
+          "claim": "Always declare it",
+          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
+          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
+          "locator": "Sharing keywords",
+          "quote": "We recommend that you always include an explicit sharing declaration"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbac91fb783369ff8c9aeb53c61423ea15141e89e19dd409cc467e7b9eb53d52",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The guide says that in 66.0 and earlier a class with no declaration otherwise runs without sharing, and that triggers run in a without sharing context. So with sharing fails, and the code compiles and needs no approval. Controller, caller and 67.0 statements match the Versioned Behavior section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf": "d3ae9f08701c5a6d932397680b1c8afee94a5c61378304b4639000478dd2ca2d"
+      }
+    },
+    "SFPD1-T2-037": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "System mode is the earlier default and ignores permissions",
+          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
+          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
+          "locator": "Enforce object and field permissions",
+          "quote": "In API version 66.0 and earlier, system mode is the default, which means that the current user’s object permissions and FLS settings are ignored."
+        },
+        {
+          "claim": "Database operations now default to user mode",
+          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
+          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
+          "locator": "Set an Access Mode",
+          "quote": "Apex database operations run in user mode by default"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b67aaf86a223eee487c4a075c9a25ed402703d14c940747dfe3b1501512eeac",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The guide says system mode is the default in 66.0 and earlier and that the current user's object permissions and FLS are ignored. That rules out the running user, and no rule uses the author's or an admin's permissions. User mode from 67.0 is stated too.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf": "d3ae9f08701c5a6d932397680b1c8afee94a5c61378304b4639000478dd2ca2d"
+      }
+    }
+  }
+}

@@ -25,3 +25,36 @@ Each state's sources are in [the state notes](../../docs/cna-state-sources/).
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): Mocks, training sets and the page reweighted to the 2024 NNAAP outline (daily living 22, basic nursing 35), the time corrected to 2 hours and Credentia named as the exam owner. Source: https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline
+
+## Texts cited in the evidence files
+
+Each was opened and read on 2027-01-01.
+
+- Code of Federal Regulations, title 42, part 483, 10-1-25 edition (resident rights, abuse, care plans, nurse aide retraining, medical records).
+  https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf
+- United States Code, 2024 edition, 42 U.S.C. 1395i-3 (restraints in skilled nursing facilities).
+  https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm
+- Virginia Board of Nursing, Nurse Aide Curriculum.
+  https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf
+- Code of Virginia, section 54.1-2900 (diagnosis is the practice of medicine).
+  https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2900/
+- Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015.
+  https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf
+- North Carolina Division of Health Service Regulation, State-approved Nurse Aide I Curriculum, July 2024, Module E, Law and Ethics.
+  https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf
+- North Carolina, same curriculum, Module G, Basic Restorative Care.
+  https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf
+- North Carolina, same curriculum, Module L, Communication with the Health Care Team.
+  https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_L_Communication_with_the_Health_Care_Team_Teaching_Guide_2.0_cf.pdf
+- North Carolina, same curriculum, Module M, The Interdisciplinary Care Plan.
+  https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf
+- CMS, State Operations Manual, Appendix PP, guidance to surveyors for long term care facilities (seclusion, bladder retraining, eating devices).
+  https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf
+- National Institute of Diabetes and Digestive and Kidney Diseases, Diabetes and Foot Problems.
+  https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
+- 2026 Florida Statutes, section 464.2035 (trained nursing assistants may give medication).
+  https://www.flsenate.gov/Laws/Statutes/2026/464.2035
+- Ohio Revised Code, section 4723.67, effective March 20, 2025 (certified medication aides).
+  https://codes.ohio.gov/ohio-revised-code/section-4723.67
+- South Dakota Administrative Rules, 20:48:04.01:01, effective November 27, 2022 (criteria for delegating a nursing task).
+  https://sdlegislature.gov/api/Rules/20:48:04.01:01.html

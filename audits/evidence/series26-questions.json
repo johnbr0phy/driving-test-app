@@ -113,6 +113,83 @@
       "documents": {
         "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4530": "9d05f8dd9253dfc0bc93cf828c8d08d52ca9e02a540b329f69c8292a03170083"
       }
+    },
+    "FN26-CTR-004": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "The CEO or an equivalent officer certifies annually",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130",
+          "edition": "FINRA Manual, current text, read 2027-01-01",
+          "locator": "3130(b)",
+          "quote": "Each member shall have its chief executive officer(s) (or equivalent officer(s)) certify annually"
+        },
+        {
+          "claim": "The compliance officer's part is the meeting, not the signature",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130",
+          "edition": "FINRA Manual, current text, read 2027-01-01",
+          "locator": "3130(b)",
+          "quote": "the chief executive officer(s) has conducted one or more meetings with the chief compliance officer(s) in the preceding 12 months to discuss such processes."
+        },
+        {
+          "claim": "The undersigned on the certificate is the CEO",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130",
+          "edition": "FINRA Manual, current text, read 2027-01-01",
+          "locator": "3130(c)",
+          "quote": "The undersigned is/are the chief executive officer(s) (or equivalent officer(s))"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9075906a7ee9433525256f3fe6c89422bbe5a07b4202bd65fa920085c7e1ffcc",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Rule 3130(b) has the chief executive officer certify annually, and the 3130(c) text is signed by the CEO. The CCO only takes part in the required meeting, and the CFO and COO have no signing role in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130": "7657090019ea20a53abe305ad1d62bec84f1269c7633a6cfe1ad2b16885e378b"
+      }
+    },
+    "FN26-CTR-005": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "The required meeting is with the chief compliance officer",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130",
+          "edition": "FINRA Manual, current text, read 2027-01-01",
+          "locator": "3130(b)",
+          "quote": "the chief executive officer(s) has conducted one or more meetings with the chief compliance officer(s) in the preceding 12 months to discuss such processes."
+        },
+        {
+          "claim": "The certification itself states that meeting, so a meeting with anyone else does not meet it",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130",
+          "edition": "FINRA Manual, current text, read 2027-01-01",
+          "locator": "3130(c) item 2",
+          "quote": "has/have conducted one or more meetings with the chief compliance officer(s) in the preceding 12 months, the subject of which satisfy the obligations set forth in FINRA Rule 3130."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bcdd2e41800141ceb26b9e43134829842aafeb27fc6a066a748da2b6920ef95d",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Rule 3130(b) and item 2 of the certification require one or more meetings between the CEO and the chief compliance officer in the preceding 12 months. CFO, COO and CIO meetings are not named, so neither they nor an audit meeting can satisfy it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130": "7657090019ea20a53abe305ad1d62bec84f1269c7633a6cfe1ad2b16885e378b"
+      }
     }
   }
 }

@@ -1,0 +1,299 @@
+{
+  "bank": "data/cna-oh-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAOH-BNS-076": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Unlicensed staff may give drugs only where state law permits and under a licensed nurse, so this aide may not hand over the pills, before or after telling the nurse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "Where a state lets an aide give medication, it takes separate training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Giving someone medication to take by mouth is administering it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(B)(1)",
+          "quote": "a medication aide may administer prescription medications by any of the following methods: (a) Giving medications to be taken orally;"
+        },
+        {
+          "claim": "An aide does only tasks she is competent to do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        },
+        {
+          "claim": "Medication does not belong at the bedside, so finding it there is a hazard the nurse must know about at once.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "keep medications away from the bedside"
+        },
+        {
+          "claim": "The facility, not the aide, controls how drugs are handled under its procedures, so the aide does not throw them out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(a)",
+          "quote": "A facility must provide pharmaceutical services (including procedures that assure the accurate acquiring, receiving, dispensing, and administering of all drugs and biologicals) to meet the needs of each resident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f8834df96bf430d71bf1f4d11c67735491fe4bdde6d5b5ba144623796aa2c76",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.45 lets unlicensed staff give drugs only where state law permits and under a licensed nurse, and the stem says this aide has no medication training. Ohio 4723.67(B)(1)(a) treats giving drugs to be taken orally as administering, so B and D are both administration and a later report does not cure it. Binning the drugs (A) bypasses the facility's drug procedures in 483.45(a). Leaving them and calling the nurse, C, is the only act within her role. Ohio 4723.67 covers only holders of a medication aide certificate, which this aide does not have.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAOH-RST-015": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Dry well between the toes. Aides do not cut calluses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Guidelines of foot care, a-b",
+          "quote": "nurse aide may not cut toenails, corns or calluses b. always dry feet thoroughly, including between the toes"
+        },
+        {
+          "claim": "Residents with diabetes may not feel injuries.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "How can diabetes affect my feet?",
+          "quote": "When you lose feeling in your feet, you may not feel a pebble inside your sock or a blister on your foot, which can lead to cuts and sores."
+        },
+        {
+          "claim": "Look between the toes for sores.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Check your feet every day",
+          "quote": "Also check between your toes."
+        },
+        {
+          "claim": "Breaks in the skin between toes are among the findings the aide watches for.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Observations during foot care, 3",
+          "quote": "breaks or tears in the skin (including between toes)"
+        },
+        {
+          "claim": "Changes are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 142, Foot care procedure, y",
+          "quote": "report any observations of changes in resident’s condition or behavior to appropriate licensed nurse F. Foot care"
+        },
+        {
+          "claim": "Soaking dries the skin and hot water is unsafe.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Do not soak your feet because your skin will get too dry."
+        },
+        {
+          "claim": "Moisture between toes can lead to infection, so thick lotion there is wrong.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Skin between the toes tends to stay moist. Powder will keep the skin dry to help prevent an infection"
+        },
+        {
+          "claim": "Cutting calluses can damage skin and cause infection.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Smooth corns and calluses gently",
+          "quote": "Cutting and over-the counter corn removal products can damage your skin and cause an infection"
+        },
+        {
+          "claim": "Hot water can burn feet that have lost feeling.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Protect your feet from hot and cold",
+          "quote": "Protect your feet from hot and cold If you have nerve damage from diabetes, you may burn your feet and not know you did."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad0f75abc879a84b8006dd9ea2044d7eab278ea946669f6e981a68dc1bc28d4d",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 143 requires drying between the toes and watching for breaks there, and NIDDK says check between the toes, so B. NIDDK says do not soak and use warm, not hot, water, against A; no lotion between the toes because moistness may cause infection, against C; and Virginia bars aides from cutting calluses, against D. Ohio: washing, drying and observing feet is basic aide care; a stricter Ohio limit on diabetic foot or nail care would only strengthen the case against D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems": "975767a97673f95ee96918a938854f32f11d4863e1043dff85ba20b216c3cd3d"
+      }
+    },
+    "CNAOH-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff4b1bdf699ce41cf723f84d340a1b5475e8a14b34cb31b9a430fe5f9764242d",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Ohio: hearing aid care is basic personal care and I see no delegation or scope rule in Ohio that could change it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAOH-TEAM-001": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Florida lets an aide give medication only after extra training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Ohio is another state that lets certified medication aides do it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(A)",
+          "quote": "a medication aide who holds a current, valid medication aide certificate issued under this chapter may administer prescription medications to the residents of nursing homes and residential care facilities"
+        },
+        {
+          "claim": "Federal rules allow it only where state law permits, so delegation or a later nurse signature does not make up for missing training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "A nurse may delegate only what the aide can do properly and safely, so the untrained aide declines.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 8, Delegation, C.1",
+          "quote": "nurse aide can properly and safely perform task"
+        },
+        {
+          "claim": "Medication is kept away from the bedside because it can poison someone.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "measures to prevent poisoning a. keep cleaning chemicals in locked cabinet b. check drawers for hoarded food that may have spoiled c. keep medications away from the bedside"
+        },
+        {
+          "claim": "Drugs stay locked so that other people, including other residents, cannot take them.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(h)(1)",
+          "quote": "the facility must store all drugs and biologicals in locked compartments under proper temperature controls, and permit only authorized personnel to have access to the keys."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f7e042c35f6c3d784f7f164559fb6cc44e65a2cb673d1d0debc6dd5391c7552",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 8 lets a nurse delegate only what the aide can do properly and safely, and the stem says this aide has no medication training, so she declines, A. Delegation alone (B) or a later nurse signature (C) does not supply the training, and pills left at the bedside (D) conflict with Virginia page 36 and the locked storage in 483.45(h)(1). Ohio 4723.67 and Florida 464.2035 show some states do allow trained aides; Florida's section covers home health and county detention patients, which the explanation does not misstate. Ohio 4723.67 covers only holders of a medication aide certificate, which this aide does not have.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAOH-COM-012": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "An objective report states what was seen or smelled.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Objective Information",
+          "quote": "Objective Information – information based on what is factually seen, heard, touched or smelled."
+        },
+        {
+          "claim": "Facts are reported, not opinions or guesses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 3.g",
+          "quote": "document only facts, not opinions"
+        },
+        {
+          "claim": "Dark urine and strong smelling urine are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 149, Urinary system, F.6",
+          "quote": "report the following to the appropriate licensed nurse a. cloudy urine b. dark or rust-colored urine c. strong, offensive smelling urine"
+        },
+        {
+          "claim": "Changes are reported throughout the day, so a report is prompt.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 1",
+          "quote": "throughout the day report changes in condition to the appropriate staff per facility policy"
+        },
+        {
+          "claim": "Diagnosing an infection is the practice of medicine.",
+          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2900/",
+          "edition": "Code of Virginia, current text read 2027-01-01",
+          "locator": "Definition of practice of medicine",
+          "quote": "means the prevention, diagnosis, and treatment of human physical or mental ailments, conditions, diseases, pain, or infirmities by any means or method"
+        },
+        {
+          "claim": "An aide stays inside the scope of practice.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 308, Professional conduct, 7",
+          "quote": "do not perform tasks outside your scope of practice"
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

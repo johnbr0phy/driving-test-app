@@ -4577,6 +4577,575 @@
       "documents": {
         "https://www.wvlegislature.gov/Bill_Text_HTML/2019_SESSIONS/RS/bills/SB238%20SUB1%20ENR.pdf": "5ec12b97d0ec166cee37bcd74a8b65785eba5cb4d758df29957b697bc5b4b766"
       }
+    },
+    "IN-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "With a BMV licensed driver education program the minimum age is 16, not 15 or 17.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Driver's License Age and Experience Requirements",
+          "quote": "You must be at least 16 years old with completion of a BMV licensed driver education program"
+        },
+        {
+          "claim": "Without the program the minimum age is 16 years and 270 days.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Driver's License Age and Experience Requirements",
+          "quote": "You must be at least 16 years and 270 days of age without completion of a BMV licensed driver education program"
+        },
+        {
+          "claim": "A license issued before age 21 is the probationary license.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Applying for a driver's license",
+          "quote": "If you are under the age of 21, your driver’s license is considered a “probationary” driver’s license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0963cb5a27b84f881065a43d68fb08925213eee2e6c3f94be7af4aff9d72a4b",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The BMV manual published July 2026 sets 16 with a BMV licensed driver education program, so A. I checked the conflict with the old rule: Indiana's 2026 legislative changes summary says IC 9-24-3-2.5 now uses 16 rather than 16 years and 90 days, so B is out of date. C is below the minimum, D above it. 16 years and 270 days without the program matches the manual. Spanish read on its own: \"licencia provisional\" is the bank term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "IN-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "No passengers in the first 180 days unless a listed person sits in the front passenger seat, so friends and any licensed driver are not allowed.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
+          "quote": "You may not drive with any passengers for the first 180 days after obtaining your probationary driver’s license unless one of the following individuals is seated in your vehicle’s front passenger seat:"
+        },
+        {
+          "claim": "The listed people are a licensed driver 25 or older, a licensed spouse 21 or older, or a driving instructor.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
+          "quote": "A licensed individual with valid (not expired, suspended, or revoked) driving privileges who is 25 years of age or older, • Your spouse with valid driving privileges who is 21 years of age or older, or • An individual who holds a driver training school instructor license"
+        },
+        {
+          "claim": "Children, stepchildren, siblings and a spouse may ride without the accompanying person, so a total ban is wrong too.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
+          "quote": "However, you may drive with your child, stepchild, sibling, step or half-sibling, or spouse without another accompanying individual during the first 180 da"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6239d9fa2dd1376a6444b20b51188b715ffdcc346b8bd3300656a86d7179d93f",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The manual bars passengers for 180 days without a listed front-seat companion, then lets the driver carry a child, stepchild, sibling or spouse alone, so B. Any licensed person (A) and friends (D) are not on that list, and the family exception defeats a total ban (C). The companion ages 25 and 21 and the instructor match. Spanish read on its own: \"hijastro\" and both ages are kept.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "MO-033": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The offense is assessed five points, so 2, 3 and 4 are wrong.",
+          "url": "https://dor.mo.gov/forms/Driver%20Guide.pdf",
+          "edition": "Missouri Driver Guide, file read 2027-01-01",
+          "locator": "Failure to Stop for School Bus Suspension",
+          "quote": "Any driver convicted of an offense of failing to stop for a school bus that is receiving or discharging students shall be assessed five points."
+        },
+        {
+          "claim": "A court can order a suspension.",
+          "url": "https://dor.mo.gov/forms/Driver%20Guide.pdf",
+          "edition": "Missouri Driver Guide, file read 2027-01-01",
+          "locator": "Failure to Stop for School Bus Suspension",
+          "quote": "First offense: Court ordered suspension, 90 days, or as designated by the court"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c80fe64c1792441f5cdd88dec7496afb06adb63be8098ea54624e8463b6ed118",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The Missouri Driver Guide says a conviction for failing to stop for a school bus receiving or discharging students is assessed five points, D, so 2, 3 and 4 are wrong. The same passage gives the court ordered suspension for a first offense. Spanish read on its own: \"recoge o deja\" matches loading or unloading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://dor.mo.gov/forms/Driver%20Guide.pdf": "2dade8a64317ec0b4169300ff355d19688ef053beaa2afc29908474bb8a6965c"
+      }
+    },
+    "WI-001": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Under 18, the applicant must be at least 15 and enrolled in driver education, so 14 is too young and 16 and 17 are not the minimum.",
+          "url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+          "edition": "Wisconsin Motorists' Handbook, BDS126, file read 2027-01-01",
+          "locator": "Section 2, B. Instruction Permit",
+          "quote": "being at least 15 years old, you must be enrolled in a driver education program"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "771aefb012f89d7e148031a94cf9b284d1f5b9eddfd26c8fdb90c5e70b8d78e4",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The 2026 Wisconsin handbook requires an applicant under 18 to be at least 15 and enrolled in driver education, so A. 14 is under the minimum, and 16 and 17 are above it, so neither is the minimum. Spanish read on its own: \"permiso de instrucción\" matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf": "543778bfa998e99808d8e8d2a19116e538262475ccbfc3f650f7d26d2bb3250e"
+      }
+    },
+    "DE-024": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "A booster is used until the limits set by its maker, not until a birthday.",
+          "url": "https://delcode.delaware.gov/title21/c048/index.html",
+          "edition": "Delaware Code, title 21, chapter 48, current text read 2027-01-01",
+          "locator": "Section 4803(a)(4)",
+          "quote": "A child shall be properly secured in a belt-positioning booster until they reach the upper height or weight limits of the restraint per the manufacturer’s guidelines."
+        },
+        {
+          "claim": "Rear-facing under age 2 and 30 pounds.",
+          "url": "https://delcode.delaware.gov/title21/c048/index.html",
+          "edition": "Delaware Code, title 21, chapter 48, current text read 2027-01-01",
+          "locator": "Section 4803(a)(2)",
+          "quote": "A child under the age of 2 years and less than 30 pounds shall be properly secured in a rear-facing child restraint equipped with a 5-point harness."
+        },
+        {
+          "claim": "Harnessed seat under age 4 and 40 pounds.",
+          "url": "https://delcode.delaware.gov/title21/c048/index.html",
+          "edition": "Delaware Code, title 21, chapter 48, current text read 2027-01-01",
+          "locator": "Section 4803(a)(3)",
+          "quote": "A child under the age of 4 and less than 40 pounds shall be properly secured in a child restraint equipped with a 5-point harness."
+        },
+        {
+          "claim": "After the booster, a child under 16 wears a seat belt.",
+          "url": "https://delcode.delaware.gov/title21/c048/index.html",
+          "edition": "Delaware Code, title 21, chapter 48, current text read 2027-01-01",
+          "locator": "Section 4803(a)(5)",
+          "quote": "has not yet attained the age of 16 shall, in all seating positions, wear a properly-secured seatbelt"
+        },
+        {
+          "claim": "From age 16 a seat belt is still required.",
+          "url": "https://delcode.delaware.gov/title21/c048/index.html",
+          "edition": "Delaware Code, title 21, chapter 48, current text read 2027-01-01",
+          "locator": "Section 4802(a)(2)",
+          "quote": "each occupant of the passenger compartment of the motor vehicle who is 16 years of age or older."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb51010e35ab64d856edf372738b4047dcf959f37b4ecca140c3e4eefb7df0aa",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "21 Del. C. 4803(a)(4) keeps a child in a booster until the maker's height or weight limit, so D. The section has no fifth, sixth or seventh birthday cutoff, which excludes A, B and C. Subsections (2), (3) and (5) and 4802(a)(2) give the rear-facing, harness and seat belt steps in the explanation. Spanish read on its own: \"asiento elevado\" is the booster.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://delcode.delaware.gov/title21/c048/index.html": "13c9961288fa3e3fa597f1d2c1000622d3d7f14440fdfd52923b90bb192171f0"
+      }
+    },
+    "MI-038": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "With two or more lanes, slow by at least 10 mph below the limit and move over at least one lane. Keeping speed, stopping fully or flashing headlights is not the rule.",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-653a",
+          "edition": "Michigan Compiled Laws, through PA 114 of 2026",
+          "locator": "Section 653a(1)(a)",
+          "quote": "the driver of the approaching vehicle shall proceed with caution, reduce his or her speed by at least 10 miles per hour below the posted speed limit, and yield the right-of-way by moving into a lane at least 1 moving lane or 2 vehicle widths apart from the stationary authorized emergency vehicle, unless directed otherwise by a police officer."
+        },
+        {
+          "claim": "It applies to a stopped emergency vehicle showing flashing lights.",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-653a",
+          "edition": "Michigan Compiled Laws, through PA 114 of 2026",
+          "locator": "Section 653a(1)",
+          "quote": "Upon approaching and passing a stationary authorized emergency vehicle that is giving a visual signal by means of flashing, rotating, or oscillating red, blue, white, or amber lights"
+        },
+        {
+          "claim": "If moving over is not possible, slow by the same amount and take care.",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-653a",
+          "edition": "Michigan Compiled Laws, through PA 114 of 2026",
+          "locator": "Section 653a(1)(b)",
+          "quote": "the approaching vehicle shall proceed with due care and caution and reduce his or her speed by at least 10 miles per hour below the posted speed limit"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "e116ac3f0b60c3274cf856dacb067a75597102bacf1097a0f93c120741998c19",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "MCL 257.653a(1)(a) requires both slowing at least 10 mph below the posted limit and moving over a lane on a road with two lanes the same way, so B. Keeping speed and lane (A) breaks both duties, and a full stop (C) or flashing headlights (D) is not what it asks. Subdivision (b) supports slowing by the same amount when moving over is not possible. Spanish read on its own: \"al menos 10 mph por debajo del límite\" keeps the amount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-653a": "090d7ae466590a56129e96a35b177d181362b8b52314dc177194f5378365933c"
+      }
+    },
+    "MN-029": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The limit becomes 45 mph on roads of 50 mph or more when a lane is closed and workers are present.",
+          "url": "https://www.revisor.mn.gov/statutes/cite/169.14",
+          "edition": "Minnesota Statutes, current text read 2027-01-01",
+          "locator": "Subdivision 5d(a)",
+          "quote": "the speed limit on a road having an established speed limit of 50 miles per hour or greater is adjusted to 45 miles per hour in a work zone when (1) at least one lane or portion of a lane of traffic is closed in either direction, and (2) workers are present."
+        },
+        {
+          "claim": "It does not apply behind positive barriers, in zones under 24 hours or where another limit is set.",
+          "url": "https://www.revisor.mn.gov/statutes/cite/169.14",
+          "edition": "Minnesota Statutes, current text read 2027-01-01",
+          "locator": "Subdivision 5d(b)",
+          "quote": "Paragraph (a) does not apply to a segment of road in which: (1) positive barriers are placed between workers and the traveled portion of the highway; (2) the work zone is in place for less than 24 hours; (3) a different speed limit for the work zone is determined by the road authority"
+        },
+        {
+          "claim": "A different limit is posted on signs.",
+          "url": "https://www.revisor.mn.gov/statutes/cite/169.14",
+          "edition": "Minnesota Statutes, current text read 2027-01-01",
+          "locator": "Subdivision 5d(e)",
+          "quote": "a road authority shall erect signs identifying the speed limit and indicating the beginning and end of the speed limit zone."
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "c03c01136f143e3316e8d48984db8555ed08395e769df52a1f7f2f1c56fb1085",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Minn. Stat. 169.14 subd. 5d(a) sets 45 mph in a work zone on a road of 50 mph or more with a lane closed and workers present, so C. 35 and 40 would need a separate posted limit and 50 is the unadjusted limit. The word usual and the explanation cover the barrier, 24 hour and other-limit exceptions in (b). Spanish read on its own: \"zona de trabajo\" keeps both conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.revisor.mn.gov/statutes/cite/169.14": "f0e53c3743fb079f58ce8efc0ca272e6effd337ef7b41a3343fad96dc3401509"
+      }
+    },
+    "MT-007": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "From 14 1/2 a person who finished or is taking an approved traffic education course may get a learner license. Parental consent, a road test or practice hours do not replace the course.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0060/0610-0050-0010-0060.html",
+          "edition": "Montana Code Annotated, last amended 2021",
+          "locator": "Section 61-5-106(2)",
+          "quote": "to any person who is at least 14 1/2 years of age and who has successfully completed or is successfully participating in a traffic education course approved by the department"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "f35942a6c993fff663b9425ef5a55e44bcf6383f2b3a887cff7851033f217de9",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "MCA 61-5-106(2) gives a learner license from 14 1/2 to a person who has finished or is taking an approved traffic education course, C. Consent alone (A) does not meet it, and it asks for no road test (B) or 50 practice hours (D) at this stage. Spanish read on its own: \"está tomando o ya terminó\" keeps both routes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0060/0610-0050-0010-0060.html": "17ed7d6ff0d302755fe36baf89f25757fe409c36d4551b40d05f2ee9cb9b9369"
+      }
+    },
+    "MT-024": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The general highway limit is 70 mph by day and 65 mph at night.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(c)",
+          "quote": "on any other public highway of this state is 70 miles an hour during the daytime and 65 miles an hour during the nighttime;"
+        },
+        {
+          "claim": "Only national highway stretches of 10 miles or more widened to four lanes allow 75 mph by day and 70 mph at night.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(b)",
+          "quote": "on any portion of a national highway that is 10 miles or greater that has been expanded to four lanes, and that is not subject to a permanent special speed zone, as provided in 61-8-309 and 61-8-310, is 75 miles an hour during the daytime and 70 miles an hour during the nighttime;"
+        },
+        {
+          "claim": "Interstates have their own limit.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(a)",
+          "quote": "on an interstate highway outside an urbanized area of 50,000 population or more is 80 miles an hour at all times"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "11f813c3d74fc447e0afa23ef836ef595b3a1c14bc33d40335418d546277f2fc",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "MCA 61-8-303(1)(c) sets 70 mph by day on public highways other than interstates and qualifying four-lane national highway, so A. 65 is the night figure, 60 is not in the section, and 75 needs a 10 mile stretch expanded to four lanes, which a two-lane road is not. The passing allowance in (2) does not change the limit. Spanish read on its own: \"carretera de dos carriles\" keeps the condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html": "28f6e892f92077c25454b7a3b0d7a0e76818d74da33948568eba9f9e85f171c6"
+      }
+    },
+    "MT-035": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The general highway limit is 70 mph by day and 65 mph at night.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(c)",
+          "quote": "on any other public highway of this state is 70 miles an hour during the daytime and 65 miles an hour during the nighttime;"
+        },
+        {
+          "claim": "Only national highway stretches of 10 miles or more widened to four lanes allow 75 mph by day and 70 mph at night.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(b)",
+          "quote": "on any portion of a national highway that is 10 miles or greater that has been expanded to four lanes, and that is not subject to a permanent special speed zone, as provided in 61-8-309 and 61-8-310, is 75 miles an hour during the daytime and 70 miles an hour during the nighttime;"
+        },
+        {
+          "claim": "Interstates have their own limit.",
+          "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html",
+          "edition": "Montana Code Annotated, last amended 2025",
+          "locator": "Section 61-8-303(1)(a)",
+          "quote": "on an interstate highway outside an urbanized area of 50,000 population or more is 80 miles an hour at all times"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "65f06511d71533368ea1ff87b2524735a9c6e30eb5baa5fd86fbecd9b98e7f9e",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "MCA 61-8-303(1)(c) sets 65 mph at night on other public highways, so C. 55 and 60 are not in the section, and 70 is the day limit or the night limit on widened four-lane national highway, not on a two-lane road. Spanish read on its own: \"nocturno\" and both night figures match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://mca.legmt.gov/bills/mca/title_0610/chapter_0080/part_0030/section_0030/0610-0080-0030-0030.html": "28f6e892f92077c25454b7a3b0d7a0e76818d74da33948568eba9f9e85f171c6"
+      }
+    },
+    "NJ-022": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The court must order an interlock for a first alcohol offender. No camera, GPS or speed limiter is ordered.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.a(1)(a)",
+          "quote": "or who was otherwise under the influence of intoxicating liquor, the court shall order, in addition to any other penalty imposed by that section, the installation of an ignition interlock device in one motor vehicle owned, leased, or principally operated by the offender"
+        },
+        {
+          "claim": "The same applies to repeat offenders.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.b",
+          "quote": "In sentencing a second or subsequent offender under R.S.39:4-50 or section 2 of P.L.1981, c.512 (C.39:4-50.4a), the court shall order, in addition to any other penalty imposed by that section, the installation of an ignition interlock device"
+        },
+        {
+          "claim": "The device stops the car from starting above a set alcohol level.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.d",
+          "quote": "a blood alcohol equivalence measuring device which will prevent a motor vehicle from starting if the operator's blood alcohol concentration exceeds a predetermined level"
+        },
+        {
+          "claim": "A driver with no vehicle forfeits the license for that period.",
+          "url": "https://pub.njleg.gov/bills/2022/PL23/191_.PDF",
+          "edition": "New Jersey P.L.2023, c.191, approved December 21, 2023",
+          "locator": "Section 3, amending C.39:4-50.17, 2.c",
+          "quote": "The driver's license of an offender who attests to not owning, leasing, or operating a motor vehicle shall be forfeited for the ignition interlock installation period required"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "70c2e08297e3cf4d214d86488714336fef6618fb3590aa64b734bd0c4214a29c",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "C.39:4-50.17 as amended by P.L.2023 c.191 has the court order an ignition interlock for first and repeat alcohol offenders, so B. It orders no camera (A), GPS (C) or speed limiter (D). Subsections c and d support the no-vehicle forfeiture and the starting block, and the amendments run to January 1, 2029, so they are in force. Spanish read on its own: \"bloqueo de encendido\" is the interlock.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/bills/2022/PL23/191_.PDF": "ecbfcd184d5675ab36c94a20666e353965ca9f1cad29d87ecf5e8b19226d5afd"
+      }
+    },
+    "RI-006": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Driving alone is allowed from 5 AM to 1 AM, so 1 AM to 5 AM is restricted, every day of the week. The listed exceptions cover work, volunteer emergency service and school athletics from 4 to 5 AM.",
+          "url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-10/31-10-6.htm",
+          "edition": "Rhode Island General Laws, current text read 2027-01-01",
+          "locator": "Section 31-10-6(b)(2)(ii)(B)",
+          "quote": "The license holder may drive without supervision in any of the following circumstances: (I) From 5:00 a.m. to 1:00 a.m.; (II) When driving to or from work; (III) When driving to or from an activity of a volunteer fire department, volunteer rescue squad, or volunteer emergency medical service, if the driver is a member of one of these organizations; (IV) From 4:00 a.m. to 5:00 a.m. when driving between the license holder’s home and a school-sponsored athletic activity"
+        },
+        {
+          "claim": "Supervised driving is allowed at any hour, with the supervisor beside the driver.",
+          "url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-10/31-10-6.htm",
+          "edition": "Rhode Island General Laws, current text read 2027-01-01",
+          "locator": "Section 31-10-6(b)(2)(ii)(C)",
+          "quote": "The license holder may drive with supervision at any time. When the license holder is driving with supervision, the supervising driver must be seated beside the license holder"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "89cdf3c056396cc1a56330190fa0b33ee666785e0cbc09ec8d1b730a8c46f019",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "RIGL 31-10-6(b)(2)(ii)(B) allows driving alone from 5 am to 1 am, so the restricted hours are 1 to 5 am, B. After midnight (A) and after 11 pm (D) start inside the permitted hours and are not limited to weekdays, and C ignores the limit. The work, volunteer, school athletics and supervised driving statements match (II) to (IV) and (C). Spanish read on its own: \"conducir solo\" keeps the unsupervised condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://webserver.rilegislature.gov/Statutes/TITLE31/31-10/31-10-6.htm": "894f5210a13f1978b3345debb24851ea49206cc1cfa105f3149591e53e00d212"
+      }
+    },
+    "SD-032": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Stop completely before the vehicle showing red lights, then go on with caution when safe.",
+          "url": "https://sdlegislature.gov/api/Statutes/32-31-6.1.html",
+          "edition": "South Dakota Codified Laws, last amended 2025",
+          "locator": "Section 32-31-6.1",
+          "quote": "any stopped authorized emergency vehicle making use of red visual signals meeting the requirements of this title, the driver of a motor vehicle shall come to a complete stop before reaching the stopped emergency vehicle and may, unless otherwise directed, proceed with caution only after ascertaining that it is safe to do so."
+        },
+        {
+          "claim": "Amber, yellow or blue lights call for moving over.",
+          "url": "https://sdlegislature.gov/api/Statutes/32-31-6.1.html",
+          "edition": "South Dakota Codified Laws, last amended 2025",
+          "locator": "Section 32-31-6.1(1)",
+          "quote": "using amber, yellow, or blue warning lights, the driver of any other motor vehicle must: (1) If driving on an interstate highway or other highway with two or more lanes traveling in the same direction as the vehicle, merge into the lane farthest from the vehicle at least three hundred feet before the vehicle"
+        },
+        {
+          "claim": "Or for slowing down on a two-lane road.",
+          "url": "https://sdlegislature.gov/api/Statutes/32-31-6.1.html",
+          "edition": "South Dakota Codified Laws, last amended 2025",
+          "locator": "Section 32-31-6.1(2)",
+          "quote": "slow to a speed that is at least twenty miles per hour less than the posted speed limit or five miles per hour when the speed limit is posted at twenty miles per hour or less"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "d1d8b5b7790a28a23fe96ae8fa4bbaedad013c67385386f932a48ee35cc4b090",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "SDCL 32-31-6.1 requires a complete stop before a stopped emergency vehicle showing red signals, then going on with caution once safe, so D. Speeding up (A) breaks it, and flashing lights (B) or the horn (C) does not replace the stop. Amber, yellow or blue lights trigger the separate move over or slow down duty. Spanish read on its own: \"Detenerse y pasar con cuidado\" matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://sdlegislature.gov/api/Statutes/32-31-6.1.html": "ad3acb4a1e6727b9c9c5160fdf9d08627cce64feef365b7ee100a3bc49c7df4d"
+      }
+    },
+    "SD-037": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The rule covers any vehicle stopped or on the shoulder with amber, yellow or blue lights, not only police, ambulances or fire trucks.",
+          "url": "https://sdlegislature.gov/api/Statutes/32-31-6.1.html",
+          "edition": "South Dakota Codified Laws, last amended 2025",
+          "locator": "Section 32-31-6.1",
+          "quote": "Upon approaching from any direction any vehicle that is either stopped or occupying the shoulder of the highway, and using amber, yellow, or blue warning lights, the driver of any other motor vehicle must: (1) If driving on an interstate highway or other highway with two or more lanes traveling in the same direction as the vehicle, merge into the lane farthest from the vehicle at least three hundred feet before the vehicle"
+        },
+        {
+          "claim": "On a two-lane road, slow to 20 mph below the limit, or 5 mph where the limit is 20 or less.",
+          "url": "https://sdlegislature.gov/api/Statutes/32-31-6.1.html",
+          "edition": "South Dakota Codified Laws, last amended 2025",
+          "locator": "Section 32-31-6.1(2)",
+          "quote": "slow to a speed that is at least twenty miles per hour less than the posted speed limit or five miles per hour when the speed limit is posted at twenty miles per hour or less"
+        }
+      ],
+      "calculations": [],
+      "sources": "tools/dmv/2027/sources.md",
+      "review": {
+        "revision": "b4c46813b6255fad1658bbbd8e3ecb53f8d40c59582f38613e1af9bb26a09ee3",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "SDCL 32-31-6.1 applies to any vehicle stopped or on the shoulder using amber, yellow or blue warning lights, so A. Limits to police at a traffic stop (B), ambulances with a patient (C) or fire trucks at a fire (D) are not in the text. The 300 feet, 20 mph and 5 mph figures match (1) and (2). Spanish read on its own: \"a 20 mph por debajo del límite\" keeps the reduction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://sdlegislature.gov/api/Statutes/32-31-6.1.html": "ad3acb4a1e6727b9c9c5160fdf9d08627cce64feef365b7ee100a3bc49c7df4d"
+      }
     }
   }
 }

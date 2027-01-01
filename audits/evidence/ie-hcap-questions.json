@@ -1,0 +1,41 @@
+{
+  "bank": "data/ie-hcap-questions.json",
+  "sources": "tools/next100/iehcap/sources.md",
+  "items": {
+    "HCAP-LAW-023": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Applications go to the Garda superintendent of the applicant's Community Engagement Area, so not to NPWS, a council or Coillte",
+          "url": "https://www.garda.ie/en/about-us/online-services/firearms-licensing/garda-commissioner-s-guidelines-firearms-act-1925-2026.pdf",
+          "edition": "November 2026 edition, read 2027-01-01",
+          "locator": "Firearm certificate applications",
+          "quote": "An application for a firearm certificate shall be made to the Superintendent of An Garda Siochana of the Community Engagement Area in which the applicant resides."
+        },
+        {
+          "claim": "Restricted certificates follow a different route, to the Commissioner",
+          "url": "https://www.garda.ie/en/about-us/online-services/firearms-licensing/garda-commissioner-s-guidelines-firearms-act-1925-2026.pdf",
+          "edition": "November 2026 edition, read 2027-01-01",
+          "locator": "Restricted certificates",
+          "quote": "An application for a restricted firearm certificate shall be made to the Garda Commissioner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99ff19b70ab3d2bb6e5a7777d5db60b1e718f2fd071f8364b8c46ec36635bca7",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Section 2.1 of the November 2026 Commissioner's Guidelines sends a firearm certificate application to the Garda Superintendent of the Community Engagement Area where the applicant resides. Restricted certificates go to the Commissioner. NPWS, a county council and Coillte have no role in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.garda.ie/en/about-us/online-services/firearms-licensing/garda-commissioner-s-guidelines-firearms-act-1925-2026.pdf": "ab994534b0beff0da8cbdddc3d1dd786a4fb227f5908dda6916d586f632b7555"
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ Q = [
     ("A pilot recognises a headwind increase but overlooks the likely late arrival. Which awareness skill needs work?", "Projecting future conditions", ["Detecting instrument changes", "Understanding current wind", "Selecting a course of action"], "The pilot has understood the present conditions. Anticipating how they affect arrival time requires projection.", "F231 UK CAA CAP 737, ch 8, projection, PDF p. 90"),
     # Form 2
     ("Which thought about a marginal crosswind landing illustrates the hazardous attitude known as macho behaviour?", "I can outdo the club instructor", ["Others might drift but I rarely do", "Those club limits are too restrictive", "I need to try it straight away"], "The pilot takes a risk to demonstrate superior ability. Feeling immune to an accident would suggest invulnerability.", "F208 FAA-H-8083-25C ch 2, figure 2-4, macho, PDF p. 5"),
-    ("Diversions require 650 m of runway within 40 NM. Weather permits all four. Which field meets both requirements?",
+    ("For this flight, diversions require 650 m of runway within 40 NM. Weather permits all four. Which field qualifies?",
      "700 m at 35 NM",
      ["700 m at 45 NM", "600 m at 35 NM", "600 m at 45 NM"],
      "Use the same requirements for each field. The 700 m runway at 35 NM meets both limits. The other nearby field has too little runway.",

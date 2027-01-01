@@ -81,7 +81,7 @@ FACTS = [
     ("F079", "SEN", "sign", "A temporary hearing threshold shift after noise exposure can distort a hearing test soon after a flight.", "ICAO Doc 8984, part III 12.7.2"),
     ("F080", "SEN", "number", "With sustained loud noise exposure, early permanent loss can appear around 4,000 Hz while everyday conversation seems unaffected.", "FAA Hearing and Noise in Aviation, permanent hearing impairment, PDF p. 2"),
     ("F081", "SEN", "rule", "Active headset cancellation uses an opposing sound wave and is particularly effective against low-frequency noise.", "FAA Hearing and Noise in Aviation, active noise reduction, PDF p. 3"),
-    ("F082", "SEN", "condition", "Reducing high-frequency background noise before it reaches the eardrum can make speech clearer.", "FAA Hearing and Noise in Aviation, hearing protection, PDF p. 3"),
+    ("F082", "SEN", "number", "FAA guidance identifies 1,000 Hz as the reference frequency above which most hearing protectors effectively reduce background noise, improving speech clarity.", "FAA Hearing and Noise in Aviation, hearing protection, PDF p. 3"),
     ("F084", "SEN", "condition", "EASA advises checking that a portable carbon monoxide alarm remains audible with a noise-cancelling headset in use.", "EASA SIB 2020-01R1, detect, PDF p. 3"),
     # Balance and spatial disorientation
     ("F085", "SEN", "rule", "The three semicircular canals lie in different planes and their fluid movement signals changes in rotation.", "ICAO Doc 8984, part II 1.7.4"),

@@ -45,10 +45,10 @@ Q = [
     # Form 8
     ("At 20, a pilot with mild hypermetropia reads distant markings clearly without glasses. What can mask the defect?", "Accommodation for distance", ["Relaxation of accommodation", "Adaptation of retinal rods", "Increased pupil diameter"], "A young eye may add lens power even for distant objects. That effort can conceal long-sightedness during a distance check.", "F056 ICAO Doc 8984, part III 11.3.40-41"),
     ("As daylight fades into mesopic vision, what happens to receptor use and colour discrimination?", "Rods join cones, colours fade", ["Rods join cones, colours sharpen", "Cones work alone, colours fade", "Cones work alone, colours sharpen"], "Intermediate light levels call on both rods and cones. Colour discrimination declines as the contribution from rods increases.", "F061 FAA Pilot Vision, mesopic vision, PDF p. 2"),
-    ("What effect of hearing protection does FAA guidance credit with making speech clearer in a noisy aircraft?",
-     "Attenuating high-frequency background noise",
-     ["Attenuating low-frequency background noise", "Amplifying high-frequency speech components", "Amplifying low-frequency speech components"],
-     "Most protectors attenuate high-frequency noise before it reaches the eardrum. This reduces the background masking of speech.",
+    ("Above which frequency does FAA guidance say most hearing protectors effectively reduce high-frequency background noise?",
+     "1,000 Hz",
+     ["250 Hz", "500 Hz", "2,000 Hz"],
+     "The FAA cites 1,000 Hz as a reference. Reducing noise above that frequency can improve speech clarity. Actual attenuation varies with the device.",
      "F082 FAA Hearing and Noise in Aviation, hearing protection, PDF p. 3"),
     ("A sudden updraught creates an elevator illusion. Which inappropriate control response could follow?", "Pushing the nose down", ["Pulling the nose up", "Rolling the wings left", "Applying right rudder"], "Upward acceleration can feel like a climb and tempt the pilot to push forward. Confirm the attitude using flight instruments.", "F092 FAA-H-8083-25C ch 17, elevator illusion, PDF p. 8 and FAA-H-8083-25C ch 17, prevention, PDF p. 10"),
     # Form 9

@@ -216,11 +216,11 @@
           "quote": "throughout the day report changes in condition to the appropriate staff per facility policy"
         },
         {
-          "claim": "Diagnosing an infection is the practice of medicine.",
-          "url": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2900/",
-          "edition": "Code of Virginia, current text read 2027-01-01",
-          "locator": "Definition of practice of medicine",
-          "quote": "means the prevention, diagnosis, and treatment of human physical or mental ailments, conditions, diseases, pain, or infirmities by any means or method"
+          "claim": "An aide may do only trained tasks. The listed duties do not include diagnosis.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Scope of Practice (page 4)",
+          "quote": "Scope of Practice – the tasks for which a nurse aide is trained, thus, allowed to do."
         },
         {
           "claim": "An aide stays inside the scope of practice.",
@@ -230,7 +230,23 @@
           "quote": "do not perform tasks outside your scope of practice"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "8212d7254fc5e0c8534df85d756b714009497960931d2a7c1dcd373c46db8ab9",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "CNAND-COM-012 (ND): Indiana's curriculum defines objective information as what is factually seen, heard, touched or smelled, and Virginia's says to record only facts, not opinions, and to report dark or strong smelling urine to the licensed nurse. Option A gives only the color and odor. B names an infection, which is a diagnosis: Indiana limits an aide to trained tasks, its duties list (not exhaustive) is daily care with no diagnosing, and Virginia says not to go outside the scope of practice. C guesses at a cause (low intake). D is a vague judgment plus a decision about testing. Objective reporting is general nurse aide training, and nothing in the item depends on a state rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
     }
   }
 }

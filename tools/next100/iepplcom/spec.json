@@ -1,0 +1,343 @@
+{
+  "id": "iepplcom",
+  "stateCode": "IEPPLCOM",
+  "idBase": 2283000,
+  "slug": "/ireland-ppl-communications",
+  "landingPath": "/ireland-ppl-communications-practice-test",
+  "bankFile": "data/ireland-ppl-communications-questions.json",
+  "sourcesDir": "tools/next100/iepplcom",
+  "name": "Ireland PPL Communications Practice Test",
+  "shortName": "Ireland PPL Communications",
+  "examLabel": "PPL(A) Communication P40",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Communication P40",
+  "questionIdPrefix": "IEPCOM-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "The IAA lists P40 Communication as 20 questions in 30 minutes. EASA FCL.025 sets 75% per paper. The November 2026 Aircrew edition, AMC1 FCL.210 and FCL.215 section 4, lists the PPL(A) objectives. Tigertest gives each of 20 topics one place on each practice paper.",
+  "categories": [
+    {
+      "key": "iePcomVhf",
+      "label": "Stations, Q codes and VHF",
+      "perTest": 4,
+      "segment": "VHF"
+    },
+    {
+      "key": "iePcomVox",
+      "label": "Numbers and call signs",
+      "perTest": 4,
+      "segment": "VOX"
+    },
+    {
+      "key": "iePcomRtf",
+      "label": "Radio checks and readbacks",
+      "perTest": 4,
+      "segment": "RTF"
+    },
+    {
+      "key": "iePcomAts",
+      "label": "Airfield calls and weather",
+      "perTest": 4,
+      "segment": "ATS"
+    },
+    {
+      "key": "iePcomEmg",
+      "label": "Radio failure and emergencies",
+      "perTest": 4,
+      "segment": "EMG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Stations, Q codes and VHF",
+      "categories": [
+        "iePcomVhf"
+      ]
+    },
+    {
+      "name": "Numbers and call signs",
+      "categories": [
+        "iePcomVox"
+      ]
+    },
+    {
+      "name": "Radio checks and readbacks",
+      "categories": [
+        "iePcomRtf"
+      ]
+    },
+    {
+      "name": "Airfield calls and weather",
+      "categories": [
+        "iePcomAts"
+      ]
+    },
+    {
+      "name": "Radio failure and emergencies",
+      "categories": [
+        "iePcomEmg"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your P40 scores and review missed calls",
+    "trainingSub": "Practise what to say on the radio and how to respond to each instruction.",
+    "testsHeading": "Ten practice papers · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with stations, Q codes and VHF.",
+      "Check how to say levels and call signs.",
+      "Practise the readback before moving on.",
+      "Allow 30 minutes for the next paper.",
+      "All fifteen steps complete. Review any calls you missed."
+    ],
+    "sourceLine": "Based on the IAA P40 format and the EASA VFR communications syllabus for private pilots."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 182,
+    "saturation": 82,
+    "lightness": 6,
+    "comment": "Deep teal for Ireland PPL Communications"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise call signs, readbacks, ATIS broadcasts and lost contact procedures for Irish PPL(A) Communication P40.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa p40 ppl communication communications easa radiotelephony vfr readback private pilot licence",
+    "searchCases": [
+      [
+        "iaa p40",
+        "IE"
+      ],
+      [
+        "irish ppl communications",
+        "IE"
+      ],
+      [
+        "ireland ppl communication",
+        "IE"
+      ],
+      [
+        "p40 communication",
+        "IE"
+      ]
+    ],
+    "related": [
+      "ieppllaw",
+      "iepplops",
+      "iepplnav"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority gives you 30 minutes for 20 PPL Communication questions. The pass mark is 75% of the available marks. On each Tigertest paper, aim for 15 correct answers.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P40 Communication"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Communications Practice Test 2027 - IAA P40",
+    "metaDescription": "Prepare for the Irish PPL(A) Communication paper with 200 original P40 questions on VFR calls, readbacks, weather broadcasts and emergencies.",
+    "description": "The tower changes your runway and gives you a new channel. What should you read back? Practise the calls a private pilot makes from taxi to landing.",
+    "keywords": "Irish PPL communications practice test, IAA P40, PPL(A) Communication Ireland, VFR radiotelephony, private pilot licence",
+    "currency": "EUR",
+    "subtitle": "Practise Irish PPL(A) radiotelephony with 200 original questions for the P40 Communication paper. Free to start, no account needed.",
+    "featureList": [
+      "Ten papers of 20 questions",
+      "Five topic sets of 40 questions",
+      "Written examples of VFR radio calls",
+      "Practice with missed calls and readbacks",
+      "Explanations for all 200 answers"
+    ],
+    "howTrain": "Pick a topic. Read the call aloud and decide who should reply, what to repeat and which words to use.",
+    "howTest": "Allow 30 minutes for 20 questions. Aim for 15 correct answers and check the explanation for each missed call.",
+    "blueprintHeading": "What each P40 practice paper covers",
+    "blueprintIntro": "The IAA lists 20 questions for Communication. Tigertest groups the published syllabus into five study areas and gives each four questions per paper.",
+    "contentAreas": [
+      {
+        "name": "Stations, Q codes and VHF",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Numbers and call signs",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Radio checks and readbacks",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Airfield calls and weather",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Radio failure and emergencies",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to practise radio calls",
+    "studyTips": [
+      {
+        "title": "Identify the aircraft",
+        "body": "Write down the call sign. Notice who used the shortened form first and whether another aircraft sounds similar."
+      },
+      {
+        "title": "Say the numbers aloud",
+        "body": "Try a runway number, an altitude and a pressure setting. Check where to say each digit and where to group them."
+      },
+      {
+        "title": "Listen for a change",
+        "body": "Read the clearance twice. Mark the items that need a readback and check whether the pilot repeated the new details."
+      },
+      {
+        "title": "Trace a lost call",
+        "body": "List what the pilot can still hear and which channels have been tried. Compare the next steps for a missed call and a failed receiver."
+      }
+    ],
+    "faqHeading": "Irish PPL Communications questions",
+    "faqs": [
+      {
+        "q": "How long is the IAA P40 paper?",
+        "a": "The IAA allows 30 minutes for 20 PPL Communication questions. That gives you an average of 90 seconds per question."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "EASA FCL.025 requires at least 75% of the marks in each paper. Each Tigertest question carries one mark, so 15 correct answers out of 20 reach the target."
+      },
+      {
+        "q": "Which P40 paper does this cover?",
+        "a": "These exercises follow the aeroplane private pilot syllabus for VFR communications. The IAA also lists a separate sailplane paper under P40."
+      },
+      {
+        "q": "Will I need a microphone?",
+        "a": "The practice questions use written calls with four choices. You can read a call aloud and check the explanation after you answer."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these questions independently using the published syllabus, European rules and Irish aeronautical information."
+      },
+      {
+        "q": "Can I use these calls when flying?",
+        "a": "These examples are for ground school revision. For actual flights, use current aeronautical information and follow your training and approved procedures."
+      }
+    ],
+    "ctaHeading": "Try a P40 question",
+    "ctaText": "Choose a reply and check which detail makes it fit the call.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "VFR radio communications"
+  },
+  "cyclicTestPools": {
+    "iePcomVhf": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePcomVox": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePcomRtf": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePcomAts": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePcomEmg": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

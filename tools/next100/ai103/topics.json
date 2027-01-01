@@ -1,0 +1,23 @@
+{
+  "exam": "ai103",
+  "outline": "Microsoft AI-103, English skills effective April 16, 2026. Each area follows the published range. Topic counts are editorial.",
+  "caseShareMin": 0,
+  "appliedShareMin": 0.6,
+  "caseReview": "The automatic case count detects patient and student prompts. Check engineering decisions manually on each form. Require at least 30 cases per 50, including design choices and interpreting SDK results.",
+  "topics": [
+    {"name": "Model and retrieval design", "segment": "PLN", "min": 12, "target": 14, "max": 16},
+    {"name": "Deployment and delivery", "segment": "PLN", "min": 12, "target": 14, "max": 16},
+    {"name": "Operations and access", "segment": "PLN", "min": 12, "target": 14, "max": 16},
+    {"name": "Safety and oversight", "segment": "PLN", "min": 12, "target": 14, "max": 16},
+    {"name": "Generative apps and grounding", "segment": "GEN", "min": 18, "target": 20, "max": 22},
+    {"name": "Agent tools and orchestration", "segment": "GEN", "min": 18, "target": 20, "max": 22},
+    {"name": "Tuning and evaluation", "segment": "GEN", "min": 18, "target": 20, "max": 22},
+    {"name": "Image generation and editing", "segment": "VIS", "min": 7, "target": 9, "max": 11},
+    {"name": "Image and video analysis", "segment": "VIS", "min": 11, "target": 13, "max": 15},
+    {"name": "Visual safety", "segment": "VIS", "min": 4, "target": 6, "max": 8},
+    {"name": "Language analysis and translation", "segment": "TXT", "min": 16, "target": 18, "max": 20},
+    {"name": "Speech workflows", "segment": "TXT", "min": 8, "target": 10, "max": 12},
+    {"name": "Indexing and retrieval", "segment": "EXT", "min": 12, "target": 14, "max": 16},
+    {"name": "Layout and field extraction", "segment": "EXT", "min": 12, "target": 14, "max": 16}
+  ]
+}

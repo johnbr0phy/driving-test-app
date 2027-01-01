@@ -12992,6 +12992,48 @@
     --brand-gradient-to: 156 40% 96%;
   }
 
+  /* Deep teal for Ireland PPL Communications */
+  [data-theme="iepplcom"] {
+    --brand: 182 82% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 182 40% 96%;
+    --brand-hover: 182 82% 5%;
+    --brand-dark: 182 82% 5%;
+    --brand-darker: 182 77% 4%;
+    --brand-muted: 182 30% 68%;
+    --brand-border: 182 30% 80%;
+    --brand-border-light: 182 25% 90%;
+    --brand-gradient-to: 172 40% 96%;
+  }
+
+  /* Microsoft AZ-802 Windows Server theme in deep violet */
+  [data-theme="az802"] {
+    --brand: 270 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 270 40% 96%;
+    --brand-hover: 270 100% 5%;
+    --brand-dark: 270 100% 5%;
+    --brand-darker: 270 95% 4%;
+    --brand-muted: 270 30% 68%;
+    --brand-border: 270 30% 80%;
+    --brand-border-light: 270 25% 90%;
+    --brand-gradient-to: 260 40% 96%;
+  }
+
+  /* Microsoft AI-103 burgundy */
+  [data-theme="ai103"] {
+    --brand: 348 75% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 348 40% 96%;
+    --brand-hover: 348 75% 5%;
+    --brand-dark: 348 75% 5%;
+    --brand-darker: 348 70% 4%;
+    --brand-muted: 348 30% 68%;
+    --brand-border: 348 30% 80%;
+    --brand-border-light: 348 25% 90%;
+    --brand-gradient-to: 338 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -13038,6 +13080,42 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ai103"] {
+    --brand: 348 75% 50%;
+    --brand-hover: 348 75% 42%;
+    --brand-light: 348 40% 13%;
+    --brand-gradient-to: 338 40% 11%;
+    --brand-border-light: 348 25% 24%;
+    --brand-border: 348 30% 34%;
+    --brand-muted: 348 30% 45%;
+    --brand-dark: 348 75% 65%;
+    --brand-darker: 348 70% 78%;
+  }
+
+  .dark [data-theme="az802"] {
+    --brand: 270 100% 50%;
+    --brand-hover: 270 100% 42%;
+    --brand-light: 270 40% 13%;
+    --brand-gradient-to: 260 40% 11%;
+    --brand-border-light: 270 25% 24%;
+    --brand-border: 270 30% 34%;
+    --brand-muted: 270 30% 45%;
+    --brand-dark: 270 100% 67%;
+    --brand-darker: 270 95% 78%;
+  }
+
+  .dark [data-theme="iepplcom"] {
+    --brand: 182 82% 28.9%;
+    --brand-hover: 182 82% 20.9%;
+    --brand-light: 182 40% 13%;
+    --brand-gradient-to: 172 40% 11%;
+    --brand-border-light: 182 25% 24%;
+    --brand-border: 182 30% 34%;
+    --brand-muted: 182 30% 45%;
+    --brand-dark: 182 82% 65%;
+    --brand-darker: 182 77% 78%;
   }
 
   .dark [data-theme="krhist"] {

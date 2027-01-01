@@ -1,0 +1,291 @@
+{
+  "id": "az802",
+  "stateCode": "AZ802",
+  "idBase": 9991200,
+  "slug": "/az-802",
+  "landingPath": "/az-802-practice-test",
+  "bankFile": "data/az802-questions.json",
+  "sourcesDir": "tools/next100/az802",
+  "name": "Microsoft AZ-802 Practice Test",
+  "shortName": "AZ-802",
+  "examLabel": "Microsoft AZ-802 exam",
+  "fullName": "Microsoft AZ-802 Administering Windows Server",
+  "questionIdPrefix": "AZ802-",
+  "icon": "cpu",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Microsoft AZ-802 English study guide updated October 19, 2026, checked January 1, 2027. Midpoints normalized to 50 by largest remainder give AD DS 20-25% (10), hybrid 10-15% (6), VMs 10-15% (6), networks 10-15% (6), storage 15-20% (8), security 10-15% (6) and monitoring 15-20% (8). Microsoft uses a scaled 700. Practice reports raw scores.",
+  "categories": [
+    {
+      "key": "az802Directory",
+      "label": "Active Directory Domain Services",
+      "perTest": 10,
+      "segment": "DIR"
+    },
+    {
+      "key": "az802Hybrid",
+      "label": "Hybrid server management",
+      "perTest": 6,
+      "segment": "HYB"
+    },
+    {
+      "key": "az802HyperV",
+      "label": "Hyper-V guests and hosts",
+      "perTest": 4,
+      "segment": "HVM"
+    },
+    {
+      "key": "az802AzureVm",
+      "label": "Virtual machines in Azure",
+      "perTest": 2,
+      "segment": "AZV"
+    },
+    {
+      "key": "az802Network",
+      "label": "DNS and DHCP",
+      "perTest": 6,
+      "segment": "NET"
+    },
+    {
+      "key": "az802AzureFiles",
+      "label": "Azure file shares",
+      "perTest": 2,
+      "segment": "AFS"
+    },
+    {
+      "key": "az802Storage",
+      "label": "File servers and storage",
+      "perTest": 6,
+      "segment": "STO"
+    },
+    {
+      "key": "az802Protection",
+      "label": "Server protection",
+      "perTest": 4,
+      "segment": "OSC"
+    },
+    {
+      "key": "az802Access",
+      "label": "Directory access controls",
+      "perTest": 2,
+      "segment": "ADH"
+    },
+    {
+      "key": "az802Monitoring",
+      "label": "Monitoring and recovery",
+      "perTest": 8,
+      "segment": "MON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Active Directory",
+      "categories": [
+        "az802Directory"
+      ]
+    },
+    {
+      "name": "Hybrid servers and Hyper-V",
+      "categories": [
+        "az802Hybrid",
+        "az802HyperV"
+      ]
+    },
+    {
+      "name": "Azure VMs, networks and files",
+      "categories": [
+        "az802AzureVm",
+        "az802Network",
+        "az802AzureFiles"
+      ]
+    },
+    {
+      "name": "File services and server protection",
+      "categories": [
+        "az802Storage",
+        "az802Protection"
+      ]
+    },
+    {
+      "name": "Access, monitoring and recovery",
+      "categories": [
+        "az802Access",
+        "az802Monitoring"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AZ-802 progress and revisit the Windows Server questions you missed",
+    "trainingSub": "Work through five sets of 40 questions, from directory replication to server recovery. Missed questions return for another try.",
+    "testsHeading": "AZ-802 practice tests · 50 questions across seven domains",
+    "heroSubs": [
+      "Start with Active Directory, then practice managing servers across sites.",
+      "Review the settings that decide where a policy applies or a change replicates.",
+      "Try a mixed test to see how you handle a shift from networking to storage.",
+      "Revisit the cases you missed. Look for the setting that changes the outcome.",
+      "All sets and tests complete. Use your results to plan your next lab session."
+    ],
+    "sourceLine": "Original practice based on the Microsoft AZ-802 study guide. Tigertest is independent of Microsoft."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 270,
+    "saturation": 100,
+    "lightness": 6,
+    "comment": "Microsoft AZ-802 Windows Server theme in deep violet"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for Microsoft AZ-802 with Windows Server cases on AD DS, hybrid management, Hyper-V and Azure VMs, DNS and DHCP, storage, security and recovery. Each test includes all seven domains.",
+    "org": "Microsoft · Windows Server Administrator Associate",
+    "group": "IT certifications",
+    "aliases": "az-802 az802 az 802 microsoft administering windows server windows server administrator associate certification windows server 2025 active directory domain services hyper-v azure arc",
+    "searchCases": [
+      [
+        "az-802",
+        "US"
+      ],
+      [
+        "az802",
+        "UK"
+      ],
+      [
+        "administering windows server",
+        "CA"
+      ],
+      [
+        "windows server administrator associate",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Microsoft AZ-802 covers Windows Server administration on local networks and in Azure. It leads to the Windows Server Administrator Associate certification. Microsoft allows 120 minutes for the assessment and may include interactive tasks.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "AZ-802 Administering Windows Server"
+      },
+      {
+        "label": "Assessment time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Language",
+        "value": "English"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on Microsoft's scale of 1 to 1,000"
+      }
+    ],
+    "basedOn": "Microsoft's AZ-802 study guide updated October 19, 2026, the credential page and the exam scoring guide, checked January 1, 2027",
+    "source": {
+      "name": "Microsoft AZ-802 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802"
+    }
+  },
+  "landing": {
+    "title": "Free Microsoft AZ-802 Practice Test 2027 - Windows Server",
+    "metaDescription": "Prepare for Microsoft AZ-802 with 200 Windows Server questions, four practice tests and explanations covering all seven exam domains. Start free.",
+    "description": "Practice administering Windows Server in local and hybrid environments. Use 200 original questions in five topic sets or take four 50-question tests. Each test covers all seven AZ-802 domains and shows your raw score.",
+    "keywords": "AZ-802 practice test, Microsoft AZ802 exam, Windows Server Administrator Associate, Administering Windows Server, AZ-802 questions, Active Directory, Windows Server 2025",
+    "currency": "USD",
+    "subtitle": "Troubleshoot a slow file share, plan a Hyper-V failover and track a policy across sites. Free to start, no account needed.",
+    "featureList": [
+      "200 original Windows Server questions with explanations",
+      "Five training sets of 40 questions",
+      "Four 50-question practice tests",
+      "All seven Microsoft AZ-802 domains on each test",
+      "Raw results to help target your next review"
+    ],
+    "howTrain": "Start with domain controllers, groups and Group Policy. The next four sets cover hybrid management, virtualization, networking, file services, security and recovery. Missed questions come back for another attempt.",
+    "howTest": "Take a 50-question test, then review the explanation for each answer. The four tests draw different questions from the same pool you use in training.",
+    "blueprintHeading": "What each AZ-802 practice test covers",
+    "blueprintIntro": "Microsoft gives a range for each domain. Each practice test includes 10 Active Directory questions, eight each on storage and troubleshooting, and six each on hybrid administration, VMs, networking and security.",
+    "contentAreas": [
+      {
+        "name": "Active Directory Domain Services",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Hybrid server management",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Virtual machines",
+        "weight": "10-15%"
+      },
+      {
+        "name": "On-premises and hybrid networks",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Storage and file services",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Windows Server security",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Monitoring and troubleshooting",
+        "weight": "15-20%"
+      }
+    ],
+    "studyHeading": "How to prepare for Windows Server scenarios",
+    "studyTips": [
+      {
+        "title": "Draw the site boundaries",
+        "body": "Mark the client, its subnet, its domain controller and the nearest file server. Follow the path once with the WAN available and once with the link down."
+      },
+      {
+        "title": "Trace a policy to its target",
+        "body": "Write down whether the setting follows a user, a computer or an organizational unit. Check inheritance and filtering before predicting the result."
+      },
+      {
+        "title": "Separate the host from the guest",
+        "body": "In a test lab, compare a VM restart with a host failure. Note when extra memory is needed and which copy of the disk each machine can reach."
+      },
+      {
+        "title": "Pair the symptom with a measurement",
+        "body": "For a slow server, decide which counter would reveal the problem and how often to sample it. Compare a brief spike with a sustained increase."
+      }
+    ],
+    "faqHeading": "Questions about Microsoft AZ-802",
+    "faqs": [
+      {
+        "q": "Did AZ-802 replace AZ-800 and AZ-801?",
+        "a": "Yes. Microsoft retired both earlier exams on September 30, 2026. AZ-802 is the current exam for Windows Server Administrator Associate."
+      },
+      {
+        "q": "How long is the AZ-802 exam?",
+        "a": "Microsoft lists 120 minutes for the assessment. It may include interactive tasks. These practice tests use single-answer questions."
+      },
+      {
+        "q": "Does a practice score of 35 out of 50 mean I would pass?",
+        "a": "A raw practice score cannot predict your Microsoft result. Microsoft requires 700 on a scale of 1 to 1,000. The number of correct answers needed can vary."
+      },
+      {
+        "q": "Which version of Windows Server should I study?",
+        "a": "The guide covers administration across environments. Use Windows Server 2025 for the release-specific practice here. Watch for cases where a server version and a domain functional level differ."
+      },
+      {
+        "q": "How many questions are there?",
+        "a": "Tigertest has 200 original questions. The four practice tests use 50 different questions each. The topic sets organize those same questions by skill. Microsoft can vary the number of questions on the actual exam."
+      },
+      {
+        "q": "What can I use for free?",
+        "a": "Training Sets 1 to 3 and Practice Test 1 are free without an account. Tigertest Premium opens Training Sets 4 and 5 and Practice Tests 2 to 4."
+      },
+      {
+        "q": "Are these official Microsoft questions?",
+        "a": "No. Tigertest writes independent practice questions using the public study guide and technical documentation. Microsoft does not endorse this practice."
+      }
+    ],
+    "ctaHeading": "Start with Active Directory",
+    "ctaText": "Practice the first set, then check how the same decisions apply in a mixed test."
+  }
+}

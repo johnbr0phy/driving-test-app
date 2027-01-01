@@ -2,6 +2,63 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "ai103",
+      "name": "Microsoft AI-103 Developing AI Apps and Agents on Azure",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "ai901",
+        "ai200",
+        "gcpml"
+      ],
+      "search": [
+        "AI-103",
+        "Microsoft Azure AI Apps and Agents Developer Associate",
+        "Azure AI Engineer Associate",
+        "AI-102"
+      ],
+      "notDuplicate": "AI-103 is the current applied Azure AI application and agent development exam after AI-102 retired. It is separate from the AI-901 fundamentals exam and AI-200 cloud backend engineering."
+    },
+    {
+      "id": "az802",
+      "name": "Microsoft AZ-802 Administering Windows Server",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az104",
+        "az700",
+        "az140"
+      ],
+      "search": [
+        "AZ-802",
+        "Windows Server Administrator Associate",
+        "AZ-800",
+        "AZ-801"
+      ],
+      "notDuplicate": "AZ-802 is the single current Windows Server assessment. It succeeds AZ-800 and AZ-801 and differs from the Azure resource administrator, networking and virtual desktop exams."
+    },
+    {
+      "id": "iepplcom",
+      "region": "IE",
+      "name": "Ireland PPL Communications P40",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplops",
+        "ieppllaw",
+        "iepplnav"
+      ],
+      "search": [
+        "IAA P40",
+        "Ireland PPL Communication",
+        "Irish PPL Communications",
+        "Irish PPL Radio"
+      ],
+      "notDuplicate": "P40 is the IAA radiotelephony paper. It tests private pilots on aeronautical communications, separately from P60 and P10. The radio match in P90 Navigation concerns interpreting radio aids for position and track, a separate paper from P40 voice procedures."
+    },
+    {
       "id": "jpkarimen",
       "region": "JP",
       "name": "普通仮免許学科試験",

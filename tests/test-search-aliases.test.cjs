@@ -7,6 +7,17 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["AI-103", "US", "ai103"],
+  ["Microsoft AI-103", "GB", "ai103"],
+  ["AI103", "IN", "ai103"],
+  ["az-802", "US", "az802"],
+  ["az802", "UK", "az802"],
+  ["administering windows server", "CA", "az802"],
+  ["windows server administrator associate", "US", "az802"],
+  ["iaa p40", "IE", "iepplcom"],
+  ["irish ppl communications", "IE", "iepplcom"],
+  ["ireland ppl communication", "IE", "iepplcom"],
+  ["p40 communication", "IE", "iepplcom"],
   ["한능검 기본", "KR", "krhist"],
   ["한국사능력검정시험", "KR", "krhist"],
   ["Korean History Proficiency Test", "KR", "krhist"],

@@ -47,6 +47,42 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ai103: {
+    answer:
+      "AI-103 is the exam for Microsoft Certified Azure AI Apps and Agents Developer Associate. It tests how you build and manage AI applications on Azure using Python and Microsoft Foundry.",
+    rows: [
+      { label: "Time", value: "100 minutes for the Microsoft assessment" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on Microsoft's 1 to 1,000 scale" },
+      { label: "Tigertest practice", value: "Four tests of 50 questions with raw scores" },
+    ],
+    basedOn: "Microsoft's AI-103 study guide, credential page and scoring guidance, checked January 1, 2027",
+    source: { name: "Microsoft AI-103 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103" },
+  },
+  az802: {
+    answer:
+      "Microsoft AZ-802 covers Windows Server administration on local networks and in Azure. It leads to the Windows Server Administrator Associate certification. Microsoft allows 120 minutes for the assessment and may include interactive tasks.",
+    rows: [
+      { label: "Exam", value: "AZ-802 Administering Windows Server" },
+      { label: "Assessment time", value: "120 minutes" },
+      { label: "Language", value: "English" },
+      { label: "Passing score", value: "700 on Microsoft's scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft's AZ-802 study guide updated October 19, 2026, the credential page and the exam scoring guide, checked January 1, 2027",
+    source: { name: "Microsoft AZ-802 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802" },
+  },
+  iepplcom: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 PPL Communication questions. The pass mark is 75% of the available marks. On each Tigertest paper, aim for 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P40 Communication" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   krhist: {
     answer:
       "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",

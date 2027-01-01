@@ -2340,6 +2340,14 @@
       "what": "The next Irish AIP issue takes effect.",
       "action": "Check GEN 1.7, GEN 2.2, ENR 1.6, ENR 1.7 and Cork and Kerry AD 2.18 for any further changes to radio terms, failure procedures or readbacks.",
       "source": "https://www.airnav.ie/air-traffic-management/aeronautical-information-management"
+    },
+    {
+      "exam": "az802",
+      "date": "2027-02-01",
+      "kind": "review",
+      "what": "Microsoft announced a Connected Machine agent certificate change for February 2027.",
+      "action": "Recheck Arc release notes and Windows Admin Center extension compatibility. The current practice excludes certificate serial numbers.",
+      "source": "https://learn.microsoft.com/en-us/azure/azure-arc/servers/agent-release-notes"
     }
   ]
 }

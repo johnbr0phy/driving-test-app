@@ -185,6 +185,16 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    az802Directory: "Active Directory Domain Services",
+    az802Hybrid: "Hybrid server management",
+    az802HyperV: "Hyper-V guests and hosts",
+    az802AzureVm: "Virtual machines in Azure",
+    az802Network: "DNS and DHCP",
+    az802AzureFiles: "Azure file shares",
+    az802Storage: "File servers and storage",
+    az802Protection: "Server protection",
+    az802Access: "Directory access controls",
+    az802Monitoring: "Monitoring and recovery",
     iePcomVhf: "Stations, Q codes and VHF",
     iePcomVox: "Numbers and call signs",
     iePcomRtf: "Radio checks and readbacks",

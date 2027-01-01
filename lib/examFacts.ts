@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  az802: {
+    answer:
+      "Microsoft AZ-802 covers Windows Server administration on local networks and in Azure. It leads to the Windows Server Administrator Associate certification. Microsoft allows 120 minutes for the assessment and may include interactive tasks.",
+    rows: [
+      { label: "Exam", value: "AZ-802 Administering Windows Server" },
+      { label: "Assessment time", value: "120 minutes" },
+      { label: "Language", value: "English" },
+      { label: "Passing score", value: "700 on Microsoft's scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft's AZ-802 study guide updated October 19, 2026, the credential page and the exam scoring guide, checked January 1, 2027",
+    source: { name: "Microsoft AZ-802 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802" },
+  },
   iepplcom: {
     answer:
       "The Irish Aviation Authority gives you 30 minutes for 20 PPL Communication questions. The pass mark is 75% of the available marks. On each Tigertest paper, aim for 15 correct answers.",

@@ -2,6 +2,78 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "iepplops",
+      "region": "IE",
+      "name": "Ireland PPL Operational Procedures P60",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P60",
+        "Irish PPL Operational Procedures",
+        "Ireland PPL Ops"
+      ],
+      "notDuplicate": "P60 is the separately scheduled Irish operations paper. The UK operational procedures test and Irish P10 cover a different jurisdiction or paper."
+    },
+    {
+      "id": "iepplgen",
+      "region": "IE",
+      "name": "Irish PPL(A) Aircraft General Knowledge P80",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P80",
+        "Irish Aircraft General Knowledge",
+        "Ireland PPL Aircraft General Knowledge"
+      ],
+      "notDuplicate": "P80 is the Irish aircraft systems and instrumentation paper. Flight principles covers aerodynamics, and the UK has a separate licence assessment."
+    },
+    {
+      "id": "iepplhum",
+      "region": "IE",
+      "name": "Irish PPL Human Performance and Limitations P20",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P20",
+        "Ireland PPL Human Performance",
+        "Irish PPL Human Performance"
+      ],
+      "notDuplicate": "P20 is the separate Irish human performance paper for private pilot candidates. The UK paper is governed by a different licensing authority."
+    },
+    {
+      "id": "innismva",
+      "region": "IN",
+      "name": "NISM Series V-A Mutual Fund Distributors",
+      "owner": "National Institute of Securities Markets",
+      "engine": "v1",
+      "siblings": [
+        "inbcadv",
+        "indra",
+        "inamlkyc"
+      ],
+      "search": [
+        "NISM V-A",
+        "Mutual Fund Distributors Examination",
+        "NISM 5A"
+      ],
+      "notDuplicate": "Series V-A qualifies mutual fund distributors in India. The Canadian investment funds exam and IIBF banking intermediary certifications have different regulatory authorities and jobs."
+    },
+    {
       "id": "ieppllaw",
       "region": "IE",
       "name": "Irish PPL(A) Air Law P10",

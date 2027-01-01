@@ -1,0 +1,251 @@
+{
+  "id": "iepplhum",
+  "stateCode": "IEPPLHUM",
+  "idBase": 4420900,
+  "slug": "/ireland-ppl-human-performance",
+  "landingPath": "/ireland-ppl-human-performance-practice-test",
+  "bankFile": "data/ireland-ppl-human-performance-questions.json",
+  "sourcesDir": "tools/next100/iepplhum",
+  "name": "Ireland PPL Human Performance Practice Test",
+  "shortName": "Ireland PPL Human Performance",
+  "examLabel": "PPL Human Performance P20",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Human Performance and Limitations P20",
+  "questionIdPrefix": "IEPHUM-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations lists P20 as a 20-question paper. EASA AMC1 FCL.210 and FCL.215, section 2, covers human performance. Tigertest selects one question per subtopic from 20 groups for each paper. This distribution is for practice. FCL.025 sets the 75% pass mark.",
+  "categories": [
+    {
+      "key": "ieHumPhysiology",
+      "label": "Oxygen, pressure and circulation",
+      "perTest": 4,
+      "segment": "PHY"
+    },
+    {
+      "key": "ieHumSenses",
+      "label": "Vision, hearing and balance",
+      "perTest": 4,
+      "segment": "SEN"
+    },
+    {
+      "key": "ieHumFitness",
+      "label": "Fitness, medication and fatigue",
+      "perTest": 4,
+      "segment": "FIT"
+    },
+    {
+      "key": "ieHumJudgement",
+      "label": "Perception, memory and stress",
+      "perTest": 4,
+      "segment": "COG"
+    },
+    {
+      "key": "ieHumDecisions",
+      "label": "Errors and cockpit decisions",
+      "perTest": 4,
+      "segment": "DEC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Oxygen, pressure and circulation",
+      "categories": [
+        "ieHumPhysiology"
+      ]
+    },
+    {
+      "name": "Vision, hearing and balance",
+      "categories": [
+        "ieHumSenses"
+      ]
+    },
+    {
+      "name": "Fitness, medication and fatigue",
+      "categories": [
+        "ieHumFitness"
+      ]
+    },
+    {
+      "name": "Perception, memory and stress",
+      "categories": [
+        "ieHumJudgement"
+      ]
+    },
+    {
+      "name": "Errors and cockpit decisions",
+      "categories": [
+        "ieHumDecisions"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your P20 scores and revisit missed questions",
+    "trainingSub": "Pick a topic and look for the clue that changes the decision.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with oxygen, pressure and circulation.",
+      "Find out when your senses can mislead you.",
+      "Review how fatigue affects a flight.",
+      "Try a full P20 practice paper.",
+      "You have finished all fifteen steps. Revisit the questions you missed."
+    ],
+    "sourceLine": "Based on the IAA P20 format and EASA private pilot syllabus for Human Performance."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 221,
+    "saturation": 85,
+    "lightness": 6,
+    "comment": "Deep blue for Ireland PPL Human Performance"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Prepare for the Irish PPL P20 paper with flight scenarios on hypoxia, visual illusions, stress and decision making.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl p20 human performance limitations easa private pilot licence",
+    "searchCases": [
+      [
+        "iaa p20",
+        "IE"
+      ],
+      [
+        "irish ppl p20",
+        "IE"
+      ],
+      [
+        "ireland ppl human performance",
+        "IE"
+      ],
+      [
+        "p20 human performance and limitations",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplflight",
+      "iepplmet",
+      "ieppllaw"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority gives you 30 minutes for 20 questions on Human Performance and Limitations. You need at least 75% of the marks. On a Tigertest paper that means 15 correct answers.",
+    "rows": [
+      {
+        "label": "Subject",
+        "value": "P20 Human Performance and Limitations"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and Part-FCL, point FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Human Performance Practice Test 2027 - IAA P20",
+    "metaDescription": "Revise for the Irish PPL Human Performance and Limitations exam. Try 200 original questions on oxygen, perception, fatigue and cockpit decisions in ten P20 papers.",
+    "description": "An unfamiliar runway can change your sense of height. Explore the visual cues pilots use on approach and the effects of pressure, workload and fatigue.",
+    "keywords": "Ireland PPL human performance practice test, IAA P20, Irish private pilot licence, human performance and limitations questions",
+    "currency": "EUR",
+    "subtitle": "Work through 200 original questions on how pilots see, think and respond in flight. Free to start, no account needed.",
+    "featureList": [
+      "Ten P20 practice papers",
+      "20 questions on each paper",
+      "Five topic sets for ground school",
+      "Short cockpit scenarios",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic and work through the flight situations. After a mistake, identify which detail would have changed the answer.",
+    "howTest": "Set aside 30 minutes for a paper. Aim for 15 correct answers, then review the explanations for any you missed.",
+    "blueprintHeading": "What each P20 practice paper covers",
+    "blueprintIntro": "The IAA lists the length of the paper and directs pilots to the EASA syllabus. Tigertest gives each of these five study areas equal space for revision.",
+    "contentAreas": [
+      {
+        "name": "Oxygen, pressure and circulation",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Vision, hearing and balance",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Fitness, medication and fatigue",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Perception, memory and stress",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Errors and cockpit decisions",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to study human performance",
+    "studyTips": [
+      {
+        "title": "Trace the oxygen supply",
+        "body": "Follow oxygen from the air to the lungs, blood and tissues. Work out where altitude and carbon monoxide each affect that path."
+      },
+      {
+        "title": "Sketch the approach",
+        "body": "Draw the runway as you expect to see it. Change its width or slope and predict how high you would feel."
+      },
+      {
+        "title": "Reconstruct a missed check",
+        "body": "Decide whether the pilot forgot the check, used the wrong control or chose the wrong plan. Those errors call for different responses."
+      },
+      {
+        "title": "Choose a decision point",
+        "body": "Before a practice flight, decide which changes in weather or fuel would prompt a diversion. Check your plan against the information you get along the way."
+      }
+    ],
+    "faqHeading": "Irish PPL Human Performance questions",
+    "faqs": [
+      {
+        "q": "What is P20 in the Irish PPL exams?",
+        "a": "P20 is Human Performance and Limitations. The syllabus covers the effects of flight on the body, how pilots process information and how they make decisions."
+      },
+      {
+        "q": "How much time do I have for P20?",
+        "a": "The IAA allows 30 minutes for 20 PPL questions. That gives you about 90 seconds per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "Part-FCL sets a pass mark of 75% for each paper. Each question on a Tigertest paper carries one mark, so you need 15 out of 20."
+      },
+      {
+        "q": "Where can I find the 2027 exam dates?",
+        "a": "The IAA lists dates and closing dates for Dublin and Cork on its PPL Examinations page. Check the latest schedule before you apply."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these practice questions independently. They follow the topics in the EASA private pilot syllabus."
+      },
+      {
+        "q": "Can I use a practice result to decide whether I am fit to fly?",
+        "a": "A practice score measures your answers to theory questions. Discuss personal fitness and medication with your aero-medical examiner."
+      }
+    ],
+    "ctaHeading": "Try a P20 paper",
+    "ctaText": "Start with a short flight scenario and check the reasoning behind your answer.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL human performance and limitations"
+  }
+}

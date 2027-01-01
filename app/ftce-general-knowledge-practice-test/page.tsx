@@ -288,7 +288,7 @@ export default function FtcegkLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What score do I need to pass the FTCE General Knowledge Test?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Each multiple-choice subtest is passed with a scaled score of at least 200, under passing scores that took effect on January 1, 2025. The raw score that equals 200 varies a little between test forms. Florida's table effective January 1, 2027 lists the most you would need as 63% correct for English Language Skills, 70% for Reading and 63% for Mathematics. The 70% line on these practice tests is a readiness target, not the official cut score.
+              Each multiple-choice subtest is passed with a scaled score of at least 200, under passing scores that took effect on January 1, 2025. The raw score that equals 200 varies a little between test forms. Florida&apos;s table effective January 1, 2027 lists the most you would need as 63% correct for English Language Skills, 70% for Reading and 63% for Mathematics. The 70% line on these practice tests is a readiness target, not the official cut score.
             </p>
           </div>
           <div>

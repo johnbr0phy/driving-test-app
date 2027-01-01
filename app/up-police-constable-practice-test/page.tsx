@@ -175,7 +175,7 @@ export default function UpPoliceLandingPage() {
                 Built on the Written Exam Pattern
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The Uttar Pradesh Police Recruitment and Promotion Board sets four subjects for the full 150-question paper. Its notice gives no split between them; the counts below are those guides report. Every Tigertest mock keeps that balance with 25 questions per subject. Reasoning questions are text only (no figure, Venn diagram or mirror-image items), and Hindi passage questions are not modelled. The board's December 2026 notice mentions no deduction for wrong answers, but check your admit card.
+                The Uttar Pradesh Police Recruitment and Promotion Board sets four subjects for the full 150-question paper. Its notice gives no split between them; the counts below are those guides report. Every Tigertest mock keeps that balance with 25 questions per subject. Reasoning questions are text only (no figure, Venn diagram or mirror-image items), and Hindi passage questions are not modelled. The board&apos;s December 2026 notice mentions no deduction for wrong answers, but check your admit card.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

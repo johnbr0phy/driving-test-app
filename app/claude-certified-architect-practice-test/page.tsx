@@ -155,7 +155,7 @@ export default function ClaudeArchitectLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Scored Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four tests of 50 questions, shorter than the real exam's 60, covering all five domains with a 70% practice target. No question appears in more than one test, and every answer is explained.
+                Four tests of 50 questions, shorter than the real exam&apos;s 60, covering all five domains with a 70% practice target. No question appears in more than one test, and every answer is explained.
               </p>
             </div>
           </div>

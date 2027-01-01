@@ -47,6 +47,42 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ab900: {
+    answer:
+      "Microsoft AB-900 is the exam for Microsoft 365 Certified Copilot and Agent Administration Fundamentals. It covers Microsoft 365 services, data protection and day-to-day management of Copilot and agents. Microsoft allows 45 minutes for the proctored assessment.",
+    rows: [
+      { label: "Exam", value: "Microsoft AB-900" },
+      { label: "Level", value: "Fundamentals" },
+      { label: "Assessment time", value: "45 minutes" },
+      { label: "Passing score", value: "700 on Microsoft's scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft's English AB-900 skills outline effective October 14, 2026, credential page and scoring guidance, checked January 1, 2027",
+    source: { name: "Microsoft AB-900 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900" },
+  },
+  aucada: {
+    answer:
+      "CADA is the Civil Aviation Safety Authority's aerodynamics exam for an Australian commercial pilot licence in aeroplanes. You have 90 minutes and need at least 70% of the marks. CASA uses multiple choice and typed whole numbers.",
+    rows: [
+      { label: "Exam", value: "CADA, CPL aerodynamics for aeroplanes" },
+      { label: "Time limit", value: "1 hour 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Tigertest practice", value: "4 tests of 50 multiple-choice questions" },
+    ],
+    basedOn: "CASA's CPL aeroplane exam guide and the Part 61 Manual of Standards, checked 1 January 2027",
+    source: { name: "CASA commercial pilot licence exams for aeroplanes", url: "https://www.casa.gov.au/licences-and-certificates/pilots/pilot-and-flight-crew-exams/pilot-exams/commercial-pilot-licence-aeroplane-exams-cada-clwa-cfpa-and-csya" },
+  },
+  prompca: {
+    answer:
+      "The Prometheus Certified Associate (PCA) exam covers how to collect, query and act on monitoring data. The Linux Foundation gives you 90 minutes for 60 multiple-choice questions. The passing score is 75%.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice" },
+      { label: "Time limit", value: "90 minutes" },
+      { label: "Passing score", value: "75%" },
+      { label: "Delivery", value: "Online with remote proctoring" },
+    ],
+    basedOn: "the CNCF PCA curriculum and The Linux Foundation's multiple-choice exam instructions and FAQ, checked January 2027",
+    source: { name: "The Linux Foundation, Prometheus Certified Associate", url: "https://training.linuxfoundation.org/certification/prometheus-certified-associate/" },
+  },
   ai103: {
     answer:
       "AI-103 is the exam for Microsoft Certified Azure AI Apps and Agents Developer Associate. It tests how you build and manage AI applications on Azure using Python and Microsoft Foundry.",

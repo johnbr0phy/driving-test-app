@@ -1,10 +1,10 @@
 import { getExamQuestions } from "@/lib/examData";
 import { getQuestionsData } from "@/lib/testGenerator";
-import { getBank, getQuestionIndex } from "@/lib/v2/bank";
+import { getBank, getQuestionIndex, getStimulus } from "@/lib/v2/bank";
 import { DMV_EXAM_ID, classExamInfo } from "@/lib/classes";
 import { DMV_LANGUAGES, type Language } from "@/i18n";
 import type { Question } from "@/types";
-import type { QuestionV2 } from "@/lib/v2/types";
+import type { QuestionV2, Stimulus } from "@/lib/v2/types";
 
 // Question text for the class page, from whichever bank a class's test uses:
 // the DMV bank, a v1 registry bank or a v2 bank. Server only. Request paths
@@ -113,4 +113,32 @@ export function classQuestionLookup(examId: string, language?: Language): (quest
   } catch {
     return () => undefined;
   }
+}
+
+export interface WholeQuestion {
+  question: QuestionV2;
+  stimulus: Stimulus | null;
+}
+
+/**
+ * One question whole, in the shape QuestionView draws, for the admin sheet's
+ * "See question". A DMV or v1 question becomes a single-answer item. Call
+ * loadClassBank() first. Undefined once the question is no longer in the bank.
+ */
+export function wholeQuestion(examId: string, questionId: string, language?: Language): WholeQuestion | undefined {
+  try {
+    if (classExamInfo(examId)?.kind === "v2") {
+      const question = getQuestionIndex(examId).get(questionId);
+      return question && { question, stimulus: getStimulus(examId, question) };
+    }
+  } catch {
+    return undefined;
+  }
+  const q = classQuestionLookup(examId, language)(questionId);
+  if (!q) return undefined;
+  const { question: stem, options, answer, category: domain, explanation } = q;
+  return {
+    question: { id: questionId, section: "", test: 0, module: 0, domain, difficulty: 1, format: "single", stem, options, correct: [options.indexOf(answer)], explanation },
+    stimulus: null,
+  };
 }

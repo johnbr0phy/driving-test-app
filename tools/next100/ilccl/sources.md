@@ -170,3 +170,7 @@ https://isp.illinois.gov/StaticFiles/docs/Directors/LegislationNPublicNotice/202
 
 - Illinois State Police, 2025 Legislative Update, read 2026-12-21. https://isp.illinois.gov/StaticFiles/docs/Directors/LegislationNPublicNotice/2025%20Legislative%20Update.pdf
   ILCCL-SAF-019
+
+## Official recheck for 2027
+
+- 2027-01-01: Firearm Concealed Carry Act (430 ILCS 66) read on ilga.gov with the Section 65 text amended in August 2026, plus the Illinois State Police FAQ. Hours, rounds, 70% mark and prohibited places match. No change.

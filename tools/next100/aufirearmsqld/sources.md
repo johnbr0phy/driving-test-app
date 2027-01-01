@@ -86,3 +86,7 @@ assessment, practice quiz or any prep site.
   security guard and dealer licences, categories C, D, H and M handling (separate course units),
   the Australian citizenship condition added to s 10, and anything about the course or test itself.
 - Facts that differ between states: every legal rule is stated for Queensland only.
+
+## Official recheck for 2027
+
+- Queensland Legislation, Fighting Antisemitism and Keeping Guns out of the Hands of Terrorists and Criminals Amendment Act 2026 (No. 4) Part 8, https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004 , and Weapons Regulation 2016 current version, fetched 2027-01-01: timber containers are removed from ss 92 and 94 on a day to be proclaimed; timber still allowed in the version in force today. Bank items STO-002, STO-003 and STO-012 and the landing storage FAQ go stale on commencement.

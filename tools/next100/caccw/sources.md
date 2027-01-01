@@ -144,3 +144,7 @@ https://oag.ca.gov/system/files/media/2025-dle-06.pdf
 
 - California DOJ, Bulletin 2025-DLE-06, attached opinion in Wolford v. Lopez, read 2026-12-21. https://oag.ca.gov/system/files/media/2025-dle-06.pdf
   CACCW-PLC-011
+
+## Official recheck for 2027
+
+- 2027-01-01: Penal Code 26165, 26202, 26210, 26220 and 26230 and the chaptered text of AB 1948 read on leginfo.legislature.ca.gov. License term is now up to three years; CACCW-LIC-017 still says two.

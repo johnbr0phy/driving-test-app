@@ -34,3 +34,7 @@ Certificate on premises: FSANZ only says the FSS should show it on request; keep
 Not modelled / unconfirmed:
 75°C core cooking is state and FSANZ guidance, not a Code requirement (items say "generally" / "usual guide").
 No question names a training provider. All 200 items are original.
+
+## Official recheck for 2027
+
+- 

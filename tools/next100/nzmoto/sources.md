@@ -125,3 +125,7 @@ confirmed anywhere were rewritten or replaced (same ids, same counts).
   learner limit (not found in any source read), licence expiry, fees, fines, the BHST content,
   helmet standard numbers, tread depth, daytime headlight law (asked only as advice), lane splitting
   legality beyond "not banned, but risky", and the motorway rules for learners.
+
+## Official recheck for 2027
+
+- NZTA Waka Kotahi, motorcycle learner licence page, theory test page, LAMS page, motorcycle road code and alcohol limits page, https://www.nzta.govt.nz/driver-licences/other-licence-classes-and-endorsements/motorcycles/learner-licence , read 2027-01-01: 35 questions, at least 32 right, age 16, BHST first, no riding 10pm to 5am, no passengers, no towing, rear L plate, LAMS bikes (250cc and under, or 251 to 660cc and less than 150 kW per tonne). Bank wording 'under 660 cc' needs to become '660 cc or less'.

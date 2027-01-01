@@ -9661,5 +9661,376 @@
       "data/v2/apitalian/questions.json": "97a24bd6f1a477668a703b464f9a7b5785990e0b34715c993028fe23e29bcfa1",
       "app/ap-italian-practice-test/page.tsx": "11da96cd67e824dfc2611cdc2d2140876144e68c13276a2a5a29cd0a420cbb2f"
     }
+  },
+  {
+    "exam": "nswsel",
+    "lang": "en",
+    "path": "/nsw-selective-test-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-a-selective-high-school/get-ready-for-the-selective-high-school-placement-test",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/v2/nswsel/questions.json": "286208d64248857a343809a3b006bf12072a9367583eb728a1098d982502c23a",
+      "app/nsw-selective-test-practice-test/page.tsx": "e48bf36687834a077dfe90be595886fd4f2b145c889ca0bfd84b5d126cb14ecb"
+    }
+  },
+  {
+    "exam": "nzfirearms",
+    "lang": "en",
+    "path": "/nz-firearms-licence-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nz-firearms-questions.json": "ae54bf054dd94205a686ddddb8931102666504f9415535e45c0621ced9a6c93c",
+      "app/nz-firearms-licence-practice-test/page.tsx": "dcc7f1abca9b419af2e2991714917e8cfae0fd4970fcdf92e8d03f9c569fb6be"
+    }
+  },
+  {
+    "exam": "aufatas",
+    "lang": "en",
+    "path": "/tasmania-firearms-safety-test-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1996-023",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/tas-firearms-questions.json": "1998a4a899da1d9be8ccfebecf0d0740a52aa4cf362e03c4611509234fef4089",
+      "app/tasmania-firearms-safety-test-practice-test/page.tsx": "24ec76d1338a02acc6404f3b4fb5db5dc5eecd7f760aa06067cbabf61190e15e"
+    }
+  },
+  {
+    "exam": "aufirearmsnsw",
+    "lang": "en",
+    "path": "/nsw-firearms-safety-test-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1996-046",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nsw-firearms-questions.json": "c07d4b0e0bd0f00a198471ba550d3f3d6df1c4fa310aa002f239772ad3ac7591",
+      "app/nsw-firearms-safety-test-practice-test/page.tsx": "9add40dbd0ae8201bcd192688d8405c147cdfac19982531662b9448d774a4cc5"
+    }
+  },
+  {
+    "exam": "aufirearmsvic",
+    "lang": "en",
+    "path": "/victoria-firearms-safety-test-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.police.vic.gov.au/firearm-licence-eligibility-requirements",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/vic-firearms-questions.json": "eaa34c70d8a7e2f87b9e211822603d861f4576f105d44b9bf74123834c5428d2",
+      "app/victoria-firearms-safety-test-practice-test/page.tsx": "902dd0e6cd436347396dc0bf30ad66aaf673c7c3398892a92553dd2784aaf608"
+    }
+  },
+  {
+    "exam": "aufirearmswa",
+    "lang": "en",
+    "path": "/wa-firearm-safety-course-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.wa.gov.au/system/files/2026-01/crtafe-theory-training-q-a-v2.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/wa-firearms-questions.json": "16046fbe11566656f60164057d7d5f6b095b844325bcb9bc17fdb472e56d0227",
+      "app/wa-firearm-safety-course-practice-test/page.tsx": "b64253c0a8d79af646898803ace3d9809a90b16d905f5b2c24b718f969db2460"
+    }
+  },
+  {
+    "exam": "auvic",
+    "lang": "en",
+    "path": "/vic-learner-permit-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.youthcentral.vic.gov.au/driving-and-public-transport/getting-your-ls",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/vic-learner-permit-questions.json": "b7ff64abfada4ee6c6bf61f4380a15cd45bbb9ee2d5a6b9f7b877282826c32f4",
+      "app/vic-learner-permit-practice-test/page.tsx": "3eb15ba9dd9e0cdbe6b93d961c306bbfec396a4dac4b5c99ddd8c52bd03ac311"
+    }
+  },
+  {
+    "exam": "vicboat",
+    "lang": "en",
+    "path": "/victoria-marine-licence-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.vicroads.vic.gov.au/licences/boat-motorbike-other-licences/marine-boat-licence",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/vicboat-questions.json": "9695cd0bf222cfc96dba5364f69523e4765a4e04587e724187fd4e129d69c80a",
+      "app/victoria-marine-licence-practice-test/page.tsx": "df588a4eec57e56a02a28225b97c38220da3aabab993876906d50e98a77bc4b1"
+    }
+  },
+  {
+    "exam": "amccat",
+    "lang": "en",
+    "path": "/amc-mcq-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/amc-mcq-questions.json": "208b6c1756d36a12bc1ae5cb389e831b82cd1b75490f351ea94dc9380026d2bc",
+      "app/amc-mcq-practice-test/page.tsx": "966b1b7d6dedb8fd57a60780ef646963c48a9f8bbecc8a0dd13aebb3f32f992b"
+    }
+  },
+  {
+    "exam": "auasbestos",
+    "lang": "en",
+    "path": "/asbestos-awareness-course-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/asbestos-awareness-questions.json": "d1e166ec9e4c45fc68cc0459768ecc281d147e7804e30cddf4407292627f69d3",
+      "app/asbestos-awareness-course-practice-test/page.tsx": "89556ad93e9cb29905fc3680b3271f425dbf3b9a92f6bced272b4788c9f766ec"
+    }
+  },
+  {
+    "exam": "atvsafety",
+    "lang": "en",
+    "path": "/atv-snowmobile-safety-course-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/atv-snowmobile-safety-questions.json": "e2e92f66dd9e61f05f728da8461844c09599b8137d82c4d700239541eff4b26c",
+      "app/atv-snowmobile-safety-course-practice-test/page.tsx": "3e6e2422ff3848645101208489084cc9a989b5329ef452d7501cad2ad921ccff"
+    }
+  },
+  {
+    "exam": "boating",
+    "lang": "en",
+    "path": "/boating-license-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "2022-06-01",
+    "source": "https://www.nasbla.org/education/national-ed-standards",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/boating-questions.json": "71fd25bdd7080d7bc1e4511e2fab73f0877aed337ec993181cd285e26da39f9f",
+      "app/boating-license-practice-test/page.tsx": "1f1074ef9330ff0be40ce4445e9895952bcf45a26fed15a459e993faf9dcd573"
+    }
+  },
+  {
+    "exam": "bowhunter",
+    "lang": "en",
+    "path": "/bowhunter-education-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://nbef.org/wp-content/uploads/2023/06/IHEAUSA_HunterEduStd_Bow_Digital23.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/bowhunter-questions.json": "ce961f39d8b17d74d6c5e41585c941c895bb2ac2e15a7908c177b108d12cf5e4",
+      "app/bowhunter-education-practice-test/page.tsx": "4958822526a089b9ae3adf2c2443fe6d504d24e895fde2cb45f315725812b353"
+    }
+  },
+  {
+    "exam": "hunter",
+    "lang": "en",
+    "path": "/hunter-safety-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://ris.dls.virginia.gov/uploads/4VAC15/dibr/International%20Hunter%20Education%20Association-USA%20Education%20Standards,%20Recommendations%20Submitted%20by%20the%20Standards%20and%20Evaluation%20Committee,%20December%2013,%202024,%20-20250911165834.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hunter-questions.json": "ea5e53fa5faf9eb6ce55b429c1170b59650688a88fe8d13ff3d647ece2945bee",
+      "app/hunter-safety-practice-test/page.tsx": "12bd89c33a8e5c3bd41f71055bfa19edf9b1094692ebaa8fb7a0cf3ec1214213"
+    }
+  },
+  {
+    "exam": "trapper",
+    "lang": "en",
+    "path": "/trapper-education-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.fishwildlife.org/download_file/view/4323/1213",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/trapper-questions.json": "d934d037ca09a177bbb38a9eae40f3233a1c5c7eabe8e2d02bcc7175487dce77",
+      "app/trapper-education-practice-test/page.tsx": "19a43e2259792882a057d051fcf397e309a78dbccc95c8544783f54e674b8886"
+    }
+  },
+  {
+    "exam": "cdlx",
+    "lang": "en",
+    "path": "/cdl-endorsement-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.ecfr.gov/current/title-49/section-383.135",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/cdl-endorsement-questions.json": "18fe53e3c51c26e6d9e3e69eccb3c34f1a301e955644d00ad0ae7734a60a3947",
+      "data/cdl-endorsement-questions_es.json": "c4e30e77e9ae7abc97dda2c5017e2ea73ec7dba2e1c4ac16954998073766b743",
+      "app/cdl-endorsement-practice-test/page.tsx": "97d1bcc27d3119435073befbebb6b7fed5a40ca2b5da11a61875284ba3639662"
+    }
+  },
+  {
+    "exam": "schoolbus",
+    "lang": "en",
+    "path": "/cdl-school-bus-endorsement-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://dmv.ny.gov/brochure/cdl10sec10.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/schoolbus-questions.json": "2ae41baeba42c4133b710720edcd1afe3573217018a27c8becd9fb54f66a9088",
+      "app/cdl-school-bus-endorsement-practice-test/page.tsx": "cea99f8e82442a6864d66840f775f25ce46cd65c969f2cabf9965860df684293"
+    }
+  },
+  {
+    "exam": "cacore",
+    "lang": "en",
+    "path": "/bc-core-hunter-exam-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.bcwf.bc.ca/core/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/bc-core-questions.json": "b648f9792b28021bf7c7d086fe4ed218bfb871ea6d7b0f1245e2f66fccabf22d",
+      "app/bc-core-hunter-exam-practice-test/page.tsx": "81ad7d0ff2dccf2f2d1d3c83ed678578f0765266ded15671ed235b71a954df47"
+    }
+  },
+  {
+    "exam": "ilccl",
+    "lang": "en",
+    "path": "/illinois-concealed-carry-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=3497&ChapterID=39",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/illinois-ccl-questions.json": "b99bc5740543ecbe430fe82d03629ed960cdaecfda281c5f34484678ef6318f7",
+      "app/illinois-concealed-carry-practice-test/page.tsx": "7c0f1705dde941bad77b47769b512b45e844eeaab6a7128ce382804120308526"
+    }
+  },
+  {
+    "exam": "maltc",
+    "lang": "en",
+    "path": "/massachusetts-ltc-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "2026-04-02",
+    "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131P",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/massachusetts-ltc-questions.json": "c2cce3b1911fb872eaa79831832057fee56b6f583b45e24edde6dc7a5590e92e",
+      "app/massachusetts-ltc-practice-test/page.tsx": "30c80e212ac599141a2d616b364ac8aabcc006427dd71d1313ff48e8f5388ecb"
+    }
+  },
+  {
+    "exam": "njcarry",
+    "lang": "en",
+    "path": "/new-jersey-permit-to-carry-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://njsp.njoag.gov/concealed-carry-facts-faqs/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/new-jersey-carry-permit-questions.json": "11b47d932103c11aef453ba9e24a50646d892d0d555628c51398662b492a2f20",
+      "app/new-jersey-permit-to-carry-practice-test/page.tsx": "9be9b58bc8777fbde4743cb8ab3cc5f960ddf8d58b616c29c76ffa776279fb0c"
+    }
+  },
+  {
+    "exam": "nyccw",
+    "lang": "en",
+    "path": "/new-york-concealed-carry-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "2022-08-23",
+    "source": "https://gunsafety.ny.gov/firearm-safety-training-standards",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/new-york-concealed-carry-questions.json": "60781653fc611381b0e63b11c70ca6bb8debcef6b5bd3080dfc781659c9bd172",
+      "app/new-york-concealed-carry-practice-test/page.tsx": "428fa75151392e81dd0892e6cb536a90e968db34662f4408283511d9eeae42ac"
+    }
+  },
+  {
+    "exam": "dmv-me",
+    "lang": "en",
+    "path": "/maine-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/drivers-license-exam",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-ga",
+    "lang": "en",
+    "path": "/georgia-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://dds.georgia.gov/testing-and-training/test-and-exams-information",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-oh",
+    "lang": "en",
+    "path": "/ohio-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.bmv.ohio.gov/dl-gdl.aspx",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-ok",
+    "lang": "en",
+    "path": "/oklahoma-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://oklahoma.gov/service/popular-services/written-test.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-or",
+    "lang": "en",
+    "path": "/oregon-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.oregon.gov/odot/Forms/DMV/37.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
+  },
+  {
+    "exam": "dmv-vt",
+    "lang": "en",
+    "path": "/vermont-dmv-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://dmv.vermont.gov/sites/dmv/files/documents/VN-007-Drivers_Manual.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/questions.json": "229ee5388925a573589c5a7355d5cf23e4cd519ff5d8d94375a29deb3f2ef4d8",
+      "data/stateLandingData.ts": "2fc0105675eb82c9a26584e1fa77aea5e9ecdb7d9c0eb254db2b50fc68f602c0",
+      "data/states.ts": "369da22d52d33a688e9acd7a033d1efea1019bce283c7198aa95203b97c66a55"
+    }
   }
 ]

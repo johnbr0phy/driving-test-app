@@ -58,3 +58,7 @@ boating bank (`data/boating-questions.json`). Checked 2026-10-30.
 - Exact current test length (50) is from providers and a 2011 trade report, not a TC page.
 - Pleasure craft licence validity is left out: TC proposed cutting it from 10 to 5 years with fees, and a secondary source says that took effect 2026-01-06; not confirmed on a TC page. The 7.5 cm character height IS confirmed (TC "After you apply", modified 2026-01-06).
 - Swimming buoy light colour (yellow) and port bifurcation / daybeacon shapes from TP 968 memory.
+
+## Official recheck for 2027
+
+- 2027-01-01: Competency of Operators of Pleasure Craft Regulations, Small Vessel Regulations (amended 2025-12-31) and the Transport Canada PCOC page and FAQ read. 75%, card for life, youth limits and equipment match; the regulation says 36 questions where we say 50.

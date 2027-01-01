@@ -20,3 +20,7 @@ safe operation. The 80% pass line is a practice target, not the official marking
 
 Unconfirmed, kept general on purpose: exact fees, forms and approach distances near power
 lines (all "vary by state"); the official instrument's own marking rules.
+
+## Official recheck for 2027
+
+- 

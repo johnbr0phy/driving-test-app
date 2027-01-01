@@ -86,3 +86,7 @@ used or reworded, and no training provider is named in a question. Checked 2026-
 - Fees, fines and course prices.
 - Facts already asked in the `hunter` bank are asked from a different angle or left out (let-off,
   three points of contact, quartering-away aim, 30-minute wait, 40 F spoilage).
+
+## Official recheck for 2027
+
+- 2027-01-01: IHEA-USA bowhunter education standards (Digital 2023 file, linked from nbef.org) read. Draw-length formula, 50 lb mechanical head figure and topics match. No newer bowhunter edition linked. https://nbef.org/wp-content/uploads/2023/06/IHEAUSA_HunterEduStd_Bow_Digital23.pdf

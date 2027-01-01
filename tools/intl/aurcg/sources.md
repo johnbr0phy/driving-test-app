@@ -55,3 +55,7 @@ pop-up messages, advertising detail.
 - No national pass mark exists (competency based); 80% is our readiness line.
 - training.gov.au's HTML page could not be fetched (JavaScript app); currency is inferred from
   the release files (R1 present, R2 absent) and provider listings.
+
+## Official recheck for 2027
+
+- 

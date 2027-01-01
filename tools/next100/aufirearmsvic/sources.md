@@ -129,3 +129,7 @@ seen or used.
   leaving an unfamiliar firearm alone, drinking only once firearms are put away, legal medicines
   slowing reactions, bullets through walls, the bolt out for travel, lever cocking, minimum
   danger ranges, the alternative storage test).
+
+## Official recheck for 2027
+
+- Victoria Police eligibility page, https://www.police.vic.gov.au/firearm-licence-eligibility-requirements , and Firearms Act 1996 version list, https://www.legislation.vic.gov.au/in-force/acts/firearms-act-1996 , fetched 2027-01-01: short multiple-choice test in person; Act version 107 (19 August 2026) still in force. Unchanged.

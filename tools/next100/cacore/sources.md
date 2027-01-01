@@ -54,3 +54,7 @@ official sample or practice question, or commercial prep material was read or us
 - The CORE Manual is not public.
 - BCWF's ethics, conservation, animal identification and bird identification topics are therefore not modelled:
   no official page on them could be read, and none of those facts are asked from memory.
+
+## Official recheck for 2027
+
+- 2027-01-01: BCWF CORE page read: 90 questions, 68 to pass, 23 of 30 practical. Wildlife Act (current to 2026-12-15) read: age 10, close personal supervision under 18. No change. Hunting Regulation and federal rules not reachable. https://www.bcwf.bc.ca/core/

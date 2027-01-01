@@ -82,3 +82,7 @@ All checked 5 November 2026.
   Act 2026", https://www.franksogilvie.co.nz/news/explainer-arms-act-2026 , checked 2026-11-05).
   The 2026 Act's label for the class ("restricted firearm") could not be confirmed against the
   enacted text, so the LAW item now asks for the endorsement, not the class name.
+
+## Official recheck for 2027
+
+- Firearms Safety and Education New Zealand, firearms safety course options, firearms safety code, licence holder changes, airgun, supervision, endorsement and storage pages, https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options , fetched 2027-01-01: 30 questions, 30 minutes, three languages, no pass mark published; code update for the Arms Act 2026 announced but not yet out. Unchanged.

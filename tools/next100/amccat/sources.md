@@ -287,3 +287,7 @@ https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Cli
 
 - Healthdirect Australia, Cervical screening test, read 2026-12-21. https://www.healthdirect.gov.au/cervical-screening-test
   AMCCAT-POP-010
+
+## Official recheck for 2027
+
+- Australian Medical Council, MCQ examination page, https://www.amc.org.au/pathways/standard-pathway/amc-assessments/mcq-examination/ , MCQ Examination Specifications V8 (9 September 2025) and the pass standard update, fetched 2027-01-01: 150 questions, 3.5 hours, five options, 30/20/12.5/12.5/12.5/12.5, pass 250 of 500. Unchanged.

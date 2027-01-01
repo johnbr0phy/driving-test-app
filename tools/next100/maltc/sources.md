@@ -177,3 +177,7 @@ https://malegislature.gov/Bills/193/H4885/House/Bill/Text
 
 - Massachusetts General Court, H.4885, enacted as Chapter 135 of the Acts of 2024, read 2026-12-21. https://malegislature.gov/Bills/193/H4885/House/Bill/Text
   MALTC-SUI-012, MALTC-CAR-003, MALTC-LIC-028
+
+## Official recheck for 2027
+
+- 2027-01-01: c.140 s.131P, State Police notice of 2026-02-24 and draft 515 CMR 3.03 read. 25 questions, 70 to pass (draft rule), requirements effective 2026-04-02, live-fire rules not final. No change.

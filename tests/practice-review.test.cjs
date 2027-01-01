@@ -2,7 +2,7 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { renderToStaticMarkup } = require("react-dom/server");
-const { practiceReviews } = require("../lib/practiceReviewBuild");
+const { allTestsReviewed, practiceReviews, reviewAudit } = require("../lib/practiceReviewBuild");
 const reviews = require("../lib/practiceReviews.json");
 const { EXAMS_V2 } = require("../lib/v2/registry");
 const { stateLandingPath } = require("../lib/stateLandings");
@@ -58,4 +58,23 @@ test("translated and state reviews do not inherit the English or family label", 
   assert.match(show("sat", "es"), /Actualizado para 2027/);
   assert.equal(show("insurance", "fr"), "");
   assert.match(show("insurance-fl", "fr"), /Vérifié pour 2027/);
+});
+
+test("the homepage line waits until every exam is settled", () => {
+  const ok = { exam: "a", review: "verified unchanged" };
+  const blocked = { exam: "b", review: "source blocked" };
+  const changed = { exam: "c", review: "confirmed changed" };
+  assert.equal(allTestsReviewed([], []), false);
+  assert.equal(allTestsReviewed([ok, blocked], []), true);
+  assert.equal(allTestsReviewed([ok, changed], []), false, "a change still to fix");
+  assert.equal(allTestsReviewed([ok, changed], [{ exam: "c" }]), true, "a change fixed and recorded");
+  assert.equal(allTestsReviewed([ok, { exam: "d", review: "" }], []), false, "an exam nobody has read");
+});
+
+test("the audit sheet is read whole, one row per exam", () => {
+  const rows = reviewAudit();
+  const python = JSON.parse(execFileSync("python3", ["-c", `import csv,json
+print(json.dumps(list(csv.DictReader(open('audits/exam-changes/2027-review.csv')))))`], { maxBuffer: 1 << 26 }));
+  assert.deepEqual(rows, python);
+  assert.equal(new Set(rows.map((row) => row.exam)).size, rows.length);
 });

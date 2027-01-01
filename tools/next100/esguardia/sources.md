@@ -105,3 +105,7 @@ whole test and nothing more.
 ## What is not modelled
 Ortografía, gramática and inglés (temas 24 and 25), the psicotécnica, the physical tests, the
 interview, the medical, the merit (concurso) phase and the A - E/3 penalty.
+
+## Official recheck for 2027
+
+- Dirección General de la Guardia Civil, Resolución 160/38243/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9982), syllabus Resolución of 3 October 2022 and update of 29 May 2023 (web.guardiacivil.es), fetched 2027-01-01: 140 minutes, 100 questions, 4 options, minimum 50; English 20, minimum 8; 3,240 places. No 2027 call in the BOE to 1 January 2027. Main syllabus laws checked for amendments through the BOE consolidated-law API: only RD 1099/2026 (arts. 28.10, 30, 146 and 156 of the Reglamento de Armas) is new and no item uses it. Unchanged.

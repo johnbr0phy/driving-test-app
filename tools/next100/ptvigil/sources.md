@@ -131,3 +131,7 @@ Checked 2026-11-06 unless noted.
   and key as ESVIG-INS-003; now «escuto»), PTVIG-EME-004 (same fact as ESVIG-INS-013; now wind at
   the back with an extinguisher). Re-checked against ptimt, ptcam, pttvde and ptmoto: no stem
   above 0.65 similarity with the same fact.
+
+## Official recheck for 2027
+
+- PSP, Despacho n.º 8270/2019 (https://diariodarepublica.pt/dr/detalhe/despacho/8270-2019-124780748), fetched 2027-01-01: 20 questions, 40 minutes, pass with 10, result valid 6 months. Diário da República amendment pages: no change to the Despacho, and Lei 46/2019 is still the last amendment of Lei 34/2013. 2026 amendments to the Código Penal and CPP checked article by article on pgdlisboa.pt: none used in the bank. Unchanged.

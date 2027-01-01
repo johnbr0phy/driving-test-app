@@ -97,3 +97,7 @@ results were not opened). Signs are described in words. Checked 2026-11-01 unles
 Fines, point totals and withdrawal periods (they changed in 2025); the exact built-up 50 km/h
 exceptions beyond the one stated; minimum distances for warning triangles and parking from
 junctions (not confirmed); KTEO intervals; driving school hour counts; fees; the practical test.
+
+## Official recheck for 2027
+
+- Ministerial decision Δ30/Α3/71830/2024 (Government Gazette Β' 1737, 19 March 2024, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2024/20240201737.pdf), article 22, as amended by Δ30/Α3/12668/2025 (Β' 554, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250200554.pdf) and 168561/2025 (Β' 5973, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250205973.pdf), read 2027-01-01: Questionnaire 1 has 30 questions, 35 minutes, at most one wrong answer; languages Greek, English, Albanian, Russian. The 2025 amendments left those figures alone. The Ministry's own page (https://www.yme.gov.gr/metafores/adeies-odigisis/theoritiki-exetasi-ypopsifion-odigon-meso-i-y-mstheyo) gives no figures.

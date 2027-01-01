@@ -90,3 +90,7 @@ states only what the notices above say; passPct 70 (14 of 20) is Tigertest's rea
 Review 2026-11-07: taxheaven shows ν. 2518/1997 «κωδικοποιημένος με τον 5187/2025», full text
 behind a subscription; ΥΑ 31586/2025 (ΦΕΚ Β' 6794/17-12-2025) amends only the accepted training
 titles of the 2010 work-permit decision 4892/1/76-γ'/2010, nothing used in the bank.
+
+## Official recheck for 2027
+
+- ΕΟΠΠΕΠ exam rules, decision ΔΠ/11556/2022 (https://kemea.gr/wp-content/uploads/2023/02/FEK-B-4491-2022.pdf), with ΦΕΚ Β' 3151/2024 and Β' 3780/2026 (https://kemea.gr/wp-content/uploads/2026/07/%CE%A6%CE%95%CE%9A-%CE%92-3780_2026.pdf), fetched 2027-01-01: 20 equivalent questions, one hour, grades 1 to 20, pass from 10 as the average of theory and practical; practical in groups of two or three before two examiners, 10 to 20 minutes each. First 2027 period (https://www.eoppep.gr/, notice of 22 December 2026): applications 15 to 22 January 2027, exams 13-14 and/or 20-21 February 2027.

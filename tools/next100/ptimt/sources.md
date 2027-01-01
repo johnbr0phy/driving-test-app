@@ -128,3 +128,7 @@ and situations in words. The practical driving test is not modelled.
   15, 18, 19, 20, 22, 23, 24, 27(6), 30-33, 37-41, 43, 44, 48-50, 55, 60-65, 69, 72-74, 78-A, 81,
   82, 84, 85, 87-89, 103, 122, 130, 150. All keys matched. No later amendment to the Code was
   found in a 2026 search.
+
+## Official recheck for 2027
+
+- Diário da República, RHLC consolidated, chapter III, arts. 43, 46 and 47 (https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114321099-114321929), fetched 2027-01-01: category B 30 questions, 30 minutes, 27 correct, pass valid one year; last amended by Decreto-Lei 114/2026. Código da Estrada on pgdlisboa.pt: last amended by Lei 24/2025. No 2027 notice on the IMT news page. Unchanged.

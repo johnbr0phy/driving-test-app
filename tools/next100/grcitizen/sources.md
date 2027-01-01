@@ -69,3 +69,7 @@ Written from these, never from the Τράπεζα Θεμάτων:
 
 Left out on purpose: named officeholders, current affairs, population figures, fees, municipal
 term lengths, number of MEPs, anything about the exam itself.
+
+## Official recheck for 2027
+
+- Γενική Γραμματεία Ιθαγένειας, Οδηγός εξεταστικής διαδικασίας, edition of 13/7/2026 (https://exetaseis-ithageneia.ypes.gr/%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82%20%CE%B5%CE%BE%CE%B5%CF%84%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AE%CF%82%20%CE%B4%CE%B9%CE%B1%CE%B4%CE%B9%CE%BA%CE%B1%CF%83%CE%AF%CE%B1%CF%82%20%CF%85%CF%80%CE%BF%CF%88%CE%B7%CF%86%CE%AF%CF%89%CE%BD%20%CF%80%CE%BF%CF%85%20%CE%B5%CE%BE%CE%B5%CF%84%CE%AC%CE%B6%CE%BF%CE%BD%CF%84%CE%B1%CE%B9%20%CE%B3%CF%81%CE%B1%CF%80%CF%84%CE%AC.pdf), fetched 2027-01-01: 20 questions (4/4/6/6), 2 points each, Part A 150 minutes, pass 70/100 with 40/60 in Greek and 20/40 in the thematic units. Unchanged from the April 2026 edition.

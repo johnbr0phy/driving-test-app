@@ -144,3 +144,7 @@ tests (closed circuit and road) are not modelled. Fines, fees and penalty points
   reservada slip road item).
 - Format (40 questions, 40 minutes, 36 to pass; 10 in 10 for B/B1 holders, 9 to pass) also
   matches open-exam-prep.com and Portaria 536/2005 art. 2 (older text, same figures).
+
+## Official recheck for 2027
+
+- Diário da República, RHLC consolidated, arts. 43, 46 and 47 (https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-114321099-114321929), and the IMT motorcycle page (https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/cartas-de-conducao-de-motociclos/), fetched 2027-01-01: 40 questions (30 + 10), 40 minutes, 36 correct; 10 questions, 10 minutes, 9 correct for B or B1 holders; ages 16, 18 and 24 or 20. Unchanged.

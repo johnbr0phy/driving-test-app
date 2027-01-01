@@ -63,3 +63,7 @@ test, textbook or practice site; none were opened. Sources fetched 2026-11-19.
 - Not modelled: the listening prova and a free written reply.
 - The 80% pass line is the real one, applied here to the practice questions.
 - No question asks about the test itself, the permit procedure, fees or dates.
+
+## Official recheck for 2027
+
+- Ministero dell'Interno, D.M. 7 dicembre 2021 (https://www.gazzettaufficiale.it/eli/gu/2022/02/12/36/sg/pdf), fetched 2027-01-01: A2, summons within 60 days, computer or paper on request, at least 80%. Vademecum (https://gestionewww.regione.vda.it/allegato.aspx?pk=18457): three parts, 60 minutes, weights 30/35/35. Prefettura di Treviso 2027 calendar (17 December 2026) cites the same decree. Unchanged.

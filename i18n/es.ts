@@ -183,6 +183,10 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mxgtoMov: "Preferencia de paso",
+    mxgtoVia: "Circulación y estacionamiento",
+    mxgtoSen: "Señales de tránsito",
+    mxgtoSeg: "Seguridad y vehículo",
     gh500Ecosystem: "Security features and access",
     gh500Secrets: "Secret Protection",
     gh500Dependencies: "Supply chain security",

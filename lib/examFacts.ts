@@ -47,6 +47,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  mxgto: {
+    answer:
+      "The Guanajuato Class A car theory exam has 30 multiple-choice questions. The passing grade is 8.0 out of 10.",
+    rows: [
+      { label: "State", value: "Guanajuato, Mexico" },
+      { label: "Questions", value: "30" },
+      { label: "Passing grade", value: "8.0 out of 10" },
+    ],
+    basedOn: "Guanajuato examination guidelines, articles 13 to 16",
+    source: { name: "Secretaría de Seguridad y Paz de Guanajuato", url: "https://pev.guanajuato.gob.mx/Normativa" },
+  },
   gh500: {
     answer:
       "GH-500 is the GitHub Advanced Security certification exam. Microsoft allows 100 minutes and requires a scaled score of at least 700. Tigertest shows how many answers you got right out of 50.",

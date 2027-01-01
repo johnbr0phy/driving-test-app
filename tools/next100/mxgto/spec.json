@@ -1,0 +1,259 @@
+{
+  "id": "mxgto",
+  "stateCode": "MXGTO",
+  "idBase": 2866000,
+  "questionIdPrefix": "MXGTO-",
+  "bankFile": "data/mxgto-questions.json",
+  "sourcesDir": "tools/next100/mxgto",
+  "region": "MX",
+  "language": "es",
+  "locale": "es-MX",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": 80,
+  "nonDriving": false,
+  "slug": "/licencia-guanajuato",
+  "landingPath": "/mx/examen-licencia-guanajuato",
+  "categories": [
+    {
+      "segment": "MOV",
+      "label": "Preferencia de paso",
+      "perTest": 7,
+      "key": "mxgtoMov",
+      "pool": 28,
+      "english": "Right of way"
+    },
+    {
+      "segment": "VIA",
+      "label": "Circulación y estacionamiento",
+      "perTest": 7,
+      "key": "mxgtoVia",
+      "pool": 28,
+      "english": "Driving and parking"
+    },
+    {
+      "segment": "SEN",
+      "label": "Señales de tránsito",
+      "perTest": 9,
+      "key": "mxgtoSen",
+      "pool": 36,
+      "english": "Traffic signs and signals"
+    },
+    {
+      "segment": "SEG",
+      "label": "Seguridad y vehículo",
+      "perTest": 7,
+      "key": "mxgtoSeg",
+      "pool": 28,
+      "english": "Vehicle safety"
+    }
+  ],
+  "name": "Examen de manejo de Guanajuato para licencia tipo A",
+  "shortName": "Guanajuato tipo A",
+  "examLabel": "Licencia tipo A",
+  "fullName": "Examen teórico para la licencia de automovilista tipo A en Guanajuato",
+  "icon": "car",
+  "english": {
+    "name": "Guanajuato Driving Test (Mexico)",
+    "shortName": "Guanajuato driving test",
+    "fullName": "Guanajuato Class A private car theory test in Mexico"
+  },
+  "blueprintComment": "Lineamientos arts. 13–16. Four 30-item papers at 80%. Topic weights are editorial. Approved pilot of 120 unique items.",
+  "trainingSets": [
+    {
+      "name": "Preferencia de paso",
+      "categories": [
+        "mxgtoMov"
+      ]
+    },
+    {
+      "name": "Circulación y estacionamiento",
+      "categories": [
+        "mxgtoVia"
+      ]
+    },
+    {
+      "name": "Señales de tránsito",
+      "categories": [
+        "mxgtoSen"
+      ]
+    },
+    {
+      "name": "Seguridad y vehículo",
+      "categories": [
+        "mxgtoSeg"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "para guardar tu avance y repasar tus errores.",
+    "trainingHeading": "Práctica por tema",
+    "trainingSub": "Elige un tema y consulta la explicación de cada respuesta.",
+    "testsHeading": "Simulacros de 30 preguntas",
+    "heroSubs": [
+      "Practica a tu ritmo.",
+      "Repasa las señales.",
+      "Revisa tus errores.",
+      "Prueba otro simulacro.",
+      "Consulta tus resultados."
+    ],
+    "sourceLine": "Preguntas originales basadas en el manual de manejo defensivo y la normativa de Guanajuato.",
+    "weightLabel": "{n} de {total} preguntas por simulacro"
+  },
+  "mascot": "driving",
+  "theme": {
+    "hue": 97,
+    "saturation": 5,
+    "lightness": 8,
+    "comment": "Guanajuato driving test"
+  },
+  "catalog": {
+    "blurb": "Practise in Mexican Spanish for the Guanajuato Class A theory test with four 30-question papers on right of way, road signs, parking and vehicle safety.",
+    "org": "Guanajuato · Secretaría de Seguridad y Paz",
+    "group": "Mexico driving tests",
+    "aliases": "guanajuato mexico méxico licencia de conducir tipo a automovilista examen de manejo teórico gto guanajuato driving test",
+    "searchCases": [
+      [
+        "licencia guanajuato",
+        "MX"
+      ],
+      [
+        "guanajuato driving test",
+        "US"
+      ]
+    ]
+  },
+  "shareCard": {
+    "title": "Examen de manejo de Guanajuato para licencia tipo A",
+    "description": "Practica con cuatro simulacros de 30 preguntas y repasa las respuestas."
+  },
+  "facts": {
+    "answer": "The Guanajuato Class A car theory exam has 30 multiple-choice questions. The passing grade is 8.0 out of 10.",
+    "rows": [
+      {
+        "label": "State",
+        "value": "Guanajuato, Mexico"
+      },
+      {
+        "label": "Questions",
+        "value": "30"
+      },
+      {
+        "label": "Passing grade",
+        "value": "8.0 out of 10"
+      }
+    ],
+    "basedOn": "Guanajuato examination guidelines, articles 13 to 16",
+    "source": {
+      "name": "Secretaría de Seguridad y Paz de Guanajuato",
+      "url": "https://pev.guanajuato.gob.mx/Normativa"
+    }
+  },
+  "landing": {
+    "metaTitle": "Examen de manejo de Guanajuato tipo A | Práctica 2027",
+    "metaDescription": "Practica gratis para la licencia tipo A en Guanajuato. Estudia señales y reglas de tránsito con preguntas originales y respuestas explicadas.",
+    "keywords": "licencia tipo A Guanajuato, examen de manejo, simulador de examen teórico",
+    "breadcrumb": {
+      "home": "Inicio",
+      "allTests": "Todos los exámenes",
+      "current": "Guanajuato tipo A"
+    },
+    "h1": "Examen de manejo de Guanajuato para licencia tipo A",
+    "subtitle": "Practica con cuatro simulacros de 30 preguntas. Empieza gratis y revisa la explicación de cada respuesta.",
+    "facts": {
+      "h2": "¿Cómo es el examen teórico?",
+      "answer": "El examen teórico de automovilista en Guanajuato tiene 30 preguntas de opción múltiple. La calificación mínima aprobatoria es de 8.0.",
+      "tigertest": "En Tigertest necesitas 24 aciertos de 30 para aprobar cada simulacro.",
+      "rows": [
+        {
+          "label": "Estado",
+          "value": "Guanajuato"
+        },
+        {
+          "label": "Licencia",
+          "value": "Tipo A, automovilista"
+        },
+        {
+          "label": "Preguntas",
+          "value": "30 de opción múltiple"
+        },
+        {
+          "label": "Calificación mínima",
+          "value": "8.0"
+        }
+      ],
+      "footnote": "Las preguntas son originales de Tigertest. La distribución por tema es una propuesta de estudio independiente.",
+      "source": {
+        "name": "Secretaría de Seguridad y Paz de Guanajuato",
+        "url": "https://pev.guanajuato.gob.mx/Normativa"
+      }
+    },
+    "howItWorks": {
+      "h2": "Cómo practicar",
+      "cards": [
+        {
+          "h3": "Elige un tema",
+          "p": "Empieza con los cruces o las señales. Después de responder, revisa qué detalle determina la respuesta."
+        },
+        {
+          "h3": "Haz un simulacro",
+          "p": "Contesta las 30 preguntas y revisa tus errores al terminar. Con Premium puedes acceder a los cuatro simulacros."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Temas de los simulacros",
+      "p": "Cada simulacro combina situaciones de los cuatro temas.",
+      "items": [
+        "Preferencia de paso (7 preguntas)",
+        "Circulación y estacionamiento (7 preguntas)",
+        "Señales de tránsito (9 preguntas)",
+        "Seguridad y vehículo (7 preguntas)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Cómo prepararte",
+      "steps": [
+        {
+          "h3": "Identifica quién tiene preferencia",
+          "p": "En cada cruce ubica primero a los peatones, las señales y el sentido de circulación."
+        },
+        {
+          "h3": "Distingue las señales",
+          "p": "Compara la forma y el color de cada señal con la maniobra que exige."
+        },
+        {
+          "h3": "Analiza cada error",
+          "p": "Antes de repetir un ejercicio, explica qué cambiaría si hubiera una señal o si la calle fuera de doble sentido."
+        }
+      ]
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Cuántas preguntas tiene el examen?",
+        "a": "El examen teórico de automovilista en Guanajuato tiene 30 preguntas de opción múltiple. La calificación mínima aprobatoria es de 8.0."
+      },
+      {
+        "q": "¿Son preguntas oficiales?",
+        "a": "Son ejercicios originales de Tigertest basados en las normas y el manual de Guanajuato."
+      },
+      {
+        "q": "¿Sirve para cualquier estado de México?",
+        "a": "Esta práctica se enfoca en Guanajuato. Consulta los requisitos del estado donde tramitarás tu licencia."
+      },
+      {
+        "q": "¿Qué incluye la práctica?",
+        "a": "Hay 120 preguntas organizadas en cuatro temas y cuatro simulacros. Los ejercicios por tema usan el mismo banco."
+      },
+      {
+        "q": "¿También debo practicar al volante?",
+        "a": "Sí. El simulacro cubre la parte teórica. Consulta con la autoridad los requisitos de la evaluación práctica y las posibles exenciones."
+      }
+    ],
+    "finalCta": {
+      "h2": "Practica para tu licencia tipo A",
+      "p": "Empieza gratis con una pregunta y revisa la explicación."
+    }
+  }
+}

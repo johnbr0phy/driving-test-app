@@ -31,6 +31,14 @@ class MinimumTest(unittest.TestCase):
                 patch("sys.argv", ["verify.py", "changed", "--base", "HEAD"]):
             self.assertTrue(verify.main())
 
+    def test_guanajuato_pilot(self):
+        from minimum import require_size
+        pilot = Path("data/mxgto-questions.json")
+        require_size(pilot, 120)
+        for path, size in [(pilot, 119), (pilot, 121), (self.path, 120)]:
+            with self.assertRaises(ValueError):
+                require_size(path, size)
+
     def test_new_bank_boundary(self):
         for size in (199, 200, 201):
             with self.subTest(size=size):

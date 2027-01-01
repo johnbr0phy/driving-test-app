@@ -1,8 +1,9 @@
 Q = [
-    ("What equal month-end payments repay 68,000 over five years at 0.65% monthly interest?",
-     "USD 1,372.30", ["USD 1,363.43", "USD 1,353.89", "USD 1,363.69"],
-     "Sixty monthly payments must have a present value of 68,000. Divide 68,000 by [1 - (1.0065)^(-60)]/0.0065 to get 1,372.30.",
-     "F047 FM 3(b) terms, D (2.1), C pp.9-10,17"),
+    ("A 50,000 loan at 7% has ten year-end payments. Each of the last six payments is 50% larger than each of the first four. How much principal does payment five repay?",
+     "USD 5,652",
+     ["USD 3,768", "USD 5,282", "USD 2,830"],
+     "Let the first payments be X. The loan equals X[3.387211 + 1.5(4.766540)/1.07^4], or 8.841767 times X, so X = 5,654.98 and later payments are 8,482.47. After payment four the balance is 8,482.47 x 4.766540 = 40,432.03. Payment five carries 0.07 x 40,432.03 = 2,830.24 of interest and repays 8,482.47 - 2,830.24 = 5,652.",
+     "F047 FM 3(b) terms, D (2.1), C pp.9-10,17 and F058 changed payments, F059 interest part"),
     ("A 42,000 loan charges 7%. After two year-end payments of 6,500, what interest accrues in year 3?",
      "USD 2,424.16", ["USD 2,690.80", "USD 2,456.01", "USD 2,030.00"],
      "Accumulate the original loan two years and subtract both accumulated payments. The third year charges 7% on 42,000(1.07)^2 - 6,500(1.07) - 6,500, giving 2,424.16.",
@@ -25,11 +26,11 @@ Q = [
      "USD 3,912.12", ["USD 4,300.99", "USD 4,234.40", "USD 4,655.31"],
      "Find the original payoff as 3,600[1 - (1.07)^(-10)]/0.07. Divide this balance by [1 - (1.05)^(-8)]/0.05 to get 3,912.12. The lower rate applies only after refinancing.",
      "F066 FM 3(b) refinancing, N p.2 Refinanced loans, C pp.9-10,17"),
-    ("After seven year-end payments of 3,400, what year-8 payment clears a 20,000 loan at 6%?",
-     "USD 1,625.57",
-     ["USD 1,533.56", "USD 1,446.75", "USD 1,909.91"],
-     "After seven payments the balance is 20,000(1.06)^7 - 3,400[(1.06)^7 - 1]/0.06. Carry that balance forward one year at 6% to get the final payment of 1,625.57.",
-     "F049 FM 3(a,b) drop payment, C pp.11-12, N p.1, D (2.1)"),
+    ("A 40,000 loan charges 6% for five years, then 8%. Year-end payments are 6,000, with one smaller final payment a year after the last full one. What is the final payment?",
+     "USD 5,774",
+     ["USD 5,346", "USD 4,631", "USD 4,369"],
+     "After five payments the balance is 40,000(1.06)^5 - 6,000(5.637093) = 19,706.47. At 8% the balances after payments six, seven and eight are 15,282.99, 10,505.63 and 5,346.08. Another year of interest makes 5,346.08 x 1.08 = 5,774, which is below 6,000, so year 9 is the final payment.",
+     "F049 FM 3(a,b) drop payment, C pp.11-12, N p.1, D (2.1) and F055 balance roll-forward"),
     ("Principal in level annual loan payments rises from 1,120 in payment 3 to 1,690 in payment 10. What rate applies?",
      "6.053% per year", ["5.277% per year", "7.097% per year", "7.270% per year"],
      "Each principal portion grows by one annual interest factor. Seven intervals separate payments 3 and 10, so the rate is (1,690/1,120)^(1/7) - 1 = 6.053%.",
@@ -68,29 +69,30 @@ Q = [
      ["USD 27,942.91", "USD 31,612.51", "USD 28,392.05"],
      "The gross advance includes the payment made today and the present value of the other 13. This gives 3,100 + 3,100[1 - (1.065)^(-13)]/0.065 = 29,759.20.",
      "F052 FM 3(b) payments, N p.1, C p.11, D (2.1)"),
-    ("A 72,000 loan at 6% repays equal principal over 12 year-ends. What is the seventh total payment?",
-     "USD 8,160.00",
-     ["USD 7,800.00", "USD 10,320.00", "USD 8,587.95"],
-     "Each payment retires 72,000/12 = 6,000 of principal. Six prior payments leave 36,000 outstanding, so payment seven is 6,000 + 0.06(36,000) = 8,160.00.",
-     "F064 FM 3(a,b) principal, C pp.17-18, D (2.1) one-period balance"),
-    ("A borrower pays 7,500 toward a 52,000 payoff and refinances the remainder at 4.5%. What ten equal year-end payments result?",
-     "USD 5,623.86", ["USD 5,821.70", "USD 5,381.68", "USD 6,122.06"],
-     "The cash contribution immediately reduces the amount borrowed to 44,500. Divide that amount by [1 - (1.045)^(-10)]/0.045 to get 5,623.86. Spreading the contribution across ten payments misses the interest saved.",
-     "F068 FM 3(b) refinancing, N p.2, D (2.1) signed cash flows"),
+    ("A 6% loan is repaid by equal yearly amounts of principal plus interest on the balance. Payment three is 8,000 and payment eight is 6,500. What total interest is paid over the whole loan?",
+     "USD 23,400",
+     ["USD 19,800", "USD 16,500", "USD 43,200"],
+     "Payments fall by (8,000 - 6,500)/5 = 300 a year, which is 6% of the principal repaid, so principal is 300/0.06 = 5,000 a year. Payment three carries 3,000 of interest, so the balance before it is 3,000/0.06 = 50,000 and the loan was 60,000 over 12 years. Interest falls evenly from 3,600 to 300, totaling 12(3,600 + 300)/2 = 23,400.",
+     "F064 FM 3(a,b) principal, C pp.17-18, D (2.1) one-period balance and F030 decreasing payments"),
+    ("A 100,000 loan at 8% has ten level year-end payments. Just after payment four, the borrower pays 10,000 extra and refinances at 6% over the original remaining term. By how much does the annual payment fall?",
+     "USD 2,926",
+     ["USD 892", "USD 6,901", "USD 2,163"],
+     "The old payment is 100,000 divided by the ten-year factor 6.710081, or 14,902.95. Six payments remain, so the balance is 14,902.95 x 4.622880 = 68,894.55. After the extra payment, 58,894.55 is refinanced at 6%, giving 58,894.55/4.917324 = 11,976.95. The payment falls by 14,902.95 - 11,976.95 = 2,926.",
+     "F068 FM 3(b) refinancing, N p.2, D (2.1) signed cash flows and F054 balance, F066 new payment"),
     ("A 56,000 loan charges 9% nominal interest compounded monthly. What 16 equal quarter-end payments repay it?",
      "USD 4,212.12", ["USD 4,206.53", "USD 4,182.73", "USD 4,118.75"],
      "Three monthly periods give quarterly interest j = (1 + 0.09/12)^3 - 1. The payment is 56,000j/[1 - (1 + j)^(-16)] = 4,212.12.",
      "F053 FM 3(b) payment period, C pp.6-7,12-13"),
-    ("A loan at 7% has interest of 2,100 in payment five and 1,827 in payment six. What was the fifth annual payment?",
-     "USD 6,000.00",
-     ["USD 5,727.00", "USD 5,744.86", "USD 3,900.00"],
-     "The interest drop of 2,100 - 1,827 = 273 is 7% of the principal repaid in payment five. Add 273/0.07 to the fifth interest charge of 2,100 for a total of 6,000.00.",
-     "F065 FM 3(b) split, C pp.17-18, subtraction of interest amounts"),
-    ("A borrower skips a 2,400 year-end payment but resumes regular payments. At 6%, how much extra is owed four years later?",
-     "USD 3,029.94",
-     ["USD 2,858.44", "USD 3,051.00", "USD 2,976.00"],
-     "The later regular payments cancel when comparing the actual and scheduled balances. Only the skipped amount continues to make a difference. Four years later that difference is 2,400(1.06)^4 = 3,029.94.",
-     "F057 FM 3(b) balance, N p.1, D (2.1) signed difference"),
+    ("A 6% loan is repaid by ten year-end payments, each 3% larger than the previous one. Interest in payment two is 96 less than in payment one. What was the original loan?",
+     "USD 26,574",
+     ["USD 21,089", "USD 16,000", "USD 13,310"],
+     "Interest falls by 6% of the principal just repaid, so payment one repaid 96/0.06 = 1,600. If payment one is R, the loan is R[1 - (1.03/1.06)^10]/0.03 = 8.318804R. Then R - 0.06(8.318804R) = 1,600 gives R = 3,194.43. The loan is 8.318804 x 3,194.43 = 26,574.",
+     "F065 FM 3(b) split, C pp.17-18, subtraction of interest amounts and F035 geometric payments"),
+    ("A 40,000 loan at 6% has 12 level year-end payments. The borrower misses payments three and four. By how much must each of payments five through twelve rise to finish on schedule?",
+     "USD 1,583",
+     ["USD 1,193", "USD 1,445", "USD 1,678"],
+     "The scheduled payment is 40,000 divided by the 12-year factor 8.383844, or 4,771.08. At year 4 the missed payments are worth 4,771.08(1.06 + 1) = 9,828.42. Eight payments remain, with factor 6.209794, so each must rise by 9,828.42/6.209794 = 1,583. Simply dividing two payments by eight ignores interest.",
+     "F057 FM 3(b) balance, N p.1, D (2.1) signed difference and F047 level payments"),
     ("A 40,000 loan at 7% requires nine year-end payments of 5,500. What extra balloon is due with payment nine?",
      "USD 7,659.43",
      ["USD 3,047.90", "USD 12,298.53", "USD 13,159.43"],
@@ -105,4 +107,24 @@ Q = [
      "USD 14,568.20", ["USD 15,741.66", "USD 15,257.66", "USD 16,464.96"],
      "The original balance is B = 4,000[1 - (1.06)^(-8)]/0.06. Apply 5% after the switch to obtain B(1.05)^3 - 4,500[(1.05)^3 - 1]/0.05 = 14,568.20.",
      "F069 FM 3(b) refinancing, N p.2, C pp.11-12,17"),
+]
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+
+# Keys recomputed from the stem data: (computed, expected).
+CHECKS = [
+    (round(1.5 * 50000 / (sum(1.07**-k for k in range(1, 5)) + 1.5 * sum(1.07**-k for k in range(5, 11))) * 1.07**-6), 5652),  # LNS-001
+    (round((((40000 * 1.06**5 - 6000 * (1.06**5 - 1) / 0.06) * 1.08**3) - 6000 * (1.08**3 - 1) / 0.08) * 1.08), 5774),  # LNS-007
+    (round(sum(0.06 * (60000 - 5000 * (k - 1)) for k in range(1, 13))), 23400),  # LNS-017
+    (round(100000 * 0.08 / (1 - 1.08**-10) - (100000 * (1 - 1.08**-6) / (1 - 1.08**-10) - 10000) * 0.06 / (1 - 1.06**-6)), 2926),  # LNS-018
+    (round(1600 / (1 / sum(1.03**(k - 1) * 1.06**-k for k in range(1, 11)) - 0.06)), 26574),  # LNS-020
+    (round(40000 * 0.06 / (1 - 1.06**-12) * 2.06 * 0.06 / (1 - 1.06**-8)), 1583),  # LNS-021
 ]

@@ -1,0 +1,88 @@
+from math import cos, exp, pi, radians
+
+Q = [
+    # Form 1
+    ("A 20-tooth spur pinion of 80 mm pitch diameter drives a 70-tooth gear. The gear shaft delivers 9 kW at 300 rpm, and mesh losses are negligible. The pressure angle is 20°. The pinion sits midway between two bearings. What radial load does each pinion bearing carry?",
+     "1.09 kN",
+     ["1.02 kN", "2.18 kN", "3.81 kN"],
+     "The pinion turns at 300 × 70/20 = 1,050 rpm, or 110 rad/s, so it carries 81.9 N·m. At the 40 mm radius, tangential force is 2,046 N. The tooth force is 2,046/cos 20° = 2,177 N, shared equally as 1.09 kN per bearing. Halving only the tangential part gives 1.02 kN.",
+     "F109 MM90 text lines 38-40, Gear ratio from tooth count + ITOR text lines 39-39, rotary power + GEAR NASA RP-1152, normal tooth load components"),
+    ("A 60 mm pulley accelerates at 24 rad/s². Without slip, how fast does its 180 mm partner accelerate?", "8 rad/s²", ["72 rad/s²", "12 rad/s²", "216 rad/s²"], "The rims have matching tangential accelerations. The driven diameter triples, so its angular acceleration magnitude is 24 × 60/180 = 8 rad/s².", "F113 MM90 text lines 13-17, Belt kinematics"),
+    ("A four-pole motor needs 1,200 rpm synchronous speed. What drive frequency achieves this?", "40 Hz supply", ["20 Hz supply", "60 Hz supply", "80 Hz supply"], "Rearrange synchronous speed = 120 times frequency divided by pole count. The frequency must be 1,200 × 4/120 = 40 Hz.", "F117 MOTORS PDF p. 10, Rotating field speed"),
+    ("A conveyor motor delivers 12 kW at 800 rpm. At unchanged torque, what shaft power supports 500 rpm?", "7.50 kW", ["19.20 kW", "4.69 kW", "9.60 kW"], "At constant torque the speed ratio is also the power ratio. The shaft must deliver 12 × 500/800 = 7.50 kW.", "F121 MOTORS PDF p. 14 + ITOR text lines 39-39, Constant torque loads"),
+    ("At a radial rolling bearing's basic dynamic rating, which surface-fatigue survival target applies?",
+     "90% through one million revolutions",
+     ["10% through one million revolutions", "90% through ten million revolutions", "99% through ten million revolutions"],
+     "The basic rating corresponds to a million revolutions with 90% of a comparable bearing population surviving surface fatigue. The remaining 10% represents the failure fraction.",
+     "F125 BRG PDF p. 10, Basic radial rating"),
+    ("A sleeve's projected pressure rises 25%. What speed change holds its PV value constant?", "Reduce speed by 20%", ["Reduce speed by 25%", "Raise speed by 25%", "Raise speed by 20%"], "Projected pressure times sliding speed must stay fixed. The speed factor is 1/1.25 = 0.80, requiring a 20% reduction.", "F129 AUB PDF p. 6, Plain bearing operating measure"),
+    # Form 2
+    ("A clockwise gear drives another through one external idler. What changes versus direct external mesh?",
+     "Output turns clockwise at unchanged speed magnitude",
+     ["Output turns counterclockwise at unchanged speed magnitude", "Output turns clockwise at half the speed", "Output turns counterclockwise at twice the speed"],
+     "Two external meshes reverse rotation twice. The idler tooth count cancels, leaving the same output speed magnitude as a direct mesh.",
+     "F110 MM90 text lines 35-36, Gear train direction"),
+    ("A flat belt must deliver 15 kW from a 300 mm pulley turning at 1,200 rpm. Wrap is 165° and the friction coefficient is 0.30. Neglect belt inertia. What tight-side tension is needed if the belt is just about to slip?",
+     "1,376 N",
+     ["796 N", "580 N", "688 N"],
+     "Belt speed is 18.85 m/s, so the tension difference is 15,000/18.85 = 796 N. Wrap is 2.880 rad, and the tension ratio at slip is exp(0.30 × 2.880) = 2.373. The tight side is 796 × 2.373/1.373 = 1,376 N. The 796 N figure is only the difference, not the tension.",
+     "F114 MM55 text lines 24-29 + MM99 text lines 15-16, Torque transmitted by a belt + F116 MM55 text lines 22-26, Onset of slip"),
+    ("At 1,800 rpm synchronous speed, a loaded rotor slows from 1,764 to 1,710 rpm. How does slip speed change?", "It grows 2.5 times as large", ["It grows 1.5 times as large", "It falls to 40% of initial", "It falls to 97% of initial"], "Slip speed is the difference between synchronous and rotor speeds. It rises from 1,800 − 1,764 = 36 rpm to 1,800 − 1,710 = 90 rpm, a factor of 90/36 = 2.5.", "F118 MOTORS PDF p. 10 + MGUIDE PDF p. 42, Induction motor slip"),
+    ("A motor starts a compressor but stalls before reaching breakdown torque. Which rating checks the acceleration minimum?", "Pull-up torque", ["Locked-rotor torque", "Rated running torque", "Breakdown torque"], "Pull-up torque is the minimum available during acceleration toward the breakdown point. Adequate starting torque alone cannot rule out a shortfall later in the run-up.", "F122 MOTORS PDF p. 14, Motor torque curve"),
+    ("Ball bearing basic dynamic rating is 24 kN. At 8 kN equivalent load and 750 rpm, what's basic life?",
+     "600 operating hours",
+     ["200 operating hours", "1,800 operating hours", "450 operating hours"],
+     "The load ratio gives (24/8)³ = 27 million revolutions of basic life. At 750 × 60 = 45,000 revolutions per hour, this takes 600 hours.",
+     "F126 BRG PDF p. 10, Ball bearing load-life relation"),
+    ("A 4-in-diameter journal carries 1,200 lbf radially. With sliding friction coefficient 0.06 and negligible climb, what's resisting torque?", "144 lbf·in", ["288 lbf·in", "72 lbf·in", "36 lbf·in"], "The friction force is 0.06 × 1,200 = 72 lbf. Acting at a 2 in radius, this produces 144 lbf·in of resisting torque.", "F130 MM53 text lines 9-14, Plain bearing friction"),
+    # Form 3
+    ("A 7.5 hp motor at 1,750 rpm drives a hoist through two spur stages of 18:63 and 16:80 teeth. Each mesh is 96% efficient. The output shaft turns a drum of 12 in effective diameter. At full motor power, what steady load can the rope lift?",
+     "726 lbf",
+     ["788 lbf", "363 lbf", "855 lbf"],
+     "Motor torque is 63,025 × 7.5/1,750 = 270.1 lbf·in. The stage ratios multiply to 3.5 × 5 = 17.5, and two meshes pass 0.96 × 0.96 = 0.9216 of the power. Drum torque is 4,356 lbf·in, which at a 6 in radius lifts 726 lbf. Leaving out both losses would give 788 lbf.",
+     "F111 MM90 text lines 36-40, Compound gear train + F112 MM107 text lines 5-8 + ITOR text lines 39-39, Drive efficiency and rotary power"),
+    ("A redesign narrows the V-groove angle. Which tradeoff should the drive designer expect?", "Greater grip and greater release losses", ["Greater grip and lower release losses", "Less grip and greater release losses", "Less grip and lower release losses"], "Stronger wedging can improve frictional grip. It also takes more work for the belt to leave the groove, which can increase losses.", "F115 MM55 text lines 19-21, V-belt friction"),
+    ("A motor delivers 18 kW, losing 1.2 kW electrically and 0.8 kW mechanically. What's efficiency?", "90.0 percent", ["88.9 percent", "93.8 percent", "95.7 percent"], "Total input equals shaft output plus both losses, or 18 + 1.2 + 0.8 = 20 kW. Efficiency is 18/20 = 90%.", "F119 MGUIDE PDF p. 28, Motor loss balance"),
+    ("Line voltages average nominal but differ substantially. Why might a three-phase motor overheat?", "Unequal currents with rotor and stator heating", ["Balanced currents with stator heating alone", "Unequal currents with reduced rotor heating", "Balanced currents with rotor heating alone"], "A normal average can mask voltage imbalance. Unequal phase currents can cause additional losses and heating in both the stator and the rotor.", "F123 MOTORS PDF p. 38, Voltage imbalance"),
+    ("A roller bearing needs 32 million revolutions of basic life at 10 kN equivalent load. Minimum dynamic rating to 0.1 kN?",
+     "28.3 kN",
+     ["31.7 kN", "56.6 kN", "22.6 kN"],
+     "With life in millions of revolutions, multiply equivalent load by life raised to the 3/10 power. This gives 10 × 32^(3/10) ≈ 28.3 kN.",
+     "F127 BRG PDF p. 10, Roller bearing exponent"),
+    ("A 50 mm shaft transmits 600 N·m through a 12-mm-wide key. What minimum engagement limits shear to 80 MPa?",
+     "25 mm engagement",
+     ["12.5 mm engagement", "50 mm engagement", "40 mm engagement"],
+     "Use torque in N·mm and solve for length. The result is 2 × 600,000/(50 × 12 × 80) = 25 mm.",
+     "F131 SHAFT PDF p. 2, Key shear area"),
+    # Form 4
+    ("A steady reducer takes 85 lbf·ft at 900 rpm. At 92% efficiency and 300 rpm output, what torque reaches the load?", "234.6 lbf·ft", ["255.0 lbf·ft", "277.2 lbf·ft", "26.1 lbf·ft"], "The speed reduction multiplies ideal torque by 900/300 = 3. Allowing for loss gives 85 × 3 × 0.92 = 234.6 lbf·ft.", "F112 MM107 text lines 5-8 + ITOR text lines 39-39, Drive efficiency and rotary power"),
+    ("Driver and driven pulleys limit tight-side tension to 850 and 720 N respectively. Slack tension is 220 N. Maximum belt pull?",
+     "500 N effective pull",
+     ["630 N effective pull", "720 N effective pull", "565 N effective pull"],
+     "Both pulley contacts must hold, so 720 N controls the tight side. Subtract the fixed 220 N slack tension to get 500 N of usable pull.",
+     "F116 MM55 text lines 22-26, Onset of slip"),
+    ("Centrifugal fan speed rises 20% between similar operating points. Geometry and density stay constant. Torque increase?",
+     "44 percent",
+     ["20 percent", "72.8 percent", "40 percent"],
+     "At corresponding operating points torque scales with speed squared. The new torque is 1.20² = 1.44 times the old value, a 44% increase.",
+     "F120 MOTORS PDF p. 14, Variable torque loads"),
+    ("A motor draws 32 kW and 40 kVA while delivering 28 kW. What's its power factor?", "0.80", ["0.70", "0.875", "0.90"], "Power factor uses real electrical input over apparent power, giving 32/40 = 0.80. The 28 kW shaft output belongs in an efficiency calculation.", "F124 MOTORS PDF p. 39, Motor power factor"),
+    ("A ball bearing rated at 36 kN dynamic runs steadily at 1,200 rpm. For 60% of the time it carries 5 kN radial and 2.5 kN thrust, with X = 0.56 and Y = 1.6. Otherwise it carries 3 kN radial only. What basic rating life results?",
+     "3,249 hours",
+     ["4,402 hours", "2,061 hours", "7,552 hours"],
+     "The heavy phase has an equivalent load of 0.56 × 5 + 1.6 × 2.5 = 6.8 kN. Damage follows load cubed, so the weighted value is 0.6 × 6.8³ + 0.4 × 3³ = 199.5 kN³. Life is 36³/199.5 = 233.9 million revolutions, or 3,249 hours at 72,000 revolutions per hour. Averaging the loads directly gives 4,402 hours, which is too long.",
+     "F128 BRG PDF p. 12, Combined dynamic load, Eq. 6 + F126 BRG PDF p. 10, Ball bearing load-life relation + BRG PDF p. 17, Spectrum loading, Eqs. 8 to 10"),
+    ("A 10-mm-high key engages 40 mm axially, half its height in the hub. What bearing pressure results under 18 kN tangential load?", "90 MPa bearing", ["45 MPa bearing", "180 MPa bearing", "36 MPa bearing"], "The hub bears on 5 mm of height over 40 mm of length. That area of 200 mm² gives 18,000/200 = 90 MPa.", "F132 SHAFT PDF p. 2, Key projected area"),
+]
+
+
+CHECKS = [
+    # DRV-001
+    (round(9 / (300 * 70 / 20 * 2 * pi / 60) / 0.040 / cos(radians(20)) / 2, 2), 1.09),
+    # DRV-008
+    (round(15000 / (0.150 * 1200 * pi / 30) * exp(0.30 * radians(165)) / (exp(0.30 * radians(165)) - 1)), 1376),
+    # DRV-013
+    (round(7.5 * 33000 * 12 / (2 * pi * 1750) * 63 / 18 * 80 / 16 * 0.96 ** 2 / 6), 726),
+    # DRV-023
+    (round(36 ** 3 / (0.6 * (0.56 * 5 + 1.6 * 2.5) ** 3 + 0.4 * 3 ** 3) * 1e6 / (1200 * 60)), 3249),
+]

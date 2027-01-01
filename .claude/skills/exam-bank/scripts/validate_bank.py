@@ -65,6 +65,7 @@ LANG_RULES = {
     "nl": (r"alle bovenstaande|geen van de bovenstaande|alle antwoorden", ["en", "of"], ["beide"]),
     "pt": (r"todas as anteriores|nenhuma das anteriores|todas as respostas", ["e", "ou"], ["ambas", "ambos"]),
     "sv": (r"alla ovanstående|inget av ovanstående|ingen av ovanstående|alla svaren|alla alternativen", ["och", "eller"], ["båda"]),
+    "ko": (r"(?:위|다음|보기)의?\s*(?:내용이?\s*)?(?:모두|전부|어느 것도|어느 것에도)|^해당\s*(?:사항\s*)?없음$|^[A-D가-라]\s*(?:와|과|및|또는|,)\s*[A-D가-라](?:\s*모두)?$", ["및", "또는", "와", "과"], ["둘 다", "모두"]),
     "ja": (r"上記の(?:すべて|全て|どれでもない|いずれでもない)|該当なし|^以上の(?:すべて|全て)|^(?:両方|どちらも)[。.]?$|^[A-DＡ-Ｄアイウエ]\s*(?:と|または|および|及び|、)\s*[A-DＡ-Ｄアイウエ](?:の両方|のいずれか)?[。.]?$", ["と", "または", "及び", "および"], ["両方", "どちらも"]),
     "nb": (r"alle alternativene|ingen av alternativene|alle svarene|ingen av svarene", ["og", "eller"], ["begge"]),
     "da": (r"alle ovenstående|ingen af ovenstående|alle svar(ene)? er rigtige|ingen af svarene", ["og", "eller"], ["begge"]),

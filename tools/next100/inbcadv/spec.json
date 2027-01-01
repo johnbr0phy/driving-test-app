@@ -1,0 +1,129 @@
+{
+  "id": "inbcadv",
+  "stateCode": "INBCADV",
+  "idBase": 3833000,
+  "slug": "/iibf-bcbf-advanced",
+  "landingPath": "/iibf-bcbf-advanced-practice-test",
+  "bankFile": "data/inbcadv-questions.json",
+  "sourcesDir": "tools/next100/inbcadv",
+  "questionIdPrefix": "INBCADV-",
+  "icon": "building",
+  "passPct": 50,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "name": "IIBF BC/BF Advanced Practice Test",
+  "shortName": "IIBF BC/BF Advanced",
+  "examLabel": "IIBF BC/BF Advanced exam",
+  "fullName": "IIBF Certificate Examination for Business Correspondents and Business Facilitators (Advanced)",
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {
+    "hue": 339,
+    "saturation": 45,
+    "lightness": 8,
+    "comment": "Deep burgundy for IIBF BC/BF Advanced"
+  },
+  "mascot": "ibpspo",
+  "blueprintComment": "IIBF BC/BF Advanced 1037, Rules and Syllabus 2026, Annexure I pages 11 to 14. For the January and February 2027 sittings, IIBF considers developments through 30 June 2026. IIBF publishes four modules without weights. These shorter practice tests split general banking into accounts and lending, then cover fieldwork, payments and customer service. The editorial split is 9, 9, 13, 10 and 9 per test. The 50% study target scales 50 marks out of 100 to 25 answers out of 50.",
+  "categories": [
+    {"key": "inbcadvAccounts", "segment": "ACC", "label": "Accounts and transfers", "perTest": 9},
+    {"key": "inbcadvLending", "segment": "LND", "label": "Loans and repayment", "perTest": 9},
+    {"key": "inbcadvInclusion", "segment": "INC", "label": "BC and BF roles and financial inclusion", "perTest": 13},
+    {"key": "inbcadvPayments", "segment": "PAY", "label": "Assisted and digital payments", "perTest": 10},
+    {"key": "inbcadvService", "segment": "SRV", "label": "Customer service and counselling", "perTest": 9}
+  ],
+  "trainingSets": [
+    {"name": "Accounts and transfers", "categories": ["inbcadvAccounts"]},
+    {"name": "Loans and repayment", "categories": ["inbcadvLending"]},
+    {"name": "BC and BF roles and financial inclusion", "categories": ["inbcadvInclusion"]},
+    {"name": "Assisted and digital payments", "categories": ["inbcadvPayments"]},
+    {"name": "Customer service and counselling", "categories": ["inbcadvService"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your IIBF BC/BF Advanced results and pick up where you left off",
+    "trainingSub": "Choose a topic to practise everyday decisions at a Bank Mitra outlet, from checking a transfer to helping a borrower.",
+    "testsHeading": "Four mixed tests of 50 questions",
+    "heroSubs": [
+      "Start with Accounts and transfers, then try the first mixed test.",
+      "Look for the details that matter, such as the account type or the payment channel.",
+      "Check the explanations for missed questions before trying another test.",
+      "Revisit topics where you had to guess, then finish the remaining steps.",
+      "All nine steps complete. Review your results or retake a mixed test."
+    ],
+    "sourceLine": "Based on the IIBF Advanced syllabus, RBI directions and government scheme guidance for the January and February 2027 sittings. Independent practice does not count towards certification."
+  },
+  "catalog": {
+    "blurb": "Prepare in English for India's IIBF BC/BF Advanced exam. Practise helping customers open accounts, use micro-ATMs, compare loans and choose financial inclusion schemes.",
+    "org": "Indian Institute of Banking and Finance",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "iibf bcbf advanced iibf bc bf advanced certification 1037 business correspondent business correspondents business facilitator business facilitators advanced bank mitra advanced bc agent bca inclusive banking through business correspondents advanced iibf csc bc advanced",
+    "searchCases": [
+      ["iibf bcbf advanced", "IN"],
+      ["bc bf advanced", "IN"],
+      ["business correspondent advanced", "IN"],
+      ["iibf 1037", "IN"]
+    ]
+  },
+  "facts": {
+    "answer": "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",
+    "rows": [
+      {"label": "Level", "value": "Advanced certification, exam code 1037"},
+      {"label": "Format", "value": "Online, normally 100 multiple-choice questions"},
+      {"label": "Time", "value": "2 hours (120 minutes)"},
+      {"label": "Pass mark", "value": "50 out of 100 marks"},
+      {"label": "Marking", "value": "No negative marking"},
+      {"label": "Language", "value": "IIBF uses a bilingual format and offers English, Hindi and other Indian languages. Practice here is in English."}
+    ],
+    "basedOn": "the IIBF BC/BF Rules and Syllabus 2026 and the Advanced exam schedule, checked 31 December 2026",
+    "source": {
+      "name": "IIBF BC/BF Advanced schedule and syllabus",
+      "url": "https://www.iibf.org.in/certificate-examination-for-business-correspondents-facilitators-advanced"
+    }
+  },
+  "landing": {
+    "title": "Free IIBF BC/BF Advanced Practice Test 2027",
+    "metaDescription": "Start an IIBF BC/BF Advanced practice test in English for January and February 2027. Work through 200 original questions with explanations across five topics.",
+    "description": "Practise for the IIBF Certificate Examination for Business Correspondents and Business Facilitators at Advanced level. Work through decisions about deposits, lending, government schemes and payments at a banking outlet.",
+    "keywords": "IIBF BC BF Advanced practice test, BCBF Advanced exam in English, business correspondent advanced, business facilitator certification, Bank Mitra exam, IIBF 1037",
+    "currency": "INR",
+    "subtitle": "Prepare in English for the January and February 2027 Advanced sittings. The 200 original questions follow IIBF's 30 June 2026 cutoff. Each practice test is shorter than the official paper. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Five topic sets covering all four Advanced modules",
+      "Four mixed practice tests with 50 questions each",
+      "Explanations for account, loan and payment decisions",
+      "Review of missed questions"
+    ],
+    "howTrain": "Choose a topic and work through each customer's request. Decide what you can handle at the outlet and when the bank must step in. Read the explanation to check your reasoning.",
+    "howTest": "Try a mixed set of 50 questions. Use 25 correct answers as a study target based on the official pass percentage. Only IIBF can award the certificate.",
+    "blueprintHeading": "What does the BC/BF Advanced exam cover?",
+    "blueprintIntro": "IIBF lists general banking, financial inclusion, technical skills and customer communication. It does not publish question counts by module. We split general banking into two sets and include complaints with customer service. The counts below describe each practice test.",
+    "contentAreas": [
+      {"name": "Accounts and transfers", "weight": "9 of 50"},
+      {"name": "Loans and repayment", "weight": "9 of 50"},
+      {"name": "BC and BF roles and financial inclusion", "weight": "13 of 50"},
+      {"name": "Assisted and digital payments", "weight": "10 of 50"},
+      {"name": "Customer service and counselling", "weight": "9 of 50"}
+    ],
+    "studyHeading": "How to prepare for BC/BF Advanced",
+    "studyTips": [
+      {"title": "Identify your role", "body": "For each loan request, separate checking the application, making a credit decision and handling money. Decide which tasks the bank has authorised the outlet to perform."},
+      {"title": "Trace the payment", "body": "Note where the customer paid and what happened to the balance. A micro-ATM that gives no cash and a transfer missing from a recipient's account need different checks."},
+      {"title": "Check who the limit applies to", "body": "Write down the amount, time period and account holder. For example, a monthly remittance limit might apply to the sender or the recipient depending on how the money moves."},
+      {"title": "Practise explaining the next step", "body": "Describe the action in language the customer can use. For a complaint, include who can help, which record to keep and how to follow up."}
+    ],
+    "faqHeading": "IIBF BC/BF Advanced exam and practice",
+    "faqs": [
+      {"q": "Which certification does this cover?", "a": "This is the Advanced examination, code 1037, for agents who handle the full range of approved Business Correspondent activities. The Basic examination has a separate syllabus."},
+      {"q": "Do I have to pass Basic first?", "a": "No. IIBF allows direct entry to Advanced subject to the applicable eligibility and training requirements. Check the current IIBF notice for your route."},
+      {"q": "Does this count towards the 42 hours of training?", "a": "No. The standard IIBF Advanced route calls for 42 hours of training. This is independent study. Confirm your training requirement with IIBF or your bank before registering."},
+      {"q": "Which 2027 exam dates does this practice cover?", "a": "IIBF lists 9 January and 6 February 2027 for Advanced. Both use the 30 June 2026 cutoff for developments. The 13 March sitting moves to the next period, with a 31 December 2026 cutoff. Check the latest syllabus before studying for a later date."},
+      {"q": "How do the practice tests compare with the exam?", "a": "Each mixed practice test has 50 questions. IIBF normally sets 100 questions in two hours, can vary the count and requires 50 out of 100 marks. There is no negative marking."},
+      {"q": "Can I use these answers as current instructions for a customer?", "a": "Use them for revision. Bank procedures and RBI rules can change after the exam cutoff. For a real transaction, follow your bank's current instructions. Assume a domestic scheduled commercial bank covered by the relevant RBI rules unless a different institution is named."},
+      {"q": "Are these IIBF exam questions?", "a": "No. These questions are original and independent of IIBF. The Institute keeps its examination questions and answers private."},
+      {"q": "What can I use for free?", "a": "The first three topic sets and the first mixed test are free. Premium opens the remaining two sets and three tests."}
+    ],
+    "ctaHeading": "Start BC/BF Advanced practice",
+    "ctaText": "Try Accounts and transfers or take the first mixed test to see which topics need more work."
+  }
+}

@@ -1,7 +1,7 @@
 import { SEARCH_LEADS, TEST_CATALOG, TestCatalogEntry, haystack, searchAliases } from "./testCatalog";
 import { EXAM_VARIANTS } from "./exams";
 import { STATE_FAMILY_REGISTRY, stateFamilyEntry, type StateFamilyEntry } from "./stateFamilies";
-import { regionOfTest, Region, TestRegion } from "./region";
+import { regionOfTest, REGIONS, Region, TestRegion } from "./region";
 import { states } from "@/data/states";
 import { HSPT_SCHOOLS } from "./hsptSchools";
 
@@ -492,9 +492,20 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
       )
       .map((x) => testHit(x.c.test));
 
+  const stateMatches = stateHits(allTerms);
+  // Outside the US a partial state can also name a country. Give the
+  // whole word in "New Zealand" priority over the prefix in "Newborn".
+  const country = region !== "US" && terms.length === 1 && stateMatches.some((m) => m.typed)
+    ? REGIONS.find((r) => r.name.toLowerCase().startsWith(terms[0] + " "))?.code
+    : undefined;
   let exact = candidates()
     .filter((c) => terms.every((t) => termIn(t, c.text, c.textWords)))
-    .map((c) => ({ c, score: terms.reduce((s, t) => s + titleScore(t, c.titleWords, c.title), 0) }));
+    .map((c) => ({
+      c,
+      score: country && regionOfTest(c.test.id) === country
+        ? 3
+        : terms.reduce((s, t) => s + titleScore(t, c.titleWords, c.title), 0),
+    }));
   // When several tests have the words in their name, one that only has them in
   // its blurb is noise; with only a few name matches, blurb matches still help
   // ("nursing" finds NCLEX, "citizenship" finds Life in the UK).
@@ -503,7 +514,6 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
   const acronym = terms.some((t) => t.length <= 3);
   if (nameHits >= 4 || (acronym && nameHits > 0)) exact = exact.filter((x) => x.score > 0);
 
-  const stateMatches = stateHits(allTerms);
   const stateKeys = new Set(stateMatches.map((m) => m.hit.key));
   for (const hit of variantTitleHits(terms)) {
     if (!stateKeys.has(hit.key)) stateMatches.push({ hit, bareCode: false });

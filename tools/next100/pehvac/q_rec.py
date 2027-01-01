@@ -5,14 +5,18 @@ Q = [
      ["0.46 bypass factor", "0.33 bypass factor", "0.68 bypass factor"],
      "The actual outlet is 4 Btu/lb above the apparatus dew point state. Divide this gap by the full 16 Btu/lb entering gap. The 0.75 complement measures contact effectiveness.",
      "F175 EP79 lines 1155-1167, rated bypass factor"),
-    ("An insulated coil cools 7,200 lb/h of water from 155°F to 135°F. Using 1 Btu/(lb·°F), what air heating results?", "144,000 Btu/h", ["972,000 Btu/h", "1,116,000 Btu/h", "72,000 Btu/h"], "The water releases 20 Btu/lb. Multiply by 7,200 lb/h. Either absolute endpoint temperature would include energy still present in the water.", "F180 EP79 lines 846-901, Hot-Water-Based Air Heating Coil"),
+    ("A coil heats 6,000 standard cfm to 95°F. The entering mix is 20% outdoor air at 10°F and 80% return air at 70°F. Glycol solution cools from 180°F to 160°F and carries 460 Btu/(h·gpm·°F). With 1.08 Btu/(h·cfm·°F) for air, what solution flow is needed?",
+     "26.1 gpm",
+     ["17.6 gpm", "24.0 gpm", "59.9 gpm"],
+     "The mixture enters at 0.20 × 10 + 0.80 × 70 = 58°F. Heating it by 37°F takes 1.08 × 6,000 × 37 = 239,760 Btu/h. Dividing by 460 × 20 gives 26.1 gpm. The familiar plain-water factor of 500 would undersize the flow at 24.0 gpm.",
+     "F180 EP79 lines 846-901, Hot-Water-Based Air Heating Coil and F034 EP60 lines 116-125"),
     ("A balanced sensible recovery unit receives 35°F outdoor and 75°F exhaust air. With 65% effectiveness, what supply temperature leaves?", "61°F supply air", ["49°F supply air", "55°F supply air", "56°F supply air"], "The equal-capacity air streams differ by 40°F. Add 65% of that difference to 35°F. Subtracting the same recovery from 75°F gives the exhaust outlet.", "F183 EP90 lines 88-103, supply outlet state"),
     ("Cool outdoor air can meet the full zone load. Why bypass sensible heat recovery during economizer operation?", "To prevent exhaust heat warming the intake", ["To increase heat transfer into outdoor air", "To lower outdoor dry bulb below ambient", "To reduce the outdoor fraction to minimum"], "With warmer exhaust, an active exchanger would reheat the useful cool air. Bypass preserves the available free cooling.", "F187 EP90 lines 450-459, Economizer Operation"),
-    ("A wet coil cools 400 dry lb/min from 34 to 22 Btu/lb. Neglecting drain enthalpy, what total capacity is required?",
-     "24 refrigeration tons",
-     ["12 refrigeration tons", "36 refrigeration tons", "40 refrigeration tons"],
-     "The air loses 400 × (34 − 22) = 4,800 Btu/min. Convert to 288,000 Btu/h and divide by 12,000 Btu/h per ton.",
-     "F171 EP79 lines 377-412, wet coil"),
+    ("Air at 24,000 dry lb/h enters a wet coil at 80°F and 31.0 Btu/lb. The effective surface is at 50°F, where saturated air holds 20.3 Btu/lb. The bypass factor is 0.18. With moist-air specific heat 0.244 Btu/(lb·°F), what latent cooling results?",
+     "5.5 tons",
+     ["6.8 tons", "12.0 tons", "17.5 tons"],
+     "The coil captures 82% of each difference between entering air and its surface. Total cooling is 0.82 × 10.7 = 8.77 Btu/lb, and sensible cooling is 0.82 × 0.244 × 30 = 6.00 Btu/lb. The latent remainder of 2.77 Btu/lb at 24,000 lb/h is 5.5 tons. Ignoring bypassed air gives 6.8 tons.",
+     "F171 EP79 lines 377-412, wet coil and F175 EP79 lines 1155-1167, rated bypass factor"),
     ("A coil has bypass factor 0.16. If airflow doubles at fixed coil characteristic Ao, what factor follows the exponential model?", "0.40 bypass factor", ["0.32 bypass factor", "0.08 bypass factor", "0.026 bypass factor"], "Bypass factor equals e raised to negative Ao divided by mass flow. Doubling flow halves the exponent, giving the square root of 0.16 rather than twice 0.16.", "F176 EP79 lines 1169-1185, coil bypass factor"),
     ("A single-stage compressor cycles off while the indoor supply fan keeps running. Why can measured dehumidification fall short?",
      "Retained condensate evaporates into supply air",
@@ -53,7 +57,11 @@ Q = [
      ["Smaller base-to-tip difference and lower efficiency", "Larger base-to-tip difference and higher efficiency", "Larger base-to-tip difference and lower efficiency"],
      "A conductive fin keeps more of its surface near the tube temperature. That sustains the driving temperature difference between the fin and surrounding air.",
      "F182 MIT 18.2, fin heat transfer, EP79 lines 902-920"),
-    ("A wheel reduces outdoor enthalpy from 41 to 33 Btu/lb at 15,000 dry lb/h. What gross cooling is saved?", "10 tons of cooling", ["8 tons of cooling", "15 tons of cooling", "41 tons of cooling"], "The enthalpy drop is 8 Btu per pound of dry air. Multiplying by 15,000 and dividing by 12,000 gives 10 tons before fan or wheel drive penalties.", "F186 EP90 lines 121-151, total recovery"),
+    ("An enthalpy wheel treats 36,000 dry lb/h of outdoor air at 40 Btu/lb against an equal exhaust flow at 28 Btu/lb. Total effectiveness is 70%. The wheel adds 2.4 kW to each of two fans. The chiller plant uses 0.65 kW/ton. Neglecting added fan heat, what net power is saved?",
+     "11.6 kW saved",
+     ["14.0 kW saved", "16.4 kW saved", "18.6 kW saved"],
+     "Recovery is 36,000 × 0.70 × 12 = 302,400 Btu/h, or 25.2 tons. That avoids 25.2 × 0.65 = 16.4 kW at the plant. The two fans take back 4.8 kW, leaving 11.6 kW. Charging the wheel for one fan only gives 14.0 kW.",
+     "F186 EP90 lines 121-151, total recovery"),
     ("A rotary recovery unit overheats supply air in mild weather. With fixed airflows and no bypass, what should the controller do?",
      "Decrease rotor speed",
      ["Increase rotor speed", "Decrease exhaust duct pressure", "Increase supply duct pressure"],
@@ -63,9 +71,7 @@ Q = [
 
 CHECKS = [
     ((26-22)/(38-22), 0.25),  # F175
-    (7200*(155-135), 144000),  # F180
     (35+.65*(75-35), 61),  # F183
-    (400*(34-22)*60/12000, 24),  # F171
     (.16**.5, 0.40),  # F176
     (48*.75*.5, 18),  # F184
     (max(60000/.75,25000/(1-.75)), 100000),  # F173
@@ -74,5 +80,7 @@ CHECKS = [
     (round(.016-.6*(.016-.006),3), 0.010),  # F185
     (90000*(60-12)/60, 72000),  # F190
     (98000-2.5*3412, 89470),  # F177
-    (15000*(41-33)/12000, 10),  # F186
+    (round(1.08*6000*(95-(.2*10+.8*70))/(460*(180-160)),1), 26.1),  # REC-003 F180
+    (round(24000*(1-.18)*((31-20.3)-.244*(80-50))/12000,1), 5.5),  # REC-006 F171
+    (round(36000*.7*(40-28)/12000*.65-2*2.4,1), 11.6),  # REC-019 F186
 ]

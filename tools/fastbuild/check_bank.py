@@ -166,6 +166,14 @@ if only:
         ok &= run("stem length", py + ["tools/check_stem_length.py", tmp])
     sys.exit(0 if ok else 1)
 
+if "--new" in args:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "evidence"))
+    import minimum
+    try:
+        minimum.require_size(bank, sum(pool(c) for c in spec["categories"]))
+    except ValueError as error:
+        sys.exit(f"FAIL {error}")
+
 ok &= run("build", py + ["tools/fastbuild/build_bank.py", d])
 if ok:
     pools = [a for c in spec["categories"] for a in ("--pool", f"{c['key']}={pool(c)}")]

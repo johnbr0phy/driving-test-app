@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "JP" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "BR";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "KR" | "JP" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "MX" | "BR";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -37,10 +37,12 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "SA", name: "Saudi Arabia", short: "KSA", inName: "Saudi Arabia", lang: "en", locale: "en-SA" },
   { code: "ES", name: "Spain", short: "ES", inName: "Spain", lang: "es", locale: "es-ES" },
   { code: "PT", name: "Portugal", short: "PT", inName: "Portugal", lang: "pt", locale: "pt-PT" },
+  { code: "MX", name: "México", short: "MX", inName: "Mexico", lang: "es", locale: "es-MX" },
   { code: "BR", name: "Brazil", short: "BR", inName: "Brazil", lang: "pt", locale: "pt-BR" },
   { code: "RO", name: "Romania", short: "RO", inName: "Romania", lang: "ro", locale: "ro-RO" },
   { code: "SE", name: "Sweden", short: "SE", inName: "Sweden", lang: "sv", locale: "sv-SE" },
   { code: "GR", name: "Greece", short: "GR", inName: "Greece", lang: "el", locale: "el-GR" },
+  { code: "KR", name: "South Korea", short: "KR", inName: "South Korea", lang: "ko", locale: "ko-KR" },
   { code: "JP", name: "Japan", short: "JP", inName: "Japan", lang: "ja", locale: "ja-JP" },
   { code: "NO", name: "Norway", short: "NO", inName: "Norway", lang: "nb", locale: "nb-NO" },
   { code: "DK", name: "Denmark", short: "DK", inName: "Denmark", lang: "da", locale: "da-DK" },
@@ -89,10 +91,12 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "SA": return "SA";
     case "ES": return "ES";
     case "PT": return "PT";
+    case "MX": return "MX";
     case "BR": return "BR";
     case "RO": return "RO";
     case "SE": return "SE";
     case "GR": return "GR";
+    case "KR": return "KR";
     case "JP": return "JP";
     case "NO": return "NO";
     case "DK": return "DK";
@@ -136,6 +140,44 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  krhist: "KR",
+  iepplops: "IE",
+  innismva: "IN",
+  iepplhum: "IE",
+  iepplgen: "IE",
+  mxgto: "MX",
+  gh500: "GLOBAL",
+  gh100: "GLOBAL",
+  iepplflight: "IE",
+  ieppllaw: "IE",
+  pcdbe: "GLOBAL",
+  pcse: "GLOBAL",
+  az140: "GLOBAL",
+  usmnn: "US",
+  ukpplops: "UK",
+  gcppcd: "GLOBAL",
+  iepplmet: "IE",
+  gcppne: "GLOBAL",
+  gh300: "GLOBAL",
+  uswhnp: "US",
+  ukppllaw: "UK",
+  gcpadp: "GLOBAL",
+  inbcadv: "IN",
+  dp300: "GLOBAL",
+  gcpml: "GLOBAL",
+  peenv: "US",
+  usnicu: "US",
+  feind: "US",
+  ukpplgen: "UK",
+  pechem: "US",
+  pebcpharm: "CA",
+  pemdm: "US",
+  pecivilge: "US",
+  pecivilco: "US",
+  pebctech: "CA",
+  nceesps: "US",
+  hkiiqe6: "HK",
+  gh200: "GLOBAL",
   ms700: "GLOBAL",
   az700: "GLOBAL",
   inamlkyc: "IN",
@@ -501,6 +543,43 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "krhist",
+  "iepplops",
+  "innismva",
+  "iepplhum",
+  "iepplgen",
+  "gh500",
+  "gh100",
+  "iepplflight",
+  "ieppllaw",
+  "pcdbe",
+  "pcse",
+  "az140",
+  "usmnn",
+  "ukpplops",
+  "gcppcd",
+  "iepplmet",
+  "gcppne",
+  "gh300",
+  "uswhnp",
+  "ukppllaw",
+  "gcpadp",
+  "inbcadv",
+  "dp300",
+  "gcpml",
+  "peenv",
+  "usnicu",
+  "feind",
+  "ukpplgen",
+  "pechem",
+  "pebcpharm",
+  "pemdm",
+  "pecivilge",
+  "pecivilco",
+  "pebctech",
+  "nceesps",
+  "hkiiqe6",
+  "gh200",
   "ms700",
   "az700",
   "inamlkyc",
@@ -1035,6 +1114,14 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "O exame de código do IMT (categoria B): 200 perguntas sobre o Código da Estrada, em km/h e com circulação pela direita, seis testes de 30, passa com 27. Também o exame de código para mota (em inglês), o exame CAM para motoristas de pesados, o exame TVDE para motoristas de plataformas e o exame de vigilante da PSP.",
   },
 
+  MX: {
+    title: "Examen de manejo en México | Licencia de Guanajuato | Tigertest",
+    description: "Practica para obtener tu licencia de automovilista tipo A en Guanajuato. Resuelve preguntas sobre señales, preferencia de paso y seguridad vial.",
+    lead: "Los requisitos para obtener la licencia dependen del estado. Empieza con el examen teórico de Guanajuato para automovilistas.",
+    cta: { label: "Practicar para Guanajuato", href: "/mx/examen-licencia-guanajuato" },
+    testsTitle: "Exámenes de manejo en México",
+    testsSub: "Para Guanajuato tienes cuatro simulacros de 30 preguntas y ejercicios por tema. Empieza gratis.",
+  },
   BR: {
     title: "Simulados para a 1ª fase da OAB no Brasil | Tigertest",
     description: "Estude para a 1ª fase da OAB com questões originais e respostas comentadas. Pratique por matéria ou faça um simulado. Comece grátis, sem cadastro.",
@@ -1072,6 +1159,14 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "Τεστ ΚΟΚ για δίπλωμα κατηγορίας Β: 200 ερωτήσεις με βάση τον Κώδικα Οδικής Κυκλοφορίας, σε km/h, για κυκλοφορία στα δεξιά, έξι τεστ των 30 ερωτήσεων, επιτυχία με 29, στα ελληνικά ή στα αγγλικά. Επίσης, η θεωρητική εξέταση για δίπλωμα μηχανής (Α1, Α2 και Α), στα αγγλικά, και οι εξετάσεις ΠΕΓΠ για την πολιτογράφηση και η πιστοποίηση προσωπικού ιδιωτικής ασφάλειας, στα ελληνικά.",
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
+  KR: {
+    title: "한능검 기본 모의고사와 자격증 연습 문제 | Tigertest",
+    description: "한국사능력검정시험 기본 모의고사 4회와 시대별 연습 문제를 풀어 보세요. 국제 자격증 시험도 한국어로 연습할 수 있습니다.",
+    lead: "한국사능력검정시험 기본 200문항을 시대별로 연습하거나 50문항씩 모의고사로 풀어 보세요.",
+    cta: { label: "한능검 기본 연습하기", href: "/kr/hanneunggeom-gibon" },
+    testsTitle: "한국사와 국제 자격증",
+    testsSub: "한능검 기본과 AWS, Microsoft Azure, PMP 등의 시험을 한국어로 준비하세요.",
+  },
   JP: {
     title: "ITパスポート試験の練習問題 | Tigertest",
     description: "ITパスポート試験に向けて、ストラテジ系、マネジメント系、テクノロジ系の問題を日本語で練習できます。全問に解説があり、アカウントなしで無料で始められます。",

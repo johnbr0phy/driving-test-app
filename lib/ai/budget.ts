@@ -31,6 +31,17 @@ export function remainingUsd(window: BudgetWindow, data: { totalUsd?: number; jo
 }
 
 export class AiUnavailable extends Error {}
+/** The provider refused this request as written. Sending it again unchanged cannot work. */
+export class AiRejected extends Error {
+  constructor(readonly provider: Provider, readonly status: number, readonly reason = '') { super(`${provider} rejected the request (${status})`); }
+}
+/** The provider's own error message, without anything it quotes from the request. For logs. */
+export function refusalReason(body: string): string {
+  try {
+    const m = (JSON.parse(body) as { error?: { message?: unknown } }).error?.message;
+    return typeof m === 'string' ? m.replace(/(["'`])[\s\S]*?\1/g, '$1...$1').replace(/\s+/g, ' ').slice(0, 200) : '';
+  } catch { return ''; }
+}
 export function mayFallback(status: number): boolean {
   return [401, 402, 403, 408, 429].includes(status) || status >= 500;
 }

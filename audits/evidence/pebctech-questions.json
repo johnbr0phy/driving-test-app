@@ -1,0 +1,49 @@
+{
+  "bank": "data/pebctech-questions.json",
+  "sources": "tools/next100/pebctech/sources.md",
+  "items": {
+    "PEBCT-PRO-019": {
+      "author": "option-fix-collector",
+      "citations": [
+        {
+          "claim": "The interviewer avoids assumptions and recognizes bias.",
+          "url": "https://ismpcanada.ca/wp-content/uploads/BPMH-Interview-Guide.pdf",
+          "edition": "ISMP Canada BPMH Interview Guide, 2024",
+          "locator": "Page 1, step 6",
+          "quote": "Avoid making assumptions and recognize the impact of your biases."
+        },
+        {
+          "claim": "Actual use is asked neutrally: how many, how often and when, including the most recent dose.",
+          "url": "https://ismpcanada.ca/wp-content/uploads/BPMH-Interview-Guide.pdf",
+          "edition": "ISMP Canada BPMH Interview Guide, 2024",
+          "locator": "Page 2, questions for each product",
+          "quote": "How many do you take?"
+        },
+        {
+          "claim": "The professional keeps personal bias from affecting practice.",
+          "url": "https://www.napra.ca/wp-content/uploads/2024/10/NAPRA-Entry-to-practice-Competencies-October-2024-EN.pdf",
+          "edition": "NAPRA entry-to-practice competencies, October 2024",
+          "locator": "Competency 5.4.3",
+          "quote": "Recognize personal biases and prejudices and take steps to overcome them and prevent them from affecting practice."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6eb00a84c4abdff0aca347fb00ce84220497cd3b013786702465a5249882988c",
+        "reviewer": "option-fix-reader",
+        "reason": "C asks openly how the tablets were taken, in line with the ISMP guide's advice to avoid assumptions and its how many, how often and when questions. A presupposes skipped doses and B presupposes repeated missed doses, so both fail the stem's stated condition. D assumes nothing but asks about collection, not use. The explanation now applies the same test as the stem, and its point about pickup dates follows from a date recording collection only. NAPRA 5.4.3 supports keeping bias out of practice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://ismpcanada.ca/wp-content/uploads/BPMH-Interview-Guide.pdf": "fe2812db43a9721749314ed724f26e46cefe9c5d15a2ee0b5139d0e02c6ec6f9",
+        "https://www.napra.ca/wp-content/uploads/2024/10/NAPRA-Entry-to-practice-Competencies-October-2024-EN.pdf": "94a5188cf60bc5b9b4095b7543963609de3c955a4981b687ab86b5ee21aa219f"
+      }
+    }
+  }
+}

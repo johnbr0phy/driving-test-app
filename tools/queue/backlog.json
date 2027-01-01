@@ -2,6 +2,638 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "krhist",
+      "region": "KR",
+      "name": "한국사능력검정시험 기본",
+      "owner": "국사편찬위원회",
+      "engine": "v1",
+      "siblings": [
+        "jpip"
+      ],
+      "search": [
+        "한능검 기본",
+        "한국사능력검정시험 기본",
+        "Korean History Proficiency Test Basic"
+      ],
+      "notDuplicate": "National Korean history certification, levels 4 to 6. Separate from the advanced paper and Korean translations of international certificates. NIKH lists Basic at sittings 83 and 84 in 2027."
+    },
+    {
+      "id": "iepplops",
+      "region": "IE",
+      "name": "Ireland PPL Operational Procedures P60",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P60",
+        "Irish PPL Operational Procedures",
+        "Ireland PPL Ops"
+      ],
+      "notDuplicate": "P60 is the separately scheduled Irish operations paper. The UK operational procedures test and Irish P10 cover a different jurisdiction or paper."
+    },
+    {
+      "id": "iepplgen",
+      "region": "IE",
+      "name": "Irish PPL(A) Aircraft General Knowledge P80",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P80",
+        "Irish Aircraft General Knowledge",
+        "Ireland PPL Aircraft General Knowledge"
+      ],
+      "notDuplicate": "P80 is the Irish aircraft systems and instrumentation paper. Flight principles covers aerodynamics, and the UK has a separate licence assessment."
+    },
+    {
+      "id": "iepplhum",
+      "region": "IE",
+      "name": "Irish PPL Human Performance and Limitations P20",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplflight",
+        "ieppllaw",
+        "iepplmet"
+      ],
+      "search": [
+        "IAA P20",
+        "Ireland PPL Human Performance",
+        "Irish PPL Human Performance"
+      ],
+      "notDuplicate": "P20 is the separate Irish human performance paper for private pilot candidates. The UK paper is governed by a different licensing authority."
+    },
+    {
+      "id": "innismva",
+      "region": "IN",
+      "name": "NISM Series V-A Mutual Fund Distributors",
+      "owner": "National Institute of Securities Markets",
+      "engine": "v1",
+      "siblings": [
+        "inbcadv",
+        "indra",
+        "inamlkyc"
+      ],
+      "search": [
+        "NISM V-A",
+        "Mutual Fund Distributors Examination",
+        "NISM 5A"
+      ],
+      "notDuplicate": "Series V-A qualifies mutual fund distributors in India. The Canadian investment funds exam and IIBF banking intermediary certifications have different regulatory authorities and jobs."
+    },
+    {
+      "id": "ieppllaw",
+      "region": "IE",
+      "name": "Irish PPL(A) Air Law P10",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplmet",
+        "iepplnav",
+        "iepplperf"
+      ],
+      "search": [
+        "IAA P10",
+        "Irish PPL air law",
+        "Ireland PPL law"
+      ],
+      "notDuplicate": "P10 is a separately scheduled Irish PPL(A) law paper covering Irish and EU law. UK PPL Air Law covers a different jurisdiction."
+    },
+    {
+      "id": "iepplflight",
+      "region": "IE",
+      "name": "Irish PPL(A) Principles of Flight P50",
+      "owner": "Irish Aviation Authority",
+      "engine": "v1",
+      "siblings": [
+        "iepplmet",
+        "iepplnav",
+        "iepplperf"
+      ],
+      "search": [
+        "IAA P50",
+        "Irish principles of flight",
+        "Ireland PPL principles"
+      ],
+      "notDuplicate": "P50 is the separately scheduled Irish PPL(A) aerodynamics assessment. The Irish flight planning and navigation exams have their own subject codes."
+    },
+    {
+      "id": "gh100",
+      "region": "GLOBAL",
+      "name": "GitHub Administration (GH-100)",
+      "owner": "GitHub",
+      "engine": "v1",
+      "siblings": [
+        "gh200",
+        "gh300",
+        "gh900"
+      ],
+      "search": [
+        "GH-100",
+        "GitHub admin"
+      ],
+      "notDuplicate": "The GitHub Administration credential covers platform and organization operations, separate from Actions, Copilot and Foundations."
+    },
+    {
+      "id": "gh500",
+      "region": "GLOBAL",
+      "name": "GitHub Advanced Security (GH-500)",
+      "owner": "GitHub",
+      "engine": "v1",
+      "siblings": [
+        "gh200",
+        "gh300",
+        "gh900"
+      ],
+      "search": [
+        "GH-500",
+        "GHAS",
+        "GitHub security"
+      ],
+      "notDuplicate": "The GH-500 assessment covers managing repository safeguards and code security in GitHub. The Australian Security Licence Course is for physical security personnel."
+    },
+    {
+      "id": "usmnn",
+      "name": "Maternal Newborn Nursing (RNC-MNN)",
+      "owner": "National Certification Corporation",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "rncob",
+        "usnicu"
+      ],
+      "search": [
+        "RNC-MNN",
+        "NCC MNN",
+        "maternal newborn nurse",
+        "maternal newborn nursing exam"
+      ],
+      "notDuplicate": "RNC-MNN is the NCC maternal newborn credential for nurses caring for the mother and newborn. RNC-OB focuses on inpatient obstetric practice, and RNC-NIC on neonatal intensive care. The postpartum nurse alias alone is ambiguous."
+    },
+    {
+      "id": "pcse",
+      "name": "Google Cloud Professional Cloud Security Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcppde",
+        "gcppca",
+        "ausecurity"
+      ],
+      "search": [
+        "Google Cloud Security Engineer",
+        "GCP security engineer",
+        "professional cloud security engineer",
+        "PCSE Google"
+      ],
+      "notDuplicate": "Google Cloud certifies engineers who secure cloud resources. Its Professional Data Engineer covers data pipelines. Australian security licences concern physical security."
+    },
+    {
+      "id": "pcdbe",
+      "name": "Google Cloud Professional Cloud Database Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcppde",
+        "dp300"
+      ],
+      "search": [
+        "Cloud Database Engineer",
+        "GCP Database Engineer",
+        "Google Cloud database certification",
+        "PCDBE"
+      ],
+      "notDuplicate": "Google tests database design, migrations and operation across its own managed engines. Its Data Engineer credential covers data processing. DP-300 covers Microsoft Azure SQL."
+    },
+    {
+      "id": "iepplmet",
+      "region": "IE",
+      "name": "Irish PPL(A) Meteorology P30",
+      "search": [
+        "Irish PPL weather",
+        "IAA P30",
+        "P30 Meteorology",
+        "Ireland PPL Meteorology",
+        "PPL Met Ireland"
+      ],
+      "engine": "v1",
+      "owner": "Irish Aviation Authority",
+      "siblings": [
+        "iepplnav",
+        "iepplperf",
+        "ukpplmet"
+      ],
+      "notDuplicate": "The IAA examines P30 Meteorology as its own PPL(A) paper with Irish exam timing and EU reporting conventions. The Irish navigation and performance papers test other subjects. UK Meteorology follows the UK CAA syllabus."
+    },
+    {
+      "id": "gcppcd",
+      "region": "GLOBAL",
+      "name": "Google Cloud Professional Cloud Developer",
+      "search": [
+        "Google Cloud Developer",
+        "GCP Cloud Developer",
+        "Google PCD",
+        "Professional Cloud Developer"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppca",
+        "gcpml"
+      ],
+      "notDuplicate": "This Google credential tests development, testing, deployment and integration of cloud-native applications. Google Cloud Architect covers systems design, and Microsoft AI-200 covers a different platform."
+    },
+    {
+      "id": "gcppne",
+      "region": "GLOBAL",
+      "name": "Google Cloud Professional Cloud Network Engineer",
+      "search": [
+        "Professional Cloud Network Engineer",
+        "Google Cloud Network Engineer",
+        "PCNE",
+        "GCP network engineer"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppca",
+        "az700"
+      ],
+      "notDuplicate": "Google tests hybrid connectivity, routing and troubleshooting in a dedicated Professional Network Engineer exam. Associate Cloud Engineer is a separate generalist credential and AZ-700 uses Azure."
+    },
+    {
+      "id": "ukpplops",
+      "region": "UK",
+      "name": "UK PPL Operational Procedures",
+      "search": [
+        "UK PPL 070",
+        "PPL Operational Procedures",
+        "UK CAA Operational Procedures",
+        "CAP2090F"
+      ],
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplperf",
+        "ukpplgen",
+        "ukpplnav"
+      ],
+      "notDuplicate": "The UK CAA examines full PPL(A) subject 070 independently. It covers operational hazards and precautions. Subject 010 covers Air Law. The UK road theory test covers driving."
+    },
+    {
+      "id": "ukppllaw",
+      "region": "UK",
+      "name": "UK PPL Air Law",
+      "search": [
+        "UK Air Law",
+        "Air Law 010",
+        "CAP2090J",
+        "PPL Air Law",
+        "UK PPL 010",
+        "UK CAA Air Law"
+      ],
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplgen",
+        "ukpplflight",
+        "ukpplnav",
+        "ukpplperf"
+      ],
+      "notDuplicate": "The UK CAA separately examines aeroplane subject 010 on air law and national procedures. UK Theory Test Practice (ukcar) covers road driving and the existing PPL papers cover other subjects."
+    },
+    {
+      "id": "uswhnp",
+      "region": "US",
+      "name": "Women's Health Care Nurse Practitioner",
+      "search": [
+        "WHNP-BC",
+        "NCC WHNP",
+        "Women's Health Nurse Practitioner",
+        "WHNP",
+        "WHNPBC"
+      ],
+      "engine": "v1",
+      "owner": "National Certification Corporation",
+      "siblings": [
+        "fnp",
+        "rncob"
+      ],
+      "notDuplicate": "This US advanced practice nursing examination covers obstetric, reproductive and primary care. The UK Care Certificate concerns UK support workers. The family nurse practitioner and inpatient obstetrics exams cover other roles."
+    },
+    {
+      "id": "gcpadp",
+      "region": "GLOBAL",
+      "name": "Google Cloud Associate Data Practitioner",
+      "search": [
+        "Google Cloud Data Practitioner",
+        "Associate Data Practitioner",
+        "GCP ADP",
+        "Cloud ADP"
+      ],
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcpace",
+        "gcppde",
+        "gcpml"
+      ],
+      "notDuplicate": "The Associate Data Practitioner exam covers data preparation, analysis, orchestration and management. It is a separate credential from Cloud Engineer and the professional Data Engineer and ML Engineer exams."
+    },
+    {
+      "id": "gh300",
+      "region": "GLOBAL",
+      "name": "GitHub Copilot GH-300",
+      "search": [
+        "Copilot",
+        "GitHub Copilot",
+        "GH 300",
+        "GH300",
+        "GH-300"
+      ],
+      "engine": "v1",
+      "owner": "GitHub",
+      "siblings": [
+        "gh200",
+        "gh900"
+      ],
+      "notDuplicate": "GitHub Copilot GH-300 covers responsible use of the coding assistant, developer context and feature configuration. GH-200 tests automation and GH-900 tests GitHub fundamentals."
+    },
+    {
+      "id": "peenv",
+      "name": "Principles and Practice of Engineering (PE) Environmental",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "feenv",
+        "pecivilwr"
+      ],
+      "search": [
+        "PE Environmental",
+        "NCEES Environmental",
+        "Environmental PE",
+        "Professional Engineer Environmental",
+        "PE Env",
+        "Environmental Engineering PE"
+      ],
+      "notDuplicate": "The standalone PE Environmental discipline covers air, waste, sustainability, site remediation and occupational health alongside water. The Civil Water Resources and Environmental exam follows a separate civil design outline. FE Environmental tests fundamentals."
+    },
+    {
+      "id": "gcpml",
+      "name": "Google Cloud Professional Machine Learning Engineer",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "owner": "Google Cloud",
+      "siblings": [
+        "gcppde",
+        "gcpace"
+      ],
+      "search": [
+        "GCP ML Engineer",
+        "Professional Machine Learning Engineer",
+        "Google PMLE",
+        "Google Cloud ML Engineer"
+      ],
+      "notDuplicate": "Google Cloud has a separate professional exam for building and maintaining machine learning systems. Professional Data Engineer covers the data pipeline. Professional Cloud Architect focuses on solution design."
+    },
+    {
+      "id": "inbcadv",
+      "name": "IIBF Advanced Business Correspondents and Facilitators",
+      "region": "IN",
+      "engine": "v1",
+      "owner": "Indian Institute of Banking and Finance",
+      "siblings": [
+        "indra",
+        "inamlkyc"
+      ],
+      "search": [
+        "IIBF BC Advanced",
+        "BCBF Advanced",
+        "IIBF Business Correspondents",
+        "BC BF Advanced",
+        "Bank Mitra Advanced",
+        "BC agent examination"
+      ],
+      "notDuplicate": "The advanced field banking certificate covers agent transactions, financial inclusion and customer service. Debt recovery agents and AML specialists have different examinations. The basic business correspondent certificate is separate."
+    },
+    {
+      "id": "usnicu",
+      "name": "Neonatal Intensive Care Nursing",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Certification Corporation",
+      "siblings": [
+        "rncob"
+      ],
+      "search": [
+        "NICU",
+        "neonatal intensive care nursing",
+        "neonatal ICU nurse",
+        "NICU RN",
+        "NICU nursing",
+        "newborn intensive care"
+      ],
+      "notDuplicate": "US intensive care of newborn infants is a separate nursing specialty. The inpatient obstetric nursing bank concerns labor and delivery. The UK Care Certificate is an introductory care qualification."
+    },
+    {
+      "id": "pechem",
+      "name": "PE Chemical",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "fechem",
+        "petfs"
+      ],
+      "search": [
+        "PE Chemical",
+        "NCEES PE Chemical",
+        "Chemical PE exam",
+        "Chemical Engineering PE"
+      ],
+      "notDuplicate": "PE Chemical tests practising engineers in chemical processes and plant design. FE Chemical is a fundamentals exam. PE Thermal and Fluid Systems belongs to mechanical engineering."
+    },
+    {
+      "id": "feind",
+      "name": "FE Industrial and Systems",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "feother",
+        "femech"
+      ],
+      "search": [
+        "NCEES Industrial and Systems",
+        "FE Industrial",
+        "FE IE",
+        "FE ISE",
+        "FE Industrial Engineering"
+      ],
+      "notDuplicate": "Industrial and Systems is its own FE discipline. Other Disciplines and Mechanical are separate fundamentals papers."
+    },
+    {
+      "id": "ukpplgen",
+      "name": "UK PPL Aircraft General Knowledge 020",
+      "region": "UK",
+      "engine": "v1",
+      "owner": "UK Civil Aviation Authority",
+      "siblings": [
+        "ukpplflight",
+        "ukpplperf",
+        "ukpplnav"
+      ],
+      "search": [
+        "UK PPL General Knowledge",
+        "PPL AGK",
+        "Aircraft General Knowledge",
+        "CAP2090A",
+        "PPL 020"
+      ],
+      "notDuplicate": "CAA subject 020 is a separate pilot theory paper on aeroplane systems and instruments. UK Theory Test Practice covers learner drivers. The other UK PPL banks cover different papers, including 081 for aerodynamics."
+    },
+    {
+      "id": "pebcpharm",
+      "name": "PEBC Pharmacist Qualifying Examination Part I (MCQ)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Pharmacy Examining Board of Canada",
+      "siblings": [
+        "pebctech",
+        "ptcb"
+      ],
+      "search": [
+        "PEBC Pharmacist Part I",
+        "PEBC Pharmacist MCQ",
+        "Canadian pharmacist qualifying exam",
+        "pharmacist qualifying examination part 1",
+        "BEPC pharmacien QCM"
+      ]
+    },
+    {
+      "id": "pecivilge",
+      "name": "PE Civil Geotechnical",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "peciviltr",
+        "pecivilwr",
+        "fecivil"
+      ],
+      "search": [
+        "PE Civil Geotechnical",
+        "NCEES Geotechnical",
+        "PE Geotech",
+        "Civil Geotechnical PE exam"
+      ]
+    },
+    {
+      "id": "pemdm",
+      "name": "PE Mechanical Machine Design and Materials",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "pehvac",
+        "petfs",
+        "femech"
+      ],
+      "search": [
+        "NCEES PE MDM",
+        "PE Machine Design and Materials",
+        "PE Mechanical MDM",
+        "PE mechanical machine design"
+      ]
+    },
+    {
+      "id": "pecivilco",
+      "name": "PE Civil Construction",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "peciviltr",
+        "pecivilwr",
+        "fecivil"
+      ],
+      "search": [
+        "PE Civil Construction",
+        "PE Construction exam",
+        "PE Civil CON",
+        "NCEES Construction",
+        "Civil CON"
+      ],
+      "notDuplicate": "The US PE Civil Construction exam tests professional engineers in temporary works and construction operations. PE Civil Transportation and Water Resources are separate disciplines. FE Civil is the fundamentals exam. The Philippine civil service exam and Spain's Guardia Civil exam are public service recruitment tests."
+    },
+    {
+      "id": "hkiiqe6",
+      "name": "Hong Kong IIQE Paper VI Travel Insurance",
+      "region": "HK",
+      "engine": "v1",
+      "owner": "Hong Kong Insurance Authority and VTC PEAK",
+      "siblings": [
+        "hkiiqe1",
+        "hkiiqe2"
+      ],
+      "search": [
+        "IIQE Paper VI",
+        "IIQE Paper 6",
+        "Hong Kong travel insurance exam",
+        "insurance intermediaries travel insurance"
+      ],
+      "note": "English practice for the travel insurance paper. See the PEAK candidate handbook effective January 2027."
+    },
+    {
+      "id": "nceesps",
+      "name": "NCEES Principles and Practice of Surveying (PS)",
+      "region": "US",
+      "engine": "v1",
+      "owner": "National Council of Examiners for Engineering and Surveying",
+      "siblings": [
+        "nceesfs",
+        "fecivil"
+      ],
+      "search": [
+        "NCEES PS",
+        "Principles and Practice of Surveying",
+        "PS surveying exam",
+        "professional land surveyor PS"
+      ],
+      "note": "National practice exam before the separate state-specific test. The July 2027 NCEES outline needs its own update."
+    },
+    {
+      "id": "pebctech",
+      "name": "PEBC Pharmacy Technician Qualifying Examination Part I (MCQ)",
+      "region": "CA",
+      "engine": "v1",
+      "owner": "Pharmacy Examining Board of Canada",
+      "siblings": [
+        "ptcb",
+        "excpt"
+      ],
+      "search": [
+        "PEBC pharmacy technician",
+        "PEBC technician Part I",
+        "PEBC technician MCQ",
+        "Canadian pharmacy technician qualifying exam"
+      ],
+      "note": "Canadian technician written examination under the September 2026 blueprint for 2027 sittings. Exclude the Part II OSPE and pharmacist exams."
+    },
+    {
       "id": "indra",
       "name": "IIBF Debt Recovery Agents",
       "region": "IN",
@@ -9172,6 +9804,7 @@
         "gh-200",
         "github actions certification"
       ],
+      "notDuplicate": "GH-200 covers writing, maintaining and troubleshooting GitHub Actions workflows. GH-900 covers the foundations of GitHub collaboration. GitHub lists them as separate credentials at https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications.",
       "note": "Confirm on GitHub or Microsoft Learn that the exam is still offered and use the current outline."
     },
     {

@@ -1,0 +1,2555 @@
+{
+  "bank": "data/soa-exam-fm-questions.json",
+  "sources": "tools/next100/soafm/sources.md",
+  "items": {
+    "SOAFM-TVM-001": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Earlier cash flows accumulate and later cash flows discount to a common date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The current value, as of a given date, of a set of cash flows is equal to the accumulated value of the cash flows occurring prior to the given date plus the discounted value of the cash flows occurring on or after the given date."
+        },
+        {
+          "claim": "A value moves between dates by the accumulation factor for the time between them.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter1.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 1",
+          "locator": "PDF page 21",
+          "quote": "Given an accumulation factor a(t) (e.g., fixed bank account, investment, market conditions, etc) the value of X at time t1 when considered at time t2 is X · a(t1 , t2 )."
+        },
+        {
+          "claim": "A nominal rate converts to an equivalent effective rate by compounding the rate per conversion period.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 12",
+          "quote": "Annuity-immediate of 10 annual payments of 1 each, with interest at a nominal annual rate of 8% compounded quarterly. The present value one year before the first payment is aiO!j' where j = (1.02)4-I = .082432 is the effective annual rate of interest that is equivalent to the nominal annual."
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.04*1.04*1.04*1.04*1.04*1.04",
+          "result": "1.265319",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025*1.025",
+          "result": "1.808726",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "6000/(1.04*1.04*1.04*1.04)+20000/(1.265319*1.808726)",
+          "result": "13,867.73",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1+1/1.265319",
+          "result": "1.790315",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "13867.73/1.790315",
+          "result": "7,746",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "13867.73/1.790315",
+          "result": "7,746",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "1cf9344d5be75b722cfcdeb92741c9db5717446658fcaa40aafca96e4a257792",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 7,745.98. The SOA current-value rule and the accumulation-factor rule price both debts at time 0 through a rate change at year 6. 6,540 uses 10% from the start, 9,842 compounds 2.5% yearly, 10,478 keeps 4% throughout.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter1.pdf": "fd69ba843df53c45096b9898e788550659b5d2a3fbebd386203fdb7568ba9d22",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-TVM-011": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "One minus the effective discount rate discounts one year.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf",
+          "edition": "SOA, FM-22-05, Review of Calculator Functions for the Texas Instruments BA-35",
+          "locator": "PDF page 5",
+          "quote": "The present value of 500 due in 8 years at annual effective discount 8% is 500(1-.08)8 = 500(.92)8 = 256.61."
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(sqrt(6000*6000+4*7000*10000)-6000)/(2*7000)",
+          "result": "0.841171",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "sqrt(0.841171)",
+          "result": "0.917154",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(1-0.917154)*100",
+          "result": "8.285",
+          "unit": "%",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(1-0.917154)*100",
+          "result": "8.285",
+          "unit": "%",
+          "target": "answer",
+          "places": 3
+        },
+        {
+          "expression": "(1/0.917154-1)*100",
+          "result": "9.033",
+          "unit": "%",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "ec198478a681b061c115ea162cccc667af5cd0eac6fcf1ee5b19b7c4c4fe2c05",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 8.2846%. Discounting 500 by (1-.08)^8 on the cited BA-35 page gives the meaning of d, and the quadratic in the two-year factor has one positive root. 9.033 is i, 15.883 and 18.882 are two-year rates.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf": "1fbd8c493e3febfe0f4bf20e5440a80d3fe9c0b0c3838cef14ce186594e94f5e",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ANN-001": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        },
+        {
+          "claim": "Use the effective rate for the payment period in the annuity formula.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 13",
+          "quote": "Annuity-immediate of I per month for 5 years at effective annual rate of interest 6%. The equivalent one-month interest rate is j = (1.06)1112 -I = .004868 and the present value of the annuity one month before the first payment is a60lj = 51.924."
+        },
+        {
+          "claim": "An annuity-immediate is valued one period before its first payment.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 9",
+          "quote": "The present value of the annuity one month before the first payment is made"
+        },
+        {
+          "claim": "Earlier cash flows accumulate and later cash flows discount to a common date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The current value, as of a given date, of a set of cash flows is equal to the accumulated value of the cash flows occurring prior to the given date plus the discounted value of the cash flows occurring on or after the given date."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(1.06)-1",
+          "result": "0.029563",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(1-1/(1.06*1.06*1.06*1.06))/(sqrt(1.06)-1)",
+          "result": "7.032650",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "6000*7.032650",
+          "result": "42,195.90",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "42195.90/1.029563",
+          "result": "40,984.28",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1.06*1.06*1.06*1.06-1)/0.06",
+          "result": "4.374616",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "40984.28/4.374616",
+          "result": "9,369",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40984.28/4.374616",
+          "result": "9,369",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "422b06f8af9856aee01045923e07c6df567b3734b56e1e18618ec8ddfd761c19",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 9,368.66 with first tuition exactly at year 5, so the immediate value sits at year 4.5. The cited one-period-before rule fits. 8,838 makes deposits early, 9,931 moves the half year the wrong way, 10,972 does not discount tuition.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa"
+      }
+    },
+    "SOAFM-ANN-005": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        },
+        {
+          "claim": "A value moves between dates by the accumulation factor for the time between them.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter1.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 1",
+          "locator": "PDF page 21",
+          "quote": "Given an accumulation factor a(t) (e.g., fixed bank account, investment, market conditions, etc) the value of X at time t1 when considered at time t2 is X · a(t1 , t2 )."
+        },
+        {
+          "claim": "Earlier cash flows accumulate and later cash flows discount to a common date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The current value, as of a given date, of a set of cash flows is equal to the accumulated value of the cash flows occurring prior to the given date plus the discounted value of the cash flows occurring on or after the given date."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1.04*1.04*1.04*1.04*1.04*1.04*1.04*1.04-1)/0.04",
+          "result": "9.214226",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1.07*1.07*1.07*1.07*1.07*1.07*1.07",
+          "result": "1.605781",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "9.214226*1.605781",
+          "result": "14.796029",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(1.07*1.07*1.07*1.07*1.07*1.07*1.07-1)/0.07",
+          "result": "8.654021",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "14.796029+8.654021",
+          "result": "23.450050",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "100000/23.450050",
+          "result": "4,264.38",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15*4264.38",
+          "result": "63,965.70",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000-63965.70",
+          "result": "36,034",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000-63965.70",
+          "result": "36,034",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7895332b59c8f5cea4ffbd5278260343448d1f4ca08f0fdfc5f2cbe11762ea8f",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 36,034.27 by accumulating every deposit separately. Year-end timing and the balance date are stated. 25,088 keeps 4%, 40,308 uses 7% throughout, 16,052 leaves the first eight deposits at their year 8 value.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter1.pdf": "fd69ba843df53c45096b9898e788550659b5d2a3fbebd386203fdb7568ba9d22"
+      }
+    },
+    "SOAFM-ANN-013": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Use the effective rate for the payment period in the annuity formula.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 13",
+          "quote": "Annuity-immediate of I per month for 5 years at effective annual rate of interest 6%. The equivalent one-month interest rate is j = (1.06)1112 -I = .004868 and the present value of the annuity one month before the first payment is a60lj = 51.924."
+        },
+        {
+          "claim": "For n payments starting at 1 and growing at rate r, with interest rate i not equal to r, the present value one period before the first payment is [1 - ((1 + r)/(1 + i))^n]/(i - r). A falling payment has negative r.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 74",
+          "quote": "Pricing geometric annuities Present value Growth rate r, interest rate i, n periods: \u0012 \u0013 \u0012 \u0012 \u0013n \u0013 one period before 1 1+r PV = 1− first payment"
+        },
+        {
+          "claim": "Earlier cash flows accumulate and later cash flows discount to a common date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The current value, as of a given date, of a set of cash flows is equal to the accumulated value of the cash flows occurring prior to the given date plus the discounted value of the cash flows occurring on or after the given date."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "root(1.07,12)-1",
+          "result": "0.00565415",
+          "unit": "",
+          "target": "explanation",
+          "places": 8
+        },
+        {
+          "expression": "1000*(0.07/0.00565415)",
+          "result": "12,380.29",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03/(1.07*1.07*1.07*1.07*1.07*1.07*1.07*1.07*1.07*1.07)",
+          "result": "0.683179",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "12380.29*(1-0.683179)/(0.07-0.03)",
+          "result": "98,058",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "12380.29*(1-0.683179)/(0.07-0.03)",
+          "result": "98,058",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ca13c8b8de6f494c1d57da96f16ea045e76a094176e3073e1548f459c894d7a5",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 98,058.47 from 120 discounted rents. The claim now states the geometric formula, which agrees with PDF page 74. 104,923 values annual totals as due, 91,643 as year-end sums of start values, 86,954 has no rises.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c"
+      }
+    },
+    "SOAFM-ANN-014": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A level perpetuity-immediate of 1 is worth v/(1 - v) = 1/i.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 44",
+          "quote": "Alternatively, we could use the timeline again: a ∞ i = lim a n i = lim a ∞ i = ν + ν 2 + ν 3 + · · · = ν(1 + ν + ν 2 + · · · ) = ν 1 = . 1−ν i"
+        },
+        {
+          "claim": "A finite annuity is a perpetuity less a second perpetuity that starts n years later. Deferring a perpetuity by n years multiplies its value 1/i by v^n.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 52",
+          "quote": "We already saw that Annuity n i (1, . . . , n) = Annuity ∞ i (1, . . .)−Annuity ∞ i (n+1, . . .)"
+        },
+        {
+          "claim": "The one-year discount factor is v = 1/(1 + i), so a payment k years away is multiplied by v^k.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The discount factor is denoted by v and is equal to 1 . 1+ i"
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1000/0.06",
+          "result": "16,666.67",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30000-1000/0.06",
+          "result": "13,333.33",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.06*1.06*1.06*1.06))/0.06",
+          "result": "3.465106",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "0.06*13333.33/3.465106",
+          "result": "230.87",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.06*13333.33/3.465106",
+          "result": "230.87",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "edc206fd84b1501ff076cd53b798977703daf144abc730ac8b35c2de5e0db876",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 230.873. The new SOA discount factor citation supplies v^k for the four deferred perpetuities, and PDF pages 44 and 52 give 1/i and the deferral split. 189.92 counts five rises, 200.00 skips discounting, 244.73 defers a year extra.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ANN-018": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A nominal rate converts to an equivalent effective rate by compounding the rate per conversion period.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 12",
+          "quote": "Annuity-immediate of 10 annual payments of 1 each, with interest at a nominal annual rate of 8% compounded quarterly. The present value one year before the first payment is aiO!j' where j = (1.02)4-I = .082432 is the effective annual rate of interest that is equivalent to the nominal annual."
+        },
+        {
+          "claim": "Increasing and decreasing arithmetic annuities add to n + 1 level payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 100",
+          "quote": "I Annuity n i +D Annuity n i = (n + 1) Annuity n i (Ia) n i + (Da) n i = (n + 1)a n i"
+        },
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.0075*1.0075*1.0075-1",
+          "result": "0.02266917",
+          "unit": "",
+          "target": "explanation",
+          "places": 8
+        },
+        {
+          "expression": "(1-1/(1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917*1.02266917))/0.02266917",
+          "result": "10.404043",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(12-10.404043)/0.02266917",
+          "result": "70.402",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "200*70.402",
+          "result": "14,080",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200*70.402",
+          "result": "14,080",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5a8c8e03a1f13fc073269aae6b12691d0c2d75f0ee5dcc4977510a72dd420b90",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 14,080.42. Twelve payments run 2,400 down to 200, and monthly compounding gives 2.2669% a quarter. The increasing plus decreasing identity is on the cited page. 15,069 uses one month's rate, 12,970 reverses the order, 10,754 uses 9% a quarter.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c"
+      }
+    },
+    "SOAFM-ANN-019": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "For n payments starting at 1 and growing at rate r, with interest rate i not equal to r, the present value one period before the first payment is [1 - ((1 + r)/(1 + i))^n]/(i - r). A falling payment has negative r.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 74",
+          "quote": "Pricing geometric annuities Present value Growth rate r, interest rate i, n periods: \u0012 \u0013 \u0012 \u0012 \u0013n \u0013 one period before 1 1+r PV = 1− first payment"
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.95*0.95*0.95*0.95*0.95*0.95*0.95*0.95*0.95*0.95/(1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05)",
+          "result": "0.367573",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "9.5*(1-0.367573)",
+          "result": "6.008057",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "100000*1.05/16.008057",
+          "result": "6,559",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000*1.05/16.008057",
+          "result": "6,559",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "261f0b85e80bbf4b9ea18d8a383b39383455116efb0f234b4114629a08a9c9c3",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 6,559.20. The claim now excludes i equal to r, as the first ten payments need, and allows negative growth for the last ten; it agrees with PDF page 74. 5,250 never declines, 6,247 drops a discount, 10,500 ignores the last ten.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ANN-028": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Use the effective rate for the payment period in the annuity formula.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 13",
+          "quote": "Annuity-immediate of I per month for 5 years at effective annual rate of interest 6%. The equivalent one-month interest rate is j = (1.06)1112 -I = .004868 and the present value of the annuity one month before the first payment is a60lj = 51.924."
+        },
+        {
+          "claim": "A level perpetuity-immediate of 1 is worth v/(1 - v) = 1/i.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 44",
+          "quote": "Alternatively, we could use the timeline again: a ∞ i = lim a n i = lim a ∞ i = ν + ν 2 + ν 3 + · · · = ν(1 + ν + ν 2 + · · · ) = ν 1 = . 1−ν i"
+        },
+        {
+          "claim": "A perpetuity paid several times a year is priced with the rate per payment period.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 58",
+          "quote": "let’s work out m-thly payable perpetuities: (m) Annuity ∞ i = 1 Annuity ∞ j"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "root(1.1,4)-1",
+          "result": "0.02411369",
+          "unit": "",
+          "target": "explanation",
+          "places": 8
+        },
+        {
+          "expression": "1000/0.02411369",
+          "result": "41,470.22",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1000/0.10",
+          "result": "10,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "41470.22-10000",
+          "result": "31,470",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "41470.22-10000",
+          "result": "31,470",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c4ba65e7eacf85492af7a8d1c0b8c2bd8f34b40873e69150caceb4860721d0e8",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 31,470.22. The restated claim v/(1-v) = 1/i matches PDF page 44 and prices both the quarterly and the omitted annual perpetuity. 41,470 ignores the gaps, 34,617 is a year late, 28,609 a year early.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42"
+      }
+    },
+    "SOAFM-LNS-001": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        },
+        {
+          "claim": "The balance is the present value of the remaining payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 9",
+          "quote": "Forward looking EoV: the OB equals the present value of all future payments."
+        },
+        {
+          "claim": "Interest is charged on the previous balance, and the rest of the payment repays principal.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 8",
+          "quote": "Interest It , accrued from time t − 1 to time t. It = OBt−1 ·it . Interest added to balance, then payment deducted: OBt = OBt−1 +It − Kt . Principal repaid is the portion of the payment that’s not to cover interest (“interest paid first”): PRt = Kt − It ."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-1/(1.07*1.07*1.07*1.07))/0.07",
+          "result": "3.387211",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(1-1/(1.07*1.07*1.07*1.07*1.07*1.07))/0.07",
+          "result": "4.766540",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "3.387211+1.5*4.766540/(1.07*1.07*1.07*1.07)",
+          "result": "8.841767",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "50000/8.841767",
+          "result": "5,654.98",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1.5*5654.98",
+          "result": "8,482.47",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8482.47*4.766540",
+          "result": "40,432.03",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.07*40432.03",
+          "result": "2,830.24",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8482.47-2830.24",
+          "result": "5,652",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8482.47-2830.24",
+          "result": "5,652",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "318275c7b5da121b1b7ba5f80b2c2bc696de09351a6f2fa3dd75047261d54c68",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 5,652.23 from a full schedule closing at zero. The course page defines interest on the prior balance and principal as the rest. 3,768 uses the smaller payment, 5,282 discounts one period too many, 2,830 is the interest part.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4"
+      }
+    },
+    "SOAFM-LNS-007": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "The balance is the accumulated loan less the accumulated payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 10",
+          "quote": "OBt = FVt (L) − FVt (K1 ) − · · · − FVt (Kt ) = L(1 + i)t − K1 (1 + i)t−1 − · · · − Kt−1 (1 + i) − Kt ."
+        },
+        {
+          "claim": "Interest is charged on the previous balance, and the rest of the payment repays principal.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 8",
+          "quote": "Interest It , accrued from time t − 1 to time t. It = OBt−1 ·it . Interest added to balance, then payment deducted: OBt = OBt−1 +It − Kt . Principal repaid is the portion of the payment that’s not to cover interest (“interest paid first”): PRt = Kt − It ."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1.06*1.06*1.06*1.06*1.06-1)/0.06",
+          "result": "5.637093",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "40000*1.06*1.06*1.06*1.06*1.06-6000*5.637093",
+          "result": "19,706.47",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "19706.47*1.08-6000",
+          "result": "15,282.99",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15282.99*1.08-6000",
+          "result": "10,505.63",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10505.63*1.08-6000",
+          "result": "5,346.08",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5346.08*1.08",
+          "result": "5,774",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5346.08*1.08",
+          "result": "5,774",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "6ce9ba13a648af56f4f8435c14b32986322d75e04e67d310582b85ee518c659c",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 5,773.76 due at year 9, below 6,000 as the stem requires. The roll-forward relation is cited. 5,346 omits the last year's interest, 4,631 keeps 6% throughout, 4,369 does both.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4"
+      }
+    },
+    "SOAFM-LNS-017": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Each payment repays an equal amount of principal plus interest on the unpaid balance.",
+          "url": "https://extension.colostate.edu/resource/long-term-loan-repayment-methods/",
+          "edition": "Colorado State University Extension, Long-Term Loan Repayment Methods",
+          "locator": "Introduction",
+          "quote": "The equal principal payment plan also provides for payment of accrued interest on the unpaid balance, plus an equal amount of the principal. The total payment declines over time. As the remaining principal balance declines, the amount of interest accrued also declines"
+        },
+        {
+          "claim": "Interest is charged on the previous balance, and the rest of the payment repays principal.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 8",
+          "quote": "Interest It , accrued from time t − 1 to time t. It = OBt−1 ·it . Interest added to balance, then payment deducted: OBt = OBt−1 +It − Kt . Principal repaid is the portion of the payment that’s not to cover interest (“interest paid first”): PRt = Kt − It ."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(8000-6500)/5",
+          "result": "300",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "300/0.06",
+          "result": "5,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8000-5000",
+          "result": "3,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3000/0.06",
+          "result": "50,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "50000+2*5000",
+          "result": "60,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "60000/5000",
+          "result": "12",
+          "unit": "years",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.06*60000",
+          "result": "3,600",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "12*(3600+300)/2",
+          "result": "23,400",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "12*(3600+300)/2",
+          "result": "23,400",
+          "unit": "",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "3bba9d8bf0dd416899b34970be641bd350f282fdb56ee092ffe19e400a19a0e3",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: principal 5,000, twelve whole payments, interest 23,400. The extension page defines equal principal plus interest on the unpaid balance. 19,800 and 16,500 miss early principal, 43,200 charges the full loan every year.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://extension.colostate.edu/resource/long-term-loan-repayment-methods/": "de2416683a1c55ac1b0b1845885e351605dbf29ee9350f4f2e9956df4db494c4",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4"
+      }
+    },
+    "SOAFM-LNS-018": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "The payoff balance uses the original rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 2",
+          "quote": "When a loan is refinanced, the outstanding balance of the existing loan is assumed to be calculated using the original loan’s interest rate unless specified otherwise."
+        },
+        {
+          "claim": "The balance is the present value of the remaining payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 9",
+          "quote": "Forward looking EoV: the OB equals the present value of all future payments."
+        },
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-1/(1.08*1.08*1.08*1.08*1.08*1.08*1.08*1.08*1.08*1.08))/0.08",
+          "result": "6.710081",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "100000/6.710081",
+          "result": "14,902.95",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.08*1.08*1.08*1.08*1.08*1.08))/0.08",
+          "result": "4.622880",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "14902.95*4.622880",
+          "result": "68,894.55",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "68894.55-10000",
+          "result": "58,894.55",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "58894.55/4.917324",
+          "result": "11,976.95",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "14902.95-11976.95",
+          "result": "2,926",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "14902.95-11976.95",
+          "result": "2,926",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "9ebfe35058f8094221a866f9361dad46cec28ad0e41d9e256bf4b4468d4b84cc",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 2,926.00. Original remaining term fixes six payments and the SOA note fixes the payoff at 8%. 892 ignores the extra 10,000, 6,901 stretches to ten years, 2,163 keeps 8%. SOA sample items test the same steps separately, not this problem.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4"
+      }
+    },
+    "SOAFM-LNS-020": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Interest is charged on the previous balance, and the rest of the payment repays principal.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 8",
+          "quote": "Interest It , accrued from time t − 1 to time t. It = OBt−1 ·it . Interest added to balance, then payment deducted: OBt = OBt−1 +It − Kt . Principal repaid is the portion of the payment that’s not to cover interest (“interest paid first”): PRt = Kt − It ."
+        },
+        {
+          "claim": "For n payments starting at 1 and growing at rate r, with interest rate i not equal to r, the present value one period before the first payment is [1 - ((1 + r)/(1 + i))^n]/(i - r). A falling payment has negative r.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 74",
+          "quote": "Pricing geometric annuities Present value Growth rate r, interest rate i, n periods: \u0012 \u0013 \u0012 \u0012 \u0013n \u0013 one period before 1 1+r PV = 1− first payment"
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "96/0.06",
+          "result": "1,600",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03/(1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06))/0.03",
+          "result": "8.318804",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1600/(1-0.06*8.318804)",
+          "result": "3,194.43",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8.318804*3194.43",
+          "result": "26,574",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8.318804*3194.43",
+          "result": "26,574",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "bf98e598b99590c150f5fd5b40c78eba2197f0279e6ab1ed69d75b328668bf5e",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 26,573.84. The claim now states the geometric formula, matching PDF page 74, which gives the loan as 8.318804 times payment one. 21,089 assumes level payments, 16,000 equal principal, 13,310 takes 1,600 as the whole payment.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-LNS-021": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "The balance is the present value of the remaining payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 9",
+          "quote": "Forward looking EoV: the OB equals the present value of all future payments."
+        },
+        {
+          "claim": "The balance is the accumulated loan less the accumulated payments.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 10",
+          "quote": "OBt = FVt (L) − FVt (K1 ) − · · · − FVt (Kt ) = L(1 + i)t − K1 (1 + i)t−1 − · · · − Kt−1 (1 + i) − Kt ."
+        },
+        {
+          "claim": "Earlier cash flows accumulate and later cash flows discount to a common date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "The current value, as of a given date, of a set of cash flows is equal to the accumulated value of the cash flows occurring prior to the given date plus the discounted value of the cash flows occurring on or after the given date."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-1/(1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06))/0.06",
+          "result": "8.383844",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "40000/8.383844",
+          "result": "4,771.08",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4771.08*(1.06+1)",
+          "result": "9,828.42",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.06*1.06*1.06*1.06*1.06*1.06*1.06*1.06))/0.06",
+          "result": "6.209794",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "9828.42/6.209794",
+          "result": "1,583",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "9828.42/6.209794",
+          "result": "1,583",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "d21ba071105af8bc328e2fe8a3766f272584b50c28b3441d02967c6f6cb40269",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 1,582.73. Arrears are valued at year 4 and spread over payments five to twelve at the loan rate, the usual reading with no penalty stated. 1,193 ignores interest, 1,445 uses nine payments, 1,678 values arrears at year 5.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c"
+      }
+    },
+    "SOAFM-BND-004": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A bond price is discounted coupons plus discounted redemption.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 2.5",
+          "quote": "every (annuity) coupon payment and the one-time face value are discounted and aggregated to present value, which is the bond’s worth or price."
+        },
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(11864.84-9321.88)/300",
+          "result": "8.476533",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "9321.88-500*8.476533",
+          "result": "5,083.61",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "5083.61/10000",
+          "result": "0.508361",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(1-0.508361)/8.476533*100",
+          "result": "5.800",
+          "unit": "%",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(1-0.508361)/8.476533*100",
+          "result": "5.800",
+          "unit": "%",
+          "target": "answer",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "f69f88c42839de08528f5483f0e86dde93e6cd94dae9d0736c3a166caddf43ab",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 5.79999% from the rounded prices, so cents do not disturb the third decimal. Price as coupons plus redemption is cited. 5.364% is current yield on the first bond, 5.000% its coupon rate, 6.500% the average coupon rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/": "0975b988e94beb758480dbe6b87f4cd6a32fcc0508bf39678018cec0f8e9a53c",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-BND-008": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Premium amortized is the coupon less interest on the book value.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/5-7-bond-accounting-premium-vs-discount-bonds-an-analysis/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 5.7",
+          "quote": "The difference in coupon interest ($70,000 each year) and interest expense ($61,603 in the first year) is amortization ($8,397 in the first year)"
+        },
+        {
+          "claim": "Bond amortization follows loan amortization.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf",
+          "edition": "SOA, FM-23-05, Review of Calculator Functions for the Texas Instruments BA II Plus",
+          "locator": "PDF page 21",
+          "quote": "The bond amortization components can be found using the calculator's amortization worksheet in much the same way they are found for loan amortization."
+        },
+        {
+          "claim": "With level payments, principal repaid grows by one plus the rate each period.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 3",
+          "locator": "PDF page 23",
+          "quote": "Amortization table with level payments Level payment K, level interest rate i. t 0 1 it It Kt PRt i K(1 − ν n ) K .. . Kν n OBt K an i K a n−1 i t i K(1 − ν n−t+1 ) K .. . Kν n−t+1"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "800-200",
+          "result": "600",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "600/12000*100",
+          "result": "5",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "200/1.05",
+          "result": "190.48",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "200/(1.05*1.05)",
+          "result": "181.41",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "200/1.05+200/(1.05*1.05)",
+          "result": "371.88",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "200/1.05+200/(1.05*1.05)",
+          "result": "371.88",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "504d1c71fae001b7fed0b2e35dcf331c30fca8776e372d8cb67e27dd8b77ba58",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 371.882 by rolling book value back two years at 5%. Coupon less interest is the cited amortization, and the level-payment table shows its growth. 400.00 is straight line, 430.50 grows backward, 190.48 is coupon two only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/5-7-bond-accounting-premium-vs-discount-bonds-an-analysis/": "3fd03a85ae2685eceb555c81eb9fd3c7a9b2d94d7ebedcaab0006912a20ce751",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-23-05.pdf": "1b71586cc1b08d7bc36c04ecb3d4e6b367fce30f394e63efafc879e6b6e466fa",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter3.pdf": "d6855354d43a635cc8b08ead28483c9feaf385bfdfbbf01db87aec610e03cfa4"
+      }
+    },
+    "SOAFM-BND-012": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "The issuer chooses when to redeem a callable bond.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter4.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 4",
+          "locator": "PDF page 35",
+          "quote": "A callable bond is a bond with par value F and coupon rate r for which the term n is not fixed, and can be decided (“called”) by the bond issuer."
+        },
+        {
+          "claim": "To price to a call date, use the call price and the time to call.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/7-2-the-yield-to-call-ytc/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 7.2",
+          "quote": "Substitute First (or next) Call Price for Par Value. Substitute Term-to-Call for Term-to-Maturity."
+        },
+        {
+          "claim": "For a bond bought at a premium the earliest call date gives the lowest yield.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter4.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 4",
+          "locator": "PDF page 40",
+          "quote": "If the bond sells at a premium then the yield rate j is lowest early n = a and largest late when n = b. Type of bond Term to use for calculating price Discount Latest possible call date Premium Earliest possible call date"
+        },
+        {
+          "claim": "With semiannual coupons the nominal annual yield becomes a yield per coupon period.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf",
+          "edition": "SOA, FM-22-05, Review of Calculator Functions for the Texas Instruments BA-35",
+          "locator": "PDF page 14",
+          "quote": "There are 40 coupons to maturity, and the yield rate is 2.5% per coupon period."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6/2",
+          "result": "3",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1-1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03))/0.03",
+          "result": "8.530203",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03)",
+          "result": "0.744094",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "350*8.530203+10400*0.744094",
+          "result": "10,724.15",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03))/0.03",
+          "result": "11.937935",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03)",
+          "result": "0.641862",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "350*11.937935+10000*0.641862",
+          "result": "10,596.90",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10596.90-10000",
+          "result": "597",
+          "unit": "",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "10596.90-10000",
+          "result": "597",
+          "unit": "",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "720a0281031b19ae40dc6f255bdc6be1b5159c443f446e838a6006df2c585111",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind over all coupons 10 to 20: lowest price 10,596.90 at coupon 15, so 597. The cited premium rule gives the earliest date in each block and the lower price binds. 724 stops at coupon 10, 854 and 427 swap redemption amounts.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter4.pdf": "0fec66e38c95e97d791fe4c218c6dd3a3064372a905afb58a30e5fbccb60735a",
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/7-2-the-yield-to-call-ytc/": "c0ff0034d430b1dc02f92e7d7917cfcb8b96b028644fc23f581367bbe69792a7",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf": "1fbd8c493e3febfe0f4bf20e5440a80d3fe9c0b0c3838cef14ce186594e94f5e"
+      }
+    },
+    "SOAFM-BND-017": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Premium amortized is the coupon less interest on the book value.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/5-7-bond-accounting-premium-vs-discount-bonds-an-analysis/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 5.7",
+          "quote": "The difference in coupon interest ($70,000 each year) and interest expense ($61,603 in the first year) is amortization ($8,397 in the first year)"
+        },
+        {
+          "claim": "With semiannual coupons the nominal annual yield becomes a yield per coupon period.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf",
+          "edition": "SOA, FM-22-05, Review of Calculator Functions for the Texas Instruments BA-35",
+          "locator": "PDF page 14",
+          "quote": "There are 40 coupons to maturity, and the yield rate is 2.5% per coupon period."
+        },
+        {
+          "claim": "The amortized value is the price of the remaining payments at the original yield.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf",
+          "edition": "SOA, FM-22-05, Review of Calculator Functions for the Texas Instruments BA-35",
+          "locator": "PDF page 16",
+          "quote": "We have found the price of the bond with 15 coupons remaining to maturity, using the original coupon rate and yield to maturity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000*0.08/2",
+          "result": "800",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*0.06/2",
+          "result": "600",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1-1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03))/0.03",
+          "result": "11.296073",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "200*11.296073",
+          "result": "2,259.21",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03*1.03))/0.03",
+          "result": "8.530203",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "200*8.530203",
+          "result": "1,706.04",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2259.21-1706.04",
+          "result": "553.17",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*800-553.17",
+          "result": "2,647",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4*800-553.17",
+          "result": "2,647",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "7b08801bb6b5cd8518b84337bd37c5c4f37b7158fc951ea72a7f6cb42a2e7271",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 2,646.83 as 3% of book value before coupons 7 to 10. Pricing remaining coupons at the original yield is cited. 3,200 is cash, 2,400 is yield on par, 3,753 adds amortization.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/5-7-bond-accounting-premium-vs-discount-bonds-an-analysis/": "3fd03a85ae2685eceb555c81eb9fd3c7a9b2d94d7ebedcaab0006912a20ce751",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf": "1fbd8c493e3febfe0f4bf20e5440a80d3fe9c0b0c3838cef14ce186594e94f5e"
+      }
+    },
+    "SOAFM-BND-021": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A bond price is discounted coupons plus discounted redemption.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 2.5",
+          "quote": "every (annuity) coupon payment and the one-time face value are discounted and aggregated to present value, which is the bond’s worth or price."
+        },
+        {
+          "claim": "The realized yield compares the terminal value, with reinvested coupons, to the price paid.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/8-7-realized-compound-yield-formula-and-problems/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 8.7",
+          "quote": "the numerator is the terminal value, or future value, of the bond. This is the zero-coupon equivalent of a positive coupon bond, assuming a certain reinvestment rate. The denominator is, of course, the present value, or price, of the bond"
+        },
+        {
+          "claim": "The amortized value is the price of the remaining payments at the original yield.",
+          "url": "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf",
+          "edition": "SOA, FM-22-05, Review of Calculator Functions for the Texas Instruments BA-35",
+          "locator": "PDF page 16",
+          "quote": "We have found the price of the bond with 15 coupons remaining to maturity, using the original coupon rate and yield to maturity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-1/(1.05*1.05*1.05*1.05*1.05*1.05*1.05))/0.05",
+          "result": "5.786373",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/(1.05*1.05*1.05*1.05*1.05*1.05*1.05)",
+          "result": "0.710681",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "600*5.786373+10000*0.710681",
+          "result": "10,578.63",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600*(1.03*1.03+1.03+1)",
+          "result": "1,854.54",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10578.63+1854.54",
+          "result": "12,433.17",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(root(12433.17/10000,3)-1)*100",
+          "result": "7.529",
+          "unit": "%",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(root(12433.17/10000,3)-1)*100",
+          "result": "7.529",
+          "unit": "%",
+          "target": "answer",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "a63c6ac6d5810333ca225332c4c650a3f42f1187d878ce8457ae6dc6952140ac",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 7.5294%. Reinvestment at 3% makes the accumulated-value return the only reading; the plain internal rate is not offered. The realized-yield passage supports it. 5.835% sells at par, 8.111% is simple, 4.084% moves price the wrong way.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/": "0975b988e94beb758480dbe6b87f4cd6a32fcc0508bf39678018cec0f8e9a53c",
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/8-7-realized-compound-yield-formula-and-problems/": "99d98922d9405c655315ffcf35eab0bc8cdfd5ad7fd4c25dd879b0459998f457",
+        "https://www.soa.org/globalassets/assets/files/edu/FM-22-05.pdf": "1fbd8c493e3febfe0f4bf20e5440a80d3fe9c0b0c3838cef14ce186594e94f5e"
+      }
+    },
+    "SOAFM-ALM-004": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Exact matching starts with the last liability and works backward.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/9-40-dedication-mechanics-cash-flow-matching-the-basic-idea/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 9.40",
+          "quote": "Cash Flow Matching is implemented by using a reverse algorithm. First, we state the expected future liabilities. Next, we start with the fourth year’s inflows. To match the fourth year’s liability, we invest in a bond that will mature in four years with a face value of $40,000."
+        },
+        {
+          "claim": "A bond price is discounted coupons plus discounted redemption.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 2.5",
+          "quote": "every (annuity) coupon payment and the one-time face value are discounted and aggregated to present value, which is the bond’s worth or price."
+        },
+        {
+          "claim": "A level annuity-immediate pays at the end of each period.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 1",
+          "quote": "An annuity-immediate is an annuity where the payments are made at the end of each period."
+        },
+        {
+          "claim": "Present value is the sum of payments discounted at the effective rate.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 4",
+          "quote": "We define P to represent the present value of the cash flow series as a function of the interest rate as follows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "31800/1.06",
+          "result": "30,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.06*30000",
+          "result": "1,800",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "9000-1800",
+          "result": "7,200",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.05*1.05*1.05))/0.05",
+          "result": "2.723248",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/(1.05*1.05*1.05)",
+          "result": "0.863838",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1800*2.723248+30000*0.863838",
+          "result": "30,816.99",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(1-1/(1.04*1.04))/0.04",
+          "result": "1.886095",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "7200*1.886095",
+          "result": "13,579.88",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30816.99+13579.88",
+          "result": "44,397",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30816.99+13579.88",
+          "result": "44,397",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "980bb6a8656b655636d1cb0efa8218c1f1990145930c13b831818ee8b0269cb3",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Re-solved from the new wording: 44,396.86. Par redemption with a 5% yield is now consistent, and the cited backward matching fixes face 30,000 and annuity 7,200. 47,792 ignores the coupons received, 41,050 leaves them out of the price, 37,740 buys one annuity payment. No SOA sample pairs a bond with an annuity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/9-40-dedication-mechanics-cash-flow-matching-the-basic-idea/": "25da46b83034fc84dc25342c136ae2471be8feb0f5ed9cd4da6fb1798303dab8",
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/": "0975b988e94beb758480dbe6b87f4cd6a32fcc0508bf39678018cec0f8e9a53c",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ALM-007": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Modified duration is minus the derivative of present value divided by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Modified duration is the negative derivative of the presentvalue function with respect to the effective interest rate, and expressed as a fraction of the present value."
+        },
+        {
+          "claim": "A level perpetuity-immediate of 1 is worth v/(1 - v) = 1/i.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 2",
+          "locator": "PDF page 44",
+          "quote": "Alternatively, we could use the timeline again: a ∞ i = lim a n i = lim a ∞ i = ν + ν 2 + ν 3 + · · · = ν(1 + ν + ν 2 + · · · ) = ν 1 = . 1−ν i"
+        },
+        {
+          "claim": "Portfolio duration is the average of the asset durations weighted by present value.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 39",
+          "quote": "The way to combine durations of various assets is to compute a weighted average of the assets’ duration using as weight the PV of the asset as a percentage of the PV of the whole portfolio."
+        },
+        {
+          "claim": "A single payment has Macaulay duration equal to its date.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 39",
+          "quote": "The idea is that asset At will occur at time t so its duration (time until asset is cashed) is t."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4/1.05",
+          "result": "3.809524",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/0.05",
+          "result": "20",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(20-14)/(20-3.809524)",
+          "result": "0.370588",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "0.370588*500000",
+          "result": "185,294",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "185294*1.05*1.05*1.05*1.05",
+          "result": "225,226",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "185294*1.05*1.05*1.05*1.05",
+          "result": "225,226",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "53654792d27207bd75896552b2d52a3cf3e54bf3a87b88ec7873a76ef2631448",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Re-read with the new citation: PDF page 44 gives v/(1-v) = 1/i, and differentiating it gives perpetuity modified duration 20. Blind result 225,226.16. 250,251 matches Macaulay figures to 14, 185,294 is present value, 382,527 is based on the perpetuity share.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter2.pdf": "c0b7b5dd9a691f22eb7777d3034585b024ab358fbf4992227654aa3af0953a42",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf": "68f70037736381385495a64a86bb7cb052a15bdfe020060c0aacfadb2d2c1022"
+      }
+    },
+    "SOAFM-ALM-009": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Portfolio duration is the average of the asset durations weighted by present value.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 39",
+          "quote": "The way to combine durations of various assets is to compute a weighted average of the assets’ duration using as weight the PV of the asset as a percentage of the PV of the whole portfolio."
+        },
+        {
+          "claim": "Modified duration is minus the derivative of present value divided by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Modified duration is the negative derivative of the presentvalue function with respect to the effective interest rate, and expressed as a fraction of the present value."
+        },
+        {
+          "claim": "A single payment has Macaulay duration equal to its date.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 39",
+          "quote": "The idea is that asset At will occur at time t so its duration (time until asset is cashed) is t."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10/1.05",
+          "result": "9.5238",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "40000/100000",
+          "result": "0.4",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.4*9.5238",
+          "result": "3.81",
+          "unit": "years",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "6.2+3.81",
+          "result": "10.01",
+          "unit": "years",
+          "target": "explanation"
+        },
+        {
+          "expression": "6.2+3.81",
+          "result": "10.01",
+          "unit": "years",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "edb12e3e105d3a95823aabce2ae25f128f7eb1e6a1e1dbcb84f00d7d174f30c2",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 10.0095 years. Value-weighted durations and single-payment duration equal to its date are cited, and 40,000 moves ten years at a 5% yield. 10.77 forgets the sale, 2.39 reverses it, 15.72 omits the 40% weight.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf": "68f70037736381385495a64a86bb7cb052a15bdfe020060c0aacfadb2d2c1022",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ALM-010": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Macaulay duration weights payment times by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Macaulay duration is the weighted average of the times of the cash flows, where the weights are the present values of the cash flows."
+        },
+        {
+          "claim": "Equation 4.2, the first-order Macaulay approximation: P(i) is approximately P(i0) x [(1 + i0)/(1 + i)]^D, where D is the Macaulay duration at i0.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 6",
+          "quote": "The first-order Macaulay approximation of the present-value function is D (i )  1  i0  mac 0 P(i)  P(i0 )   .   1 i  (4.2)"
+        },
+        {
+          "claim": "For positive cash flows the approximation does not exceed the actual present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 14",
+          "quote": "the first-order modified approximation is less than or equal to the first-order Macaulay approximation which is less than or equal to the actual present"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(2+8)/2",
+          "result": "5",
+          "unit": "years",
+          "target": "explanation"
+        },
+        {
+          "expression": "80000*1.05*1.05*1.05*1.05*1.05/(1.07*1.07*1.07*1.07*1.07)",
+          "result": "72,797.69",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000*(1.05*1.05/(1.07*1.07)+1.05*1.05*1.05*1.05*1.05*1.05*1.05*1.05/(1.07*1.07*1.07*1.07*1.07*1.07*1.07*1.07))",
+          "result": "72,914.35",
+          "unit": "",
+          "target": "explanation",
+          "places": 2,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "72914.35-72797.69",
+          "result": "117",
+          "unit": "",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "72914.35-72797.69",
+          "result": "117",
+          "unit": "",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "7a7215e2ead03a15718d7205bf3fe357bb5e5048d1dc41e48ec9879aae95a139",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 116.66. The claim now writes equation 4.2 out, and it agrees with PDF page 6; Appendix C confirms the approximation is low for positive flows. 533 and 914 use linear estimates, 417 compares two approximations.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ALM-017": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "First-order value change is proportional to value, modified duration and the rate change.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 3",
+          "quote": "the approximation of the change in present value is directly proportional to the change in interest rate"
+        },
+        {
+          "claim": "Portfolio duration is the average of the asset durations weighted by present value.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 39",
+          "quote": "The way to combine durations of various assets is to compute a weighted average of the assets’ duration using as weight the PV of the asset as a percentage of the PV of the whole portfolio."
+        },
+        {
+          "claim": "Modified duration is minus the derivative of present value divided by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Modified duration is the negative derivative of the presentvalue function with respect to the effective interest rate, and expressed as a fraction of the present value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "160000*9/200000",
+          "result": "7.2",
+          "unit": "years",
+          "target": "explanation"
+        },
+        {
+          "expression": "(7.2-3)/(12-3)",
+          "result": "0.466667",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "200000*(7.2-3)/(12-3)",
+          "result": "93,333",
+          "unit": "",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000*(7.2-3)/(12-3)",
+          "result": "93,333",
+          "unit": "",
+          "target": "answer",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b89f9c133d99788a91a0e8c6553dfc1c5e7ea609f52e223d7d345a438c5cb84a",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 93,333.33 from equal value times duration, which follows from proportional first-order change at one yield. Surplus amount, not ratio, is asked. 133,333 sets asset duration to 9, 106,667 is the three-year holding, 74,667 applies the share to liabilities.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf": "68f70037736381385495a64a86bb7cb052a15bdfe020060c0aacfadb2d2c1022"
+      }
+    },
+    "SOAFM-ALM-018": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Redington immunization needs equal present value, equal duration and greater asset convexity.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 52",
+          "quote": "To immunize we need assets and liabilities to have the same PV and the same duration. This is not enough, and we also need PA00 (i) > PL00 (i) Definition The convexity of a series of cashflows is Redington Immunization: 1 PA (i) = PL (i). 2 DA (i) = DL (i). 3 ConvexityA (i) > ConvexityL (i)."
+        },
+        {
+          "claim": "Macaulay duration weights payment times by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Macaulay duration is the weighted average of the times of the cash flows, where the weights are the present values of the cash flows."
+        },
+        {
+          "claim": "Macaulay convexity weights squared times by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 7",
+          "quote": "Macaulay convexity is the weighted average of the squares of the times of the cash flows, where the weights are the present values of the cash flows."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "54000+36000",
+          "result": "90,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.6*3+0.4*13",
+          "result": "7",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.6*9+0.4*169",
+          "result": "73",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4*4+10*10)/2",
+          "result": "58",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(2+13)/2",
+          "result": "7.5",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d4cc44e2d2217b632182b168746b32f8d73363e2f6bebef267cb3d850477921d",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Checked all three Redington conditions: 54,000 and 36,000 give value 90,000, duration 7, convexity 73 over 61. Years 4 and 10 reach only 58, years 2 and 13 have duration 7.5, and 60,000 plus 40,000 has value 100,000. Equal durations make either convexity measure agree.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf": "68f70037736381385495a64a86bb7cb052a15bdfe020060c0aacfadb2d2c1022",
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040"
+      }
+    },
+    "SOAFM-ALM-025": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "Macaulay duration weights payment times by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 5",
+          "quote": "Macaulay duration is the weighted average of the times of the cash flows, where the weights are the present values of the cash flows."
+        },
+        {
+          "claim": "Macaulay convexity weights squared times by present value.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 7",
+          "quote": "Macaulay convexity is the weighted average of the squares of the times of the cash flows, where the weights are the present values of the cash flows."
+        },
+        {
+          "claim": "Equation 5.3: modified convexity = (Macaulay convexity + Macaulay duration)/(1 + i)^2.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf",
+          "edition": "SOA, FM-24-17, Using Duration and Convexity to Approximate Change in Present Value, 2017",
+          "locator": "PDF page 7",
+          "quote": "The following relationship is easily derived: C (i)  Dmac (i) Cmod (i)  mac . (1  i)2 (5.3)"
+        },
+        {
+          "claim": "Redington immunization needs equal present value, equal duration and greater asset convexity.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 7",
+          "locator": "PDF page 52",
+          "quote": "To immunize we need assets and liabilities to have the same PV and the same duration. This is not enough, and we also need PA00 (i) > PL00 (i) Definition The convexity of a series of cashflows is Redington Immunization: 1 PA (i) = PL (i). 2 DA (i) = DL (i). 3 ConvexityA (i) > ConvexityL (i)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*6-2",
+          "result": "10",
+          "unit": "years",
+          "target": "explanation"
+        },
+        {
+          "expression": "(2*2+10*10)/2",
+          "result": "52",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(52-44)/(1.05*1.05)",
+          "result": "7.256",
+          "unit": "years squared",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(52-44)/(1.05*1.05)",
+          "result": "7.256",
+          "unit": "years squared",
+          "target": "answer",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "acecf80ff15ae34377a2beefdd27b62c28bb9cc0de3e24f518655ab88b7024f2",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Blind result 7.2562. The claim now states equation 5.3 exactly as on PDF page 7, so equal durations cancel and (52 - 44)/1.05^2 remains. 8.000 is unconverted, 7.619 divides once, 8.608 treats 44 as modified.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2017/fm-duration-convexity-present-value.pdf": "530436d4707ecadba3a7bef6e1a9661b8d9e9bb173486edfb6924bc4a4992040",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter7.pdf": "68f70037736381385495a64a86bb7cb052a15bdfe020060c0aacfadb2d2c1022"
+      }
+    },
+    "SOAFM-ALM-026": {
+      "author": "harder-writer-soafm",
+      "citations": [
+        {
+          "claim": "A forward rate is a spot rate that begins at a later date.",
+          "url": "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf",
+          "edition": "SOA, Notation and terminology used for Exam FM",
+          "locator": "PDF page 2",
+          "quote": "An m-year spot rate that comes into effect t years in the future will be referred to as the “m-year forward rate, deferred t years” or as the “m-year forward rate, starting in t years”."
+        },
+        {
+          "claim": "The forward rate links the accumulation factors for two terms.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter6.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 6",
+          "locator": "PDF page 25",
+          "quote": "The forward interest rate between t1 and t2 is the implied constant interest rate i(t1 , t2 ) for a loan between t1 and t2 . t1 0 Implied by what? By a(t1 )a(t1 , t2 ) = a(t2 ) (1 + rt1 ) (1 + i(t1 , t2 ))t2 −t1 = (1 + rt2 )t2"
+        },
+        {
+          "claim": "A spot rate is the yield of a zero-coupon bond of that term.",
+          "url": "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter6.pdf",
+          "edition": "University of Notre Dame, MATH 30610 course notes, Spring 2024, Chapter 6",
+          "locator": "PDF page 8",
+          "quote": "rt is the yield rate of a 0-coupon bond with term t."
+        },
+        {
+          "claim": "A bond price is discounted coupons plus discounted redemption.",
+          "url": "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/",
+          "edition": "Kenneth Bigel, Fixed Income Mathematics, Open Touro, Touro University, 2025",
+          "locator": "Section 2.5",
+          "quote": "every (annuity) coupon payment and the one-time face value are discounted and aggregated to present value, which is the bond’s worth or price."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "5/1.03+5/(1.04*1.04)",
+          "result": "9.477150",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "100-9.477150",
+          "result": "90.52285",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "90.52285/105",
+          "result": "0.862122",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "1/(1.04*1.04)",
+          "result": "0.924556",
+          "unit": "",
+          "target": "explanation",
+          "places": 6
+        },
+        {
+          "expression": "(0.924556/0.862122-1)*100",
+          "result": "7.242",
+          "unit": "%",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "(0.924556/0.862122-1)*100",
+          "result": "7.242",
+          "unit": "%",
+          "target": "answer",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "0a37f1fa0cc7c91d226a15826bcd2995e1ac9be89d11a5685f9ed8ad9a6f3382",
+        "reviewer": "harder-reader-soafm",
+        "reason": "Solved blind: 7.2419%. Par price fixes the three-year factor at 0.862122, and the cited accumulation identity gives the forward rate. 5.070% is the three-year spot, 7.865% ignores discounting early coupons, 6.120% is the two-year forward from year 1.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.soa.org/globalassets/assets/Files/Edu/2019/exam-fm-notation-terminology2.pdf": "f6cfa778c3c08d8118ff41f1cda86eda553cf5542b73ade914082fa55a292a0c",
+        "https://academicweb.nd.edu/~ajorza/courses/2024s-m30610/notes/lecture-chapter6.pdf": "7830876a47a19c0f19eb799f3bb3305c137ca2df7ab203275e63483ba712b071",
+        "https://touro.pressbooks.pub/fixedincomemathematics/chapter/2-4-fixed-income-securities-bond-components-and-valuation-formula/": "0975b988e94beb758480dbe6b87f4cd6a32fcc0508bf39678018cec0f8e9a53c"
+      }
+    }
+  }
+}

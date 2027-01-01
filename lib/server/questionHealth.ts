@@ -9,25 +9,18 @@ import { isHeldForOwner, replyOutcomeOf, type ReplyOutcome } from "@/lib/reportO
 import { HELD_REPORT_DAYS } from "@/lib/server/ownerWatch";
 import type { HeldReportCard } from "@/lib/heldReportCard";
 import { buildHeldReportCards } from "@/lib/server/heldReportCards";
+import { buildQuestionSheet, loadSheetDocs, type QuestionSheet } from "@/lib/server/questionSheet";
 
-// The /admin Questions tab (components/admin/QuestionsTab.tsx): a log of what
-// the question automation did. The daily audit settles flags and student
+// The /admin Questions tab (components/admin/QuestionsTab.tsx): a sheet of every
+// student report and audit finding (lib/questionSheet.ts) and what the question
+// automation did. The daily audit settles flags and student
 // reports and fixes findings in PRs that merge themselves, the source triage
 // settles changed official pages, the weekly exam upkeep applies dated exam
-// changes and yearly reviews, and every student who left an email is told how
-// their report ended. One thing waits for John (Dec 12 2026): a report the
-// audit could not settle ("Not confirmed") is held, with no student email,
-// until he decides it (`held`, decision cards from lib/heldReportCard.ts,
+// changes and yearly reviews. Two things wait for John: a report the audit
+// could not settle (Dec 12 2026), and the reply to any student who left an
+// email, since nothing is sent without his okay (Dec 30 2026). Both are held
+// until he decides (`held`, decision cards from lib/heldReportCard.ts,
 // acted on by POST /api/admin/questions or the review dashboard's feed).
-
-export interface ClosedFinding {
-  examId: string;
-  questionId: string;
-  verdict: string;
-  outcome: "fixed" | "kept" | "gave_up";
-  note: string;
-  at: string;
-}
 
 export interface ClosedReport {
   /** The questionReports doc id, for John's reply on a held report. */
@@ -41,8 +34,8 @@ export interface ClosedReport {
   checked: string;
   outcome: ReplyOutcome;
   /**
-   * sent: emailed at replyAt. queued: goes out at the next daily reply run (14:20 UTC).
-   * held: not confirmed, waits for John's reply. closed: John closed it with no email.
+   * sent: emailed at replyAt. queued: John okayed it and the send is retried at the next daily run.
+   * held: waits for John's okay. closed: John closed it with no email.
    * no_email: a guest who left no address.
    */
   reply: "sent" | "queued" | "held" | "closed" | "no_email";
@@ -62,9 +55,9 @@ export interface QuestionHealthPayload {
   week: HandledWeek;
   /** Still inside the automatic runs (they settle each within a few days). */
   inProgress: { findings: number; reports: number; flags: number; sources: number };
-  findings: ClosedFinding[];
-  reports: ClosedReport[];
-  /** Reports the audit could not settle, waiting for John to decide, as decision cards. Oldest first. */
+  /** Every student report and audit finding, one row each. */
+  sheet: QuestionSheet;
+  /** Reports waiting for John's call or his okay on the reply, as decision cards. Oldest first. */
   held: HeldReportCard[];
   /** Dated exam changes not done yet: the weekly upkeep takes each when it is due. */
   upcoming: { exam: string; date: string; what: string; recheck?: string }[];
@@ -117,16 +110,10 @@ export async function buildHeldReportFeed(): Promise<{ cards: HeldReportCard[]; 
 
 export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
   const db = getAdminDb();
-  const since = new Date(Date.now() - 14 * DAY).toISOString();
-  // Held reports stay listed longer than the 14-day log, so none drops out unanswered.
-  const heldSince = new Date(Date.now() - HELD_REPORT_DAYS * DAY).toISOString();
-  const [week, flagsDoc, openFindings, openReports, closedFindings, closedReports, auditSnap, sourcesSnap, reviews] = await Promise.all([
+  const [week, flagsDoc, docs, auditSnap, sourcesSnap, reviews] = await Promise.all([
     readHandledWeek(db),
     db.doc("globalStats/questionFlags").get(),
-    db.collection("questionAuditFindings").where("status", "==", "open").select().get(),
-    db.collection("questionReports").where("status", "==", "open").select().get(),
-    db.collection("questionAuditFindings").where("closedAt", ">=", since).get(),
-    db.collection("questionReports").where("closedAt", ">=", heldSince).get(),
+    loadSheetDocs(db),
     db.collection("questionAudits").orderBy("at", "desc").limit(1).get(),
     db.collection("sourceWatch").select("url", "changed", "changedAt", "failures", "triage").get(),
     loadFlagReviews(db),
@@ -140,27 +127,9 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
     return sourceNeedsPerson(s, watched);
   }).length;
 
-  const findings: ClosedFinding[] = closedFindings.docs
-    .map((d) => {
-      const f = d.data();
-      return {
-        examId: f.examId,
-        questionId: f.questionId,
-        verdict: f.verdict,
-        outcome: (f.status === "fixed" ? "fixed" : f.gaveUp ? "gave_up" : "kept") as ClosedFinding["outcome"],
-        note: f.closedNote ?? f.reason ?? "",
-        at: f.closedAt,
-      };
-    })
-    .sort((a, b) => b.at.localeCompare(a.at))
-    .slice(0, 100);
-
-  const reports: ClosedReport[] = closedReports.docs
-    .filter((d) => (d.data().closedAt ?? "") >= since)
-    .map(toReport)
-    .sort((a, b) => b.at.localeCompare(a.at))
-    .slice(0, 100);
-  const held = await heldCards(db, closedReports.docs, reviews);
+  const held = await heldCards(db, docs.reports, reviews);
+  const sheet = await buildQuestionSheet(docs.reports, docs.findings, new Set(held.map((c) => c.id)));
+  const open = (list: ReportDoc[]) => list.filter((d) => d.data().status === "open").length;
 
   const audit = auditSnap.docs[0]?.data();
   const upcoming = (FRESHNESS.events as { exam: string; date: string; what: string; done?: string; recheck?: string }[])
@@ -171,9 +140,8 @@ export async function buildQuestionHealth(): Promise<QuestionHealthPayload> {
   return {
     lastAudit: audit ? { at: audit.at, checked: audit.checked ?? 0, findings: audit.findings ?? 0, signalsCleared: audit.signalsCleared ?? 0 } : null,
     week,
-    inProgress: { findings: openFindings.size, reports: openReports.size, flags: flags.open, sources },
-    findings,
-    reports,
+    inProgress: { findings: open(docs.findings), reports: open(docs.reports), flags: flags.open, sources },
+    sheet,
     held,
     upcoming,
     generatedAt: new Date().toISOString(),

@@ -93,10 +93,12 @@ const AUTHORITY: Record<Exclude<Region, "US">, string> = {
   SA: "the General Department of Traffic (Muroor) or any driving school",
   ES: "the DGT (Dirección General de Tráfico)",
   PT: "the IMT",
+  MX: "the Guanajuato state government",
   BR: "the Brazilian Bar Association (OAB) or Fundação Getulio Vargas (FGV)",
   RO: "the DGPCI (formerly DRPCIV), the ARR, the Ministry of Health or the universities of medicine",
   SE: "Trafikverket, Transportstyrelsen, Naturvårdsverket or UHR",
   GR: "the Ministry of Infrastructure and Transport, any Transport Directorate, the General Secretariat for Citizenship or ΕΟΠΠΕΠ",
+  KR: "국사편찬위원회, Microsoft, AWS, PMI",
   JP: "情報処理推進機構（IPA）",
   NO: "Statens vegvesen",
   DK: "Færdselsstyrelsen, SIRI or Naturstyrelsen",
@@ -132,6 +134,7 @@ const AUTHORITY_DE_AT = "den Führerscheinbehörden, den Fahrschulen";
 const AUTHORITY_RO_RO = "DGPCI (fostul DRPCIV), ARR, Ministerul Sănătății, universitățile de medicină";
 function authorityIn(region: Exclude<Region, "US">, lang: Language): string {
   if (lang === "en") return AUTHORITY[region];
+  if (region === "MX" && lang === "es") return "el Gobierno del Estado de Guanajuato";
   if (region === "BR" && lang === "pt") return "a Ordem dos Advogados do Brasil (OAB) nem com a Fundação Getulio Vargas (FGV)";
   if (region === "BE" && lang === "nl") return AUTHORITY_NL_BE;
   if (region === "SE" && lang === "sv") return AUTHORITY_SV_SE;

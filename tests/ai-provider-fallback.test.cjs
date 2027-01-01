@@ -1,8 +1,8 @@
 require('tsx/cjs');
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { AiSession } = require('../lib/server/ai.ts');
-const { AiUnavailable, budgetWindow, remainingUsd, OPENAI_STOP_AT_USD, OPENAI_MONTHLY_LIMIT_USD, OPENAI_UNTRACKED_USD, COMBINED_MONTHLY_LIMIT_USD } = require('../lib/ai/budget.ts');
+const { AiSession, claudePrices } = require('../lib/server/ai.ts');
+const { AiUnavailable, refusalReason, budgetWindow, remainingUsd, OPENAI_STOP_AT_USD, OPENAI_MONTHLY_LIMIT_USD, OPENAI_UNTRACKED_USD, COMBINED_MONTHLY_LIMIT_USD } = require('../lib/ai/budget.ts');
 const { STOP_AT_USD, MONTHLY_LIMIT_USD, UNTRACKED_USD } = require('../lib/apiBudget.ts');
 const { toResponses, fromResponses } = require('../lib/ai/protocol.ts');
 const { AiLedger } = require('../lib/server/aiBudget.ts');
@@ -148,7 +148,7 @@ test('existing Anthropic SDK consumes gateway streams, including a tool round tr
   let turns = 0;
   const server = createAiGateway({ create: async (a) => {
     turns++;
-    if (turns === 1) return { ...reply, content: [{ type: 'tool_use', id: 'call-read', name: 'Read', input: { file: 'sources.md' } }], stop_reason: 'tool_use' };
+    if (turns === 1) return { ...reply, content: [{ type: 'thinking', thinking: 'Read the source.', signature: 'signed' }, { type: 'tool_use', id: 'call-read', name: 'Read', input: { file: 'sources.md' } }], stop_reason: 'tool_use' };
     assert.equal(a.messages[1].content[0].tool_use_id, 'call-read');
     return reply;
   } }, 'local-test-token');
@@ -169,9 +169,66 @@ test('existing Anthropic SDK consumes gateway streams, including a tool round tr
     const streamed = await client.messages.create({ ...ask, stream: true });
     const seen = [];
     for await (const e of streamed) seen.push(e);
+    // The CLI keeps only what arrives as deltas, so the signature must be one.
+    const delta = (t) => seen.find(e => e.type === 'content_block_delta' && e.delta.type === t)?.delta;
+    assert.equal(delta('thinking_delta').thinking, 'Read the source.');
+    assert.equal(delta('signature_delta').signature, 'signed');
     const call = seen.find(e => e.type === 'content_block_delta' && e.delta.type === 'input_json_delta');
     assert.equal(JSON.parse(call.delta.partial_json).file, 'sources.md');
     assert.equal(seen.find(e => e.type === 'message_delta').delta.stop_reason, 'tool_use');
     const final = await client.messages.create({ ...ask, messages: [{ role: 'assistant', content: [{ type: 'tool_use', id: 'call-read', name: 'Read', input: {} }] }, { role: 'user', content: [{ type: 'tool_result', tool_use_id: 'call-read', content: 'Official source' }] }] });
     assert.equal(final.content[0].text, 'Hello');
+});
+
+test('the gateway passes a refused request on with its own status, not as a server error', () => configured(async () => {
+  const { createAiGateway } = require('../lib/server/aiGateway.ts');
+  const post = async (upstreamStatus) => {
+    const l = ledger();
+    const ai = new AiSession(l, 'question-audit', 5, async () => new Response('{"error":{"message":"private detail"}}', { status: upstreamStatus }));
+    const handler = createAiGateway(ai, 'local-test-token').listeners('request')[0];
+    let status = 200, text = '';
+    const res = { writeHead(code) { status = code; return this; }, setHeader() {}, end(body = '') { text = body; } };
+    const payload = Buffer.from(JSON.stringify(ask));
+    await handler({ url: '/v1/messages', headers: { 'x-api-key': 'local-test-token' }, async *[Symbol.asyncIterator]() { yield payload; } }, res);
+    return { status, body: JSON.parse(text), charged: l.charged };
+  };
+  const refused = await post(400);
+  assert.equal(refused.status, 400);
+  assert.equal(refused.body.error.type, 'invalid_request_error');
+  assert.doesNotMatch(refused.body.error.message, /private detail/);
+  assert.deepEqual(refused.charged, { claude: 0, openai: 0 }, 'a refused request costs nothing');
+  assert.equal((await post(429)).status, 402, 'with both providers out, the CLI is told so');
+}));
+
+test('only a fix run that recorded what it found uses up an attempt, and a failed one shows red', () => {
+  const fs = require('node:fs');
+  const src = fs.readFileSync('scripts/question-audit.ts', 'utf8');
+  const notes = src.slice(src.indexOf('if (NOTES) {'), src.indexOf('recorded ${n} fix notes'));
+  assert.match(notes, /attempts: \(\(snap\.data\(\)!\.attempts as number \| undefined\) \?\? 0\) \+ \(args\.includes\("--no-attempt"\) \? 0 : 1\)/);
+  assert.equal(src.match(/attempts:[^,\n]*\?\? 0\) \+/g).length, 1, 'attempts are counted in one place');
+  const yml = fs.readFileSync('.github/workflows/question-audit.yml', 'utf8');
+  assert.match(yml, /always\(\) && \(steps\.fix\.outcome == 'failure' \|\| steps\.verify\.outcome == 'failure'\)/);
+  // A second review that stopped early judged nothing, so it uses up no attempt.
+  assert.match(yml, /steps\.verify\.outcome == 'failure' && '--no-attempt'/);
+});
+
+test('Claude usage is charged at list price, cached tokens included, and betas are sent on', () => configured(async () => {
+  const run = async (model, usage) => {
+    const l = ledger({ claude: 100, openai: 0 }); let sent;
+    const ai = new AiSession(l, 'question-audit', 100, async (_url, init) => { sent = init.headers; return Response.json({ ...reply, usage }); });
+    await ai.create({ ...ask, model, max_tokens: 16000 }, 'some-beta');
+    assert.equal(sent['anthropic-beta'], 'some-beta');
+    return l.charged.claude;
+  };
+  // Opus: 1,000 in at $4, 2,000 out at $20, 10,000 written at $8, 20,000 read at $0.20 a million.
+  const opus = await run('claude-opus-test', { input_tokens: 1000, output_tokens: 2000, cache_creation_input_tokens: 10000, cache_read_input_tokens: 20000 });
+  assert.ok(Math.abs(opus - (0.004 + 0.04 + 0.08 + 0.004)) < 1e-9, String(opus));
+  // Haiku over 100,000 prompt tokens has its own price. The charge never passes the reservation.
+  assert.equal(claudePrices('claude-haiku-test', 100_001).input, 0.5);
+  assert.equal(claudePrices('claude-haiku-test', 100_000).input, 0.1);
+}));
+
+test('a refusal is logged with its reason but nothing quoted from the request', () => {
+  assert.equal(refusalReason(JSON.stringify({ error: { message: 'messages.3: Invalid `signature` in "secret text" block' } })), 'messages.3: Invalid `...` in "..." block');
+  assert.equal(refusalReason('not json'), '');
 });

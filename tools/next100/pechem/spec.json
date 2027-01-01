@@ -1,0 +1,256 @@
+{
+  "id": "pechem",
+  "stateCode": "PECHEM",
+  "idBase": 2539100,
+  "slug": "/pe-chemical",
+  "landingPath": "/pe-chemical-practice-test",
+  "bankFile": "data/pe-chemical-questions.json",
+  "sourcesDir": "tools/next100/pechem",
+  "name": "PE Chemical Practice Test",
+  "shortName": "PE Chemical",
+  "examLabel": "PE Chemical exam",
+  "fullName": "Principles and Practice of Engineering exam in Chemical Engineering",
+  "questionIdPrefix": "PECHEM-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The January 2020 PE Chemical outline lists seven subject ranges. The four shorter practice tests follow a common allocation based on those ranges. Counts are for practice and the official distribution may vary.",
+  "categories": [
+    {
+      "key": "peChemBalance",
+      "label": "Mass and energy balances",
+      "perTest": 8,
+      "segment": "BAL"
+    },
+    {
+      "key": "peChemThermo",
+      "label": "Thermodynamics",
+      "perTest": 8,
+      "segment": "THM"
+    },
+    {
+      "key": "peChemHeat",
+      "label": "Heat transfer",
+      "perTest": 6,
+      "segment": "HTR"
+    },
+    {
+      "key": "peChemReaction",
+      "label": "Chemical reaction engineering",
+      "perTest": 5,
+      "segment": "RXN"
+    },
+    {
+      "key": "peChemFluids",
+      "label": "Fluids",
+      "perTest": 7,
+      "segment": "FLD"
+    },
+    {
+      "key": "peChemSeparation",
+      "label": "Mass transfer",
+      "perTest": 5,
+      "segment": "MTR"
+    },
+    {
+      "key": "peChemPlant",
+      "label": "Plant design and operation",
+      "perTest": 11,
+      "segment": "PLT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Balances and Thermodynamics",
+      "categories": [
+        "peChemBalance",
+        "peChemThermo"
+      ]
+    },
+    {
+      "name": "Flow and Heat Transfer",
+      "categories": [
+        "peChemFluids",
+        "peChemHeat"
+      ]
+    },
+    {
+      "name": "Reactors and Separations",
+      "categories": [
+        "peChemReaction",
+        "peChemSeparation"
+      ]
+    },
+    {
+      "name": "Plant Design and Operation",
+      "categories": [
+        "peChemPlant"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Chemical practice and revisit missed problems",
+    "trainingSub": "Choose a topic set. Work out each answer and check your assumptions against the explanation.",
+    "testsHeading": "Four 50-question tests with a score by topic",
+    "heroSubs": [
+      "Trace the streams in a recycle loop.",
+      "Check the driving force for heat transfer.",
+      "Size a reactor from rate data.",
+      "Compare two pump operating points.",
+      "Review the assumptions behind your answer."
+    ],
+    "sourceLine": "Independent practice based on the PE Chemical subject outline and public engineering references."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 88,
+    "saturation": 25,
+    "lightness": 9,
+    "comment": "PE Chemical in deep olive"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Solve recycle balances, size heat exchangers and check control decisions across seven PE Chemical topics.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "pechem pe chemical ncees pe chemical pe chemical engineering test chemical engineering pe chemical pe exam principles and practice of engineering chemical",
+    "searchCases": [
+      [
+        "pechem",
+        "US"
+      ],
+      [
+        "PE Chemical",
+        "US"
+      ],
+      [
+        "NCEES PE Chemical",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "PE Chemical covers seven areas, from mass and energy balances to plant design and operation. The full exam gives you eight hours to answer 80 questions. Each practice test covers all seven areas in 50 questions.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80, including multiple choice and other formats"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours in a 9-hour appointment"
+      },
+      {
+        "label": "Schedule",
+        "value": "Computer testing throughout the year"
+      },
+      {
+        "label": "Scoring",
+        "value": "Official results are pass or fail. Practice shows your number correct."
+      }
+    ],
+    "basedOn": "the PE Chemical exam specifications effective January 2020",
+    "source": {
+      "name": "California engineering board exam schedule for 2027",
+      "url": "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free PE Chemical Practice Test 2027",
+    "metaDescription": "Try a free PE Chemical practice test. Work through 200 original problems on balances, reactions, heat transfer and plant design with explained answers.",
+    "description": "Practice all seven PE Chemical subjects with engineering calculations and plant decisions. Check the steps behind each answer.",
+    "keywords": "PE Chemical practice test, chemical engineering PE questions, PE Chemical exam prep, mass balance, reactor sizing, plant design",
+    "currency": "USD",
+    "subtitle": "Solve problems on process equipment, material balances and plant controls across 200 original questions. Free to start, no account needed.",
+    "featureList": [
+      "200 original PE Chemical questions with explanations",
+      "Four 50-question tests covering all seven subjects",
+      "Four practice sets for focused review",
+      "A score by topic and a list of missed questions"
+    ],
+    "howTrain": "Choose a set such as Reactors and Separations. Work through an example, check the units and review the solution.",
+    "howTest": "Take a 50-question practice test. Use your topic scores to pick what to review next.",
+    "blueprintHeading": "What each practice test covers",
+    "blueprintIntro": "Every practice test includes problems from all seven subjects. The counts below describe each 50-question practice test. The full exam uses ranges.",
+    "contentAreas": [
+      {
+        "name": "Mass and energy balances",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Thermodynamics",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Heat transfer",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Chemical reaction engineering",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Fluids",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Mass transfer",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Plant design and operation",
+        "weight": "11 of 50"
+      }
+    ],
+    "studyHeading": "How to work through a process problem",
+    "studyTips": [
+      {
+        "title": "Draw a boundary",
+        "body": "Show where material enters and leaves. A recycle stream disappears from the overall balance but still matters at the reactor inlet."
+      },
+      {
+        "title": "Choose a basis",
+        "body": "Write down whether the calculation uses mass or moles. Convert before combining flow rates with composition data."
+      },
+      {
+        "title": "Check the limiting case",
+        "body": "An exchanger cannot deliver more than the maximum duty set by the inlet temperatures and the smaller heat capacity rate."
+      },
+      {
+        "title": "Explain the plant response",
+        "body": "Before choosing a control action, predict how the measured value will change when the valve moves."
+      }
+    ],
+    "faqHeading": "PE Chemical practice questions",
+    "faqs": [
+      {
+        "q": "How long is the PE Chemical exam?",
+        "a": "You have eight hours to answer 80 questions in a nine-hour appointment. That averages six minutes per question."
+      },
+      {
+        "q": "When can I take PE Chemical in 2027?",
+        "a": "The California engineering board lists continuous computer testing for PE Chemical in 2027. Check your own board for approval rules and your testing provider for available dates."
+      },
+      {
+        "q": "How does this differ from FE Chemical?",
+        "a": "PE Chemical focuses on engineering practice. These problems ask you to choose operating conditions, size equipment and evaluate plant changes. FE Chemical covers a broader set of fundamentals."
+      },
+      {
+        "q": "What counts as a passing score?",
+        "a": "The official result is pass or fail. The practice score counts correct answers and breaks them down by topic. It cannot predict an official result."
+      },
+      {
+        "q": "How closely do the practice tests match the exam?",
+        "a": "The practice tests are shorter and use four choices with one correct answer. The official exam can include other formats. These independent questions cover the seven subject areas."
+      },
+      {
+        "q": "Can I try the questions for free?",
+        "a": "Yes. Start without an account. Premium gives you all 200 questions and all four practice tests."
+      }
+    ],
+    "ctaHeading": "Try a PE Chemical question",
+    "ctaText": "Work out the answer and check each step in the explanation."
+  }
+}

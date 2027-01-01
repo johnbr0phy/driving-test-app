@@ -134,6 +134,15 @@ test("a half-typed state name never adds that state's versions above exact match
   assert.ok(!mass.some((k) => /-ma$/.test(k)), mass.join(", "));
 });
 
+test("New Zealand stays ahead of Newborn until the search specifies nursing", () => {
+  for (const region of ["NZ", "UK"]) {
+    const first = (query) => searchAllTests(query, region, { usmnn: 5000 }).hits[0];
+    assert.equal(first("new").region, "NZ");
+    assert.equal(first("newborn").key, "usmnn");
+    assert.equal(first("maternal newborn").key, "usmnn");
+  }
+});
+
 test("a whole state name or its code beside a word still finds the state versions", () => {
   for (const q of ["texas life", "tx life", "texas lif"]) {
     const found = searchAllTests(q, "US").hits.map((h) => h.key);

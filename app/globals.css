@@ -12448,6 +12448,538 @@
     --brand-gradient-to: 247.5 40% 96%;
   }
 
+  /* GitHub Actions in charcoal */
+  [data-theme="gh200"] {
+    --brand: 356 10% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 356 40% 96%;
+    --brand-hover: 356 10% 6%;
+    --brand-dark: 356 10% 5%;
+    --brand-darker: 356 5% 4%;
+    --brand-muted: 356 30% 68%;
+    --brand-border: 356 30% 80%;
+    --brand-border-light: 356 25% 90%;
+    --brand-gradient-to: 346 40% 96%;
+  }
+
+  /* IIQE Paper 6 theme (Hong Kong), deep slate */
+  [data-theme="hkiiqe6"] {
+    --brand: 5 10% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 5 40% 96%;
+    --brand-hover: 5 10% 5%;
+    --brand-dark: 5 10% 5%;
+    --brand-darker: 5 5% 4%;
+    --brand-muted: 5 30% 68%;
+    --brand-border: 5 30% 80%;
+    --brand-border-light: 5 25% 90%;
+    --brand-gradient-to: 355 40% 96%;
+  }
+
+  /* Principles and Practice of Surveying in dark umber */
+  [data-theme="nceesps"] {
+    --brand: 54 13% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 54 40% 96%;
+    --brand-hover: 54 13% 5%;
+    --brand-dark: 54 13% 5%;
+    --brand-darker: 54 8% 4%;
+    --brand-muted: 54 30% 68%;
+    --brand-border: 54 30% 80%;
+    --brand-border-light: 54 25% 90%;
+    --brand-gradient-to: 44 40% 96%;
+  }
+
+  /* Canadian pharmacy technician practice in deep moss green */
+  [data-theme="pebctech"] {
+    --brand: 89 40% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 89 40% 96%;
+    --brand-hover: 89 40% 5%;
+    --brand-dark: 89 40% 5%;
+    --brand-darker: 89 35% 4%;
+    --brand-muted: 89 30% 68%;
+    --brand-border: 89 30% 80%;
+    --brand-border-light: 89 25% 90%;
+    --brand-gradient-to: 79 40% 96%;
+  }
+
+  /* PE Civil Construction in warm charcoal */
+  [data-theme="pecivilco"] {
+    --brand: 27 5% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 27 40% 96%;
+    --brand-hover: 27 5% 8%;
+    --brand-dark: 27 5% 6%;
+    --brand-darker: 27 0% 4%;
+    --brand-muted: 27 30% 68%;
+    --brand-border: 27 30% 80%;
+    --brand-border-light: 27 25% 90%;
+    --brand-gradient-to: 17 40% 96%;
+  }
+
+  /* PE Civil Geotechnical in slate */
+  [data-theme="pecivilge"] {
+    --brand: 336 5% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 336 40% 96%;
+    --brand-hover: 336 5% 10%;
+    --brand-dark: 336 5% 8%;
+    --brand-darker: 336 0% 5%;
+    --brand-muted: 336 30% 68%;
+    --brand-border: 336 30% 80%;
+    --brand-border-light: 336 25% 90%;
+    --brand-gradient-to: 326 40% 96%;
+  }
+
+  /* Dark violet for Machine Design */
+  [data-theme="pemdm"] {
+    --brand: 276 35% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 276 40% 96%;
+    --brand-hover: 276 35% 5%;
+    --brand-dark: 276 35% 5%;
+    --brand-darker: 276 30% 4%;
+    --brand-muted: 276 30% 68%;
+    --brand-border: 276 30% 80%;
+    --brand-border-light: 276 25% 90%;
+    --brand-gradient-to: 266 40% 96%;
+  }
+
+  /* Dark burgundy for pharmacist practice */
+  [data-theme="pebcpharm"] {
+    --brand: 341 60% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 341 40% 96%;
+    --brand-hover: 341 60% 5%;
+    --brand-dark: 341 60% 5%;
+    --brand-darker: 341 55% 4%;
+    --brand-muted: 341 30% 68%;
+    --brand-border: 341 30% 80%;
+    --brand-border-light: 341 25% 90%;
+    --brand-gradient-to: 331 40% 96%;
+  }
+
+  /* PE Chemical in deep olive */
+  [data-theme="pechem"] {
+    --brand: 88 25% 9%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 88 40% 96%;
+    --brand-hover: 88 25% 5%;
+    --brand-dark: 88 25% 5%;
+    --brand-darker: 88 20% 4%;
+    --brand-muted: 88 30% 68%;
+    --brand-border: 88 30% 80%;
+    --brand-border-light: 88 25% 90%;
+    --brand-gradient-to: 78 40% 96%;
+  }
+
+  /* UK PPL aircraft systems, dark violet */
+  [data-theme="ukpplgen"] {
+    --brand: 266 33% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 266 40% 96%;
+    --brand-hover: 266 33% 5%;
+    --brand-dark: 266 33% 5%;
+    --brand-darker: 266 28% 4%;
+    --brand-muted: 266 30% 68%;
+    --brand-border: 266 30% 80%;
+    --brand-border-light: 266 25% 90%;
+    --brand-gradient-to: 256 40% 96%;
+  }
+
+  /* Dark olive for FE Industrial and Systems */
+  [data-theme="feind"] {
+    --brand: 58 40% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 58 40% 96%;
+    --brand-hover: 58 40% 5%;
+    --brand-dark: 58 40% 5%;
+    --brand-darker: 58 35% 4%;
+    --brand-muted: 58 30% 68%;
+    --brand-border: 58 30% 80%;
+    --brand-border-light: 58 25% 90%;
+    --brand-gradient-to: 48 40% 96%;
+  }
+
+  /* Deep burgundy for US neonatal intensive care nursing */
+  [data-theme="usnicu"] {
+    --brand: 345 30% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 30% 5%;
+    --brand-dark: 345 30% 5%;
+    --brand-darker: 345 25% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* PE Environmental in dark plum */
+  [data-theme="peenv"] {
+    --brand: 345 15% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 15% 5%;
+    --brand-dark: 345 15% 5%;
+    --brand-darker: 345 10% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* Google Cloud ML Engineer practice in deep plum */
+  [data-theme="gcpml"] {
+    --brand: 302.5 60% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 302.5 40% 96%;
+    --brand-hover: 302.5 60% 20%;
+    --brand-dark: 302.5 60% 18%;
+    --brand-darker: 302.5 55% 15%;
+    --brand-muted: 302.5 30% 68%;
+    --brand-border: 302.5 30% 80%;
+    --brand-border-light: 302.5 25% 90%;
+    --brand-gradient-to: 292.5 40% 96%;
+  }
+
+  /* DP-300 Azure database administration in dark violet */
+  [data-theme="dp300"] {
+    --brand: 263.3 15% 15%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 263.3 40% 96%;
+    --brand-hover: 263.3 15% 11%;
+    --brand-dark: 263.3 15% 9%;
+    --brand-darker: 263.3 10% 6%;
+    --brand-muted: 263.3 30% 68%;
+    --brand-border: 263.3 30% 80%;
+    --brand-border-light: 263.3 25% 90%;
+    --brand-gradient-to: 253.3 40% 96%;
+  }
+
+  /* Deep burgundy for IIBF BC/BF Advanced */
+  [data-theme="inbcadv"] {
+    --brand: 339 45% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 339 40% 96%;
+    --brand-hover: 339 45% 5%;
+    --brand-dark: 339 45% 5%;
+    --brand-darker: 339 40% 4%;
+    --brand-muted: 339 30% 68%;
+    --brand-border: 339 30% 80%;
+    --brand-border-light: 339 25% 90%;
+    --brand-gradient-to: 329 40% 96%;
+  }
+
+  /* Associate Data Practitioner in warm charcoal */
+  [data-theme="gcpadp"] {
+    --brand: 14 7% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 14 40% 96%;
+    --brand-hover: 14 7% 5%;
+    --brand-dark: 14 7% 5%;
+    --brand-darker: 14 2% 4%;
+    --brand-muted: 14 30% 68%;
+    --brand-border: 14 30% 80%;
+    --brand-border-light: 14 25% 90%;
+    --brand-gradient-to: 4 40% 96%;
+  }
+
+  /* UK PPL Air Law, charcoal */
+  [data-theme="ukppllaw"] {
+    --brand: 36 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 36 40% 96%;
+    --brand-hover: 36 5% 5%;
+    --brand-dark: 36 5% 5%;
+    --brand-darker: 36 0% 4%;
+    --brand-muted: 36 30% 68%;
+    --brand-border: 36 30% 80%;
+    --brand-border-light: 36 25% 90%;
+    --brand-gradient-to: 26 40% 96%;
+  }
+
+  /* Dark plum for women's health nurse practitioner practice */
+  [data-theme="uswhnp"] {
+    --brand: 316 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 316 40% 96%;
+    --brand-hover: 316 5% 5%;
+    --brand-dark: 316 5% 5%;
+    --brand-darker: 316 0% 4%;
+    --brand-muted: 316 30% 68%;
+    --brand-border: 316 30% 80%;
+    --brand-border-light: 316 25% 90%;
+    --brand-gradient-to: 306 40% 96%;
+  }
+
+  /* GitHub Copilot in dark charcoal */
+  [data-theme="gh300"] {
+    --brand: 307 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 307 40% 96%;
+    --brand-hover: 307 5% 5%;
+    --brand-dark: 307 5% 5%;
+    --brand-darker: 307 0% 4%;
+    --brand-muted: 307 30% 68%;
+    --brand-border: 307 30% 80%;
+    --brand-border-light: 307 25% 90%;
+    --brand-gradient-to: 297 40% 96%;
+  }
+
+  /* Google Cloud Network Engineer practice in dark olive */
+  [data-theme="gcppne"] {
+    --brand: 88 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 88 40% 96%;
+    --brand-hover: 88 10% 5%;
+    --brand-dark: 88 10% 5%;
+    --brand-darker: 88 5% 4%;
+    --brand-muted: 88 30% 68%;
+    --brand-border: 88 30% 80%;
+    --brand-border-light: 88 25% 90%;
+    --brand-gradient-to: 78 40% 96%;
+  }
+
+  /* Deep green for Irish PPL Meteorology */
+  [data-theme="iepplmet"] {
+    --brand: 134 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 134 40% 96%;
+    --brand-hover: 134 10% 5%;
+    --brand-dark: 134 10% 5%;
+    --brand-darker: 134 5% 4%;
+    --brand-muted: 134 30% 68%;
+    --brand-border: 134 30% 80%;
+    --brand-border-light: 134 25% 90%;
+    --brand-gradient-to: 124 40% 96%;
+  }
+
+  /* Google Cloud Developer practice in charcoal */
+  [data-theme="gcppcd"] {
+    --brand: 223 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 223 40% 96%;
+    --brand-hover: 223 5% 5%;
+    --brand-dark: 223 5% 5%;
+    --brand-darker: 223 0% 4%;
+    --brand-muted: 223 30% 68%;
+    --brand-border: 223 30% 80%;
+    --brand-border-light: 223 25% 90%;
+    --brand-gradient-to: 213 40% 96%;
+  }
+
+  /* UK PPL Operational Procedures, dark green */
+  [data-theme="ukpplops"] {
+    --brand: 119 10% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 119 40% 96%;
+    --brand-hover: 119 10% 5%;
+    --brand-dark: 119 10% 5%;
+    --brand-darker: 119 5% 4%;
+    --brand-muted: 119 30% 68%;
+    --brand-border: 119 30% 80%;
+    --brand-border-light: 119 25% 90%;
+    --brand-gradient-to: 109 40% 96%;
+  }
+
+  /* Dark green for maternal newborn nursing practice */
+  [data-theme="usmnn"] {
+    --brand: 164 98% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 40% 96%;
+    --brand-hover: 164 98% 5%;
+    --brand-dark: 164 98% 5%;
+    --brand-darker: 164 93% 4%;
+    --brand-muted: 164 30% 68%;
+    --brand-border: 164 30% 80%;
+    --brand-border-light: 164 25% 90%;
+    --brand-gradient-to: 154 40% 96%;
+  }
+
+  /* Azure Virtual Desktop in dark rust */
+  [data-theme="az140"] {
+    --brand: 18 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 100% 5%;
+    --brand-dark: 18 100% 5%;
+    --brand-darker: 18 95% 4%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
+  /* Deep navy for Google Cloud Security Engineer practice */
+  [data-theme="pcse"] {
+    --brand: 233 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 233 40% 96%;
+    --brand-hover: 233 95% 5%;
+    --brand-dark: 233 95% 5%;
+    --brand-darker: 233 90% 4%;
+    --brand-muted: 233 30% 68%;
+    --brand-border: 233 30% 80%;
+    --brand-border-light: 233 25% 90%;
+    --brand-gradient-to: 223 40% 96%;
+  }
+
+  /* Google Cloud Database Engineer practice in deep red */
+  [data-theme="pcdbe"] {
+    --brand: 355 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 355 40% 96%;
+    --brand-hover: 355 95% 5%;
+    --brand-dark: 355 95% 5%;
+    --brand-darker: 355 90% 4%;
+    --brand-muted: 355 30% 68%;
+    --brand-border: 355 30% 80%;
+    --brand-border-light: 355 25% 90%;
+    --brand-gradient-to: 345 40% 96%;
+  }
+
+  /* Deep violet for Irish PPL Air Law */
+  [data-theme="ieppllaw"] {
+    --brand: 252 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 252 40% 96%;
+    --brand-hover: 252 95% 5%;
+    --brand-dark: 252 95% 5%;
+    --brand-darker: 252 90% 4%;
+    --brand-muted: 252 30% 68%;
+    --brand-border: 252 30% 80%;
+    --brand-border-light: 252 25% 90%;
+    --brand-gradient-to: 242 40% 96%;
+  }
+
+  /* Deep red for Ireland PPL Principles of Flight */
+  [data-theme="iepplflight"] {
+    --brand: 9 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 9 40% 96%;
+    --brand-hover: 9 100% 5%;
+    --brand-dark: 9 100% 5%;
+    --brand-darker: 9 95% 4%;
+    --brand-muted: 9 30% 68%;
+    --brand-border: 9 30% 80%;
+    --brand-border-light: 9 25% 90%;
+    --brand-gradient-to: 359 40% 96%;
+  }
+
+  /* GitHub Administration in deep green */
+  [data-theme="gh100"] {
+    --brand: 155 85% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 155 40% 96%;
+    --brand-hover: 155 85% 5%;
+    --brand-dark: 155 85% 5%;
+    --brand-darker: 155 80% 4%;
+    --brand-muted: 155 30% 68%;
+    --brand-border: 155 30% 80%;
+    --brand-border-light: 155 25% 90%;
+    --brand-gradient-to: 145 40% 96%;
+  }
+
+  /* GitHub Advanced Security in deep violet */
+  [data-theme="gh500"] {
+    --brand: 261 95% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 40% 96%;
+    --brand-hover: 261 95% 5%;
+    --brand-dark: 261 95% 5%;
+    --brand-darker: 261 90% 4%;
+    --brand-muted: 261 30% 68%;
+    --brand-border: 261 30% 80%;
+    --brand-border-light: 261 25% 90%;
+    --brand-gradient-to: 251 40% 96%;
+  }
+
+  /* Guanajuato driving test */
+  [data-theme="mxgto"] {
+    --brand: 97 5% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 97 40% 96%;
+    --brand-hover: 97 5% 5%;
+    --brand-dark: 97 5% 5%;
+    --brand-darker: 97 0% 4%;
+    --brand-muted: 97 30% 68%;
+    --brand-border: 97 30% 80%;
+    --brand-border-light: 97 25% 90%;
+    --brand-gradient-to: 87 40% 96%;
+  }
+
+  /* Dark teal for Ireland PPL Aircraft General Knowledge */
+  [data-theme="iepplgen"] {
+    --brand: 173 82% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 173 40% 96%;
+    --brand-hover: 173 82% 5%;
+    --brand-dark: 173 82% 5%;
+    --brand-darker: 173 77% 4%;
+    --brand-muted: 173 30% 68%;
+    --brand-border: 173 30% 80%;
+    --brand-border-light: 173 25% 90%;
+    --brand-gradient-to: 163 40% 96%;
+  }
+
+  /* Deep blue for Ireland PPL Human Performance */
+  [data-theme="iepplhum"] {
+    --brand: 221 85% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 221 40% 96%;
+    --brand-hover: 221 85% 5%;
+    --brand-dark: 221 85% 5%;
+    --brand-darker: 221 80% 4%;
+    --brand-muted: 221 30% 68%;
+    --brand-border: 221 30% 80%;
+    --brand-border-light: 221 25% 90%;
+    --brand-gradient-to: 211 40% 96%;
+  }
+
+  /* NISM Series V-A (India), dark plum */
+  [data-theme="innismva"] {
+    --brand: 317 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 317 40% 96%;
+    --brand-hover: 317 100% 5%;
+    --brand-dark: 317 100% 5%;
+    --brand-darker: 317 95% 4%;
+    --brand-muted: 317 30% 68%;
+    --brand-border: 317 30% 80%;
+    --brand-border-light: 317 25% 90%;
+    --brand-gradient-to: 307 40% 96%;
+  }
+
+  /* Deep red for Ireland PPL Operational Procedures */
+  [data-theme="iepplops"] {
+    --brand: 357 80% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 357 40% 96%;
+    --brand-hover: 357 80% 5%;
+    --brand-dark: 357 80% 5%;
+    --brand-darker: 357 75% 4%;
+    --brand-muted: 357 30% 68%;
+    --brand-border: 357 30% 80%;
+    --brand-border-light: 357 25% 90%;
+    --brand-gradient-to: 347 40% 96%;
+  }
+
+  /* Goryeo celadon */
+  [data-theme="krhist"] {
+    --brand: 166 67% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 166 40% 96%;
+    --brand-hover: 166 67% 5%;
+    --brand-dark: 166 67% 5%;
+    --brand-darker: 166 62% 4%;
+    --brand-muted: 166 30% 68%;
+    --brand-border: 166 30% 80%;
+    --brand-border-light: 166 25% 90%;
+    --brand-gradient-to: 156 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12494,6 +13026,462 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="krhist"] {
+    --brand: 166 67% 31%;
+    --brand-hover: 166 67% 23%;
+    --brand-light: 166 40% 13%;
+    --brand-gradient-to: 156 40% 11%;
+    --brand-border-light: 166 25% 24%;
+    --brand-border: 166 30% 34%;
+    --brand-muted: 166 30% 45%;
+    --brand-dark: 166 67% 65%;
+    --brand-darker: 166 62% 78%;
+  }
+
+  .dark [data-theme="iepplops"] {
+    --brand: 357 80% 50%;
+    --brand-hover: 357 80% 42%;
+    --brand-light: 357 40% 13%;
+    --brand-gradient-to: 347 40% 11%;
+    --brand-border-light: 357 25% 24%;
+    --brand-border: 357 30% 34%;
+    --brand-muted: 357 30% 45%;
+    --brand-dark: 357 80% 65%;
+    --brand-darker: 357 75% 78%;
+  }
+
+  .dark [data-theme="innismva"] {
+    --brand: 317 100% 43.3%;
+    --brand-hover: 317 100% 35.3%;
+    --brand-light: 317 40% 13%;
+    --brand-gradient-to: 307 40% 11%;
+    --brand-border-light: 317 25% 24%;
+    --brand-border: 317 30% 34%;
+    --brand-muted: 317 30% 45%;
+    --brand-dark: 317 100% 65%;
+    --brand-darker: 317 95% 78%;
+  }
+
+  .dark [data-theme="iepplhum"] {
+    --brand: 221 85% 50%;
+    --brand-hover: 221 85% 42%;
+    --brand-light: 221 40% 13%;
+    --brand-gradient-to: 211 40% 11%;
+    --brand-border-light: 221 25% 24%;
+    --brand-border: 221 30% 34%;
+    --brand-muted: 221 30% 45%;
+    --brand-dark: 221 85% 65%;
+    --brand-darker: 221 80% 78%;
+  }
+
+  .dark [data-theme="iepplgen"] {
+    --brand: 173 82% 28.3%;
+    --brand-hover: 173 82% 20.3%;
+    --brand-light: 173 40% 13%;
+    --brand-gradient-to: 163 40% 11%;
+    --brand-border-light: 173 25% 24%;
+    --brand-border: 173 30% 34%;
+    --brand-muted: 173 30% 45%;
+    --brand-dark: 173 82% 65%;
+    --brand-darker: 173 77% 78%;
+  }
+
+  .dark [data-theme="mxgto"] {
+    --brand: 97 5% 44.5%;
+    --brand-hover: 97 5% 36.5%;
+    --brand-light: 97 40% 13%;
+    --brand-gradient-to: 87 40% 11%;
+    --brand-border-light: 97 25% 24%;
+    --brand-border: 97 30% 34%;
+    --brand-muted: 97 30% 45%;
+    --brand-dark: 97 5% 65%;
+    --brand-darker: 97 0% 78%;
+  }
+
+  .dark [data-theme="gh500"] {
+    --brand: 261 95% 50%;
+    --brand-hover: 261 95% 42%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 251 40% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 30% 34%;
+    --brand-muted: 261 30% 45%;
+    --brand-dark: 261 95% 68%;
+    --brand-darker: 261 90% 78%;
+  }
+
+  .dark [data-theme="gh100"] {
+    --brand: 155 85% 28.4%;
+    --brand-hover: 155 85% 20.4%;
+    --brand-light: 155 40% 13%;
+    --brand-gradient-to: 145 40% 11%;
+    --brand-border-light: 155 25% 24%;
+    --brand-border: 155 30% 34%;
+    --brand-muted: 155 30% 45%;
+    --brand-dark: 155 85% 65%;
+    --brand-darker: 155 80% 78%;
+  }
+
+  .dark [data-theme="iepplflight"] {
+    --brand: 9 100% 44.9%;
+    --brand-hover: 9 100% 36.9%;
+    --brand-light: 9 40% 13%;
+    --brand-gradient-to: 359 40% 11%;
+    --brand-border-light: 9 25% 24%;
+    --brand-border: 9 30% 34%;
+    --brand-muted: 9 30% 45%;
+    --brand-dark: 9 100% 65%;
+    --brand-darker: 9 95% 78%;
+  }
+
+  .dark [data-theme="ieppllaw"] {
+    --brand: 252 95% 50%;
+    --brand-hover: 252 95% 42%;
+    --brand-light: 252 40% 13%;
+    --brand-gradient-to: 242 40% 11%;
+    --brand-border-light: 252 25% 24%;
+    --brand-border: 252 30% 34%;
+    --brand-muted: 252 30% 45%;
+    --brand-dark: 252 95% 70%;
+    --brand-darker: 252 90% 78%;
+  }
+
+  .dark [data-theme="pcdbe"] {
+    --brand: 355 95% 47.2%;
+    --brand-hover: 355 95% 39.2%;
+    --brand-light: 355 40% 13%;
+    --brand-gradient-to: 345 40% 11%;
+    --brand-border-light: 355 25% 24%;
+    --brand-border: 355 30% 34%;
+    --brand-muted: 355 30% 45%;
+    --brand-dark: 355 95% 65%;
+    --brand-darker: 355 90% 78%;
+  }
+
+  .dark [data-theme="pcse"] {
+    --brand: 233 95% 50%;
+    --brand-hover: 233 95% 42%;
+    --brand-light: 233 40% 13%;
+    --brand-gradient-to: 223 40% 11%;
+    --brand-border-light: 233 25% 24%;
+    --brand-border: 233 30% 34%;
+    --brand-muted: 233 30% 45%;
+    --brand-dark: 233 95% 69%;
+    --brand-darker: 233 90% 78%;
+  }
+
+  .dark [data-theme="az140"] {
+    --brand: 18 100% 41.7%;
+    --brand-hover: 18 100% 33.7%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 100% 65%;
+    --brand-darker: 18 95% 78%;
+  }
+
+  .dark [data-theme="usmnn"] {
+    --brand: 164 98% 26.4%;
+    --brand-hover: 164 98% 18.4%;
+    --brand-light: 164 40% 13%;
+    --brand-gradient-to: 154 40% 11%;
+    --brand-border-light: 164 25% 24%;
+    --brand-border: 164 30% 34%;
+    --brand-muted: 164 30% 45%;
+    --brand-dark: 164 98% 65%;
+    --brand-darker: 164 93% 78%;
+  }
+
+  .dark [data-theme="ukpplops"] {
+    --brand: 119 10% 43.8%;
+    --brand-hover: 119 10% 35.8%;
+    --brand-light: 119 40% 13%;
+    --brand-gradient-to: 109 40% 11%;
+    --brand-border-light: 119 25% 24%;
+    --brand-border: 119 30% 34%;
+    --brand-muted: 119 30% 45%;
+    --brand-dark: 119 10% 65%;
+    --brand-darker: 119 5% 78%;
+  }
+
+  .dark [data-theme="gcppcd"] {
+    --brand: 223 5% 46.9%;
+    --brand-hover: 223 5% 38.9%;
+    --brand-light: 223 40% 13%;
+    --brand-gradient-to: 213 40% 11%;
+    --brand-border-light: 223 25% 24%;
+    --brand-border: 223 30% 34%;
+    --brand-muted: 223 30% 45%;
+    --brand-dark: 223 5% 65%;
+    --brand-darker: 223 0% 78%;
+  }
+
+  .dark [data-theme="iepplmet"] {
+    --brand: 134 10% 43.7%;
+    --brand-hover: 134 10% 35.7%;
+    --brand-light: 134 40% 13%;
+    --brand-gradient-to: 124 40% 11%;
+    --brand-border-light: 134 25% 24%;
+    --brand-border: 134 30% 34%;
+    --brand-muted: 134 30% 45%;
+    --brand-dark: 134 10% 65%;
+    --brand-darker: 134 5% 78%;
+  }
+
+  .dark [data-theme="gcppne"] {
+    --brand: 88 10% 43%;
+    --brand-hover: 88 10% 35%;
+    --brand-light: 88 40% 13%;
+    --brand-gradient-to: 78 40% 11%;
+    --brand-border-light: 88 25% 24%;
+    --brand-border: 88 30% 34%;
+    --brand-muted: 88 30% 45%;
+    --brand-dark: 88 10% 65%;
+    --brand-darker: 88 5% 78%;
+  }
+
+  .dark [data-theme="gh300"] {
+    --brand: 307 5% 46.9%;
+    --brand-hover: 307 5% 38.9%;
+    --brand-light: 307 40% 13%;
+    --brand-gradient-to: 297 40% 11%;
+    --brand-border-light: 307 25% 24%;
+    --brand-border: 307 30% 34%;
+    --brand-muted: 307 30% 45%;
+    --brand-dark: 307 5% 65%;
+    --brand-darker: 307 0% 78%;
+  }
+
+  .dark [data-theme="uswhnp"] {
+    --brand: 316 5% 46.9%;
+    --brand-hover: 316 5% 38.9%;
+    --brand-light: 316 40% 13%;
+    --brand-gradient-to: 306 40% 11%;
+    --brand-border-light: 316 25% 24%;
+    --brand-border: 316 30% 34%;
+    --brand-muted: 316 30% 45%;
+    --brand-dark: 316 5% 65%;
+    --brand-darker: 316 0% 78%;
+  }
+
+  .dark [data-theme="ukppllaw"] {
+    --brand: 36 5% 45.2%;
+    --brand-hover: 36 5% 37.2%;
+    --brand-light: 36 40% 13%;
+    --brand-gradient-to: 26 40% 11%;
+    --brand-border-light: 36 25% 24%;
+    --brand-border: 36 30% 34%;
+    --brand-muted: 36 30% 45%;
+    --brand-dark: 36 5% 65%;
+    --brand-darker: 36 0% 78%;
+  }
+
+  .dark [data-theme="gcpadp"] {
+    --brand: 14 7% 46.6%;
+    --brand-hover: 14 7% 38.6%;
+    --brand-light: 14 40% 13%;
+    --brand-gradient-to: 4 40% 11%;
+    --brand-border-light: 14 25% 24%;
+    --brand-border: 14 30% 34%;
+    --brand-muted: 14 30% 45%;
+    --brand-dark: 14 7% 65%;
+    --brand-darker: 14 2% 78%;
+  }
+
+  .dark [data-theme="inbcadv"] {
+    --brand: 339 45% 50%;
+    --brand-hover: 339 45% 42%;
+    --brand-light: 339 40% 13%;
+    --brand-gradient-to: 329 40% 11%;
+    --brand-border-light: 339 25% 24%;
+    --brand-border: 339 30% 34%;
+    --brand-muted: 339 30% 45%;
+    --brand-dark: 339 45% 65%;
+    --brand-darker: 339 40% 78%;
+  }
+
+  .dark [data-theme="dp300"] {
+    --brand: 263.3 15% 50%;
+    --brand-hover: 263.3 15% 42%;
+    --brand-light: 263.3 40% 13%;
+    --brand-gradient-to: 253.3 40% 11%;
+    --brand-border-light: 263.3 25% 24%;
+    --brand-border: 263.3 30% 34%;
+    --brand-muted: 263.3 30% 45%;
+    --brand-dark: 263.3 15% 65%;
+    --brand-darker: 263.3 10% 78%;
+  }
+
+  .dark [data-theme="gcpml"] {
+    --brand: 302.5 60% 48.2%;
+    --brand-hover: 302.5 60% 40.2%;
+    --brand-light: 302.5 40% 13%;
+    --brand-gradient-to: 292.5 40% 11%;
+    --brand-border-light: 302.5 25% 24%;
+    --brand-border: 302.5 30% 34%;
+    --brand-muted: 302.5 30% 45%;
+    --brand-dark: 302.5 60% 65%;
+    --brand-darker: 302.5 55% 78%;
+  }
+
+  .dark [data-theme="peenv"] {
+    --brand: 345 15% 49.4%;
+    --brand-hover: 345 15% 41.4%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 15% 65%;
+    --brand-darker: 345 10% 78%;
+  }
+
+  .dark [data-theme="usnicu"] {
+    --brand: 345 30% 50%;
+    --brand-hover: 345 30% 42%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 30% 65%;
+    --brand-darker: 345 25% 78%;
+  }
+
+  .dark [data-theme="feind"] {
+    --brand: 58 40% 34.2%;
+    --brand-hover: 58 40% 26.2%;
+    --brand-light: 58 40% 13%;
+    --brand-gradient-to: 48 40% 11%;
+    --brand-border-light: 58 25% 24%;
+    --brand-border: 58 30% 34%;
+    --brand-muted: 58 30% 45%;
+    --brand-dark: 58 40% 65%;
+    --brand-darker: 58 35% 78%;
+  }
+
+  .dark [data-theme="ukpplgen"] {
+    --brand: 266 33% 50%;
+    --brand-hover: 266 33% 42%;
+    --brand-light: 266 40% 13%;
+    --brand-gradient-to: 256 40% 11%;
+    --brand-border-light: 266 25% 24%;
+    --brand-border: 266 30% 34%;
+    --brand-muted: 266 30% 45%;
+    --brand-dark: 266 33% 65%;
+    --brand-darker: 266 28% 78%;
+  }
+
+  .dark [data-theme="pechem"] {
+    --brand: 88 25% 39%;
+    --brand-hover: 88 25% 31%;
+    --brand-light: 88 40% 13%;
+    --brand-gradient-to: 78 40% 11%;
+    --brand-border-light: 88 25% 24%;
+    --brand-border: 88 30% 34%;
+    --brand-muted: 88 30% 45%;
+    --brand-dark: 88 25% 65%;
+    --brand-darker: 88 20% 78%;
+  }
+
+  .dark [data-theme="pebcpharm"] {
+    --brand: 341 60% 50%;
+    --brand-hover: 341 60% 42%;
+    --brand-light: 341 40% 13%;
+    --brand-gradient-to: 331 40% 11%;
+    --brand-border-light: 341 25% 24%;
+    --brand-border: 341 30% 34%;
+    --brand-muted: 341 30% 45%;
+    --brand-dark: 341 60% 65%;
+    --brand-darker: 341 55% 78%;
+  }
+
+  .dark [data-theme="pemdm"] {
+    --brand: 276 35% 50%;
+    --brand-hover: 276 35% 42%;
+    --brand-light: 276 40% 13%;
+    --brand-gradient-to: 266 40% 11%;
+    --brand-border-light: 276 25% 24%;
+    --brand-border: 276 30% 34%;
+    --brand-muted: 276 30% 45%;
+    --brand-dark: 276 35% 65%;
+    --brand-darker: 276 30% 78%;
+  }
+
+  .dark [data-theme="pecivilge"] {
+    --brand: 336 5% 47%;
+    --brand-hover: 336 5% 39%;
+    --brand-light: 336 40% 13%;
+    --brand-gradient-to: 326 40% 11%;
+    --brand-border-light: 336 25% 24%;
+    --brand-border: 336 30% 34%;
+    --brand-muted: 336 30% 45%;
+    --brand-dark: 336 5% 65%;
+    --brand-darker: 336 0% 78%;
+  }
+
+  .dark [data-theme="pecivilco"] {
+    --brand: 27 5% 45.7%;
+    --brand-hover: 27 5% 37.7%;
+    --brand-light: 27 40% 13%;
+    --brand-gradient-to: 17 40% 11%;
+    --brand-border-light: 27 25% 24%;
+    --brand-border: 27 30% 34%;
+    --brand-muted: 27 30% 45%;
+    --brand-dark: 27 5% 65%;
+    --brand-darker: 27 0% 78%;
+  }
+
+  .dark [data-theme="pebctech"] {
+    --brand: 89 40% 35.6%;
+    --brand-hover: 89 40% 27.6%;
+    --brand-light: 89 40% 13%;
+    --brand-gradient-to: 79 40% 11%;
+    --brand-border-light: 89 25% 24%;
+    --brand-border: 89 30% 34%;
+    --brand-muted: 89 30% 45%;
+    --brand-dark: 89 40% 65%;
+    --brand-darker: 89 35% 78%;
+  }
+
+  .dark [data-theme="nceesps"] {
+    --brand: 54 13% 41.9%;
+    --brand-hover: 54 13% 33.9%;
+    --brand-light: 54 40% 13%;
+    --brand-gradient-to: 44 40% 11%;
+    --brand-border-light: 54 25% 24%;
+    --brand-border: 54 30% 34%;
+    --brand-muted: 54 30% 45%;
+    --brand-dark: 54 13% 65%;
+    --brand-darker: 54 8% 78%;
+  }
+
+  .dark [data-theme="hkiiqe6"] {
+    --brand: 5 10% 47.9%;
+    --brand-hover: 5 10% 39.9%;
+    --brand-light: 5 40% 13%;
+    --brand-gradient-to: 355 40% 11%;
+    --brand-border-light: 5 25% 24%;
+    --brand-border: 5 30% 34%;
+    --brand-muted: 5 30% 45%;
+    --brand-dark: 5 10% 65%;
+    --brand-darker: 5 5% 78%;
+  }
+
+  .dark [data-theme="gh200"] {
+    --brand: 356 10% 48.4%;
+    --brand-hover: 356 10% 40.4%;
+    --brand-light: 356 40% 13%;
+    --brand-gradient-to: 346 40% 11%;
+    --brand-border-light: 356 25% 24%;
+    --brand-border: 356 30% 34%;
+    --brand-muted: 356 30% 45%;
+    --brand-dark: 356 10% 65%;
+    --brand-darker: 356 5% 78%;
   }
 
   .dark [data-theme="ms700"] {

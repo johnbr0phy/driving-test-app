@@ -1,0 +1,1400 @@
+{
+  "bank": "data/petfs-questions.json",
+  "sources": "tools/next100/petfs/sources.md",
+  "items": {
+    "PETFS-EQP-008": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Available NPSH is atmospheric head plus suction head less vapor pressure head.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/pump-principles",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.D, Eq 1.D.6",
+          "quote": "NPSHA = {h_{sa}} - {h_{vp}}={h_{atm}+h_{s}-h_{vp}}"
+        },
+        {
+          "claim": "Margin is the difference between available and required NPSH.",
+          "url": "https://www.pumps.org/2026/10/14/what-is-npsh-margin-and-how-is-it-determined/",
+          "edition": "Hydraulic Institute article, October 14 2026",
+          "locator": "What is NPSH margin?",
+          "quote": "It is the difference between the NPSHA which is a system dependent value and the NPSHR which is a pump dependent value."
+        },
+        {
+          "claim": "Pressure converts to head by dividing by density and gravitational acceleration.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/sys-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.A, static head equation",
+          "quote": "{(p_{destination} - p_{supply}) \\over \\rho·g}"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(((95.0-12.3)*1000/(988*9.81)-2.0-2.0-0.6)/(0.0010+0.0015))",
+          "result": "39.7",
+          "unit": "L/s",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "(95.0-12.3)*1000/(988*9.81)",
+          "result": "8.533",
+          "unit": "m",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "3.933/0.0025",
+          "result": "1573",
+          "unit": "",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "sqrt((95.0*1000/(988*9.81)-2.0-2.0-0.6)/(0.0010+0.0015))",
+          "result": "45.6",
+          "unit": "L/s",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "92247459d68a1bedebf84c43a1fa9f120e63c85286b6dc1c260a3567170d8551",
+        "reviewer": "harder-reader-petfs",
+        "reason": "HI Eq 1.D.6 gives NPSHA as atmospheric plus suction head less vapor pressure head, and the HI article defines margin as a difference. My blind solve gives 39.66 L/s. 45.6 omits vapor pressure, 42.6 omits the margin and 51.2 omits suction loss, so none preserves 0.6 m.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://datatool.pumps.org/pump-fundamentals/pump-principles": "20232b989968d763fc823864c81f4384a63a2eccf02c6383f5874bc4f368d886",
+        "https://www.pumps.org/2026/10/14/what-is-npsh-margin-and-how-is-it-determined/": "a9b38c069d1340a8c37a0042ac8c0d2756bf987008a89e8a98317d214ac9c272",
+        "https://datatool.pumps.org/pump-fundamentals/sys-curves": "246f322dd0a94180e354a946490cfa4276475eae1bd6ce99db7a367ed5f8f25b"
+      }
+    },
+    "PETFS-EQP-017": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "A damper adds a pressure drop and dissipates flow energy.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE and AMCA fan sourcebook",
+          "locator": "Fan speed and flow control fact sheet, dampers",
+          "quote": "Increasing the restriction creates a larger pressure drop across the damper and dissipates some flow energy"
+        },
+        {
+          "claim": "A discharge damper works at the fan curve pressure for the new flow.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE and AMCA fan sourcebook",
+          "locator": "Introduction, Airflow Control Devices",
+          "quote": "adjust resistance to airflow and move the operating point along the fan’s performance curve"
+        },
+        {
+          "claim": "Air power is pressure times flow.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE and AMCA fan sourcebook",
+          "locator": "Introduction, Best Efficiency Point",
+          "quote": "The power of the airflow is the product of the pressure and the flow, corrected for units consistency."
+        },
+        {
+          "claim": "Shaft power is air power divided by fan efficiency.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE and AMCA fan sourcebook",
+          "locator": "Introduction, Best Efficiency Point",
+          "quote": "Fan efficiency is the ratio of the power imparted to the airstream to the power delivered by the motor."
+        },
+        {
+          "claim": "Slowing the fan matches output to the system without a damper.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf",
+          "edition": "DOE and AMCA fan sourcebook",
+          "locator": "Introduction, Airflow Control Devices",
+          "quote": "By slowing or speeding up a fan, its output can be adjusted to match system demand."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1200-15*4*4-25*4*4)*4/0.70/1000",
+          "result": "3.20",
+          "unit": "kW",
+          "target": "answer"
+        },
+        {
+          "expression": "1200-15*16",
+          "result": "960",
+          "unit": "Pa",
+          "target": "explanation"
+        },
+        {
+          "expression": "25*16",
+          "result": "400",
+          "unit": "Pa",
+          "target": "explanation"
+        },
+        {
+          "expression": "960-400",
+          "result": "560",
+          "unit": "Pa",
+          "target": "explanation"
+        },
+        {
+          "expression": "560*4/0.70",
+          "result": "3200",
+          "unit": "W",
+          "target": "explanation"
+        },
+        {
+          "expression": "560*4/1000",
+          "result": "2.24",
+          "unit": "kW",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3fad815da3ac7ef9377270f7b0b0cbe07f6ef5f193d6d29414f238b125d04551",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Solved before seeing the key. The DOE sourcebook moves a discharge damper along the fan curve (960 Pa at 4 m3/s), says speed control matches output to the system (400 Pa), and defines fan efficiency as air power over delivered power. Saving is 560x4/0.70=3.20 kW. 2.24 omits efficiency, 1.57 multiplies by it and 4.57 holds the damped fan at 1200 Pa.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f16/fan_sourcebook.pdf": "a64f052a7caf3bf3a038a9b2da912a1335a2e46ebc7773044fdeeb0890bf8c28"
+      }
+    },
+    "PETFS-EQP-030": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Affinity rules scale the whole performance curve with speed.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.B, Affinity Rules",
+          "quote": "Affinity rules describe the relationship of the pump performance curve (flow, head, and power) relative to pump rotational speed (or frequency) changes"
+        },
+        {
+          "claim": "Head scales with speed squared at corresponding points.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/pump-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.B, Eq 1.B.6b",
+          "quote": "{H_2 \\over H_1} = ({n_2 \\over n_1})^2"
+        },
+        {
+          "claim": "The operating flow is where the pump and system curves meet.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/combined",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.C, introduction",
+          "quote": "the system flow rate will be where the pump curve intersects the system curve"
+        },
+        {
+          "claim": "System head is static head plus friction head.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/sys-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.A, System Curve, Eq 1.A.7",
+          "quote": "the total system head at any given flow rate is the sum of the static head and frictional head losses in the system"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1800*sqrt((26+0.010*20*20+0.020*20*20)/50)",
+          "result": "1569",
+          "unit": "rpm",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "26+0.010*20*20",
+          "result": "30",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "sqrt((30+8)/50)",
+          "result": "0.872",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "1800*20/sqrt((50-26)/(0.020+0.010))",
+          "result": "1273",
+          "unit": "rpm",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "65979c246bf8e3e622b2fb112257d2fd1b73cd885c335cde32321f2c3f875242",
+        "reviewer": "harder-reader-petfs",
+        "reason": "HI affinity rules (H with n squared, Q with n) turn 50-0.020Q2 into 50r2-0.020Q2. Meeting the 30 m system head at 20 L/s gives r=0.8718 and 1569 rpm. 1273 scales speed with flow, 1394 drops the curve slope and 1691 uses the head ratio from the old operating point, and none delivers 20 L/s.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://datatool.pumps.org/pump-fundamentals/pump-curves": "22a5139c4bf651ea2e0fa78ec8e0ce71ec0a205b0ca2bcc3c3c20abf027a6944",
+        "https://datatool.pumps.org/pump-fundamentals/combined": "7e13dba6d9df37a390d5b6b443716bdf66c635543a880ca03595f3ebf41c8361",
+        "https://datatool.pumps.org/pump-fundamentals/sys-curves": "246f322dd0a94180e354a946490cfa4276475eae1bd6ce99db7a367ed5f8f25b"
+      }
+    },
+    "PETFS-EQP-034": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Compressor efficiency is ideal work over actual work, so actual work is ideal work divided by efficiency.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Isentropic efficiency",
+          "quote": "For compressors, it is the ratio of ideal to actual work input"
+        },
+        {
+          "claim": "The isentropic pressure ratio is the temperature ratio raised to k/(k-1), so the temperature ratio is the pressure ratio to (k-1)/k.",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model",
+          "edition": "LibreTexts, Bar-Meir Fluid Mechanics, current web edition",
+          "locator": "Isentropic Pressure Definition",
+          "quote": "\\left( { T_0 \\over T} \\right) ^ {k \\over k -1} = \\left( 1 + { k -1 \\over 2 }\\, M^{2} \\right)^ {k \\over k -1}"
+        },
+        {
+          "claim": "The temperature relation applies to reversible adiabatic compression and expansion at constant specific heat.",
+          "url": "https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/e3a6dd1e493d6209b6537b55c5ea84a6_17brayton_cycle.pdf",
+          "edition": "MIT OpenCourseWare 2.611, Fall 2006",
+          "locator": "Isentropic compression and expansion",
+          "quote": "this is reversible adiabatic process with ideal gas and constant specific heat"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2.0*1.005/0.82*(295*(root(300*300/98/98,7)-1)+345*(root(950*950/280/280,7)-1))",
+          "result": "626",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "300/98",
+          "result": "3.061",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "950/280",
+          "result": "3.393",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "root(300*300/98/98,7)-1",
+          "result": "0.3767",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "root(950*950/280/280,7)-1",
+          "result": "0.4177",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "2.0*1.005*295*(root(300*300/98/98,7)-1)/0.82",
+          "result": "272.4",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "2.0*1.005*345*(root(950*950/280/280,7)-1)/0.82",
+          "result": "353.3",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "2.0*1.005*(295*(root(300*300/98/98,7)-1)+345*(root(950*950/280/280,7)-1))",
+          "result": "513",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "3707ba9764e36e4ac2f277bf514046cbec3712f04273521aef3e7f4239b78616",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Embry-Riddle defines compressor efficiency as ideal over actual work. LibreTexts Eq 11.4.1 and the MIT 2.611 isentropic compression equation give the temperature ratio as pressure ratio to (k-1)/k. The stages need 272.4 and 353.3 kW, total 626. 513 omits efficiency, 574 cools fully to 295 K and 713 has no intercooling, all contrary to the stem.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/": "9671feba7479c7e6f137fb56ec45d965289967118cce058eed8a763327f92478",
+        "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model": "4a845e3e7d3b6be19f7fd6362388cd74ada7fb19ee72b263978c2bcc40d63277",
+        "https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/e3a6dd1e493d6209b6537b55c5ea84a6_17brayton_cycle.pdf": "5f8a6316c5a7638fd1a461861a9c7ea24d0610ce4eeafc56413c5be1068daa25"
+      }
+    },
+    "PETFS-EQP-040": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Flow into a junction equals flow out.",
+          "url": "https://usepa.github.io/EPANET2.2/12_analysis_algorithms.html",
+          "edition": "EPANET 2.2 manual",
+          "locator": "12.1, Eq 12.4",
+          "quote": "requires that total inflow equal total outflow"
+        },
+        {
+          "claim": "Head loss in each link equals the head difference between its end nodes, shared by parallel branches.",
+          "url": "https://usepa.github.io/EPANET2.2/12_analysis_algorithms.html",
+          "edition": "EPANET 2.2 manual",
+          "locator": "12.1, Eq 12.3",
+          "quote": "are the hydraulic heads at each node, respectively."
+        },
+        {
+          "claim": "Between open tanks, static head is the elevation difference.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/sys-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.A, static head",
+          "quote": "the static head is simply the difference in the liquid elevation"
+        },
+        {
+          "claim": "Friction losses follow the square of velocity and therefore of flow.",
+          "url": "https://datatool.pumps.org/pump-fundamentals/sys-curves",
+          "edition": "Hydraulic Institute Data Tool, current web edition",
+          "locator": "1.A, frictional head",
+          "quote": "These losses typically vary proportionally to the square of the velocity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "sqrt(30/(0.012+1/(6.5*6.5)))*4.0/6.5",
+          "result": "17.8",
+          "unit": "L/s",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "1/(6.5*6.5)",
+          "result": "0.02367",
+          "unit": "",
+          "target": "explanation",
+          "places": 5
+        },
+        {
+          "expression": "sqrt(30/(0.012+0.02367))",
+          "result": "29.0",
+          "unit": "L/s",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "d57af22b76b1d75601862e68f6d164b3b133f10dd78e7cdd3e2263002fa97082",
+        "reviewer": "harder-reader-petfs",
+        "reason": "EPANET node continuity and link head loss plus the HI elevation head between open tanks support a shared branch loss and a 30 m total. Total flow is 29.0 L/s and the 0.0625 branch takes 4.0/6.5 of it, 17.85 L/s, which rounds to 17.8. The others are the total, an equal split and the other branch.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://usepa.github.io/EPANET2.2/12_analysis_algorithms.html": "606a9eb1b502ae9dd44c88441db0306efb22daee6df0ba96e0c295d61a5826eb",
+        "https://datatool.pumps.org/pump-fundamentals/sys-curves": "246f322dd0a94180e354a946490cfa4276475eae1bd6ce99db7a367ed5f8f25b"
+      }
+    },
+    "PETFS-EQP-047": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Choking begins once the back pressure reaches the sonic value, 52.8% of stagnation pressure for k = 1.4.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Choked nozzle flow, Eqs 8-9",
+          "quote": "the sonic pressure at the throat is approximately 52.8% of the upstream stagnation pressure. Choking begins when the back pressure drops enough for the throat pressure to reach this critical value."
+        },
+        {
+          "claim": "The choked exit is sonic and its mass flow is set by the exit area and stagnation state.",
+          "url": "https://www.me.psu.edu/cimbala/me320/Lesson_Notes/Fluid_Mechanics_Lesson_15B.pdf",
+          "edition": "Penn State ME 320, Lesson 15B",
+          "locator": "Mass flow rate through a converging duct",
+          "quote": "Choked case (at exit plane, Ma = 1 and A = A*)"
+        },
+        {
+          "claim": "At Mach one the static temperature is the stagnation temperature divided by 1.2 for k = 1.4.",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model",
+          "edition": "LibreTexts, Bar-Meir Fluid Mechanics, current web edition",
+          "locator": "Isentropic Temperature relationship",
+          "quote": "\\dfrac{T_0 }{ T} = 1 + \\dfrac{ k -1 }{ 2 } M^{2}"
+        },
+        {
+          "claim": "The isentropic pressure ratio is the temperature ratio raised to k/(k-1), so the temperature ratio is the pressure ratio to (k-1)/k.",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model",
+          "edition": "LibreTexts, Bar-Meir Fluid Mechanics, current web edition",
+          "locator": "Isentropic Pressure Definition",
+          "quote": "\\left( { T_0 \\over T} \\right) ^ {k \\over k -1} = \\left( 1 + { k -1 \\over 2 }\\, M^{2} \\right)^ {k \\over k -1}"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.0005*700000*sqrt(1.4/(287*400.15))*(2/2.4)*(2/2.4)*(2/2.4)",
+          "result": "0.707",
+          "unit": "kg/s",
+          "target": "answer",
+          "places": 3
+        },
+        {
+          "expression": "(2/2.4)*(2/2.4)*(2/2.4)*sqrt(2/2.4)",
+          "result": "0.528",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "700*(2/2.4)*(2/2.4)*(2/2.4)*sqrt(2/2.4)",
+          "result": "370",
+          "unit": "kPa",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "400/1.2",
+          "result": "333",
+          "unit": "K",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "sqrt(1.4*287*400.15/1.2)",
+          "result": "366",
+          "unit": "m/s",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "700000*(2/2.4)*(2/2.4)*(2/2.4)*sqrt(2/2.4)/(287*400.15/1.2)",
+          "result": "3.864",
+          "unit": "kg/m³",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "9945523a09502ae5dabbf7c83a2c7e368b1227010da5aacea49aefe0ffdd7729",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Embry-Riddle gives the 52.8% critical ratio and says lower back pressure adds no flow, Penn State gives the choked mass flow for a converging duct, and LibreTexts the static to stagnation ratios. 100/700 is below 0.528, so flow is 0.707 kg/s. 0.445 expands to 100 kPa, 0.646 uses stagnation temperature and 1.222 stagnation pressure and temperature at the throat.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/": "9671feba7479c7e6f137fb56ec45d965289967118cce058eed8a763327f92478",
+        "https://www.me.psu.edu/cimbala/me320/Lesson_Notes/Fluid_Mechanics_Lesson_15B.pdf": "f632988a39cc282359a0a322e3a01ef68dbab3813d4639e2f6dfeaf6f2dbab92",
+        "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model": "4a845e3e7d3b6be19f7fd6362388cd74ada7fb19ee72b263978c2bcc40d63277"
+      }
+    },
+    "PETFS-PWR-001": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Extraction steam leaves the turbine before the exhaust.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "p 18, turbines",
+          "quote": "Some turbines have interstage take-offs that allow steam to be extracted at various pressures before reaching the turbine exhaust."
+        },
+        {
+          "claim": "Steady energy balances sum enthalpy flow over every inlet and outlet stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 2.5.2, Eqs 2.10-11",
+          "quote": "this could be generalized to any number of inlet and exit streams"
+        },
+        {
+          "claim": "Turbine work comes from the steam enthalpy drop.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "Glossary, Turbine",
+          "quote": "A device that converts the enthalpy of steam into mechanical work."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(12000/0.96-6.0*(3350-2900))/(3350-2350)+6.0",
+          "result": "15.8",
+          "unit": "kg/s",
+          "target": "answer"
+        },
+        {
+          "expression": "12.0/0.96",
+          "result": "12.5",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "6.0*(3350-2900)/1000",
+          "result": "2.7",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "3350-2350",
+          "result": "1000",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "12.5-2.7",
+          "result": "9.8",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "12500/1000",
+          "result": "12.5",
+          "unit": "kg/s",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "3ec3a810533249711ea572c70e12a3532cd41c4e8a366d2e44684a40fe8ab684",
+        "reviewer": "harder-reader-petfs",
+        "reason": "The MIT steady flow equation, stated to extend to several exits, and the DOE extraction description give 12.5 MW = 6.0x450 + (m-6.0)x1000 kW, so m=15.8 kg/s. 14.8 multiplies by generator efficiency, 12.5 fully expands the extraction and 18.5 ignores its work.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf": "7dc0b5cfd6d2c18f4808f93ad682ae17a65b2dbcaaf45422fffaac9ef21c5a21",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html": "69207d90f45bcbe91d4e91aae6fd4991a417f5bd2d53f765336e94976244d644"
+      }
+    },
+    "PETFS-PWR-009": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Steady energy balances sum enthalpy flow over every inlet and outlet stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 2.5.2, Eqs 2.10-11",
+          "quote": "this could be generalized to any number of inlet and exit streams"
+        },
+        {
+          "claim": "Cycle efficiency compares net shaft work with the heat input.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node66.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.6",
+          "quote": "This can be expressed explicitly in terms of turbine work and compression (pump) work as"
+        },
+        {
+          "claim": "A direct-contact heater uses steam to bring feedwater to saturation.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "p 7, Deaerator",
+          "quote": "Deaerators and deaerating heaters are typically pressurized tanks that raise the water temperature to the point of saturation."
+        },
+        {
+          "claim": "Extracted steam bypasses the remaining expansion.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "p 18, turbines",
+          "quote": "Some turbines have interstage take-offs that allow steam to be extracted at various pressures before reaching the turbine exhaust."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "((3400-2860)+(1-(720-170)/(2860-170))*(2860-2300))/(3400-720)*100",
+          "result": "36.8",
+          "unit": "%",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "(720-170)/(2860-170)",
+          "result": "0.2045",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "540+0.7955*560",
+          "result": "985.5",
+          "unit": "kJ/kg",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "3400-720",
+          "result": "2680",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "(3400-2300)/(3400-720)*100",
+          "result": "41.0",
+          "unit": "%",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "8099ce9c1d3f347bb63883c7850d5090d52da026507e65c3176ed4bc5d7ace9c",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Checked in context. MIT 2.5.2 gives the enthalpy form of the first law and says it extends to any number of streams, which yields the open heater balance (720-170)/(2860-170)=0.2045. The MIT 8.6 equation after the quoted words is turbine less pump work over boiler heat, so 985.5/2680=36.8%. DOE only describes the hardware. The support is general but sufficient, and the Yan 5.5 mixing chamber row would be a more direct citation. 41.0 expands all steam, 34.1 and 30.5 use boiler heat from 170 kJ/kg.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html": "69207d90f45bcbe91d4e91aae6fd4991a417f5bd2d53f765336e94976244d644",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node66.html": "97d4e5f5c4eec76b0b65d7dbb3cef74301bcf0e5c3d74bc7d5026709b2c871c4",
+        "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf": "7dc0b5cfd6d2c18f4808f93ad682ae17a65b2dbcaaf45422fffaac9ef21c5a21"
+      }
+    },
+    "PETFS-PWR-011": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "CHP is compared with separate grid electricity and an on-site boiler.",
+          "url": "https://www.epa.gov/chp/methods-calculating-chp-efficiency",
+          "edition": "EPA page updated February 13 2026",
+          "locator": "Methods, introduction",
+          "quote": "the combination of grid-supplied electricity and useful thermal energy produced in a conventional on-site boiler"
+        },
+        {
+          "claim": "Useful heat is credited with the fuel a conventional boiler would have used.",
+          "url": "https://www.epa.gov/chp/methods-calculating-chp-efficiency",
+          "edition": "EPA page updated February 13 2026",
+          "locator": "Effective Electric Efficiency",
+          "quote": "what would have been used by a boiler to produce the thermal output of the CHP system"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "16/0.40+20/0.80-50",
+          "result": "15.0",
+          "unit": "MW",
+          "target": "answer"
+        },
+        {
+          "expression": "16/0.40",
+          "result": "40",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "20/0.80",
+          "result": "25",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "40+25",
+          "result": "65",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "16/0.40+25.5/0.80-50",
+          "result": "21.9",
+          "unit": "MW",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "1711e3483a04cf1d77ea94f46c9779386ce1ba82174132a5e32ccea833cfc126",
+        "reviewer": "harder-reader-petfs",
+        "reason": "EPA compares CHP with grid power plus an on-site boiler and credits useful thermal output only. 16/0.40+20/0.80-50=15.0 MW. 21.9 credits unused heat, 10.0 omits boiler efficiency and 6.0 multiplies by it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/chp/methods-calculating-chp-efficiency": "0816950605745d580750c8aa1bb171377b14d9c71139b62c8f4a80600f584d96"
+      }
+    },
+    "PETFS-PWR-016": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Methane needs two moles of oxygen per mole.",
+          "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+          "edition": "OpenStax Chemistry 2e",
+          "locator": "Section 4.1",
+          "quote": "Methane and oxygen react to yield carbon dioxide and water in a 1:2:1:2 ratio."
+        },
+        {
+          "claim": "Molar proportions convert to mass proportions with molecular weights.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node108.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 15.2",
+          "quote": "the molar proportions by the molecular weight of the components"
+        },
+        {
+          "claim": "Excess air increases the heat lost up the stack.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "Table 2, Minimize excess air",
+          "quote": "Reduces the amount of heat lost up the stack, allowing more of the fuel energy to be transferred to the steam"
+        },
+        {
+          "claim": "Stack loss is energy remaining in the exiting flue gas.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "Glossary, combustion efficiency",
+          "quote": "Stack loss is an indication of the amount of energy remaining in the flue gases as they exit the boiler."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.40*(1+1.30*2/0.21*28.97/16.04)*1.10*(230-25)/1000",
+          "result": "2.11",
+          "unit": "MW",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "2/0.21",
+          "result": "9.524",
+          "unit": "kmol",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "2/0.21*28.97/16.04",
+          "result": "17.20",
+          "unit": "kg",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.40*(1+1.30*17.20)",
+          "result": "9.34",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "0.40*(1+2/0.21*28.97/16.04)*1.10*(230-25)/1000",
+          "result": "1.64",
+          "unit": "MW",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "7ef1c38df6939ab02f6a737aae812dc7c0b229b4a99f559df8a9c42431156b6c",
+        "reviewer": "harder-reader-petfs",
+        "reason": "OpenStax gives 1 CH4 to 2 O2 and MIT 15.2 the molar to mass conversion. Air is 17.20 kg/kg stoichiometric, flue flow 9.34 kg/s and the rise 205 K, giving 2.11 MW sensible. 1.64 omits excess air, 2.36 uses a 0 C datum and 1.10 omits the hydrogen's oxygen.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations": "70526ed435fbbd6d38e61279857f6228796299aa399ef2d3359be4b722cf4790",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node108.html": "08370924e4616edf7d1a2643561a484e0f5ab205597ae14afbf19d664d66e0aa",
+        "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf": "7dc0b5cfd6d2c18f4808f93ad682ae17a65b2dbcaaf45422fffaac9ef21c5a21"
+      }
+    },
+    "PETFS-PWR-033": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Reheat adds heat after an initial expansion.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node66.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.6, Fig 8.15",
+          "quote": "one can heat again after an initial expansion in a turbine"
+        },
+        {
+          "claim": "Cycle efficiency counts turbine work less pump work.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node66.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.6",
+          "quote": "This can be expressed explicitly in terms of turbine work and compression (pump) work as"
+        },
+        {
+          "claim": "A real expansion leaves at a higher enthalpy than the ideal one.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node65.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.5, irreversibilities",
+          "quote": "is thus higher for the irreversible process than for the reversible process"
+        },
+        {
+          "claim": "Turbine efficiency is actual output over ideal output, so actual work is ideal work times efficiency.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Isentropic efficiency",
+          "quote": "for turbines and nozzles, it is the ratio of actual to ideal energy conversion"
+        },
+        {
+          "claim": "Steady energy balances sum enthalpy flow over every inlet and outlet stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 2.5.2, Eqs 2.10-11",
+          "quote": "this could be generalized to any number of inlet and exit streams"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(495+945-20)/((3400-190)+(3500-(3400-495)))*100",
+          "result": "37.3",
+          "unit": "%",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.90*(3400-2850)",
+          "result": "495",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.90*(3500-2450)",
+          "result": "945",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "495+945-20",
+          "result": "1420",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "3400-495",
+          "result": "2905",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "(3400-190)+(3500-2905)",
+          "result": "3805",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "1420/(3400-190)*100",
+          "result": "44.2",
+          "unit": "%",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "8c7de871f1045a578e177e3043c4532615af3cf9dbe91c39430e82fcdc91e4ab",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Embry-Riddle defines turbine efficiency as actual over ideal enthalpy drop, and MIT 8.5, 8.6 and 2.5.2 support the higher real exhaust enthalpy, reheat and net work over heat input. 1420/3805=37.3%. 44.2 omits reheat duty, 40.9 assumes ideal turbines and 24.3 omits high-pressure work.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node66.html": "97d4e5f5c4eec76b0b65d7dbb3cef74301bcf0e5c3d74bc7d5026709b2c871c4",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node65.html": "b65cf82ba074010dad6c00a51c15465e378ce5145b621190a86f3f187db3a3e4",
+        "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/": "9671feba7479c7e6f137fb56ec45d965289967118cce058eed8a763327f92478",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html": "69207d90f45bcbe91d4e91aae6fd4991a417f5bd2d53f765336e94976244d644"
+      }
+    },
+    "PETFS-PWR-035": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Compressor efficiency is ideal work over actual work, so actual work is ideal work divided by efficiency.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Isentropic efficiency",
+          "quote": "For compressors, it is the ratio of ideal to actual work input"
+        },
+        {
+          "claim": "Turbine efficiency is actual output over ideal output, so actual work is ideal work times efficiency.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Isentropic efficiency",
+          "quote": "for turbines and nozzles, it is the ratio of actual to ideal energy conversion"
+        },
+        {
+          "claim": "The isentropic pressure ratio is the temperature ratio raised to k/(k-1), so the temperature ratio is the pressure ratio to (k-1)/k.",
+          "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model",
+          "edition": "LibreTexts, Bar-Meir Fluid Mechanics, current web edition",
+          "locator": "Isentropic Pressure Definition",
+          "quote": "\\left( { T_0 \\over T} \\right) ^ {k \\over k -1} = \\left( 1 + { k -1 \\over 2 }\\, M^{2} \\right)^ {k \\over k -1}"
+        },
+        {
+          "claim": "The temperature relation applies to reversible adiabatic compression and expansion at constant specific heat.",
+          "url": "https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/e3a6dd1e493d6209b6537b55c5ea84a6_17brayton_cycle.pdf",
+          "edition": "MIT OpenCourseWare 2.611, Fall 2006",
+          "locator": "Isentropic compression and expansion",
+          "quote": "this is reversible adiabatic process with ideal gas and constant specific heat"
+        },
+        {
+          "claim": "The turbine drives the compressor, so net work is turbine work less compressor work.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Back-Work Ratio",
+          "quote": "the turbine must deliver sufficient work to drive the compressor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000/(1.005*(0.88*1400*(1-1/root(100,7))-300*(root(100,7)-1)/0.84))",
+          "result": "76.1",
+          "unit": "kg/s",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "root(100,7)",
+          "result": "1.931",
+          "unit": "",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "300*(root(100,7)-1)/0.84",
+          "result": "332.4",
+          "unit": "K",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "0.88*1400*(1-1/root(100,7))",
+          "result": "593.9",
+          "unit": "K",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "1.005*(593.9-332.4)",
+          "result": "262.8",
+          "unit": "kJ/kg",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "20000/(1.005*(1400*(1-1/root(100,7))-300*(root(100,7)-1)))",
+          "result": "50.3",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "3aec196c3d3e7321e6800253d0431d2a625c3c79433f8b2ae69069376741b680",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Embry-Riddle gives both isentropic efficiency definitions and net work as turbine less compressor work. LibreTexts and MIT 2.611 give the isentropic temperature ratio, 1.931. Net work is 262.8 kJ/kg, so 76.1 kg/s. 63.2 has an ideal compressor, 50.3 ideal machines and 33.5 ignores compressor work.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/": "9671feba7479c7e6f137fb56ec45d965289967118cce058eed8a763327f92478",
+        "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fluid_Mechanics_%28Bar-Meir%29/11:_Compressible_Flow_One_Dimensional/11.4_Isentropic_Flow/11.4.1:_Stagnation_State_for_Ideal_Gas_Model": "4a845e3e7d3b6be19f7fd6362388cd74ada7fb19ee72b263978c2bcc40d63277",
+        "https://ocw.mit.edu/courses/2-611-marine-power-and-propulsion-fall-2006/e3a6dd1e493d6209b6537b55c5ea84a6_17brayton_cycle.pdf": "5f8a6316c5a7638fd1a461861a9c7ea24d0610ce4eeafc56413c5be1068daa25"
+      }
+    },
+    "PETFS-PWR-046": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "The combined plant has the gas turbine heat input and adds the steam turbine work.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node67.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.7",
+          "quote": "The heat input to the combined cycle is the same as that for the gas turbine, but the work output is larger (by the work of the Rankine cycle steam turbine)."
+        },
+        {
+          "claim": "Turbine exhaust supplies the steam cycle through a heat exchanger.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node67.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 8.7",
+          "quote": "The hot exhaust gases from the gas turbine pass through a heat exchanger where they are used as the heat source for the two-phase Rankine cycle"
+        },
+        {
+          "claim": "An unfired recovery boiler takes its energy from the exhaust.",
+          "url": "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf",
+          "edition": "DOE Steam sourcebook, second edition",
+          "locator": "p 5, HRSGs",
+          "quote": "HRSGs transfer energy from the exhaust of a gas turbine to an unfired or supplementary fired heat-recovery steam generator to produce steam."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(70+0.34*(200-70)*(560-110)/(560-15))/200*100",
+          "result": "53.2",
+          "unit": "%",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "200-70",
+          "result": "130",
+          "unit": "MW",
+          "target": "explanation"
+        },
+        {
+          "expression": "(560-110)/(560-15)",
+          "result": "0.8257",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "130*(560-110)/(560-15)",
+          "result": "107.3",
+          "unit": "MW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "0.34*107.3",
+          "result": "36.5",
+          "unit": "MW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "(70+0.34*130)/200*100",
+          "result": "57.1",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d6e7ec4b96ff4380bbf9ff2b5f49ed1aacc645f51405b9df95ba03d08c8febb8",
+        "reviewer": "harder-reader-petfs",
+        "reason": "MIT 8.7 states that heat input stays that of the gas turbine while steam work is added. 130 MW above ambient times 450/545 gives 107.3 MW recovered and 36.5 MW of steam output, so 53.2%. 57.1 ignores stack loss, 63.1 uses fuel rather than exhaust and 38.9 uses the unrecovered fraction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node67.html": "d0e3f0a1c6ddfd6ce17453f49ef12b0e6532f2955e535451cce078aba97a13df",
+        "https://www.energy.gov/sites/default/files/2014/05/f15/steamsourcebook.pdf": "7dc0b5cfd6d2c18f4808f93ad682ae17a65b2dbcaaf45422fffaac9ef21c5a21"
+      }
+    },
+    "PETFS-CLG-009": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "Thermal resistances in series add.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 16.4, Eq 16.21",
+          "quote": "The resistances are in series and sum to"
+        },
+        {
+          "claim": "With equal capacity rates in counterflow the stream gap is uniform.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 18.5.3, third example",
+          "quote": "temperature difference remains uniform"
+        },
+        {
+          "claim": "Counterflow effectiveness follows from NTU and the capacity ratio, and its equal-capacity limit gives the same duty.",
+          "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/16.8-heat-exchangers.html",
+          "edition": "Stable web edition, read 2026-12-31",
+          "locator": "Eqs 16.844-845",
+          "quote": "For a counter flow heat exchanger, effectiveness is calculated using"
+        },
+        {
+          "claim": "NTU uses UA and the smaller capacity rate.",
+          "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/16.8-heat-exchangers.html",
+          "edition": "Stable web edition, read 2026-12-31",
+          "locator": "Eq 16.844",
+          "quote": "NTU, or Number of Transfer Units, is calculated using"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8.0*120*40/(1/800+0.0005)/1000/(8.0+40/(1/800+0.0005)/1000)",
+          "result": "711",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1/(1/800+0.0005)",
+          "result": "571.4",
+          "unit": "W/(m²·K)",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "40/(1/800+0.0005)/1000",
+          "result": "22.86",
+          "unit": "kW/K",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "8.0*120/(8.0+22.86)",
+          "result": "31.1",
+          "unit": "K",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "8.0*120*32/(8.0+32)",
+          "result": "768",
+          "unit": "kW",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "692fdcb1ccfd1cc443ce6ef05a083e206485d83bdb94591bb888859c187e1f23",
+        "reviewer": "harder-reader-petfs",
+        "reason": "MIT 16.4 adds series resistances and MIT 18.5.3 gives a uniform gap at equal capacity rates. U is 571.4, NTU 2.857 and duty 711 kW, matching the EnergyPlus counterflow equation in its equal-capacity limit. 768 is the clean duty, 905 the zero capacity ratio formula and 478 is parallel flow.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html": "cb4aa1c6ff6d00ce2961524f35db990d223367490dac3f2e574d243e3e83a227",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html": "b7feea424ede23f84730fd1a14e4aee6cc407dc0c97b7cf648e8ed9b922d63cc",
+        "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/16.8-heat-exchangers.html": "e94592b86674dfdf892a61fb2c94a90f2d788eef381e78f86bcee4d3b8edede6"
+      }
+    },
+    "PETFS-CLG-014": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "An expansion valve works at constant enthalpy, so evaporator inlet enthalpy equals the liquid enthalpy before the valve.",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf",
+          "edition": "IIT Madras NPTEL, Refrigeration Cycles",
+          "locator": "Section 6.5, item d",
+          "quote": "throttling process through the expansion valve as this process occurs at constant enthalpy"
+        },
+        {
+          "claim": "Steady energy balances sum enthalpy flow over every inlet and outlet stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 2.5.2, Eqs 2.10-11",
+          "quote": "this could be generalized to any number of inlet and exit streams"
+        },
+        {
+          "claim": "Compressor efficiency is ideal work over actual work, so actual work is ideal work divided by efficiency.",
+          "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/",
+          "edition": "Embry-Riddle Introduction to Aerospace Flight Vehicles, current web edition",
+          "locator": "Isentropic efficiency",
+          "quote": "For compressors, it is the ratio of ideal to actual work input"
+        },
+        {
+          "claim": "Suction piping gains heat between the cooled load and the compressor.",
+          "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/18.2-refrigeration-equipment.html",
+          "edition": "Stable web edition, read 2026-12-31",
+          "locator": "Suction Piping Heat Gains, Eq 18.220",
+          "quote": "is the heat load on the detailed refrigeration system due to suction pipe heat gains"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90/(400-250)*(415+(451-415)/0.72-250)",
+          "result": "129.0",
+          "unit": "kW",
+          "target": "answer"
+        },
+        {
+          "expression": "90/(400-250)",
+          "result": "0.60",
+          "unit": "kg/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "(451-415)/0.72",
+          "result": "50",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "415+50",
+          "result": "465",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.60*(451-250)",
+          "result": "120.6",
+          "unit": "kW",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "d326d1159222c13c9b4dbdd1f57eb28a9f36cc05ab4d48532312d6de51c5045b",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Earlier objection resolved. NPTEL 6.5(d) states that the expansion valve process occurs at constant enthalpy, and 6.5.2 gives condenser heat as discharge less liquid enthalpy. Embry-Riddle defines compressor efficiency, giving 415+36/0.72=465 kJ/kg, and EnergyPlus Eq 18.220 adds suction gain as a load. 0.60x215=129.0 kW. 120.6 is ideal compression, 114.6 multiplies by efficiency and 167.5 divides the whole rejection by it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf": "e6d908af695409eae321b94db240cb075722b5a525b83d45929f6838e9783fde",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html": "69207d90f45bcbe91d4e91aae6fd4991a417f5bd2d53f765336e94976244d644",
+        "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/thermodynamics-of-propulsion-systems/": "9671feba7479c7e6f137fb56ec45d965289967118cce058eed8a763327f92478",
+        "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/18.2-refrigeration-equipment.html": "b1383ff6bed8c86be0f16557b7b74182befbdff171b6bc3442da914d71326bca"
+      }
+    },
+    "PETFS-CLG-032": {
+      "author": "harder-writer-petfs",
+      "citations": [
+        {
+          "claim": "The exchanger subcools liquid with evaporator exit gas.",
+          "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/18.2-refrigeration-equipment.html",
+          "edition": "Stable web edition, read 2026-12-31",
+          "locator": "Subcoolers, LSHX",
+          "quote": "uses the cold gas exiting the refrigerated cases to subcool the condensed liquid refrigerant in the same system"
+        },
+        {
+          "claim": "It also superheats the gas entering the compressor.",
+          "url": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/18.2-refrigeration-equipment.html",
+          "edition": "Stable web edition, read 2026-12-31",
+          "locator": "Subcoolers, LSHX, Eq 18.219",
+          "quote": "A liquid suction heat exchanger subcooler will also increase the superheat of the gas returning to the compressor"
+        },
+        {
+          "claim": "An expansion valve works at constant enthalpy, so evaporator inlet enthalpy equals the liquid enthalpy before the valve.",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf",
+          "edition": "IIT Madras NPTEL, Refrigeration Cycles",
+          "locator": "Section 6.5, item d",
+          "quote": "throttling process through the expansion valve as this process occurs at constant enthalpy"
+        },
+        {
+          "claim": "Refrigeration COP is heat extracted divided by work supplied.",
+          "url": "https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf",
+          "edition": "IIT Madras NPTEL, Refrigeration Cycles",
+          "locator": "Section 6.5.2",
+          "quote": "COP = Heat extracted at low tempreature Work sup plied"
+        },
+        {
+          "claim": "Steady energy balances sum enthalpy flow over every inlet and outlet stream.",
+          "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html",
+          "edition": "MIT 16.Unified Thermodynamics and Propulsion notes",
+          "locator": "Section 2.5.2, Eqs 2.10-11",
+          "quote": "this could be generalized to any number of inlet and exit streams"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(400-240)/42",
+          "result": "3.81",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "(400-260)/35",
+          "result": "4.00",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "(400-260)/35",
+          "result": "4.00",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "400-240",
+          "result": "160",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "(400-240)/42",
+          "result": "3.81",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "260-240",
+          "result": "20",
+          "unit": "kJ/kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "(400-240+20)/42",
+          "result": "4.29",
+          "unit": "",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "4f5ca273d659a8a071cbc82299af1ab4cb759f790b9fdece3c73a81bd1bb66e5",
+        "reviewer": "harder-reader-petfs",
+        "reason": "Earlier objection resolved. NPTEL 6.5(d) states constant enthalpy through the valve and the explanation now says so, giving evaporator entry at 240 kJ/kg. NPTEL 6.5.2 gives COP as heat extracted over work and EnergyPlus Eq 18.219 the liquid to suction gas balance. 160/42=3.81. 4.57 keeps the old work, 3.33 the old cooling and 4.29 counts the superheat as cooling.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/18.2-refrigeration-equipment.html": "b1383ff6bed8c86be0f16557b7b74182befbdff171b6bc3442da914d71326bca",
+        "https://archive.nptel.ac.in/content/storage2/courses/112106133/Module_6/6_Simple_Vapor_Compression_RS.pdf": "e6d908af695409eae321b94db240cb075722b5a525b83d45929f6838e9783fde",
+        "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node19.html": "69207d90f45bcbe91d4e91aae6fd4991a417f5bd2d53f765336e94976244d644"
+      }
+    }
+  }
+}

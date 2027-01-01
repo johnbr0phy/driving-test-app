@@ -1,0 +1,125 @@
+{
+  "id": "pcdbe",
+  "stateCode": "PCDBE",
+  "idBase": 7010500,
+  "slug": "/google-cloud-database-engineer",
+  "landingPath": "/google-cloud-database-engineer-practice-test",
+  "bankFile": "data/google-cloud-database-engineer-questions.json",
+  "sourcesDir": "tools/next100/pcdbe",
+  "name": "Google Cloud Professional Cloud Database Engineer Practice Test",
+  "shortName": "Google Cloud Database Engineer",
+  "examLabel": "Professional Cloud Database Engineer exam",
+  "fullName": "Google Cloud Professional Cloud Database Engineer certification exam",
+  "questionIdPrefix": "PCDBE-",
+  "icon": "cloud",
+  "mascot": "aws",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Google Cloud Professional Cloud Database Engineer, standard English guide v1.2, checked December 31, 2026. At 50 questions, the approximate weights of 32%, 25%, 23% and 20% give 16, 12.5, 11.5 and 10. The extra whole question goes to the larger tied section, management. Each form covers the 11 numbered objectives with 16 design, 13 management, 11 migration and 10 deployment questions. Google reports pass or fail without a public percentage cutoff.",
+  "categories": [
+    {"key": "pcdbePlanning", "label": "Sizing, availability and connections", "perTest": 9, "segment": "CAP"},
+    {"key": "pcdbeDesign", "label": "Database selection and security", "perTest": 7, "segment": "DSN"},
+    {"key": "pcdbeAccess", "label": "Database users and permissions", "perTest": 2, "segment": "IAM"},
+    {"key": "pcdbeOperations", "label": "Operations, tuning and recovery", "perTest": 11, "segment": "OPS"},
+    {"key": "pcdbeMigration", "label": "Migration and validation", "perTest": 11, "segment": "MIG"},
+    {"key": "pcdbeDeployment", "label": "Replication and failover", "perTest": 10, "segment": "DEP"}
+  ],
+  "trainingSets": [
+    {"name": "Sizing, availability and connections", "categories": ["pcdbePlanning"]},
+    {"name": "Database selection, security and access", "categories": ["pcdbeDesign", "pcdbeAccess"]},
+    {"name": "Operations, tuning and recovery", "categories": ["pcdbeOperations"]},
+    {"name": "Migration and validation", "categories": ["pcdbeMigration"]},
+    {"name": "Replication and failover", "categories": ["pcdbeDeployment"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Google Cloud Database Engineer results and revisit missed questions",
+    "trainingSub": "Use five sets to practice sizing databases, managing access, diagnosing slow queries, moving live data and testing recovery.",
+    "testsHeading": "Four 50-question practice tests · Raw scores",
+    "heroSubs": [
+      "Begin with Sizing, availability and connections, the first of five training sets.",
+      "Check how the workload and recovery targets affect each decision.",
+      "Try a mixed test and see which database tasks need another look.",
+      "Review your missed questions and trace what happens to each write.",
+      "You've finished all sets and tests. Use your results to choose a topic to revisit."
+    ],
+    "sourceLine": "Tigertest created this independent practice from the public exam guide and product documentation. Google and Google Cloud are trademarks of Google LLC. Google has no affiliation with Tigertest and does not endorse this practice."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 355, "saturation": 95, "lightness": 6, "comment": "Google Cloud Database Engineer practice in deep red"},
+  "catalog": {
+    "blurb": "Practice for the Google Cloud Professional Cloud Database Engineer exam. Size a Spanner instance, move a live database and test recovery across regions.",
+    "org": "Google Cloud · Professional Cloud Database Engineer",
+    "group": "IT certifications",
+    "aliases": "google cloud professional cloud database engineer professional cloud database engineer google cloud database engineer google cloud pcdbe google pcdbe gcp pcdbe gcp database engineer gcp professional cloud database engineer",
+    "searchCases": [
+      ["Google Cloud Professional Cloud Database Engineer", "US"],
+      ["Google PCDBE", "UK"],
+      ["GCP Database Engineer", "US"],
+      ["Google Cloud Database Engineer", "IN"]
+    ],
+    "related": ["gcppde", "dp300", "gcppca"]
+  },
+  "shareCard": {
+    "description": "Practice 200 Google Cloud database decisions, from choosing a replica location to reversing a live migration."
+  },
+  "facts": {
+    "answer": "Google allows two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Database Engineer exam. A proctor supervises the session online or at a test center. Google reports pass or fail.",
+    "rows": [
+      {"label": "Questions", "value": "50 to 60 multiple choice"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Languages", "value": "English and Japanese"},
+      {"label": "Delivery", "value": "Online or at a test center with a proctor"},
+      {"label": "Result", "value": "Pass or fail"}
+    ],
+    "basedOn": "the standard Google Cloud exam listing, English exam guide v1.2 and certification FAQ, checked December 31, 2026",
+    "source": {
+      "name": "Google Cloud Professional Cloud Database Engineer",
+      "url": "https://cloud.google.com/learn/certification/cloud-database-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud Professional Cloud Database Engineer Practice Test 2027",
+    "metaDescription": "Prepare for the Google Cloud Database Engineer exam with 200 questions on capacity, security, replication and migration. Start free with no account.",
+    "description": "Practice for the Google Cloud Professional Cloud Database Engineer certification. Work out where a slow query spends its time, when to switch traffic during a migration and how to restore writes after a regional outage. Each answer includes an explanation. Google and Google Cloud are trademarks of Google LLC. Tigertest is independent of Google, which does not endorse this practice.",
+    "keywords": "Google Cloud Professional Cloud Database Engineer practice test, Google PCDBE 2027, GCP database engineer practice exam, Cloud SQL, Spanner, AlloyDB, Bigtable",
+    "currency": "USD",
+    "subtitle": "Try 200 questions about designing, running and moving databases on Google Cloud. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Four 50-question tests with no repeats between tests",
+      "Five training sets that reuse the same questions",
+      "All four exam sections on every test",
+      "Raw scores and an explanation for each answer"
+    ],
+    "howTrain": "Pick a training set and identify the database engine, workload and recovery goal in each case. Read the explanation to see which detail changes the decision.",
+    "howTest": "Choose one best answer for each of 50 questions. The four tests use separate groups of questions from the training sets. Check your score and review the decisions you missed.",
+    "blueprintHeading": "What the Database Engineer exam covers",
+    "blueprintIntro": "The English guide from Google gives approximate weights for four sections. Each practice test includes 16 design, 13 management, 11 migration and 10 deployment questions.",
+    "contentAreas": [
+      {"name": "Design scalable, highly available cloud databases", "weight": "About 32%"},
+      {"name": "Manage systems that use several database technologies", "weight": "About 25%"},
+      {"name": "Migrate data and replicate changes", "weight": "About 23%"},
+      {"name": "Deploy scalable, highly available databases", "weight": "About 20%"}
+    ],
+    "studyHeading": "How to prepare for the Database Engineer exam",
+    "studyTips": [
+      {"title": "Size a busy hour", "body": "Estimate peak reads, writes and storage growth for a service you know. Check which limit the workload would reach first if demand doubled."},
+      {"title": "Trace a delayed write", "body": "Draw the path from a PostgreSQL commit to a read replica. Mark where the logs travel, where they wait and where the replica applies them."},
+      {"title": "Rehearse the switch", "body": "Write down when clients stop writing, how you verify that the destination caught up and how you could return to the source after new writes arrive."},
+      {"title": "Change the failure", "body": "Start with one unavailable zone. Repeat the exercise with a whole region offline. Identify the surviving copies, the client endpoint and the transactions at risk."}
+    ],
+    "faqHeading": "Google Cloud Database Engineer practice questions",
+    "faqs": [
+      {"q": "How many questions are on the certification exam?", "a": "The standard exam has 50 to 60 multiple-choice questions in two hours. Each Tigertest practice test has 50 questions."},
+      {"q": "What score do I need to pass?", "a": "Google reports pass or fail based on the whole exam and gives no percentage cutoff in its public exam information. Tigertest shows how many answers you got right."},
+      {"q": "Do I need a prior certification?", "a": "Google lists no prerequisite certification. It recommends at least five years of database and IT experience overall, including two years working directly with Google Cloud database solutions."},
+      {"q": "Which guide does this practice use?", "a": "The 2027 practice edition follows English guide v1.2, linked from the standard certification page from Google on December 31, 2026. Google offers the standard exam in English and Japanese."},
+      {"q": "Will questions repeat between tests?", "a": "Each test has its own 50 questions. Training uses those same 200 questions grouped by topic, so a question you saw in training can appear on a test."},
+      {"q": "Does Google supply the questions?", "a": "Tigertest writes the questions independently using the public exam guide and technical documentation. Google and Google Cloud are trademarks of Google LLC. Google has no affiliation with Tigertest and does not endorse this practice."}
+    ],
+    "ctaHeading": "Try a database design decision",
+    "ctaText": "Start free with a sizing exercise or take a mixed practice test."
+  }
+}

@@ -27,7 +27,7 @@ export const JOB_BUDGETS_USD: Readonly<Record<string, number>> = {
   'daily-brief': 6,
   // Mon, Wed, Fri at up to $8; spend follows the pages that changed.
   'source-triage': 40,
-  // Daily signals ($2), Monday sweep ($8), fix ($5) and verify ($2) when there are findings.
+  // Daily signals ($2), Monday sweep ($8), fix ($5) and verify ($4) when there are findings.
   // Small-model blind pass, judge on anything less than a sure match, both batched at half price.
   'question-audit': 60,
   // Weekly (was Tue, Thu, Sat) at up to $8: about 2 test builds a month.
@@ -68,6 +68,16 @@ export const HAIKU_PRICES: typeof PRICES = {
   output: 0.5,
   cacheWrite: 0.125,
   cacheRead: 0.01,
+  webSearch: 0.01,
+};
+
+/** Haiku 5.5 when the whole prompt, cached parts included, is over HAIKU_LONG_TOKENS. */
+export const HAIKU_LONG_TOKENS = 100_000;
+export const HAIKU_LONG_PRICES: typeof PRICES = {
+  input: 0.5,
+  output: 2.5,
+  cacheWrite: 0.625,
+  cacheRead: 0.05,
   webSearch: 0.01,
 };
 

@@ -47,6 +47,482 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  krhist: {
+    answer:
+      "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",
+    rows: [
+      { label: "Exam body", value: "National Institute of Korean History" },
+      { label: "Format", value: "50 questions with four options each" },
+      { label: "Time", value: "70 minutes" },
+      { label: "Practice result", value: "Raw accuracy only, without official point weights" },
+    ],
+    basedOn: "NIKH Basic examination and candidate guides, checked January 2027",
+    source: { name: "National Institute of Korean History", url: "https://www.historyexam.go.kr/" },
+  },
+  iepplops: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Operational Procedures questions. The pass mark is 75%. Aim for 15 correct answers on each Tigertest paper.",
+    rows: [
+      { label: "Exam", value: "P60 Operational Procedures" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  innismva: {
+    answer:
+      "The English NISM Series V-A exam tests the knowledge needed to distribute mutual funds in India. It has 100 multiple-choice questions in two hours. Each correct answer earns one mark. You need 50 marks to pass, with no deduction for a wrong answer.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50 out of 100" },
+      { label: "Negative marking", value: "None" },
+    ],
+    basedOn: "the NISM Series V-A English exam page and published unit weights, checked January 2027",
+    source: { name: "NISM Series V-A exam information", url: "https://www.nism.ac.in/mutual-fund-distributors" },
+  },
+  iepplhum: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 questions on Human Performance and Limitations. You need at least 75% of the marks. On a Tigertest paper that means 15 correct answers.",
+    rows: [
+      { label: "Subject", value: "P20 Human Performance and Limitations" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and Part-FCL, point FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  iepplgen: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 questions on PPL(A) Aircraft General Knowledge. The pass mark is 75%. On each Tigertest practice paper that means 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P80 Aircraft General Knowledge" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and Part-FCL FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  mxgto: {
+    answer:
+      "The Guanajuato Class A car theory exam has 30 multiple-choice questions. The passing grade is 8.0 out of 10.",
+    rows: [
+      { label: "State", value: "Guanajuato, Mexico" },
+      { label: "Questions", value: "30" },
+      { label: "Passing grade", value: "8.0 out of 10" },
+    ],
+    basedOn: "Guanajuato examination guidelines, articles 13 to 16",
+    source: { name: "Secretaría de Seguridad y Paz de Guanajuato", url: "https://pev.guanajuato.gob.mx/Normativa" },
+  },
+  gh500: {
+    answer:
+      "GH-500 is the GitHub Advanced Security certification exam. Microsoft allows 100 minutes and requires a scaled score of at least 700. Tigertest shows how many answers you got right out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-500, GitHub Advanced Security" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "July 2026 English GH-500 guide, Microsoft Learn certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-500 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500" },
+  },
+  gh100: {
+    answer:
+      "GH-100 is the GitHub Administration certification exam. You have 100 minutes for the proctored assessment. The passing score is 700 on a scale of 1 to 1,000.",
+    rows: [
+      { label: "Exam", value: "GH-100, GitHub Administration" },
+      { label: "Language", value: "English" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 on a scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft Learn GH-100 study guide for July 2026, certification and scoring pages, and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-100 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100" },
+  },
+  iepplflight: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Principles of Flight questions. The pass mark is 75%. Aim for 15 correct answers on each practice paper.",
+    rows: [
+      { label: "Exam", value: "P50 Principles of Flight" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  ieppllaw: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 30 minutes for the PPL Air Law paper. The pass mark is 75%. Aim for at least 15 correct answers on each equally weighted practice paper.",
+    rows: [
+      { label: "Exam", value: "P10 Air Law" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  pcdbe: {
+    answer:
+      "Google allows two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Database Engineer exam. A proctor supervises the session online or at a test center. Google reports pass or fail.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Online or at a test center with a proctor" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the standard Google Cloud exam listing, English exam guide v1.2 and certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Database Engineer", url: "https://cloud.google.com/learn/certification/cloud-database-engineer" },
+  },
+  pcse: {
+    answer:
+      "The standard Google Cloud Professional Cloud Security Engineer exam has 50 to 60 multiple-choice questions. You have two hours and can take the exam online or at a test center with a proctor. Google reports pass or fail for the whole exam.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the standard Google Cloud certification page, its English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Security Engineer", url: "https://cloud.google.com/learn/certification/cloud-security-engineer" },
+  },
+  az140: {
+    answer:
+      "AZ-140 is the exam for the Microsoft Azure Virtual Desktop Specialty certification. Microsoft lists 100 minutes for the proctored exam, which may include interactive tasks. Passing requires a scaled score of at least 700.",
+    rows: [
+      { label: "Exam", value: "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft AZ-140 English study guide effective July 20, 2026, certification listing and exam scoring guidance, checked December 31, 2026",
+    source: { name: "Microsoft AZ-140 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140" },
+  },
+  usmnn: {
+    answer:
+      "The National Certification Corporation gives maternal newborn nursing candidates three hours for 175 multiple-choice questions. Candidates choose one answer from three options. The certifier scores 150 questions and includes 25 unscored questions for pretesting.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scoring", value: "150 scored and 25 unscored questions" },
+      { label: "Choices per question", value: "3 on the exam and 4 in Tigertest practice" },
+      { label: "Passing standard", value: "The certifier uses an ability standard with no fixed passing percentage." },
+    ],
+    basedOn: "the 2026 maternal newborn nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, maternal newborn nursing exam details", url: "https://www.nccwebsite.org/certification-exams/details/4" },
+  },
+  ukpplops: {
+    answer:
+      "Operational Procedures is paper 070 for the UK aeroplane PPL. It covers hazards such as smoke in the cockpit, windshear and poor runway braking. You need at least 75% of the marks on the paper.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "070 Operational Procedures" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with a target of 38 correct on each" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090F",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  gcppcd: {
+    answer:
+      "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Developer exam. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "Standard exam information, English exam guide and certification FAQ from Google Cloud, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Developer", url: "https://cloud.google.com/learn/certification/cloud-developer" },
+  },
+  iepplmet: {
+    answer:
+      "The Irish Aviation Authority lists 20 questions in 60 minutes for P30 Meteorology. The pass mark is 75%. On an equally weighted practice paper, aim for at least 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P30 Meteorology" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "60 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  gcppne: {
+    answer:
+      "Google gives you two hours for 50 to 60 multiple-choice questions on the standard Professional Cloud Network Engineer exam. Take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the linked English exam guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Cloud Network Engineer", url: "https://cloud.google.com/learn/certification/cloud-network-engineer" },
+  },
+  gh300: {
+    answer:
+      "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-300, GitHub Copilot" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-300 study guide for August 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300" },
+  },
+  uswhnp: {
+    answer:
+      "The National Certification Corporation gives women's health care nurse practitioner candidates three hours for 175 multiple-choice questions. Each question has three choices and one correct answer. The certifier scores 150 questions and uses 25 for pretesting.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scoring", value: "150 scored questions and 25 unscored questions" },
+      { label: "Choices per question", value: "3 on the exam and 4 in Tigertest practice" },
+      { label: "Passing standard", value: "The certifier compares estimated ability with a standard. It sets no fixed passing percentage." },
+    ],
+    basedOn: "the 2026 candidate guide and exam details for women's health care nurse practitioners from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, women's health care nurse practitioner exam details", url: "https://www.nccwebsite.org/certification-exams/details/8" },
+  },
+  ukppllaw: {
+    answer:
+      "Air Law is subject 010 of the UK private pilot theory exams. You need at least 75% of the marks on this paper. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "010 Air Law" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(a), and CAA syllabus CAP2090J",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  gcpadp: {
+    answer:
+      "The Google Cloud Associate Data Practitioner exam has 50 to 60 multiple-choice questions and lasts two hours. You choose how to prepare, analyze and manage data and how to run data pipelines.",
+    rows: [
+      { label: "Exam", value: "Google Cloud Associate Data Practitioner, standard exam" },
+      { label: "Format", value: "50 to 60 multiple-choice questions in 2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Scoring", value: "Google reports pass or fail. Tigertest shows your score out of 50." },
+      { label: "Experience", value: "Google recommends at least six months working with data on Google Cloud." },
+    ],
+    basedOn: "Google Cloud Associate Data Practitioner exam guide v1.0, standard exam information and certification FAQs, checked December 2026",
+    source: { name: "Google Cloud Associate Data Practitioner exam", url: "https://cloud.google.com/learn/certification/data-practitioner" },
+  },
+  inbcadv: {
+    answer:
+      "IIBF lists 100 multiple-choice questions worth 100 marks for the online BC/BF Advanced exam. You have two hours and need 50 marks to pass. IIBF may vary the question count. Wrong answers carry no penalty.",
+    rows: [
+      { label: "Level", value: "Advanced certification, exam code 1037" },
+      { label: "Format", value: "Online, normally 100 multiple-choice questions" },
+      { label: "Time", value: "2 hours (120 minutes)" },
+      { label: "Pass mark", value: "50 out of 100 marks" },
+      { label: "Marking", value: "No negative marking" },
+      { label: "Language", value: "IIBF uses a bilingual format and offers English, Hindi and other Indian languages. Practice here is in English." },
+    ],
+    basedOn: "the IIBF BC/BF Rules and Syllabus 2026 and the Advanced exam schedule, checked 31 December 2026",
+    source: { name: "IIBF BC/BF Advanced schedule and syllabus", url: "https://www.iibf.org.in/certificate-examination-for-business-correspondents-facilitators-advanced" },
+  },
+  dp300: {
+    answer:
+      "DP-300 is the Microsoft exam for the Azure Database Administrator Associate certification. Microsoft lists 100 minutes for the proctored exam and may include interactive tasks. You need a scaled score of at least 700 on a 1 to 1,000 scale.",
+    rows: [
+      { label: "Exam", value: "DP-300, Administering Microsoft Azure SQL Solutions" },
+      { label: "Time", value: "100 minutes listed by Microsoft" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on a 1 to 1,000 scale" },
+    ],
+    basedOn: "the Microsoft DP-300 English skills outline effective October 27, 2026, the certification listing and the scoring guide, checked December 31, 2026",
+    source: { name: "Microsoft DP-300 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300" },
+  },
+  gcpml: {
+    answer:
+      "The standard Google Cloud Professional Machine Learning Engineer exam gives you two hours for 50 to 60 multiple-choice questions. You can take it online with a proctor or at a test center. Google reports a pass or fail result.",
+    rows: [
+      { label: "Questions", value: "50 to 60 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Delivery", value: "Proctored online or at a test center" },
+      { label: "Result", value: "Pass or fail" },
+    ],
+    basedOn: "the Google Cloud standard exam information, the June 1, 2026 English guide and the certification FAQ, checked December 31, 2026",
+    source: { name: "Google Cloud Professional Machine Learning Engineer", url: "https://cloud.google.com/learn/certification/machine-learning-engineer" },
+  },
+  peenv: {
+    answer:
+      "PE Environmental covers water, waste, sustainability, air, site cleanup and health and safety. You have eight hours for 80 questions. Each 50-question practice test covers all six subjects.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
+    ],
+    basedOn: "the PE Environmental specifications effective April 2026",
+    source: { name: "Nebraska engineering board on PE exam delivery", url: "https://ea.nebraska.gov/principles-and-practice-engineering-pe-exam" },
+  },
+  usnicu: {
+    answer:
+      "The National Certification Corporation gives experienced registered nurses three hours for its neonatal intensive care nursing exam. Each question has three choices and one correct answer. Of the 175 questions, 150 count toward the result and 25 are unscored.",
+    rows: [
+      { label: "Exam length", value: "175 questions in 3 hours" },
+      { label: "Scored questions", value: "150 scored and 25 unscored" },
+      { label: "Answer choices", value: "3 on the certification exam, 4 in this practice" },
+      { label: "Passing standard", value: "The certifier uses an ability standard with no fixed percentage." },
+    ],
+    basedOn: "the 2026 neonatal intensive care nursing candidate guide and exam details from the National Certification Corporation, checked December 31, 2026",
+    source: { name: "National Certification Corporation, neonatal intensive care nursing exam details", url: "https://nccwebsite.org/certification-exams/details/5/neonatal-intensive-care-nursing" },
+  },
+  feind: {
+    answer:
+      "The FE Industrial and Systems exam covers 13 areas, from mathematics to systems design. Its six-hour appointment includes 110 questions, a tutorial and an optional scheduled break. Each Tigertest practice test has 50 questions and gives a raw score.",
+    rows: [
+      { label: "Exam format", value: "110 questions on a computer with an electronic reference" },
+      { label: "Appointment", value: "6 hours including the tutorial and optional scheduled break" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Practice tests", value: "4 tests of 50 single-answer questions" },
+      { label: "Practice score", value: "Number correct out of 50 and percentage correct" },
+    ],
+    basedOn: "the FE Industrial and Systems CBT specifications effective July 2020, pages 16 to 18",
+    source: { name: "FE exam specifications hosted by Professional Engineers in California Government (PDF)", url: "https://pecg.org/wp-content/uploads/FE_Exam_Specs.pdf" },
+  },
+  ukpplgen: {
+    answer:
+      "Aircraft General Knowledge is subject 020 of the UK private pilot theory exams. For the full aeroplane PPL, you need at least 75% of the marks on this paper. There is no penalty marking.",
+    rows: [
+      { label: "Licence", value: "UK Part-FCL PPL(A), aeroplanes" },
+      { label: "Paper", value: "020 Aircraft General Knowledge" },
+      { label: "Delivery", value: "CAA GA e-Exams system" },
+      { label: "Pass mark", value: "75% of the marks on the paper" },
+      { label: "Tigertest practice", value: "4 tests of 50 questions, with 38 correct to meet the target" },
+    ],
+    basedOn: "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090A",
+    source: { name: "UK Part-FCL, FCL.025", url: "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025" },
+  },
+  pechem: {
+    answer:
+      "PE Chemical covers seven areas, from mass and energy balances to plant design and operation. The full exam gives you eight hours to answer 80 questions. Each practice test covers all seven areas in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, including multiple choice and other formats" },
+      { label: "Testing time", value: "8 hours in a 9-hour appointment" },
+      { label: "Schedule", value: "Computer testing throughout the year" },
+      { label: "Scoring", value: "Official results are pass or fail. Practice shows your number correct." },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
+    ],
+    basedOn: "the PE Chemical exam specifications effective January 2020",
+    source: { name: "California engineering board exam schedule for 2027", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
+  pebcpharm: {
+    answer:
+      "Part I of the PEBC Pharmacist Qualifying Examination has 200 multiple-choice questions in one computer-based section. Candidates have 260 minutes to answer standalone questions and questions linked to patient cases. PEBC reports a pass or fail.",
+    rows: [
+      { label: "Questions", value: "150 scored and 50 unscored pretest questions" },
+      { label: "Time", value: "260 minutes of testing. The full sitting lasts 4 hours and 30 minutes." },
+      { label: "Result", value: "Pass or fail. The number of correct answers needed varies by form." },
+    ],
+    basedOn: "the PEBC pharmacist blueprint, candidate information and scoring guidance, checked December 2026",
+    source: { name: "PEBC Pharmacist Qualifying Examination Part I", url: "https://pebc.ca/pharmacists/qualifying-examination/about-the-examination/part-1/" },
+  },
+  pemdm: {
+    answer:
+      "The PE Mechanical Machine Design and Materials exam covers how parts carry loads and how machines transmit power. You have 8 hours to answer 80 questions. These four shorter practice tests each use 50 single-answer questions and report a raw score.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item types" },
+      { label: "Time", value: "8 hours of testing during a 9-hour appointment" },
+      { label: "Units", value: "SI and US customary units" },
+      { label: "Scheduling", value: "Computer-based testing throughout 2027" },
+      { label: "Practice score", value: "Number correct out of 50 and percent correct" },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
+    ],
+    basedOn: "the PE Mechanical Machine Design and Materials outline effective October 2025 and the 2027 PE Mechanical testing schedule",
+    source: { name: "California engineering board exam schedule (PDF)", url: "https://bpelsg.ca.gov/applicants/exam_schedule_final_filing_dates.pdf" },
+  },
+  pecivilge: {
+    answer:
+      "The PE Civil Geotechnical exam has 80 questions and eight hours of testing in a nine-hour appointment. Tigertest gives a raw score for each 50-question practice test.",
+    rows: [
+      { label: "Discipline", value: "Civil Geotechnical" },
+      { label: "Exam questions", value: "80" },
+      { label: "Testing time", value: "8 hours" },
+      { label: "Appointment", value: "9 hours" },
+      { label: "Practice", value: "4 tests of 50 questions" },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
+    ],
+    basedOn: "the Virginia Department of Transportation exam guides and the Washington licensing board's April 2027 reference notice. The California board explains the national exam's role in civil engineering licensure",
+    source: { name: "California Board for Professional Engineers, Land Surveyors, and Geologists, Applying for Licensure as a Civil Engineer", url: "https://www.bpelsg.ca.gov/applicants/applying_for_ce.shtml" },
+  },
+  pecivilco: {
+    answer:
+      "PE Civil Construction covers the decisions engineers make when planning and building a project. The exam has 80 questions and eight hours of testing. Each shorter practice test covers eleven topics in 50 questions.",
+    rows: [
+      { label: "Questions", value: "80, with multiple choice and other item formats" },
+      { label: "Testing time", value: "8 hours within a 9-hour appointment" },
+      { label: "Reference update", value: "A new list of design standards applies in April 2027. The topic outline stays the same." },
+      { label: "Results", value: "The exam reports pass or fail. Practice reports the number correct." },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
+    ],
+    basedOn: "the April 2024 PE Civil Construction outline and the April 2027 reference update",
+    source: { name: "Virginia Department of Transportation PE exam guide", url: "https://library.vdot.virginia.gov/examguide27/strategies" },
+  },
+  pebctech: {
+    answer:
+      "Part I of the PEBC Pharmacy Technician Qualifying Examination is a computer-based test with 150 standalone multiple-choice questions. Two 100-minute sections make up the test. PEBC reports a pass or fail and keeps the passing score private.",
+    rows: [
+      { label: "Questions", value: "120 scored and 30 pretest" },
+      { label: "Time", value: "Two 100-minute sections, about 3 hours 45 minutes in total" },
+      { label: "Result", value: "Pass or fail. The cut score varies by exam." },
+    ],
+    basedOn: "the PEBC technician Part I blueprint, candidate guides and scoring policy, checked December 2026",
+    source: { name: "PEBC Pharmacy Technician Part I", url: "https://pebc.ca/pharmacy-technicians/pharmacy-technician-qualifying-examination/about-the-examination/about-the-examination-part-i/" },
+  },
+  nceesps: {
+    answer:
+      "The Principles and Practice of Surveying (PS) exam tests professional decisions about boundaries, measurements and survey projects. NCEES allows 6 hours for 100 questions. These four shorter practice tests follow the specifications for exams through June 30, 2027.",
+    rows: [
+      { label: "Questions", value: "100, including multiple choice and alternative item types" },
+      { label: "Time", value: "6 hours of testing within a 7-hour appointment" },
+      { label: "Units", value: "U.S. customary units" },
+      { label: "References", value: "Electronic handbook and standards supplied during the exam" },
+      { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+      { label: "Edition", value: "The exam uses ALTA/NSPS 2021 through June 30, 2027. A revised outline and ALTA/NSPS 2026 apply from July 1, 2027." },
+    ],
+    basedOn: "the NCEES PS specifications for exams before July 2027 and the November 2026 Examinee Guide",
+    source: { name: "Texas licensing board overview of the national PS exam", url: "https://pels.texas.gov/lsexams.htm" },
+  },
+  hkiiqe6: {
+    answer:
+      "Hong Kong's Travel Insurance Agents Examination is Paper VI of the Insurance Intermediaries Qualifying Examination (IIQE). Candidates have two hours to answer 80 compulsory multiple-choice questions in English and Chinese. The pass mark is 70%.",
+    rows: [
+      { label: "Questions", value: "80 compulsory multiple-choice questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "English and Chinese, on paper or computer" },
+    ],
+    basedOn: "the VTC PEAK handbook for the Travel Insurance Agents Examination and the Insurance Authority's 2021 Paper VI study notes",
+    source: { name: "VTC PEAK Travel Insurance Agents Examination handbook", url: "https://www.peak.edu.hk/exam/en/doc/P6_Handbook_Eng_202609.pdf" },
+  },
+  gh200: {
+    answer:
+      "GH-200 is the GitHub Actions certification exam. Microsoft allows 100 minutes and lists 700 as the passing score. Each practice test shows your number correct out of 50.",
+    rows: [
+      { label: "Exam", value: "GH-200, GitHub Actions" },
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 on the exam scale" },
+      { label: "Format", value: "Proctored exam with possible interactive tasks" },
+    ],
+    basedOn: "Microsoft Learn GH-200 study guide for January 2026, certification page and GitHub Docs, checked December 2026",
+    source: { name: "Microsoft Learn GH-200 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200" },
+  },
   ms700: {
     answer:
       "MS-700 is the exam for Microsoft 365 Certified: Teams Administrator Associate. Microsoft allows 100 minutes and uses a scaled passing score of 700. Tigertest shows how many questions you answered correctly out of 50.",
@@ -177,6 +653,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
       { label: "Units", value: "SI and US Customary" },
       { label: "Scoring", value: "Pass or fail" },
+      { label: "Practice level", value: "Mostly fundamentals, with four or more multi-step problems per test" },
     ],
     basedOn: "the NCEES PE Mechanical specifications effective October 2025 and the November 2026 NCEES Examinee Guide",
     source: { name: "NCEES PE Mechanical exam information", url: "https://ncees.org/exams/pe-exam/mechanical/" },
@@ -189,6 +666,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "8 hours of testing in a 9-hour appointment" },
       { label: "Units", value: "U.S. customary units only" },
       { label: "Results", value: "Pass or fail. NCEES does not publish a passing score." },
+      { label: "Practice level", value: "Mostly fundamentals, with eight or more multi-step problems per test" },
     ],
     basedOn: "the NCEES PE Mechanical HVAC and Refrigeration specifications effective October 2025 and the November 2026 Examinee Guide",
     source: { name: "NCEES PE Mechanical", url: "https://ncees.org/exams/pe-exam/mechanical/" },
@@ -251,6 +729,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Choices", value: "5 per question on Exam FM, 4 in practice here" },
       { label: "Scoring", value: "The SOA scales exam forms. An unanswered scored question counts as incorrect." },
       { label: "Background", value: "The syllabus assumes basic calculus." },
+      { label: "Practice level", value: "Mostly fundamentals, with seven or more multi-step problems per test" },
     ],
     basedOn: "the Society of Actuaries Exam FM syllabuses for December 2026, February 2027 and April 2027, checked December 2026",
     source: { name: "Society of Actuaries Exam FM syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-fm-detail/study/" },
@@ -1720,7 +2199,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "70% (14 of 20)" },
       { label: "Where", value: "In person at an SNHD office by appointment" },
     ],
-    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 16, 2026",
+    basedOn: "the SNHD Food Handler Safety Training Card Program and its testing FAQs, checked December 31, 2026",
     source: { name: "SNHD Food Handler Safety Training Card Program", url: "https://www.southernnevadahealthdistrict.org/programs/food-handler-safety-program/" },
   },
   casktrailer: {

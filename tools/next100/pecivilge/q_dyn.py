@@ -1,0 +1,38 @@
+Q = [
+    ('A downhole source sends a body wave east. Particles move up and down. Which arrival fits?', 'Vertically polarized shear wave', ['Horizontally polarized shear wave', 'Eastward compressional wave', 'Upward compressional wave'], 'The particle motion is perpendicular to the travel direction, which identifies shear. Vertical motion establishes the polarization.', 'F073 G3 PDF p. 58'),
+    ('A design record doubles every acceleration ordinate without changing duration. How does Arias intensity change?', 'It quadruples', ['It doubles', 'It halves', 'It stays constant'], 'Arias intensity integrates the square of acceleration over time. Doubling each acceleration multiplies the integrand by four throughout the record.', 'F074 G3 PDF pp. 70-71'),
+    ('A bridge team needs peak oscillator acceleration across natural periods at 5% damping. Which plot provides it?', 'Elastic response spectrum', ['Fourier amplitude spectrum', 'Ground acceleration history', 'Cumulative intensity curve'], "A response spectrum collects each oscillator's maximum response at a fixed damping ratio. A Fourier spectrum describes the motion's frequency content.", 'F075 G3 PDF p. 74'),
+    ('An elastic acceleration spectrum approaches 0.34g at zero period. Which record quantity can the designer recover?', 'Peak ground acceleration', ['Mean absolute acceleration', 'Peak spectral amplification', 'Root mean square acceleration'], 'A vanishingly short period makes the oscillator effectively rigid. It follows the base motion, so its peak acceleration approaches the recorded ground peak.', 'F076 G3 PDF p. 74'),
+    ('Shaking peaks near 0.65 s. Which site and bridge periods most favor resonance?', '0.62 and 0.68 s', ['0.62 and 1.30 s', '0.32 and 0.68 s', '0.32 and 1.30 s'], 'Resonance becomes more likely when the input, site and structural periods align. Both 0.62 and 0.68 seconds lie near the peak of the shaking.', 'F077 G3 PDF p. 79'),
+    ('A uniform hazard spectrum combines earthquake sources. What remains constant across its periods?', 'Probability of exceeding each ordinate', ['Magnitude of the governing event', 'Distance to the controlling rupture', 'Peak motion of a single record'], 'A uniform hazard spectrum uses the same exceedance probability over a chosen time interval. Different sources may dominate at different periods.', 'F078 G3 PDF pp. 77, 102'),
+    ('Clay density is 1,800 kg/m³ and small-strain shear speed is 200 m/s. What initial shear modulus applies?', '72 MPa', ['36 MPa', '180 MPa', '360 MPa'], 'Multiply mass density by velocity squared. The product 1,800 × 200² gives 72 million pascals, equivalent to 72 MPa.', 'F079 G3 PDF p. 163'),
+    ('Crosshole receivers spaced 12 m along a direct shear path record arrivals 40 ms apart. What velocity applies?', '300 m/s', ['480 m/s', '120 m/s', '333 m/s'], 'Convert the travel-time difference to 0.040 seconds. The velocity along the measured path is 12 / 0.040 = 300 m/s.', 'F080 G3 PDF pp. 181-182'),
+    ('A slope slice weighs 860 kN. What horizontal pseudostatic force corresponds to a coefficient of 0.12?', '103.2 kN', ['10.5 kN', '756.8 kN', '963.2 kN'], 'Multiply slice weight by the dimensionless horizontal coefficient. The result is 860 × 0.12 = 103.2 kN without an additional gravity conversion.', 'F082 G3 PDF p. 238'),
+    ('A trial slide reaches unit safety at 0.18g horizontal acceleration. Which quantity has the analysis identified?', 'Yield acceleration', ['Peak surface acceleration', 'Peak bedrock acceleration', 'Spectral acceleration'], 'At a safety factor of one, available shear resistance balances demand along the trial surface. This loading defines the threshold for sliding.', 'F083 G3 PDF pp. 236-237'),
+    ('A Newmark block is sliding when acceleration drops below yield. When does displacement stop accumulating?', 'When relative velocity reaches zero', ['At the downward yield crossing', 'When absolute velocity reaches zero', 'At the next acceleration peak'], 'Falling below yield slows the relative motion. The block continues to move until its velocity relative to the supporting ground vanishes.', 'F084 G3 PDF p. 244'),
+    ('Sand weighs 17 kN/m³ above a water table at 2 m and 19.6 kN/m³ below. At 6 m, peak surface acceleration is 0.22g and the depth factor is 0.95. Cyclic resistance ratio is 0.24 at magnitude 7.5, with a 1.15 scaling factor for the design event. What triggering safety factor applies?',
+     '1.32',
+     ['2.03', '1.15', '1.00'],
+     'Total stress is 34 + 78.4 = 112.4 kPa and pore pressure is 39.24 kPa, leaving 73.16 kPa effective. The demand ratio is 0.65 × 0.22 × (112.4 / 73.16) × 0.95 = 0.209. Resistance is 0.24 × 1.15 = 0.276, so the factor is 1.32.',
+     'F085 G3 PDF p. 270 and F086 G3 PDF pp. 263, 271'),
+    ('Three saturated sand layers face 0.25g peak acceleration. From top to bottom, total-to-effective stress ratios are 1.4, 1.7 and 1.9. Depth factors are 0.98, 0.94 and 0.85. Adjusted cyclic resistance ratios are 0.24, 0.27 and 0.25. Which layers have a triggering safety factor below 1.0?',
+     'Bottom layer only',
+     ['Middle and bottom layers', 'All three layers', 'None of the layers'],
+     'Demand is 0.65 × 0.25 = 0.1625 times each stress ratio and depth factor. That gives 0.223, 0.260 and 0.262 from top to bottom. The safety factors are 1.08, 1.04 and 0.95, so only the bottom layer falls below 1.0.',
+     'F086 G3 PDF pp. 263, 271 and F085 G3 PDF p. 270'),
+    ("Where is lateral spreading most likely on level fill over liquefiable sand?",
+     "By a channel with a free face",
+     ["By a channel with a braced wall", "At the center of a wide plain", "At the base of a closed basin"],
+     "A free face allows liquefied ground to move toward the river. A nearly level surface inland can still experience horizontal displacement.",
+     "F087 G3 PDF pp. 252-253"),
+    ('Shaking ends after a sand seam liquefies. Which strength should govern a static flow-failure check?', 'Postliquefaction residual strength', ['Initial drained peak strength', 'Intact undrained peak strength', 'Preloading yield stress'], 'A flow slide can continue under gravity after seismic inertia disappears. Compare that demand with the resistance still available along the weakened seam.', 'F088 G3 PDF p. 273'),
+    ("Loose sand above the water table settles under shaking on level ground. Which mechanism fits?",
+     "Cyclic densification",
+     ["Flow liquefaction", "Shear dilation", "Frost consolidation"],
+     "Shaking can rearrange loose grains into a denser packing. This volume loss can occur in dry fill without a rise in water pressure.",
+     "F089 G3 PDF p. 275"),
+]
+CHECKS = [
+    (round(0.24 * 1.15 / (0.65 * 0.22 * (17 * 2 + 19.6 * 4) / (17 * 2 + 19.6 * 4 - 9.81 * 4) * 0.95), 2), 1.32),  # 012
+    ([r / (0.65 * 0.25 * s * d) < 1 for s, d, r in [(1.4, 0.98, 0.24), (1.7, 0.94, 0.27), (1.9, 0.85, 0.25)]], [False, False, True]),  # 013
+]

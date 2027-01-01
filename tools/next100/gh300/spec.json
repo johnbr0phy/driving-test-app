@@ -1,0 +1,255 @@
+{
+  "id": "gh300",
+  "stateCode": "GH300",
+  "idBase": 8309100,
+  "slug": "/gh-300",
+  "landingPath": "/gh-300-practice-test",
+  "bankFile": "data/gh300-questions.json",
+  "sourcesDir": "tools/next100/gh300",
+  "name": "GitHub Copilot GH-300 Practice Test",
+  "shortName": "GH-300",
+  "examLabel": "GH-300 exam",
+  "fullName": "GitHub Copilot certification exam GH-300",
+  "questionIdPrefix": "GH300-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "August 7, 2026 English GH-300 study guide. Each 50-question form samples six distinct skill areas within their published ranges. We count the repeated features heading once. Scores show correct answers only. We use 9, 14, 6, 7, 7 and 7 questions in guide order.",
+  "categories": [
+    {
+      "segment": "RAI",
+      "key": "gh300Responsible",
+      "label": "Responsible AI",
+      "perTest": 9
+    },
+    {
+      "segment": "FTR",
+      "key": "gh300Features",
+      "label": "Copilot features",
+      "perTest": 14
+    },
+    {
+      "segment": "ARC",
+      "key": "gh300Data",
+      "label": "Data and architecture",
+      "perTest": 6
+    },
+    {
+      "segment": "PRM",
+      "key": "gh300Prompts",
+      "label": "Prompts and context",
+      "perTest": 7
+    },
+    {
+      "segment": "DEV",
+      "key": "gh300Development",
+      "label": "Development and testing",
+      "perTest": 7
+    },
+    {
+      "segment": "PRV",
+      "key": "gh300Privacy",
+      "label": "Privacy and safeguards",
+      "perTest": 7
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Responsible AI",
+      "categories": [
+        "gh300Responsible"
+      ]
+    },
+    {
+      "name": "Copilot features",
+      "categories": [
+        "gh300Features"
+      ]
+    },
+    {
+      "name": "Data, prompts and context",
+      "categories": [
+        "gh300Data",
+        "gh300Prompts"
+      ]
+    },
+    {
+      "name": "Development and privacy",
+      "categories": [
+        "gh300Development",
+        "gh300Privacy"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your GH-300 progress and review missed questions.",
+    "trainingSub": "Choose a topic to practice using GitHub Copilot on a development team.",
+    "testsHeading": "GH-300 practice tests",
+    "heroSubs": [
+      "Start with Responsible AI.",
+      "Check the explanations for the questions you missed.",
+      "Try a mixed test covering all six skill areas.",
+      "Return to the Copilot decisions you missed.",
+      "You finished all four topic sets and four practice tests."
+    ],
+    "sourceLine": "Independent practice based on the August 2026 GH-300 study guide and GitHub Docs.",
+    "analyticsKey": "gh300"
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "mascot": "aws",
+  "theme": {
+    "hue": 307,
+    "saturation": 5,
+    "lightness": 8,
+    "comment": "GitHub Copilot in dark charcoal"
+  },
+  "catalog": {
+    "blurb": "Choose context for a prompt, review an agent's pull request and trace which files GitHub Copilot can use.",
+    "org": "GitHub Copilot",
+    "group": "IT certifications",
+    "aliases": "gh300 gh-300 gh 300 github copilot certification git hub copilot ai pair programming copilot cli",
+    "searchCases": [
+      [
+        "gh300",
+        "US"
+      ],
+      [
+        "gh-300",
+        "US"
+      ],
+      [
+        "github copilot certification",
+        "US"
+      ]
+    ],
+    "related": [
+      "gh200",
+      "gh900",
+      "aws"
+    ]
+  },
+  "shareCard": {
+    "title": "GitHub Copilot GH-300",
+    "description": "Practice prompt design, code review, testing and privacy decisions with four 50-question GitHub Copilot tests."
+  },
+  "facts": {
+    "answer": "GH-300 is the GitHub Copilot certification exam. Microsoft allows 100 minutes and sets a passing score of 700 on its scale. Each practice test shows how many questions you answered correctly out of 50.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "GH-300, GitHub Copilot"
+      },
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on the exam scale"
+      },
+      {
+        "label": "Format",
+        "value": "Proctored exam with possible interactive tasks"
+      }
+    ],
+    "basedOn": "Microsoft Learn GH-300 study guide for August 2026, certification page and GitHub Docs, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn GH-300 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300"
+    }
+  },
+  "landing": {
+    "title": "Free GH-300 Practice Test 2027 - GitHub Copilot",
+    "metaDescription": "Prepare for GitHub Copilot GH-300 with 200 original practice questions on prompts, agents, code review, testing and privacy. Each answer has an explanation.",
+    "description": "Study GitHub Copilot in four topic sets, then take a mixed practice test. Review why each answer works.",
+    "keywords": "GH-300 practice test, GitHub Copilot certification practice exam, GH300 questions, GitHub Copilot exam prep",
+    "currency": "USD",
+    "subtitle": "Practice writing prompts, checking generated code and protecting project files with 200 original questions. Tigertest is independent of GitHub and Microsoft. Neither company endorses this practice test. Free to start, no account needed.",
+    "featureList": [
+      "200 original GH-300 questions",
+      "Four focused training sets",
+      "Four 50-question practice tests",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic and read the task. Decide which tool, setting or review step fits before you look at the choices.",
+    "howTest": "Answer 50 questions across all six skill areas. Use the explanations to find the decisions worth trying again.",
+    "blueprintHeading": "What GH-300 covers",
+    "blueprintIntro": "The August 2026 study guide gives a range for each skill area. Each practice test has 9 questions on responsible AI, 14 on Copilot features, 6 on data and architecture, 7 on prompts and context, 7 on development and testing, and 7 on privacy and safeguards.",
+    "contentAreas": [
+      {
+        "name": "Responsible AI",
+        "weight": "15-20%"
+      },
+      {
+        "name": "Copilot features",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Data and architecture",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Prompts and context",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Development and testing",
+        "weight": "10-15%"
+      },
+      {
+        "name": "Privacy and safeguards",
+        "weight": "10-15%"
+      }
+    ],
+    "studyHeading": "How to study for GH-300",
+    "studyTips": [
+      {
+        "title": "Choose the context",
+        "body": "Pick a function in a small project. List the files, tests and earlier messages that would help Copilot explain it."
+      },
+      {
+        "title": "Compare prompts",
+        "body": "Ask Copilot for a test, then repeat the request with sample inputs and expected results. Compare the cases each version covers."
+      },
+      {
+        "title": "Check a proposed change",
+        "body": "Before authorizing an Actions run on a cloud agent pull request, inspect the diff for changes to workflow files that can access secrets."
+      },
+      {
+        "title": "Trace a setting",
+        "body": "Choose a file in an organization repository. Check which content exclusions apply to the repository and which apply through the user's seat."
+      }
+    ],
+    "faqHeading": "GitHub Copilot exam questions",
+    "faqs": [
+      {
+        "q": "What is GH-300?",
+        "a": "GH-300 is the GitHub Copilot certification exam. It covers responsible AI, Copilot features, data handling, prompts, development and privacy."
+      },
+      {
+        "q": "What experience helps with GH-300?",
+        "a": "Microsoft recommends familiarity with GitHub and experience with at least one programming language. Practice reading code changes and checking test results."
+      },
+      {
+        "q": "Which study guide does the 2027 practice test use?",
+        "a": "The 2027 practice edition follows the English GH-300 skills outline effective August 7, 2026. Each practice test uses a mix within the published ranges."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "Microsoft lists 100 minutes for the proctored assessment. It may include interactive tasks. Each practice question here has one correct answer."
+      },
+      {
+        "q": "How does the practice score compare with the exam score?",
+        "a": "Microsoft requires a scaled score of 700. Tigertest counts correct answers out of 50. The practice total cannot predict an official score."
+      },
+      {
+        "q": "Can I practice for free?",
+        "a": "Yes. You can start without an account. Premium unlocks all 200 questions."
+      }
+    ],
+    "ctaHeading": "Try a GitHub Copilot question",
+    "ctaText": "Choose how to handle a development task and check the explanation."
+  }
+}

@@ -10,6 +10,7 @@
 export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot: boolean }[] = [
   { prefix: "/es", lang: "es", includeRoot: false },
   { prefix: "/pt", lang: "pt", includeRoot: false },
+  { prefix: "/mx", lang: "es-MX", includeRoot: false },
   { prefix: "/br", lang: "pt-BR", includeRoot: false },
   { prefix: "/vi", lang: "vi", includeRoot: false },
   { prefix: "/ko", lang: "ko", includeRoot: false },
@@ -21,6 +22,7 @@ export const URL_LANGUAGE_PREFIXES: { prefix: string; lang: string; includeRoot:
   { prefix: "/it", lang: "it", includeRoot: true },
   { prefix: "/sv", lang: "sv", includeRoot: false },
   { prefix: "/da", lang: "da", includeRoot: false },
+  { prefix: "/kr", lang: "ko", includeRoot: false },
   { prefix: "/jp", lang: "ja", includeRoot: false },
   { prefix: "/no", lang: "nb", includeRoot: false },
   { prefix: "/fi", lang: "fi", includeRoot: false },
@@ -64,12 +66,14 @@ export function urlLanguageHeaders() {
  *  Kept here rather than read from lib/region.ts because next.config.ts imports this file. */
 export const COUNTRY_HOME_LANGUAGES: { path: string; lang: string }[] = [
   { path: "/es", lang: "es" },
+  { path: "/mx", lang: "es" },
   { path: "/pt", lang: "pt" },
   { path: "/br", lang: "pt" },
   { path: "/ro", lang: "ro" },
   { path: "/se", lang: "sv" },
   { path: "/gr", lang: "el" },
   { path: "/dk", lang: "da" },
+  { path: "/kr", lang: "ko" },
   { path: "/jp", lang: "ja" },
   { path: "/no", lang: "nb" },
   { path: "/hu", lang: "hu" },

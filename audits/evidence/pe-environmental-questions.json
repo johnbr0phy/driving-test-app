@@ -1,0 +1,2078 @@
+{
+  "bank": "data/pe-environmental-questions.json",
+  "sources": "tools/next100/peenv/sources.md",
+  "items": {
+    "PEENV-WAT-001": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "A composite runoff coefficient weights each cover by its area.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "HEC-22, fourth edition, 2024",
+          "locator": "section 4.2.2.1",
+          "quote": "a weighted coefficient can be calculated through areal weighting"
+        },
+        {
+          "claim": "Peak runoff is CIA divided by 360 in SI units.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "HEC-22, fourth edition, 2024",
+          "locator": "equation 4.1",
+          "quote": "Unit conversion constant, 1.0 in CU (360 in SI)"
+        },
+        {
+          "claim": "Storage is the volume between inflow and release hydrographs.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "HEC-22, fourth edition, 2024",
+          "locator": "section 10.3.1.2",
+          "quote": "The shaded area between the inflow and the approximated outflow hydrographs represents the estimated storage needed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(6*0.90+4*0.25)/10",
+          "result": "0.64",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0.64*60*10/360",
+          "result": "1.0667",
+          "unit": "m³/s",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "(0.64-0.25)*60*10/360",
+          "result": "0.65",
+          "unit": "m³/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "(0.64-0.25)*60*10/360*20*60",
+          "result": "780",
+          "unit": "m³",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "d6c5030c1efca465e38047f2375339bf252ed39ef5be635f5534ccc2f73907c2",
+        "reviewer": "harder-reader-peenv",
+        "reason": "HEC-22 supports area weighting, Q = CiA/360 and storage as inflow less release; 0.65 m3/s for 1,200 s is 780 m3. 1,280 credits no release, 580 drops the unpaved 4 ha, 650 averages C without area weights.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d"
+      }
+    },
+    "PEENV-WAT-012": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Each foot of water exerts 0.433 psi.",
+          "url": "https://gowpi.org/wp-content/uploads/2024/05/WPI-FCT-2024-WT.pdf",
+          "edition": "WPI water treatment table, 2024",
+          "locator": "Conversion factors",
+          "quote": "1 foot of water .......................... = 0.433 psi"
+        },
+        {
+          "claim": "Friction and elevation both reduce the head available downstream.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "DOE-HDBK-1012, volume 3",
+          "locator": "Head loss, page 31",
+          "quote": "Head loss is a measure of the reduction in the total head (sum of elevation head, velocity head and pressure head) of the fluid as it moves through a fluid system."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "62/0.433",
+          "result": "143.2",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "40/0.433",
+          "result": "92.4",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "4*4500/1000",
+          "result": "18",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "285-210+4*4500/1000+(40-62)/0.433",
+          "result": "42",
+          "unit": "ft",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "b507e799cab67d8ec81e26a90ef80dab1362d0146cf3648176e18178a6acd568",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The energy balance with 0.433 psi/ft gives 285+92.4+18-210-143.2 = 42 ft. 24 omits friction, 71 treats psi as feet and 185 ignores the suction pressure.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/wp-content/uploads/2024/05/WPI-FCT-2024-WT.pdf": "8b181e783a10f6459bc05cd4afed477fa0a0bdde02e5b8d39921c2e8cd00c01e",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974"
+      }
+    },
+    "PEENV-WAT-014": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Retention time is solids inventory over solids wasted plus effluent solids.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Mean cell residence time",
+          "quote": "(Aeration Tank TSS, kg) + (Clarifier TSS, kg) (TSS Wasted, kg/day) + (Effluent TSS, kg/day)"
+        },
+        {
+          "claim": "Solids mass is volume times concentration divided by 1,000.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Mass, kg",
+          "quote": "Mass, kg* = (Volume, m3 )(Concentration, mg/L) 1,000"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4000*3000/1000",
+          "result": "12,000",
+          "unit": "kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15000*12/1000",
+          "result": "180",
+          "unit": "kg/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "4000*3000/1000/12-15000*12/1000",
+          "result": "820",
+          "unit": "kg/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4000*3000/1000/12-15000*12/1000)/9",
+          "result": "91",
+          "unit": "m³/d",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "eb80899a29cb6f94ba7a47ac51f76be14e2e84197bde6f3f194c320fe1916576",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The WPI retention-time formula puts effluent solids in the denominator exactly as used: 1,000-180 = 820 kg/d, or 91 m3/d at 9 kg/m3. 111 omits effluent solids, 131 adds them and 273 wastes at mixed liquor strength.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WAT-022": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Flow-weighted loads add to the mixed load.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Blending equation",
+          "quote": "(C1 x V1) + (C2 x V2) = (C3 x V3)"
+        },
+        {
+          "claim": "A new interconnection can replace a contaminated source.",
+          "url": "https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies",
+          "edition": "EPA page, current",
+          "locator": "Nontreatment options",
+          "quote": "Examples include interconnection with another system and drilling a new well to replace a contaminated one."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.5-1.0-2.0",
+          "result": "1.50",
+          "unit": "ML/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1.0*4+2.0*16+1.5*2)/4.5",
+          "result": "8.7",
+          "unit": "mg/L",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "(31.5-4-7)/(16-2)",
+          "result": "1.46",
+          "unit": "ML/d",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "4.5-1.0-(4.5*7-1.0*4-3.5*2)/(16-2)",
+          "result": "2.04",
+          "unit": "ML/d",
+          "target": "answer",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "c873bd21ab4978dc558af788fd3659912cde90437d80619c18d2df97b7b98e95",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The cited blend balance with Well A at full yield limits B to 1.464 ML/d, so import is 2.036. 1.50 fails quality at 8.7 mg/L; 2.25 and 3.50 work but are not the minimum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f",
+        "https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies": "8665198739d5a3216c788d9d33463b66de9ea51ab7b9130a5ff77a1d414fddae"
+      }
+    },
+    "PEENV-WAT-025": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Flow-weighted loads add to the mixed load.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Blending equation",
+          "quote": "(C1 x V1) + (C2 x V2) = (C3 x V3)"
+        },
+        {
+          "claim": "Oxygen deficit is saturation minus actual oxygen.",
+          "url": "https://webstatic.niwa.co.nz/library/w&smp51.pdf",
+          "edition": "Water and Soil Miscellaneous Publication 51, 1983",
+          "locator": "Footnote to Section 2.2.1, environmental inputs",
+          "quote": "equals saturation concentration minus DO concentration"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1.60*18+0.40*26)/(1.60+0.40)",
+          "result": "19.6",
+          "unit": "°C",
+          "target": "explanation"
+        },
+        {
+          "expression": "9.17-2.0",
+          "result": "7.17",
+          "unit": "mg/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "(2.00*(9.17-2.0)-1.60*7.9)/0.40",
+          "result": "4.25",
+          "unit": "mg/L",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "f49a6750b77351e046a974bcb3eeeea396cd67d60f69244185f79674f01d3a5f",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The corrected footnote to section 2.2.1 defines deficit as saturation minus DO, and the blend balance gives (2.00 x 7.17 - 1.60 x 7.9)/0.40 = 4.25. 5.75 uses 18 C saturation, 6.11 applies the deficit to effluent alone, 7.17 is the mixture target.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f",
+        "https://webstatic.niwa.co.nz/library/w&smp51.pdf": "d266be01b642535690370d7dfa7f60d8b125c8508ee9c731c395119b7eb96552"
+      }
+    },
+    "PEENV-WAT-026": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "CT is residual concentration times contact time.",
+          "url": "https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf",
+          "edition": "EPA 815-R-20-003",
+          "locator": "Equation 4-1",
+          "quote": "CTcalc (minutes-mg/L) = C x T"
+        },
+        {
+          "claim": "Theoretical detention time is volume over peak hourly flow.",
+          "url": "https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf",
+          "edition": "EPA 815-R-20-003",
+          "locator": "Equation 4-2",
+          "quote": "The TDT is calculated by dividing the volume based on low water level by the peak hourly flow"
+        },
+        {
+          "claim": "Credited time is detention time times the baffling factor.",
+          "url": "https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf",
+          "edition": "EPA 815-R-20-003",
+          "locator": "Equation 4-3",
+          "quote": "Equation 4-3 T = TDT x BF"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*250/1500*60",
+          "result": "30",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*250/1500*60*0.6",
+          "result": "18",
+          "unit": "minutes",
+          "target": "explanation"
+        },
+        {
+          "expression": "45/(3*250/1500*60*0.6)",
+          "result": "2.5",
+          "unit": "mg/L",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ca8dae70a003ea7569d1ed9c5d6ed47ee31aad961de3e14c5c199ece8800166f",
+        "reviewer": "harder-reader-peenv",
+        "reason": "EPA equations 4-1 to 4-3 support CT = C x TDT x BF at peak hourly flow. Three tanks give 18 credited minutes and 2.5 mg/L. 1.5 omits baffling, 1.9 counts four tanks and 7.5 counts one.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2022-02/disprof_bench_3rules_final_508.pdf": "118d2ae9f2c063c01f45d6ec18ed7db3d1b1f6176a2a1168b1df4e7061db009e"
+      }
+    },
+    "PEENV-WAT-040": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Solids loading is solids applied over surface area.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Solids loading rate",
+          "quote": "Solids Applied, kg/day Surface Area, m2"
+        },
+        {
+          "claim": "Hydraulic loading is flow over surface area.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Hydraulic loading rate",
+          "quote": "Total Flow Applied, m3 /day Area, m2"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24000/40",
+          "result": "600",
+          "unit": "m²",
+          "target": "explanation"
+        },
+        {
+          "expression": "(24000+10000)*3200/1000",
+          "result": "108,800",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "34000*3.2/110",
+          "result": "989",
+          "unit": "m²",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "(24000+10000)*3200/1000/110/2",
+          "result": "495",
+          "unit": "m²",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "dbeb4d246315477adb6b2a5d1606c6f756ff70848d9eea6d1246717438ff0055",
+        "reviewer": "harder-reader-peenv",
+        "reason": "WPI solids loading and overflow formulas give 989 and 600 m2 total; solids control over two units, 494.5 rounded up to 495. 300 uses overflow, 349 omits return solids, 989 is not divided.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WAT-041": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Mass rate is flow times concentration divided by 1,000.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Loading rate, kg/day",
+          "quote": "Loading Rate, kg/day* = (Flow, m3 /day)(Concentration, mg/L) 1,000"
+        },
+        {
+          "claim": "Solids percentage is dry weight over wet weight.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Total solids, %",
+          "quote": "(Dried Weight, g) - (Tare Weight, g) × 100% (Wet Weight, g) - (Tare Weight, g)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45*0.44",
+          "result": "19.8",
+          "unit": "mg/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "45*0.44+30-3",
+          "result": "46.8",
+          "unit": "mg/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*(45*0.44+30-3)/1000",
+          "result": "936",
+          "unit": "kg/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*(45*0.44+30-3)/1000/0.22/1000",
+          "result": "4.3",
+          "unit": "metric tons",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "f36eb6967f992e585cda49e54db738b60c1fad3e8931333029b76a71259fd191",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The loading formula and percent solids definition give 936 kg/d dry and 4.25 t/d wet. 1.8 omits removed solids, 6.5 uses influent solids and alum dose as sludge, 0.94 is dry mass.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WAT-045": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Darcy's equation gives friction loss from length, diameter and velocity.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "DOE-HDBK-1012, volume 3",
+          "locator": "Equation 3-14",
+          "quote": "Darcy’s equation determines the losses in the system associated with the length of the pipe."
+        },
+        {
+          "claim": "Fitting losses use a coefficient times velocity head.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf",
+          "edition": "DOE-HDBK-1012, volume 3",
+          "locator": "Equation 3-15",
+          "quote": "a convenient method of expressing the minor losses in flow is by means of a loss coefficient (k)"
+        },
+        {
+          "claim": "Electrical power is water power over pump and motor efficiencies.",
+          "url": "https://gowpi.org/wp-content/uploads/2024/05/WPI-FCT-2024-WT.pdf",
+          "edition": "WPI water treatment table, 2024",
+          "locator": "Horsepower, Motor, kW",
+          "quote": "(Pump Efficiency, % expressed as a decimal)(Motor Efficiency, % expressed as a decimal) Horsepower, Water, hp"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.090/(3.14159*0.25*0.25/4)",
+          "result": "1.833",
+          "unit": "m/s",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "1.8335*1.8335/(2*9.81)",
+          "result": "0.171",
+          "unit": "m",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "18+(0.020*600/0.25+8)*0.17134",
+          "result": "27.6",
+          "unit": "m",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "9.81*0.090*27.595",
+          "result": "24.4",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "9.81*0.090*(18+(0.020*600/0.25+8)*0.17134)/(0.75*0.92)*10",
+          "result": "353",
+          "unit": "kWh",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "0eb187e33727839f2df60c14d3819a860002c5c9dbe17a6b38a4c0c153e66016",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Darcy friction of 48 and fittings 8 velocity heads add 9.6 m; 24.36 kW over 0.69 for 10 h is 353 kWh. 230 omits losses, 325 omits motor efficiency, 244 omits both efficiencies.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL3.pdf": "0135196976fc613fa7e0129776e9fd74ead03e6cc3a37bab65803d5484140974",
+        "https://gowpi.org/wp-content/uploads/2024/05/WPI-FCT-2024-WT.pdf": "8b181e783a10f6459bc05cd4afed477fa0a0bdde02e5b8d39921c2e8cd00c01e"
+      }
+    },
+    "PEENV-WAT-055": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "F/M is daily BOD over volatile solids under aeration.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Food/Microorganism Ratio",
+          "quote": "BOD5 , kg/day MLVSS, kg"
+        },
+        {
+          "claim": "Volatile solids are dry solids less fixed solids.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Volatile Solids, %",
+          "quote": "(Dry Solids, g) - (Fixed Solids, g)"
+        },
+        {
+          "claim": "Mass rate is flow times concentration divided by 1,000.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Loading rate, kg/day",
+          "quote": "Loading Rate, kg/day* = (Flow, m3 /day)(Concentration, mg/L) 1,000"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240*(1-0.35)",
+          "result": "156",
+          "unit": "mg/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "12000*156/1000",
+          "result": "1,872",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3000*0.75/1000",
+          "result": "2.25",
+          "unit": "kg/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "12000*240*(1-0.35)/1000/0.25/(3000*0.75/1000)",
+          "result": "3,328",
+          "unit": "m³",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5d92e2efc4271719d020d2963cc5eee1aedad30ca34d672b64e60d18df1cdd3a",
+        "reviewer": "harder-reader-peenv",
+        "reason": "WPI defines F/M on MLVSS and volatile solids as dry less fixed solids, which supports the 0.75 factor: 1,872/0.25/2.25 = 3,328 m3. 2,496 uses total solids, 5,120 raw BOD, 9,984 the ash fraction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WAT-056": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Mass rate is flow times concentration divided by 1,000.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Loading rate, kg/day",
+          "quote": "Loading Rate, kg/day* = (Flow, m3 /day)(Concentration, mg/L) 1,000"
+        },
+        {
+          "claim": "Carbonaceous oxygen is influent COD less the COD leaving the system.",
+          "url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF",
+          "edition": "EPA/625/R-93/010, September 1993",
+          "locator": "Section 6.4.2.2, design example 1, step 11, page 141",
+          "quote": "The COD oxidized can be computed as the difference between the influent COD and the COD discharged from the system"
+        },
+        {
+          "claim": "COD leaving the system includes the COD of the wasted biomass.",
+          "url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF",
+          "edition": "EPA/625/R-93/010, September 1993",
+          "locator": "Section 6.4.2.2, design example 1, step 11, page 141",
+          "quote": "the sum of the soluble effluent COD and the COD of the VSS exiting the system"
+        },
+        {
+          "claim": "Biomass carries 1.42 kg of COD per kg in the carbonaceous oxygen estimate.",
+          "url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF",
+          "edition": "EPA/625/R-93/010, September 1993",
+          "locator": "Section 6.4.3.2, design example 2, aeration requirements, page 148",
+          "quote": "Assuming 1.42 kg COD/kg VSS, carbonaceous oxygen requirements can be estimated as"
+        },
+        {
+          "claim": "Total oxygen demand adds the carbonaceous demand and the ammonia nitrogen demand.",
+          "url": "https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF",
+          "edition": "EPA/625/R-93/010, September 1993",
+          "locator": "Chapter 2, COD mass balance discussion",
+          "quote": "is estimated as the sum of the carbonaceous oxygen demand from the COD mass balance and the ammonia nitrogen available for oxidation"
+        },
+        {
+          "claim": "Oxidizing one gram of ammonia nitrogen uses 4.57 g of oxygen.",
+          "url": "https://19january2021snapshot.epa.gov/sites/static/files/2019-02/documents/nutrient-control-design-manual-state-tech.pdf",
+          "edition": "EPA Nutrient Control Design Manual, State of Technology Review",
+          "locator": "Nitrification",
+          "quote": "converted to nitrate, 4.57 g of oxygen are used"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15000*(320-20)/1000",
+          "result": "4,500",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1200*1.42",
+          "result": "1,704",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "15000*30*4.57/1000",
+          "result": "2,056.5",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4500-1704+2056.5",
+          "result": "4,852.5",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(15000*300/1000-1200*1.42+15000*30*4.57/1000)/24/1.6",
+          "result": "126",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "ff9c4e2d17bf8df24e86d6b413669659d7182d92ffcedfcc7347ce56776487d9",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The EPA nitrogen manual, design example 1 step 11, computes COD oxidized as influent less effluent COD and COD of VSS leaving, and adds ammonia demand: 4,500-1,704+2,056.5 = 4,852.5 kg/d, or 126 kW. 73 omits nitrification, 171 omits the biomass credit, 215 adds it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f",
+        "https://nepis.epa.gov/Exe/ZyPDF.cgi/30004MI0.PDF?Dockey=30004MI0.PDF": "25b7613fcda13570e316204a13c5f35c4fe9fb88c17cd324efd911d7de2e2906",
+        "https://19january2021snapshot.epa.gov/sites/static/files/2019-02/documents/nutrient-control-design-manual-state-tech.pdf": "b3af41c6d5694205e30e0072341574712084e9bf8d72aee1b4587dd323bc51eb"
+      }
+    },
+    "PEENV-WST-004": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Net heat is the combustible fraction times its heating value, less the heat that evaporates the moisture.",
+          "url": "https://documents1.worldbank.org/curated/en/886281468740211060/pdf/multi-page.pdf",
+          "edition": "World Bank Technical Paper 462, 1999",
+          "locator": "Chapter 2, Heating Value",
+          "quote": "Hinf = Hawf* C - 2445 * W"
+        },
+        {
+          "claim": "The ash-free and water-free value applies to the combustible fraction only.",
+          "url": "https://documents1.worldbank.org/curated/en/886281468740211060/pdf/multi-page.pdf",
+          "edition": "World Bank Technical Paper 462, 1999",
+          "locator": "Chapter 2, Heating Value",
+          "quote": "expresses the lower calorific value of the combustible fraction"
+        },
+        {
+          "claim": "Heat released by burning refuse makes steam that drives a generator.",
+          "url": "https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw",
+          "edition": "EPA page, current",
+          "locator": "The Mass Burn Process",
+          "quote": "The heat released from burning converts water to steam, which is then sent to a turbine generator to produce electricity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1-0.22-0.24)*23000",
+          "result": "12,420",
+          "unit": "kJ/kg",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.22*2440",
+          "result": "537",
+          "unit": "kJ/kg",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "400*1000/86400",
+          "result": "4.63",
+          "unit": "kg/s",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "(0.54*23000-0.22*2440)*400/86400",
+          "result": "55.0",
+          "unit": "MW",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "(0.54*23000-0.22*2440)*400/86400*0.24",
+          "result": "13.2",
+          "unit": "MW",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "b033e24179519d20b56d4e10c19746a168dcdfd356410b3966e0297a96862a1e",
+        "reviewer": "harder-reader-peenv",
+        "reason": "World Bank paper 462 gives net heat as Hawf x C - 2445 x W, the balance used with the stem's 2,440: 11,883 kJ/kg, 55.0 MW heat and 13.2 MW power. 19.3 counts ash as fuel, 11.1 charges a full kilogram of moisture, 55.0 is heat.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://documents1.worldbank.org/curated/en/886281468740211060/pdf/multi-page.pdf": "900f897a563e417f40482cd3f42485453b36985905158351fe33fb13f4a982ad",
+        "https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw": "b7fd58347515b2a3cdcc2ed2e9fba3e94616ae160d20eda010ab3b2fbc4dceff"
+      }
+    },
+    "PEENV-WST-009": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Liquid accumulating above a liner raises the head on it.",
+          "url": "https://www.epa.gov/landfills/requirements-municipal-solid-waste-landfills-mswlfs",
+          "edition": "EPA page, current",
+          "locator": "Final cover",
+          "quote": "increasing the hydraulic head on the liner system"
+        },
+        {
+          "claim": "Drainable porosity is drained water volume over total volume.",
+          "url": "https://pubs.usgs.gov/wsp/1662d/report.pdf",
+          "edition": "USGS Water-Supply Paper 1662-D, 1967",
+          "locator": "Page D3",
+          "quote": "the ratio of the volume of water that will drain by gravity from a saturated rock to the total volume of the rock"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "120*0.75-25",
+          "result": "65",
+          "unit": "mm",
+          "target": "explanation"
+        },
+        {
+          "expression": "65/1000*30000",
+          "result": "1,950",
+          "unit": "m³",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150*7",
+          "result": "1,050",
+          "unit": "m³",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "((120*0.75-25)/1000*30000-150*7)/30000*1000/0.30",
+          "result": "100",
+          "unit": "mm",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ea9ed9fa68440f9ccc165cb6748b2d0d3c0b5be7a30f80e5d76ab13ea342871d",
+        "reviewer": "harder-reader-peenv",
+        "reason": "USGS defines specific yield as drained water over total volume, so 30 mm of net water stands 100 mm deep at 0.30. 30 omits porosity, 183 omits evaporation, 217 omits pumping.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/landfills/requirements-municipal-solid-waste-landfills-mswlfs": "4b1c234c3e26b48c27cefe2c032cb7c8c35580744fbef8747f23fef07d5d76aa",
+        "https://pubs.usgs.gov/wsp/1662d/report.pdf": "07f029c9865b0a98513b6eab22165b878cc46d57c9535a8a91cc36a9dfaafd02"
+      }
+    },
+    "PEENV-WST-013": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "The secondary chamber destroys organics in kiln off gas.",
+          "url": "https://frtr.gov/matrix/Desorption-Incineration/",
+          "edition": "FRTR matrix, current",
+          "locator": "Description",
+          "quote": "The off gas from the kiln is collected in a secondary combustion chamber or afterburner, where organics and other byproducts of incomplete combustion are further destroyed."
+        },
+        {
+          "claim": "Gas volume at constant pressure is proportional to absolute temperature.",
+          "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf",
+          "edition": "DOE-HDBK-1012, volume 1",
+          "locator": "Boyle's and Charles' Laws",
+          "quote": "the volume varies directly with temperature when the pressure is held constant"
+        },
+        {
+          "claim": "Time is volume over flow.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Detention time",
+          "quote": "Detention Time = Volume Flow Units must be compatible"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4.0+1.0",
+          "result": "5.0",
+          "unit": "m³/s",
+          "target": "explanation"
+        },
+        {
+          "expression": "5.0*1373/293",
+          "result": "23.4",
+          "unit": "m³/s",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "5.0*(1100+273)/(20+273)*2",
+          "result": "47",
+          "unit": "m³",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "a99aa05f0b5f98fd092d868d93c10890caef8166f2dad1920f2a36761208a03b",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Charles's law and detention time as volume over flow support 5.0 x 1373/293 x 2 = 47 m3; the unsupported burnout remark is gone. 37 omits the burner gas, 23 allows one second, 10 uses reference flow.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://frtr.gov/matrix/Desorption-Incineration/": "6da7bd6ad0fe14c61151e6afec121824b46b6b91c300bcfb6f72043bb034d430",
+        "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1012-92_VOL1.pdf": "3c4ef4ad700cfd64444677404956ec2237bb5e24e31f7e591b1767526ec0b2c9",
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WST-018": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Methane generation is k L0 M exp(-kt) for each placement.",
+          "url": "https://www.epa.gov/system/files/documents/2021-07/pdh_chapter2.pdf",
+          "edition": "EPA LFG Energy handbook, chapter 2, July 2021",
+          "locator": "The First-Order Decay Equation",
+          "quote": "estimated methane generation flow rate (in cubic meters [m3] per year"
+        },
+        {
+          "claim": "Recovered gas is generation times collection efficiency.",
+          "url": "https://www.epa.gov/system/files/documents/2021-07/pdh_chapter2.pdf",
+          "edition": "EPA LFG Energy handbook, chapter 2, July 2021",
+          "locator": "Estimating Collection Efficiency",
+          "quote": "The LFG generation estimate produced by the model is multiplied by the collection efficiency to estimate the volume of LFG that can be recovered"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.05*90*400000*0.6703/1000000",
+          "result": "1.207",
+          "unit": "million m³/year",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "0.05*90*400000*0.6703*0.75*35.8*1000/31536000",
+          "result": "1,027",
+          "unit": "kW",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.05*90*400000*0.6703*0.75*35.8*1000/31536000*0.34",
+          "result": "349",
+          "unit": "kW",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "73fec0e31809580905b119b70defbd9b7545f953e45f8472fa0bbbc9c7e38653",
+        "reviewer": "harder-reader-peenv",
+        "reason": "LandGEM first-order decay for one placement and collection efficiency are both in the cited chapter; the result is 1,027 kW fuel and 349 kW electric. 521 omits decay, 466 omits collection, 1,027 omits engine efficiency.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2021-07/pdh_chapter2.pdf": "595e44f3fa760738105e263018f4c25dd2cc128f72b385bcce7c2aaf534af77e"
+      }
+    },
+    "PEENV-WST-024": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Daily soil cover takes up airspace in addition to waste.",
+          "url": "https://www.epa.gov/system/files/documents/2024-08/c2s4_2024_final.pdf",
+          "edition": "AP-42 chapter 2.4, August 2024",
+          "locator": "Section 2.4.1",
+          "quote": "A daily soil cover is spread over the compacted waste."
+        },
+        {
+          "claim": "Time is volume over flow.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Detention time",
+          "quote": "Detention Time = Volume Flow Units must be compatible"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80000*1.1*0.80",
+          "result": "70,400",
+          "unit": "kg/d",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000*1.1*0.80*365/700",
+          "result": "36,709",
+          "unit": "m³",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000*1.1*0.80*365/700*1.25",
+          "result": "45,886",
+          "unit": "m³/year",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1200000/(80000*1.1*0.80*365/700*1.25)",
+          "result": "26",
+          "unit": "years",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "4106316bfe8226ccc6d46564f9206b741ab6efd459b8a2552a667146dbcdccd8",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Disposal of 70,400 kg/d at 700 kg/m3 plus one quarter cover uses 45,886 m3/year, giving 26.2 years. 21 ignores diversion, 33 ignores cover, 105 landfills only the diverted share.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2024-08/c2s4_2024_final.pdf": "e9d4e81c435570aaa4c18db0e29d2dfaafd6ad883fcf39782f2b6072c110f1ea",
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-WST-026": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Recovered gas is generation times collection efficiency.",
+          "url": "https://www.epa.gov/system/files/documents/2021-07/pdh_chapter2.pdf",
+          "edition": "EPA LFG Energy handbook, chapter 2, July 2021",
+          "locator": "Estimating Collection Efficiency",
+          "quote": "The LFG generation estimate produced by the model is multiplied by the collection efficiency to estimate the volume of LFG that can be recovered"
+        },
+        {
+          "claim": "A GWP converts a mass of gas to its CO2 equivalent.",
+          "url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials",
+          "edition": "EPA page, current",
+          "locator": "Global Warming Potential",
+          "quote": "the GWP is a measure of how much energy the emission of 1 ton of a gas will absorb over a given period of time, relative to the emission of 1 ton of carbon dioxide (CO2)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900*0.50/0.75*0.25",
+          "result": "150",
+          "unit": "m³/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "900*0.50/0.75*0.25*0.90*0.67",
+          "result": "90.45",
+          "unit": "kg/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "90.45*8760/1000",
+          "result": "792",
+          "unit": "tons",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "900*0.50/0.75*0.25*0.90*0.67*8760/1000000*28",
+          "result": "22.2",
+          "unit": "kt CO₂e",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "bf33814624d8cadaa4b049a188b8a5f2a1808ac6bbdaa2e6fd52741bd521545d",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Cited collection efficiency and GWP definitions support 600 generated, 150 uncollected and 135 m3/h emitted, or 22.2 kt/year; 28 lies in EPA's 27 to 30 range. 24.7 omits oxidation, 16.6 uses 25% of recovered, 44.4 omits the methane fraction.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/system/files/documents/2021-07/pdh_chapter2.pdf": "595e44f3fa760738105e263018f4c25dd2cc128f72b385bcce7c2aaf534af77e",
+        "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials": "2d6e1a461a4d2a6610812fa51015dbc5358c87f76bda0400951e0c4a8be55fda"
+      }
+    },
+    "PEENV-WST-028": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Bottom ash is sorted for scrap metal before the residue is landfilled.",
+          "url": "https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw",
+          "edition": "EPA page, current",
+          "locator": "Ash generated by combustion",
+          "quote": "Ash residue from the furnace can be processed for removal of recyclable scrap metals."
+        },
+        {
+          "claim": "Solids percentage is dry weight over wet weight.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Total solids, %",
+          "quote": "(Dried Weight, g) - (Tare Weight, g) × 100% (Wet Weight, g) - (Tare Weight, g)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500*0.24*0.85",
+          "result": "102",
+          "unit": "tons",
+          "target": "explanation"
+        },
+        {
+          "expression": "102*0.88",
+          "result": "89.76",
+          "unit": "tons",
+          "target": "explanation"
+        },
+        {
+          "expression": "500*0.24*0.85*0.88/0.80",
+          "result": "112",
+          "unit": "tons",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "f8e8cbe493f53abd852b5c93a46f2ff92b8c43751d9f59275adf3f770323951e",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Percent solids is dry over wet weight: 89.76/0.80 = 112 tons. 72 multiplies by 0.80, 90 omits the water and 128 leaves in the metal.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/smm/energy-recovery-combustion-municipal-solid-waste-msw": "b7fd58347515b2a3cdcc2ed2e9fba3e94616ae160d20eda010ab3b2fbc4dceff",
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-SUS-001": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Comparisons should cover the whole life cycle.",
+          "url": "https://www.epa.gov/smm/sustainable-materials-management-basics",
+          "edition": "EPA page, current",
+          "locator": "A Life-cycle Perspective",
+          "quote": "By examining how materials are used throughout their life cycle"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "310-265",
+          "result": "45",
+          "unit": "kg CO₂e/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "(320-40)*2.4*0.09",
+          "result": "60.48",
+          "unit": "kg CO₂e/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "(320-40)*2.4*0.09-(310-265)",
+          "result": "15.5",
+          "unit": "kg CO₂e/m³",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "6e266eef5a3c42d8ebd30ddb497a9da44bcb7a11c72eacfd55cb7437341776a6",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The cited life-cycle principle supports going past the factory gate; the emissions arithmetic is fully defined by stem units: 60.48-45 = +15.5. 24.1 uses the whole 320 km, -19.8 omits density, -45 omits transport. The citation is thin but nothing further is assumed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/smm/sustainable-materials-management-basics": "11b625fdf5844dc6fa4ea5b97849d1789a2efe9bdac65e98c10eeb11a95c0e21"
+      }
+    },
+    "PEENV-SUS-011": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Comparisons should cover the whole life cycle.",
+          "url": "https://www.epa.gov/smm/sustainable-materials-management-basics",
+          "edition": "EPA page, current",
+          "locator": "A Life-cycle Perspective",
+          "quote": "By examining how materials are used throughout their life cycle"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*900",
+          "result": "1,800",
+          "unit": "kg CO₂e",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(8000-7400)*10*0.40",
+          "result": "2,400",
+          "unit": "kg CO₂e",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2*900-1500+(8000-7400)*(10*0.40+10*0.20)",
+          "result": "3,900",
+          "unit": "kg CO₂e",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "48601fb4f9f1157d62d9b079d7f3a8a098609b4e29ffaf1b7d6e28a3bbaa8b54",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Life-cycle comparison over an equal 20 years requires two A pumps: 300 embodied plus 3,600 operating is 3,900. 3,000 omits the replacement, 3,600 omits embodied carbon, 5,100 keeps the grid factor constant.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/smm/sustainable-materials-management-basics": "11b625fdf5844dc6fa4ea5b97849d1789a2efe9bdac65e98c10eeb11a95c0e21"
+      }
+    },
+    "PEENV-AIR-001": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Emissions are activity times factor times the uncontrolled fraction.",
+          "url": "https://www.epa.gov/air-emissions-factors-and-quantification/basic-information-air-emissions-factors-and-quantification",
+          "edition": "EPA page, current",
+          "locator": "General equation",
+          "quote": "E = A x EF x (1-ER/100)"
+        },
+        {
+          "claim": "Volume concentration in ppm converts to mass concentration by a constant for each gas.",
+          "url": "https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf",
+          "edition": "Method 19",
+          "locator": "Table 19-1",
+          "quote": "ppm SO2 lb/scf 1.660 × 10−7"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "85*64/24.04",
+          "result": "226.3",
+          "unit": "mg/m³",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "85*64/24.04*900*60/1000000",
+          "result": "12.2",
+          "unit": "kg/h",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "85*64/24.04*900*60/1000000/30",
+          "result": "0.407",
+          "unit": "kg/ton",
+          "target": "explanation",
+          "places": 3
+        },
+        {
+          "expression": "85*64/24.04*900*60/1000000/30/(1-0.92)",
+          "result": "5.1",
+          "unit": "kg/ton",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "b4fcb5fabfc0aa1c3b4b5c426df8d6c66b79c5c91b07d6500e174152e5953a42",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The EPA emission equation supports dividing by 1-0.92; 226.3 mg/m3 at 54,000 m3/h over 30 t/h gives 0.407 controlled and 5.1 uncontrolled. 0.41 is controlled, 0.44 divides by 0.92 and 1.9 omits molar conversion.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/air-emissions-factors-and-quantification/basic-information-air-emissions-factors-and-quantification": "ba6a65a2ed083423b29a2a02a7c0758b28cbaeb031196cdafbff3fd620b9d616",
+        "https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf": "e99366a26b8dc4698db01394d503153167e508b90c07e6e512f7f2ca7a5dccf1"
+      }
+    },
+    "PEENV-AIR-018": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Concentration follows the steady-state Gaussian plume equation.",
+          "url": "https://gaftp.epa.gov/aqmg/SCRAM/models/other/isc3/isc3v2.pdf",
+          "edition": "EPA-454/B-95-003b",
+          "locator": "Equation 1-1",
+          "quote": "For a steady-state Gaussian plume, the hourly concentration at downwind distance x (meters) and crosswind distance y (meters) is given by"
+        },
+        {
+          "claim": "Image sources account for ground reflection.",
+          "url": "https://gaftp.epa.gov/aqmg/SCRAM/models/other/isc3/isc3v2.pdf",
+          "edition": "EPA-454/B-95-003b",
+          "locator": "Section 1.1.6.1",
+          "quote": "the method of image sources is used to account for multiple reflections of the plume from the ground surface"
+        },
+        {
+          "claim": "The tip-downwash-corrected height is the base for plume height.",
+          "url": "https://gaftp.epa.gov/aqmg/SCRAM/models/other/isc3/isc3v2.pdf",
+          "edition": "EPA-454/B-95-003b",
+          "locator": "Section 1.1.4.1",
+          "quote": "is used throughout the remainder of the plume height computation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "55-3+26",
+          "result": "78",
+          "unit": "m",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*1000000/(3.14159*5*95*45)*0.2226",
+          "result": "133",
+          "unit": "µg/m³",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "9451258a729e9b1105995da49c982bff2a55bb555145c70caef5554309a01040",
+        "reviewer": "harder-reader-peenv",
+        "reason": "ISC3 equation 1-1 with its image-source vertical term reduces at ground centerline to Q/(pi u sy sz) times the exponential; H = 78 m gives 132.6. 66 omits reflection, 30 omits the one half, 118 ignores downwash.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://gaftp.epa.gov/aqmg/SCRAM/models/other/isc3/isc3v2.pdf": "c34d6d7d7e1b109abcf182b24fc2bf3003a621d336c11cf6a8e8ccc5f057fe76"
+      }
+    },
+    "PEENV-AIR-020": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Capture efficiency is the share of emissions sent to a control device.",
+          "url": "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-capture-systems",
+          "edition": "EPA page, current",
+          "locator": "Description",
+          "quote": "Capture efficiency is defined as the percentage of emissions captured and vented to a control device."
+        },
+        {
+          "claim": "Emissions are activity times factor times the uncontrolled fraction.",
+          "url": "https://www.epa.gov/air-emissions-factors-and-quantification/basic-information-air-emissions-factors-and-quantification",
+          "edition": "EPA page, current",
+          "locator": "General equation",
+          "quote": "E = A x EF x (1-ER/100)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50*0.10",
+          "result": "5",
+          "unit": "kg/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "50*0.90*0.30",
+          "result": "13.5",
+          "unit": "kg/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1-6.5/13.5)*100",
+          "result": "51.9",
+          "unit": "%",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "(1-(6.5-50*0.10)/(50*0.90*0.30))*100",
+          "result": "88.9",
+          "unit": "%",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "4a9139998c748c498bc43a4eabb3f5f08f6872e862c981209ac4f3e33c31a2a6",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Capture and control definitions support 5 kg/h uncaptured and 13.5 after the cyclone; 1.5 may leave the baghouse, so 88.9%. 51.9 ignores hood loss, 96.7 omits the cyclone, 26.7 wrongly subtracts the cyclone percentage.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-capture-systems": "78c6c306bb9670fe1137fbe7ae900b748111b224b2cd5470c34ae82ef6768912",
+        "https://www.epa.gov/air-emissions-factors-and-quantification/basic-information-air-emissions-factors-and-quantification": "ba6a65a2ed083423b29a2a02a7c0758b28cbaeb031196cdafbff3fd620b9d616"
+      }
+    },
+    "PEENV-AIR-029": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Dry flue gas flow is the F factor times heat input times 20.9/(20.9 - O2).",
+          "url": "https://19january2017snapshot.epa.gov/sites/production/files/2016-08/documents/method19_faq.pdf",
+          "edition": "EPA Method 19 FAQ, August 24, 2016",
+          "locator": "Flow rate calculation",
+          "quote": "Qs = Fd (H)(20.9/(20.9-O2))"
+        },
+        {
+          "claim": "One ppm of NOx is 1.194 x 10^-7 lb/scf.",
+          "url": "https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf",
+          "edition": "Method 19",
+          "locator": "Table 19-1",
+          "quote": "ppm NOX lb/scf 1.194 × 10−7"
+        },
+        {
+          "claim": "The dry F factor for natural gas is 8,710 dscf per million Btu.",
+          "url": "https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf",
+          "edition": "Method 19",
+          "locator": "Table 19-2",
+          "quote": "Natural 2.34×10−7 8,710"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8710*20.9/(20.9-6)",
+          "result": "12,217",
+          "unit": "dscf/MMBtu",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "7500*60+500*150",
+          "result": "525,000",
+          "unit": "ppm-hours",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8710*1.194/10000000*20.9/(20.9-6)*80*525000",
+          "result": "61,268",
+          "unit": "lb",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "8710*1.194/10000000*20.9/(20.9-6)*80*(7500*60+500*150)/2000",
+          "result": "30.6",
+          "unit": "short tons",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "b13b9400479018faeef9995ab1f176ef1b4fd547a32e72bed2c54fd853b72916",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Method 19 supplies the dry F factor, oxygen correction and ppm conversion used; 525,000 ppm-hours gives 61,268 lb. 21.8 omits oxygen correction, 26.3 omits bypass hours, 49.0 averages the two concentrations unweighted.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://19january2017snapshot.epa.gov/sites/production/files/2016-08/documents/method19_faq.pdf": "41320e41c1415a3c1a012f8824076b4dc431d309b1bb9068e40d6a346628e71b",
+        "https://www.epa.gov/sites/default/files/2017-08/documents/method_19.pdf": "e99366a26b8dc4698db01394d503153167e508b90c07e6e512f7f2ca7a5dccf1"
+      }
+    },
+    "PEENV-REM-009": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "The dissolved fraction at equilibrium is Vw over Vw plus Kd Ms.",
+          "url": "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf",
+          "edition": "EPA/540/S-97/504, September 1997",
+          "locator": "Appendix A, equation A-3",
+          "quote": "the equilibrium distribution of contaminant mass between the solid and aqueous phases 33 fw = CwVw / [(CwVw )+(Cs Ms )] = Vw / (Vw + Kd Ms )"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90000*0.8",
+          "result": "72,000",
+          "unit": "L",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40+90*0.8",
+          "result": "112",
+          "unit": "m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "500/40",
+          "result": "12.50",
+          "unit": "mg/L",
+          "target": "explanation"
+        },
+        {
+          "expression": "500/(40+90*0.8)",
+          "result": "4.46",
+          "unit": "mg/L",
+          "target": "answer",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "4a24851259bba9c320f7e8aca84cf38eceacc9d37468f498e4d395580e18db6f",
+        "reviewer": "harder-reader-peenv",
+        "reason": "EPA equation A-3 gives dissolved mass share Vw/(Vw+Kd Ms), so 500/112 = 4.46 mg/L. 12.50 omits sorption, 3.85 omits Kd, 6.94 omits the water volume.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf": "80482bed33bc1de0996eb1cc40480eaacbb85e17912cbe59dc8d31d535fbc1d1"
+      }
+    },
+    "PEENV-REM-017": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Groundwater velocity is specific discharge over effective porosity.",
+          "url": "https://books.gw-project.org/hydrogeologic-properties-of-earth-materials-and-principles-of-groundwater-flow/chapter/darcys-law/",
+          "edition": "Groundwater Project, current",
+          "locator": "Average linear velocity",
+          "quote": "The average linear velocity is the flux, q, divided by the porosity, ne, q/ne = v."
+        },
+        {
+          "claim": "Retardation is 1 plus Kd times bulk density over porosity.",
+          "url": "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf",
+          "edition": "EPA/540/S-97/504, September 1997",
+          "locator": "Equation A-2",
+          "quote": "R = 1 + Kd ρb / n (A-2)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12*3.2/400",
+          "result": "0.096",
+          "unit": "m/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "12*3.2/400/0.24",
+          "result": "0.40",
+          "unit": "m/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "1+1.8*0.35/0.24",
+          "result": "3.625",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "250*3.625/0.40",
+          "result": "2,266",
+          "unit": "days",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "250*(1+1.8*0.35/0.24)/(12*3.2/400/0.24)/365",
+          "result": "6.2",
+          "unit": "years",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "d66328ecca2d09d4071d644d74595cc80454281d8aac86a364ebd9345476a5cc",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The cited velocity q/ne and R = 1+Kd rho/n give 0.40 m/d and 3.625, or 6.2 years. 1.7 omits sorption, 4.5 omits the 1 in R, 25.9 uses specific discharge.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://books.gw-project.org/hydrogeologic-properties-of-earth-materials-and-principles-of-groundwater-flow/chapter/darcys-law/": "979f824c21c057b25e8cf68d01c416fc68437a0d0c3d3afa06afd40a38e70dfb",
+        "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf": "80482bed33bc1de0996eb1cc40480eaacbb85e17912cbe59dc8d31d535fbc1d1"
+      }
+    },
+    "PEENV-REM-018": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Pore volume is thickness times porosity times area.",
+          "url": "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf",
+          "edition": "EPA/540/S-97/504, September 1997",
+          "locator": "Equation 2",
+          "quote": "If the thickness and porosity are relatively uniform, then PV = BnA (2)"
+        },
+        {
+          "claim": "The mixed flushing model gives pore volumes as -R ln(final/initial).",
+          "url": "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf",
+          "edition": "EPA/540/S-97/504, September 1997",
+          "locator": "Pore Volume Flushing",
+          "quote": "No. of PVs = -R ln (C wt / C wo )"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150*80*6*0.30",
+          "result": "21,600",
+          "unit": "m³",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2.5*2.9957",
+          "result": "7.49",
+          "unit": "pore volumes",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "300*0.85",
+          "result": "255",
+          "unit": "m³/d",
+          "target": "explanation"
+        },
+        {
+          "expression": "150*80*6*0.30*2.5*2.9957/(300*0.85)",
+          "result": "634",
+          "unit": "days",
+          "target": "answer",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "43a8a2073032614c446db7ffa0ee367149caf6cd03f9f02248aa7a35eccbed47",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The cited batch flush equation is the stated model; 7.49 volumes of 21,600 m3 at 255 m3/d take 634 days. 254 omits retardation, 539 omits downtime, 2,115 omits porosity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://frtr.gov/matrix/documents/Groundwater-Pump-and-Treat/1997-Ground-Water-Issue-Design-Guidelines-for-Conventional-Pump-and-Treat-Systems.pdf": "80482bed33bc1de0996eb1cc40480eaacbb85e17912cbe59dc8d31d535fbc1d1"
+      }
+    },
+    "PEENV-REM-026": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Extracted vapor is commonly treated with activated carbon.",
+          "url": "https://frtr.gov/matrix/Soil-Vapor-Extraction/",
+          "edition": "FRTR matrix, current",
+          "locator": "Off-gas treatment",
+          "quote": "Off-gas treatment from SVE operations is typically accomplished with the use of vapor phase granular activated carbon (GAC)"
+        },
+        {
+          "claim": "Mass rate is flow times concentration divided by 1,000.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Loading rate, kg/day",
+          "quote": "Loading Rate, kg/day* = (Flow, m3 /day)(Concentration, mg/L) 1,000"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(300-15)*131/24.0",
+          "result": "1,556",
+          "unit": "mg/m³",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(300-15)*131/24.0*20*1440/1000000",
+          "result": "44.8",
+          "unit": "kg/d",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "1800*0.25*0.60",
+          "result": "270",
+          "unit": "kg",
+          "target": "explanation"
+        },
+        {
+          "expression": "1800*0.25*0.60/((300-15)*131/24.0*20*1440/1000000)",
+          "result": "6.0",
+          "unit": "days",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "be5e4b107a6c0d4b4b7e443b168310a654ed8bfd2b2cf06d91f527c23217b3dc",
+        "reviewer": "harder-reader-peenv",
+        "reason": "The stem gives molar volume and usable carbon capacity, and the loading formula covers the mass rate: 44.8 kg/d into 270 kg is 6.0 days. 10.0 uses full capacity; 24.1 omits the 0.25 kg/kg loading and 32.9 omits the molar mass conversion.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://frtr.gov/matrix/Soil-Vapor-Extraction/": "b3e82888bb95d61e2813dcb6c9861c6f881efcaeb053fb200edc3296bad6018b",
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-REM-032": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Drained and collected water must be managed on site.",
+          "url": "https://frtr.gov/matrix/Excavation-and-Off-Site-Disposal",
+          "edition": "FRTR matrix, current",
+          "locator": "Dewatering",
+          "quote": "All water generated from dewatering requires on-site management, and typically requires treatment prior to discharge."
+        },
+        {
+          "claim": "Time is volume over flow.",
+          "url": "https://gowpi.org/download/6392/?tmstv=1711655312",
+          "edition": "WPI wastewater treatment table, 2023",
+          "locator": "Detention time",
+          "quote": "Detention Time = Volume Flow Units must be compatible"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200*(0.35-0.18)",
+          "result": "204",
+          "unit": "m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "2000*0.040*0.90",
+          "result": "72",
+          "unit": "m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.5*0.80",
+          "result": "2.0",
+          "unit": "m³/h",
+          "target": "explanation"
+        },
+        {
+          "expression": "(1200*(0.35-0.18)+2000*0.040*0.90)/(2.5*0.80)",
+          "result": "138",
+          "unit": "hours",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "179c875d5467c1e566158c5779a8f32d0bc98b934d4e841acb56608c731502cf",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Drainage from 35% to 18% of soil volume is 204 m3, rain adds 72 and average treatment is 2.0 m3/h, so 138 hours. 102 omits rain, 110 omits downtime, 36 counts rain only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://frtr.gov/matrix/Excavation-and-Off-Site-Disposal": "c2e5fcd261c96240a5ac05cc5d39e606ebbdabf313589c53b8261e5e464716ec",
+        "https://gowpi.org/download/6392/?tmstv=1711655312": "4a81063fb5d8db906f20155dfae49bfa09d2e3edb415f734ac8c225af9ea4a7f"
+      }
+    },
+    "PEENV-HLT-004": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Mixture exposure sums each concentration over its limit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1000.pdf",
+          "edition": "29 CFR 1910.1000, July 1, 2024 edition",
+          "locator": "paragraph (d)(2)(i)",
+          "quote": "Em = (C1 ÷ L1 + C2 ÷ L2) + . . .(Cn ÷ Ln)"
+        },
+        {
+          "claim": "A ppm limit is a volume ratio at 25 C and 760 torr.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1000.pdf",
+          "edition": "29 CFR 1910.1000, July 1, 2024 edition",
+          "locator": "Table Z-1 note (a)",
+          "quote": "Parts of vapor or gas per million parts of contaminated air by volume at 25 °C and 760 torr."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.10*2*60",
+          "result": "12",
+          "unit": "L",
+          "target": "explanation"
+        },
+        {
+          "expression": "1.8/12*1000",
+          "result": "150",
+          "unit": "mg/m³",
+          "target": "explanation"
+        },
+        {
+          "expression": "2.6/12*1000",
+          "result": "216.7",
+          "unit": "mg/m³",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "2.6/12*1000*24.45/106",
+          "result": "50.0",
+          "unit": "ppm",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "1.8/12*1000*24.45/92/50+2.6/12*1000*24.45/106/100",
+          "result": "1.30",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "aff6f93fbdfbb136b5d196d288f89209c3c3057aa3ec66c700c56bdb2bd88c6b",
+        "reviewer": "harder-reader-peenv",
+        "reason": "Reworded with generic solvents and a sample representing the full shift, the 1910.1000 mixture formula gives 39.9/50 + 50.0/100 = 1.30. 0.80 counts A alone, 0.60 pools ppm over pooled limits, 5.17 leaves mg/m3 unconverted.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1000.pdf": "8807abb3baf3f169393b0886b5fa64bb722d0d1bc50456ba31aacd1fc3dca627"
+      }
+    },
+    "PEENV-HLT-012": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "A point source in a free field loses 6 dB per doubling of distance.",
+          "url": "https://www.fhwa.dot.gov/environment/noise/construction_noise/handbook/handbook02.cfm",
+          "edition": "FHWA Construction Noise Handbook",
+          "locator": "Free-field",
+          "quote": "In a free-field environment, sound spreads spherically from a source and decreases in level at a rate of 6 dB per doubling of distance from a point source"
+        },
+        {
+          "claim": "Two equal sources add 3 dB.",
+          "url": "https://www.fhwa.dot.gov/environment/noise/regulations_and_guidance/polguide/polguide02.cfm",
+          "edition": "FHWA Highway Traffic Noise guidance",
+          "locator": "Decibel addition",
+          "quote": "the sound pressure level from two equal sources is 3 dB greater than the sound pressure level of just one source"
+        },
+        {
+          "claim": "At 99 dB the reference duration is 2.3 hours, against 8 hours at 90 dB.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-95.pdf",
+          "edition": "29 CFR 1910.95, July 1, 2024 edition",
+          "locator": "Table G-16a",
+          "quote": "8 7.0 6.1 5.3 4.6 4 3.5 3.0 2.6 2.3 2"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "108-2*6",
+          "result": "96",
+          "unit": "dBA",
+          "target": "explanation"
+        },
+        {
+          "expression": "102-6+3",
+          "result": "99",
+          "unit": "dBA",
+          "target": "explanation"
+        },
+        {
+          "expression": "8/3.482",
+          "result": "2.3",
+          "unit": "hours",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "a7ac444b25983fa20a17d91c40893fb77237925d4e9a82eacbdb2062b2bdb594",
+        "reviewer": "harder-reader-peenv",
+        "reason": "FHWA supports 6 dB per doubling and 3 dB for equal sources; 29 CFR 1910.95 Table G-16a lists 2.3 h at 99 dBA. 3.5 uses 96 dBA alone; 1.0 uses a 3 dB exchange rate and 0.6 uses 109 dBA.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/environment/noise/construction_noise/handbook/handbook02.cfm": "95f0f83df0360361e899445c9614651f1c3e0a8baa1b79f51ff3fab209c04989",
+        "https://www.fhwa.dot.gov/environment/noise/regulations_and_guidance/polguide/polguide02.cfm": "b337af8c4c615e38b429ba48a4db5138ae033b93d6600f410b09a9696bf139fd",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-95.pdf": "a1cf8e98baae68c784fc14db478eb51799ab059f40684b7b3c1e5f278447a995"
+      }
+    },
+    "PEENV-HLT-016": {
+      "author": "harder-writer-peenv",
+      "citations": [
+        {
+          "claim": "Average daily dose is concentration, intake rate, duration and frequency over averaging time and body weight.",
+          "url": "https://www.epa.gov/expobox/exposure-assessment-tools-routes-ingestion",
+          "edition": "EPA page, current",
+          "locator": "Calculations",
+          "quote": "is the product of the contaminant concentration, ingestion rate, exposure duration, and exposure frequency divided by the averaging time and body weight"
+        },
+        {
+          "claim": "Cancer assessment averages the dose over a lifetime.",
+          "url": "https://www.epa.gov/expobox/exposure-assessment-tools-routes-ingestion",
+          "edition": "EPA page, current",
+          "locator": "Calculations, averaging time",
+          "quote": "potential lifetime average daily dose (LADD) is calculated in which lifetime (LT, in days) is substituted for AT"
+        },
+        {
+          "claim": "Risk is exposure times slope factor, summed over pathways.",
+          "url": "https://www.epa.gov/risk/conducting-human-health-risk-assessment",
+          "edition": "EPA page, current",
+          "locator": "Cancer risk",
+          "quote": "Cancer Risk = Exposure x Slope Factor Total cancer risk is calculated by adding the individual cancer risks for each pollutant in each pathway of concern"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.0006*2.5/80",
+          "result": "0.00001875",
+          "unit": "mg/kg-day",
+          "target": "explanation"
+        },
+        {
+          "expression": "350*26/(365*70)",
+          "result": "0.3562",
+          "unit": "",
+          "target": "explanation",
+          "places": 4
+        },
+        {
+          "expression": "0.0006*2.5/80*350*26/(365*70)*0.25*1000000",
+          "result": "1.67",
+          "unit": "per million",
+          "target": "explanation",
+          "places": 2
+        },
+        {
+          "expression": "10-3-0.0006*2.5/80*350*26/(365*70)*0.25*1000000",
+          "result": "5.3",
+          "unit": "per million",
+          "target": "answer",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "3c39dde1fc186da6e422196b65b09547960961ff29c88a651b52cef8749e74d5",
+        "reviewer": "harder-reader-peenv",
+        "reason": "ExpoBox supports the dose equation and lifetime averaging, and EPA supports dose times slope factor summed over pathways: 1.67 from water leaves 5.3. 2.3 omits averaging, 8.3 omits soil, 1.7 is the water risk.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.epa.gov/expobox/exposure-assessment-tools-routes-ingestion": "137071444fdbc59370846782b6029f2ee817907849c62c7fe6fc067b77cfa887",
+        "https://www.epa.gov/risk/conducting-human-health-risk-assessment": "f9b0c83ef3580aaaa04955f4ba191accdc5edd3eb082cd411e176d62acb6fcaf"
+      }
+    }
+  }
+}

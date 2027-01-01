@@ -1,0 +1,1702 @@
+{
+  "bank": "data/pe-civil-construction-questions.json",
+  "sources": "tools/next100/pecivilco/sources.md",
+  "items": {
+    "PECIVILCO-SOI-001": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Dry unit weight is solids weight over total volume.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.3",
+          "quote": "Wt is the total weight including the weight of the water in the pores and Vt is the total volume of the soil sample"
+        },
+        {
+          "claim": "Water content is water weight over dry solids weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.2 Equation 2-4",
+          "quote": "the use of weight as the basis of the ratio to compute water con"
+        },
+        {
+          "claim": "Relative compaction is field dry unit weight over laboratory maximum.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "5.8 Equation 5-19",
+          "quote": "The RC is simply the ratio of the desired field dry unit weight"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.95*116-4.20/(3.50/100)/(1+25/205)",
+          "result": "3.2",
+          "unit": "pcf",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "4.20/(3.50/100)",
+          "result": "120",
+          "unit": "pcf",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "79bd4117aec8ea5a7428a73b8d61c7702a4d780c7ee36c35ea82edc860776dc7",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "NHI 2.1.2, 2.1.3 and 5.8 define moisture on dry weight, dry unit weight and relative compaction. 120 pcf wet over 1.12195 is 106.96, 3.24 short of 110.2. The other values come from taking moisture over moist weight (2.0), subtracting 12.2% from the wet density (4.8) or measuring from 100% (9.0).",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILCO-SOI-008": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Dry unit weight is solids weight over total volume.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.3",
+          "quote": "Wt is the total weight including the weight of the water in the pores and Vt is the total volume of the soil sample"
+        },
+        {
+          "claim": "Water content is water weight over dry solids weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.2 Equation 2-4",
+          "quote": "the use of weight as the basis of the ratio to compute water con"
+        },
+        {
+          "claim": "Relative compaction is field dry unit weight over laboratory maximum.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "5.8 Equation 5-19",
+          "quote": "The RC is simply the ratio of the desired field dry unit weight"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "24000*0.95*120/(110/1.10)",
+          "result": "27,360",
+          "unit": "yd³",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c409239be7ba3e958e0d13edccaa55f86a48bc12f551f3502bf79ff4ee10a4ff",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Conserving dry solids with NHI dry unit weight and relative compaction gives 24,000 x 114/100 = 27,360, printed as 27,400. 24,900 uses the moist borrow weight, 28,800 ignores the 95%, 21,100 inverts the ratio. The 5% gap to 28,800 is well beyond rounding. The explanation now carries 27,360 to about 27,400.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILCO-SOI-009": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "The same dry unit weight is written with 1+e and with 1+wGs/S, so e = wGs/S, which is wGs when saturated.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.4 Table 2-2, dry unit weight",
+          "quote": "γd = 1+ e γ d = G s γ w (1 - n) γd = Gs γ w wG s 1+ S"
+        },
+        {
+          "claim": "Water content is water weight over dry solids weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.2 Equation 2-4",
+          "quote": "the use of weight as the basis of the ratio to compute water con"
+        },
+        {
+          "claim": "Vertical strain is the void ratio change over one plus initial void ratio.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "Chapter 5, modified indices",
+          "quote": "strain (ε) = ∆e/(1+eo)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "144*(0.35-0.30)*2.70/(1+0.35*2.70)",
+          "result": "10.0",
+          "unit": "in",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.135/1.945*100",
+          "result": "6.94",
+          "unit": "%",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "a883166b2a12fde2ba7ecd4760e10a784087a9d33bb8324c7357ac59fa445ed3",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "NHI Table 2-2 writes one dry unit weight with 1+e and with 1+wGs/S, so e = wGs at saturation; the strain quote then gives 0.135/1.945 x 144 = 9.995 in. 10.7 divides by the final 1.810, 20.6 omits 1+e and 5.3 uses the moisture change over 1+w.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4"
+      }
+    },
+    "PECIVILCO-LAY-003": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "A chord is twice the radius times the sine of the deflection angle.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf",
+          "edition": "WSDOT M 22-97, January 2005",
+          "locator": "Circular curves",
+          "quote": "Chord distances would now be calculated using C1 = 2 R sin (dc)"
+        },
+        {
+          "claim": "An offset curve uses the adjusted radius.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf",
+          "edition": "WSDOT M 22-97, January 2005",
+          "locator": "Offset Curves",
+          "quote": "Curve data can be calculated using the adjusted radius or by proportioning the center line data."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*225*sin(150/250*180/3.14159265/2)",
+          "result": "133.0",
+          "unit": "ft",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "2*225*sin(34.38/2)",
+          "result": "133.0",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "150/250*180/3.14159265",
+          "result": "34.38",
+          "unit": "°",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "e09aa6557c2f8e95394daaef8e8164addb44fb4800deaef4fcd40b5e8d562cc2",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The manual's offset curve text and C = 2R sin(d) give 450 sin(17.19 deg) = 132.98 ft on the 225 ft radius. 147.8 uses the centerline radius, 162.5 offsets outward and 66.5 is half the chord.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf": "a03d4abf98de7778ef3dc112f43c51f8cf67880b658b5b5a0e9cbf23834ce4ae"
+      }
+    },
+    "PECIVILCO-LAY-012": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Slope ratios are horizontal to vertical.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/right-of-way/documents/ls-manual/12-surveys-a11y.pdf",
+          "edition": "Caltrans Surveys Manual, November 2012",
+          "locator": "12.4 marking format",
+          "quote": "Slope ratios are marked as horizontal distance to vertical distance"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30+(508-500)/(1/2-0.10)",
+          "result": "50.0",
+          "unit": "ft",
+          "target": "answer"
+        },
+        {
+          "expression": "(508-500)/0.40",
+          "result": "20",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "30+20",
+          "result": "50",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ef824143495182faea68020a9472a76b23d50f9ababa1e0d89383ad1bd97682c",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Slope notation is horizontal to vertical, so the cut gains 0.40 ft/ft on ground and closes 8 ft in 20 ft, reaching offset 50. 46 assumes level ground, 43.3 makes ground fall and 34.2 inverts the slope.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/right-of-way/documents/ls-manual/12-surveys-a11y.pdf": "feafb8a1263a001306616505316028058a7f96197a628690b4472c2d9c7fc5e6"
+      }
+    },
+    "PECIVILCO-LAY-016": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Curve elevation is tangent elevation less the parabolic offset for a crest.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf",
+          "edition": "WSDOT M 22-97, January 2005",
+          "locator": "Vertical Curves",
+          "quote": "Subtract the offsets from the tangent grade elevations for crest verticals"
+        },
+        {
+          "claim": "The vertical curve is a parabola.",
+          "url": "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf",
+          "edition": "WSDOT M 22-97, January 2005",
+          "locator": "Vertical Curves",
+          "quote": "A vertical curve is a parabolic curve."
+        },
+        {
+          "claim": "Cut or fill runs from the stake reference to the staked point.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/right-of-way/documents/ls-manual/12-surveys-a11y.pdf",
+          "edition": "Caltrans Surveys Manual, November 2012",
+          "locator": "12.4 marking format",
+          "quote": "Cut or fill from the reference point to the point that is being staked"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "147.85-(150-0.025*200+0.025*100-0.04*100*100/(2*400))",
+          "result": "0.85",
+          "unit": "ft",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "dfdec3866cff84ad59555510d581e6b6dcbe2f959bfa52e77d19a0b6bb081db9",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The parabola and crest offset passages give 147.50 - 0.50 = 147.00 at 19+00, and the stake top at 147.85 is 0.85 above it, a cut. 0.35 stops at the tangent, 2.35 uses the midcurve offset, and the fill adds the offset.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://wsdot.wa.gov/publications/manuals/fulltext/M22-97/Chapter11.pdf": "a03d4abf98de7778ef3dc112f43c51f8cf67880b658b5b5a0e9cbf23834ce4ae",
+        "https://dot.ca.gov/-/media/dot-media/programs/right-of-way/documents/ls-manual/12-surveys-a11y.pdf": "feafb8a1263a001306616505316028058a7f96197a628690b4472c2d9c7fc5e6"
+      }
+    },
+    "PECIVILCO-MAT-008": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Absolute volume follows from weight and specific gravity.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ctm/sc-ctm-chpt3-a11y.pdf",
+          "edition": "Caltrans Concrete Technology Manual, June 2013",
+          "locator": "3-10",
+          "quote": "The absolute volume of a material may be computed from the known weight and specific gravity"
+        },
+        {
+          "claim": "Component absolute volumes add up to the batch volume.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ctm/sc-ctm-chpt3-a11y.pdf",
+          "edition": "Caltrans Concrete Technology Manual, June 2013",
+          "locator": "3-9 absolute volume method",
+          "quote": "the volume of concrete produced by a given quantity of paste and aggregate will be the sum of the following"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(27-564/3.15/62.4-282/62.4-1850/2.68/62.4-0.06*27)*2.65*62.4",
+          "result": "1,146",
+          "unit": "lb",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "9fd8232efd8b7e020cd432bd09d9aeadd624900a6f3acf138be43b229abfebb7",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The absolute volume passages require components to total 27 cubic feet. Sand fills 6.929 cubic feet, or 1,146 lb, nearest 1,150. 1,410 omits air, 1,890 omits water and 430 omits sand specific gravity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ctm/sc-ctm-chpt3-a11y.pdf": "2d213f50685299eb4e087f40bef69e7a42ebc73d0b5e8e2decadacfd70385f49"
+      }
+    },
+    "PECIVILCO-CST-001": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Earthwork volume uses average end areas.",
+          "url": "https://fdot.gov/docs/default-source/roadway/fdm/current/2019FDM216Earthwork.pdf",
+          "edition": "FDOT Design Manual, January 1, 2019",
+          "locator": "216.4",
+          "quote": "Earthwork quantities are calculated by the method of average end areas"
+        },
+        {
+          "claim": "Compacted volume is less than natural (bank) volume.",
+          "url": "https://dot.nebraska.gov/media/5ghkotgd/j-chap-7-earthwork.pdf",
+          "edition": "Nebraska DOT, May 2022",
+          "locator": "1.A.1",
+          "quote": "the final volume of the compacted soil is usually less than when it is in its natural state"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(315+135)*100/27-1190/0.85",
+          "result": "267",
+          "unit": "yd³",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "1190/0.85",
+          "result": "1,400",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "3da856a4bbf23363b08a9ab1a38956f22d9081eb730aa8aaab526a15ca3c943f",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Average end areas give 1,666.7 bank yards and 1,190/0.85 = 1,400 bank yards are needed, leaving 266.7. 298 multiplies by 1.15, 477 ignores shrinkage and 655 multiplies by 0.85.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://fdot.gov/docs/default-source/roadway/fdm/current/2019FDM216Earthwork.pdf": "e355111582fecbcdd534a1c00847d3ef6983f69d296178c42f3b3b1355ad00a4",
+        "https://dot.nebraska.gov/media/5ghkotgd/j-chap-7-earthwork.pdf": "d03bde8d1cd325e2a47b51e3131bdfd4f4ff0099e5b0a81872a57eebe0045af3"
+      }
+    },
+    "PECIVILCO-CST-007": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Earned value is the budgeted cost for work performed.",
+          "url": "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf",
+          "edition": "DOE EVMS Gold Card, March 8, 2019",
+          "locator": "Basic components",
+          "quote": "Budgeted Cost for Work Performed"
+        },
+        {
+          "claim": "Cost variance is earned value less actual cost.",
+          "url": "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf",
+          "edition": "DOE EVMS Gold Card, March 8, 2019",
+          "locator": "Variances",
+          "quote": "BCWP – ACWP = BCWP – BCWS = (BCWP - ACWP) / BCWP"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000*(0.20+0.65*140/200)",
+          "result": "157,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.65*140/200*100",
+          "result": "45.5",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "168000-157200",
+          "result": "10,800",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "bd1726b4e715a0a12f9635558e13e33615c1eaaace5a8664d28e0ef5869363cb",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "DOE cost variance is earned less actual: 240,000 x 0.655 = 157,200 less 168,000 is -10,800, and the recorded arithmetic now reaches 10,800 over budget. -58,800 counts installation only, -32,000 weights the three parts equally and +36,000 credits all installation.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf": "f3225787a23f4589c0ecf2ba67b0906395ffef3ed6fec298e2bb41e6885ffce7"
+      }
+    },
+    "PECIVILCO-CST-010": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Overtime is paid at time and one-half.",
+          "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_740_05_2022.pdf",
+          "edition": "UFC 3-740-05, 2022",
+          "locator": "5-4.1",
+          "quote": "It is usually based on time and one-half, but may be double time depending on the existing labor agreements."
+        },
+        {
+          "claim": "Tax and insurance apply to overtime wages.",
+          "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_740_05_2022.pdf",
+          "edition": "UFC 3-740-05, 2022",
+          "locator": "5-4",
+          "quote": "Tax and insurance costs are applied to overtime"
+        },
+        {
+          "claim": "Direct unit cost combines labor, equipment and material.",
+          "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_740_05_2022.pdf",
+          "edition": "UFC 3-740-05, 2022",
+          "locator": "Chapter 3",
+          "quote": "Unit cost for each task is developed as a direct cost with separate costing for the labor, equipment, and material components."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(4*48*(8+2*1.5)*1.25+130*10)/200",
+          "result": "19.70",
+          "unit": "$/yd³",
+          "target": "answer"
+        },
+        {
+          "expression": "4*48*11*1.25",
+          "result": "2,640",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3940/200",
+          "result": "19.70",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f33faf1c43d159740629a9a59ed7c688e20107a27ee983cc08305a7056246e78",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The UFC passages support overtime at time and a half with burden applied to it. 4 x 48 x 11 x 1.25 plus 1,300 is 3,940, or 19.70 per yard. 17.06 omits burden, 18.50 omits the premium and 21.33 burdens the equipment. The stem now asks for labor and equipment only, so concrete is clearly excluded.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.wbdg.org/FFC/DOD/UFC/ufc_3_740_05_2022.pdf": "ba210030ed049569bf1ca45c4ff50e31892c88a672b1e3d178502827574eba56"
+      }
+    },
+    "PECIVILCO-CST-015": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "CPI and SPI are earned value over actual cost and over planned value.",
+          "url": "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf",
+          "edition": "DOE EVMS Gold Card, March 8, 2019",
+          "locator": "Performance indices",
+          "quote": "= Cost Performance Index = BCWP / BCWS = Schedule Performance Index"
+        },
+        {
+          "claim": "The composite forecast adds remaining work over the product of the two indices to actual cost.",
+          "url": "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf",
+          "edition": "DOE EVMS Gold Card, March 8, 2019",
+          "locator": "Estimate at completion formulae",
+          "quote": "ACcum + WR/(CPIcum * SPIcum)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000+(828000-360000)/((360/400)*(360/450))",
+          "result": "1,050,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "360/400*360/450",
+          "result": "0.72",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "1ba066589b3fc9ffc62ec903f8fe916cce38059379d93f92c3093f28070614a4",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The DOE composite forecast is actual cost plus remaining work over CPI times SPI: 400,000 + 468,000/0.72 = 1,050,000. 868,000 has no efficiency factor, 920,000 uses CPI only and 1,150,000 divides the whole budget.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2019/03/f60/DOE%20EVMS%20Gold%20Card%2020190308.pdf": "f3225787a23f4589c0ecf2ba67b0906395ffef3ed6fec298e2bb41e6885ffce7"
+      }
+    },
+    "PECIVILCO-PLN-004": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Total float is the delay allowed before completion slips.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Total float",
+          "quote": "Total Float is the amount of time an activity can be delayed before impacting the overall P/p completion"
+        },
+        {
+          "claim": "Duration is set by the longest path.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Critical path method",
+          "quote": "CPM is a network diagram scheduling technique that determines the shortest time to complete the P/p by calculating the longest path through a network of tasks"
+        },
+        {
+          "claim": "A lag delays the successor by its length.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "5.5.8 lags",
+          "quote": "start being delayed until 5 days after the completion of the predecessor"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "19-(4+3+2+4)",
+          "result": "6",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "4+10+5",
+          "result": "19",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "468679f6be5a5e3daab3d931dc0bed9fcc00af509ce510f58b49b35643a37adf",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Solved blind at 6. Finish is day 19 by A-B-D; C may finish by day 14 through D and by day 13 through E and its two-day lag, against an early finish of 7. The smaller margin is 6. 7 sees only D, 8 ignores the lag and 13 adds both margins.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf": "e6b25f83cde9aee1f81232b92b3fce21c04ed00c4eb19c2a900f853159996d83"
+      }
+    },
+    "PECIVILCO-PLN-009": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Free float is measured to the early start of the immediate successors.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Free float",
+          "quote": "Free float refers to the amount of time a task can be delayed before impacting the early start date of its immediate successor(s)."
+        },
+        {
+          "claim": "A start link ties the successor start to the predecessor start.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Logic relationships",
+          "quote": "The successor activity cannot start until the predecessor activity has started."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15-(10+3)",
+          "result": "2",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "21-(10+8)",
+          "result": "three",
+          "unit": "days",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "22ea07ef0c4e3b097246b5b63cefd23b58ea397065a4ea437301561bfaa19111",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "NASA defines free float to the successors' early starts. The start link allows 15 - 13 = 2 and the finish link 21 - 18 = 3, so 2 governs. 3 sees only painting, 5 ignores the start lag and 0 treats cladding as following the finish.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf": "e6b25f83cde9aee1f81232b92b3fce21c04ed00c4eb19c2a900f853159996d83"
+      }
+    },
+    "PECIVILCO-PLN-014": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Crashing buys time with extra cost.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Schedule compression",
+          "quote": "Schedule crashing is a schedule acceleration technique that adds extra resources to perform the work in a shorter period of time."
+        },
+        {
+          "claim": "Duration is set by the longest path.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Critical path method",
+          "quote": "CPM is a network diagram scheduling technique that determines the shortest time to complete the P/p by calculating the longest path through a network of tasks"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600+2*400",
+          "result": "1,400",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*400+300",
+          "result": "1,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b0d37328d3e5a2e27ac2d68ce5ac6ea9c84d80eeba45494bce94dc783d57bd6d",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Enumerating every allowed crash combination gives a minimum of 1,400 (C one day, A two) for a day 17 finish. 1,200 leaves the B path at 18 days, 1,500 crashes A and B only, and 1,700 buys a needless B day.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf": "e6b25f83cde9aee1f81232b92b3fce21c04ed00c4eb19c2a900f853159996d83"
+      }
+    },
+    "PECIVILCO-PLN-017": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Elapsed durations ignore nonworking time.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "5.5.9.2 calendars",
+          "quote": "calculates the activity duration according to calendar days and ignores all nonworking time, such as weekends or holidays"
+        },
+        {
+          "claim": "Work proceeds only in the calendar working times.",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf",
+          "edition": "NASA Schedule Management Handbook, Rev 2, 2024",
+          "locator": "Calendars",
+          "quote": "P/p calendars dictate working and non-working times."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "16-8",
+          "result": "Eight",
+          "unit": "hours",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "12-8",
+          "result": "four",
+          "unit": "",
+          "target": "explanation",
+          "format": "cardinal-en"
+        }
+      ],
+      "review": {
+        "revision": "80547b330b9774717058414cb014e8c287df032136944e14650129ce21889a9e",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Elapsed time ignores the calendar, so curing ends 4 pm Sunday; the working calendar then gives eight hours Tuesday and four Wednesday, ending at noon. Tuesday noon ignores the holiday; Thursday and Friday noon count the cure in workdays. The final clock time is a calendar walk I checked by hand; hour arithmetic covers its parts.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.nasa.gov/wp-content/uploads/2024/09/schedule-management-handbook-20240315-update.pdf": "e6b25f83cde9aee1f81232b92b3fce21c04ed00c4eb19c2a900f853159996d83"
+      }
+    },
+    "PECIVILCO-STR-001": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Axial stress is load over post area.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, September 2023",
+          "locator": "5-2.05",
+          "quote": "is determined by dividing the total load by the cross sectional area of the post"
+        },
+        {
+          "claim": "Bending stress is moment over section modulus.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, September 2023",
+          "locator": "5-2.04B Equation 5-2.04B-1",
+          "quote": "The extreme fiber stress due to bending is:"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000/(5.5*7.5)+120*12*12/8*12/(5.5*7.5*7.5/6)",
+          "result": "988",
+          "unit": "psi",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "120*12*12/8*12",
+          "result": "25,920",
+          "unit": "lb-in",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "d2bdf80731bb4471bcd8cdd25f82fa155f3d5ec2a7daf68adc46393dec5777b7",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Load over area is 484.8 psi and M/S is 502.7 psi, which add at the top face to 987.5. 485 omits bending, 820 uses wL squared over 12 and 1,170 uses the weak axis modulus. Deflection effects are excluded by the stem.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf": "403f67b406cef05d9740d3979845ea43c0dca2f6d0c8416bbab8a7d6b1d0678c"
+      }
+    },
+    "PECIVILCO-STR-006": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Bending stress is moment over section modulus.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, September 2023",
+          "locator": "5-2.04B Equation 5-2.04B-1",
+          "quote": "The extreme fiber stress due to bending is:"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.5*6*6/2*12/15",
+          "result": "21.6",
+          "unit": "ksi",
+          "target": "answer"
+        },
+        {
+          "expression": "30*4/14*(30*4/14)/(2*1.5)",
+          "result": "24.5",
+          "unit": "kip-ft",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "f30a01df39149089045eae46b37247d06dabb06387dbdd3836b607aba26daeba",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Solved blind at 21.6. The 27.0 kip-ft overhang moment exceeds the 24.5 span peak, and M/S per the Caltrans equation with 15 cubic inches gives 21.6 ksi. 19.6 uses the span peak, 29.4 a simple 14 ft span and 43.2 omits the half.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf": "403f67b406cef05d9740d3979845ea43c0dca2f6d0c8416bbab8a7d6b1d0678c"
+      }
+    },
+    "PECIVILCO-STR-011": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Bending stress is moment over section modulus.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, September 2023",
+          "locator": "5-2.04B Equation 5-2.04B-1",
+          "quote": "The extreme fiber stress due to bending is:"
+        },
+        {
+          "claim": "I and c are taken about the neutral axis.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, September 2023",
+          "locator": "5-2.04B",
+          "quote": "Moment of inertia of the section about the neutral axis"
+        },
+        {
+          "claim": "Area times distance squared terms add to the plate inertias.",
+          "url": "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf",
+          "edition": "FHWA-NHI-15-044",
+          "locator": "4.3, Figure 4-12",
+          "quote": "the moments of inertia of the flange plates about their centroidal axes contribute very little compared to the Ad2 term"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18*(512/12+8/12+2*8*2.25*2.25)/6.25/12",
+          "result": "29.8",
+          "unit": "kip-ft",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "18*19.89/12",
+          "result": "29.8",
+          "unit": "kip-ft",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "512/12+8/12+2*8*2.25*2.25",
+          "result": "124.3",
+          "unit": "in⁴",
+          "target": "explanation",
+          "places": 1
+        }
+      ],
+      "review": {
+        "revision": "a76229e0e9bd06df52dc87d94935a6a81baffc248f6695c7cac4c302a65f84bd",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The neutral axis is 6.25 in above the base and I is 124.33, so the stem tip governs at 29.84 kip-ft. 67.8 uses the top fiber, 41.4 a mid-depth axis and 10.4 omits the area-distance terms. Equal allowables make the farther fiber control.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt05-a11y.pdf": "403f67b406cef05d9740d3979845ea43c0dca2f6d0c8416bbab8a7d6b1d0678c",
+        "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf": "760fe1029e8b4ebde24ebd2cc90149dcbd1455f4a1aa90b67386ef4f0f37cdfb"
+      }
+    },
+    "PECIVILCO-STR-018": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Euler stress comes from E and slenderness.",
+          "url": "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf",
+          "edition": "FHWA-NHI-15-044",
+          "locator": "4.2 Equation 4-3",
+          "quote": "The ratio KL/r is a unitless quantity that is referred to as the slenderness of the column."
+        },
+        {
+          "claim": "Euler stress is buckling load over gross area.",
+          "url": "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf",
+          "edition": "FHWA-NHI-15-044",
+          "locator": "4.2 Equations 4-2 and 4-3",
+          "quote": "Dividing both sides of Equation 4-2 by the cross-sectional area results in a stress"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3.14159265*3.14159265*29000/(144*144)*10",
+          "result": "138",
+          "unit": "kips",
+          "target": "answer",
+          "places": 0
+        },
+        {
+          "expression": "18*12/1.5",
+          "result": "144",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f0b4e6a111ec10ea4de5f9fb83e1fd3b823f336f2b2877db8eeb78a260cfa91c",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "FHWA Euler stress with governing slenderness 216/1.5 = 144, above 90 on the strong axis, gives 138.0 kips. 50 ignores the brace, 199 puts it at midheight and 311 uses the 12 ft segment. End conditions are stated.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/bridge/pubs/nhi15044.pdf": "760fe1029e8b4ebde24ebd2cc90149dcbd1455f4a1aa90b67386ef4f0f37cdfb"
+      }
+    },
+    "PECIVILCO-HYD-001": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Peak flow comes from the Rational Method.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2",
+          "quote": "the calculation of peak flow from small areas is the Rational Method"
+        },
+        {
+          "claim": "The runoff coefficient is weighted by area.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.1 Equation 4.2",
+          "quote": "a weighted coefficient can be calculated through areal weighting as follows"
+        },
+        {
+          "claim": "Concentration time is the sum of segment travel times.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.3",
+          "quote": "The time of concentration can be calculated as the sum of the travel times within the various consecutive flow segments."
+        },
+        {
+          "claim": "Intensity is taken at the time of concentration.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2 assumptions",
+          "quote": "Rainfall intensity is uniform over a time duration equal to the time of concentration"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(4*0.9+6*0.4)*(5.2-(12-10)/5*0.9)",
+          "result": "29.0",
+          "unit": "cfs",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "5+840/2/60",
+          "result": "12",
+          "unit": "minutes",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "166776590eaa5ac43685438ba4ca41e470b7f19e6d50eee0e903548c5360488f",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The FHWA manual supports weighted C, summed travel times and intensity at that time. 12 minutes gives 4.84 in/hr and 6.0 x 4.84 = 29.04 cfs. 25.8 rounds up to 15 minutes, 31.5 averages C unweighted and 39.6 uses sheet flow time only.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d"
+      }
+    },
+    "PECIVILCO-HYD-005": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Mean velocity comes from the Manning equation with 1.49 in customary units.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.3 Equation 4.5",
+          "quote": "equation to estimate average flow velocities in pipes and open channels as follows"
+        },
+        {
+          "claim": "A full circular pipe has a hydraulic radius of one quarter of its diameter.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.3",
+          "quote": "For a circular pipe flowing full, the hydraulic radius equals one-fourth of the diameter."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.49/0.013*3.14159265*2*2/4*root(0.25,3)*sqrt(0.005)",
+          "result": "16",
+          "unit": "cfs",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "1.49/0.013*3.14159265*2.25*2.25/4*root(0.5625*0.5625,3)*sqrt(0.005)",
+          "result": "22",
+          "unit": "cfs",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "24+3",
+          "result": "27",
+          "unit": "in",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "011b742667980c3c8ab4763cb48fbe10efad466c4a88009fa9bf8695610452c3",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Manning with R = D/4 requires 25.6 in. 24 in carries 16 cfs and 27 in 22 cfs, so 27 is the smallest 3-inch step. 24 uses D/2, 21 uses D and 30 uses the metric constant.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d"
+      }
+    },
+    "PECIVILCO-HYD-009": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "The hydraulic grade is the energy grade less velocity head.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "Glossary, hydraulic grade line",
+          "quote": "It is equal to the energy grade line elevation minus the velocity head."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "101-(102.5-0.008*300-(22/3.14159265)*(22/3.14159265)/64.4)",
+          "result": "1.7",
+          "unit": "ft",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "0.008*300",
+          "result": "2.4",
+          "unit": "ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "7.0*7.0/64.4",
+          "result": "0.76",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "897ddac3a5c4629a3576b038f9b46c75df76a8a7431fcf0d654b51d0b95cc2fa",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The hydraulic grade is the energy grade less velocity head: 102.50 - 2.40 - 0.76 = 99.34, 1.66 ft below the rim. 0.9 omits velocity head, 0.1 adds it and 2.4 doubles it. Manhole losses are excluded.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d"
+      }
+    },
+    "PECIVILCO-HYD-010": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Mean velocity comes from the Manning equation with 1.49 in customary units.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.3 Equation 4.5",
+          "quote": "equation to estimate average flow velocities in pipes and open channels as follows"
+        },
+        {
+          "claim": "Hydraulic radius is area over wetted perimeter.",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+          "edition": "FHWA HEC-22, 4th edition",
+          "locator": "4.2.2.3 Equation 4.5",
+          "quote": "Hydraulic radius (measured as the flow area divided by the wetted perimeter)"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1250/(1.49/0.030*root(0.861*0.861,3)*sqrt(0.006))/60",
+          "result": "6.0",
+          "unit": "min",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "7.5/(2+2*1.5*sqrt(5))",
+          "result": "0.861",
+          "unit": "ft",
+          "target": "explanation",
+          "places": 3
+        }
+      ],
+      "review": {
+        "revision": "c9f900390d56a9bdbaa6ac57276ef132870a01a79bdb1cbbae2a7b839dcbb430",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Manning with R = 7.5/8.708 = 0.861 gives 3.49 ft/s and 5.98 minutes. 4.1 uses depth as the radius, 7.6 assumes vertical sides and 8.9 uses the metric constant.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf": "06fb11aa4c0fca2a66e9d7f01c592f5b07064be3a32de8b86647d1b4b165a49d"
+      }
+    },
+    "PECIVILCO-OPS-004": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "No crane or rigging part may exceed its rating.",
+          "url": "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C, Rev. 5",
+          "locator": "p 44",
+          "quote": "No crane, hoist, or rigging hardware shall be loaded beyond the rated capacity, except for test purposes."
+        },
+        {
+          "claim": "Load angle factor is sling length over vertical height.",
+          "url": "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C, Rev. 5",
+          "locator": "p 57 step 4",
+          "quote": "Divide the sling length by the vertical height."
+        },
+        {
+          "claim": "Sling tension is that factor times the share of weight at the pick point.",
+          "url": "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C, Rev. 5",
+          "locator": "p 57 step 5",
+          "quote": "Multiply the LAF times the portion of the weight designated to that particular pick point."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.85*17000-1200",
+          "result": "13,250",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.85*17000",
+          "result": "14,450",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "bb1638f2892e325563bb1991e6a35a8aa7b09f65098fd32ad2644fc71fb9aefb",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The no-overload rule requires the lower limit. The crane allows 14,450 gross less 1,200 of rigging, 13,250 lb, below the 14,140 lb sling limit at 45 degrees. 7,070 uses one sling and 15,800 ignores the site cap. The crane still governs if the sling rating already includes the angle.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "PECIVILCO-OPS-008": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Truck output uses truck cycle time and capacity.",
+          "url": "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf",
+          "edition": "OSMRE bond handbook, October 2020",
+          "locator": "Appendix A Worksheet 9",
+          "quote": "Truck Cycle Time = haul time +"
+        },
+        {
+          "claim": "Fleet output is capacity times trucks over cycle time, per working hour.",
+          "url": "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf",
+          "edition": "OSMRE bond handbook, October 2020",
+          "locator": "Worksheet 9",
+          "quote": "Hourly Production = 13.36 LCY/min x 50 min/hr."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "45/(3960/(12*88)+3960/(20*88)+1.5)*20",
+          "result": "120",
+          "unit": "loose yd³",
+          "target": "answer"
+        },
+        {
+          "expression": "54000/2700",
+          "result": "20",
+          "unit": "yd³",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "2db98dcb38931d0eee9944b76ab113a0a061a1d112a2d79126dbab1be353b210",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Weight limits the load to 20 yards, the cycle is 3.75 + 2.25 + 1.5 = 7.5 minutes and 45 minutes gives six trips, 120 yards. 144 uses heaped volume, 150 omits fixed time and 160 a 60-minute hour. Those three lie 4 to 7% apart but are exact values 17% or more from the key, so none can be reached by rounding.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf": "c89c111a0d6a290b9bcd73b812dff45ecce3331899c560048dd6b329604b2b6c"
+      }
+    },
+    "PECIVILCO-OPS-013": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Trucks required are truck cycle time over loading time (here 20/4 = 5).",
+          "url": "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf",
+          "edition": "OSMRE bond handbook, October 2020",
+          "locator": "Appendix B3 Worksheet 9A, page 18",
+          "quote": "Number of Trucks Required = 5.75 min ÷ 2.3 min = 2.5 truck cycle time total loading time* trucks"
+        },
+        {
+          "claim": "Truck output uses truck cycle time and capacity.",
+          "url": "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf",
+          "edition": "OSMRE bond handbook, October 2020",
+          "locator": "Appendix A Worksheet 9",
+          "quote": "Truck Cycle Time = haul time +"
+        },
+        {
+          "claim": "Hourly cost sums ownership, operation and labor.",
+          "url": "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf",
+          "edition": "OSMRE bond handbook, October 2020",
+          "locator": "Appendix A Worksheet 13",
+          "quote": "Add Ownership & Operation Cost and Labor Cost columns then multiply by Total Hours Required column."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(4+16)/4",
+          "result": "five",
+          "unit": "trucks",
+          "target": "explanation",
+          "format": "cardinal-en"
+        },
+        {
+          "expression": "(6*95+200)/(60/4*14)",
+          "result": "3.67",
+          "unit": "$",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "60/4*14",
+          "result": "210",
+          "unit": "yd³",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "a3b2f77cbe7698c7c5249be308a98e74ddde7f13921defd58bc953db13f5580b",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The loader is stated never to stop, so it governs: 15 trucks x 14 = 210 yards against 770 per hour, 3.67. The worksheet's truck count formula gives five trucks, so the sixth waits. 3.06 has all six productive, beyond the loader's capacity; 2.71 omits the loader cost and 2.44 omits loading from the cycle. The truck count quote is on Worksheet 9A, Appendix B3 page 18, as now cited.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.osmre.gov/sites/default/files/pdfs/directive1005_AppendixA.pdf": "c89c111a0d6a290b9bcd73b812dff45ecce3331899c560048dd6b329604b2b6c"
+      }
+    },
+    "PECIVILCO-OPS-021": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Load angle factor is sling length over vertical height.",
+          "url": "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C, Rev. 5",
+          "locator": "p 57 step 4",
+          "quote": "Divide the sling length by the vertical height."
+        },
+        {
+          "claim": "Sling tension is that factor times the share of weight at the pick point.",
+          "url": "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf",
+          "edition": "DOE TR244C, Rev. 5",
+          "locator": "p 57 step 5",
+          "quote": "Multiply the LAF times the portion of the weight designated to that particular pick point."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "18000*12/20*17/15",
+          "result": "12,240",
+          "unit": "lb",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "18000*8/20*sqrt(12*12+15*15)/15",
+          "result": "9,220",
+          "unit": "lb",
+          "target": "explanation",
+          "places": 0,
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "735ce565ab365a2c2bd4008bcdad84129cee6b2ef7f1768fcef041f0de62ecfd",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Moments give 10,800 lb on the left attachment; the load angle factor 17/15 makes 12,240 lb. The right sling is 9,220. 10,200 splits the weight equally and 13,830 applies the right sling's length to the left share.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.energy.gov/sites/default/files/2014/01/f6/HoistingRigging_Fundamentals.pdf": "65445da2844e7567fdbdd0f1e76a8362a5fed139b36c93cfcd0d45eefc5da96f"
+      }
+    },
+    "PECIVILCO-TMP-003": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Soil pressure is load over the bearing area of the pad.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt08-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, June 2022",
+          "locator": "8-2.03",
+          "quote": "The soil bearing pressure under the continuous pad within the area of the bearing length is calculated by:"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(0.70*(120+30)+3)/3/5",
+          "result": "7.2",
+          "unit": "ft",
+          "target": "answer"
+        },
+        {
+          "expression": "0.70*150",
+          "result": "105",
+          "unit": "kips",
+          "target": "explanation"
+        },
+        {
+          "expression": "108/3/5",
+          "result": "7.2",
+          "unit": "ft",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "50ba8291b9e119d319af3405dba001a05bd24ca7f7ed744125ab34dd9b396067",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "Solved blind at 7.2. 105 kips plus the 3 kip mat over 3 ksf needs 36 square feet, 7.2 ft at 5 ft wide. 2.7 splits the load four ways, 5.8 omits the lifted load and 10.2 puts all weight on one outrigger.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt08-a11y.pdf": "5e35edaf5792b38a9b7bb72f7184ed596bb8e535876d0a4ff515794f8f9e7d47"
+      }
+    },
+    "PECIVILCO-TMP-013": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "The lateral resultant is the area of the pressure diagram.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf",
+          "edition": "Caltrans Trenching and Shoring Manual, July 2025",
+          "locator": "4-3 Equation 4-3-2",
+          "quote": "which is equal to the area of the load diagram as calculated in Equation 4-3-2"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(0.5*900*6+900*8)*8/1000",
+          "result": "79.2",
+          "unit": "kips",
+          "target": "answer"
+        },
+        {
+          "expression": "(0.5*900*6+900*8)*8/1000",
+          "result": "79.2",
+          "unit": "kips",
+          "target": "explanation"
+        },
+        {
+          "expression": "150*14*14/2*8/1000",
+          "result": "117.6",
+          "unit": "kips",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "97e01d479e6125d2258e0a1ed2fb5758c08c002848ddfe0aede7e051960d9871",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The force is the area of the pressure diagram: a 6 ft triangle and 8 ft at 900 psf make 9,900 lb/ft, or 79.2 kips on 8 ft. 100.8 uses 900 throughout, 117.6 ignores the cap and 50.4 runs the triangle to the base. The stem supplies the pressure shape.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf": "e0d5d00785db140eb098cd9166b73060c5eaf45128d2da3a8521672e9bb14b64"
+      }
+    },
+    "PECIVILCO-TMP-018": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "Below water, effective weight uses the buoyant unit weight.",
+          "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf",
+          "edition": "FHWA NHI-06-088, December 2006",
+          "locator": "2.1.3 Equation 2-7",
+          "quote": "For computations involving soils below the water table, the buoyant unit weight is frequently used"
+        },
+        {
+          "claim": "A uniform surcharge adds a constant lateral pressure.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-5-a11y.pdf",
+          "edition": "Caltrans Trenching and Shoring Manual, July 2025",
+          "locator": "5-1.02",
+          "quote": "Where a uniform surcharge is present, a constant horizontal earth pressure must be added to the basic lateral earth pressure."
+        },
+        {
+          "claim": "Earth, water and surcharge pressures all act on shoring.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf",
+          "edition": "Caltrans Trenching and Shoring Manual, July 2025",
+          "locator": "4-1",
+          "quote": "All shoring systems must be designed to withstand lateral earth pressure, water pressure, and the effect of surcharge loads"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250+6*120+10*(125-62.4)",
+          "result": "1,596",
+          "unit": "psf",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "0.30*1596",
+          "result": "479",
+          "unit": "psf",
+          "target": "explanation",
+          "places": 0
+        },
+        {
+          "expression": "10*62.4",
+          "result": "624",
+          "unit": "psf",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "bf1dfa11572f16b948e880b9fea1eda639009d6aad16d025dd290c3362c31aa2",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "As a cantilever wall, earth pressure is 0.30 times effective vertical stress: 0.30 x (250 + 720 + 626) = 479, plus 624 of water on the retained side, 1,103 psf. The buoyancy, surcharge and water quotes each support a term. 480 omits water, 670 applies 0.30 to the total stress and 1,290 omits buoyancy yet adds water.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.fhwa.dot.gov/engineering/geotech/pubs/nhi06088.pdf": "f970902490ea97b07225f0eea51402dfe4c4988229aab8a0f0336429357340b4",
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-5-a11y.pdf": "ce92e58c0566ba018ead407262de4f83af8b9c1cd0839e5eafefd698b94700be",
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf": "e0d5d00785db140eb098cd9166b73060c5eaf45128d2da3a8521672e9bb14b64"
+      }
+    },
+    "PECIVILCO-TMP-023": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "The horizontal load makes the overturning moment.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt06-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, June 2022",
+          "locator": "6-5",
+          "quote": "the assumed horizontal load produces a moment that acts to overturn the system"
+        },
+        {
+          "claim": "Dead weight supplies the resisting moment.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt06-a11y.pdf",
+          "edition": "Caltrans Falsework Manual, June 2022",
+          "locator": "6-5.04",
+          "quote": "a resisting or righting moment generated by the weight of the total supported dead load"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(1.5*2.4*20-8*4)/4",
+          "result": "10",
+          "unit": "kips",
+          "target": "answer"
+        },
+        {
+          "expression": "2.4*20",
+          "result": "48",
+          "unit": "kip-ft",
+          "target": "explanation"
+        },
+        {
+          "expression": "(72-32)/4",
+          "result": "10",
+          "unit": "kips",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "167bb348f472787539cb3018bb1a625b8d0cbe33143d23c2b8be3179cd43f1f3",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The load now acts across the stated 8 ft width, so the arm is 4 ft. 72 kip-ft needed less 32 from the tower leaves 40, or 10 kips. 4 omits the safety factor, 6 factors only the net moment and 18 ignores the tower.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/falsework/fw-chpt06-a11y.pdf": "24b1a5277a221f452ca10b21d834fe5dea4db286e8159894be26eeb21caec677"
+      }
+    },
+    "PECIVILCO-TMP-025": {
+      "author": "harder-writer-pecivilco",
+      "citations": [
+        {
+          "claim": "The lateral resultant is the area of the pressure diagram.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf",
+          "edition": "Caltrans Trenching and Shoring Manual, July 2025",
+          "locator": "4-3 Equation 4-3-2",
+          "quote": "which is equal to the area of the load diagram as calculated in Equation 4-3-2"
+        },
+        {
+          "claim": "A triangular load acts at one third of the height above the base.",
+          "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf",
+          "edition": "Caltrans Trenching and Shoring Manual, July 2025",
+          "locator": "4-3 Figure 4-4",
+          "quote": "acts at a height of h/3 above the base of the wall"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.5*35*15*15*8/1000*5/12",
+          "result": "13.1",
+          "unit": "kips",
+          "target": "answer",
+          "places": 1
+        },
+        {
+          "expression": "31.5*5/12",
+          "result": "13.1",
+          "unit": "kips",
+          "target": "explanation",
+          "places": 1
+        },
+        {
+          "expression": "0.5*525*15*8",
+          "result": "31,500",
+          "unit": "lb",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "6c22bf150df108ebd328ce584f9a25d31272bcc6364d6389287b6275df616901",
+        "reviewer": "harder-reader-pecivilco",
+        "reason": "The triangular load totals 31.5 kips per pile acting 5 ft above the base; moments about the pinned base with the strut at 12 ft give 13.1 kips. 15.8 splits evenly, 19.7 puts the thrust at midheight and 31.5 is all of it. The pressure shape is supplied.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/ts/ts-chpt-4-a11y.pdf": "e0d5d00785db140eb098cd9166b73060c5eaf45128d2da3a8521672e9bb14b64"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "outline": "IIBF BC/BF Advanced 1037, Rules and Syllabus 2026, Annexure I pp. 11-14. Editorial practice distribution. No published topic weights.",
+  "caseShareMin": 0,
+  "caseReview": "Manual minimum of 120 applied decisions, at least 30 on each form. The automated detector matches medical and age words, not a BC, account holder, SHG, merchant, borrower or transaction. Count only cases where details change the action, calculation or outcome. Record the IDs and totals with the private review.",
+  "topics": [
+    {"name":"bankAccounts","segment":"ACC","min":8,"max":14},
+    {"name":"onboarding","segment":"ACC","min":5,"max":12},
+    {"name":"depositProtection","segment":"ACC","min":6,"max":12},
+    {"name":"transfers","segment":"ACC","min":5,"max":13},
+    {"name":"loanTerms","segment":"LND","min":6,"max":12},
+    {"name":"retailCredit","segment":"LND","min":6,"max":12},
+    {"name":"farmCredit","segment":"LND","min":5,"max":12},
+    {"name":"repayment","segment":"LND","min":5,"max":10},
+    {"name":"fieldBanking","segment":"INC","min":11,"max":19},
+    {"name":"microfinance","segment":"INC","min":6,"max":12},
+    {"name":"groupBanking","segment":"INC","min":5,"max":12},
+    {"name":"publicSchemes","segment":"INC","min":10,"max":23},
+    {"name":"assistedPayments","segment":"PAY","min":7,"max":14},
+    {"name":"cardsAndCash","segment":"PAY","min":7,"max":14},
+    {"name":"mobilePayments","segment":"PAY","min":6,"max":14},
+    {"name":"paymentSafety","segment":"PAY","min":6,"max":12},
+    {"name":"counselling","segment":"SRV","min":5,"max":12},
+    {"name":"access","segment":"SRV","min":6,"max":12},
+    {"name":"complaints","segment":"SRV","min":6,"max":12},
+    {"name":"borrowerSupport","segment":"SRV","min":5,"max":11}
+  ]
+}

@@ -673,6 +673,41 @@
       "documents": {
         "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
       }
+    },
+    "NRCME-RSK-018": {
+      "author": "option-fix-collector",
+      "citations": [
+        {
+          "claim": "Schedule I drugs cannot be prescribed, so no clearance, specialist or test result makes the user qualifiable.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR part 391, October 1, 2025 edition",
+          "locator": "Appendix A, II.J.1",
+          "quote": "Federal law prohibits Schedule I drugs or substances listed on 21 CFR 1308.11 from being prescribed for any purpose. Therefore, a medical examiner cannot physically qualify an individual who uses Schedule I drugs or substances."
+        },
+        {
+          "claim": "The prescription exception covers Schedules II through V.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf",
+          "edition": "49 CFR part 391, October 1, 2025 edition",
+          "locator": "Appendix A, II.J.2",
+          "quote": "A medical examiner may physically qualify an individual who uses an amphetamine, a narcotic, or other prescribed drug or substance listed on Schedules II through V"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a9dd0cc699dbe4c74fab9ba158b30c776fd7dfebc22434c3345eb914b772e0d",
+        "reviewer": "option-fix-reader",
+        "reason": "Appendix A II.J.1 says Schedule I drugs cannot be prescribed for any purpose and that a user cannot be physically qualified, which keys B. J.2 limits the prescription exception to Schedules II through V. A, C and D each call the driver eligible, so J.1 excludes them whatever the prescriber, specialist or drug test says. 391.41(b)(12) and J.1 and J.2 read the same in the eCFR current to 2026-12-28, after the July 2026 amendment. The word 'currently' covers rescheduling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-31",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-part391.pdf": "2f1818c82bf8de103cfea09993f459d71d27db6f0f047f59205f6b99377f27d9"
+      }
     }
   }
 }

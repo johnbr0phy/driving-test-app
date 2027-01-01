@@ -1,0 +1,306 @@
+{
+  "id": "pecivilco",
+  "stateCode": "PECIVILCO",
+  "idBase": 9620300,
+  "slug": "/pe-civil-construction",
+  "landingPath": "/pe-civil-construction-practice-test",
+  "bankFile": "data/pe-civil-construction-questions.json",
+  "sourcesDir": "tools/next100/pecivilco",
+  "name": "PE Civil Construction Practice Test",
+  "shortName": "PE Civil Construction",
+  "examLabel": "PE Civil Construction exam",
+  "fullName": "Principles and Practice of Engineering exam in Civil Engineering, Construction",
+  "questionIdPrefix": "PECIVILCO-",
+  "icon": "hardhat",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "The PE Civil Construction outline remains in effect across the April 2027 standards update. Four 50-question practice forms use a fixed allocation for applied methods in all eleven subject areas. Questions involving regulatory requirements use shared provisions of both editions.",
+  "categories": [
+    {
+      "key": "peBuildSoils",
+      "label": "Soils and earth structures",
+      "perTest": 4,
+      "segment": "SOI"
+    },
+    {
+      "key": "peBuildLayout",
+      "label": "Construction layout",
+      "perTest": 4,
+      "segment": "LAY"
+    },
+    {
+      "key": "peBuildMaterials",
+      "label": "Construction materials",
+      "perTest": 4,
+      "segment": "MAT"
+    },
+    {
+      "key": "peBuildCost",
+      "label": "Quantities and costs",
+      "perTest": 4,
+      "segment": "CST"
+    },
+    {
+      "key": "peBuildPlanning",
+      "label": "Planning and scheduling",
+      "perTest": 5,
+      "segment": "PLN"
+    },
+    {
+      "key": "peBuildQuality",
+      "label": "Quality control",
+      "perTest": 5,
+      "segment": "QAC"
+    },
+    {
+      "key": "peBuildMechanics",
+      "label": "Structural mechanics",
+      "perTest": 5,
+      "segment": "STR"
+    },
+    {
+      "key": "peBuildHydraulics",
+      "label": "Hydrology and hydraulics",
+      "perTest": 3,
+      "segment": "HYD"
+    },
+    {
+      "key": "peBuildOperations",
+      "label": "Site operations",
+      "perTest": 6,
+      "segment": "OPS"
+    },
+    {
+      "key": "peBuildTemporary",
+      "label": "Temporary supports",
+      "perTest": 7,
+      "segment": "TMP"
+    },
+    {
+      "key": "peBuildSafety",
+      "label": "Construction safety",
+      "perTest": 3,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Site Preparation",
+      "categories": [
+        "peBuildSoils",
+        "peBuildLayout",
+        "peBuildHydraulics"
+      ]
+    },
+    {
+      "name": "Concrete and Quality",
+      "categories": [
+        "peBuildMaterials",
+        "peBuildQuality"
+      ]
+    },
+    {
+      "name": "Costs and Scheduling",
+      "categories": [
+        "peBuildCost",
+        "peBuildPlanning"
+      ]
+    },
+    {
+      "name": "Structures and Supports",
+      "categories": [
+        "peBuildMechanics",
+        "peBuildTemporary"
+      ]
+    },
+    {
+      "name": "Operations and Safety",
+      "categories": [
+        "peBuildOperations",
+        "peBuildSafety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PE Civil Construction practice and return to missed questions",
+    "trainingSub": "Work through five construction sets. Review the steps behind each answer and retry missed problems.",
+    "testsHeading": "Four 50-question tests with a score by topic",
+    "heroSubs": [
+      "Start with a jobsite problem.",
+      "Check the units in your takeoff.",
+      "Trace the load through a support.",
+      "Practice reading a project schedule.",
+      "Review the steps you missed."
+    ],
+    "sourceLine": "Original PE Civil Construction practice on methods shared across the April 2027 standards change."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 27,
+    "saturation": 5,
+    "lightness": 12,
+    "comment": "PE Civil Construction in warm charcoal"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Estimate earthwork, trace a critical path and check the supports for a concrete pour. Practice all eleven PE Civil Construction topics.",
+    "org": "National Council of Examiners for Engineering and Surveying (NCEES)",
+    "group": "Workplace & job certifications",
+    "aliases": "pecivilco pe civil construction ncees pe construction exam pe civil con construction engineering principles and practice of engineering construction civil pe",
+    "searchCases": [
+      [
+        "pecivilco",
+        "US"
+      ],
+      [
+        "PE Civil Construction",
+        "US"
+      ],
+      [
+        "NCEES PE Construction",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "PE Civil Construction covers the decisions engineers make when planning and building a project. The exam has 80 questions and eight hours of testing. Each shorter practice test covers eleven topics in 50 questions.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80, with multiple choice and other item formats"
+      },
+      {
+        "label": "Testing time",
+        "value": "8 hours within a 9-hour appointment"
+      },
+      {
+        "label": "Reference update",
+        "value": "A new list of design standards applies in April 2027. The topic outline stays the same."
+      },
+      {
+        "label": "Results",
+        "value": "The exam reports pass or fail. Practice reports the number correct."
+      }
+    ],
+    "basedOn": "the April 2024 PE Civil Construction outline and the April 2027 reference update",
+    "source": {
+      "name": "Virginia Department of Transportation PE exam guide",
+      "url": "https://library.vdot.virginia.gov/examguide27/strategies"
+    }
+  },
+  "landing": {
+    "title": "Free PE Civil Construction Practice Test 2027",
+    "metaDescription": "Practice all 11 PE Civil Construction topics with 200 original questions. Check earthwork quantities, schedule logic, structural loads and jobsite safety.",
+    "description": "Prepare for the construction discipline of the PE Civil exam. Work through site problems on quantities, planning, materials and temporary supports. Review the reasoning behind every answer.",
+    "keywords": "PE Civil Construction practice test, PE construction exam, NCEES Civil Construction, construction engineering practice questions, temporary structures, construction scheduling",
+    "currency": "USD",
+    "subtitle": "Practice earthwork, scheduling and temporary supports with 200 original questions across 11 topics. Free to start, no account needed.",
+    "featureList": [
+      "200 original PE Civil Construction questions",
+      "Four 50-question practice tests",
+      "Five topic sets for focused practice",
+      "Worked calculations and short explanations",
+      "Review of missed questions by topic"
+    ],
+    "howTrain": "Choose a set such as Costs and Scheduling. Solve each problem and compare your working with the explanation.",
+    "howTest": "Try a mixed test with 50 questions. Check your score by topic and return to the problems you missed.",
+    "blueprintHeading": "How the practice tests cover construction",
+    "blueprintIntro": "Each practice test uses the same mix of topics. The counts below apply to one 50-question practice test. The official exam has 80 questions.",
+    "contentAreas": [
+      {
+        "name": "Soils and earth structures",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Construction layout",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Construction materials",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Quantities and costs",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Planning and scheduling",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Quality control",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Structural mechanics",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Hydrology and hydraulics",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Site operations",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Temporary supports",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Construction safety",
+        "weight": "3 of 50"
+      }
+    ],
+    "studyHeading": "How to approach a construction problem",
+    "studyTips": [
+      {
+        "title": "Sketch the work",
+        "body": "Mark the section, excavation or support on paper. Draw the loads and reactions before calculating a beam force."
+      },
+      {
+        "title": "Label the volume",
+        "body": "Check whether an earthwork quantity describes soil in place, loose in a truck or compacted in a fill. Use the matching conversion factor."
+      },
+      {
+        "title": "Trace the schedule",
+        "body": "At a merge, check the finish of every predecessor. The last one to finish can govern the next start."
+      },
+      {
+        "title": "Check your references",
+        "body": "Use the design standards listed for your exam date. Work a few full problems with those references after practicing the underlying methods."
+      }
+    ],
+    "faqHeading": "PE Civil Construction questions",
+    "faqs": [
+      {
+        "q": "How long is the PE Civil Construction exam?",
+        "a": "The full exam has 80 questions and eight hours of testing in a nine-hour appointment. That averages six minutes per question."
+      },
+      {
+        "q": "What changes in April 2027?",
+        "a": "The list of design standards changes in April. The subject outline stays the same. Check the editions assigned to your sitting before you study specific provisions."
+      },
+      {
+        "q": "Does this cover every design standard?",
+        "a": "These original questions cover methods common to both reference lists. Use your assigned standards for edition-specific tables, design limits and code lookups."
+      },
+      {
+        "q": "How is the practice scored?",
+        "a": "You see the number correct on each 50-question test and a breakdown by topic. The official exam uses scaled scoring, so a practice score cannot predict a pass."
+      },
+      {
+        "q": "What question types can I try?",
+        "a": "Each question has four choices and one answer. The full exam can also use other formats. The explanations show how to approach each problem."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. Start a practice test without an account. Premium unlocks all 200 questions and the full set of practice tests."
+      }
+    ],
+    "ctaHeading": "Try a PE Civil Construction problem",
+    "ctaText": "Start for free and check your answer against the worked explanation."
+  }
+}

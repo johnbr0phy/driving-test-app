@@ -1,0 +1,275 @@
+{
+  "id": "ukpplops",
+  "stateCode": "UKPPLOPS",
+  "idBase": 1557700,
+  "slug": "/uk-ppl-operational-procedures",
+  "landingPath": "/uk-ppl-operational-procedures-practice-test",
+  "bankFile": "data/uk-ppl-operational-procedures-questions.json",
+  "sourcesDir": "tools/next100/ukpplops",
+  "name": "UK PPL Operational Procedures Practice Test",
+  "shortName": "UK PPL 070",
+  "examLabel": "PPL(A) Operational Procedures (070)",
+  "fullName": "UK CAA Private Pilot Licence Aeroplane Operational Procedures (070)",
+  "questionIdPrefix": "UKPOP-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "UK CAA CAP2090F version 1, full aeroplane PPL column, 070.01 to 070.08. The CAA publishes learning objectives without topic weights. The 9/6/9/5/6/9/6 split is for practice. UK FCL.025 sets the pass mark.",
+  "categories": [
+    {
+      "key": "ukopOps",
+      "label": "Flight operations and precautions",
+      "perTest": 9,
+      "segment": "OPS"
+    },
+    {
+      "key": "ukopLoc",
+      "label": "Noise and runway incursions",
+      "perTest": 6,
+      "segment": "LOC"
+    },
+    {
+      "key": "ukopFir",
+      "label": "Fire and smoke",
+      "perTest": 9,
+      "segment": "FIR"
+    },
+    {
+      "key": "ukopShr",
+      "label": "Windshear and microbursts",
+      "perTest": 5,
+      "segment": "SHR"
+    },
+    {
+      "key": "ukopWak",
+      "label": "Wake turbulence",
+      "perTest": 6,
+      "segment": "WAK"
+    },
+    {
+      "key": "ukopLdg",
+      "label": "Emergency and precautionary landings",
+      "perTest": 9,
+      "segment": "LDG"
+    },
+    {
+      "key": "ukopRwy",
+      "label": "Contaminated runways",
+      "perTest": 6,
+      "segment": "RWY"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Flight operations and precautions",
+      "categories": [
+        "ukopOps"
+      ]
+    },
+    {
+      "name": "Noise and runway hazards",
+      "categories": [
+        "ukopLoc",
+        "ukopRwy"
+      ]
+    },
+    {
+      "name": "Fire and smoke",
+      "categories": [
+        "ukopFir"
+      ]
+    },
+    {
+      "name": "Windshear and wake turbulence",
+      "categories": [
+        "ukopShr",
+        "ukopWak"
+      ]
+    },
+    {
+      "name": "Forced and precautionary landings",
+      "categories": [
+        "ukopLdg"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Operational Procedures scores and review missed questions",
+    "trainingSub": "Pick a topic and decide what the pilot should do. Check how the aircraft, runway or wind changes the answer.",
+    "testsHeading": "Four mixed tests of 50 questions, with a 75% target",
+    "heroSubs": [
+      "Start with flight operations and precautions.",
+      "Try reading a runway report before choosing where to land.",
+      "Work through windshear and wake turbulence on final approach.",
+      "Review the procedures you missed on the mixed tests.",
+      "All nine steps complete. Revisit the decisions you found hardest."
+    ],
+    "sourceLine": "Based on the UK CAA syllabus for PPL(A) Operational Procedures, subject 070, CAP2090F."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 119,
+    "saturation": 10,
+    "lightness": 8,
+    "comment": "UK PPL Operational Procedures, dark green"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise UK PPL(A) Operational Procedures. Read a runway report, avoid wake turbulence and recognise windshear before landing.",
+    "org": "UK Civil Aviation Authority",
+    "group": "UK workplace and trade certificates",
+    "aliases": "uk ppl 070 uk caa operational procedures cap2090f ppl ops 070",
+    "searchCases": [
+      [
+        "uk ppl 070",
+        "UK"
+      ],
+      [
+        "ppl operational procedures",
+        "UK"
+      ],
+      [
+        "uk caa operational procedures",
+        "UK"
+      ],
+      [
+        "cap2090f",
+        "UK"
+      ]
+    ],
+    "related": [
+      "ukpplperf",
+      "ukpplgen",
+      "ukpplnav"
+    ]
+  },
+  "facts": {
+    "answer": "Operational Procedures is paper 070 for the UK aeroplane PPL. It covers hazards such as smoke in the cockpit, windshear and poor runway braking. You need at least 75% of the marks on the paper.",
+    "rows": [
+      {
+        "label": "Licence",
+        "value": "UK Part-FCL PPL(A), aeroplanes"
+      },
+      {
+        "label": "Paper",
+        "value": "070 Operational Procedures"
+      },
+      {
+        "label": "Delivery",
+        "value": "CAA GA e-Exams system"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% of the marks on the paper"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "4 tests of 50 questions, with a target of 38 correct on each"
+      }
+    ],
+    "basedOn": "UK Part-FCL FCL.025(b)(1) and FCL.215(b), and CAA syllabus CAP2090F",
+    "source": {
+      "name": "UK Part-FCL, FCL.025",
+      "url": "https://www.legislation.gov.uk/eur/2011/1178/annex/I/division/SUBPART+A/division/FCL.025"
+    }
+  },
+  "landing": {
+    "title": "Free UK PPL Operational Procedures Practice Test 2027 - 070",
+    "metaDescription": "Practise UK PPL Operational Procedures with 200 original questions on runway hazards, wake turbulence, smoke and emergency landings. Try subject 070 free.",
+    "description": "Prepare for UK PPL(A) Operational Procedures with 200 original questions. Practise judging where a wake will move, when to go around and how to brief passengers.",
+    "keywords": "UK PPL Operational Procedures practice test, UK CAA 070, CAP2090F, PPL(A) theory, runway hazards",
+    "currency": "GBP",
+    "subtitle": "Practise UK PPL(A) Operational Procedures, subject 070, from avoiding a wake to choosing a landing site. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions for UK PPL(A) subject 070",
+      "Five topic training sets",
+      "Four mixed tests of 50 questions",
+      "Explanations for each answer",
+      "Review of missed questions"
+    ],
+    "howTrain": "Choose a topic such as fire and smoke. Decide what each warning sign means, then check your reasoning against the explanation.",
+    "howTest": "Each practice test mixes all seven areas. Aim for 38 out of 50 and review any decisions you missed.",
+    "blueprintHeading": "What does UK PPL Operational Procedures cover?",
+    "blueprintIntro": "The CAA lists learning objectives in CAP2090F. Tigertest groups them into seven areas for practice. The counts below are study choices because the syllabus gives no official weights.",
+    "contentAreas": [
+      {
+        "name": "Flight operations and precautions",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Noise and runway incursions",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Fire and smoke",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Windshear and microbursts",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Wake turbulence",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Emergency and precautionary landings",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Contaminated runways",
+        "weight": "6 of 50"
+      }
+    ],
+    "studyHeading": "How to revise Operational Procedures 070",
+    "studyTips": [
+      {
+        "title": "Draw the wake",
+        "body": "Mark where the leading aeroplane rotated or touched down. Add a wind arrow and draw where its wake could cross your path."
+      },
+      {
+        "title": "Read each runway third",
+        "body": "Split a runway sketch into three. Add the reported surface, depth and condition code for each part. Check how the braking report compares."
+      },
+      {
+        "title": "Trace the airspeed change",
+        "body": "Sketch a flight through a microburst. Mark the headwind, downdraught and tailwind, then predict the effect of each on the approach."
+      },
+      {
+        "title": "Rehearse a passenger briefing",
+        "body": "Talk through the exits, restraints and brace positions for a forced landing. Use your aircraft flight manual and practise with your instructor."
+      }
+    ],
+    "faqHeading": "UK PPL Operational Procedures FAQs",
+    "faqs": [
+      {
+        "q": "Which UK PPL exam is 070?",
+        "a": "070 is Operational Procedures. It covers day-to-day flying precautions, runway hazards and decisions during emergencies."
+      },
+      {
+        "q": "Is this for the aeroplane or helicopter PPL?",
+        "a": "This practice follows the full aeroplane PPL column in CAP2090F. The helicopter syllabus and the NPPL to PPL bridging exam have different requirements."
+      },
+      {
+        "q": "What is the pass mark for Operational Procedures?",
+        "a": "You need at least 75% of the marks on this paper. Wrong answers carry no penalty."
+      },
+      {
+        "q": "How long are the practice tests?",
+        "a": "Tigertest offers four mixed tests of 50 questions each. Their length and topic mix are for revision. You need 38 correct to reach the practice target."
+      },
+      {
+        "q": "Does this use real CAA questions?",
+        "a": "No. Tigertest writes original questions using the published syllabus and official references. You take the official paper through the CAA GA e-Exams system."
+      },
+      {
+        "q": "Can I start without an account?",
+        "a": "Yes. You can start free without an account. Premium unlocks the later training sets and mixed tests."
+      }
+    ],
+    "ctaHeading": "Try UK PPL Operational Procedures",
+    "ctaText": "Start with a flight operations question and check the explanation after you answer."
+  }
+}

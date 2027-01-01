@@ -3,23 +3,28 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import { requireAdmin } from "@/lib/server/adminAuth";
 import { cachedAdminPayload, cachedJson, wantsRefresh } from "@/lib/server/adminCache";
 import { buildQuestionHealth } from "@/lib/server/questionHealth";
-import { decideHeldReport, parseDecision } from "@/lib/server/heldReportDecision";
+import { decideHeldReport, parseDecision, previewReply } from "@/lib/server/heldReportDecision";
 
-// The /admin Questions tab: a log of what the question automation did
-// (lib/server/questionHealth.ts). The log changes a few times a day, so it is
+// The /admin Questions tab: the sheet of student reports and audit findings
+// (lib/server/questionHealth.ts). It changes a few times a day, so it is
 // served from the admin cache like the other tabs (it took up to 6 s to build
 // on every open).
 //
-// One thing here is John's to act on (Dec 12 2026): a student report the
-// audit could not settle is held with no student email. POST is his decision.
+// No student is emailed without John's okay (Dec 30 2026). `?preview=<report id>&decision=<reply>`
+// returns that email word for word, and POST is his decision, which sends it.
 
 export const maxDuration = 60;
 
 export async function GET(request: NextRequest) {
   const denied = await requireAdmin(request);
   if (denied) return denied;
+  const preview = request.nextUrl.searchParams.get("preview");
+  if (preview !== null) {
+    const { status, body } = await previewReply(getAdminDb(), preview, request.nextUrl.searchParams.get("decision"));
+    return NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
+  }
   const { payload, cache, at } = await cachedAdminPayload({
-    key: "question-health",
+    key: "question-sheet",
     ttlMs: 5 * 60_000,
     staleMs: 24 * 3_600_000,
     refresh: wantsRefresh(request),

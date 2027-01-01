@@ -1,5 +1,9 @@
 Q = [
-    ("A filled constant-density loop rises 80 ft. Outbound and return losses are 18 and 13 ft. What circulating head is needed?", "31 ft of liquid", ["111 ft of liquid", "49 ft of liquid", "18 ft of liquid"], "The descending column balances the ascending column. Add just the circuit losses, 18 + 13 = 31 ft. Elevation still matters for static fill pressure.", "F078 DOE Pump, section 1, closed-loop and open-loop systems"),
+    ("A closed water loop rises 60 ft. Its common piping loses 22 ft of head at total flow. Parallel branch A loses 14 ft in piping and 10 ft in its coil. Branch B loses 6 ft in piping and 9.1 psi in its coil. At 62.4 lb/ft³, what pump head is needed?",
+     "49 ft of water",
+     ["46 ft of water", "73 ft of water", "109 ft of water"],
+     "Branch A loses 24 ft. The coil in branch B loses 9.1 × 144 / 62.4 = 21 ft, so that branch needs 27 ft and governs. Adding the 22 ft common loss gives 49 ft. The 60 ft rise cancels around a closed loop, and parallel branch losses do not add.",
+     "F078 DOE Pump, section 1, closed-loop and open-loop systems and F080 OpenStax 14.1, pressure due to depth"),
     ("A tank holds oil of specific gravity 0.80. What pressure increase occurs 30 ft below the surface?", "10.4 psi increase", ["13.0 psi increase", "16.2 psi increase", "24.0 psi increase"], "Use the oil's specific weight, 0.80 × 62.4 lbf/ft³. Multiply by depth and divide by 144 in²/ft². Ignoring the gravity factor gives the water value.", "F080 OpenStax 14.1, pressure due to depth and specific gravity, NIST B.8 inch and foot"),
     ("An inverted bucket trap becomes air-bound during startup. Which blocked passage would keep gas inside the bucket?",
      "Small bleed hole in the crown",
@@ -24,7 +28,11 @@ Q = [
      ["Float-operated drain valve", "Condensate level linkage", "Inlet check mechanism"],
      "The thermostatic element opens to vent cool air during startup. Liquid level operates the separate condensate discharge valve.",
      "F088 PNNL 9.3.2.2, figure 9.3.4"),
-    ("A 190 gpm header receives 46 gpm from one branch. What must each of two equally balanced risers contribute?", "72 gpm per riser", ["95 gpm per riser", "118 gpm per riser", "144 gpm per riser"], "Remove the known branch flow and split the remainder equally. Each riser carries (190 − 46) / 2 = 72 gpm.", "F082 OpenStax 14.5, equation of continuity"),
+    ("Primary pumps send 400 gpm of 42°F water past an open decoupler. Secondary pumps draw 520 gpm for the coils, and coil return water arrives at 56°F. Neglecting pipe and pump heat gains, what water temperature reaches the coils?",
+     "45.2°F at the coils",
+     ["42.0°F at the coils", "49.0°F at the coils", "52.8°F at the coils"],
+     "The secondary loop draws 120 gpm more than the primary supplies, so return water flows backward through the decoupler. The coils receive (400 × 42 + 120 × 56) / 520 = 45.2°F. Assuming 42°F overlooks the reversed flow.",
+     "F082 OpenStax 14.5, equation of continuity and F135 MIT 18.5.2, overall heat balance"),
     ("Glycol flows at 3 ft/s through a 2-inch bore. At kinematic viscosity 0.00005 ft²/s, what is the Reynolds number?", "10,000", ["120,000", "5,000", "20,000"], "Convert the inside diameter to 2 / 12 ft. Velocity times diameter divided by kinematic viscosity is 3 × (2 / 12) / 0.00005 = 10,000. Radius would halve the result.", "F084 OpenStax 14.7, Reynolds number"),
     ("Condensate at 280 Btu/lb throttles adiabatically. Downstream saturated liquid and vapor enthalpies are 180 and 1,150 Btu/lb. What fraction flashes?",
      "10.3% by mass",
@@ -34,12 +42,12 @@ Q = [
 ]
 
 CHECKS = [
-    (18 + 13, 31),  # F078
     (round(.8*62.4*30/144,1), 10.4),  # F080
     (45-8+17, 54),  # F079
     (round((1.2**4/2-1)*100), 4),  # F083
     (round((12**2-4**2)/(2*32.2),2), 1.99),  # F081
-    ((190-46)/2, 72),  # F082
     (round(3*2/12/.00005), 10000),  # F084
     (round(100*(280-180)/(1150-180),1), 10.3),  # F089
+    (round(22+max(14+10,6+9.1*144/62.4),6), 49),  # PIP-001 F078
+    (round((400*42+(520-400)*56)/520,1), 45.2),  # PIP-010 F082
 ]

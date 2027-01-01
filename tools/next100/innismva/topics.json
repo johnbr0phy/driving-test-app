@@ -1,0 +1,277 @@
+{
+  "caseShareMin": 0,
+  "applicationShareMin": 0.6,
+  "applicationReview": "Review at least 120 of 200 as applied decisions involving a client, scheme, service request, transaction, portfolio or calculation. The health-oriented case matcher does not recognise these finance scenarios.",
+  "topics": [
+    {
+      "name": "Planning and compounding",
+      "segment": "INV",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Allocation and investor behaviour",
+      "segment": "INV",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Investment exposures and asset classes",
+      "segment": "INV",
+      "min": 5,
+      "max": 9
+    },
+    {
+      "name": "Pooled units and fund mandates",
+      "segment": "FUN",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Issue structure and liquidity windows",
+      "segment": "FUN",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Portfolio management styles",
+      "segment": "FUN",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Trust and oversight",
+      "segment": "ORG",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Portfolio staff and intermediaries",
+      "segment": "ORG",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Unitholder rights and winding up",
+      "segment": "LAW",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "Limits on scheme assets",
+      "segment": "LAW",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "Sales conduct and communications",
+      "segment": "LAW",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "SCORES redressal",
+      "segment": "LAW",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Reading scheme and fund documents",
+      "segment": "DOC",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Revisions and addenda",
+      "segment": "DOC",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "Periodic portfolio and expense reporting",
+      "segment": "DOC",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Accounts and value disclosures",
+      "segment": "DOC",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "Registration and empanelment",
+      "segment": "MFD",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "Trail eligibility and remediation",
+      "segment": "MFD",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "Changes of distributor and disclosure",
+      "segment": "MFD",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Unit values and loads",
+      "segment": "NAV",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Accounting and fair valuation",
+      "segment": "NAV",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Permissible charges and expense ratios",
+      "segment": "NAV",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Distribution accounting",
+      "segment": "NAV",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Fund classification and acquisition cost",
+      "segment": "TAX",
+      "min": 2,
+      "max": 6
+    },
+    {
+      "name": "Gain taxation and capital losses",
+      "segment": "TAX",
+      "min": 3,
+      "max": 5
+    },
+    {
+      "name": "Resident distributions and withholding",
+      "segment": "TAX",
+      "min": 2,
+      "max": 3
+    },
+    {
+      "name": "Offer subscriptions and refunds",
+      "segment": "SRV",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "name": "Order timing and execution",
+      "segment": "SRV",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "Systematic plans and payments",
+      "segment": "SRV",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "KYC and account statements",
+      "segment": "SRV",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Nomination and transfer on death",
+      "segment": "SRV",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "Redemption and recovery",
+      "segment": "SRV",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "Return calculations and comparisons",
+      "segment": "RSK",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Debt portfolio sensitivity",
+      "segment": "RSK",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "Volatility and trading exposures",
+      "segment": "RSK",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Credit events and segregation",
+      "segment": "RSK",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "Choosing a benchmark",
+      "segment": "BEN",
+      "min": 4,
+      "max": 6
+    },
+    {
+      "name": "Risk-adjusted performance",
+      "segment": "BEN",
+      "min": 4,
+      "max": 5
+    },
+    {
+      "name": "Tracking and fund comparisons",
+      "segment": "BEN",
+      "min": 4,
+      "max": 7
+    },
+    {
+      "name": "Goals and fund comparisons",
+      "segment": "SEL",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "name": "Plan and payout choices",
+      "segment": "SEL",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Equity allocation and style",
+      "segment": "SEL",
+      "min": 5,
+      "max": 7
+    },
+    {
+      "name": "Debt mandates and credit quality",
+      "segment": "SEL",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "Hybrid and target-date strategies",
+      "segment": "SEL",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "Risk labels and permitted exposure",
+      "segment": "SEL",
+      "min": 5,
+      "max": 6
+    }
+  ]
+}

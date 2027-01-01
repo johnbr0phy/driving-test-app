@@ -72,6 +72,14 @@ const jsonLd = {
       mainEntity: [
         {
           "@type": "Question",
+          name: "Are these questions as hard as the real exam?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least four longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "What is on the PE Mechanical Thermal and Fluid Systems exam?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -150,7 +158,7 @@ export default function PetfsLandingPage() {
           <ExamLandingHero
             dashboardHref="/pe-mechanical-thermal-fluid-systems/dashboard"
             shortName="PE Mechanical TFS"
-            subtitle="200 PE Mechanical TFS questions with worked solutions in SI and US Customary units. Free to start, no account needed."
+            subtitle="Practice thermal and fluid fundamentals in SI and US Customary units with 200 questions, including multi-step problems. Free to start, no account needed."
             shots={{ mobile: "/landing/petfs-mobile.png", desktop: "/landing/petfs-desktop.png" }}
           />
         </div>
@@ -282,6 +290,12 @@ export default function PetfsLandingPage() {
           PE Mechanical Thermal and Fluid Systems exam questions
         </h2>
         <div className="space-y-8">
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Are these questions as hard as the real exam?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Most are shorter. They check one idea or calculation at a time, so use them to build the fundamentals. Each 50-question test also has at least four longer problems that take several steps. The real exam averages six minutes per question, so a high score here does not show that you are ready.
+            </p>
+          </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is on the PE Mechanical Thermal and Fluid Systems exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">

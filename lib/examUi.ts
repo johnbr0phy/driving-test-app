@@ -212,6 +212,17 @@ const ja: ExamUi = {
   dateLocale: "ja-JP",
 };
 
+const koMock: ExamUiMock = {
+  mockN: (n) => `⏱️ 실전 모의고사 ${n}회`,
+  mockSub: (q, min) => `${q}문항 · 제한 시간 ${min}분`,
+  mockStartTitle: (shortName, n) => `${shortName} 실전 모의고사 ${n}회`,
+  mockStartBody: (q, min) =>
+    `총 ${q}문항이며 제한 시간은 ${min}분입니다. 시작한 뒤에는 페이지를 나가도 시간이 계속 흐릅니다. 시간이 끝나면 자동으로 채점하며 풀지 않은 문제는 오답으로 처리됩니다.`,
+  mockStart: "실전 모의고사 시작하기",
+  timeLeft: (clock) => `남은 시간 ${clock}`,
+  timeUp: "시간이 끝났습니다. 채점 중입니다.",
+};
+
 const jaMock: ExamUiMock = {
   mockN: (n) => `⏱️ 模擬試験${n}`,
   mockSub: (q, min) => `全${q}問・制限時間${min}分`,
@@ -540,7 +551,7 @@ const el: ExamUi = {
 };
 
 const EXAM_UI: Partial<Record<TestLanguage, ExamUi>> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
-const EXAM_UI_MOCK: Partial<Record<TestLanguage, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, hu: huMock };
+const EXAM_UI_MOCK: Partial<Record<TestLanguage, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, ko: koMock, hu: huMock };
 
 export function examUi(lang: TestLanguage, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
   const mock = EXAM_UI_MOCK[lang] ?? enMock;

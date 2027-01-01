@@ -240,7 +240,7 @@ import cacitFr from "./examTranslations/cacit.fr.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "ms700" | "az700" | "inamlkyc" | "indra" | "series27" | "cpco" | "ukpplperf" | "ciilm1" | "apmpfq" | "feenv" | "petfs" | "pehvac" | "feother" | "fechem" | "warst" | "calpccle" | "soafm" | "ukmott" | "ukpplhpl" | "ukpplnav" | "iepplperf" | "fmcsame" | "caexec" | "ccorig2" | "ukpplmet" | "casupe" | "iepplnav" | "fdnys95" | "cacte" | "cade" | "caise" | "carse" | "ukpplflight" | "auppla" | "faaprh" | "faamcn" | "ieadi" | "arrtnmt" | "arrtthr" | "fdnyf80" | "fdnyf89" | "fdnyg60" | "hazmatops" | "faafia" | "calmftle" | "uscgrules" | "awsdop" | "dp600" | "sc401" | "gh900" | "calcswle" | "nbrcrt" | "fortianalyzer" | "abrcore" | "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
+export type ExamId = "krhist" | "iepplops" | "innismva" | "iepplhum" | "iepplgen" | "mxgto" | "gh500" | "gh100" | "iepplflight" | "ieppllaw" | "pcdbe" | "pcse" | "az140" | "usmnn" | "ukpplops" | "gcppcd" | "iepplmet" | "gcppne" | "gh300" | "uswhnp" | "ukppllaw" | "gcpadp" | "inbcadv" | "dp300" | "gcpml" | "peenv" | "usnicu" | "feind" | "ukpplgen" | "pechem" | "pebcpharm" | "pemdm" | "pecivilge" | "pecivilco" | "pebctech" | "nceesps" | "hkiiqe6" | "gh200" | "ms700" | "az700" | "inamlkyc" | "indra" | "series27" | "cpco" | "ukpplperf" | "ciilm1" | "apmpfq" | "feenv" | "petfs" | "pehvac" | "feother" | "fechem" | "warst" | "calpccle" | "soafm" | "ukmott" | "ukpplhpl" | "ukpplnav" | "iepplperf" | "fmcsame" | "caexec" | "ccorig2" | "ukpplmet" | "casupe" | "iepplnav" | "fdnys95" | "cacte" | "cade" | "caise" | "carse" | "ukpplflight" | "auppla" | "faaprh" | "faamcn" | "ieadi" | "arrtnmt" | "arrtthr" | "fdnyf80" | "fdnyf89" | "fdnyg60" | "hazmatops" | "faafia" | "calmftle" | "uscgrules" | "awsdop" | "dp600" | "sc401" | "gh900" | "calcswle" | "nbrcrt" | "fortianalyzer" | "abrcore" | "cfer" | "huvadasz" | "careco" | "praxis5165" | "mpje" | "personallines" | "phcpa" | "praxis5205" | "soap" | "onmortgage" | "uscgoiler" | "uscgab" | "faacfii" | "dp700" | "faaatp" | "cabc4" | "awsscs" | "sfservice" | "sfsales" | "ab650" | "sc300" | "md102" | "pcep" | "sacme1b" | "hkmpfe" | "ccm" | "gcworkspace" | "nabcep" | "praxis5422" | "faaiar" | "faaadx" | "jpjdla" | "nold" | "pecivilwr" | "peciviltr" | "txmassage" | "pcap" | "feee" | "bcspchst" | "praxis5355" | "inaibe" | "jpip" | "nolv" | "okroof" | "nlwftsp" | "phce" | "nceesfs" | "nlwftpesz" | "praxis5403" | "camccqe" | "patentbar" | "auopra" | "brordem" | "nextgenube" | "comlex2ce" | "caogl" | "ukmrcsa" | "ftceprof" | "injaiib" | "arepcm" | "de34d" | "txlimited" | "praxis5331" | "femech" | "fecivil" | "fdnys78" | "fdnyf92" | "fdnyg23" | "fdnyc93" | "caab6" | "caab4" | "caab3" | "caab2" | "aumotonsw" | "mnschoolmgr" | "aumotoqld" | "mnsalonmgr" | "fdnyf40" | "fdnyg82" | "fdnyf60" | "fdnya35" | "snhd" | "casktrailer" | "caskair" | "caskbus" | "cask2" | "cask1" | "cask4" | "cask3" | "ukham" | "auqldhv" | "fdnyp15" | "fdnys60" | "huhajo" | "ieelect2" | "carssheet" | "series57" | "nswboat" | "carsmill" | "series26" | "waterdist" | "vicboat" | "fdnyf01" | "accalw" | "cfal2" | "ukecs" | "coa" | "flcam" | "insurance-ky" | "nailtech-pa" | "sgm8a" | "carshdet" | "ukif2" | "series99" | "publicadjuster" | "nccercore" | "fltlsae" | "pangfweng" | "ardmsabd" | "nasmcnc" | "cacsc2" | "attheorie" | "cacire" | "cslbb" | "medsurgbc" | "fdnys13" | "arrtbdo" | "faaamg" | "fdnyf02" | "insurance-ne" | "insurance-me" | "pnc-ne" | "pnc-me" | "insurance-ks" | "insurance-ms" | "pnc-ks" | "pnc-ms" | "cosmetology-pa" | "barber-fl" | "cosmetology-fl" | "cosmetology-md" | "cosmetology-oh" | "cosmetology-va" | "cosmetology-mi" | "cosmetology-co" | "nailtech-md" | "nailtech-mi" | "nailtech-co" | "nailtech-oh" | "nailtech-va" | "esthetician-md" | "esthetician-mi" | "esthetician-co" | "esthetician-oh" | "esthetician-va" | "barber-pa" | "barber-oh" | "barber-mi" | "barber-va" | "barber-co" | "cosmetology-nj" | "nailtech-nj" | "pesticide-pa" | "pesticide-ga" | "pesticide-va" | "pesticide-nc" | "titleagent-sc" | "titleagent-fl" | "titleagent-nc" | "titleagent-pa" | "contractorlaw-ut" | "contractorlaw-ms" | "contractorlaw-sc" | "realestatebroker-la" | "realestatebroker-ct" | "realestatebroker-oh" | "realestatebroker-de" | "realestatebroker-ne" | "realestatebroker-id" | "realestatebroker-hi" | "adjuster-ky" | "adjuster-sc" | "adjuster-nc" | "adjuster-ga" | "realestatebroker-ia" | "realestatebroker-ar" | "realestatebroker-al" | "contractorlaw-nc" | "contractorlaw-ga" | "contractorlaw-va" | "contractorlaw-fl" | "realestatebroker-sc" | "realestatebroker-mn" | "realestatebroker-md" | "realestatebroker-ky" | "esthetician-in" | "realestatebroker-mi" | "nailtech-ks" | "nailtech-in" | "nailtech-al" | "cosmetology-hi" | "realestatebroker-wa" | "realestatebroker-pa" | "nailtech-nv" | "esthetician-ks" | "realestatebroker-va" | "nailtech-ar" | "realestatebroker-ny" | "esthetician-nv" | "esthetician-ar" | "cosmetology-nv" | "realestatebroker-ca" | "realestatebroker-tx" | "realestatebroker-fl" | "cosmetology-ar" | "cosmetology-ks" | "cosmetology-al" | "barber-ks" | "barber-al" | "cosmetology-in" | "nailtech-mn" | "nailtech-ky" | "esthetician-al" | "esthetician-mn" | "cosmetology-ky" | "cosmetology-mn" | "esthetician-ky" | "barber-nj" | "esthetician-nj" | "barber-md" | "barber-nc" | "barber-in" | "esthetician-pa" | "cosmetology-tx" | "barber-tx" | "nailtech-tx" | "esthetician-tx" | "cosmetology-ca" | "esthetician-ca" | "barber-ca" | "nailtech-ca" | "gcpace" | "parapro" | "csetms" | "awsdea" | "amccat" | "usmle1" | "hkiiqe2" | "cam1" | "ukcpc2" | "issacpt" | "terraform" | "databricksde" | "awsmla" | "auhr" | "caific" | "imacma1" | "ukplab1" | "az305" | "clepalg" | "aucapstone" | "cswip" | "calrbs" | "ftcegk" | "texescore" | "pmhnp" | "pl300" | "ncccooverhead" | "ncccotower" | "ncccotelescopic" | "ncccolattice" | "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "notary-ar" | "notary-az" | "notary-co" | "notary-ct" | "notary-hi" | "notary-il" | "notary-in" | "notary-la" | "notary-md" | "notary-me" | "notary-mo" | "notary-mt" | "notary-nc" | "notary-ne" | "notary-nj" | "notary-nm" | "notary-nv" | "notary-oh" | "notary-or" | "notary-pa" | "notary-tx" | "notary-ut" | "notary-vt" | "notary-wi" | "notary-wy" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "realestate-in" | "realestate-mn" | "realestate-wi" | "realestate-sc" | "realestate-al" | "realestate-ky" | "realestate-or" | "realestate-ok" | "realestate-ar" | "realestate-ct" | "realestate-ia" | "realestate-ks" | "realestate-ms" | "realestate-nv" | "realestate-ut" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "insurance-az" | "insurance-ma" | "insurance-in" | "insurance-tn" | "insurance-md" | "insurance-mo" | "insurance-wi" | "insurance-co" | "insurance-mn" | "insurance-sc" | "pnc-az" | "pnc-ma" | "pnc-in" | "pnc-tn" | "pnc-md" | "pnc-mo" | "pnc-wi" | "pnc-co" | "pnc-mn" | "pnc-sc" | "insurance-al" | "insurance-la" | "insurance-or" | "insurance-ok" | "insurance-ct" | "insurance-ut" | "insurance-ia" | "insurance-nv" | "insurance-ar" | "pnc-al" | "pnc-la" | "pnc-ky" | "pnc-or" | "pnc-ok" | "pnc-ct" | "pnc-ut" | "pnc-ia" | "pnc-nv" | "pnc-ar" | "insurance-sd" | "insurance-ak" | "insurance-dc" | "insurance-vt" | "insurance-wy" | "pnc-sd" | "pnc-nd" | "pnc-ak" | "pnc-dc" | "pnc-vt" | "pnc-wy" | "cna-fl" | "cna-ca" | "cna-ga" | "cna-il" | "cna-mi" | "cna-nj" | "cna-ny" | "cna-nc" | "cna-oh" | "cna-pa" | "cna-tx" | "cna-va" | "cna-wa" | "cna-az" | "cna-co" | "cna-in" | "cna-ky" | "cna-la" | "cna-md" | "cna-ma" | "cna-mn" | "cna-mo" | "cna-or" | "cna-sc" | "cna-tn" | "cna-wi" | "security-ca" | "security-fl" | "security-tx" | "cna-al" | "cna-ar" | "cna-ct" | "cna-ia" | "cna-ks" | "cna-ms" | "cna-ne" | "cna-nv" | "cna-nm" | "cna-ok" | "cna-ut" | "cna-wv" | "cna-ak" | "cna-dc" | "cna-de" | "cna-hi" | "cna-id" | "cna-mt" | "cna-nd" | "cna-ri" | "cna-sd" | "cna-wy" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig" | "realestate-ak" | "realestate-de" | "realestate-hi" | "realestate-id" | "realestate-me" | "realestate-mt" | "realestate-ne" | "realestate-nh" | "realestate-nm" | "realestate-nd" | "realestate-ri" | "realestate-sd" | "realestate-vt" | "realestate-wv" | "realestate-wy" | "realestate-dc" | "insurance-nm" | "insurance-id" | "insurance-wv" | "insurance-hi" | "insurance-nh" | "insurance-mt" | "insurance-ri" | "insurance-de" | "pnc-nm" | "pnc-id" | "pnc-wv" | "pnc-hi" | "pnc-nh" | "pnc-mt" | "pnc-ri" | "pnc-de";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -23256,10 +23256,10 @@ const snhd: ExamConfig = {
   fullName: "Southern Nevada Health District Food Handler Safety Training Card test for first-time applicants",
   questionIdPrefix: "SNHD-",
   icon: "utensils",
-  testCount: 4,
+  testCount: 8,
   questionsPerTest: 20,
   passPct: 70,
-  // SNHD Food Handler Safety Training Card Program, checked December 16, 2026. First-time applicants
+  // SNHD Food Handler Safety Training Card Program, checked December 31, 2026. First-time applicants
   // have 20 multiple-choice questions, 30 minutes and a 70% passing score. The October 2023 Food
   // Handler Training Book lists five chapters without question counts. Tigertest groups approved
   // sources with refrigerated storage and assigns 4 questions to personal hygiene, 5 to receiving
@@ -23271,10 +23271,10 @@ const snhd: ExamConfig = {
     snhdContamination: 5,
   },
   trainingSets: [
-    { setNumber: 1, id: 8936001, name: "Personal Hygiene & Illness", categories: ["snhdHygiene"], size: 16, weightLabel: "4 of 20 test questions" },
-    { setNumber: 2, id: 8936002, name: "Receiving & Storage", categories: ["snhdReceiving"], size: 20, weightLabel: "5 of 20 test questions" },
-    { setNumber: 3, id: 8936003, name: "Time & Temperature", categories: ["snhdTemperatures"], size: 24, weightLabel: "6 of 20 test questions" },
-    { setNumber: 4, id: 8936004, name: "Preventing Contamination", categories: ["snhdContamination"], size: 20, weightLabel: "5 of 20 test questions" },
+    { setNumber: 1, id: 8936001, name: "Personal Hygiene & Illness", categories: ["snhdHygiene"], size: 32, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 8936002, name: "Receiving & Storage", categories: ["snhdReceiving"], size: 40, weightLabel: "5 of 20 test questions" },
+    { setNumber: 3, id: 8936003, name: "Time & Temperature", categories: ["snhdTemperatures"], size: 48, weightLabel: "6 of 20 test questions" },
+    { setNumber: 4, id: 8936004, name: "Preventing Contamination", categories: ["snhdContamination"], size: 40, weightLabel: "5 of 20 test questions" },
   ],
   categoryLabels: {
     snhdHygiene: "Personal Hygiene & Illness",
@@ -23286,15 +23286,15 @@ const snhd: ExamConfig = {
     guestPrompt: "to save your SNHD food handler progress and review questions you miss",
     trainingHeading: "Train by topic",
     trainingSub: "Practice the rules in the SNHD Food Handler Training Book. Start with handwashing and reporting illness, then work through deliveries, temperature checks and cleaning. Questions you miss come back for review.",
-    testsHeading: "Four SNHD practice tests of 20 questions each. Get 14 right to pass.",
+    testsHeading: "Eight SNHD practice tests of 20 questions each. Get 14 right to pass.",
     heroSubs: [
       "Start with Personal Hygiene & Illness, then try a 20-question test.",
       "Check the explanation for each answer you miss.",
       "Try a mixed test to see which kitchen tasks need more practice.",
       "Review your weakest topic before you retake a test.",
-      "You've finished all four sets and tests. Review any questions you missed.",
+      "You've finished all the sets and tests. Review any questions you missed.",
     ],
-    sourceLine: "Original practice questions based on the SNHD Food Handler Training Book for first-time card applicants. Tigertest chose the topic weights.",
+    sourceLine: "Original practice questions based on the SNHD Food Handler Training Book and 2023 Food Regulations for first-time card applicants. Tigertest chose the topic weights.",
     analyticsKey: "snhd",
   },
 };
@@ -31984,6 +31984,2466 @@ const ms700: ExamConfig = {
 };
 // IDs: tests 7059401-7059404, sets 7059401-7059405 (fast build 2026-12-31).
 // Dashboard: 5 sets + 4 tests = 9 steps.
+
+const gh200: ExamConfig = {
+  id: "gh200",
+  stateCode: "GH200",
+  idBase: 8559200,
+  slug: "/gh-200",
+  landingPath: "/gh-200-practice-test",
+  name: "GitHub Actions GH-200 Practice Test",
+  shortName: "GH-200",
+  examLabel: "GH-200 exam",
+  fullName: "GitHub Actions certification exam GH-200",
+  questionIdPrefix: "GH200-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // January 2026 English GH-200 guide. The four forms sample all five domains. Of 50 questions, 12
+  // cover workflows, 10 troubleshooting, 9 custom actions, 12 enterprise administration and 7
+  // security and efficiency. These editorial weights fall within the published ranges. Raw scores
+  // only.
+  blueprint: {
+    gh200Build: 12,
+    gh200Debug: 10,
+    gh200Create: 9,
+    gh200Manage: 12,
+    gh200Protect: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8559201, name: "Workflow design", categories: ["gh200Build"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 8559202, name: "Runs and troubleshooting", categories: ["gh200Debug"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 8559203, name: "Custom actions", categories: ["gh200Create"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 8559204, name: "Enterprise administration", categories: ["gh200Manage"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 8559205, name: "Security and efficiency", categories: ["gh200Protect"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gh200Build: "Workflow design",
+    gh200Debug: "Runs and troubleshooting",
+    gh200Create: "Custom actions",
+    gh200Manage: "Enterprise administration",
+    gh200Protect: "Security and efficiency",
+  },
+  copy: {
+    guestPrompt: "to save your GH-200 progress and review missed questions.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic and work through short GitHub Actions scenarios.",
+    testsHeading: "GH-200 practice tests",
+    heroSubs: [
+      "Start with Workflow design.",
+      "Review the settings behind each missed question.",
+      "Try a mixed test across all five topics.",
+      "Return to the workflows you missed.",
+      "You finished the five topic sets and four practice tests.",
+    ],
+    sourceLine: "Independent practice based on the January 2026 GH-200 study guide and GitHub documentation.",
+    analyticsKey: "gh200",
+  },
+};
+// IDs: tests 8559201-8559204, sets 8559201-8559205 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const hkiiqe6: ExamConfig = {
+  id: "hkiiqe6",
+  stateCode: "HKIIQE6",
+  idBase: 3103800,
+  slug: "/iiqe-paper-6",
+  landingPath: "/iiqe-paper-6-practice-test",
+  name: "IIQE Paper 6 Practice Test",
+  shortName: "IIQE Paper 6",
+  examLabel: "IIQE Paper VI",
+  fullName: "Hong Kong IIQE Paper VI, Travel Insurance Agents Examination",
+  questionIdPrefix: "HKIIQE6-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // VTC PEAK IIQE Paper VI syllabus for sittings from 31 March 2022 and IA 2021 Study Notes p ii.
+  // The 35% principles and 65% travel weights scale to 17.5 and 32.5. Resolve the tie as 18 and 32
+  // per 50, with editorial subdivisions. The official paper has 80 questions.
+  blueprint: {
+    hkSixPrinciples: 9,
+    hkSixAgents: 9,
+    hkSixCover: 10,
+    hkSixBaggage: 11,
+    hkSixClaims: 11,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3103801, name: "Insurance principles", categories: ["hkSixPrinciples"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 3103802, name: "Agents and professional conduct", categories: ["hkSixAgents"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 3103803, name: "Trip cover and personal benefits", categories: ["hkSixCover"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 3103804, name: "Belongings, liability and delays", categories: ["hkSixBaggage"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 3103805, name: "Disruption and claims", categories: ["hkSixClaims"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    hkSixPrinciples: "Insurance principles",
+    hkSixAgents: "Agents and professional conduct",
+    hkSixCover: "Trip cover and personal benefits",
+    hkSixBaggage: "Belongings, liability and delays",
+    hkSixClaims: "Disruption and claims",
+  },
+  copy: {
+    guestPrompt: "to save your IIQE Paper 6 results and revisit the questions you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five topics, from insurable interest to proving a travel claim. Questions you miss come back for another try.",
+    testsHeading: "Practice tests · 50 questions each · 70% to pass",
+    heroSubs: [
+      "Start with Insurance principles, then apply them to travel claims.",
+      "Check how each policy defines a trip and who it covers.",
+      "Compare cash benefits with payments for actual expenses.",
+      "Review missed claims and check the policy terms again.",
+      "All five topics and four practice tests complete. Review any answers you missed.",
+    ],
+    sourceLine: "Original English practice based on the Insurance Authority's Paper VI syllabus and study notes. Cover depends on the individual policy.",
+    analyticsKey: "hkiiqe6",
+  },
+};
+// IDs: tests 3103801-3103804, sets 3103801-3103805 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nceesps: ExamConfig = {
+  id: "nceesps",
+  stateCode: "NCEESPS",
+  idBase: 9074000,
+  slug: "/principles-and-practice-of-surveying",
+  landingPath: "/principles-and-practice-of-surveying-practice-test",
+  name: "Principles and Practice of Surveying (PS) Practice Test",
+  shortName: "PS Surveying",
+  examLabel: "Principles and Practice of Surveying exam",
+  fullName: "NCEES Principles and Practice of Surveying (PS) exam",
+  questionIdPrefix: "NCEESPS-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // NCEES PS, January 2019 specifications as updated for sittings through June 30, 2027. Ranges per
+  // 100 are 18 to 27, 22 to 33, 8 to 12, 13 to 19 and 24 to 36. Scale the midpoints to 50 by largest
+  // remainder. The July 2027 outline changes weights, adds a boundary division and replaces
+  // ALTA/NSPS 2021 with 2026. US customary units. Single-answer practice without official
+  // references, alternative item types or scaled scoring.
+  blueprint: {
+    nceespsLegal: 11,
+    nceespsPractice: 13,
+    nceespsStandards: 5,
+    nceespsBusiness: 7,
+    nceespsAreas: 14,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 9074001, name: "Legal Principles", categories: ["nceespsLegal"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 9074002, name: "Professional Survey Practices", categories: ["nceespsPractice"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 9074003, name: "Standards & Business Practices", categories: ["nceespsStandards", "nceespsBusiness"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 9074004, name: "Areas of Practice", categories: ["nceespsAreas"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nceespsLegal: "Legal Principles",
+    nceespsPractice: "Professional Survey Practices",
+    nceespsStandards: "Standards & Specifications",
+    nceespsBusiness: "Business Practices",
+    nceespsAreas: "Areas of Practice",
+  },
+  copy: {
+    guestPrompt: "to save your PS surveying progress and return to missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice in four sets. Work through boundary evidence, field methods, survey standards and projects. Missed questions come back for another try.",
+    testsHeading: "Four 50-question tests with scores by topic",
+    heroSubs: [
+      "Start with Legal Principles.",
+      "Compare field notes with the record.",
+      "Try a mixed practice test.",
+      "Check how you did on each topic.",
+      "Return to a set for more practice.",
+    ],
+    sourceLine: "Original practice for the NCEES PS exam through June 30, 2027, using the 2021 ALTA/NSPS standard specified for those sittings.",
+    analyticsKey: "nceesps",
+  },
+};
+// IDs: tests 9074001-9074004, sets 9074001-9074004 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pebctech: ExamConfig = {
+  id: "pebctech",
+  stateCode: "PEBCTECH",
+  idBase: 8824100,
+  slug: "/pebc-pharmacy-technician",
+  landingPath: "/pebc-pharmacy-technician-practice-test",
+  name: "PEBC Pharmacy Technician Part I Practice Test",
+  shortName: "PEBC Pharmacy Technician",
+  examLabel: "PEBC Pharmacy Technician Part I",
+  fullName: "PEBC Pharmacy Technician Qualifying Examination Part I (MCQ)",
+  questionIdPrefix: "PEBCT-",
+  icon: "pill",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Pharmacy Examining Board of Canada technician blueprint effective September 2026. The six Part I
+  // areas carry about 17%, 53%, 6%, 5%, 6% and 13%. Largest remainders with ties favouring patient
+  // care and communication give 9, 26, 3, 3, 3 and 6 per 50. Distribution splits into 7 order, 6
+  // preparation, 7 check and 6 stock questions. Independent English practice with raw scores. No
+  // full timed sitting, pretest items, Part II stations or pharmacist exam.
+  blueprint: {
+    pebctCare: 9,
+    pebctOrders: 7,
+    pebctPreparation: 6,
+    pebctChecks: 7,
+    pebctInventory: 6,
+    pebctEvidence: 3,
+    pebctCommunication: 3,
+    pebctCommunity: 3,
+    pebctPractice: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8824101, name: "Patient Care and Evidence", categories: ["pebctCare", "pebctEvidence"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 8824102, name: "Orders and Preparation", categories: ["pebctOrders", "pebctPreparation"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 8824103, name: "Checks, Release and Stock", categories: ["pebctChecks", "pebctInventory"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 8824104, name: "Teamwork, Outreach and Safety", categories: ["pebctCommunication", "pebctCommunity", "pebctPractice"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pebctCare: "Patient histories and follow-up",
+    pebctOrders: "Orders and calculations",
+    pebctPreparation: "Product selection and preparation",
+    pebctChecks: "Verification and release",
+    pebctInventory: "Stock and recalls",
+    pebctEvidence: "Evidence and product information",
+    pebctCommunication: "Communication and teamwork",
+    pebctCommunity: "Community health",
+    pebctPractice: "Professional practice and safety",
+  },
+  copy: {
+    guestPrompt: "to save your PEBC technician practice and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets, from medication histories to order checks and patient safety. Questions you miss come back for another try.",
+    testsHeading: "Four Part I practice tests with 50 questions each",
+    heroSubs: [
+      "Start with Patient Care and Evidence.",
+      "Try Orders and Preparation and check each unit.",
+      "Use a mixed test to spot topics to revisit.",
+      "Return to questions you missed on your last test.",
+      "Review your results by topic.",
+    ],
+    sourceLine: "Independent practice for the Canadian technician Part I outline. Questions draw on NAPRA standards and Canadian safety guidance. Provincial rules vary.",
+    analyticsKey: "pebctech",
+  },
+};
+// IDs: tests 8824101-8824104, sets 8824101-8824104 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pecivilco: ExamConfig = {
+  id: "pecivilco",
+  stateCode: "PECIVILCO",
+  idBase: 9620300,
+  slug: "/pe-civil-construction",
+  landingPath: "/pe-civil-construction-practice-test",
+  name: "PE Civil Construction Practice Test",
+  shortName: "PE Civil Construction",
+  examLabel: "PE Civil Construction exam",
+  fullName: "Principles and Practice of Engineering exam in Civil Engineering, Construction",
+  questionIdPrefix: "PECIVILCO-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The PE Civil Construction outline remains in effect across the April 2027 standards update. Four
+  // 50-question practice forms use a fixed allocation for applied methods in all eleven subject
+  // areas. Questions involving regulatory requirements use shared provisions of both editions.
+  blueprint: {
+    peBuildSoils: 4,
+    peBuildLayout: 4,
+    peBuildMaterials: 4,
+    peBuildCost: 4,
+    peBuildPlanning: 5,
+    peBuildQuality: 5,
+    peBuildMechanics: 5,
+    peBuildHydraulics: 3,
+    peBuildOperations: 6,
+    peBuildTemporary: 7,
+    peBuildSafety: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 9620301, name: "Site Preparation", categories: ["peBuildSoils", "peBuildLayout", "peBuildHydraulics"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 9620302, name: "Concrete and Quality", categories: ["peBuildMaterials", "peBuildQuality"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 9620303, name: "Costs and Scheduling", categories: ["peBuildCost", "peBuildPlanning"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 9620304, name: "Structures and Supports", categories: ["peBuildMechanics", "peBuildTemporary"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 9620305, name: "Operations and Safety", categories: ["peBuildOperations", "peBuildSafety"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    peBuildSoils: "Soils and earth structures",
+    peBuildLayout: "Construction layout",
+    peBuildMaterials: "Construction materials",
+    peBuildCost: "Quantities and costs",
+    peBuildPlanning: "Planning and scheduling",
+    peBuildQuality: "Quality control",
+    peBuildMechanics: "Structural mechanics",
+    peBuildHydraulics: "Hydrology and hydraulics",
+    peBuildOperations: "Site operations",
+    peBuildTemporary: "Temporary supports",
+    peBuildSafety: "Construction safety",
+  },
+  copy: {
+    guestPrompt: "to save your PE Civil Construction practice and return to missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five construction sets. Review the steps behind each answer and retry missed problems.",
+    testsHeading: "Four 50-question tests with a score by topic",
+    heroSubs: [
+      "Start with a jobsite problem.",
+      "Check the units in your takeoff.",
+      "Trace the load through a support.",
+      "Practice reading a project schedule.",
+      "Review the steps you missed.",
+    ],
+    sourceLine: "Original PE Civil Construction practice on methods shared across the April 2027 standards change.",
+    analyticsKey: "pecivilco",
+  },
+};
+// IDs: tests 9620301-9620304, sets 9620301-9620305 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const pecivilge: ExamConfig = {
+  id: "pecivilge",
+  stateCode: "PECIVILGE",
+  idBase: 7822900,
+  slug: "/pe-civil-geotechnical",
+  landingPath: "/pe-civil-geotechnical-practice-test",
+  name: "PE Civil Geotechnical Practice Test",
+  shortName: "PE Geotechnical",
+  examLabel: "PE Civil Geotechnical exam",
+  fullName: "Principles and Practice of Engineering Civil Geotechnical exam",
+  questionIdPrefix: "PECIVILGE-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Independent PE Civil Geotechnical practice for 2027. The April 2024 topic ranges continue after
+  // the April 2027 reference change. Each 50-question practice form allocates these counts to the
+  // ten areas in order. The counts are 6, 6, 4, 4, 6, 3, 3, 7, 4 and 7. Four forms use raw scores
+  // and focus on applied methods. Reference searches, design code lookups and alternate response
+  // formats are outside this practice.
+  blueprint: {
+    pecivilgeSit: 6,
+    pecivilgeLab: 6,
+    pecivilgeObs: 4,
+    pecivilgeDyn: 4,
+    pecivilgeEar: 6,
+    pecivilgeSee: 3,
+    pecivilgePrb: 3,
+    pecivilgeRet: 7,
+    pecivilgeShl: 4,
+    pecivilgeDep: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7822901, name: "Site Investigation and Lab Tests", categories: ["pecivilgeSit", "pecivilgeLab"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 7822902, name: "Earthworks, Monitoring and Seismic", categories: ["pecivilgeObs", "pecivilgeDyn", "pecivilgeEar"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 7822903, name: "Water, Ground Hazards and Walls", categories: ["pecivilgeSee", "pecivilgePrb", "pecivilgeRet"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 7822904, name: "Shallow and Deep Foundations", categories: ["pecivilgeShl", "pecivilgeDep"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pecivilgeSit: "Site investigation",
+    pecivilgeLab: "Soil mechanics and lab tests",
+    pecivilgeObs: "Field monitoring, quality and safety",
+    pecivilgeDyn: "Earthquake effects",
+    pecivilgeEar: "Earthworks, ground treatment and pavement",
+    pecivilgeSee: "Groundwater and seepage",
+    pecivilgePrb: "Difficult soils and rock",
+    pecivilgeRet: "Retaining structures",
+    pecivilgeShl: "Shallow foundations",
+    pecivilgeDep: "Deep foundations",
+  },
+  copy: {
+    guestPrompt: "to save your PE Geotechnical results and resume your practice",
+    trainingHeading: "Train by topic",
+    trainingSub: "Read field data, check soil behavior and choose a foundation or wall design for the site.",
+    testsHeading: "Four mixed tests with 50 questions each",
+    heroSubs: [
+      "Start with Site Investigation and Lab Tests.",
+      "Try a mixed test after each topic set.",
+      "Check your assumptions against each explanation.",
+      "Review the ground conditions in the questions you missed.",
+      "Revisit a topic or take another test.",
+    ],
+    sourceLine: "Independent practice based on public engineering manuals. These single-answer problems focus on applied methods. Study the reference editions listed for your exam date separately.",
+    analyticsKey: "pecivilge",
+  },
+};
+// IDs: tests 7822901-7822904, sets 7822901-7822904 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pemdm: ExamConfig = {
+  id: "pemdm",
+  stateCode: "PEMDM",
+  idBase: 1833400,
+  slug: "/pe-mechanical-machine-design",
+  landingPath: "/pe-mechanical-machine-design-practice-test",
+  name: "PE Mechanical Machine Design and Materials Practice Test",
+  shortName: "PE Machine Design",
+  examLabel: "PE Mechanical Machine Design and Materials exam",
+  fullName: "Principles and Practice of Engineering exam in Mechanical Engineering, Machine Design and Materials",
+  questionIdPrefix: "PEMDM-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // US PE Mechanical, Machine Design and Materials. Practice allocation for the outline in effect
+  // since October 2025 uses the normalized midpoints of the six ranges, rounded by largest
+  // remainder. Allocate 8, 12, 7, 6, 11 and 6 questions. Split strength into 5 for loads and 7 for
+  // stresses, and components into 6 for motion and 5 for systems. Each practice test uses 50
+  // single-answer problems in SI and US customary units and gives a raw score only. The official
+  // exam has 80 questions with 8 hours to answer and includes alternative item types.
+  blueprint: {
+    pemdmDesign: 8,
+    pemdmLoads: 5,
+    pemdmStrength: 7,
+    pemdmJoints: 7,
+    pemdmDrives: 6,
+    pemdmMotion: 6,
+    pemdmSystems: 5,
+    pemdmProduction: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1833401, name: "Materials & Loads", categories: ["pemdmDesign", "pemdmLoads"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 1833402, name: "Stress & Connections", categories: ["pemdmStrength", "pemdmJoints"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 1833403, name: "Drives & Motion", categories: ["pemdmDrives", "pemdmMotion"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 1833404, name: "Systems & Production", categories: ["pemdmSystems", "pemdmProduction"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pemdmDesign: "Design Decisions",
+    pemdmLoads: "Loads and Deformation",
+    pemdmStrength: "Stress and Failure",
+    pemdmJoints: "Bolts, Pins and Bonds",
+    pemdmDrives: "Power Transmission",
+    pemdmMotion: "Structures and Motion",
+    pemdmSystems: "Fluid and Control Systems",
+    pemdmProduction: "Production and Testing",
+  },
+  copy: {
+    guestPrompt: "to save your machine design practice and review the problems you missed",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice in four sets. Work from material selection to machine performance, then try missed problems again.",
+    testsHeading: "Four 50-question tests with scores by topic",
+    heroSubs: [
+      "Start with Materials & Loads.",
+      "Check a shaft or a joint under load.",
+      "Work through a mixed test.",
+      "Review each step of the calculation.",
+      "Try missed problems again.",
+    ],
+    sourceLine: "Independent practice for the PE Mechanical Machine Design and Materials exam. Technical references include the University of Illinois, NIST and the US Department of Energy.",
+    analyticsKey: "pemdm",
+  },
+};
+// IDs: tests 1833401-1833404, sets 1833401-1833404 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pebcpharm: ExamConfig = {
+  id: "pebcpharm",
+  stateCode: "PEBCPHARM",
+  idBase: 7928500,
+  slug: "/pebc-pharmacist",
+  landingPath: "/pebc-pharmacist-practice-test",
+  name: "PEBC Pharmacist Part I Practice Test",
+  shortName: "PEBC Pharmacist",
+  examLabel: "PEBC Pharmacist Part I",
+  fullName: "PEBC Pharmacist Qualifying Examination Part I (MCQ)",
+  questionIdPrefix: "PEBCP-",
+  icon: "pill",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // PEBC pharmacist blueprint effective May 2026. The six Part I weights of about 50%, 20%, 11%, 4%,
+  // 3% and 12% give 25, 10, 5, 2, 2 and 6 per 50 by largest remainder with the tie going to
+  // stewardship. Clinical care splits into 13 treatment and 12 monitoring questions. Four
+  // independent English practice tests use raw scores. The official sitting uses individual forms,
+  // linked cases and pretest items.
+  blueprint: {
+    pebcpCare: 13,
+    pebcpFollow: 12,
+    pebcpDispense: 10,
+    pebcpEvidence: 5,
+    pebcpTeam: 2,
+    pebcpPublic: 2,
+    pebcpPractice: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7928501, name: "Treatment Selection", categories: ["pebcpCare"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 7928502, name: "Monitoring and Interactions", categories: ["pebcpFollow"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 7928503, name: "Dispensing and Evidence", categories: ["pebcpDispense", "pebcpEvidence"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 7928504, name: "Teamwork and Professional Practice", categories: ["pebcpTeam", "pebcpPublic", "pebcpPractice"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pebcpCare: "Treatment selection",
+    pebcpFollow: "Monitoring and interactions",
+    pebcpDispense: "Dispensing and calculations",
+    pebcpEvidence: "Interpreting evidence",
+    pebcpTeam: "Communication and teamwork",
+    pebcpPublic: "Prevention and stewardship",
+    pebcpPractice: "Professional practice and safety",
+  },
+  copy: {
+    guestPrompt: "to save your pharmacist practice and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a set to practise treatment choices, follow-up, dispensing or professional duties. Missed questions return for another try.",
+    testsHeading: "Four 50-question pharmacist practice tests",
+    heroSubs: [
+      "Start with a patient case in Treatment Selection.",
+      "Review monitoring plans and drug interactions.",
+      "Check doses and interpret treatment effects.",
+      "Try a mixed test across all six areas.",
+      "Revisit the questions you missed.",
+    ],
+    sourceLine: "Independent practice based on the PEBC pharmacist Part I blueprint, Canadian clinical guidelines and federal rules. Provincial requirements vary.",
+    analyticsKey: "pebcpharm",
+  },
+};
+// IDs: tests 7928501-7928504, sets 7928501-7928504 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pechem: ExamConfig = {
+  id: "pechem",
+  stateCode: "PECHEM",
+  idBase: 2539100,
+  slug: "/pe-chemical",
+  landingPath: "/pe-chemical-practice-test",
+  name: "PE Chemical Practice Test",
+  shortName: "PE Chemical",
+  examLabel: "PE Chemical exam",
+  fullName: "Principles and Practice of Engineering exam in Chemical Engineering",
+  questionIdPrefix: "PECHEM-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The January 2020 PE Chemical outline lists seven subject ranges. The four shorter practice tests
+  // follow a common allocation based on those ranges. Counts are for practice and the official
+  // distribution may vary.
+  blueprint: {
+    peChemBalance: 8,
+    peChemThermo: 8,
+    peChemHeat: 6,
+    peChemReaction: 5,
+    peChemFluids: 7,
+    peChemSeparation: 5,
+    peChemPlant: 11,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2539101, name: "Balances and Thermodynamics", categories: ["peChemBalance", "peChemThermo"], size: 64, weightLabel: "16 of 50 test questions" },
+    { setNumber: 2, id: 2539102, name: "Flow and Heat Transfer", categories: ["peChemFluids", "peChemHeat"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 2539103, name: "Reactors and Separations", categories: ["peChemReaction", "peChemSeparation"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 2539104, name: "Plant Design and Operation", categories: ["peChemPlant"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    peChemBalance: "Mass and energy balances",
+    peChemThermo: "Thermodynamics",
+    peChemHeat: "Heat transfer",
+    peChemReaction: "Chemical reaction engineering",
+    peChemFluids: "Fluids",
+    peChemSeparation: "Mass transfer",
+    peChemPlant: "Plant design and operation",
+  },
+  copy: {
+    guestPrompt: "to save your PE Chemical practice and revisit missed problems",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic set. Work out each answer and check your assumptions against the explanation.",
+    testsHeading: "Four 50-question tests with a score by topic",
+    heroSubs: [
+      "Trace the streams in a recycle loop.",
+      "Check the driving force for heat transfer.",
+      "Size a reactor from rate data.",
+      "Compare two pump operating points.",
+      "Review the assumptions behind your answer.",
+    ],
+    sourceLine: "Independent practice based on the PE Chemical subject outline and public engineering references.",
+    analyticsKey: "pechem",
+  },
+};
+// IDs: tests 2539101-2539104, sets 2539101-2539104 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ukpplgen: ExamConfig = {
+  id: "ukpplgen",
+  stateCode: "UKPPLGEN",
+  idBase: 2327500,
+  slug: "/uk-ppl-aircraft-general-knowledge",
+  landingPath: "/uk-ppl-aircraft-general-knowledge-practice-test",
+  name: "UK PPL Aircraft General Knowledge Practice Test",
+  shortName: "UK PPL 020",
+  examLabel: "PPL(A) Aircraft General Knowledge (020)",
+  fullName: "UK CAA Private Pilot Licence Aeroplane Aircraft General Knowledge (020)",
+  questionIdPrefix: "UKPAG-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // UK CAA CAP2090A version 1, Aeroplane PPL column for full subject 020. Each test draws one
+  // question from each of 50 topics. The length and weights are editorial. FCL.025(b)(1) sets the
+  // pass mark.
+  blueprint: {
+    ukagAirframe: 4,
+    ukagControls: 4,
+    ukagHydraulics: 3,
+    ukagGear: 4,
+    ukagElectrics: 7,
+    ukagFuel: 4,
+    ukagEngine: 8,
+    ukagSensors: 2,
+    ukagPressure: 5,
+    ukagGyros: 5,
+    ukagRadio: 2,
+    ukagWarnings: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2327501, name: "Airframe, Controls and Hydraulics", categories: ["ukagAirframe", "ukagControls", "ukagHydraulics"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 2327502, name: "Undercarriage and Electrics", categories: ["ukagGear", "ukagElectrics"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 2327503, name: "Fuel, Engines and Propellers", categories: ["ukagFuel", "ukagEngine", "ukagSensors"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 2327504, name: "Flight Instruments and Avionics", categories: ["ukagPressure", "ukagGyros", "ukagRadio", "ukagWarnings"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukagAirframe: "Airframe loads and construction",
+    ukagControls: "Flight controls and ice protection",
+    ukagHydraulics: "Hydraulic systems",
+    ukagGear: "Undercarriage, wheels and brakes",
+    ukagElectrics: "Electrical circuits and power supplies",
+    ukagFuel: "Fuel systems and metering",
+    ukagEngine: "Piston engines and propellers",
+    ukagSensors: "Engine and system instruments",
+    ukagPressure: "Air data and pressure instruments",
+    ukagGyros: "Compass and gyroscopic instruments",
+    ukagRadio: "Radio and satellite communication",
+    ukagWarnings: "Warnings and electronic displays",
+  },
+  copy: {
+    guestPrompt: "to save your Aircraft General Knowledge results and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Follow each system from the cockpit control to the part it moves. Use the explanations to trace faults and check instrument readings.",
+    testsHeading: "Four mixed tests of 50 questions, with a 75% target",
+    heroSubs: [
+      "Start with airframe, controls and hydraulics.",
+      "Check the explanation for each unfamiliar instrument reading.",
+      "Try a mixed test covering all 12 topic groups.",
+      "Use your results to choose a system to revisit.",
+      "All eight steps complete. Try the questions you missed again.",
+    ],
+    sourceLine: "Based on the UK CAA syllabus for PPL(A) Aircraft General Knowledge, subject 020, CAP2090A.",
+    analyticsKey: "ukpplgen",
+  },
+};
+// IDs: tests 2327501-2327504, sets 2327501-2327504 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const feind: ExamConfig = {
+  id: "feind",
+  stateCode: "FEIND",
+  idBase: 3118100,
+  slug: "/fe-industrial-and-systems",
+  landingPath: "/fe-industrial-and-systems-practice-test",
+  name: "FE Industrial and Systems Practice Test",
+  shortName: "FE Industrial",
+  examLabel: "FE Industrial and Systems exam",
+  fullName: "Fundamentals of Engineering exam in Industrial and Systems",
+  questionIdPrefix: "FEIND-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // US FE Industrial and Systems, July 2020 specifications. The 13 question ranges in outline order
+  // are 6-9, 4-6, 4-6, 9-14, 10-15, 9-14, 8-12, 9-14, 9-14, 8-12, 7-11, 9-14, 8-12. Normalize
+  // midpoints to 50 and award remaining places by largest remainder, breaking ties in outline order.
+  blueprint: {
+    feindMath: 3,
+    feindScience: 2,
+    feindEthics: 2,
+    feindEconomics: 5,
+    feindStatistics: 5,
+    feindModeling: 5,
+    feindManagement: 4,
+    feindProduction: 4,
+    feindFacilities: 4,
+    feindErgonomics: 4,
+    feindWork: 4,
+    feindQuality: 4,
+    feindSystems: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3118101, name: "Engineering Fundamentals & Costs", categories: ["feindMath", "feindScience", "feindEthics", "feindEconomics"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 3118102, name: "Statistics, Models & Projects", categories: ["feindStatistics", "feindModeling", "feindManagement"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 3118103, name: "Production, Facilities & Safety", categories: ["feindProduction", "feindFacilities", "feindErgonomics"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 3118104, name: "Work Design, Quality & Systems", categories: ["feindWork", "feindQuality", "feindSystems"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    feindMath: "Mathematics",
+    feindScience: "Engineering Sciences",
+    feindEthics: "Ethics and Professional Practice",
+    feindEconomics: "Engineering Economics",
+    feindStatistics: "Probability and Statistics",
+    feindModeling: "Modeling and Quantitative Analysis",
+    feindManagement: "Engineering Management",
+    feindProduction: "Manufacturing, Service, and Other Production Systems",
+    feindFacilities: "Facilities and Supply Chain",
+    feindErgonomics: "Human Factors, Ergonomics, and Safety",
+    feindWork: "Work Design",
+    feindQuality: "Quality",
+    feindSystems: "Systems Engineering, Analysis, and Design",
+  },
+  copy: {
+    guestPrompt: "to save your FE Industrial practice and return to missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four topic sets. Check the units and assumptions behind each calculation, then retry missed questions.",
+    testsHeading: "Four 50-question tests with scores by topic",
+    heroSubs: [
+      "Start with Engineering Fundamentals & Costs.",
+      "Check the units in each calculation.",
+      "Try a mixed test across all 13 areas.",
+      "Revisit the topics where you missed points.",
+      "Try the missed questions again.",
+    ],
+    sourceLine: "Independent FE Industrial and Systems practice based on the July 2020 exam specifications. Technical references include NIST, GAO and NASA.",
+    analyticsKey: "feind",
+  },
+};
+// IDs: tests 3118101-3118104, sets 3118101-3118104 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const usnicu: ExamConfig = {
+  id: "usnicu",
+  stateCode: "USNICU",
+  idBase: 3041600,
+  slug: "/us-nicu-nursing",
+  landingPath: "/neonatal-intensive-care-nursing-practice-test",
+  name: "Neonatal Intensive Care Nursing Practice Test",
+  shortName: "NICU Nursing",
+  examLabel: "neonatal intensive care nursing exam",
+  fullName: "Neonatal Intensive Care Nursing for US registered nurses",
+  questionIdPrefix: "USNICU-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The 2026 National Certification Corporation candidate guide for neonatal intensive care nursing,
+  // pp. 6-8 and 21, lists 175 questions in three hours with 150 scored, three options and no fixed
+  // passing percentage. The five weights of 9%, 39%, 44%, 5% and 3% scale to 4, 20, 22, 2 and 2 per
+  // 50 by largest remainder, with ties favoring management and professional practice. Independent US
+  // review uses four options and raw scores.
+  blueprint: {
+    usnicuAssessment: 4,
+    usnicuStabilization: 5,
+    usnicuBreathing: 3,
+    usnicuFluids: 3,
+    usnicuNutrition: 3,
+    usnicuTemperature: 2,
+    usnicuMedicines: 2,
+    usnicuDevelopment: 2,
+    usnicuCardiac: 3,
+    usnicuRespiratory: 3,
+    usnicuDigestive: 3,
+    usnicuBlood: 3,
+    usnicuNeurologic: 3,
+    usnicuMetabolic: 3,
+    usnicuSensory: 2,
+    usnicuInfection: 2,
+    usnicuFamilies: 2,
+    usnicuPractice: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3041601, name: "Birth and breathing", categories: ["usnicuAssessment", "usnicuStabilization", "usnicuBreathing"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 3041602, name: "Daily intensive care", categories: ["usnicuFluids", "usnicuNutrition", "usnicuTemperature", "usnicuMedicines", "usnicuDevelopment"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 3041603, name: "Heart, lung, gut and blood disorders", categories: ["usnicuCardiac", "usnicuRespiratory", "usnicuDigestive", "usnicuBlood"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 3041604, name: "Other disorders and family care", categories: ["usnicuNeurologic", "usnicuMetabolic", "usnicuSensory", "usnicuInfection", "usnicuFamilies", "usnicuPractice"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    usnicuAssessment: "Perinatal risk and newborn exam",
+    usnicuStabilization: "Stabilization at birth",
+    usnicuBreathing: "Gas exchange and breathing support",
+    usnicuFluids: "Fluids, electrolytes and glucose",
+    usnicuNutrition: "Nutrition and feeding",
+    usnicuTemperature: "Temperature and skin",
+    usnicuMedicines: "Medication safety",
+    usnicuDevelopment: "Development and comfort",
+    usnicuCardiac: "Cardiovascular disorders",
+    usnicuRespiratory: "Respiratory disorders",
+    usnicuDigestive: "Digestive and urinary disorders",
+    usnicuBlood: "Blood disorders and jaundice",
+    usnicuNeurologic: "Neurologic and motor disorders",
+    usnicuMetabolic: "Genetic and endocrine disorders",
+    usnicuSensory: "Head, eyes, ears and airway",
+    usnicuInfection: "Infection and immunity",
+    usnicuFamilies: "Family support and discharge",
+    usnicuPractice: "Professional practice",
+  },
+  copy: {
+    guestPrompt: "to save your NICU nursing progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice interpreting changes in a newborn's condition, checking treatment effects and preparing families for discharge. Questions you miss come back for review.",
+    testsHeading: "Four NICU practice tests with 50 questions and a raw score on each",
+    heroSubs: [
+      "Start with Birth and breathing, the first of four training sets.",
+      "Check what changed in the newborn's condition before choosing an answer.",
+      "Review the explanations for the decisions you found difficult.",
+      "Take another practice test and check which topics still need work.",
+      "You finished all four sets and four tests. Revisit any decisions you want to practice.",
+    ],
+    sourceLine: "Original US nursing exercises informed by the published neonatal intensive care nursing outline and clinical references. Tigertest is independent of the certifying organization. For study only.",
+    analyticsKey: "usnicu",
+  },
+};
+// IDs: tests 3041601-3041604, sets 3041601-3041604 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const peenv: ExamConfig = {
+  id: "peenv",
+  stateCode: "PEENV",
+  idBase: 1212900,
+  slug: "/pe-environmental",
+  landingPath: "/pe-environmental-practice-test",
+  name: "PE Environmental Practice Test",
+  shortName: "PE Environmental",
+  examLabel: "PE Environmental exam",
+  fullName: "Principles and Practice of Engineering exam in Environmental Engineering",
+  questionIdPrefix: "PEENV-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Each short practice test covers all six subjects from the April 2026 PE Environmental outline.
+  // Counts reflect the practice allocation. The full exam uses a different mix.
+  blueprint: {
+    peEnvWater: 14,
+    peEnvWaste: 8,
+    peEnvSustain: 5,
+    peEnvAir: 9,
+    peEnvSite: 9,
+    peEnvHealth: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1212901, name: "Water", categories: ["peEnvWater"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 1212902, name: "Solid and Hazardous Waste", categories: ["peEnvWaste"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 3, id: 1212903, name: "Air", categories: ["peEnvAir"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 1212904, name: "Site Assessment and Remediation", categories: ["peEnvSite"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 1212905, name: "Sustainability and Health", categories: ["peEnvSustain", "peEnvHealth"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    peEnvWater: "Water",
+    peEnvWaste: "Solid and hazardous waste",
+    peEnvSustain: "Sustainability",
+    peEnvAir: "Air",
+    peEnvSite: "Site assessment and remediation",
+    peEnvHealth: "Health and safety",
+  },
+  copy: {
+    guestPrompt: "to save your PE Environmental progress and revisit missed problems",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a subject. Work through each problem, then check your solution.",
+    testsHeading: "Four 50-question tests with topic scores",
+    heroSubs: [
+      "Estimate runoff at a storm drain.",
+      "Choose a treatment for contaminated soil.",
+      "Track the mass of waste going to landfill.",
+      "Check which pollutants a device captures.",
+      "Compare the cost of two cleanup plans.",
+    ],
+    sourceLine: "Independent practice based on the PE Environmental subject outline and public engineering references.",
+    analyticsKey: "peenv",
+  },
+};
+// IDs: tests 1212901-1212904, sets 1212901-1212905 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const gcpml: ExamConfig = {
+  id: "gcpml",
+  stateCode: "GCPML",
+  idBase: 5917200,
+  slug: "/google-cloud-machine-learning-engineer",
+  landingPath: "/google-cloud-machine-learning-engineer-practice-test",
+  name: "Google Cloud Professional Machine Learning Engineer Practice Test",
+  shortName: "Google Cloud ML Engineer",
+  examLabel: "Professional Machine Learning Engineer exam",
+  fullName: "Google Cloud Professional Machine Learning Engineer certification exam",
+  questionIdPrefix: "GCPML-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Google Cloud Professional Machine Learning Engineer, standard English exam guide effective June
+  // 1, 2026, checked December 31, 2026. The six approximate percentages are 13, 16, 21, 20, 18 and
+  // 13. Normalizing their sum of 101 to 50 items by largest remainder gives 6, 8, 10, 10, 9 and 7,
+  // with the tie between sections 1 and 6 going to monitoring. All four forms sample every
+  // objective. Google reports pass or fail without a numerical score.
+  blueprint: {
+    gcpmlLowCode: 6,
+    gcpmlCollaboration: 8,
+    gcpmlTraining: 10,
+    gcpmlServing: 10,
+    gcpmlPipelines: 9,
+    gcpmlMonitoring: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5917201, name: "Low-code AI and collaboration", categories: ["gcpmlLowCode", "gcpmlCollaboration"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 5917202, name: "Training and tuning", categories: ["gcpmlTraining"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 5917203, name: "Inference and deployment", categories: ["gcpmlServing"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 5917204, name: "Pipelines and automation", categories: ["gcpmlPipelines"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 5917205, name: "Monitoring and safeguards", categories: ["gcpmlMonitoring"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gcpmlLowCode: "Low-code AI solutions",
+    gcpmlCollaboration: "Data and model collaboration",
+    gcpmlTraining: "Model training and scaling",
+    gcpmlServing: "Model serving and scaling",
+    gcpmlPipelines: "ML pipelines and automation",
+    gcpmlMonitoring: "AI monitoring and safeguards",
+  },
+  copy: {
+    guestPrompt: "to save your Google Cloud ML Engineer practice scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets covering the ML lifecycle. Start with data and model choices, then practice training, serving, automation and monitoring.",
+    testsHeading: "Four 50-question practice tests · Raw scores",
+    heroSubs: [
+      "Start with Low-code AI and collaboration, the first of five training sets.",
+      "Review the constraints behind each model choice before trying the next set.",
+      "Try a mixed test to see where you need more practice.",
+      "Revisit the scenarios you missed and compare the tradeoffs.",
+      "All sets and tests complete. Use your scores to plan a final review.",
+    ],
+    sourceLine: "Based on the June 2026 Google Cloud Professional Machine Learning Engineer exam guide and Google Cloud documentation. Tigertest wrote these questions independently. Google does not endorse this practice test.",
+    analyticsKey: "gcpml",
+  },
+};
+// IDs: tests 5917201-5917204, sets 5917201-5917205 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const dp300: ExamConfig = {
+  id: "dp300",
+  stateCode: "DP300",
+  idBase: 5481400,
+  slug: "/dp-300",
+  landingPath: "/dp-300-practice-test",
+  name: "DP-300 Practice Test",
+  shortName: "DP-300",
+  examLabel: "Microsoft DP-300 exam",
+  fullName: "DP-300, Administering Microsoft Azure SQL Solutions",
+  questionIdPrefix: "DP300-",
+  icon: "cpu",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Microsoft DP-300 English skills outline effective October 27, 2026, checked December 31, 2026.
+  // Published ranges in order are 15-20%, 20-25%, 20-25%, 15-20% and 20-25%. Scale range midpoints
+  // to 50 by largest remainder, breaking the tie in outline order, for 9, 11, 11, 8 and 11. The
+  // official passing score is a scaled 700. Practice uses raw results.
+  blueprint: {
+    dp300Platform: 9,
+    dp300Security: 11,
+    dp300Performance: 11,
+    dp300Automation: 8,
+    dp300Recovery: 11,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5481401, name: "Platform and migration", categories: ["dp300Platform"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 5481402, name: "Security and compliance", categories: ["dp300Security"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 5481403, name: "Monitoring and tuning", categories: ["dp300Performance"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 5481404, name: "Task automation", categories: ["dp300Automation"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 5481405, name: "Availability and recovery", categories: ["dp300Recovery"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    dp300Platform: "Platform and migration",
+    dp300Security: "Security and compliance",
+    dp300Performance: "Monitoring and tuning",
+    dp300Automation: "Task automation",
+    dp300Recovery: "Availability and recovery",
+  },
+  copy: {
+    guestPrompt: "to save your DP-300 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five topics, from choosing an Azure SQL service to restoring a database. Missed questions come back for review.",
+    testsHeading: "Four DP-300 practice tests with 50 questions each",
+    heroSubs: [
+      "Start with Platform and migration. Then try a mixed DP-300 practice test.",
+      "Compare the Azure SQL options before choosing a migration path.",
+      "Review the cases you missed and try another mixed test.",
+      "Check which database tasks still slow you down.",
+      "You finished every step. Review your misses and try the tasks in a practice environment.",
+    ],
+    sourceLine: "Independent practice based on the October 2026 DP-300 outline. Technical guidance adapted from Microsoft and contributors, MicrosoftDocs/sql-docs, CC BY 4.0. Original scenarios and explanations.",
+    analyticsKey: "dp300",
+  },
+};
+// IDs: tests 5481401-5481404, sets 5481401-5481405 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const inbcadv: ExamConfig = {
+  id: "inbcadv",
+  stateCode: "INBCADV",
+  idBase: 3833000,
+  slug: "/iibf-bcbf-advanced",
+  landingPath: "/iibf-bcbf-advanced-practice-test",
+  name: "IIBF BC/BF Advanced Practice Test",
+  shortName: "IIBF BC/BF Advanced",
+  examLabel: "IIBF BC/BF Advanced exam",
+  fullName: "IIBF Certificate Examination for Business Correspondents and Business Facilitators (Advanced)",
+  questionIdPrefix: "INBCADV-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 50,
+  // IIBF BC/BF Advanced 1037, Rules and Syllabus 2026, Annexure I pages 11 to 14. For the January
+  // and February 2027 sittings, IIBF considers developments through 30 June 2026. IIBF publishes
+  // four modules without weights. These shorter practice tests split general banking into accounts
+  // and lending, then cover fieldwork, payments and customer service. The editorial split is 9, 9,
+  // 13, 10 and 9 per test. The 50% study target scales 50 marks out of 100 to 25 answers out of 50.
+  blueprint: {
+    inbcadvAccounts: 9,
+    inbcadvLending: 9,
+    inbcadvInclusion: 13,
+    inbcadvPayments: 10,
+    inbcadvService: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3833001, name: "Accounts and transfers", categories: ["inbcadvAccounts"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 3833002, name: "Loans and repayment", categories: ["inbcadvLending"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 3833003, name: "BC and BF roles and financial inclusion", categories: ["inbcadvInclusion"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 3833004, name: "Assisted and digital payments", categories: ["inbcadvPayments"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 3833005, name: "Customer service and counselling", categories: ["inbcadvService"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    inbcadvAccounts: "Accounts and transfers",
+    inbcadvLending: "Loans and repayment",
+    inbcadvInclusion: "BC and BF roles and financial inclusion",
+    inbcadvPayments: "Assisted and digital payments",
+    inbcadvService: "Customer service and counselling",
+  },
+  copy: {
+    guestPrompt: "to save your IIBF BC/BF Advanced results and pick up where you left off",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic to practise everyday decisions at a Bank Mitra outlet, from checking a transfer to helping a borrower.",
+    testsHeading: "Four mixed tests of 50 questions",
+    heroSubs: [
+      "Start with Accounts and transfers, then try the first mixed test.",
+      "Look for the details that matter, such as the account type or the payment channel.",
+      "Check the explanations for missed questions before trying another test.",
+      "Revisit topics where you had to guess, then finish the remaining steps.",
+      "All nine steps complete. Review your results or retake a mixed test.",
+    ],
+    sourceLine: "Based on the IIBF Advanced syllabus, RBI directions and government scheme guidance for the January and February 2027 sittings. Independent practice does not count towards certification.",
+    analyticsKey: "inbcadv",
+  },
+};
+// IDs: tests 3833001-3833004, sets 3833001-3833005 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const gcpadp: ExamConfig = {
+  id: "gcpadp",
+  stateCode: "GCPADP",
+  idBase: 7158400,
+  slug: "/google-cloud-associate-data-practitioner",
+  landingPath: "/google-cloud-associate-data-practitioner-practice-test",
+  name: "Google Cloud Associate Data Practitioner Practice Test",
+  shortName: "Associate Data Practitioner",
+  examLabel: "Google Cloud Associate Data Practitioner exam",
+  fullName: "Google Cloud Associate Data Practitioner certification exam",
+  questionIdPrefix: "GCPADP-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Google Cloud Associate Data Practitioner standard exam, English guide v1.0, sections 1 to 4,
+  // checked 2026-12-31. Approximate weights of 30%, 27%, 18% and 25% give 15, 14, 9 and 12 questions
+  // per form by largest remainder, breaking the tie in guide order. Scores show the number correct
+  // out of 50.
+  blueprint: {
+    gcpadpIngest: 15,
+    gcpadpAnalysis: 14,
+    gcpadpPipeline: 9,
+    gcpadpManagement: 12,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7158401, name: "Data preparation and ingestion", categories: ["gcpadpIngest"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 7158402, name: "Data analysis and presentation", categories: ["gcpadpAnalysis"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 7158403, name: "Data pipeline orchestration", categories: ["gcpadpPipeline"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 7158404, name: "Data management", categories: ["gcpadpManagement"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gcpadpIngest: "Data preparation and ingestion",
+    gcpadpAnalysis: "Data analysis and presentation",
+    gcpadpPipeline: "Data pipeline orchestration",
+    gcpadpManagement: "Data management",
+  },
+  copy: {
+    guestPrompt: "to save your Associate Data Practitioner progress and revisit missed questions.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a data task to practice. Missed questions come back for review.",
+    testsHeading: "Associate Data Practitioner practice tests",
+    heroSubs: [
+      "Start with Data preparation and ingestion.",
+      "Review the explanations for the questions you missed.",
+      "Try a mixed test across the four topics.",
+      "Pick a topic to revisit before your next test.",
+      "You finished all four topic sets and four practice tests.",
+    ],
+    sourceLine: "Independent practice based on the Google Cloud Associate Data Practitioner exam guide and Google Cloud documentation.",
+    analyticsKey: "gcpadp",
+  },
+};
+// IDs: tests 7158401-7158404, sets 7158401-7158404 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ukppllaw: ExamConfig = {
+  id: "ukppllaw",
+  stateCode: "UKPPLLAW",
+  idBase: 1890900,
+  slug: "/uk-ppl-air-law",
+  landingPath: "/uk-ppl-air-law-practice-test",
+  name: "UK PPL Air Law Practice Test",
+  shortName: "UK PPL 010",
+  examLabel: "PPL(A) Air Law (010)",
+  fullName: "UK CAA Private Pilot Licence Aeroplane Air Law (010)",
+  questionIdPrefix: "UKPAL-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // UK CAA CAP2090J version 1, full PPL(A) subject 010. Each practice test has 9 questions on law
+  // and licensing, 12 on rules of the air, 6 on pressure and transponders, 8 on air traffic
+  // services, 8 on aeronautical information and aerodromes and 7 on safety. Counts are study
+  // choices. UK FCL.025 sets the pass mark.
+  blueprint: {
+    ukalLaw: 9,
+    ukalAir: 12,
+    ukalNav: 6,
+    ukalAts: 8,
+    ukalAid: 8,
+    ukalSaf: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1890901, name: "Law, aircraft and licensing", categories: ["ukalLaw"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 1890902, name: "Rules of the air", categories: ["ukalAir"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 1890903, name: "Altimetry and transponders", categories: ["ukalNav"], size: 24, weightLabel: "6 of 50 test questions" },
+    { setNumber: 4, id: 1890904, name: "Air traffic services", categories: ["ukalAts"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 1890905, name: "Flight information and aerodromes", categories: ["ukalAid"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 6, id: 1890906, name: "Emergencies and safety", categories: ["ukalSaf"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukalLaw: "Law, aircraft and licensing",
+    ukalAir: "Rules of the air",
+    ukalNav: "Altimetry and transponders",
+    ukalAts: "Air traffic services",
+    ukalAid: "Flight information and aerodromes",
+    ukalSaf: "Emergencies and safety",
+  },
+  copy: {
+    guestPrompt: "to save your Air Law results and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through a topic before trying a mixed test. Check which airspace, weather or clearance changes each answer.",
+    testsHeading: "Four mixed tests of 50 questions, with a 75% target",
+    heroSubs: [
+      "Start with licences, aircraft papers and international flights.",
+      "Check which aircraft gives way in a crossing situation.",
+      "Try a mixed test with all six Air Law topics.",
+      "Review the rules you missed before your next attempt.",
+      "All ten steps complete. Revisit the questions you missed.",
+    ],
+    sourceLine: "Based on the UK CAA syllabus for PPL(A) Air Law, subject 010, CAP2090J.",
+    analyticsKey: "ukppllaw",
+  },
+};
+// IDs: tests 1890901-1890904, sets 1890901-1890906 (fast build 2026-12-31).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const uswhnp: ExamConfig = {
+  id: "uswhnp",
+  stateCode: "USWHNP",
+  idBase: 2021600,
+  slug: "/us-whnp",
+  landingPath: "/womens-health-nurse-practitioner-practice-test",
+  name: "Women's Health Care Nurse Practitioner Practice Test",
+  shortName: "Women's Health NP",
+  examLabel: "women's health care nurse practitioner exam",
+  fullName: "Women's Health Care Nurse Practitioner certification in the United States",
+  questionIdPrefix: "USWHNP-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The 2026 National Certification Corporation guide for women's health care nurse practitioners,
+  // pp. 6-15 and 18, and the NP registration catalog, p. 16, give six weights of 12%, 13%, 33%, 29%,
+  // 10% and 3%. Largest remainders with ties favoring reproductive health and professional practice
+  // give 6, 6, 17, 14, 5 and 2 per 50. Independent practice has four choices and raw scores. The
+  // exam has three choices and no fixed passing percentage.
+  blueprint: {
+    uswhnpExam: 2,
+    uswhnpDiagnostics: 4,
+    uswhnpPrimary: 4,
+    uswhnpPrevention: 2,
+    uswhnpCycles: 3,
+    uswhnpPelvis: 3,
+    uswhnpBreast: 2,
+    uswhnpInfection: 3,
+    uswhnpFertility: 2,
+    uswhnpContraception: 4,
+    uswhnpPrenatal: 3,
+    uswhnpFetal: 2,
+    uswhnpMedical: 2,
+    uswhnpComplications: 4,
+    uswhnpPostpartum: 3,
+    uswhnpDrugAction: 2,
+    uswhnpTherapy: 3,
+    uswhnpPractice: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2021601, name: "Assessment and primary care", categories: ["uswhnpExam", "uswhnpDiagnostics", "uswhnpPrimary", "uswhnpPrevention"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 2021602, name: "Gynecology and sexual health", categories: ["uswhnpCycles", "uswhnpPelvis", "uswhnpBreast", "uswhnpInfection"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 2021603, name: "Fertility and prenatal care", categories: ["uswhnpFertility", "uswhnpContraception", "uswhnpPrenatal", "uswhnpFetal", "uswhnpMedical"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 2021604, name: "Obstetrics, medicines and practice", categories: ["uswhnpComplications", "uswhnpPostpartum", "uswhnpDrugAction", "uswhnpTherapy", "uswhnpPractice"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    uswhnpExam: "History and physical examination",
+    uswhnpDiagnostics: "Laboratory tests and imaging",
+    uswhnpPrimary: "Primary care disorders",
+    uswhnpPrevention: "Screening and prevention",
+    uswhnpCycles: "Menstrual and endocrine disorders",
+    uswhnpPelvis: "Pelvic disorders and bleeding",
+    uswhnpBreast: "Breast and vulvar disorders",
+    uswhnpInfection: "Vaginitis and sexual health",
+    uswhnpFertility: "Ovulation and infertility",
+    uswhnpContraception: "Contraceptive care",
+    uswhnpPrenatal: "Pregnancy changes and prenatal care",
+    uswhnpFetal: "Fetal assessment",
+    uswhnpMedical: "Medical disorders in pregnancy",
+    uswhnpComplications: "Obstetric complications",
+    uswhnpPostpartum: "Postpartum and lactation care",
+    uswhnpDrugAction: "Drug action and disposition",
+    uswhnpTherapy: "Prescribing and medication safety",
+    uswhnpPractice: "Professional practice",
+  },
+  copy: {
+    guestPrompt: "to save your women's health practice scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through exam findings, reproductive health decisions and pregnancy complications. Missed questions come back for another try.",
+    testsHeading: "Four women's health practice tests with 50 questions each",
+    heroSubs: [
+      "Start with Assessment and primary care, the first of four sets.",
+      "Use the timing of symptoms to narrow the possibilities.",
+      "Review the findings that changed your treatment choice.",
+      "Check your results by topic before taking another test.",
+      "You completed all four sets and tests. Review any clinical decisions you want to revisit.",
+    ],
+    sourceLine: "Independent study based on the published US women's health care nurse practitioner outline and clinical references. Tigertest has no affiliation with the certifier. For education only.",
+    analyticsKey: "uswhnp",
+  },
+};
+// IDs: tests 2021601-2021604, sets 2021601-2021604 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const gh300: ExamConfig = {
+  id: "gh300",
+  stateCode: "GH300",
+  idBase: 8309100,
+  slug: "/gh-300",
+  landingPath: "/gh-300-practice-test",
+  name: "GitHub Copilot GH-300 Practice Test",
+  shortName: "GH-300",
+  examLabel: "GH-300 exam",
+  fullName: "GitHub Copilot certification exam GH-300",
+  questionIdPrefix: "GH300-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // August 7, 2026 English GH-300 study guide. Each 50-question form samples six distinct skill
+  // areas within their published ranges. We count the repeated features heading once. Scores show
+  // correct answers only. We use 9, 14, 6, 7, 7 and 7 questions in guide order.
+  blueprint: {
+    gh300Responsible: 9,
+    gh300Features: 14,
+    gh300Data: 6,
+    gh300Prompts: 7,
+    gh300Development: 7,
+    gh300Privacy: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8309101, name: "Responsible AI", categories: ["gh300Responsible"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 8309102, name: "Copilot features", categories: ["gh300Features"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 8309103, name: "Data, prompts and context", categories: ["gh300Data", "gh300Prompts"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 8309104, name: "Development and privacy", categories: ["gh300Development", "gh300Privacy"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gh300Responsible: "Responsible AI",
+    gh300Features: "Copilot features",
+    gh300Data: "Data and architecture",
+    gh300Prompts: "Prompts and context",
+    gh300Development: "Development and testing",
+    gh300Privacy: "Privacy and safeguards",
+  },
+  copy: {
+    guestPrompt: "to save your GH-300 progress and review missed questions.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic to practice using GitHub Copilot on a development team.",
+    testsHeading: "GH-300 practice tests",
+    heroSubs: [
+      "Start with Responsible AI.",
+      "Check the explanations for the questions you missed.",
+      "Try a mixed test covering all six skill areas.",
+      "Return to the Copilot decisions you missed.",
+      "You finished all four topic sets and four practice tests.",
+    ],
+    sourceLine: "Independent practice based on the August 2026 GH-300 study guide and GitHub Docs.",
+    analyticsKey: "gh300",
+  },
+};
+// IDs: tests 8309101-8309104, sets 8309101-8309104 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const gcppne: ExamConfig = {
+  id: "gcppne",
+  stateCode: "GCPPNE",
+  idBase: 3719400,
+  slug: "/google-cloud-network-engineer",
+  landingPath: "/google-cloud-network-engineer-practice-test",
+  name: "Google Cloud Professional Cloud Network Engineer Practice Test",
+  shortName: "Google Cloud Network Engineer",
+  examLabel: "Professional Cloud Network Engineer exam",
+  fullName: "Google Cloud Professional Cloud Network Engineer certification exam",
+  questionIdPrefix: "GCPPNE-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Google Cloud Professional Cloud Network Engineer, standard English guide 042426, checked
+  // December 31, 2026. The six approximate weights of 21%, 20%, 16%, 16%, 14% and 13% yield 10.5,
+  // 10, 8, 8, 7 and 6.5 questions at 50 per form. The tie goes to network security so each form uses
+  // 10, 10, 8, 8, 7 and 7. Cover all 22 numbered objectives on each form. Google reports pass or
+  // fail and publishes no percentage cutoff in the exam information.
+  blueprint: {
+    gcppneDesign: 10,
+    gcppneVpc: 10,
+    gcppneServices: 8,
+    gcppneHybrid: 8,
+    gcppneOperations: 7,
+    gcppneSecurity: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3719401, name: "Network design and planning", categories: ["gcppneDesign"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 3719402, name: "VPC implementation", categories: ["gcppneVpc"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 3719403, name: "Load balancing, CDN and DNS", categories: ["gcppneServices"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 3719404, name: "Hybrid and multicloud connectivity", categories: ["gcppneHybrid"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 3719405, name: "Troubleshooting and security", categories: ["gcppneOperations", "gcppneSecurity"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gcppneDesign: "Network design and planning",
+    gcppneVpc: "VPC implementation",
+    gcppneServices: "Managed network services",
+    gcppneHybrid: "Hybrid and multicloud connectivity",
+    gcppneOperations: "Network operations and troubleshooting",
+    gcppneSecurity: "Network security",
+  },
+  copy: {
+    guestPrompt: "to save your Google Cloud Network Engineer scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through five sets on network design, VPC routing, managed services, hybrid connections and secure operations.",
+    testsHeading: "Four 50-question practice tests · Raw scores",
+    heroSubs: [
+      "Start with Network design and planning, the first of five training sets.",
+      "Trace a packet from source to destination as you review each route choice.",
+      "Try a mixed test to check where you need more practice.",
+      "Review the routes, logs and policies behind the answers you missed.",
+      "All sets and tests complete. Use your scores to plan a final review.",
+    ],
+    sourceLine: "Tigertest wrote this practice using the public exam guide and technical documentation. Google and Google Cloud are trademarks of Google LLC. Tigertest is independent of Google, which does not endorse this practice.",
+    analyticsKey: "gcppne",
+  },
+};
+// IDs: tests 3719401-3719404, sets 3719401-3719405 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const iepplmet: ExamConfig = {
+  id: "iepplmet",
+  stateCode: "IEPPLMET",
+  idBase: 7669700,
+  slug: "/ireland-ppl-meteorology",
+  landingPath: "/ireland-ppl-meteorology-practice-test",
+  name: "Ireland PPL Meteorology Practice Test",
+  shortName: "Ireland PPL Meteorology",
+  examLabel: "PPL(A) Meteorology P30",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Meteorology P30",
+  questionIdPrefix: "IEPMET-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA PPL Examinations, P30 Meteorology. FCL.025 sets 75% per paper. AMC1 FCL.210 and FCL.215
+  // section 3, PPL aeroplane column. Each 20-question practice form has four questions per study
+  // area. These weights are editorial. The separate sailplane time limit does not apply.
+  cyclicTestPools: {"ieMetAtmosphere":[[10,1],[10,1],[10,1],[10,1]],"ieMetWind":[[10,1],[10,1],[10,1],[10,1]],"ieMetCloud":[[10,1],[10,1],[10,1],[10,1]],"ieMetHazards":[[10,1],[10,1],[10,1],[10,1]],"ieMetReports":[[10,1],[10,1],[10,1],[10,1]]},
+  blueprint: {
+    ieMetAtmosphere: 4,
+    ieMetWind: 4,
+    ieMetCloud: 4,
+    ieMetHazards: 4,
+    ieMetReports: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7669701, name: "The atmosphere and altimetry", categories: ["ieMetAtmosphere"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 7669702, name: "Winds and vertical motion", categories: ["ieMetWind"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 7669703, name: "Clouds, fronts and visibility", categories: ["ieMetCloud"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 7669704, name: "Weather hazards along a route", categories: ["ieMetHazards"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 7669705, name: "Reports, forecasts and observations", categories: ["ieMetReports"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ieMetAtmosphere: "The atmosphere and altimetry",
+    ieMetWind: "Winds and vertical motion",
+    ieMetCloud: "Clouds, fronts and visibility",
+    ieMetHazards: "Weather hazards along a route",
+    ieMetReports: "Reports, forecasts and observations",
+  },
+  copy: {
+    guestPrompt: "to save your PPL meteorology results and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a weather topic. Check the explanation before moving to a new report or forecast.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with pressure and altitude.",
+      "Read a wind report.",
+      "Check cloud and visibility.",
+      "Try a complete P30 practice test.",
+      "All fifteen steps complete. Revisit any reports that took a second reading.",
+    ],
+    sourceLine: "Based on the IAA P30 format and the EASA private pilot aeroplane meteorology syllabus.",
+    analyticsKey: "iepplmet",
+  },
+};
+// IDs: tests 7669701-7669710, sets 7669701-7669705 (fast build 2026-12-31).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const gcppcd: ExamConfig = {
+  id: "gcppcd",
+  stateCode: "GCPPCD",
+  idBase: 1362400,
+  slug: "/google-cloud-developer",
+  landingPath: "/google-cloud-developer-practice-test",
+  name: "Google Cloud Professional Cloud Developer Practice Test",
+  shortName: "Google Cloud Developer",
+  examLabel: "Professional Cloud Developer exam",
+  fullName: "Google Cloud Professional Cloud Developer certification exam",
+  questionIdPrefix: "GCPPCD-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Google Cloud Professional Cloud Developer, current standard English guide checked December 31,
+  // 2026. Approximate section weights of 32%, 23%, 24% and 21% give 16, 12, 12 and 10 items by
+  // largest remainder, breaking the tie in favor of building and testing. Each practice form covers
+  // all 11 numbered objectives. Google reports pass or fail without a numeric score.
+  blueprint: {
+    gcppcdDesign: 7,
+    gcppcdSecurity: 5,
+    gcppcdData: 4,
+    gcppcdEnvironment: 4,
+    gcppcdBuild: 5,
+    gcppcdTesting: 3,
+    gcppcdRun: 7,
+    gcppcdGke: 5,
+    gcppcdServices: 4,
+    gcppcdApis: 3,
+    gcppcdObservability: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1362401, name: "Application design and security", categories: ["gcppcdDesign", "gcppcdSecurity"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 1362402, name: "Storage, development and builds", categories: ["gcppcdData", "gcppcdEnvironment", "gcppcdBuild"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 1362403, name: "Testing and deployment", categories: ["gcppcdTesting", "gcppcdRun", "gcppcdGke"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 1362404, name: "Integration and troubleshooting", categories: ["gcppcdServices", "gcppcdApis", "gcppcdObservability"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gcppcdDesign: "Application and API design",
+    gcppcdSecurity: "Application security",
+    gcppcdData: "Data design and consistency",
+    gcppcdEnvironment: "Development environments",
+    gcppcdBuild: "Builds and artifacts",
+    gcppcdTesting: "Unit and integration tests",
+    gcppcdRun: "Cloud Run and event delivery",
+    gcppcdGke: "GKE workloads and scaling",
+    gcppcdServices: "Storage and messaging clients",
+    gcppcdApis: "Calling Google Cloud APIs",
+    gcppcdObservability: "Troubleshooting and observability",
+  },
+  copy: {
+    guestPrompt: "to save your Google Cloud Developer scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through four sets on application design, builds, deployment and integration. Review each decision with an explanation.",
+    testsHeading: "Four 50-question practice tests · Raw scores",
+    heroSubs: [
+      "Start with Application design and security, the first of four sets.",
+      "Check the requirements behind each design choice before moving on.",
+      "Try a mixed test covering the full development cycle.",
+      "Review missed questions and trace what happens when a request fails.",
+      "All sets and tests complete. Revisit the topics you want to practice.",
+    ],
+    sourceLine: "Tigertest wrote these questions independently using the Google Cloud Professional Cloud Developer exam guide and Google Cloud documentation. Google does not endorse this practice test.",
+    analyticsKey: "gcppcd",
+  },
+};
+// IDs: tests 1362401-1362404, sets 1362401-1362404 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ukpplops: ExamConfig = {
+  id: "ukpplops",
+  stateCode: "UKPPLOPS",
+  idBase: 1557700,
+  slug: "/uk-ppl-operational-procedures",
+  landingPath: "/uk-ppl-operational-procedures-practice-test",
+  name: "UK PPL Operational Procedures Practice Test",
+  shortName: "UK PPL 070",
+  examLabel: "PPL(A) Operational Procedures (070)",
+  fullName: "UK CAA Private Pilot Licence Aeroplane Operational Procedures (070)",
+  questionIdPrefix: "UKPOP-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // UK CAA CAP2090F version 1, full aeroplane PPL column, 070.01 to 070.08. The CAA publishes
+  // learning objectives without topic weights. The 9/6/9/5/6/9/6 split is for practice. UK FCL.025
+  // sets the pass mark.
+  blueprint: {
+    ukopOps: 9,
+    ukopLoc: 6,
+    ukopFir: 9,
+    ukopShr: 5,
+    ukopWak: 6,
+    ukopLdg: 9,
+    ukopRwy: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1557701, name: "Flight operations and precautions", categories: ["ukopOps"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 1557702, name: "Noise and runway hazards", categories: ["ukopLoc", "ukopRwy"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 1557703, name: "Fire and smoke", categories: ["ukopFir"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 1557704, name: "Windshear and wake turbulence", categories: ["ukopShr", "ukopWak"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 1557705, name: "Forced and precautionary landings", categories: ["ukopLdg"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukopOps: "Flight operations and precautions",
+    ukopLoc: "Noise and runway incursions",
+    ukopFir: "Fire and smoke",
+    ukopShr: "Windshear and microbursts",
+    ukopWak: "Wake turbulence",
+    ukopLdg: "Emergency and precautionary landings",
+    ukopRwy: "Contaminated runways",
+  },
+  copy: {
+    guestPrompt: "to save your Operational Procedures scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a topic and decide what the pilot should do. Check how the aircraft, runway or wind changes the answer.",
+    testsHeading: "Four mixed tests of 50 questions, with a 75% target",
+    heroSubs: [
+      "Start with flight operations and precautions.",
+      "Try reading a runway report before choosing where to land.",
+      "Work through windshear and wake turbulence on final approach.",
+      "Review the procedures you missed on the mixed tests.",
+      "All nine steps complete. Revisit the decisions you found hardest.",
+    ],
+    sourceLine: "Based on the UK CAA syllabus for PPL(A) Operational Procedures, subject 070, CAP2090F.",
+    analyticsKey: "ukpplops",
+  },
+};
+// IDs: tests 1557701-1557704, sets 1557701-1557705 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const usmnn: ExamConfig = {
+  id: "usmnn",
+  stateCode: "USMNN",
+  idBase: 6693600,
+  slug: "/us-mnn",
+  landingPath: "/maternal-newborn-nursing-practice-test",
+  name: "Maternal Newborn Nursing Practice Test",
+  shortName: "Maternal Newborn",
+  examLabel: "maternal newborn nursing exam",
+  fullName: "Maternal Newborn Nursing certification in the United States",
+  questionIdPrefix: "USMNN-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The National Certification Corporation 2026 maternal newborn nursing guide, pp. 6-8 and 18, and
+  // core registration catalog, p. 16, give five weights of 7%, 26%, 20%, 25% and 22%. Each
+  // 50-question test uses 3, 13, 10, 13 and 11 questions. The rounding tie favors postpartum
+  // complications. The exam uses three choices and an ability standard. Independent practice uses
+  // four choices and raw scores.
+  blueprint: {
+    usmnnBirth: 3,
+    usmnnRecovery: 3,
+    usmnnCare: 3,
+    usmnnMedication: 2,
+    usmnnFamily: 2,
+    usmnnFeeding: 3,
+    usmnnTransition: 2,
+    usmnnExamination: 3,
+    usmnnNursery: 3,
+    usmnnResuscitation: 2,
+    usmnnBleeding: 3,
+    usmnnCirculation: 3,
+    usmnnMaternalInfection: 2,
+    usmnnDiabetes: 2,
+    usmnnMentalHealth: 3,
+    usmnnNewbornHeart: 3,
+    usmnnNerves: 2,
+    usmnnJaundice: 2,
+    usmnnNewbornInfection: 2,
+    usmnnMetabolic: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 6693601, name: "Birth and maternal recovery", categories: ["usmnnBirth", "usmnnRecovery", "usmnnCare", "usmnnMedication", "usmnnFamily"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 6693602, name: "Feeding and newborn care", categories: ["usmnnFeeding", "usmnnTransition", "usmnnExamination", "usmnnNursery", "usmnnResuscitation"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 6693603, name: "Postpartum complications", categories: ["usmnnBleeding", "usmnnCirculation", "usmnnMaternalInfection", "usmnnDiabetes", "usmnnMentalHealth"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 6693604, name: "Newborn complications", categories: ["usmnnNewbornHeart", "usmnnNerves", "usmnnJaundice", "usmnnNewbornInfection", "usmnnMetabolic"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    usmnnBirth: "Pregnancy and birth risks",
+    usmnnRecovery: "Postpartum physical changes",
+    usmnnCare: "Comfort and recovery care",
+    usmnnMedication: "Medicines and family planning",
+    usmnnFamily: "Family adjustment and support",
+    usmnnFeeding: "Lactation and infant nutrition",
+    usmnnTransition: "Adaptation after birth",
+    usmnnExamination: "Newborn examination",
+    usmnnNursery: "Newborn care and screening",
+    usmnnResuscitation: "Stabilization after birth",
+    usmnnBleeding: "Bleeding and clotting disorders",
+    usmnnCirculation: "Maternal heart and lung problems",
+    usmnnMaternalInfection: "Postpartum infection",
+    usmnnDiabetes: "Diabetes after pregnancy",
+    usmnnMentalHealth: "Mental health and substance use",
+    usmnnNewbornHeart: "Heart and breathing disorders",
+    usmnnNerves: "Neurologic and digestive disorders",
+    usmnnJaundice: "Jaundice and blood disorders",
+    usmnnNewbornInfection: "Neonatal infection",
+    usmnnMetabolic: "Metabolic and genetic conditions",
+  },
+  copy: {
+    guestPrompt: "to save your maternal newborn nursing scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Review maternal recovery, infant feeding and newborn assessment. Missed questions return for another try.",
+    testsHeading: "Four maternal newborn nursing tests with 50 questions each",
+    heroSubs: [
+      "Start with Birth and maternal recovery, the first of four sets.",
+      "Follow the family from the delivery room to the first weeks at home.",
+      "Review how the timing of a symptom changes your assessment.",
+      "Check missed questions by topic before your next test.",
+      "You finished all four sets and tests. Revisit the decisions you want to practice.",
+    ],
+    sourceLine: "Independent practice based on the US maternal newborn nursing outline and clinical references. Tigertest has no affiliation with the certifier. For education only.",
+    analyticsKey: "usmnn",
+  },
+};
+// IDs: tests 6693601-6693604, sets 6693601-6693604 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const az140: ExamConfig = {
+  id: "az140",
+  stateCode: "AZ140",
+  idBase: 7672500,
+  slug: "/az-140",
+  landingPath: "/az-140-practice-test",
+  name: "AZ-140 Practice Test",
+  shortName: "AZ-140",
+  examLabel: "Microsoft AZ-140 exam",
+  fullName: "AZ-140, Configuring and Operating Microsoft Azure Virtual Desktop",
+  questionIdPrefix: "AZ140-",
+  icon: "cpu",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The July 20, 2026 English guide gives ranges of 40-45%, 15-20%, 20-25% and 10-15%. Four
+  // independent papers use 22/9/12/7 items, respectively. All four shares lie within the ranges.
+  // Practice scores are raw. Microsoft requires a scaled 700.
+  blueprint: {
+    az140Network: 5,
+    az140Storage: 4,
+    az140Design: 4,
+    az140Hosts: 5,
+    az140Images: 4,
+    az140Access: 5,
+    az140Security: 4,
+    az140Profiles: 4,
+    az140Devices: 4,
+    az140Apps: 4,
+    az140Insights: 4,
+    az140Recovery: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7672501, name: "Infrastructure", categories: ["az140Network", "az140Storage", "az140Design", "az140Hosts", "az140Images"], size: 88, weightLabel: "22 of 50 test questions" },
+    { setNumber: 2, id: 7672502, name: "Identity and security", categories: ["az140Access", "az140Security"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 7672503, name: "Profiles, devices and apps", categories: ["az140Profiles", "az140Devices", "az140Apps"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 7672504, name: "Monitoring and recovery", categories: ["az140Insights", "az140Recovery"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    az140Network: "Network paths and session connectivity",
+    az140Storage: "Profile storage design and permissions",
+    az140Design: "Pool design, licensing and capacity",
+    az140Hosts: "Host deployment and assignment",
+    az140Images: "Image preparation and lifecycle",
+    az140Access: "Identity, access and sign-in",
+    az140Security: "Session host and data protection",
+    az140Profiles: "FSLogix profile configuration",
+    az140Devices: "Client devices and session behavior",
+    az140Apps: "RemoteApp and application delivery",
+    az140Insights: "Diagnostics and capacity management",
+    az140Recovery: "Servicing and disaster recovery",
+  },
+  copy: {
+    guestPrompt: "to save your AZ-140 progress and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick one of four skill areas to study. Review the explanations, then return to the questions you missed.",
+    testsHeading: "Four AZ-140 practice tests with 50 questions each",
+    heroSubs: [
+      "Start with Infrastructure or try a mixed AZ-140 test.",
+      "Check how your host pool settings affect users.",
+      "Work through the cases you missed before your next test.",
+      "Try another mixed test to check your progress.",
+      "You finished every step. Review missed questions by topic.",
+    ],
+    sourceLine: "Independent AZ-140 practice using the July 2026 outline. Technical guidance adapted from Microsoft and contributors, MicrosoftDocs/azure-docs, CC BY 4.0. Original scenarios and explanations.",
+    analyticsKey: "az140",
+  },
+};
+// IDs: tests 7672501-7672504, sets 7672501-7672504 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pcse: ExamConfig = {
+  id: "pcse",
+  stateCode: "PCSE",
+  idBase: 8147200,
+  slug: "/google-cloud-security-engineer",
+  landingPath: "/google-cloud-security-engineer-practice-test",
+  name: "Google Cloud Professional Cloud Security Engineer Practice Test",
+  shortName: "Google Cloud Security Engineer",
+  examLabel: "Professional Cloud Security Engineer exam",
+  fullName: "Google Cloud Professional Cloud Security Engineer certification exam",
+  questionIdPrefix: "PCSE-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Standard Professional Cloud Security Engineer, English guide checked December 31, 2026.
+  // Approximate weights of 25%, 22%, 23%, 19% and 11% give 12.5, 11, 11.5, 9.5 and 5.5 questions per
+  // 50. Assign the two remaining places to access and data protection, the two largest tied areas.
+  // Each form covers all 14 numbered objectives. Google reports pass or fail without publishing a
+  // percentage cutoff in its exam information.
+  blueprint: {
+    pcseAccess: 13,
+    pcseNetwork: 11,
+    pcseData: 12,
+    pcseOperations: 9,
+    pcseCompliance: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8147201, name: "Identity and access controls", categories: ["pcseAccess"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 8147202, name: "Communications and network boundaries", categories: ["pcseNetwork"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 8147203, name: "Data protection and AI security", categories: ["pcseData"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 8147204, name: "Operations and compliance", categories: ["pcseOperations", "pcseCompliance"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pcseAccess: "Identity and access controls",
+    pcseNetwork: "Communications and network boundaries",
+    pcseData: "Data protection and AI security",
+    pcseOperations: "Security operations",
+    pcseCompliance: "Compliance controls",
+  },
+  copy: {
+    guestPrompt: "to save your Google Cloud Security Engineer scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practice access decisions, boundary protection, data controls and security operations in four sets.",
+    testsHeading: "Four 50-question practice tests · Raw scores",
+    heroSubs: [
+      "Begin with Identity and access controls, the first of four training sets.",
+      "Check which identity needs access and which policy applies.",
+      "Take a mixed test to practice all five areas together.",
+      "Review the conditions that changed the right answer in each case.",
+      "You finished all sets and tests. Use your scores to choose what to revisit.",
+    ],
+    sourceLine: "Tigertest wrote this practice independently using Google's public exam guide and product documentation. Google and Google Cloud are trademarks of Google LLC. Google does not sponsor or endorse Tigertest.",
+    analyticsKey: "pcse",
+  },
+};
+// IDs: tests 8147201-8147204, sets 8147201-8147204 (fast build 2026-12-31).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const pcdbe: ExamConfig = {
+  id: "pcdbe",
+  stateCode: "PCDBE",
+  idBase: 7010500,
+  slug: "/google-cloud-database-engineer",
+  landingPath: "/google-cloud-database-engineer-practice-test",
+  name: "Google Cloud Professional Cloud Database Engineer Practice Test",
+  shortName: "Google Cloud Database Engineer",
+  examLabel: "Professional Cloud Database Engineer exam",
+  fullName: "Google Cloud Professional Cloud Database Engineer certification exam",
+  questionIdPrefix: "PCDBE-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // Google Cloud Professional Cloud Database Engineer, standard English guide v1.2, checked December
+  // 31, 2026. At 50 questions, the approximate weights of 32%, 25%, 23% and 20% give 16, 12.5, 11.5
+  // and 10. The extra whole question goes to the larger tied section, management. Each form covers
+  // the 11 numbered objectives with 16 design, 13 management, 11 migration and 10 deployment
+  // questions. Google reports pass or fail without a public percentage cutoff.
+  blueprint: {
+    pcdbePlanning: 9,
+    pcdbeDesign: 7,
+    pcdbeAccess: 2,
+    pcdbeOperations: 11,
+    pcdbeMigration: 11,
+    pcdbeDeployment: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 7010501, name: "Sizing, availability and connections", categories: ["pcdbePlanning"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 7010502, name: "Database selection, security and access", categories: ["pcdbeDesign", "pcdbeAccess"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 7010503, name: "Operations, tuning and recovery", categories: ["pcdbeOperations"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 7010504, name: "Migration and validation", categories: ["pcdbeMigration"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 7010505, name: "Replication and failover", categories: ["pcdbeDeployment"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pcdbePlanning: "Sizing, availability and connections",
+    pcdbeDesign: "Database selection and security",
+    pcdbeAccess: "Database users and permissions",
+    pcdbeOperations: "Operations, tuning and recovery",
+    pcdbeMigration: "Migration and validation",
+    pcdbeDeployment: "Replication and failover",
+  },
+  copy: {
+    guestPrompt: "to save your Google Cloud Database Engineer results and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Use five sets to practice sizing databases, managing access, diagnosing slow queries, moving live data and testing recovery.",
+    testsHeading: "Four 50-question practice tests · Raw scores",
+    heroSubs: [
+      "Begin with Sizing, availability and connections, the first of five training sets.",
+      "Check how the workload and recovery targets affect each decision.",
+      "Try a mixed test and see which database tasks need another look.",
+      "Review your missed questions and trace what happens to each write.",
+      "You've finished all sets and tests. Use your results to choose a topic to revisit.",
+    ],
+    sourceLine: "Tigertest created this independent practice from the public exam guide and product documentation. Google and Google Cloud are trademarks of Google LLC. Google has no affiliation with Tigertest and does not endorse this practice.",
+    analyticsKey: "pcdbe",
+  },
+};
+// IDs: tests 7010501-7010504, sets 7010501-7010505 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ieppllaw: ExamConfig = {
+  id: "ieppllaw",
+  stateCode: "IEPPLLAW",
+  idBase: 3716300,
+  slug: "/ireland-ppl-air-law",
+  landingPath: "/ireland-ppl-air-law-practice-test",
+  name: "Ireland PPL Air Law Practice Test",
+  shortName: "Ireland PPL Air Law",
+  examLabel: "PPL(A) Air Law P10",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Air Law P10",
+  questionIdPrefix: "IEPLAW-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA PPL Examinations, P10 Air Law, 20 questions in 30 minutes. FCL.025 sets 75% per paper. AMC1
+  // FCL.210 and FCL.215 section 1, PPL aeroplane column. Four questions per study area on each
+  // practice paper is an editorial choice. The separate sailplane paper has a different time limit.
+  cyclicTestPools: {"ieLawLicensing":[[10,1],[10,1],[10,1],[10,1]],"ieLawAirspace":[[10,1],[10,1],[10,1],[10,1]],"ieLawServices":[[10,1],[10,1],[10,1],[10,1]],"ieLawAerodromes":[[10,1],[10,1],[10,1],[10,1]],"ieLawEmergency":[[10,1],[10,1],[10,1],[10,1]]},
+  blueprint: {
+    ieLawLicensing: 4,
+    ieLawAirspace: 4,
+    ieLawServices: 4,
+    ieLawAerodromes: 4,
+    ieLawEmergency: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3716301, name: "Aircraft and pilot licensing", categories: ["ieLawLicensing"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 3716302, name: "Rules of the air and VFR", categories: ["ieLawAirspace"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 3716303, name: "Flight plans and air traffic services", categories: ["ieLawServices"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 3716304, name: "Aerodromes and ground signals", categories: ["ieLawAerodromes"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 3716305, name: "Information, emergencies and rescue", categories: ["ieLawEmergency"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ieLawLicensing: "Aircraft and pilot licensing",
+    ieLawAirspace: "Rules of the air and VFR",
+    ieLawServices: "Flight plans and air traffic services",
+    ieLawAerodromes: "Aerodromes and ground signals",
+    ieLawEmergency: "Information, emergencies and rescue",
+  },
+  copy: {
+    guestPrompt: "to save your PPL air law results and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic and practise a decision, from entering controlled airspace to crossing a runway.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with pilot privileges.",
+      "Check the airspace and weather limits.",
+      "Read the signs at an aerodrome.",
+      "Try a full P10 practice paper.",
+      "All fifteen steps complete. Review the decisions you found hardest.",
+    ],
+    sourceLine: "Based on the IAA P10 format, the EASA aeroplane syllabus and Irish flight rules.",
+    analyticsKey: "ieppllaw",
+  },
+};
+// IDs: tests 3716301-3716310, sets 3716301-3716305 (fast build 2026-12-31).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const iepplflight: ExamConfig = {
+  id: "iepplflight",
+  stateCode: "IEPPLFLIGHT",
+  idBase: 2384300,
+  slug: "/ireland-ppl-principles-of-flight",
+  landingPath: "/ireland-ppl-principles-of-flight-practice-test",
+  name: "Ireland PPL Principles of Flight Practice Test",
+  shortName: "Ireland PPL Principles of Flight",
+  examLabel: "PPL(A) Principles of Flight P50",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Principles of Flight P50",
+  questionIdPrefix: "IEPFLT-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA PPL Examinations lists P50 Principles of Flight. FCL.025 sets a 75% pass mark. AMC1 FCL.210
+  // and FCL.215, section 5.1, covers aeroplanes. Each practice paper draws one item from each of
+  // twenty subtopics. This is an editorial mix.
+  cyclicTestPools: {"iePofAirflow":[[10,1],[10,1],[10,1],[10,1]],"iePofStall":[[10,1],[10,1],[10,1],[10,1]],"iePofControls":[[10,1],[10,1],[10,1],[10,1]],"iePofLimits":[[10,1],[10,1],[10,1],[10,1]],"iePofMechanics":[[10,1],[10,1],[10,1],[10,1]]},
+  blueprint: {
+    iePofAirflow: 4,
+    iePofStall: 4,
+    iePofControls: 4,
+    iePofLimits: 4,
+    iePofMechanics: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2384301, name: "Airflow, lift and drag", categories: ["iePofAirflow"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 2384302, name: "Stalls and changes to the wing", categories: ["iePofStall"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 2384303, name: "Stability and control", categories: ["iePofControls"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 2384304, name: "Speed limits, loads and propellers", categories: ["iePofLimits"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 2384305, name: "Forces in flight", categories: ["iePofMechanics"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    iePofAirflow: "Airflow, lift and drag",
+    iePofStall: "Stalls and changes to the wing",
+    iePofControls: "Stability and control",
+    iePofLimits: "Speed limits, loads and propellers",
+    iePofMechanics: "Forces in flight",
+  },
+  copy: {
+    guestPrompt: "to save your P50 results and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a topic and sketch the forces before revealing the answer.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with airflow over a wing.",
+      "Work out what changes at the stall.",
+      "Trace the effect of each control.",
+      "Try a complete P50 practice paper.",
+      "All fifteen steps complete. Review the forces behind each missed question.",
+    ],
+    sourceLine: "Based on the IAA P50 paper format and the EASA private pilot aeroplane syllabus.",
+    analyticsKey: "iepplflight",
+  },
+};
+// IDs: tests 2384301-2384310, sets 2384301-2384305 (fast build 2026-12-31).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const gh100: ExamConfig = {
+  id: "gh100",
+  stateCode: "GH100",
+  idBase: 8800900,
+  slug: "/gh-100",
+  landingPath: "/gh-100-practice-test",
+  name: "GitHub Administration GH-100 Practice Test",
+  shortName: "GH-100",
+  examLabel: "GH-100 exam",
+  fullName: "GitHub Administration certification exam GH-100",
+  questionIdPrefix: "GH100-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // July 2026 English GH-100 study guide. Four independent 50-question practice forms allocate 9, 7,
+  // 15, 12 and 7 questions in domain order. These choices fit the official ranges of 15-20%, 10-15%,
+  // 25-30%, 20-25% and 10-15%. Scores show the number correct.
+  blueprint: {
+    gh100Identity: 9,
+    gh100Operations: 7,
+    gh100Security: 15,
+    gh100Actions: 12,
+    gh100Usage: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 8800901, name: "Identity and access", categories: ["gh100Identity"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 8800902, name: "Enterprise operations", categories: ["gh100Operations"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 3, id: 8800903, name: "Security and compliance", categories: ["gh100Security"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 8800904, name: "Actions administration", categories: ["gh100Actions"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 8800905, name: "Usage and costs", categories: ["gh100Usage"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gh100Identity: "Identity and access",
+    gh100Operations: "Enterprise operations",
+    gh100Security: "Security and compliance",
+    gh100Actions: "Actions administration",
+    gh100Usage: "Usage and costs",
+  },
+  copy: {
+    guestPrompt: "to save your GH-100 progress and review the questions you missed.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose an area of GitHub Enterprise administration to practice.",
+    testsHeading: "GH-100 practice tests",
+    heroSubs: [
+      "Start with Identity and access.",
+      "Check which roles grant each permission.",
+      "Try a test across all five domains.",
+      "Review the policies behind missed questions.",
+      "You finished all five training sets and four tests.",
+    ],
+    sourceLine: "Independent practice based on the July 2026 GH-100 study guide and GitHub Docs.",
+    analyticsKey: "gh100",
+  },
+};
+// IDs: tests 8800901-8800904, sets 8800901-8800905 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const gh500: ExamConfig = {
+  id: "gh500",
+  stateCode: "GH500",
+  idBase: 3461300,
+  slug: "/gh-500",
+  landingPath: "/gh-500-practice-test",
+  name: "GitHub Advanced Security GH-500 Practice Test",
+  shortName: "GH-500",
+  examLabel: "GH-500 exam",
+  fullName: "GitHub Advanced Security certification exam GH-500",
+  questionIdPrefix: "GH500-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  // The July 2026 English GH-500 outline gives 15-20% each to domains 1, 2, 3 and 5 and 10-15% each
+  // to domains 4 and 6. Each 50-question form uses 9, 9, 9, 7, 9 and 7 questions in guide order.
+  // Practice scores count correct answers.
+  blueprint: {
+    gh500Ecosystem: 9,
+    gh500Secrets: 9,
+    gh500Dependencies: 9,
+    gh500Code: 7,
+    gh500Operations: 9,
+    gh500Administration: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3461301, name: "Security features and access", categories: ["gh500Ecosystem"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 3461302, name: "Secret Protection", categories: ["gh500Secrets"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 3461303, name: "Supply chain security", categories: ["gh500Dependencies"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 3461304, name: "Code Security and administration", categories: ["gh500Code", "gh500Administration"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 5, id: 3461305, name: "Security operations", categories: ["gh500Operations"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    gh500Ecosystem: "Security features and access",
+    gh500Secrets: "Secret Protection",
+    gh500Dependencies: "Supply chain security",
+    gh500Code: "Code Security",
+    gh500Operations: "Security operations",
+    gh500Administration: "Security administration",
+  },
+  copy: {
+    guestPrompt: "to save your GH-500 progress and review missed questions.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a topic to practice GitHub security decisions at the repository, organization or enterprise level.",
+    testsHeading: "GH-500 practice tests",
+    heroSubs: [
+      "Start with Security features and access.",
+      "Check the explanations for settings you missed.",
+      "Try a mixed test covering all six domains.",
+      "Revisit the alert and policy decisions you missed.",
+      "You finished all five topic sets and four GH-500 tests.",
+    ],
+    sourceLine: "Independent practice based on the July 2026 GH-500 study guide and GitHub Docs.",
+    analyticsKey: "gh500",
+  },
+};
+// IDs: tests 3461301-3461304, sets 3461301-3461305 (fast build 2026-12-31).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const mxgto: ExamConfig = {
+  id: "mxgto",
+  stateCode: "MXGTO",
+  idBase: 2866000,
+  slug: "/licencia-guanajuato",
+  landingPath: "/mx/examen-licencia-guanajuato",
+  name: "Examen de manejo de Guanajuato para licencia tipo A",
+  shortName: "Guanajuato tipo A",
+  examLabel: "Licencia tipo A",
+  fullName: "Examen teórico para la licencia de automovilista tipo A en Guanajuato",
+  questionIdPrefix: "MXGTO-",
+  icon: "car",
+  testCount: 4,
+  questionsPerTest: 30,
+  passPct: 80,
+  language: "es",
+  locale: "es-MX",
+  english: {
+    name: "Guanajuato Driving Test (Mexico)",
+    shortName: "Guanajuato driving test",
+    fullName: "Guanajuato Class A private car theory test in Mexico",
+  },
+  review: { es: "model" },
+  // Lineamientos arts. 13–16. Four 30-item papers at 80%. Topic weights are editorial. Approved
+  // pilot of 120 unique items.
+  blueprint: {
+    mxgtoMov: 7,
+    mxgtoVia: 7,
+    mxgtoSen: 9,
+    mxgtoSeg: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 2866001, name: "Preferencia de paso", categories: ["mxgtoMov"], size: 28, weightLabel: "7 de 30 preguntas por simulacro" },
+    { setNumber: 2, id: 2866002, name: "Circulación y estacionamiento", categories: ["mxgtoVia"], size: 28, weightLabel: "7 de 30 preguntas por simulacro" },
+    { setNumber: 3, id: 2866003, name: "Señales de tránsito", categories: ["mxgtoSen"], size: 36, weightLabel: "9 de 30 preguntas por simulacro" },
+    { setNumber: 4, id: 2866004, name: "Seguridad y vehículo", categories: ["mxgtoSeg"], size: 28, weightLabel: "7 de 30 preguntas por simulacro" },
+  ],
+  categoryLabels: {
+    mxgtoMov: "Preferencia de paso",
+    mxgtoVia: "Circulación y estacionamiento",
+    mxgtoSen: "Señales de tránsito",
+    mxgtoSeg: "Seguridad y vehículo",
+  },
+  copy: {
+    guestPrompt: "para guardar tu avance y repasar tus errores.",
+    trainingHeading: "Práctica por tema",
+    trainingSub: "Elige un tema y consulta la explicación de cada respuesta.",
+    testsHeading: "Simulacros de 30 preguntas",
+    heroSubs: [
+      "Practica a tu ritmo.",
+      "Repasa las señales.",
+      "Revisa tus errores.",
+      "Prueba otro simulacro.",
+      "Consulta tus resultados.",
+    ],
+    sourceLine: "Preguntas originales basadas en el manual de manejo defensivo y la normativa de Guanajuato.",
+    analyticsKey: "mxgto",
+  },
+};
+// IDs: tests 2866001-2866004, sets 2866001-2866004 (fast build 2027-01-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const iepplgen: ExamConfig = {
+  id: "iepplgen",
+  stateCode: "IEPPLGEN",
+  idBase: 5728500,
+  slug: "/ireland-ppl-aircraft-general-knowledge",
+  landingPath: "/ireland-ppl-aircraft-general-knowledge-practice-test",
+  name: "Ireland PPL Aircraft General Knowledge Practice Test",
+  shortName: "Ireland PPL Aircraft General Knowledge",
+  examLabel: "PPL(A) Aircraft General Knowledge P80",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Aircraft General Knowledge P80",
+  questionIdPrefix: "IEPGEN-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA P80, 20 questions in 30 minutes. EASA AMC1 FCL.210 and FCL.215, November 2026, section 8,
+  // PPL aeroplane column. Tigertest allocates one question to each of twenty topics per paper. The
+  // IAA publishes no topic weights.
+  cyclicTestPools: {"ieAgkAirframe":[[10,1],[10,1],[10,1],[10,1]],"ieAgkElectrics":[[10,1],[10,1],[10,1],[10,1]],"ieAgkPiston":[[10,1],[10,1],[10,1],[10,1]],"ieAgkPower":[[10,1],[10,1],[10,1],[10,1]],"ieAgkInstruments":[[10,1],[10,1],[10,1],[10,1]]},
+  blueprint: {
+    ieAgkAirframe: 4,
+    ieAgkElectrics: 4,
+    ieAgkPiston: 4,
+    ieAgkPower: 4,
+    ieAgkInstruments: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5728501, name: "Airframe and controls", categories: ["ieAgkAirframe"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 5728502, name: "Electrics and radio", categories: ["ieAgkElectrics"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 5728503, name: "Piston engines and fuel", categories: ["ieAgkPiston"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 5728504, name: "Power and cockpit indications", categories: ["ieAgkPower"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 5728505, name: "Flight instruments", categories: ["ieAgkInstruments"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ieAgkAirframe: "Airframe and controls",
+    ieAgkElectrics: "Electrics and radio",
+    ieAgkPiston: "Piston engines and fuel",
+    ieAgkPower: "Power and cockpit indications",
+    ieAgkInstruments: "Flight instruments",
+  },
+  copy: {
+    guestPrompt: "to save your P80 scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Choose a system and trace how each part affects the cockpit indications.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with the airframe and controls.",
+      "Follow the current through a circuit.",
+      "Trace fuel from the tank to the engine.",
+      "Check what each instrument measures.",
+      "All fifteen steps complete. Review any readings that caught you out.",
+    ],
+    sourceLine: "Based on the IAA P80 format and the EASA PPL(A) Aircraft General Knowledge syllabus.",
+    analyticsKey: "iepplgen",
+  },
+};
+// IDs: tests 5728501-5728510, sets 5728501-5728505 (fast build 2027-01-01).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const iepplhum: ExamConfig = {
+  id: "iepplhum",
+  stateCode: "IEPPLHUM",
+  idBase: 4420900,
+  slug: "/ireland-ppl-human-performance",
+  landingPath: "/ireland-ppl-human-performance-practice-test",
+  name: "Ireland PPL Human Performance Practice Test",
+  shortName: "Ireland PPL Human Performance",
+  examLabel: "PPL Human Performance P20",
+  fullName: "Irish Aviation Authority Private Pilot Licence Human Performance and Limitations P20",
+  questionIdPrefix: "IEPHUM-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA PPL Examinations lists P20 as a 20-question paper. EASA AMC1 FCL.210 and FCL.215, section 2,
+  // covers human performance. Tigertest selects one question per subtopic from 20 groups for each
+  // paper. This distribution is for practice. FCL.025 sets the 75% pass mark.
+  blueprint: {
+    ieHumPhysiology: 4,
+    ieHumSenses: 4,
+    ieHumFitness: 4,
+    ieHumJudgement: 4,
+    ieHumDecisions: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 4420901, name: "Oxygen, pressure and circulation", categories: ["ieHumPhysiology"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 4420902, name: "Vision, hearing and balance", categories: ["ieHumSenses"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 4420903, name: "Fitness, medication and fatigue", categories: ["ieHumFitness"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 4420904, name: "Perception, memory and stress", categories: ["ieHumJudgement"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 4420905, name: "Errors and cockpit decisions", categories: ["ieHumDecisions"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    ieHumPhysiology: "Oxygen, pressure and circulation",
+    ieHumSenses: "Vision, hearing and balance",
+    ieHumFitness: "Fitness, medication and fatigue",
+    ieHumJudgement: "Perception, memory and stress",
+    ieHumDecisions: "Errors and cockpit decisions",
+  },
+  copy: {
+    guestPrompt: "to save your P20 scores and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a topic and look for the clue that changes the decision.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with oxygen, pressure and circulation.",
+      "Find out when your senses can mislead you.",
+      "Review how fatigue affects a flight.",
+      "Try a full P20 practice paper.",
+      "You have finished all fifteen steps. Revisit the questions you missed.",
+    ],
+    sourceLine: "Based on the IAA P20 format and EASA private pilot syllabus for Human Performance.",
+    analyticsKey: "iepplhum",
+  },
+};
+// IDs: tests 4420901-4420910, sets 4420901-4420905 (fast build 2027-01-01).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const innismva: ExamConfig = {
+  id: "innismva",
+  stateCode: "INNISMVA",
+  idBase: 3844600,
+  slug: "/nism-series-v-a",
+  landingPath: "/nism-series-v-a-practice-test",
+  name: "NISM Series V-A Mutual Fund Distributors Practice Test",
+  shortName: "NISM Series V-A",
+  examLabel: "NISM Series V-A exam",
+  fullName: "NISM Series V-A Mutual Fund Distributors Certification Examination (English)",
+  questionIdPrefix: "INNISMVA-",
+  icon: "calculator",
+  testCount: 2,
+  questionsPerTest: 100,
+  passPct: 50,
+  // English Series V-A, NISM circular of 4 August 2021, Annexure I p. 2, effective 20 September
+  // 2021. The current objectives retain 12 units. Each full mock uses the published percentages as
+  // counts out of 100, in unit order, 8/6/4/10/10/6/8/4/15/7/7/15. Checked 1 January 2027.
+  blueprint: {
+    innismvaInvesting: 8,
+    innismvaFunds: 6,
+    innismvaStructure: 4,
+    innismvaRules: 10,
+    innismvaDocuments: 10,
+    innismvaDistribution: 6,
+    innismvaPricing: 8,
+    innismvaTax: 4,
+    innismvaServices: 15,
+    innismvaRisk: 7,
+    innismvaPerformance: 7,
+    innismvaSelection: 15,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 3844601, name: "Investing and Fund Structure", categories: ["innismvaInvesting", "innismvaFunds", "innismvaStructure"], size: 36, weightLabel: "18 of 100 test questions" },
+    { setNumber: 2, id: 3844602, name: "Rules and Disclosures", categories: ["innismvaRules", "innismvaDocuments"], size: 40, weightLabel: "20 of 100 test questions" },
+    { setNumber: 3, id: 3844603, name: "Distribution, Pricing and Tax", categories: ["innismvaDistribution", "innismvaPricing", "innismvaTax"], size: 36, weightLabel: "18 of 100 test questions" },
+    { setNumber: 4, id: 3844604, name: "Investor Services", categories: ["innismvaServices"], size: 30, weightLabel: "15 of 100 test questions" },
+    { setNumber: 5, id: 3844605, name: "Risk and Performance", categories: ["innismvaRisk", "innismvaPerformance"], size: 28, weightLabel: "14 of 100 test questions" },
+    { setNumber: 6, id: 3844606, name: "Scheme Selection", categories: ["innismvaSelection"], size: 30, weightLabel: "15 of 100 test questions" },
+  ],
+  categoryLabels: {
+    innismvaInvesting: "Goals and Investment Risk",
+    innismvaFunds: "How Mutual Funds Work",
+    innismvaStructure: "Fund Structure and Roles",
+    innismvaRules: "Investor Protection and Conduct",
+    innismvaDocuments: "Scheme Documents and Reports",
+    innismvaDistribution: "Distribution and Commissions",
+    innismvaPricing: "Valuation, NAV and Charges",
+    innismvaTax: "Tax on Fund Investments",
+    innismvaServices: "Transactions and Folios",
+    innismvaRisk: "Fund Risk and Returns",
+    innismvaPerformance: "Benchmarks and Performance",
+    innismvaSelection: "Choosing a Scheme",
+  },
+  copy: {
+    guestPrompt: "to save your Series V-A progress and revisit missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Practise six topics, from choosing investments to handling a redemption. Questions you miss come back for another try.",
+    testsHeading: "Full-length mocks · 100 questions each · 50% to pass",
+    heroSubs: [
+      "Start with Investing and Fund Structure, then try the first full mock.",
+      "Practise one topic at a time.",
+      "Review missed questions before the next test.",
+      "Check your results for topics to revisit.",
+      "Return to any topic for another round.",
+    ],
+    sourceLine: "Independent practice on Indian mutual fund distribution using SEBI rules, AMFI guidance and Indian tax law. Tigertest has no affiliation with NISM.",
+    analyticsKey: "innismva",
+  },
+};
+// IDs: tests 3844601-3844602, sets 3844601-3844606 (fast build 2027-01-01).
+// Dashboard: 6 sets + 2 tests = 8 steps.
+
+const iepplops: ExamConfig = {
+  id: "iepplops",
+  stateCode: "IEPPLOPS",
+  idBase: 5780300,
+  slug: "/ireland-ppl-operational-procedures",
+  landingPath: "/ireland-ppl-operational-procedures-practice-test",
+  name: "Ireland PPL Operational Procedures Practice Test",
+  shortName: "Ireland PPL Operational Procedures",
+  examLabel: "PPL(A) Operational Procedures P60",
+  fullName: "Irish Aviation Authority Private Pilot Licence Aeroplane Operational Procedures P60",
+  questionIdPrefix: "IEPOPS-",
+  icon: "plane",
+  testCount: 10,
+  questionsPerTest: 20,
+  passPct: 75,
+  // IAA PPL Examinations lists P60 Operational Procedures with 20 questions in 30 minutes. FCL.025
+  // requires 75% of marks. AMC1 FCL.210 and FCL.215, section 6, aeroplane column in the November
+  // 2026 Aircrew rules defines the scope. Tigertest assigns one place to each of 20 topics on each
+  // of ten papers.
+  cyclicTestPools: {"iePopOps":[[10,1],[10,1],[10,1],[10,1]],"iePopRunway":[[10,1],[10,1],[10,1],[10,1]],"iePopFire":[[10,1],[10,1],[10,1],[10,1]],"iePopWind":[[10,1],[10,1],[10,1],[10,1]],"iePopLanding":[[10,1],[10,1],[10,1],[10,1]]},
+  blueprint: {
+    iePopOps: 4,
+    iePopRunway: 4,
+    iePopFire: 4,
+    iePopWind: 4,
+    iePopLanding: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 5780301, name: "Operating rules and noise", categories: ["iePopOps"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 2, id: 5780302, name: "Runway safety and surface conditions", categories: ["iePopRunway"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 3, id: 5780303, name: "Fire, smoke and evacuation", categories: ["iePopFire"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 4, id: 5780304, name: "Windshear and wake turbulence", categories: ["iePopWind"], size: 40, weightLabel: "4 of 20 test questions" },
+    { setNumber: 5, id: 5780305, name: "Forced and precautionary landings", categories: ["iePopLanding"], size: 40, weightLabel: "4 of 20 test questions" },
+  ],
+  categoryLabels: {
+    iePopOps: "Operating rules and noise",
+    iePopRunway: "Runway safety and surface conditions",
+    iePopFire: "Fire, smoke and evacuation",
+    iePopWind: "Windshear and wake turbulence",
+    iePopLanding: "Forced and precautionary landings",
+  },
+  copy: {
+    guestPrompt: "to save your P60 scores and review missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Pick a study area and work through the decisions a private pilot faces.",
+    testsHeading: "Ten practice tests · 20 questions each · 75% to pass",
+    heroSubs: [
+      "Start with operating rules and noise.",
+      "Check the runway markings and surface report.",
+      "Practise recognising wake and windshear hazards.",
+      "Set aside 30 minutes for a P60 paper.",
+      "All fifteen steps complete. Revisit the decisions you found hardest.",
+    ],
+    sourceLine: "Based on the IAA P60 paper format and the EASA aeroplane syllabus for private pilots.",
+    analyticsKey: "iepplops",
+  },
+};
+// IDs: tests 5780301-5780310, sets 5780301-5780305 (fast build 2027-01-01).
+// Dashboard: 5 sets + 10 tests = 15 steps.
+
+const krhist: ExamConfig = {
+  id: "krhist",
+  stateCode: "KRHIST",
+  idBase: 1165200,
+  slug: "/krhist",
+  landingPath: "/kr/hanneunggeom-gibon",
+  name: "한국사능력검정시험 기본",
+  shortName: "한능검 기본",
+  examLabel: "한국사능력검정시험 기본",
+  fullName: "한국사능력검정시험 기본 (4~6급)",
+  questionIdPrefix: "KRHIST-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: null,
+  language: "ko",
+  locale: "ko-KR",
+  english: {
+    name: "Korean History Proficiency Test Basic",
+    shortName: "Korean History Basic",
+    fullName: "Korean History Proficiency Test Basic (levels 4 to 6), in Korean",
+  },
+  review: { ko: "model" },
+  // NIKH 2027 Basic, 50 four-choice questions in 70 minutes. No period quotas published. Editorial
+  // split 9/7/8/8/7/6/5 from prehistory to modern Korea. Report raw accuracy only because official
+  // items carry 1 to 3 points.
+  mockExams: {
+    count: 1,
+    minutes: 70,
+    blueprint: { krhAnc: 9, krhGor: 7, krhEar: 8, krhLat: 8, krhOpn: 7, krhInd: 6, krhRep: 5 },
+    instructions: "연습 시험과 같은 문제에서 50문항을 뽑습니다. 문항별 배점을 적용하지 않으므로 정답 수로 실제 인증 등급을 알 수 없습니다.",
+  },
+  blueprint: {
+    krhAnc: 9,
+    krhGor: 7,
+    krhEar: 8,
+    krhLat: 8,
+    krhOpn: 7,
+    krhInd: 6,
+    krhRep: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 1165201, name: "선사 시대부터 남북국 시대까지", categories: ["krhAnc"], size: 36, weightLabel: "모의고사 50문항 중 9문항" },
+    { setNumber: 2, id: 1165202, name: "고려와 조선 전기", categories: ["krhGor", "krhEar"], size: 60, weightLabel: "모의고사 50문항 중 15문항" },
+    { setNumber: 3, id: 1165203, name: "조선 후기부터 국권 피탈까지", categories: ["krhLat", "krhOpn"], size: 60, weightLabel: "모의고사 50문항 중 15문항" },
+    { setNumber: 4, id: 1165204, name: "독립운동과 현대사", categories: ["krhInd", "krhRep"], size: 44, weightLabel: "모의고사 50문항 중 11문항" },
+  ],
+  categoryLabels: {
+    krhAnc: "선사 시대와 고대",
+    krhGor: "고려",
+    krhEar: "조선 전기",
+    krhLat: "조선 후기",
+    krhOpn: "개항과 국권 수호 운동",
+    krhInd: "일제 강점기와 독립운동",
+    krhRep: "광복 이후",
+  },
+  copy: {
+    guestPrompt: "한능검 기본 학습 기록과 오답을 저장하려면",
+    trainingHeading: "시대별 연습",
+    trainingSub: "한 시대씩 풀고 해설에서 사건의 배경과 결과를 확인하세요.",
+    testsHeading: "연습 시험 4회와 70분 실전 모의고사 · 정답 수 기준",
+    heroSubs: [
+      "선사 시대와 고대부터 시작해 보세요.",
+      "시대별로 연습한 뒤 모의고사를 풀어 보세요.",
+      "틀린 문제의 단서와 해설을 비교해 보세요.",
+      "헷갈리는 사건을 시간순으로 정리해 보세요.",
+      "모든 시대를 연습했어요. 오답을 한 번 더 확인해 보세요.",
+    ],
+    sourceLine: "국사편찬위원회 우리역사넷 자료를 바탕으로 직접 만든 연습 문제입니다. 연습 결과는 문항별 배점 없이 정답 수로 표시하며 실제 인증 등급으로 환산할 수 없습니다.",
+    analyticsKey: "krhist",
+  },
+};
+// IDs: tests 1165201-1165204, sets 1165201-1165204 (fast build 2027-01-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
   id: "htl",
@@ -49275,7 +51735,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [ms700, az700, inamlkyc, indra, series27, cpco, ukpplperf, ciilm1, apmpfq, feenv, petfs, pehvac, feother, fechem, warst, calpccle, soafm, ukmott, iepplperf, fmcsame, caexec, casupe, iepplnav, fdnys95, cacte, cade, caise, carse, ukpplflight, ukpplmet, ukpplnav, ukpplhpl, auppla, faaprh, faamcn, ieadi, arrtnmt, arrtthr, fdnyf80, fdnyf89, fdnyg60, hazmatops, faafia, calmftle, uscgrules, awsdop, dp600, sc401, gh900, calcswle, nbrcrt, fortianalyzer, abrcore, cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, ccorig2, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
+export const EXAMS: ExamConfig[] = [krhist, iepplops, innismva, iepplgen, mxgto, gh500, gh100, iepplflight, ieppllaw, pcdbe, pcse, az140, usmnn, ukpplops, gcppcd, iepplmet, gcppne, gh300, uswhnp, ukppllaw, gcpadp, inbcadv, dp300, gcpml, peenv, usnicu, feind, ukpplgen, pechem, pebcpharm, pemdm, pecivilge, pecivilco, pebctech, nceesps, hkiiqe6, gh200, ms700, az700, inamlkyc, indra, series27, cpco, ukpplperf, ciilm1, apmpfq, feenv, petfs, pehvac, feother, fechem, warst, calpccle, soafm, ukmott, iepplperf, iepplhum, fmcsame, caexec, casupe, iepplnav, fdnys95, cacte, cade, caise, carse, ukpplflight, ukpplmet, ukpplnav, ukpplhpl, auppla, faaprh, faamcn, ieadi, arrtnmt, arrtthr, fdnyf80, fdnyf89, fdnyg60, hazmatops, faafia, calmftle, uscgrules, awsdop, dp600, sc401, gh900, calcswle, nbrcrt, fortianalyzer, abrcore, cfer, huvadasz, careco, praxis5165, mpje, personallines, phcpa, praxis5205, soap, onmortgage, uscgoiler, uscgab, faacfii, dp700, faaatp, awsscs, sfservice, sfsales, ab650, sc300, md102, pcep, sacme1b, hkmpfe, ccm, gcworkspace, nabcep, praxis5422, faaiar, faaadx, jpjdla, nold, pecivilwr, peciviltr, txmassage, pcap, feee, bcspchst, praxis5355, inaibe, jpip, nolv, okroof, nlwftsp, phce, nceesfs, nlwftpesz, praxis5403, camccqe, patentbar, auopra, brordem, nextgenube, comlex2ce, caogl, ukmrcsa, ftceprof, injaiib, arepcm, de34d, txlimited, praxis5331, femech, fecivil, fdnys78, fdnyf92, fdnyg23, fdnyc93, caab6, caab4, caab3, caab2, aumotonsw, mnschoolmgr, aumotoqld, mnsalonmgr, fdnyf40, fdnyg82, fdnyf60, fdnya35, snhd, casktrailer, caskair, caskbus, cask2, cask1, cask4, cask3, ukham, auqldhv, fdnyp15, fdnys60, huhajo, ieelect2, carssheet, series57, nswboat, carsmill, series26, waterdist, vicboat, fdnyf01, accalw, cfal2, ukecs, coa, flcam, sgm8a, carshdet, ukif2, series99, publicadjuster, nccercore, fltlsae, pangfweng, ardmsabd, nasmcnc, cacsc2, attheorie, cacire, cslbb, medsurgbc, fdnys13, arrtbdo, faaamg, fdnyf02, gcpace, parapro, csetms, awsdea, amccat, usmle1, hkiiqe2, cam1, ukcpc2, issacpt, terraform, databricksde, awsmla, auhr, caific, imacma1, ukplab1, az305, clepalg, aucapstone, cswip, calrbs, ftcegk, texescore, pmhnp, pl300, ncccooverhead, ncccotower, ncccotelescopic, ncccolattice, cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, ccorig2, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre,
   adjuster,
   caribo,
   kcsa,

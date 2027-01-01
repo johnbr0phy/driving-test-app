@@ -24,18 +24,30 @@ Q = [
      "The warmest shared temperature must satisfy every zone. Above 54°F the most demanding zone cannot meet load even at maximum flow.",
      "F099 EP107 lines 261-269, Warmest Zone Supply Air Reset"),
     ("Outdoor air is cooler but higher in enthalpy than return air. How does a differential enthalpy economizer respond?", "Minimum ventilation flow", ["Maximum economizer flow", "Equal outdoor and return flows", "Flow set by dry bulb alone"], "The higher outdoor enthalpy defeats the economizer test. Minimum ventilation continues even though additional outdoor air would increase total cooling duty.", "F101 EP81 lines 217-243, limit checks"),
-    ("Liquid leaves a condenser at 96°F. The pure refrigerant condenses at 110°F and enters as 148°F vapor. What subcooling occurs?", "14°F of subcooling", ["38°F of subcooling", "52°F of subcooling", "24°F of subcooling"], "Subcooling is measured below the saturation temperature at condenser pressure. The 38°F drop to saturation removes superheat first.", "F106 Yan 2.3-2.4, compressed liquid region"),
+    ("A 20-ton cycle has 108 Btu/lb vapor leaving its evaporator. Isentropic compression would end at 120 Btu/lb, but compressor isentropic efficiency is 75%. Saturated liquid at 42 Btu/lb is subcooled 14°F, with specific heat 0.32 Btu/(lb·°F). What is the cooling COP?",
+     "4.41 cooling COP",
+     ["4.13 cooling COP", "5.41 cooling COP", "5.87 cooling COP"],
+     "Subcooling removes 0.32 × 14 = 4.48 Btu/lb, so liquid reaches the valve at 37.52 Btu/lb. The evaporator gains 108 − 37.52 = 70.48 Btu/lb. Actual compressor work is 12 / 0.75 = 16 Btu/lb, giving a COP of 4.41. The 20-ton rating cancels out.",
+     "F106 Yan 2.3-2.4, compressed liquid region, F107 Yan 5.3 throttling and F163 Yan 5.2-5.3, compressor"),
     ("A 12-ton evaporator receives refrigerant at 44 Btu/lb and discharges it at 104 Btu/lb. What mass flow is required?", "2,400 lb/h of refrigerant", ["1,385 lb/h of refrigerant", "3,273 lb/h of refrigerant", "973 lb/h of refrigerant"], "The evaporator absorbs 104 − 44 = 60 Btu/lb. Convert 12 tons to 144,000 Btu/h and divide by 60. Using outlet enthalpy alone would give about 1,385 lb/h.", "F108 Yan 5.2-5.3, heat exchanger, EP106 suction piping lines 1726-1738"),
     ("Why does a transcritical CO₂ system use a gas cooler during operation above critical pressure?", "Heat rejection occurs without condensation", ["Heat rejection requires liquid flashing", "Condensation proceeds at fixed temperature", "Evaporation occurs on the high side"], "Above critical pressure the refrigerant cools without crossing a liquid-vapor boundary. A condensing temperature at that pressure cannot be assigned.", "F111 EP106 lines 1998-2004 and 2054"),
     ("Two ideal PID loops have equal error and equal integral output. Which difference changes their derivative contributions at equal gains?", "Current slopes of the errors", ["Past maxima of the errors", "Fixed offsets of the sensors", "Sizes of the proportional biases"], "Ideal derivative action uses the instantaneous rate of error change. Equal present errors can have opposite slopes, while fixed offsets contribute no slope.", "F093 Astrom and Murray 10.1, eq. 10.1"),
-    ("A downstream fan raises temperature 2.5°F. What coil outlet setpoint delivers 55°F air without other gains?", "52.5°F leaving the coil", ["57.5°F leaving the coil", "55.0°F leaving the coil", "50.0°F leaving the coil"], "Subtract the downstream temperature rise from the final target. Setting the coil itself to 55°F would deliver 57.5°F after the fan.", "F098 EP107 lines 208-216, mixed air"),
+    ("An economizer must hold 55°F supply air without mechanical cooling. Supply flow is 10,000 standard cfm. The fan and motor sit in the airstream after the dampers and draw 12 kW. Outdoor air is 48°F and return air is 74°F. With 1.08 Btu/(h·cfm·°F), what outdoor air fraction is needed?",
+     "88% outdoor air",
+     ["73% outdoor air", "58% outdoor air", "12% outdoor air"],
+     "Fan heat of 12 × 3,412 = 40,944 Btu/h warms the air 3.8°F, so the dampers must deliver 51.2°F. The outdoor fraction is (74 − 51.2) / (74 − 48) = 88%. Mixing directly to 55°F gives 73% and leaves the supply too warm.",
+     "F098 EP107 lines 208-216, mixed air and F034 EP60 lines 116-125"),
     ("A sensor reads 3°F low. The controller holds the indicated temperature at 72°F. What is the actual temperature?", "75°F in the room", ["69°F in the room", "72°F in the room", "78°F in the room"], "If the indicated value is actual temperature minus 3°F, then the actual temperature must be 72 + 3 = 75°F. The loop regulates the biased reading.", "F102 Astrom and Murray 10.1, figure 10.1, EP81 lines 9-18"),
     ("Subcooling lowers liquid enthalpy by 6 Btu/lb before ideal throttling. At fixed evaporator outlet, how does refrigeration effect change?", "It rises by 6 Btu/lb", ["It falls by 6 Btu/lb", "It rises by 3 Btu/lb", "It stays constant"], "The throttle passes the full enthalpy reduction to the evaporator inlet. A fixed outlet then gives a larger enthalpy rise and 6 Btu/lb more useful cooling.", "F107 Yan 5.3 throttling and heat exchanger, EP106 lines 1699-1712"),
     ("A single-phase brine loop carries 8,000 lb/h at 0.80 Btu/(lb·°F). What load warms it by 12°F?", "76,800 Btu/h", ["96,000 Btu/h", "120,000 Btu/h", "64,000 Btu/h"], "Multiply the brine flow by its specific heat and temperature rise. Assuming a water-like specific heat of 1 would overstate the load as 96,000 Btu/h.", "F112 EP106 Secondary Evaporator in a Single-Phase Secondary Loop"),
     ("Defrost supplies 12,000 Btu and meltwater carries away 7,200 Btu. Without further losses, what heat remains?", "4,800 Btu per cycle", ["7,200 Btu per cycle", "12,000 Btu per cycle", "19,200 Btu per cycle"], "Subtract the energy leaving with the meltwater from the heater input. The refrigeration system must remove the residual heat that stays inside.", "F114 EP106 lines 1044-1075, defrost"),
     ("A stable proportional loop retains steady error despite available actuator travel. Which added action removes this offset?", "Integral action on signed error", ["Derivative action on error", "Low-pass filtering of feedback", "A wider proportional band"], "Integral action continues to change output while a steady error remains. Derivative action contributes nothing once the error stops changing.", "F094 Astrom and Murray 10.1, integral action and eq. 10.2"),
     ("A noisy temperature signal causes rapid valve commands when derivative action is enabled. What targets the amplified frequencies?", "Low-pass filter in the derivative path", ["Higher derivative gain at the sensor", "Shorter integral time in the reset path", "Larger proportional gain at the output"], "Differentiation magnifies rapid fluctuations. Filtering that term attenuates high-frequency noise without increasing the proportional or integral response.", "F096 Astrom and Murray, Filtering the Derivative after figure 10.11"),
-    ("Humidity control requires coil discharge at or below 49°F. How much reheat is needed at minimum to deliver 55°F?", "6°F of reheat", ["3°F of reheat", "9°F of reheat", "12°F of reheat"], "The warmest leaving condition meeting the moisture limit is 49°F. Raising it to 55°F takes 6°F of reheat. Deeper cooling would require a larger rise.", "F100 EP81 lines 54-82, dual control"),
+    ("A 72°F laboratory needs 2,000 cfm of ventilation at all times. Humidity control requires 52°F air leaving the coil, and the supply fan then adds 2°F. The current sensible room gain is 18,000 Btu/h. With 1.08 Btu/(h·cfm·°F), what reheat holds the room temperature?",
+     "20,880 Btu/h",
+     ["25,200 Btu/h", "38,880 Btu/h", "56,880 Btu/h"],
+     "Air reaches the terminal at 54°F and could remove 1.08 × 2,000 × 18 = 38,880 Btu/h. The room gains only 18,000 Btu/h, so reheat must supply the 20,880 Btu/h difference. Overlooking the fan's 2°F rise gives 25,200 Btu/h.",
+     "F100 EP81 lines 54-82, dual control and F012 EPZ lines 3-20, zone air heat balance"),
     ("An insulated liquid-suction exchanger removes 8 Btu/lb from liquid. Vapor enters at 98 Btu/lb. With equal mass flows, what leaves?", "106 Btu/lb of vapor", ["90 Btu/lb of vapor", "102 Btu/lb of vapor", "98 Btu/lb of vapor"], "At equal mass rates the vapor gains exactly what the liquid loses. The increase occurs after the evaporator, so the compressor receives vapor at 106 Btu/lb.", "F109 EP106 lines 1699-1712, liquid suction subcooler"),
     ("A walk-in fan draws 600 W at 80% motor efficiency. All losses and work dissipate inside. What cooling load results?",
      "2,047 Btu/h",
@@ -46,20 +58,20 @@ Q = [
 ]
 
 CHECKS = [
-    (55-49, 6),  # F100
     ((0 - (-6)), 6),  # F107 change in outlet enthalpy minus change in inlet enthalpy
     (40+5*3, 55),  # F091
     (180-(180-120)*25/60, 155),  # F097
     (48-31, 17),  # F105
     (36000+9000, 45000),  # F110
     (2*(3*4-2*3), 12),  # F092
-    (110-96, 14),  # F106
     (12*12000/(104-44), 2400),  # F108
-    (55-2.5, 52.5),  # F098
     (72+3, 75),  # F102
     (8000*.8*12, 76800),  # F112
     (12000-7200, 4800),  # F114
     (98+8, 106),  # F109
     (round(600*3.412), 2047),  # F115
     (24000/(18000-12000), 4),  # F116
+    (round((108-(42-.32*14))/((120-108)/.75),2), 4.41),  # SYS-010 F106
+    (round(100*(74-(55-12*3412/(1.08*10000)))/(74-48)), 88),  # SYS-014 F098
+    (round(1.08*2000*(72-(52+2))-18000), 20880),  # SYS-021 F100
 ]

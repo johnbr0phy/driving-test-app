@@ -1,0 +1,337 @@
+{
+  "id": "iepplmet",
+  "stateCode": "IEPPLMET",
+  "idBase": 7669700,
+  "slug": "/ireland-ppl-meteorology",
+  "landingPath": "/ireland-ppl-meteorology-practice-test",
+  "bankFile": "data/ireland-ppl-meteorology-questions.json",
+  "sourcesDir": "tools/next100/iepplmet",
+  "name": "Ireland PPL Meteorology Practice Test",
+  "shortName": "Ireland PPL Meteorology",
+  "examLabel": "PPL(A) Meteorology P30",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Meteorology P30",
+  "questionIdPrefix": "IEPMET-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations, P30 Meteorology. FCL.025 sets 75% per paper. AMC1 FCL.210 and FCL.215 section 3, PPL aeroplane column. Each 20-question practice form has four questions per study area. These weights are editorial. The separate sailplane time limit does not apply.",
+  "categories": [
+    {
+      "key": "ieMetAtmosphere",
+      "label": "The atmosphere and altimetry",
+      "perTest": 4,
+      "segment": "ATM"
+    },
+    {
+      "key": "ieMetWind",
+      "label": "Winds and vertical motion",
+      "perTest": 4,
+      "segment": "WND"
+    },
+    {
+      "key": "ieMetCloud",
+      "label": "Clouds, fronts and visibility",
+      "perTest": 4,
+      "segment": "CLD"
+    },
+    {
+      "key": "ieMetHazards",
+      "label": "Weather hazards along a route",
+      "perTest": 4,
+      "segment": "HAZ"
+    },
+    {
+      "key": "ieMetReports",
+      "label": "Reports, forecasts and observations",
+      "perTest": 4,
+      "segment": "OBS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "The atmosphere and altimetry",
+      "categories": [
+        "ieMetAtmosphere"
+      ]
+    },
+    {
+      "name": "Winds and vertical motion",
+      "categories": [
+        "ieMetWind"
+      ]
+    },
+    {
+      "name": "Clouds, fronts and visibility",
+      "categories": [
+        "ieMetCloud"
+      ]
+    },
+    {
+      "name": "Weather hazards along a route",
+      "categories": [
+        "ieMetHazards"
+      ]
+    },
+    {
+      "name": "Reports, forecasts and observations",
+      "categories": [
+        "ieMetReports"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your PPL meteorology results and review missed questions",
+    "trainingSub": "Pick a weather topic. Check the explanation before moving to a new report or forecast.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with pressure and altitude.",
+      "Read a wind report.",
+      "Check cloud and visibility.",
+      "Try a complete P30 practice test.",
+      "All fifteen steps complete. Revisit any reports that took a second reading."
+    ],
+    "sourceLine": "Based on the IAA P30 format and the EASA private pilot aeroplane meteorology syllabus."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 134,
+    "saturation": 10,
+    "lightness": 8,
+    "comment": "Deep green for Irish PPL Meteorology"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Read aviation weather reports, spot a developing hazard and work through pressure changes for the Irish PPL(A) P30 exam.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl meteorology p30 030 easa aeroplane weather private pilot licence metar taf",
+    "searchCases": [
+      [
+        "iaa ppl meteorology",
+        "IE"
+      ],
+      [
+        "p30 meteorology",
+        "IE"
+      ],
+      [
+        "ireland ppl meteorology",
+        "IE"
+      ],
+      [
+        "irish ppl weather",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplnav",
+      "iepplperf",
+      "ukpplmet"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority lists 20 questions in 60 minutes for P30 Meteorology. The pass mark is 75%. On an equally weighted practice paper, aim for at least 15 correct answers.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P30 Meteorology"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Meteorology Practice Test 2027 - IAA P30",
+    "metaDescription": "Prepare for Ireland's PPL(A) P30 Meteorology exam with 200 original questions. Read METARs, check pressure settings and spot flight hazards across ten practice tests.",
+    "description": "Work out how a pressure change affects indicated altitude or what a lowering cloud base means along your route. Check your reasoning after each question.",
+    "keywords": "Ireland PPL meteorology practice test, IAA P30 mock exam, Irish private pilot weather questions, EASA PPL(A) meteorology",
+    "currency": "EUR",
+    "subtitle": "Read a changing forecast and judge how it could affect a flight across Ireland. Practise with 200 original P30 questions. Free to start, no account needed.",
+    "featureList": [
+      "Ten practice tests of 20 questions",
+      "Five weather topics for focused revision",
+      "Worked answers for all 200 questions"
+    ],
+    "howTrain": "Choose one weather topic. Decode a report or sketch the situation before comparing your answer with the explanation.",
+    "howTest": "Allow 60 minutes for a full practice paper. Aim for 15 correct answers out of 20 and review each missed weather decision.",
+    "blueprintHeading": "What each practice paper covers",
+    "blueprintIntro": "These five study areas group the EASA aeroplane syllabus for revision. Tigertest chose the four questions per area. The IAA specifies the overall paper length and time.",
+    "contentAreas": [
+      {
+        "name": "The atmosphere and altimetry",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Winds and vertical motion",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Clouds, fronts and visibility",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Weather hazards along a route",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Reports, forecasts and observations",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to read the weather evidence",
+    "studyTips": [
+      {
+        "title": "Fix the time first",
+        "body": "Check when a report was made and when each forecast change begins. Compare those times with the flight in UTC."
+      },
+      {
+        "title": "Keep the reference level in view",
+        "body": "Distinguish a cloud base above the aerodrome from an altitude above mean sea level before comparing the two."
+      },
+      {
+        "title": "Draw the wind",
+        "body": "Mark the direction the wind comes from. Then place the coast or ridge on your sketch to find the exposed side."
+      },
+      {
+        "title": "Watch for saturation",
+        "body": "Compare air temperature with the dew point. Then decide how overnight cooling or a change in wind might affect visibility."
+      }
+    ],
+    "faqHeading": "Irish PPL meteorology questions",
+    "faqs": [
+      {
+        "q": "How long is the IAA P30 exam?",
+        "a": "The IAA lists 20 questions in 60 minutes for PPL Meteorology. Its sailplane exam has a separate timetable."
+      },
+      {
+        "q": "How many answers do I need to pass?",
+        "a": "FCL.025 requires 75% of the marks for each subject. That means 15 correct answers on each 20-question Tigertest paper."
+      },
+      {
+        "q": "Is P30 part of the Irish private pilot exams in 2027?",
+        "a": "The IAA publishes a 2027 examination schedule and lists meteorology as one of nine PPL papers. Check the current dates with the IAA before booking."
+      },
+      {
+        "q": "Can I use the example weather for a flight?",
+        "a": "The situations are fictional study exercises. Obtain current aviation weather information before an actual flight."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these questions independently for ground school revision. They are separate from the IAA examination."
+      }
+    ],
+    "ctaHeading": "Try a weather question",
+    "ctaText": "Start with a short report, then compare your reasoning with the explanation.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL aeroplane meteorology"
+  },
+  "cyclicTestPools": {
+    "ieMetAtmosphere": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieMetWind": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieMetCloud": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieMetHazards": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieMetReports": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

@@ -44,6 +44,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
+import { carryNow } from "@/lib/auditCarry";
 import { AiSession } from "@/lib/server/ai";
 import { AiUnavailable } from "@/lib/ai/budget";
 import { ALL_EXAMS } from "@/lib/exams";
@@ -195,7 +196,13 @@ if (NOTES) {
     const ref = db.collection("questionAuditFindings").doc(r.id);
     const snap = await ref.get();
     if (!snap.exists) continue;
-    await ref.update({ fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)) });
+    // Only a run that worked on the finding uses up one of its attempts. A run that
+    // crashed or had no budget writes no notes, so it cannot close a finding unread.
+    await ref.update({
+      fixNotes: withFixNote(snap.data()!.fixNotes, toFixNote(r, at, process.env.GITHUB_RUN_ID)),
+      // A second review that stopped early judged nothing, so the notes are kept but no attempt is used.
+      attempts: ((snap.data()!.attempts as number | undefined) ?? 0) + (args.includes("--no-attempt") ? 0 : 1),
+    });
     n++;
   }
   console.log(`[audit] recorded ${n} fix notes from ${NOTES}`);
@@ -305,7 +312,7 @@ if (db) {
   for (const d of findings.docs) {
     const f = d.data();
     if (f.status !== "open") continue;
-    const attempts = (f.attempts as number | undefined) ?? 1;
+    const attempts = (f.attempts as number | undefined) ?? 0;
     if (attempts >= MAX_ATTEMPTS) {
       if (DRY) continue;
       const note = gaveUpNote(attempts, f.fixNotes);
@@ -388,11 +395,6 @@ if (DRY) {
 // Reports, flags and freshness are queued before the sweep, so they get the budget first.
 const { getAdminDb } = await import("@/lib/firebase-admin");
 const RUN_CAP_USD = SIGNALS ? 2 : 8;
-/** The workflow's per-run caps for the fix and verify steps (api-budget.ts check question-audit 5, then 2). */
-const FIX_RUN_CAP_USD = 5;
-const VERIFY_RUN_CAP_USD = 2;
-/** Below this a fix run cannot do real work and have it reviewed, so it does not use up an attempt. */
-const FIX_MIN_USD = 3;
 const ai = new AiSession(db ?? getAdminDb(), "question-audit", RUN_CAP_USD);
 let budgetUsd = 0;
 try {
@@ -446,7 +448,7 @@ function render(q: IndexQuestion, withKey: boolean): string {
   // The candidate sees a picture the model cannot: say what it shows.
   if (q.figure) lines.push(`Figure shown with the question (described): ${q.figure}\n`);
   const sign = q.engine === "v1" ? SIGN_BY_QUESTION_ID[q.id] : undefined;
-  if (sign) lines.push(`The question shows a picture of a road sign: ${SIGN_DESCRIPTIONS[sign] ?? sign.split("/").pop()!.replace(/-/g, " ")}\n`);
+  if (sign) lines.push(`The question shows a picture, described here for you only (the wording is not in the bank): ${SIGN_DESCRIPTIONS[sign] ?? sign.split("/").pop()!.replace(/-/g, " ")}\n`);
   lines.push(`Question: ${q.stem}`);
   q.options.forEach((o, i) => lines.push(`${LETTERS[i]}) ${o}`));
   if (q.format === "multi") lines.push("(Select all that apply.)");
@@ -638,7 +640,9 @@ const summary = {
 // Earlier findings no fix settled go to the fix step again, beside today's.
 const ownerAskLine = (a: { kind: string; detail: string; at: string } | undefined) =>
   a ? [`- John decided (${a.at.slice(0, 10)}, the owner's call): ${a.kind === "change" ? "change the answer" : "reword the question"}. ${a.detail}`] : [];
-const carriedFindings = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
+const waiting = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
+const carriedFindings = carryNow(waiting, confirmed.length);
+if (waiting.length > carriedFindings.length) console.log(`[audit] ${waiting.length - carriedFindings.length} earlier findings wait for a later run`);
 writeFileSync(
   `${OUT}/${today}.json`,
   JSON.stringify({ ...summary, findings: [...confirmed, ...carriedFindings.map((c) => ({ ...c, carried: true }))] }, null, 1) + "\n",
@@ -712,21 +716,9 @@ if (db) {
       runId,
       status: "open",
       createdAt: summary.at,
-      attempts: 1,
+      attempts: 0,
     });
   }
-  // One more fix run is about to see each carried finding, but only when the
-  // budget lets the fix step run: a skipped fix must not use up an attempt, or
-  // a real finding would be closed "kept as it is" without ever being worked on.
-  let fixCanRun = false;
-  try {
-    // Enough for a real fix and its second review, not just the $1 a step needs to start.
-    fixCanRun = await new AiSession(db, "question-audit", FIX_RUN_CAP_USD + VERIFY_RUN_CAP_USD).allowance() >= FIX_MIN_USD;
-  } catch (err) {
-    console.error("[audit] could not read the API budget for the fix step; attempts left as they are:", err);
-  }
-  if (fixCanRun) for (const c of carriedFindings) batch.update(db.collection("questionAuditFindings").doc(String(c.id)), { attempts: Number(c.attempts) + 1 });
-  else if (carriedFindings.length) console.log(`[audit] no budget for the fix step: ${carriedFindings.length} carried findings keep their attempt count`);
   const log: Record<string, Record<string, string>> = {};
   for (const r of results) (log[r.examId] ??= {})[r.questionId] = summary.at;
   for (const [examId, entries] of Object.entries(log)) batch.set(db.collection("questionAuditLog").doc(examId), entries, { merge: true });

@@ -10,7 +10,7 @@
     "review:questions": "python3 scripts/review-question-banks.py",
     "test:a11y": "playwright test",
     "verify:exams": "playwright test -c playwright.exams.config.ts",
-    "typecheck": "node --max-old-space-size=6144 node_modules/typescript/bin/tsc --noEmit",
+    "typecheck": "node --max-old-space-size=8192 node_modules/typescript/bin/tsc --noEmit",
     "test": "node --test tests/*.test.cjs",
     "release:spanish": "node scripts/release-spanish.cjs",
     "seo:audit": "tsx scripts/seo-audit.ts"

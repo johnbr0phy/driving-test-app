@@ -60,9 +60,11 @@ const hubs: Record<string, ShareCard> = {
   ch: { title: "Free practice tests for Switzerland", lines: ["Free practice tests", "for Switzerland"], description: "The Swiss basic theory test for a car licence, in English.", footer: "Find your test at tigertest.io/ch", color: "#700006", tint: "#FDEDED", mascots: ["dmv", "sat", "aws"] },
   // Country homepages added after the first hub set (Nov 2026); without a card /og/<code> returned 404.
   sa: { title: "Saudi driving theory practice tests", lines: ["Saudi driving", "theory practice"], description: "The theory test at your driving school: Traffic Law, road signs and signals. Free to start.", footer: "Find your test at tigertest.io/sa", color: "#00573A", tint: "#E6F3EC", mascots: ["dmv", "sat", "aws"] },
+  kr: { title: "Practice tests for South Korea", lines: ["Practice tests", "for South Korea"], description: "Study for the Basic Korean History Proficiency Test, AWS, Azure and PMP with questions and explanations in Korean.", footer: "Start free at tigertest.io/kr", color: "#174995", tint: "#EEF5FF", mascots: ["aws", "az900", "pmp"] },
   jp: { title: "Practice tests for Japan", lines: ["Practice tests", "for Japan"], description: "Prepare for the IT Passport exam in Japanese with original questions and explanations.", footer: "Start free at tigertest.io/jp", color: "#AC173B", tint: "#FFF0F4", mascots: ["aws", "sat", "dmv"] },
   no: { title: "Øvingsprøver i Norge", lines: ["Øvingsprøver", "i Norge"], description: "Teoriprøve klasse B på bokmål. Start gratis, alle svar forklart.", footer: "Finn prøven din på tigertest.io/no", color: "#A50E2D", tint: "#FCECEF", mascots: ["dmv", "sat", "aws"] },
   pl: { title: "Testy próbne dla Polski", lines: ["Testy próbne", "dla Polski"], description: "Prawo jazdy kat. B i egzaminy zawodowe. Zacznij za darmo, każda odpowiedź wyjaśniona.", footer: "Znajdź swój test na tigertest.io/pl", color: "#B0102A", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
+  mx: { title: "Examen de manejo en México", lines: ["Examen de manejo", "en México"], description: "Practica para la licencia tipo A en Guanajuato con cuatro simulacros de 30 preguntas.", footer: "Empieza gratis en tigertest.io/mx", color: "#006847", tint: "#EBF8EF", mascots: ["dmv"] },
   br: { title: "Simulados para a 1ª fase da OAB", lines: ["Simulados para a", "1ª fase da OAB"], description: "Pratique com questões originais e respostas comentadas. Comece grátis.", footer: "Estude em tigertest.io/br", color: "#006447", tint: "#EBF8EF", mascots: ["lsat"] },
   at: { title: "Übungstests für Österreich", lines: ["Übungstests", "für Österreich"], description: "Führerschein-Theorie Klasse B auf Deutsch. Gratis starten, jede Antwort erklärt.", footer: "Finde deinen Test auf tigertest.io/at", color: "#A6192E", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
   nl: { title: "Oefenexamens voor Nederland", lines: ["Oefenexamens", "voor Nederland"], description: "CBR theorie-examen auto, motor en bromfiets. Gratis beginnen, elk antwoord uitgelegd.", footer: "Vind je examen op tigertest.io/nl", color: "#1E4785", tint: "#ECF1FA", mascots: ["dmv", "sat", "aws"] },
@@ -141,6 +143,7 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
 
 // Light-mode exam brand colours, matching globals.css.
 const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
+  mxgto: { color: "hsl(97, 5%, 8%)", tint: "hsl(97, 40%, 96%)" },
   ukwolvph: { color: "hsl(3, 87%, 48%)", tint: "hsl(3, 40%, 96%)" },
   "schoolbus": { color: "hsl(12, 14%, 46%)", tint: "hsl(12, 14%, 95%)" },
   "sgpgi": { color: "hsl(248, 86%, 57%)", tint: "hsl(248, 60%, 96%)" },
